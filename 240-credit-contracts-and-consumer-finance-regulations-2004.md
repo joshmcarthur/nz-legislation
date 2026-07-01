@@ -10,9 +10,9 @@ gazetted: "2004-08-12"
 
 # Credit Contracts and Consumer Finance Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/240/en/2026-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/240/en/2026-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 June 2026
+**Version as at:** 1 July 2026
 
 Silvia Cartwright, Governor-General
 
@@ -67,7 +67,7 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS
 **BNPL contract** (buy now, pay later contract) means a credit contact—
 
 - (a) that provides credit to enable the debtor to purchase goods or services offered by a third party; and
-- (b) that would be a consumer credit contract in the absence of a declaration under [section 137A(1)](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS301509) of the Act, but for the requirements of [section 11(1)(c)](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM212749) of the Act; and
+- (b) that would be a consumer credit contract in the absence of a declaration under the Act, but for the requirements of [section 11(1)(c)](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM212749) of the Act; and
 - (c) in respect of which the creditor or any one of their associated persons—
   - (i) is paid fees by the third party or payment services provider; or
   - (ii) is required to pay an amount to the third party that is less than the amount to be repaid by the debtor
@@ -87,6 +87,7 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS
 <details><summary>Amendment history</summary>
 
 - Regulation 3(1) **BNPL contract**: inserted, on 2 September 2024, by [regulation 4](../2023/221-credit-contracts-and-consumer-finance-buy-now-pay-later-amendment-regulations.md#LMS881879) of the Credit Contracts and Consumer Finance (Buy Now, Pay Later) Amendment Regulations 2023 (SL 2023/221).
+- Regulation 3(1) **BNPL contract** paragraph (b): amended, on 1 July 2026, by [section 78(2)](../../../act/public/2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994259) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 - Regulation 3(1) **new borrower**: inserted, on 2 September 2024, by [regulation 4](../2023/221-credit-contracts-and-consumer-finance-buy-now-pay-later-amendment-regulations.md#LMS881879) of the Credit Contracts and Consumer Finance (Buy Now, Pay Later) Amendment Regulations 2023 (SL 2023/221).
 
 </details>
@@ -846,11 +847,12 @@ For the purposes of [sections 23(4)](../../../act/public/2003/52-credit-contract
 
 #### 5B BNPL contracts declared to be consumer credit contracts
 
-It is declared under [section 137A(1)](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS301509) of the Act that a BNPL contract is a consumer credit contract.
+It is declared for the purposes of the Act that a BNPL contract is a consumer credit contract.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 5B: inserted, on 2 September 2024, by [regulation 5](../2023/221-credit-contracts-and-consumer-finance-buy-now-pay-later-amendment-regulations.md#LMS881882) of the Credit Contracts and Consumer Finance (Buy Now, Pay Later) Amendment Regulations 2023 (SL 2023/221).
+- Regulation 5B: amended, on 1 July 2026, by [section 78(2)](../../../act/public/2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994259) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 
 </details>
 
@@ -1295,8 +1297,8 @@ Note: For the purpose of this example only, calculations have been rounded to 9 
 
 For the purposes of [section 34](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM212779) of the Act—
 
-- (a) the model disclosure statement that may be used for the disclosure of information under [section 17(1)](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM212757) of the Act for a consumer credit contract other than a revolving credit contract is set out in [form 1](#DLM278415) of Schedule 2:
-- (b) the model disclosure statement that may be used for the disclosure of information under [section 17(1)](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM212757) of the Act for a revolving credit contract is set out in [form 2](#DLM278420) of Schedule 2:
+- (a) the model disclosure statement that may be used for the disclosure of information under [section 17(1)](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM212757) of the Act for a consumer credit contract other than a revolving credit contract is set out in [form 1](#LMS1631479) of Schedule 2:
+- (b) the model disclosure statement that may be used for the disclosure of information under [section 17(1)](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM212757) of the Act for a revolving credit contract is set out in [form 2](#LMS1631480) of Schedule 2:
 - (c) the model disclosure statements in [Schedule 2](#DLM278413) must be used in accordance with [regulations 13 to 16](#DLM277795).
 
 <details><summary>Amendment history</summary>
@@ -1314,7 +1316,7 @@ For the purposes of [section 34](../../../act/public/2003/52-credit-contracts-an
 - (a) printed in any font and font size that is easily readable by a reasonable person:
 - (b) printed in any colour or colours:
 - (c) formatted with or without the use of borders or boxes around the text:
-- (d) extended to provide sufficient space or lines in each box to enable completion of the required information in accordance with subclause (2).
+- (d) extended to provide sufficient space or lines in each area of the statement to enable completion of the required information in accordance with subclause (2).
 
 (2) A model disclosure statement must be completed by—
 
@@ -1327,6 +1329,7 @@ For the purposes of [section 34](../../../act/public/2003/52-credit-contracts-an
 <details><summary>Amendment history</summary>
 
 - Regulation 13: added, on 1 April 2005, by [regulation 4](359-credit-contracts-and-consumer-finance-amendment-regulations-2004.md#DLM293457) of the Credit Contracts and Consumer Finance Amendment Regulations 2004 (SR 2004/359).
+- Regulation 13(1)(d): amended, on 1 July 2026, by [regulation 4](../2026/180-credit-contracts-and-consumer-finance-amendment-regulations-2026.md#LMS1622685) of the Credit Contracts and Consumer Finance Amendment Regulations 2026 (SL 2026/180).
 
 </details>
 
@@ -1334,11 +1337,14 @@ For the purposes of [section 34](../../../act/public/2003/52-credit-contracts-an
 
 #### 14 Format and layout may not be modified
 
-Except as provided in these regulations, the format and layout of a model disclosure statement may not be modified.
+(1) Except as provided in these regulations, the format and layout of a model disclosure statement may not be modified.
+
+(2) However, minor changes to the format and layout may be made as long as the disclosure statement still has the same effect and is not misleading.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 14: added, on 1 April 2005, by [regulation 4](359-credit-contracts-and-consumer-finance-amendment-regulations-2004.md#DLM293457) of the Credit Contracts and Consumer Finance Amendment Regulations 2004 (SR 2004/359).
+- Regulation 14(2): inserted, on 1 July 2026, by [regulation 5](../2026/180-credit-contracts-and-consumer-finance-amendment-regulations-2026.md#LMS1622686) of the Credit Contracts and Consumer Finance Amendment Regulations 2026 (SL 2026/180).
 
 </details>
 
@@ -1843,7 +1849,7 @@ A lender is exempt from the application of [section 9C(3)(a)(i)](../../../act/pu
 - (b) the lender has in place at all times a credit policy that—
   - (i) explains how credit report information will be used by the lender when assessing whether or not to provide credit to a borrower; and
   - (ii) is complied with by the lender; and
-  - (iii) is available to the Commission on request.
+  - (iii) is available to the FMA on request.
 
 (5) If a lender proposes to increase an existing borrower’s total credit limit, the exemption provided by subclause (1) applies only if—
 
@@ -1855,6 +1861,7 @@ A lender is exempt from the application of [section 9C(3)(a)(i)](../../../act/pu
 <details><summary>Amendment history</summary>
 
 - Regulation 18K: inserted, on 2 September 2024, by [regulation 6](../2023/221-credit-contracts-and-consumer-finance-buy-now-pay-later-amendment-regulations.md#LMS881887) of the Credit Contracts and Consumer Finance (Buy Now, Pay Later) Amendment Regulations 2023 (SL 2023/221).
+- Regulation 18K(4)(b)(iii): amended, on 1 July 2026, by [section 78(2)](../../../act/public/2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994259) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 
 </details>
 
@@ -2025,7 +2032,7 @@ A default fee provided for in a consumer credit contract is exempt from the appl
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 1 December 2021, by [regulation 10](../2020/205-credit-contracts-and-consumer-finance-amendment-regulations-2020.md#LMS354051) of the Credit Contracts and Consumer Finance Amendment Regulations 2020 (LI 2020/205).
+- Heading: revoked, on 1 July 2026, by [section 78(2)](../../../act/public/2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994259) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 
 </details>
 
@@ -2033,37 +2040,13 @@ A default fee provided for in a consumer credit contract is exempt from the appl
 
 #### 22 Application of section 59B of Act in certain circumstances
 
-**Circumstances in which section 59B(4) of Act applies**
-
-(1) Subclause (2) prescribes circumstances for the purpose of [section 59B(4)](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS626460) of the Act.
-
-(2) The circumstances are that—
-
-- (a) there is a contract, for the purposes of securitisation or covered bond arrangements or similar arrangements, between a creditor (**C**) and a person (a **contract manager**) that—
-  - (i) provides for the contract manager to collect all payments from every debtor and guarantor under 1 or more consumer credit contracts; and
-  - (ii) provides for the contract manager otherwise to manage those consumer credit contracts and every guarantee; and
-  - (iii) if the contract was entered into or varied after commencement of this regulation, requires the contract manager to comply with the Act as if the contract manager were also a creditor; and
-  - (iv) provides for the contract manager to deal with every debtor or guarantor for those purposes accordingly.
-
-**How section 59B of Act applies in those circumstances**
-
-(3) In the circumstances prescribed in subclause (2),—
-
-- (a) [section 59B](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS626460) of the Act does not apply to the directors and senior managers of C:
-- (b) [section 59B](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS626460) of the Act applies to the directors and senior managers of the contract manager as follows:
-  - (i) those directors and senior managers must exercise due diligence to ensure that the duties and obligations of a creditor under the Act are complied with:
-  - (ii) [section 59B(2)(a)](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS626460) of the Act applies as if the nature of the business to be taken into account were the contract manager’s business (for example, its size) and the nature of the consumer credit contracts that are subject to the securitisation, covered bond arrangements, or similar arrangements:
-- (c) the Act (including [section 116A](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS626630)) applies to the directors and managers of the contract manager in respect of any breach of [section 59B](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS626460).
-
-**General provision**
-
-(4) Subclause (3)(b) and (c) applies regardless of whether the contract manager is a creditor under the relevant contract or whether the contract between C and the contract manager requires the contract manager to comply with the Act as if the contract manager were also a creditor.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 22: inserted, on 1 December 2021, by [regulation 10](../2020/205-credit-contracts-and-consumer-finance-amendment-regulations-2020.md#LMS354051) of the Credit Contracts and Consumer Finance Amendment Regulations 2020 (LI 2020/205).
+- Regulation 22: revoked, on 1 July 2026, by [section 78(2)](../../../act/public/2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994259) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 
 </details>
+
+*\[Revoked\]*
 
 ### Disclosure before debt collection starts
 
@@ -2097,7 +2080,7 @@ A default fee provided for in a consumer credit contract is exempt from the appl
     - (A) the debtor has access to a free, independent dispute resolution service; and
     - (B) that service may help to investigate or resolve the complaint (if it is not resolved to the debtor’s satisfaction using the creditor’s internal complaints process); and
     - (C) the name and contact details of the dispute resolution scheme of which the creditor is a member:
-  - (ii) the contact details of the Commerce Commission:
+  - (ii) the contact details of the FMA:
 
 **Other information**
 
@@ -2148,6 +2131,29 @@ The contract also provides that, if debt collection starts, charges of $1 per ph
 <details><summary>Amendment history</summary>
 
 - Regulation 23: inserted, on 1 December 2021, by [regulation 11](../2020/205-credit-contracts-and-consumer-finance-amendment-regulations-2020.md#LMS354054) of the Credit Contracts and Consumer Finance Amendment Regulations 2020 (LI 2020/205).
+- Regulation 23(1)(f)(ii): amended, on 1 July 2026, by [section 78(2)](../../../act/public/2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994259) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+
+</details>
+
+### Declaring person to be creditor if licensing exemption for non-financial service business applies
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2026, by [regulation 6](../2026/180-credit-contracts-and-consumer-finance-amendment-regulations-2026.md#LMS1622689) of the Credit Contracts and Consumer Finance Amendment Regulations 2026 (SL 2026/180).
+
+</details>
+
+<a id="LMS1631497"></a>
+
+#### 23A Declaring person to be creditor if licensing exemption for non-financial service business applies
+
+(1) This regulation applies to a consumer credit contract to which [regulation 183C](../2014/326-financial-markets-conduct-regulations-2014.md#LMS1632568) of the Financial Markets Conduct Regulations 2014 applies (licensing exemption if credit provided, on interim basis, by non-financial service business).
+
+(2) The person P referred to in [regulation 183C](../2014/326-financial-markets-conduct-regulations-2014.md#LMS1632568) of the Financial Markets Conduct Regulations 2014 is a creditor under the consumer credit contract from the time when the contract is entered into.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 23A: inserted, on 1 July 2026, by [regulation 6](../2026/180-credit-contracts-and-consumer-finance-amendment-regulations-2026.md#LMS1622689) of the Credit Contracts and Consumer Finance Amendment Regulations 2026 (SL 2026/180).
 
 </details>
 
@@ -2155,7 +2161,7 @@ The contract also provides that, if debt collection starts, charges of $1 per ph
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 1 June 2021, by [regulation 4](../2021/88-credit-contracts-and-consumer-finance-certification-amendment-regulations-2021.md#LMS478780) of the Credit Contracts and Consumer Finance (Certification) Amendment Regulations 2021 (LI 2021/88).
+- Heading: revoked, on 1 July 2026, by [section 78(2)](../../../act/public/2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994259) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 
 </details>
 
@@ -2163,88 +2169,55 @@ The contract also provides that, if debt collection starts, charges of $1 per ph
 
 #### 24 Fee for applications for certification
 
-(1) The fee in respect of an application for certification under [section 131F](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS502518) of the Act is $1,055 for each person who is one of the applicant’s directors, senior managers, or proposed directors or senior managers.
-
-(2) The fee does not include goods and services tax.
-
-(3) The applicant must pay the fee to the Commission when the application for certification is made.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 24: inserted, on 1 June 2021, by [regulation 4](../2021/88-credit-contracts-and-consumer-finance-certification-amendment-regulations-2021.md#LMS478780) of the Credit Contracts and Consumer Finance (Certification) Amendment Regulations 2021 (LI 2021/88).
+- Regulation 24: revoked, on 1 July 2026, by [section 78(2)](../../../act/public/2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994259) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS501684"></a>
 
 #### 25 Which changes in circumstances must be notified
 
-(1) This regulation applies for the purpose of [section 131R](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS502536) of the Act (which requires a certified person to notify the Commission about any prescribed change in circumstances (for example, a change in directors or senior managers) relating to a certified person).
-
-(2) The prescribed changes are that—
-
-- (a) a director or senior manager of a certified person—
-  - (i) is appointed; or
-  - (ii) has resigned, is removed, or otherwise ceases to hold the office or position; or
-  - (iii) has been charged with, or convicted of, a crime punishable by imprisonment in New Zealand or overseas; or
-  - (iv) is adjudicated bankrupt or is likely to be adjudicated bankrupt (whether in New Zealand or overseas); or
-  - (v) is a director or senior manager of a corporate entity that has been placed into liquidation, receivership, or voluntary administration in New Zealand or overseas; or
-  - (vi) has been prohibited from acting as a director or promoter of a company or taking part directly or indirectly in the management of a company in New Zealand or overseas; or
-  - (vii) has been prohibited from providing credit or other financial services in New Zealand or overseas; or
-  - (viii) is a director or senior manager of another corporate entity, and a relevant proceeding or action has been commenced or taken against either or both of that corporate entity or that person as a director or senior manager of that corporate entity; or
-- (b) a relevant proceeding or action has been commenced or taken against any or all of the certified person or a director or senior manager of a certified person.
-
-(3) In subclause (2), **relevant proceeding or action** means any of the following (other than a proceeding commenced, or action taken, by the Commerce Commission):
-
-- (a) a civil or criminal proceeding or regulatory action (whether in New Zealand or overseas) in relation to the contravention, or involvement in the contravention, of any—
-  - (i) consumer credit and fair trading laws; or
-  - (ii) financial markets legislation; or
-  - (iii) overseas law that regulates the supply of any financial service, any dealing in financial products, or the management of an entity:
-- (b) a regulatory or disciplinary action for a breach of a professional or industry code of conduct or the rules of a financial product market (whether in New Zealand or overseas):
-- (c) a criminal proceeding for a crime involving dishonesty.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 25: inserted, on 1 June 2021, by [regulation 4](../2021/88-credit-contracts-and-consumer-finance-certification-amendment-regulations-2021.md#LMS478780) of the Credit Contracts and Consumer Finance (Certification) Amendment Regulations 2021 (LI 2021/88).
+- Regulation 25: revoked, on 1 July 2026, by [section 78(2)](../../../act/public/2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994259) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS501685"></a>
 
 #### 26 Fee for notifying changes in circumstances
 
-(1) The fee in respect of a notification under [section 131R](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS502536) of the Act is $1,055 for each director or senior manager who is appointed.
-
-(2) The fee does not include goods and services tax.
-
-(3) The certified person must pay the fee to the Commission when the notification is given.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 26: inserted, on 1 June 2021, by [regulation 4](../2021/88-credit-contracts-and-consumer-finance-certification-amendment-regulations-2021.md#LMS478780) of the Credit Contracts and Consumer Finance (Certification) Amendment Regulations 2021 (LI 2021/88).
+- Regulation 26: revoked, on 1 July 2026, by [section 78(2)](../../../act/public/2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994259) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS564057"></a>
 
 #### 27 Exemption from certification if securitisation or covered bond arrangements or similar arrangements
 
-A person (**C**) is exempt from the certification requirement under [section 131B](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS564343) of the Act to the extent of services that C provides in the following circumstances:
-
-- (a) there is a contract, for the purposes of securitisation or covered bond arrangements or similar arrangements, between C and a person (a **contract manager**) that meets the requirements set out in [regulation 22(2)](#LMS626735); and
-- (b) the contract manager is either certified under [section 131B](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS564343) of the Act or exempt from that certification requirement under [section 131C](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS564345) of the Act.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 27: inserted, on 1 October 2021, by [regulation 7](../2021/279-credit-contracts-and-consumer-finance-exemptions-annual-returns-and-other.md#LMS550336) of the Credit Contracts and Consumer Finance (Exemptions, Annual Returns, and Other Matters) Amendment Regulations 2021 (LI 2021/279).
+- Regulation 27: revoked, on 1 July 2026, by [section 78(2)](../../../act/public/2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994259) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 
 </details>
+
+*\[Revoked\]*
 
 ### Exemptions if credit provided, on interim basis, by non-financial service business
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 25 April 2024, by [regulation 5](../2024/30-credit-contracts-and-consumer-finance-amendment-regulations-2024.md#LMS945583) of the Credit Contracts and Consumer Finance Amendment Regulations 2024 (SL 2024/30).
+- Heading: revoked, on 1 July 2026, pursuant to [section 78(2)](../../../act/public/2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994259) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 
 </details>
 
@@ -2252,42 +2225,13 @@ A person (**C**) is exempt from the certification requirement under [section 131
 
 #### 28 Exemptions if credit provided, on interim basis, by non-financial service business
 
-(1) This regulation applies if—
-
-- (a) a person whose only or principal business is the provision of goods or services that are not financial services (within the meaning of [section 5](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109499) of the Financial Service Providers (Registration and Dispute Resolution) Act 2008) (**R**) provides credit under consumer credit contracts to its customers in order to facilitate the provision of goods or services to those customers; and
-- (b) R and another person (**C**) have agreed in writing that—
-  - (i) C will comply with, or ensure that R complies with, the lender responsibilities under [section 9C](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM6501318) of the Act before the consumer credit contracts are entered into; and
-  - (ii) C will make the final lending decisions, including being satisfied that it is likely that the test in [section 9C(3)(a) or (5)(a)](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM6501318) of the Act (as the case may be) is met (for example, that it is likely that the credit or finance provided under the agreement will meet the borrower’s requirement and objectives and that the borrower will make the payments under the agreement without suffering substantial hardship); and
-- (c) it is a term of the consumer credit contracts that R will assign the consumer credit contracts to C; and
-- (d) it is within the ordinary course of R’s business for that assignment to take place within 1 working day of providing the credit; and
-- (e) C is registered as a creditor on the register of financial service providers, and is a member of a dispute resolution scheme, under the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400); and
-- (f) C is certified under [section 131B](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS564343) of the Act or exempt from that certification requirement under [section 131C](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS564345) of the Act.
-
-(2) To the extent of services that R provides under consumer credit contracts described in subclause (1),—
-
-- (a) R is exempt from the certification requirement under [section 131B](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS564343) of the Act; and
-- (b) the directors and senior managers of R are exempt from the duty under [section 59B](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS626460) of the Act; and
-- (c) if the condition in subclause (3) is met, R is exempt from the requirement to provide an annual return under [section 116AAA](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS626623) of the Act.
-
-(3) The condition is that the information required under [regulation 29(4)(a), (b), and (d)](#LMS627791) to be contained in C’s annual return must be presented in a way that—
-
-- (a) separates out the information in respect of consumer credit contracts described in subclause (1) from that of other contracts; and
-- (b) breaks down the information in respect of consumer credit contracts described in subclause (1) by assignor of the contracts.
-
-(3A) For the purposes of subclause (3), **consumer credit contracts** may include any contracts that C treats as consumer credit contracts.
-
-(4) C is a creditor under those consumer credit contracts from the time when the relevant consumer credit contract is entered into.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 28: inserted, on 1 October 2021, by [regulation 7](../2021/279-credit-contracts-and-consumer-finance-exemptions-annual-returns-and-other.md#LMS550336) of the Credit Contracts and Consumer Finance (Exemptions, Annual Returns, and Other Matters) Amendment Regulations 2021 (LI 2021/279).
-- Regulation 28(2): replaced, on 25 April 2024, by [regulation 6(1)](../2024/30-credit-contracts-and-consumer-finance-amendment-regulations-2024.md#LMS945585) of the Credit Contracts and Consumer Finance Amendment Regulations 2024 (SL 2024/30).
-- Regulation 28(3): replaced, on 25 April 2024, by [regulation 6(2)](../2024/30-credit-contracts-and-consumer-finance-amendment-regulations-2024.md#LMS945585) of the Credit Contracts and Consumer Finance Amendment Regulations 2024 (SL 2024/30).
-- Regulation 28(3): amended, on 31 July 2024, by [regulation 7](../2024/120-credit-contracts-and-consumer-finance-amendment-regulations-no-2-2024.md#LMS964144) of the Credit Contracts and Consumer Finance Amendment Regulations (No 2) 2024 (SL 2024/120).
-- Regulation 28(3A): inserted, on 25 April 2024, by [regulation 6(2)](../2024/30-credit-contracts-and-consumer-finance-amendment-regulations-2024.md#LMS945585) of the Credit Contracts and Consumer Finance Amendment Regulations 2024 (SL 2024/30).
-- Regulation 28(4): inserted, on 1 December 2021, by [regulation 8](../2021/279-credit-contracts-and-consumer-finance-exemptions-annual-returns-and-other.md#LMS550337) of the Credit Contracts and Consumer Finance (Exemptions, Annual Returns, and Other Matters) Amendment Regulations 2021 (LI 2021/279).
+- Regulation 28: revoked, on 1 July 2026, by [section 78(2)](../../../act/public/2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994259) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 
 </details>
+
+*\[Revoked\]*
 
 ### Annual returns
 
@@ -2469,35 +2413,698 @@ If disclosure involves an advance being made under the credit contract on a cert
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2: replaced, on 28 August 2015, by [regulation 5](../2015/181-credit-contracts-and-consumer-finance-amendment-regulations-no-3-2015.md#DLM6541207) of the Credit Contracts and Consumer Finance Amendment Regulations (No 3) 2015 (LI 2015/181).
+- Schedule 2: replaced, on 1 July 2026, by [regulation 7](../2026/180-credit-contracts-and-consumer-finance-amendment-regulations-2026.md#LMS1622690) of the Credit Contracts and Consumer Finance Amendment Regulations 2026 (SL 2026/180).
 
 </details>
 
-<a id="DLM278415"></a>
+<a id="LMS1631479"></a>
 
-### 1
+### 1 Disclosure statement for consumer credit contracts (other than revolving credit contracts)
 
-![Disclosure Statement for Consumer Credit Contracts (other than revolving credit contracts) Page 1 of 5](240-credit-contracts-and-consumer-finance-regulations-2004/creditsch2form1g1v3.jpg)
+Initial disclosure statement under [section 17](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM212757) of the Credit Contracts and Consumer Finance Act 2003 for consumer credit contracts other than revolving credit contracts
 
-![Disclosure Statement for Consumer Credit Contracts (other than revolving credit contracts) Page 2 of 5](240-credit-contracts-and-consumer-finance-regulations-2004/creditsch2form1g2v3.jpg)
+Statement date:
 
-![Disclosure Statement for Consumer Credit Contracts (other than revolving credit contracts) Page 3 of 5](240-credit-contracts-and-consumer-finance-regulations-2004/creditsch2form1g3v3.jpg)
+###### Important
 
-![Disclosure Statement for Consumer Credit Contracts (other than revolving credit contracts) Page 4 of 5](240-credit-contracts-and-consumer-finance-regulations-2004/creditsch2form1g4v3.jpg)
+This document sets out key information about your consumer credit contract. You should read it thoroughly. If you do not understand anything in this document, you should seek independent advice. You should keep this disclosure statement and a copy of your consumer credit contract in a safe place.
 
-![Disclosure Statement for Consumer Credit Contracts (other than revolving credit contracts) Page 5 of 5](240-credit-contracts-and-consumer-finance-regulations-2004/creditsch2form1g5v3.jpg)
+The law gives you a limited right to cancel the consumer credit contract (*see* below for further details). Note that strict time limits apply.
 
-<a id="DLM278420"></a>
+###### Full name and address of creditor
 
-### 2
+This is the person providing you the credit.
 
-![Disclosure Statement for Revolving Credit Contracts Page 1 of 4](240-credit-contracts-and-consumer-finance-regulations-2004/creditsch2form2g1v3.jpg)
+Name:
 
-![Disclosure Statement for Revolving Credit Contracts Page 2 of 4](240-credit-contracts-and-consumer-finance-regulations-2004/creditsch2form2g2v3.jpg)
+Trading name (if different):
 
-![Disclosure Statement for Revolving Credit Contracts Page 3 of 4](240-credit-contracts-and-consumer-finance-regulations-2004/creditsch2form2g3v3.jpg)
+Physical address:
 
-![Disclosure Statement for Revolving Credit Contracts Page 4 of 4](240-credit-contracts-and-consumer-finance-regulations-2004/creditsch2form2g4v3.jpg)
+Postal address:
+
+Fax:
+
+Email:
+
+Other means of electronic communication:
+
+You may send notices to the creditor by—
+
+- writing to the creditor at the creditor’s postal address; or
+- sending a fax to the number specified (if any); or
+- sending an email to the address specified (if any); or
+- \[*specify other means of giving notices by way of an electronic communication (if any)*\].
+
+###### Credit details
+
+###### Initial unpaid balance
+
+This is the amount you owe as at the date of this statement (including any fees charged by the creditor).
+
+|  |  |  |
+| --- | --- | --- |
+| $\[*amount*\] | Made up of: |  |
+|  | $\[*amount*\] | \[*Describe any advance, charge, fee, optional service, etc*\] |
+|  | $\[*amount*\] |  |
+|  | $\[*amount*\] |  |
+|  | $\[*amount*\] |  |
+|  | $\[*amount*\] |  |
+|  | $\[*amount*\] |  |
+|  | Less: |  |
+|  | $\[*amount*\] | \[*Describe, eg, payment received, deposit, trade-in allowance, etc*\] |
+|  | $\[*amount*\] |  |
+|  | $\[*amount*\] |  |
+|  | $\[*amount*\] |  |
+
+###### \*Subsequent advance(s)
+
+\*This amount/these amounts† will be provided to you by the creditor on the date(s) specified.
+
+|  |  |
+| --- | --- |
+| \*$\[*amount*\] | \[*Description, timing*\] |
+| \*$\[*amount*\] | \[*Description, timing*\] |
+
+|  |
+| --- |
+| \*Delete if not ascertainable. |
+| †Select one. |
+
+###### \*Total advances
+
+\*This is the total amount of all advances made or to be made to you.
+
+\*$\[*amount*\]
+
+|  |
+| --- |
+| \*Delete if not ascertainable. |
+
+###### Payments
+
+You are required to make each payment of the amount specified and by the time specified.
+
+Frequency of payments: \[*specify*\]
+
+\*First payment: \[*date*\]
+
+\*Last payment: \[*date*\]
+
+\*Number of payments: \[*specify*\]
+
+Amount of each payment or the method of calculating the amount: \[*specify*\]
+
+\*Total amount of payments: $\[*amount*\]
+
+|  |
+| --- |
+| \*Delete if not ascertainable. |
+
+###### Interest
+
+###### Annual interest rate(s)
+
+\*\[*Percentage*\]% fixed for the whole term of the contract, being \[*specify term of the contract*\].
+
+**or**
+
+\*\[*Percentage*\]% fixed for part of the term of the contract, being \[*specify period during which the annual interest rate is fixed*\].
+
+**or**
+
+\*The base rate \[*name and description of base rate; when and where published or how ascertained; current annual interest rate or rates*\].
+
+**or**
+
+\*\[*Percentage*\]% above/below† base rate \[*name and description of base rate; when and where published or how ascertained; current annual interest rate or rates*\].
+
+|  |
+| --- |
+| \*Select whichever applies. |
+| †Select one. |
+
+###### \*Total interest charges
+
+\*This is the total amount of the interest charges payable under the contract.
+
+\*$\[*amount*\]
+
+|  |
+| --- |
+| \*Delete if not ascertainable. |
+
+###### Interest-free period
+
+Period: \[*number of days, weeks, months, or years*\]
+
+When interest will begin to accrue: \[*specify*\]
+
+###### Method of charging interest
+
+\*Interest charges are calculated by multiplying the unpaid balance at the end of the day by a daily interest rate. The daily interest rate is calculated by dividing the annual interest rate by 365.
+
+\*Interest is charged to your account \[*specify frequency, eg, monthly, fortnightly*\].
+
+**or**
+
+\*Interest charges are calculated and charged at the end of each \[*specify period, eg, month, fortnight*\] by multiplying the average unpaid daily balance for the preceding \[*specify period, eg, month, fortnight*\] by a \[*specify frequency, eg, monthly, fortnightly*\] interest rate. The \[*specify frequency, eg, monthly, fortnightly*\] interest rate is calculated by dividing the annual interest rate by \[*specify number of periods in a year, eg, 12, 26*\].
+
+**or**
+
+\*Interest charges are calculated by \[*specify other method of charging interest and frequency with which interest charges are debited*\].
+
+|  |
+| --- |
+| \*Select whichever applies. |
+
+###### \*High-cost consumer credit contract
+
+\*This contract is \[*specify either a high-cost consumer credit contract or related to a high-cost consumer credit contract*\].
+
+\*The maximum costs of borrowing that you can be charged under this contract and all related consumer credit contracts is $\[*amount*\]. No other costs of borrowing may be charged or debited to your account.
+
+\*The maximum amount is calculated as follows: \[*specify how the maximum costs are calculated in accordance with [section 45E](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS347730) of the Act*\].
+
+\*The total amount that you can be required to pay under this contract is $\[*amount*\].
+
+\*The rate of charge under the contract is \[*percentage*\]% per day \[*specify as required to be calculated in accordance with [section 45H](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS352922) of the Act and [regulation 6B](#LMS352408)*\].
+
+|  |
+| --- |
+| \*Delete if the contract is neither a high-cost consumer credit contract nor a related consumer credit contract. |
+
+###### Credit fees and charges
+
+The following credit fees and charges (which are not included in the initial unpaid balance) are, or may become, payable under, or in connection with, the contract.
+
+Your credit contract may allow the creditor to vary those fees and charges.
+
+|  |  |
+| --- | --- |
+| \[*Specify amount or, if not ascertainable, method of calculation*\] | \[*Description, timing*\] |
+| \[*Specify amount or, if not ascertainable, method of calculation*\] | \[*Description, timing*\] |
+
+Administration costs and fees payable on full prepayment are disclosed under the full prepayment heading.
+
+###### Continuing disclosure
+
+The creditor may be required to provide you with regular statements. The statements will give you information about your account.
+
+Statements will be provided \[*specify frequency, eg, monthly*\].
+
+###### What could happen if you fail to meet your commitments
+
+###### \*Security interest(s)
+
+\*This is secured credit. If you fail to meet your commitments under the contract, the creditor may be entitled to repossess and sell this property.
+
+###### \*Description of security interest(s)
+
+\*Property that is (or will be) subject to a security interest: \[*clearly describe the property*\].
+
+\*Nature of the security interest: \[*clearly explain the nature of the security interest*\].
+
+\*Extent of the security interest: \[*clearly explain the extent to which the debtor’s obligations to the creditor are secured by the security interest, including whether, if the creditor’s rights under the security were to be exercised, the debtor would, or may, remain indebted to the creditor*\].
+
+\*Consequences of giving security interest to another person: \[*clearly explain what the consequences would be if the debtor were to give to a person other than the creditor a security over the property and if, as a result, the debtor were to be in breach of the contract, including whether the property would be liable to repossession*\].
+
+|  |
+| --- |
+| \*Delete if no security interest is or may be taken in connection with the contract. |
+
+###### \*Disabling device
+
+\*A disabling device is to be attached to: \[*specify*\].
+
+\*Use of disabling device: \[*clearly explain how the device functions; when the device might be activated; and how, if the consumer goods are required in an emergency situation, the debtor may obtain the use of the goods*\].
+
+|  |
+| --- |
+| \*Delete if no disabling device is to be attached to consumer goods that are subject to a security interest. |
+
+###### Default interest charges and default fees
+
+In the event of a default in payment, and while the default continues, you must pay the default interest charges. In the event of a breach of the contract or on the enforcement of the contract, the default fees specified below are payable. Your credit contract may allow the creditor to vary these fees and charges.
+
+Default interest: \[*describe the amount and how and when default interest charges become payable*\].
+
+Default fees: \[*describe the amount and how and when default fees become payable*\].
+
+###### Full prepayment
+
+If you pay the unpaid balance in full before the final payment is due (**full prepayment**), you may be required to pay a fee or charge to compensate the creditor for any loss resulting from the full prepayment. The creditor may have suffered a loss if the creditor’s current interest rate is lower than the interest rate applying to your original consumer credit contract. You may also have to pay the creditor’s administrative costs relating to the full prepayment.
+
+The amount you may have to pay to compensate the creditor for the loss is calculated using the formula prescribed in [regulation 9](#DLM277773) or [11](#DLM277782) of the Credit Contracts and Consumer Finance Regulations 2004.
+
+**or**
+
+The amount you may have to pay to compensate the creditor for the loss is calculated \[*describe alternative procedure*\].
+
+Administrative costs and fees: \[*specify amount and describe the costs and fees*\].
+
+###### \*Right to cancel credit contract
+
+|  |
+| --- |
+| \*If the contract is a layby sale agreement, delete this **Right to cancel credit contract** part of the form and use instead the **Right to cancel layby sale agreement** part of the form (*see* below). |
+
+You are entitled to cancel the consumer credit contract by giving notice to the creditor.
+
+###### Time limits for cancellation
+
+\*You must give notice that you intend to cancel the contract within 5 working days of the statement date on the front of this document.
+
+|  |
+| --- |
+| \*Delete if the disclosure is not made in person and on the statement date. |
+
+\*You must give notice that you intend to cancel the contract within \[*specify 5, 7, or 9*\] working days of \[*date document is given, emailed or otherwise made available in electronic form, or posted to the debtor*\].
+
+|  |
+| --- |
+| \*Delete if the disclosure is made in person and on the statement date. |
+
+Saturdays, Sundays, and national public holidays are not counted as working days.
+
+###### How to cancel
+
+To cancel, you must give the creditor written notice that you intend to cancel the contract by—
+
+- giving notice to the creditor or an employee or agent of the creditor; or
+- posting the notice to the creditor or an agent of the creditor; or
+- emailing the notice to the creditor’s email address (if specified on the front of this disclosure statement); or
+- sending the notice to the creditor’s fax number (if specified on the front of this disclosure statement); or
+- \[*specify other means of giving notice by way of an electronic communication (if any)*\].
+
+\*You must also—
+
+- return to the creditor any advance and any other property received by you under the contract (but you cannot do this if you have taken possession of any goods or if you have bought any property at an auction or if the contract is for the sale of services that have been performed); or
+- pay the cash price of the property or services within 15 working days of the day you give notice.
+
+|  |
+| --- |
+| \*Delete if the credit contract does not involve a credit sale. |
+
+\*You must also return to the creditor any advance and any other property received by you under the contract.
+
+|  |
+| --- |
+| \*Delete if the credit contract involves a credit sale. |
+
+###### What you may have to pay if you cancel
+
+If you cancel the credit contract, the creditor can charge you—
+
+- the amount of any reasonable expenses the creditor had to pay in connection with the contract and its cancellation (including legal fees and fees for credit reports, etc); and
+- \*interest for the period from the day you received the property or services until the day you either pay the cash price for the property or services or return the property to the creditor; and
+- †interest for the period from the day you received the advance until the day you repay the advance; and
+- ‡the costs of repairing any property you return if the property was damaged while it was in your possession.
+
+|  |
+| --- |
+| \*Delete if the credit contract does not involve a credit sale. |
+| †Delete if the credit contract involves a credit sale. |
+| ‡Delete if not applicable. |
+
+###### \*Right to cancel layby sale agreement
+
+|  |
+| --- |
+| \*If the contract is not a layby sale agreement, delete this **Right to cancel layby sale agreement** part of the form and use instead the **Right to cancel credit contract** part of the form (*see* above). |
+
+The consumer credit contract is also a layby sale agreement.
+
+You are entitled to cancel the agreement by giving notice to the creditor (ie, the supplier of the goods under the agreement).
+
+###### Time limits for cancellation
+
+You must give notice that you intend to cancel or withdraw from the agreement at any time before you take possession of the goods to which the agreement relates.
+
+###### How to cancel
+
+To cancel, you must give the creditor oral or written notice that you intend to cancel or withdraw from the agreement by \[*specify how the consumer must communicate with the supplier under [section 36F(2)](../../../act/public/1986/121-fair-trading-act-1986.md#DLM6156626) of the Fair Trading Act 1986*\].
+
+###### What you may have to pay if you cancel
+
+A cancellation charge will/will not\* be imposed.
+
+|  |
+| --- |
+| \*Select one. |
+
+\*The cancellation charge will be \[*specify amount of charge (if a fixed charge will be imposed) or a clear description of how the charge will be calculated*\].
+
+|  |
+| --- |
+| \*Delete if no cancellation charge will be imposed. |
+
+###### What to do if you suffer unforeseen hardship
+
+If you are unable reasonably to keep up your payments or other obligations because of illness, injury, loss of employment, the end of a relationship, or other reasonable cause, you may be able to apply to the creditor for a hardship variation.
+
+To apply for a hardship variation, you need to—
+
+- make an application in writing; and
+- specify the reasonable cause (for example, illness, injury, loss of employment, or the end of a relationship) for your inability to keep up your payments or other obligations; and
+- request to change the terms of the contract in one of the following ways:
+  - an extension of the term of the contract (which will reduce the amount of each payment due under the contract):
+  - a postponement of the dates on which payments are due under the contract (specify the period for which you want the postponement to apply):
+  - both an extension of the term of the contract and a postponement of the dates on which payments are due under the contract (specify the period for which you want the postponement to apply); and
+- give the application to the creditor.
+
+Do this as soon as possible. If you leave it for too long, the creditor may not have to consider your application.
+
+###### \*Dispute resolution
+
+\*Name of dispute resolution scheme:
+
+\*It is free to make a complaint to this independent dispute resolution scheme. This scheme can help you to resolve any disagreements you have with the creditor.
+
+\*Phone number of dispute resolution scheme:
+
+\*Internet site of dispute resolution scheme:
+
+\*Business address of dispute resolution scheme:
+
+|  |
+| --- |
+| \*Delete if not required by the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400) to be a member of a dispute resolution scheme. |
+
+###### \*Registration on register of financial service providers
+
+\*Creditor registration name:
+
+\*Registration number:
+
+|  |
+| --- |
+| \*Delete if not required by the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400) to register on the register of financial service providers. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 1: replaced, on 1 July 2026, by [regulation 7](../2026/180-credit-contracts-and-consumer-finance-amendment-regulations-2026.md#LMS1622690) of the Credit Contracts and Consumer Finance Amendment Regulations 2026 (SL 2026/180).
+
+</details>
+
+<a id="LMS1631480"></a>
+
+### 2 Disclosure statement for revolving credit contracts
+
+Initial disclosure statement under [section 17](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM212757) of the Credit Contracts and Consumer Finance Act 2003 for revolving credit contracts
+
+Statement date:
+
+###### Important
+
+This document sets out key information about your consumer credit contract. You should read it thoroughly. If you do not understand anything in this document, you should seek independent advice. You should keep this disclosure statement and a copy of your consumer credit contract in a safe place.
+
+The law gives you a limited right to cancel the revolving credit contract (*see* below for further details). Note that strict time limits apply.
+
+###### Full name and address of creditor
+
+This is the person providing you the credit.
+
+Name:
+
+Trading name (if different):
+
+Physical address:
+
+Postal address:
+
+Fax:
+
+Email:
+
+Other means of electronic communication:
+
+You may send notices to the creditor by—
+
+- writing to the creditor at the creditor’s postal address; or
+- sending a fax to the number specified (if any); or
+- sending an email to the address specified (if any); or
+- \[*specify other means of giving notices by way of an electronic communication (if any)*\].
+
+###### Continuing disclosure
+
+The creditor is required to provide you with regular statements. The statements will give you information about your account (eg, any interest or fees charged during the statement period) and the amount and timing of your next payment.
+
+Statements will be provided \[*specify frequency, eg, monthly, fortnightly*\].
+
+###### Initial unpaid balance
+
+This is the amount you owe as at the date of this statement (including any fees charged by the creditor).
+
+|  |  |  |
+| --- | --- | --- |
+| $\[*amount*\] | Made up of: |  |
+|  | $\[*amount*\] | \[*Describe any advance, charge, fee, optional service, etc*\] |
+|  | $\[*amount*\] |  |
+|  | $\[*amount*\] |  |
+|  | $\[*amount*\] |  |
+|  | $\[*amount*\] |  |
+|  | $\[*amount*\] |  |
+|  | Less: |  |
+|  | $\[*amount*\] | \[*Describe, eg, payment received, etc*\] |
+|  | $\[*amount*\] |  |
+|  | $\[*amount*\] |  |
+|  | $\[*amount*\] |  |
+
+###### Payments
+
+###### Minimum payment
+
+You may choose to pay more than the minimum payment,
+
+$\[*amount*\]; or
+
+\[*percentage*\]% of the unpaid balance as at the end of each statement period; or
+
+The minimum payment is calculated by \[*describe other method of calculating minimum payment*\].
+
+*When payments are due*
+
+Payments must be made \[*specify frequency, eg, monthly, fortnightly*\].
+
+The date that payments are due will be specified in your continuing disclosure statements.
+
+###### Credit details
+
+###### Annual interest rate(s)
+
+\*Current annual interest rate (this rate may vary): \[*percentage*\]%.
+
+**or**
+
+\*\[*Percentage*\]% fixed for \[*specify period*\].
+
+**or**
+
+\*The base rate \[*name and description of base rate, when and where published or how ascertained, current annual interest rate or rates*\].
+
+**or**
+
+\*\[*Percentage*\]% above/below† base rate \[*name and description of base rate, when and where published or how ascertained, current annual interest rate or rates*\].
+
+|  |
+| --- |
+| \*Select whichever applies. |
+| †Select one. |
+
+*Credit limit*
+
+$\[*amount*\]
+
+###### Method of charging interest
+
+\*Interest charges are calculated by multiplying the unpaid balance at the end of the day by a daily interest rate. The daily interest rate is calculated by dividing the annual interest rate by 365.
+
+\*Interest is charged to your account \[*specify frequency, eg, monthly, fortnightly*\].
+
+**or**
+
+\*Interest charges are calculated by \[*specify other method of charging interest and frequency with which interest charges are debited*\].
+
+|  |
+| --- |
+| \*Select whichever applies. |
+
+###### Interest-free period
+
+Period: \[*number of days, weeks, months, or years*\]
+
+When interest will begin to accrue: \[*specify*\]
+
+###### \*High-cost consumer credit contract
+
+\*This contract is \[*specify either a high-cost consumer credit contract or related to a high-cost consumer credit contract*\].
+
+\*The maximum costs of borrowing that you can be charged under this contract and all related consumer credit contracts is $\[*amount*\]. No other costs of borrowing may be charged or debited to your account.
+
+\*The maximum amount is calculated as follows: \[*specify how the maximum costs are calculated in accordance with [section 45E](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS347730) of the Act*\].
+
+\*The total amount that you can be required to pay under this contract is $\[*amount*\].
+
+\*The rate of charge under the contract is \[*percentage*\]% per day \[*specify as required to be calculated in accordance with [section 45H](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS352922) of the Act and [regulation 6B](#LMS352408)*\].
+
+|  |
+| --- |
+| \*Delete if the contract is neither a high-cost consumer credit contract nor a related consumer credit contract. |
+
+###### Credit fees and charges
+
+The following credit fees and charges (which are not included in the initial unpaid balance) are, or may become, payable under, or in connection with, the contract.
+
+Your credit contract may allow the creditor to vary those fees and charges.
+
+|  |  |
+| --- | --- |
+| \[*Describe amount or, if not ascertainable, method of calculation*\] | \[*Description, timing*\] |
+| \[*Describe amount or, if not ascertainable, method of calculation*\] | \[*Description, timing*\] |
+
+###### What could happen if you fail to meet your commitments
+
+###### \*Security interest(s)
+
+\*This is secured credit. If you fail to meet your commitments under the contract, the creditor may be entitled to repossess and sell this property.
+
+###### \*Description of security interest(s)
+
+\*Property that is (or will be) subject to a security interest: \[*clearly describe the property*\].
+
+\*Nature of the security interest: \[*clearly explain the nature of the security interest*\].
+
+\*Extent of the security interest: \[*clearly explain the extent to which the debtor’s obligations to the creditor are secured by the security interest, including whether, if the creditor’s rights under the security were to be exercised, the debtor would, or may, remain indebted to the creditor*\].
+
+\*Consequences of giving security interest to another person: \[*clearly explain what the consequences would be if the debtor were to give to a person other than the creditor a security over the property and if, as a result, the debtor were to be in breach of the contract, including whether the property would be liable to repossession*\].
+
+|  |
+| --- |
+| \*Delete if no security interest is or may be taken in connection with the contract. |
+
+###### \*Disabling device
+
+\*A disabling device is to be attached to: \[*specify*\].
+
+\*Use of disabling device: \[*clearly explain how the device functions, when the device might be activated, and how, if the consumer goods are required in an emergency situation, the debtor may obtain the use of the goods*\].
+
+|  |
+| --- |
+| \*Delete if no disabling device is to be attached to consumer goods that are subject to a security interest. |
+
+###### Default interest charges and default fees
+
+You must pay the default interest charges in the event of a default in payment and while the default continues, or in the event of you causing the credit limit under the contract to be exceeded and while the credit limit is exceeded. In the event of a breach of the contract or on the enforcement of the contract, the default fees specified below are payable. Your credit contract may allow the creditor to vary these fees and charges.
+
+Default interest: \[*describe the amount and how and when default interest charges become payable*\].
+
+Default fees: \[*describe the amount(s) and how and when default fees become payable*\].
+
+###### Right to cancel credit contract
+
+You are entitled to cancel the revolving credit contract by giving notice to the creditor.
+
+###### Time limits for cancellation
+
+\*You must give notice that you intend to cancel the contract within 5 working days of the statement date on the front of this document.
+
+|  |
+| --- |
+| \*Delete if the disclosure is not made in person and on the statement date. |
+
+\*You must give notice that you intend to cancel the contract within \[*specify 5, 7, or 9*\] working days of \[*date document is given, emailed or otherwise made available in electronic form, or posted to the debtor*\].
+
+|  |
+| --- |
+| \*Delete if the disclosure is made in person and on the statement date. |
+
+Saturdays, Sundays, and national public holidays are not counted as working days.
+
+###### How to cancel
+
+To cancel, you must give the creditor written notice that you intend to cancel the contract by—
+
+- giving notice to the creditor or an employee or agent of the creditor; or
+- posting the notice to the creditor or an agent of the creditor; or
+- emailing the notice to the creditor’s email address (if specified on the front of this disclosure statement); or
+- sending the notice to the creditor’s fax number (if specified on the front of this disclosure statement); or
+- \[*specify other means of giving notice by way of an electronic communication (if any)*\].
+
+\*You must also—
+
+- return to the creditor any advance and any other property received by you under the contract (but you cannot do this if you have taken possession of any goods or if you have bought any property at an auction or if the contract is for the sale of services that have been performed); or
+- pay the cash price of the property or services within 15 working days of the day you give notice.
+
+|  |
+| --- |
+| \*Delete if the credit contract does not involve a credit sale. |
+
+\*You must also return to the creditor any advance and any other property received by you under the contract.
+
+|  |
+| --- |
+| \*Delete if the credit contract involves a credit sale. |
+
+###### What you may have to pay if you cancel
+
+If you cancel the credit contract, the creditor can charge you—
+
+- the amount of any reasonable expenses the creditor had to pay in connection with the contract and its cancellation (including legal fees and fees for credit reports, etc); and
+- \*interest for the period from the day you received the property or services until the day you either pay the cash price for the property or services or return the property to the creditor; and
+- †interest for the period from the day you received the advance until the day you repay the advance; and
+- ‡the costs of repairing any property you return if the property was damaged while it was in your possession.
+
+|  |
+| --- |
+| \*Delete if the credit contract does not involve a credit sale. |
+| †Delete if the credit contract involves a credit sale. |
+| ‡Delete if not applicable. |
+
+###### What to do if you suffer unforeseen hardship
+
+If you are unable reasonably to keep up your payments or other obligations because of illness, injury, loss of employment, the end of a relationship, or other reasonable cause, you may be able to apply to the creditor for a hardship variation.
+
+To apply for a hardship variation, you need to—
+
+- make an application in writing; and
+- specify the reasonable cause (for example, illness, injury, loss of employment, or the end of a relationship) for your inability to keep up your payments or other obligations; and
+- request a postponement of the dates on which payments are due under the contract (specify the period for which you want the postponement to apply); and
+- give the application to the creditor.
+
+Do this as soon as possible. If you leave it for too long, the creditor may not have to consider your application.
+
+###### \*Dispute resolution
+
+\*Name of dispute resolution scheme:
+
+\*It is free to make a complaint to this independent dispute resolution scheme. This scheme can help you to resolve any disagreements you have with the creditor.
+
+\*Phone number of dispute resolution scheme:
+
+\*Internet site of dispute resolution scheme:
+
+\*Business address of dispute resolution scheme:
+
+|  |
+| --- |
+| \*Delete if not required by the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400) to be a member of a dispute resolution scheme. |
+
+###### \*Registration on register of financial service providers
+
+\*Creditor registration name:
+
+\*Registration number:
+
+|  |
+| --- |
+| \*Delete if not required by the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400) to register on the register of financial service providers. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 2: replaced, on 1 July 2026, by [regulation 7](../2026/180-credit-contracts-and-consumer-finance-amendment-regulations-2026.md#LMS1622690) of the Credit Contracts and Consumer Finance Amendment Regulations 2026 (SL 2026/180).
+
+</details>
 
 Diane Morcom,<br>Clerk of the Executive Council.
 
@@ -2523,7 +3130,9 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29): [section 78](../../../act/public/2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994259)
+[Credit Contracts and Consumer Finance Amendment Regulations 2026](../2026/180-credit-contracts-and-consumer-finance-amendment-regulations-2026.md#LMS1622678) (SL 2026/180)
+
+Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29): [section 78(2), (3)](../../../act/public/2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994259)
 
 [Credit Contracts and Consumer Finance (Buy Now, Pay Later Exemptions) Amendment Regulations 2024](../2024/225-credit-contracts-and-consumer-finance-buy-now-pay-later-exemptions-amendment.md#LMS1000450) (SL 2024/225)
 
@@ -2539,8 +3148,6 @@ Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29): [section 
 
 [Credit Contracts and Consumer Finance (Exemptions, Annual Returns, and Other Matters) Amendment Regulations 2021](../2021/279-credit-contracts-and-consumer-finance-exemptions-annual-returns-and-other.md#LMS550315) (LI 2021/279)
 
-[Credit Contracts and Consumer Finance (Certification) Amendment Regulations 2021](../2021/88-credit-contracts-and-consumer-finance-certification-amendment-regulations-2021.md#LMS478769) (LI 2021/88)
-
 [Credit Contracts and Consumer Finance (Lender Inquiries into Suitability and Affordability) Amendment Regulations 2020](../2020/296-credit-contracts-and-consumer-finance-lender-inquiries-into-suitability-and.md#LMS428080) (LI 2020/296)
 
 [Credit Contracts and Consumer Finance Amendment Regulations 2020](../2020/205-credit-contracts-and-consumer-finance-amendment-regulations-2020.md#LMS353989) (LI 2020/205)
@@ -2554,8 +3161,6 @@ Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62): [sect
 [Credit Contracts and Consumer Finance Amendment Regulations 2019](../2019/53-credit-contracts-and-consumer-finance-amendment-regulations-2019.md#LMS163297) (LI 2019/53)
 
 [Credit Contracts and Consumer Finance Amendment Regulations 2016](../2016/21-credit-contracts-and-consumer-finance-amendment-regulations-2016.md#DLM6727722) (LI 2016/21)
-
-[Credit Contracts and Consumer Finance Amendment Regulations (No 3) 2015](../2015/181-credit-contracts-and-consumer-finance-amendment-regulations-no-3-2015.md#DLM6541222) (LI 2015/181)
 
 [Credit Contracts and Consumer Finance Amendment Regulations (No 2) 2015](../2015/82-credit-contracts-and-consumer-finance-amendment-regulations-no-2-2015.md#DLM6457112) (LI 2015/82)
 
