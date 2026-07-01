@@ -10,9 +10,9 @@ gazetted: "2002-02-28"
 
 # Accident Compensation (Interest Rates for Payment of Levies) Regulations 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/40-injury-prevention-rehabilitation-and-compensation-interest-rate-for-late.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/40-injury-prevention-rehabilitation-and-compensation-interest-rate-for-late.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/40-injury-prevention-rehabilitation-and-compensation-interest-rate-for-late.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/40/en/2026-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/40-injury-prevention-rehabilitation-and-compensation-interest-rate-for-late.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/40-injury-prevention-rehabilitation-and-compensation-interest-rate-for-late.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/40-injury-prevention-rehabilitation-and-compensation-interest-rate-for-late.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/40/en/2026-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2026
+**Version as at:** 1 July 2026
 
 **Former title:** Injury Prevention, Rehabilitation, and Compensation (Interest Rate for Late Payment of Levies) Regulations 2002
 
@@ -120,6 +120,30 @@ where—
 
 </details>
 
+<a id="LMS1631406"></a>
+
+#### 3B Corporation may remit or waive interest payable on levies collected by instalments
+
+(1) Subclause (2) applies to a levy payer who has entered into an instalment plan under [section 234](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102890) of the Act.
+
+(2) The Corporation may, in whole or in part, remit or waive the interest payable on any levy to be collected from the levy payer if 1 or more of the following circumstances apply:
+
+- (a) the amount of the interest is likely to be less than the cost to the Corporation of recovering it:
+- (b) the Corporation—
+  - (i) has made an administrative error:
+  - (ii) determines that, due to the levy payer’s financial or health circumstances, requiring payment would, or would likely, cause the levy payer to suffer hardship:
+- (c) the levy payer—
+  - (i) has ceased trading and the Corporation is satisfied that the levy payer is unable to pay the interest:
+  - (ii) is adjudicated bankrupt or is admitted to the no asset procedure under the [Insolvency Act 2006](../../../act/public/2006/55-insolvency-act-2006.md#DLM385298):
+  - (iii) has an administrator, a receiver, or a liquidator appointed under the [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md#DLM319569):
+  - (iv) has died and the Corporation is satisfied that it is impractical to make a claim for payment of the interest against the levy payer’s estate.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3B: inserted, on 1 July 2026, by [regulation 4](../2026/149-accident-compensation-interest-rates-for-payment-of-levies-amendment.md#LMS1603906) of the Accident Compensation (Interest Rates for Payment of Levies) Amendment Regulations (No 2) 2026 (SL 2026/149).
+
+</details>
+
 <a id="DLM113109"></a>
 
 #### 4 Revocations
@@ -152,6 +176,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Accident Compensation (Interest Rates for Payment of Levies) Amendment Regulations (No 2) 2026](../2026/149-accident-compensation-interest-rates-for-payment-of-levies-amendment.md#LMS1603899) (SL 2026/149)
 
 [Accident Compensation (Interest Rates for Payment of Levies) Amendment Regulations 2026](../2026/31-accident-compensation-interest-rates-for-payment-of-levies-amendment.md#LMS1572641) (SL 2026/31)
 
