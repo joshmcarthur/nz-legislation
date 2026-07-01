@@ -10,9 +10,9 @@ gazetted: "2020-12-17"
 
 # Financial Service Providers (Registration) Regulations 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/316-financial-service-providers-registration-regulations-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/316-financial-service-providers-registration-regulations-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/316-financial-service-providers-registration-regulations-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/316/en/2024-03-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/316-financial-service-providers-registration-regulations-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/316-financial-service-providers-registration-regulations-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/316-financial-service-providers-registration-regulations-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/316/en/2026-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 March 2024
+**Version as at:** 1 July 2026
 
 Patsy Reddy, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this version provides a list of the amendments included in 
 
 These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
-These regulations are made under [section 44](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109552) of the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400) and [clause 90](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#LMS189563) of Schedule 4 of the Financial Markets Conduct Act 2013—
+These regulations are made under [section 44](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109552) of the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400) and [clause 90](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#LMS189563) of Schedule 4 of the [Financial Markets Conduct Act 2013](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090503)—
 
 - (a) on the advice and with the consent of the Executive Council; and
 - (b) on the recommendation of the Minister of Commerce and Consumer Affairs made in accordance with [section 44](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109552) of the Financial Service Providers (Registration and Dispute Resolution) Act 2008 and [clause 90(2)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#LMS189563) of Schedule 4 of the Financial Markets Conduct Act 2013.
@@ -61,15 +61,18 @@ In these regulations, unless the context otherwise requires,—
 
 **client** means any person who receives a financial service
 
-**consumer credit contract** has the same meaning as in [section 11](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM212749) of the Credit Contracts and Consumer Finance Act 2003
+**consumer credit contract**—
+
+- (a) has the same meaning as in [section 11](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM212749) of the Credit Contracts and Consumer Finance Act 2003 (and for that purpose [sections 12 to 15](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM212750), [16](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM212754), and [16A](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS352884) of that Act apply); and
+- (b) includes a contract that is declared to be a consumer credit contract under [Part 6](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213522) of that Act
 
 **corporate or public entity** has the same meaning as in [section 9(1)(a)](../../../act/public/2016/16-new-zealand-business-number-act-2016.md#DLM6431556) of the New Zealand Business Number Act 2016
 
 **crowd funding service** has the same meaning as in [regulation 185](../2014/326-financial-markets-conduct-regulations-2014.md#DLM6293529) of the Financial Markets Conduct Regulations 2014
 
-**custodial service** has the same meaning as in section 431W(2) of the FMC Act
+**custodial service** has the same meaning as in [section 431W(2)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#LMS465973) of the FMC Act
 
-**discretionary investment management service** has the same meaning as in section 432A of the FMC Act
+**discretionary investment management service** has the same meaning as in [section 432A](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#LMS465846) of the FMC Act
 
 **FMA exemption** means an exemption granted under [subpart 2](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091820) of Part 9 of the FMC Act
 
@@ -111,6 +114,12 @@ In these regulations, unless the context otherwise requires,—
 
 **wholesale investor** has the same meaning as in [section 6(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the FMC Act.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 3 **consumer credit contract**: replaced, on 1 July 2026, by [section 78(2)](../../../act/public/2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994259) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+
+</details>
+
 <a id="LMS252679"></a>
 
 #### 4 Transitional, savings, and related provisions
@@ -133,9 +142,9 @@ The following services are prescribed for the purposes of [section 5(1)(ma)](../
 
 #### 6 Registration for certain overlapping services not required
 
-(1) This regulation applies for the purposes of section 12A(1)(c) of the Act.
+(1) This regulation applies for the purposes of [section 12A(1)(c)](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#LMS464590) of the Act.
 
-(2) Section 12A of the Act applies in relation to a financial service referred to in column 1 of the following table that is provided by a person (**A**) if A is registered for another financial service listed opposite to that service in column 2.
+(2) [Section 12A](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#LMS464590) of the Act applies in relation to a financial service referred to in column 1 of the following table that is provided by a person (**A**) if A is registered for another financial service listed opposite to that service in column 2.
 
 | **Column 1**<br>**Financial service for which A is not required to be registered** | **Column 2**<br>**Financial service for which A is registered** |
 | --- | --- |
@@ -149,11 +158,11 @@ The following services are prescribed for the purposes of [section 5(1)(ma)](../
 
 **Example**
 
-A financial service provider (**A**) provides a regulated client money or property service, including a custodial service (*see* section 5(1)(ab) of the Act). A is registered for this service.
+A financial service provider (**A**) provides a regulated client money or property service, including a custodial service (*see* [section 5(1)(ab)](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109499) of the Act). A is registered for this service.
 
-A also provides the service of keeping, investing, administering, or managing money, securities, or investment portfolios on behalf of other persons (which is referred to in section 5(1)(d) of the Act). However, A only provides this service in the ordinary course of providing the client money or property service (*see* section 12A(1)(b) of the Act).
+A also provides the service of keeping, investing, administering, or managing money, securities, or investment portfolios on behalf of other persons (which is referred to in [section 5(1)(d)](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109499) of the Act). However, A only provides this service in the ordinary course of providing the client money or property service (*see* [section 12A(1)(b)](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#LMS464590) of the Act).
 
-This regulation applies section 12A of the Act to this situation. This means that A does not need to be registered for the second service under section 5(1)(d) of the Act.
+This regulation applies [section 12A](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#LMS464590) of the Act to this situation. This means that A does not need to be registered for the second service under [section 5(1)(d)](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109499) of the Act.
 
 <a id="LMS252684"></a>
 
@@ -210,7 +219,7 @@ For the purposes of [section 15(1)(d)](../../../act/public/2008/97-financial-ser
 (3) [Part 2](#LMS252730) of Schedule 2 applies with all necessary modifications for the purposes of this regulation, including—
 
 - (a) treating references to the applicant as references to the registered financial service provider; and
-- (b) treating the reference to applying for registration under section 22C of the Act as a reference to registration under that section.
+- (b) treating the reference to applying for registration under [section 22C](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#LMS464647) of the Act as a reference to registration under that section.
 
 ### Register of financial service providers
 
@@ -275,7 +284,7 @@ The Department of Internal Affairs is prescribed for the purposes of [section 34
 
 (1) [Regulations 15 to 18](#LMS322398) prescribe a threshold for the purposes of section 7A(2)(c) of the Act in relation to the financial services listed in column 1 of [Schedule 6](#LMS252766).
 
-(2) Nothing in [regulations 15 to 18](#LMS322398) applies to a person to which the Act applies under section 7A(1)(b) to (e) of the Act.
+(2) Nothing in [regulations 15 to 18](#LMS322398) applies to a person to which the Act applies under [section 7A(1)(b) to (e)](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#LMS464569) of the Act.
 
 **Example**
 
@@ -283,9 +292,9 @@ The Department of Internal Affairs is prescribed for the purposes of [section 34
 
 The threshold rules do not apply to licensed providers, including registered banks, licensed supervisors, licensed insurers, persons who hold, or are authorised bodies under, a market services licence, and licensed NBDTs.
 
-The threshold rules also do not apply to reporting entities to which the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 applies.
+The threshold rules also do not apply to reporting entities to which the [Anti-Money Laundering and Countering Financing of Terrorism Act 2009](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700) applies.
 
-(3) *See* section 7A(1)(a) and (2)(c) of the Act.
+(3) *See* [section 7A(1)(a) and (2)(c)](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#LMS464569) of the Act.
 
 **Example**
 
@@ -293,13 +302,13 @@ The threshold rules also do not apply to reporting entities to which the Anti-Mo
 
 An Australian company (**A**) is in the business of operating a money transfer service (mainly in Australia).
 
-Section 7A(1)(a) of the Act provides for the Act to apply to A if A’s service is provided to people in New Zealand. If the Act applies, A will need to register under the Act. A will also need to become a member of an approved dispute resolution scheme if A provides the service to retail clients.
+[Section 7A(1)(a)](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#LMS464569) of the Act provides for the Act to apply to A if A’s service is provided to people in New Zealand. If the Act applies, A will need to register under the Act. A will also need to become a member of an approved dispute resolution scheme if A provides the service to retail clients.
 
 However, the Act will not apply to A if the service provided to people in New Zealand is less than a threshold prescribed by these regulations.
 
-This example assumes that the Act does not otherwise apply to A under section 7A(1)(b) to (e) of the Act.
+This example assumes that the Act does not otherwise apply to A under [section 7A(1)(b) to (e)](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#LMS464569) of the Act.
 
-This example also assumes that A is not otherwise exempted from the application of the Act. *See* section 7 of the Act, which provides that certain professionals and other bodies are not in the business of providing a financial service. *See also* the Financial Service Providers (Exemptions) Regulations 2010. Those regulations include an exemption for certain overseas providers that do not promote their services in New Zealand.
+This example also assumes that A is not otherwise exempted from the application of the Act. *See* [section 7](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109501) of the Act, which provides that certain professionals and other bodies are not in the business of providing a financial service. *See also* the [Financial Service Providers (Exemptions) Regulations 2010](../2010/423-financial-service-providers-exemptions-regulations-2010.md#DLM3362916). Those regulations include an exemption for certain overseas providers that do not promote their services in New Zealand.
 
 (4) *See also* [regulations 20](#LMS360241) and [21](#LMS252704), which provide that the threshold rules do not apply in certain circumstances.
 
@@ -323,7 +332,7 @@ This example also assumes that A is not otherwise exempted from the application 
 
 **Example**
 
-**Example (continued from [regulation 14](#LMS322386))**
+**Example (continued from regulation 14)**
 
 During the first 3 months of providing the financial service in New Zealand, A provides the service to only 2 New Zealand residents. A is providing the service below the threshold and does not need to be registered.
 
@@ -353,11 +362,11 @@ A must register under the Act.
 
 **Example**
 
-**Example (continued from [regulations 14](#LMS322386) and [15](#LMS322398))**
+**Example (continued from regulations 14 and 15)**
 
 A is now registered under the Act and has been providing the financial service in New Zealand for 10 months.
 
-The Registrar makes a request under section 16(1A) of the Act to ascertain whether A is still in the business of providing a financial service to persons in New Zealand (*see* section 7A(1)(a)). A must respond to the request within 10 working days (or a longer period allowed by the Registrar).
+The Registrar makes a request under [section 16(1A)](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109514) of the Act to ascertain whether A is still in the business of providing a financial service to persons in New Zealand (*see* [section 7A(1)(a)](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#LMS464569)). A must respond to the request within 10 working days (or a longer period allowed by the Registrar).
 
 For the purposes of responding, A must select a relevant period of 6 months that ends no earlier than 3 months before A responds to the request.
 
@@ -391,11 +400,11 @@ A must remain registered under the Act.
 
 A has now been in the business of providing a money transfer service for 3 years.
 
-A is required to provide a statement in its annual confirmation about the extent to which A is in the business of providing the service to persons in New Zealand (*see* item 1 of Schedule 4).
+A is required to provide a statement in its annual confirmation about the extent to which A is in the business of providing the service to persons in New Zealand (*see* [item 1](#LMS309137) of Schedule 4).
 
 During a 12-month period selected by A (which ends no earlier than 3 months before the due date of the annual confirmation), A provided the service to 12 New Zealand residents, but only $9,000 was transferred under the service (excluding GST). This is below the prescribed threshold of $10,000.
 
-On receiving the annual confirmation, the Registrar is satisfied that the Act no longer applies to A under section 7A(1)(a) of the Act and that, accordingly, A is no longer required to be registered. The Registrar may deregister A under section 18(1)(b) of the Act.
+On receiving the annual confirmation, the Registrar is satisfied that the Act no longer applies to A under [section 7A(1)(a)](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#LMS464569) of the Act and that, accordingly, A is no longer required to be registered. The Registrar may deregister A under [section 18(1)(b)](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109518) of the Act.
 
 <a id="LMS295588"></a>
 
@@ -487,7 +496,7 @@ On receiving the annual confirmation, the Registrar is satisfied that the Act no
 
 #### 20 When threshold rules do not apply to new providers
 
-(1) Section 7A(2)(c) of the Act does not apply to a person (**A**) in relation to a financial service if—
+(1) [Section 7A(2)(c)](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#LMS464569) of the Act does not apply to a person (**A**) in relation to a financial service if—
 
 - (a) A has—
   - (i) been registered for the service under the Act for less than 6 months; or
@@ -502,11 +511,11 @@ On receiving the annual confirmation, the Registrar is satisfied that the Act no
 
 **Example**
 
-A person (**A**) is a new provider of a financial service in New Zealand. The Act does not otherwise apply to A under section 7A(1)(b) to (e).
+A person (**A**) is a new provider of a financial service in New Zealand. The Act does not otherwise apply to A under [section 7A(1)(b) to (e)](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#LMS464569).
 
-A wants to register for the financial service even though it is currently not providing the service above the threshold prescribed by regulation 15.
+A wants to register for the financial service even though it is currently not providing the service above the threshold prescribed by [regulation 15](#LMS322398).
 
-If A can satisfy the Registrar that the service is likely to be provided above the threshold within the 6-month period after registration, this subclause disapplies the threshold requirement in regulation 15.
+If A can satisfy the Registrar that the service is likely to be provided above the threshold within the 6-month period after registration, this subclause disapplies the threshold requirement in [regulation 15](#LMS322398).
 
 Accordingly, the Registrar may accept A’s application and register A for the service.
 
@@ -518,23 +527,23 @@ Accordingly, the Registrar may accept A’s application and register A for the s
 
 #### 21 Other circumstances in which threshold rules do not apply
 
-(1) Section 7A(2)(c) of the Act does not apply to a financial service referred to in [section 5(1)(e)](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109499) of the Act (being a creditor under a credit contract) if any of the credit contracts entered into under the service are consumer credit contracts.
+(1) [Section 7A(2)(c)](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#LMS464569) of the Act does not apply to a financial service referred to in [section 5(1)(e)](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109499) of the Act (being a creditor under a credit contract) if any of the credit contracts entered into under the service are consumer credit contracts.
 
 **Example**
 
 **Example**
 
-A person (**C**) acts as a creditor under a small number of credit contracts with fewer than 10 New Zealand residents each year. This is below the threshold prescribed under regulation 17.
+A person (**C**) acts as a creditor under a small number of credit contracts with fewer than 10 New Zealand residents each year. This is below the threshold prescribed under [regulation 17](#LMS322405).
 
 However, some of the credit contracts are consumer credit contracts.
 
-This subclause disapplies section 7A(2)(c) of the Act. Therefore, the threshold rules in regulations 15 to 17 do not apply to C.
+This subclause disapplies [section 7A(2)(c)](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#LMS464569) of the Act. Therefore, the threshold rules in [regulations 15 to 17](#LMS322398) do not apply to C.
 
-This means that the Act applies to C under section 7A(1)(a) of the Act and C must be registered for the financial service of acting as a creditor.
+This means that the Act applies to C under [section 7A(1)(a)](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#LMS464569) of the Act and C must be registered for the financial service of acting as a creditor.
 
-(2) Section 7A(2)(c) of the Act does not apply to a person that is disqualified under [section 14](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109511) of the Act.
+(2) [Section 7A(2)(c)](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#LMS464569) of the Act does not apply to a person that is disqualified under [section 14](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109511) of the Act.
 
-(3) Section 7A(2)(c) of the Act does not apply to an individual in relation to the registration of that individual under section 22C of the Act (which relates to financial advisers).
+(3) [Section 7A(2)(c)](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#LMS464569) of the Act does not apply to an individual in relation to the registration of that individual under [section 22C](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#LMS464647) of the Act (which relates to financial advisers).
 
 ### Duty to provide warning or other information
 
@@ -542,11 +551,11 @@ This means that the Act applies to C under section 7A(1)(a) of the Act and C mus
 
 #### 22 Warnings or information about registration of financial service provider
 
-(1) Regulations [23](#LMS252711) and [24](#LMS252713) provide for duties under [section 44(1)(bb) and (bc)](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109552) of the Act.
+(1) [Regulations 23](#LMS252711) and [24](#LMS252713) provide for duties under [section 44(1)(bb) and (bc)](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109552) of the Act.
 
 (2) *See* [section 18(1)(ca)](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109518) of the Act, which provides for the deregistration of a financial service provider that fails to comply with the duties.
 
-(3) In regulations [23](#LMS252711) and [24](#LMS252713),—
+(3) In [regulations 23](#LMS252711) and [24](#LMS252713),—
 
 **advertisement**, in relation to providing a financial service, means any form of communication made to the public or a section of the public for the purpose of promoting the supply of the service
 
@@ -579,8 +588,8 @@ This means that the Act applies to C under section 7A(1)(a) of the Act and C mus
     This regulation does not apply to the bank in relation to any of those services.
 
   - (ii) a service referred to in [section 390](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091565) of the FMC Act under a market services licence:
-- (b) a financial adviser in relation to a financial advice service:
-- (c) a person who is certified under section 131B of the Credit Contracts and Consumer Finance Act 2003 in relation to a service of being a creditor under a consumer credit contract.
+- (b) a financial adviser in relation to a financial advice service.
+- (c) *\[Revoked\]*
 
 (3) P must ensure that the advertisement, document, or communication contains statements in the following form:
 
@@ -591,6 +600,12 @@ This means that the Act applies to C under section 7A(1)(a) of the Act and C mus
 \*Omit a reference to registration on the New Zealand register of financial service providers or membership of a scheme if the advertisement, document, or communication does not directly or indirectly refer to that registration or membership.
 
 (4) The statements under subclause (3) must be prominently included immediately after the information referred to in subclause (1)(c).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 23(2)(c): revoked, on 1 July 2026, by [section 78(2)](../../../act/public/2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994259) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+
+</details>
 
 <a id="LMS252713"></a>
 
@@ -740,7 +755,7 @@ For financial services listed in column 1 of [Schedule 6](#LMS252766), either of
 - (a) a statement that the applicant believes on reasonable grounds that the extent to which the financial service is provided to persons in New Zealand is at, or is more than, the minimum threshold prescribed by [regulation 15](#LMS322398), [16](#LMS322402), or [17](#LMS322405); or
 - (b) if the applicant wants to rely on [regulation 20(1)](#LMS360241), a statement that the applicant believes on reasonable grounds that the extent to which the financial service is, or will be, provided to persons in New Zealand will meet the requirements in [regulation 20(1)(c)(i) and (ii)](#LMS360241).
 
-However, this statement is not required if the Act applies or will apply to the applicant under section 7A(1)(b) to (e) of the Act. For example, the statement is not required if the applicant will be—
+However, this statement is not required if the Act applies or will apply to the applicant under [section 7A(1)(b) to (e)](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#LMS464569) of the Act. For example, the statement is not required if the applicant will be—
 
 - a licensed provider; or
 - a reporting entity under the [Anti-Money Laundering and Countering Financing of Terrorism Act 2009](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700).
@@ -838,8 +853,7 @@ If the applicant has previously been registered as a financial service provider,
 | --- | --- |
 | Financial advice service ([section 5(1)(a)](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109499) of the Act) | Whether 1 or more of the following apply:<br>- (a) the applicant is applying to be registered under section 22C of the Act:<br>- (b) the applicant holds, or intends to hold, a market services licence that covers the financial advice service:<br>- (c) the applicant is, or intends to be, authorised to provide a financial advice service as an authorised body under a market services licence:<br>- (d) the applicant holds, or intends to hold, a transitional licence:<br>- (e) the applicant is, or intends to be, authorised to provide a financial advice service as an authorised body under a transitional licence:<br>- (f) the applicant is, or will be, required to be registered for a financial advice service but is, or will be, exempt under [section 389(2)(a)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702224) of the FMC Act:<br>- (g) the applicant is, or will be, required to be registered for a financial advice service but is, or will be, exempt under [section 389(2)(b)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702224) of the FMC Act or exempt from [section 388(ba)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091564) of the FMC Act under an FMA exemption.<br>In paragraphs (b) and (c), the references to a market services licence do not include a transitional licence. |
 | Regulated client money or property service (including a custodial service) ([section 5(1)(ab)](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109499) of the Act) | Whether the applicant provides, or intends to provide, 1 or more of the following:<br>- (a) a custodial service that is a retail service:<br>- (b) a custodial service that is a wholesale service:<br>- (c) a regulated client money or property service (other than a custodial service) that is a retail service:<br>- (d) a regulated client money or property service (other than a custodial service) that is a wholesale service.<br>In this item,—<br>**retail service** means a service that is provided to a retail client (within the meaning of [section 6(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the FMC Act) or to a class of clients where there is at least 1 retail client in that class<br>**wholesale service** means a service other than a retail service. |
-| Being a creditor under a credit contract ([section 5(1)(e)](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109499) of the Act) | Whether the applicant provides, or intends to provide, the financial service in respect of either or both of the following:<br>- (a) consumer credit contracts:<br>- (b) non-consumer credit contracts.<br>If the applicant provides, or intends to provide, the financial service in respect of consumer credit contracts,—<br>- (a) whether the applicant is certified under [Part 5A](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS502540) of the Credit Contracts and Consumer Finance Act 2003 or whether an exemption from certification applies; and<br>- (b) if they are certified,—<br>- (i) the termination date of that certification:<br>- (ii) any conditions of certification:<br>- (iii) whether the certification is suspended. |
-| Being a mobile trader (within the meaning of [section 5](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211520) of the Credit Contracts and Consumer Finance Act 2003) | Whether that person is certified under [Part 5A](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS502540) of the Credit Contracts and Consumer Finance Act 2003 and, if so,—<br>- (a) the termination date of that certification:<br>- (b) any conditions of certification:<br>- (c) whether the certification is suspended. |
+| Being a creditor under a credit contract ([section 5(1)(e)](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109499) of the Act) | Whether the applicant provides, or intends to provide, the financial service in respect of either or both of the following:<br>- (a) consumer credit contracts:<br>- (b) non-consumer credit contracts.<br>In the case of acting as a creditor under a consumer credit contract, whether 1 or more of the following apply:<br>- (a) the applicant holds, or intends to hold, a market services licence that covers the financial service:<br>- (b) the applicant is, or intends to be, authorised to provide the financial service as an authorised body under a market services licence:<br>- (c) the applicant is, or will be, required to be registered for the financial service but is, or will be, exempt under [section 389(4A)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702224) of the FMC Act or exempt from [section 388(e)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091564) of the FMC Act under an FMA exemption. |
 | Acting as a supervisor in respect of regulated products or financial products offered under an FMC offer ([section 5(1)(ia)(ii)](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109499) of the Act) | Whether the applicant provides, or intends to provide, the financial service in respect of either or both of the following:<br>- (a) debt securities:<br>- (b) managed investment schemes. |
 | Acting as a manager of a registered scheme (other than a restricted scheme) ([section 5(1)(ib)(i)](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109499) of the Act) | Whether either or both of the following apply:<br>- (a) the applicant holds, or intends to hold, a market services licence that covers the service of acting as a manager of a registered scheme:<br>- (b) the applicant is, or intends to be, authorised to provide that service as an authorised body. |
 | Acting as an independent trustee of a restricted scheme ([section 5(1)(ib)(ii)](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109499) of the Act) | Whether either or both of the following apply:<br>- (a) the provider holds a market services licence that covers the service of acting as an independent trustee of a restricted scheme:<br>- (b) the provider is authorised to provide that service as an authorised body. |
@@ -857,8 +871,7 @@ If the applicant has previously been registered as a financial service provider,
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 Part 2: amended, on 1 June 2021, by [regulation 4(1)](../2021/89-financial-service-providers-registration-amendment-regulations-2021.md#LMS478759) of the Financial Service Providers (Registration) Amendment Regulations 2021 (LI 2021/89).
-- Schedule 2 Part 2: amended, on 1 June 2021, by [regulation 4(2)](../2021/89-financial-service-providers-registration-amendment-regulations-2021.md#LMS478759) of the Financial Service Providers (Registration) Amendment Regulations 2021 (LI 2021/89).
+- Schedule 2 Part 2: amended, on 1 July 2026, by [section 78(2)](../../../act/public/2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994259) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 
 </details>
 
@@ -904,16 +917,15 @@ If the registered financial service provider is a body corporate that is not inc
 
 If the registered financial service provider is a creditor or a mobile trader,—
 
-- (a) whether that person is a creditor under consumer credit contracts:
-- (b) whether that person is certified under [Part 5A](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS502540) of the Credit Contracts and Consumer Finance Act 2003 or whether an exemption from certification applies:
-- (c) if they are certified,—
-  - (i) the termination date of that certification:
-  - (ii) any conditions of certification:
-  - (iii) whether the certification is suspended.
+- (a) whether that person is a creditor under consumer credit contracts.
+- (b) *\[Revoked\]*
+- (c) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
 - Schedule 3 clause 4A: inserted, on 1 June 2021, by [regulation 5](../2021/89-financial-service-providers-registration-amendment-regulations-2021.md#LMS478761) of the Financial Service Providers (Registration) Amendment Regulations 2021 (LI 2021/89).
+- Schedule 3 clause 4A(b): revoked, on 1 July 2026, by [section 78(2)](../../../act/public/2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994259) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+- Schedule 3 clause 4A(c): revoked, on 1 July 2026, by [section 78(2)](../../../act/public/2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994259) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 
 </details>
 
@@ -971,7 +983,7 @@ The unique identifier issued to the registered financial service provider by the
 
 For financial services listed in column 1 of [Schedule 6](#LMS252766), a statement that the registered financial service provider believes on reasonable grounds that the extent to which the financial service is provided to persons in New Zealand is at, or is more than, the minimum threshold prescribed by [regulation 16](#LMS322402) or [17](#LMS322405) of these regulations.
 
-However, this statement is not required if the Act applies to the provider under section 7A(1)(b) to (e) of the Act. For example, the statement is not required if the provider is—
+However, this statement is not required if the Act applies to the provider under [section 7A(1)(b) to (e)](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#LMS464569) of the Act. For example, the statement is not required if the provider is—
 
 - a licensed provider; or
 - a reporting entity under the [Anti-Money Laundering and Countering Financing of Terrorism Act 2009](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700).
@@ -1080,8 +1092,8 @@ rr [7](#LMS252684), [9](#LMS252687), [12](#LMS252690)
 
 | **Prescribed information** | **Information provided when applying for registration (prescribed for purposes of [section 15(1)(d)](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109513) of Act)** | **Information to be entered in register on registration (prescribed for purposes of [section 16(1)(a)(iv)](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109514) of Act)** | **Information to be contained in register (prescribed for purposes of [section 27(1)(d)](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109530) of Act)** | **Registrar must amend register to include information (prescribed for purposes of [section 29(e)](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109532) of Act)** |
 | --- | --- | --- | --- | --- |
-| If the registered financial service provider is suspended under section 22B of the Act, confirmation of that fact. |  |  | ✓ | ✓ |
-| If the registered financial service provider is, or will be, relying on section 48A of the Act (which exempts a financial adviser from being a member of a dispute resolution scheme), confirmation of that fact. |  | ✓ | ✓ | ✓ |
+| If the registered financial service provider is suspended under [section 22B](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#LMS464642) of the Act, confirmation of that fact. |  |  | ✓ | ✓ |
+| If the registered financial service provider is, or will be, relying on [section 48A](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#LMS464802) of the Act (which exempts a financial adviser from being a member of a dispute resolution scheme), confirmation of that fact. |  | ✓ | ✓ | ✓ |
 | If the applicant is, or will be, exempt from the licensing requirement under [section 388](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091564) of the FMC Act under [section 389](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702224) of that Act or an FMA exemption, confirmation of that fact and a description of the exemption. | ✓ |  |  |  |
 | If registered financial service provider (**A**) is a financial advice provider, the name and FSP number of every financial adviser who is engaged by A to give regulated financial advice on A’s behalf. |  | ✓ | ✓ | ✓ |
 | If the applicant (**A**) is an individual, an email address at which the Registrar may contact A (not being an email address that is used in connection with providing the financial service). | ✓ |  |  |  |
@@ -1137,6 +1149,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29): [section 78(2)](../../../act/public/2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994259)
 
 [Financial Service Providers (Registration) Amendment Regulations 2021](../2021/89-financial-service-providers-registration-amendment-regulations-2021.md#LMS478752) (LI 2021/89)
 
