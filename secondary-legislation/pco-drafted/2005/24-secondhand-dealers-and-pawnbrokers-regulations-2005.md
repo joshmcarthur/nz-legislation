@@ -10,9 +10,9 @@ gazetted: "2005-02-24"
 
 # Secondhand Dealers and Pawnbrokers Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/24-secondhand-dealers-and-pawnbrokers-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/24-secondhand-dealers-and-pawnbrokers-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/24-secondhand-dealers-and-pawnbrokers-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/24/en/2025-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/24-secondhand-dealers-and-pawnbrokers-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/24-secondhand-dealers-and-pawnbrokers-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/24-secondhand-dealers-and-pawnbrokers-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/24/en/2026-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 November 2025
+**Version as at:** 1 July 2026
 
 Silvia Cartwright, Governor-General
 
@@ -110,29 +110,29 @@ For the purposes of the Act, a person who acquires secondhand whiteware as a tra
 
 (1) The fees payable for applications are as follows:
 
-- (a) for an application under [section 8](../../../act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305172) of the Act by an individual for a licence, $528:
-- (b) for an application under [section 8](../../../act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305172) of the Act by a company for a licence, $296, plus $232 for each person concerned in the management of the company:
+- (a) for an application under [section 8](../../../act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305172) of the Act by an individual for a licence, $540:
+- (b) for an application under [section 8](../../../act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305172) of the Act by a company for a licence, $303, plus $237 for each person concerned in the management of the company:
 - (c) for an application under [section 21](../../../act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305187) of the Act for a certificate—
   - (i) by a person concerned in the management of a company that is applying concurrently for a licence under [section 8](../../../act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305172) of the Act, no fee is payable:
-  - (ii) by any other person, $232.
+  - (ii) by any other person, $237.
 
 (1A) If a licence has been issued to a company under [section 10](../../../act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305174) of the Act and a Licensing Authority is subsequently required to amend the licence under [section 17](../../../act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305181) of the Act to account for a new director of the company,—
 
 - (a) the new director is to be treated as an additional director who is part of an application to which subclause (1)(b) applies; and
-- (b) the fee payable for the new director is $217.
+- (b) the fee payable for the new director is $222.
 
 (2) The fees prescribed in these regulations are inclusive of goods and services tax.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 5: replaced, on 1 August 2014, by [regulation 4](../2014/222-secondhand-dealers-and-pawnbrokers-amendment-regulations-2014.md#DLM6165816) of the Secondhand Dealers and Pawnbrokers Amendment Regulations 2014 (LI 2014/222).
-- Regulation 5(1)(a): amended, on 1 July 2024, by [regulation 4(1)](../2024/106-secondhand-dealers-and-pawnbrokers-amendment-regulations-2024.md#LMS961391) of the Secondhand Dealers and Pawnbrokers Amendment Regulations 2024 (SL 2024/106).
-- Regulation 5(1)(b): amended, on 1 July 2024, by [regulation 4(2)(a)](../2024/106-secondhand-dealers-and-pawnbrokers-amendment-regulations-2024.md#LMS961391) of the Secondhand Dealers and Pawnbrokers Amendment Regulations 2024 (SL 2024/106).
-- Regulation 5(1)(b): amended, on 1 July 2024, by [regulation 4(2)(b)](../2024/106-secondhand-dealers-and-pawnbrokers-amendment-regulations-2024.md#LMS961391) of the Secondhand Dealers and Pawnbrokers Amendment Regulations 2024 (SL 2024/106).
+- Regulation 5(1)(a): amended, on 1 July 2026, by [regulation 4(1)](../2026/111-secondhand-dealers-and-pawnbrokers-amendment-regulations-2026.md#LMS1600800) of the Secondhand Dealers and Pawnbrokers Amendment Regulations 2026 (SL 2026/111).
+- Regulation 5(1)(b): amended, on 1 July 2026, by [regulation 4(2)(a)](../2026/111-secondhand-dealers-and-pawnbrokers-amendment-regulations-2026.md#LMS1600800) of the Secondhand Dealers and Pawnbrokers Amendment Regulations 2026 (SL 2026/111).
+- Regulation 5(1)(b): amended, on 1 July 2026, by [regulation 4(2)(b)](../2026/111-secondhand-dealers-and-pawnbrokers-amendment-regulations-2026.md#LMS1600800) of the Secondhand Dealers and Pawnbrokers Amendment Regulations 2026 (SL 2026/111).
 - Regulation 5(1)(c)(i): replaced, on 29 October 2019, by [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
-- Regulation 5(1)(c)(ii): amended, on 1 July 2024, by [regulation 4(3)](../2024/106-secondhand-dealers-and-pawnbrokers-amendment-regulations-2024.md#LMS961391) of the Secondhand Dealers and Pawnbrokers Amendment Regulations 2024 (SL 2024/106).
+- Regulation 5(1)(c)(ii): amended, on 1 July 2026, by [regulation 4(3)](../2026/111-secondhand-dealers-and-pawnbrokers-amendment-regulations-2026.md#LMS1600800) of the Secondhand Dealers and Pawnbrokers Amendment Regulations 2026 (SL 2026/111).
 - Regulation 5(1A): inserted, on 29 October 2019, by [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
-- Regulation 5(1A)(b): amended, on 1 July 2024, by [regulation 4(4)](../2024/106-secondhand-dealers-and-pawnbrokers-amendment-regulations-2024.md#LMS961391) of the Secondhand Dealers and Pawnbrokers Amendment Regulations 2024 (SL 2024/106).
+- Regulation 5(1A)(b): amended, on 1 July 2026, by [regulation 4(4)](../2026/111-secondhand-dealers-and-pawnbrokers-amendment-regulations-2026.md#LMS1600800) of the Secondhand Dealers and Pawnbrokers Amendment Regulations 2026 (SL 2026/111).
 
 </details>
 
@@ -389,14 +389,12 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Statutes Amendment Act 2025 (2025 No 74): [sections 149–150](../../../act/public/2025/74-statutes-amendment-act-2025.md#LMS990824)
+[Secondhand Dealers and Pawnbrokers Amendment Regulations 2026](../2026/111-secondhand-dealers-and-pawnbrokers-amendment-regulations-2026.md#LMS1600794) (SL 2026/111)
 
-[Secondhand Dealers and Pawnbrokers Amendment Regulations 2024](../2024/106-secondhand-dealers-and-pawnbrokers-amendment-regulations-2024.md#LMS961385) (SL 2024/106)
+Statutes Amendment Act 2025 (2025 No 74): [sections 149](../../../act/public/2025/74-statutes-amendment-act-2025.md#LMS990824), [150](../../../act/public/2025/74-statutes-amendment-act-2025.md#LMS990825)
 
 Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51): [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725)
 
 [Secondhand Dealers and Pawnbrokers Amendment Regulations 2014](../2014/222-secondhand-dealers-and-pawnbrokers-amendment-regulations-2014.md#DLM6165808) (LI 2014/222)
-
-Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349)
 
 [Secondhand Dealers and Pawnbrokers Amendment Regulations 2006](../2006/323-secondhand-dealers-and-pawnbrokers-amendment-regulations-2006.md#DLM413377) (SR 2006/323)
