@@ -9,9 +9,9 @@ assent: "2013-11-27"
 
 # Game Animal Council Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/98-game-animal-council-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/98-game-animal-council-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/98-game-animal-council-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/98/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/98-game-animal-council-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/98-game-animal-council-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/98-game-animal-council-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/98/en/2026-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 1 July 2026
 
 **Assent:** 27 November 2013
 
@@ -385,6 +385,10 @@ A member of the Council is not personally liable for any act done or omitted to 
 - (d) the reasons why the Minister considers the animals to be of special interest to hunters; and
 - (e) the expected benefits to be gained by managing the animals for hunting purposes.
 
+(3A) If a herd of special interest is designated in a national park, [section 4(2)(b)](../1980/66-national-parks-act-1980.md#DLM37796) of the National Parks Act 1980 does not apply to that herd.
+
+(3B) To avoid doubt, [section 4(2)(b)](../1980/66-national-parks-act-1980.md#DLM37796) of the National Parks Act 1980 does not limit the Minister’s power to make a designation under subsection (1).
+
 (4) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 **Example**
@@ -400,6 +404,8 @@ A member of the Council is not personally liable for any act done or omitted to 
 <details><summary>Amendment history</summary>
 
 - Section 16(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 16(3A): amended, on 1 July 2026, by [section 4](../2026/36-game-animal-council-herds-of-special-interest-amendment-act-2026.md#LMS1519635) of the Game Animal Council (Herds of Special Interest) Amendment Act 2026 (2026 No 36).
+- Section 16(3B): amended, on 1 July 2026, by [section 4](../2026/36-game-animal-council-herds-of-special-interest-amendment-act-2026.md#LMS1519635) of the Game Animal Council (Herds of Special Interest) Amendment Act 2026 (2026 No 36).
 - Section 16(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -1129,6 +1135,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Game Animal Council (Herds of Special Interest) Amendment Act 2026](../2026/36-game-animal-council-herds-of-special-interest-amendment-act-2026.md#LMS1439256) (2026 No 36)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
