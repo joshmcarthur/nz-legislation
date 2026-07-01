@@ -10,9 +10,9 @@ gazetted: "2011-05-12"
 
 # Unit Titles (Unit Title Disputes—Fees) Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/123-unit-titles-unit-title-disputesfees-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/123-unit-titles-unit-title-disputesfees-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/123-unit-titles-unit-title-disputesfees-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/123/en/2023-05-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/123-unit-titles-unit-title-disputesfees-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/123-unit-titles-unit-title-disputesfees-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/123-unit-titles-unit-title-disputesfees-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/123/en/2026-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 9 May 2023
+**Version as at:** 1 July 2026
 
 Anand Satyanand, Governor-General
 
@@ -26,7 +26,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-These regulations are administered by the Ministry of Housing and Urban Development.
+These regulations are administered by the Ministry for Cities, Environment, Regions, and Transport.
 
 Pursuant to [section 217(n)](../../../act/public/2010/22-unit-titles-act-2010.md#DLM1160856) of the [Unit Titles Act 2010](../../../act/public/2010/22-unit-titles-act-2010.md#DLM1160400), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -58,7 +58,7 @@ These regulations come into force on 20 June 2011.
 
 **unit title dispute** has the meaning given to it by [section 171(1)](../../../act/public/2010/22-unit-titles-act-2010.md#DLM1160794) of the 2010 Act.
 
-(2) Any term that is defined in the [2010 Act](../../../act/public/2010/22-unit-titles-act-2010.md#DLM1160400) and used, but not defined, in these regulations has the meaning given to it by that Act.
+(2) Any term that is defined in the 2010 Act and used, but not defined, in these regulations has the meaning given to it by that Act.
 
 <details><summary>Amendment history</summary>
 
@@ -80,16 +80,23 @@ These regulations apply to proceedings for a unit title dispute.
 
 (1) The following fees are payable by the applicant for filing an application with the Tenancy Tribunal under [section 86](../../../act/public/1986/120-residential-tenancies-act-1986.md#DLM95591) of the 1986 Act in relation to a unit title dispute:
 
-- (a) $250 for an application for a dispute to be referred to a Tenancy Mediator:
-- (b) $500 for an application for a dispute to be referred to adjudication (whether directly or because 1 or more of the parties refuses to have the matter considered by a Tenancy Mediator).
+- (a) $256 for an application for a dispute to be referred to a Tenancy Mediator:
+- (b) $512 for an application for a dispute to be referred to adjudication (whether directly or because 1 or more of the parties refuses to have the matter considered by a Tenancy Mediator).
 
-(2) If the fee payable under subclause (1)(a) has been paid and the dispute is then referred to adjudication, the fee payable under subclause (1)(b) is $250.
+(2) If the fee payable under subclause (1)(a) has been paid and the dispute is then referred to adjudication, the fee payable under subclause (1)(b) is $256.
 
-(3) To avoid doubt, the maximum total fee payable for a dispute is $500.
+(3) To avoid doubt, the maximum total fee payable for a dispute is $512.
+
+(4) The fees prescribed by this regulation are inclusive of goods and services tax.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 5: replaced, on 9 May 2023, by [section 68](../../../act/public/2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md#LMS368082) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
+- Regulation 5(1)(a): amended, on 1 July 2026, by [regulation 4(1)](../2026/120-unit-titles-unit-title-disputesfees-amendment-regulations-2026.md#LMS1603100) of the Unit Titles (Unit Title Disputes—Fees) Amendment Regulations 2026 (SL 2026/120).
+- Regulation 5(1)(b): amended, on 1 July 2026, by [regulation 4(2)](../2026/120-unit-titles-unit-title-disputesfees-amendment-regulations-2026.md#LMS1603100) of the Unit Titles (Unit Title Disputes—Fees) Amendment Regulations 2026 (SL 2026/120).
+- Regulation 5(2): amended, on 1 July 2026, by [regulation 4(3)](../2026/120-unit-titles-unit-title-disputesfees-amendment-regulations-2026.md#LMS1603100) of the Unit Titles (Unit Title Disputes—Fees) Amendment Regulations 2026 (SL 2026/120).
+- Regulation 5(3): amended, on 1 July 2026, by [regulation 4(4)](../2026/120-unit-titles-unit-title-disputesfees-amendment-regulations-2026.md#LMS1603100) of the Unit Titles (Unit Title Disputes—Fees) Amendment Regulations 2026 (SL 2026/120).
+- Regulation 5(4): inserted, on 1 July 2026, by [regulation 4(5)](../2026/120-unit-titles-unit-title-disputesfees-amendment-regulations-2026.md#LMS1603100) of the Unit Titles (Unit Title Disputes—Fees) Amendment Regulations 2026 (SL 2026/120).
 
 </details>
 
@@ -140,5 +147,7 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Unit Titles (Unit Title Disputes—Fees) Amendment Regulations 2026](../2026/120-unit-titles-unit-title-disputesfees-amendment-regulations-2026.md#LMS1603094) (SL 2026/120)
 
 Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19): Part 2 [subpart 3](../../../act/public/2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md#LMS368083)
