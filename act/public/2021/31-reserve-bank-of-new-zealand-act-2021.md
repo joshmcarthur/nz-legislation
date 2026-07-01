@@ -9,9 +9,9 @@ assent: "2021-08-16"
 
 # Reserve Bank of New Zealand Act 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/31-reserve-bank-of-new-zealand-act-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2021/31-reserve-bank-of-new-zealand-act-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2021/31-reserve-bank-of-new-zealand-act-2021.md) · [Official version](https://www.legislation.govt.nz/act/public/2021/31/en/2025-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/31-reserve-bank-of-new-zealand-act-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2021/31-reserve-bank-of-new-zealand-act-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2021/31-reserve-bank-of-new-zealand-act-2021.md) · [Official version](https://www.legislation.govt.nz/act/public/2021/31/en/2026-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 November 2025
+**Version as at:** 1 July 2026
 
 **Assent:** 16 August 2021
 
@@ -136,8 +136,6 @@ The purposes of this Act are to—
 
 (1) In this Act, unless the context otherwise requires,—
 
-**AML Act** means the [Anti-Money Laundering and Countering Financing of Terrorism Act 2009](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700)
-
 **Bank** or **Reserve Bank** means the Reserve Bank of New Zealand continued under this Act
 
 **Bank group** has the meaning set out in [section 215](#LMS287254)
@@ -170,7 +168,7 @@ The purposes of this Act are to—
 
 **designated FMI** has the same meaning as in [section 5](13-financial-market-infrastructures-act-2021.md#LMS102992) of the Financial Market Infrastructures Act 2021
 
-**direction** means a direction given by a Minister to the Bank under this Act, the prudential legislation, or the AML Act (for example, a direction on government policy or a direction to perform an additional function)
+**direction** means a direction given by a Minister to the Bank under this Act or the prudential legislation (for example, a direction on government policy or a direction to perform an additional function)
 
 **economic objective** means an economic objective set out in [section 9(1)(a)](#LMS287017) (or in an Order in Council made under [section 125](#LMS287167))
 
@@ -209,7 +207,7 @@ The purposes of this Act are to—
 
 **law enforcement or regulatory agency** means any of the following:
 
-- (a) any department that, with the authority of the Prime Minister, is responsible for the administration of any part of this Act, the prudential legislation, the [Financial Markets Authority Act 2011](../2011/5-financial-markets-authority-act-2011.md#DLM3231004), the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503), or the [Credit Contracts and Consumer Finance Act 2003](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211511):
+- (a) any department that, with the authority of the Prime Minister, is responsible for the administration of any part of this Act, the prudential legislation, the [Financial Markets Authority Act 2011](../2011/5-financial-markets-authority-act-2011.md#DLM3231004), the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503), the [Anti-Money Laundering and Countering Financing of Terrorism Act 2009](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700), or the [Credit Contracts and Consumer Finance Act 2003](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211511):
 - (b) the Inland Revenue Department:
 - (c) *\[Repealed\]*
 - (d) the Treasury:
@@ -269,6 +267,9 @@ The purposes of this Act are to—
 
 <details><summary>Amendment history</summary>
 
+- Section 5(1) **AML Act**: repealed, on 1 July 2026, by [section 38](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454956) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 5(1) **direction**: amended, on 1 July 2026, by [section 38](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454956) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 5(1) **law enforcement or regulatory agency** paragraph (a): amended, on 1 July 2026, by [section 38](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454956) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 5(1) **law enforcement or regulatory agency** paragraph (c): repealed, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 
 </details>
@@ -356,10 +357,10 @@ This Act binds the Crown.
   - (iv) other overseas bodies that perform functions that correspond with, or are similar to, any of those conferred on the Bank:
 - (f) to provide, or facilitate the provision of,—
   - (i) information to the public that is relevant to the Bank’s objectives; and
-  - (ii) other information in connection with the functions or powers conferred or imposed on it by or under this Act, the prudential legislation, the AML Act, or any other legislation (including promoting public awareness and understanding of the Bank’s activities and operations):
+  - (ii) other information in connection with the functions or powers conferred or imposed on it by or under this Act, the prudential legislation, or any other legislation (including promoting public awareness and understanding of the Bank’s activities and operations):
 - (g) to keep under review the law, policies, and practices that are relevant to its other functions under this section (including overseas law, policies, and practices):
 - (h) to perform any other functions that the Minister may direct the Bank to perform under [section 11](#LMS480468):
-- (i) to perform and exercise the functions or powers conferred or imposed on it by or under this Act, the prudential legislation, the AML Act, or any other legislation:
+- (i) to perform and exercise the functions or powers conferred or imposed on it by or under this Act, the prudential legislation, or any other legislation:
 - (j) any functions that are incidental and related to, or consequential on, its functions set out in this subsection.
 
 (2) In performing its functions, the Bank must act consistently with its objectives.
@@ -374,6 +375,8 @@ This Act binds the Crown.
 
 - Section 10(1)(a)(i): amended, on 20 December 2023, by [section 6](../2023/64-reserve-bank-of-new-zealand-economic-objective-amendment-act-2023.md#LMS926944) of the Reserve Bank of New Zealand (Economic Objective) Amendment Act 2023 (2023 No 64).
 - Section 10(1)(ba): inserted, on 1 April 2025, by [section 479(3)](../2023/35-deposit-takers-act-2023.md#LMS489275) of the Deposit Takers Act 2023 (2023 No 35).
+- Section 10(1)(f)(ii): amended, on 1 July 2026, by [section 38](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454956) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 10(1)(i): amended, on 1 July 2026, by [section 38](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454956) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 
 </details>
 
@@ -407,10 +410,16 @@ The Bank may do anything authorised by—
 
 - (a) this Act; or
 - (b) the prudential legislation; or
-- (c) the AML Act; or
+- (c) *\[Repealed\]*
 - (d) any other legislation.
 
 2004 No 115 [s 16](../2004/115-crown-entities-act-2004.md#DLM329930)
+
+<details><summary>Amendment history</summary>
+
+- Section 13(c): repealed, on 1 July 2026, by [section 38](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454956) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+
+</details>
 
 <a id="LMS287022"></a>
 
@@ -637,11 +646,17 @@ In [sections 12 to 20](#LMS287020), unless the context otherwise requires,—
 
 - (a) the board’s collective duties (in [sections 45 to 49](#LMS287072)); and
 - (b) their individual duties as members (in [sections 50 to 54](#LMS287077)); and
-- (c) any directions applicable to the Bank under this Act, the prudential legislation, the AML Act, or any other legislation.
+- (c) any directions applicable to the Bank under this Act, the prudential legislation, or any other legislation.
 
 (2) Members are accountable to the Minister for performing their duties as members.
 
 2004 No 115 [s 26](../2004/115-crown-entities-act-2004.md#DLM329950)
+
+<details><summary>Amendment history</summary>
+
+- Section 26(1)(c): amended, on 1 July 2026, by [section 38](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454956) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+
+</details>
 
 ### Appointment, removal, and conditions of members
 
@@ -962,10 +977,16 @@ The board must ensure that the Bank complies with [subpart 8](#LMS287156).
 A member of the board must not contravene, or cause the contravention of, or agree to the Bank contravening,—
 
 - (a) this Act; or
-- (b) the prudential legislation; or
-- (c) the AML Act.
+- (b) the prudential legislation.
+- (c) *\[Repealed\]*
 
 2004 No 115 [s 53](../2004/115-crown-entities-act-2004.md#DLM329983)
+
+<details><summary>Amendment history</summary>
+
+- Section 50(c): repealed, on 1 July 2026, by [section 38](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454956) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+
+</details>
 
 <a id="LMS287078"></a>
 
@@ -1082,12 +1103,12 @@ A member of the board must, when acting as a member, exercise the care, diligenc
 
 (1) The Minister or a member of the board may apply to a court for an order—
 
-- (a) restraining the board or a member of the board from engaging in conduct that would contravene any requirement under this Act, any prudential legislation, or the AML Act; and
+- (a) restraining the board or a member of the board from engaging in conduct that would contravene any requirement under this Act or any prudential legislation; and
 - (b) granting any consequential relief.
 
 (2) The Minister may apply to a court for an order—
 
-- (a) requiring the board or a member to take any action that is required to be taken under this Act, any prudential legislation, or the AML Act; and
+- (a) requiring the board or a member to take any action that is required to be taken under this Act or any prudential legislation; and
 - (b) granting any consequential relief.
 
 (3) The court may make an order on the application subject to the following rules:
@@ -1098,6 +1119,13 @@ A member of the board must, when acting as a member, exercise the care, diligenc
 (4) The court may, at any time before the final determination of an application, make as an interim order any order that it is empowered to make as a final order.
 
 2004 No 115 [s 60](../2004/115-crown-entities-act-2004.md#DLM329991)
+
+<details><summary>Amendment history</summary>
+
+- Section 59(1)(a): amended, on 1 July 2026, by [section 38](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454956) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 59(2)(a): amended, on 1 July 2026, by [section 38](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454956) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+
+</details>
 
 ### Reliance on information and advice
 
@@ -7081,6 +7109,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17): [section 38](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454956)
 
 Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71): [section 17](../2025/71-crimes-countering-foreign-interference-amendment-act-2025.md#LMS1003105)
 
