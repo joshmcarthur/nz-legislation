@@ -10,9 +10,9 @@ gazetted: "2009-04-09"
 
 # Family Court (Fees) Regulations 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/88-family-courts-fees-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/88-family-courts-fees-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/88-family-courts-fees-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/88/en/2025-10-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/88-family-courts-fees-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/88-family-courts-fees-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/88-family-courts-fees-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/88/en/2026-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 October 2025
+**Version as at:** 1 July 2026
 
 **Former title:** Family Courts Fees Regulations 2009
 
@@ -119,7 +119,7 @@ The court fees, if any, payable in respect of a proceeding or an intended procee
   - (ii) a direction under [section 106(1)(a)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150434) of that Act; or
   - (iii) a placement under [section 362](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154313) of that Act:
 - (d) an order under [section 101(1)(e)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150420) of the Oranga Tamariki Act 1989 and is living with the applicant pursuant to that order:
-- (e) a sole guardianship order under [section 110(1)(a)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150441) of the Oranga Tamariki Act 1989 (but not an order under [section 101](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150420) of that Act) and is living with the applicant pursuant to—
+- (e) a sole guardianship order under [section 110(1)(a) of the Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150441) (but not an order under [section 101](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150420) of that Act) and is living with the applicant pursuant to—
   - (i) a direction under [section 104(2)(a)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150427) of that Act; or
   - (ii) an arrangement under [section 105(1)(c) or (d)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150432) of that Act; or
   - (iii) a placement under [section 362](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154313) of that Act:
@@ -280,17 +280,17 @@ Rules 421 to 423 of the [Family Courts Rules 2002](../2002/261-family-courts-rul
 |  |  |  |
 | --- | --- | --- |
 |  |  | **($)** |
-| 1 | Filing an application under [section 27](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40263) (for a declaration whether, according to the law of New Zealand, a marriage or civil union is valid or a marriage or civil union has been validly dissolved) | 242 |
-| 2 | Filing an application under [section 29](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40270) (for an order declaring a marriage or civil union to be void *ab initio*) | 242 |
-| 3 | Filing an application under [section 32](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40283) (for an order declaring that the other party to a marriage or civil union is presumed to be dead and that the marriage or civil union is dissolved) | 242 |
-| 4 | Filing an application under [section 37](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40295) (for a dissolution order: irreconcilable breakdown) | 242 |
-| 5 | Filing an application under [section 39A](../../../act/public/1980/94-family-proceedings-act-1980.md#LMS1532275) (for a dissolution order: protected person under protection order) | 242 |
+| 1 | Filing an application under [section 27](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40263) (for a declaration whether, according to the law of New Zealand, a marriage or civil union is valid or a marriage or civil union has been validly dissolved) | 247 |
+| 2 | Filing an application under [section 29](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40270) (for an order declaring a marriage or civil union to be void *ab initio*) | 247 |
+| 3 | Filing an application under [section 32](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40283) (for an order declaring that the other party to a marriage or civil union is presumed to be dead and that the marriage or civil union is dissolved) | 247 |
+| 4 | Filing an application under [section 37](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40295) (for a dissolution order: irreconcilable breakdown) | 247 |
+| 5 | Filing an application under [section 39A](../../../act/public/1980/94-family-proceedings-act-1980.md#LMS1532275) (for a dissolution order: protected person under protection order) | 247 |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 table: amended, on 1 July 2026, by [regulation 4](../2026/103-family-court-fees-amendment-regulations-2026.md#LMS1600945) of the Family Court (Fees) Amendment Regulations 2026 (SL 2026/103).
 - Schedule 1 table: amended, on 17 October 2025, by [regulation 6(1)](../2025/206-family-court-fees-amendment-regulations-2025.md#LMS1513107) of the Family Court (Fees) Amendment Regulations 2025 (SL 2025/206).
 - Schedule 1 table: amended, on 17 October 2025, by [regulation 6(2)](../2025/206-family-court-fees-amendment-regulations-2025.md#LMS1513107) of the Family Court (Fees) Amendment Regulations 2025 (SL 2025/206).
-- Schedule 1 table: amended, on 1 July 2025, by [regulation 4](../2025/102-family-courts-fees-amendment-regulations-2025.md#LMS1437004) of the Family Courts Fees Amendment Regulations 2025 (SL 2025/102).
 
 </details>
 
@@ -310,12 +310,12 @@ Rules 421 to 423 of the [Family Courts Rules 2002](../2002/261-family-courts-rul
 |  |  |  |
 | --- | --- | --- |
 |  |  | **($)** |
-| 1 | Filing an application under [section 48](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317610) (for a parenting order determining the time or times when specified persons have the role of providing day-to-day care for, or may have contact with, a child) | 251 |
-| 2 | Filing an application under [section 56(1)(a) or (b)](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317622) (for an order varying or discharging a parenting order or other order about the role of providing day-to-day care for, or about contact with, a child) | 251 |
+| 1 | Filing an application under [section 48](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317610) (for a parenting order determining the time or times when specified persons have the role of providing day-to-day care for, or may have contact with, a child) | 257 |
+| 2 | Filing an application under [section 56(1)(a) or (b)](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317622) (for an order varying or discharging a parenting order or other order about the role of providing day-to-day care for, or about contact with, a child) | 257 |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 table: amended, on 1 July 2025, by [regulation 5](../2025/102-family-courts-fees-amendment-regulations-2025.md#LMS1437005) of the Family Courts Fees Amendment Regulations 2025 (SL 2025/102).
+- Schedule 2 table: amended, on 1 July 2026, by [regulation 5](../2026/103-family-court-fees-amendment-regulations-2026.md#LMS1600946) of the Family Court (Fees) Amendment Regulations 2026 (SL 2026/103).
 
 </details>
 
@@ -335,14 +335,14 @@ Rules 421 to 423 of the [Family Courts Rules 2002](../2002/261-family-courts-rul
 |  |  |  |
 | --- | --- | --- |
 |  |  | **($)** |
-| 1 | Filing an application for an order or a declaration (for example, an application for an order under [section 25(1)(a)](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM441455) determining the respective shares of each spouse or partner in relationship property) | 798 |
-| 2 | Filing at the same time 2 or more applications for orders or declarations (for example, an application for an order under [section 25(1)(a)](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM441455) determining the respective shares of each spouse or partner in relationship property and an application for an order under section 27 granting a spouse or partner the right to occupy the family home for a certain period) | 798 |
-| 3 | Hearing of any application for each half-day, or part half-day | 1,033 |
+| 1 | Filing an application for an order or a declaration (for example, an application for an order under [section 25(1)(a)](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM441455) determining the respective shares of each spouse or partner in relationship property) | 816 |
+| 2 | Filing at the same time 2 or more applications for orders or declarations (for example, an application for an order under [section 25(1)(a)](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM441455) determining the respective shares of each spouse or partner in relationship property and an application for an order under section 27 granting a spouse or partner the right to occupy the family home for a certain period) | 816 |
+| 3 | Hearing of any application for each half-day, or part half-day | 1,056 |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3 table: amended, on 1 July 2025, by [regulation 6(1)](../2025/102-family-courts-fees-amendment-regulations-2025.md#LMS1437006) of the Family Courts Fees Amendment Regulations 2025 (SL 2025/102).
-- Schedule 3 table: amended, on 1 July 2025, by [regulation 6(2)](../2025/102-family-courts-fees-amendment-regulations-2025.md#LMS1437006) of the Family Courts Fees Amendment Regulations 2025 (SL 2025/102).
+- Schedule 3 table: amended, on 1 July 2026, by [regulation 6(1)](../2026/103-family-court-fees-amendment-regulations-2026.md#LMS1600947) of the Family Court (Fees) Amendment Regulations 2026 (SL 2026/103).
+- Schedule 3 table: amended, on 1 July 2026, by [regulation 6(2)](../2026/103-family-court-fees-amendment-regulations-2026.md#LMS1600947) of the Family Court (Fees) Amendment Regulations 2026 (SL 2026/103).
 
 </details>
 
@@ -370,9 +370,9 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-[Family Court (Fees) Amendment Regulations 2025](../2025/206-family-court-fees-amendment-regulations-2025.md#LMS1513098) (SL 2025/206)
+[Family Court (Fees) Amendment Regulations 2026](../2026/103-family-court-fees-amendment-regulations-2026.md#LMS1600939) (SL 2026/103)
 
-[Family Courts Fees Amendment Regulations 2025](../2025/102-family-courts-fees-amendment-regulations-2025.md#LMS1436998) (SL 2025/102)
+[Family Court (Fees) Amendment Regulations 2025](../2025/206-family-court-fees-amendment-regulations-2025.md#LMS1513098) (SL 2025/206)
 
 Social Security Act 2018 (2018 No 32): [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038)
 
