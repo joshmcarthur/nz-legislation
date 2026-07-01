@@ -10,9 +10,9 @@ gazetted: "2000-11-23"
 
 # Employment Court Regulations 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/250/en/2025-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/250/en/2026-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2025
+**Version as at:** 1 July 2026
 
 Michael Hardie Boys, Governor-General
 
@@ -3313,15 +3313,29 @@ The dismissal of a charge for want of prosecution does not operate as a bar to a
 
 | **Item** | **Matter for which fee is payable** | **$ (exclusive of GST)** |
 | --- | --- | --- |
-| 1AA | Filing statement of claim in [form 1AA](#DLM3662907) | 202.61 |
-| 1 | Filing statement of claim in [form 1](#DLM2034854) | 202.61 |
-| 2 | Filing statement of claim in [form 2](#DLM2034856) | 303.48 |
-| 2A | Filing application for leave to serve statement of claim on overseas party | 202.61 |
-| 3 | Filing application for special leave to remove proceedings to Employment Court | 202.61 |
-| 4 | Filing application for rehearing | 303.48 |
-| 5 | Filing challenge to objection to disclosure | 100.87 |
-| 6 | Filing application for verification order | 100.87 |
-| 7 | Hearing fee, for each half-day or part thereof after the first day | 247.83 |
+| 1AA | Filing statement of claim in [form 1AA](#DLM3662907) | 206.96 |
+| 1 | Filing statement of claim in [form 1](#DLM2034854) | 206.96 |
+| 2 | Filing statement of claim in [form 2](#DLM2034856) | 310.43 |
+| 2A | Filing application for leave to serve statement of claim on overseas party | 206.96 |
+| 3 | Filing application for special leave to remove proceedings to Employment Court | 206.96 |
+| 4 | Filing application for rehearing | 310.43 |
+| 5 | Filing challenge to objection to disclosure | 103.48 |
+| 6 | Filing application for verification order | 103.48 |
+| 7 | Hearing fee, for each half-day or part thereof after the first day | 253.04 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 item 1AA: amended, on 1 July 2026, by [regulation 4(1)](../2026/123-employment-court-amendment-regulations-2026.md#LMS1600535) of the Employment Court Amendment Regulations 2026 (SL 2026/123).
+- Schedule 3 item 1: amended, on 1 July 2026, by [regulation 4(2)](../2026/123-employment-court-amendment-regulations-2026.md#LMS1600535) of the Employment Court Amendment Regulations 2026 (SL 2026/123).
+- Schedule 3 item 2: amended, on 1 July 2026, by [regulation 4(3)](../2026/123-employment-court-amendment-regulations-2026.md#LMS1600535) of the Employment Court Amendment Regulations 2026 (SL 2026/123).
+- Schedule 3 item 2A: amended, on 1 July 2026, by [regulation 4(4)](../2026/123-employment-court-amendment-regulations-2026.md#LMS1600535) of the Employment Court Amendment Regulations 2026 (SL 2026/123).
+- Schedule 3 item 3: amended, on 1 July 2026, by [regulation 4(5)](../2026/123-employment-court-amendment-regulations-2026.md#LMS1600535) of the Employment Court Amendment Regulations 2026 (SL 2026/123).
+- Schedule 3 item 4: amended, on 1 July 2026, by [regulation 4(6)](../2026/123-employment-court-amendment-regulations-2026.md#LMS1600535) of the Employment Court Amendment Regulations 2026 (SL 2026/123).
+- Schedule 3 item 5: amended, on 1 July 2026, by [regulation 4(7)](../2026/123-employment-court-amendment-regulations-2026.md#LMS1600535) of the Employment Court Amendment Regulations 2026 (SL 2026/123).
+- Schedule 3 item 6: amended, on 1 July 2026, by [regulation 4(8)](../2026/123-employment-court-amendment-regulations-2026.md#LMS1600535) of the Employment Court Amendment Regulations 2026 (SL 2026/123).
+- Schedule 3 item 7: amended, on 1 July 2026, by [regulation 4(9)](../2026/123-employment-court-amendment-regulations-2026.md#LMS1600535) of the Employment Court Amendment Regulations 2026 (SL 2026/123).
+
+</details>
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
@@ -3346,6 +3360,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Employment Court Amendment Regulations 2026](../2026/123-employment-court-amendment-regulations-2026.md#LMS1600529) (SL 2026/123)
 
 [Employment Court Amendment Regulations 2025](../2025/101-employment-court-amendment-regulations-2025.md#LMS1436822) (SL 2025/101)
 
