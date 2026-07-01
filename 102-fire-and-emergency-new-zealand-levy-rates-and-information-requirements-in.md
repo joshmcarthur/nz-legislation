@@ -10,9 +10,9 @@ gazetted: "2017-05-18"
 
 # Fire and Emergency New Zealand (Levy Rates and Information Requirements in Transitional Period) Regulations 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/102-fire-and-emergency-new-zealand-levy-rates-and-information-requirements-in.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/102-fire-and-emergency-new-zealand-levy-rates-and-information-requirements-in.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/102-fire-and-emergency-new-zealand-levy-rates-and-information-requirements-in.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/102/en/2024-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/102-fire-and-emergency-new-zealand-levy-rates-and-information-requirements-in.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/102-fire-and-emergency-new-zealand-levy-rates-and-information-requirements-in.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/102-fire-and-emergency-new-zealand-levy-rates-and-information-requirements-in.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/102/en/2026-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2024
+**Version as at:** 1 July 2026
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -28,7 +28,13 @@ Note 4 at the end of this version provides a list of the amendments included in 
 
 These regulations are administered by the Department of Internal Affairs.
 
-These regulations are made under [clause 27](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6888532) of Schedule 1 of the [Fire and Emergency New Zealand Act 2017](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6712700)—
+<details><summary>Amendment history</summary>
+
+- Fire and Emergency New Zealand (Levy Rates and Information Requirements in Transitional Period) Regulations 2017: revoked, on 1 July 2026, by [regulation 7](#DLM7249400).
+
+</details>
+
+These regulations are made under [clause 27](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6888532) of [Schedule 1](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678753) of the [Fire and Emergency New Zealand Act 2017](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6712700)—
 
 - (a) on the advice and with the consent of the Executive Council; and
 - (b) on the recommendation of the Minister of Internal Affairs.
@@ -159,3 +165,5 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 [Fire and Emergency New Zealand (Levy Rates and Information Requirements in Transitional Period) Amendment Regulations 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/183-fire-and-emergency-new-zealand-levy-rates-and-information-requirements-in.md) (SL 2023/183)
 
 [Fire and Emergency New Zealand (Levy Rates and Information Requirements in Transitional Period) Amendment Regulations 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/78-fire-and-emergency-new-zealand-levy-rates-and-information-requirements-in.md) (LI 2019/78)
+
+Fire and Emergency New Zealand (Levy Rates and Information Requirements in Transitional Period) Regulations 2017 (LI 2017/102): [regulation 7](#DLM7249400)
