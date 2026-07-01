@@ -9,9 +9,9 @@ assent: "1989-07-26"
 
 # Public Finance Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2025-11-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2026-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 November 2025
+**Version as at:** 1 July 2026
 
 **Assent:** 26 July 1989
 
@@ -267,6 +267,11 @@ Title
 
 **multi-category appropriation** means an appropriation described in [section 7A(1)(g)](#DLM6183316)
 
+**nominated relevant department** means the relevant department that has been nominated by the board of an interdepartmental venture to provide the following on behalf of the interdepartmental venture:
+
+- (a) information on strategic intentions (*see* [section 40(5)](#DLM162418)):
+- (b) financial statements (*see* [section 45B(5)](#DLM162492))
+
 **non-departmental**,—
 
 - (a) in relation to expenses, means expenses incurred on behalf of the Crown, other than by a department, an Office of Parliament, or a parliamentary agency; and
@@ -331,6 +336,8 @@ Title
 **Schedule 4A company** means a company named in [Schedule 4A](#DLM5466801)
 
 **Secretary** means the Secretary to the Treasury, being the chief executive of the Treasury
+
+**servicing department**, in relation to an interdepartmental executive board, means the department identified as the servicing department in [Part 3](../2020/40-public-service-act-2020.md#LMS207454) of Schedule 2 of the Public Service Act 2020
 
 **Speaker** means—
 
@@ -475,6 +482,7 @@ Title
 - Section 2(1) **Mode C**: repealed, on 25 January 2005, by [section 5(16)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) **multi-category appropriation**: inserted, on 1 July 2014, by [section 58(8)](../2013/50-public-finance-amendment-act-2013.md#DLM5328546) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 2(1) **multi-class output expense appropriation**: repealed, on 1 July 2014, by [section 58(4)](../2013/50-public-finance-amendment-act-2013.md#DLM5328546) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 2(1) **nominated relevant department**: inserted, on 1 July 2026, by [section 4](../2026/9-public-finance-amendment-act-2026.md#LMS1442030) of the Public Finance Amendment Act 2026 (2026 No 9).
 - Section 2(1) **non-departmental**: inserted, on 18 July 2013, by [section 5(6)](../2013/50-public-finance-amendment-act-2013.md#DLM5326013) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 2(1) **non-departmental** paragraph (a): amended, on 13 November 2025, by [section 5(9)](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518793) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 - Section 2(1) **non-departmental** paragraph (b): amended, on 13 November 2025, by [section 5(9)](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518793) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
@@ -505,6 +513,7 @@ Title
 - Section 2(1) **responsible Minister** paragraph (b): amended, on 13 November 2025, by [section 5(14)(b)](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518793) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 - Section 2(1) **Schedule 4 organisation**: inserted, on 18 July 2013, by [section 5(9)](../2013/50-public-finance-amendment-act-2013.md#DLM5326013) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 2(1) **Schedule 4A company**: inserted, on 18 July 2013, by [section 5(9)](../2013/50-public-finance-amendment-act-2013.md#DLM5326013) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 2(1) **servicing department**: inserted, on 1 July 2026, by [section 4](../2026/9-public-finance-amendment-act-2026.md#LMS1442030) of the Public Finance Amendment Act 2026 (2026 No 9).
 - Section 2(1) **specified agency**: inserted, on 7 August 2020, by [section 5(4)](../2020/41-public-finance-amendment-act-2020.md#LMS378273) of the Public Finance Amendment Act 2020 (2020 No 41).
 - Section 2(1) **specified date**: inserted, on 7 August 2020, by [section 5(4)](../2020/41-public-finance-amendment-act-2020.md#LMS378273) of the Public Finance Amendment Act 2020 (2020 No 41).
 - Section 2(1) **subsidiary**: replaced, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
@@ -609,7 +618,7 @@ This Act shall bind the Crown.
 
 - (a) to add the name of a company that meets the following criteria:
   - (i) Ministers of the Crown hold, on behalf of the Crown, more than 50% of the issued ordinary shares in the capital of the company; and
-  - (ii) shares in the company are not listed on a registered market (within the meaning of the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)); and
+  - (ii) shares in the company are not listed on a licensed market (within the meaning of the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503)); and
   - (iii) the company is not a Crown entity or a State enterprise named in [Schedule 1](../1986/124-state-owned-enterprises-act-1986.md#DLM98444) of the State-Owned Enterprises Act 1986:
 - (b) to apply to a company any provision of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) that appears in [Schedule 4A](#DLM5466801) (other than [section 165](../2004/115-crown-entities-act-2004.md#DLM330571) of that Act):
 - (c) to disapply to a company any provision of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) that appears in [Schedule 4A](#DLM5466801):
@@ -636,6 +645,7 @@ This Act shall bind the Crown.
 <details><summary>Amendment history</summary>
 
 - Section 3AB: inserted, on 18 July 2013, by [section 7](../2013/50-public-finance-amendment-act-2013.md#DLM5326050) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 3AB(1)(a)(ii): amended, on 1 July 2026, by [section 5](../2026/9-public-finance-amendment-act-2026.md#LMS1442031) of the Public Finance Amendment Act 2026 (2026 No 9).
 - Section 3AB(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -746,6 +756,8 @@ This Act shall bind the Crown.
 
 (1) The Crown, an Office of Parliament, or a parliamentary agency must not incur expenses or capital expenditure, except as expressly authorised by an appropriation, or other authority, by or under an Act.
 
+(1A) An appropriation, or other authority, by or under an Act does not require the Crown, an Office of Parliament, or a parliamentary agency to incur the expense or capital expenditure that it authorises.
+
 (2) In this section, **expense** does not include an expense that results from—
 
 - (a) a remeasurement of an asset or a liability; or
@@ -762,6 +774,7 @@ This Act shall bind the Crown.
 
 - Section 4: substituted, on 25 January 2005, by [section 7](../2004/113-public-finance-amendment-act-2004.md#DLM328140) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 4(1): amended, on 13 November 2025, by [section 7](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518795) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
+- Section 4(1A): inserted, on 1 July 2026, by [section 6](../2026/9-public-finance-amendment-act-2026.md#LMS1442032) of the Public Finance Amendment Act 2026 (2026 No 9).
 - Section 4(2)(b)(ia): inserted, on 18 July 2013, by [section 8](../2013/50-public-finance-amendment-act-2013.md#DLM5326053) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 4(2)(b)(ii): replaced, on 18 July 2013, by [section 8](../2013/50-public-finance-amendment-act-2013.md#DLM5326053) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 4(2)(b)(iia): inserted, on 30 June 2012, by [section 7](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538220) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
@@ -857,16 +870,13 @@ All expenses and capital expenditure to be incurred in any financial year must b
 
 <a id="DLM6183317"></a>
 
-#### 7B Requirements for multi-category appropriations
+#### 7B Requirement for multi-category appropriations
 
-A multi-category appropriation described in [section 7A(1)(g)](#DLM6183316)—
-
-- (a) must be approved by the Minister; and
-- (b) must include only categories of expenses or non-departmental capital expenditure that contribute to a single overarching purpose.
+A multi-category appropriation described in [section 7A(1)(g)](#DLM6183316) must include only categories of expenses or non-departmental capital expenditure that contribute to a single overarching purpose.
 
 <details><summary>Amendment history</summary>
 
-- Section 7B: inserted, on 1 July 2014, by [section 59](../2013/50-public-finance-amendment-act-2013.md#DLM5328562) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 7B: replaced, on 1 July 2026, by [section 7](../2026/9-public-finance-amendment-act-2026.md#LMS1442034) of the Public Finance Amendment Act 2026 (2026 No 9).
 
 </details>
 
@@ -880,7 +890,10 @@ A multi-category appropriation described in [section 7A(1)(g)](#DLM6183316)—
 
 - (a) a Minister (the **appropriation Minister**) is responsible for the appropriation; and
 - (b) the appropriation must be administered by 1 department (the **appropriation administrator**) on behalf of the appropriation Minister; and
-- (c) if the appropriation is an appropriation for departmental expenses or a multi-category appropriation, any other department may incur expenses against the appropriation—
+- (c) if the appropriation is an appropriation for departmental expenses, any other department may incur departmental expenses of the same type as in the appropriation against the appropriation—
+  - (i) at the direction of the appropriation Minister; or
+  - (ii) with the agreement of the appropriation administrator; and
+- (d) if the appropriation is a multi-category appropriation that includes 1 or more categories of departmental expenses, any other department may incur departmental expenses of the same type as the category or categories of departmental expenses in the multi-category appropriation against the multi-category appropriation—
   - (i) at the direction of the appropriation Minister; or
   - (ii) with the agreement of the appropriation administrator.
 
@@ -897,6 +910,8 @@ A multi-category appropriation described in [section 7A(1)(g)](#DLM6183316)—
 
 - Section 7C: inserted, on 18 July 2013, by [section 10](../2013/50-public-finance-amendment-act-2013.md#DLM5326056) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 7C(1): amended, on 13 November 2025, by [section 10(1)](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518798) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
+- Section 7C(2)(c): replaced, on 1 July 2026, by [section 8](../2026/9-public-finance-amendment-act-2026.md#LMS1442035) of the Public Finance Amendment Act 2026 (2026 No 9).
+- Section 7C(2)(d): inserted, on 1 July 2026, by [section 8](../2026/9-public-finance-amendment-act-2026.md#LMS1442035) of the Public Finance Amendment Act 2026 (2026 No 9).
 - Section 7C(3): repealed, on 13 November 2025, by [section 10(2)](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518798) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 - Section 7C(4): amended, on 13 November 2025, by [section 10(3)(a)](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518798) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 - Section 7C(4)(b): amended, on 13 November 2025, by [section 10(3)(b)](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518798) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
@@ -1090,16 +1105,17 @@ Except as otherwise provided by a resolution of the House of Representatives, th
 - (c) the appropriation administrator; and
 - (ca) if the appropriation administrator is a specified agency and the Vote is not administered by the specified agency, the department administering the Vote; and
 - (d) the type of the appropriation (in terms of [section 7A(1)](#DLM6183316)); and
-- (e) in the case of a multi-category appropriation, the overarching purpose of the appropriation (in terms of [section 7B(b)](#DLM6183317)); and
+- (e) in the case of a multi-category appropriation, the overarching purpose of the appropriation (in terms of [section 7B](#DLM6183317)); and
 - (f) the amount authorised by the appropriation (in terms of [section 8](#DLM161271)); and
 - (g) the scope of the appropriation (in terms of [section 9](#DLM161275)); and
 - (h) the period of the appropriation (in terms of [section 10](#DLM161293)), but only if the period is more than 1 financial year.
 
 (2) The Estimates must state, for each appropriation authorised by a permanent legislative authority against which it is proposed to incur expenses or capital expenditure in the financial year to which the Estimates relate,—
 
-- (a) the authority for the appropriation; and
-- (b) the information specified in subsection (1)(a) to (h), other than subsection (1)(f); and
-- (c) the amount forecast to be incurred under the appropriation.
+- (a) the authorities for the appropriation; and
+- (b) the information specified in subsection (1)(a) to (h), other than subsection (1)(f) and (g); and
+- (c) the amount forecast to be incurred under the appropriation; and
+- (d) the scope of the appropriation set out in the statutory provision that creates the permanent legislative authority.
 
 (3) The Estimates must state,—
 
@@ -1112,6 +1128,10 @@ Except as otherwise provided by a resolution of the House of Representatives, th
 
 - Section 14: replaced, on 1 July 2014, by [section 64](../2013/50-public-finance-amendment-act-2013.md#DLM5328573) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 14(1)(ca): inserted, on 7 August 2020, by [section 7](../2020/41-public-finance-amendment-act-2020.md#LMS378275) of the Public Finance Amendment Act 2020 (2020 No 41).
+- Section 14(1)(e): amended, on 1 July 2026, by [section 9(1)](../2026/9-public-finance-amendment-act-2026.md#LMS1442036) of the Public Finance Amendment Act 2026 (2026 No 9).
+- Section 14(2)(a): amended, on 1 July 2026, by [section 9(2)](../2026/9-public-finance-amendment-act-2026.md#LMS1442036) of the Public Finance Amendment Act 2026 (2026 No 9).
+- Section 14(2)(b): amended, on 1 July 2026, by [section 9(3)](../2026/9-public-finance-amendment-act-2026.md#LMS1442036) of the Public Finance Amendment Act 2026 (2026 No 9).
+- Section 14(2)(d): inserted, on 1 July 2026, by [section 9(4)](../2026/9-public-finance-amendment-act-2026.md#LMS1442036) of the Public Finance Amendment Act 2026 (2026 No 9).
 
 </details>
 
@@ -1164,15 +1184,12 @@ Except as otherwise provided by a resolution of the House of Representatives, th
 - (b) projected expenses or non-departmental capital expenditure to be incurred for the category; and
 - (c) comparative projected and estimated actual expenses or non-departmental capital expenditure for the category for the previous financial year.
 
-(4) However,—
-
-- (a) in the case of an appropriation for expenses and capital expenditure to be incurred by an intelligence and security department, subsection (2)(c) does not apply; and
-- (b) in the case of an appropriation for borrowing expenses, subsection (2)(c) does not apply.
+(4) However, in the case of an appropriation for borrowing expenses, subsection (2)(c) does not apply.
 
 <details><summary>Amendment history</summary>
 
 - Section 15A: inserted, on 1 July 2014, by [section 64](../2013/50-public-finance-amendment-act-2013.md#DLM5328573) of the Public Finance Amendment Act 2013 (2013 No 50).
-- Section 15A(4)(a): amended, on 28 September 2017, by [section 323](../2017/10-intelligence-and-security-act-2017.md#DLM6921461) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 15A(4): replaced, on 1 July 2026, by [section 10](../2026/9-public-finance-amendment-act-2026.md#LMS1442037) of the Public Finance Amendment Act 2026 (2026 No 9).
 
 </details>
 
@@ -1215,7 +1232,7 @@ Except as otherwise provided by a resolution of the House of Representatives, th
 
 - (a) for a multi-category appropriation,—
   - (i) by a Crown entity, a Schedule 4 organisation (but not including a Reserves Board (as described in [Schedule 4](#DLM163544))), or a Schedule 4A company if the resources from that appropriation are used by that entity, organisation, or company only; or
-  - (ii) by a department if, in accordance with a direction under [section 7C(2)(c)(i)](#DLM5467903), the resources from that appropriation are used by that department only; or
+  - (ii) by a department if, in accordance with a direction under [section 7C(2)(d)(i)](#DLM5467903), the resources from that appropriation are used by that department only; or
   - (iii) by the appropriation administrator, in any other case; and
 - (b) for an appropriation described in subsection (3), by the appropriation Minister; and
 - (c) for any other appropriation, by a department, a functional chief executive, an Office of Parliament, a parliamentary agency, a Crown entity, a Schedule 4 organisation (but not including a Reserves Board (as described in [Schedule 4](#DLM163544))), or a Schedule 4A company.
@@ -1226,6 +1243,7 @@ Except as otherwise provided by a resolution of the House of Representatives, th
 
 - Section 15C: inserted, on 1 July 2014, by [section 64](../2013/50-public-finance-amendment-act-2013.md#DLM5328573) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 15C(2)(a): replaced, on 24 October 2019, by [section 114](../2019/56-statutes-amendment-act-2019.md#LMS59058) of the Statutes Amendment Act 2019 (2019 No 56).
+- Section 15C(2)(a)(ii): amended, on 1 July 2026, by [section 11](../2026/9-public-finance-amendment-act-2026.md#LMS1442038) of the Public Finance Amendment Act 2026 (2026 No 9).
 - Section 15C(2)(c): amended, on 13 November 2025, by [section 12(1)](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518800) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 - Section 15C(2)(c): amended, on 7 August 2020, by [section 8(1)](../2020/41-public-finance-amendment-act-2020.md#LMS378276) of the Public Finance Amendment Act 2020 (2020 No 41).
 - Section 15C(2)(c): amended, on 8 September 2018, by [section 81](../2018/27-statutes-amendment-act-2018.md#DLM7227174) of the Statutes Amendment Act 2018 (2018 No 27).
@@ -1923,11 +1941,33 @@ Section 19BA is repealed at the close of 30 June 2021
 
 </details>
 
-### Application of this Part to Offices of Parliament
+### Application of this Part to Offices of Parliament and intelligence and security departments
 
 <details><summary>Amendment history</summary>
 
 - Heading: inserted, on 25 January 2005, by [section 7](../2004/113-public-finance-amendment-act-2004.md#DLM328140) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Heading: amended, on 1 July 2026, by [section 12](../2026/9-public-finance-amendment-act-2026.md#LMS1442039) of the Public Finance Amendment Act 2026 (2026 No 9).
+
+</details>
+
+<a id="LMS1628145"></a>
+
+#### 26DA Application of this Part to intelligence and security departments
+
+(1) This Part applies to an intelligence and security department, subject to subsection (2) and with the modification in subsection (3) (along with any other necessary modifications).
+
+(2) [Section 19A(3)(c), (4), and (5)](#DLM6184287) (which requires end-of-year performance information on an appropriation and an audit report to be presented to the House of Representatives and published) does not apply to an intelligence and security department.
+
+(3) However, if an appropriation Minister receives end-of-year performance information on an appropriation and an audit report from an intelligence and security department in a document that is not the department’s annual report,—
+
+- (a) the appropriation Minister must ensure that the end-of-year performance information and the audit report are included in the document most recently specified for that purpose in the supporting information for an Appropriation Act; and
+- (b) [section 221(3), (4)(b), and (5) to (7)](../2017/10-intelligence-and-security-act-2017.md#DLM6921254) of the Intelligence and Security Act 2017 applies to the information as if references in those subsections to an annual report were references to end-of-year performance information on an appropriation and an audit report.
+
+(4) *See also* [section 45E(1)(c)](#DLM162700), which relates to the annual reports of intelligence and security departments.
+
+<details><summary>Amendment history</summary>
+
+- Section 26DA: inserted, on 1 July 2026, by [section 13](../2026/9-public-finance-amendment-act-2026.md#LMS1442041) of the Public Finance Amendment Act 2026 (2026 No 9).
 
 </details>
 
@@ -2030,12 +2070,12 @@ Section 19BA is repealed at the close of 30 June 2021
 
 <a id="DLM161663"></a>
 
-## Part 2 Fiscal responsibility and wellbeing
+## Part 2 Fiscal responsibility
 
 <details><summary>Amendment history</summary>
 
 - Part 2: substituted, on 25 January 2005, by [section 7](../2004/113-public-finance-amendment-act-2004.md#DLM328140) of the Public Finance Amendment Act 2004 (2004 No 113).
-- Part 2 heading: amended, on 1 July 2020, by [section 4](../2020/29-public-finance-wellbeing-amendment-act-2020.md#LMS254607) of the Public Finance (Wellbeing) Amendment Act 2020 (2020 No 29).
+- Part 2 heading: amended, on 1 July 2026, by [section 14](../2026/9-public-finance-amendment-act-2026.md#LMS1442042) of the Public Finance Amendment Act 2026 (2026 No 9).
 
 </details>
 
@@ -2135,14 +2175,31 @@ All financial statements and forecast financial statements included in reports a
 
 (1) The fiscal strategy report must—
 
-- (a) state the Government's long-term objectives for fiscal policy and, in particular, for the following variables:
-  - (i) total operating expenses:
-  - (ii) total operating revenues:
-  - (iii) the balance between total operating expenses and total operating revenues:
-  - (iv) the level of total debt:
-  - (v) the level of total net worth; and
+- (a) state the Government’s long-term objectives for fiscal policy and, in particular, for 5 or more variables that are—
+  - (i) the variables specified in subsection (1A); or
+  - (ii) alternative variables that are—
+    - (A) used in addition to, or in substitution for, the variables specified in subsection (1A); and
+    - (B) similar in nature to 1 or more of the variables specified in subsection (1A); and
 - (b) explain how those long-term objectives accord with the principles of responsible fiscal management; and
 - (c) state the period to which those long-term objectives relate (which must be a period of 10 or more consecutive financial years commencing with the financial year to which the fiscal strategy report relates).
+
+(1A) The variables referred to in subsection (1)(a)(i) are—
+
+- (a) total operating expenses:
+- (b) total operating revenues:
+- (c) the balance between total operating expenses and total operating revenues:
+- (d) the level of total debt:
+- (e) the level of total net worth.
+
+(1B) If the fiscal strategy report states long-term objectives for 1 or more alternative variables, the report must—
+
+- (a) include 1 or more variables for each of the following matters:
+  - (i) operating expenses:
+  - (ii) operating revenues:
+  - (iii) operating balance:
+  - (iv) debt:
+  - (v) net worth; and
+- (b) explain how each alternative variable is similar in nature to a variable specified in subsection (1A).
 
 (2) The fiscal strategy report must also—
 
@@ -2154,6 +2211,9 @@ All financial statements and forecast financial statements included in reports a
 <details><summary>Amendment history</summary>
 
 - Section 26J: inserted, on 25 January 2005, by [section 7](../2004/113-public-finance-amendment-act-2004.md#DLM328140) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 26J(1)(a): replaced, on 1 July 2026, by [section 15(1)](../2026/9-public-finance-amendment-act-2026.md#LMS1442043) of the Public Finance Amendment Act 2026 (2026 No 9).
+- Section 26J(1A): inserted, on 1 July 2026, by [section 15(2)](../2026/9-public-finance-amendment-act-2026.md#LMS1442043) of the Public Finance Amendment Act 2026 (2026 No 9).
+- Section 26J(1B): inserted, on 1 July 2026, by [section 15(2)](../2026/9-public-finance-amendment-act-2026.md#LMS1442043) of the Public Finance Amendment Act 2026 (2026 No 9).
 
 </details>
 
@@ -2161,7 +2221,22 @@ All financial statements and forecast financial statements included in reports a
 
 #### 26K Contents of fiscal strategy report: short-term intentions
 
-(1) The fiscal strategy report must, for the financial year to which the report relates and at least the next 2 financial years, indicate explicitly, by the use of ranges, ratios, or other means, the Government's short-term intentions for each of the variables specified in [section 26J(1)(a)](#DLM161675).
+(1) The fiscal strategy report must, for the financial year to which the report relates and for at least the next 2 financial years, indicate explicitly, by the use of ranges, ratios, or other means, the Government’s short-term intentions for 5 or more variables that are—
+
+- (a) the variables specified in [section 26J(1A)](#DLM161675); or
+- (b) alternative variables that are—
+  - (i) used in addition to, or in substitution for, the variables specified in [section 26J(1A)](#DLM161675); and
+  - (ii) similar in nature to 1 or more of the variables specified in [section 26J(1A)](#DLM161675).
+
+(1A) If the fiscal strategy report states short-term intentions for 1 or more alternative variables, the report must—
+
+- (a) include 1 or more variables for each of the following matters:
+  - (i) operating expenses:
+  - (ii) operating revenues:
+  - (iii) operating balance:
+  - (iv) debt:
+  - (v) net worth; and
+- (b) explain how each alternative variable is similar in nature to a variable specified in [section 26J(1A)](#DLM161675).
 
 (2) The fiscal strategy report must—
 
@@ -2183,6 +2258,8 @@ All financial statements and forecast financial statements included in reports a
 <details><summary>Amendment history</summary>
 
 - Section 26K: inserted, on 25 January 2005, by [section 7](../2004/113-public-finance-amendment-act-2004.md#DLM328140) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 26K(1): replaced, on 1 July 2026, by [section 16(1)](../2026/9-public-finance-amendment-act-2026.md#LMS1442044) of the Public Finance Amendment Act 2026 (2026 No 9).
+- Section 26K(1A): inserted, on 1 July 2026, by [section 16(2)](../2026/9-public-finance-amendment-act-2026.md#LMS1442044) of the Public Finance Amendment Act 2026 (2026 No 9).
 
 </details>
 
@@ -2207,16 +2284,13 @@ All financial statements and forecast financial statements included in reports a
 
 #### 26KB Contents of fiscal strategy report: wellbeing objectives
 
-The fiscal strategy report must—
-
-- (a) explain how wellbeing objectives have guided the Government’s Budget decisions; and
-- (b) if the wellbeing objectives that guided the Government’s Budget decisions differ from those indicated in the budget policy statement most recently prepared under [section 26M](#DLM161682), indicate the differences.
-
 <details><summary>Amendment history</summary>
 
-- Section 26KB: inserted, on 1 July 2020, by [section 5](../2020/29-public-finance-wellbeing-amendment-act-2020.md#LMS254609) of the Public Finance (Wellbeing) Amendment Act 2020 (2020 No 29).
+- Section 26KB: repealed, on 1 July 2026, by [section 17](../2026/9-public-finance-amendment-act-2026.md#LMS1442045) of the Public Finance Amendment Act 2026 (2026 No 9).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM161679"></a>
 
@@ -2232,12 +2306,13 @@ The fiscal strategy report must—
 (2) The fiscal strategy report must also include—
 
 - (a) scenarios that—
-  - (i) contain projections of trends in the variables specified in [section 26J(1)(a)](#DLM161675) (which projections must illustrate, for stated significant assumptions, likely future progress towards achieving the long-term objectives referred to in that section); and
+  - (i) contain projections of trends in the variables used to state the long-term objectives under [section 26J(1)(a)](#DLM161675) (which projections must illustrate, for stated significant assumptions, likely future progress towards achieving the long-term objectives referred to in that section); and
+  - (ia) contain projections of trends in the variables specified in [section 26J(1A)](#DLM161675) where those variables are not used to state the long-term objectives; and
   - (ii) explain the reasons for any significant differences from previous scenarios; and
 - (b) an assessment of the consistency of the scenarios with the long-term objectives referred to in [section 26J(1)(a)](#DLM161675); and
 - (c) if the scenarios depart from the long-term objectives referred to in [section 26J(1)(a)](#DLM161675), an explanation of the reasons for the departure.
 
-(3) The projections required by subsection (2)(a)(i) must relate to the period to which the long-term objectives referred to in [section 26J(1)(a)](#DLM161675) relate (which must be a period of 10 or more consecutive financial years commencing with the financial year to which the fiscal strategy report relates).
+(3) The projections required by subsection (2)(a)(i) and (ia) must relate to the period to which the long-term objectives referred to in [section 26J(1)(a)](#DLM161675) relate (which must be a period of 10 or more consecutive financial years commencing with the financial year to which the fiscal strategy report relates).
 
 (4) In subsection (1)(c), **administration** means the Ministers of the Crown for the time being.
 
@@ -2247,6 +2322,9 @@ The fiscal strategy report must—
 - Section 26L(1)(b): amended, on 4 September 2013, by [section 6(1)](../2013/67-public-finance-fiscal-responsibility-amendment-act-2013.md#DLM4681515) of the Public Finance (Fiscal Responsibility) Amendment Act 2013 (2013 No 67).
 - Section 26L(1)(c): inserted, on 4 September 2013, by [section 6(2)](../2013/67-public-finance-fiscal-responsibility-amendment-act-2013.md#DLM4681515) of the Public Finance (Fiscal Responsibility) Amendment Act 2013 (2013 No 67).
 - Section 26L(1)(d): inserted, on 4 September 2013, by [section 6(2)](../2013/67-public-finance-fiscal-responsibility-amendment-act-2013.md#DLM4681515) of the Public Finance (Fiscal Responsibility) Amendment Act 2013 (2013 No 67).
+- Section 26L(2)(a)(i): amended, on 1 July 2026, by [section 18(1)](../2026/9-public-finance-amendment-act-2026.md#LMS1442046) of the Public Finance Amendment Act 2026 (2026 No 9).
+- Section 26L(2)(a)(ia): inserted, on 1 July 2026, by [section 18(2)](../2026/9-public-finance-amendment-act-2026.md#LMS1442046) of the Public Finance Amendment Act 2026 (2026 No 9).
+- Section 26L(3): amended, on 1 July 2026, by [section 18(3)](../2026/9-public-finance-amendment-act-2026.md#LMS1442046) of the Public Finance Amendment Act 2026 (2026 No 9).
 - Section 26L(4): inserted, on 4 September 2013, by [section 6(3)](../2013/67-public-finance-fiscal-responsibility-amendment-act-2013.md#DLM4681515) of the Public Finance (Fiscal Responsibility) Amendment Act 2013 (2013 No 67).
 
 </details>
@@ -2271,7 +2349,7 @@ The fiscal strategy report must—
 (2) The budget policy statement must, for the financial year commencing on 1 July after the statement is presented, state the broad strategic priorities by which the Government will be guided in preparing the Budget for that financial year, including—
 
 - (a) the overarching policy goals that will guide the Government's Budget decisions; and
-- (aa) the wellbeing objectives that will guide the Government’s Budget decisions; and
+- (aa) *\[Repealed\]*
 - (b) the policy areas that the Government will focus on in that year; and
 - (c) how the Budget for that year accords with the short-term intentions referred to in the most recent fiscal strategy report or the amended short-term intentions under subsection (3).
 
@@ -2281,18 +2359,52 @@ The fiscal strategy report must—
 - (b) if the short-term intentions referred to in [section 26K(1)](#DLM161677) have changed from those indicated in the most recent fiscal strategy report, indicate those amended short-term intentions and explain how they accord with the principles of responsible fiscal management and the long-term objectives in the most recent fiscal strategy report or the amended long-term objectives under paragraph (a); and
 - (c) if the details of the Government's strategy for managing expenditure, assets, and liabilities (*see* [section 26KA](#DLM5602005)) have changed from those stated in the most recent fiscal strategy report, indicate those amended details.
 
-(4) The wellbeing objectives referred to in subsection (2)(aa) must relate to social, economic, environmental, and cultural wellbeing and to any other matters that the Government considers support long-term wellbeing in New Zealand.
+(4) *\[Repealed\]*
 
-(5) The budget policy statement must explain how the wellbeing objectives are intended to support long-term wellbeing in New Zealand.
+(5) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 26M: inserted, on 25 January 2005, by [section 7](../2004/113-public-finance-amendment-act-2004.md#DLM328140) of the Public Finance Amendment Act 2004 (2004 No 113).
-- Section 26M(2)(aa): inserted, on 1 July 2020, by [section 6(1)](../2020/29-public-finance-wellbeing-amendment-act-2020.md#LMS254610) of the Public Finance (Wellbeing) Amendment Act 2020 (2020 No 29).
+- Section 26M(2)(aa): repealed, on 1 July 2026, by [section 19](../2026/9-public-finance-amendment-act-2026.md#LMS1442047) of the Public Finance Amendment Act 2026 (2026 No 9).
 - Section 26M(3)(b): amended, on 4 September 2013, by [section 7(1)](../2013/67-public-finance-fiscal-responsibility-amendment-act-2013.md#DLM4681517) of the Public Finance (Fiscal Responsibility) Amendment Act 2013 (2013 No 67).
 - Section 26M(3)(c): inserted, on 4 September 2013, by [section 7(2)](../2013/67-public-finance-fiscal-responsibility-amendment-act-2013.md#DLM4681517) of the Public Finance (Fiscal Responsibility) Amendment Act 2013 (2013 No 67).
-- Section 26M(4): inserted, on 1 July 2020, by [section 6(2)](../2020/29-public-finance-wellbeing-amendment-act-2020.md#LMS254610) of the Public Finance (Wellbeing) Amendment Act 2020 (2020 No 29).
-- Section 26M(5): inserted, on 1 July 2020, by [section 6(2)](../2020/29-public-finance-wellbeing-amendment-act-2020.md#LMS254610) of the Public Finance (Wellbeing) Amendment Act 2020 (2020 No 29).
+- Section 26M(4): repealed, on 1 July 2026, by [section 19](../2026/9-public-finance-amendment-act-2026.md#LMS1442047) of the Public Finance Amendment Act 2026 (2026 No 9).
+- Section 26M(5): repealed, on 1 July 2026, by [section 19](../2026/9-public-finance-amendment-act-2026.md#LMS1442047) of the Public Finance Amendment Act 2026 (2026 No 9).
+
+</details>
+
+### Tax expenditure statement
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2026, by [section 20](../2026/9-public-finance-amendment-act-2026.md#LMS1442051) of the Public Finance Amendment Act 2026 (2026 No 9).
+
+</details>
+
+<a id="LMS1628178"></a>
+
+#### 26MA Tax expenditure statement
+
+(1) The Minister must present to the House of Representatives a tax expenditure statement prepared by the Treasury for each financial year.
+
+(2) The Minister must present the tax expenditure statement immediately after they have delivered the Budget for the financial year to which the statement relates, or at any time prior to that time on the same day.
+
+(3) The tax expenditure statement must include, for each tax expenditure,—
+
+- (a) a description of the tax expenditure; and
+- (b) the legislative provision that authorises the tax expenditure; and
+- (c) the estimated value of the tax expenditure, where it is reasonably feasible to estimate; and
+- (d) the type and objective of the tax expenditure; and
+- (e) if available, a link to an internet site where documents that record the following are published:
+  - (i) the decision to make the tax expenditure:
+  - (ii) the analysis that informed that decision.
+
+(4) In this section, **tax expenditure** includes an exemption, allowance, preferential tax rate, deferral, or offset.
+
+<details><summary>Amendment history</summary>
+
+- Section 26MA: inserted, on 1 July 2026, by [section 20](../2026/9-public-finance-amendment-act-2026.md#LMS1442051) of the Public Finance Amendment Act 2026 (2026 No 9).
 
 </details>
 
@@ -2381,7 +2493,7 @@ Section 26NAAA is repealed on 1 October 2021
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 1 July 2020, by [section 8](../2020/29-public-finance-wellbeing-amendment-act-2020.md#LMS254615) of the Public Finance (Wellbeing) Amendment Act 2020 (2020 No 29).
+- Heading: repealed, on 1 July 2026, by [section 21](../2026/9-public-finance-amendment-act-2026.md#LMS1442052) of the Public Finance Amendment Act 2026 (2026 No 9).
 
 </details>
 
@@ -2389,23 +2501,13 @@ Section 26NAAA is repealed on 1 October 2021
 
 #### 26NB Wellbeing report
 
-(1) The Minister must, before the end of 2022 and then at intervals not exceeding 4 years, present to the House of Representatives a report on wellbeing prepared by the Treasury.
-
-(2) Using indicators, the report must describe—
-
-- (a) the state of wellbeing in New Zealand; and
-- (b) how the state of wellbeing in New Zealand has changed over time; and
-- (c) the sustainability of, and any risk to, the state of wellbeing in New Zealand.
-
-(3) The report must be accompanied by a statement of responsibility signed by the Secretary.
-
-(4) The statement of responsibility must state that the indicators have been selected, and the report prepared, by the Treasury using its best professional judgements.
-
 <details><summary>Amendment history</summary>
 
-- Section 26NB: inserted, on 1 July 2020, by [section 8](../2020/29-public-finance-wellbeing-amendment-act-2020.md#LMS254615) of the Public Finance (Wellbeing) Amendment Act 2020 (2020 No 29).
+- Section 26NB: repealed, on 1 July 2026, by [section 21](../2026/9-public-finance-amendment-act-2026.md#LMS1442052) of the Public Finance Amendment Act 2026 (2026 No 9).
 
 </details>
+
+*\[Repealed\]*
 
 ### Economic and fiscal updates
 
@@ -2427,7 +2529,7 @@ Section 26NAAA is repealed on 1 October 2021
 
 - (a) contain economic and fiscal forecasts that relate to—
   - (i) the financial year to which the update relates; and
-  - (ii) each of the next 2 financial years; and
+  - (ii) each of the next 4 financial years; and
 - (b) contain a statement of tax policy changes in accordance with [section 26R](#DLM161694); and
 - (c) be accompanied by a statement of responsibility.
 
@@ -2440,6 +2542,7 @@ Section 26NAAA is repealed on 1 October 2021
 
 - Section 26O: inserted, on 25 January 2005, by [section 7](../2004/113-public-finance-amendment-act-2004.md#DLM328140) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 26O(2): amended, on 25 February 2012, by [section 6](../2012/17-public-finance-amendment-act-2012.md#DLM4014909) of the Public Finance Amendment Act 2012 (2012 No 17).
+- Section 26O(3)(a)(ii): amended, on 1 July 2026, by [section 22](../2026/9-public-finance-amendment-act-2026.md#LMS1442053) of the Public Finance Amendment Act 2026 (2026 No 9).
 
 </details>
 
@@ -2447,7 +2550,7 @@ Section 26NAAA is repealed on 1 October 2021
 
 #### 26P Economic forecasts
 
-(1) The economic forecasts contained in the economic and fiscal update prepared under [section 26O](#DLM161688) must, for each of the 3 financial years to which they relate, include forecasts of movements in New Zealand's—
+(1) The economic forecasts contained in the economic and fiscal update prepared under [section 26O](#DLM161688) must, for each of the 5 financial years to which they relate, include forecasts of movements in New Zealand's—
 
 - (a) gross domestic product (including the major components of gross domestic product):
 - (b) consumer prices:
@@ -2459,6 +2562,7 @@ Section 26NAAA is repealed on 1 October 2021
 <details><summary>Amendment history</summary>
 
 - Section 26P: inserted, on 25 January 2005, by [section 7](../2004/113-public-finance-amendment-act-2004.md#DLM328140) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 26P(1): amended, on 1 July 2026, by [section 23](../2026/9-public-finance-amendment-act-2026.md#LMS1442054) of the Public Finance Amendment Act 2026 (2026 No 9).
 
 </details>
 
@@ -2466,7 +2570,7 @@ Section 26NAAA is repealed on 1 October 2021
 
 #### 26Q Fiscal forecasts
 
-(1) The fiscal forecasts contained in the economic and fiscal update prepared under [section 26O](#DLM161688) must, for each of the 3 financial years to which they relate, include forecast financial statements.
+(1) The fiscal forecasts contained in the economic and fiscal update prepared under [section 26O](#DLM161688) must, for each of the 5 financial years to which they relate, include forecast financial statements.
 
 (2) In addition to the forecast financial statements required by subsection (1), the fiscal forecasts must include—
 
@@ -2483,6 +2587,16 @@ Section 26NAAA is repealed on 1 October 2021
     - (A) the Government decisions and other circumstances required by [section 26U](#DLM162001) to be incorporated in the economic and fiscal update prepared under [section 26O](#DLM161688); and
     - (B) any other contingent liabilities (including any guarantees or indemnities given under any Act); and
   - (ii) that discloses the rules used to determine what is and is not a fiscal risk; and
+  - (iii) that includes, for each specific fiscal risk,—
+    - (A) if it is possible to quantify the fiscal impact of the risk, an estimate, expressed as a single amount or a range, of the fiscal impact during the forecast period for the economic and fiscal update if the risk were to materialise; or
+    - (B) if it is possible to quantify the fiscal impact of the risk but the estimate has not been disclosed because [section 26V(2)](#DLM162003) applies, the reason that it has not been disclosed; or
+    - (C) if it is not possible to quantify the fiscal impact of the risk, the reason that it is not possible; and
+  - (iv) that sets out—
+    - (A) a description of the categories of specific fiscal risks; and
+    - (B) an explanation of each category; and
+    - (C) where a change has been made to a category since the most recent economic and fiscal update, the reason for the change; and
+  - (v) that assigns each specific fiscal risk to 1 or more of the categories; and
+  - (vi) that identifies any specific fiscal risks that have expired or been removed since the most recent economic and fiscal update, and the reasons for their expiry or removal; and
 - (c) a statement of all significant accounting policies (including any changes from the accounting policies contained in the annual financial statements of the Government most recently presented to the House of Representatives or published under [section 31](#DLM162053)); and
 - (d) in relation to each forecast financial statement required by subsections (1) and (2)(a) and, if appropriate, subsection (2)(b),—
   - (i) comparative budgeted and estimated actual figures for the financial year immediately before the first of the financial years to which the fiscal forecasts relate; and
@@ -2492,9 +2606,17 @@ Section 26NAAA is repealed on 1 October 2021
 
 (4) The fiscal forecasts must be for the same reporting entity as the annual financial statements of the Government to be prepared under [section 27](#DLM162017) for the first of the financial years to which the fiscal forecasts relate.
 
+(5) In determining or making changes to the categories of specific fiscal risk described under subsection (3)(b)(iv)(A), the Treasury must have regard to the consistency of the categories used over time.
+
 <details><summary>Amendment history</summary>
 
 - Section 26Q: inserted, on 25 January 2005, by [section 7](../2004/113-public-finance-amendment-act-2004.md#DLM328140) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 26Q(1): amended, on 1 July 2026, by [section 24(1)](../2026/9-public-finance-amendment-act-2026.md#LMS1442055) of the Public Finance Amendment Act 2026 (2026 No 9).
+- Section 26Q(3)(b)(iii): inserted, on 1 July 2026, by [section 24(2)](../2026/9-public-finance-amendment-act-2026.md#LMS1442055) of the Public Finance Amendment Act 2026 (2026 No 9).
+- Section 26Q(3)(b)(iv): inserted, on 1 July 2026, by [section 24(2)](../2026/9-public-finance-amendment-act-2026.md#LMS1442055) of the Public Finance Amendment Act 2026 (2026 No 9).
+- Section 26Q(3)(b)(v): inserted, on 1 July 2026, by [section 24(2)](../2026/9-public-finance-amendment-act-2026.md#LMS1442055) of the Public Finance Amendment Act 2026 (2026 No 9).
+- Section 26Q(3)(b)(vi): inserted, on 1 July 2026, by [section 24(2)](../2026/9-public-finance-amendment-act-2026.md#LMS1442055) of the Public Finance Amendment Act 2026 (2026 No 9).
+- Section 26Q(5): inserted, on 1 July 2026, by [section 24(3)](../2026/9-public-finance-amendment-act-2026.md#LMS1442055) of the Public Finance Amendment Act 2026 (2026 No 9).
 
 </details>
 
@@ -2504,7 +2626,7 @@ Section 26NAAA is repealed on 1 October 2021
 
 (1) The statement of tax policy changes contained in the economic and fiscal update prepared under [section 26O](#DLM161688) must set out—
 
-- (a) a summary and quantitative assessment of tax policy changes that have resulted in a material change to the tax revenue forecasts for the financial year to which the update relates and at least the next 2 financial years; and
+- (a) a summary and quantitative assessment of tax policy changes that have resulted in a material change to the tax revenue forecasts for the financial year to which the update relates and at least the next 4 financial years; and
 - (b) the basis for determining whether or not a particular tax policy change should be included in that summary.
 
 (2) In this section, **tax policy change** includes—
@@ -2515,6 +2637,7 @@ Section 26NAAA is repealed on 1 October 2021
 <details><summary>Amendment history</summary>
 
 - Section 26R: inserted, on 25 January 2005, by [section 7](../2004/113-public-finance-amendment-act-2004.md#DLM328140) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 26R(1)(a): amended, on 1 July 2026, by [section 25](../2026/9-public-finance-amendment-act-2026.md#LMS1442056) of the Public Finance Amendment Act 2026 (2026 No 9).
 
 </details>
 
@@ -2536,7 +2659,7 @@ Section 26NAAA is repealed on 1 October 2021
   - (ii) the actual figures required by [section 26Q(3)(d)(ii)](#DLM161692) are not required; and
 - (b) be accompanied by a statement of responsibility.
 
-(4) However, the Minister is not required to arrange the publication of the half-year economic and fiscal update in any financial year if, in the period of that financial year beginning on 1 October and ending on 31 December, a pre-election economic and fiscal update—
+(4) However, the Minister is not required to arrange the publication of the half-year economic and fiscal update in any financial year if, in the period of that financial year beginning on 1 September and ending on 31 December, a pre-election economic and fiscal update—
 
 - (a) has been published under [section 26T](#DLM161698); or
 - (b) is required to be published under that section.
@@ -2544,6 +2667,7 @@ Section 26NAAA is repealed on 1 October 2021
 <details><summary>Amendment history</summary>
 
 - Section 26S: inserted, on 25 January 2005, by [section 7](../2004/113-public-finance-amendment-act-2004.md#DLM328140) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 26S(4): amended, on 1 July 2026, by [section 26](../2026/9-public-finance-amendment-act-2026.md#LMS1442057) of the Public Finance Amendment Act 2026 (2026 No 9).
 
 </details>
 
@@ -2551,11 +2675,14 @@ Section 26NAAA is repealed on 1 October 2021
 
 #### 26T Pre-election economic and fiscal update
 
-(1) The Minister must, not earlier than 30 working days, nor later than 20 working days, before the day appointed as polling day in relation to any general election of members of the House of Representatives, arrange to be published a pre-election economic and fiscal update prepared by the Treasury.
+(1) The Minister must, not earlier than 35 working days, nor later than 25 working days, before the day appointed as polling day in relation to any general election of members of the House of Representatives, arrange to be published a pre-election economic and fiscal update prepared by the Treasury.
 
 (2) The pre-election economic and fiscal update must,—
 
-- (a) except as provided in subsection (3), include the information required by [sections 26O(3)(a) and (4)](#DLM161688), [26P](#DLM161690), [26Q](#DLM161692), and [26U](#DLM162001) to be included in the economic and fiscal update prepared under section 26O; and
+- (a) except as provided in subsection (3), include the information required by [sections 26O(4)](#DLM161688), [26P](#DLM161690), [26Q](#DLM161692), and [26U](#DLM162001) to be included in the economic and fiscal update prepared under section 26O; and
+- (aa) contain economic and fiscal forecasts that relate to—
+  - (i) the financial year to which the update relates; and
+  - (ii) each of the next 3 financial years; and
 - (b) be accompanied by a statement of responsibility.
 
 (3) If, before the day on which a pre-election economic and fiscal update is required to be published under this section, the annual financial statements of the Government for the financial year immediately before the first of the financial years to which the fiscal forecasts relate have been presented to the House of Representatives or published under [section 31](#DLM162053),—
@@ -2563,13 +2690,18 @@ Section 26NAAA is repealed on 1 October 2021
 - (a) the reference to estimated actual figures in [section 26Q(3)(d)(i)](#DLM161692) must be read as if it were a reference to actual figures; and
 - (b) the actual figures required by [section 26Q(3)(d)(ii)](#DLM161692) are not required.
 
-(4) If the day of the dissolution of Parliament is less than 30 working days before the day appointed as polling day in relation to the general election of members of the House of Representatives, the Minister must arrange for the pre-election economic and fiscal update required under this section to be published not later than 10 working days after the day of the dissolution of Parliament.
+(4) If the day of the dissolution of Parliament is less than 35 working days before the day appointed as polling day in relation to the general election of members of the House of Representatives, the Minister must arrange for the pre-election economic and fiscal update required under this section to be published not later than 10 working days after the day of the dissolution of Parliament.
 
 (5) The Minister must, as soon as possible after the next meeting of Parliament, present to the House of Representatives a copy of the update published under this section.
 
 <details><summary>Amendment history</summary>
 
 - Section 26T: inserted, on 25 January 2005, by [section 7](../2004/113-public-finance-amendment-act-2004.md#DLM328140) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 26T(1): amended, on 1 July 2026, by [section 27(1)(a)](../2026/9-public-finance-amendment-act-2026.md#LMS1442058) of the Public Finance Amendment Act 2026 (2026 No 9).
+- Section 26T(1): amended, on 1 July 2026, by [section 27(1)(b)](../2026/9-public-finance-amendment-act-2026.md#LMS1442058) of the Public Finance Amendment Act 2026 (2026 No 9).
+- Section 26T(2)(a): amended, on 1 July 2026, by [section 27(2)](../2026/9-public-finance-amendment-act-2026.md#LMS1442058) of the Public Finance Amendment Act 2026 (2026 No 9).
+- Section 26T(2)(aa): inserted, on 1 July 2026, by [section 27(3)](../2026/9-public-finance-amendment-act-2026.md#LMS1442058) of the Public Finance Amendment Act 2026 (2026 No 9).
+- Section 26T(4): amended, on 1 July 2026, by [section 27(4)](../2026/9-public-finance-amendment-act-2026.md#LMS1442058) of the Public Finance Amendment Act 2026 (2026 No 9).
 
 </details>
 
@@ -2601,7 +2733,9 @@ Section 26NAAA is repealed on 1 October 2021
 
 #### 26V Limits on disclosure requirements
 
-[Sections 26Q(2)(b)](#DLM161692) and [26U(1)](#DLM162001) do not apply to a decision, circumstance, or statement if the Minister, together with any other Minister designated for the purpose of this section, determines that—
+**Disclosure of certain decisions, circumstances, and statements**
+
+(1) [Sections 26Q(2)(b)](#DLM161692) and [26U(1)](#DLM162001) do not apply to a decision, circumstance, or statement if the Minister, together with any other Minister designated for the purpose of this section, determines that—
 
 - (a) to incorporate that decision, circumstance, or statement in an economic and fiscal update is likely—
   - (i) to prejudice the substantial economic interests of New Zealand; or
@@ -2613,9 +2747,19 @@ Section 26NAAA is repealed on 1 October 2021
   - (ii) in the case of a decision or circumstance, by incorporating in the update the fiscal implications of that decision or circumstance, or the nature of that decision or circumstance, but without reference to its fiscal implications; or
   - (iii) in the case of a statement, by incorporating that statement in the update.
 
+**Disclosure of certain estimates of specific fiscal risks**
+
+(2) A statement of specific fiscal risks need not disclose the estimate described in [section 26Q(3)(b)(iii)(A)](#DLM161692) if—
+
+- (a) the Treasury is of the view that to disclose the estimate would create a material risk of producing any of the outcomes described in subsection (1)(a)(i) to (iv); or
+- (b) the estimate can only be expressed as a range, and the Treasury is of the view that the range is so wide that to disclose the estimate would not contribute meaningfully to the fiscal forecasts.
+
 <details><summary>Amendment history</summary>
 
 - Section 26V: inserted, on 25 January 2005, by [section 7](../2004/113-public-finance-amendment-act-2004.md#DLM328140) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 26V(1) heading: inserted, on 1 July 2026, by [section 28(1)](../2026/9-public-finance-amendment-act-2026.md#LMS1442059) of the Public Finance Amendment Act 2026 (2026 No 9).
+- Section 26V(2) heading: inserted, on 1 July 2026, by [section 28(2)](../2026/9-public-finance-amendment-act-2026.md#LMS1442059) of the Public Finance Amendment Act 2026 (2026 No 9).
+- Section 26V(2): inserted, on 1 July 2026, by [section 28(3)](../2026/9-public-finance-amendment-act-2026.md#LMS1442059) of the Public Finance Amendment Act 2026 (2026 No 9).
 
 </details>
 
@@ -2678,7 +2822,7 @@ The Minister may arrange for the following to be published in advance of their b
 - (a) a budget policy statement under [section 26M(1)](#DLM161682):
 - (aa) a statement on the long-term fiscal position under [section 26N(1)](#DLM161685):
 - (ab) an investment statement under [section 26NA(1)](#DLM5602016):
-- (ac) a wellbeing report under [section 26NB(1)](#LMS375590):
+- (ac) *\[Repealed\]*
 - (b) a half-year economic and fiscal update under [section 26S(1)](#DLM161696):
 - (c) a pre-election economic and fiscal update under [section 26T(1)](#DLM161698).
 
@@ -2687,7 +2831,7 @@ The Minister may arrange for the following to be published in advance of their b
 - Section 26X: inserted, on 25 January 2005, by [section 7](../2004/113-public-finance-amendment-act-2004.md#DLM328140) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 26X(aa): replaced, on 1 July 2020, by [section 9](../2020/29-public-finance-wellbeing-amendment-act-2020.md#LMS254616) of the Public Finance (Wellbeing) Amendment Act 2020 (2020 No 29).
 - Section 26X(ab): inserted, on 1 July 2020, by [section 9](../2020/29-public-finance-wellbeing-amendment-act-2020.md#LMS254616) of the Public Finance (Wellbeing) Amendment Act 2020 (2020 No 29).
-- Section 26X(ac): inserted, on 1 July 2020, by [section 9](../2020/29-public-finance-wellbeing-amendment-act-2020.md#LMS254616) of the Public Finance (Wellbeing) Amendment Act 2020 (2020 No 29).
+- Section 26X(ac): repealed, on 1 July 2026, by [section 29](../2026/9-public-finance-amendment-act-2026.md#LMS1442060) of the Public Finance Amendment Act 2026 (2026 No 9).
 
 </details>
 
@@ -2708,9 +2852,10 @@ The Minister may arrange for the following to be published in advance of their b
 
 - (a) a fiscal strategy report (*see* [section 26I](#DLM161673)):
 - (b) a budget policy statement (*see* [section 26M](#DLM161682)):
+- (ba) a tax expenditure statement (*see* [section 26MA](#LMS1628178)):
 - (c) a statement on the long-term fiscal position (*see* [section 26N](#DLM161685)):
 - (d) an investment statement (*see* [section 26NA](#DLM5602016)):
-- (da) a wellbeing report (*see* [section 26NB(1)](#LMS375590)):
+- (da) *\[Repealed\]*
 - (e) an economic and fiscal update (*see* [section 26O](#DLM161688)):
 - (f) a half-year economic and fiscal update (*see* [section 26S](#DLM161696)):
 - (g) a pre-election economic and fiscal update (*see* [section 26T](#DLM161698)).
@@ -2718,7 +2863,8 @@ The Minister may arrange for the following to be published in advance of their b
 <details><summary>Amendment history</summary>
 
 - Section 26Y: replaced, on 4 September 2013, by [section 10](../2013/67-public-finance-fiscal-responsibility-amendment-act-2013.md#DLM5243402) of the Public Finance (Fiscal Responsibility) Amendment Act 2013 (2013 No 67).
-- Section 26Y(4)(da): inserted, on 1 July 2020, by [section 10](../2020/29-public-finance-wellbeing-amendment-act-2020.md#LMS254617) of the Public Finance (Wellbeing) Amendment Act 2020 (2020 No 29).
+- Section 26Y(4)(ba): inserted, on 1 July 2026, by [section 30(1)](../2026/9-public-finance-amendment-act-2026.md#LMS1442061) of the Public Finance Amendment Act 2026 (2026 No 9).
+- Section 26Y(4)(da): repealed, on 1 July 2026, by [section 30(2)](../2026/9-public-finance-amendment-act-2026.md#LMS1442061) of the Public Finance Amendment Act 2026 (2026 No 9).
 
 </details>
 
@@ -3050,14 +3196,16 @@ In this Part, the following activities, bodies, and statutory offices must be ta
 - (a) is responsible to the appropriation Minister for what is achieved with departmental expenses and departmental capital expenditure under that appropriation; and
 - (b) is responsible for advising the appropriation Minister on the efficiency and effectiveness of any departmental expenses or departmental capital expenditure under that appropriation.
 
-(3) However, if a department other than the appropriation administrator, or any functional chief executive, incurs departmental expenses or departmental capital expenditure against the appropriation at the direction of the appropriation Minister (under [section 7C(2)(c)(i)](#DLM5467903)), then the chief executive of that department or that functional chief executive, rather than the chief executive of the appropriation administrator, has the responsibility specified in subsection (2)(a) in respect of that expenditure.
+(3) However, if a department other than the appropriation administrator incurs departmental expenses or departmental capital expenditure against the appropriation at the direction of the appropriation Minister (under [section 7C(2)(c)(i) or (d)(i)](#DLM5467903)), then the chief executive of that department, rather than the chief executive of the appropriation administrator, has the responsibility specified in subsection (2)(a) in respect of that expenditure.
 
 (4) Subsection (1)(a) applies to a specified agency only to the extent that the specified agency manages assets or liabilities.
 
 <details><summary>Amendment history</summary>
 
 - Section 34: replaced, on 18 July 2013, by [section 23](../2013/50-public-finance-amendment-act-2013.md#DLM5326072) of the Public Finance Amendment Act 2013 (2013 No 50).
-- Section 34(3): amended, on 7 August 2020, by [section 15(1)](../2020/41-public-finance-amendment-act-2020.md#LMS378283) of the Public Finance Amendment Act 2020 (2020 No 41).
+- Section 34(3): amended, on 1 July 2026, by [section 31(a)](../2026/9-public-finance-amendment-act-2026.md#LMS1442063) of the Public Finance Amendment Act 2026 (2026 No 9).
+- Section 34(3): amended, on 1 July 2026, by [section 31(b)](../2026/9-public-finance-amendment-act-2026.md#LMS1442063) of the Public Finance Amendment Act 2026 (2026 No 9).
+- Section 34(3): amended, on 1 July 2026, by [section 31(c)](../2026/9-public-finance-amendment-act-2026.md#LMS1442063) of the Public Finance Amendment Act 2026 (2026 No 9).
 - Section 34(3): amended, on 7 August 2020, by [section 15(2)](../2020/41-public-finance-amendment-act-2020.md#LMS378283) of the Public Finance Amendment Act 2020 (2020 No 41).
 - Section 34(4): inserted, on 7 August 2020, by [section 15(3)](../2020/41-public-finance-amendment-act-2020.md#LMS378283) of the Public Finance Amendment Act 2020 (2020 No 41).
 
@@ -3180,12 +3328,13 @@ The chief executive of a department is responsible for—
 - (a) becomes out of date because of a material change in the department's strategic intentions; or
 - (b) is otherwise false or misleading in a material particular.
 
-(6) This section and [sections 38A to 40](#DLM6184530) do not apply to a departmental agency that, under [Part 2](../2020/40-public-service-act-2020.md#LMS207453) of Schedule 2 of the Public Service Act 2020, must operate within the strategic and policy framework of its host department (but *see* [section 40(3)](#DLM162418)).
+(6) This section and [sections 38A to 40](#DLM6184530) do not apply to a departmental agency that, under [Part 2](../2020/40-public-service-act-2020.md#LMS207453) of Schedule 2 of the Public Service Act 2020, must operate within the strategic and policy framework of its host department (but *see* [section 40(3) to (5)](#DLM162418)).
 
 <details><summary>Amendment history</summary>
 
 - Section 38: replaced, on 1 July 2014, by [section 80](../2013/50-public-finance-amendment-act-2013.md#DLM5328625) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 38(6): inserted, on 7 August 2020, by [section 18](../2020/41-public-finance-amendment-act-2020.md#LMS378286) of the Public Finance Amendment Act 2020 (2020 No 41).
+- Section 38(6): amended, on 1 July 2026, by [section 32](../2026/9-public-finance-amendment-act-2026.md#LMS1442064) of the Public Finance Amendment Act 2026 (2026 No 9).
 
 </details>
 
@@ -3251,17 +3400,27 @@ The chief executive of a department is responsible for—
 - (a) explain the nature and scope of the department's functions and intended operations; and
 - (b) identify any specified agencies for which the department is a host or relevant department (or, if the department is a specified agency, the department’s host or relevant departments); and
 - (c) explain how the department intends to manage its functions and operations to meet its strategic intentions; and
+- (ca) explain how the department proposes to manage its organisational health and capability; and
+- (cb) explain how the department proposes to assess its performance; and
 - (d) set out and explain any other matters that—
   - (i) are reasonably necessary to achieve an understanding of the department's strategic intentions and capability; or
   - (ii) may be specified by the Minister or the responsible Minister for the purposes of subparagraph (i).
 
-(3) If, for the period to which the information relates, a specified agency identified under subsection (2)(b) is not required to provide information on its own strategic intentions (*see* [sections 38(6)](#DLM162408) and [41(3A)](#DLM162420)), the information described in subsections (1) and (2) must also cover that specified agency.
+(3) If the department is a host department of a departmental agency that, for the period to which the information relates, is not required to provide information on its own strategic intentions (*see* [sections 38(6)](#DLM162408) and [41(3A)](#DLM162420)), the information described in subsections (1) and (2) must also cover that departmental agency.
+
+(4) If the department is the servicing department for an interdepartmental executive board that, for the period to which the information relates, is not required to provide information on its own strategic intentions (*see* [section 41(3A)](#DLM162420)), the information described in subsections (1) and (2) must also cover that interdepartmental executive board.
+
+(5) If the department is the nominated relevant department for an interdepartmental venture that, for the period to which the information relates, is not required to provide information on its own strategic intentions (*see* [section 41(3A)](#DLM162420)), the information described in subsections (1) and (2) must also cover that interdepartmental venture.
 
 <details><summary>Amendment history</summary>
 
 - Section 40: replaced, on 1 July 2014, by [section 80](../2013/50-public-finance-amendment-act-2013.md#DLM5328625) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 40(2)(b): amended, on 7 August 2020, by [section 19(1)](../2020/41-public-finance-amendment-act-2020.md#LMS378287) of the Public Finance Amendment Act 2020 (2020 No 41).
-- Section 40(3): inserted, on 7 August 2020, by [section 19(2)](../2020/41-public-finance-amendment-act-2020.md#LMS378287) of the Public Finance Amendment Act 2020 (2020 No 41).
+- Section 40(2)(ca): inserted, on 1 July 2026, by [section 33(1)](../2026/9-public-finance-amendment-act-2026.md#LMS1442065) of the Public Finance Amendment Act 2026 (2026 No 9).
+- Section 40(2)(cb): inserted, on 1 July 2026, by [section 33(1)](../2026/9-public-finance-amendment-act-2026.md#LMS1442065) of the Public Finance Amendment Act 2026 (2026 No 9).
+- Section 40(3): replaced, on 1 July 2026, by [section 33(2)](../2026/9-public-finance-amendment-act-2026.md#LMS1442065) of the Public Finance Amendment Act 2026 (2026 No 9).
+- Section 40(4): inserted, on 1 July 2026, by [section 33(2)](../2026/9-public-finance-amendment-act-2026.md#LMS1442065) of the Public Finance Amendment Act 2026 (2026 No 9).
+- Section 40(5): inserted, on 1 July 2026, by [section 33(2)](../2026/9-public-finance-amendment-act-2026.md#LMS1442065) of the Public Finance Amendment Act 2026 (2026 No 9).
 
 </details>
 
@@ -3275,7 +3434,7 @@ The chief executive of a department is responsible for—
 
 (3) If a department is likely to be disestablished, the Minister may grant the department a waiver of the requirements in [section 38](#DLM162408).
 
-(3A) The Minister may grant a specified agency a waiver of the requirements of [section 38](#DLM162408) if the Minister is satisfied that, having regard to the functions and operations of the specified agency, it is appropriate for the information required under that section in relation to the specified agency to be provided by the specified agency’s host or relevant departments.
+(3A) The Minister may grant a specified agency a waiver of the requirements of [section 38](#DLM162408) if the Minister is satisfied that, having regard to the functions and operations of the specified agency, it is appropriate for the information required under that section in relation to the specified agency to be provided by the specified agency’s host department, servicing department, or nominated relevant department.
 
 (3B) A waiver granted under subsection (3A) may apply for a period of up to 3 years.
 
@@ -3285,6 +3444,7 @@ The chief executive of a department is responsible for—
 
 - Section 41: replaced, on 1 July 2014, by [section 80](../2013/50-public-finance-amendment-act-2013.md#DLM5328625) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 41(3A): inserted, on 7 August 2020, by [section 20](../2020/41-public-finance-amendment-act-2020.md#LMS378288) of the Public Finance Amendment Act 2020 (2020 No 41).
+- Section 41(3A): amended, on 1 July 2026, by [section 34](../2026/9-public-finance-amendment-act-2026.md#LMS1442066) of the Public Finance Amendment Act 2026 (2026 No 9).
 - Section 41(3B): inserted, on 7 August 2020, by [section 20](../2020/41-public-finance-amendment-act-2020.md#LMS378288) of the Public Finance Amendment Act 2020 (2020 No 41).
 
 </details>
@@ -3627,11 +3787,12 @@ Section 44A is repealed at the close of 30 June 2021
 - (a) an assessment of the specified agency’s operations; and
 - (b) an assessment of the specified agency’s progress in relation to its strategic intentions or, if the specified agency is not required to provide information on its own strategic intentions under section 38, in relation to,—
   - (i) in the case of a departmental agency, any of the host department’s strategic intentions that are relevant to the departmental agency:
-  - (ii) in the case of an interdepartmental executive board or an interdepartmental venture, any of its relevant departments’ strategic intentions that are relevant to the specified agency; and
+  - (ii) in the case of an interdepartmental executive board, any of the servicing department’s strategic intentions that are relevant to the interdepartmental executive board:
+  - (iii) in the case of an interdepartmental venture, any of the nominated relevant department’s strategic intentions that are relevant to the interdepartmental venture; and
 - (c) information about the specified agency’s management of its organisational health and capability; and
-- (d) if the specified agency administered an appropriation in that financial year, statements of expenses and capital expenditure for the specified agency that comply with section 45A; and
+- (d) if the specified agency administered an appropriation in that financial year, statements of expenses and capital expenditure for the specified agency that comply with [section 45A](#DLM162489); and
 - (e) if the specified agency managed assets or liabilities in that financial year (and does not have a waiver under [section 45AB](#LMS398888)), annual financial statements for the specified agency that comply with section 45B; and
-- (f) if the specified agency has a waiver under [section 45AB](#LMS398888), information about where financial information about the specified agency’s assets, liabilities, expenditure, and revenue can be found (*see* [section 45B(3)](#DLM162492)); and
+- (f) if the specified agency has a waiver under [section 45AB](#LMS398888), information about where financial information about the specified agency’s assets, liabilities, expenditure, and revenue can be found (*see* [section 45B(3) to (5)](#DLM162492)); and
 - (g) a statement of responsibility that complies with [section 45CA](#LMS399032); and
 - (h) any other matters that relate to or affect the operations of the specified agency that the specified agency is required, has undertaken, or wishes to report on in its annual report.
 
@@ -3642,6 +3803,9 @@ Section 44A is repealed at the close of 30 June 2021
 <details><summary>Amendment history</summary>
 
 - Section 45AA: replaced, on 7 August 2020, by [section 25](../2020/41-public-finance-amendment-act-2020.md#LMS378299) of the Public Finance Amendment Act 2020 (2020 No 41).
+- Section 45AA(2)(b)(ii): replaced, on 1 July 2026, by [section 35(1)](../2026/9-public-finance-amendment-act-2026.md#LMS1442067) of the Public Finance Amendment Act 2026 (2026 No 9).
+- Section 45AA(2)(b)(iii): inserted, on 1 July 2026, by [section 35(1)](../2026/9-public-finance-amendment-act-2026.md#LMS1442067) of the Public Finance Amendment Act 2026 (2026 No 9).
+- Section 45AA(2)(f): amended, on 1 July 2026, by [section 35(2)](../2026/9-public-finance-amendment-act-2026.md#LMS1442067) of the Public Finance Amendment Act 2026 (2026 No 9).
 
 </details>
 
@@ -3702,7 +3866,11 @@ A department's annual report must include—
 - (c) *\[Repealed\]*
 - (d) *\[Repealed\]*
 
-(3) If a specified agency for which the department is a host or relevant department has a waiver under [section 45AB](#LMS398888), the financial statements must include, and disclose separately from the assets, liabilities, expenditure, and revenue of the department, the department’s share (determined in accordance with generally accepted accounting practice) of the assets, liabilities, expenditure, and revenue of the specified agency.
+(3) If a departmental agency for which the department is a host department has a waiver under [section 45AB](#LMS398888), the financial statements must include the assets, liabilities, expenditure, and revenue of the departmental agency disclosed separately from the assets, liabilities, expenditure, and revenue of the department.
+
+(4) If an interdepartmental executive board for which the department is the servicing department has a waiver under [section 45AB](#LMS398888), the financial statements must include the assets, liabilities, expenditure, and revenue of the interdepartmental executive board disclosed separately from the assets, liabilities, expenditure, and revenue of the department.
+
+(5) If an interdepartmental venture for which the department is the nominated relevant department has a waiver under [section 45AB](#LMS398888), the financial statements must include the assets, liabilities, expenditure, and revenue of the interdepartmental venture disclosed separately from the assets, liabilities, expenditure, and revenue of the department.
 
 <details><summary>Amendment history</summary>
 
@@ -3710,7 +3878,9 @@ A department's annual report must include—
 - Section 45B(2)(b): amended, on 1 July 2014, by [section 85(1)](../2013/50-public-finance-amendment-act-2013.md#DLM5328639) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 45B(2)(c): repealed, on 1 July 2014, by [section 85(2)](../2013/50-public-finance-amendment-act-2013.md#DLM5328639) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 45B(2)(d): repealed, on 1 July 2014, by [section 85(2)](../2013/50-public-finance-amendment-act-2013.md#DLM5328639) of the Public Finance Amendment Act 2013 (2013 No 50).
-- Section 45B(3): inserted, on 7 August 2020, by [section 26](../2020/41-public-finance-amendment-act-2020.md#LMS378300) of the Public Finance Amendment Act 2020 (2020 No 41).
+- Section 45B(3): replaced, on 1 July 2026, by [section 36](../2026/9-public-finance-amendment-act-2026.md#LMS1442068) of the Public Finance Amendment Act 2026 (2026 No 9).
+- Section 45B(4): inserted, on 1 July 2026, by [section 36](../2026/9-public-finance-amendment-act-2026.md#LMS1442068) of the Public Finance Amendment Act 2026 (2026 No 9).
+- Section 45B(5): inserted, on 1 July 2026, by [section 36](../2026/9-public-finance-amendment-act-2026.md#LMS1442068) of the Public Finance Amendment Act 2026 (2026 No 9).
 
 </details>
 
@@ -3848,7 +4018,7 @@ Section 45DA is repealed at the close of 30 June 2021
 
 #### 45E Application of this Part to intelligence and security departments
 
-(1) This Part applies to an intelligence and security department, subject to subsection (2) and with the following (and any other necessary) modifications:
+(1) This Part applies to an intelligence and security department, subject to subsections (2) to (4) and with the following (and any other necessary) modifications:
 
 - (a) [section 40](#DLM162418) must be read as if the discretion conferred on the Minister by section 40(2)(d)(ii) were only able to be exercised with the agreement of the responsible Minister; and
 - (b) *\[Repealed\]*
@@ -3866,6 +4036,7 @@ Section 45DA is repealed at the close of 30 June 2021
 <details><summary>Amendment history</summary>
 
 - Section 45E: inserted, on 25 January 2005, by [section 16](../2004/113-public-finance-amendment-act-2004.md#DLM328421) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 45E(1): amended, on 1 July 2026, by [section 37](../2026/9-public-finance-amendment-act-2026.md#LMS1442069) of the Public Finance Amendment Act 2026 (2026 No 9).
 - Section 45E(1)(a): replaced, on 28 September 2017, by [section 324(1)](../2017/10-intelligence-and-security-act-2017.md#DLM6921462) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 45E(1)(b): repealed, on 28 September 2017, by [section 324(2)](../2017/10-intelligence-and-security-act-2017.md#DLM6921462) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 45E(1)(c): replaced, on 28 September 2017, by [section 324(3)](../2017/10-intelligence-and-security-act-2017.md#DLM6921462) of the Intelligence and Security Act 2017 (2017 No 10).
@@ -3959,11 +4130,7 @@ Section 45DA is repealed at the close of 30 June 2021
 
 (2) For the purposes of subsection (1)(c), this subpart must be read as if, with all necessary modifications, every reference to an annual report were a reference to audited financial statements.
 
-(3) In this section and [sections 45I to 45K](#DLM162711), **provide**, in relation to a report or set of statements, means to comply with the requirements of an Act (including this Act) for the report or, as the case may be, the set of statements to be—
-
-- (a) forwarded to an entity's auditor; or
-- (b) provided to a Minister; or
-- (c) presented to the House of Representatives.
+(3) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
@@ -3971,6 +4138,7 @@ Section 45DA is repealed at the close of 30 June 2021
 - Section 45H(1): replaced, on 18 July 2013, by [section 28(1)](../2013/50-public-finance-amendment-act-2013.md#DLM5326091) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 45H(1)(b): repealed, on 7 August 2020, by [section 31](../2020/41-public-finance-amendment-act-2020.md#LMS378306) of the Public Finance Amendment Act 2020 (2020 No 41).
 - Section 45H(2): amended, on 18 July 2013, by [section 28(2)](../2013/50-public-finance-amendment-act-2013.md#DLM5326091) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 45H(3): repealed, on 1 July 2026, by [section 38](../2026/9-public-finance-amendment-act-2026.md#LMS1442070) of the Public Finance Amendment Act 2026 (2026 No 9).
 
 </details>
 
@@ -3980,21 +4148,41 @@ Section 45DA is repealed at the close of 30 June 2021
 
 (1) The Minister may (at the Minister's discretion) exempt an entity that is established during the last 4 months of a financial year from the obligation to provide an annual report for that financial year.
 
-(2) Despite subsection (1), an entity that administers an appropriation must, after the end of that financial year, provide the following statements and report as if they were an annual report:
+(2) Despite subsection (1), an entity that administers an appropriation must, after the end of that financial year,—
 
-- (a) the statements and details required by [section 45A](#DLM162489); and
-- (b) an audit report on those statements.
+- (a) provide the following statements and report:
+  - (i) the statements and details required by [section 45A](#DLM162489); and
+  - (ii) an audit report on those statements; and
+- (b) comply with the requirements (including requirements relating to timing) in subsection (3A) in relation to the statements and report as if they were an annual report.
 
-(3) An entity that is exempted under subsection (1) must, after the end of the entity's first full financial year, provide an annual report that covers the period from the date on which the entity is established until the end of the entity's first full financial year.
+(3) An entity that is exempted under subsection (1) must, after the end of the entity’s first full financial year,—
 
-(4) To avoid doubt, the annual report referred to in subsection (3) must contain the information required to be included in the entity's annual report, except that the information must be in respect of the period referred to in that subsection.
+- (a) prepare an annual report that covers the period from the date on which the entity is established until the end of the entity’s first full financial year; and
+- (b) comply with the requirements (including requirements relating to timing) in subsection (3A) in relation to the report as if the report relates only to the entity’s first full financial year.
+
+(3A) The requirements referred to in subsections (2)(b) and (3)(b) are any requirements in an Act (including this Act) for—
+
+- (a) the information in the entity’s annual report that is required to be audited to be provided to the entity’s auditor for audit; and
+- (b) the entity’s annual report to be provided to the entity’s Minister.
+
+(3B) Any requirements in an Act (including this Act) that relate to the entity’s annual report and require the report to be presented to the House of Representatives also apply in relation to—
+
+- (a) the statements and report referred to in subsection (2)(a); and
+- (b) the annual report referred to in subsection (3)(a).
+
+(4) To avoid doubt, the annual report referred to in subsection (3)(a) must contain the information required to be included in the entity's annual report, except that the information must be in respect of the period referred to in that paragraph.
 
 (5) Subsections (1) to (4) also apply to an entity that, during the last 4 months of a financial year, becomes subject to the requirement to provide an annual report for presentation to the House of Representatives.
 
 <details><summary>Amendment history</summary>
 
 - Section 45I: replaced, on 18 July 2013, by [section 29](../2013/50-public-finance-amendment-act-2013.md#DLM5326092) of the Public Finance Amendment Act 2013 (2013 No 50).
-- Section 45I(2)(a): replaced, on 1 July 2014, by [section 92](../2013/50-public-finance-amendment-act-2013.md#DLM5328649) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 45I(2): replaced, on 1 July 2026, by [section 39(1)](../2026/9-public-finance-amendment-act-2026.md#LMS1442071) of the Public Finance Amendment Act 2026 (2026 No 9).
+- Section 45I(3): replaced, on 1 July 2026, by [section 39(1)](../2026/9-public-finance-amendment-act-2026.md#LMS1442071) of the Public Finance Amendment Act 2026 (2026 No 9).
+- Section 45I(3A): inserted, on 1 July 2026, by [section 39(1)](../2026/9-public-finance-amendment-act-2026.md#LMS1442071) of the Public Finance Amendment Act 2026 (2026 No 9).
+- Section 45I(3B): inserted, on 1 July 2026, by [section 39(1)](../2026/9-public-finance-amendment-act-2026.md#LMS1442071) of the Public Finance Amendment Act 2026 (2026 No 9).
+- Section 45I(4): amended, on 1 July 2026, by [section 39(2)(a)](../2026/9-public-finance-amendment-act-2026.md#LMS1442071) of the Public Finance Amendment Act 2026 (2026 No 9).
+- Section 45I(4): amended, on 1 July 2026, by [section 39(2)(b)](../2026/9-public-finance-amendment-act-2026.md#LMS1442071) of the Public Finance Amendment Act 2026 (2026 No 9).
 
 </details>
 
@@ -4007,19 +4195,49 @@ Section 45DA is repealed at the close of 30 June 2021
 - (a) commencing at the start of the financial year in which the entity is disestablished; and
 - (b) ending on the date on which the entity is disestablished (the **disestablishment date**).
 
-(2) The final report must be—
+(2) The entity must—
 
-- (a) prepared as if it were an annual report; and
-- (b) provided not later than 3 months after the disestablishment date.
+- (a) prepare the final report as if it were an annual report (that is, the final report must contain, in respect of the period it covers, the information required by the entity’s Act to be included in the entity’s annual report); and
+- (b) provide the information in the final report that is required by the entity’s Act to be audited to the entity’s auditor not later than 3 months after the disestablishment date; and
+- (c) provide the final report and audit report to the entity’s Minister not later than 15 working days after receiving the audit report from its auditor.
 
-(3) If the Minister is satisfied that it is necessary or expedient to transfer some or all of the responsibility for providing a final report to another party,—
+(3) The entity’s auditor must provide an audit report to the entity on the information in the final report that is required by the entity’s Act to be audited not later than 4 months after the disestablishment date.
+
+(4) The entity’s Minister must present the final report and audit report to the House of Representatives—
+
+- (a) not later than 15 working days after the entity receives the audit report from its auditor; or
+- (b) if Parliament is not in session, as soon as possible after the commencement of the next session of Parliament.
+
+(5) Despite subsections (2)(b) and (3), the Minister may, on any conditions that the Minister thinks fit,—
+
+- (a) allow the entity to provide the information in the final report that is required by the entity’s Act to be audited to the entity’s auditor later than 3 months after the disestablishment date; and
+- (b) in that case, allow the auditor to provide an audit report to the entity later than 4 months after the disestablishment date.
+
+(6) If the Minister is satisfied that it is necessary or expedient to transfer some or all of the responsibility for a final report to another party,—
 
 - (a) the Minister may approve the transfer of that responsibility; and
-- (b) if the Minister does so, each party with responsibility for providing the final report must sign the statement of responsibility for the report in respect of the matters in the report for which the party is responsible.
+- (b) if the Minister does so, each party with responsibility for the final report must—
+  - (i) sign the statement of responsibility for the report in respect of the matters in the report for which the party is responsible; and
+  - (ii) if the party is responsible for any of the matters referred to in subsection (2), comply with the requirements in that subsection accordingly.
+
+(7) The requirements as to timing in this section apply in relation to an entity’s final report prepared under subsection (1) despite any requirements in the entity’s Act as to timing that may apply in relation to the entity’s annual report.
+
+(8) In this section,—
+
+**entity’s Act** means an Act (including this Act) that applies to an entity and imposes requirements about its annual report (for example, requirements relating to the content of the report and the information in it that must be audited)
+
+**entity’s Minister** means the Minister or Ministers to whom an entity is required to provide its annual report under the entity’s Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 45J: replaced, on 18 July 2013, by [section 29](../2013/50-public-finance-amendment-act-2013.md#DLM5326092) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 45J(2): replaced, on 1 July 2026, by [section 40](../2026/9-public-finance-amendment-act-2026.md#LMS1442076) of the Public Finance Amendment Act 2026 (2026 No 9).
+- Section 45J(3): replaced, on 1 July 2026, by [section 40](../2026/9-public-finance-amendment-act-2026.md#LMS1442076) of the Public Finance Amendment Act 2026 (2026 No 9).
+- Section 45J(4): inserted, on 1 July 2026, by [section 40](../2026/9-public-finance-amendment-act-2026.md#LMS1442076) of the Public Finance Amendment Act 2026 (2026 No 9).
+- Section 45J(5): inserted, on 1 July 2026, by [section 40](../2026/9-public-finance-amendment-act-2026.md#LMS1442076) of the Public Finance Amendment Act 2026 (2026 No 9).
+- Section 45J(6): inserted, on 1 July 2026, by [section 40](../2026/9-public-finance-amendment-act-2026.md#LMS1442076) of the Public Finance Amendment Act 2026 (2026 No 9).
+- Section 45J(7): inserted, on 1 July 2026, by [section 40](../2026/9-public-finance-amendment-act-2026.md#LMS1442076) of the Public Finance Amendment Act 2026 (2026 No 9).
+- Section 45J(8): inserted, on 1 July 2026, by [section 40](../2026/9-public-finance-amendment-act-2026.md#LMS1442076) of the Public Finance Amendment Act 2026 (2026 No 9).
 
 </details>
 
@@ -4032,21 +4250,49 @@ Section 45DA is repealed at the close of 30 June 2021
 - (a) commencing at the start of the financial year in which the entity ceases to be subject to the requirement to provide an annual report; and
 - (b) ending on the date on which the entity ceases to be subject to the requirement to provide an annual report (the **specified date**).
 
-(2) The final report must be—
+(2) The entity must—
 
-- (a) prepared as if it were an annual report; and
-- (b) provided not later than 3 months after the specified date.
+- (a) prepare the final report as if it were an annual report (that is, the final report must contain, in respect of the period it covers, the information required by the entity’s Act to be included in the entity’s annual report); and
+- (b) provide the information in the final report that is required by the entity’s Act to be audited to the entity’s auditor not later than 3 months after the specified date; and
+- (c) provide the final report and audit report to the entity’s Minister not later than 15 working days after receiving the audit report from its auditor.
 
-(3) Despite subsection (2)(b), the Minister may allow the entity to provide the final report later than 3 months after the specified date on any conditions that the Minister thinks fit.
+(3) The entity’s auditor must provide an audit report to the entity on the information in the final report that is required by the entity’s Act to be audited not later than 4 months after the specified date.
 
-(4) If the Minister is satisfied that it is necessary or expedient to transfer some or all of the responsibility for providing a final report to another party,—
+(4) The entity’s Minister must present the final report and audit report to the House of Representatives—
+
+- (a) not later than 15 working days after the entity receives the audit report from its auditor; or
+- (b) if Parliament is not in session, as soon as possible after the commencement of the next session of Parliament.
+
+(5) Despite subsections (2)(b) and (3), the Minister may, on any conditions that the Minister thinks fit,—
+
+- (a) allow the entity to provide the information in the final report that is required by the entity’s Act to be audited to the entity’s auditor later than 3 months after the specified date; and
+- (b) in that case, allow the auditor to provide an audit report to the entity later than 4 months after the specified date.
+
+(6) If the Minister is satisfied that it is necessary or expedient to transfer some or all of the responsibility for a final report to another party,—
 
 - (a) the Minister may approve the transfer of that responsibility; and
-- (b) if the Minister does so, each party with responsibility for providing the final report must sign the statement of responsibility for the report in respect of the matters in the report for which the party is responsible.
+- (b) if the Minister does so, each party with responsibility for the final report must—
+  - (i) sign the statement of responsibility for the report in respect of the matters in the report for which the party is responsible; and
+  - (ii) if the party is responsible for any of the matters referred to in subsection (2), comply with the requirements in that subsection accordingly.
+
+(7) The requirements as to timing in this section apply in relation to an entity’s final report prepared under subsection (1) despite any requirements in the entity’s Act as to timing that may apply in relation to the entity’s annual report.
+
+(8) In this section,—
+
+**entity’s Act** means an Act (including this Act) that applies to an entity and imposes requirements about its annual report (for example, requirements relating to the content of the report and the information in it that must be audited)
+
+**entity’s Minister** means the Minister or Ministers to whom an entity is required to provide its annual report under the entity’s Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 45K: replaced, on 18 July 2013, by [section 29](../2013/50-public-finance-amendment-act-2013.md#DLM5326092) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 45K(2): replaced, on 1 July 2026, by [section 41](../2026/9-public-finance-amendment-act-2026.md#LMS1442081) of the Public Finance Amendment Act 2026 (2026 No 9).
+- Section 45K(3): replaced, on 1 July 2026, by [section 41](../2026/9-public-finance-amendment-act-2026.md#LMS1442081) of the Public Finance Amendment Act 2026 (2026 No 9).
+- Section 45K(4): replaced, on 1 July 2026, by [section 41](../2026/9-public-finance-amendment-act-2026.md#LMS1442081) of the Public Finance Amendment Act 2026 (2026 No 9).
+- Section 45K(5): inserted, on 1 July 2026, by [section 41](../2026/9-public-finance-amendment-act-2026.md#LMS1442081) of the Public Finance Amendment Act 2026 (2026 No 9).
+- Section 45K(6): inserted, on 1 July 2026, by [section 41](../2026/9-public-finance-amendment-act-2026.md#LMS1442081) of the Public Finance Amendment Act 2026 (2026 No 9).
+- Section 45K(7): inserted, on 1 July 2026, by [section 41](../2026/9-public-finance-amendment-act-2026.md#LMS1442081) of the Public Finance Amendment Act 2026 (2026 No 9).
+- Section 45K(8): inserted, on 1 July 2026, by [section 41](../2026/9-public-finance-amendment-act-2026.md#LMS1442081) of the Public Finance Amendment Act 2026 (2026 No 9).
 
 </details>
 
@@ -4879,13 +5125,13 @@ The power conferred on the Minister under [section 47](#DLM162733) includes the 
 
 <a id="DLM162785"></a>
 
-#### 62 The Crown must not issue securities except under statute
+#### 62 The Crown must not issue debt securities except under statute
 
-Except as expressly authorised by any Act, the Crown must not issue securities (whether for money borrowed or any other purpose).
+Except as expressly authorised by any Act, the Crown must not issue debt securities (within the meaning of [section 8](../2013/69-financial-markets-conduct-act-2013.md#DLM4090911) of the Financial Markets Conduct Act 2013), whether for money borrowed or any other purpose.
 
 <details><summary>Amendment history</summary>
 
-- Section 62: substituted, on 25 January 2005, by [section 16](../2004/113-public-finance-amendment-act-2004.md#DLM328421) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 62: replaced, on 1 July 2026, by [section 42](../2026/9-public-finance-amendment-act-2026.md#LMS1442083) of the Public Finance Amendment Act 2026 (2026 No 9).
 
 </details>
 
@@ -6421,6 +6667,11 @@ Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-a
   - (i) all of the specified agency’s relevant departments are intelligence and security departments; or
   - (ii) 1 or more, but not all, of the specified agency’s relevant departments are intelligence and security departments and the Minister has granted the specified agency a waiver under subsection (4).
 
+(1A) [Part 1](#DLM161253) applies to a specified agency with the following (and any other necessary) modifications:
+
+- (a) [Part 1](#DLM161253) applies as if the specified agency were an intelligence and security department; and
+- (b) [Part 1](#DLM161253) applies subject to [section 26DA(2)](#LMS1628145) and with the modification in section 26DA(3), except that, in the case of a specified agency, the Minister is not required to give a copy of end-of-year performance information to the Intelligence and Security Committee as referred to in [section 221(3)](../2017/10-intelligence-and-security-act-2017.md#DLM6921254) of the Intelligence and Security Act 2017.
+
 (2) [Part 4](#DLM162077) applies, with any necessary modifications, to the specified agency as otherwise provided for in that Part,—
 
 - (a) as if the specified agency were an intelligence and security department; and
@@ -6436,6 +6687,7 @@ Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-a
 <details><summary>Amendment history</summary>
 
 - Section 82A: inserted, on 7 August 2020, by [section 39](../2020/41-public-finance-amendment-act-2020.md#LMS378315) of the Public Finance Amendment Act 2020 (2020 No 41).
+- Section 82A(1A): inserted, on 1 July 2026, by [section 43](../2026/9-public-finance-amendment-act-2026.md#LMS1442084) of the Public Finance Amendment Act 2026 (2026 No 9).
 
 </details>
 
@@ -6970,6 +7222,7 @@ In this Part,—
 | Ngāpuhi Investment Fund Limited |  | ✓ | ✓ | ✓ |  |
 | Predator Free 2050 Limited | ✓ | ✓ | ✓ | ✓ |  |
 | Research and Education Advanced Network New Zealand Limited | ✓ | ✓ | ✓ | ✓ |  |
+| SafetyNet Critical Communications Limited | ✓ |  | ✓ | ✓ |  |
 | Southern Response Earthquake Services Limited | ✓ | ✓ |  | ✓ |  |
 | Tāmaki Redevelopment Company Limited | ✓ | ✓ | ✓ | ✓ |  |
 | The Network for Learning Limited |  |  |  |  |  |
@@ -6993,6 +7246,7 @@ In this Part,—
 - Schedule 4A Predator Free 2050 Limited: inserted, on 9 December 2016, by [clause 3](../../../secondary-legislation/pco-drafted/2016/291-public-finance-predator-free-2050-limited-order-2016.md#DLM7042217) of the Public Finance (Predator Free 2050 Limited) Order 2016 (LI 2016/291).
 - Schedule 4A Provincial Growth Fund Limited: repealed, on 5 August 2021, by [clause 3(1)](../../../secondary-legislation/pco-drafted/2021/177-public-finance-crown-regional-holdings-limited-order-2021.md#LMS511928) of the Public Finance (Crown Regional Holdings Limited) Order 2021 (LI 2021/177).
 - Schedule 4A Rau Paenga Limited: repealed, on 21 February 2025, by [clause 4(2)](../../../secondary-legislation/pco-drafted/2025/7-public-finance-schedule-4a-amendment-order-2025.md#LMS1025066) of the Public Finance (Schedule 4A) Amendment Order 2025 (SL 2025/7).
+- Schedule 4A SafetyNet Critical Communications Limited: inserted, on 1 July 2026, by [clause 4](../../../secondary-legislation/pco-drafted/2026/137-public-finance-safetynet-critical-communications-limited-order-2026.md#LMS1604895) of the Public Finance (SafetyNet Critical Communications Limited) Order 2026 (SL 2026/137).
 
 </details>
 
@@ -7176,6 +7430,10 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Public Finance (SafetyNet Critical Communications Limited) Order 2026](../../../secondary-legislation/pco-drafted/2026/137-public-finance-safetynet-critical-communications-limited-order-2026.md#LMS1604889) (SL 2026/137)
+
+[Public Finance Amendment Act 2026](../2026/9-public-finance-amendment-act-2026.md#LMS1442012) (2026 No 9)
 
 Parliament (Repeals and Amendments) Act 2025 (2025 No 63): [Part 1](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518821)
 
