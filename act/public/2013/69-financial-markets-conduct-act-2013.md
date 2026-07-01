@@ -9,9 +9,9 @@ assent: "2013-09-13"
 
 # Financial Markets Conduct Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/69-financial-markets-conduct-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/69/en/2025-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/69-financial-markets-conduct-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/69/en/2026-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2025
+**Version as at:** 1 July 2026
 
 **Assent:** 13 September 2013
 
@@ -220,7 +220,10 @@ This Act has the following additional purposes:
 
 **class**, in relation to financial products, has the meaning set out in subsection (3)
 
-**client**, in relation to a financial advice service or client money or property service, has the meaning set out in [clause 2](#LMS465850) of Schedule 5
+**client**, in relation to—
+
+- (a) a financial advice service or client money or property service, has the meaning set out in [clause 2](#LMS465850) of Schedule 5:
+- (b) a service of acting as a creditor under a consumer credit contract, means a debtor under a consumer credit contract
 
 **client money or property service** has the meaning set out in [section 431W(1)](#LMS465973)
 
@@ -249,7 +252,10 @@ This Act has the following additional purposes:
 - (a) in the case of a company within the meaning of [section 2(1)](../1993/105-companies-act-1993.md#DLM319576) of the Companies Act 1993, the constitution of the company; and
 - (b) in the case of any other entity, the documents or instruments constituting or defining the constitution of the entity
 
-**consumer credit contract** has the same meaning as in [section 11](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM212749) of the Credit Contracts and Consumer Finance Act 2003
+**consumer credit contract**—
+
+- (a) has the same meaning as in [section 11](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM212749) of the Credit Contracts and Consumer Finance Act 2003 (and for that purpose [sections 12 to 15](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM212750) and [16](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM212754) and [16A](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS352884) of that Act apply); but
+- (b) in [subpart 6A](#LMS1428525) of Part 6, has the meaning set out in [section 446P](#LMS1428510)
 
 **consumer insurance contract** has the meaning set out in [section 446P(1)](#LMS1428510)
 
@@ -284,6 +290,8 @@ This Act has the following additional purposes:
 **CRD records** means the records that a climate reporting entity is required to keep by [subpart 2](#LMS775168) of Part 7A
 
 **credit union** has the same meaning as in [section 2](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59737) of the Friendly Societies and Credit Unions Act 1982
+
+**creditor** has the same meaning as in [section 5](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211520) of the Credit Contracts and Consumer Finance Act 2003 (and for that purpose [sections 16](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM212754) and [16A](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS352884) of that Act apply)
 
 **custodial service** has the meaning set out in [section 431W(2)](#LMS465973)
 
@@ -386,6 +394,7 @@ This Act has the following additional purposes:
 - (b) a DIMS facility; or
 - (c) a contract of insurance; or
 - (d) a consumer credit contract; or
+- (da) a buy-back transaction or consumer lease (within the meaning of [section 5](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211520) of the Credit Contracts and Consumer Finance Act 2003); or
 - (e) any other product declared by the regulations to be a financial advice product; or
 - (f) a renewal or variation of the terms or conditions of an existing financial advice product
 
@@ -422,7 +431,9 @@ This Act has the following additional purposes:
 **financial service**—
 
 - (a) has the same meaning as in [section 5](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109499) of the Financial Service Providers (Registration and Dispute Resolution) Act 2008; and
-- (b) includes a market service; but
+- (b) includes—
+  - (i) a market service; and
+  - (ii) a relevant CCCFA service (as defined in [section 92A](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS1638240) of the Credit Contracts and Consumer Finance Act 2003); but
 - (c) does not include, for the purposes of any provision of this Act, any class or classes of services declared by the regulations not to be financial services for the purposes of that provision
 
 **financial statements** has the same meaning as in [section 6](101-financial-reporting-act-2013.md#DLM4632890) of the Financial Reporting Act 2013
@@ -595,6 +606,7 @@ This Act has the following additional purposes:
 - (c) acting as a provider of a discretionary investment management service:
 - (ca) acting as a financial institution:
 - (d) acting as a derivatives issuer:
+- (da) acting as a creditor under a consumer credit contract:
 - (e) acting as a custodian in respect of a registered scheme or a discretionary investment management service:
 - (ea) acting as a provider of a financial advice service:
 - (eb) providing a client money or property service:
@@ -611,7 +623,8 @@ This Act has the following additional purposes:
 - (d) a court order made in connection with the offer of a financial product or the provision of a market service:
 - (e) in the case of a manager or an independent trustee of a registered scheme,—
   - (i) a governing document:
-  - (ii) the [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371)
+  - (ii) the [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371):
+- (f) in the case of a creditor under a consumer credit contract, the [Credit Contracts and Consumer Finance Act 2003](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211511)
 
 **material information**,—
 
@@ -916,17 +929,18 @@ This Act has the following additional purposes:
 - Section 6(1) **balance date**: replaced, on 1 April 2014, by [section 46(2)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740295) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) **category 2 product**: repealed, on 15 March 2021, by [section 5(1)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) **chartered accountant**: repealed, on 1 July 2015, by [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335) of the Financial Reporting Amendment Act 2014 (2014 No 64).
-- Section 6(1) **client**: inserted, on 15 March 2021, by [section 5(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 6(1) **client**: replaced, on 1 July 2026, by [section 57(1)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994236) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 - Section 6(1) **client money or property service**: inserted, on 15 March 2021, by [section 5(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) **climate-related disclosure framework**: inserted, on 27 October 2022, by [section 5(1)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479664) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 6(1) **climate reporting entity**: inserted, on 27 October 2022, by [section 5(1)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479664) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 6(1) **climate statements**: inserted, on 27 October 2022, by [section 5(1)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479664) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 6(1) **code of conduct** or **code**: inserted, on 15 March 2021, by [section 5(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
-- Section 6(1) **consumer credit contract**: inserted, on 15 March 2021, by [section 5(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 6(1) **consumer credit contract**: replaced, on 1 July 2026, by [section 57(2)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994236) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 - Section 6(1) **consumer insurance contract**: inserted, on 7 April 2025, by [section 14(2)](../2024/47-contracts-of-insurance-repeals-and-amendments-act-2024.md#LMS1000764) of the Contracts of Insurance (Repeals and Amendments) Act 2024 (2024 No 47).
 - Section 6(1) **contract of insurance**: replaced, on 7 April 2025, by [section 14(1)](../2024/47-contracts-of-insurance-repeals-and-amendments-act-2024.md#LMS1000764) of the Contracts of Insurance (Repeals and Amendments) Act 2024 (2024 No 47).
 - Section 6(1) **contributor**: replaced, on 14 March 2021, by [section 33(2)](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158594) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
 - Section 6(1) **CRD records**: inserted, on 27 October 2022, by [section 5(1)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479664) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+- Section 6(1) **creditor**: inserted, on 1 July 2026, by [section 57(3)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994236) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 - Section 6(1) **custodial service**: inserted, on 15 March 2021, by [section 5(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) **DIMS facility**: inserted, on 15 March 2021, by [section 5(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) **DIMS licensee**: amended, on 15 March 2021, by [section 5(4)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
@@ -942,11 +956,13 @@ This Act has the following additional purposes:
 - Section 6(1) **fair conduct programme**: inserted, on 31 March 2025, by [section 5(2)](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS262895) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
 - Section 6(1) **financial advice**: inserted, on 15 March 2021, by [section 5(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) **financial advice product**: inserted, on 15 March 2021, by [section 5(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 6(1) **financial advice product** paragraph (da): inserted, on 1 July 2026, by [section 57(4)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994236) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 - Section 6(1) **financial advice provider**: inserted, on 15 March 2021, by [section 5(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) **financial advice service**: inserted, on 15 March 2021, by [section 5(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) **financial adviser**: inserted, on 15 March 2021, by [section 5(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) **financial benchmark**: inserted, on 14 March 2021, by [section 33(2)](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158594) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
 - Section 6(1) **financial institution**: inserted, on 31 March 2025, by [section 5(2)](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS262895) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+- Section 6(1) **financial service** paragraph (b): replaced, on 1 July 2026, by [section 57(5)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994236) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 - Section 6(1) **financial statements**: inserted, on 1 April 2014, by [section 46(1)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740295) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) **FMC reporting entity**: inserted, on 1 April 2014, by [section 46(1)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740295) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) **generally accepted accounting practice**: inserted, on 1 April 2014, by [section 46(1)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740295) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
@@ -968,9 +984,11 @@ This Act has the following additional purposes:
 - Section 6(1) **Lloyd’s underwriter**: inserted, on 31 March 2025, by [section 5(2)](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS262895) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
 - Section 6(1) **local authority**: amended, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
 - Section 6(1) **market service** paragraph (ca): inserted, on 31 March 2025, by [section 5(1)](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS262895) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+- Section 6(1) **market service** paragraph (da): inserted, on 1 July 2026, by [section 57(6)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994236) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 - Section 6(1) **market service** paragraph (ea): inserted, on 15 March 2021, by [section 5(9)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) **market service** paragraph (eb): inserted, on 15 March 2021, by [section 5(9)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) **market service** paragraph (g): inserted, on 14 March 2021, by [section 33(1)](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158594) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+- Section 6(1) **market services licensee obligation** paragraph (f): inserted, on 1 July 2026, by [section 57(7)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994236) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 - Section 6(1) **NBDT**: inserted, on 1 May 2014, by [section 102](104-non-bank-deposit-takers-act-2013.md#DLM5742521) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
 - Section 6(1) **nominated representative**: inserted, on 15 March 2021, by [section 5(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) **overseas climate reporting entity**: inserted, on 27 October 2022, by [section 5(1)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479664) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
@@ -7837,6 +7855,8 @@ The regulations made under [section 382](#DLM4091556) may, without limiting that
 - (a) [section 446B](#LMS1428451) (which provides for [subpart 6A](#LMS1428525) to apply to certain financial services and associated products that are provided to consumers in New Zealand); and
 - (b) [section 446E](#LMS1428458) (which provides for registered banks, licensed insurers, and licensed NBDTs to be financial institutions).
 
+(1B) For the service of acting as a creditor under a consumer credit contract, this Part applies if the [Credit Contracts and Consumer Finance Act 2003](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211511) applies to the contract under [section 137](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213528) of that Act.
+
 (2) For other licensed market services that relate to regulated offers, *see* [section 47](#DLM4090978) as to the territorial scope of [Part 3](#DLM4090967).
 
 <details><summary>Amendment history</summary>
@@ -7844,6 +7864,7 @@ The regulations made under [section 382](#DLM4091556) may, without limiting that
 - Section 387 heading: amended, on 15 March 2021, by [section 14(1)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386390) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 387(1): replaced, on 15 March 2021, by [section 14(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386390) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 387(1A): inserted, on 31 March 2025, by [section 7](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS659254) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+- Section 387(1B): inserted, on 1 July 2026, by [section 58](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994287) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 
 </details>
 
@@ -7874,12 +7895,14 @@ A person must not provide any of the following market services without holding, 
 - (ba) acting as a provider of a financial advice service (*see* [section 431D](#LMS465788)):
 - (c) acting as a provider of a discretionary investment management service (*see* [subparts 4 to 6](#DLM4091610)):
 - (ca) acting as a financial institution (*see* [subpart 6A](#LMS1428525)):
-- (d) acting as a derivatives issuer in respect of a regulated offer of derivatives that is made by the derivatives issuer (*see* [subpart 5](#DLM4091618)).
+- (d) acting as a derivatives issuer in respect of a regulated offer of derivatives that is made by the derivatives issuer (*see* [subpart 5](#DLM4091618)):
+- (e) acting as a creditor under a consumer credit contract.
 
 <details><summary>Amendment history</summary>
 
 - Section 388(ba): inserted, on 15 March 2021, by [section 16](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386393) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 388(ca): inserted, on 31 March 2025, by [section 8](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS262898) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+- Section 388(e): inserted, on 1 July 2026, by [section 59](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994237) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 
 </details>
 
@@ -7932,9 +7955,13 @@ A person must not provide any of the following market services without holding, 
 - (a) the person acts as a Lloyd’s underwriter; or
 - (b) the service is a prescribed exempt service.
 
+**Exemptions for creditor under consumer credit contract**
+
+(4A) A person is exempt from the licensing requirement under [section 388(e)](#DLM4091564) in respect of a service (unless a declaration applies under [subpart 3](#DLM4091826) of Part 9) to the extent that the service is a prescribed exempt service.
+
 **Regulations may prescribe terms and conditions of exemption**
 
-(5) The exemptions in subsections (2)(b), (3)(b), and (4)(a) and (b) are subject to the prescribed terms and conditions (if any).
+(5) The exemptions in subsections (2)(b), (3)(b), (4)(a) and (b), and (4A) are subject to the prescribed terms and conditions (if any).
 
 (6) *See* [section 449A](#LMS1428663), which relates to prescribed terms and conditions in connection with the exemption for Lloyd’s underwriters under subsection (4)(a).
 
@@ -7949,8 +7976,11 @@ A person must not provide any of the following market services without holding, 
 - Section 389(3): inserted, on 15 March 2021, by [section 17(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386394) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 389(4) heading: inserted, on 31 March 2025, by [section 9](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS358456) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
 - Section 389(4): inserted, on 31 March 2025, by [section 9](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS358456) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+- Section 389(4A) heading: inserted, on 1 July 2026, by [section 60(1)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994238) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+- Section 389(4A): inserted, on 1 July 2026, by [section 60(1)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994238) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 - Section 389(5) heading: inserted, on 31 March 2025, by [section 9](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS358456) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
 - Section 389(5): inserted, on 31 March 2025, by [section 9](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS358456) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+- Section 389(5): amended, on 1 July 2026, by [section 60(2)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994238) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 - Section 389(6): inserted, on 31 March 2025, by [section 9](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS358456) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
 
 </details>
@@ -10335,18 +10365,13 @@ A person (**A**) is a manager of a team of people who sell life policies. A will
 
 #### 446N FMA must obtain consent of Commerce Commission before commencing certain proceedings
 
-(1) The FMA must, before commencing a proceeding under [subpart 3](#DLM4091700) of Part 8 for a contravention of this subpart, obtain the consent of the Commerce Commission if the FMA considers that the conduct in question is likely to contravene any provision of—
-
-- (a) the [Credit Contracts and Consumer Finance Act 2003](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211511); or
-- (b) the [Fair Trading Act 1986](../1986/121-fair-trading-act-1986.md#DLM96438).
-
-(2) However, a failure to obtain consent does not affect any proceedings commenced by the FMA.
-
 <details><summary>Amendment history</summary>
 
-- Section 446N: inserted, on 31 March 2025, by [section 12](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS262947) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+- Section 446N: repealed, on 1 July 2026, by [section 61](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS1461795) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS1428478"></a>
 
@@ -10364,7 +10389,7 @@ A pecuniary penalty order may not be made for a contravention, or involvement in
 
 #### 446P Other definitions used in subpart
 
-(1) In this subpart and [section 546](#DLM4091807),—
+(1) In this subpart,—
 
 **arrange**, in relation to a contract for a service or for the acquisition of a product, includes to negotiate, solicit, or procure the contract
 
@@ -10398,8 +10423,6 @@ A pecuniary penalty order may not be made for a contravention, or involvement in
 - (c) does not include—
   - (i) a contract to the extent that it provides for life insurance or health insurance; or
   - (ii) a contract that is subject to a certificate under [section 446T(1)](#LMS1428521)
-
-**creditor** has the same meaning as in [section 5](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211520) of the Credit Contracts and Consumer Finance Act 2003
 
 **incentive** has the meaning set out in [section 446M](#LMS1428475)
 
@@ -10442,8 +10465,10 @@ The bank enters into the contract of insurance for commercial purposes. However,
 <details><summary>Amendment history</summary>
 
 - Section 446P: inserted, on 31 March 2025, by [section 12](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS262947) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+- Section 446P(1): amended, on 1 July 2026, by [section 62(1)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994239) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 - Section 446P(1) **consumer insurance contract** paragraph (a): replaced, on 7 April 2025, by [section 17(2)](../2024/47-contracts-of-insurance-repeals-and-amendments-act-2024.md#LMS1000771) of the Contracts of Insurance (Repeals and Amendments) Act 2024 (2024 No 47).
 - Section 446P(1) **contract of insurance**: repealed, on 7 April 2025, by [section 17(1)](../2024/47-contracts-of-insurance-repeals-and-amendments-act-2024.md#LMS1000771) of the Contracts of Insurance (Repeals and Amendments) Act 2024 (2024 No 47).
+- Section 446P(1) **creditor**: repealed, on 1 July 2026, by [section 62(2)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994239) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 - Section 446P(1) **health insurance**: repealed, on 7 April 2025, by [section 17(1)](../2024/47-contracts-of-insurance-repeals-and-amendments-act-2024.md#LMS1000771) of the Contracts of Insurance (Repeals and Amendments) Act 2024 (2024 No 47).
 - Section 446P(1) **life insurance**: repealed, on 7 April 2025, by [section 17(1)](../2024/47-contracts-of-insurance-repeals-and-amendments-act-2024.md#LMS1000771) of the Contracts of Insurance (Repeals and Amendments) Act 2024 (2024 No 47).
 - Section 446P(2)(c): amended, on 7 April 2025, by [section 17(3)](../2024/47-contracts-of-insurance-repeals-and-amendments-act-2024.md#LMS1000771) of the Contracts of Insurance (Repeals and Amendments) Act 2024 (2024 No 47).
@@ -11069,7 +11094,10 @@ If a term or condition prescribed under [section 546(1)(cb)](#DLM4091807) impose
 
 (2) Despite subsection (1)(b), a person who holds a licence under [Part 6](#DLM4091561) is not an FMC reporting entity if—
 
-- (a) the licence only covers acting as an administrator of a financial benchmark or a financial advice service (or both); and
+- (a) the licence only covers 1 or more of the following:
+  - (i) acting as a provider of a financial advice service:
+  - (ii) acting as a creditor under a consumer credit contract:
+  - (iii) acting as an administrator of a financial benchmark; and
 - (b) the person is not a person referred to in subsection (1)(a) or (c) to (k).
 
 <details><summary>Amendment history</summary>
@@ -11077,7 +11105,7 @@ If a term or condition prescribed under [section 546(1)(cb)](#DLM4091807) impose
 - Section 451: replaced, on 1 April 2014, by [section 48](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740327) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 451(1)(b): amended, on 14 March 2021, by [section 45(1)](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158615) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
 - Section 451(2): inserted, on 14 March 2021, by [section 45(2)](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158615) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
-- Section 451(2)(a): amended, on 15 March 2021, by [section 33(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386503) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 451(2)(a): replaced, on 1 July 2026, by [section 63](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994240) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 
 </details>
 
@@ -13341,11 +13369,12 @@ The court may make a civil liability order requiring forfeiture of financial pro
 
 (3) In this section, a **pecuniary penalty provision** is a provision of another Act the contravention of which may give rise to civil liability to a pecuniary penalty.
 
-(4) Subsection (2) is subject to [section 446N](#LMS1428477).
+(4) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 506: replaced, on 31 March 2025, by [section 19](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS275690) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+- Section 506(4): repealed, on 1 July 2026, by [section 64](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS1461798) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 
 </details>
 
@@ -14354,10 +14383,10 @@ Nothing in this Act limits or diminishes any liability that any person may incur
   - (v) information for the purposes of [section 401(2)(e)](#DLM4091580):
   - (vi) eligibility criteria to be met by a DIMS licensee before a custodian of investor money or investor property is, subject to conditions imposed, under paragraph (d)(iii), permitted to be an associated person of the DIMS licensee:
 - (b) prescribing overseas markets and circumstances for the purposes of [section 389(1)(c)](#DLM4702224):
-- (c) exempting (on terms and conditions, if any) services from the licensing requirement for providers of financial advice services for the purposes of [section 389(2)(b)](#DLM4702224):
-- (ca) exempting (on terms and conditions, if any) services from the licensing requirement for providers of discretionary investment management services for the purposes of [section 389(3)(b)](#DLM4702224):
+- (c) exempting (on terms and conditions, if any) services from the licensing requirement for the purposes of [section 389(2)(b), (3)(b), (4)(b), and (4A)](#DLM4702224):
+- (ca) *\[Repealed\]*
 - (cb) prescribing terms and conditions of the exemption for Lloyd’s underwriters under [section 389(4)(a)](#DLM4702224), including any term or condition that imposes requirements on Lloyd’s, Lloyd’s underwriters, or Lloyd’s managing agents (*see* [section 449A](#LMS1428663)):
-- (cc) exempting (on terms and conditions, if any) services from the licensing requirement for providers of the service of acting as a financial institution for the purposes of [section 389(4)(b)](#DLM4702224):
+- (cc) *\[Repealed\]*
 
 **Conditions of licences**
 
@@ -14446,7 +14475,7 @@ Nothing in this Act limits or diminishes any liability that any person may incur
 - (r) prescribing overseas schemes, benefits, interests, or transactions for the purposes of [section 441(b) and (d)](#DLM4091648):
 - (s) prescribing the form or contents of any certificate or other document referred to in [Part 6](#DLM4091561), and the manner in which it may be made or given.
 
-(2) Subsection (1)(b), (c), (ca), (cc), (me), (mf), (mg), (mh), (mi), (mn), (o), (ob), (oe), and (of) is subject to [section 550](#DLM4091811) (which provides for certain procedural requirements relating to regulations made under that paragraph).
+(2) Subsection (1)(b), (c), (me), (mf), (mg), (mh), (mi), (mn), (o), (ob), (oe), and (of) is subject to [section 550](#DLM4091811) (which provides for certain procedural requirements relating to regulations made under that paragraph).
 
 (3) A provision prescribed for the purposes of subsection (1)(m) may, without limitation, specify the duties of the licensee or authorised body under the client agreement (including to supplement, or to add to, any duties prescribed by this Act).
 
@@ -14478,10 +14507,10 @@ Nothing in this Act limits or diminishes any liability that any person may incur
 <details><summary>Amendment history</summary>
 
 - Section 546(1)(a)(i): amended, on 9 April 2019, by [section 48(1)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386527) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
-- Section 546(1)(c): replaced, on 9 April 2019, by [section 48(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386527) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
-- Section 546(1)(ca): inserted, on 9 April 2019, by [section 48(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386527) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 546(1)(c): replaced, on 1 July 2026, by [section 65(1)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994241) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+- Section 546(1)(ca): repealed, on 1 July 2026, by [section 65(2)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994241) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 - Section 546(1)(cb): inserted, on 30 June 2022, by [section 21(1)](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS262953) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
-- Section 546(1)(cc): inserted, on 30 June 2022, by [section 21(1)](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS262953) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+- Section 546(1)(cc): repealed, on 1 July 2026, by [section 65(2)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994241) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 - Section 546(1)(d)(iv): inserted, on 9 April 2019, by [section 48(3)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386527) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 546(1)(d)(v): inserted, on 14 March 2021, by [section 48](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158617) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
 - Section 546(1)(d)(vi): inserted, on 30 June 2022, by [section 21(2)](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS262953) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
@@ -14521,7 +14550,7 @@ Nothing in this Act limits or diminishes any liability that any person may incur
 - Section 546(1)(oj) heading: inserted, on 30 June 2022, by [section 21(3)](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS262953) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
 - Section 546(1)(oj): inserted, on 30 June 2022, by [section 21(3)](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS262953) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
 - Section 546(1)(ok): inserted, on 30 June 2022, by [section 21(3)](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS262953) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
-- Section 546(2): amended, on 30 June 2022, by [section 21(4)](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS262953) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+- Section 546(2): amended, on 1 July 2026, by [section 65(3)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994241) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 - Section 546(2): amended, on 30 June 2022, by [section 21(5)](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS262953) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
 - Section 546(2): amended, on 9 April 2019, by [section 48(6)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386527) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 546(4): inserted, on 30 June 2022, by [section 21(6)](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS262953) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
@@ -14721,7 +14750,7 @@ The Minister must consult the FMA before making a recommendation under this subp
 - (a) [sections 543(1)(a)(v) and (x), and (f)](#DLM4091804), and [548(1)(b)](#DLM4091810) (regulations may prescribe circumstances in which requirements do not apply):
 - (b) [section 544(1)(k), (o), (r), (s), and (v)(iii), (iv), (via), and (ix)](#DLM4091805) (regulations may prescribe circumstances in which requirements do not apply):
 - (c) [section 545(1)(a), (g), (j), and (m)](#DLM4091806) (regulations may provide for exemptions from certain requirements):
-- (d) [section 546(1)(b), (c), (ca), and (cc)](#DLM4091807) (regulations may prescribe exemptions relating to requirement to be licensed):
+- (d) [section 546(1)(b) and (c)](#DLM4091807) (regulations may prescribe exemptions relating to requirement to be licensed):
 - (da) [section 546(1)(me), (mf), (mg), (mh), and (mi)](#DLM4091807) (regulations may prescribe matters in relation to exclusions from definitions of financial advice, regulated financial advice, and regulated client money or property service):
 - (db) [section 546(1)(mn)](#DLM4091807) (regulations may prescribe circumstances in which requirements do not apply):
 - (e) [section 546(1)(o) and (oe)](#DLM4091807) (regulations may disapply requirements):
@@ -14740,8 +14769,7 @@ The Minister must consult the FMA before making a recommendation under this subp
 - Section 550(1)(d): amended, on 30 January 2021, by [section 172(1)](../2019/38-trusts-act-2019.md#DLM7383125) of the Trusts Act 2019 (2019 No 38).
 - Section 550(1)(e): inserted, on 30 January 2021, by [section 172(2)](../2019/38-trusts-act-2019.md#DLM7383125) of the Trusts Act 2019 (2019 No 38).
 - Section 550(2)(b): amended, on 9 August 2017, by [section 93](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971771) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
-- Section 550(2)(d): amended, on 30 June 2022, by [section 22(2)](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS263077) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
-- Section 550(2)(d): amended, on 9 April 2019, by [section 50(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386529) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 550(2)(d): amended, on 1 July 2026, by [section 66](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS1025365) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 - Section 550(2)(da): inserted, on 9 April 2019, by [section 50(3)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386529) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 550(2)(db): inserted, on 9 April 2019, by [section 50(3)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386529) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 550(2)(e): replaced, on 30 June 2022, by [section 22(3)](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS263077) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
@@ -17258,7 +17286,8 @@ The trustees of an approved [Schedule 3](#DLM4092522) scheme must, at the prescr
 - (g) [Part 7](#DLM4702238) provides for transitional provisions relating to [Part 1](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479757) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021:
 - (h) [Part 8](#LMS876595) provides for transitional provisions relating to the [Financial Markets (Conduct of Institutions) Amendment Act 2022](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS262878):
 - (i) [Part 9](#LMS1001917) provides for transitional provisions relating to [Part 2](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS507799) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021:
-- (j) [Part 10](#LMS1366246) provides for transitional provisions relating to the [Regulatory Systems (Economic Development) Amendment Act 2025](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS563260).
+- (j) [Part 10](#LMS1366246) provides for transitional provisions relating to the [Regulatory Systems (Economic Development) Amendment Act 2025](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS563260):
+- (k) [Part 11](#LMS1639390) provides for transitional provisions relating to the [Credit Contracts and Consumer Finance Amendment Act 2026](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994153).
 
 (2) Subclause (1) is only a guide to the general scheme and effect of this schedule.
 
@@ -17271,6 +17300,7 @@ The trustees of an approved [Schedule 3](#DLM4092522) scheme must, at the prescr
 - Schedule 4 clause 1(1)(h): inserted, on 25 July 2023, by [section 23(1)](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS262954) (and see [section 23(2)](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS262954)) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
 - Schedule 4 clause 1(1)(i): inserted, on 27 October 2024, by [section 31(1)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS507817) (and see [section 31(2)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS507817)) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Schedule 4 clause 1(1)(j): inserted, on 30 March 2025, by [section 103(1)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS571002) (and see [section 103(2)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS571002)) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Schedule 4 clause 1(1)(k): inserted, on 1 July 2026, by [section 67(1)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994242) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 
 </details>
 
@@ -19248,6 +19278,55 @@ In this Part,—
 
 </details>
 
+<a id="LMS1639390"></a>
+
+## Part 11 Provisions relating to Credit Contracts and Consumer Finance Amendment Act 2026
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 Part 11: inserted, on 1 July 2026, by [section 67(3)(a)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994242) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+
+</details>
+
+<a id="LMS1639388"></a>
+
+#### 103 Creditor may be treated as holding market services licence
+
+(1) This clause applies to a person (**C**) that,—
+
+- (a) immediately before the commencement of this clause,—
+  - (i) holds a certification under [Part 5A](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS502540) of the CCCFA that covers the service of being a creditor under a consumer credit contract; or
+  - (ii) provides that service but does not hold that certification because the person is exempt under [section 131C(1)(a)](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS564345) of the CCCFA; and
+- (b) on the commencement of this clause, is not exempt under this Act from the licensing requirement under [section 388(e)](#DLM4091564).
+
+(2) C must be treated as holding a market services licence that covers the service of acting as a creditor under a consumer credit contract.
+
+(3) If C’s certification under [Part 5A](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS502540) of the CCCFA was subject to conditions referred to in [section 131K](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS502525) of the CCCFA, the licence under subclause (2) must, in respect of the service of acting as a creditor under a consumer credit contract, be treated as being subject to those conditions (and those conditions must be treated as being conditions of the licence for the purposes of this Act).
+
+(4) However, subclause (3) does not apply to the extent that the conditions referred to in section 131K of the CCCFA are inconsistent with any conditions referred to in [section 402](#DLM4091582) of this Act.
+
+(5) If, immediately before the commencement of this clause, C’s certification was suspended under [section 131P](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS502532) of the CCCFA for a specified period or until a specified requirement is met, the licence under subclause (2) must be treated as suspended for that period or until that requirement is met.
+
+(6) In this Part, **CCCFA** means the [Credit Contracts and Consumer Finance Act 2003](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211511).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 103: inserted, on 1 July 2026, by [section 67(3)(a)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994242) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+
+</details>
+
+<a id="LMS1639389"></a>
+
+#### 104 FMA may exercise powers in respect of licences
+
+Nothing in [clause 103](#LMS1639388) prevents the FMA from exercising any powers under this Act in respect of a licence referred to in that clause (for example, to vary, revoke, add to, or substitute any conditions or to suspend or cancel the licence).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 104: inserted, on 1 July 2026, by [section 67(3)(a)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994242) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+
+</details>
+
 <a id="LMS465957"></a>
 
 ## Schedule 5 Other provisions relating to financial advice services and client money or property services
@@ -20809,6 +20888,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29): [Part 2](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994243)
 
 Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11): [Part 9](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS563307)
 
