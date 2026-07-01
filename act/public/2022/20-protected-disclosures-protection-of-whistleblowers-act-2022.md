@@ -9,9 +9,9 @@ assent: "2022-05-13"
 
 # Protected Disclosures (Protection of Whistleblowers) Act 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/20-protected-disclosures-protection-of-whistleblowers-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/20-protected-disclosures-protection-of-whistleblowers-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/20-protected-disclosures-protection-of-whistleblowers-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/20/en/2025-01-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/20-protected-disclosures-protection-of-whistleblowers-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/20-protected-disclosures-protection-of-whistleblowers-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/20-protected-disclosures-protection-of-whistleblowers-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/20/en/2026-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 January 2025
+**Version as at:** 1 July 2026
 
 **Assent:** 13 May 2022
 
@@ -515,7 +515,7 @@ A receiver must refuse a request for information under the [Official Information
   - (iv) retiring the employee, or requiring or causing the employee to retire or resign:
 - (b) organising to do anything described in paragraph (a).
 
-2000 No 7[s 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/7-protected-disclosures-act-2000.md)
+2000 No 7 [s 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/7-protected-disclosures-act-2000.md)
 
 <a id="LMS301329"></a>
 
@@ -1043,17 +1043,17 @@ The [Protected Disclosures Act 2000](https://github.com/joshmcarthur/nz-legislat
 | Discrimination | Human Rights Commission |
 | Education service | Ministry of Education<br>Education Review Office |
 | Energy safety | WorkSafe New Zealand (where work-related) |
-| Environment | Ministry for the Environment<br>Department of Conservation |
+| Environment | Ministry for Cities, Environment, Regions, and Transport<br>Department of Conservation |
 | Financial reporting (private sector–issuers and large companies) | Financial Markets Authority |
 | Financial reporting (public sector) | Controller and Auditor-General |
 | Financial service providers’ conduct | Financial Markets Authority |
 | Health | Ministry of Health<br>Health and Disability Commissioner |
 | Health and safety (work-related) | Ministry of Business, Innovation, and Employment<br>WorkSafe New Zealand |
-| Housing | Ministry of Housing and Urban Development<br>Ombudsman |
+| Housing | Ministry for Cities, Environment, Regions, and Transport<br>Ombudsman |
 | Insurers (licensed insurers) | Reserve Bank of New Zealand |
 | Intelligence and security or classified information | Inspector-General of Intelligence and Security only (*see* [section 27](#LMS306004)) |
 | International relations | Ombudsman only (*see* [section 28](#LMS306005)) |
-| Local Government | Ombudsman<br>Controller and Auditor-General<br>Department of Internal Affairs |
+| Local Government | Ombudsman<br>Controller and Auditor-General<br>Ministry for Cities, Environment, Regions, and Transport |
 | Police | Commissioner of Police<br>Independent Police Conduct Authority |
 | Privacy of individuals or security of personal information | Privacy Commissioner |
 | Professional or trade conduct | Ministry of Business, Innovation, and Employment |
@@ -1065,13 +1065,17 @@ The [Protected Disclosures Act 2000](https://github.com/joshmcarthur/nz-legislat
 | Social support or benefits | Ombudsman |
 | Sport and recreation | Integrity Sport and Recreation Commission |
 | State services | Public Service Commission<br>The Treasury (for State-owned enterprises, Crown companies, and organisations named or described in [Schedule 4](../1989/44-public-finance-act-1989.md#DLM163544) of the Public Finance Act 1989) |
-| Transport and transport safety issues | Ministry of Transport |
+| Transport and transport safety issues | Ministry for Cities, Environment, Regions, and Transport |
 | Whistleblowing and protected disclosures | Ombudsman |
 
 <details><summary>Amendment history</summary>
 
 - Schedule 2 Defence information: inserted, on 26 January 2025, by [section 56](../2023/42-inspector-general-of-defence-act-2023.md#LMS717728) of the Inspector-General of Defence Act 2023 (2023 No 42).
+- Schedule 2 Environment: amended, on 1 July 2026, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2026/7-protected-disclosures-protection-of-whistleblowers-ministry-for-cities.md#LMS1571064) of the Protected Disclosures (Protection of Whistleblowers) (Ministry for Cities, Environment, Regions, and Transport) Order 2026 (SL 2026/7).
+- Schedule 2 Housing: amended, on 1 July 2026, by [clause 4(2)](../../../secondary-legislation/pco-drafted/2026/7-protected-disclosures-protection-of-whistleblowers-ministry-for-cities.md#LMS1571064) of the Protected Disclosures (Protection of Whistleblowers) (Ministry for Cities, Environment, Regions, and Transport) Order 2026 (SL 2026/7).
+- Schedule 2 Local Government: amended, on 1 July 2026, by [clause 4(3)](../../../secondary-legislation/pco-drafted/2026/7-protected-disclosures-protection-of-whistleblowers-ministry-for-cities.md#LMS1571064) of the Protected Disclosures (Protection of Whistleblowers) (Ministry for Cities, Environment, Regions, and Transport) Order 2026 (SL 2026/7).
 - Schedule 2 Sport and recreation: inserted, on 1 July 2024, by [section 59](../2023/48-integrity-sport-and-recreation-act-2023.md#LMS816810) of the Integrity Sport and Recreation Act 2023 (2023 No 48).
+- Schedule 2 Transport and transport safety issues: amended, on 1 July 2026, by [clause 4(4)](../../../secondary-legislation/pco-drafted/2026/7-protected-disclosures-protection-of-whistleblowers-ministry-for-cities.md#LMS1571064) of the Protected Disclosures (Protection of Whistleblowers) (Ministry for Cities, Environment, Regions, and Transport) Order 2026 (SL 2026/7).
 
 </details>
 
@@ -1162,6 +1166,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Protected Disclosures (Protection of Whistleblowers) (Ministry for Cities, Environment, Regions, and Transport) Order 2026](../../../secondary-legislation/pco-drafted/2026/7-protected-disclosures-protection-of-whistleblowers-ministry-for-cities.md#LMS1571058) (SL 2026/7)
 
 Integrity Sport and Recreation Act 2023 (2023 No 48): [section 59](../2023/48-integrity-sport-and-recreation-act-2023.md#LMS816810)
 
