@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2026-06-06B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2026-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 June 2026
+**Version as at:** 1 July 2026
 
 **Assent:** 1 November 2007
 
@@ -130528,6 +130528,8 @@ Ngāpuhi Investment Fund Limited
 
 Research and Education Advanced Network New Zealand Limited
 
+SafetyNet Critical Communications Limited
+
 Southern Response Earthquake Services Limited
 
 Tāmaki Redevelopment Company Limited
@@ -130548,6 +130550,7 @@ The Network for Learning Limited
 - Schedule 35 Ōtākaro Limited: repealed (with effect on 9 March 2023), on 28 March 2024, by [section 125(3)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS863166) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Schedule 35 Provincial Growth Fund Limited: repealed, on 5 August 2021, by [clause 3(1)](../../../secondary-legislation/pco-drafted/2021/178-income-tax-crown-regional-holdings-limited-order-2021.md#LMS511595) of the Income Tax (Crown Regional Holdings Limited) Order 2021 (LI 2021/178).
 - Schedule 35 Rau Paenga Limited: repealed (with effect on 21 February 2025), on 30 March 2026, by [section 145(3)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1443281) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Schedule 35 SafetyNet Critical Communications Limited: inserted, on 1 July 2026, by [clause 4](../../../secondary-legislation/pco-drafted/2026/138-income-tax-safetynet-critical-communications-limited-order-2026.md#LMS1615671) of the Income Tax (SafetyNet Critical Communications Limited) Order 2026 (SL 2026/138).
 
 </details>
 
@@ -147162,6 +147165,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 Taxation (Budget Measures) Act 2026 (2026 No 25): [Part 1](../2026/25-taxation-budget-measures-act-2026.md#LMS1614817)
+
+[Income Tax (SafetyNet Critical Communications Limited) Order 2026](../../../secondary-legislation/pco-drafted/2026/138-income-tax-safetynet-critical-communications-limited-order-2026.md#LMS1615665) (SL 2026/138)
 
 Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15): [section 23](../2026/15-local-government-auckland-council-transport-governance-amendment-act-2026.md#LMS1444726)
 
