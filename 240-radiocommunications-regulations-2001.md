@@ -10,9 +10,9 @@ gazetted: "2001-09-13"
 
 # Radiocommunications Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/240-radiocommunications-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/240-radiocommunications-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/240-radiocommunications-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/240/en/2017-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/240-radiocommunications-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/240-radiocommunications-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/240-radiocommunications-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/240/en/2026-07-01B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2017
+**Version as at:** 1 July 2026
 
 Silvia Cartwright, Governor-General
 
@@ -22,13 +22,13 @@ At Wellington this 10th day of September 2001
 
 Present:<br>Her Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
-Pursuant to [sections 115](../../../act/public/1989/148-radiocommunications-act-1989.md#DLM197344), [116](../../../act/public/1989/148-radiocommunications-act-1989.md#DLM197345), [134](../../../act/public/1989/148-radiocommunications-act-1989.md#DLM197395), and [135](../../../act/public/1989/148-radiocommunications-act-1989.md#DLM197912) of the Radiocommunications Act 1989, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Pursuant to [sections 115](../../../act/public/1989/148-radiocommunications-act-1989.md#DLM197344), [116](../../../act/public/1989/148-radiocommunications-act-1989.md#DLM197345), [134](../../../act/public/1989/148-radiocommunications-act-1989.md#DLM197395), and [135](../../../act/public/1989/148-radiocommunications-act-1989.md#DLM197912) of the [Radiocommunications Act 1989](../../../act/public/1989/148-radiocommunications-act-1989.md#DLM195575), Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -58,7 +58,7 @@ In these regulations, unless the context otherwise requires,—
 
 **exemption** means exemption from the requirement for a radio licence
 
-**manual payment** means payment made by cash, cheque, or any other kind of payment other than an electronic payment or any payment by credit card
+**manual payment** means payment made by cash, cheque, or any other kind of payment other than an electronic payment or any payment by credit card.
 
 <details><summary>Amendment history</summary>
 
@@ -583,7 +583,7 @@ Every licence to supply radio transmitters is valid until the licence is revoked
 
 <details><summary>Amendment history</summary>
 
-- Regulation 22A: inserted, on 17 June 2004, by [regulation 4](../2004/126-radiocommunications-amendment-regulations-2004.md#DLM256876) of the Radiocommunications Amendment Act 2004 (SR 2004/126).
+- Regulation 22A: inserted, on 17 June 2004, by [regulation 4](../2004/126-radiocommunications-amendment-regulations-2004.md#DLM256876) of the Radiocommunications Amendment Regulations 2004 (SR 2004/126).
 
 </details>
 
@@ -1238,7 +1238,7 @@ The classes of certificates of competency that may be granted by the chief execu
 - Schedule 3 paragraph (b): revoked, on 1 February 2015, by [regulation 24(2)](../2014/374-radiocommunications-amendment-regulations-2014.md#DLM6315312) of the Radiocommunications Amendment Regulations 2014 (LI 2014/374).
 - Schedule 3 paragraph (c): revoked, on 1 February 2015, by [regulation 24(2)](../2014/374-radiocommunications-amendment-regulations-2014.md#DLM6315312) of the Radiocommunications Amendment Regulations 2014 (LI 2014/374).
 - Schedule 3 paragraph (da): inserted, on 1 February 2015, by [regulation 24(3)](../2014/374-radiocommunications-amendment-regulations-2014.md#DLM6315312) of the Radiocommunications Amendment Regulations 2014 (LI 2014/374).
-- Schedule 3 paragraph (e): revoked, on 17 June 2004, by [regulation 10](../2004/126-radiocommunications-amendment-regulations-2004.md#DLM256884) of the Radiocommunications Amendment Act 2004 (SR 2004/126).
+- Schedule 3 paragraph (e): revoked, on 17 June 2004, by [regulation 10](../2004/126-radiocommunications-amendment-regulations-2004.md#DLM256884) of the Radiocommunications Amendment Regulations 2004 (SR 2004/126).
 - Schedule 3 paragraph (f): amended, on 1 February 2015, by [regulation 24(4)](../2014/374-radiocommunications-amendment-regulations-2014.md#DLM6315312) of the Radiocommunications Amendment Regulations 2014 (LI 2014/374).
 
 </details>
@@ -1500,10 +1500,19 @@ Payments by cheque or money order should be crossed “a/c payee”.
 
 | **Fee category** | **Name** | **Description of licences to which fee applies** | **Fee ($) (including GST)** |
 | --- | --- | --- | --- |
-| A | Amateur radio and spectrum licence fee | Licence for an amateur beacon, amateur fixed link, or amateur repeater. | 50 |
-| B | Land mobile radio licence fee (up to 5 repeaters or pagers) | Land mobile radio licence for—<br>- up to 5 land mobile repeater locations on a common frequency throughout New Zealand; or<br>- up to 5 fixed paging radio transmitters on a common frequency throughout New Zealand. | 600 |
-| C | Land mobile radio licence fee (unlimited repeaters or pagers) | Land mobile radio licence for—<br>- an unlimited number of land mobile repeater locations on a common frequency throughout New Zealand; or<br>- an unlimited number of fixed paging radio transmitters on a common frequency throughout New Zealand. | 1,500 |
-| D | Standard licence fee | Every licence for radiocommunications issued under the Act that is not included in fee category A, B, or C, including—<br>- any general user radio licence:<br>- any general user spectrum licence:<br>- a land mobile radio licence with—<br>- 1 land mobile repeater location; or<br>- 1 fixed paging radio transmitter; or<br>- simplex transmission with an unlimited number of radio transmitters on a common frequency throughout New Zealand:<br>- any other spectrum licence:<br>- any other radio licence, including, without limitation, a licence for—<br>- aeronautical services:<br>- broadcasting services:<br>- fixed services (point-to-point, point-to-multipoint, or multipoint-to-point):<br>- maritime services:<br>- meteorological services:<br>- mobile services:<br>- radio astronomy services:<br>- radio determination services:<br>- reception protection services:<br>- satellite services. | 150 |
+| A | Amateur radio and spectrum licence fee | Licence for an amateur beacon, amateur fixed link, or amateur repeater. | 66 |
+| B | Land mobile radio licence fee (up to 5 repeaters or pagers) | Land mobile radio licence for—<br>- up to 5 land mobile repeater locations on a common frequency throughout New Zealand; or<br>- up to 5 fixed paging radio transmitters on a common frequency throughout New Zealand. | 800 |
+| C | Land mobile radio licence fee (unlimited repeaters or pagers) | Land mobile radio licence for—<br>- an unlimited number of land mobile repeater locations on a common frequency throughout New Zealand; or<br>- an unlimited number of fixed paging radio transmitters on a common frequency throughout New Zealand. | 1,800 |
+| D | Standard licence fee | Every licence for radiocommunications issued under the Act that is not included in fee category A, B, or C, including—<br>- any general user radio licence:<br>- any general user spectrum licence:<br>- a land mobile radio licence with—<br>- 1 land mobile repeater location; or<br>- 1 fixed paging radio transmitter; or<br>- simplex transmission with an unlimited number of radio transmitters on a common frequency throughout New Zealand:<br>- any other spectrum licence:<br>- any other radio licence, including, without limitation, a licence for—<br>- aeronautical services:<br>- broadcasting services:<br>- fixed services (point-to-point, point-to-multipoint, or multipoint-to-point):<br>- maritime services:<br>- meteorological services:<br>- mobile services:<br>- radio astronomy services:<br>- radio determination services:<br>- reception protection services:<br>- satellite services. | 190 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 fee category A: amended, on 1 July 2026, by [regulation 4(1)](../2026/45-radiocommunications-fees-amendment-regulations-2026.md#LMS1576525) of the Radiocommunications (Fees) Amendment Regulations 2026 (SL 2026/45).
+- Schedule 6 fee category B: amended, on 1 July 2026, by [regulation 4(2)](../2026/45-radiocommunications-fees-amendment-regulations-2026.md#LMS1576525) of the Radiocommunications (Fees) Amendment Regulations 2026 (SL 2026/45).
+- Schedule 6 fee category C: amended, on 1 July 2026, by [regulation 4(3)](../2026/45-radiocommunications-fees-amendment-regulations-2026.md#LMS1576525) of the Radiocommunications (Fees) Amendment Regulations 2026 (SL 2026/45).
+- Schedule 6 fee category D: amended, on 1 July 2026, by [regulation 4(4)](../2026/45-radiocommunications-fees-amendment-regulations-2026.md#LMS1576525) of the Radiocommunications (Fees) Amendment Regulations 2026 (SL 2026/45).
+
+</details>
 
 <a id="DLM72148"></a>
 
@@ -3170,21 +3179,25 @@ Diane Morcom,<br>Clerk of the Executive Council.
 
 Date of notification in *Gazette*: 23 June 2005.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Radiocommunications Regulations 2001 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Radiocommunications Regulations 2001 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this reprint
+
+[Radiocommunications (Fees) Amendment Regulations 2026](../2026/45-radiocommunications-fees-amendment-regulations-2026.md#LMS1576519) (SL 2026/45)
 
 [Radiocommunications Amendment Regulations 2017](../2017/120-radiocommunications-amendment-regulations-2017.md#DLM7274800) (LI 2017/120)
 
