@@ -9,9 +9,9 @@ assent: "2020-08-06"
 
 # Public Service Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/40-public-service-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/40-public-service-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/40-public-service-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/40/en/2026-06-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/40-public-service-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/40-public-service-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/40-public-service-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/40/en/2026-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 June 2026
+**Version as at:** 1 July 2026
 
 **Assent:** 6 August 2020
 
@@ -3212,8 +3212,6 @@ Ministry for Primary Industries
 
 Ministry for Regulation
 
-Ministry for the Environment
-
 Ministry for Women
 
 Ministry of Business, Innovation, and Employment
@@ -3228,15 +3226,11 @@ Ministry of Foreign Affairs and Trade
 
 Ministry of Health
 
-Ministry of Housing and Urban Development
-
 Ministry of Justice
 
 Ministry of Māori Development—Te Puni Kōkiri
 
 Ministry of Social Development
-
-Ministry of Transport
 
 New Zealand Customs Service
 
@@ -3258,7 +3252,10 @@ The Treasury
 
 - Schedule 2 Part 1 Ministry for Cities, Environment, Regions, and Transport: inserted, on 1 April 2026, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2026/6-public-service-ministry-for-cities-environment-regions-and-transport-order-2026.md#LMS1571180) of the Public Service (Ministry for Cities, Environment, Regions, and Transport) Order 2026 (SL 2026/6).
 - Schedule 2 Part 1 Ministry for Regulation: inserted, on 1 March 2024, by [clause 4](../../../secondary-legislation/pco-drafted/2024/5-public-service-ministry-for-regulation-order-2024.md#LMS936799) of the Public Service (Ministry for Regulation) Order 2024 (SL 2024/5).
+- Schedule 2 Part 1 Ministry for the Environment: repealed, on 1 July 2026, by [section 18](../2026/22-environment-disestablishment-of-ministry-for-the-environment-amendment-act-2026.md#LMS1573413) of the Environment (Disestablishment of Ministry for the Environment) Amendment Act 2026 (2026 No 22).
 - Schedule 2 Part 1 Ministry of Disabled People: inserted, on 1 December 2024, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2024/209-public-service-ministry-of-disabled-people-order-2024.md#LMS990909) of the Public Service (Ministry of Disabled People) Order 2024 (SL 2024/209).
+- Schedule 2 Part 1 Ministry of Housing and Urban Development: repealed, on 1 July 2026, by [clause 4(2)](../../../secondary-legislation/pco-drafted/2026/6-public-service-ministry-for-cities-environment-regions-and-transport-order-2026.md#LMS1571180) of the Public Service (Ministry for Cities, Environment, Regions, and Transport) Order 2026 (SL 2026/6).
+- Schedule 2 Part 1 Ministry of Transport: repealed, on 1 July 2026, by [clause 4(3)](../../../secondary-legislation/pco-drafted/2026/6-public-service-ministry-for-cities-environment-regions-and-transport-order-2026.md#LMS1571180) of the Public Service (Ministry for Cities, Environment, Regions, and Transport) Order 2026 (SL 2026/6).
 - Schedule 2 Part 1 Social Investment Agency: inserted, on 1 July 2024, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2024/73-public-service-social-investment-agency-order-2024.md#LMS958932) of the Public Service (Social Investment Agency) Order 2024 (SL 2024/73).
 - Schedule 2 Part 1 Te Kāhui Whakamana Rua Tekau mā Iwa—Pike River Recovery Agency: repealed, on 1 July 2022, by [clause 4](../../../secondary-legislation/pco-drafted/2022/147-public-service-te-kahui-whakamana-rua-tekau-ma-iwapike-river-recovery-agency.md#LMS691610) of the Public Service (Te Kāhui Whakamana Rua Tekau mā Iwa—Pike River Recovery Agency Disestablishment) Order 2022 (SL 2022/147).
 
@@ -3299,15 +3296,13 @@ The Treasury
 
 | **Interdepartmental executive board** |  | **Departments in board’s remit (see [section 26(2)(b)](#LMS356887))** | **Servicing department** |
 | --- | --- | --- | --- |
-| Climate Change Chief Executives Board |  | Department of Conservation | Ministry for the Environment |
+| Climate Change Chief Executives Board |  | Department of Conservation | Ministry for Cities, Environment, Regions, and Transport |
 |  | Department of Internal Affairs |  |  |
 |  | Ministry of Business, Innovation, and Employment |  |  |
-|  |  | Ministry for the Environment |  |
+|  |  | Ministry for Cities, Environment, Regions, and Transport |  |
 |  |  | Ministry of Foreign Affairs and Trade |  |
-|  |  | Ministry of Housing and Urban Development |  |
 |  |  | Ministry for Primary Industries |  |
 |  |  | Ministry of Social Development |  |
-|  |  | Ministry of Transport |  |
 |  |  | National Emergency Management Agency |  |
 |  |  | The Treasury |  |
 | Digital Executive Board |  | Department of Internal Affairs | Department of Internal Affairs |
@@ -3329,6 +3324,11 @@ The Treasury
 
 - Schedule 2 Part 3 Border Executive Board: repealed, on 1 January 2026, by [clause 4](../../../secondary-legislation/pco-drafted/2025/268-public-service-border-executive-board-order-2025.md#LMS1546547) of the Public Service (Border Executive Board) Order 2025 (SL 2025/268).
 - Schedule 2 Part 3 Climate Change Chief Executives Board: inserted, on 29 July 2022, by [clause 4](../../../secondary-legislation/pco-drafted/2022/197-public-service-climate-change-chief-executives-board-order-2022.md#LMS706231) of the Public Service (Climate Change Chief Executives Board) Order 2022 (SL 2022/197).
+- Schedule 2 Part 3 Climate Change Chief Executives Board: amended, on 1 July 2026, by [section 18](../2026/22-environment-disestablishment-of-ministry-for-the-environment-amendment-act-2026.md#LMS1573413) of the Environment (Disestablishment of Ministry for the Environment) Amendment Act 2026 (2026 No 22).
+- Schedule 2 Part 3 Climate Change Chief Executives Board: amended, on 1 July 2026, by [clause 5(1)](../../../secondary-legislation/pco-drafted/2026/6-public-service-ministry-for-cities-environment-regions-and-transport-order-2026.md#LMS1571181) of the Public Service (Ministry for Cities, Environment, Regions, and Transport) Order 2026 (SL 2026/6).
+- Schedule 2 Part 3 Climate Change Chief Executives Board: amended, on 1 July 2026, by [clause 5(2)](../../../secondary-legislation/pco-drafted/2026/6-public-service-ministry-for-cities-environment-regions-and-transport-order-2026.md#LMS1571181) of the Public Service (Ministry for Cities, Environment, Regions, and Transport) Order 2026 (SL 2026/6).
+- Schedule 2 Part 3 Climate Change Chief Executives Board: amended, on 1 July 2026, by [clause 5(3)](../../../secondary-legislation/pco-drafted/2026/6-public-service-ministry-for-cities-environment-regions-and-transport-order-2026.md#LMS1571181) of the Public Service (Ministry for Cities, Environment, Regions, and Transport) Order 2026 (SL 2026/6).
+- Schedule 2 Part 3 Climate Change Chief Executives Board: amended, on 1 July 2026, by [clause 5(4)](../../../secondary-legislation/pco-drafted/2026/6-public-service-ministry-for-cities-environment-regions-and-transport-order-2026.md#LMS1571181) of the Public Service (Ministry for Cities, Environment, Regions, and Transport) Order 2026 (SL 2026/6).
 - Schedule 2 Part 3 Climate Change Chief Executives Board: amended, on 12 May 2023, by [clause 4](../../../secondary-legislation/pco-drafted/2023/51-public-service-climate-change-chief-executives-board-order-2023.md#LMS819862) of the Public Service (Climate Change Chief Executives Board) Order 2023 (SL 2023/51).
 - Schedule 2 Part 3 Digital Executive Board: inserted, on 8 September 2022, by [clause 4](../../../secondary-legislation/pco-drafted/2022/227-public-service-digital-executive-board-order-2022.md#LMS726961) of the Public Service (Digital Executive Board) Order 2022 (SL 2022/227).
 - Schedule 2 Part 3 Digital Executive Board: amended, on 28 September 2023, by [clause 4(1)(a)](../../../secondary-legislation/pco-drafted/2023/211-public-service-digital-executive-board-order-2023.md#LMS880684) of the Public Service (Digital Executive Board) Order 2023 (SL 2023/211).
@@ -5038,6 +5038,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 Public Service Amendment Act 2026 (2026 No 23): [Part 1](../2026/23-public-service-amendment-act-2026.md#LMS1461346)
+
+Environment (Disestablishment of Ministry for the Environment) Amendment Act 2026 (2026 No 22): [section 18](../2026/22-environment-disestablishment-of-ministry-for-the-environment-amendment-act-2026.md#LMS1573413)
 
 [Public Service (Ministry for Cities, Environment, Regions, and Transport) Order 2026](../../../secondary-legislation/pco-drafted/2026/6-public-service-ministry-for-cities-environment-regions-and-transport-order-2026.md#LMS1571174) (SL 2026/6)
 
