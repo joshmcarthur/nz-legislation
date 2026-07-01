@@ -10,9 +10,9 @@ gazetted: "1989-02-23"
 
 # Disputes Tribunal Rules 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/34-disputes-tribunals-rules-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1989/34-disputes-tribunals-rules-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1989/34-disputes-tribunals-rules-1989.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1989/34/en/2026-01-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/34-disputes-tribunals-rules-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1989/34-disputes-tribunals-rules-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1989/34-disputes-tribunals-rules-1989.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1989/34/en/2026-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 January 2026
+**Version as at:** 1 July 2026
 
 **Former title:** Disputes Tribunals Rules 1989
 
@@ -135,10 +135,10 @@ These rules apply to all proceedings under the Act.
 
 (1) The following fee is payable to the Tribunal at the time of the lodging of a claim:
 
-- (a) $61, if the total amount in respect of which an order of the Tribunal is sought under the claim is less than $2,000:
-- (b) $121, if the total amount in respect of which an order of the Tribunal is sought under the claim is $2,000 or more but less than $5,000:
-- (c) $243, if the total amount in respect of which an order of the Tribunal is sought under the claim is $5,000 or more but less than $30,001:
-- (d) $468, if the total amount in respect of which an order of the Tribunal is sought under the claim is $30,001 or more.
+- (a) $62, if the total amount in respect of which an order of the Tribunal is sought under the claim is less than $2,000:
+- (b) $124, if the total amount in respect of which an order of the Tribunal is sought under the claim is $2,000 or more but less than $5,000:
+- (c) $248, if the total amount in respect of which an order of the Tribunal is sought under the claim is $5,000 or more but less than $30,001:
+- (d) $496, if the total amount in respect of which an order of the Tribunal is sought under the claim is $30,001 or more.
 
 (2) No fee is payable in respect of any claim lodged under [rule 26(3)(b)](#DLM128883).
 
@@ -147,14 +147,15 @@ These rules apply to all proceedings under the Act.
 <details><summary>Amendment history</summary>
 
 - Rule 5: replaced, on 1 July 2013, by [rule 4](../2013/212-disputes-tribunals-fees-amendment-rules-2013.md#DLM5183412) of the Disputes Tribunals (Fees) Amendment Rules 2013 (SR 2013/212).
-- Rule 5(1)(a): amended, on 1 July 2025, by [rule 4(1)](../2025/100-disputes-tribunal-amendment-rules-2025.md#LMS1437047) of the Disputes Tribunal Amendment Rules 2025 (SL 2025/100).
+- Rule 5(1)(a): amended, on 1 July 2026, by [rule 4(1)](../2026/100-disputes-tribunal-amendment-rules-2026.md#LMS1600509) of the Disputes Tribunal Amendment Rules 2026 (SL 2026/100).
 - Rule 5(1)(a): amended, on 14 September 2018, by [rule 9](../2018/139-disputes-tribunal-amendment-rules-2018.md#LMS71547) of the Disputes Tribunal Amendment Rules 2018 (LI 2018/139).
-- Rule 5(1)(b): amended, on 1 July 2025, by [rule 4(2)](../2025/100-disputes-tribunal-amendment-rules-2025.md#LMS1437047) of the Disputes Tribunal Amendment Rules 2025 (SL 2025/100).
+- Rule 5(1)(b): amended, on 1 July 2026, by [rule 4(2)](../2026/100-disputes-tribunal-amendment-rules-2026.md#LMS1600509) of the Disputes Tribunal Amendment Rules 2026 (SL 2026/100).
 - Rule 5(1)(b): amended, on 14 September 2018, by [rule 9](../2018/139-disputes-tribunal-amendment-rules-2018.md#LMS71547) of the Disputes Tribunal Amendment Rules 2018 (LI 2018/139).
+- Rule 5(1)(c): amended, on 1 July 2026, by [rule 4(3)](../2026/100-disputes-tribunal-amendment-rules-2026.md#LMS1600509) of the Disputes Tribunal Amendment Rules 2026 (SL 2026/100).
 - Rule 5(1)(c): amended, on 24 January 2026, by [section 9(1)](../../../act/public/2025/60-disputes-tribunal-amendment-act-2025.md#LMS1006176) of the Disputes Tribunal Amendment Act 2025 (2025 No 60).
-- Rule 5(1)(c): amended, on 1 July 2025, by [rule 4(3)](../2025/100-disputes-tribunal-amendment-rules-2025.md#LMS1437047) of the Disputes Tribunal Amendment Rules 2025 (SL 2025/100).
 - Rule 5(1)(c): amended, on 14 September 2018, by [rule 9](../2018/139-disputes-tribunal-amendment-rules-2018.md#LMS71547) of the Disputes Tribunal Amendment Rules 2018 (LI 2018/139).
 - Rule 5(1)(d): inserted, on 24 January 2026, by [section 9(2)](../../../act/public/2025/60-disputes-tribunal-amendment-act-2025.md#LMS1006176) of the Disputes Tribunal Amendment Act 2025 (2025 No 60).
+- Rule 5(1)(d): amended, on 1 July 2026, by [rule 4(4)](../2026/100-disputes-tribunal-amendment-rules-2026.md#LMS1600509) of the Disputes Tribunal Amendment Rules 2026 (SL 2026/100).
 
 </details>
 
@@ -1064,9 +1065,9 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Disputes Tribunal Amendment Act 2025 (2025 No 60): [section 9](../../../act/public/2025/60-disputes-tribunal-amendment-act-2025.md#LMS1006176)
+[Disputes Tribunal Amendment Rules 2026](../2026/100-disputes-tribunal-amendment-rules-2026.md#LMS1600503) (SL 2026/100)
 
-[Disputes Tribunal Amendment Rules 2025](../2025/100-disputes-tribunal-amendment-rules-2025.md#LMS1437041) (SL 2025/100)
+Disputes Tribunal Amendment Act 2025 (2025 No 60): [section 9](../../../act/public/2025/60-disputes-tribunal-amendment-act-2025.md#LMS1006176)
 
 Witnesses and Interpreters Fees, Allowances, and Expenses Regulations 2023 (SL 2023/18): [regulation 16(1)](../2023/18-witnesses-and-interpreters-fees-allowances-and-expenses-regulations-2023.md#LMS814378)
 
