@@ -9,9 +9,9 @@ assent: "1986-12-18"
 
 # Environment Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/127-environment-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/127-environment-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/127-environment-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/127/en/2025-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/127-environment-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/127-environment-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/127-environment-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/127/en/2026-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 November 2025
+**Version as at:** 1 July 2026
 
 **Assent:** 18 December 1986
 
@@ -21,18 +21,24 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-This Act is administered by the Ministry for the Environment.
+This Act is administered by the Ministry for Cities, Environment, Regions, and Transport.
 
 An Act to—
 
 - (a) provide for the establishment of the office of Parliamentary Commissioner for the Environment:
-- (b) provide for the establishment of the Ministry for the Environment:
+- (b) *\[Repealed\]*
 - (c) ensure that, in the management of natural and physical resources, full and balanced account is taken of—
   - (i) the intrinsic values of ecosystems; and
   - (ii) all values which are placed by individuals and groups on the quality of the environment; and
   - (iii) the principles of the Treaty of Waitangi; and
   - (iv) the sustainability of natural and physical resources; and
   - (v) the needs of future generations
+
+<details><summary>Amendment history</summary>
+
+- Title paragraph (b): repealed, on 1 July 2026, by [section 4](../2026/22-environment-disestablishment-of-ministry-for-the-environment-amendment-act-2026.md#LMS1573388) of the Environment (Disestablishment of Ministry for the Environment) Amendment Act 2026 (2026 No 22).
+
+</details>
 
 <a id="DLM98979"></a>
 
@@ -52,7 +58,7 @@ In this Act, unless the context otherwise requires,—
 
 **consent** means an authorisation, permission, a licence, a permit, a right, and any other approval of any type whatsoever, capable of being granted under—
 
-- (a) any Act specified in the [Schedule](#DLM99782):
+- (a) any Act specified in [Schedule 2](#DLM99782):
 - (b) any regulation, rule, Order in Council, Proclamation, notice, or bylaw in force under any of those Acts:
 - (c) any operative regional plan or district plan or proposed plan under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)—
 
@@ -76,10 +82,6 @@ and which it is necessary to obtain before the lawful commencement of any undert
 
 **local authority** has the same meaning as in [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002
 
-**Minister** means the Minister for the Environment
-
-**Ministry** means the Ministry for the Environment established under this Act
-
 **natural hazard** means any atmospheric or earth or water related occurrence (including erosion, volcanic activity, landslip, subsidence, sedimentation, fire, or flooding) the action of which adversely affects or may adversely affect human life, property, or the environment
 
 **natural and physical resources** includes water, air, soil, minerals, hydrocarbons, and energy, all forms of flora and fauna (whether native to New Zealand or introduced) and any building, structure, machine, device, or other facility made by people
@@ -93,7 +95,7 @@ and which it is necessary to obtain before the lawful commencement of any undert
 - (c) any instrument of the Executive Government of New Zealand:
 - (d) any local authority
 
-**Secretary** means the Secretary for the Environment appointed in accordance with [section 29](#DLM99769)
+**Secretary** or **Secretary for the Environment** means the chief executive of the Ministry
 
 **territorial sea** means the territorial sea of New Zealand as defined by [section 3](../1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442665) of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977
 
@@ -101,6 +103,7 @@ and which it is necessary to obtain before the lawful commencement of any undert
 
 <details><summary>Amendment history</summary>
 
+- Section 2 **consent** paragraph (a): amended, on 1 July 2026, by [section 5(1)](../2026/22-environment-disestablishment-of-ministry-for-the-environment-amendment-act-2026.md#LMS1573396) of the Environment (Disestablishment of Ministry for the Environment) Amendment Act 2026 (2026 No 22).
 - Section 2 **consent** paragraph (c): replaced, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 2 **contaminant**: substituted, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 - Section 2 **environment** paragraph (a): amended, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
@@ -108,8 +111,24 @@ and which it is necessary to obtain before the lawful commencement of any undert
 - Section 2 **environment** paragraph (d): added, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 - Section 2 **hazardous substance**: substituted, on 2 July 2001, by [section 149](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385160) of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
 - Section 2 **local authority**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 2 **Minister**: repealed, on 1 July 2026, by [section 5(2)](../2026/22-environment-disestablishment-of-ministry-for-the-environment-amendment-act-2026.md#LMS1573396) of the Environment (Disestablishment of Ministry for the Environment) Amendment Act 2026 (2026 No 22).
+- Section 2 **Ministry**: repealed, on 1 July 2026, by [section 5(3)](../2026/22-environment-disestablishment-of-ministry-for-the-environment-amendment-act-2026.md#LMS1573396) of the Environment (Disestablishment of Ministry for the Environment) Amendment Act 2026 (2026 No 22).
 - Section 2 **pollution**: amended, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
+- Section 2 **Secretary**: repealed, on 1 July 2026, by [section 5(4)](../2026/22-environment-disestablishment-of-ministry-for-the-environment-amendment-act-2026.md#LMS1573396) of the Environment (Disestablishment of Ministry for the Environment) Amendment Act 2026 (2026 No 22).
+- Section 2 **Secretary** or **Secretary for the Environment**: inserted, on 1 July 2026, by [section 5(4)](../2026/22-environment-disestablishment-of-ministry-for-the-environment-amendment-act-2026.md#LMS1573396) of the Environment (Disestablishment of Ministry for the Environment) Amendment Act 2026 (2026 No 22).
 - Section 2 **territorial sea**: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
+
+</details>
+
+<a id="LMS1629233"></a>
+
+#### 2A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1](#LMS1629282) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 2A: inserted, on 1 July 2026, by [section 6](../2026/22-environment-disestablishment-of-ministry-for-the-environment-amendment-act-2026.md#LMS1573398) of the Environment (Disestablishment of Ministry for the Environment) Amendment Act 2026 (2026 No 22).
 
 </details>
 
@@ -449,9 +468,9 @@ but shall have no greater rights than parties to the proceedings in respect of t
 
 (3) Nothing in subsection (2) applies in respect of proceedings for—
 
-- (a) an offence against [section 78](../1961/43-crimes-act-1961.md#DLM328526), [78AAA](../1961/43-crimes-act-1961.md#LMS1556548), [78AAB](../1961/43-crimes-act-1961.md#LMS1556625), [78AA(1)](../1961/43-crimes-act-1961.md#DLM7453603), [78A(1)](../1961/43-crimes-act-1961.md#DLM328528), [105](../1961/43-crimes-act-1961.md#DLM328753), [105A](../1961/43-crimes-act-1961.md#DLM328753), or [105B](../1961/43-crimes-act-1961.md#DLM328758) of the Crimes Act 1961; or
-- (b) the offence of conspiring to commit an offence against [section 78](../1961/43-crimes-act-1961.md#DLM328526), [78AAA](../1961/43-crimes-act-1961.md#LMS1556548), [78AAB](../1961/43-crimes-act-1961.md#LMS1556625), [78AA(1)](../1961/43-crimes-act-1961.md#DLM7453603), [78A(1)](../1961/43-crimes-act-1961.md#DLM328528), [105](../1961/43-crimes-act-1961.md#DLM328753), [105A](../1961/43-crimes-act-1961.md#DLM328753), or [105B](../1961/43-crimes-act-1961.md#DLM328758) of the Crimes Act 1961; or
-- (c) the offence of attempting to commit an offence against [section 78](../1961/43-crimes-act-1961.md#DLM328526), [78AAA](../1961/43-crimes-act-1961.md#LMS1556548), [78AAB](../1961/43-crimes-act-1961.md#LMS1556625), [78AA(1)](../1961/43-crimes-act-1961.md#DLM7453603), [78A(1)](../1961/43-crimes-act-1961.md#DLM328528), [105](../1961/43-crimes-act-1961.md#DLM328753), [105A](../1961/43-crimes-act-1961.md#DLM328753), or [105B](../1961/43-crimes-act-1961.md#DLM328758) of the Crimes Act 1961.
+- (a) an offence against [section 78](../1961/43-crimes-act-1961.md#DLM328526), [78AAA](../1961/43-crimes-act-1961.md#LMS1556548), [78AAB](../1961/43-crimes-act-1961.md#LMS1556625), [78AA(1)](../1961/43-crimes-act-1961.md#DLM7453603), [78A(1)](../1961/43-crimes-act-1961.md#DLM328528), [105](../1961/43-crimes-act-1961.md#DLM328753), [105A](../1961/43-crimes-act-1961.md#DLM328755), or [105B](../1961/43-crimes-act-1961.md#DLM328758) of the Crimes Act 1961; or
+- (b) the offence of conspiring to commit an offence against [section 78](../1961/43-crimes-act-1961.md#DLM328526), [78AAA](../1961/43-crimes-act-1961.md#LMS1556548), [78AAB](../1961/43-crimes-act-1961.md#LMS1556625), [78AA(1)](../1961/43-crimes-act-1961.md#DLM7453603), [78A(1)](../1961/43-crimes-act-1961.md#DLM328528), [105](../1961/43-crimes-act-1961.md#DLM328753), [105A](../1961/43-crimes-act-1961.md#DLM328755), or [105B](../1961/43-crimes-act-1961.md#DLM328758) of the Crimes Act 1961; or
+- (c) the offence of attempting to commit an offence against [section 78](../1961/43-crimes-act-1961.md#DLM328526), [78AAA](../1961/43-crimes-act-1961.md#LMS1556548), [78AAB](../1961/43-crimes-act-1961.md#LMS1556625), [78AA(1)](../1961/43-crimes-act-1961.md#DLM7453603), [78A(1)](../1961/43-crimes-act-1961.md#DLM328528), [105](../1961/43-crimes-act-1961.md#DLM328753), [105A](../1961/43-crimes-act-1961.md#DLM328755), or [105B](../1961/43-crimes-act-1961.md#DLM328758) of the Crimes Act 1961.
 
 (4) Anything said or information supplied or any document or thing produced by any person in the course of any inquiry by or proceedings before the Commissioner under this Act shall be privileged in the same manner as if the inquiry or proceedings were proceedings in a court.
 
@@ -530,25 +549,38 @@ Except as otherwise provided in this Part, all salaries and allowances and other
 
 <a id="DLM99767"></a>
 
-## Part 2 Ministry for the Environment
+## Part 2 Secretary for the Environment
+
+<details><summary>Amendment history</summary>
+
+- Part 2 heading: replaced, on 1 July 2026, by [section 7](../2026/22-environment-disestablishment-of-ministry-for-the-environment-amendment-act-2026.md#LMS1573400) of the Environment (Disestablishment of Ministry for the Environment) Amendment Act 2026 (2026 No 22).
+
+</details>
 
 <a id="DLM99768"></a>
 
 #### 28 Ministry for the Environment
 
-(1) There is hereby established a department of State to be called the Ministry for the Environment.
+<details><summary>Amendment history</summary>
 
-(2) The Ministry shall be under the control of the Minister.
+- Section 28: repealed, on 1 July 2026, by [section 8](../2026/22-environment-disestablishment-of-ministry-for-the-environment-amendment-act-2026.md#LMS1573401) of the Environment (Disestablishment of Ministry for the Environment) Amendment Act 2026 (2026 No 22).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM99769"></a>
 
-#### 29 Secretary for the Environment
+#### 29 Secretary for the Environment responsible to Minister
 
-There shall from time to time be appointed, under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157), a Secretary for the Environment who shall be the administrative head of the Ministry and who shall advise and assist the Minister in the performance of the Minister's functions.
+The Secretary for the Environment is responsible to the Minister for—
+
+- (a) the performance of their functions under [section 31](#DLM99773); and
+- (b) ensuring compliance with [section 32](#DLM99775).
 
 <details><summary>Amendment history</summary>
 
-- Section 29: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 29: replaced, on 1 July 2026, by [section 9](../2026/22-environment-disestablishment-of-ministry-for-the-environment-amendment-act-2026.md#LMS1573403) of the Environment (Disestablishment of Ministry for the Environment) Amendment Act 2026 (2026 No 22).
 
 </details>
 
@@ -556,19 +588,19 @@ There shall from time to time be appointed, under the [Public Service Act 2020](
 
 #### 30 Other officers and employees of Ministry
 
-There shall from time to time be appointed, under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157), such other officers and employees of the Ministry as may be necessary for the efficient carrying out of the functions of the Ministry.
-
 <details><summary>Amendment history</summary>
 
-- Section 30: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 30: repealed, on 1 July 2026, by [section 10](../2026/22-environment-disestablishment-of-ministry-for-the-environment-amendment-act-2026.md#LMS1573404) of the Environment (Disestablishment of Ministry for the Environment) Amendment Act 2026 (2026 No 22).
 
 </details>
 
+*\[Repealed\]*
+
 <a id="DLM99773"></a>
 
-#### 31 Functions of Ministry
+#### 31 Functions of Secretary for the Environment
 
-The Ministry shall have the following functions:
+The Secretary has the following functions:
 
 - (a) to advise the Minister on all aspects of environmental administration, including—
   - (i) policies for influencing the management of natural and physical resources and ecosystems so as to achieve the objectives of this Act:
@@ -576,7 +608,7 @@ The Ministry shall have the following functions:
   - (iii) ways of ensuring that effective provision is made for public participation in environmental planning and policy formulation processes in order to assist decision making, particularly at the regional and local level:
 - (b) to solicit and obtain information from any source, and to conduct and supervise research, so far as it is necessary for the formulation of advice to the Government on environmental policies:
 - (c) to provide the Government, its agencies, and other public authorities with advice on—
-  - (i) the application, operation, and effectiveness of the Acts specified in the [Schedule](#DLM99782) in relation to the achievement of the objectives of this Act:
+  - (i) the application, operation, and effectiveness of the Acts specified in [Schedule 2](#DLM99782) in relation to the achievement of the objectives of this Act:
   - (ii) procedures for the assessment and monitoring of environmental impacts:
   - (iii) pollution control and the co-ordination of the management of pollutants in the environment:
   - (iv) the identification and likelihood of natural hazards and the reduction of the effects of natural hazards:
@@ -584,12 +616,16 @@ The Ministry shall have the following functions:
 - (d) to facilitate and encourage the resolution of conflict in relation to policies and proposals which may affect the environment:
 - (e) to provide and disseminate information and services to promote environmental policies, including environmental education and mechanisms for promoting effective public participation in environmental planning:
 - (f) generally to provide advice on matters relating to the environment:
-- (g) to carry out any other functions that may be conferred on the Ministry by any enactment.
+- (g) to carry out any other functions that may be conferred on the Secretary by an Act listed in [Schedule 3](#LMS1629310).
 
 <details><summary>Amendment history</summary>
 
+- Section 31 heading: replaced, on 1 July 2026, by [section 11(1)](../2026/22-environment-disestablishment-of-ministry-for-the-environment-amendment-act-2026.md#LMS1573405) of the Environment (Disestablishment of Ministry for the Environment) Amendment Act 2026 (2026 No 22).
+- Section 31: amended, on 1 July 2026, by [section 11(2)](../2026/22-environment-disestablishment-of-ministry-for-the-environment-amendment-act-2026.md#LMS1573405) of the Environment (Disestablishment of Ministry for the Environment) Amendment Act 2026 (2026 No 22).
 - Section 31(c)(i): replaced, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 31(c)(i): amended, on 1 July 2026, by [section 11(3)](../2026/22-environment-disestablishment-of-ministry-for-the-environment-amendment-act-2026.md#LMS1573405) of the Environment (Disestablishment of Ministry for the Environment) Amendment Act 2026 (2026 No 22).
 - Section 31(g): added, on 1 August 2003, by [section 53](../2002/40-climate-change-response-act-2002.md#DLM160013) of the Climate Change Response Act 2002 (2002 No 40).
+- Section 31(g): amended, on 1 July 2026, by [section 11(4)](../2026/22-environment-disestablishment-of-ministry-for-the-environment-amendment-act-2026.md#LMS1573405) of the Environment (Disestablishment of Ministry for the Environment) Amendment Act 2026 (2026 No 22).
 
 </details>
 
@@ -597,13 +633,19 @@ The Ministry shall have the following functions:
 
 #### 32 Matters to which regard to be given
 
-In carrying out the Ministry's functions, every officer and employee of the Ministry, so far as is practicable, shall have regard to the matters set out in [section 17(a) to (g)](#DLM99749).
+In carrying out the Secretary’s functions, the Secretary must, as far as practicable, have regard to the matters set out in [section 17(a) to (g)](#DLM99749).
+
+<details><summary>Amendment history</summary>
+
+- Section 32: amended, on 1 July 2026, by [section 12](../2026/22-environment-disestablishment-of-ministry-for-the-environment-amendment-act-2026.md#LMS1573406) of the Environment (Disestablishment of Ministry for the Environment) Amendment Act 2026 (2026 No 22).
+
+</details>
 
 <a id="DLM99776"></a>
 
 #### 33 Committees
 
-(1) The Minister may from time to time appoint such committees comprising 1 or more members as the Minister thinks fit to advise or otherwise assist the Minister or the Secretary on such matters relating to the functions of the Minister or the Ministry as the Minister may specify.
+(1) The Minister may from time to time appoint such committees comprising 1 or more members as the Minister thinks fit to advise or otherwise assist the Minister or the Secretary on such matters relating to the functions of the Minister or the Secretary as the Minister may specify.
 
 (2) Every member of a committee shall hold office at the pleasure of the Minister.
 
@@ -622,7 +664,31 @@ and the provisions of that Act shall apply accordingly.
 
 <details><summary>Amendment history</summary>
 
+- Section 33(1): amended, on 1 July 2026, by [section 13](../2026/22-environment-disestablishment-of-ministry-for-the-environment-amendment-act-2026.md#LMS1573407) of the Environment (Disestablishment of Ministry for the Environment) Amendment Act 2026 (2026 No 22).
 - Section 33(6): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
+
+<a id="LMS1629276"></a>
+
+#### 34 Reporting
+
+(1) The Secretary must, as soon as practicable after the end of a financial year, report to the Minister on how the Secretary has performed their functions under [section 31](#DLM99773) in that financial year.
+
+(2) The Secretary’s report must be included in the annual report of the Ministry for that financial year.
+
+(3) In this section,—
+
+**annual report of the Ministry** means the annual report that—
+
+- (a) the Ministry is required to prepare under [section 43](../1989/44-public-finance-act-1989.md#DLM162464) of the Public Finance Act 1989; and
+- (b) must be presented to the House of Representatives, and published, under [section 44](../1989/44-public-finance-act-1989.md#DLM162468) of that Act
+
+**financial year** has the meaning given in [section 2(1)](../1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989.
+
+<details><summary>Amendment history</summary>
+
+- Section 34: inserted, on 1 July 2026, by [section 14](../2026/22-environment-disestablishment-of-ministry-for-the-environment-amendment-act-2026.md#LMS1587814) of the Environment (Disestablishment of Ministry for the Environment) Amendment Act 2026 (2026 No 22).
 
 </details>
 
@@ -644,11 +710,63 @@ and the provisions of that Act shall apply accordingly.
 
 *Amendment(s) incorporated in the [Act(s)](../1975/9-ombudsmen-act-1975.md#DLM431205)*.
 
+<a id="LMS1629282"></a>
+
+## Schedule 1 Transitional, savings, and related provisions
+
+[s 2A](#LMS1629233)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1: inserted, on 1 July 2026, by [section 15](../2026/22-environment-disestablishment-of-ministry-for-the-environment-amendment-act-2026.md#LMS1573408) of the Environment (Disestablishment of Ministry for the Environment) Amendment Act 2026 (2026 No 22).
+
+</details>
+
+<a id="LMS1629281"></a>
+
+## Part 1 Provisions relating to Environment (Disestablishment of Ministry for the Environment) Amendment Act 2026
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1: inserted, on 1 July 2026, by [section 15](../2026/22-environment-disestablishment-of-ministry-for-the-environment-amendment-act-2026.md#LMS1573408) of the Environment (Disestablishment of Ministry for the Environment) Amendment Act 2026 (2026 No 22).
+
+</details>
+
+<a id="LMS1629279"></a>
+
+#### 1 Ministry for the Environment disestablished
+
+The Ministry for the Environment is disestablished.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 1: inserted, on 1 July 2026, by [section 15](../2026/22-environment-disestablishment-of-ministry-for-the-environment-amendment-act-2026.md#LMS1573408) of the Environment (Disestablishment of Ministry for the Environment) Amendment Act 2026 (2026 No 22).
+
+</details>
+
+<a id="LMS1629280"></a>
+
+#### 2 First report
+
+The first report under [section 34](#LMS1629276) must be made for the financial year that begins on 1 July 2026.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 2: inserted, on 1 July 2026, by [section 15](../2026/22-environment-disestablishment-of-ministry-for-the-environment-amendment-act-2026.md#LMS1573408) of the Environment (Disestablishment of Ministry for the Environment) Amendment Act 2026 (2026 No 22).
+
+</details>
+
 <a id="DLM99782"></a>
 
-## Schedule Acts under which consents may be granted
+## Schedule 2 Acts under which consents may be granted
 
 [ss 2](#DLM98980), [31(c)(i)](#DLM99773)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 schedule number: replaced, on 1 July 2026, by [section 16](../2026/22-environment-disestablishment-of-ministry-for-the-environment-amendment-act-2026.md#LMS1573410) of the Environment (Disestablishment of Ministry for the Environment) Amendment Act 2026 (2026 No 22).
+
+</details>
 
 [Antarctica Act 1960](../1960/47-antarctica-act-1960.md#DLM325093)
 
@@ -730,50 +848,76 @@ Transport Act 1962: [section 70AA](https://github.com/joshmcarthur/nz-legislatio
 
 <details><summary>Amendment history</summary>
 
-- Schedule Animals Act 1967: repealed, on 29 July 1998, by [section 150(1)](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385161) of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
-- Schedule Antarctica (Environmental Protection) Act 1994: inserted, on 23 January 1998, by [section 56(1)](../1994/119-antarctica-environmental-protection-act-1994.md#DLM343623) of the Antarctica (Environmental Protection) Act 1994 (1994 No 119).
-- Schedule Biosecurity Act 1993: inserted, on 1 October 1993, by [section 168(1)](../1993/95-biosecurity-act-1993.md#DLM316769) of the Biosecurity Act 1993 (1993 No 95).
-- Schedule Clean Air Act 1972: repealed, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
-- Schedule Coal Mines Act 1979: repealed, on 1 October 1991, by [section 121](../1991/70-crown-minerals-act-1991.md#DLM247364) of the Crown Minerals Act 1991 (1991 No 70).
-- Schedule Conservation Act 1987: inserted, on 20 November 1989, by section 3 of the Environment Amendment Act 1989 (1989 No 114).
-- Schedule Crown Minerals Act 1991: inserted, on 1 October 1991, by [section 121](../1991/70-crown-minerals-act-1991.md#DLM247364) of the Crown Minerals Act 1991 (1991 No 70).
-- Schedule Dangerous Goods Act 1974: repealed, on 2 July 2001, by [section 150(1)](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385161) of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
-- Schedule Electric Power Boards Act 1925: repealed, on 7 October 1994, by [section 96(1)](../1992/56-energy-companies-act-1992.md#DLM268395) of the Energy Companies Act 1992 (1992 No 56).
-- Schedule Electricity Act 1968: repealed, on 1 April 1993, by [section 173(2)](../1992/122-electricity-act-1992.md#DLM284137) of the Electricity Act 1992 (1992 No 122).
-- Schedule Electricity Act 1992: inserted, on 1 April 1993, by [section 173(2)](../1992/122-electricity-act-1992.md#DLM284137) of the Electricity Act 1992 (1992 No 122).
-- Schedule Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012: inserted, on 28 June 2013, by [section 173](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3956363) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72).
-- Schedule Fast-track Approvals Act 2024: inserted, on 24 December 2024, by [section 121](../2024/56-fast-track-approvals-act-2024.md#LMS943311) of the Fast-track Approvals Act 2024 (2024 No 56).
-- Schedule Fisheries Act 1996: inserted, on 1 January 2005, by [section 21(a)](../2004/104-fisheries-amendment-act-no-3-2004.md#DLM324321) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
-- Schedule Gas Act 1992: inserted, on 1 April 1993, by [section 58(2)](../1992/124-gas-act-1992.md#DLM286566) of the Gas Act 1992 (1992 No 124).
-- Schedule Geothermal Energy Act 1953: repealed, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
-- Schedule Government Roading Powers Act 1989: inserted, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Schedule Hauraki Gulf Marine Park Act 2000: inserted, on 27 February 2000, by [section 49](../2000/1-hauraki-gulf-marine-park-act-2000.md#DLM53193) of the Hauraki Gulf Marine Park Act 2000 (2000 No 1).
-- Schedule Hauraki Gulf / Tīkapa Moana Marine Protection Act 2025: inserted, on 25 October 2025, by [section 78](../2025/54-hauraki-gulf-tikapa-moana-marine-protection-act-2025.md#LMS882886) of the Hauraki Gulf / Tīkapa Moana Marine Protection Act 2025 (2025 No 54).
-- Schedule Hazardous Substances and New Organisms Act 1996: inserted, on 2 July 2001, by [section 149](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385160) of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
-- Schedule Heritage New Zealand Pouhere Taonga Act 2014: inserted, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
-- Schedule Historic Places Act 1980: repealed, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
-- Schedule Local Government Act 2002: inserted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
-- Schedule Marine Farming Act 1971: repealed, on 1 January 2005, by [section 21(b)](../2004/104-fisheries-amendment-act-no-3-2004.md#DLM324321) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
-- Schedule Marine Pollution Act 1974: repealed, on 20 August 1998, by [section 480](../1994/104-maritime-transport-act-1994.md#DLM339220) of the Maritime Transport Act 1994 (1994 No 104).
-- Schedule Maritime Transport Act 1994: inserted, on 20 August 1998, by [section 480](../1994/104-maritime-transport-act-1994.md#DLM339220) of the Maritime Transport Act 1994 (1994 No 104).
-- Schedule Mining Act 1971: repealed, on 1 October 1991, by [section 121](../1991/70-crown-minerals-act-1991.md#DLM247364) of the Crown Minerals Act 1991 (1991 No 70).
-- Schedule National Roads Act 1953: repealed, on 1 October 1989, by [section 116(4)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Transit New Zealand Act 1989 (1989 No 75).
-- Schedule Natural and Built Environment Act 2023: repealed, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
-- Schedule Noise Control Act 1982: repealed, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
-- Schedule Pesticides Act 1979: repealed, on 2 July 2001, by [section 150(1)](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385161) of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
-- Schedule Petroleum Act 1937: repealed, on 1 October 1991, by [section 121](../1991/70-crown-minerals-act-1991.md#DLM247364) of the Crown Minerals Act 1991 (1991 No 70).
-- Schedule Plants Act 1970: repealed, on 29 July 1998, by [section 150(1)](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385161) of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
-- Schedule Radiation Protection Act 1965: repealed, on 7 March 2017, by [section 99](../2016/6-radiation-safety-act-2016.md#DLM6339763) of the Radiation Safety Act 2016 (2016 No 6).
-- Schedule Radiation Safety Act 2016: inserted, on 7 March 2017, by [section 99](../2016/6-radiation-safety-act-2016.md#DLM6339763) of the Radiation Safety Act 2016 (2016 No 6).
-- Schedule Resource Management Act 1991: inserted, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
-- Schedule Soil Conservation and Rivers Control Act 1941: repealed, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
-- Schedule Town and Country Planning Act 1977: repealed, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
-- Schedule Toxic Substances Act 1979: repealed, on 2 July 2001, by [section 150(1)](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385161) of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
-- Schedule Transit New Zealand Act 1989: repealed, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Schedule Transport Act 1962: section 70AA: inserted, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
-- Schedule Water and Soil Conservation Act 1967: repealed, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
+- Schedule 2 Animals Act 1967: repealed, on 29 July 1998, by [section 150(1)](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385161) of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
+- Schedule 2 Antarctica (Environmental Protection) Act 1994: inserted, on 23 January 1998, by [section 56(1)](../1994/119-antarctica-environmental-protection-act-1994.md#DLM343623) of the Antarctica (Environmental Protection) Act 1994 (1994 No 119).
+- Schedule 2 Biosecurity Act 1993: inserted, on 1 October 1993, by [section 168(1)](../1993/95-biosecurity-act-1993.md#DLM316769) of the Biosecurity Act 1993 (1993 No 95).
+- Schedule 2 Clean Air Act 1972: repealed, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
+- Schedule 2 Coal Mines Act 1979: repealed, on 1 October 1991, by [section 121](../1991/70-crown-minerals-act-1991.md#DLM247364) of the Crown Minerals Act 1991 (1991 No 70).
+- Schedule 2 Conservation Act 1987: inserted, on 20 November 1989, by section 3 of the Environment Amendment Act 1989 (1989 No 114).
+- Schedule 2 Crown Minerals Act 1991: inserted, on 1 October 1991, by [section 121](../1991/70-crown-minerals-act-1991.md#DLM247364) of the Crown Minerals Act 1991 (1991 No 70).
+- Schedule 2 Dangerous Goods Act 1974: repealed, on 2 July 2001, by [section 150(1)](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385161) of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
+- Schedule 2 Electric Power Boards Act 1925: repealed, on 7 October 1994, by [section 96(1)](../1992/56-energy-companies-act-1992.md#DLM268395) of the Energy Companies Act 1992 (1992 No 56).
+- Schedule 2 Electricity Act 1968: repealed, on 1 April 1993, by [section 173(2)](../1992/122-electricity-act-1992.md#DLM284137) of the Electricity Act 1992 (1992 No 122).
+- Schedule 2 Electricity Act 1992: inserted, on 1 April 1993, by [section 173(2)](../1992/122-electricity-act-1992.md#DLM284137) of the Electricity Act 1992 (1992 No 122).
+- Schedule 2 Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012: inserted, on 28 June 2013, by [section 173](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3956363) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72).
+- Schedule 2 Fast-track Approvals Act 2024: inserted, on 24 December 2024, by [section 121](../2024/56-fast-track-approvals-act-2024.md#LMS943311) of the Fast-track Approvals Act 2024 (2024 No 56).
+- Schedule 2 Fisheries Act 1996: inserted, on 1 January 2005, by [section 21(a)](../2004/104-fisheries-amendment-act-no-3-2004.md#DLM324321) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Schedule 2 Gas Act 1992: inserted, on 1 April 1993, by [section 58(2)](../1992/124-gas-act-1992.md#DLM286566) of the Gas Act 1992 (1992 No 124).
+- Schedule 2 Geothermal Energy Act 1953: repealed, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
+- Schedule 2 Government Roading Powers Act 1989: inserted, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Schedule 2 Hauraki Gulf Marine Park Act 2000: inserted, on 27 February 2000, by [section 49](../2000/1-hauraki-gulf-marine-park-act-2000.md#DLM53193) of the Hauraki Gulf Marine Park Act 2000 (2000 No 1).
+- Schedule 2 Hauraki Gulf / Tīkapa Moana Marine Protection Act 2025: inserted, on 25 October 2025, by [section 78](../2025/54-hauraki-gulf-tikapa-moana-marine-protection-act-2025.md#LMS882886) of the Hauraki Gulf / Tīkapa Moana Marine Protection Act 2025 (2025 No 54).
+- Schedule 2 Hazardous Substances and New Organisms Act 1996: inserted, on 2 July 2001, by [section 149](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385160) of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
+- Schedule 2 Heritage New Zealand Pouhere Taonga Act 2014: inserted, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+- Schedule 2 Historic Places Act 1980: repealed, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+- Schedule 2 Local Government Act 2002: inserted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Schedule 2 Marine Farming Act 1971: repealed, on 1 January 2005, by [section 21(b)](../2004/104-fisheries-amendment-act-no-3-2004.md#DLM324321) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Schedule 2 Marine Pollution Act 1974: repealed, on 20 August 1998, by [section 480](../1994/104-maritime-transport-act-1994.md#DLM339220) of the Maritime Transport Act 1994 (1994 No 104).
+- Schedule 2 Maritime Transport Act 1994: inserted, on 20 August 1998, by [section 480](../1994/104-maritime-transport-act-1994.md#DLM339220) of the Maritime Transport Act 1994 (1994 No 104).
+- Schedule 2 Mining Act 1971: repealed, on 1 October 1991, by [section 121](../1991/70-crown-minerals-act-1991.md#DLM247364) of the Crown Minerals Act 1991 (1991 No 70).
+- Schedule 2 National Roads Act 1953: repealed, on 1 October 1989, by [section 116(4)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Transit New Zealand Act 1989 (1989 No 75).
+- Schedule 2 Natural and Built Environment Act 2023: repealed, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Schedule 2 Noise Control Act 1982: repealed, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
+- Schedule 2 Pesticides Act 1979: repealed, on 2 July 2001, by [section 150(1)](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385161) of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
+- Schedule 2 Petroleum Act 1937: repealed, on 1 October 1991, by [section 121](../1991/70-crown-minerals-act-1991.md#DLM247364) of the Crown Minerals Act 1991 (1991 No 70).
+- Schedule 2 Plants Act 1970: repealed, on 29 July 1998, by [section 150(1)](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385161) of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
+- Schedule 2 Radiation Protection Act 1965: repealed, on 7 March 2017, by [section 99](../2016/6-radiation-safety-act-2016.md#DLM6339763) of the Radiation Safety Act 2016 (2016 No 6).
+- Schedule 2 Radiation Safety Act 2016: inserted, on 7 March 2017, by [section 99](../2016/6-radiation-safety-act-2016.md#DLM6339763) of the Radiation Safety Act 2016 (2016 No 6).
+- Schedule 2 Resource Management Act 1991: inserted, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
+- Schedule 2 Soil Conservation and Rivers Control Act 1941: repealed, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
+- Schedule 2 Town and Country Planning Act 1977: repealed, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
+- Schedule 2 Toxic Substances Act 1979: repealed, on 2 July 2001, by [section 150(1)](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385161) of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
+- Schedule 2 Transit New Zealand Act 1989: repealed, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Schedule 2 Transport Act 1962: section 70AA: inserted, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
+- Schedule 2 Water and Soil Conservation Act 1967: repealed, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 
 </details>
+
+<a id="LMS1629310"></a>
+
+## Schedule 3 Other Acts that may confer functions on Secretary
+
+[s 31(g)](#DLM99773)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3: inserted, on 1 July 2026, by [section 17](../2026/22-environment-disestablishment-of-ministry-for-the-environment-amendment-act-2026.md#LMS1573411) of the Environment (Disestablishment of Ministry for the Environment) Amendment Act 2026 (2026 No 22).
+
+</details>
+
+[Climate Change Response Act 2002](../2002/40-climate-change-response-act-2002.md#DLM158583)
+
+[Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410)
+
+[Fast-track Approvals Act 2024](../2024/56-fast-track-approvals-act-2024.md#LMS943184)
+
+[Fiordland (Te Moana o Atawhenua) Marine Management Act 2005](../2005/36-fiordland-te-moana-o-atawhenua-marine-management-act-2005.md#DLM341225)
+
+[Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221)
+
+[Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)
+
+[Waste Minimisation Act 2008](../2008/89-waste-minimisation-act-2008.md#DLM999800)
 
 **Notes**
 
@@ -792,6 +936,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Environment (Disestablishment of Ministry for the Environment) Amendment Act 2026](../2026/22-environment-disestablishment-of-ministry-for-the-environment-amendment-act-2026.md#LMS1573377) (2026 No 22)
 
 Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71): [section 17](../2025/71-crimes-countering-foreign-interference-amendment-act-2025.md#LMS1003105)
 
