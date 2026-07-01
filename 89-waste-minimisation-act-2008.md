@@ -9,9 +9,9 @@ assent: "2008-09-25"
 
 # Waste Minimisation Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/89-waste-minimisation-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/89-waste-minimisation-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/89-waste-minimisation-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/89/en/2025-09-24B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/89-waste-minimisation-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/89-waste-minimisation-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/89-waste-minimisation-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/89/en/2026-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 September 2025
+**Version as at:** 1 July 2026
 
 **Assent:** 25 September 2008
 
@@ -21,7 +21,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-This Act is administered by the Ministry for the Environment.
+This Act is administered by the Ministry for Cities, Environment, Regions, and Transport.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -181,7 +181,7 @@ This Act binds the Crown.
 
 **scheme manager** means the contact person for an accredited scheme
 
-**Secretary** means the Secretary for the Environment appointed in accordance with [section 29](../1986/127-environment-act-1986.md#DLM99769) of the Environment Act 1986
+**Secretary** means the Secretary for the Environment within the meaning of [section 2](../1986/127-environment-act-1986.md#DLM98980) of the Environment Act 1986
 
 **territorial authority** has the same meaning as in [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002
 
@@ -225,6 +225,7 @@ This Act binds the Crown.
 - Section 5(1) **hazardous substance**: inserted, on 1 July 2024, by [section 5](../2024/21-waste-minimisation-waste-disposal-levy-amendment-act-2024.md#LMS964864) of the Waste Minimisation (Waste Disposal Levy) Amendment Act 2024 (2024 No 21).
 - Section 5(1) **local authority**: inserted, on 1 July 2024, by [section 5](../2024/21-waste-minimisation-waste-disposal-levy-amendment-act-2024.md#LMS964864) of the Waste Minimisation (Waste Disposal Levy) Amendment Act 2024 (2024 No 21).
 - Section 5(1) **remediate**: inserted, on 1 July 2024, by [section 5](../2024/21-waste-minimisation-waste-disposal-levy-amendment-act-2024.md#LMS964864) of the Waste Minimisation (Waste Disposal Levy) Amendment Act 2024 (2024 No 21).
+- Section 5(1) **Secretary**: replaced, on 1 July 2026, by [section 18](../2026/22-environment-disestablishment-of-ministry-for-the-environment-amendment-act-2026.md#LMS1573413) of the Environment (Disestablishment of Ministry for the Environment) Amendment Act 2026 (2026 No 22).
 - Section 5(1) **waste management and minimisation infrastructure**: inserted, on 1 July 2024, by [section 5](../2024/21-waste-minimisation-waste-disposal-levy-amendment-act-2024.md#LMS964864) of the Waste Minimisation (Waste Disposal Levy) Amendment Act 2024 (2024 No 21).
 
 </details>
@@ -2072,7 +2073,7 @@ This section establishes the Waste Advisory Board.
 
 - (a) in the *Gazette*; and
 - (b) in daily newspapers circulating in Auckland, Hamilton, Wellington, Christchurch, and Dunedin; and
-- (c) on a website maintained by, or on behalf of, the Ministry for the Environment.
+- (c) on a website maintained by, or on behalf of, the Ministry.
 
 (3) However, the Minister may appoint a person as a member of the Board whether or not he or she receives a nomination for the person under subsection (2).
 
@@ -2088,6 +2089,12 @@ This section establishes the Waste Advisory Board.
 - (f) tikanga Māori.
 
 (6) The Minister must notify an appointment in the *Gazette* as soon as practicable after appointing the member to the Board.
+
+<details><summary>Amendment history</summary>
+
+- Section 93(2)(c): amended, on 1 July 2026, by [section 18](../2026/22-environment-disestablishment-of-ministry-for-the-environment-amendment-act-2026.md#LMS1573413) of the Environment (Disestablishment of Ministry for the Environment) Amendment Act 2026 (2026 No 22).
+
+</details>
 
 <a id="DLM1154689"></a>
 
@@ -2220,6 +2227,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Environment (Disestablishment of Ministry for the Environment) Amendment Act 2026 (2026 No 22): [section 18](../2026/22-environment-disestablishment-of-ministry-for-the-environment-amendment-act-2026.md#LMS1573413)
 
 Customs (Levies and Other Matters) Amendment Act 2025 (2025 No 51): [Part 2](../2025/51-customs-levies-and-other-matters-amendment-act-2025.md#LMS1016158)
 
