@@ -10,9 +10,9 @@ gazetted: "2015-05-14"
 
 # Food (Fees, Charges, and Levies) Regulations 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/96-food-fees-and-charges-regulations-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/96-food-fees-and-charges-regulations-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/96-food-fees-and-charges-regulations-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/96/en/2025-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/96-food-fees-and-charges-regulations-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/96-food-fees-and-charges-regulations-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/96-food-fees-and-charges-regulations-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/96/en/2026-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2025
+**Version as at:** 1 July 2026
 
 **Former title:** Food (Fees and Charges) Regulations 2015
 
@@ -481,8 +481,14 @@ The chief executive may require payment of the Ministry’s actual and reasonabl
 
 |  | **Matter for which levy payable** | **Levy** |
 | --- | --- | --- |
-| 1 | Operating a food business under a food control plan | $57.50 per year |
-| 2 | Operating a food business that is subject to a national programme | $57.50 per year |
+| 1 | Operating a food business under a food control plan | $86.25 per year |
+| 2 | Operating a food business that is subject to a national programme | $86.25 per year |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 2: amended, on 1 July 2026, by [regulation 14(1)](../2024/87-food-fees-charges-and-levies-amendment-regulations-2024.md#LMS963356) of the Food (Fees, Charges, and Levies) Amendment Regulations 2024 (SL 2024/87).
+
+</details>
 
 Michael Webster,<br>Clerk of the Executive Council.
 
