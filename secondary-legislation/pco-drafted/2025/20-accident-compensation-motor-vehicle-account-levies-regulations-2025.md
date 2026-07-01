@@ -10,7 +10,9 @@ gazetted: "2025-02-27"
 
 # Accident Compensation (Motor Vehicle Account Levies) Regulations 2025
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/20-accident-compensation-motor-vehicle-account-levies-regulations-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2025/20-accident-compensation-motor-vehicle-account-levies-regulations-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2025/20-accident-compensation-motor-vehicle-account-levies-regulations-2025.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2025/20/en/2025-02-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/20-accident-compensation-motor-vehicle-account-levies-regulations-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2025/20-accident-compensation-motor-vehicle-account-levies-regulations-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2025/20-accident-compensation-motor-vehicle-account-levies-regulations-2025.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2025/20/en/2026-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2026
 
 Cindy Kiro, Governor-General
 
@@ -19,6 +21,12 @@ Cindy Kiro, Governor-General
 At Wellington this 24th day of February 2025
 
 Present:<br>Her Excellency the Governor-General in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
 These regulations are made under [section 329](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103497) of the [Accident Compensation Act 2001](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493)—
 
@@ -107,6 +115,8 @@ In these regulations, unless the context otherwise requires,—
 
 **rental service vehicle** has the same meaning as in [section 2(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998
 
+**Ride Forever Gold course** means the Corporation’s highest-level motorcycle safety course
+
 **specified vehicle** means—
 
 - (a) a motor vehicle that is described in [regulation 77(3)(e)](../2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md#DLM2938433) of the Land Transport (Motor Vehicle Registration and Licensing) Regulations 2011; or
@@ -132,6 +142,12 @@ In these regulations, unless the context otherwise requires,—
 - (a) that was manufactured on or after 1 January 1919; and
 - (b) that is at least 40 years old on the day that it is registered, reregistered, or licensed; and
 - (c) in relation to which the applicable rate of motor vehicle levy is payable under Part 1 of [Schedules 2](#LMS1021932), [3](#LMS1021939), and [4](#LMS1021946).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3 **Ride Forever Gold course**: inserted, on 1 July 2026, by [regulation 4](../2026/29-accident-compensation-motor-vehicle-account-levies-amendment-regulations-2026.md#LMS1572566) of the Accident Compensation (Motor Vehicle Account Levies) Amendment Regulations 2026 (SL 2026/29).
+
+</details>
 
 <a id="LMS1021916"></a>
 
@@ -215,6 +231,28 @@ The motor vehicle levy and motorcycle safety levy are payable—
 (1) Part 3 of [Schedules 2](#LMS1021936), [3](#LMS1021943), and [4](#LMS1021950) specifies lower motor vehicle levy rates payable for a goods vehicle over 3,500 kilograms instead of the rates prescribed in Part 1 of [Schedules 2](#LMS1021932), [3](#LMS1021939), and [4](#LMS1021946) if the vehicle is in the Fleet Safety Incentive Programme.
 
 (2) Different rates are payable depending on whether the safety management practices to which the vehicle is subject meet the prescribed standards to a bronze, silver, or gold level.
+
+<a id="LMS1630269"></a>
+
+#### 10A Lower motor vehicle levy rate for person who completes Ride Forever Gold course
+
+(1) Part 4 of [Schedules 3](#LMS1021944) and [4](#LMS1021951) specifies lower motor vehicle levy rates payable by an eligible person instead of the rates prescribed in Part 1 of Schedules 3 and 4.
+
+(2) For the purposes of subclause (1), a registered person is an **eligible person** if that person completes a Ride Forever Gold course in accordance with subclause (3).
+
+(3) The course must—
+
+- (a) be completed during the 2-year period before the commencement of the licensing period; and
+- (b) be completed before the person applies for a licence for the motor vehicle in respect of which they are registered; and
+- (c) have been completed on or after 1 July 2025.
+
+(4) However, a person who is deemed to hold a New Zealand driver licence under [clause 88](../1999/100-land-transport-driver-licensing-rule-1999.md#DLM281967) of the Land Transport (Driver Licensing) Rule 1999 is not an eligible person.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10A: inserted, on 1 July 2026, by [regulation 5](../2026/29-accident-compensation-motor-vehicle-account-levies-amendment-regulations-2026.md#LMS1572568) of the Accident Compensation (Motor Vehicle Account Levies) Amendment Regulations 2026 (SL 2026/29).
+
+</details>
 
 ### Miscellaneous provisions
 
@@ -386,7 +424,13 @@ An application must be accompanied by—
 
 ## Schedule 3 Motor vehicle levy for motor vehicles and motorcycle safety levy starting on 1 July 2026
 
-[rr 5(3)](#LMS1021917), [8](#LMS1021921), [10](#LMS1021923)
+[rr 5(3)](#LMS1021917), [8](#LMS1021921), [10](#LMS1021923), [10A](#LMS1630269)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 heading: amended, on 1 July 2026, by [regulation 6(1)](../2026/29-accident-compensation-motor-vehicle-account-levies-amendment-regulations-2026.md#LMS1572569) of the Accident Compensation (Motor Vehicle Account Levies) Amendment Regulations 2026 (SL 2026/29).
+
+</details>
 
 <a id="LMS1021939"></a>
 
@@ -438,11 +482,36 @@ An application must be accompanied by—
 |  | - a silver level: | 197.69 |
 |  | - a gold level | 158.15 |
 
+<a id="LMS1630287"></a>
+
+### Part 4 Lower levies for person who has completed Ride Forever Gold course
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 4: inserted, on 1 July 2026, by [regulation 6(2)](../2026/29-accident-compensation-motor-vehicle-account-levies-amendment-regulations-2026.md#LMS1572569) of the Accident Compensation (Motor Vehicle Account Levies) Amendment Regulations 2026 (SL 2026/29).
+
+</details>
+
+| **Class of vehicles** | **Classification description** | **Motorcycle safety levy ($)** | **Annual rate of motor vehicle levy ($)** | **Total ($)** |
+| --- | --- | --- | --- | --- |
+| 4SB | Petrol-driven small motorcycles 250 cc or less | 25.00 | 230.42 | 255.42 |
+| 4MB | Petrol-driven medium motorcycles 251 to 750 cc | 25.00 | 328.27 | 353.27 |
+| 4LB | Petrol-driven large motorcycles over 750 cc | 25.00 | 465.34 | 490.34 |
+| 8SB | Non-petrol-driven small motorcycles 250 cc or less | 25.00 | 243.85 | 268.85 |
+| 8MB | Non-petrol-driven medium motorcycles 251 to 750 cc | 25.00 | 341.70 | 366.70 |
+| 8LB | Non-petrol-driven large motorcycles over 750 cc | 25.00 | 478.77 | 503.77 |
+
 <a id="LMS1021951"></a>
 
 ## Schedule 4 Motor vehicle levy for motor vehicles and motorcycle safety levy starting on 1 July 2027
 
-[rr 5(4)](#LMS1021917), [8](#LMS1021921), [10](#LMS1021923)
+[rr 5(4)](#LMS1021917), [8](#LMS1021921), [10](#LMS1021923), [10A](#LMS1630269)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 heading: amended, on 1 July 2026, by [regulation 7(1)](../2026/29-accident-compensation-motor-vehicle-account-levies-amendment-regulations-2026.md#LMS1572570) of the Accident Compensation (Motor Vehicle Account Levies) Amendment Regulations 2026 (SL 2026/29).
+
+</details>
 
 <a id="LMS1021946"></a>
 
@@ -493,6 +562,25 @@ An application must be accompanied by—
 |  | - a bronze level: | 250.58 |
 |  | - a silver level: | 208.81 |
 |  | - a gold level | 167.05 |
+
+<a id="LMS1630290"></a>
+
+### Part 4 Lower levies for person who has completed Ride Forever Gold course
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 Part 4: inserted, on 1 July 2026, by [regulation 7(2)](../2026/29-accident-compensation-motor-vehicle-account-levies-amendment-regulations-2026.md#LMS1572570) of the Accident Compensation (Motor Vehicle Account Levies) Amendment Regulations 2026 (SL 2026/29).
+
+</details>
+
+| **Class of vehicles** | **Classification description** | **Motorcycle safety levy ($)** | **Annual rate of motor vehicle levy ($)** | **Total ($)** |
+| --- | --- | --- | --- | --- |
+| 4SB | Petrol-driven small motorcycles 250 cc or less | 25.00 | 279.20 | 304.20 |
+| 4MB | Petrol-driven medium motorcycles 251 to 750 cc | 25.00 | 396.34 | 421.34 |
+| 4LB | Petrol-driven large motorcycles over 750 cc | 25.00 | 561.11 | 586.11 |
+| 8SB | Non-petrol-driven small motorcycles 250 cc or less | 25.00 | 292.49 | 317.49 |
+| 8MB | Non-petrol-driven medium motorcycles 251 to 750 cc | 25.00 | 409.63 | 434.63 |
+| 8LB | Non-petrol-driven large motorcycles over 750 cc | 25.00 | 574.40 | 599.40 |
 
 <a id="LMS1021972"></a>
 
@@ -1136,50 +1224,26 @@ In this schedule, unless the context otherwise requires,—
 
 Rachel Hayward,<br>Clerk of the Executive Council.
 
-<a id="LMS1022056"></a>
-
-## Explanatory note
-
-**This note is not part of the regulations but is intended to indicate their general effect.**
-
-These regulations, which come into force on 1 July 2025, are made under [section 329](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103497) of the Accident Compensation Act 2001. They revoke and replace the [Accident Compensation (Motor Vehicle Account Levies) Regulations 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/115-accident-compensation-motor-vehicle-account-levies-regulations-2022.md) (*see [regulation 12](#LMS1021926)*).
-
-These regulations specify the rates of fuel levy, motor vehicle levy, and motorcycle safety levy for the following periods:
-
-- the period that starts on 1 July 2025 and ends on 30 June 2026 (the **2025 to 2026 period**):
-- the period that starts on 1 July 2026 and ends on 30 June 2027 (the **2026 to 2027 period**):
-- the period that starts on 1 July 2027 and ends on 30 June 2028 (the **2027 to 2028 period**) and each subsequent period.
-
-The rate of fuel levy for each period is 6 cents per litre (*see [regulation 7](#LMS1021919)*). The average rate of motor vehicle levy per vehicle is—
-
-- $122.84 per vehicle for the 2025 to 2026 period (*see [Schedule 2](#LMS1021937)*):
-- $131.64 per vehicle for the 2026 to 2027 period (*see [Schedule 3](#LMS1021944)*):
-- $141.69 per vehicle for the 2027 to 2028 period and each subsequent period (*see [Schedule 4](#LMS1021951)*).
-
-These regulations specify reduced motor vehicle levy rates for goods vehicles that are part of the Fleet Safety Incentive Programme (the **programme**) (*see Part 3 of [Schedules 2](#LMS1021936), [3](#LMS1021943), and [4](#LMS1021950)*).
-
-However, under these regulations, there is no ability for a person to make an application for goods vehicles to join or rejoin the programme.
-
-Goods vehicles that are currently in the programme will, subject to *[Schedule 5](#LMS1021972)*, remain in the programme until the end of the period that currently applies to them.
-
-Applications for goods vehicles to join or rejoin the programme that were made on or before 30 June 2025 will be processed (*see [regulation 6(1) and (2)](#LMS1026049) and [Schedule 1](#LMS1021930)*). If any of those applications are successful, the goods vehicles to which the applications relate will join or rejoin the programme for a period of 4 years starting from the date on which the applicant is notified of the success of the application or until 30 June 2029, whichever comes first (*see [clause 5(5)](#LMS1022318) of Schedule 1*). No vehicles may remain in the programme on or after 1 July 2029.
-
-These regulations do not include a specific rate of motor vehicle levy for light electric vehicles (which are vehicles with a gross vehicle mass of 3,500 kilograms or less that derive power wholly or partly from an external source of electricity). Under these regulations, light electric vehicles are considered to be non-petrol-driven vehicles (*see* the definition of non-petrol-driven in *[regulation 3](#LMS1021915)*).
-
-**Regulatory impact statement**
-
-The Ministry of Business, Innovation, and Employment produced regulatory impact statements on 19 October 2024, 19 November 2024, and 20 November 2024 and a cost recovery impact statement on 20 November 2024 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-Copies of these impact statements can be found at—
-
-- https://www.mbie.govt.nz/dmsdocument/29968-appendix-11-ris-accs-fleet-saver-pdf
-- https://www.mbie.govt.nz/dmsdocument/29967-appendix-10-ris-levy-portion-for-plug-in-hybrids-and-battery-electric-vehicles-pdf
-- https://www.mbie.govt.nz/dmsdocument/29965-appendix-8-ris-reviewing-motorcycle-groupings-to-enable-levy-rates-to-better-reflect-crash-and-claim-data-pdf
-- https://www.mbie.govt.nz/dmsdocument/29961-appendix-5-cost-recoveryimpact- statement-2025-26-2026-27-2027-28-acc-levies-pdf
-- https://www.regulation.govt.nz/our-work/regulatory-impact-statements/
-
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 27 February 2025.
 
-These regulations are administered by the Ministry of Business, Innovation, and Employment.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Accident Compensation (Motor Vehicle Account Levies) Regulations 2025 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+[Accident Compensation (Motor Vehicle Account Levies) Amendment Regulations 2026](../2026/29-accident-compensation-motor-vehicle-account-levies-amendment-regulations-2026.md#LMS1572558) (SL 2026/29)
