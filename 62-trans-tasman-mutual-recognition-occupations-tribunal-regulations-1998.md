@@ -10,9 +10,9 @@ gazetted: "1998-04-02"
 
 # Trans-Tasman Mutual Recognition (Occupations Tribunal) Regulations 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/62-trans-tasman-mutual-recognition-occupations-tribunal-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/62-trans-tasman-mutual-recognition-occupations-tribunal-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/62-trans-tasman-mutual-recognition-occupations-tribunal-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/62/en/2025-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/62-trans-tasman-mutual-recognition-occupations-tribunal-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/62-trans-tasman-mutual-recognition-occupations-tribunal-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/62-trans-tasman-mutual-recognition-occupations-tribunal-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/62/en/2026-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2025
+**Version as at:** 1 July 2026
 
 Michael Hardie Boys, Governor-General
 
@@ -74,13 +74,13 @@ In these regulations, unless the context otherwise requires, **the Act** means t
 
 #### 4 Fee payable in respect of application
 
-(1) An application under [section 42](../../../act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md#DLM411327) of the Act must be accompanied by a fee of $622.
+(1) An application under [section 42](../../../act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md#DLM411327) of the Act must be accompanied by a fee of $636.
 
 (2) The fee prescribed by subclause (1) is inclusive of goods and services tax.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 4(1): amended, on 1 July 2025, by [regulation 4](../2025/115-trans-tasman-mutual-recognition-occupations-tribunal-amendment-regulations-2025.md#LMS1436925) of the Trans-Tasman Mutual Recognition (Occupations Tribunal) Amendment Regulations 2025 (SL 2025/115).
+- Regulation 4(1): amended, on 1 July 2026, by [regulation 4](../2026/116-trans-tasman-mutual-recognition-occupations-tribunal-amendment-regulations-2026.md#LMS1603145) of the Trans-Tasman Mutual Recognition (Occupations Tribunal) Amendment Regulations 2026 (SL 2026/116).
 
 </details>
 
@@ -182,7 +182,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-[Trans-Tasman Mutual Recognition (Occupations Tribunal) Amendment Regulations 2025](../2025/115-trans-tasman-mutual-recognition-occupations-tribunal-amendment-regulations-2025.md#LMS1436919) (SL 2025/115)
+[Trans-Tasman Mutual Recognition (Occupations Tribunal) Amendment Regulations 2026](../2026/116-trans-tasman-mutual-recognition-occupations-tribunal-amendment-regulations-2026.md#LMS1603139) (SL 2026/116)
 
 Trans-Tasman Mutual Recognition (Occupations Tribunal) Amendment Regulations 2013 (SR 2013/225)
 
