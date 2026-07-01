@@ -10,9 +10,9 @@ gazetted: "2024-07-04"
 
 # Charities (Taxation and Charities Review Authorities—Appeals Process) Regulations 2024
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/131-charities-taxation-and-charities-review-authoritiesappeals-process-regulations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2024/131-charities-taxation-and-charities-review-authoritiesappeals-process-regulations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2024/131-charities-taxation-and-charities-review-authoritiesappeals-process-regulations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2024/131/en/2025-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/131-charities-taxation-and-charities-review-authoritiesappeals-process-regulations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2024/131-charities-taxation-and-charities-review-authoritiesappeals-process-regulations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2024/131-charities-taxation-and-charities-review-authoritiesappeals-process-regulations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2024/131/en/2026-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2025
+**Version as at:** 1 July 2026
 
 Cindy Kiro, Governor-General
 
@@ -58,11 +58,11 @@ In these regulations, unless the context otherwise requires,—
 
 #### 4 Filing fee
 
-The fee to file a notice of appeal under [section 58C](../../../act/public/2005/39-charities-act-2005.md#LMS977343) of the Act is $180 exclusive of goods and services tax.
+The fee to file a notice of appeal under [section 58C](../../../act/public/2005/39-charities-act-2005.md#LMS977343) of the Act is $184.35 exclusive of goods and services tax.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 4: amended, on 1 July 2025, by [regulation 4](../2025/97-charities-taxation-and-charities-review-authoritiesappeals-process-amendment.md#LMS1437030) of the Charities (Taxation and Charities Review Authorities—Appeals Process) Amendment Regulations 2025 (SL 2025/97).
+- Regulation 4: amended, on 1 July 2026, by [regulation 4](../2026/121-charities-taxation-and-charities-review-authoritiesappeals-process-amendment.md#LMS1600823) of the Charities (Taxation and Charities Review Authorities—Appeals Process) Amendment Regulations 2026 (SL 2026/121).
 
 </details>
 
@@ -176,4 +176,4 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-[Charities (Taxation and Charities Review Authorities—Appeals Process) Amendment Regulations 2025](../2025/97-charities-taxation-and-charities-review-authoritiesappeals-process-amendment.md#LMS1437024) (SL 2025/97)
+[Charities (Taxation and Charities Review Authorities—Appeals Process) Amendment Regulations 2026](../2026/121-charities-taxation-and-charities-review-authoritiesappeals-process-amendment.md#LMS1600817) (SL 2026/121)
