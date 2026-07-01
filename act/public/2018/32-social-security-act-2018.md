@@ -9,9 +9,9 @@ assent: "2018-09-28"
 
 # Social Security Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/32-social-security-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/32-social-security-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/32-social-security-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/32/en/2026-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/32-social-security-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/32-social-security-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/32-social-security-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/32/en/2026-07-01B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2026
+**Version as at:** 1 July 2026
 
 **Assent:** 28 September 2018
 
@@ -726,9 +726,18 @@ For the purposes of this subpart, MSD may regard a dependent child as being a ch
 - (e) work-test obligations:
 - (f) an exemption from work-test obligations or from obligations to prepare for employment (other than any exemption that, under regulations made under [section 431](#DLM6784002), is not available to a person receiving jobseeker support).
 
-(5) This section does not preclude a review under [subpart 3](#DLM6783773) of Part 6 (review of entitlement to, or rate of, benefit granted) of whether P satisfies the conditions of entitlement to jobseeker support.
+(5) This section does not preclude a review under the following of whether P satisfies the conditions of entitlement to jobseeker support:
+
+- (a) [subpart 3](#DLM6783773) of Part 6 (discretionary review of entitlement to, or rate of, benefit granted):
+- (b) [subpart 3A](#LMS1577256) of Part 6 (mandatory review of entitlement to, or rate of, specified benefit granted).
 
 1964 No 136 [s 20H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 33(5): replaced, on 1 July 2026, by [section 8](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612425) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
 
 <a id="DLM6783173"></a>
 
@@ -1580,12 +1589,18 @@ In this subpart, [section 220](#LMS4643), and [Part 8](#LMS4728) of Schedule 4, 
 
 #### 75 Winter energy payment: termination on review
 
-MSD may terminate a winter energy payment if satisfied, after reviewing the payment under [section 304](#DLM6783774) (*see also* [section 309](#LMS4707)), that—
+MSD may terminate a winter energy payment if satisfied, after reviewing the payment under [section 304](#DLM6783774) (*see also* [section 309](#LMS4707)) or under [section 310A](#LMS1577258) (*see also* [section 310T](#LMS1629809)), that—
 
 - (a) the rate of the beneficiary’s qualifying benefit (under [section 72(1)(a)](#LMS4444)) is required by [section 206](#DLM6783545) to be reduced to the rate payable to long-term hospital patients (even if MSD pays a higher rate under section 206(2)); and
 - (b) continuing the payment is not consistent with the purpose stated in [section 70](#LMS4436).
 
 1964 No 136 [s 81(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 75: amended, on 1 July 2026, by [section 13](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612454) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
 
 <a id="DLM6783263"></a>
 
@@ -4166,7 +4181,7 @@ For the purposes of deciding under [section 195(3)(a)](#DLM6783514) which parent
 
 (3) MSD must assess those matters—
 
-- (a) in a review under [section 304](#DLM6783774) or [310B](#LMS1577261) if MSD is satisfied because of the review that this section applies; or
+- (a) in a review under [section 304](#DLM6783774) or [310A](#LMS1577258) if MSD is satisfied because of the review that this section applies; or
 - (b) in any other case, in a review under [section 304](#DLM6783774) that this paragraph requires MSD to carry out if MSD is satisfied that this section applies.
 
 (4) In assessing those matters, MSD (and the appeal authority, or a court, on an appeal against a decision made by MSD) must take the beneficiary—
@@ -4192,6 +4207,7 @@ For the purposes of deciding under [section 195(3)(a)](#DLM6783514) which parent
 <details><summary>Amendment history</summary>
 
 - Section 198A: inserted, on 11 March 2026, by [section 5](../2026/6-social-security-accident-compensation-and-calculation-of-weekly-income.md#LMS1572742) of the Social Security (Accident Compensation and Calculation of Weekly Income) Amendment Act 2026 (2026 No 6).
+- Section 198A(3)(a): amended, on 1 July 2026, by [section 21](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1614505) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
 
 </details>
 
@@ -6962,7 +6978,8 @@ A person commits an offence if the person demands or accepts from any applicant 
 This Part contains provisions on the following matters:
 
 - (a) how to apply for a benefit, how MSD inquires into a claim for a benefit, and the granting of a benefit:
-- (b) reviews by MSD of a beneficiary’s past or current entitlement to a benefit or rate of benefit:
+- (b) discretionary reviews by MSD of a beneficiary’s past or current entitlement to a benefit or rate of benefit:
+- (ba) mandatory reviews by MSD of a beneficiary’s past or current entitlement to a specified benefit or rate of specified benefit:
 - (c) how a benefit commences (for example, after a stand-down period), ends, and may expire and be regranted:
 - (d) how a benefit is paid, tax on benefits, and how debts can be recovered (including by way of deductions):
 - (da) the use of automated electronic systems to make decisions, exercise powers, comply with obligations, and take related actions:
@@ -6972,6 +6989,8 @@ This Part contains provisions on the following matters:
 
 <details><summary>Amendment history</summary>
 
+- Section 296(b): replaced, on 1 July 2026, by [section 23](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612552) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+- Section 296(ba): inserted, on 1 July 2026, by [section 23](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612552) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
 - Section 296(da): inserted, on 1 July 2023, by [section 31](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825309) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 
 </details>
@@ -7015,13 +7034,15 @@ This Part contains provisions on the following matters:
 (4) Subsection (3) does not limit—
 
 - (a) subsection (1); or
-- (b) [subpart 3](#DLM6783773) (review of entitlement to, or rate of, benefit granted).
+- (b) [subpart 3](#DLM6783773) (discretionary review of entitlement to, or rate of, benefit granted); or
+- (c) [subpart 3A](#LMS1577256) (mandatory review of entitlement to, or rate of, specified benefit granted).
 
 1964 No 136 [s 12(1), (1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 298(2)(aaa): inserted, on 26 May 2025, by [section 44](../2025/25-social-security-amendment-act-2025.md#LMS1014379) of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 298(4): replaced, on 1 July 2026, by [section 24](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612553) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
 
 </details>
 
@@ -7096,7 +7117,13 @@ MSD must, after a claim for a benefit is made (and, if applicable, inquired into
 
 <a id="DLM6783773"></a>
 
-### Subpart 3 Review of entitlement to, or rate of, benefit granted
+### Subpart 3 Discretionary review of entitlement to, or rate of, benefit granted
+
+<details><summary>Amendment history</summary>
+
+- Subpart 3 heading: amended, on 1 July 2026, by [section 27](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612558) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
 
 <a id="DLM6783774"></a>
 
@@ -7121,16 +7148,9 @@ MSD must, after a claim for a benefit is made (and, if applicable, inquired into
 
 (2) This subpart applies, so far as applicable and with all necessary modifications, to special assistance granted under a programme approved under [section 100](#DLM6783310) or [101](#DLM6783311).
 
-**Review of, or appeal against, decision on review under subpart**
+(3) *\[Repealed\]*
 
-(3) Rights to seek a review of, or to appeal against, a decision on a review under this subpart are given by the following subparts of [Part 7](#DLM6783925):
-
-- (a) [subpart 2](#DLM6783928) (reviews by benefits review committee):
-- (b) [subpart 3](#DLM6783937) (appeals to appeal authority):
-- (c) [subpart 4](#DLM6783962) (appeals to courts):
-- (d) [subpart 5](#DLM6783972) (appeals to medical board).
-
-(4) Subsection (3) is by way of explanation only.
+(4) *\[Repealed\]*
 
 1964 No 136 [ss 81(1)(a) and (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [124(2), (2A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
@@ -7142,7 +7162,9 @@ MSD must, after a claim for a benefit is made (and, if applicable, inquired into
 - Section 304(1B) heading: inserted, on 1 July 2023, by [section 32(3)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825310) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Section 304(1B): inserted, on 1 July 2023, by [section 32(3)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825310) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Section 304(2) heading: inserted, on 1 July 2023, by [section 32(2)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825310) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
-- Section 304(3) heading: inserted, on 1 July 2023, by [section 32(4)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825310) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Section 304(3) heading: repealed, on 1 July 2026, by [section 28](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612559) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+- Section 304(3): repealed, on 1 July 2026, by [section 28](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612559) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+- Section 304(4): repealed, on 1 July 2026, by [section 28](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612559) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
 
 </details>
 
@@ -7161,8 +7183,8 @@ MSD must, after a claim for a benefit is made (and, if applicable, inquired into
 - (d) a person has been incorrectly identified, or not identified, as the proper recipient of the payment (whether that mis- or non-identification was by an automated electronic system or a person):
 - (e) for reasons that are or include a disruption to an automated electronic system, information about the payment is not shared with MSD on the transaction date (as defined in [clause 15C](#LMS867950) of Schedule 3), with the result that the payment is charged as weekly income under [Part 3A](#LMS867964) of Schedule 3 after an affected benefit payment, or other assistance payment, has been made:
 - (f) the person to whom the payment was made has died, and their benefit—
-  - (i) is specified in [section 326(1)(a) to (h)](#DLM6783803); and
-  - (ii) will end, or has ended, under [section 326(2) or (3)](#DLM6783803):
+  - (i) is specified in any of paragraphs (a) to (i) of the definition of specified main benefit in [section 326(5)](#DLM6783803); and
+  - (ii) will end, or has ended, under [section 326(2) or (4)](#DLM6783803):
 - (g) any 1 or more additional grounds prescribed, for the purposes of this paragraph, by regulations made under [section 418(1)(ja)](#DLM6783988).
 
 (2) In this section,—
@@ -7174,6 +7196,7 @@ MSD must, after a claim for a benefit is made (and, if applicable, inquired into
 <details><summary>Amendment history</summary>
 
 - Section 304A: inserted, on 1 July 2023, by [section 33](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825316) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Section 304A(1)(f): replaced, on 1 July 2026, by [section 29](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612561) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
 
 </details>
 
@@ -7188,9 +7211,28 @@ MSD must, after a claim for a benefit is made (and, if applicable, inquired into
 
 (2) If the beneficiary or spouse or partner fails to comply with a requirement under subsection (1), MSD may suspend, cancel, or vary the rate of benefit from a date MSD determines.
 
-(3) This section does not limit [sections 42](#DLM6783195), [113](#DLM6783340), [290](#DLM6783747), [300](#DLM6783768), and [clause 2](#DLM6784901) of Schedule 6.
+(3) This section does not limit—
+
+- (a) [section 28](#DLM6783163) (jobseeker support: on ground of health condition, injury, or disability: medical examination); or
+- (b) [section 37](#DLM6783180) (supported living payment: on ground of restricted work capacity or total blindness: medical examination); or
+- (c) [section 42](#DLM6783195) (supported living payment: on ground of caring for another person: medical examination); or
+- (d) [section 81](#DLM6783274) (child disability allowance: medical examination); or
+- (e) [section 88](#DLM6783284) (disability allowance: medical examination); or
+- (f) [subpart 18](#DLM6783313) of Part 2 (effect of child turning 18 years old); or
+- (g) [section 113](#DLM6783340) (beneficiary must notify change of circumstances); or
+- (h) sections 205A to 205I (failure to provide updated medical evidence for medical evidence benefit); or
+- (i) [section 290](#DLM6783747) (offences: false statements, misleading, or attempting to mislead, to receive or continue to receive benefits); or
+- (j) [section 300](#DLM6783768) (information gathering, disclosure, and matching); or
+- (k) [subpart 3A](#LMS1577256) of Part 6 (mandatory review of entitlement to, or rate of, specified benefit granted); or
+- (l) [Schedule 6](#DLM6784897) (information gathering, disclosure, and matching) and, in particular, [clause 2](#DLM6784901) (power to obtain information) of that schedule.
 
 1964 No 136 [s 81(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 305(3): replaced, on 1 July 2026, by [section 30](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612562) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
 
 <a id="DLM6783776"></a>
 
@@ -7248,89 +7290,432 @@ After the review, MSD may terminate a winter energy payment under [section 75](#
 
 1964 No 136 [s 68A(6), (7), (8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
-<a id="LMS1577256"></a>
+<a id="LMS1629768"></a>
 
-### Subpart 3A Mandatory reviews
+#### 310AA Part 7 gives rights to seek review or appeal against decision
+
+(1) Rights to seek a review of, or to appeal against, a decision on a review under this subpart are given by the following subparts of [Part 7](#DLM6783925):
+
+- (a) [subpart 2](#DLM6783928) (reviews by benefits review committee):
+- (b) [subpart 3](#DLM6783937) (appeals to appeal authority):
+- (c) [subpart 4](#DLM6783962) (appeals to courts):
+- (d) [subpart 5](#DLM6783972) (appeals to medical board).
+
+(2) Subsection (1) is by way of explanation only.
 
 <details><summary>Amendment history</summary>
 
-- Subpart 3A: inserted, on 2 March 2026, by [section 4](../2025/30-social-security-mandatory-reviews-amendment-act-2025.md#LMS1441601) of the Social Security (Mandatory Reviews) Amendment Act 2025 (2025 No 30).
+- Section 310AA: inserted, on 1 July 2026, by [section 31](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612564) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
+
+<a id="LMS1577256"></a>
+
+### Subpart 3A Mandatory review of entitlement to, or rate of, specified benefit granted
+
+<details><summary>Amendment history</summary>
+
+- Subpart 3A: replaced, on 1 July 2026, by [section 32](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612612) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
+
+### MSD must undertake and complete review
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2026, by [section 32](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612612) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
 
 </details>
 
 <a id="LMS1577258"></a>
 
-#### 310A Meaning of specified benefit
+#### 310A MSD must review specified benefit
 
-In this subpart, **specified benefit** means a benefit designated by regulations made under [section 438A](#LMS1577331) to be a specified benefit for the purposes of this subpart.
+**Specified benefit to which this section applies**
+
+(1) This section applies to a specified benefit—
+
+- (a) as that term is defined in [section 310D](#LMS1577265); and
+- (b) granted to, or in respect of, a beneficiary; and
+- (c) that is being paid, or was paid, to the beneficiary.
+
+**MSD must review specified benefit (unless exception or exemption applies)**
+
+(2) MSD must review the specified benefit—
+
+- (a) for the purpose, and within the limits, stated in [sections 310E](#LMS1577270) and [310F](#LMS1577271); and
+- (b) unless MSD is not required to review the specified benefit because of an exception, or exemption, under [section 310G](#LMS1577272) or [310H](#LMS1577273); and
+- (c) with MSD also reviewing every other specified benefit granted to, or in respect of, the beneficiary, if the specified benefit is a universal review benefit under [section 310D](#LMS1577265); and
+- (d) without MSD also reviewing any other specified benefit granted to, or in respect of, the beneficiary (except as provided in subsection (3)), if the specified benefit is an independent review benefit under [section 310D](#LMS1577265); and
+- (e) so that MSD starts to undertake the review by the review start deadline (as defined in [section 310D](#LMS1577265)); and
+- (f) after advising the beneficiary of, and the beneficiary providing, the information required for the review under [sections 310I to 310M](#LMS1629779); and
+- (g) with the effect of, and decision on, the review stated in [sections 310N to 310U](#LMS1629803); and
+- (h) with the review and appeal rights mentioned in [section 310V](#LMS1629812) applying in respect of a decision on the review; and
+- (i) unless MSD has received information that satisfies MSD that either of the following people has died:
+  - (i) the beneficiary who was receiving the specified benefit:
+  - (ii) a child, or other person, for whom, or on account of whom, the specified benefit was granted.
+
+**Exceptions**
+
+(3) Despite subsection (2)(d), an independent review benefit that is an orphan’s benefit, or an unsupported child’s benefit, received by a beneficiary for a child must be reviewed under [section 310A](#LMS1577258) together with any disability allowance the beneficiary is receiving for the child.
+
+(4) This section is subject to the exception set out in [section 310C](#LMS1577264).
 
 <details><summary>Amendment history</summary>
 
-- Section 310A: inserted, on 2 March 2026, by [section 4](../2025/30-social-security-mandatory-reviews-amendment-act-2025.md#LMS1441601) of the Social Security (Mandatory Reviews) Amendment Act 2025 (2025 No 30).
+- Section 310A: replaced, on 1 July 2026, by [section 32](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612612) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
 
 </details>
 
 <a id="LMS1577261"></a>
 
-#### 310B MSD must review eligibility for, and rate of, specified benefits
+#### 310B Notice if specified benefit suspended or not payable
 
-(1) MSD must, for the purpose set out in subsection (2), review a specified benefit that has been granted—
+**When this section applies**
 
-- (a) within 52 weeks after the date on which the benefit commences; and
-- (b) within 52 weeks after the date of completion of the most recent review of the benefit under this subpart or [section 304](#DLM6783774) for that purpose.
+(1) This section applies only if, at least 20 working days before the review start deadline for a review under [section 310A](#LMS1577258), MSD considers that, at that deadline, the specified benefit will be—
 
-(2) The purpose referred to in subsection (1) is to ascertain whether the beneficiary—
+- (a) suspended; or
+- (b) not for the time being payable under this Act, other than not for the time being payable under—
+  - (i) [section 217](#DLM6783577) (benefit not payable during custody in prison or on remand); or
+  - (ii) [section 219](#DLM6783585) (general rule: benefit not payable while beneficiary absent from New Zealand).
 
-- (a) is, or remains, entitled to receive the benefit, or the rate of benefit, that is being paid to the beneficiary; or
-- (b) was not entitled to receive the benefit, or the rate of benefit, that was paid to the beneficiary.
+**Notice about effect of section 310C**
 
-(3) MSD must review all specified benefits when undertaking a mandatory review and must review those specified benefits no later than 52 weeks after the later of the following dates:
-
-- (a) if the client receives a main benefit that is a specified benefit,—
-  - (i) the date on which the beneficiary’s main benefit commenced; or
-  - (ii) the date on which the beneficiary’s main benefit was last reviewed:
-- (b) if the client does not receive a main benefit that is a specified benefit,—
-  - (i) the date on which the beneficiary’s last specified benefit that is a supplementary benefit commenced; or
-  - (ii) the date on which the beneficiary’s last specified benefit that is a supplementary benefit was last reviewed.
-
-(4) Subsections (1) to (3) are subject to [sections 310C to 310G](#LMS1577264).
-
-(5) To avoid doubt, a beneficiary remains entitled to receive the specified benefit, and the rate of the specified benefit, that the beneficiary received immediately before the review if the review determines that the beneficiary’s circumstances are unchanged.
+(2) MSD must, by giving a notice at least 20 working days before the review start deadline, advise the beneficiary of the effect of [section 310C](#LMS1577264).
 
 <details><summary>Amendment history</summary>
 
-- Section 310B: inserted, on 2 March 2026, by [section 4](../2025/30-social-security-mandatory-reviews-amendment-act-2025.md#LMS1441601) of the Social Security (Mandatory Reviews) Amendment Act 2025 (2025 No 30).
+- Section 310B: replaced, on 1 July 2026, by [section 32](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612612) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
 
 </details>
 
 <a id="LMS1577264"></a>
 
-#### 310C Information for mandatory reviews of specified benefits
+#### 310C If specified benefit suspended or not payable
 
-(1) For the purposes of the mandatory review specified in [section 310B](#LMS1577261), the beneficiary must, before the date by which MSD is required under section 310B(1) to have reviewed a specified benefit, provide MSD with—
+**When this section applies**
 
-- (a) the information that MSD has notified the beneficiary under [section 310D](#LMS1577265) that MSD requires for the review:
-- (b) the answers to questions that MSD has notified the beneficiary under [section 310D](#LMS1577265) that MSD requires for the review.
+(1) This section applies only if, at the review start deadline, the specified benefit—
 
-(2) If, as a result of giving information or answers in response to a notification described in subsection (1), MSD determines that the beneficiary’s circumstances have changed, MSD may require the beneficiary to provide information or answers—
+- (a) is suspended; or
+- (b) is not for the time being payable under this Act.
+
+**Review only if beneficiary contacts MSD, and subject to modifications**
+
+(2) MSD must review the specified benefit under [section 310A](#LMS1577258) only if the beneficiary contacts MSD—
+
+- (a) in the period that—
+  - (i) starts with the review start deadline; and
+  - (ii) ends on the day on which the benefit is to be cancelled; and
+- (b) seeking to have the suspension end and the benefit become payable under this Act, or the benefit otherwise become payable under this Act.
+
+(3) If the beneficiary contacts MSD as provided in subsection (2),—
+
+- (a) MSD must review the specified benefit under [section 310A](#LMS1577258) (despite anything to the contrary in this subpart) subject to the modifications set out in this section; and
+- (b) MSD must promptly give the beneficiary a notice advising the beneficiary of the effect of those modifications.
+
+**Modifications for review required by this section**
+
+(4) The suspension can end and the benefit can become payable under this Act, or the benefit can otherwise become payable under this Act, only after a review of the specified benefit required by subsection (3)(a).
+
+(5) If the beneficiary does not comply with subsection (8), MSD must cancel the benefit and, to be again entitled to the benefit, the beneficiary must apply for it again and establish that the beneficiary is eligible for it.
+
+(6) Exceptions or exemptions under [section 310G](#LMS1577272) or [310H](#LMS1577273) do not apply to that review.
+
+(7) [Sections 310I to 310L](#LMS1629779) do not apply to that review.
+
+(8) The beneficiary must, before a deadline that MSD specifies and that is before the day on which the benefit is to be cancelled, provide MSD with—
+
+- (a) the information that MSD notifies the beneficiary that MSD requires for the review; and
+- (b) the answers to questions that MSD notifies the beneficiary that MSD requires for the review.
+
+<details><summary>Amendment history</summary>
+
+- Section 310C: replaced, on 1 July 2026, by [section 32](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612612) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
+
+<a id="LMS1577265"></a>
+
+#### 310D Definitions for subpart
+
+In this subpart, unless the context otherwise requires,—
+
+**3-year rule benefit** means a specified benefit stated to be a 3-year rule benefit by regulations made under [section 438A(1)(a)](#LMS1577331) (*see* section 438A(1A)(c))
+
+**automated electronic system** means an automated electronic system used under [subpart 5A](#LMS867399)
+
+**disruption**, to a system under the responsible department’s control (for example, an automated electronic system), includes, without limitation, a disruption to disclosure to MSD of all or any information used in or by the system
+
+**independent review benefit** means a specified benefit stated to be an independent review benefit by regulations made under [section 438A(1)(a)](#LMS1577331) (*see* section 438A(1A)(a))
+
+**review start deadline**, for a review under [section 310A](#LMS1577258) of a specified benefit, means the review start deadline—
+
+- (a) for that review of that specified benefit; and
+- (b) stated, or otherwise provided for, by regulations made under [section 438A(1)(a)](#LMS1577331) (*see* section 438A(1A)(b) and (1B))
+
+**specified benefit**—
+
+- (a) means a kind of benefit designated by regulations made under [section 438A(1)(a)](#LMS1577331) to be a specified benefit for the purposes of this subpart (however, childcare assistance under [subpart 12](#DLM6783263) of Part 2 payable to the same beneficiary may be designated only as a single specified benefit); but
+- (b) if those regulations designate a kind of benefit to be a specified benefit for the purposes of this subpart only if it meets prescribed conditions, means that kind of benefit only if it meets the prescribed conditions (*see* regulations made under [section 438A(1)(b)](#LMS1577331))
+
+**universal review benefit** means a specified benefit stated to be a universal review benefit by regulations made under [section 438A(1)(a)](#LMS1577331) (*see* section 438A(1A)(a)).
+
+<details><summary>Amendment history</summary>
+
+- Section 310D: replaced, on 1 July 2026, by [section 32](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612612) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
+
+### Purpose of review
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2026, by [section 32](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612612) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
+
+<a id="LMS1577270"></a>
+
+#### 310E Review of entitlement and rate payable
+
+**Review under subpart**
+
+(1) A review under [section 310A](#LMS1577258) of a specified benefit is to ascertain all or any of the following:
+
+- (a) whether the beneficiary is, or remains, entitled to receive the benefit, or the rate of benefit, that is being paid to the beneficiary; or
+- (b) whether the beneficiary was not entitled to receive the benefit, or the rate of benefit, that was paid to the beneficiary.
+
+**Exception**
+
+(2) This section is subject to [section 310F](#LMS1577271).
+
+<details><summary>Amendment history</summary>
+
+- Section 310E: replaced, on 1 July 2026, by [section 32](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612612) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
+
+<a id="LMS1577271"></a>
+
+#### 310F Review excludes whether a person’s information share child support payment is or was all or any of their weekly income
+
+(1) MSD cannot review under [section 310A](#LMS1577258) whether a person’s information share child support payment is or was all or any of their weekly income under [Part 3A](#LMS867964) of Schedule 3.
+
+(2) However, this section does not affect or limit—
+
+- (a) [section 113](#DLM6783340) (beneficiary must notify change of circumstances); or
+- (b) MSD for the purposes of a review under [section 310A](#LMS1577258) treating a person’s information share child support payment as all or any of their weekly income under [Part 3A](#LMS867964) of Schedule 3; or
+- (c) MSD reviewing under [subpart 3](#DLM6783773) (discretionary review of entitlement to, or rate of, benefit granted) whether a person’s information share child support payment is or was all or any of their weekly income under [Part 3A](#LMS867964) of Schedule 3.
+
+<details><summary>Amendment history</summary>
+
+- Section 310F: replaced, on 1 July 2026, by [section 32](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612612) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
+
+### Exceptions to, and exemption from, review
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2026, by [section 32](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612612) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
+
+<a id="LMS1577272"></a>
+
+#### 310G Exceptions to review
+
+**If exception applies, MSD is not required to undertake or complete review**
+
+(1) If an exception under subsection (2) or (3) applies, MSD is not required to undertake or complete a review that MSD would, but for this section, be required to undertake and complete under [section 310A](#LMS1577258).
+
+**Exception: disruption to system used to undertake review**
+
+(2) The exception under this subsection applies if—
+
+- (a) the specified benefit is neither of the following:
+  - (i) childcare assistance:
+  - (ii) a special benefit continued under [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (as that section is saved by [clause 19](#DLM6784319) of Schedule 1) and payable to a beneficiary who is ordinarily resident in New Zealand; and
+- (b) at any time or times, or at all times, at least 20 working days before the review start deadline, there is a disruption to a system used to undertake the review.
+
+**Exception: 1 or more prescribed circumstances apply to beneficiary**
+
+(3) The exception under this subsection applies if, at any time or times, or at all times, at least 20 working days before the review start deadline, 1 or more of the prescribed circumstances apply to the beneficiary.
+
+(4) In this section, **prescribed circumstances** means any circumstances that are—
+
+- (a) circumstances (within or outside New Zealand) in which MSD is not required under this section to undertake a mandatory review that MSD would, but for this section, be required to undertake under [section 310A](#LMS1577258); and
+- (b) prescribed for the purposes of the exception in subsection (3) by regulations made under [section 438A(1)(c)](#LMS1577331).
+
+<details><summary>Amendment history</summary>
+
+- Section 310G: replaced, on 1 July 2026, by [section 32](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612612) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
+
+<a id="LMS1577273"></a>
+
+#### 310H Exemption from review
+
+**If exemption applies, MSD is not required to undertake or complete review**
+
+(1) If an exemption under this section applies, MSD is not required to undertake or complete a review that MSD would, but for this section, be required to undertake and complete under [section 310A](#LMS1577258).
+
+**When MSD may grant exemption**
+
+(2) MSD may, before, at, or after the review start deadline for the specified benefit, grant an exemption under this section only if—
+
+- (a) the beneficiary contacts MSD before that deadline; and
+- (b) MSD is satisfied that the specified benefit is not excluded from an exemption under this section by regulations made under [section 438A(1)(d)](#LMS1577331); and
+- (c) MSD is satisfied that, owing to the beneficiary’s circumstances, the review should not be undertaken or completed.
+
+<details><summary>Amendment history</summary>
+
+- Section 310H: replaced, on 1 July 2026, by [section 32](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612612) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
+
+### Information for review
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2026, by [section 32](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612612) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
+
+<a id="LMS1629779"></a>
+
+#### 310I MSD must advise beneficiary of information required
+
+MSD must, by giving a notice under [section 310J](#LMS1629795) by at least 20 working days before the review start deadline for a review under [section 310A](#LMS1577258), advise the beneficiary of—
+
+- (a) the information that MSD requires for the review:
+- (b) the questions for which MSD requires answers for the review.
+
+<details><summary>Amendment history</summary>
+
+- Section 310I: inserted, on 1 July 2026, by [section 32](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612612) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
+
+<a id="LMS1629795"></a>
+
+#### 310J MSD must give notice to beneficiary
+
+In requiring information or answers under [section 310I](#LMS1629779) or [310K(3)](#LMS1629796), MSD must give the beneficiary a notice advising the beneficiary of the following matters:
+
+**Requirement to undertake and complete mandatory review**
+
+- (a) that MSD must review the specified benefit under [section 310A](#LMS1577258):
+
+**Information or answers required under section 310K(1)**
+
+- (b) any information that MSD under [section 310K(1)](#LMS1629796) requires the beneficiary to provide for the review:
+- (c) any questions that MSD under [section 310K(1)](#LMS1629796) requires the beneficiary to answer for the review:
+
+**Information or answers required under section 310K(3)**
+
+- (d) any information that MSD under [section 310K(3)](#LMS1629796) requires the beneficiary to provide for the review:
+- (e) the way in which that information must be provided:
+- (f) any questions that MSD under [section 310K(3)](#LMS1629796) requires the beneficiary to answer for the review:
+- (g) the way in which those questions must be answered:
+
+**Deadline for information or answers required under section 310I**
+
+- (h) the deadline for providing the information or answers required under [section 310K(1) or (3)](#LMS1629796):
+
+**Consequence of failure to comply with section 310K**
+
+- (i) that the beneficiary’s benefit and special assistance will be suspended under [section 310L](#LMS1629799) if the beneficiary fails to provide the information or answer the questions by—
+  - (i) the deadline under [section 310K(1) or (3)](#LMS1629796); or
+  - (ii) an extended deadline under [section 310K(4)](#LMS1629796).
+
+<details><summary>Amendment history</summary>
+
+- Section 310J: inserted, on 1 July 2026, by [section 32](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612612) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
+
+<a id="LMS1629796"></a>
+
+#### 310K Beneficiary’s duty to provide information for review
+
+**Notified information or answers to be provided by review start deadline**
+
+(1) The beneficiary must, before the review start deadline for a review under [section 310A](#LMS1577258), provide MSD with—
+
+- (a) the information that MSD has notified the beneficiary under [section 310J](#LMS1629795) that MSD requires for the review:
+- (b) the answers to questions that MSD has notified the beneficiary under [section 310J](#LMS1629795) that MSD requires for the review.
+
+**MSD may require further information or answers**
+
+(2) Subsection (3) applies if, after the beneficiary provides information or answers in response to a notification described in subsection (1), MSD determines that the beneficiary’s circumstances have changed since whichever is the last to occur of the following dates:
+
+- (a) the date on which the specified benefit commenced:
+- (b) the date on which the specified benefit was last reviewed under [section 304](#DLM6783774) or [310A](#LMS1577258).
+
+(3) MSD may, by giving a notice under [section 310J](#LMS1629795), require the beneficiary to provide information or answers—
 
 - (a) in a way that MSD specifies; and
 - (b) by a reasonable deadline that MSD specifies.
 
-(3) If, in the case of a mandatory review of a specified benefit for the purpose set out in [section 310B(2)](#LMS1577261), the beneficiary contacts MSD before the specified deadline, MSD may extend the time allowed under subsection (1) by up to 20 working days if MSD is satisfied that the beneficiary has a good and sufficient reason for not being able to provide the information, or answer the questions, in the specified way by the specified deadline.
+**MSD may extend deadline for providing notified information or answers**
 
-(4) If the beneficiary fails to comply with a requirement under this section, MSD must suspend, with effect from the end of the day before the relevant deadline set out in subsection (5), every benefit or special assistance granted under [section 100](#DLM6783310) or [101](#DLM6783311) that—
+(4) MSD may, before, at, or after the deadline under subsection (1), extend that deadline by up to 20 working days only if—
+
+- (a) the beneficiary contacts MSD before that deadline; and
+- (b) MSD is satisfied that the specified benefit is not excluded from an extension under this subsection by regulations made under [section 438A(1)(e)](#LMS1577331); and
+- (c) MSD is satisfied that the beneficiary has a good and sufficient reason for not being able to provide the information, or answer the questions, in the specified way before that deadline.
+
+<details><summary>Amendment history</summary>
+
+- Section 310K: inserted, on 1 July 2026, by [section 32](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612612) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
+
+<a id="LMS1629799"></a>
+
+#### 310L Consequences if beneficiary fails to comply with duty
+
+**Universal review benefit: suspension of all benefits and special assistance**
+
+(1) If the beneficiary fails to comply with a requirement under [section 310K(1) or (3)](#LMS1629796) in respect of a specified benefit that is a universal review benefit, MSD must suspend, with effect from the end of the day before the relevant deadline stated in subsection (5), every benefit, and every special assistance granted under [section 100](#DLM6783310) or [101](#DLM6783311), that—
 
 - (a) the beneficiary is receiving; and
 - (b) is not of a kind listed in subsection (6).
 
-(5) The **relevant deadline** referred to in subsections (4) and (8)(a) and (b) is,—
+(2) However, subsection (1)(b) does not prevent a specified benefit from being suspended under subsection (1) if that specified benefit is—
 
-- (a) if MSD does not require information under subsection (2) and has not granted the beneficiary an extension under subsection (3), the deadline specified in subsection (1):
-- (b) if MSD has not granted the beneficiary an extension under subsection (3), the deadline MSD has specified under subsection (2):
-- (c) if MSD has granted the beneficiary an extension under subsection (3), the extended deadline.
+- (a) itself the subject of the review under [section 310A](#LMS1577258); and
+- (b) of a kind listed in subsection (6).
 
-(6) The kinds of benefits referred to in subsection (4)(b) are the following:
+**Independent review benefit: suspension of only independent review benefit**
+
+(3) If the beneficiary fails to comply with a requirement under [section 310K(1) or (3)](#LMS1629796) in respect of a specified benefit that is an independent review benefit, MSD must suspend, with effect from the end of the day before the relevant deadline stated in subsection (5), only that independent review benefit.
+
+(4) However, MSD must suspend, with effect from the end of the day before the relevant deadline stated in subsection (5), only the benefits and special assistance specified in paragraphs (a) and (b) if—
+
+- (a) the independent review benefit mentioned in subsection (3) is an orphan’s benefit, or an unsupported child’s benefit, received by a beneficiary for a child; and
+- (b) the beneficiary is receiving for, or on behalf of, the child, any other benefit, or special assistance, that is not—
+  - (i) a child disability allowance; or
+  - (ii) childcare assistance; or
+  - (iii) special assistance paid under the Guaranteed Childcare Assistance Payment Programme.
+
+**Relevant deadline**
+
+(5) The **relevant deadline** mentioned in subsections (1), (3), (4), and (8) is—
+
+- (a) the deadline under [section 310K(1)](#LMS1629796) if—
+  - (i) MSD has not required information under [section 310K(3)](#LMS1629796); and
+  - (ii) MSD has not granted the beneficiary an extended deadline under [section 310K(4)](#LMS1629796):
+- (b) the deadline under [section 310K(3)](#LMS1629796) if MSD has required information under section 310K(3):
+- (c) the extended deadline if MSD has granted the beneficiary an extended deadline under [section 310K(4)](#LMS1629796).
+
+**Benefits or special assistance that must not be suspended**
+
+(6) The kinds of benefits or special assistance mentioned in subsection (1)(b) are—
 
 - (a) a child disability allowance:
 - (b) an orphan’s benefit:
@@ -7340,133 +7725,380 @@ In this subpart, **specified benefit** means a benefit designated by regulations
 - (f) childcare assistance:
 - (g) New Zealand superannuation (other than New Zealand superannuation that is being paid at a rate specified in clause 1 of [Part 2](../2001/84-new-zealand-superannuation-act-2001.md#LMS424862) of Schedule 1 of the New Zealand Superannuation and Retirement Income Act 2001):
 - (h) a veteran’s pension:
-- (i) assistance paid under the guaranteed childcare assistance programme.
+- (i) special assistance paid under the Guaranteed Childcare Assistance Payment Programme.
 
-(7) If MSD suspends a benefit under subsection (4) and the beneficiary does not provide the information required under subsection (1) or (2) within the relevant period set out in subsection (8), MSD must cancel the benefit or special assistance granted under [section 100](#DLM6783310) or [101](#DLM6783311).
+**Cancellation of benefit or special assistance**
 
-(8) The **relevant period** referred to in subsection (7) is,—
+(7) MSD must cancel, effective from the date that it is suspended, a benefit, or any special assistance granted under [section 100](#DLM6783310) or [101](#DLM6783311), if—
 
-- (a) if the suspended benefit is not New Zealand superannuation paid at the rate specified in clause 1 of [Part 2](../2001/84-new-zealand-superannuation-act-2001.md#LMS424862) of Schedule 1 of the New Zealand Superannuation and Retirement Income Act 2001, a period of 8 weeks starting immediately after the relevant deadline set out in subsection (5):
-- (b) if the suspended benefit is New Zealand superannuation paid at the rate specified in clause 1 of [Part 2](../2001/84-new-zealand-superannuation-act-2001.md#LMS424862) of Schedule 1 of the New Zealand Superannuation and Retirement Income Act 2001, a period of 2 years starting immediately after the relevant deadline set out in subsection (5).
+- (a) the benefit, or the special assistance, is suspended under subsection (1), (3), or (4); and
+- (b) the beneficiary fails to comply with a requirement under [section 310K(1) or (3)](#LMS1629796) within the relevant period in subsection (8).
 
-(9) This section does not limit [sections 113](#DLM6783340), [290](#DLM6783747), and [300](#DLM6783768), and [clause 2](#DLM6784901) of Schedule 6.
+**Relevant period**
+
+(8) The **relevant period** mentioned in subsection (7) is,—
+
+- (a) if the suspended benefit or special assistance is not New Zealand superannuation or a veteran’s pension to which subsection (9), (10), or (11) applies, 8 weeks starting at the relevant deadline stated in subsection (5):
+- (b) if the suspended benefit or special assistance is New Zealand superannuation or a veteran’s pension to which subsection (9), (10), or (11) applies, 2 years (each of 365 days) starting at the relevant deadline stated in subsection (5) (even if that deadline is on 29 February in a leap year).
+
+**New Zealand superannuation with 2-year relevant period**
+
+(9) This subsection applies to New Zealand superannuation—
+
+- (a) payable at a non-standard couple rate under [Part 3](../2001/84-new-zealand-superannuation-act-2001.md#LMS424482) (*see* [clauses 4](../2001/84-new-zealand-superannuation-act-2001.md#LMS424461) and [7 to 10](../2001/84-new-zealand-superannuation-act-2001.md#LMS424472)) of Schedule 1AA of the New Zealand Superannuation and Retirement Income Act 2001; and
+- (b) payable to a beneficiary who is not absent from New Zealand, or payable—
+  - (i) to a beneficiary who is absent from New Zealand; and
+  - (ii) as provided in any of [sections 22 to 25](../2001/84-new-zealand-superannuation-act-2001.md#DLM114252) of the New Zealand Superannuation and Retirement Income Act 2001.
+
+(10) This subsection applies to New Zealand superannuation—
+
+- (a) payable at any rate under the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923); and
+- (b) payable to a beneficiary who is absent from New Zealand, and as provided in—
+  - (i) [sections 26 to 35](../2001/84-new-zealand-superannuation-act-2001.md#DLM114259) of the New Zealand Superannuation and Retirement Income Act 2001; or
+  - (ii) a reciprocity agreement adopted under [section 380](#DLM6783894); and
+- (c) not payable to a beneficiary who is ordinarily resident in—
+  - (i) Australia; or
+  - (ii) the United Kingdom of Great Britain and Northern Ireland.
+
+**Veteran’s pension with 2-year relevant period**
+
+(11) This subsection applies to a veteran’s pension—
+
+- (a) payable to a beneficiary who is—
+  - (i) absent from New Zealand; and
+  - (ii) not ordinarily resident in Australia; and
+- (b) payable as provided in—
+  - (i) [sections 181 to 196](../2014/56-veterans-support-act-2014.md#DLM5537700) of the Veterans’ Support Act 2014; or
+  - (ii) a reciprocity agreement adopted under [section 380](#DLM6783894); and
+- (c) not payable to a beneficiary who is ordinarily resident in—
+  - (i) Australia; or
+  - (ii) the United Kingdom of Great Britain and Northern Ireland.
 
 <details><summary>Amendment history</summary>
 
-- Section 310C: inserted, on 2 March 2026, by [section 4](../2025/30-social-security-mandatory-reviews-amendment-act-2025.md#LMS1441601) of the Social Security (Mandatory Reviews) Amendment Act 2025 (2025 No 30).
+- Section 310L: inserted, on 1 July 2026, by [section 32](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612612) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
 
 </details>
 
-<a id="LMS1577265"></a>
+<a id="LMS1629800"></a>
 
-#### 310D MSD must notify or advise beneficiaries
+#### 310M Other specified provisions not limited
 
-(1) For the purposes of the mandatory review specified in [section 310B](#LMS1577261), MSD must, at least 20 working days before the date by which MSD is required under section 310B(1) to have reviewed a specified benefit, inform the beneficiary of—
+[Sections 310I to 310L](#LMS1629779) and [310N to 310U](#LMS1629803) do not limit—
 
-- (a) the information that it requires for the review:
-- (b) the questions for which it requires answers for the review.
-
-(2) When requiring information under subsection (1), MSD must give the beneficiary a notice that—
-
-- (a) states—
-  - (i) that MSD is required to review the specified benefit in accordance with [section 310B](#LMS1577261); and
-  - (ii) the date by which the beneficiary is required to provide the information or answer questions; and
-  - (iii) that, unless an exception, exemption, or extension applies, the beneficiary’s benefit will be suspended if the beneficiary fails to provide the information by the deadline specified in [section 310C(1) or (2)](#LMS1577264) or the date specified in an extension given under section 310C(3); and
-- (b) specifies—
-  - (i) any information that MSD, under [section 310C](#LMS1577264), requires the beneficiary to provide for the mandatory review; and
-  - (ii) the way in which that information must be provided; and
-  - (iii) any questions that MSD, under [section 310C](#LMS1577264), requires the beneficiary to answer for the mandatory review; and
-  - (iv) the way in which those questions must be answered; and
-  - (v) the deadline for providing that information or answering those questions.
-
-(3) Subsections (1) and (2) do not apply if, at the time that MSD is required to give a notice under that subsection, the specified benefit—
-
-- (a) is suspended; or
-- (b) is not for the time being payable under this Act, for example, under—
-  - (i) [section 217](#DLM6783577) (benefit not payable during custody in prison or on remand); or
-  - (ii) [section 219](#DLM6783585) (general rule: benefit not payable while beneficiary absent from New Zealand).
-
-(4) However, if the suspension ends and the specified benefit becomes payable under this Act, or the specified benefit otherwise becomes payable under this Act, MSD must, as soon as practicable, take reasonable steps to advise the beneficiary of the matters set out in subsection (2).
+- (a) [section 28](#DLM6783163) (jobseeker support: on ground of health condition, injury, or disability: medical examination); or
+- (b) [section 37](#DLM6783180) (supported living payment: on ground of restricted work capacity or total blindness: medical examination); or
+- (c) [section 42](#DLM6783195) (supported living payment: on ground of caring for another person: medical examination); or
+- (d) [section 81](#DLM6783274) (child disability allowance: medical examination); or
+- (e) [section 88](#DLM6783284) (disability allowance: medical examination); or
+- (f) [subpart 18](#DLM6783313) of Part 2 (effect of child turning 18 years old); or
+- (g) [section 113](#DLM6783340) (beneficiary must notify change of circumstances); or
+- (h) sections 205A to 205I (failure to provide updated medical evidence for medical evidence benefit); or
+- (i) [section 290](#DLM6783747) (offences: false statements, misleading, or attempting to mislead, to receive or continue to receive benefits); or
+- (j) [section 300](#DLM6783768) (information gathering, disclosure, and matching); or
+- (k) [subpart 3](#DLM6783773) of Part 6 (discretionary review of entitlement to, or rate of, benefit granted); or
+- (l) [sections 325 to 330](#DLM6783802) (ending of benefits); or
+- (m) [Schedule 6](#DLM6784897) (information gathering, disclosure, and matching) and, in particular, [clause 2](#DLM6784901) (power to obtain information) of that schedule.
 
 <details><summary>Amendment history</summary>
 
-- Section 310D: inserted, on 2 March 2026, by [section 4](../2025/30-social-security-mandatory-reviews-amendment-act-2025.md#LMS1441601) of the Social Security (Mandatory Reviews) Amendment Act 2025 (2025 No 30).
+- Section 310M: inserted, on 1 July 2026, by [section 32](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612612) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
 
 </details>
 
-<a id="LMS1577270"></a>
-
-#### 310E Exceptions to requirement to review specified benefits
-
-(1) MSD is not required to undertake or complete a review that MSD would, but for this section, be required to undertake and complete under [section 310B(1)](#LMS1577261) if,—
-
-- (a) at the mandatory review deadline, the specified benefit—
-  - (i) is suspended; or
-  - (ii) is not for the time being payable under this Act; or
-- (b) at any time or times, or at all times, in the period that starts at least 20 working days before the mandatory review deadline and ends on the mandatory review deadline,—
-  - (i) there is a disruption to an automated electronic system used for mandatory reviews by MSD of specified benefits; or
-  - (ii) 1 or more of the prescribed circumstances apply to the beneficiary.
-
-(2) In this section,—
-
-**mandatory review deadline** means the date by which MSD would, but for this section, be required to undertake the mandatory review
-
-**prescribed circumstances** means any circumstances that are—
-
-- (a) circumstances in which MSD is not required under this section to undertake a mandatory review that MSD would, but for this section, be required to undertake under [section 310B(1)](#LMS1577261); and
-- (b) prescribed for the purposes of this section by regulations made under [section 438A](#LMS1577331).
+### Effect of, and decision on, review
 
 <details><summary>Amendment history</summary>
 
-- Section 310E: inserted, on 2 March 2026, by [section 4](../2025/30-social-security-mandatory-reviews-amendment-act-2025.md#LMS1441601) of the Social Security (Mandatory Reviews) Amendment Act 2025 (2025 No 30).
+- Heading: inserted, on 1 July 2026, by [section 32](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612612) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
 
 </details>
 
-<a id="LMS1577271"></a>
+<a id="LMS1629803"></a>
 
-#### 310F Exemption from mandatory review
+#### 310N No relevant change in beneficiary’s circumstances
 
-MSD is not required to undertake or complete a review that MSD would, but for [section 310E](#LMS1577270), be required to undertake and complete under [section 310B(1)](#LMS1577261) if MSD is satisfied that, owing to the beneficiary’s circumstances, a mandatory review should not be undertaken or completed (for example, the circumstances specified in [sections 326 to 330](#DLM6783803)).
+**When this section applies**
+
+(1) This section applies if MSD is satisfied because of the review under [section 310A](#LMS1577258) that no relevant change in the beneficiary’s circumstances has occurred since whichever is the last to occur of the following dates:
+
+- (a) the date on which the specified benefit commenced:
+- (b) the date on which the specified benefit was last reviewed under [section 304](#DLM6783774) or [310A](#LMS1577258).
+
+**When change in circumstances is relevant change**
+
+(2) For the purposes of this section and [section 310O](#LMS1629804), a change in the beneficiary’s circumstances is a **relevant change** only if—
+
+- (a) the change affects the beneficiary’s entitlement to receive a specified benefit; or
+- (b) the change affects the rate of a specified benefit the beneficiary receives.
+
+**Beneficiary remains entitled to specified benefit and rate of benefit**
+
+(3) The decision on the review must be that the beneficiary remains entitled to receive the following that the beneficiary received immediately before MSD undertook the review:
+
+- (a) the specified benefit:
+- (b) the rate of the specified benefit.
+
+**Exception: special benefit or emergency benefit**
+
+(4) However, subsection (3) does not apply if the specified benefit is—
+
+- (a) a special benefit—
+  - (i) continued under [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (as that section is saved by [clause 19](#DLM6784319) of Schedule 1 of this Act); and
+  - (ii) payable to a beneficiary who is ordinarily resident in New Zealand; or
+- (b) an emergency benefit—
+  - (i) granted—
+    - (A) under [section 63](#DLM6783236) (discretionary grant on ground of hardship); or
+    - (B) under [section 64](#DLM6783240) (grant during epidemic in New Zealand); and
+  - (ii) granted with no expiry date, or with an expiry date that is later than 52 weeks after the commencement of the benefit; and
+  - (iii) payable to a beneficiary who is ordinarily resident in New Zealand.
+
+**Exception: 3-year rule benefits and supplementary benefit rule**
+
+(5) This section is subject to [sections 310O](#LMS1629804) and [310P](#LMS1629805).
 
 <details><summary>Amendment history</summary>
 
-- Section 310F: inserted, on 2 March 2026, by [section 4](../2025/30-social-security-mandatory-reviews-amendment-act-2025.md#LMS1441601) of the Social Security (Mandatory Reviews) Amendment Act 2025 (2025 No 30).
+- Section 310N: inserted, on 1 July 2026, by [section 32](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612612) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
 
 </details>
 
-<a id="LMS1577272"></a>
+<a id="LMS1629804"></a>
 
-#### 310G When MSD must review specified benefit that was suspended or otherwise not payable at mandatory review deadline
+#### 310O Exception: 3-year rule benefit
 
-(1) This section applies if,—
+**When this section applies**
 
-- (a) because [section 310E(1)(a)](#LMS1577270) applies, MSD is not required to undertake or complete a review that MSD would, but for that section, be required to undertake and complete under [section 310B(1)](#LMS1577261); and
-- (b) the suspension ends and the specified benefit becomes payable under this Act, or the specified benefit otherwise becomes payable under this Act, after the mandatory review deadline (as defined in [section 310E(2)](#LMS1577270)).
+(1) This section applies if MSD is satisfied because of the review under [section 310A](#LMS1577258) of a 3-year rule benefit, and because of all relevant information available to MSD, that subsection (2), (3), or (4) applies to that benefit.
 
-(2) MSD must, as soon as practicable, review the specified benefit for the purpose set out in [section 310B(2)](#LMS1577261).
+**Benefit is any 3-year rule benefit**
+
+(2) This subsection applies to a 3-year rule benefit if—
+
+- (a) the 3-year rule benefit is any 3-year rule benefit; and
+- (b) the declared income of the beneficiary and the beneficiary’s spouse or partner (if any) has not changed in the last 3 calendar years.
+
+**Benefit is accommodation supplement**
+
+(3) This subsection applies to a 3-year rule benefit if—
+
+- (a) the 3-year rule benefit is accommodation supplement; and
+- (b) the following have not changed in the last 3 calendar years:
+  - (i) declared accommodation costs (as defined in [section 65AAA](#LMS1576889)):
+  - (ii) declared weekly qualifying accommodation costs (as referred to in [section 68(1)(b)](#DLM6783259), and as defined in clause 7 of [Part 7](#DLM6784877) of Schedule 4 for the purposes of that Part).
+
+**Benefit is disability allowance**
+
+(4) This subsection applies to 3-year rule benefit if—
+
+- (a) the 3-year rule benefit is disability allowance; and
+- (b) the beneficiary’s additional expenses of an ongoing kind arising from the beneficiary’s disability (for the purposes of [section 85(2)(d)](#DLM6783280) of the Act) have not changed in the last 3 calendar years.
+
+**MSD must consider whether to request further information or answers**
+
+(5) If this section applies, MSD must consider whether to require further information or answers under [section 310K(3)](#LMS1629796).
 
 <details><summary>Amendment history</summary>
 
-- Section 310G: inserted, on 2 March 2026, by [section 4](../2025/30-social-security-mandatory-reviews-amendment-act-2025.md#LMS1441601) of the Social Security (Mandatory Reviews) Amendment Act 2025 (2025 No 30).
+- Section 310O: inserted, on 1 July 2026, by [section 32](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612612) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
 
 </details>
 
-<a id="LMS1577273"></a>
+<a id="LMS1629805"></a>
 
-#### 310H Application of certain provisions in subpart 3 of this Part to this subpart
+#### 310P Exception: supplementary benefit rule
 
-The following provisions in [subpart 3](#DLM6783773) of this Part apply, with all necessary modifications, to mandatory reviews under this subpart:
+**When this section applies**
 
-- (a) [section 304(3)](#DLM6783774) (review of, or appeal against, decision on review under subpart):
-- (b) [section 306](#DLM6783776) (no entitlement, or entitlement only at different rate):
-- (c) [section 307](#DLM6783777) (benefit on another eligibility ground more appropriate):
-- (d) [section 308](#DLM6783778) (another benefit more appropriate):
-- (e) [section 309](#LMS4707) (termination of winter energy payment):
-- (f) [section 310](#DLM6783779) (certain benefits granted, or granted at rate, not taking into account certain insurance payments).
+(1) This section applies if MSD is satisfied because of the review under [section 310A](#LMS1577258) of a specified benefit, and because of all relevant information available to MSD, that the beneficiary is not receiving a main benefit under this Act and—
+
+- (a) the specified benefit is one to which this section applies (*see* regulations made under [section 438A(1)(a) and (1A)(d)](#LMS1577331)); and
+- (b) the declared income of the beneficiary and the beneficiary’s spouse or partner (if any) for the review is no income.
+
+**MSD must consider whether to request further information or answers**
+
+(2) If this section applies, MSD must consider whether to require further information or answers under [section 310K(3)](#LMS1629796).
 
 <details><summary>Amendment history</summary>
 
-- Section 310H: inserted, on 2 March 2026, by [section 4](../2025/30-social-security-mandatory-reviews-amendment-act-2025.md#LMS1441601) of the Social Security (Mandatory Reviews) Amendment Act 2025 (2025 No 30).
+- Section 310P: inserted, on 1 July 2026, by [section 32](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612612) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
+
+<a id="LMS1629806"></a>
+
+#### 310Q No entitlement, or entitlement only at different rate
+
+**When this section applies**
+
+(1) This section applies if MSD is satisfied because of the review under [section 310A](#LMS1577258) that the beneficiary—
+
+- (a) was not or is not entitled (at all, rather than on another eligibility ground for that benefit) to receive a specified benefit; or
+- (b) was or is entitled to receive a specified benefit at a different rate.
+
+**What MSD may do**
+
+(2) MSD may suspend, cancel, or vary the rate of benefit of, the specified benefit from a date MSD reasonably determines.
+
+**MSD must also suspend or cancel other benefits or special assistance beneficiary is receiving**
+
+(3) Subsection (4) applies if—
+
+- (a) MSD suspends or cancels the specified benefit under subsection (2); and
+- (b) the specified benefit is—
+  - (i) a main benefit; and
+  - (ii) a universal review benefit; and
+- (c) the beneficiary is also receiving benefits or special assistance—
+  - (i) other than the specified benefit; and
+  - (ii) not of a kind listed in [section 310L(6)](#LMS1629799).
+
+(4) MSD must suspend or cancel the benefits or special assistance to which subsection (3)(c) applies with the specified benefit suspended or cancelled under subsection (2).
+
+**MSD must also continue or vary other benefits or special assistance beneficiary is receiving**
+
+(5) Subsection (6) applies if—
+
+- (a) MSD varies the specified benefit under subsection (2); and
+- (b) the specified benefit is a universal review benefit; and
+- (c) the beneficiary is also receiving benefits or special assistance—
+  - (i) other than the specified benefit; and
+  - (ii) not of a kind listed in [section 310L(6)](#LMS1629799).
+
+(6) MSD must continue or vary the benefits or special assistance to which subsection (5)(c) applies (if the beneficiary was or is entitled to receive them) with the specified benefit varied under subsection (2).
+
+**MSD must also suspend or cancel other benefits or special assistance beneficiary is receiving**
+
+(7) Subsection (8) applies if—
+
+- (a) MSD suspends or cancels the specified benefit under subsection (2); and
+- (b) the specified benefit is—
+  - (i) an independent review benefit; and
+  - (ii) an orphan’s benefit, or an unsupported child’s benefit, received by a beneficiary for a child; and
+- (c) the beneficiary is also receiving for, or on behalf of, the child, any other benefit, or special assistance, that is not—
+  - (i) a child disability allowance; or
+  - (ii) childcare assistance; or
+  - (iii) special assistance paid under the Guaranteed Childcare Assistance Payment Programme.
+
+(8) MSD must suspend or cancel the benefits or special assistance to which subsection (7)(c) applies with the specified benefit suspended or cancelled under subsection (2).
+
+**MSD must also continue or vary other benefits or special assistance beneficiary is receiving**
+
+(9) Subsection (10) applies if—
+
+- (a) MSD varies the specified benefit under subsection (2); and
+- (b) the specified benefit is—
+  - (i) an independent review benefit; and
+  - (ii) an orphan’s benefit, or an unsupported child’s benefit, received by a beneficiary for a child; and
+- (c) the beneficiary is also receiving for, or on behalf of, the child, any other benefit, or special assistance, that is not—
+  - (i) a child disability allowance; or
+  - (ii) childcare assistance; or
+  - (iii) special assistance paid under the Guaranteed Childcare Assistance Payment Programme.
+
+(10) MSD must continue or vary the benefits or special assistance to which subsection (9)(c) applies (if the beneficiary was or is entitled to receive them) with the specified benefit varied under subsection (2).
+
+<details><summary>Amendment history</summary>
+
+- Section 310Q: inserted, on 1 July 2026, by [section 32](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612612) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
+
+<a id="LMS1629807"></a>
+
+#### 310R Benefit on another eligibility ground more appropriate
+
+**When this section applies**
+
+(1) This section applies if MSD is satisfied because of the review under [section 310A](#LMS1577258) that the beneficiary—
+
+- (a) was granted a specified benefit on a stated eligibility ground for that benefit; and
+- (b) is more appropriately entitled to receive that specified benefit on another eligibility ground for that specified benefit.
+
+**What MSD may do**
+
+(2) MSD may cancel the specified benefit as granted on the stated eligibility ground, and grant the beneficiary that specified benefit on the other eligibility ground commencing from the date of cancellation.
+
+<details><summary>Amendment history</summary>
+
+- Section 310R: inserted, on 1 July 2026, by [section 32](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612612) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
+
+<a id="LMS1629808"></a>
+
+#### 310S Another benefit more appropriate
+
+**When this section applies**
+
+(1) This section applies if MSD is satisfied because of the review under [section 310A](#LMS1577258) that the beneficiary is more appropriately entitled to receive another benefit.
+
+**What MSD may do**
+
+(2) MSD may cancel the specified benefit, and grant the beneficiary the other benefit commencing from the date of cancellation.
+
+<details><summary>Amendment history</summary>
+
+- Section 310S: inserted, on 1 July 2026, by [section 32](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612612) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
+
+<a id="LMS1629809"></a>
+
+#### 310T Termination of winter energy payment
+
+After the review under [section 310A](#LMS1577258), MSD may terminate a winter energy payment under [section 75](#LMS4448).
+
+<details><summary>Amendment history</summary>
+
+- Section 310T: inserted, on 1 July 2026, by [section 32](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612612) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
+
+<a id="LMS1629810"></a>
+
+#### 310U Certain specified benefits granted, or granted at rate, not taking into account certain insurance payments
+
+**When this section applies**
+
+(1) This section applies if MSD is satisfied because of the review under [section 310A](#LMS1577258) that the beneficiary has been granted a specified benefit, or has been granted a specified benefit at a rate, that does not take into account certain insurance payments specified in regulations made under [section 439](#DLM6784011).
+
+**Insurance payment reduced by amount of costs incurred in obtaining it**
+
+(2) For the purposes of this section, the amount of an insurance payment must, to the extent MSD so determines, be reduced by the amount of any costs incurred by an applicant for a specified benefit or a beneficiary in obtaining receipt of that payment.
+
+**What MSD may do**
+
+(3) MSD may, in accordance with those regulations, suspend, cancel, or vary the rate of, the specified benefit, from a date MSD determines.
+
+<details><summary>Amendment history</summary>
+
+- Section 310U: inserted, on 1 July 2026, by [section 32](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612612) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
+
+### Review of, or appeal against, decision on review
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2026, by [section 32](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612612) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
+
+<a id="LMS1629812"></a>
+
+#### 310V Part 7 gives rights to seek review or appeal against decision
+
+(1) Rights to seek a review of, or to appeal against, a decision on a review under this subpart are given by the following subparts of [Part 7](#DLM6783925):
+
+- (a) [subpart 2](#DLM6783928) (reviews by benefits review committee):
+- (b) [subpart 3](#DLM6783937) (appeals to appeal authority):
+- (c) [subpart 4](#DLM6783962) (appeals to courts):
+- (d) [subpart 5](#DLM6783972) (appeals to medical board).
+
+(2) Subsection (1) is by way of explanation only.
+
+<details><summary>Amendment history</summary>
+
+- Section 310V: inserted, on 1 July 2026, by [section 32](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612612) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
 
 </details>
 
@@ -7783,7 +8415,7 @@ The winter energy payment commences in accordance with [section 74](#LMS4446).
 - (a) not earlier than the pay day before the date on which the person’s entitlement ceases; and
 - (b) not later than the pay day after the date on which the person’s entitlement ceases.
 
-(2) This section is subject to [sections 326 to 330](#DLM6783803), and to regulations made under [section 441(1), (2)(d), and (4A)](#DLM6784013), which require conditional payments of—
+(2) This section is subject to [subpart 18](#DLM6783313) of Part 2 (effect of child turning 18 years old), [sections 326 to 330](#DLM6783803), and to regulations made under [section 441(1), (2)(d), and (4A)](#DLM6784013), which require conditional payments of—
 
 - (a) the specified benefit; and
 - (b) all other assistance under this Act—
@@ -7795,33 +8427,71 @@ The winter energy payment commences in accordance with [section 74](#LMS4446).
 <details><summary>Amendment history</summary>
 
 - Section 325(2): replaced, on 1 July 2025, by [section 49](../2025/25-social-security-amendment-act-2025.md#LMS1014384) of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 325(2): amended, on 1 July 2026, by [section 33](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612613) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
 
 </details>
 
 <a id="DLM6783803"></a>
 
-#### 326 After death of beneficiary receiving specified benefit
+#### 326 After death of beneficiary
 
-(1) This section applies to a person who, when the person died, was receiving one of the following benefits:
+**Specified main benefit if surviving spouse or partner, or child, not entitled to lump sum accident compensation payment**
+
+(1) Subsection (2) applies to a person and a benefit only if,—
+
+- (a) when the person died, the person was receiving the benefit; and
+- (b) the benefit is a specified main benefit (as defined in subsection (5)); and
+- (c) the person leaves a spouse or partner, or a child, not entitled to a lump sum accident compensation payment (as defined in subsection (5)).
+
+(2) If this subsection applies to a person and a benefit, that benefit of the person ends 28 days after the date of the person’s death.
+
+**Specified main benefit, or any other benefit, that does not end under subsection (2)**
+
+(3) Subsection (4) applies to a person and a benefit only if,—
+
+- (a) when the person died, the person was receiving the benefit; and
+- (b) the benefit is—
+  - (i) a specified main benefit (as defined in subsection (5)); or
+  - (ii) any other benefit (for example, an accommodation supplement or temporary additional support); and
+- (c) the benefit does not end under subsection (2).
+
+(4) If this subsection applies to a person and a benefit, that benefit of the person ends on a date that is—
+
+- (a) set by MSD; and
+- (b) not later than 28 days after the date of the person’s death.
+
+**Definitions**
+
+(5) In this section,—
+
+**lump sum accident compensation payment** means a lump sum payment under—
+
+- (a) [section 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/13-accident-rehabilitation-and-compensation-insurance-act-1992.md) of the Accident Rehabilitation and Compensation Insurance Act 1992; or
+- (b) [section 444](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/114-accident-insurance-act-1998.md) of the Accident Insurance Act 1998; or
+- (c) [section 382](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104500) of the Accident Compensation Act 2001
+
+**specified main benefit** means—
+
+**Main benefit under other Act**
 
 - (a) New Zealand superannuation:
 - (b) a veteran’s pension:
-- (c) sole parent support:
-- (d) a supported living payment:
-- (e) jobseeker support:
-- (f) a youth payment:
-- (g) a young parent payment:
-- (h) an emergency benefit related to a benefit specified in any of paragraphs (a) to (g).
 
-(2) The benefit ends on the 28th day after the date of the death if the person leaves a spouse or partner, or a child, not entitled to a lump sum payment under—
+**Main benefit under this Act**
 
-- (a) section 56 of the Accident Rehabilitation and Compensation Insurance Act 1992; or
-- (b) section 444 of the Accident Insurance Act 1998; or
-- (c) [section 382](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104500) of the Accident Compensation Act 2001.
+- (c) jobseeker support:
+- (d) sole parent support:
+- (e) a supported living payment on the ground of restricted work capacity or total blindness under [section 34](#DLM6783175):
+- (f) a supported living payment on the ground of caring for another person under [section 40](#DLM6783188):
+- (g) a youth payment:
+- (h) a young parent payment:
+- (i) an emergency benefit related to a benefit specified in any of paragraphs (c) to (h).
 
-(3) In every other case, the benefit ends on a date set by MSD and that is not later than 28 days after the date of the death.
+<details><summary>Amendment history</summary>
 
-1964 No 136 [s 80BD(3), (4), (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+- Section 326: replaced, on 1 July 2026, by [section 34](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612619) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
 
 <a id="DLM6783804"></a>
 
@@ -7941,7 +8611,7 @@ If a child’s entitlement to an orphan’s benefit or an unsupported child’s 
 - (a) does not expire under [section 332](#DLM6783814); and
 - (b) must continue to be paid until the date that would be the expiry date for it if it had expired and were reapplied for and was regranted.
 
-(4) This section overrides [sections 325](#DLM6783802) and [332](#DLM6783814), but does not limit any review under [section 304](#DLM6783774).
+(4) This section overrides [sections 325](#DLM6783802) and [332](#DLM6783814), but does not limit any review under [section 304](#DLM6783774) or [310A](#LMS1577258).
 
 (5) In this section, **prescribed circumstances** means any circumstances that are—
 
@@ -7951,6 +8621,7 @@ If a child’s entitlement to an orphan’s benefit or an unsupported child’s 
 <details><summary>Amendment history</summary>
 
 - Section 334: replaced, on 1 July 2025, by [section 51](../2025/25-social-security-amendment-act-2025.md#LMS1014388) of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 334(4): amended: on 1 July 2026, by [section 35](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612620) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
 
 </details>
 
@@ -8618,25 +9289,23 @@ Recovery under [section 362](#DLM6783865) of a debt is not prevented by the foll
 
 (2) In this subpart,—
 
+**administrative programme** means a programme—
+
+- (a) of social assistance; and
+- (b) not in or under legislation; and
+- (c) that the responsible department administers (alone or jointly with other departments)
+
 **specified person** means any of the following performing or exercising a duty, function, or power under a specified provision:
 
 - (a) the chief executive of the responsible department:
 - (b) a public service employee, or other person, acting under a delegation (direct or indirect) from that chief executive
 
-**specified provision** has the same meaning as in [clause 11](#DLM6784827) of Schedule 3.
+**specified provision** means either or both of the following:
 
-**What specified provision must be about**
+- (a) a specified provision as defined in [clause 11](#DLM6784827) of Schedule 3:
+- (b) all, or a part, of an administrative programme.
 
-(3) The specified provision must—
-
-- (a) be about how an information share child support payment is or affects any person’s assets, income, or other means of any kind (however described), for the purposes of, or for any purpose related to,—
-  - (i) a benefit; or
-  - (ii) any other assistance under this Act; or
-- (b) be about sanctions for breach of—
-  - (i) young person or young parent obligations; or
-  - (ii) obligations other than young person or young parent obligations; or
-- (c) be about mandatory reviews by MSD of specified benefits (as defined in [section 310A(1)](#LMS1577258)); or
-- (d) be about expiry and regrant of specified benefits (as defined in [section 331(1)](#DLM6783809)).
+(3) *\[Repealed\]*
 
 **Requirements for approval**
 
@@ -8653,12 +9322,25 @@ Recovery under [section 362](#DLM6783865) of a debt is not prevented by the foll
 
 (6) The standard, and any amendment, revocation, or replacement of the standard, must be—
 
-- (a) approved by MSD, in consultation with the Privacy Commissioner appointed under the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193); and
+- (a) approved by MSD, in consultation with—
+  - (i) the Privacy Commissioner appointed under the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193); and
+  - (ii) the Human Rights Commission continued by [section 4](../1993/82-human-rights-act-1993.md#DLM304269) of the Human Rights Act 1993; and
+  - (iii) any other person, body, or organisation that MSD considers appropriate; and
 - (b) reviewed at least once every 3 years; and
 - (c) published in the *Gazette*; and
 - (d) published on an Internet site that—
   - (i) is maintained by, or on behalf of, the responsible department; and
   - (ii) is publicly available free of charge.
+
+(6A) The standard must include provisions that address the following topics:
+
+- (a) accuracy and reliability:
+- (b) bias and discrimination:
+- (c) legal and policy considerations:
+- (d) fraud considerations:
+- (e) transparency:
+- (f) human oversight:
+- (g) compliance and assurance.
 
 **Effect of use of approved system**
 
@@ -8669,8 +9351,12 @@ Recovery under [section 362](#DLM6783865) of a debt is not prevented by the foll
 <details><summary>Amendment history</summary>
 
 - Section 363A: inserted, on 1 July 2023, by [section 34](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825327) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
-- Section 363A(3) heading: replaced, on 26 May 2025, by [section 57(1)](../2025/25-social-security-amendment-act-2025.md#LMS1014397) of the Social Security Amendment Act 2025 (2025 No 25).
-- Section 363A(3): replaced, on 2 March 2026, by [section 5](../2025/30-social-security-mandatory-reviews-amendment-act-2025.md#LMS1441602) of the Social Security (Mandatory Reviews) Amendment Act 2025 (2025 No 30).
+- Section 363A(2) **administrative programme**: inserted, on 1 July 2026, by [section 36(1)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612627) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+- Section 363A(2) **specified provision**: replaced, on 1 July 2026, by [section 36(2)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612627) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+- Section 363A(3) heading: repealed, on 1 July 2026, by [section 36(3)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612627) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+- Section 363A(3): repealed, on 1 July 2026, by [section 36(3)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612627) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+- Section 363A(6)(a): replaced, on 1 July 2026, by [section 36(4)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612627) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+- Section 363A(6A): inserted, on 1 July 2026, by [section 36(5)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612627) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
 
 </details>
 
@@ -10771,12 +11457,40 @@ A power in this Part to make any Orders in Council is not limited by any power o
 
 <a id="LMS1577331"></a>
 
-#### 438A Regulations: requirement regarding specified benefits
+#### 438A Regulations: mandatory reviews of entitlement to, or rate of, specified benefit granted
 
-(1) The Governor-General may, by Order in Council, make regulations for either or both of the following purposes:
+(1) The Governor-General may, by Order in Council, make regulations for all or any of the following purposes:
 
-- (a) designating the benefits or kinds of benefits that are a specified benefit or specified benefits for the purposes of [subpart 3A](#LMS1577256) of Part 6:
-- (b) prescribing circumstances for the exception under [section 310E(1)](#LMS1577270) from the requirement for MSD to undertake a mandatory review under [section 310B(1)](#LMS1577261).
+- (a) designating the kinds of benefits that are specified benefits for the purposes of [subpart 3A](#LMS1577256) of Part 6 (*see* [section 310D](#LMS1577265)) (however, childcare assistance under [subpart 12](#DLM6783263) of Part 2 payable to the same beneficiary may be designated only as a single specified benefit):
+- (b) providing that a kind of benefit is designated to be a specified benefit for those purposes only if it meets prescribed conditions (*see* the definition of specified benefit in [section 310D](#LMS1577265)):
+- (c) prescribing circumstances (within or outside New Zealand) for the purposes of the exception under [section 310G(3)](#LMS1577272) from the requirement for MSD to undertake and complete a review under [section 310A](#LMS1577258) (*see* the definition of prescribed circumstance in section 310G(4)):
+- (d) providing that a specified benefit is excluded from an exemption under [section 310H](#LMS1577273):
+- (e) providing that a specified benefit is excluded from an extension under [section 310K(4)](#LMS1629796).
+
+(1A) Regulations made under subsection (1)(a) designating a kind of benefit as a specified benefit for the purposes of [subpart 3A](#LMS1577256) of Part 6 must also state the following for that specified benefit and those purposes:
+
+- (a) whether it is a universal review benefit or an independent review benefit (*see* the definitions of those terms in [section 310D](#LMS1577265)):
+- (b) a review start deadline (*see* the definition of that term in [section 310D](#LMS1577265)):
+- (c) whether it is a 3-year rule benefit (*see* the definition of that term in [section 310D](#LMS1577265)):
+- (d) whether it is a specified benefit to which [section 310P](#LMS1629805) applies (*see* section 310P(1)(a)).
+
+(1B) Regulations made under subsections (1)(a) and (1A)(b) may also, for a specified benefit that commences before [subpart 3A](#LMS1577256) of Part 6 starts to apply to a specified benefit of that kind, provide that the first review start deadline for a review under [section 310A](#LMS1577258) of that specified benefit is a date determined by MSD that is no later than 52 weeks after that specified benefit commences.
+
+(1C) A condition prescribed under subsection (1)(b) may require that a kind of benefit is granted—
+
+- (a) on a prescribed eligibility ground for that kind of benefit:
+- (b) at a prescribed rate of benefit for that kind of benefit:
+- (c) to, or in respect of, a beneficiary in prescribed circumstances.
+
+(1D) A condition prescribed under subsection (1)(b) may also require that a kind of benefit is payable only to a beneficiary—
+
+- (a) ordinarily resident in New Zealand; or
+- (b) ordinarily resident in an overseas country.
+
+(1E) Regulations made under subsection (1)(c) may, without limitation, provide that the prescribed circumstances—
+
+- (a) apply to a beneficiary for the purposes of [section 310G(3)](#LMS1577272) only if the beneficiary is being paid, or was paid, a specified benefit stated in the regulations; or
+- (b) do not apply to a beneficiary for the purposes of [section 310G(3)](#LMS1577272) if the beneficiary is being paid, or was paid, a specified benefit stated in the regulations.
 
 (2) Regulations made under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
@@ -10793,6 +11507,13 @@ A power in this Part to make any Orders in Council is not limited by any power o
 <details><summary>Amendment history</summary>
 
 - Section 438A: inserted, on 2 March 2026, by [section 6](../2025/30-social-security-mandatory-reviews-amendment-act-2025.md#LMS1441605) of the Social Security (Mandatory Reviews) Amendment Act 2025 (2025 No 30).
+- Section 438A heading: amended, on 1 July 2026, by [section 39(1)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612633) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+- Section 438A(1): replaced, on 1 July 2026, by [section 39(2)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612633) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+- Section 438A(1A): inserted, on 1 July 2026, by [section 39(2)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612633) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+- Section 438A(1B): inserted, on 1 July 2026, by [section 39(2)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612633) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+- Section 438A(1C): inserted, on 1 July 2026, by [section 39(2)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612633) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+- Section 438A(1D): inserted, on 1 July 2026, by [section 39(2)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612633) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+- Section 438A(1E): inserted, on 1 July 2026, by [section 39(2)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612633) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
 
 </details>
 
@@ -10800,12 +11521,12 @@ A power in this Part to make any Orders in Council is not limited by any power o
 
 #### 439 Regulations: certain benefits granted, or granted at rate, not taking into account certain insurance payments
 
-(1) The Governor-General may, by Order in Council, make regulations for the purposes of [section 310](#DLM6783779).
+(1) The Governor-General may, by Order in Council, make regulations for the purposes of [sections 310](#DLM6783779) and [310U](#LMS1629810).
 
 (2) Regulations made under subsection (1) may (without limitation) do all or any of the following:
 
-- (a) specify the insurance payments and benefits or kinds of benefits to which the regulations apply:
-- (b) authorise MSD to suspend, cancel, or vary the rate of, the benefit, from a date MSD determines.
+- (a) specify the insurance payments and benefits or kinds of benefits, or specified benefits or kinds of specified benefits, to which the regulations apply:
+- (b) authorise MSD to suspend, cancel, or vary the rate of, the benefit or specified benefit, from a date MSD determines.
 
 (3) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
@@ -10823,6 +11544,9 @@ A power in this Part to make any Orders in Council is not limited by any power o
 
 <details><summary>Amendment history</summary>
 
+- Section 439(1): amended, on 1 July 2026, by [section 40(1)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612634) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+- Section 439(2)(a): amended, on 1 July 2026, by [section 40(2)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612634) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+- Section 439(2)(b): amended, on 1 July 2026, by [section 40(3)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612634) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
 - Section 439(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -11672,7 +12396,10 @@ In this schedule,—
 
 #### 5 Conditions of entitlement under clause 4
 
-(1) Entitlement to the corresponding assistance, and the rate of benefit that is being or was paid, may be reviewed under [subpart 3](#DLM6783773) of Part 6.
+(1) Entitlement to the corresponding assistance, and the rate of benefit that is being or was paid, may be reviewed under—
+
+- (a) [subpart 3](#DLM6783773) of Part 6 (discretionary review of entitlement to, or rate of, benefit granted):
+- (b) [subpart 3A](#LMS1577256) of Part 6 (mandatory review of entitlement to, or rate of, specified benefit granted).
 
 (2) Entitlement to the corresponding assistance is subject to conditions, obligations, exemptions from obligations, failures, and related sanctions (for example, reductions, suspensions, and cancellations, and disentitlements to receive benefits for a specified period) for the former assistance and under provisions of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), and those conditions, obligations, exemptions from obligations, failures, and related sanctions continue for the corresponding assistance, and under the corresponding provisions of this Act.
 
@@ -11683,6 +12410,12 @@ In this schedule,—
 (5) Entitlement to the corresponding assistance is subject to any other reductions, and to increases, in the rate of benefit, that were in place under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) (for example, under [section 61EC(4)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [61G(6)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [69C(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [70(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [70A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [71A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [73(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [74(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), or [75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act, or under a provision of that Act requiring or permitting an income-based adjustment to a rate of benefit).
 
 (6) Those other reductions, and increases, are saved by this subclause as if they were required or permitted, and put in place, under the corresponding provisions of this Act, and in respect of the assistance or corresponding assistance concerned.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 5(1): replaced, on 1 July 2026, by [section 61(1)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612761) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
 
 <a id="DLM6784306"></a>
 
@@ -12234,7 +12967,7 @@ Approvals of activities, if given under [section 123B](https://github.com/joshmc
 
 (2) A widow or widower to whom subclause (1) applies may be granted the benefit in subclause (1)(a) or (b) (as the case requires) as if that benefit had not been abolished (by [clause 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of Schedule 32 of the Social Security Act 1964) and as if the provisions on that benefit had not been repealed, and if granted to the widow or widower that benefit commences as it would have done had those provisions not been repealed, and continues so long as—
 
-- (a) the widow or widower continues to meet the conditions of entitlement to that benefit in those provisions; and
+- (a) the widow or widower continues to meet the conditions of entitlement to that benefit in those provisions (and compliance with those conditions can be assessed, without limitation, in a review under [subpart 3](#DLM6783773) or [3A](#LMS1577256) of Part 6); and
 - (b) the agreement or convention, or any replacement agreement or convention, continues in force in relation to New Zealand; and
 - (c) the widow or widower continues to be ordinarily resident in New Zealand or the overseas country to which that agreement or convention applies.
 
@@ -12247,9 +12980,9 @@ Approvals of activities, if given under [section 123B](https://github.com/joshmc
 
 (4) Subclause (3) applies to a person even if the benefit in subclause (3)(a) or (b) was, immediately before 15 July 2013, 100% reduced or suspended under [section 117](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or another provision of the Social Security Act 1964, but in that case no benefit of the person that is continued by subclause (5) commences until the suspension or reduction would have ended, or the benefit in subclause (3)(a) or (b) would otherwise have become payable again.
 
-(5) A person to whom subclause (3) applies is, subject to subclause (4) and to a review under [subpart 3](#DLM6783773) of Part 6, entitled to the benefit in subclause (3)(a) or (b) (as the case requires) as if that benefit had not been abolished and as if the provisions on that benefit had not been repealed, and that benefit continues so long as—
+(5) A person to whom subclause (3) applies is, subject to subclause (4), entitled to the benefit in subclause (3)(a) or (b) (as the case requires) as if that benefit had not been abolished and as if the provisions on that benefit had not been repealed, and that benefit continues so long as—
 
-- (a) the person continues to meet the conditions of entitlement to that benefit in those provisions; and
+- (a) the person continues to meet the conditions of entitlement to that benefit in those provisions (and compliance with those conditions can be assessed, without limitation, in a review under [subpart 3](#DLM6783773) or [3A](#LMS1577256) of Part 6); and
 - (b) the agreement or convention, or any replacement agreement or convention, continues in force in relation to New Zealand; and
 - (c) the person continues to be ordinarily resident in New Zealand or the overseas country to which that agreement or convention applies.
 
@@ -12259,6 +12992,9 @@ Approvals of activities, if given under [section 123B](https://github.com/joshmc
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 clause 55(2)(a): amended, on 1 July 2026, by [section 61(2)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612761) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+- Schedule 1 clause 55(5): amended, on 1 July 2026, by [section 61(3)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612761) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+- Schedule 1 clause 55(5)(a): amended, on 1 July 2026, by [section 61(4)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612761) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
 - Schedule 1 clause 55(6) heading: amended, on 22 February 2024, by [section 6(1)](../2024/3-social-security-benefits-adjustment-and-income-tax-minimum-family-tax-credit.md#LMS937099) of the Social Security (Benefits Adjustment) and Income Tax (Minimum Family Tax Credit) Amendment Act 2024 (2024 No 3).
 - Schedule 1 clause 55(6): amended, on 22 February 2024, by [section 6(2)](../2024/3-social-security-benefits-adjustment-and-income-tax-minimum-family-tax-credit.md#LMS937099) of the Social Security (Benefits Adjustment) and Income Tax (Minimum Family Tax Credit) Amendment Act 2024 (2024 No 3).
 
@@ -13623,6 +14359,200 @@ In this Part, unless the context otherwise requires,—
 
 </details>
 
+<a id="LMS1630405"></a>
+
+## Part 14 Provisions relating to Social Security (Modernisation) Amendment Act 2026 amendments commencing on 1 July 2026
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 14: inserted, on 1 July 2026, by [section 61(5)(a)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612761) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
+
+<a id="LMS1630399"></a>
+
+#### 115 Definitions for this Part
+
+In this Part, unless the context otherwise requires,—
+
+**amendment Act** means the [Social Security (Modernisation) Amendment Act 2026](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612367)
+
+**new provision** means a provision of this Act as that provision is amended, inserted, or replaced, at the start of 1 July 2026, by a provision—
+
+- (a) of the amendment Act; and
+- (b) that commences under [section 2(1)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612406) of the amendment Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 115: inserted, on 1 July 2026, by [section 61(5)(a)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612761) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
+
+<a id="LMS1630400"></a>
+
+#### 116 Application of new provisions: general
+
+**General rule**
+
+(1) A new provision applies, on and after commencement, only to—
+
+- (a) a benefit, or other assistance, granted before commencement; and
+- (b) a benefit, or other assistance, granted at or after commencement.
+
+**Exception**
+
+(2) This clause is subject to [clause 117](#LMS1630401).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 116: inserted, on 1 July 2026, by [section 61(5)(a)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612761) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
+
+<a id="LMS1630401"></a>
+
+#### 117 Application of new provisions that are mandatory review provisions
+
+**Clause applies only to new provisions that are mandatory review provisions**
+
+(1) This clause applies only to new provisions that relate to mandatory reviews under [subpart 3A](#LMS1577256) of Part 6 (as inserted by the amendment Act).
+
+**Specified benefits affected only on and after 1 July 2026**
+
+(2) The new provisions apply only on and after 1 July 2026 to the following:
+
+- (a) an orphan’s benefit (*see* [regulation 176A(5)](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md#LMS1577474) of the Social Security Regulations 2018):
+- (b) an unsupported child’s benefit (*see* [regulation 176A(7)](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md#LMS1577474) of the Social Security Regulations 2018).
+
+**Specified benefits affected only on and after 1 October 2026**
+
+(3) The new provisions apply only on and after 1 October 2026 to any specified benefit (*see* [regulation 176A(3), (4), (6), (8), (9), (11), (12), and (14) to (17)](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md#LMS1577474) of the Social Security Regulations 2018) that is not—
+
+- (a) a specified benefit to which subclause (2) applies; or
+- (b) a specified benefit to which subclause (4) applies; or
+- (c) a specified benefit to which subclause (5) applies.
+
+**Specified benefits affected only on and after 30 November 2026**
+
+(4) The new provisions apply only on and after 30 November 2026 to a special benefit (*see* [regulation 176A(13)](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md#LMS1577474) of the Social Security Regulations 2018).
+
+**Specified benefits affected only on and after 6 September 2027**
+
+(5) The new provisions apply only on and after 6 September 2027 to childcare assistance (*see* [regulation 176A(10)](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md#LMS1577474) of the Social Security Regulations 2018).
+
+**References to Social Security Regulations 2018**
+
+(6) Subclauses (2) to (5) apply only to provisions of the [Social Security Regulations 2018](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md#LMS96209) as those provisions are inserted—
+
+- (a) on 1 July 2026; and
+- (b) by the amendment Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 117: inserted, on 1 July 2026, by [section 61(5)(a)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612761) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
+
+<a id="LMS1630402"></a>
+
+#### 118 Position before specified benefits affected by amendments
+
+(1) Until the new provisions apply under [clause 117](#LMS1630401) to specified benefits, those specified benefits continue to be subject to the following provisions as in force immediately before 1 July 2026:
+
+- (a) [subpart 3A](#LMS1577256) of Part 6 of this Act:
+- (b) related provisions of this Act:
+- (c) related provisions of the [Social Security Regulations 2018](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md#LMS96209).
+
+(2) This clause is subject to [clause 119](#LMS1630403).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 118: inserted, on 1 July 2026, by [section 61(5)(a)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612761) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
+
+<a id="LMS1630403"></a>
+
+#### 119 Reviews not required under old provisions for certain beneficiaries
+
+MSD is not required by the provisions specified in [clause 118(1)(a) to (c)](#LMS1630402) to undertake or complete a mandatory review in respect of a beneficiary who, immediately before 1 July 2026,—
+
+- (a) was receiving—
+  - (i) disability allowance and a youth payment; or
+  - (ii) disability allowance and a young parent payment; and
+- (b) under the provisions specified in [clause 118(1)(a) to (c)](#LMS1630402),—
+  - (i) had an exception, exemption, or extension under which their mandatory review deadline was on or after 1 July 2026; or
+  - (ii) had received a notice informing them that their mandatory review deadline was on or after 1 July 2026; or
+  - (iii) had been required by MSD to provide information or answers by a deadline that was on or after 1 July 2026.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 119: inserted, on 1 July 2026, by [section 61(5)(a)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612761) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
+
+<a id="LMS1630404"></a>
+
+#### 120 Regulations for transitional and savings purposes
+
+**Power to make regulations on recommendation of Minister**
+
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations prescribing transitional provisions, savings provisions, or both, related to amendments made by the amendment Act to this Act.
+
+**Regulations must be for specified transitional or savings purposes**
+
+(2) The regulations must be for either or both of the following purposes:
+
+- (a) facilitating, or ensuring the orderliness of, the transition to those amendments being brought into operation:
+- (b) ensuring that existing rights or obligations continue as part of, or despite, that transition.
+
+**Requirements for recommendation of Minister**
+
+(3) The Minister must not recommend the making of regulations made under subclause (1) unless satisfied that those regulations—
+
+- (a) are reasonably necessary for either or both of the purposes in subclause (2)(a) and (b); and
+- (b) are consistent with the amendments made by the amendment Act to this Act.
+
+**Provisions prescribed may be in addition to or instead of specified clauses**
+
+(4) The transitional provisions or savings provisions prescribed by regulations made under subclause (1) may be provisions in addition to or instead of all or any of the following provisions as inserted by the amendment Act:
+
+- (a) [clauses 115 to 119](#LMS1630399) of this Part (provisions relating to amendments commencing on 1 July 2026):
+- (b) Part 15 (provisions relating to amendments commencing on 4 September 2026):
+- (c) Part 17 (provisions relating to amendments commencing on 30 November 2026).
+
+**What prescribed transitional provisions or savings provisions may do**
+
+(5) The transitional provisions or savings provisions prescribed by regulations made under subclause (1) may do all or any of the following:
+
+- (a) provide that, for a transitional period, in any circumstances, or subject to any conditions, specified in the regulations, 1 or more provisions (including definitions) of this Act do not apply, or apply with modifications or additions:
+- (b) provide that, for a transitional period, in any circumstances, or subject to any conditions, specified in the regulations, 1 or more provisions repealed, amended, or revoked by those amendments are to continue to apply, or apply with modifications or additions, as if they had not been repealed, amended, or revoked:
+- (c) provide for any other matter necessary for either or both of the purposes in subclause (2)(a) and (b).
+
+**Secondary legislation**
+
+(6) Regulations made under this clause are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Power ends at, and any regulations made are revoked at, start of third anniversary of commencement**
+
+(7) Regulations made under this clause cannot be made after, and are revoked by this clause at, the start of the third anniversary of the commencement of the amendments to which those regulations relate.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this clause** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 120: inserted, on 1 July 2026, by [section 61(5)(a)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612761) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
+
 <a id="DLM6784375"></a>
 
 ## Schedule 2 Dictionary
@@ -13656,6 +14586,8 @@ In this Act, unless the context otherwise requires,—
 **addiction treatment** is defined in [section 250(2)](#DLM6783653) for the purposes of section 250(1)
 
 **additional resident** has the same meaning as in [section 2(1)](../1992/76-housing-restructuring-act-1992.md#DLM269435) of the Public and Community Housing Management Act 1992
+
+**administrative programme** is defined in [section 363A(2)](#LMS867394) for the purposes of [subpart 5A](#LMS867399) of Part 6
 
 **advantage** is defined in [section 290(3)](#DLM6783747) for the purposes of section 290
 
@@ -13701,7 +14633,10 @@ In this Act, unless the context otherwise requires,—
 
 **assessable estate** is defined in [section 90(2)](#DLM6783287) for the purposes of [subpart 15](#DLM6783286) of Part 2 (funeral grants)
 
-**automated electronic system** is defined in [section 304A](#LMS867384) for the purposes of that section and [section 310E(1)(b)(i)](#LMS1577270)
+**automated electronic system**—
+
+- (a) is defined in [section 304A](#LMS867384) for the purposes of that section; and
+- (b) is defined in [section 310D](#LMS1577265) for the purposes of [subpart 3A](#LMS1577256) of Part 6
 
 **bank account** is defined in [section 111(2)](#DLM6783333) for the purposes of section 111(1)
 
@@ -13903,7 +14838,10 @@ In this Act, unless the context otherwise requires,—
 
 **disability** is defined in [section 84](#DLM6783278) for the purposes of [subpart 14](#DLM6783277) of Part 2
 
-**disruption**, to an automated electronic system, is defined in [section 304A](#LMS867384) for the purposes of that section and [section 310E(1)(b)(i)](#LMS1577270)
+**disruption**,—
+
+- (a) to an automated electronic system, is defined in [section 304A](#LMS867384) for the purposes of that section; and
+- (b) to a system under the responsible department’s control, is defined in [section 310D](#LMS1577265) for the purposes of [subpart 3A](#LMS1577256) of Part 6
 
 **document** means any of the following:
 
@@ -14044,6 +14982,13 @@ In this Act, unless the context otherwise requires,—
 - (c) does not include any part of that benefit, pension, or periodical allowance to which the Government of that country contributes by reason of anything other than that period of employment or service; and
 - (d) does not include a benefit, pension, or periodical allowance of the kind specified in paragraph (a) if the person would have been entitled to receive a similar benefit, pension, or periodical allowance paid by, or on behalf of, the Government of that country under a scheme or other arrangement in respect of persons who were not employees or in the service of that Government
 
+**Guaranteed Childcare Assistance Payment Programme** means—
+
+- (a) the Guaranteed Childcare Assistance Payment Programme—
+  - (i) approved and established under [section 124(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 on 20 August 2012; and
+  - (ii) saved by [clause 21](#DLM6784321) of Schedule 1 of this Act as if it were approved and established under [section 101](#DLM6783311) of this Act; and
+- (b) any later special assistance programme approved and established under [section 101](#DLM6783311) that, with or without modification, replaces, or that corresponds to, the programme specified in paragraph (a)
+
 **health condition** includes pregnancy after the 26th week
 
 **health or disability insurance payment**, in relation to a person, means a payment made, or the value of any credit or service provided, on the occurrence of a contingency, and that is a payment, credit, or service—
@@ -14119,6 +15064,8 @@ In this Act, unless the context otherwise requires,—
 
 **Income Test 4** means that the applicable rate of benefit must be reduced by 35 cents for every $1 of the total income of the beneficiary and the beneficiary’s spouse or partner that is more than $160 a week
 
+**independent review benefit** is defined in [section 310D](#LMS1577265) for the purposes of [subpart 3A](#LMS1577256) of Part 6
+
 **information share child support payment**, for the purposes of this Act (for example, in [clause 7A(5)](#LMS867819) of Schedule 3), and for a person, means a payment that is—
 
 - (a) money received by the person that is child support; and
@@ -14145,6 +15092,8 @@ In this Act, unless the context otherwise requires,—
 
 **living with a parent** is defined in clause 8 of, for the purposes of clause 1(a)(i) of, [Part 1](#DLM6784850) of Schedule 4 (rates of jobseeker support)
 
+**lump sum accident compensation payment** is defined in [section 326(5)](#DLM6783803) for the purposes of section 326
+
 **main benefit under this Act** or **main benefit**,—
 
 - (a) means a benefit under this Act that is—
@@ -14158,8 +15107,6 @@ In this Act, unless the context otherwise requires,—
 - (b) is defined in [section 349](#DLM6783836) for the purposes of sections 349 to 352
 
 **maintenance debt** is defined in [clause 49](#DLM6784351) of Schedule 1 for the purposes of that clause
-
-**mandatory review deadline** is defined in [section 310E(2)](#LMS1577270)
 
 **Maori** is defined in [section 438(2)(f)(i)](#DLM6784010) for the purposes of section 438(2)(f)
 
@@ -14319,10 +15266,10 @@ In this Act, unless the context otherwise requires,—
 
 **prescribed** means prescribed by or under an enactment (for example, prescribed by applicable regulations made under this Act)
 
-**prescribed circumstances** is defined in—
+**prescribed circumstances**—
 
-- (a) [section 310E(2)](#LMS1577270) for the purposes of section 310E(1)(b)(ii):
-- (b) [section 334(5)](#DLM6783816) for the purposes of section 334
+- (a) is defined in [section 310G(4)](#LMS1577272) for the purposes of section 310G; and
+- (b) is defined in [section 334(5)](#DLM6783816) for the purposes of section 334
 
 **prescribed health practitioner**, for a provision, means a health practitioner—
 
@@ -14382,7 +15329,15 @@ In this Act, unless the context otherwise requires,—
 
 **rehabilitation professional**, in [clause 1(2)(b)](#DLM6784963) of Schedule 9, has the meaning given to it by clause 1(3) of Schedule 9
 
+**relevant change** is defined in [section 310N(2)](#LMS1629803) for the purposes of sections 310N and [310O](#LMS1629804)
+
+**relevant deadline** is defined in [section 310L(5)](#LMS1629799) for the purposes of section 310L(1), (3), (4), and (8)
+
 **relevant payment date** is defined in [section 71](#LMS4443) for the purposes of [subpart 11](#LMS4449) of Part 2 (winter energy payment), [section 220](#LMS4643), and [Part 8](#LMS4728) of Schedule 4
+
+**relevant period** is defined in [section 310L(8)](#LMS1629799) for the purposes of section 310L(7)
+
+**review start deadline**, for a review under [section 310A](#LMS1577258) of a specified benefit, is defined in [section 310D](#LMS1577265) for the purposes of [subpart 3A](#LMS1577256) of Part 6
 
 **report job search** means the non-financial sanction with that name imposed under [sections 232(2)(a)](#DLM6783617) and [236E](#LMS1551667)
 
@@ -14468,10 +15423,12 @@ In this Act, unless the context otherwise requires,—
 
 - (a) is defined in [section 198(3)](#DLM6783521) for the purposes of [sections 198](#DLM6783521) and [198A](#LMS1578844) and [Part 13](#LMS1578899) of Schedule 1; and
 - (aa) is defined in [section 207(4)](#DLM6783547) for the purposes of section 207; and
-- (ab) is defined in [section 310A](#LMS1577258) for the purposes of [subpart 3A](#LMS1577256) of Part 6; and
+- (ab) is defined in [section 310D](#LMS1577265) for the purposes of [subpart 3A](#LMS1577256) of Part 6; and
 - (b) is defined in [section 331](#DLM6783809) for the purposes of [sections 331 to 336](#DLM6783809)
 
 **specified lump sum payment** is defined in [section 69(5)](#DLM6783260) for the purposes of section 69
+
+**specified main benefit** is defined in [section 326(5)](#DLM6783803) for the purposes of section 326
 
 **specified offence** is defined in [section 291(5)](#DLM6783751) for the purposes of section 291(4)(b)
 
@@ -14544,6 +15501,8 @@ In this Act, unless the context otherwise requires,—
 **UCB beneficiary** has the same meaning as in [section 2(1)](../1991/142-child-support-act-1991.md#DLM253157) of the Child Support Act 1991
 
 **union** has the same meaning as in [section 5](../2000/24-employment-relations-act-2000.md#DLM58337) of the Employment Relations Act 2000
+
+**universal review benefit** is defined in [section 310D](#LMS1577265) for the purposes of [subpart 3A](#LMS1577256) of Part 6
 
 **unresolved warrant notice** is defined in [section 211](#DLM6783562) for the purposes of [sections 209](#DLM6783555) and [212](#DLM6783564)
 
@@ -14663,9 +15622,9 @@ The person’s obligation under [section 147(1)](#DLM6783388) to undertake and p
 - Schedule 2 **accommodation costs**: amended, on 2 March 2026, by [section 13(1)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443018) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
 - Schedule 2 **accommodation income**: inserted, on 2 March 2026, by [section 13(2)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443018) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
 - Schedule 2 **additional resident**: inserted, on 2 March 2026, by [section 13(2)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443018) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
+- Schedule 2 **administrative programme**: inserted, on 1 July 2026, by [section 41(1)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612709) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
 - Schedule 2 **agency**: inserted, on 2 March 2026, by [section 13(2)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443018) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
-- Schedule 2 **automated electronic system**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
-- Schedule 2 **automated electronic system**: amended, on 2 March 2026, by [section 8(1)](../2025/30-social-security-mandatory-reviews-amendment-act-2025.md#LMS1441615) of the Social Security (Mandatory Reviews) Amendment Act 2025 (2025 No 30).
+- Schedule 2 **automated electronic system**: replaced, on 1 July 2026, by [section 41(2)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612709) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
 - Schedule 2 **average ordinary time weekly earnings**: repealed, on 22 February 2024, by [section 7(1)](../2024/3-social-security-benefits-adjustment-and-income-tax-minimum-family-tax-credit.md#LMS937104) of the Social Security (Benefits Adjustment) and Income Tax (Minimum Family Tax Credit) Amendment Act 2024 (2024 No 3).
 - Schedule 2 **boarder**: inserted, on 2 March 2026, by [section 13(2)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443018) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
 - Schedule 2 **boarding house**: inserted, on 2 March 2026, by [section 13(2)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443018) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
@@ -14684,8 +15643,7 @@ The person’s obligation under [section 147(1)](#DLM6783388) to undertake and p
 - Schedule 2 **debtor’s payer** paragraph (c): replaced, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Schedule 2 **deemed receipt**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Schedule 2 **default amount of main benefit payable**: inserted, on 26 May 2025, by [section 63(1)](../2025/25-social-security-amendment-act-2025.md#LMS1014414) of the Social Security Amendment Act 2025 (2025 No 25).
-- Schedule 2 **disruption**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
-- Schedule 2 **disruption**: amended, on 2 March 2026, by [section 8(2)](../2025/30-social-security-mandatory-reviews-amendment-act-2025.md#LMS1441615) of the Social Security (Mandatory Reviews) Amendment Act 2025 (2025 No 30).
+- Schedule 2 **disruption**: replaced, on 1 July 2026, by [section 41(7)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612709) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
 - Schedule 2 **drug-testing obligation**: amended, on 20 October 2025, by [section 63(3)](../2025/25-social-security-amendment-act-2025.md#LMS1014414) of the Social Security Amendment Act 2025 (2025 No 25).
 - Schedule 2 **drug-testing obligation**: amended, on 26 May 2025, by [section 63(2)(a)](../2025/25-social-security-amendment-act-2025.md#LMS1014414) of the Social Security Amendment Act 2025 (2025 No 25).
 - Schedule 2 **drug-testing obligation**: amended, on 26 May 2025, by [section 63(2)(b)](../2025/25-social-security-amendment-act-2025.md#LMS1014414) of the Social Security Amendment Act 2025 (2025 No 25).
@@ -14694,6 +15652,7 @@ The person’s obligation under [section 147(1)](#DLM6783388) to undertake and p
 - Schedule 2 **foreign child support payment**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Schedule 2 **full-time student** paragraph (a)(ii): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Schedule 2 **general provisions child support payment**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Schedule 2 **Guaranteed Childcare Assistance Payment Programme**: inserted, on 1 July 2026, by [section 41(8)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612709) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
 - Schedule 2 **hospital** paragraph (b): replaced, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Schedule 2 **housing assistance**: inserted, on 2 March 2026, by [section 13(2)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443018) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
 - Schedule 2 **incentive payment**: amended, on 22 February 2024, by [section 7(2)](../2024/3-social-security-benefits-adjustment-and-income-tax-minimum-family-tax-credit.md#LMS937104) of the Social Security (Benefits Adjustment) and Income Tax (Minimum Family Tax Credit) Amendment Act 2024 (2024 No 3).
@@ -14709,6 +15668,7 @@ The person’s obligation under [section 147(1)](#DLM6783388) to undertake and p
 - Schedule 2 **Income Test 3** paragraph (b): amended, on 1 April 2021, by [clause 3(6)](../../../secondary-legislation/pco-drafted/2021/16-social-security-definitions-of-income-test-1-income-test-2-income-test-3-and.md#LMS453385) of the Social Security (Definitions of Income Test 1, Income Test 2, Income Test 3, and Income Test 4) Order 2021 (LI 2021/16).
 - Schedule 2 **Income Test 4**: amended, on 1 April 2021, by [clause 3(7)](../../../secondary-legislation/pco-drafted/2021/16-social-security-definitions-of-income-test-1-income-test-2-income-test-3-and.md#LMS453385) of the Social Security (Definitions of Income Test 1, Income Test 2, Income Test 3, and Income Test 4) Order 2021 (LI 2021/16).
 - Schedule 2 **income-tested benefit**: repealed, on 30 March 2021, by [section 142](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352696) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Schedule 2 **independent review benefit**: inserted, on 1 July 2026, by [section 41(8)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612709) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
 - Schedule 2 **information-matching programme**: repealed, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Schedule 2 **information share child support payment**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Schedule 2 **job-search activity**: replaced, on 20 October 2025, by [section 63(4)](../2025/25-social-security-amendment-act-2025.md#LMS1014414) of the Social Security Amendment Act 2025 (2025 No 25).
@@ -14716,8 +15676,9 @@ The person’s obligation under [section 147(1)](#DLM6783388) to undertake and p
 - Schedule 2 **Kāinga Ora–Homes and Communities**: inserted, on 2 March 2026, by [section 13(2)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443018) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
 - Schedule 2 **Kāinga Ora housing**: inserted, on 2 March 2026, by [section 13(2)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443018) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
 - Schedule 2 **liable parent**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Schedule 2 **lump sum accident compensation payment**: inserted, on 1 July 2026, by [section 41(8)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612709) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
 - Schedule 2 **main benefit under this Act** or **main benefit**: replaced, on 30 March 2021, by [section 142](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352696) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
-- Schedule 2 **mandatory review deadline**: inserted, on 2 March 2026, by [section 8(3)](../2025/30-social-security-mandatory-reviews-amendment-act-2025.md#LMS1441615) of the Social Security (Mandatory Reviews) Amendment Act 2025 (2025 No 30).
+- Schedule 2 **mandatory review deadline**: repealed, on 1 July 2026, by [section 41(9)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612709) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
 - Schedule 2 **market rent**: inserted, on 2 March 2026, by [section 13(2)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443018) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
 - Schedule 2 **mixed child support payment**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Schedule 2 **money management**: inserted, on 26 May 2025, by [section 63(1)](../2025/25-social-security-amendment-act-2025.md#LMS1014414) of the Social Security Amendment Act 2025 (2025 No 25).
@@ -14727,10 +15688,14 @@ The person’s obligation under [section 147(1)](#DLM6783388) to undertake and p
 - Schedule 2 **non-financial sanction**: replaced, on 20 October 2025, by [section 63(5)](../2025/25-social-security-amendment-act-2025.md#LMS1014414) of the Social Security Amendment Act 2025 (2025 No 25).
 - Schedule 2 **offset child support payment**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Schedule 2 **premises**: repealed, on 2 March 2026, by [section 13(3)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443018) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
-- Schedule 2 **prescribed circumstances**: replaced, on 2 March 2026, by [section 8(4)](../2025/30-social-security-mandatory-reviews-amendment-act-2025.md#LMS1441615) of the Social Security (Mandatory Reviews) Amendment Act 2025 (2025 No 30).
+- Schedule 2 **prescribed circumstances**: replaced, on 1 July 2026, by [section 41(10)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612709) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
 - Schedule 2 **principal temporary caregiver**: inserted, on 1 July 2021, by [section 6](../2021/25-social-security-financial-assistance-for-caregivers-amendment-act-2021.md#LMS475448) of the Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25).
 - Schedule 2 **receiving carer**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Schedule 2 **registered community housing provider**: replaced, on 2 March 2026, by [section 13(4)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443018) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
+- Schedule 2 **relevant change**: inserted, on 1 July 2026, by [section 41(11)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612709) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+- Schedule 2 **relevant deadline**: inserted, on 1 July 2026, by [section 41(11)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612709) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+- Schedule 2 **relevant period**: inserted, on 1 July 2026, by [section 41(11)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612709) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+- Schedule 2 **review start deadline**: inserted, on 1 July 2026, by [section 41(11)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612709) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
 - Schedule 2 **residential care services** paragraph (g): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Schedule 2 **responsible department** paragraph (b): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Schedule 2 **report job search**: inserted, on 20 October 2025, by [section 63(6)](../2025/25-social-security-amendment-act-2025.md#LMS1014414) of the Social Security Amendment Act 2025 (2025 No 25).
@@ -14742,6 +15707,8 @@ The person’s obligation under [section 147(1)](#DLM6783388) to undertake and p
 - Schedule 2 **specified benefit** paragraph (a): amended, on 11 March 2026, by [section 6(3)](../2026/6-social-security-accident-compensation-and-calculation-of-weekly-income.md#LMS1572751) of the Social Security (Accident Compensation and Calculation of Weekly Income) Amendment Act 2026 (2026 No 6).
 - Schedule 2 **specified benefit** paragraph (aa): inserted, on 9 November 2020, by [section 42(2)](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242839) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
 - Schedule 2 **specified benefit** paragraph (ab): inserted, on 2 March 2026, by [section 8(5)](../2025/30-social-security-mandatory-reviews-amendment-act-2025.md#LMS1441615) of the Social Security (Mandatory Reviews) Amendment Act 2025 (2025 No 30).
+- Schedule 2 **specified benefit** paragraph (ab): amended, on 1 July 2026, by [section 41(12)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612709) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+- Schedule 2 **specified main benefit**: inserted, on 1 July 2026, by [section 41(13)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612709) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
 - Schedule 2 **specified person**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Schedule 2 **specified provision** paragraph (b): replaced, on 1 July 2023, by [section 37(2)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Schedule 2 **specified provision** paragraph (c): inserted, on 1 July 2023, by [section 37(2)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
@@ -14751,6 +15718,7 @@ The person’s obligation under [section 147(1)](#DLM6783388) to undertake and p
 - Schedule 2 **temporary OB or UCB caregiver**: inserted, on 1 July 2021, by [section 6](../2021/25-social-security-financial-assistance-for-caregivers-amendment-act-2021.md#LMS475448) of the Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25).
 - Schedule 2 **tenant**: replaced, on 2 March 2026, by [section 13(7)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443018) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
 - Schedule 2 **UCB beneficiary**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Schedule 2 **universal review benefit**: inserted, on 1 July 2026, by [section 41(13)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612709) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
 - Schedule 2 **upskilling**: inserted, on 20 October 2025, by [section 63(6)](../2025/25-social-security-amendment-act-2025.md#LMS1014414) of the Social Security Amendment Act 2025 (2025 No 25).
 - Schedule 2 **week day**: inserted, on 11 March 2026, by [section 6(1)](../2026/6-social-security-accident-compensation-and-calculation-of-weekly-income.md#LMS1572751) of the Social Security (Accident Compensation and Calculation of Weekly Income) Amendment Act 2026 (2026 No 6).
 - Schedule 2 **weekly qualifying accommodation costs**: inserted, on 2 March 2026, by [section 13(2)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443018) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
@@ -15109,17 +16077,28 @@ In [clauses 12 to 14](#DLM6784832),—
 - (a) must not exceed 52; and
 - (b) is specified, for the benefit concerned, in regulations made under [section 418(1)(o)](#DLM6783988)
 
-**specified provision** means a provision that is all or a portion of legislation in or made under all or any of the following:
+**specified provision** means any provision that is all or a part of any legislation that the responsible department administers (alone or jointly with other departments) by doing either or both of the following:
 
-- (a) this Act (for example, a schedule of this Act):
-- (b) the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923):
-- (c) [Part 6](../2014/56-veterans-support-act-2014.md#DLM5537987) of the Veterans’ Support Act 2014.
+- (a) leading advice to the Minister on its policy and effect, and on any proposed amendments to it:
+- (b) exercising or performing powers, duties, or functions under it
+
+**Example**
+
+**Example**
+
+*Specified provision*
+
+A provision in, or made under, any of the following:
+
+- this Act (for example, a schedule of this Act):
+- the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923):
+- [Part 6](../2014/56-veterans-support-act-2014.md#DLM5537987) of the Veterans’ Support Act 2014
 
 1964 No 136 [s 64(1), (2), (2A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3 clause 11 **specified provision**: amended, on 1 July 2023, by [section 42](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825379) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Schedule 3 clause 11 **specified provision**: replaced, on 1 July 2026, by [section 42(1)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612715) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
 
 </details>
 
@@ -15348,7 +16327,7 @@ The estimated income for the period for which the calculation under [clause 12(1
 
 **Exceptions**
 
-(3) Under the exception in [clause 15H](#LMS867962) (terminal benefit), which applies when the person has died, and their benefit will end, or has ended, under [section 326(2) or (3)](#DLM6783803), the payment is not charged as the person’s weekly income.
+(3) Under the exception in [clause 15H](#LMS867962) (terminal benefit), which applies when the person has died, and their benefit will end, or has ended, under [section 326(2) or (4)](#DLM6783803), the payment is not charged as the person’s weekly income.
 
 (4) Under the exception in [clause 15I](#LMS867963) (transfer to new benefit paid in different instalments), MSD may charge the payment amount—
 
@@ -15358,6 +16337,7 @@ The estimated income for the period for which the calculation under [clause 12(1
 <details><summary>Amendment history</summary>
 
 - Schedule 3 clause 15A: inserted, on 1 July 2023, by [section 46](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825416) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Schedule 3 clause 15A(3): amended, on 1 July 2026, by [section 42(2)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612715) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
 
 </details>
 
@@ -15394,7 +16374,7 @@ The person’s benefit or other assistance under this Act—
 
 (4) For the purposes of subclause (1), a person’s benefit or other assistance under this Act is not payable (subject to subclause (3)) if all or any of the following apply:
 
-- (a) the benefit or other assistance under this Act is, in connection with a review under section 304 or otherwise, suspended, or otherwise not payable, in connection with decisions MSD has made, or is to make, about whether the person is, or remains, entitled to—
+- (a) the benefit or other assistance under this Act is, in connection with a review under [section 304](#DLM6783774) or [310A](#LMS1577258) or otherwise, suspended, or otherwise not payable, in connection with decisions MSD has made, or is to make, about whether the person is, or remains, entitled to—
   - (i) the benefit or other assistance under this Act; or
   - (ii) the rate of benefit or other assistance under this Act that was paid to the person:
 - (b) the person is subject to legislation in or made under this Act that provides for the suspension, or other non-payment, in certain circumstances, of that person’s benefit or other assistance under this Act.
@@ -15415,6 +16395,7 @@ The person’s benefit or other assistance under this Act—
 <details><summary>Amendment history</summary>
 
 - Schedule 3 clause 15B: inserted, on 1 July 2023, by [section 46](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825416) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Schedule 3 clause 15B(4)(a): amended, on 1 July 2026, by [section 42(3)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612715) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
 
 </details>
 
@@ -15592,8 +16573,8 @@ For a person’s in-cycle payment or out-of-cycle payment, income charging start
 (1) This clause applies to the person’s information share child support payment (whether an in-cycle payment or an out-of-cycle payment) if—
 
 - (a) the person has died, and their benefit—
-  - (i) is specified in any of paragraphs (a) to (h) of [section 326(1)](#DLM6783803); and
-  - (ii) will end, or has ended, under [section 326(2) or (3)](#DLM6783803); and
+  - (i) is specified in any of paragraphs (a) to (i) of the definition of **specified main benefit** in [section 326(5)](#DLM6783803); and
+  - (ii) will end, or has ended, under [section 326(2) or (4)](#DLM6783803); and
 - (b) the payment’s deemed receipt is after the person’s death.
 
 **Payment is not charged as weekly income**
@@ -15607,6 +16588,7 @@ For a person’s in-cycle payment or out-of-cycle payment, income charging start
 <details><summary>Amendment history</summary>
 
 - Schedule 3 clause 15H: inserted, on 1 July 2023, by [section 46](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825416) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Schedule 3 clause 15H(1)(a): replaced, on 1 July 2026, by [section 42(4)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612715) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
 
 </details>
 
@@ -19987,6 +20969,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Social Security (Modernisation) Amendment Act 2026 (2026 No 27): Part 1 [subpart 1](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612716), Part 2 [subpart 1](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612764)
 
 [Social Security (Accident Compensation and Calculation of Weekly Income) Amendment Act 2026](../2026/6-social-security-accident-compensation-and-calculation-of-weekly-income.md#LMS1572723) (2026 No 6)
 
