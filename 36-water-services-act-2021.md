@@ -9,9 +9,9 @@ assent: "2021-10-04"
 
 # Water Services Act 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/36-water-services-act-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2021/36-water-services-act-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2021/36-water-services-act-2021.md) · [Official version](https://www.legislation.govt.nz/act/public/2021/36/en/2025-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/36-water-services-act-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2021/36-water-services-act-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2021/36-water-services-act-2021.md) · [Official version](https://www.legislation.govt.nz/act/public/2021/36/en/2026-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 November 2025
+**Version as at:** 1 July 2026
 
 **Assent:** 4 October 2021
 
@@ -21,7 +21,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-This Act is administered by the Department of Internal Affairs.
+This Act is administered by the Ministry for Cities, Environment, Regions and Transport.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -6021,7 +6021,7 @@ The Water Services Authority may recover any fee or levy payable to the Water Se
 - (e) the Environmental Protection Authority:
 - (f) Fire and Emergency New Zealand:
 - (g) a medical officer of health:
-- (h) the Ministry for the Environment, including any statutory officer who carries out work for that business or undertaking:
+- (h) the agency that, with the authority of the Prime Minister, is responsible for administering the [Environment Act 1986](../1986/127-environment-act-1986.md#DLM98974), including any statutory officer who carries out work for that agency:
 - (i) the Ministry of Health:
 - (j) the Ministry of Business, Innovation, and Employment, including any statutory officer who carries out work for that business or undertaking:
 - (k) the Ministry for Primary Industries:
@@ -6051,6 +6051,7 @@ The Water Services Authority may recover any fee or levy payable to the Water Se
 - Section 204(1)(b): amended, on 27 August 2025, by [section 111(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463582) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 204(1)(b)(ii): amended, on 27 August 2025, by [section 111(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463582) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 204(2): amended, on 27 August 2025, by [section 111(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463582) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 204(5) **regulatory agency** paragraph (h): replaced, on 1 July 2026, by [section 18](../2026/22-environment-disestablishment-of-ministry-for-the-environment-amendment-act-2026.md#LMS1573413) of the Environment (Disestablishment of Ministry for the Environment) Amendment Act 2026 (2026 No 22).
 - Section 204(5) **regulatory agency** paragraph (la): inserted, on 27 August 2025, by [section 170](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463772) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 204(5) **regulatory agency** paragraph (m): amended, on 27 August 2025, by [section 111(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463582) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 
@@ -6881,6 +6882,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Environment (Disestablishment of Ministry for the Environment) Amendment Act 2026 (2026 No 22): [section 18](../2026/22-environment-disestablishment-of-ministry-for-the-environment-amendment-act-2026.md#LMS1573413)
 
 Statutes Amendment Act 2025 (2025 No 74): [Part 40](../2025/74-statutes-amendment-act-2025.md#LMS990848)
 
