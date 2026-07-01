@@ -9,9 +9,9 @@ assent: "1996-06-10"
 
 # Hazardous Substances and New Organisms Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/30/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/30/en/2026-07-01B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 April 2025
+**Version as at:** 1 July 2026
 
 **Assent:** 10 June 1996
 
@@ -21,7 +21,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-This Act is administered by the Ministry for the Environment.
+This Act is administered by the Ministry for Cities, Environment, Regions, and Transport.
 
 An Act to restate and reform the law relating to the management of hazardous substances and new organisms
 
@@ -3296,7 +3296,7 @@ but in all cases must ensure the matter is carried out as promptly as is reasona
 
 (4) In this section, **related applications** means applications in respect of hazardous substances (whether or not they have been approved or deemed to be approved) that are, or include, related chemicals or substances.
 
-2012 No 72 [s 44](#DLM383578)
+2012 No 72 [s 44](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3956195)
 
 <details><summary>Amendment history</summary>
 
@@ -6718,7 +6718,7 @@ and the Minister shall have regard to those submissions and comments received in
 
 (1) A copy of material that is incorporated by reference in regulations, including any amendment to, or replacement of, that material, must be—
 
-- (a) certified as a correct copy of the material by the chief executive of the Ministry for the Environment; and
+- (a) certified as a correct copy of the material by the chief executive of the Ministry; and
 - (b) retained by that chief executive or the chief executive of the Authority.
 
 (2) A copy of material that is incorporated by reference in an EPA notice or a group standard, notice of transfer, or code of practice, including any amendment to, or replacement of, that material, must be—
@@ -6731,6 +6731,7 @@ and the Minister shall have regard to those submissions and comments received in
 <details><summary>Amendment history</summary>
 
 - Section 141C: inserted, on 20 April 2010, by [section 31](../2010/18-hazardous-substances-and-new-organisms-amendment-act-2010.md#DLM2853421) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
+- Section 141C(1)(a): amended, on 1 July 2026, by [section 18](../2026/22-environment-disestablishment-of-ministry-for-the-environment-amendment-act-2026.md#LMS1573413) of the Environment (Disestablishment of Ministry for the Environment) Amendment Act 2026 (2026 No 22).
 - Section 141C(2): amended, on 5 September 2015, by [section 54](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565019) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 141C(3): amended, on 5 September 2015, by [section 54](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565019) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 
@@ -6828,7 +6829,7 @@ and the Minister shall have regard to those submissions and comments received in
 
 (1) This section applies if material is incorporated by reference in regulations.
 
-(2) The chief executive of the Ministry for the Environment must—
+(2) The chief executive of the Ministry must—
 
 - (a) make the material referred to in subsection (5) (the **incorporated material**) available for inspection during working hours, free of charge, at—
   - (i) the head office of the Ministry; and
@@ -6858,6 +6859,7 @@ and the Minister shall have regard to those submissions and comments received in
 <details><summary>Amendment history</summary>
 
 - Section 141G: inserted, on 20 April 2010, by [section 31](../2010/18-hazardous-substances-and-new-organisms-amendment-act-2010.md#DLM2853421) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
+- Section 141G(2): amended, on 1 July 2026, by [section 18](../2026/22-environment-disestablishment-of-ministry-for-the-environment-amendment-act-2026.md#LMS1573413) of the Environment (Disestablishment of Ministry for the Environment) Amendment Act 2026 (2026 No 22).
 
 </details>
 
@@ -10972,6 +10974,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Environment (Disestablishment of Ministry for the Environment) Amendment Act 2026 (2026 No 22): [section 18](../2026/22-environment-disestablishment-of-ministry-for-the-environment-amendment-act-2026.md#LMS1573413)
 
 [Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2025](../../../secondary-legislation/pco-drafted/2025/44-hazardous-substances-and-new-organisms-schedules-1aa-and-2a-order-2025.md#LMS1028314) (SL 2025/44)
 
