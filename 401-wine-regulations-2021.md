@@ -10,9 +10,9 @@ gazetted: "2021-12-02"
 
 # Wine Regulations 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/401-wine-regulations-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/401-wine-regulations-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/401-wine-regulations-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/401/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/401-wine-regulations-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/401-wine-regulations-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/401-wine-regulations-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/401/en/2026-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2022
+**Version as at:** 1 July 2026
 
 Cindy Kiro, Governor-General
 
@@ -96,6 +96,8 @@ In these regulations, unless the context otherwise requires,—
 - (b) treating water; or
 - (c) pest control
 
+**Ministry Trade Certification system** means the electronic system used to process, issue, and approve export documents, including export eligibility certificates and official assurances
+
 **multi-business wine standards management plan** means a wine standards management plan approved under [section 15](../../../act/public/2003/114-wine-act-2003.md#DLM222950) of the Act
 
 **multi-site wine business** means a wine business that operates out of more than 1 premises or place
@@ -137,6 +139,12 @@ In these regulations, unless the context otherwise requires,—
 
 - (a) includes food additives and processing aids; but
 - (b) does not include any commodity.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3 **Ministry Trade Certification system**: inserted, on 1 July 2026, by [regulation 4](../2026/156-wine-amendment-regulations-2026.md#LMS1614126) of the Wine Amendment Regulations 2026 (SL 2026/156).
+
+</details>
 
 <a id="LMS585370"></a>
 
@@ -1868,9 +1876,15 @@ A recognised person who is not employed, engaged, or managed by a recognised age
 
 #### 125 Fees, charges, and levies
 
-(1) The fees and charges set out in [Schedule 2](#LMS585590) and the levies notified under [regulation 126(3)](#LMS585557) are payable in respect of the matters to which they relate.
+(1) The fees and charges set out in [Schedule 2](#LMS585590) and the levies that apply under [regulation 126](#LMS585557) are payable in respect of the matters to which they relate.
 
 (2) The fees, charges, and levies are exclusive of goods and services tax.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 125(1): amended, on 1 July 2026, by [regulation 5](../2026/156-wine-amendment-regulations-2026.md#LMS1614127) of the Wine Amendment Regulations 2026 (SL 2026/156).
+
+</details>
 
 <a id="LMS585557"></a>
 
@@ -1879,6 +1893,12 @@ A recognised person who is not employed, engaged, or managed by a recognised age
 (1) A levy is payable in respect of the matters set out in [Schedule 3](#LMS585591) by each wine business that exports wine.
 
 (2) However, no levy is payable on the first 200,000 litres of wine exported by a wine business in a financial year.
+
+**Default levy rate**
+
+(2A) The rate of the levy that applies to a financial year is $0.0037 per litre of wine exported, unless a different rate applies to the financial year under subclause (6).
+
+**Director-General may notify alternative levy rate**
 
 (3) The Director-General may by notice under [section 120(1)](../../../act/public/2003/114-wine-act-2003.md#DLM223281) of the Act set the rate of the levy on the basis of the following formula (subject to subclause (5)):
 
@@ -1905,11 +1925,14 @@ where—
 
 **leviable wine** means the volume of wine exported by a wine business in a financial year other than the first 200,000 litres.
 
-(8) *See* [clause 5](#LMS585578) of [Schedule 1](#LMS585580).
+(8) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
-- Regulation 126(8): amended, on 1 July 2022, by [regulation 4](../2022/160-wine-amendment-regulations-2022.md#LMS691913) of the Wine Amendment Regulations 2022 (SL 2022/160).
+- Regulation 126(2A) heading: inserted, on 1 July 2026, by [regulation 6(1)](../2026/156-wine-amendment-regulations-2026.md#LMS1614128) of the Wine Amendment Regulations 2026 (SL 2026/156).
+- Regulation 126(2A): inserted, on 1 July 2026, by [regulation 6(1)](../2026/156-wine-amendment-regulations-2026.md#LMS1614128) of the Wine Amendment Regulations 2026 (SL 2026/156).
+- Regulation 126(3) heading: inserted, on 1 July 2026, by [regulation 6(1)](../2026/156-wine-amendment-regulations-2026.md#LMS1614128) of the Wine Amendment Regulations 2026 (SL 2026/156).
+- Regulation 126(8): revoked, on 1 July 2026, by [regulation 6(2)](../2026/156-wine-amendment-regulations-2026.md#LMS1614128) of the Wine Amendment Regulations 2026 (SL 2026/156).
 
 </details>
 
@@ -1917,18 +1940,30 @@ where—
 
 #### 127 When fees, charges, and levies payable
 
-The fees and charges set out in Schedule 2 and the levies notified under [regulation 126(3)](#LMS585557) are payable—
+The fees and charges set out in Schedule 2 and the levies that apply under [regulation 126](#LMS585557) are payable—
 
 - (a) on receipt of the relevant notification, on the making of the relevant application, or on the performance of the relevant service, as the case may require; or
 - (b) in the case of fees payable annually and levies, within 1 month (or within any longer period that the Director-General may allow) after receipt of a written demand for the appropriate amount from the Director-General.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 127: amended, on 1 July 2026, by [regulation 7](../2026/156-wine-amendment-regulations-2026.md#LMS1614129) of the Wine Amendment Regulations 2026 (SL 2026/156).
+
+</details>
 
 <a id="LMS585559"></a>
 
 #### 128 Director-General may grant exemption, waiver, or refund
 
-(1) The Director-General may grant an exemption from, or may waive or refund, any fee or charge set out in [Schedule 2](#LMS585590) or levy notified under [regulation 126(3)](#LMS585557), in whole or in part, in any particular case or class of case.
+(1) The Director-General may grant an exemption from, or may waive or refund, any fee or charge set out in [Schedule 2](#LMS585590) or levy that applies under [regulation 126](#LMS585557), in whole or in part, in any particular case or class of case.
 
 (2) The power conferred by subclause (1) includes power to grant an exemption, a waiver, or a refund in any of the circumstances described in [section 82Z(1)(a) to (c)](../../../act/public/2003/114-wine-act-2003.md#DLM4725960) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 128(1): amended, on 1 July 2026, by [regulation 8](../2026/156-wine-amendment-regulations-2026.md#LMS1614130) of the Wine Amendment Regulations 2026 (SL 2026/156).
+
+</details>
 
 <a id="LMS585562"></a>
 
@@ -2034,31 +2069,48 @@ Amendments to existing wine standards management plans that update the plan to a
 
 (2) The initial frequency with which the wine business must be verified under these regulations is the frequency closest to the frequency with which the business was verified before commencement.
 
-<a id="LMS585579"></a>
+<a id="LMS1628140"></a>
 
 ## Part 2 Provision relating to Wine Amendment Regulations 2019
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 Part 2: revoked, on 1 July 2026, pursuant to [regulation 9(1)](../2026/156-wine-amendment-regulations-2026.md#LMS1614131) of the Wine Amendment Regulations 2026 (SL 2026/156).
 - Schedule 1 Part 2 heading: revoked, on 1 July 2022, by [regulation 5(1)](../2022/160-wine-amendment-regulations-2022.md#LMS691914) of the Wine Amendment Regulations 2022 (SL 2022/160).
 
 </details>
 
-<a id="LMS585578"></a>
+<a id="LMS1628139"></a>
 
 #### 5 Rate of levy
 
-(1) Until the rate of the levy referred to in [regulation 126](#LMS585557) is notified under [regulation 126(3)](#LMS585557), the rate of the levy—
+<details><summary>Amendment history</summary>
 
-- (a) is prescribed at $0.005 per litre of wine exported; and
-- (b) must be treated as being notified under [regulation 126](#LMS585557).
+- Schedule 1 clause 5: revoked, on 1 July 2026, by [regulation 9(1)](../2026/156-wine-amendment-regulations-2026.md#LMS1614131) of the Wine Amendment Regulations 2026 (SL 2026/156).
 
-(2) The rate of the levy prescribed under subclause (1)(a) applies to the 2022 financial year and all subsequent years until a new rate is notified under [regulation 126(3)](#LMS585557).
+</details>
+
+*\[Revoked\]*
+
+<a id="LMS1639796"></a>
+
+## Part 2 Provision relating to Wine Amendment Regulations 2026
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 5(1)(a): amended, on 1 July 2022, by [regulation 5(2)](../2022/160-wine-amendment-regulations-2022.md#LMS691914) of the Wine Amendment Regulations 2022 (SL 2022/160).
-- Schedule 1 clause 5(2): replaced, on 1 July 2022, by [regulation 5(3)](../2022/160-wine-amendment-regulations-2022.md#LMS691914) of the Wine Amendment Regulations 2022 (SL 2022/160).
+- Schedule 1 Part 2: inserted, on 1 July 2026, by [regulation 9(2)(a)](../2026/156-wine-amendment-regulations-2026.md#LMS1614131) of the Wine Amendment Regulations 2026 (SL 2026/156).
+
+</details>
+
+<a id="LMS1639795"></a>
+
+#### 5 Application of levy rate in regulation 126(2A)
+
+The rate of the levy payable under [regulation 126(2A)](#LMS585557) applies on and from the beginning of the 2026 financial year.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 5: inserted, on 1 July 2026, by [regulation 9(2)(a)](../2026/156-wine-amendment-regulations-2026.md#LMS1614131) of the Wine Amendment Regulations 2026 (SL 2026/156).
 
 </details>
 
@@ -2085,8 +2137,24 @@ Amendments to existing wine standards management plans that update the plan to a
 | 9 | Application for recognition of agency, person, or class of persons under [section 71](../../../act/public/2003/114-wine-act-2003.md#DLM223221), [73](../../../act/public/2003/114-wine-act-2003.md#DLM223223), or [75](../../../act/public/2003/114-wine-act-2003.md#DLM223225) of Act | $168.75 per application<br>plus assessment charge on hourly basis after the first 135 minutes, as specified in [Part 2](#LMS593128) of this Schedule | The applicant |
 | 10 | Verifications and audits by the Ministry further to its recognition under [section 72(1)](../../../act/public/2003/114-wine-act-2003.md#DLM223222) of Act | $135 per verification or audit<br>plus assessment charge on hourly basis after the first hour, as specified in [Part 2](#LMS593128) of this Schedule | The person who is verified or audited |
 | 11 | Ongoing recognition fee under [section 82F](../../../act/public/2003/114-wine-act-2003.md#DLM4725932) of Act | $135 payable annually | The agency or person recognised |
-| 12 | Performance or exercise of a function, duty, or power that is—<br>- (a) required to be undertaken under the Act, including under any regulations or notices; and<br>- (b) not prescribed elsewhere in these regulations | $67.50<br>plus assessment charge on hourly basis after the first 30 minutes, as specified in [Part 2](#LMS593128) of this Schedule | The person whose actions resulted in the function, duty, or power being required to be performed or exercised |
+| 12 | Issue and processing of export eligibility certificate applied for using Ministry Trade Certification system, as follows: |  |  |
+|  | - (a) issue of export eligibility certificate in accordance with [section 38(6)](../../../act/public/2003/114-wine-act-2003.md#DLM222978) of Act: | $7.33 per export eligibility certificate issued | The user of the Ministry Trade Certification system |
+|  | - (b) processing of export eligibility certificate | $21.64 per export eligibility certificate processed | The user of the Ministry Trade Certification system |
+| 13 | Issue and processing of official assurance applied for using Ministry Trade Certification system, as follows: |  |  |
+|  | - (a) issue of official assurance in accordance with [section 38(6)](../../../act/public/2003/114-wine-act-2003.md#DLM222978) of Act: | $7.33 per official assurance issued | The user of the Ministry Trade Certification system |
+|  | - (b) processing of official assurance | $21.64 per official assurance processed | The user of the Ministry Trade Certification system |
+| 14 | Approval or issue of any document applied for using Ministry Trade Certification system (except for a document referred to in item 12 or 13) | $7.33 per document issued or approved | The user of the Ministry Trade Certification system |
+| 15 | Performance or exercise of a function, duty, or power that is—<br>- (a) required to be undertaken under the Act, including under any regulations or notices; and<br>- (b) not prescribed elsewhere in these regulations | $67.50<br>plus assessment charge on hourly basis after the first 30 minutes, as specified in Part 2 of this Schedule | The person whose actions resulted in the function, duty, or power being required to be performed or exercised |
 | \*Fee or charge exclusive of any applicable costs payable under [Part 3](#LMS593129) or [4](#LMS593131) of this Schedule |  |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 1 item 12: replaced, on 1 July 2026, by [regulation 10](../2026/156-wine-amendment-regulations-2026.md#LMS1614133) of the Wine Amendment Regulations 2026 (SL 2026/156).
+- Schedule 2 Part 1 item 13: inserted, on 1 July 2026, by [regulation 10](../2026/156-wine-amendment-regulations-2026.md#LMS1614133) of the Wine Amendment Regulations 2026 (SL 2026/156).
+- Schedule 2 Part 1 item 14: inserted, on 1 July 2026, by [regulation 10](../2026/156-wine-amendment-regulations-2026.md#LMS1614133) of the Wine Amendment Regulations 2026 (SL 2026/156).
+- Schedule 2 Part 1 item 15: inserted, on 1 July 2026, by [regulation 10](../2026/156-wine-amendment-regulations-2026.md#LMS1614133) of the Wine Amendment Regulations 2026 (SL 2026/156).
+
+</details>
 
 <a id="LMS593128"></a>
 
@@ -2141,11 +2209,14 @@ The levy referred to in [regulation 126](#LMS585557) is payable in respect of th
 
 - (a) setting standards, specifications, and requirements relating to export eligibility requirements for the purposes of [subparts 2](../../../act/public/2003/114-wine-act-2003.md#DLM222968) and [3](../../../act/public/2003/114-wine-act-2003.md#DLM222975) of Part 2 of the Act; and
 - (b) notifying or making available access requirements for overseas markets in accordance with [section 41](../../../act/public/2003/114-wine-act-2003.md#DLM222982) of the Act; and
-- (c) wine export certification, including—
-  - (i) determining, in accordance with the relevant export eligibility requirements and any supplementary notices referred to in [section 38(6)](../../../act/public/2003/114-wine-act-2003.md#DLM222978) of the Act, whether wine is eligible for export:
-  - (ii) issuing, in accordance with the relevant export eligibility requirements and any supplementary notices referred to in [section 38(6)](../../../act/public/2003/114-wine-act-2003.md#DLM222978) of the Act, export eligibility approvals:
-  - (iii) issuing official assurances in accordance with [section 42](../../../act/public/2003/114-wine-act-2003.md#DLM222983) of the Act; and
+- (c) *\[Revoked\]*
 - (d) compliance and systems audit activities related to export and carried out under [Part 3](../../../act/public/2003/114-wine-act-2003.md#DLM222997) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 paragraph (c): revoked, on 1 July 2026, by [regulation 11](../2026/156-wine-amendment-regulations-2026.md#LMS1614134) of the Wine Amendment Regulations 2026 (SL 2026/156).
+
+</details>
 
 <a id="LMS585592"></a>
 
@@ -2270,5 +2341,7 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Wine Amendment Regulations 2026](../2026/156-wine-amendment-regulations-2026.md#LMS1614118) (SL 2026/156)
 
 [Wine Amendment Regulations 2022](../2022/160-wine-amendment-regulations-2022.md#LMS691907) (SL 2022/160)
