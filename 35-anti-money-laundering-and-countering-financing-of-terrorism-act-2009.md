@@ -9,9 +9,9 @@ assent: "2009-10-16"
 
 # Anti-Money Laundering and Countering Financing of Terrorism Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/35/en/2026-05-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/35/en/2026-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 May 2026
+**Version as at:** 1 July 2026
 
 **Assent:** 16 October 2009
 
@@ -80,7 +80,13 @@ This Act is the Anti-Money Laundering and Countering Financing of Terrorism Act 
 - (b) to maintain and enhance New Zealand’s international reputation by adopting, where appropriate in the New Zealand context, recommendations issued by the Financial Action Task Force; and
 - (c) to contribute to public confidence in the financial system.
 
-(2) Accordingly, this Act facilitates co-operation amongst reporting entities, AML/CFT supervisors, and various government agencies, in particular law enforcement and regulatory agencies.
+(2) Accordingly, this Act facilitates co-operation amongst reporting entities and various government agencies, in particular law enforcement and regulatory agencies.
+
+<details><summary>Amendment history</summary>
+
+- Section 3(2): amended, on 1 July 2026, by [section 37](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454954) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+
+</details>
 
 <a id="DLM2353113"></a>
 
@@ -97,22 +103,25 @@ This Act is the Anti-Money Laundering and Countering Financing of Terrorism Act 
 - (ba) [subpart 2A](#DLM7325022) sets out requirements on reporting entities to report certain prescribed transactions:
 - (c) [subpart 3](#DLM2140903) sets out requirements on reporting entities to keep records and includes provisions concerning the storage and destruction of records:
 - (d) [subpart 4](#DLM2140911) deals with reporting entities’ internal policies and procedures relating to the prevention of money laundering and the financing of terrorism, including provisions setting out requirements for reporting entities to have an AML/CFT programme for detecting and managing the risk of money laundering and the financing of terrorism, to carry out a risk assessment before conducting customer due diligence or establishing an AML/CFT programme, and to review, audit, and report on their risk assessment and AML/CFT programmes:
-- (e) [subpart 5](#DLM2140920) deals with codes of practice and includes provisions relating to the preparation of codes by AML/CFT supervisors, approval of codes of practice, and their legal effect:
+- (e) [subpart 5](#DLM2140920) deals with codes of practice and includes provisions relating to the preparation of codes by the AML/CFT supervisor, approval of codes of practice, and their legal effect:
 - (f) [subpart 6](#DLM2140932) contains provisions relating to the reporting of certain movements of cash into and out of New Zealand.
 
 (4) [Part 3](#DLM2140937) deals with enforcement and contains provisions relating to civil liability acts, offences, search and seizure, penalties, and immunity of certain persons from civil and criminal proceedings.
 
 (5) [Part 4](#DLM2141033) deals with institutional arrangements and miscellaneous matters and has 2 subparts, as follows:
 
-- (a) [subpart 1](#DLM2141034) includes provisions that identify the AML/CFT supervisors and their functions, powers, and ability to delegate supervisory functions; the financial intelligence functions of the Commissioner of Police and a requirement on that person to issue guidelines relating to the reporting of suspicious activities and prescribed transactions; the roles and responsibilities of the Ministry, the AML/CFT co-ordination committee required to be established by the chief executive of the Ministry, and other agencies concerning monitoring, evaluating, and advising on the operation of the AML/CFT regulatory system:
-- (b) [subpart 2](#DLM2141059) includes regulation-making powers and provisions relating to the Minister's power to grant exemptions from the requirements of the Act.
+- (a) [subpart 1](#DLM2141034) includes provisions that set out the functions and powers of the AML/CFT supervisor and its ability to delegate supervisory functions; the financial intelligence functions of the Commissioner of Police and a requirement on that person to issue guidelines relating to the reporting of suspicious activities and prescribed transactions; the roles and responsibilities of the Ministry, the AML/CFT co-ordination committee required to be established by the chief executive of the Ministry, and other agencies concerning monitoring, evaluating, and advising on the operation of the AML/CFT regulatory system:
+- (b) [subpart 2](#DLM2141059) includes regulation-making powers, rule-making powers, and provisions relating to exemptions from the requirements of the Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 4(3): amended, on 1 July 2017, by [section 4(1)](../2015/96-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2015.md#DLM6602208) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2015 (2015 No 96).
 - Section 4(3)(b): replaced, on 11 August 2017, by [section 4(1)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161215) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 4(3)(ba): inserted, on 1 July 2017, by [section 4(2)](../2015/96-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2015.md#DLM6602208) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2015 (2015 No 96).
+- Section 4(3)(e): amended, on 1 July 2026, by [section 4(1)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454859) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 4(5)(a): amended, on 1 July 2026, by [section 4(2)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454859) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 4(5)(a): amended, on 11 August 2017, by [section 4(2)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161215) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 4(5)(b): replaced, on 1 July 2026, by [section 4(3)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454859) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 
 </details>
 
@@ -132,19 +141,19 @@ This Act is the Anti-Money Laundering and Countering Financing of Terrorism Act 
 
 **AML/CFT programme** means a compliance programme established under [section 56(1)](#DLM2140912)
 
-**AML/CFT requirements** means the requirements set out in [Part 2](#DLM2140838)
+**AML/CFT requirements** means the requirements set out in [Part 2](#DLM2140838) and regulations, rules, and notices made under this Act
 
-**AML/CFT supervisor**, in relation to a reporting entity, means the person referred to in [section 130(1)](#DLM2141036) that is responsible for supervising the reporting entity under [Parts 3](#DLM2140937) and [4](#DLM2141033)
+**AML/CFT supervisor** means the public service agency that, with the authority of the Prime Minister, is for the time being responsible for supervising reporting entities under this Act
 
 **applicable threshold value** means the threshold value that—
 
-- (a) is prescribed in regulations; and
-- (b) applies to a particular person, class of persons, transaction, class of transactions, financial activity, or class of financial activities prescribed in regulations
+- (a) is prescribed in regulations made under [section 153](#DLM2141061) or [154](#DLM2141062) or by notice under [section 156D](#LMS1632646); and
+- (b) applies to a particular person, class of persons, transaction, class of transactions, financial activity, or class of financial activities prescribed in regulations made under [section 153](#DLM2141061) or [154](#DLM2141062) or by notice under [section 156D](#LMS1632646)
 
 **approved entity** means an entity—
 
-- (a) that is prescribed by regulations as an approved entity; or
-- (b) that comes within a class of entities prescribed by regulations as a class of approved entities
+- (a) that is prescribed by notice made under [section 156F](#LMS1632648) as an approved entity; or
+- (b) that comes within a class of entities prescribed by notice made under [section 156F](#LMS1632648) as a class of approved entities
 
 **bearer-negotiable instrument** means—
 
@@ -154,7 +163,7 @@ This Act is the Anti-Money Laundering and Countering Financing of Terrorism Act 
 - (d) a bearer bond; or
 - (e) a traveller’s cheque; or
 - (f) a money order, postal order, or similar order; or
-- (g) any other instrument prescribed by regulations
+- (g) any other instrument prescribed by rules made under [section 156B](#LMS1632642)
 
 **beneficial owner**—
 
@@ -185,7 +194,7 @@ This Act is the Anti-Money Laundering and Countering Financing of Terrorism Act 
 
 **civil liability act** has the meaning set out in [section 78](#DLM2140950)
 
-**code of practice** and **proposed code of practice** have the meanings set out in [section 62](#DLM2140921)
+**code of practice** means a code of practice made under [section 64](#DLM2140928)
 
 **Commissioner** means the Commissioner of Police
 
@@ -204,15 +213,15 @@ This Act is the Anti-Money Laundering and Countering Financing of Terrorism Act 
   - (i) a facility holder:
   - (ii) a person conducting or seeking to conduct an occasional transaction or activity through a reporting entity:
   - (iii) a junket organiser as defined in [section 4(1)](../2003/51-gambling-act-2003.md#DLM207804) of the Gambling Act 2003:
-  - (iv) a person or class of persons declared by regulations to be a customer for the purposes of this Act; but
-- (c) excludes a person or class of persons that is declared by regulations not to be a customer for the purposes of this Act
+  - (iv) a person or class of persons declared by regulations made under [section 154](#DLM2141062) or by notice under [section 156F](#LMS1632648) to be a customer for the purposes of this Act; but
+- (c) excludes a person or class of persons that is declared by regulations made under [section 154](#DLM2141062) or by notice under [section 156F](#LMS1632648) not to be a customer for the purposes of this Act
 
 **Customs officer** has the same meaning as in [section 5(1)](../2018/4-customs-and-excise-act-2018.md#DLM7038971) of the Customs and Excise Act 2018
 
 **designated business group** means a group of 2 or more persons in which—
 
 - (a) each member of the group has elected, in writing, to be a member of the group and the election is in force; and
-- (b) each election was made in accordance with regulations (if any); and
+- (b) each election was made in accordance with requirements (if any) prescribed by notice under [section 156F](#LMS1632648); and
 - (c) no member of the group is a member of another designated business group; and
 - (d) each member of the group is—
   - (i) related to each other member of the group within the meaning of [section 2(3)](../1993/105-companies-act-1993.md#DLM319576) of the Companies Act 1993 and is—
@@ -234,7 +243,7 @@ This Act is the Anti-Money Laundering and Countering Financing of Terrorism Act 
   - (xii) a group of reporting entities, if the entities are each money transfer agents or sub-agents and each entity is related to every other entity in the designated business group or proposed designated business group in either of the following ways:
     - (A) one of those entities is a money transfer agent and the other entities are the sub-agents of those agents:
     - (B) those entities are each sub-agents of the same money transfer agent; or
-  - (xiii) an entity or a class of entities prescribed by regulations; and
+  - (xiii) an entity or a class of entities prescribed by notice under [section 156F](#LMS1632648); and
 - (e) each member of the group satisfies any conditions in subsection (3) that apply to that member
 
 **designated non-financial business or profession** means—
@@ -255,8 +264,8 @@ This Act is the Anti-Money Laundering and Countering Financing of Terrorism Act 
     - (C) the transfer of a beneficial interest in land or other real property; or
     - (D) a transaction on behalf of any person in relation to the buying, transferring, or selling of a business or legal person (for example, a company) and any other legal arrangement; or
     - (E) a transaction on behalf of a customer in relation to creating, operating, and managing a legal person (for example, a company) and any other legal arrangement; and
-- (b) includes a person or class of persons declared by regulations to be a designated non-financial business or profession for the purposes of this Act; but
-- (c) excludes a person or class of persons declared by regulations not to be a designated non-financial business or profession for the purposes of this Act
+- (b) includes a person or class of persons declared by regulations made under [section 154](#DLM2141062) or by notice under [section 156F](#LMS1632648) to be a designated non-financial business or profession for the purposes of this Act; but
+- (c) excludes a person or class of persons declared by regulations made under [section 154](#DLM2141062) or by notice under [section 156F](#LMS1632648) not to be a designated non-financial business or profession for the purposes of this Act
 
 **domestic physical cash transaction** means a transaction in New Zealand involving the use of physical currency
 
@@ -273,8 +282,8 @@ This Act is the Anti-Money Laundering and Countering Financing of Terrorism Act 
   - (i) a life insurance policy:
   - (ii) membership of a superannuation scheme, workplace savings scheme, or KiwiSaver scheme:
   - (iii) the provision, by a reporting entity, of facilities for safe custody, including (without limitation) a safety deposit box:
-  - (iv) an account or arrangement declared by regulations to be a facility for the purposes of this Act; but
-- (c) excludes an account or arrangement declared by regulations not to be a facility for the purposes of this Act
+  - (iv) an account or arrangement declared by notice under [section 156F](#LMS1632648) to be a facility for the purposes of this Act; but
+- (c) excludes an account or arrangement declared by notice under [section 156F](#LMS1632648) not to be a facility for the purposes of this Act
 
 **facility holder**, in relation to a facility,—
 
@@ -303,8 +312,8 @@ This Act is the Anti-Money Laundering and Countering Financing of Terrorism Act 
   - (xi) investing, administering, or managing funds or money on behalf of other persons:
   - (xii) issuing, or undertaking liability under, life insurance policies as an insurer:
   - (xiii) money or currency changing; and
-- (b) includes a person or class of persons declared by regulations to be a financial institution for the purposes of this Act; but
-- (c) excludes a person or class of persons declared by regulations not to be a financial institution for the purposes of this Act
+- (b) includes a person or class of persons declared by regulations made under [section 154](#DLM2141062) or by notice under [section 156F](#LMS1632648) to be a financial institution for the purposes of this Act; but
+- (c) excludes a person or class of persons declared by regulations made under [section 154](#DLM2141062) or by notice under [section 156F](#LMS1632648) not to be a financial institution for the purposes of this Act
 
 **financing of terrorism** has the same meaning as in [section 4(1)](../2002/34-terrorism-suppression-act-2002.md#DLM152400) of the Terrorism Suppression Act 2002
 
@@ -373,7 +382,7 @@ This Act is the Anti-Money Laundering and Countering Financing of Terrorism Act 
   - (iv) an offence under the [Terrorism Suppression Act 2002](../2002/34-terrorism-suppression-act-2002.md#DLM151490):
 - (b) the enforcement and administration of—
   - (i) this Act:
-  - (ii) the [Criminal Proceeds (Recovery) Act 2009](8-criminal-proceeds-recovery-act-2009.md#BILL-SCDRAFT-7242):
+  - (ii) the Criminal Proceeds (Recovery) Act 2009:
   - (iii) the [Misuse of Drugs Act 1975](../1975/116-misuse-of-drugs-act-1975.md#DLM436100):
   - (iv) the [Terrorism Suppression Act 2002](../2002/34-terrorism-suppression-act-2002.md#DLM151490):
   - (v) the [Mutual Assistance in Criminal Matters Act 1992](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM273056):
@@ -396,7 +405,7 @@ This Act is the Anti-Money Laundering and Countering Financing of Terrorism Act 
 - (a) a trust:
 - (b) a partnership:
 - (c) a charitable entity (within the meaning of [section 4(1)](../2005/39-charities-act-2005.md#DLM344376) of the Charities Act 2005):
-- (d) any other prescribed arrangement (being an arrangement that involves a risk of money laundering or the financing of terrorism)
+- (d) any other arrangement declared by regulations made under [section 154](#DLM2141062) or by notice under [section 156F](#LMS1632648) (being an arrangement that involves a risk of money laundering or the financing of terrorism)
 
 **life insurance policy** means a life policy within the meaning of [section 6(1)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478128) of the Insurance (Prudential Supervision) Act 2010
 
@@ -413,6 +422,8 @@ This Act is the Anti-Money Laundering and Countering Financing of Terrorism Act 
   - (ii) pays, or arranges for the payment of, a corresponding sum in cash, in other physical forms, or by electronic or other non-physical means to a beneficiary by means of a communication, message, or transfer, or through a clearing network to which the operator of the service belongs; and
 - (b) includes transactions that involve 1 or more intermediaries and a final payment to a third party
 
+**national strategy** means the national strategy adopted in accordance with [section 149A](#LMS1632632)
+
 **non-bank deposit taker** has the meaning given to NBDT by [section 5](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3918989) of the Non-bank Deposit Takers Act 2013
 
 **occasional activity**—
@@ -420,16 +431,16 @@ This Act is the Anti-Money Laundering and Countering Financing of Terrorism Act 
 - (a) means an activity—
   - (i) that is specified in [section 6(4)](#DLM2353123) in relation to a reporting entity (other than an occasional transaction); and
   - (ii) that does not involve a business relationship between the reporting entity and the reporting entity’s customer; and
-- (b) includes an activity or a class of activities declared by regulations to be an occasional activity for the purposes of this Act; but
-- (c) excludes an activity or a class of activities declared by regulations not to be an occasional activity for the purposes of this Act
+- (b) includes an activity or a class of activities declared by regulations made under [section 154](#DLM2141062) or by notice under [section 156F](#LMS1632648) to be an occasional activity for the purposes of this Act; but
+- (c) excludes an activity or a class of activities declared by regulations made under [section 154](#DLM2141062) or by notice under [section 156F](#LMS1632648) not to be an occasional activity for the purposes of this Act
 
 **occasional transaction**—
 
 - (a) means a cash transaction that occurs outside of a business relationship and is equal to or above the applicable threshold value (whether the transaction is carried out in a single operation or several operations that appear to be linked); and
-- (b) includes a transaction or class of transactions declared by regulations to be an occasional transaction for the purposes of this Act; but
+- (b) includes a transaction or class of transactions declared by regulations made under [section 154](#DLM2141062) or by notice under [section 156F](#LMS1632648) to be an occasional transaction for the purposes of this Act; but
 - (c) excludes—
   - (i) cheque deposits made at a registered bank or non-bank deposit taker; and
-  - (ii) a transaction or class of transactions declared by regulations not to be an occasional transaction for the purposes of this Act
+  - (ii) a transaction or class of transactions declared by regulations made under [section 154](#DLM2141062) or by notice under [section 156F](#LMS1632648) not to be an occasional transaction for the purposes of this Act
 
 **occasional transaction or activity** means—
 
@@ -443,8 +454,8 @@ This Act is the Anti-Money Laundering and Countering Financing of Terrorism Act 
 **ordering institution**—
 
 - (a) means any person who has been instructed by a person (the **payer**) to electronically transfer funds controlled by the payer to a person (the **payee**) who may or may not be the payer on the basis that the transferred funds will be made available to the payee by a beneficiary institution; and
-- (b) includes a person declared by regulations to be an ordering institution for the purposes of this Act; but
-- (c) excludes a person or class of persons declared by regulations not to be an ordering institution for the purposes of this Act
+- (b) includes a person declared by regulations made under [section 154](#DLM2141062) or by notice under [section 156F](#LMS1632648) to be an ordering institution for the purposes of this Act; but
+- (c) excludes a person or class of persons declared by regulations made under [section 154](#DLM2141062) or by notice under [section 156F](#LMS1632648) not to be an ordering institution for the purposes of this Act
 
 **physical currency** means the coin and printed money (whether of New Zealand or of a foreign country) that—
 
@@ -481,6 +492,8 @@ This Act is the Anti-Money Laundering and Countering Financing of Terrorism Act 
 
 **privileged communication** has the meaning set out in [section 42](#DLM2140894)
 
+**public service agency** has the meaning given to it by [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020
+
 **real estate agency work** has the same meaning as in the definition of that term in [section 4(1)](../2008/66-real-estate-agents-act-2008.md#DLM1151928) of the Real Estate Agents Act 2008
 
 **real estate agent** has the same meaning as the definition of agent in [section 4(1)](../2008/66-real-estate-agents-act-2008.md#DLM1151928) of the Real Estate Agents Act 2008
@@ -504,9 +517,11 @@ This Act is the Anti-Money Laundering and Countering Financing of Terrorism Act 
   - (iv) a high-value dealer:
   - (v) TAB NZ; and
 - (b) includes—
-  - (i) a person or class of persons declared by regulations to be a reporting entity for the purposes of this Act; and
+  - (i) a person or class of persons declared by regulations made under [section 154](#DLM2141062) or by notice under [section 156F](#LMS1632648) to be a reporting entity for the purposes of this Act; and
   - (ii) any other person that is required by any enactment to comply with this Act as if it were a reporting entity; but
-- (c) excludes a person or class of persons declared by regulations not to be a reporting entity for the purposes of this Act
+- (c) excludes a person or class of persons declared by regulations made under [section 154](#DLM2141062) or by notice under [section 156F](#LMS1632648) not to be a reporting entity for the purposes of this Act
+
+**rules** means rules made under this Act
 
 **search warrant** means a warrant issued under [section 117](#DLM2141018)
 
@@ -537,7 +552,7 @@ This Act is the Anti-Money Laundering and Countering Financing of Terrorism Act 
   - (iii) by electronic or other non-physical means; and
 - (b) without limiting paragraph (a), includes—
   - (i) any payment made in satisfaction, in whole or in part, of any contractual or other legal obligation; and
-  - (ii) a transaction or class of transactions declared by regulations to be a transaction for the purposes of this Act; but
+  - (ii) a transaction or class of transactions declared by regulations made under [section 154](#DLM2141062) or by notice under [section 156F](#LMS1632648) to be a transaction for the purposes of this Act; but
 - (c) excludes the following:
   - (i) the placing of any bet unless—
     - (A) authorised under the [Racing Industry Act 2020](../2020/28-racing-industry-act-2020.md#LMS291909); or
@@ -545,7 +560,7 @@ This Act is the Anti-Money Laundering and Countering Financing of Terrorism Act 
   - (ii) participation in gambling (as defined in [section 4(1)](../2003/51-gambling-act-2003.md#DLM207804) of the Gambling Act 2003) unless—
     - (A) authorised under the [Racing Industry Act 2020](../2020/28-racing-industry-act-2020.md#LMS291909); or
     - (B) the gambling is online casino gambling:
-  - (iii) a transaction or class of transactions declared by regulations not to be a transaction for the purposes of this Act
+  - (iii) a transaction or class of transactions declared by regulations made under [section 154](#DLM2141062) or by notice under [section 156F](#LMS1632648) not to be a transaction for the purposes of this Act
 
 **trust and company service provider**—
 
@@ -559,13 +574,15 @@ This Act is the Anti-Money Laundering and Countering Financing of Terrorism Act 
 **wire transfer**—
 
 - (a) means a transaction carried out on behalf of a person (the **originator**) through a reporting entity by electronic means with a view to making an amount of money available to a beneficiary (who may also be the originator) at another reporting entity; and
-- (b) includes a transfer or transaction, or class of transfers or transactions, declared by regulations to be a wire transfer for the purposes of this Act; but
+- (b) includes a transfer or transaction, or class of transfers or transactions, declared by regulations made under [section 154](#DLM2141062) or by notice under [section 156F](#LMS1632648) to be a wire transfer for the purposes of this Act; but
 - (c) excludes—
   - (i) transfers and settlements between financial institutions or other reporting entities if both the originator and the beneficiary are financial institutions or other reporting entities acting on their own behalf; and
   - (ii) credit and debit card transactions if the credit or debit card number accompanies the transaction; and
-  - (iii) any other transfer or transaction or class of transfers or transactions declared by regulations not to be a wire transfer for the purposes of this Act.
+  - (iii) any other transfer or transaction or class of transfers or transactions declared by regulations made under [section 154](#DLM2141062) or by notice under [section 156F](#LMS1632648) not to be a wire transfer for the purposes of this Act
 
-**workplace savings scheme** has the same meaning as in [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013
+**work programme** means the regulatory work programme adopted in accordance with [section 149D](#LMS1632635)
+
+**workplace savings scheme** has the same meaning as in [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013.
 
 (2) For the purposes of paragraph (d)(xii) of the definition of **designated business group** in subsection (1),—
 
@@ -579,34 +596,53 @@ This Act is the Anti-Money Laundering and Countering Financing of Terrorism Act 
 
 **sub-agent** means a reporting entity that has a representation agreement with a money transfer agent.
 
-(3) For the purposes of paragraph (e) of the definition of **designated business group** in subsection (1), a condition of membership is that the contact person of a designated business group must notify the relevant AML/CFT supervisor, in writing within 30 days, of any of the following:
+(3) For the purposes of paragraph (e) of the definition of **designated business group** in subsection (1), a condition of membership is that the contact person of a designated business group must notify the AML/CFT supervisor, in writing within 30 days, of any of the following:
 
 - (a) the withdrawal of a member from the designated business group:
 - (b) the termination of the designated business group:
-- (c) any other change in the details previously notified to any AML/CFT supervisor in respect of the designated business group.
+- (c) any other change in the details previously notified to the AML/CFT supervisor in respect of the designated business group.
 
-(4) For the purpose of applying the definitions of **designated non-financial business or profession** and **designated business group**, a reporting entity must take into account guidance (if any) on the application of those definitions issued by the relevant AML/CFT supervisor.
+(4) For the purpose of applying the definitions of **designated non-financial business or profession** and **designated business group**, a reporting entity must take into account guidance (if any) on the application of those definitions issued by the AML/CFT supervisor.
 
 <details><summary>Amendment history</summary>
 
 - Section 5(1) **accounting practice**: inserted, on 11 August 2017, by [section 5(1)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161216) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 5(1) **AML/CFT requirements**: amended, on 1 July 2026, by [section 5(2)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454890) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 5(1) **AML/CFT supervisor**: replaced, on 1 July 2026, by [section 5(3)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454890) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 5(1) **applicable threshold value** paragraph (a): amended, on 1 July 2026, by [section 5(4)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454890) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 5(1) **applicable threshold value** paragraph (b): amended, on 1 July 2026, by [section 5(4)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454890) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 5(1) **approved entity**: inserted, on 11 August 2017, by [section 5(1)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161216) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 5(1) **approved entity** paragraph (a): amended, on 1 July 2026, by [section 5(5)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454890) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 5(1) **approved entity** paragraph (b): amended, on 1 July 2026, by [section 5(5)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454890) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 5(1) **bearer-negotiable instrument** paragraph (g): amended, on 1 July 2026, by [section 5(6)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454890) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 5(1) **beneficial owner**: replaced, on 19 May 2026, by [section 4(1)](../2026/16-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2026.md#LMS1017333) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
+- Section 5(1) **code of practice**: inserted, on 1 July 2026, by [section 5(7)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454890) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 5(1) **code of practice** and **proposed code of practice**: repealed, on 1 July 2026, by [section 5(7)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454890) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 5(1) **conveyancing practitioner**: inserted, on 11 August 2017, by [section 5(1)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161216) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) **customer** paragraph (b)(ii): amended, on 11 August 2017, by [section 68](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7340644) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 5(1) **customer** paragraph (b)(iv): amended, on 1 July 2026, by [section 5(8)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454890) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 5(1) **customer** paragraph (c): amended, on 1 July 2026, by [section 5(8)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454890) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 5(1) **Customs officer**: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 5(1) **designated business group**: replaced, on 11 August 2017, by [section 5(2)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161216) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 5(1) **designated business group** paragraph (b): amended, on 1 July 2026, by [section 5(9)(a)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454890) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 5(1) **designated business group** paragraph (d)(iii): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 5(1) **designated business group** paragraph (d)(xiii): amended, on 1 July 2026, by [section 5(9)(b)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454890) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 5(1) **designated non-financial business or profession**: inserted, on 11 August 2017, by [section 5(1)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161216) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) **designated non-financial business or profession** paragraph (a)(iv): amended, on 19 May 2026, by [section 4(2)(a)](../2026/16-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2026.md#LMS1017333) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
 - Section 5(1) **designated non-financial business or profession** paragraph (a)(vi): amended, on 19 May 2026, by [section 4(2)(b)](../2026/16-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2026.md#LMS1017333) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
 - Section 5(1) **designated non-financial business or profession** paragraph (a)(vi)(A): amended, on 19 May 2026, by [section 4(2)(c)](../2026/16-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2026.md#LMS1017333) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
+- Section 5(1) **designated non-financial business or profession** paragraph (b): amended, on 1 July 2026, by [section 5(10)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454890) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 5(1) **designated non-financial business or profession** paragraph (c): amended, on 1 July 2026, by [section 5(10)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454890) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 5(1) **domestic physical cash transaction**: inserted, on 1 July 2017, by [section 5(1)](../2015/96-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2015.md#DLM6602209) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2015 (2015 No 96).
 - Section 5(1) **existing customer**: replaced, on 11 August 2017, by [section 5(3)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161216) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) **facility** paragraph (b)(ii): replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 5(1) **facility** paragraph (b)(iv): amended, on 1 July 2026, by [section 5(11)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454890) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 5(1) **facility** paragraph (c): amended, on 1 July 2026, by [section 5(11)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454890) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 5(1) **facility holder** paragraph (c): replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5(1) **financial institution** paragraph (a)(vii): amended, on 11 August 2017, by [section 5(4)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161216) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) **financial institution** paragraph (a)(xii): substituted, on 1 February 2011, by [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+- Section 5(1) **financial institution** paragraph (b): amended, on 1 July 2026, by [section 5(12)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454890) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 5(1) **financial institution** paragraph (c): amended, on 1 July 2026, by [section 5(12)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454890) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 5(1) **government agency** paragraph (a): replaced, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 5(1) **government agency** paragraph (c): replaced, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 5(1) **government agency** paragraph (d): replaced, on 5 December 2013, by [section 4](../2013/106-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2013.md#DLM5621507) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2013 (2013 No 106).
@@ -621,20 +657,29 @@ This Act is the Anti-Money Laundering and Countering Financing of Terrorism Act 
 - Section 5(1) **law firm**: inserted, on 11 August 2017, by [section 5(1)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161216) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) **lawyer**: inserted, on 11 August 2017, by [section 5(1)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161216) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) **legal arrangement**: inserted, on 11 August 2017, by [section 5(1)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161216) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 5(1) **legal arrangement** paragraph (d): amended, on 1 July 2026, by [section 5(13)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454890) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 5(1) **life insurance policy**: inserted, on 1 February 2011, by [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 - Section 5(1) **money or value transfer service**: inserted, on 19 May 2026, by [section 4(4)](../2026/16-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2026.md#LMS1017333) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
+- Section 5(1) **national strategy**: inserted, on 1 July 2026, by [section 5(1)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454890) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 5(1) **non-bank deposit taker**: inserted, on 11 August 2017, by [section 5(1)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161216) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) **occasional activity**: inserted, on 11 August 2017, by [section 5(1)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161216)of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 5(1) **occasional activity** paragraph (b): amended, on 1 July 2026, by [section 5(14)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454890) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 5(1) **occasional activity** paragraph (c): amended, on 1 July 2026, by [section 5(14)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454890) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 5(1) **occasional transaction** paragraph (a): amended, on 11 August 2017, by [section 5(6)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161216) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 5(1) **occasional transaction** paragraph (b): amended, on 1 July 2026, by [section 5(15)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454890) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 5(1) **occasional transaction** paragraph (c)(i): amended, on 27 November 2025, by [section 9](../2025/74-statutes-amendment-act-2025.md#LMS990591) of the Statutes Amendment Act 2025 (2025 No 74).
+- Section 5(1) **occasional transaction** paragraph (c)(ii): amended, on 1 July 2026, by [section 5(15)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454890) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 5(1) **occasional transaction or activity**: inserted, on 11 August 2017, by [section 5(1)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161216) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) **online casino gambling**: inserted, on 1 May 2026, by [section 88](../2026/14-online-casino-gambling-act-2026.md#LMS1449338) of the Online Casino Gambling Act 2026 (2026 No 14).
 - Section 5(1) **online casino operator**: inserted, on 1 May 2026, by [section 88](../2026/14-online-casino-gambling-act-2026.md#LMS1449338) of the Online Casino Gambling Act 2026 (2026 No 14).
+- Section 5(1) **ordering institution** paragraph (b): amended, on 1 July 2026, by [section 5(16)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454890) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 5(1) **ordering institution** paragraph (c): amended, on 1 July 2026, by [section 5(16)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454890) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 5(1) **prescribed transaction**: inserted, on 1 July 2017, by [section 5(1)](../2015/96-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2015.md#DLM6602209) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2015 (2015 No 96).
 - Section 5(1) **prescribed transaction** paragraph (a): amended, on 11 August 2017, by [section 5(7)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161216) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) **prescribed transaction** paragraph (b): amended, on 11 August 2017, by [section 5(7)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161216) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) **prescribed transaction report**: inserted, on 1 July 2017, by [section 5(1)](../2015/96-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2015.md#DLM6602209) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2015 (2015 No 96).
 - Section 5(1) **privileged communication**: inserted, on 11 August 2017, by [section 5(1)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161216) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 5(1) **public service agency**: inserted, on 1 July 2026, by [section 5(1)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454890) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 5(1) **real estate agency work**: inserted, on 11 August 2017, by [section 5(1)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161216) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) **real estate agent**: inserted, on 11 August 2017, by [section 5(1)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161216) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) **registered bank**: amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
@@ -642,21 +687,32 @@ This Act is the Anti-Money Laundering and Countering Financing of Terrorism Act 
 - Section 5(1) **reporting entity** paragraph (a): replaced, on 11 August 2017, by [section 5(8)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161216) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) **reporting entity** paragraph (a)(ia): inserted, on 1 May 2026, by [section 88](../2026/14-online-casino-gambling-act-2026.md#LMS1449338) of the Online Casino Gambling Act 2026 (2026 No 14).
 - Section 5(1) **reporting entity** paragraph (a)(v): amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
+- Section 5(1) **reporting entity** paragraph (b)(i): amended, on 1 July 2026, by [section 5(17)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454890) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 5(1) **reporting entity** paragraph (c): amended, on 1 July 2026, by [section 5(17)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454890) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 5(1) **rules**: inserted, on 1 July 2026, by [section 5(1)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454890) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 5(1) **search warrant**: inserted, on 11 August 2017, by [section 5(1)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161216) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) **security**: repealed, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 5(1) **superannuation scheme**: inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5(1) **suspicious activity report**: inserted, on 11 August 2017, by [section 5(1)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161216) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) **suspicious transaction report**: repealed, on 11 August 2017, by [section 5(9)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161216) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 5(1) **transaction** paragraph (b)(ii): amended, on 1 July 2026, by [section 5(18)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454890) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 5(1) **transaction** paragraph (c): replaced, on 11 August 2017, by [section 5(10)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161216) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) **transaction** paragraph (c)(i): replaced, on 1 May 2026, by [section 88](../2026/14-online-casino-gambling-act-2026.md#LMS1449338) of the Online Casino Gambling Act 2026 (2026 No 14).
 - Section 5(1) **transaction** paragraph (c)(ii): replaced, on 1 May 2026, by [section 88](../2026/14-online-casino-gambling-act-2026.md#LMS1449338) of the Online Casino Gambling Act 2026 (2026 No 14).
+- Section 5(1) **transaction** paragraph (c)(iii): amended, on 1 July 2026, by [section 5(18)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454890) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 5(1) **trust and company service provider**: replaced, on 19 May 2026, by [section 4(3)](../2026/16-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2026.md#LMS1017333) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
 - Section 5(1) **trustee**: amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
 - Section 5(1) **wire transfer**: replaced, on 11 August 2017, by [section 5(11)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161216) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 5(1) **wire transfer** paragraph (b): amended, on 1 July 2026, by [section 5(19)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454890) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 5(1) **wire transfer** paragraph (c)(iii): amended, on 1 July 2026, by [section 5(19)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454890) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 5(1) **work programme**: inserted, on 1 July 2026, by [section 5(1)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454890) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 5(1) **workplace savings scheme**: inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5(2): inserted, on 11 August 2017, by [section 5(12)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161216) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(3): inserted, on 11 August 2017, by [section 5(12)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161216) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 5(3): amended, on 1 July 2026, by [section 5(20)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454890) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 5(3)(c): amended, on 1 July 2026, by [section 5(21)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454890) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 5(4): inserted, on 11 August 2017, by [section 5(12)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161216) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 5(4): amended, on 1 July 2026, by [section 5(22)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454890) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 
 </details>
 
@@ -695,7 +751,7 @@ This Act is the Anti-Money Laundering and Countering Financing of Terrorism Act 
     - (F) must keep records of any suspicious activity reports under [section 49A](#DLM7407674):
     - (G) must keep identity and verification records under [section 50](#DLM2140905) when standard customer due diligence is conducted:
     - (H) must keep records of any audits under [section 51(1)(b), (2), and (3)](#DLM2140906):
-    - (I) must audit its AML/CFT compliance obligations under [section 59A](#DLM7407684) if requested by an AML/CFT supervisor:
+    - (I) must audit its AML/CFT compliance obligations under [section 59A](#DLM7407684) if requested by the AML/CFT supervisor:
 - (da) in the case of an online casino operator, the operator carries out activities that may give rise to a risk of money laundering or financing of terrorism:
 - (e) in the case of a casino, the casino carries out activities that may give rise to a risk of money laundering or financing of terrorism:
 - (f) in the case of a reporting entity specified in paragraphs (a) to (e) that, in the ordinary course of business, carries out an activity (or activities) of another type of reporting entity specified in those paragraphs, it carries out activities of the other type of reporting entity.
@@ -718,6 +774,7 @@ This Act is the Anti-Money Laundering and Countering Financing of Terrorism Act 
 - Section 6(3)(d): amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
 - Section 6(4)(b): amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
 - Section 6(4)(b)(i): amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
+- Section 6(4)(d)(ii)(I): amended, on 1 July 2026, by [section 37](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454954) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 6(4)(da): inserted, on 1 May 2026, by [section 88](../2026/14-online-casino-gambling-act-2026.md#LMS1449338) of the Online Casino Gambling Act 2026 (2026 No 14).
 - Section 6(4)(f): inserted, on 19 May 2026, by [section 5](../2026/16-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2026.md#LMS1017334) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
 - Section 6(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
@@ -789,11 +846,19 @@ This Act binds the Crown.
 
 In this subpart, unless the context otherwise requires,—
 
-**enhanced customer due diligence** means customer due diligence in accordance with the requirements set out in [sections 23 to 30](#DLM2140863) and any other requirements prescribed by regulations
+**enhanced customer due diligence** means customer due diligence in accordance with the requirements set out in [sections 23 to 30](#DLM2140863) and any other requirements prescribed by rules made under [section 156B](#LMS1632642)
 
-**simplified customer due diligence** means customer due diligence in accordance with the requirements set out in [sections 19 to 21](#DLM2140858) and any other requirements prescribed by regulations
+**simplified customer due diligence** means customer due diligence in accordance with the requirements set out in [sections 19 to 21](#DLM2140858) and any other requirements prescribed by rules made under [section 156B](#LMS1632642)
 
-**standard customer due diligence** means customer due diligence in accordance with the requirements set out in [sections 15 to 17](#DLM2140853) and any other requirements prescribed by regulations.
+**standard customer due diligence** means customer due diligence in accordance with the requirements set out in [sections 15 to 17](#DLM2140853) and any other requirements prescribed by rules made under [section 156B](#LMS1632642).
+
+<details><summary>Amendment history</summary>
+
+- Section 10 **enhanced customer due diligence**: amended, on 1 July 2026, by [section 37](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454954) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 10 **simplified customer due diligence**: amended, on 1 July 2026, by [section 37](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454954) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 10 **standard customer due diligence**: amended, on 1 July 2026, by [section 37](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454954) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+
+</details>
 
 <a id="DLM2333611"></a>
 
@@ -838,7 +903,13 @@ When establishing the level of risk involved for the purposes of this subpart, a
 Verification of identity must be done on—
 
 - (a) the basis of documents, data, or information issued by a reliable and independent source; or
-- (b) any other basis applying to a specified situation, customer, product, service, business relationship, or transaction prescribed by regulations.
+- (b) any other basis applying to a specified situation, customer, product, service, business relationship, or transaction prescribed by rules made under [section 156B](#LMS1632642).
+
+<details><summary>Amendment history</summary>
+
+- Section 13(b): amended, on 1 July 2026, by [section 37](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454954) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+
+</details>
 
 ### Standard customer due diligence
 
@@ -853,19 +924,21 @@ Verification of identity must be done on—
 - (c) if, in relation to an existing customer, and according to the level of risk involved,—
   - (i) there has been a material change in the nature or purpose of the business relationship; and
   - (ii) the reporting entity considers that it has insufficient information about the customer:
-- (d) any other circumstances specified in subsection (2) or in regulations.
+- (d) any other circumstances specified in subsection (2) or in rules made under [section 156B](#LMS1632642).
 
 (2) For the purposes of subsection (1)(d), as soon as practicable after a reporting entity becomes aware that an existing account is anonymous, the reporting entity must conduct standard customer due diligence in respect of that account.
 
-(3) Despite subsections (1) and (2), a real estate agent must conduct standard customer due diligence at the times, and with any other modifications, specified in regulations.
+(3) Despite subsections (1) and (2), a real estate agent must conduct standard customer due diligence at the times, and with any other modifications, specified in rules made under [section 156B](#LMS1632642).
 
 <details><summary>Amendment history</summary>
 
 - Section 14(1)(b): amended, on 19 May 2026, by [section 6](../2026/16-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2026.md#LMS1017335) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
 - Section 14(1)(b): amended, on 11 August 2017, by [section 68](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7340644) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 14(1)(d): replaced, on 11 August 2017, by [section 10(1)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161279) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 14(1)(d): amended, on 1 July 2026, by [section 37](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454954) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 14(2): inserted, on 11 August 2017, by [section 10(2)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161279) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 14(3): inserted, on 11 August 2017, by [section 10(2)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161279) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 14(3): amended, on 1 July 2026, by [section 37](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454954) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 
 </details>
 
@@ -880,7 +953,13 @@ A reporting entity must obtain the following identity information in relation to
 - (c) if the person is not the customer, the person's relationship to the customer; and
 - (d) the person's address or registered office; and
 - (e) the person's company identifier or registration number; and
-- (f) any information prescribed by regulations.
+- (f) any information prescribed by rules made under [section 156B](#LMS1632642).
+
+<details><summary>Amendment history</summary>
+
+- Section 15(f): amended, on 1 July 2026, by [section 37](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454954) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+
+</details>
 
 <a id="DLM2140854"></a>
 
@@ -891,7 +970,9 @@ A reporting entity must obtain the following identity information in relation to
 - (a) take reasonable steps to satisfy itself that the information obtained under [section 15](#DLM2140853) (other than the information obtained under section 15(d)) is correct; and
 - (b) according to the level of risk involved, take reasonable steps to verify any beneficial owner's identity so that the reporting entity is satisfied that it knows who the beneficial owner is; and
 - (c) if a person is acting on behalf of the customer, according to the level of risk involved, take reasonable steps to verify the person's identity and authority to act on behalf of the customer so that the reporting entity is satisfied it knows who the person is and that the person has authority to act on behalf of the customer; and
-- (d) verify any other information prescribed by regulations.
+- (d) verify any other information prescribed by rules made under [section 156B](#LMS1632642).
+
+(1A) Subsection (1)(b) and (c) does not require a reporting entity to take steps to verify any information obtained under [section 15(d)](#DLM2140853).
 
 (2) Except as provided in subsection (3), a reporting entity must carry out verification of identity before establishing a business relationship or conducting an occasional transaction or activity.
 
@@ -905,6 +986,8 @@ A reporting entity must obtain the following identity information in relation to
 
 - Section 16(1)(a): amended, on 27 November 2025, by [section 10](../2025/74-statutes-amendment-act-2025.md#LMS990592) of the Statutes Amendment Act 2025 (2025 No 74).
 - Section 16(1)(a): amended, on 5 December 2013, by [section 5](../2013/106-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2013.md#DLM5621509) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2013 (2013 No 106).
+- Section 16(1)(d): amended, on 1 July 2026, by [section 6(2)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454891) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 16(1A): inserted, on 1 July 2026, by [section 6(1)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454891) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 16(2): amended, on 11 August 2017, by [section 68](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7340644) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 16(3)(b): amended, on 11 August 2017, by [section 11](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7340620) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 
@@ -929,7 +1012,7 @@ A reporting entity must also obtain—
 
 - (a) it establishes a business relationship with one of the customers specified in subsection (2); or
 - (b) one of the persons specified in subsection (2) conducts an occasional transaction or activity through the reporting entity; or
-- (c) a customer conducts a transaction or obtains a product or service specified in regulations through the reporting entity.
+- (c) a customer conducts a transaction or obtains a product or service specified in rules made under [section 156B](#LMS1632642) through the reporting entity.
 
 (2) The following are customers for the purposes of subsection (1):
 
@@ -955,14 +1038,14 @@ A reporting entity must also obtain—
 - (p) a company, or a subsidiary (within the meaning of [section 5(1)](../1993/105-companies-act-1993.md#DLM319999) of the Companies Act 1993) of that company,—
   - (i) whose equity securities are listed in New Zealand or on an overseas stock exchange that has sufficient disclosure requirements; and
   - (ii) that is located in a country that has sufficient AML/CFT systems in place:
-- (q) any other entity or class of entities specified in regulations.
+- (q) any other entity or class of entities specified in rules made under [section 156B](#LMS1632642).
 
 (3) A reporting entity may also conduct simplified customer due diligence on a person who purports to act on behalf of a customer when—
 
 - (a) the reporting entity already has a business relationship with the customer at the time the person acts on behalf of the customer; and
 - (b) the reporting entity has conducted one of the specified types of customer due diligence on the customer in accordance with this Act and regulations (if any).
 
-(3A) Despite subsections (1) to (3), a real estate agent must conduct simplified customer due diligence at the times, and with any other modifications, specified in regulations.
+(3A) Despite subsections (1) to (3), a real estate agent must conduct simplified customer due diligence at the times, and with any other modifications, specified in rules made under [section 156B](#LMS1632642).
 
 (4) For the avoidance of doubt, nothing in this subpart requires identification or verification of identity of a beneficial owner of a customer in respect of whom a reporting entity may conduct simplified customer due diligence.
 
@@ -970,13 +1053,16 @@ A reporting entity must also obtain—
 
 - Section 18(1)(b): amended, on 19 May 2026, by [section 7](../2026/16-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2026.md#LMS1017336) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
 - Section 18(1)(b): amended, on 11 August 2017, by [section 68](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7340644) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 18(1)(c): amended, on 1 July 2026, by [section 37](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454954) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 18(1)(c): amended, on 5 December 2013, by [section 6](../2013/106-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2013.md#DLM5621510) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2013 (2013 No 106).
 - Section 18(2): replaced, on 11 August 2017, by [section 12(1)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161280) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 18(2)(b): replaced, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 18(2)(g): repealed, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 18(2)(m)(i): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 18(2)(n): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+- Section 18(2)(q): amended, on 1 July 2026, by [section 37](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454954) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 18(3A): inserted, on 11 August 2017, by [section 12(2)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161280) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 18(3A): amended, on 1 July 2026, by [section 37](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454954) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 
 </details>
 
@@ -989,7 +1075,13 @@ A reporting entity must obtain the following identity information in relation to
 - (a) the person's full name; and
 - (b) the person's date of birth; and
 - (c) the person's relationship to the customer; and
-- (d) any information prescribed by regulations.
+- (d) any information prescribed by rules made under [section 156B](#LMS1632642).
+
+<details><summary>Amendment history</summary>
+
+- Section 19(1)(d): amended, on 1 July 2026, by [section 37](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454954) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+
+</details>
 
 <a id="DLM2140859"></a>
 
@@ -1031,7 +1123,7 @@ In the circumstances described in [section 18(1)(a)](#DLM2333612), a reporting e
   - (iii) a company with nominee shareholders or shares in bearer form:
 - (c) if a customer seeks to conduct, through the reporting entity, a complex, unusually large transaction or unusual pattern of transactions that have no apparent or visible economic or lawful purpose:
 - (d) when a reporting entity considers that the level of risk involved is such that enhanced due diligence should apply to a particular situation:
-- (e) any other circumstances specified in [section 22A](#DLM7407350) or regulations.
+- (e) any other circumstances specified in [section 22A](#DLM7407350) or rules made under [section 156B](#LMS1632642).
 
 (2) A reporting entity must conduct enhanced customer due diligence in accordance with[section 26](#DLM2353125) if—
 
@@ -1047,19 +1139,21 @@ In the circumstances described in [section 18(1)(a)](#DLM2333612), a reporting e
 - (a) it establishes a business relationship with a customer that involves new or developing technologies, or new or developing products, that might favour anonymity; or
 - (b) a person seeks to conduct an occasional transaction or activity through the reporting entity that involves new or developing technologies, or new or developing products, that might favour anonymity.
 
-(6) Despite subsections (1) to (5), a real estate agent must conduct enhanced customer due diligence at the times, in the circumstances, and with any other modifications specified in regulations.
+(6) Despite subsections (1) to (5), a real estate agent must conduct enhanced customer due diligence at the times, in the circumstances, and with any other modifications specified in rules made under [section 156B](#LMS1632642).
 
 <details><summary>Amendment history</summary>
 
 - Section 22(1)(b): amended, on 19 May 2026, by [section 8(1)](../2026/16-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2026.md#LMS1017337) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
 - Section 22(1)(b): amended, on 11 August 2017, by [section 68](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7340644) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 22(1)(b)(ii): amended, on 19 May 2026, by [section 8(2)](../2026/16-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2026.md#LMS1017337) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
+- Section 22(1)(e): amended, on 1 July 2026, by [section 37](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454954) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 22(1)(e): amended, on 11 August 2017, by [section 13(1)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161281) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 22(2)(b): amended, on 19 May 2026, by [section 8(3)](../2026/16-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2026.md#LMS1017337) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
 - Section 22(2)(b): amended, on 11 August 2017, by [section 68](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7340644) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 22(5)(b): amended, on 19 May 2026, by [section 8(4)](../2026/16-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2026.md#LMS1017337) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
 - Section 22(5)(b): amended, on 11 August 2017, by [section 68](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7340644) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 22(6): inserted, on 11 August 2017, by [section 13(2)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161281) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 22(6): amended, on 1 July 2026, by [section 37](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454954) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 
 </details>
 
@@ -1090,7 +1184,7 @@ In the circumstances described in [section 18(1)(a)](#DLM2333612), a reporting e
 (1) A reporting entity must, in relation to a person referred to in [section 11(1)](#DLM2333611), obtain the information required under [section 15](#DLM2140853) and the following additional information:
 
 - (a) information relating to the source of the funds or the wealth of the customer; and
-- (b) the additional information referred to in subsection (2) and any additional information prescribed by regulations.
+- (b) the additional information referred to in subsection (2) and any additional information prescribed by rules made under [section 156B](#LMS1632642).
 
 (2) For the purposes of subsection (1)(b), a reporting entity must obtain,—
 
@@ -1102,6 +1196,7 @@ In the circumstances described in [section 18(1)(a)](#DLM2333612), a reporting e
 <details><summary>Amendment history</summary>
 
 - Section 23(1)(b): replaced, on 11 August 2017, by [section 15(1)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161282) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 23(1)(b): amended, on 1 July 2026, by [section 37](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454954) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 23(2): inserted, on 11 August 2017, by [section 15(2)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161282) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 
 </details>
@@ -1116,7 +1211,7 @@ In the circumstances described in [section 18(1)(a)](#DLM2333612), a reporting e
 - (b) according to the level of risk involved, take reasonable steps to verify the information obtained under—
   - (i) [section 15(d)](#DLM2140853); and
   - (ii) [section 23(1)(a)](#DLM2140863); and
-- (c) verify any other information prescribed by regulations.
+- (c) verify any other information prescribed by rules made under [section 156B](#LMS1632642).
 
 (2) Except as provided in subsection (3), a reporting entity must carry out verification of identity before establishing a business relationship or conducting an occasional transaction or activity.
 
@@ -1134,6 +1229,7 @@ In the circumstances described in [section 18(1)(a)](#DLM2333612), a reporting e
 <details><summary>Amendment history</summary>
 
 - Section 24(1)(b): replaced, on 27 November 2025, by [section 11](../2025/74-statutes-amendment-act-2025.md#LMS1026212) of the Statutes Amendment Act 2025 (2025 No 74).
+- Section 24(1)(c): amended, on 1 July 2026, by [section 37](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454954) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 24(2): amended, on 11 August 2017, by [section 68](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7340644) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 24(3)(b): amended, on 11 August 2017, by [section 16](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7340623) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 24(4): inserted, on 19 May 2026, by [section 9](../2026/16-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2026.md#LMS1017338) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
@@ -1182,11 +1278,11 @@ In the circumstances described in [section 22(1)(a), 22(2)(a), and 22(5)(a)](#DL
   - (ii) the originator's national identity number:
   - (iii) the originator's customer identification number:
   - (iv) the originator's place and date of birth; and
-- (d) any information prescribed by [section 27A](#DLM7407361) or regulations.
+- (d) any information prescribed by [section 27A](#DLM7407361) or rules made under [section 156B](#LMS1632642).
 
 (2) However, if the wire transfer is a domestic wire transfer, a reporting entity that is an ordering institution may identify the originator by obtaining the originator's account number or other identifying information that may be prescribed and allows the transaction to be traced back to the originator if the reporting entity that is the ordering institution is able to provide the information specified in subsection (1)(a), (c), and (d) within 3 working days of a request being made by the beneficiary institution.
 
-(3) Regulations may be made under [section 154(1)(c)](#DLM2141062) exempting the reporting entity from the obligation to obtain some or all of the information set out in subsection (1) in relation to a specified transfer or transaction.
+(3) A reporting entity may, by notice made under [section 156E](#LMS1632647) or [156F](#LMS1632648), be exempted from the obligation to provide some or all of the information set out in subsection (1) in relation to a specified transfer or transaction.
 
 (4) The information obtained by the reporting entity (the ordering institution under subsection (1) or (2), as the case may be) must accompany the wire transfer.
 
@@ -1202,7 +1298,9 @@ In the circumstances described in [section 22(1)(a), 22(2)(a), and 22(5)(a)](#DL
 <details><summary>Amendment history</summary>
 
 - Section 27(1): amended, on 11 August 2017, by [section 17(1)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161283) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 27(1)(d): amended, on 1 July 2026, by [section 37](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454954) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 27(1)(d): amended, on 11 August 2017, by [section 17(2)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161283) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 27(3): replaced, on 1 July 2026, by [section 37](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454954) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 27(5)(b): amended, on 11 August 2017, by [section 17(3)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161283) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 27(6): replaced, on 5 December 2013, by [section 7](../2013/106-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2013.md#DLM5621511) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2013 (2013 No 106).
 
@@ -1229,13 +1327,14 @@ In the circumstances described in [section 22(1)(a), 22(2)(a), and 22(5)(a)](#DL
 (1) The ordering institution must, according to the level of risk involved,—
 
 - (a) verify the originator’s identity so that the reporting entity is satisfied that the information obtained under [section 27](#DLM2140866) is correct; and
-- (b) verify any other information prescribed by regulations.
+- (b) verify any other information prescribed by rules made under [section 156B](#LMS1632642).
 
 (2) Verification of the originator's identity must be carried out before the wire transfer is ordered.
 
 <details><summary>Amendment history</summary>
 
 - Section 28(1)(a): replaced, on 5 December 2013, by [section 8](../2013/106-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2013.md#DLM5621512) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2013 (2013 No 106).
+- Section 28(1)(b): amended, on 1 July 2026, by [section 37](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454954) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 
 </details>
 
@@ -1255,20 +1354,23 @@ In the circumstances described in [section 22(1)(a), 22(2)(a), and 22(5)(a)](#DL
 - (f) be satisfied that, in respect of those of the respondent’s customers who have direct access to accounts of the correspondent, the respondent―
   - (i) has verified the identity of, and conducts ongoing monitoring in respect of, those customers; and
   - (ii) is able to provide to the correspondent, on request, the documents, data, or information obtained when conducting the relevant customer due diligence and ongoing customer due diligence; and
-- (g) meet any other requirements prescribed by regulations and that apply to correspondent banking relationships.
+- (g) meet any other requirements prescribed by rules made under [section 156B](#LMS1632642) and that apply to correspondent banking relationships.
 
 (3) For the purposes of this Act or regulations, a **correspondent banking relationship** means a relationship that involves the provision of banking services by a financial institution (the **correspondent**) to another financial institution (the **respondent**) if—
 
 - (a) the correspondent carries on an activity or business at or through a permanent establishment of the correspondent in a particular country; and
 - (b) the respondent carries on an activity or business at or through a permanent establishment of the respondent in another country; and
 - (c) the correspondent banking relationship relates, in whole or in part, to those permanent establishments; and
-- (d) the relationship is not of a kind specified in regulations; and
-- (e) the banking services are not of a kind specified in regulations.
+- (d) the relationship is not of a kind specified in notice made under [section 156F](#LMS1632648); and
+- (e) the banking services are not of a kind specified in notice made under [section 156F](#LMS1632648).
 
 <details><summary>Amendment history</summary>
 
 - Section 29(2)(c): amended, on 19 May 2026, by [section 11](../2026/16-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2026.md#LMS1017340) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
+- Section 29(2)(g): amended, on 1 July 2026, by [section 37](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454954) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 29(3): amended, on 11 August 2017, by [section 19](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7340626) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 29(3)(d): amended, on 1 July 2026, by [section 37](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454954) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 29(3)(e): amended, on 1 July 2026, by [section 37](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454954) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 
 </details>
 
@@ -1279,11 +1381,12 @@ In the circumstances described in [section 22(1)(a), 22(2)(a), and 22(5)(a)](#DL
 Before a reporting entity establishes a business relationship or conducts an occasional transaction or activity that involves new or developing technologies, or new or developing products, that might favour anonymity, the reporting entity must, in addition to the requirements in [sections 15](#DLM2140853) and [16](#DLM2140854),—
 
 - (a) take any additional measures that may be needed to mitigate and manage the risk of new or developing technologies, or new or developing products, that might favour anonymity from being used in the commission of a money laundering offence or for the financing of terrorism; and
-- (b) meet any other requirements prescribed by regulations and that apply to the particular technology or product.
+- (b) meet any other requirements prescribed by rules made under [section 156B](#LMS1632642) and that apply to the particular technology or product.
 
 <details><summary>Amendment history</summary>
 
 - Section 30: amended, on 11 August 2017, by [section 68](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7340644) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 30(b): amended, on 1 July 2026, by [section 37](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454954) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 
 </details>
 
@@ -1309,11 +1412,12 @@ Before a reporting entity establishes a business relationship or conducts an occ
 
 - (a) regularly review the customer's account activity and transaction behaviour; and
 - (b) regularly review any customer information obtained under [sections 15](#DLM2140853), [17](#DLM2140855), [19](#DLM2140858), [21](#DLM2339000), [23](#DLM2140863), [25](#DLM2353124), [26](#DLM2353125), [27](#DLM2140866), [29](#DLM2140869), and [30](#DLM2140873), or, in relation to an existing customer, any customer information the reporting entity holds about the customer; and
-- (c) anything prescribed by regulations.
+- (c) anything prescribed by rules made under [section 156B](#LMS1632642).
 
 <details><summary>Amendment history</summary>
 
 - Section 31(2)(b): amended, on 11 August 2017, by [section 20](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7386133) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 31(4)(c): amended, on 1 July 2026, by [section 37](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454954) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 
 </details>
 
@@ -1325,18 +1429,18 @@ Before a reporting entity establishes a business relationship or conducts an occ
 
 (1) A reporting entity (**member A**) that is a member of a designated business group may—
 
-- (a) rely on another member of the group (**member B**) to conduct any customer due diligence procedures required for customer due diligence under this Act or regulations as long as—
+- (a) rely on another member of the group (**member B**) to conduct any customer due diligence procedures required for customer due diligence under this Act or rules made under [section 156B](#LMS1632642) as long as—
   - (i) any identity information is given to member A by member B before member A establishes a business relationship or an occasional transaction or activity is conducted; and
   - (ii) any verification information is given to member A by member B as soon as practicable on request by the reporting entity, but within 5 working days of the request, after the business relationship is established or the occasional transaction or activity is conducted:
-- (b) adopt that part of an AML/CFT programme of another member of the group that relates to record keeping, account monitoring, ongoing customer due diligence, and annual reporting and share and use the procedures, policies, and controls relating to those parts of the programme subject to any conditions prescribed by regulations:
+- (b) adopt that part of an AML/CFT programme of another member of the group that relates to record keeping, account monitoring, ongoing customer due diligence, and annual reporting and share and use the procedures, policies, and controls relating to those parts of the programme subject to any conditions prescribed by rules made under [section 156B](#LMS1632642):
 - (c) use another member of the group's risk assessment if that risk assessment is relevant to member A's business:
 - (d) make a suspicious activity or prescribed transaction report on behalf of any other member or all members of the designated business group.
 
-(1A) A reporting entity (**member A**) that is a member of a designated business group may rely on another member of the group (**member B**) to make prescribed transaction reports under this Act or regulations.
+(1A) A reporting entity (**member A**) that is a member of a designated business group may rely on another member of the group (**member B**) to make prescribed transaction reports under this Act or rules made under [section 156B](#LMS1632642).
 
-(2) Despite subsection (1), a reporting entity, and not the member of the designated business group relied on by the reporting entity, is responsible for ensuring that it is complying with this Act and regulations.
+(2) Despite subsection (1), a reporting entity, and not the member of the designated business group relied on by the reporting entity, is responsible for ensuring that it is complying with this Act, rules, and regulations.
 
-(3) An AML/CFT supervisor for a reporting entity that is part of a designated business group may require the reporting entity to undertake its own risk assessment or develop its own AML/CFT programme if the AML/CFT supervisor is of the view that the risk assessment or AML/CFT programme being, or proposed to be, relied on by the reporting entity is not appropriate for that entity.
+(3) The AML/CFT supervisor may require a reporting entity that is part of a designated business group to undertake its own risk assessment or develop its own AML/CFT programme if the AML/CFT supervisor is of the view that the risk assessment or AML/CFT programme being, or proposed to be, relied on by the reporting entity is not appropriate for that entity.
 
 (4) This section is subject to [section 36](#DLM2140883), which relates to the protection of personal information.
 
@@ -1344,11 +1448,16 @@ Anti-Money Laundering and Counter-Terrorism Financing Act 2006 s 36(4) (Aust)
 
 <details><summary>Amendment history</summary>
 
+- Section 32(1)(a): amended, on 1 July 2026, by [section 37](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454954) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 32(1)(a)(i): amended, on 11 August 2017, by [section 68](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7340644) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 32(1)(a)(ii): amended, on 11 August 2017, by [section 21(1)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161285) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 32(1)(a)(ii): amended, on 11 August 2017, by [section 68](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7340644) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 32(1)(b): amended, on 1 July 2026, by [section 37](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454954) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 32(1)(d): amended, on 11 August 2017, by [section 21(2)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161285) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 32(1A): inserted, on 11 August 2017, by [section 21(3)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161285) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 32(1A): amended, on 1 July 2026, by [section 37](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454954) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 32(2): amended, on 1 July 2026, by [section 37](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454954) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 32(3): amended, on 1 July 2026, by [section 37](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454954) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 
 </details>
 
@@ -1356,7 +1465,7 @@ Anti-Money Laundering and Counter-Terrorism Financing Act 2006 s 36(4) (Aust)
 
 #### 33 Reliance on other reporting entities or persons in another country
 
-(1) Subject to the conditions in subsection (2), a reporting entity may rely on another person (who is not an agent) to conduct the customer due diligence procedures required for customer due diligence under this Act or regulations.
+(1) Subject to the conditions in subsection (2), a reporting entity may rely on another person (who is not an agent) to conduct the customer due diligence procedures required for customer due diligence under this Act or rules made under [section 156B](#LMS1632642).
 
 (2) The conditions are that—
 
@@ -1364,26 +1473,31 @@ Anti-Money Laundering and Counter-Terrorism Financing Act 2006 s 36(4) (Aust)
   - (i) a reporting entity; or
   - (ii) a person who is resident in a country with sufficient anti-money laundering and countering financing of terrorism systems and measures in place and who is supervised or regulated for AML/CFT purposes; and
 - (b) the person has a business relationship with the customer concerned; and
-- (c) the person has conducted relevant customer due diligence procedures to at least the standard required by this Act and regulations and has provided to the reporting entity—
+- (c) the person has conducted relevant customer due diligence procedures to at least the standard required by this Act and rules made under [section 156B](#LMS1632642) and has provided to the reporting entity—
   - (i) relevant identity information before the reporting entity establishes a business relationship or an occasional transaction or activity is conducted; and
   - (ii) relevant verification information as soon as practicable on request by the reporting entity, but within 5 working days of the request; and
 - (d) the person consents to conducting the customer due diligence procedures for the reporting entity and to providing all relevant information to the reporting entity; and
-- (e) any other conditions prescribed by regulations are complied with.
+- (e) any other conditions prescribed by rules made under [section 156B](#LMS1632642) are complied with.
 
 (3) Despite subsection (1), a reporting entity relying on a third party to conduct the customer due diligence procedure, and not the person carrying out the customer due diligence procedure, is responsible for ensuring that customer due diligence is carried out in accordance with this Act.
 
 (3A) However, a reporting entity relying on a third party to conduct the customer due diligence procedure is not responsible for ensuring that customer due diligence is carried out in accordance with this Act if the following conditions are met:
 
 - (a) the reporting entity is acting in good faith when relying on a third party; and
-- (b) the reporting entity has reasonable cause to believe the reporting entity that is relied on has conducted relevant customer due diligence procedures to at least the standard required by this Act and regulations; and
+- (b) the reporting entity has reasonable cause to believe the reporting entity that is relied on has conducted relevant customer due diligence procedures to at least the standard required by this Act and rules made under [section 156B](#LMS1632642); and
 - (c) the reporting entity being relied on is an approved entity or is within an approved class of entities; and
-- (d) the conditions (if any) prescribed by regulations are complied with.
+- (d) the conditions (if any) prescribed by rules made under [section 156B](#LMS1632642) are complied with.
 
 <details><summary>Amendment history</summary>
 
+- Section 33(1): amended, on 1 July 2026, by [section 37](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454954) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 33(2)(c): amended, on 1 July 2026, by [section 37](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454954) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 33(2)(c)(i): amended, on 11 August 2017, by [section 68](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7340644) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 33(2)(c)(ii): amended, on 11 August 2017, by [section 22(1)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161286) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 33(2)(e): amended, on 1 July 2026, by [section 37](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454954) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 33(3A): inserted, on 11 August 2017, by [section 22(2)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161286) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 33(3A)(b): amended, on 1 July 2026, by [section 37](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454954) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 33(3A)(d): amended, on 1 July 2026, by [section 37](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454954) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 
 </details>
 
@@ -1391,13 +1505,25 @@ Anti-Money Laundering and Counter-Terrorism Financing Act 2006 s 36(4) (Aust)
 
 #### 34 Reliance on agents
 
-Subject to any conditions that may be prescribed by regulations, a reporting entity may authorise a person to be its agent and rely on that agent to conduct the customer due diligence procedures and obtain any information required for customer due diligence under this Act or regulations.
+Subject to any conditions that may be prescribed by rules made under [section 156B](#LMS1632642), a reporting entity may authorise a person to be its agent and rely on that agent to conduct the customer due diligence procedures and obtain any information required for customer due diligence under this Act or rules.
+
+<details><summary>Amendment history</summary>
+
+- Section 34: amended, on 1 July 2026, by [section 37](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454954) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+
+</details>
 
 <a id="DLM2140882"></a>
 
 #### 35 Use of information obtained from third party conducting customer due diligence
 
-Information obtained by a third party conducting customer due diligence under [sections 32 to 34](#DLM2140877) for a reporting entity may only be used by that third party for the purpose of complying with this Act and regulations.
+Information obtained by a third party conducting customer due diligence under [sections 32 to 34](#DLM2140877) for a reporting entity may only be used by that third party for the purpose of complying with this Act, regulations, and rules.
+
+<details><summary>Amendment history</summary>
+
+- Section 35: amended, on 1 July 2026, by [section 37](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454954) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+
+</details>
 
 <a id="DLM2140883"></a>
 
@@ -1502,7 +1628,7 @@ Information obtained by a third party conducting customer due diligence under [s
 
 - (a) the corporation is a subsidiary of the other corporation; or
 - (b) both corporations are under common effective control; or
-- (c) both corporations are declared to be affiliated in accordance with regulations (if any).
+- (c) both corporations are declared to be affiliated in accordance with rules made under [section 156B](#LMS1632642) (if any).
 
 (4) For the purposes of the definition of **shell bank** in subsection (2), a corporation has a physical presence in a country if, and only if,—
 
@@ -1514,6 +1640,7 @@ Anti-Money Laundering and Counter-Terrorism Financing Act 2006 ss 15, 95 (Aust)
 <details><summary>Amendment history</summary>
 
 - Section 39(1): amended, on 11 August 2017, by [section 68](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7340644) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 39(3)(c): amended, on 1 July 2026, by [section 37](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454954) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 
 </details>
 
@@ -1538,22 +1665,27 @@ For the purposes of this subpart,—
 - (a) means an activity that is carried out by a reporting entity; but
 - (b) does not include an activity unless [section 6(4)](#DLM2353123) applies this Act to the reporting entity in relation to the activity
 
-**suspicious activity** means an activity undertaken in circumstances—
+**suspicious activity**—
 
-- (a) in which—
-  - (i) a person conducts or seeks to conduct a transaction through a reporting entity; or
-  - (ii) a reporting entity provides or proposes to provide a service to a person; or
-  - (iii) a person requests a reporting entity to provide a service or makes an inquiry to the reporting entity in relation to a service; and
-- (b) where the reporting entity has reasonable grounds to suspect that the transaction or proposed transaction, the service or proposed service, or the inquiry, as the case may be, is or may be relevant to—
-  - (i) the investigation or prosecution of any person for a money laundering offence; or
-  - (ii) the enforcement of the [Misuse of Drugs Act 1975](../1975/116-misuse-of-drugs-act-1975.md#DLM436100); or
-  - (iii) the enforcement of the [Terrorism Suppression Act 2002](../2002/34-terrorism-suppression-act-2002.md#DLM151490); or
-  - (iv) the enforcement of the [Proceeds of Crime Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) or the [Criminal Proceeds (Recovery) Act 2009](8-criminal-proceeds-recovery-act-2009.md#BILL-SCDRAFT-7242); or
-  - (v) the investigation or prosecution of an offence (within the meaning of [section 243(1)](../1961/43-crimes-act-1961.md#DLM330289) of the Crimes Act 1961).
+- (a) means an activity undertaken in circumstances—
+  - (i) in which—
+    - (A) a person conducts or seeks to conduct a transaction through a reporting entity; or
+    - (B) a reporting entity provides or proposes to provide a service to a person; or
+    - (C) a person requests a reporting entity to provide a service or makes an inquiry to the reporting entity in relation to a service; and
+  - (ii) where the reporting entity has reasonable grounds to suspect that the transaction or proposed transaction, the service or proposed service, or the inquiry, as the case may be, is or may be relevant to—
+    - (A) the investigation or prosecution of any person for a money laundering offence; or
+    - (B) the enforcement of the [Misuse of Drugs Act 1975](../1975/116-misuse-of-drugs-act-1975.md#DLM436100); or
+    - (C) the enforcement of the [Terrorism Suppression Act 2002](../2002/34-terrorism-suppression-act-2002.md#DLM151490); or
+    - (D) the enforcement of the [Proceeds of Crime Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) or the Criminal Proceeds (Recovery) Act 2009; or
+    - (E) the investigation or prosecution of an offence (within the meaning of [section 243(1)](../1961/43-crimes-act-1961.md#DLM330289) of the Crimes Act 1961); and
+- (b) includes an activity—
+  - (i) that occurs in the course of carrying out the business of a person who is in trade in respect of 1 or more of the articles described in [section 67A](#LMS830134); and
+  - (ii) where the person in trade has reasonable grounds to suspect that the activity is or may be relevant to 1 or more of the matters described in paragraph (a)(ii)(A) to (E).
 
 <details><summary>Amendment history</summary>
 
 - Section 39A: inserted, on 11 August 2017, by [section 25](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161289) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 39A **suspicious activity**: replaced, on 1 July 2026, by [section 7](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454895) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 
 </details>
 
@@ -1575,21 +1707,35 @@ For the purposes of this subpart,—
 
 </details>
 
+<a id="LMS1631643"></a>
+
+#### 40A Certain persons in trade may report suspicious activities
+
+(1) This section applies to a person who is in trade in respect of 1 or more of the articles described in [section 67A](#LMS830134).
+
+(2) A person to whom this section applies may report any suspicious activity to the Commissioner that occurs in the course of carrying out their business.
+
+<details><summary>Amendment history</summary>
+
+- Section 40A: inserted, on 1 July 2026, by [section 8](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454897) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+
+</details>
+
 <a id="DLM2140893"></a>
 
 #### 41 Nature of suspicious activity report
 
-(1) Except as provided in subsection (2), a report under [section 40](#DLM2140892) must—
+(1) Except as provided in subsection (2), a report under [section 40](#DLM2140892) or [40A](#LMS1631643) must—
 
-- (a) be in the prescribed form (if any); and
-- (b) contain the details prescribed by regulations; and
-- (c) contain a statement of the grounds on which the reporting entity holds the suspicions referred to in paragraph (b) of the definition of suspicious activity in [section 39A](#DLM7407616); and
-- (d) be signed by a person authorised by the reporting entity to sign suspicious activity reports (unless the report is forwarded by electronic means); and
+- (a) be in the approved form (if any); and
+- (b) contain the details prescribed by rules made under [section 156C](#LMS1632644); and
+- (c) contain a statement of the grounds on which the reporting entity or person in trade holds the suspicions referred to in paragraph (b) of the definition of suspicious activity in [section 39A](#DLM7407616); and
+- (d) be signed by a person authorised by the reporting entity or person in trade to sign suspicious activity reports (unless the report is forwarded by electronic means); and
 - (e) be forwarded, in writing, to the Commissioner—
   - (i) by way of secure electronic transmission by a means specified or provided by the Commissioner for that purpose; or
   - (ii) by another means (including, without limitation, by way of transmission by fax or email) that may be agreed from time to time between the Commissioner and the reporting entity concerned.
 
-(2) If the urgency of the situation requires, a suspicious activity report may be made orally to any Police employee authorised for the purpose by the Commissioner, but in any such case the reporting entity must, as soon as practicable but no later than 3 working days after forming its suspicions, forward to the Commissioner a suspicious activity report that complies with the requirements in subsection (1).
+(2) If the urgency of the situation requires, a suspicious activity report may be made orally to any Police employee authorised for the purpose by the Commissioner, but in any such case the reporting entity or person in trade must, as soon as practicable but no later than 3 working days after forming its suspicions, forward to the Commissioner a suspicious activity report that complies with the requirements in subsection (1).
 
 (3) The Commissioner may confer the authority to receive a suspicious activity report under subsection (2) on—
 
@@ -1600,6 +1746,12 @@ For the purposes of this subpart,—
 <details><summary>Amendment history</summary>
 
 - Section 41: replaced, on 11 August 2017, by [section 25](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161289) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 41(1): amended, on 1 July 2026, by [section 9(1)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454898) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 41(1)(a): amended, on 1 July 2026, by [section 9(2)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454898) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 41(1)(b): amended, on 1 July 2026, by [section 9(3)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454898) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 41(1)(c): amended, on 1 July 2026, by [section 9(4)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454898) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 41(1)(d): amended, on 1 July 2026, by [section 9(5)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454898) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 41(2): amended, on 1 July 2026, by [section 9(6)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454898) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 
 </details>
 
@@ -1643,7 +1795,7 @@ For the purposes of this subpart,—
 - (a) the investigation or prosecution of any person for a money laundering offence; or
 - (b) the enforcement of the [Misuse of Drugs Act 1975](../1975/116-misuse-of-drugs-act-1975.md#DLM436100); or
 - (c) the enforcement of the [Terrorism Suppression Act 2002](../2002/34-terrorism-suppression-act-2002.md#DLM151490); or
-- (d) the enforcement of the [Proceeds of Crime Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) or the [Criminal Proceeds (Recovery) Act 2009](8-criminal-proceeds-recovery-act-2009.md#BILL-SCDRAFT-7242); or
+- (d) the enforcement of the [Proceeds of Crime Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) or the Criminal Proceeds (Recovery) Act 2009; or
 - (e) the investigation or prosecution of an offence (within the meaning of [section 243(1)](../1961/43-crimes-act-1961.md#DLM330289) of the Crimes Act 1961).
 
 (2) A person may report an activity referred to in subsection (1) to the Commissioner.
@@ -1721,17 +1873,17 @@ For the purposes of this subpart,—
 
 (2) A reporting entity must not disclose information to which this section relates to any person except—
 
-- (a) a Police employee who is authorised by the Commissioner to receive the information; or
-- (b) the reporting entity’s AML/CFT supervisor; or
+- (a) any Police employee who is authorised by the Commissioner to receive the information; or
+- (b) the AML/CFT supervisor; or
 - (c) an officer or employee of the reporting entity, for any purpose connected with the performance of that person's duties; or
 - (d) a lawyer, for the purpose of obtaining legal advice or representation in relation to the matter; or
 - (e) another member of a designated business group of which the reporting entity is a member, to the extent necessary for the reporting entity to decide whether to make a suspicious activity report.
 
 (3) A Police employee may disclose information to which this section applies only for law enforcement purposes.
 
-(4) An AML/CFT supervisor may disclose information to which this section applies only to the Police for law enforcement purposes.
+(4) The AML/CFT supervisor may disclose information to which this section applies only to the Police for law enforcement purposes.
 
-(5) A person to whom a function or power has been delegated under [section 134](#DLM2353135) may disclose information to which this section applies only to the AML/CFT supervisor that made the delegation.
+(5) A person to whom a function or power has been delegated under [section 134](#DLM2353135) may disclose information to which this section applies only to the AML/CFT supervisor.
 
 (6) A person (**person A**) referred to in subsection (2)(c) to whom disclosure of any information to which that subsection applies has been made must not disclose that information except to another person of the kind referred to in that subsection for the purpose of—
 
@@ -1745,6 +1897,10 @@ For the purposes of this subpart,—
 <details><summary>Amendment history</summary>
 
 - Section 46: replaced, on 11 August 2017, by [section 25](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161289) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 46(2)(a): amended, on 1 July 2026, by [section 10(1)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454899) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 46(2)(b): replaced, on 1 July 2026, by [section 10(2)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454899) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 46(4): amended, on 1 July 2026, by [section 10(3)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454899) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 46(5): amended, on 1 July 2026, by [section 10(4)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454899) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 
 </details>
 
@@ -1766,7 +1922,7 @@ For the purposes of this subpart,—
 
 #### 48 Disclosure of personal information relating to employees or senior managers
 
-An AML/CFT supervisor that has, in the performance and exercise of its functions and powers under this Act, obtained personal information about employees or senior managers may disclose that information to another government agency for the following purposes if the AML/CFT supervisor is satisfied that the agency has a proper interest in receiving the information:
+The AML/CFT supervisor may disclose personal information about employees or senior managers obtained in the performance and exercise of its functions and powers under this Act to another government agency for the following purposes if the AML/CFT supervisor is satisfied that the agency has a proper interest in receiving the information:
 
 - (a) law enforcement purposes:
 - (b) the detection, investigation, and prosecution of any offence under the following Acts:
@@ -1781,6 +1937,7 @@ An AML/CFT supervisor that has, in the performance and exercise of its functions
 <details><summary>Amendment history</summary>
 
 - Section 48: replaced, on 11 August 2017, by [section 25](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161289) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 48: amended, on 1 July 2026, by [section 37](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454954) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 48(b)(ii): repealed, on 15 March 2021, by [section 98](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386624) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 48(b)(v): replaced, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 48(b)(vii): inserted, on 1 May 2026, by [section 88](../2026/14-online-casino-gambling-act-2026.md#LMS1449338) of the Online Casino Gambling Act 2026 (2026 No 14).
@@ -1801,13 +1958,14 @@ An AML/CFT supervisor that has, in the performance and exercise of its functions
 
 #### 48A Reporting entities to report certain prescribed transactions
 
-(1) Despite any other enactment or rule of law, but subject to any regulations made under [section 154](#DLM2141062), if a person conducts a prescribed transaction through a reporting entity, the reporting entity must (as soon as practicable, but not later than 20 working days after the transaction) report the transaction to the Commissioner in accordance with [section 48B](#DLM7325024).
+(1) Despite any other enactment or rule of law, but subject to any notice made under [section 156F](#LMS1632648), if a person conducts a prescribed transaction through a reporting entity, the reporting entity must (as soon as practicable, but not later than 20 working days after the transaction) report the transaction to the Commissioner in accordance with [section 48B](#DLM7325024).
 
 (2) Nothing in subsection (1) requires any lawyer to disclose any privileged communication (as defined in [section 42](#DLM2140894)).
 
 <details><summary>Amendment history</summary>
 
 - Section 48A: inserted, on 1 July 2017, by [section 9](../2015/96-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2015.md#DLM6602222) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2015 (2015 No 96).
+- Section 48A(1): amended, on 1 July 2026, by [section 37](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454954) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 48A(1): amended, on 27 November 2025, by [section 13](../2025/74-statutes-amendment-act-2025.md#LMS990595) of the Statutes Amendment Act 2025 (2025 No 74).
 
 </details>
@@ -1818,14 +1976,14 @@ An AML/CFT supervisor that has, in the performance and exercise of its functions
 
 (1) Except as provided in subsection (2), a report made under [section 48A(1)](#DLM7325023) must—
 
-- (a) be in the form or forms (if any) prescribed by regulations made under [section 153(c)](#DLM2141061); and
+- (a) be in the appropriate approved form (if any); and
 - (b) contain the following information:
   - (i) a description of the nature of the transaction:
   - (ii) the amount of the transaction and the currency in which it was denominated:
   - (iii) the date on which the transaction was conducted:
   - (iv) the parties to the transaction:
   - (v) if applicable, the name of the facility through which the transaction was conducted, and any other facilities (whether or not provided by the reporting entity) directly involved in the transaction:
-  - (vi) any other information prescribed by regulations made under [section 153(c)](#DLM2141061); and
+  - (vi) any other information prescribed by rules made under [section 156C](#LMS1632644); and
 - (c) be signed by a person authorised by the reporting entity to sign prescribed transaction reports (unless the report is provided by electronic means other than an electronic copy of the signed report); and
 - (d) be forwarded, in writing, to the Commissioner—
   - (i) by way of secure electronic transmission specified or provided by the Commissioner for this purpose; or
@@ -1840,6 +1998,8 @@ An AML/CFT supervisor that has, in the performance and exercise of its functions
 <details><summary>Amendment history</summary>
 
 - Section 48B: inserted, on 1 July 2017, by [section 9](../2015/96-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2015.md#DLM6602222) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2015 (2015 No 96).
+- Section 48B(1)(a): replaced, on 1 July 2026, by [section 37](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454954) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 48B(1)(b)(vi): amended, on 1 July 2026, by [section 37](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454954) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 
 </details>
 
@@ -1875,18 +2035,20 @@ An AML/CFT supervisor that has, in the performance and exercise of its functions
 - (f) the name of the officer or employee or agent of the reporting entity who handled the transaction, if that officer, employee, or agent—
   - (i) has face-to-face dealings in respect of the transaction with any of the parties to the transaction; and
   - (ii) has formed a suspicion (of the kind referred to in paragraph (b) of the definition of suspicious activity in [section 39A](#DLM7407616)) about the transaction:
-- (g) any other information prescribed by regulations.
+- (g) any other information prescribed by rules made under [section 156B](#LMS1632642).
 
 (3) A reporting entity must retain the records kept by that reporting entity, in accordance with this section, in relation to a transaction for—
 
 - (a) a period of at least 5 years after the completion of that transaction; or
-- (b) any longer period that the AML/CFT supervisor for the reporting entity, or the Commissioner, specifies.
+- (b) any longer period that the AML/CFT supervisor or the Commissioner specifies.
 
 1996 No 9 [s 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 49(2)(f)(ii): amended, on 30 November 2022, by [section 12](../2022/75-statutes-amendment-act-2022.md#LMS600042) of the Statutes Amendment Act 2022 (2022 No 75).
+- Section 49(2)(g): amended, on 1 July 2026, by [section 37](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454954) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 49(3)(b): amended, on 1 July 2026, by [section 37](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454954) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 
 </details>
 
@@ -1899,11 +2061,12 @@ An AML/CFT supervisor that has, in the performance and exercise of its functions
 (2) The reporting entity must keep a copy of the report for—
 
 - (a) a period of at least 5 years after the report is made; or
-- (b) any longer period that the AML/CFT supervisor for the reporting entity, or the Commissioner, specifies.
+- (b) any longer period that the AML/CFT supervisor or the Commissioner specifies.
 
 <details><summary>Amendment history</summary>
 
 - Section 49A: inserted, on 11 August 2017, by [section 26](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161306) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 49A(2)(b): amended, on 1 July 2026, by [section 37](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454954) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 
 </details>
 
@@ -1944,11 +2107,11 @@ An AML/CFT supervisor that has, in the performance and exercise of its functions
 - (a) records that are relevant to the establishment of the business relationship; and
 - (b) records relating to risk assessments, AML/CFT programmes, and audits; and
 - (c) any other records (for example, account files, business correspondence, and written findings) relating to, and obtained during the course of, a business relationship that are reasonably necessary to establish the nature and purpose of, and activities relating to, the business relationship; and
-- (d) any other records prescribed by regulations made under [section 153](#DLM2141061).
+- (d) any other records prescribed by rules made under [section 156B](#LMS1632642).
 
 (2) The records relating to risk assessment, AML/CFT programmes, and audits must be kept for a period of at least 5 years after the date on which they ceased to be used on a regular basis.
 
-(3) A reporting entity must make records relating to risk assessments, AML/CFT programmes, and audits available to its AML/CFT supervisor on request.
+(3) A reporting entity must make records relating to risk assessments, AML/CFT programmes, and audits available to the AML/CFT supervisor on request.
 
 1996 No 9 [s 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md)
 
@@ -1956,7 +2119,9 @@ An AML/CFT supervisor that has, in the performance and exercise of its functions
 
 - Section 51(1)(c): amended, on 11 August 2017, by [section 27(1)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161308) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 51(1)(d): inserted, on 11 August 2017, by [section 27(2)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161308) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 51(1)(d): amended, on 1 July 2026, by [section 37](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454954) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 51(2): replaced, on 11 August 2017, by [section 27(3)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161308) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 51(3): amended, on 1 July 2026, by [section 37](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454954) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 
 </details>
 
@@ -1967,7 +2132,7 @@ An AML/CFT supervisor that has, in the performance and exercise of its functions
 (1) Records required by this subpart to be kept by a reporting entity must—
 
 - (a) be kept either in written form in the English language, or so as to enable the records to be readily accessible and readily convertible into written form in the English language; and
-- (b) be kept in the manner prescribed by regulations (if any).
+- (b) be kept in the manner prescribed by rules made under [section 156B](#LMS1632642) (if any).
 
 (2) If required to produce records on notice under this Act or any other enactment, a reporting entity must produce those records,—
 
@@ -1985,6 +2150,7 @@ An AML/CFT supervisor that has, in the performance and exercise of its functions
 
 <details><summary>Amendment history</summary>
 
+- Section 52(1)(b): amended, on 1 July 2026, by [section 37](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454954) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 52(2): inserted, on 19 May 2026, by [section 13](../2026/16-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2026.md#LMS1017342) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
 - Section 52(3): inserted, on 19 May 2026, by [section 13](../2026/16-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2026.md#LMS1017342) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
 
@@ -2085,7 +2251,7 @@ Nothing in this subpart limits or affects any other enactment that requires any 
 - (k) providing when a person who is not the reporting entity may, and setting out the procedures for the person to, conduct the relevant customer due diligence on behalf of the reporting entity; and
 - (l) monitoring and managing compliance with, and the internal communication of and training in, those procedures, policies, and controls.
 
-(2) In developing an AML/CFT programme, a reporting entity must have regard to any applicable guidance material produced by AML/CFT supervisors or the Commissioner relating to AML/CFT programmes.
+(2) In developing an AML/CFT programme, a reporting entity must have regard to any applicable guidance material produced by the AML/CFT supervisor or the Commissioner relating to AML/CFT programmes.
 
 <details><summary>Amendment history</summary>
 
@@ -2093,6 +2259,7 @@ Nothing in this subpart limits or affects any other enactment that requires any 
 - Section 57(1)(d): amended, on 11 August 2017, by [section 28(2)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161309) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 57(1)(da): inserted, on 1 July 2017, by [section 10](../2015/96-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2015.md#DLM6602227) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2015 (2015 No 96).
 - Section 57(2): inserted, on 11 August 2017, by [section 28(3)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161309) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 57(2): amended, on 1 July 2026, by [section 37](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454954) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 
 </details>
 
@@ -2110,19 +2277,22 @@ Nothing in this subpart limits or affects any other enactment that requires any 
 - (d) the types of customers it deals with; and
 - (e) the countries it deals with; and
 - (f) the institutions it deals with; and
-- (g) any applicable guidance material produced by AML/CFT supervisors or the Commissioner relating to risk assessments; and
-- (h) any other factors that may be provided for in regulations.
+- (g) any applicable guidance material produced by the AML/CFT supervisor or the Commissioner relating to risk assessments; and
+- (h) any other factors that may be provided for in rules made under [section 156B](#LMS1632642).
 
 (3) The risk assessment must be in writing and—
 
 - (a) identify the risks faced by the reporting entity in the course of its business; and
 - (b) describe how the reporting entity will ensure that the assessment remains current; and
 - (ba) incorporate all relevant risks that are identified by any risk assessments produced under [sections 131](#DLM2141037) and [142](#DLM2141047); and
-- (c) enable the reporting entity to determine the level of risk involved in relation to relevant obligations under this Act and regulations.
+- (c) enable the reporting entity to determine the level of risk involved in relation to relevant obligations under this Act, regulations, and rules.
 
 <details><summary>Amendment history</summary>
 
+- Section 58(2)(g): amended, on 1 July 2026, by [section 37](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454954) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 58(2)(h): amended, on 1 July 2026, by [section 37](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454954) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 58(3)(ba): inserted, on 19 May 2026, by [section 15](../2026/16-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2026.md#LMS1017344) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
+- Section 58(3)(c): amended, on 1 July 2026, by [section 37](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454954) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 
 </details>
 
@@ -2136,11 +2306,12 @@ Nothing in this subpart limits or affects any other enactment that requires any 
 - (b) identify any deficiencies in the effectiveness of the risk assessment and the AML/CFT programme; and
 - (c) make any changes to the risk assessment or AML/CFT programme identified as being necessary under paragraph (b).
 
-(2) A reporting entity (other than a high-value dealer) must ensure that its risk assessment and AML/CFT programme are audited every 2 years or during a different time period prescribed by regulations, or at any other time at the request of the relevant AML/CFT supervisor.
+(2) A reporting entity (other than a high-value dealer) must ensure that its risk assessment and AML/CFT programme are audited every 2 years or during a different time period prescribed by rules made under [section 156B](#LMS1632642), or at any other time at the request of the AML/CFT supervisor.
 
 <details><summary>Amendment history</summary>
 
 - Section 59: replaced, on 11 August 2017, by [section 29](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161310) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 59(2): amended, on 1 July 2026, by [section 37](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454954) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 
 </details>
 
@@ -2148,11 +2319,12 @@ Nothing in this subpart limits or affects any other enactment that requires any 
 
 #### 59A Audit of compliance with AML/CFT obligations
 
-A high-value dealer must ensure that its compliance with its AML/CFT obligations under [section 6(4)(d)(ii)](#DLM2353123), and any regulations, is audited when the relevant AML/CFT supervisor requests.
+A high-value dealer must ensure that its compliance with its AML/CFT obligations under [section 6(4)(d)(ii)](#DLM2353123), and any regulations or rules, is audited when the AML/CFT supervisor requests.
 
 <details><summary>Amendment history</summary>
 
 - Section 59A: inserted, on 11 August 2017, by [section 29](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161310) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 59A: amended, on 1 July 2026, by [section 37](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454954) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 
 </details>
 
@@ -2174,11 +2346,12 @@ A high-value dealer must ensure that its compliance with its AML/CFT obligations
 
 (4) The audit of a risk assessment under [section 59](#DLM2140917) is limited to an audit of whether the reporting entity's risk assessment fulfils the requirements in [section 58(3)](#DLM2140915).
 
-(5) A reporting entity must provide a copy of any audit to its AML/CFT supervisor on request.
+(5) A reporting entity must provide a copy of any audit to the AML/CFT supervisor on request.
 
 <details><summary>Amendment history</summary>
 
 - Section 59B: inserted, on 11 August 2017, by [section 29](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161310) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 59B(5): amended, on 1 July 2026, by [section 37](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454954) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 
 </details>
 
@@ -2190,26 +2363,43 @@ A high-value dealer must ensure that its compliance with its AML/CFT obligations
 
 (2) An annual report must—
 
-- (a) be in the prescribed form; and
+- (a) be in the approved form (if any); and
 - (b) take into account the results and implications of the audit required by [section 59(2)](#DLM2140917); and
-- (c) contain any information prescribed by regulations.
+- (c) contain any information prescribed by rules made under [section 156B](#LMS1632642); and
+- (d) provide any sector-specific information required by the AML/CFT supervisor under rules made under [section 156B](#LMS1632642).
 
-(3) The reporting entity must provide the annual report to its AML/CFT supervisor at a time appointed by the AML/CFT supervisor.
+(3) The reporting entity must provide the annual report to the AML/CFT supervisor at a time appointed by the AML/CFT supervisor.
 
 (4) The AML/CFT supervisor must give the reporting entity reasonable notice of the requirement to provide the annual report.
+
+<details><summary>Amendment history</summary>
+
+- Section 60(2)(a): amended, on 1 July 2026, by [section 11(1)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454900) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 60(2)(c): amended, on 1 July 2026, by [section 11(2)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454900) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 60(2)(d): inserted, on 1 July 2026, by [section 11(3)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454900) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 60(3): amended, on 1 July 2026, by [section 11(4)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454900) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+
+</details>
 
 <a id="DLM2140919"></a>
 
 #### 61 Reporting entities to ensure that branches and subsidiaries comply with AML/CFT requirements
 
-(1) A reporting entity must ensure that its branches and subsidiaries that are in a foreign country apply, to the extent permitted by the law of that country, measures broadly equivalent to those set out in this Act and regulations with regard to the requirements for customer due diligence (including ongoing customer due diligence), risk assessments, AML/CFT programmes, and record keeping.
+(1) A reporting entity must ensure that its branches and subsidiaries that are in a foreign country apply, to the extent permitted by the law of that country, measures broadly equivalent to those set out in this Act and rules with regard to the requirements for customer due diligence (including ongoing customer due diligence), risk assessments, AML/CFT programmes, and record keeping.
 
 (2) If the law of the foreign country does not permit the application of those equivalent measures by the branch or the subsidiary located in that country, the reporting entity must—
 
-- (a) inform its AML/CFT supervisor accordingly; and
+- (a) inform the AML/CFT supervisor accordingly; and
 - (b) take additional measures to effectively handle the risk of a money laundering offence and the financing of terrorism.
 
 (3) A reporting entity must communicate (where relevant) the policies, procedures, and controls that it establishes, implements, and maintains in accordance with this subpart to its branches and subsidiaries that are outside New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Section 61(1): amended, on 1 July 2026, by [section 37](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454954) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 61(2)(a): amended, on 1 July 2026, by [section 37](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454954) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+
+</details>
 
 <a id="DLM2140920"></a>
 
@@ -2219,67 +2409,44 @@ A high-value dealer must ensure that its compliance with its AML/CFT obligations
 
 #### 62 Interpretation
 
-In this Part, unless the context otherwise requires,—
+<details><summary>Amendment history</summary>
 
-**code of practice** means a code of practice approved by the responsible Minister under [section 64](#DLM2140928), as amended from time to time
+- Section 62: repealed, on 1 July 2026, by [section 12](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454901) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 
-**proposed code of practice** means a document prepared under [section 63(1)](#DLM2140926).
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM2140926"></a>
 
 #### 63 AML/CFT supervisors to prepare codes of practice for relevant sectors
 
-(1) An AML/CFT supervisor must, if directed to do so by the Minister responsible for that AML/CFT supervisor (the **responsible Minister**), prepare—
+<details><summary>Amendment history</summary>
 
-- (a) 1 or more codes of practice for the sector of activity of the reporting entities for which it is the supervisor under [section 130](#DLM2141036) or in respect of different reporting entities specified by the responsible Minister:
-- (b) an instrument that amends a code of practice or revokes the whole or any provision of a code of practice prepared under paragraph (a).
+- Section 63: repealed, on 1 July 2026, by [section 12](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454901) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 
-(2) The purpose of a code of practice is to provide a statement of practice that assists reporting entities to comply with their obligations under this Act and regulations.
+</details>
 
-(3) A direction under subsection (1) may (without limitation)—
-
-- (a) relate generally to the obligations imposed on the relevant reporting entities by or under this Act or regulations or specify particular aspects of those obligations that are to be covered by the code of practice:
-- (b) specify the amendments to be made or their intended effect, and specify the extent of the revocation to be made:
-- (c) indicate the date by which the responsible Minister wishes the code of practice to be provided to him or her:
-- (d) include details about the recommendation that the AML/CFT supervisor is required to provide under [section 64(1)(a)](#DLM2140928).
-
-(4) An AML/CFT supervisor must comply with a direction under subsection (1) as soon as practicable.
-
-(5) No code of practice has legal effect until approved by the responsible Minister under [section 64(6)](#DLM2140928).
+*\[Repealed\]*
 
 <a id="DLM2140928"></a>
 
-#### 64 Procedure for approval and publication of codes of practice
+#### 64 Chief executive of AML/CFT supervisor may make codes of practice
 
-(1) The responsible Minister must not approve a code of practice prepared by an AML/CFT supervisor unless—
+(1) The chief executive of the AML/CFT supervisor may make 1 or more codes of practice for the following:
 
-- (a) the AML/CFT supervisor has made a recommendation that the Minister should approve the code of practice; and
-- (b) the AML/CFT supervisor has consulted the persons and organisations that the Minister thinks appropriate, having regard to the subject matter of the proposed code of practice.
+- (a) all reporting entities:
+- (b) specific classes of reporting entities:
+- (c) specific activities or classes of activities regulated by this Act or its regulations or rules.
 
-(2) In consulting under subsection (1)(b), the AML/CFT supervisor must ensure that—
+(2) The purpose of a code of practice is to provide a statement of practice that assists reporting entities to comply with their obligations under this Act, regulations, notices, and rules.
 
-- (a) a copy of the proposed code of practice or a summary of its contents, in hard copy or electronic format, is provided to the persons and organisations being consulted; and
-- (b) the persons and organisations being consulted have at least 20 working days to make submissions or representations about the proposed code of practice.
+(3) Before making a code of practice, the chief executive must consult—
 
-(3) The responsible Minister may direct the AML/CFT supervisor to reconsider any aspect of the proposed code of practice and to make any amendments that the Minister considers necessary.
+- (a) the persons or bodies that the chief executive considers may be affected by the proposed code of practice; and
+- (b) the Minister.
 
-(4) Despite subsection (3),—
-
-- (a) if the AML/CFT supervisor does not amend the proposed code of practice as directed by the Minister or within the time specified by the Minister, the Minister may make those amendments:
-- (b) the Minister may, after consultation with the AML/CFT supervisor, make any further amendments to the proposed code of practice that he or she considers necessary.
-
-(5) The responsible Minister must—
-
-- (a) approve the proposed code of practice as prepared by the AML/CFT supervisor; or
-- (b) approve the proposed code of practice as amended by the AML/CFT supervisor; or
-- (c) approve the proposed code of practice as amended by the Minister after consultation with the AML/CFT supervisor.
-
-(6) A code of practice is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
-
-(7) That Act applies as if—
-
-- (a) the Minister were the maker of the code of practice; and
-- (b) the code of practice were made by the Minister approving it.
+(4) A code of practice made under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104) for publication requirements).
 
 **Example**
 
@@ -2295,8 +2462,7 @@ In this Part, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 64(6): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
-- Section 64(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 64: replaced, on 1 July 2026, by [section 13](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454903) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 
 </details>
 
@@ -2306,19 +2472,31 @@ In this Part, unless the context otherwise requires,—
 
 (1) A code of practice may be amended or revoked in the same manner as that in which it was made.
 
-(2) [Sections 63](#DLM2140926), [64](#DLM2140928), [66](#DLM2140930), and [67](#DLM2140931) apply with the necessary modifications to the amendment or revocation of a code of practice.
+(2) [Sections 64](#DLM2140928) and [67](#DLM2140931) apply with the necessary modifications to the amendment or revocation of a code of practice.
+
+(3) [Section 64(3)](#DLM2140928) does not apply to amendments to codes of practice if the chief executive of the AML/CFT supervisor is satisfied that—
+
+- (a) the amendments are only correcting minor errors; or
+- (b) the amendments are otherwise of a minor or technical nature only.
+
+<details><summary>Amendment history</summary>
+
+- Section 65(2): amended, on 1 July 2026, by [section 14(1)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454904) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 65(3): inserted, on 1 July 2026, by [section 14(2)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454904) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+
+</details>
 
 <a id="DLM2140930"></a>
 
 #### 66 Proof of codes of practice
 
-Publication under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104) of a code of practice is conclusive evidence that the requirements of [sections 64(1) to (5)](#DLM2140928) and [65](#DLM2140929) have been complied with.
-
 <details><summary>Amendment history</summary>
 
-- Section 66: replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 66: repealed, on 1 July 2026, by [section 15](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454905) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM2140931"></a>
 
@@ -2331,11 +2509,19 @@ Publication under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#
 
 (2) However, a reporting entity may not rely on subsection (1)(b) as a defence to an act or omission on its part unless it has, by notice in writing given before the act or omission occurred, advised the AML/CFT supervisor that it has opted out of compliance with the code of practice and intends to satisfy its obligations by some other equally effective means.
 
-(3) If a person is charged with an offence in respect of a failure to comply with any provision of this Act, a court must, in determining whether that person has failed to comply with the provision, have regard to any code of practice in force under [section 64(6)](#DLM2140928) at the time of the alleged failure relating to matters of the kind to which the provision relates.
+(3) If a person is charged with an offence in respect of a failure to comply with any provision of this Act, a court must, in determining whether that person has failed to comply with the provision, have regard to any code of practice in force under [section 64](#DLM2140928) at the time of the alleged failure relating to matters of the kind to which the provision relates.
 
-(4) If an application for an injunction against a person has been made under this Act, a court must, in determining whether to grant the injunction, have regard to any code of practice in force under [section 64(6)](#DLM2140928).
+(4) If an application for an injunction against a person has been made under this Act, a court must, in determining whether to grant the injunction, have regard to any code of practice in force under [section 64](#DLM2140928).
 
-(5) If an application for a pecuniary penalty against a person has been made under this Act, a court must, in determining whether to impose a pecuniary penalty, have regard to any code of practice in force under [section 64(6)](#DLM2140928) at the time the person engaged in conduct that constituted the relevant civil liability act.
+(5) If an application for a pecuniary penalty against a person has been made under this Act, a court must, in determining whether to impose a pecuniary penalty, have regard to any code of practice in force under [section 64](#DLM2140928) at the time the person engaged in conduct that constituted the relevant civil liability act.
+
+<details><summary>Amendment history</summary>
+
+- Section 67(3): amended, on 1 July 2026, by [section 16](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454906) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 67(4): amended, on 1 July 2026, by [section 16](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454906) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 67(5): amended, on 1 July 2026, by [section 16](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454906) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+
+</details>
 
 <a id="LMS830135"></a>
 
@@ -2400,7 +2586,7 @@ In this subpart, **stored value instrument**—
 
 - (a) the total amount of the cash or the stored value instruments is equal to or above than the applicable threshold value; and
 - (b) the person has not given a report in respect of the movement of that cash or those stored value instruments in accordance with this subpart; and
-- (c) the movement of that cash or those stored value instruments is not exempted under this Act or regulations (if any).
+- (c) the movement of that cash or those stored value instruments is not exempted under this Act or by notice made under [section 156G](#LMS1632649) (if any).
 
 (2) For the purposes of this Act, a person moves cash or stored value instruments into New Zealand if the person brings or sends the cash or stored value instruments into New Zealand.
 
@@ -2426,6 +2612,7 @@ Anti-Money Laundering and Counter-Terrorism Financing Act 2006 ss 53(3), 57(2), 
 - Section 68(1)(a): amended, on 19 May 2026, by [section 18(3)](../2026/16-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2026.md#LMS1017350) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
 - Section 68(1)(a): amended, on 11 August 2017, by [section 30](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161314) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 68(1)(b): amended, on 19 May 2026, by [section 18(4)](../2026/16-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2026.md#LMS1017350) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
+- Section 68(1)(c): amended, on 1 July 2026, by [section 37](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454954) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 68(1)(c): amended, on 19 May 2026, by [section 18(5)](../2026/16-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2026.md#LMS1017350) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
 - Section 68(2): amended, on 19 May 2026, by [section 18(6)](../2026/16-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2026.md#LMS1017350) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
 - Section 68(3): amended, on 19 May 2026, by [section 18(7)](../2026/16-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2026.md#LMS1017350) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
@@ -2442,7 +2629,7 @@ Anti-Money Laundering and Counter-Terrorism Financing Act 2006 ss 53(3), 57(2), 
 
 - (a) the total amount of the cash or the stored value instruments is equal to or above the applicable threshold value; and
 - (b) the person has not given a report in respect of the movement of that cash or those stored value instruments in accordance with this subpart; and
-- (c) the movement of that cash or those stored value instruments is not exempted under this Act or regulations (if any).
+- (c) the movement of that cash or those stored value instruments is not exempted under this Act or by notice made under [section 156G](#LMS1632649) (if any).
 
 (2) To avoid doubt, subsection (1) does not apply in respect of cash or stored value instruments that were moved into New Zealand by a person who was liable to complete a report in respect of the movement of that cash or those stored value instruments in accordance with this subpart.
 
@@ -2455,6 +2642,7 @@ Anti-Money Laundering and Counter-Terrorism Financing Act 2006 s 55(3) (Aust)
 - Section 69(1)(a): amended, on 19 May 2026, by [section 19(3)](../2026/16-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2026.md#LMS1017351) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
 - Section 69(1)(a): amended, on 11 August 2017, by [section 31](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161315) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 69(1)(b): amended, on 19 May 2026, by [section 19(4)](../2026/16-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2026.md#LMS1017351) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
+- Section 69(1)(c): amended, on 1 July 2026, by [section 37](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454954) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 69(1)(c): amended, on 19 May 2026, by [section 19(5)](../2026/16-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2026.md#LMS1017351) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
 - Section 69(2): inserted, on 19 May 2026, by [section 19(6)](../2026/16-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2026.md#LMS1017351) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
 
@@ -2466,9 +2654,9 @@ Anti-Money Laundering and Counter-Terrorism Financing Act 2006 s 55(3) (Aust)
 
 A report under this subpart must—
 
-- (a) be in writing in the appropriate prescribed form; and
+- (a) be in the approved form (if any); and
 - (b) contain the prescribed information; and
-- (c) be completed in accordance with regulations (if any); and
+- (c) be completed in accordance with rules made under [section 156C](#LMS1632644) (if any); and
 - (d) be provided to a Customs officer or any other prescribed person,—
 
   **Accompanied cash**
@@ -2486,7 +2674,8 @@ A report under this subpart must—
 
 <details><summary>Amendment history</summary>
 
-- Section 70(a): amended, on 11 August 2017, by [section 32(1)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161316) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 70(a): replaced, on 1 July 2026, by [section 17(1)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454907) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 70(c): amended, on 1 July 2026, by [section 17(2)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454907) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 70(d): replaced, on 19 May 2026, by [section 20(2)](../2026/16-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2026.md#LMS1017352) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
 
 </details>
@@ -2536,7 +2725,13 @@ A report under this subpart must—
 (2) In proceedings for a civil penalty under this Part,—
 
 - (a) the standard of proof is the standard of proof that applies in civil proceedings; and
-- (b) the relevant AML/CFT supervisor may, by order of the court, obtain discovery and administer interrogatories.
+- (b) the AML/CFT supervisor may, by order of the court, obtain discovery and administer interrogatories.
+
+<details><summary>Amendment history</summary>
+
+- Section 72(2)(b): amended, on 1 July 2026, by [section 37](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454954) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+
+</details>
 
 ### Relationship between civil penalty and criminal proceedings
 
@@ -2573,12 +2768,14 @@ A report under this subpart must—
 
 <a id="DLM2353127"></a>
 
-#### 76 Protection for AML/CFT supervisors
+#### 76 Protection for AML/CFT supervisor
 
-No civil or criminal proceedings may be brought against an AML/CFT supervisor or a person who is or has been an officer, employee, member of, or member of the board of, an AML/CFT supervisor for anything done or omitted to be done in the course of the performance or exercise of the AML/CFT supervisor's functions or powers under this Act or regulations unless it is shown that the AML/CFT supervisor or the person concerned acted in bad faith.
+No civil or criminal proceedings may be brought against the AML/CFT supervisor or a person who is or has been an officer, employee, or agent of the AML/CFT supervisor for anything done or omitted to be done in the course of the performance or exercise of the AML/CFT supervisor's functions or powers under this Act or regulations unless it is shown that the AML/CFT supervisor or the person concerned acted in bad faith.
 
 <details><summary>Amendment history</summary>
 
+- Section 76 heading: amended, on 1 July 2026, by [section 37](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454954) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 76: amended, on 1 July 2026, by [section 37](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454954) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 76: amended, on 11 August 2017, by [section 33](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7340630) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 
 </details>
@@ -2587,10 +2784,16 @@ No civil or criminal proceedings may be brought against an AML/CFT supervisor or
 
 #### 77 Protection for reporting entities, officers, etc, acting in compliance with this Act
 
-No reporting entity, or person who is, or has been, an officer, an employee, or a member of the governing body of the reporting entity, or person appointed under [section 56(3)](#DLM2140912) is criminally or civilly liable for any action taken in order to comply with this Act or regulations if the action—
+No reporting entity, or person who is, or has been, an officer, an employee, or a member of the governing body of the reporting entity, or person appointed under [section 56(3)](#DLM2140912) is criminally or civilly liable for any action taken in order to comply with this Act, regulations, or rules if the action—
 
 - (a) was taken in good faith; and
 - (b) was reasonable in the circumstances.
+
+<details><summary>Amendment history</summary>
+
+- Section 77: amended, on 1 July 2026, by [section 37](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454954) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+
+</details>
 
 <a id="DLM2140949"></a>
 
@@ -2629,12 +2832,20 @@ In this Part, a **civil liability act** occurs when a reporting entity fails to 
 
 #### 79 Possible responses to civil liability act
 
-If a civil liability act is alleged to have occurred, the relevant AML/CFT supervisor may do 1 or more of the following:
+If a civil liability act is alleged to have occurred, the AML/CFT supervisor may do 1 or more of the following:
 
 - (a) issue a formal warning under [section 80](#DLM2140954):
+- (aa) issue a censure under [section 80A](#LMS1632630):
 - (b) accept an enforceable undertaking under [section 81](#DLM2140956) and seek an order in the court for breach of that undertaking under [section 82](#DLM2140957):
 - (c) seek an injunction from the High Court under [section 85](#DLM2140962) or [87](#DLM2140964):
 - (d) apply to the court for a pecuniary penalty under [section 90](#DLM2140968).
+
+<details><summary>Amendment history</summary>
+
+- Section 79: amended, on 1 July 2026, by [section 37](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454954) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 79(aa): inserted, on 1 July 2026, by [section 18](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1593911) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+
+</details>
 
 ### Formal warnings
 
@@ -2642,12 +2853,58 @@ If a civil liability act is alleged to have occurred, the relevant AML/CFT super
 
 #### 80 Formal warnings
 
-(1) The relevant AML/CFT supervisor may issue 1 or more formal warnings to a person if the AML/CFT supervisor has reasonable grounds to believe that that person has engaged in conduct that constituted a civil liability act.
+(1) The AML/CFT supervisor may issue 1 or more formal warnings to a person if the AML/CFT supervisor has reasonable grounds to believe that that person has engaged in conduct that constituted a civil liability act.
 
 (2) A formal warning must be—
 
-- (a) in the prescribed form; and
-- (b) issued in the manner specified in regulations (if any).
+- (a) in the approved form; and
+- (b) issued in the manner specified in rules made under [section 156B](#LMS1632642) (if any).
+
+<details><summary>Amendment history</summary>
+
+- Section 80(1): amended, on 1 July 2026, by [section 37](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454954) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 80(2)(a): amended, on 1 July 2026, by [section 37](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454954) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 80(2)(b): amended, on 1 July 2026, by [section 37](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454954) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+
+</details>
+
+### Censures
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2026, by [section 19](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1593915) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+
+</details>
+
+<a id="LMS1632630"></a>
+
+#### 80A Censures
+
+(1) The AML/CFT supervisor may censure a person in accordance with subsections (2) and (4) if the AML/CFT supervisor is satisfied on reasonable grounds that the person has engaged in conduct that constitutes a civil liability act.
+
+(2) The AML/CFT supervisor must, at least 10 working days before censuring the person, give written notice that the AML/CFT supervisor may censure the person and set out the grounds upon which it proposes to do so.
+
+(3) A person who receives a notice under subsection (2) may make a written submission on the matter within 10 working days of receiving the notice.
+
+(4) The AML/CFT supervisor must give written notice of a censure, and the notice must set out the grounds upon which the AML/CFT supervisor has censured the person.
+
+<details><summary>Amendment history</summary>
+
+- Section 80A: inserted, on 1 July 2026, by [section 19](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1593915) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+
+</details>
+
+<a id="LMS1632631"></a>
+
+#### 80B Appeals against censure
+
+A person may appeal to the District Court against a decision of an AML/CFT supervisor to issue a censure against the person under [section 80A](#LMS1632630).
+
+<details><summary>Amendment history</summary>
+
+- Section 80B: inserted, on 1 July 2026, by [section 19](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1593915) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+
+</details>
 
 ### Enforceable undertakings
 
@@ -2655,21 +2912,34 @@ If a civil liability act is alleged to have occurred, the relevant AML/CFT super
 
 #### 81 Enforceable undertakings
 
-(1) The relevant AML/CFT supervisor may accept a written undertaking given by a person in connection with compliance with this Act or regulations (if any).
+(1) The AML/CFT supervisor may accept a written undertaking given by a person in connection with compliance with this Act, regulations, or rules (if any).
 
-(2) The person may withdraw or vary the undertaking at any time, but only with the consent of the relevant AML/CFT supervisor.
+(2) The person may withdraw or vary the undertaking at any time, but only with the consent of the AML/CFT supervisor.
+
+<details><summary>Amendment history</summary>
+
+- Section 81(1): amended, on 1 July 2026, by [section 37](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454954) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 81(2): amended, on 1 July 2026, by [section 37](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454954) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+
+</details>
 
 <a id="DLM2140957"></a>
 
 #### 82 Enforcement of undertakings
 
-(1) If the relevant AML/CFT supervisor considers that a person who gave an undertaking under [section 81](#DLM2140956) has breached 1 or more of its terms, the relevant AML/CFT supervisor may apply to the court for an order under subsection (2).
+(1) If the AML/CFT supervisor considers that a person who gave an undertaking under [section 81](#DLM2140956) has breached 1 or more of its terms, the AML/CFT supervisor may apply to the court for an order under subsection (2).
 
 (2) If the court is satisfied that the person has breached 1 or more of the terms of the undertaking, the court may make any or all of the following orders:
 
 - (a) an order directing the person to comply with any of the terms of the undertaking:
 - (b) an order directing the person to pay to the AML/CFT supervisor an amount up to the amount of any financial benefit that the person has obtained directly or indirectly and that is reasonably attributable to the breach:
 - (c) any order that the court considers appropriate directing the person to compensate any other person who has suffered loss or damage as a result of the breach.
+
+<details><summary>Amendment history</summary>
+
+- Section 82(1): amended, on 1 July 2026, by [section 37](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454954) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+
+</details>
 
 <a id="DLM2140958"></a>
 
@@ -2695,12 +2965,18 @@ The powers in [sections 85](#DLM2140962) to [89](#DLM2140966) are in addition to
 
 #### 85 Performance injunctions
 
-(1) The High Court may, on the application of the relevant AML/CFT supervisor, grant an injunction requiring a person to do an act or thing if—
+(1) The High Court may, on the application of the AML/CFT supervisor, grant an injunction requiring a person to do an act or thing if—
 
 - (a) that person has refused or failed, or is refusing or failing, or is proposing to refuse or fail, to do that act or thing; and
 - (b) the refusal or failure was, is, or would be a civil liability act.
 
 (2) The court may rescind or vary an injunction granted under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 85(1): amended, on 1 July 2026, by [section 37](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454954) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+
+</details>
 
 <a id="DLM2140963"></a>
 
@@ -2722,9 +2998,15 @@ The powers in [sections 85](#DLM2140962) to [89](#DLM2140966) are in addition to
 
 #### 87 Restraining injunctions
 
-(1) The High Court may, on the application of the relevant AML/CFT supervisor, grant an injunction restraining a person from engaging in conduct that constitutes or would constitute a contravention of a provision of this Act.
+(1) The High Court may, on the application of the AML/CFT supervisor, grant an injunction restraining a person from engaging in conduct that constitutes or would constitute a contravention of a provision of this Act.
 
 (2) The court may rescind or vary an injunction granted under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 87(1): amended, on 1 July 2026, by [section 37](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454954) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+
+</details>
 
 <a id="DLM2140965"></a>
 
@@ -2748,9 +3030,15 @@ The powers in [sections 85](#DLM2140962) to [89](#DLM2140966) are in addition to
 
 #### 89 Undertaking as to damages not required by AML/CFT supervisor
 
-(1) If the relevant AML/CFT supervisor applies to the High Court for the grant of an interim injunction under this subpart, the court must not, as a condition of granting an interim injunction, require the AML/CFT supervisor to give an undertaking as to damages.
+(1) If the AML/CFT supervisor applies to the High Court for the grant of an interim injunction under this subpart, the court must not, as a condition of granting an interim injunction, require the AML/CFT supervisor to give an undertaking as to damages.
 
 (2) However, in determining the AML/CFT supervisor’s application for the grant of an interim injunction, the court must not take into account that the AML/CFT supervisor is not required to give an undertaking as to damages.
+
+<details><summary>Amendment history</summary>
+
+- Section 89: amended, on 1 July 2026, by [section 37](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454954) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+
+</details>
 
 ### Pecuniary penalties
 
@@ -2758,7 +3046,7 @@ The powers in [sections 85](#DLM2140962) to [89](#DLM2140966) are in addition to
 
 #### 90 Pecuniary penalties for civil liability act
 
-(1) On the application of the relevant AML/CFT supervisor, the High Court may order a person to pay a pecuniary penalty to the Crown, or to any other person specified by the court, if the court is satisfied that that person has engaged in conduct that constituted a civil liability act.
+(1) On the application of the AML/CFT supervisor, the High Court may order a person to pay a pecuniary penalty to the Crown, or to any other person specified by the court, if the court is satisfied that that person has engaged in conduct that constituted a civil liability act.
 
 (2) For a civil liability act specified in [section 78(b), (c), (d), or (g)](#DLM2140950), the maximum amount of a pecuniary penalty under this Act is,—
 
@@ -2779,6 +3067,7 @@ The powers in [sections 85](#DLM2140962) to [89](#DLM2140966) are in addition to
 
 <details><summary>Amendment history</summary>
 
+- Section 90(1): amended, on 1 July 2026, by [section 37](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454954) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 90(2)(b): amended, on 8 September 2018, by [section 7(1)](../2018/27-statutes-amendment-act-2018.md#LMS15913) of the Statutes Amendment Act 2018 (2018 No 27).
 - Section 90(3): amended, on 5 April 2023, by [section 29](../2023/7-criminal-activity-intervention-legislation-act-2023.md#LMS754083) of the Criminal Activity Intervention Legislation Act 2023 (2023 No 7).
 - Section 90(3): amended, on 1 July 2017, by [section 12](../2015/96-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2015.md#DLM6602229) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2015 (2015 No 96).
@@ -2830,7 +3119,7 @@ A reporting entity that engages in conduct constituting a civil liability act co
   - (i) relevant to the investigation or prosecution of any person for a money laundering offence; or
   - (ii) relevant to the enforcement of the [Misuse of Drugs Act 1975](../1975/116-misuse-of-drugs-act-1975.md#DLM436100); or
   - (iii) relevant to the enforcement of the [Terrorism Suppression Act 2002](../2002/34-terrorism-suppression-act-2002.md#DLM151490); or
-  - (iv) relevant to the enforcement of the [Proceeds of Crime Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) or the [Criminal Proceeds (Recovery) Act 2009](8-criminal-proceeds-recovery-act-2009.md#BILL-SCDRAFT-7242); or
+  - (iv) relevant to the enforcement of the [Proceeds of Crime Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) or the Criminal Proceeds (Recovery) Act 2009; or
   - (v) relevant to the investigation or prosecution of an offence within the meaning of [section 243(1)](../1961/43-crimes-act-1961.md#DLM330289) of the Crimes Act 1961; and
 - (c) the reporting entity fails to report the activity or the proposed activity to the Commissioner as soon as practicable, but no later than 3 working days, after forming that suspicion.
 
@@ -3025,11 +3314,11 @@ A reporting entity or person who commits an offence under any of [sections 91 to
 
 #### 102 Offence to obstruct AML/CFT supervisor
 
-A person commits an offence if the person wilfully obstructs any AML/CFT supervisor in the exercise of any power conferred or the performance of any function imposed on that supervisor by this Act or regulations.
+A person commits an offence if the person wilfully obstructs the AML/CFT supervisor in the exercise of any power conferred or the performance of any function imposed on the AML/CFT supervisor by this Act, regulations, or rules.
 
 <details><summary>Amendment history</summary>
 
-- Section 102: amended, on 11 August 2017, by [section 41](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7340631) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 102: amended, on 1 July 2026, by [section 37](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454954) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 
 </details>
 
@@ -3037,7 +3326,13 @@ A person commits an offence if the person wilfully obstructs any AML/CFT supervi
 
 #### 103 Offence to provide false or misleading information to AML/CFT supervisor
 
-A person commits an offence if, without reasonable excuse, the person provides information to an AML/CFT supervisor knowing that information to be false or misleading in any material respect.
+A person commits an offence if, without reasonable excuse, the person provides information to the AML/CFT supervisor knowing that information to be false or misleading in any material respect.
+
+<details><summary>Amendment history</summary>
+
+- Section 103: amended, on 1 July 2026, by [section 37](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454954) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+
+</details>
 
 <a id="DLM2140986"></a>
 
@@ -3296,7 +3591,7 @@ In this subpart, unless the context otherwise requires,—
 
 **dwellinghouse** means a building, or an apartment, a flat, or a unit within a building, that is used as a private residence
 
-**enforcement officer** means the relevant AML/CFT supervisor or the Commissioner (as the case may require) and includes a person appointed under [section 141](#DLM2141045) by an AML/CFT supervisor
+**enforcement officer** means the AML/CFT supervisor or the Commissioner (as the case may require) and includes a person appointed under [section 141](#DLM2141045) by the AML/CFT supervisor
 
 **evidential material** means any thing that there are reasonable grounds for believing is or may be evidence, or may provide or contain evidence, of—
 
@@ -3320,6 +3615,12 @@ In this subpart, unless the context otherwise requires,—
 
 - (a) any substance, article, document, container, or equipment; and
 - (b) anything in electronic or magnetic form.
+
+<details><summary>Amendment history</summary>
+
+- Section 116 **enforcement officer**: amended, on 1 July 2026, by [section 37](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454954) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+
+</details>
 
 ### Search warrants
 
@@ -3372,7 +3673,7 @@ In this subpart, unless the context otherwise requires,—
 - (a) hold any thing at the place in an unaltered state for a specified period of up to 5 working days:
 - (b) provide a copy of particular documents within a specified period (which must be a period that is reasonable in the circumstances).
 
-(3) The provisions of [Part 4](../2012/24-search-and-surveillance-act-2012.md#DLM2136770) of the Search and Surveillance Act 2012 (except [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781) and [sections 118](../2012/24-search-and-surveillance-act-2012.md#DLM2136813), [119](../2012/24-search-and-surveillance-act-2012.md#DLM2136815), and [130](../2012/24-search-and-surveillance-act-2012.md#DLM4355803)) apply.
+(3) The provisions of [Part 4](../2012/24-search-and-surveillance-act-2012.md#DLM2136770) of the Search and Surveillance Act 2012 (except [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781) and [sections](#DLM2141019)[118](#DLM2141019) and [119](#DLM2141021)) apply.
 
 <details><summary>Amendment history</summary>
 
@@ -3381,6 +3682,7 @@ In this subpart, unless the context otherwise requires,—
 - Section 118(1)(c): amended, on 30 June 2013, by [section 201(7)](../2012/24-search-and-surveillance-act-2012.md#DLM4355905) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 118(1)(e): repealed, on 30 June 2013, by [section 201(6)](../2012/24-search-and-surveillance-act-2012.md#DLM4355905) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 118(3): replaced, on 30 June 2013, by [section 201(8)](../2012/24-search-and-surveillance-act-2012.md#DLM4355905) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 118(3): amended, on 1 July 2026, by [section 20](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454908) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 
 </details>
 
@@ -3450,7 +3752,13 @@ In this subpart, unless the context otherwise requires,—
 
 (1) If an enforcement officer, a constable, or a person assisting a search operates electronic equipment found at a place during a search, the officer, constable, or person must take all reasonable care not to damage the equipment or corrupt information stored on it.
 
-(2) If, as a result of a failure to take the care required by subsection (1), the owner of the equipment or information, or the occupier of the place that was searched, suffers damage, the owner or occupier may seek damages from the relevant AML/CFT supervisor or the Police (as the case may require) in respect of that damage.
+(2) If, as a result of a failure to take the care required by subsection (1), the owner of the equipment or information, or the occupier of the place that was searched, suffers damage, the owner or occupier may seek damages from the AML/CFT supervisor or the Police (as the case may require) in respect of that damage.
+
+<details><summary>Amendment history</summary>
+
+- Section 124(2): amended, on 1 July 2026, by [section 37](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454954) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+
+</details>
 
 <a id="DLM2141027"></a>
 
@@ -3528,94 +3836,111 @@ In this subpart, unless the context otherwise requires,—
 
 ### Subpart 1 Institutional arrangements
 
-### AML/CFT supervisors
+### AML/CFT supervisor
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 1 July 2026, by [section 37](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454954) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+
+</details>
 
 <a id="DLM2141036"></a>
 
 #### 130 AML/CFT supervisors
 
-(1) The AML/CFT supervisors are as follows:
-
-- (a) for registered banks, life insurers, and non-bank deposit takers, the Reserve Bank of New Zealand (**Reserve Bank**) is the relevant AML/CFT supervisor:
-- (b) for persons referred to in subsection (1A) (other than banks, life insurers, and non-bank deposit takers), the Financial Markets Authority is the relevant AML/CFT supervisor:
-- (c) for designated non-financial businesses or professions and high-value dealers, the Department of Internal Affairs, or another AML/CFT supervisor prescribed for the purpose, is the relevant AML/CFT supervisor:
-- (d) for TAB NZ, casinos, online casino operators, non-deposit-taking lenders, money changers, and other reporting entities that are not covered by paragraphs (a) to (c), the Department of Internal Affairs is the relevant AML/CFT supervisor.
-
-(1A) For the purposes of subsection (1)(b), the persons are any of the following:
-
-- (a) persons registered, or required to be registered, under the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400) by virtue of providing any of the services referred to in—
-  - (i) [section 5(1)(a), (ab), (d), (i) to (id), and (ma)](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109499) of that Act; or
-  - (ii) [section 5(1)(k)](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109499) of that Act (but only to the extent that it relates to the service of trading in financial products on behalf of other persons):
-- (b) statutory supervisors within the meaning of [section 5](../2003/112-retirement-villages-act-2003.md#DLM220373) of the Retirement Villages Act 2003.
-
-(2) If the products or services provided by a particular reporting entity are covered by more than 1 AML/CFT supervisor,—
-
-- (a) the AML/CFT supervisors concerned may agree on the relevant AML/CFT supervisor that will be the reporting entity’s AML/CFT supervisor for the purposes of this Act; and
-- (b) the relevant AML/CFT supervisor will notify the reporting entity accordingly.
-
-(3) If a reporting entity is a member of a designated business group and the products and services provided by members of that designated business group are covered by more than 1 AML/CFT supervisor,—
-
-- (a) the AML/CFT supervisors concerned may agree on 1 AML/CFT supervisor that will be the AML/CFT supervisor for all the reporting entities that are members of the designated business group for the purposes of this Act; and
-- (b) that AML/CFT supervisor will notify the reporting entities accordingly.
-
-(4) If the AML/CFT supervisors cannot agree on which AML/CFT supervisor is to be a reporting entity's supervisor under subsection (2) or (3), then the AML/CFT co-ordination committee must appoint the AML/CFT supervisor for that entity.
-
-(5) A reporting entity may have only 1 AML/CFT supervisor.
-
 <details><summary>Amendment history</summary>
 
-- Section 130(1)(a): amended, on 5 December 2013, by [section 9](../2013/106-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2013.md#DLM5621513) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2013 (2013 No 106).
-- Section 130(1)(b): replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 130(1)(c): replaced, on 11 August 2017, by [section 46](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161327) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
-- Section 130(1)(d): inserted, on 11 August 2017, by [section 46](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161327) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
-- Section 130(1)(d): amended, on 1 May 2026, by [section 88](../2026/14-online-casino-gambling-act-2026.md#LMS1449338) of the Online Casino Gambling Act 2026 (2026 No 14).
-- Section 130(1)(d): amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
-- Section 130(1A): inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 130(1A)(a)(i): replaced, on 15 March 2021, by [section 98](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386624) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 130: repealed, on 1 July 2026, by [section 21](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454909) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM2141037"></a>
 
 #### 131 Functions
 
-The functions of an AML/CFT supervisor are to—
+The functions of the AML/CFT supervisor are to—
 
-- (a) monitor and assess the level of risk of money laundering and the financing of terrorism across all of the reporting entities that it supervises:
-- (b) monitor the reporting entities that it supervises for compliance with this Act and regulations, and for this purpose to develop and implement a supervisory programme:
-- (c) provide guidance to the reporting entities it supervises in order to assist those entities to comply with this Act and regulations:
-- (d) investigate the reporting entities it supervises and enforce compliance with this Act and regulations:
-- (e) co-operate through the AML/CFT co-ordination committee (or any other mechanism that may be appropriate) with domestic and international counterparts to ensure the consistent, effective, and efficient implementation of this Act.
+- (a) monitor and assess the level of risk of money laundering and the financing of terrorism, including through providing risk assessments and intelligence to the Commissioner and reporting entities:
+- (b) monitor reporting entities for compliance with this Act and regulations, and for this purpose to develop and implement a supervisory programme:
+- (c) provide timely and up-to-date guidance to reporting entities to assist compliance with this Act, regulations, and rules:
+- (d) investigate reporting entities and enforce compliance with this Act, regulations, and rules:
+- (e) engage with reporting entities to identify and mitigate unintended consequences of the application of this Act, regulations, and rules:
+- (f) engage with the Ministry and the Commissioner on policy development, regulatory reform, levy settings, administration, ministerial exemptions, and as otherwise requested under [section 149(ca)](#DLM2141055):
+- (g) engage with domestic and international agencies that have oversight functions about any matter relating to the AML/CFT supervisor’s functions, both bilaterally and in relevant forums, to—
+  - (i) ensure the consistent, effective, and efficient implementation of this Act; and
+  - (ii) meet international commitments:
+- (h) make codes of practice for reporting entities:
+- (i) make rules relating to AML/CFT requirements and other matters under this Act:
+- (j) make notices relating to the application of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 131: replaced, on 1 July 2026, by [section 22](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454911) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+
+</details>
 
 <a id="DLM2141038"></a>
 
 #### 132 Powers
 
-(1) An AML/CFT supervisor has all the powers necessary to carry out its functions under this Act or regulations.
+(1) The AML/CFT supervisor has all the powers necessary to carry out its functions under this Act or regulations.
 
-(2) Without limiting the power conferred by subsection (1), an AML/CFT supervisor may,—
+(2) Without limiting the power conferred by subsection (1), the AML/CFT supervisor may,—
 
-- (a) on notice, require production of, or access to, all records, documents, or information relevant to its supervision and monitoring of reporting entities for compliance with this Act; and
-- (b) conduct on-site inspections in accordance with [section 133](#DLM2141039); and
+- (a) on notice given in accordance with subsection (3A), require production of, or access to, all records, documents, or information relevant to its supervision and monitoring of reporting entities for compliance with this Act; and
+- (b) conduct on-site inspections in accordance with [section 133](#DLM2141039) (including via an audio or audiovisual link); and
+- (ba) require any person whom the AML/CFT supervisor reasonably suspects has knowledge of a possible contravention of this Act or regulations to attend a meeting (including via an audio or audiovisual link) with the AML/CFT supervisor to—
+  - (i) answer any questions relating to a reporting entity’s records and documents; and
+  - (ii) provide any other information that the AML/CFT supervisor considers necessary or desirable for the purposes of performing or exercising its functions, powers, or duties under this Act and regulations; and
 - (c) provide guidance to the reporting entities it supervises by—
   - (i) producing guidelines; and
   - (ii) preparing codes of practice in accordance with [section 63](#DLM2140926); and
-  - (iii) providing feedback on reporting entities' compliance with obligations under this Act and regulations; and
-  - (iv) undertaking any other activities necessary for assisting reporting entities to understand their obligations under this Act and regulations, including how best to achieve compliance with those obligations; and
+  - (iii) providing feedback on reporting entities' compliance with obligations under this Act, regulations, and rules; and
+  - (iv) undertaking any other activities necessary for assisting reporting entities to understand their obligations under this Act, regulations, and rules, including how best to achieve compliance with those obligations; and
 - (d) co-operate and share information in accordance with [sections 46](#DLM2140899), [48](#DLM2140902), and [137 to 140](#DLM2141041) by communicating or making arrangements to communicate information obtained by the AML/CFT supervisor in the performance of its functions and the exercise of its powers under this Act; and
 - (e) in accordance with this Act and any other enactment, initiate and act on requests from any overseas counterparts, including (but not limited to) conducting inquiries in accordance with this Act on behalf of any overseas counterparts; and
 - (f) approve the formation of, and addition of members to, designated business groups; and
 - (g) recover costs and penalties awarded in proceedings taken under this Act.
 
-(3) An AML/CFT supervisor may only use the powers conferred on it under this Act and regulations for the purposes of this Act.
+(3) The AML/CFT supervisor may only use the powers conferred on it under this Act and regulations for the purposes of this Act.
+
+(3A) The AML/CFT supervisor may require production of, or access to, records, documents, or information under subsection (2)(a)—
+
+- (a) as soon as possible after notification, if the AML/CFT supervisor considers that the production of, or access to, the records, documents, or information is a matter of urgency; or
+- (b) in any other case,—
+  - (i) by any specified date that the AML/CFT supervisor considers reasonable in the circumstances; or
+  - (ii) if no specified date is given, within 10 working days.
+
+(3B) A person required to attend a meeting under subsection (2)(ba) may—
+
+- (a) be represented by a lawyer at the meeting; and
+- (b) end the meeting at any point.
+
+(3C) A person is not required to answer a question asked by the AML/CFT supervisor under subsection (2)(ba) if the answer would or could incriminate the person.
+
+(3D) Before the AML/CFT supervisor requires a person to answer a question under subsection (2)(ba), the person must be informed of the rights specified in subsections (3B) and (3C).
 
 (4) Nothing in this section requires any person to disclose any privileged communication.
 
 <details><summary>Amendment history</summary>
 
+- Section 132(1): amended, on 1 July 2026, by [section 23(1)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454912) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 132(1): amended, on 11 August 2017, by [section 47(1)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7340633) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 132(2): amended, on 1 July 2026, by [section 23(2)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454912) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 132(2)(a): amended, on 1 July 2026, by [section 23(3)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454912) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 132(2)(b): amended, on 1 July 2026, by [section 23(4)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454912) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 132(2)(ba): inserted, on 1 July 2026, by [section 23(5)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454912) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 132(2)(c)(iii): amended, on 1 July 2026, by [section 23(6)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454912) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 132(2)(c)(iv): amended, on 1 July 2026, by [section 23(6)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454912) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 132(2)(e): amended, on 19 May 2026, by [section 24(1)](../2026/16-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2026.md#LMS1017361) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
 - Section 132(2)(g): inserted, on 19 May 2026, by [section 24(2)](../2026/16-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2026.md#LMS1017361) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16).
+- Section 132(3): amended, on 1 July 2026, by [section 23(7)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454912) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 132(3A): inserted, on 1 July 2026, by [section 23(8)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454912) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 132(3B): inserted, on 1 July 2026, by [section 23(8)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454912) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 132(3C): inserted, on 1 July 2026, by [section 23(8)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454912) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 132(3D): inserted, on 1 July 2026, by [section 23(8)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454912) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 132(4): inserted, on 11 August 2017, by [section 47(2)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7340633) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 
 </details>
@@ -3624,19 +3949,47 @@ The functions of an AML/CFT supervisor are to—
 
 #### 133 Matters relating to conduct of on-site inspections
 
-(1) An AML/CFT supervisor may, at any reasonable time, enter and remain at any place (other than a dwellinghouse or a marae) for the purpose of conducting an on-site inspection of a reporting entity.
+(1) The AML/CFT supervisor may, at any reasonable time, enter and remain at any place (other than a marae) for the purpose of conducting an on-site inspection of a reporting entity.
 
-(2) During an inspection, an AML/CFT supervisor may require any employee, officer, or agent of the reporting entity to answer questions relating to its records and documents and to provide any other information that the AML/CFT supervisor may reasonably require for the purpose of the inspection.
+(2) During an inspection, the AML/CFT supervisor may require any employee, officer, or agent of the reporting entity to answer questions relating to its records and documents and to provide any other information that the AML/CFT supervisor may reasonably require for the purpose of the inspection.
 
-(3) A person is not required to answer a question asked by an AML/CFT supervisor under this section if the answer would or could incriminate the person.
+(3) A person is not required to answer a question asked by the AML/CFT supervisor under this section if the answer would or could incriminate the person.
 
-(4) Before an AML/CFT supervisor requires a person to answer a question, the person must be informed of the right specified in subsection (3).
+(4) Before the AML/CFT supervisor requires a person to answer a question, the person must be informed of the right specified in subsection (3).
 
-(5) Nothing in this section requires any person to disclose any privileged communication (as defined in [section 42](#DLM2140894)).
+(5) Nothing in this section requires any person to disclose any privileged communication.
 
 <details><summary>Amendment history</summary>
 
+- Section 133(1): amended, on 1 July 2026, by [section 24(1)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454913) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 133(1): amended, on 1 July 2026, by [section 24(2)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454913) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 133(2): amended, on 1 July 2026, by [section 24(3)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454913) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 133(3): amended, on 1 July 2026, by [section 24(4)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454913) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 133(4): amended, on 1 July 2026, by [section 24(5)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454913) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 133(5): amended, on 1 July 2026, by [section 24(6)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454913) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 133(5): amended, on 11 August 2017, by [section 48](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7340634) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+
+</details>
+
+<a id="LMS1632455"></a>
+
+#### 133A Power to enter dwellinghouses
+
+(1) Despite [section 133(1)](#DLM2141039), the AML/CFT supervisor must not enter a dwellinghouse to conduct an on-site inspection except—
+
+- (a) with the consent of the occupier; or
+- (b) pursuant to a warrant issued under subsection (2).
+
+(2) An issuing officer may, on an application made by the AML/CFT supervisor in the manner provided in [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781) of Part 4 of the Search and Surveillance Act 2012, issue a warrant to enter a dwellinghouse if the officer is satisfied that there are reasonable grounds to believe that the dwellinghouse is a place where—
+
+- (a) a reporting entity carries out work; and
+- (b) records, documents, or information relevant to the supervision and monitoring of the reporting entity under this Act are likely to be kept.
+
+(3) A warrant issued under subsection (2) authorises the AML/CFT supervisor to exercise only the powers specified in [sections 132(1) and (2)(b)](#DLM2141038) and [133](#DLM2141039) and only in respect of the parts of the dwellinghouse where the reporting entity carries out work.
+
+<details><summary>Amendment history</summary>
+
+- Section 133A: inserted, on 1 July 2026, by [section 25](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454915) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 
 </details>
 
@@ -3644,7 +3997,7 @@ The functions of an AML/CFT supervisor are to—
 
 #### 134 Delegation of supervisory function and powers
 
-(1) An AML/CFT supervisor may delegate the following function and powers to a person who, by reason of his or her training or experience, is suitably qualified to perform that function and exercise those powers:
+(1) The AML/CFT supervisor may delegate the following function and powers to a person who, by reason of his or her training or experience, is suitably qualified to perform that function and exercise those powers:
 
 - (a) its function under [section 131(d)](#DLM2141037) of investigating the reporting entities it supervises:
 - (b) its powers under [section 132(2)(a) and (b)](#DLM2141038), for the purpose only of performing the function of investigation under [section 131(d)](#DLM2141037).
@@ -3663,6 +4016,7 @@ The functions of an AML/CFT supervisor are to—
 
 <details><summary>Amendment history</summary>
 
+- Section 134(1): amended, on 1 July 2026, by [section 37](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454954) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 134(1)(b): amended, on 5 December 2013, by [section 10](../2013/106-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2013.md#DLM5621514) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2013 (2013 No 106).
 
 </details>
@@ -3705,39 +4059,31 @@ The functions of an AML/CFT supervisor are to—
 
 (1) This section applies to information other than personal information.
 
-(2) The Reserve Bank may use any information obtained or held by it in the exercise of its powers or the performance of its functions and duties under the [Reserve Bank of New Zealand Act 2021](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS286976), the [Banking (Prudential Supervision) Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363), the [Insurance (Prudential Supervision) Act 2010](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478100), the [Financial Market Infrastructures Act 2021](../2021/13-financial-market-infrastructures-act-2021.md#LMS102904), and the [Non-bank Deposit Takers Act 2013](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3918902) for the purpose of exercising its powers or performing its functions and duties under this Act as an AML/CFT supervisor.
+(2) *\[Repealed\]*
 
-(3) The Reserve Bank may use any information obtained or held by it in the exercise of its powers or the performance of its functions and duties under this Act as an AML/CFT supervisor for the purpose of exercising its powers or performing its functions and duties under the [Reserve Bank of New Zealand Act 2021](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS286976), the [Banking (Prudential Supervision) Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363), the [Insurance (Prudential Supervision) Act 2010](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478100), the [Financial Market Infrastructures Act 2021](../2021/13-financial-market-infrastructures-act-2021.md#LMS102904), and the [Non-bank Deposit Takers Act 2013](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3918902).
+(3) *\[Repealed\]*
 
-(4) The Financial Markets Authority may use any information obtained or held by it in the exercise of its powers or the performance of its functions and duties under the [Financial Markets Authority Act 2011](../2011/5-financial-markets-authority-act-2011.md#DLM3231004), the [Financial Market Infrastructures Act 2021](../2021/13-financial-market-infrastructures-act-2021.md#LMS102904), and the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503) for the purpose of exercising its powers or performing its functions and duties under this Act as an AML/CFT supervisor.
+(4) *\[Repealed\]*
 
-(5) The Financial Markets Authority may use any information obtained or held by it in the exercise of its powers or the performance of its functions and duties under this Act as an AML/CFT supervisor for the purpose of exercising its powers or performing its functions and duties under the [Financial Markets Authority Act 2011](../2011/5-financial-markets-authority-act-2011.md#DLM3231004), the [Financial Market Infrastructures Act 2021](../2021/13-financial-market-infrastructures-act-2021.md#LMS102904), and the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503).
+(5) *\[Repealed\]*
 
-(6) The Department of Internal Affairs may use any information obtained or held by it in the exercise of its powers or the performance of its functions and duties under the [Gambling Act 2003](../2003/51-gambling-act-2003.md#DLM207496), the [Online Casino Gambling Act 2026](../2026/14-online-casino-gambling-act-2026.md#LMS1449116), the [Racing Industry Act 2020](../2020/28-racing-industry-act-2020.md#LMS291909), and the [Charities Act 2005](../2005/39-charities-act-2005.md#DLM344367) for the purpose of exercising its powers or performing its functions and duties under this Act as an AML/CFT supervisor.
+(6) The Department of Internal Affairs may use any information obtained or held by it in the exercise of its powers or the performance of its functions and duties under the [Gambling Act 2003](../2003/51-gambling-act-2003.md#DLM207496), the [Online Casino Gambling Act 2026](../2026/14-online-casino-gambling-act-2026.md#LMS1449116), the [Racing Industry Act 2020](../2020/28-racing-industry-act-2020.md#LMS291909), and the [Charities Act 2005](../2005/39-charities-act-2005.md#DLM344367) for the purpose of exercising its powers or performing its functions and duties under this Act as the AML/CFT supervisor.
 
-(7) The Department of Internal Affairs may use any information obtained or held by it in the exercise of its powers or the performance of its functions and duties under this Act as an AML/CFT supervisor for the purpose of exercising its powers or performing its functions and duties under the [Gambling Act 2003](../2003/51-gambling-act-2003.md#DLM207496), the [Online Casino Gambling Act 2026](../2026/14-online-casino-gambling-act-2026.md#LMS1449116), the [Racing Industry Act 2020](../2020/28-racing-industry-act-2020.md#LMS291909), and the [Charities Act 2005](../2005/39-charities-act-2005.md#DLM344367).
+(7) The Department of Internal Affairs may use any information obtained or held by it in the exercise of its powers or the performance of its functions and duties under this Act as the AML/CFT supervisor for the purpose of exercising its powers or performing its functions and duties under the [Gambling Act 2003](../2003/51-gambling-act-2003.md#DLM207496), the [Online Casino Gambling Act 2026](../2026/14-online-casino-gambling-act-2026.md#LMS1449116), the [Racing Industry Act 2020](../2020/28-racing-industry-act-2020.md#LMS291909), and the [Charities Act 2005](../2005/39-charities-act-2005.md#DLM344367).
 
 (8) Nothing in this section limits the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193) (which permits certain disclosures in addition to those authorised under this section).
 
 <details><summary>Amendment history</summary>
 
-- Section 137(2): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
-- Section 137(2): amended, on 11 May 2021, by [section 162](../2021/13-financial-market-infrastructures-act-2021.md#LMS464809) of the Financial Market Infrastructures Act 2021 (2021 No 13).
-- Section 137(2): amended, on 11 August 2017, by [section 49(1)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161328) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
-- Section 137(3): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
-- Section 137(3): amended, on 11 May 2021, by [section 162](../2021/13-financial-market-infrastructures-act-2021.md#LMS464809) of the Financial Market Infrastructures Act 2021 (2021 No 13).
-- Section 137(3): amended, on 11 August 2017, by [section 49(2)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161328) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
-- Section 137(4): substituted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 137(4): amended, on 11 May 2021, by [section 162](../2021/13-financial-market-infrastructures-act-2021.md#LMS464809) of the Financial Market Infrastructures Act 2021 (2021 No 13).
-- Section 137(4): amended, on 15 March 2021, by [section 98](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386624) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
-- Section 137(4): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 137(5): substituted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 137(5): amended, on 11 May 2021, by [section 162](../2021/13-financial-market-infrastructures-act-2021.md#LMS464809) of the Financial Market Infrastructures Act 2021 (2021 No 13).
-- Section 137(5): amended, on 15 March 2021, by [section 98](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386624) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
-- Section 137(5): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 137(2): repealed, on 1 July 2026, by [section 37](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454954) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 137(3): repealed, on 1 July 2026, by [section 37](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454954) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 137(4): repealed, on 1 July 2026, by [section 37](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454954) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 137(5): repealed, on 1 July 2026, by [section 37](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454954) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 137(6): amended, on 1 July 2026, by [section 37](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454954) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 137(6): amended, on 1 May 2026, by [section 88](../2026/14-online-casino-gambling-act-2026.md#LMS1449338) of the Online Casino Gambling Act 2026 (2026 No 14).
 - Section 137(6): amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
 - Section 137(6): amended, on 11 August 2017, by [section 49(3)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161328) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 137(7): amended, on 1 July 2026, by [section 37](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454954) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 137(7): amended, on 1 May 2026, by [section 88](../2026/14-online-casino-gambling-act-2026.md#LMS1449338) of the Online Casino Gambling Act 2026 (2026 No 14).
 - Section 137(7): amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
 - Section 137(7): amended, on 11 August 2017, by [section 49(4)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161328) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
@@ -3749,24 +4095,32 @@ The functions of an AML/CFT supervisor are to—
 
 #### 138 Restriction on power to use information under section 137
 
-An AML/CFT supervisor may only use information obtained under [section 137](#DLM2141041) if the person providing the information was advised of the purpose or purposes for which the information was obtained at the time he or she provided that information.
+The AML/CFT supervisor may only use information obtained under [section 137](#DLM2141041) if the person providing the information was advised of the purpose or purposes for which the information was obtained at the time he or she provided that information, including that it may be used for the purposes of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 138: amended, on 1 July 2026, by [section 37](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454954) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+
+</details>
 
 <a id="DLM2141043"></a>
 
 #### 139 Power to disclose information
 
-(1) The Commissioner, the New Zealand Customs Service, or an AML/CFT supervisor may disclose any information (that is not personal information) supplied or obtained by it in the exercise of its powers or the performance of its functions and duties under this Act to any government agency or any regulator for law enforcement purposes if it is satisfied that the agency or regulator has a proper interest in receiving such information.
+(1) The Commissioner, the New Zealand Customs Service, or the AML/CFT supervisor may disclose any information (that is not personal information) supplied or obtained by it in the exercise of its powers or the performance of its functions and duties under this Act to any government agency or any regulator for law enforcement purposes if it is satisfied that the agency or regulator has a proper interest in receiving such information.
 
-(2) If not authorised under any other provision of this Act, disclosure of any information between a government agency, a regulator, the Commissioner, the New Zealand Customs Service, an AML/CFT supervisor, or reporting entities, or to or from any of those parties, may be made for law enforcement purposes in accordance with regulations made under [section 139A](#DLM7408249).
+(2) If not authorised under any other provision of this Act, disclosure of any information between a government agency, a regulator, the Commissioner, the New Zealand Customs Service, the AML/CFT supervisor, or reporting entities, or to or from any of those parties, may be made for law enforcement purposes in accordance with regulations made under [section 139A](#DLM7408249).
 
 (3) Nothing in this section limits the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193) (which permits certain disclosures in addition to those authorised under this section).
 
 <details><summary>Amendment history</summary>
 
 - Section 139 heading: amended, on 11 August 2017, by [section 50(1)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161329) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 139(1): amended, on 1 July 2026, by [section 37](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454954) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 139(1): amended, on 11 August 2017, by [section 50(2)(a)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161329) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 139(1): amended, on 11 August 2017, by [section 50(2)(b)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161329) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 139(2): inserted, on 11 August 2017, by [section 50(3)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161329) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 139(2): amended, on 1 July 2026, by [section 37](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454954) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 139(3): inserted, on 11 August 2017, by [section 50(3)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161329) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 139(3): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
@@ -3810,13 +4164,13 @@ An AML/CFT supervisor may only use information obtained under [section 137](#DLM
 
 #### 140 Power to use and disclose information supplied or obtained under other enactments for AML/CFT purposes
 
-(1) A government agency, an AML/CFT supervisor, or a regulator may disclose to another government agency or AML/CFT supervisor any information supplied or obtained under an enactment listed in subsection (2) if the disclosing entity has reasonable grounds to believe that the disclosure of that information is necessary or desirable for the purpose of ensuring compliance with this Act and regulations.
+(1) A government agency, the AML/CFT supervisor, or a regulator may disclose to another government agency or the AML/CFT supervisor any information supplied or obtained under an enactment listed in subsection (2) if the disclosing entity has reasonable grounds to believe that the disclosure of that information is necessary or desirable for the purpose of ensuring compliance with this Act and regulations.
 
 (2) The enactments referred to in subsection (1) are—
 
 - (a) the [Charities Act 2005](../2005/39-charities-act-2005.md#DLM344367):
 - (b) the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569):
-- (c) the [Criminal Proceeds (Recovery) Act 2009](8-criminal-proceeds-recovery-act-2009.md#BILL-SCDRAFT-7242):
+- (c) the Criminal Proceeds (Recovery) Act 2009:
 - (d) the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920):
 - (e) *\[Repealed\]*
 - (f) the [Financial Markets Authority Act 2011](../2011/5-financial-markets-authority-act-2011.md#DLM3231004):
@@ -3846,6 +4200,7 @@ An AML/CFT supervisor may only use information obtained under [section 137](#DLM
 <details><summary>Amendment history</summary>
 
 - Section 140(1): replaced, on 30 November 2022, by [section 13(1)](../2022/75-statutes-amendment-act-2022.md#LMS600043) of the Statutes Amendment Act 2022 (2022 No 75).
+- Section 140(1): amended, on 1 July 2026, by [section 37](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454954) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 140(2): replaced, on 11 August 2017, by [section 52(2)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161332) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 140(2)(c): replaced, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 140(2)(c): amended, on 30 November 2022, by [section 13(2)](../2022/75-statutes-amendment-act-2022.md#LMS600043) of the Statutes Amendment Act 2022 (2022 No 75).
@@ -3865,14 +4220,22 @@ An AML/CFT supervisor may only use information obtained under [section 137](#DLM
 
 #### 141 Enforcement officers
 
-(1) For the purposes of this Act, an AML/CFT supervisor may appoint any employee as an enforcement officer, on a permanent or temporary basis, to exercise the powers conferred on the AML/CFT supervisor by this Act.
+(1) For the purposes of this Act, the AML/CFT supervisor may appoint any employee as an enforcement officer, on a permanent or temporary basis, to exercise the powers conferred on the AML/CFT supervisor by this Act.
 
-(2) An AML/CFT supervisor must issue its enforcement officers with an identity card.
+(2) The AML/CFT supervisor must issue its enforcement officers with an identity card.
 
 (3) An enforcement officer must—
 
 - (a) carry his or her identity card at all times when acting as an enforcement officer under this Act or regulations; and
-- (b) return his or her identity card to the relevant AML/CFT supervisor immediately upon ceasing to be an enforcement officer.
+- (b) return his or her identity card to the AML/CFT supervisor immediately upon ceasing to be an enforcement officer.
+
+<details><summary>Amendment history</summary>
+
+- Section 141(1): amended, on 1 July 2026, by [section 37](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454954) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 141(2): amended, on 1 July 2026, by [section 37](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454954) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 141(3)(b): amended, on 1 July 2026, by [section 37](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454954) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+
+</details>
 
 ### Financial intelligence functions of Commissioner
 
@@ -3891,14 +4254,16 @@ The financial intelligence functions of the Commissioner are to—
 - (e) analyse suspicious activity reports to assess whether any should be referred to investigative branches of the New Zealand Police and to other law enforcement agencies for criminal investigation:
 - (f) access, directly or indirectly, on a timely basis the financial, administrative, and law enforcement information that the Commissioner requires to properly undertake his or her financial intelligence functions, including the analysis of suspicious activity reports and prescribed transaction reports:
 - (g) refer to investigative branches of the New Zealand Police and to other law enforcement agencies any suspicious activity reports and prescribed transaction reports that, in the view of the Commissioner, indicate grounds for criminal investigation:
-- (h) refer suspicious activity reports and prescribed transaction reports and feedback provided to reporting entities on any suspicious activity reports and prescribed transaction reports to AML/CFT supervisors:
+- (h) refer suspicious activity reports and prescribed transaction reports and feedback provided to reporting entities on any suspicious activity reports and prescribed transaction reports to the AML/CFT supervisor:
 - (i) receive, analyse, and (if appropriate) refer to law enforcement agencies any cash reports:
 - (j) receive, analyse, and (if appropriate) refer to law enforcement agencies any suspicious property reports:
 - (ja) receive, analyse, and (if appropriate) refer to investigative branches of the New Zealand Police and to other law enforcement agencies, any prescribed transaction reports:
-- (k) produce risk assessments relating to money laundering offences and the financing of terrorism to be used by the Ministry, the Ministry of Justice, AML/CFT supervisors, and the New Zealand Customs Service:
+- (k) produce risk assessments relating to money laundering offences and the financing of terrorism to be used by the Ministry, the Ministry of Justice, the AML/CFT supervisor, and the New Zealand Customs Service:
 - (ka) receive and analyse financial intelligence relating to law enforcement purposes from international authorities authorised to perform functions broadly equivalent to the Commissioner’s financial intelligence functions:
 - (kb) co-operate with the Secretary of Foreign Affairs and Trade to implement and enforce the [Russia Sanctions Act 2022](../2022/6-russia-sanctions-act-2022.md#LMS652882):
-- (l) co-operate with the Ministry, the Ministry of Justice, AML/CFT supervisors, the New Zealand Customs Service, regulators, and any other relevant agencies to help ensure the effective implementation of the requirements under this Act and regulations.
+- (l) co-operate with relevant agencies domestically and internationally to help ensure the effective implementation of the requirements under this Act and regulations, including participation in international forums and as requested under [section 149(cb)](#DLM2141055):
+- (m) make rules relating to reports and other matters under this Act:
+- (n) make notices relating to the application of this Act.
 
 <details><summary>Amendment history</summary>
 
@@ -3911,12 +4276,16 @@ The financial intelligence functions of the Commissioner are to—
 - Section 142(f): amended, on 1 July 2017, by [section 22(2)](../2015/96-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2015.md#DLM6602241) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2015 (2015 No 96).
 - Section 142(g): amended, on 11 August 2017, by [section 53(7)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161335) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 142(g): amended, on 1 July 2017, by [section 22(3)](../2015/96-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2015.md#DLM6602241) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2015 (2015 No 96).
+- Section 142(h): amended, on 1 July 2026, by [section 26(1)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454916) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 142(h): amended, on 11 August 2017, by [section 53(8)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161335) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 142(h): amended, on 1 July 2017, by [section 22(4)](../2015/96-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2015.md#DLM6602241) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2015 (2015 No 96).
 - Section 142(ja): inserted, on 1 July 2017, by [section 22(1)](../2015/96-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2015.md#DLM6602241) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2015 (2015 No 96).
+- Section 142(k): amended, on 1 July 2026, by [section 26(2)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454916) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 142(ka): inserted, on 11 August 2017, by [section 53(9)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161335) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 142(kb): inserted, on 12 March 2022, by [section 33(4)](../2022/6-russia-sanctions-act-2022.md#LMS654614) of the Russia Sanctions Act 2022 (2022 No 6).
-- Section 142(l): amended, on 11 August 2017, by [section 53(10)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161335) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 142(l): replaced, on 1 July 2026, by [section 26(3)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454916) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 142(m): inserted, on 1 July 2026, by [section 26(3)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454916) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 142(n): inserted, on 1 July 2026, by [section 26(3)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454916) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 
 </details>
 
@@ -3974,7 +4343,7 @@ The financial intelligence functions of the Commissioner are to—
   - (i) relevant to the investigation or prosecution of any person for a money laundering offence; or
   - (ii) relevant to the enforcement of the [Misuse of Drugs Act 1975](../1975/116-misuse-of-drugs-act-1975.md#DLM436100); or
   - (iii) relevant to the enforcement of the [Terrorism Suppression Act 2002](../2002/34-terrorism-suppression-act-2002.md#DLM151490); or
-  - (iv) relevant to the enforcement of the [Proceeds of Crime Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) or the [Criminal Proceeds (Recovery) Act 2009](8-criminal-proceeds-recovery-act-2009.md#BILL-SCDRAFT-7242); or
+  - (iv) relevant to the enforcement of the [Proceeds of Crime Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) or the Criminal Proceeds (Recovery) Act 2009; or
   - (v) relevant to the investigation or prosecution of an offence within the meaning of [section 243(1)](../1961/43-crimes-act-1961.md#DLM330289) of the Crimes Act 1961; and
 - (b) setting out any circumstances in which a suspicious activity report relating to such an activity may be made orally in accordance with [section 41(2)](#DLM2140893), and the procedures for making such an oral report.
 
@@ -4061,59 +4430,212 @@ On a request by any reporting entity in respect of which any suspicious transact
 
 </details>
 
-### Co-ordination
+### Role of Ministry
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 1 July 2026, by [section 37](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454954) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+
+</details>
 
 <a id="DLM2141055"></a>
 
 #### 149 Role of Ministry
 
-The Ministry, in consultation with other agencies with AML/CFT roles and functions, is responsible for advising on the overall effectiveness and efficiency of the AML/CFT regulatory system, including—
+(1) The Ministry, in consultation with other agencies with AML/CFT roles and functions, is responsible for advising on the overall effectiveness and efficiency of the AML/CFT regulatory system, including—
 
 - (a) advising the Minister on outcomes and objectives for AML/CFT regulation and how best to achieve these (including links to other Government initiatives relevant to the purposes of this Act); and
 - (b) monitoring, evaluating, and advising the Minister on the performance of the AML/CFT regulatory system in achieving the Government’s outcomes and objectives for it; and
 - (c) advising the Minister on any changes necessary to the AML/CFT regulatory system to improve its effectiveness; and
+- (ca) establishing reference, working, and other groups—
+  - (i) as required to give effect to [section 149D](#LMS1632635); and
+  - (ii) as considered necessary by the Ministry to give effect to this Act and regulations; and
+- (cb) engaging with domestic and international counterparts and participating in relevant forums to ensure the consistent, effective, and efficient implementation of this Act in a way that is consistent with New Zealand’s international obligations; and
+- (cc) issuing a regulatory work programme for AML/CFT; and
 - (d) administering the relevant AML/CFT legislation.
+
+(2) The chief executive has the following functions:
+
+- (a) making notices relating to prescribed thresholds and amounts under [section 156D](#LMS1632646):
+- (b) making exemption notices under [section 156E](#LMS1632647).
+
+<details><summary>Amendment history</summary>
+
+- Section 149(1)(ca): inserted, on 1 July 2026, by [section 27(1)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454917) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 149(1)(cb): inserted, on 1 July 2026, by [section 27(1)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454917) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 149(1)(cc): inserted, on 1 July 2026, by [section 27(1)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454917) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 149(2): inserted, on 1 July 2026, by [section 27(2)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454917) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+
+</details>
+
+### National strategy and work programme
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2026, by [section 28](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454926) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+
+</details>
+
+<a id="LMS1632632"></a>
+
+#### 149A National strategy for AML/CFT must be adopted
+
+(1) The Minister must adopt a national strategy for AML/CFT.
+
+(2) The purpose of the national strategy is to direct the AML/CFT supervisor, the Commissioner, the Ministry, and other public service agencies in performing or exercising their functions, duties, and powers under the Act to give effect to the purpose set out in [section 3](#DLM2140726).
+
+(3) In developing the national strategy, the Minister must have regard to any relevant risk assessments or intelligence provided by the Commissioner or the AML/CFT supervisor.
+
+(4) Before adopting the national strategy, the Minister must consult the persons or bodies that the Minister considers may be affected by the strategy.
+
+(5) Any direction to the Commissioner in the national strategy must be consistent with [section 16](../2008/72-policing-act-2008.md#DLM1102195) of the Policing Act 2008 (which provides for the responsibilities and independence of the Commissioner).
+
+<details><summary>Amendment history</summary>
+
+- Section 149A: inserted, on 1 July 2026, by [section 28](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454926) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+
+</details>
+
+<a id="LMS1632633"></a>
+
+#### 149B Publication of national strategy
+
+After adopting a national strategy under [section 149A](#LMS1632632), or after amending or replacing the strategy, the Minister must, as soon as practicable,—
+
+- (a) present a copy of the strategy to the House of Representatives; and
+- (b) notify the adoption, amendments, or replacement in the *Gazette*; and
+- (c) publish the strategy on an internet site maintained by or on behalf of the Ministry.
+
+<details><summary>Amendment history</summary>
+
+- Section 149B: inserted, on 1 July 2026, by [section 28](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454926) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+
+</details>
+
+<a id="LMS1632634"></a>
+
+#### 149C Duty to review national strategy after Financial Action Task Force evaluation
+
+The Minister must review the national strategy following the publication of a Financial Action Task Force mutual evaluation final report relating to New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Section 149C: inserted, on 1 July 2026, by [section 28](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454926) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+
+</details>
+
+<a id="LMS1632635"></a>
+
+#### 149D Regulatory work programme must be issued
+
+(1) The Ministry must issue a regulatory work programme for AML/CFT following the issue of a national strategy adopted under [section 149A](#LMS1632632).
+
+(2) The purpose of the work programme is to set out how the AML/CFT supervisor, the Commissioner, the Ministry, and any other relevant public service agency will give effect to the national strategy.
+
+(3) Before issuing the regulatory work programme, the Ministry must consult the persons or bodies that the Ministry considers may be affected by the work programme.
+
+(4) The Ministry must publish a summary of the work programme on an internet site maintained by or on behalf of the Ministry.
+
+(5) *See also* [section 155C](#LMS1632640), which requires the Minister to have regard to the work programme when recommending the making of regulations that set a levy.
+
+<details><summary>Amendment history</summary>
+
+- Section 149D: inserted, on 1 July 2026, by [section 28](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454926) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+
+</details>
+
+<a id="LMS1632636"></a>
+
+#### 149E Ministry must report annually on work programme and levy
+
+(1) The Ministry must provide an annual report to the Minister on the work programme and the levy.
+
+(2) The annual report must be provided within 12 months after the end of each financial year.
+
+(3) The annual report must include—
+
+- (a) details of the total amount of levies collected:
+- (b) details of how the levies were used:
+- (c) future projections of cost and revenue.
+
+(4) The Ministry must publish the report on an internet site maintained by or on behalf of the Ministry.
+
+<details><summary>Amendment history</summary>
+
+- Section 149E: inserted, on 1 July 2026, by [section 28](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454926) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+
+</details>
+
+<a id="LMS1632638"></a>
+
+#### 149F Ministry must review levy funding for work programme
+
+(1) The Ministry must, 3 years after levy regulations are made or significantly amended,—
+
+- (a) review the levy funding for the work programme; and
+- (b) provide a report to the Minister on its findings.
+
+(2) During the review, the Ministry must consult the persons or bodies that the Ministry considers may be affected by the levy funding for the work programme.
+
+(3) The Ministry must publish a report made under subsection (1)(b) on its internet site within 6 months after the provision of the report to the Minister.
+
+(4) The requirement in subsection (1) does not apply to any minor or technical amendments to the levy regulations.
+
+(5) In this section, **levy regulations** means regulations made under [section 155A](#LMS1632534) prescribing a levy.
+
+<details><summary>Amendment history</summary>
+
+- Section 149F: inserted, on 1 July 2026, by [section 28](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454926) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+
+</details>
 
 <a id="DLM2141056"></a>
 
 #### 150 AML/CFT co-ordination committee
 
-(1) The chief executive must establish an AML/CFT co-ordination committee consisting of—
+<details><summary>Amendment history</summary>
 
-- (a) a representative from the Ministry; and
-- (b) a representative from the New Zealand Customs Service; and
-- (c) every AML/CFT supervisor; and
-- (d) a representative of the Commissioner; and
-- (e) such other persons as are invited from time to time by the chief executive in accordance with subsection (2).
+- Section 150: repealed, on 1 July 2026, by [section 29](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454927) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 
-(2) Any person invited under subsection (1)(e) must be employed in a government agency.
+</details>
 
-(3) The chair of the AML/CFT co-ordination committee is the chief executive.
+*\[Repealed\]*
 
 <a id="DLM2141057"></a>
 
 #### 151 Role of AML/CFT co-ordination committee
 
-The role of the AML/CFT co-ordination committee is to ensure that the necessary connections between the AML/CFT supervisors, the Commissioner, and other agencies are made in order to ensure the consistent, effective, and efficient operation of the AML/CFT regulatory system.
+<details><summary>Amendment history</summary>
+
+- Section 151: repealed, on 1 July 2026, by [section 29](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454927) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM2141058"></a>
 
 #### 152 Functions
 
-The functions of the AML/CFT co-ordination committee are to—
+<details><summary>Amendment history</summary>
 
-- (a) facilitate necessary information flows between the AML/CFT supervisors, the Commissioner, and other agencies involved in the operation of the AML/CFT regulatory system:
-- (b) facilitate the production and dissemination of information on the risks of money-laundering offences and the financing of terrorism in order to give advice and make decisions on AML/CFT requirements and the risk-based implementation of those requirements:
-- (c) facilitate co-operation amongst AML/CFT supervisors and consultation with other agencies in the development of AML/CFT policies and legislation:
-- (d) facilitate consistent and co-ordinated approaches to the development and dissemination of AML/CFT guidance materials and training initiatives by AML/CFT supervisors and the Commissioner:
-- (e) facilitate good practice and consistent approaches to AML/CFT supervision between the AML/CFT supervisors and the Commissioner:
-- (f) provide a forum for examining any operational or policy issues that have implications for the effectiveness or efficiency of the AML/CFT regulatory system.
+- Section 152: repealed, on 1 July 2026, by [section 29](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454927) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM2141059"></a>
 
 ### Subpart 2 Miscellaneous provisions
 
-### Regulations
+### Regulations and levies
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 1 July 2026, by [section 37](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454954) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+
+</details>
 
 <a id="DLM2141061"></a>
 
@@ -4121,22 +4643,15 @@ The functions of the AML/CFT co-ordination committee are to—
 
 (1) The Governor-General may, by Order in Council, make regulations for all or any of the following purposes:
 
-- (a) prescribing requirements (generic and sector-specific) for standard, simplified, enhanced, and ongoing customer due diligence and any other AML/CFT requirements, including, but not limited to, the following:
-  - (i) information to be provided or obtained for the purposes of identification and verification:
-  - (ii) the circumstances in which a particular type of customer due diligence must be conducted:
-  - (iii) specifying entities or classes of entities, or products, services, or transactions for which a reporting entity may conduct simplified customer due diligence:
-  - (iv) the conditions in which third parties may be relied on to conduct customer due diligence:
-  - (v) the conditions on which a member of a designated business group may adopt an AML/CFT programme of another member of the group and share and use the policies, controls, and procedures of that programme:
-  - (vi) the circumstances in which corporations are deemed to be affiliated:
-  - (vii) the factors that a reporting entity must have regard to when assessing risk:
-- (b) prescribing instruments to be bearer-negotiable instruments for the purposes of this Act:
-- (c) prescribing the forms of, and the information to be included in, applications, warrants, reports, and other documents required under this Act:
+- (a) *\[Repealed\]*
+- (b) *\[Repealed\]*
+- (c) *\[Repealed\]*
 - (d) prescribing amounts or thresholds that are required to be prescribed for the purposes of this Act or regulations (and 1 or more amounts or thresholds may be prescribed for the purposes of different provisions of this Act or regulations):
-- (e) prescribing the information to be included in records and the manner in which records are to be kept by reporting entities, or any specified class or classes of reporting entities:
-- (f) prescribing other identifying information that allows a transaction to be traced back to the originator for the purposes of [section 27(1)](#DLM2140866):
-- (g) prescribing the manner in which any notice, report, or other document required by this Act is to be given or served:
-- (h) prescribing for the form of a formal warning and the manner in which it must be issued:
-- (i) specifying Acts for which disclosure of personal information may be made by an AML/CFT supervisor for the purposes of the detection, investigation, and prosecution of offences under the specified Act:
+- (e) *\[Repealed\]*
+- (f) *\[Repealed\]*
+- (g) *\[Repealed\]*
+- (h) *\[Repealed\]*
+- (i) specifying Acts for which disclosure of personal information may be made by the AML/CFT supervisor for the purposes of the detection, investigation, and prosecution of offences under the specified Act:
 - (j) providing for any other matters contemplated by this Act or necessary for its administration or necessary for giving it full effect.
 
 (2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
@@ -4155,7 +4670,15 @@ The functions of the AML/CFT co-ordination committee are to—
 
 <details><summary>Amendment history</summary>
 
+- Section 153(1)(a): repealed, on 1 July 2026, by [section 30(1)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454928) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 153(1)(b): repealed, on 1 July 2026, by [section 30(1)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454928) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 153(1)(c): repealed, on 1 July 2026, by [section 30(1)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454928) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 153(1)(d): replaced, on 11 August 2017, by [section 60](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161343) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 153(1)(e): repealed, on 1 July 2026, by [section 30(1)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454928) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 153(1)(f): repealed, on 1 July 2026, by [section 30(1)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454928) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 153(1)(g): repealed, on 1 July 2026, by [section 30(1)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454928) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 153(1)(h): repealed, on 1 July 2026, by [section 30(1)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454928) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 153(1)(i): amended, on 1 July 2026, by [section 30(2)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454928) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 153(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -4166,23 +4689,26 @@ The functions of the AML/CFT co-ordination committee are to—
 
 (1) The Governor-General may, by Order in Council on the recommendation of the Minister, make regulations for the following purposes:
 
-- (a) exempting or providing for the exemption of any transaction, product, or service or class of transactions, products, or services from all or any of the provisions of this Act:
+- (a) *\[Repealed\]*
 - (ab) exempting or providing for the exemption of any financial activity or class of financial activities described in the definition of financial institution in [section 5](#DLM2140727) from all or any of the provisions of this Act:
-- (ac) declaring an entity or a class of entities to be an approved entity or approved class of entities for the purposes of [section 33(3A)](#DLM2140880):
-- (b) excluding certain relationships or banking services from the application of [section 29](#DLM2140869) (which relates to correspondent banking relationships):
-- (c) exempting a reporting entity from its obligation to obtain some or all of the information set out in [section 27(1)](#DLM2140866) in relation to a specified transfer or transaction:
-- (ca) exempting a reporting entity or a class of reporting entity from the obligation to report under [section 48A](#DLM7325023) in relation to international wire transfers:
-- (d) exempting certain movements of cash from the application of [subpart 6](#DLM2140932) of Part 2:
+- (ac) *\[Repealed\]*
+- (b) *\[Repealed\]*
+- (c) *\[Repealed\]*
+- (ca) *\[Repealed\]*
+- (d) *\[Repealed\]*
 - (e) prescribing threshold values for the purposes of [sections 68](#DLM2140933) and [69](#DLM2140934) and the person or class of persons, transaction or class of transactions, financial activity or class of financial activities to which that threshold value applies:
-- (f) declaring an account or arrangement to be, or not to be, a facility and the circumstances and conditions in which an account or arrangement is to be, or not to be, a facility for the purposes of this Act:
+- (f) *\[Repealed\]*
 - (g) declaring a person or class of persons to be, or not to be, a reporting entity and the circumstances and conditions in which a person or class of persons is to be, or not to be, a reporting entity for the purposes of this Act:
 - (ga) declaring an activity or a class of activities to be, or not to be, an occasional activity and the circumstances and conditions in which an activity or a class of activities is to be, or not to be, an occasional activity for the purposes of the Act:
 - (h) declaring a transaction or class of transactions to be, or not to be, an occasional transaction and the circumstances and conditions in which a transaction or class of transactions is to be, or not to be, an occasional transaction for the purposes of this Act:
 - (ha) declaring an activity or a class of activities to be, or not to be, an occasional activity for the purposes of this Act:
 - (i) declaring a transfer or transaction or a class of transfers or transactions not to be a wire transfer and the circumstances and conditions in which a transfer or transaction or class of transfers or transactions is not a wire transfer for the purposes of this Act:
 - (j) declaring a person or class of persons to be, or not to be, a customer and the circumstances and conditions in which a person or class of persons is to be, or not to be, a customer for the purposes of this Act:
-- (k) declaring an entity or class of entities (whether domestic or overseas) to be eligible for inclusion in a designated business group:
-- (l) declaring a person or class of persons to be, or not to be, a financial institution for the purposes of this Act.
+- (k) *\[Repealed\]*
+- (l) declaring a person or class of persons to be, or not to be, a financial institution for the purposes of this Act:
+- (m) declaring a person or class of persons to be, or not to be, a designated non-financial business or profession for the purposes of this Act:
+- (n) declaring an arrangement to be a legal arrangement for the purposes of this Act:
+- (o) declaring a person to be, or not to be, an ordering institution for the purposes of this Act.
 
 (2) The Minister must, before making any recommendation, have regard to—
 
@@ -4242,12 +4768,20 @@ Any regulation made under section 154 expires on the day that is 5 years after t
 
 <details><summary>Amendment history</summary>
 
+- Section 154(1)(a): repealed, on 1 July 2026, by [section 31(1)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454929) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 154(1)(ab): inserted, on 11 August 2017, by [section 61(1)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161344) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
-- Section 154(1)(ac): inserted, on 11 August 2017, by [section 61(1)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161344) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
-- Section 154(1)(ca): inserted, on 1 July 2017, by [section 25](../2015/96-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2015.md#DLM6602244) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2015 (2015 No 96).
+- Section 154(1)(ac): repealed, on 1 July 2026, by [section 31(1)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454929) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 154(1)(b): repealed, on 1 July 2026, by [section 31(1)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454929) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 154(1)(c): repealed, on 1 July 2026, by [section 31(1)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454929) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 154(1)(ca): repealed, on 1 July 2026, by [section 31(1)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454929) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 154(1)(d): repealed, on 1 July 2026, by [section 31(1)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454929) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 154(1)(f): repealed, on 1 July 2026, by [section 31(1)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454929) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 154(1)(ga): inserted, on 11 August 2017, by [section 68](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7340644) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 154(1)(ha): inserted, on 11 August 2017, by [section 61(2)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161344) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
-- Section 154(1)(k): amended, on 12 December 2012, by [section 8](../2012/98-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2012.md#DLM4989306) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2012 (2012 No 98).
+- Section 154(1)(k): repealed, on 1 July 2026, by [section 31(1)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454929) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 154(1)(m): inserted, on 1 July 2026, by [section 31(2)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454929) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 154(1)(n): inserted, on 1 July 2026, by [section 31(2)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454929) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+- Section 154(1)(o): inserted, on 1 July 2026, by [section 31(2)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454929) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 - Section 154(2)(a): amended, on 11 August 2017, by [section 61(3)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161344) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 154(3)(c): repealed, on 11 August 2017, by [section 61(4)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161344) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 154(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
@@ -4296,16 +4830,118 @@ Anti-Money Laundering and Counter-Terrorism Financing Act 2006 s 102 (Aust)
 
 </details>
 
+<a id="LMS1632534"></a>
+
+#### 155A Levies payable by reporting entities
+
+(1) Every reporting entity must pay to the Crown, or to a prescribed person on behalf of the Crown, a levy prescribed by the regulations made under subsection (2).
+
+(2) The Governor-General may, by Order in Council, on the recommendation of the Minister, make regulations providing for the levies.
+
+(3) The levies must be prescribed on the basis that the following costs should be met out of the levies:
+
+- (a) a portion of the costs incurred by the Ministry, the AML/CFT supervisor, and the Commissioner in performing or exercising their functions, powers, and duties under this Act; and
+- (b) a portion of any additional costs associated with giving effect to the national strategy adopted under [section 149A](#LMS1632632) and with the work programme issued under [section 149D](#LMS1632635); and
+- (c) the full costs of collecting the levy money.
+
+(4) For the purpose of subsection (3)(a) and (b), the Minister must determine whether the whole or a portion of the costs will be met by levies under this Act (and the size of any portion).
+
+(5) Levies may be prescribed on the basis that any actual cost that could have been, but has not been, recovered as a levy shortfall for a year may be recovered (along with any financing charge) over any period of up to 5 years.
+
+(6) The regulations may—
+
+- (a) specify the class or classes of reporting entities that are required to pay a levy:
+- (b) specify the amount of levies or the method of calculating or ascertaining the amount of levies:
+- (c) include in levies, or provide for the inclusion in levies of, any shortfall in recovering the actual costs:
+- (d) refund, or provide for refunds of, any over-recovery of the actual costs:
+- (e) provide for the payment and collection of levies:
+- (f) specify the financial year, or part financial year, to which a levy applies, and apply that levy to that financial year, or part financial year, and each subsequent financial year until the levy is revoked or replaced:
+- (g) require payment of a levy for a financial year, or part financial year, irrespective of the fact that the regulations may be made after that financial year has commenced.
+
+(7) Regulations made under this section may provide for different levies for different classes of reporting entities.
+
+(8) Regulations made under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 155A: inserted, on 1 July 2026, by [section 32](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454935) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+
+</details>
+
+<a id="LMS1632639"></a>
+
+#### 155B Miscellaneous provisions relating to levies
+
+(1) If a person is in 2 or more classes of reporting entities in respect of which different levies have been prescribed under [section 155A](#LMS1632534), the person must pay each of those levies (unless the regulations provide otherwise).
+
+(2) The person to whom the levy is payable must ensure that each levy payment is paid into a Crown Bank Account and is separately accounted for.
+
+(3) The amount of any unpaid levy is recoverable in any court of competent jurisdiction as a debt due to the Crown.
+
+<details><summary>Amendment history</summary>
+
+- Section 155B: inserted, on 1 July 2026, by [section 32](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454935) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+
+</details>
+
+<a id="LMS1632640"></a>
+
+#### 155C Matters to which Minister must have regard
+
+Before recommending the making of regulations under [section 155A](#LMS1632534), the Minister must have regard to the national strategy and the work programme.
+
+<details><summary>Amendment history</summary>
+
+- Section 155C: inserted, on 1 July 2026, by [section 32](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454935) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+
+</details>
+
+<a id="LMS1632641"></a>
+
+#### 155D Minister must consult on proposed levy regulations
+
+(1) Before recommending the making of regulations under [section 155A](#LMS1632534), the Minister must consult the persons or bodies that the Minister considers may be affected by the proposed regulations.
+
+(2) A failure to comply with this section does not affect the validity of the regulations.
+
+<details><summary>Amendment history</summary>
+
+- Section 155D: inserted, on 1 July 2026, by [section 32](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454935) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+
+</details>
+
 <a id="DLM2141064"></a>
 
 #### 156 Consultation not required for consolidation of certain regulations and minor amendments
 
-The Minister is not required to comply with [section 154(3)](#DLM2141062) in respect of the making of any regulations to the extent that regulations—
+(1) The Minister is not required to comply with [section 154(3)](#DLM2141062) in respect of the making of any regulations to the extent that regulations—
 
 - (a) revoke any regulations made under [section 154](#DLM2141062) and, at the same time, consolidate the revoked regulations, so that they have the same effect as those revoked regulations; or
 - (b) make minor amendments to regulations.
 
+(2) The Minister is not required to comply with [section 155D](#LMS1632641) in respect of regulations made under [section 155A](#LMS1632534) that amend other regulations if the Minister is satisfied that—
+
+- (a) the amendments are only correcting minor errors; or
+- (b) the amendments are otherwise of a minor or technical nature only; or
+- (c) it is necessary or desirable in the public interest that the amendments be made urgently.
+
 1996 No 9 [s 56A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 156(2): inserted, on 1 July 2026, by [section 33](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454936) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+
+</details>
 
 ### Review provision
 
@@ -4331,6 +4967,317 @@ The Minister is not required to comply with [section 154(3)](#DLM2141062) in res
 <details><summary>Amendment history</summary>
 
 - Section 156A: inserted, on 11 August 2017, by [section 62](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161345) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+
+</details>
+
+### Rules
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2026, by [section 34](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454949) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+
+</details>
+
+<a id="LMS1632642"></a>
+
+#### 156B AML/CFT supervisor may make rules
+
+(1) The chief executive of the AML/CFT supervisor may make rules for all or any of the following purposes:
+
+- (a) prescribing requirements (generic and sector-specific) for standard, simplified, enhanced, and ongoing customer due diligence and any other AML/CFT requirements, including, but not limited to, the following:
+  - (i) information to be provided or obtained for the purposes of identification and verification:
+  - (ii) the circumstances in which a particular type of customer due diligence must be conducted:
+  - (iii) specifying entities or classes of entities, or products, services, or transactions for which a reporting entity may conduct simplified customer due diligence:
+  - (iv) the conditions in which third parties may be relied on to conduct customer due diligence:
+  - (v) the conditions on which a member of a designated business group may adopt an AML/CFT programme of another member of the group and share and use the policies, controls, and procedures of that programme:
+  - (vi) the circumstances in which corporations are deemed to be affiliated:
+  - (vii) the factors that a reporting entity must have regard to when assessing risk:
+  - (viii) the time period for auditing of a reporting entity’s risk assessment and AML/CFT programme:
+- (b) prescribing instruments to be bearer-negotiable instruments for the purposes of this Act:
+- (c) prescribing the information to be included in any of the following documents required under this Act:
+  - (i) any documents required under [subpart 1](#DLM2140840) of Part 2:
+  - (ii) annual reports under [section 60](#DLM2140918) (including, without limitation, sector-specific information):
+- (d) prescribing the information to be included in records, and the manner in which records are to be kept, by reporting entities or any specified class or classes of reporting entities:
+- (e) prescribing other identifying information that allows a transaction to be traced back to the originator for the purposes of [section 27(1)](#DLM2140866):
+- (f) prescribing the manner in which any of the following are to be given or served:
+  - (i) any documents required under [subpart 1](#DLM2140840) of Part 2:
+  - (ii) annual reports under [section 60](#DLM2140918):
+  - (iii) formal warnings under [section 80](#DLM2140954):
+  - (iv) written notices under [section 80A(2)](#LMS1632630):
+  - (v) censures under [section 80A(4)](#LMS1632630):
+- (g) prescribing requirements for the purposes of [section 30(b)](#DLM2140873) that apply to new or developing technologies or products that might favour anonymity.
+
+(2) [Sections 156H to 156J](#LMS1632651) apply to the chief executive of the AML/CFT supervisor when making rules under subsection (1).
+
+(3) Subsection (2) does not apply if the chief executive of the AML/CFT supervisor is satisfied that the rules make an amendment that is minor in effect or corrects a minor or technical error.
+
+(4) Rules made under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104) for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in accordance with the [Legislation (Publication) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md#LMS470228) | LA19 [s 74(1)(aa)](../2019/58-legislation-act-2019.md#LMS260122) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 156B: inserted, on 1 July 2026, by [section 34](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454949) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+
+</details>
+
+<a id="LMS1632644"></a>
+
+#### 156C Commissioner may make rules
+
+(1) The Commissioner may make rules for all or any of the following purposes:
+
+- (a) prescribing the information to be included in documents or reports:
+- (b) prescribing the manner in which documents or reports are to be given or served.
+
+(2) In this section, **documents or reports** means—
+
+- (a) suspicious activity reports:
+- (b) prescribed transaction reports:
+- (c) cash reports.
+
+(3) [Sections 156H to 156J](#LMS1632651) apply to the Commissioner when making rules under subsection (1).
+
+(4) Subsection (3) does not apply if the Commissioner is satisfied that the rules make an amendment that is minor in effect or corrects a minor or technical error.
+
+(5) Rules made under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104) for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in accordance with the [Legislation (Publication) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md#LMS470228) | LA19 [s 74(1)(aa)](../2019/58-legislation-act-2019.md#LMS260122) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 156C: inserted, on 1 July 2026, by [section 34](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454949) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+
+</details>
+
+### Notices
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2026, by [section 34](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454949) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+
+</details>
+
+<a id="LMS1632646"></a>
+
+#### 156D Chief executive may make notice prescribing amounts or thresholds
+
+(1) The chief executive may, by notice, prescribe amounts or thresholds that are required to be prescribed for the purposes of this Act or regulations.
+
+(2) The chief executive may prescribe 1 or more amounts or thresholds for the purposes of different provisions of this Act or regulations.
+
+(3) Without limiting subsection (1), the chief executive may prescribe threshold values for the purposes of [sections 68](#DLM2140933) and [69](#DLM2140934) and may prescribe the person or class of persons, transaction or class of transactions, or financial activity or class of financial activities to which that threshold applies.
+
+(4) The chief executive may not exercise the power under subsection (1) in relation to a particular amount or threshold if any regulations made under [section 153(1)(d)](#DLM2141061) already provide for it.
+
+(5) [Sections 156H to 156J](#LMS1632651) apply to the chief executive when making a notice under subsection (1).
+
+(6) Notices made under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104) for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in accordance with the [Legislation (Publication) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md#LMS470228) | LA19 [s 74(1)(aa)](../2019/58-legislation-act-2019.md#LMS260122) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 156D: inserted, on 1 July 2026, by [section 34](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454949) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+
+</details>
+
+<a id="LMS1632647"></a>
+
+#### 156E Chief executive may make exemption notice
+
+(1) The chief executive may, by notice, exempt any of the following from the requirements of all or any of the provisions of this Act:
+
+- (a) a reporting entity or class of reporting entities:
+- (b) a transaction, product, or service or class of transactions, products, or services:
+- (c) a financial activity or class of financial activities described in the definition of financial institution in [section 5](#DLM2140727).
+
+(2) The chief executive may grant an exemption on—
+
+- (a) the chief executive’s own motion; or
+- (b) the recommendation of a New Zealand government agency; or
+- (c) application by 1 or more reporting entities made in a manner or form approved by the chief executive (if any).
+
+(3) The chief executive may grant the exemption—
+
+- (a) unconditionally; or
+- (b) subject to any conditions that the chief executive thinks fit.
+
+(4) [Sections 156H to 156J](#LMS1632651) apply to the chief executive when making a notice under subsection (1).
+
+(5) An exemption notice made under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104) for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in accordance with the [Legislation (Publication) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md#LMS470228) | LA19 [s 74(1)(aa)](../2019/58-legislation-act-2019.md#LMS260122) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 156E: inserted, on 1 July 2026, by [section 34](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454949) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+
+</details>
+
+<a id="LMS1632648"></a>
+
+#### 156F AML/CFT supervisor may make notice relating to application of Act
+
+(1) The chief executive of the AML/CFT supervisor may make notices for the following purposes:
+
+- (a) declaring an entity or a class of entities to be an approved entity or approved class of entities for the purposes of [section 33(3A)](#DLM2140880):
+- (b) excluding certain relationships or banking services from the application of [section 29](#DLM2140869) (which relates to correspondent banking relationships):
+- (c) exempting a reporting entity from its obligation to obtain some or all of the information set out in [section 27(1)](#DLM2140866) in relation to a specified transfer or transaction:
+- (d) declaring an account or arrangement to be, or not to be, a facility and the circumstances and conditions in which an account or arrangement is, or is not, a facility for the purposes of this Act:
+- (e) declaring a person to be, or not to be, a reporting entity and the circumstances and conditions in which a person is, or is not, a reporting entity for the purposes of this Act:
+- (f) declaring an activity to be, or not to be, an occasional activity and the circumstances and conditions in which an activity is, or is not, an occasional activity for the purposes of this Act:
+- (g) declaring a transaction to be, or not to be, an occasional transaction and the circumstances and conditions in which a transaction is, or is not, an occasional transaction for the purposes of this Act:
+- (h) declaring a transfer or transaction, or a class of transfers or transactions, not to be a wire transfer and the circumstances and conditions in which a transfer or transaction, or class of transfers or transactions, is not a wire transfer for the purposes of this Act:
+- (i) declaring a person or class of persons to be, or not to be, a customer and the circumstances and conditions in which a person or class of persons is, or is not, a customer for the purposes of this Act:
+- (j) declaring an entity or class of entities (whether domestic or overseas) to be eligible for inclusion in a designated business group:
+- (k) prescribing requirements for written elections for a person to become a member of a designated business group:
+- (l) declaring a person to be, or not to be, a financial institution for the purposes of this Act:
+- (m) declaring a person to be, or not to be, a designated non-financial business or profession for the purposes of this Act:
+- (n) declaring an arrangement to be a legal arrangement for the purposes of this Act:
+- (o) declaring a person to be, or not to be, an ordering institution for the purposes of this Act.
+
+(2) [Sections 156H to 156J](#LMS1632651) apply to the chief executive when making a notice under subsection (1).
+
+(3) Notices made under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104) for publication requirements).
+
+(4) Notices made under this section must be consistent with any regulations made under [section 154](#DLM2141062).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in accordance with the [Legislation (Publication) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md#LMS470228) | LA19 [s 74(1)(aa)](../2019/58-legislation-act-2019.md#LMS260122) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 156F: inserted, on 1 July 2026, by [section 34](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454949) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+
+</details>
+
+<a id="LMS1632649"></a>
+
+#### 156G Commissioner may make notice relating to application of Act
+
+(1) The Commissioner may make notices for the following purposes:
+
+- (a) exempting a reporting entity or class of reporting entity from the obligation to report under [section 48A](#DLM7325023) in relation to international wire transfers:
+- (b) exempting a reporting entity or class of reporting entity from the obligation to provide some or all of the information in [section 48B(1)(b)](#DLM7325024) in a prescribed transaction report in respect of a particular transfer or transaction:
+- (c) exempting certain movements and receipts of cash from the application of [subpart 6](#DLM2140932) of Part 2.
+
+(2) [Sections 156H to 156J](#LMS1632651) apply to the Commissioner when making a notice under subsection (1).
+
+(3) Notices made under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104) for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in accordance with the [Legislation (Publication) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md#LMS470228) | LA19 [s 74(1)(aa)](../2019/58-legislation-act-2019.md#LMS260122) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 156G: inserted, on 1 July 2026, by [section 34](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454949) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+
+</details>
+
+### Process for making rules and notices
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2026, by [section 34](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454949) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+
+</details>
+
+<a id="LMS1632651"></a>
+
+#### 156H Matters to which maker of rules or notice must have regard
+
+Before making rules or a notice under [sections 156A to 156G](#DLM7409366), the maker must have regard to—
+
+- (a) the intent and purposes of this Act and any regulations; and
+- (b) the risk of money laundering and the financing of terrorism, including, where appropriate, the risk associated with a reporting entity, the products and services offered by the reporting entity, and the circumstances in which the products and services are provided; and
+- (c) the impact on the prevention, detection, investigation, and prosecution of offences; and
+- (d) the level of regulatory burden on a reporting entity; and
+- (e) whether the rules or notice would create an unfair advantage for a reporting entity or would disadvantage other reporting entities; and
+- (f) the overall impact that the rules or notice would have on the integrity of, and compliance with, the AML/CFT regulatory regime.
+
+<details><summary>Amendment history</summary>
+
+- Section 156H: inserted, on 1 July 2026, by [section 34](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454949) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+
+</details>
+
+<a id="LMS1632652"></a>
+
+#### 156I Maker must consult on proposed rules or notice
+
+(1) Before making rules or a notice under [sections 156A to 156G](#DLM7409366), the maker must consult—
+
+- (a) the persons or bodies that the maker considers may be affected by the proposed rules or notice:
+- (b) the Minister:
+- (c) if the chief executive is the maker, the AML/CFT supervisor and the Commissioner:
+- (d) if the chief executive of the AML/CFT supervisor is the maker, the Ministry and the Commissioner:
+- (e) if the Commissioner is the maker, the AML/CFT supervisor and the Ministry:
+- (f) in all cases, any other public service agencies or regulators that the maker of the notice considers have an interest in the proposed rules or notice.
+
+(2) A failure to comply with this section does not affect the validity of the rules or notice.
+
+<details><summary>Amendment history</summary>
+
+- Section 156I: inserted, on 1 July 2026, by [section 34](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454949) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+
+</details>
+
+<a id="LMS1632653"></a>
+
+#### 156J Maker of rules or notice must publish reason for making rules or notice
+
+The maker of rules or a notice under [sections 156A to 156G](#DLM7409366) must publish the reason for making the rules or notice alongside the rules or notice.
+
+<details><summary>Amendment history</summary>
+
+- Section 156J: inserted, on 1 July 2026, by [section 34](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454949) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 
 </details>
 
@@ -4415,8 +5362,14 @@ The Minister is not required to comply with [section 154(3)](#DLM2141062) in res
 
 Before granting an exemption under [section 157](#DLM2141066), the Minister must consult with—
 
-- (a) the Ministers responsible for the AML/CFT supervisors; and
+- (a) the Minister responsible for the AML/CFT supervisor; and
 - (b) any other persons the Minister considers appropriate having regard to those matters listed in section 157(3).
+
+<details><summary>Amendment history</summary>
+
+- Section 158(a): amended, on 1 July 2026, by [section 37](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454954) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+
+</details>
 
 <a id="DLM2141068"></a>
 
@@ -4449,13 +5402,46 @@ Before granting an exemption under [section 157](#DLM2141066), the Minister must
 
 #### 159A Procedure for testing assertions that document privileged
 
-(1) If any person refuses to disclose any information or document on the grounds that it is a privileged communication and that [section 132(4)](#DLM2141038), [133(5)](#DLM2141039), or [143(3)](#DLM2141048) applies, the Commissioner, an AML/CFT supervisor, or that person may apply to a District Court Judge for an order determining whether or not the claim of privilege is valid.
+(1) If any person refuses to disclose any information or document on the grounds that it is a privileged communication and that [section 132(4)](#DLM2141038), [133(5)](#DLM2141039), or [143(3)](#DLM2141048) applies, the Commissioner, the AML/CFT supervisor, or that person may apply to a District Court Judge for an order determining whether or not the claim of privilege is valid.
 
 (2) For the purposes of determining that application, the District Court Judge may require the information or document to be produced to the District Court Judge.
 
 <details><summary>Amendment history</summary>
 
 - Section 159A: inserted, on 11 August 2017, by [section 64](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7340638) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 159A(1): amended, on 1 July 2026, by [section 37](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454954) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+
+</details>
+
+### Forms
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2026, by [section 35](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454952) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+
+</details>
+
+<a id="LMS1632654"></a>
+
+#### 159B AML/CFT supervisor or Commissioner may approve forms
+
+(1) The AML/CFT supervisor may approve the forms of the following documents:
+
+- (a) any document required under [subpart 1](#DLM2140840) of Part 2:
+- (b) annual reports under [section 60](#DLM2140918):
+- (c) formal warnings under [section 80](#DLM2140954):
+- (d) written notices under [section 80A(2)](#LMS1632630):
+- (e) censures under [section 80A(4)](#LMS1632630).
+
+(2) The Commissioner may approve the forms of the following documents:
+
+- (a) suspicious activity reports:
+- (b) prescribed transaction reports:
+- (c) cash reports.
+
+<details><summary>Amendment history</summary>
+
+- Section 159B: inserted, on 1 July 2026, by [section 35](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454952) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
 
 </details>
 
@@ -4646,6 +5632,156 @@ If, on the commencement of [section 25](../2017/35-anti-money-laundering-and-cou
 
 Any reporting entity or class of reporting entity to which, under [section 6(3)](#DLM2353123), this Act does not yet apply but will apply at a future date may, on or after the commencement of this clause, apply for an exemption under [section 157](#DLM2141066), and the powers and duties conferred by sections 157 to 159 in relation to applications for exemptions apply immediately.
 
+<a id="LMS1633030"></a>
+
+## Part 3 Transitional and savings provisions relating to Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 3: inserted, on 1 July 2026, by [section 36(a)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454953) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+
+</details>
+
+<a id="LMS1633020"></a>
+
+#### 8 Interpretation
+
+In this Part,—
+
+**Act** means the [Anti-Money Laundering and Countering Financing of Terrorism Act 2009](#DLM2140700)
+
+**amendment Act** means the [Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454847)
+
+**commencement** means the commencement of the amendment Act
+
+**DIA** means the Department of Internal Affairs
+
+**FMA** means the Financial Markets Authority
+
+**RBNZ** means the Reserve Bank of New Zealand
+
+**secondary legislation** means secondary legislation made under this Act
+
+**secondary legislation provision** means any provision in this Act that provides for the making of secondary legislation.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 8: inserted, on 1 July 2026, by [section 36(a)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454953) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+
+</details>
+
+### Transitional provisions relating to AML/CFT supervisor changes
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2026, by [section 36(a)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454953) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+
+</details>
+
+<a id="LMS1633022"></a>
+
+#### 9 Consequences of transfers of functions under Act
+
+(1) This clause applies to—
+
+- (a) a function or power of the FMA in relation to this Act that is transferred to the DIA as a consequence of the amendments made by the amendment Act; and
+- (b) a function or power of the RBNZ in relation to this Act that is transferred to the DIA as a consequence of the amendments made by the amendment Act.
+
+(2) On and after commencement,—
+
+- (a) all information that relates solely or principally to the function and that is held by the FMA or the RBNZ and that is transferred by the FMA or the RBNZ to the DIA is held by the DIA; and
+- (b) all rights, liabilities, entitlements, and engagements of the FMA or the RBNZ in relation to the function become the rights, liabilities, entitlements, and engagements of the DIA; and
+- (c) all directions to the FMA or the RBNZ that relate to the function or power and that are in force immediately before the commencement become directions to the DIA; and
+- (d) anything done, omitted to be done, or that is to be done in relation to the function or power by, or in relation to, the FMA or the RBNZ is to be treated as having been done, having been omitted to be done, or to be done by, or in relation to, the DIA; and
+- (e) the commencement, continuation, or enforcement of a proceeding relating to the function or power by or against the FMA or the RBNZ may instead, with the agreement of the FMA or the RBNZ, as relevant, be carried out by or against the DIA without amendment to the proceeding; and
+- (f) a matter or thing relating to the function or power that would, but for this clause, have been completed by the FMA or the RBNZ may be completed by the DIA.
+
+(3) On and after commencement, property identified by the FMA or the RBNZ as being owned by the FMA or the RBNZ solely or principally for the purposes of the function or power and that should be transferred to the DIA is vested in the DIA.
+
+(4) The transfer of information from the FMA or the RBNZ to the DIA under subclause (2)(a) does not constitute an action that is a breach of information privacy principle 8 or 11 (as set out in [section 22](../2020/31-privacy-act-2020.md#LMS23342) of the Privacy Act 2020).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 9: inserted, on 1 July 2026, by [section 36(a)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454953) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+
+</details>
+
+<a id="LMS1633024"></a>
+
+#### 10 Restriction on compensation for technical redundancy
+
+(1) An employee of the FMA or the RBNZ is not entitled to receive any payment or other benefit on the ground that the position held by the employee in the FMA or the RBNZ has ceased to exist if—
+
+- (a) the position ceases to exist as a result of a transfer of a function or power from the FMA or the RBNZ to the DIA as referred to in [clause 9](#LMS1633022); and
+- (b) in connection with that transfer of a function or power,—
+  - (i) the employee is offered equivalent employment in the DIA (whether or not the employee accepts the offer); or
+  - (ii) the employee is offered, and accepts, other employment in the DIA.
+
+(2) In this clause, **equivalent employment**, in relation to the employee’s employment in the FMA or the RBNZ, is employment in the DIA that is—
+
+- (a) in substantially the same position; and
+- (b) in the same general locality; and
+- (c) on terms and conditions of employment that are no less favourable than those that applied to the employee immediately before the offer of equivalent employment (including any service-related, redundancy, and superannuation conditions).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 10: inserted, on 1 July 2026, by [section 36(a)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454953) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+
+</details>
+
+<a id="LMS1633026"></a>
+
+#### 11 Employment of transferred employee to be treated as continuous employment
+
+(1) The employment of a transferred employee by the DIA is to be treated as continuous employment for the purposes of any legislation.
+
+(2) In this clause, **transferred employee** means a person referred to in [clause 10](#LMS1633024) who has been offered and has accepted employment in the DIA.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 11: inserted, on 1 July 2026, by [section 36(a)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454953) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+
+</details>
+
+### Savings provisions relating to secondary legislation
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2026, by [section 36(a)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454953) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+
+</details>
+
+<a id="LMS1633028"></a>
+
+#### 12 Saving of secondary legislation provisions for purpose of revocation
+
+(1) This clause applies to a secondary legislation provision in the Act repealed by the amendment Act as it was immediately before commencement.
+
+(2) The secondary legislation provision remains in force after commencement for the purpose of revoking any secondary legislation made under it.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 12: inserted, on 1 July 2026, by [section 36(a)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454953) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+
+</details>
+
+<a id="LMS1633029"></a>
+
+#### 13 Saving of secondary legislation made before commencement
+
+(1) This clause applies to any secondary legislation made before commencement.
+
+(2) The secondary legislation—
+
+- (a) remains in force after commencement; and
+- (b) may be revoked as provided for in [clause 12(2)](#LMS1633028) (but not amended) after commencement.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 13: inserted, on 1 July 2026, by [section 36(a)](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454953) of the Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17).
+
+</details>
+
 <a id="DLM2141077"></a>
 
 ## Schedule 2 Consequential amendments
@@ -4819,6 +5955,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+[Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454847) (2026 No 17)
+
 Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2026 (2026 No 16): [Part 1](../2026/16-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2026.md#LMS1017364)
 
 Online Casino Gambling Act 2026 (2026 No 14) [section 88](../2026/14-online-casino-gambling-act-2026.md#LMS1449338)
@@ -4834,8 +5972,6 @@ Russia Sanctions Act 2022 (2022 No 6): [section 33](../2022/6-russia-sanctions-a
 Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): [regulation 83](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS504300)
 
 Reserve Bank of New Zealand Act 2021 (2021 No 31): [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594)
-
-Financial Market Infrastructures Act 2021 (2021 No 13): [section 162](../2021/13-financial-market-infrastructures-act-2021.md#LMS464809)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
@@ -4876,7 +6012,5 @@ Search and Surveillance Act 2012 (2012 No 24): [section 201](../2012/24-search-a
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Anti-Money Laundering and Countering Financing of Terrorism Act Commencement Order 2011](../../../secondary-legislation/pco-drafted/2011/221-anti-money-laundering-and-countering-financing-of-terrorism-act-commencement.md#DLM3831000) (SR 2011/221)
-
-Financial Markets Authority Act 2011 (2011 No 5): [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793)
 
 Insurance (Prudential Supervision) Act 2010 (2010 No 111): [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612)
