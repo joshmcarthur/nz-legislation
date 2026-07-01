@@ -10,9 +10,9 @@ gazetted: "2022-09-29"
 
 # Climate Change (Forestry) Regulations 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/266-climate-change-forestry-regulations-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/266-climate-change-forestry-regulations-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/266-climate-change-forestry-regulations-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/266/en/2026-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/266-climate-change-forestry-regulations-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/266-climate-change-forestry-regulations-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/266-climate-change-forestry-regulations-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/266/en/2026-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2026
+**Version as at:** 1 July 2026
 
 Cindy Kiro, Governor-General
 
@@ -26,7 +26,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-These regulations are administered by the Ministry for the Environment.
+These regulations are administered by the Ministry for Cities, Environment, Regions and Transport.
 
 These regulations are made under [sections 163](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662740), [167](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662744), [168](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662745), [180G](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS807748), [181W](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS808338), [190F](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS809578), [191I](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS809706), [192U](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS811396), [193R](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS811742), [194B](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS371219), and [197A](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS371240) of the [Climate Change Response Act 2002](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM158583)—
 
@@ -560,10 +560,18 @@ SR 2008/355 [r 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (2) The annual charge—
 
-- (a) is payable for all of the relevant carbon accounting areas in respect of which the person is a participant; and
-- (b) excludes any carbon accounting areas that are exempted under [regulation 15C](#LMS919477).
+- (a) is payable for all of the relevant carbon accounting areas in respect of which the person is a participant at 12.01 am on 1 July of the financial year; and
+- (b) excludes any carbon accounting areas that are exempted under [regulation 15C](#LMS919477) or [15D(2)(c)](#LMS1637951).
 
-(3) The EPA must calculate the amount of the annual charge by multiplying the total number of hectares of the area in respect of which the charge is payable by $14.90. The amount must be rounded to the nearest cent.
+(3) The EPA must calculate the amount of the annual charge in accordance with the following formula and rounded to the nearest cent:
+
+(a × $10.28) − (b × $4.626)
+
+where—
+
+*a* is the total number of hectares of the area in respect of which the charge is payable
+
+*b* is the total number of hectares within that area in respect of which the charge payable is reduced under [regulation 15D(2)(a) or (b)](#LMS1637951).
 
 (4) The EPA must calculate the amount of the annual charge—
 
@@ -579,20 +587,23 @@ SR 2008/355 [r 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (7) The annual charge that is payable in respect of the carbon accounting area that is the subject of the transmission must be paid by the transferee as if they were a person described in subclause (1).
 
-(8) In this regulation and [regulations 15B](#LMS919476) and [15C](#LMS919477), **relevant carbon accounting area** means a carbon accounting area in respect of standard forestry removal activities or permanent forestry removal activities in respect of post-1989 forest land.
+(8) In this regulation and [regulations 15B to 15D](#LMS919476), **relevant carbon accounting area** means a carbon accounting area in respect of standard forestry removal activities or permanent forestry removal activities in respect of post-1989 forest land.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 15A: inserted, on 19 October 2023, by [regulation 5](../2023/264-climate-change-forestry-amendment-regulations-2023.md#LMS905779) of the Climate Change (Forestry) Amendment Regulations 2023 (SL 2023/264).
-- Regulation 15A(3): amended, on 16 January 2025, by [regulation 4](../2024/271-climate-change-forestry-amendment-regulations-no-2-2024.md#LMS1014500) of the Climate Change (Forestry) Amendment Regulations (No 2) 2024 (SL 2024/271).
+- Regulation 15A(2)(a): amended, on 1 July 2026, by [regulation 4(1)](../2026/158-climate-change-forestry-amendment-regulations-2026.md#LMS1612838) of the Climate Change (Forestry) Amendment Regulations 2026 (SL 2026/158).
+- Regulation 15A(2)(b): amended, on 1 July 2026, by [regulation 4(2)](../2026/158-climate-change-forestry-amendment-regulations-2026.md#LMS1612838) of the Climate Change (Forestry) Amendment Regulations 2026 (SL 2026/158).
+- Regulation 15A(3): replaced, on 1 July 2026, by [regulation 4(3)](../2026/158-climate-change-forestry-amendment-regulations-2026.md#LMS1612838) of the Climate Change (Forestry) Amendment Regulations 2026 (SL 2026/158).
+- Regulation 15A(8): amended, on 1 July 2026, by [regulation 4(4)](../2026/158-climate-change-forestry-amendment-regulations-2026.md#LMS1612838) of the Climate Change (Forestry) Amendment Regulations 2026 (SL 2026/158).
 
 </details>
 
 <a id="LMS919476"></a>
 
-#### 15B Part-charges payable by participants
+#### 15B Part-charges payable for land added to emissions trading scheme part-way through financial year
 
-(1) A part-charge is payable for a financial year by a person described in [regulation 15A(1)](#LMS919473) in relation to any relevant carbon accounting area in respect of which the person is a participant—
+(1) A part-charge is payable for a financial year by a person described in [regulation 15A(1)(a)](#LMS919473) in relation to any relevant carbon accounting area in respect of which the person is a participant—
 
 - (a) that is constituted after 12.01 am on 1 July of the financial year—
   - (i) by the person’s registration taking effect under [section 57(6)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662487) of the Act; or
@@ -614,7 +625,7 @@ where—
 
 *a* is the total number of hectares of the area in respect of which the charge is payable
 
-*b* is $14.90
+*b* is $10.28
 
 *c* is the amount arrived at by dividing the remaining number of days in the financial year by 365.
 
@@ -633,42 +644,76 @@ where—
 <details><summary>Amendment history</summary>
 
 - Regulation 15B: inserted, on 19 October 2023, by [regulation 5](../2023/264-climate-change-forestry-amendment-regulations-2023.md#LMS905779) of the Climate Change (Forestry) Amendment Regulations 2023 (SL 2023/264).
-- Regulation 15B(3) formula item b: amended, on 16 January 2025, by [regulation 5](../2024/271-climate-change-forestry-amendment-regulations-no-2-2024.md#LMS1014501) of the Climate Change (Forestry) Amendment Regulations (No 2) 2024 (SL 2024/271).
+- Regulation 15B heading: amended, on 1 July 2026, by [regulation 5(1)](../2026/158-climate-change-forestry-amendment-regulations-2026.md#LMS1612839) of the Climate Change (Forestry) Amendment Regulations 2026 (SL 2026/158).
+- Regulation 15B(1): amended, on 1 July 2026, by [regulation 5(2)](../2026/158-climate-change-forestry-amendment-regulations-2026.md#LMS1612839) of the Climate Change (Forestry) Amendment Regulations 2026 (SL 2026/158).
+- Regulation 15B(3) formula item b: amended, on 1 July 2026, by [regulation 5(3)](../2026/158-climate-change-forestry-amendment-regulations-2026.md#LMS1612839) of the Climate Change (Forestry) Amendment Regulations 2026 (SL 2026/158).
 
 </details>
 
 <a id="LMS919477"></a>
 
-#### 15C Exemptions from charges
+#### 15C Exemptions from charges for young indigenous forests
 
-(1) A person described in [regulation 15A(1)](#LMS919473) (including by virtue of [regulation 15A(7)](#LMS919473)) is eligible for an exemption from a requirement to pay an annual charge or a part-charge in relation to a relevant carbon accounting area if, at the beginning of the period for which the charge is payable,—
+(1) A person described in [regulation 15A(1)(a)](#LMS919473) (including by virtue of [regulation 15A(7)](#LMS919473)) is eligible for an exemption from a requirement to pay an annual charge or a part-charge in relation to a relevant carbon accounting area if, at the beginning of the period for which the charge is payable,—
 
 - (a) all the sub-areas of the carbon accounting area—
   - (i) are of the kind described in [regulation 4(4) or 4(6)](#LMS709656); and
   - (ii) have the forest type *indigenous*; and
-- (b) the trees of that forest type are less than 6 years of age.
+- (b) the trees of that forest type are less than 6 years of age (calculated in accordance with [regulation 52](#LMS709713)).
 
-(2) A person who is eligible for an exemption from a requirement to pay an annual charge may claim the exemption,—
+(2) A person who is eligible for an exemption under this regulation from a requirement to pay an annual charge for a financial year may claim the exemption—
 
-- (a) for the financial year ending 30 June 2025, by notifying the EPA of their eligibility no later than 14 February 2025:
-- (b) for each subsequent financial year,—
-  - (i) by notifying the EPA of their eligibility before 1 July of the financial year; or
-  - (ii) if the carbon accounting area is constituted within 20 working days before 1 July of that year, by notifying the EPA of their eligibility no later than 20 working days after the constitution date.
+- (a) by notifying the EPA of their eligibility before 1 July of the financial year; or
+- (b) if the carbon accounting area is constituted within 20 working days before 1 July of that year, by notifying the EPA of their eligibility no later than 20 working days after the constitution date.
 
-(3) A person who is eligible for an exemption from a requirement to pay a part-charge may claim the exemption by notifying the EPA of their eligibility after the EPA has given notice to the person of the matters referred to in [regulation 15B(1)(a)(i) or (ii) or (b)](#LMS919476) as follows:
+(3) A person who is eligible for an exemption under this regulation from a requirement to pay a part-charge for a financial year may claim the exemption by notifying the EPA of their eligibility within 20 working days after the EPA has given notice to the person of the matters referred to in [regulation 15B(1)(a)(i) or (ii) or (b)](#LMS919476).
 
-- (a) for the financial year ending 30 June 2025,—
-  - (i) in relation to a notice given by the EPA before 16 January 2025, by the eligible person notifying the EPA no later than 14 February 2025:
-  - (ii) in relation to a notice given by the EPA on or after 16 January 2025, by the eligible person notifying the EPA within 20 working days after the EPA has given notice:
-- (b) for each subsequent financial year, by the eligible person notifying the EPA within 20 working days after the EPA has given notice.
+(3A) A notification under this regulation may relate to exemptions for more than 1 financial year.
 
 (4) The EPA must grant an exemption under this regulation unless it is satisfied that the person is not eligible for the exemption, in which case the EPA must provide written reasons.
+
+(5) In this regulation, **beginning of the period for which the charge is payable** means,—
+
+- (a) in the case of an annual charge, the beginning of the financial year for which the charge is payable; and
+- (b) in the case of a part-charge relating to a relevant carbon accounting area, the beginning of the day immediately after the date on which the area is—
+  - (i) constituted as described in [regulation 15B(1)(a)](#LMS919476); or
+  - (ii) included in the participant’s records as described in [regulation 15B(1)(b)(ii)](#LMS919476).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 15C: inserted, on 19 October 2023, by [regulation 5](../2023/264-climate-change-forestry-amendment-regulations-2023.md#LMS905779) of the Climate Change (Forestry) Amendment Regulations 2023 (SL 2023/264).
-- Regulation 15C(2): replaced, on 16 January 2025, by [regulation 6(1)](../2024/271-climate-change-forestry-amendment-regulations-no-2-2024.md#LMS1014502) of the Climate Change (Forestry) Amendment Regulations (No 2) 2024 (SL 2024/271).
-- Regulation 15C(3): replaced, on 16 January 2025, by [regulation 6(2)](../2024/271-climate-change-forestry-amendment-regulations-no-2-2024.md#LMS1014502) of the Climate Change (Forestry) Amendment Regulations (No 2) 2024 (SL 2024/271).
+- Regulation 15C heading: amended, on 1 July 2026, by [regulation 6(1)](../2026/158-climate-change-forestry-amendment-regulations-2026.md#LMS1612841) of the Climate Change (Forestry) Amendment Regulations 2026 (SL 2026/158).
+- Regulation 15C(1): amended, on 1 July 2026, by [regulation 6(2)](../2026/158-climate-change-forestry-amendment-regulations-2026.md#LMS1612841) of the Climate Change (Forestry) Amendment Regulations 2026 (SL 2026/158).
+- Regulation 15C(1)(b): amended, on 1 July 2026, by [regulation 6(3)](../2026/158-climate-change-forestry-amendment-regulations-2026.md#LMS1612841) of the Climate Change (Forestry) Amendment Regulations 2026 (SL 2026/158).
+- Regulation 15C(2): replaced, on 1 July 2026, by [regulation 6(4)](../2026/158-climate-change-forestry-amendment-regulations-2026.md#LMS1612841) of the Climate Change (Forestry) Amendment Regulations 2026 (SL 2026/158).
+- Regulation 15C(3): replaced, on 1 July 2026, by [regulation 6(4)](../2026/158-climate-change-forestry-amendment-regulations-2026.md#LMS1612841) of the Climate Change (Forestry) Amendment Regulations 2026 (SL 2026/158).
+- Regulation 15C(3A): inserted, on 1 July 2026, by [regulation 6(4)](../2026/158-climate-change-forestry-amendment-regulations-2026.md#LMS1612841) of the Climate Change (Forestry) Amendment Regulations 2026 (SL 2026/158).
+- Regulation 15C(5): inserted, on 1 July 2026, by [regulation 6(5)](../2026/158-climate-change-forestry-amendment-regulations-2026.md#LMS1612841) of the Climate Change (Forestry) Amendment Regulations 2026 (SL 2026/158).
+
+</details>
+
+<a id="LMS1637951"></a>
+
+#### 15D Annual charge reductions and exemptions for mature forests
+
+(1) This regulation applies to a relevant carbon accounting area if, at the start of a MERP (the **first MERP**),—
+
+- (a) the area is a carbon accounting area (averaging) and the settled NACS day has occurred for each sub-area within that area; or
+- (b) the area is a carbon accounting area (stock change) and, in each sub-area within that area, the trees of the land’s forest type have reached the last age (calculated in accordance with [regulation 52](#LMS709713)) specified for that forest type in the default tables.
+
+(2) A person described in [regulation 15A(1)](#LMS919473) (including by virtue of regulation 15A(7))—
+
+- (a) is eligible for a 45% reduction in the amount of any annual charge payable in relation to the area for each financial year that begins within the first MERP; and
+- (b) if the conditions in subclause (1)(a) or (b) continue to be met at the start of the MERP immediately following the first MERP (the **second MERP**), is also eligible for a 45% reduction in the amount of any annual charge payable in relation to the area for each financial year that begins in the second MERP; and
+- (c) if those conditions continue to be met at the start of the MERP immediately following the second MERP (the **third MERP**) or any succeeding MERP, is eligible for an exemption from the requirement to pay an annual charge in relation to the area for each financial year that begins in the third MERP or succeeding MERP.
+
+(3) A person who is eligible under this regulation for a reduction in, or an exemption from a requirement to pay, an annual charge for a financial year beginning within a MERP may claim the reduction or exemption by notifying the EPA of their eligibility by the same deadline by which they must submit their MERP-end emissions return for the immediately preceding MERP (*see* [sections 119](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662687) and [183A(3)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM4973170) of the Act).
+
+(4) The EPA must grant the reduction or exemption unless satisfied that the person is not eligible for it, in which case the EPA must provide written reasons.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15D: inserted, on 1 July 2026, by [regulation 7](../2026/158-climate-change-forestry-amendment-regulations-2026.md#LMS1612846) of the Climate Change (Forestry) Amendment Regulations 2026 (SL 2026/158).
 
 </details>
 
@@ -3919,6 +3964,28 @@ In determining the area of land for the purposes of calculating emissions or rem
 
 </details>
 
+<a id="LMS1637956"></a>
+
+## Part 4 Provision relating to Climate Change (Forestry) Amendment Regulations 2026
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 4: inserted, on 1 July 2026, by [regulation 8(a)](../2026/158-climate-change-forestry-amendment-regulations-2026.md#LMS1612847) of the Climate Change (Forestry) Amendment Regulations 2026 (SL 2026/158).
+
+</details>
+
+<a id="LMS1637955"></a>
+
+#### 15 Application of regulation 15D
+
+[Regulation 15D(1)](#LMS1637951) applies to the MERP commencing on 1 January 2031 and to subsequent MERPs.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 15: inserted, on 1 July 2026, by [regulation 8(a)](../2026/158-climate-change-forestry-amendment-regulations-2026.md#LMS1612847) of the Climate Change (Forestry) Amendment Regulations 2026 (SL 2026/158).
+
+</details>
+
 <a id="LMS709916"></a>
 
 ## Schedule 2 Regions
@@ -4568,58 +4635,61 @@ Willow species (*Salix* spp):
 
 [r 15](#LMS709663)
 
-| **Matter for which fee or charge is payable** | **Fee or charge payable** | **Fee or charge payable by** |
-| --- | --- | --- |
-| **Services under Act** |  |  |
-| - (1) Application for registration as participant under [section 57](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662487) of Act for activity of standard forestry or permanent forestry in relation to post-1989 forest land, where the land is the following size: |  |  |
-| \_\_\_\_ \<10 ha | $488.89 | Applicant |
-| \_\_\_\_ ≥10 ha and \<50 ha | $1,815.00 | Applicant |
-| \_\_\_\_ ≥50 ha and \<100 ha | $1,980.00 | Applicant |
-| \_\_\_\_ ≥100 ha and \<500 ha | $2,640.00 | Applicant |
-| \_\_\_\_ ≥500 ha | $4,125.00 | Applicant |
-| - (2) Application under [section 58](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662488) of Act to remove participant from register | $577.50 | Participant |
-| - (3) Application for extension of time before relevant deadline or due date under [section 119](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662687) of Act (submission of emissions return) | $165.00 | Participant |
-| - (4) Action by the EPA under [section 128A](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS807387) of Act to prepare or complete a failed notice under [section 181G](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS807898) of Act (P90 release criteria notice) | $1,650.00 | Jointly by all owners of land in area 1 or area 2 |
-| - (5) Action by the EPA under [section 128A](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS807387) of Act to prepare or complete a failed notice—<br>- (a) under [section 192J](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS811276) of Act (P89 release criteria notice); or<br>- (b) under [section 193K](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS811540) of Act (achievement of re-establishment of temporary adverse event land) | $1,650.00 | Participant |
-| - (6) Submitting for activity of standard forestry or permanent forestry—<br>- (a) a provisional forestry emissions return under [section 183](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662770) of Act (in any year); or<br>- (b) an MERP-end emissions return under [section 183A](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM4973170) of Act; or<br>- (c) a final forestry emissions return under [section 186B](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM4973187) of Act (ceasing participation for part carbon accounting areas); or<br>- (d) a final forestry emissions return under [section 187](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662780) of Act (transmission of interest in post-1989 forest land) | $165.00 | Participant |
-| - (7) Travel for purpose of checking that land is post-1989 forest land | $165.00 per hour plus disbursements at actual cost | Applicant or participant |
-| - (8) Application under [section 180B](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS807721) of Act for exemption for less than 50 ha of pre-1990 forest land | $1,650.00 | Applicant |
-| - (9) Application under [section 181A](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS807801) of Act to offset land for pre-1990 forest land | $5,775.00 | Applicant |
-| - (10) Notice under [section 181G](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS807898) of Act of P90 release criteria | $247.50 | All owners of land in area 1 or area 2 |
-| - (11) Application under [section 181H](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS808020) of Act to add land to area 2 (approved) land | $5,775.00 | All owners of land in area 1, area 2, or the additional land |
-| - (12) Application under [section 182C(3)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS808355) of Act to add 1 or more carbon accounting areas for activity of standard forestry or permanent forestry, where the total size of the carbon accounting areas being added is the following: |  |  |
-| \_\_\_\_ \<10 ha | $88.89 | Participant |
-| \_\_\_\_ ≥10 ha and \<50 ha | $1,815.00 | Participant |
-| \_\_\_\_ ≥50 ha and \<100 ha | $1,980.00 | Participant |
-| \_\_\_\_ ≥100 ha and \<500 ha | $2,640.00 | Participant |
-| \_\_\_\_ ≥500 ha | $4,125.00 | Participant |
-| - (13) Application under [section 182F(4)(a)(i)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS808436) of Act to remove 1 or more carbon accounting areas for activity of standard forestry | $495.00 | Participant |
-| - (14) Application under [section 182F(4)(a)(ii)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS808436) of Act to remove post-1989 forest land from 1 or more carbon accounting areas for activity of standard forestry | $1,072.50 | Participant |
-| - (15) Notice under [section 182F(4)(b)(i)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS808436) of Act that person has ceased to carry out activity of standard forestry in respect of 1 or more carbon accounting areas | $495.00 | Participant |
-| - (16) Notice under [section 182F(4)(b)(ii)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS808436) of Act that person has ceased to carry out activity of standard forestry in respect of land in 1 or more carbon accounting areas | $1,072.50 | Participant |
-| - (17) Notice under [section 182G(1)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS808446) of Act that post-1989 forest land used for activity of standard forestry is affected by natural event or is cleared land, where the following applies: |  |  |
-| - affected or cleared land comprises 1 or more whole carbon accounting areas | $495.00 | Participant |
-| - any other case | $1,072.50 | Participant |
-| - (18) Notice of transmission of interest under [section 187](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662780) of Act for activity of standard forestry or permanent forestry | $990.00 | Transferor |
-| - (19) Action by EPA in relation to a failed notice under [section 187B(3)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS809110) of Act | $1650.00 | Transferor and transferee |
-| - (20) Application under [section 188(3)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662781) of Act to reconfigure 1 or more carbon accounting areas | $6,600.00 | Participant |
-| - (21) Application under [section 189(5)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662782) of Act to change activity | $742.50 | Participant |
-| - (22) Application under [section 192A](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS809818) of Act to offset land for post-1989 forest land | $7,425.00 | Participant |
-| - (23) Application under [section 193A](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS811407) of Act for a temporary adverse event suspension of accounting | $4,207.50 | Participant |
-| - (24) Notification to the relevant Registrar or the Registrar-General of Land under [section 195(1)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662799) of Act where required by [regulation 19](#LMS709671) following assessment of a successful application—<br>- (a) under [section 57](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662487) of Act to register as participant; and<br>- (b) under [section 182C(3)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS808355) of Act to add land in relation to standard or permanent forestry in respect of post-1989 forest land | $330.00 | Applicant or participant |
-| **Services under regulations** |  |  |
-| - (25) Notifying the EPA under [regulation 57(5)](#LMS709742) that the FMA participant wishes to assign a forest class to their P89 land (except for assignments that are a change) | $165.00 | Participant |
-| - (26) Notifying the EPA under [regulation 57(5)](#LMS709742) that the FMA participant wishes to assign a forest class to their P89 land where that assignment is a change | $2,722.50 | Participant |
-| - (27) Application under [regulation 59](#LMS739239) to EPA to request an allocation of FMA sample plot locations for collecting FMA information | $412.50 | Participant |
-| - (28) Application to EPA under [regulation 60(2)](#LMS709750) to request an allocation of additional FMA sample plot locations or under regulation 60(3) to request replacement plot allocation of sample plot locations for collecting FMA information | $412.50 | Participant |
-| - (29) Request under [regulation 68](#LMS709775) for participant-specific tables | $1,980.00 | Participant |
-| - (30) Application under [regulation 73](#LMS709788) for permanent waiver from collecting FMA information | $412.50 | Participant |
-| - (31) Application under [regulation 74](#LMS709789) for temporary waiver from collecting FMA information | $412.50 | Participant |
-| - (32) Application for extension of time before relevant deadline or due date under [regulation 75](#LMS709791) (to apply for allocation of plots and collect FMA information) | $165.00 | Participant |
+| **Matter for which fee or charge is payable** |  | **Fee or charge payable** | **Fee or charge payable by** |
+| --- | --- | --- | --- |
+| **Services under Act** |  |  |  |
+| - (1) Application for registration as participant under [section 57](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662487) of Act for activity of standard forestry or permanent forestry in relation to post-1989 forest land, where the land is the following size: |  |  |  |
+| \_\_\_\_ \<10 ha |  | $802.98 | Applicant |
+| \_\_\_\_ ≥10 ha and \<50 ha |  | $1,137.56 | Applicant |
+| \_\_\_\_ ≥50 ha and \<100 ha |  | $1,271.39 | Applicant |
+| \_\_\_\_ ≥100 ha and \<500 ha |  | $2,141.28 | Applicant |
+| \_\_\_\_ ≥500 ha |  | $3,345.75 | Applicant |
+| - (2) Application under [section 58](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662488) of Act to remove participant from register |  | $602.24 | Participant |
+| - (3) Application for extension of time before relevant deadline or due date under [section 119](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662687) of Act (submission of emissions return) |  | $133.83 | Participant |
+| - (4) Action by EPA under [section 128A](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS807387) of Act to prepare or complete failed notice under [section 181G](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS807898) of Act (P90 release criteria notice) |  | $1,338.30 | Jointly by all owners of land in area 1 or area 2 |
+| - (5) Action by EPA under [section 128A](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS807387) of Act to prepare or complete failed notice—<br>- (a) under [section 192J](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS811276) of Act (P89 release criteria notice); or<br>- (b) under [section 193K](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS811540) of Act (achievement of re-establishment of temporary adverse event land) |  | $1,338.30 | Participant |
+| - (6) Request under [section 144](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662716) of Act for EPA to review decision in respect of post-1989 forest land |  | $401.49 | Applicant or participant |
+| - (7) Application under [section 180B](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS807721) of Act for exemption for less than 50 ha of pre-1990 forest land |  | $1,338.30 | Applicant |
+| - (8) Application under [section 181A](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS807801) of Act to offset land for pre-1990 forest land |  | $4,684.05 | Applicant |
+| - (9) Notice under [section 181G](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS807898) of Act of P90 release criteria |  | $200.75 | All owners of land in area 1 or area 2 |
+| - (10) Application under [section 181H](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS808020) of Act to add land to area 2 (approved) land |  | $4,684.05 | All owners of land in area 1, area 2, or the additional land |
+| - (11) Application under [section 182C(3)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS808355) of Act to add 1 or more carbon accounting areas for activity of standard forestry or permanent forestry, where total size of carbon accounting areas being added is the following: |  |  |  |
+| \_\_\_\_ \<10 ha |  | $802.98 | Participant |
+| \_\_\_\_ ≥10 ha and \<50 ha |  | $1,137.56 | Participant |
+| \_\_\_\_ ≥50 ha and \<100 ha |  | $1,271.39 | Participant |
+| \_\_\_\_ ≥100 ha and \<500 ha |  | $2,141.28 | Participant |
+| \_\_\_\_ ≥500 ha |  | $3,345.75 | Participant |
+| - (12) Application under [section 182F(4)(a)(i)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS808436) of Act to remove 1 or more carbon accounting areas from post-1989 forest land for activity of standard forestry or permanent forestry |  | $401.49 | Participant |
+| - (13) Application under [section 182F(4)(a)(ii)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS808436) of Act to remove post-1989 forest land from 1 or more carbon accounting areas for activity of standard forestry or permanent forestry |  | $1,003.73 | Participant |
+| - (14) Notice under [section 182F(4)(b)(i)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS808436) of Act that person has ceased to carry out activity of standard forestry or permanent forestry in respect of 1 or more carbon accounting areas |  | $401.49 | Participant |
+| - (15) Notice under [section 182F(4)(b)(ii)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS808436) of Act that person has ceased to carry out activity of standard forestry or permanent forestry in respect of land in 1 or more carbon accounting areas |  | $1,003.73 | Participant |
+| - (16) Notice under [section 182G(1)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS808446) of Act that post-1989 forest land used for activity of standard forestry is affected by natural event or is cleared land, where the following applies: |  |  |  |
+|  | - (a) affected or cleared land comprises 1 or more whole carbon accounting areas: | $401.49 | Participant |
+|  | - (b) any other case | $1869.90 | Participant |
+| - (17) Submitting for activity of standard forestry or permanent forestry—<br>- (a) a provisional forestry emissions return under [section 183](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662770) of Act (in any year); or<br>- (b) a MERP-end emissions return under [section 183A](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM4973170) of Act; or<br>- (c) a final forestry emissions return under [section 186B](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM4973187) of Act (ceasing participation for part carbon accounting areas); or<br>- (d) a final forestry emissions return under [section 187](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662780) of Act (transmission of interest in post-1989 forest land) |  | $133.83 | Participant |
+| - (18) Travel for purpose of checking that land is post-1989 forest land |  | $133.83 per hour plus disbursements at actual cost | Applicant or participant |
+| - (19) Notice of transmission of interest under [section 187](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662780) of Act for activity of standard forestry or permanent forestry |  | $802.98 | Transferor |
+| - (20) Action by EPA in relation to failed notice under [section 187B(3)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS809110) of Act |  | $1,338.30 | Transferor and transferee |
+| - (21) Application under [section 188(3)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662781) of Act to reconfigure 1 or more carbon accounting areas |  | $5,353.20 | Participant |
+| - (22) Application under [section 189(5)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662782) of Act to change activity on post-1989 forest land |  | $802.98 | Participant |
+| - (23) Application under [section 192A](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS809818) of Act to offset land for post-1989 forest land |  | $6,022.35 | Participant |
+| - (24) Notice under [section 192J](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS811276) of Act to EPA of extent of compliance with P89 offset release criteria for post-1989 forest land |  | $200.75 | Participant |
+| - (25) Application under [section 193A](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS811407) of Act for temporary adverse event suspension of carbon accounting |  | $3,412.67 | Participant |
+| - (26) Notification to relevant Registrar or Registrar-General of Land under [section 195(1)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662799) of Act where required by [regulation 19](#LMS709671) following assessment of successful application—<br>- (a) under [section 57](#LMS709742) of Act to register as participant; and<br>- (b) under [section 182C(3)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS808355) of Act to add land in relation to standard or permanent forestry in respect of post-1989 forest land |  | $373.75 | Applicant or participant |
+| - (27) Notification to relevant Registrar or Registrar-General of Land under [section 195(1)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662799) of Act where required by [regulation 20](#LMS709674) following—<br>- (a) successful application under [section 58](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662488) of Act for removal of person’s name from register as participant; or<br>- (b) EPA being notified under [section 59(1)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662489) of Act, or otherwise being satisfied under [section 59(2)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662489) of Act, that person will cease or has ceased to carry out activity of standard forestry or permanent forestry; or<br>- (c) action by EPA under [section 59AA](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS807244) of Act to remove the name of person from the register in respect of activity of standard forestry. |  | $373.75 | Participant |
+| **Services under regulations** |  |  |  |
+| - (28) Notifying EPA under [regulation 57(5)](#LMS709742) that FMA participant wishes to assign forest class to their P89 land (except for assignments that are a change) |  | $133.83 | Participant |
+| - (29) Notifying EPA under [regulation 57(5)](#LMS709742) that FMA participant wishes to assign forest class to their P89 land where that assignment is a change |  | $2,248.34 | Participant |
+| - (30) Application under [regulation 59](#LMS739239) to EPA to request allocation of sample plot locations for collecting FMA information |  | $200.75 | Participant |
+| - (31) Application to EPA under [regulation 60(2)](#LMS709750) to request allocation of additional sample plot locations or under regulation 60(3) to request allocation of replacement sample plot locations for collecting FMA information |  | $200.75 | Participant |
+| - (32) Request under [regulation 68](#LMS709775) for participant-specific tables |  | $936.81 | Participant |
+| - (33) Application under [regulation 73](#LMS709788) for permanent waiver from collecting FMA information |  | $334.58 | Participant |
+| - (34) Application under [regulation 74](#LMS709789) for temporary waiver from collecting FMA information |  | $334.58 | Participant |
+| - (35) Application for extension of time before relevant deadline or due date under [regulation 75](#LMS709791) (to apply for allocation of plots and collect FMA information) |  | $133.83 | Participant |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 6 table: replaced, on 19 October 2023, by [regulation 13](../2023/264-climate-change-forestry-amendment-regulations-2023.md#LMS905788) of the Climate Change (Forestry) Amendment Regulations 2023 (SL 2023/264).
+- Schedule 6 table: replaced, on 1 July 2026, by [regulation 9(1)](../2026/158-climate-change-forestry-amendment-regulations-2026.md#LMS1612850) of the Climate Change (Forestry) Amendment Regulations 2026 (SL 2026/158).
 
 </details>
 
@@ -4671,6 +4741,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Climate Change (Forestry) Amendment Regulations 2026](../2026/158-climate-change-forestry-amendment-regulations-2026.md#LMS1612831) (SL 2026/158)
 
 [Climate Change (Forestry) Amendment Regulations (No 2) 2025](../2025/230-climate-change-forestry-amendment-regulations-no-2-2025.md#LMS1524990) (SL 2025/230)
 
