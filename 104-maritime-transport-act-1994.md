@@ -9,9 +9,9 @@ assent: "1994-11-17"
 
 # Maritime Transport Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/104-maritime-transport-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/104-maritime-transport-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/104-maritime-transport-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/104/en/2026-05-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/104-maritime-transport-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/104-maritime-transport-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/104-maritime-transport-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/104/en/2026-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 May 2026
+**Version as at:** 1 July 2026
 
 **Assent:** 17 November 1994
 
@@ -21,7 +21,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-This Act is administered by the Ministry of Transport.
+This Act is administered by the Ministry for Cities, Environment, Regions, and Transport.
 
 An Act—
 
@@ -9388,7 +9388,7 @@ In this Part, unless the context otherwise requires,—
 - (f) regional councils:
 - (g) Maritime New Zealand:
 - (h) the Ministry of Transport:
-- (i) the Ministry for the Environment:
+- (i) the department, departmental agency, or interdepartmental venture (as named in [Part 1](../2020/40-public-service-act-2020.md#LMS207452), [2](../2020/40-public-service-act-2020.md#LMS207453), or [4](../2020/40-public-service-act-2020.md#LMS207455) of Schedule 2 of the Public Service Act 2020) that, with the authority of the Prime Minister, is responsible for administering the [Environment Act 1986](../1986/127-environment-act-1986.md#DLM98974):
 - (j) the Department of Conservation:
 - (k) Te Puni Kokiri.
 
@@ -9403,6 +9403,7 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 282(3)(g): substituted, on 1 July 2005, by [section 11(2)](../2004/98-maritime-transport-amendment-act-2004.md#DLM322600) of the Maritime Transport Amendment Act 2004 (2004 No 98).
+- Section 282(3)(i): replaced, on 1 July 2026, by [section 18](../2026/22-environment-disestablishment-of-ministry-for-the-environment-amendment-act-2026.md#LMS1573413) of the Environment (Disestablishment of Ministry for the Environment) Amendment Act 2026 (2026 No 22).
 
 </details>
 
@@ -17129,6 +17130,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Environment (Disestablishment of Ministry for the Environment) Amendment Act 2026 (2026 No 22): [section 18](../2026/22-environment-disestablishment-of-ministry-for-the-environment-amendment-act-2026.md#LMS1573413)
 
 Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21): [Part 4](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443637)
 
