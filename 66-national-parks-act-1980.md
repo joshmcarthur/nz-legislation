@@ -9,9 +9,9 @@ assent: "1980-12-17"
 
 # National Parks Act 1980
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/66-national-parks-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/66-national-parks-act-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1980/66-national-parks-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/66/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/66-national-parks-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/66-national-parks-act-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1980/66-national-parks-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/66/en/2026-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 April 2025
+**Version as at:** 1 July 2026
 
 **Assent:** 17 December 1980
 
@@ -260,7 +260,15 @@ This Act shall bind the Crown.
 - (d) their value as soil, water, and forest conservation areas shall be maintained:
 - (e) subject to the provisions of this Act and to the imposition of such conditions and restrictions as may be necessary for the preservation of the native plants and animals or for the welfare in general of the parks, the public shall have freedom of entry and access to the parks, so that they may receive in full measure the inspiration, enjoyment, recreation, and other benefits that may be derived from mountains, forests, sounds, seacoasts, lakes, rivers, and other natural features.
 
+(3) *See* [section 16(3A)](../2013/98-game-animal-council-act-2013.md#DLM4105078) of the Game Animal Council Act 2013, which provides that, if a herd of special interest is designated in a national park, subsection (2)(b) does not apply to that herd.
+
 1952 No 54 s 3; 1972 No 87 s 2
+
+<details><summary>Amendment history</summary>
+
+- Section 4(3): inserted, on 1 July 2026, by [section 6](../2026/36-game-animal-council-herds-of-special-interest-amendment-act-2026.md#LMS1519638) of the Game Animal Council (Herds of Special Interest) Amendment Act 2026 (2026 No 36).
+
+</details>
 
 <a id="DLM37797"></a>
 
@@ -1740,7 +1748,7 @@ may arrest that person without a warrant.
 
 (2) Where, before the commencement of this Act, any land was excluded from a national park, then, notwithstanding anything in any other Act, subsection (1) shall apply with respect to the proceeds of any alienation of the land received after the commencement of this Act as if the land had been excluded from the national park under [section 11](#DLM37915).
 
-1977 No 66 s [82](../1977/66-reserves-act-1977.md#DLM444936)
+1977 No 66 [s 82](../1977/66-reserves-act-1977.md#DLM444936)
 
 <details><summary>Amendment history</summary>
 
@@ -2030,7 +2038,7 @@ Every person commits an offence against this Act who—
 - (d) any constable:
 - (e) the master of any New Zealand Government ship within the meaning of section 2(1) of the Shipping and Seamen Act 1952.
 
-1977 No 66 s [100](../1977/66-reserves-act-1977.md#DLM445003)
+1977 No 66 [s 100](../1977/66-reserves-act-1977.md#DLM445003)
 
 <details><summary>Amendment history</summary>
 
@@ -2191,7 +2199,7 @@ A court may sentence any individual who is convicted of an offence against this 
 
 the Minister may, at any time after the expiry of the notice, sell the vehicle to any person who shall thereupon become the lawful owner of the vehicle, or the Minister may cause the vehicle to be destroyed.
 
-(7) The proceeds of the sale of any vehicle sold in accordance with this section shall be the property of the Crown and shall be paid into  a Crown Bank Account and applied under [section 57](#DLM38275) as if it were money received under this Act.
+(7) The proceeds of the sale of any vehicle sold in accordance with this section shall be the property of the Crown and shall be paid into a Crown Bank Account and applied under [section 57](#DLM38275) as if it were money received under this Act.
 
 (8) For the purposes of this section, and without limiting the meaning of the term **abandoned**, a boat or vehicle shall be deemed to have been abandoned if it is left unused for a period of more than 1 month without the approval of the Minister.
 
@@ -2551,11 +2559,11 @@ A person who commits an infringement offence is liable on conviction to—
 
 (2) All money vested in the Crown by subsection (1) shall be paid into a Crown Bank Account and shall be applied in accordance with [section 57](#DLM38275) as money received under this Act.
 
-(3) Subject to subsection (5), the  Registrar, on receiving a written request from the Director-General incorporating a reference to this section, shall, without fee, make such entries in his registers and on any outstanding documents of title and generally do all such things as may be necessary to give effect to the provisions of subsection (1) in respect of land and interests in land specified in the request.
+(3) Subject to subsection (5), the Registrar, on receiving a written request from the Director-General incorporating a reference to this section, shall, without fee, make such entries in his registers and on any outstanding documents of title and generally do all such things as may be necessary to give effect to the provisions of subsection (1) in respect of land and interests in land specified in the request.
 
 (4) All references to the former Authority or any former board in any security or other document whatever (not being an enactment) that is subsisting immediately before the date of commencement of this Act, or in any notice or other communication served, given, or sent before, on, or after that date in relation to any such security or other document shall, unless the context otherwise requires, be read as references to the Crown.
 
-(5) No Registrar of Deeds or  Registrar or any other person charged with the keeping of any books or registers shall be obliged, solely by the provisions of this section, to change any reference to the former Authority or any former board to a reference to the Crown in his books or registers or in any document in his charge; but the presentation to any such Registrar or other person of any instrument—
+(5) No Registrar of Deeds or Registrar or any other person charged with the keeping of any books or registers shall be obliged, solely by the provisions of this section, to change any reference to the former Authority or any former board to a reference to the Crown in his books or registers or in any document in his charge; but the presentation to any such Registrar or other person of any instrument—
 
 - (a) executed or purporting to be executed on behalf of the Crown; and
 - (b) relating to any property held immediately before the commencement of this section by the former Authority or any former board; and
@@ -2580,7 +2588,7 @@ shall, in the absence of proof to the contrary, be sufficient evidence that the 
 
 All documents that require to be executed for the purpose of this Act by or on behalf of the Sovereign or by or on behalf of the Minister may, unless otherwise provided by this Act, be executed by the Director-General, and if so executed shall be as valid and effectual as if executed by or on behalf of the Sovereign or by or on behalf of the Minister, as the case may be.
 
-1977 No 66 s [117](../1977/66-reserves-act-1977.md#DLM445067)
+1977 No 66 [s 117](../1977/66-reserves-act-1977.md#DLM445067)
 
 <details><summary>Amendment history</summary>
 
@@ -2594,7 +2602,7 @@ All documents that require to be executed for the purpose of this Act by or on b
 
 All actions and proceedings by or on behalf of the Crown in connection with any breach of contract or any trespass or any damage accruing by reason of trespass or for the recovery of any rent, purchase money, or other money in respect of any national park or in respect of any damages or wrongs suffered by the Crown in respect of any national park may be commenced, prosecuted, and carried on by the Director-General on behalf of the Crown, and the Director-General may be plaintiff or defendant, as the case may require, in any such action or proceeding.
 
-1977 No 66 s [118](../1977/66-reserves-act-1977.md#DLM445068)
+1977 No 66 [s 118](../1977/66-reserves-act-1977.md#DLM445068)
 
 <a id="DLM38520"></a>
 
@@ -2908,6 +2916,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Game Animal Council (Herds of Special Interest) Amendment Act 2026 (2026 No 36): [Part 2](../2026/36-game-animal-council-herds-of-special-interest-amendment-act-2026.md#LMS1519636)
 
 Te Ture Whakatupua mō Te Kāhui Tupua 2025/Taranaki Maunga Collective Redress Act 2025 (2025 No 1): [section 127](../2025/1-te-ture-whakatupua-mo-te-kahui-tupua-2025-taranaki-maunga-collective-redress.md#LMS899837)
 
