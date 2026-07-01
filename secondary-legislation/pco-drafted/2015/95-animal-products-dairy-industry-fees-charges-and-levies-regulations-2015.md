@@ -10,9 +10,9 @@ gazetted: "2015-05-14"
 
 # Animal Products (Dairy Industry Fees, Charges, and Levies) Regulations 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/95-animal-products-dairy-industry-fees-charges-and-levies-regulations-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/95-animal-products-dairy-industry-fees-charges-and-levies-regulations-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/95-animal-products-dairy-industry-fees-charges-and-levies-regulations-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/95/en/2025-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/95-animal-products-dairy-industry-fees-charges-and-levies-regulations-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/95-animal-products-dairy-industry-fees-charges-and-levies-regulations-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/95-animal-products-dairy-industry-fees-charges-and-levies-regulations-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/95/en/2026-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2025
+**Version as at:** 1 July 2026
 
 Jerry Mateparae, Governor-General
 
@@ -80,6 +80,8 @@ In these regulations, unless the context otherwise requires,—
 
 **milksolids** means milk-fat and protein components of raw animal milk
 
+**Ministry’s Trade Certification system** means the electronic system established in December 2023 through which the Ministry may provide trade certification services for primary industries
+
 **RCS raw milk** has the meaning given in [regulation 4(1)](309-raw-milk-for-sale-to-consumers-regulations-2015.md#DLM6671308) of the Raw Milk for Sale to Consumers Regulations 2015
 
 **registered depot operator** has the meaning given in [regulation 4(1)](309-raw-milk-for-sale-to-consumers-regulations-2015.md#DLM6671308) of the Raw Milk for Sale to Consumers Regulations 2015
@@ -91,20 +93,20 @@ In these regulations, unless the context otherwise requires,—
 **small processor** means a person with a farm dairy risk management programme who—
 
 - (a) is not a collection agent; or
-- (b) is a collection agent who collected less than, or equal to, 151,000 kg of milksolids directly (that is, not through another collection agent) in the previous financial year
-
-**total number of export declarations** means total number of export declarations raised in E-cert by all infant formula exporters in a given year, as fixed by the Director-General by notice under [section 167(1)(ma)](../../../act/public/1999/93-animal-products-act-1999.md#DLM36133) of the Act.
+- (b) is a collection agent who collected less than, or equal to, 151,000 kg of milksolids directly (that is, not through another collection agent) in the previous financial year.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 3 **large exporter**: amended, on 1 July 2019, by [regulation 4(1)](../2019/124-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md#LMS202885) of the Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2019 (LI 2019/124).
 - Regulation 3 **large processor**: amended, on 1 July 2019, by [regulation 4(2)](../2019/124-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md#LMS202885) of the Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2019 (LI 2019/124).
 - Regulation 3 **medium processor**: revoked, on 1 July 2019, by [regulation 4(3)](../2019/124-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md#LMS202885) of the Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2019 (LI 2019/124).
+- Regulation 3 **Ministry’s Trade Certification system**: inserted, on 1 July 2026, by [regulation 4(1)](../2026/153-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md#LMS1614022) of the Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2026 (SL 2026/153).
 - Regulation 3 **RCS raw milk**: inserted, on 1 July 2016, by [regulation 4](../2016/100-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md#DLM6836733) of the Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2016 (LI 2016/100).
 - Regulation 3 **registered depot operator**: inserted, on 1 July 2016, by [regulation 4](../2016/100-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md#DLM6836733) of the Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2016 (LI 2016/100).
 - Regulation 3 **registered farm dairy operator**: inserted, on 1 July 2016, by [regulation 4](../2016/100-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md#DLM6836733) of the Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2016 (LI 2016/100).
 - Regulation 3 **small exporter**: amended, on 1 July 2019, by [regulation 4(4)](../2019/124-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md#LMS202885) of the Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2019 (LI 2019/124).
 - Regulation 3 **small processor** paragraph (b): amended, on 1 July 2019, by [regulation 4(5)](../2019/124-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md#LMS202885) of the Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2019 (LI 2019/124).
+- Regulation 3 **total number of export declarations**: revoked, on 1 July 2026, by [regulation 4(2)](../2026/153-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md#LMS1614022) of the Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2026 (SL 2026/153).
 
 </details>
 
@@ -358,7 +360,7 @@ The [Animal Products (Dairy Industry Fees and Charges) Regulations 2007](https:/
 | *Standards setting, compliance, and monitoring* |  |  |
 | Development and maintenance of New Zealand standards, performance monitoring, and dairy residue monitoring | L = \[(TCMPI Annual × MS last) ÷ MStotal last\]<br>where—<br>*L* is the levy payable by the processor<br>*TCMPI Annual* is $5,576,268, being the Ministry’s total cost payable by large processors<br>*MS last* is the processor’s milksolids collection for the previous year<br>*MStotal last* is the total milksolids collected for the previous year from all large processors.<br>In the items above, **year** means a 1 July to 30 June year. | Payable by large processors in equal instalments on 30 September, 31 December, 31 March, and 30 June each year |
 |  | $400 | Payable by small processors on 30 September each year |
-| Development and maintenance of New Zealand standards relating to RCS raw milk, and performance monitoring and dairy residue monitoring in relation to RCS raw milk | $592.88 | Payable by registered farm dairy operators on 30 September each year |
+| Development and maintenance of New Zealand standards relating to RCS raw milk, and performance monitoring and dairy residue monitoring in relation to RCS raw milk | $604.73 | Payable by registered farm dairy operators on 30 September each year |
 | Development and maintenance of market access standards and programme and export standards | L = \[(ETCMPI Annual × EM last) ÷ EMTotal last\]<br>where—<br>*L* is the levy payable by the exporter<br>*ETCMPI Annual* is $1,541,334, being the Ministry’s total cost payable by large exporters<br>*EM last* is the exporter’s dairy export mass for the previous year<br>*EMTotal last* is the total dairy export mass for all large exporters for the previous year.<br>In the items above, **year** means a 1 July to 30 June year. | Payable by large exporters in equal instalments on 30 September, 31 December, 31 March, and 30 June each year, who export dairy products that fall within any of the following Customs tariff codes:<br>- (a) all codes under 04.01 milk and cream, not concentrated nor containing added sugar or other sweetening matter:<br>- (b) all codes under 04.02 milk and cream, concentrated or containing added sugar or other sweetening matter:<br>- (c) all codes under 04.03 buttermilk, curdled milk and cream, yogurt, kephir, and other fermented or acidified milk and cream, whether or not concentrated or containing added sugar or other sweetening matter or flavoured or containing added fruit, nuts, or cocoa:<br>- (d) all codes under 04.04 whey, whether or not concentrated or containing added sugar or other sweetening matter; products consisting of natural milk constituents, whether or not containing added sugar or other sweetening matter, not elsewhere specified or included: |
 |  |  | - (e) all codes under 04.05 butter and other fats and oils derived from milk; dairy spreads:<br>- (f) all codes under 04.06 cheese and curd:<br>- (g) 35.01 casein, caseinates, and other casein derivatives; casein glues:<br>- (h) 3502.20.00 00C: milk albumin, including concentrates of two or more whey proteins: |
 |  |  | - (i) 21.05 ice cream and other edible ice, whether or not containing cocoa:<br>- (j) 1901.10.09 00C and 1901.90.09 28B: these codes cover infant formula, follow on formula and supplementary food for young children and adult nutritional powders:<br>- (k) 1702.11.00 00F: containing by weight 99% or more lactose, expressed as anhydrous lactose, calculated on the dry matter:<br>- (l) 1702.19.00 00B: containing by weight 99% or more lactose, expressed as anhydrous lactose, calculated on the dry matter and Other:<br>- (m) 2106.10.09 00J: protein concentrates and textured protein substances – Other (non-vegetable protein). |
@@ -385,10 +387,12 @@ The [Animal Products (Dairy Industry Fees and Charges) Regulations 2007](https:/
 | *Compliance and monitoring* |  |  |
 | Verification inspection and audits | $135<br>plus assessment charge on hourly basis after the first hour as specified in [Part 2](#DLM6466033) | Payable by occupier of the premises subject to verification inspection and audits |
 | Application for product disposition | $202.50 per application<br>plus assessment charge on hourly basis after the first 120 minutes as specified in [Part 2](#DLM6466033) | Applicant |
+| *Trade certification* |  |  |
+| Issue, reissue, or approval by the Ministry’s Trade Certification system of any of the following to a system user:<br>- official assurance under [section 61](../../../act/public/1999/93-animal-products-act-1999.md#DLM34841) or [64(2)](../../../act/public/1999/93-animal-products-act-1999.md#DLM34848) of the Act:<br>- transfer document under notice made for the purposes of [section 60(1)](../../../act/public/1999/93-animal-products-act-1999.md#DLM34835) of the Act (for example, the Animal Products Notice: Official Assurance Requirements 2025, or any replacement notice):<br>- other document (for example, a halal certificate under the Animal Products Notice: General Export Requirements for Halal Dairy Material and Halal Dairy Products, dated 20 December 2021, or any replacement notice) | $7.33 per issue, reissue, or approval | User |
 | *Official assurances* |  |  |
-| Issue of official assurance under [section 61](../../../act/public/1999/93-animal-products-act-1999.md#DLM34841) of the Act | $33.75 per application<br>plus assessment charge on hourly basis after the first 15 minutes as specified in [Part 2](#DLM6466033) | Applicant |
-| Reissue of official assurance under [section 64(2)](../../../act/public/1999/93-animal-products-act-1999.md#DLM34848) of the Act if replacement assurance demanded by importing country | $405 per replacement certificate<br>plus assessment charge on hourly basis after the first 3 hours as specified in [Part 2](#DLM6466033) | Applicant |
-| Application to re-establish eligibility for export with an official assurance under the Animal Products Notice: Official Assurance Requirements, dated 20 September 2023, or any replacement notice | $135 per application <br>plus assessment charge on an hourly basis after the first 60 minutes as specified in Part 2 | Applicant |
+| Application for official assurance under [section 61](../../../act/public/1999/93-animal-products-act-1999.md#DLM34841) of the Act | $33.75 per application<br>plus assessment charge on hourly basis after the first 15 minutes as specified in [Part 2](#DLM6466033) | Applicant |
+| Application for reissue of official assurance under [section 64(2)](../../../act/public/1999/93-animal-products-act-1999.md#DLM34848) of the Act if replacement assurance demanded by importing country | $405 per replacement certificate<br>plus assessment charge on hourly basis after the first 3 hours as specified in [Part 2](#DLM6466033) | Applicant |
+| Application to re-establish eligibility for export with an official assurance under the Animal Products Notice: Official Assurance Requirements, dated 26 September 2025, or any replacement notice | $135 per application <br>plus assessment charge on an hourly basis after the first 60 minutes as specified in Part 2 | Applicant |
 | *Exporter registration* |  |  |
 | Application for registration or renewal of registration | $135 per application | Applicant |
 | *Performance of functions, powers, or duties not elsewhere provided for* |  |  |
@@ -405,6 +409,11 @@ The [Animal Products (Dairy Industry Fees and Charges) Regulations 2007](https:/
 
 <details><summary>Amendment history</summary>
 
+- Schedule Part 1: amended, on 1 July 2026, by [regulation 5(1)](../2026/153-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md#LMS1614025) of the Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2026 (SL 2026/153).
+- Schedule Part 1: amended, on 1 July 2026, by [regulation 5(2)](../2026/153-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md#LMS1614025) of the Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2026 (SL 2026/153).
+- Schedule Part 1: amended, on 1 July 2026, by [regulation 5(3)](../2026/153-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md#LMS1614025) of the Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2026 (SL 2026/153).
+- Schedule Part 1: amended, on 1 July 2026, by [regulation 5(4)](../2026/153-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md#LMS1614025) of the Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2026 (SL 2026/153).
+- Schedule Part 1: amended, on 1 July 2026, by [regulation 5(1)](../2025/127-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md#LMS1440536) of the Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2025 (SL 2025/127).
 - Schedule Part 1: amended, on 1 July 2025, by [regulation 4(1)](../2025/127-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md#LMS1440535) of the Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2025 (SL 2025/127).
 - Schedule Part 1: amended, on 1 July 2025, by [regulation 4(2)](../2025/127-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md#LMS1440535) of the Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2025 (SL 2025/127).
 - Schedule Part 1: amended, on 1 July 2025, by [regulation 4(3)](../2025/127-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md#LMS1440535) of the Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2025 (SL 2025/127).
@@ -526,6 +535,18 @@ This Part applies to all users of the electronic certification system.
 
 </details>
 
+<a id="LMS1631612"></a>
+
+#### 4
+
+A person who uses the Ministry’s Trade Certification system is not required to pay a charge in respect of the relevant matter under this Part.
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 5 clause 4: inserted, on 1 July 2026, by [regulation 5(5)](../2026/153-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md#LMS1614025) of the Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2026 (SL 2026/153).
+
+</details>
+
 <a id="DLM6466244"></a>
 
 ### Part 6 Fee for services of certification and reconciliation
@@ -574,7 +595,7 @@ The charges set out in this Part are exclusive of goods and services tax, and go
 
 #### 2A
 
-Costs specified in this Part as an hourly charge or rate must be calculated by—
+The charges specified in this Part as an hourly charge or rate must be calculated by—
 
 - (a) adding together the total number of 15-minute units spent by an officer or employee of the Ministry on a verification function; and
 - (b) multiplying the total number of units by 25% of the applicable hourly charge or rate.
@@ -582,6 +603,7 @@ Costs specified in this Part as an hourly charge or rate must be calculated by�
 <details><summary>Amendment history</summary>
 
 - Schedule Part 7 clause 2A: inserted, on 1 July 2024, by [regulation 4(2)](../2024/88-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md#LMS963641) of the Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2024 (SL 2024/88).
+- Schedule Part 7 clause 2A: amended, on 1 July 2026, by [regulation 5(6)](../2026/153-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md#LMS1614025) of the Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2026 (SL 2026/153).
 
 </details>
 
@@ -695,7 +717,7 @@ In this Part,—
 |  |  | per hour at normal time | the basic hourly charge specified in item A, plus an additional rate of $98.56 per verifier per hour working at normal time |
 |  |  | per hour at 1½ time | $201.70 |
 |  |  | per hour at double time | $250.98 |
-|  | (b) | shift rates | the relevant rate specified in paragraph (a), plus an additional rate of—<br>- (i) $45.00 per shift per verifier for evening shift<br>- (ii) $45.00 per shift per verifier for night shift |
+|  | (b) | shift rates | the relevant rate specified in paragraph (a), plus an additional rate of—<br>- (i) $50.00 per shift per verifier for evening shift<br>- (ii) $50.00 per shift per verifier for night shift |
 |  | (c) | penal rates | the relevant rates specified in paragraphs (a) and (b), plus an additional rate of—<br>- (i) $49.28 per hour per verifier for penal time worked at penal rate 0.5<br>- (ii) $98.56 per hour per verifier for penal time worked at penal rate 1.0<br>- (iii) $197.12 per hour per verifier for penal time worked at penal rate 2.0 |
 |  | (d) | reserve rate | the basic hourly charge specified in item A, plus an additional rate of $98.56 per hour per reserve verifier |
 |  | (e) | after-hours call-outs (other than on public holidays or Ministry holidays) | $201.70 per hour per verifier working at 1½ time (plus flat rate of $8.70 breakfast shift charge, if applicable) |
@@ -706,7 +728,7 @@ In this Part,—
 |  |  | per hour at normal time | the basic hourly charge specified in item A, plus an additional rate of $116.03 per verifier per hour working at normal time |
 |  |  | per hour at 1½ time | $227.91 |
 |  |  | per hour at double time | $285.92 |
-|  | (b) | shift rates | the relevant rate specified in paragraph (a), plus an additional rate of—<br>- (i) $45.00 per shift per verifier for evening shift<br>- (ii) $45.00 per shift per verifier for night shift |
+|  | (b) | shift rates | the relevant rate specified in paragraph (a), plus an additional rate of—<br>- (i) $50.00 per shift per verifier for evening shift<br>- (ii) $50.00 per shift per verifier for night shift |
 |  | (c) | penal rates | the relevant rate specified in paragraphs (a) and (b), plus an additional rate of—<br>- (i) $58.02 per hour per verifier for penal time worked at penal rate 0.5<br>- (ii) $116.03 per hour per verifier for penal time worked at penal rate 1.0<br>- (iii) $232.06 per hour per verifier for penal time worked at penal rate 2.0 |
 |  | (d) | reserve rate | the basic hourly charge specified in item A, plus an additional rate of $116.03 per hour per reserve verifier |
 |  | (e) | after-hours call-outs (other than on public holidays or Ministry holidays) | $227.91 per hour per verifier working at 1½ time (plus flat rate of $8.70 breakfast shift charge, if applicable) |
@@ -715,13 +737,13 @@ In this Part,—
 | **2** | **Circuit charge** |  |  |
 |  | *Hourly charges for verifiers for all verification activities* |  |  |
 |  | Verifier— |  |  |
-|  | (a) | non-penal rates | $206.70 per hour per verifier working at normal time |
-|  |  |  | $250.62 per hour per verifier working at 1½ time |
-|  |  |  | $294.54 per hour per verifier working at double time |
-|  | (b) | penal rates | the relevant rate specified in paragraph (a), plus an additional rate of—<br>- (i) $43.92 per hour per verifier for penal time worked at penal rate 0.5<br>- (ii) $87.84 per hour per verifier for penal time worked at penal rate 1.0<br>- (iii) $175.68 per hour per verifier for penal time worked at penal rate 2.0 |
-|  | (c) | after-hours call-outs (other than on public holidays or Ministry holidays) | $217.68 per hour per verifier working at 1½ time (plus flat rate $8.70 breakfast shift charge, if applicable) |
-|  |  |  | $250.62 per hour per verifier working at double time (plus flat rate $8.70 breakfast shift charge, if applicable) |
-|  | (d) | after-hours call-outs on public holidays or Ministry holidays | $184.74 per hour per verifier, plus $527.05 per day per verifier |
+|  | (a) | non-penal rates | $230.50 per hour per verifier working at normal time |
+|  |  |  | $264.84 per hour per verifier working at 1½ time |
+|  |  |  | $299.19 per hour per verifier working at double time |
+|  | (b) | penal rates | the relevant rate specified in paragraph (a), plus an additional rate of—<br>- (i) $34.34 per hour per verifier for penal time worked at penal rate 0.5<br>- (ii) $68.69 per hour per verifier for penal time worked at penal rate 1.0<br>- (iii) $137.37 per hour per verifier for penal time worked at penal rate 2.0 |
+|  | (c) | after-hours call-outs (other than on public holidays or Ministry holidays) | $264.84 per hour per verifier working at 1½ time (plus flat rate $8.70 breakfast shift charge, if applicable) |
+|  |  |  | $299.19 per hour per verifier working at double time (plus flat rate $8.70 breakfast shift charge, if applicable) |
+|  | (d) | after-hours call-outs on public holidays or Ministry holidays | $230.50 per hour per verifier, plus $549.49 per day per verifier |
 | **3** | **Minimum charges for call-outs** |  |  |
 | A | *Minimum charge for after-hours call-outs (other than on public holidays or Ministry holidays)* |  |  |
 |  | If a verifier is required to attend an after-hours call-out (other than on a public holiday or Ministry holiday), the minimum charge payable is 3 hours at the applicable hourly rate under item 1B(1)(e) or (2)(e) or item 2(c), plus flat rate of $8.70 breakfast shift (if applicable) |  |  |
@@ -738,7 +760,20 @@ In this Part,—
 <details><summary>Amendment history</summary>
 
 - Schedule Part 7 table item 1: replaced, on 1 July 2025, by [regulation 4(5)](../2025/127-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md#LMS1440535) of the Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2025 (SL 2025/127).
+- Schedule Part 7 table item 1B(1)(b)(i): amended, on 1 July 2026, by [regulation 5(7)](../2026/153-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md#LMS1614025) of the Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2026 (SL 2026/153).
+- Schedule Part 7 table item 1B(1)(b)(ii): amended, on 1 July 2026, by [regulation 5(7)](../2026/153-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md#LMS1614025) of the Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2026 (SL 2026/153).
+- Schedule Part 7 table item 1B(2)(b)(i): amended, on 1 July 2026, by [regulation 5(8)](../2026/153-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md#LMS1614025) of the Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2026 (SL 2026/153).
+- Schedule Part 7 table item 1B(2)(b)(ii): amended, on 1 July 2026, by [regulation 5(8)](../2026/153-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md#LMS1614025) of the Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2026 (SL 2026/153).
 - Schedule Part 7 table item 2: replaced, on 1 July 2024, by [regulation 4(9)](../2024/88-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md#LMS963641) of the Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2024 (SL 2024/88).
+- Schedule Part 7 table item 2(a): amended, on 1 July 2026, by [regulation 5(9)(a)](../2026/153-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md#LMS1614025) of the Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2026 (SL 2026/153).
+- Schedule Part 7 table item 2(a): amended, on 1 July 2026, by [regulation 5(9)(b)](../2026/153-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md#LMS1614025) of the Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2026 (SL 2026/153).
+- Schedule Part 7 table item 2(a): amended, on 1 July 2026, by [regulation 5(9)(c)](../2026/153-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md#LMS1614025) of the Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2026 (SL 2026/153).
+- Schedule Part 7 table item 2(b)(i): amended, on 1 July 2026, by [regulation 5(10)(a)](../2026/153-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md#LMS1614025) of the Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2026 (SL 2026/153).
+- Schedule Part 7 table item 2(b)(ii): amended, on 1 July 2026, by [regulation 5(10)(b)](../2026/153-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md#LMS1614025) of the Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2026 (SL 2026/153).
+- Schedule Part 7 table item 2(b)(iii): amended, on 1 July 2026, by [regulation 5(10)(c)](../2026/153-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md#LMS1614025) of the Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2026 (SL 2026/153).
+- Schedule Part 7 table item 2(c): amended, on 1 July 2026, by [regulation 5(11)(a)](../2026/153-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md#LMS1614025) of the Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2026 (SL 2026/153).
+- Schedule Part 7 table item 2(c): amended, on 1 July 2026, by [regulation 5(11)(b)](../2026/153-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md#LMS1614025) of the Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2026 (SL 2026/153).
+- Schedule Part 7 table item 2(d): amended, on 1 July 2026, by [regulation 5(12)](../2026/153-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md#LMS1614025) of the Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2026 (SL 2026/153).
 - Schedule Part 7 table item 3: replaced, on 1 July 2024, by [regulation 4(9)](../2024/88-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md#LMS963641) of the Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2024 (SL 2024/88).
 - Schedule Part 7 table item 3B: revoked, on 1 July 2025, by [regulation 4(6)](../2025/127-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md#LMS1440535) of the Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2025 (SL 2025/127).
 
@@ -767,6 +802,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2026](../2026/153-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md#LMS1614012) (SL 2026/153)
 
 [Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2025](../2025/127-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md#LMS1440529) (SL 2025/127)
 
