@@ -9,9 +9,9 @@ assent: "2024-12-23"
 
 # Fast-track Approvals Act 2024
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/56-fast-track-approvals-act-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2024/56-fast-track-approvals-act-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2024/56-fast-track-approvals-act-2024.md) · [Official version](https://www.legislation.govt.nz/act/public/2024/56/en/2026-06-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/56-fast-track-approvals-act-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2024/56-fast-track-approvals-act-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2024/56-fast-track-approvals-act-2024.md) · [Official version](https://www.legislation.govt.nz/act/public/2024/56/en/2026-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 June 2026
+**Version as at:** 1 July 2026
 
 **Assent:** 23 December 2024
 
@@ -21,7 +21,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-This Act is administered by the Ministry for the Environment.
+This Act is administered by the Ministry for Cities, Environment, Regions, and Transport.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -3352,7 +3352,7 @@ To avoid doubt, no right of appeal, review, or reconsideration under a specified
 
 In [subpart 2](#LMS970111) and [sections 104 to 112](#LMS1015675), unless the context otherwise requires,—
 
-**administering agency** has the meaning given in [section 4(1)](#LMS943260), and also includes the Ministry for the Environment, the Ministry for Culture and Heritage, the Ministry for Primary Industries, the Office for Māori Crown Relations—Te Arawhiti, and the Ministry of Māori Development—Te Puni Kōkiri in relation to their functions, duties, and powers under this Act
+**administering agency** has the meaning given in [section 4(1)](#LMS943260), and also includes the chief executive of the department that, with the authority of the Prime Minister, is responsible for administering the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), the Ministry for Culture and Heritage, the Ministry for Primary Industries, the Office for Māori Crown Relations—Te Arawhiti, and the Ministry of Māori Development—Te Puni Kōkiri in relation to their functions, duties, and powers under this Act
 
 **agency** means the EPA, the responsible agency, an administering agency, or a relevant local authority
 
@@ -3380,6 +3380,7 @@ In [subpart 2](#LMS970111) and [sections 104 to 112](#LMS1015675), unless the co
 
 <details><summary>Amendment history</summary>
 
+- Section 103 **administering agency**: amended, on 1 July 2026, by [section 18](../2026/22-environment-disestablishment-of-ministry-for-the-environment-amendment-act-2026.md#LMS1573413) of the Environment (Disestablishment of Ministry for the Environment) Amendment Act 2026 (2026 No 22).
 - Section 103 **administering agency**: amended, on 17 December 2025, by [section 46](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1554910) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
 
 </details>
@@ -7011,6 +7012,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 [Fast-track Approvals (Buller Plateaux Continuation and Other Projects) Order 2026](../../../secondary-legislation/pco-drafted/2026/183-fast-track-approvals-buller-plateaux-continuation-and-other-projects-order-2026.md#LMS1621432) (SL 2026/183)
+
+Environment (Disestablishment of Ministry for the Environment) Amendment Act 2026 (2026 No 22): [section 18](../2026/22-environment-disestablishment-of-ministry-for-the-environment-amendment-act-2026.md#LMS1573413)
 
 Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15): [section 23](../2026/15-local-government-auckland-council-transport-governance-amendment-act-2026.md#LMS1444726)
 
