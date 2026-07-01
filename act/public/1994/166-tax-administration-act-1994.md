@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2026-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2026-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2026
+**Version as at:** 1 July 2026
 
 **Assent:** 20 December 1994
 
@@ -29672,7 +29672,7 @@ Despite [section 18](#DLM350412), the Commissioner may supply information to an 
 - (b) the New Zealand Police:
 - (c) the Accident Compensation Corporation:
 - (d) Kāinga Ora–Homes and Communities:
-- (e) Callaghan Innovation:
+- (e) *\[Repealed\]*
 - (f) Health New Zealand.
 
 <details><summary>Amendment history</summary>
@@ -29683,7 +29683,7 @@ Despite [section 18](#DLM350412), the Commissioner may supply information to an 
 - Schedule 7 clause 23B(4): repealed, on 30 March 2022, by [section 231(1)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544256) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Schedule 7 clause 23B(5): repealed, on 30 March 2022, by [section 231(1)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544256) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Schedule 7 clause 23B(6)(a): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
-- Schedule 7 clause 23B(6)(e): inserted (with effect on 1 July 2020), on 6 August 2020, by [section 3](../2020/58-covid-19-response-further-management-measures-legislation-act-no-2-2020.md#LMS361426) of the COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58).
+- Schedule 7 clause 23B(6)(e): repealed, on 1 July 2026, by [section 213(2)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1449112) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 - Schedule 7 clause 23B(6)(f): inserted, on 29 March 2024, by [section 160](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS863176) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 
 </details>
@@ -30075,19 +30075,18 @@ Despite [section 18](#DLM350412), the Commissioner may supply information to an 
 
 #### 38 Agencies for research and development
 
-(1) [Section 18](#DLM350412) does not prevent the Commissioner communicating to an officer, employee, or agent of the Treasury (as defined in [section 2](../1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989), of Callaghan Innovation, of the Ministry of Business, Innovation and Employment, or of a state sector entity responsible for any function related to research and development advice or incentives, information reasonably necessary for that person to perform their work in relation to evaluating (in accordance with [section LY 10](../2007/97-income-tax-act-2007.md#LMS199261) of the Income Tax Act 2007), administering, statistical reporting on, and policy formation for, tax credits provided in [subparts LY](../2007/97-income-tax-act-2007.md#LMS199262) and [MX](../2007/97-income-tax-act-2007.md#DLM6767131) of that Act.
+(1) [Section 18](#DLM350412) does not prevent the Commissioner communicating to an officer, employee, or agent of the Treasury (as defined in [section 2](../1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989), of the Ministry of Business, Innovation and Employment, or of a state sector entity responsible for any function related to research and development advice or incentives, information reasonably necessary for that person to perform their work in relation to evaluating (in accordance with [section LY 10](../2007/97-income-tax-act-2007.md#LMS199261) of the Income Tax Act 2007), administering, statistical reporting on, and policy formation for, tax credits provided in [subparts LY](../2007/97-income-tax-act-2007.md#LMS199262) and [MX](../2007/97-income-tax-act-2007.md#DLM6767131) of that Act.
 
-(2) [Section 18](#DLM350412) does not prevent the Commissioner communicating to an officer, employee, or agent of Callaghan Innovation or of the Ministry of Business, Innovation, and Employment information reasonably necessary for that person to perform their work in relation to—
+(2) [Section 18](#DLM350412) does not prevent the Commissioner communicating to an officer, employee, or agent of the Ministry of Business, Innovation, and Employment information reasonably necessary for that person to perform their work in relation to the offer of research and development advice and incentives, including tax incentives, grants, loans, and any related measures aimed at incentivising research and development.
 
-- (a) the offer of research and development advice and incentives, including tax incentives, grants, loans, and any related measures aimed at incentivising research and development:
-- (b) the grant and administration of a loan made under the research and development loan scheme established by Ministerial direction to Callaghan Innovation under [section 112](../2004/115-crown-entities-act-2004.md#DLM330360) of the Crown Entities Act 2004, notice number 2020–go2811.
-
-(3) [Section 18](#DLM350412) does not prevent the Commissioner allowing an officer, employee, or agent of Callaghan Innovation access to information reasonably necessary for that person to perform their work in relation to administering tax credits provided in [subparts LY](../2007/97-income-tax-act-2007.md#LMS199262) and [MX](../2007/97-income-tax-act-2007.md#DLM6767131) of the Income Tax Act 2007.
+(3) [Section 18](#DLM350412) does not prevent the Commissioner allowing an officer, employee, or agent of the Ministry of Business, Innovation, and Employment access to information reasonably necessary for that person to perform their work in relation to administering tax credits provided in [subparts LY](../2007/97-income-tax-act-2007.md#LMS199262) and [MX](../2007/97-income-tax-act-2007.md#DLM6767131) of the Income Tax Act 2007.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 7 clause 38: replaced (with effect on 1 April 2019), on 23 March 2020, by [section 239(4)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217902) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
-- Schedule 7 clause 38(2): replaced (with effect on 1 July 2020), on 6 August 2020, by [section 3](../2020/58-covid-19-response-further-management-measures-legislation-act-no-2-2020.md#LMS361426) of the COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58).
+- Schedule 7 clause 38(1): amended, on 1 July 2026, by [section 213(4)(a)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1449112) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Schedule 7 clause 38(2): replaced, on 1 July 2026, by [section 213(4)(b)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1449112) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
+- Schedule 7 clause 38(3): amended, on 1 July 2026, by [section 213(4)(c)](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1449112) of the Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8).
 
 </details>
 
@@ -30314,7 +30313,7 @@ Despite [section 18](#DLM350412), the Commissioner may supply information to an 
 
 #### 43 Justice: fines defaulters
 
-(1) Section 18 does not prevent the Commissioner communicating to any person, being an officer, employee, or agent of the Ministry of Justice, any information, being information that—
+(1) [Section 18](#DLM350412) does not prevent the Commissioner communicating to any person, being an officer, employee, or agent of the Ministry of Justice, any information, being information that—
 
 - (a) the person is authorised by the chief executive of the Ministry of Justice to receive; and
 - (b) is communicated to that person for the purposes of subclauses (2) to (8).
