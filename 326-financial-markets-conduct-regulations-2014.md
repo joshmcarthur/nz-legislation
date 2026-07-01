@@ -10,9 +10,9 @@ gazetted: "2014-11-04"
 
 # Financial Markets Conduct Regulations 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/326/en/2025-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/326/en/2026-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2025
+**Version as at:** 1 July 2026
 
 Jerry Mateparae, Governor-General
 
@@ -55,7 +55,7 @@ These regulations come into force on 1 December 2014.
 In these regulations,—
 
 - (a) this Part provides for preliminary matters, including prescribing certain matters relating to interpretation for the purposes of [Part 1](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090583) of the Act:
-- (b) [Part 2](#DLM6293092) declares, for the purposes of [Part 2](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090947) of the Act (fair dealing), that the service of being a creditor under a credit contract is not a financial service:
+- (b) [Part 2](#DLM6293092) declares, for the purposes of [Part 2](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090947) of the Act (fair dealing), that a contract of insurance is a financial product:
 - (c) [Part 3](#DLM6293094) and [Schedules 2 to 9A](#DLM6293903) prescribe matters for the purposes of [Part 3](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090967) of the Act (disclosure of offers of financial products), including—
   - (i) regulating product disclosure statements and register entries; and
   - (ii) providing for limited disclosure and other requirements and conditions for offers made in reliance upon the exclusions in [Schedule 1](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4092365) of the Act; and
@@ -88,6 +88,7 @@ In these regulations,—
 
 <details><summary>Amendment history</summary>
 
+- Regulation 3(b): replaced, on 1 July 2026, by [section 78(2)](../../../act/public/2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994259) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 - Regulation 3(c): amended, on 28 July 2022, by [regulation 4](../2022/206-financial-markets-conduct-disclosure-requirements-for-bank-perpetual-preference.md#LMS706470) of the Financial Markets Conduct (Disclosure Requirements for Bank Perpetual Preference Shares and Other Matters) Amendment Regulations 2022 (SL 2022/206).
 - Regulation 3(f): amended, on 15 March 2021, by [regulation 4(1)](../2020/132-financial-markets-conduct-regulated-financial-advice-disclosure-amendment.md#LMS232596) of the Financial Markets Conduct (Regulated Financial Advice Disclosure) Amendment Regulations 2020 (LI 2020/132).
 - Regulation 3(f)(iva): inserted, on 15 March 2021, by [regulation 4(2)](../2020/132-financial-markets-conduct-regulated-financial-advice-disclosure-amendment.md#LMS232596) of the Financial Markets Conduct (Regulated Financial Advice Disclosure) Amendment Regulations 2020 (LI 2020/132).
@@ -176,8 +177,6 @@ Schedule 1 clause 17(1) ceases to apply on the close of 30 November 2015, by sub
 
 - (a) nominal value shares in a co-operative company that are offered only to persons who are, or immediately after the issue or sale will be, transacting shareholders of the co-operative company; or
 - (b) shares in an industrial and provident society
-
-**credit contract** has the same meaning as in [section 4](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109434) of the Financial Service Providers (Registration and Dispute Resolution) Act 2008
 
 **credit union fixed term deposit product** means a share referred to in [section 107](../../../act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM60804) of the Friendly Societies and Credit Unions Act 1982, and issued by a credit union, under which—
 
@@ -510,6 +509,7 @@ Schedule 1 clause 17(1) ceases to apply on the close of 30 November 2015, by sub
 - Regulation 5(1) **closed to all investment status**: replaced, on 9 August 2017, by [regulation 4(2)](../2017/181-financial-markets-conduct-amendment-regulations-2017.md#DLM7383608) of the Financial Markets Conduct Amendment Regulations 2017 (LI 2017/181).
 - Regulation 5(1) **closed to new investors status**: replaced, on 9 August 2017, by [regulation 4(2)](../2017/181-financial-markets-conduct-amendment-regulations-2017.md#DLM7383608) of the Financial Markets Conduct Amendment Regulations 2017 (LI 2017/181).
 - Regulation 5(1) **convertible**: inserted, on 1 December 2015, by [regulation 4(1)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649013) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Regulation 5(1) **credit contract**: revoked, on 1 July 2026, by [section 78(2)](../../../act/public/2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994259) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 - Regulation 5(1) **credit union fixed term deposit product**: inserted, on 15 March 2021, by [regulation 5(2)](../2020/315-financial-markets-conduct-amendment-regulations-2020.md#LMS314212) of the Financial Markets Conduct Amendment Regulations 2020 (LI 2020/315).
 - Regulation 5(1) **credit union savings account product**: inserted, on 15 March 2021, by [regulation 5(2)](../2020/315-financial-markets-conduct-amendment-regulations-2020.md#LMS314212) of the Financial Markets Conduct Amendment Regulations 2020 (LI 2020/315).
 - Regulation 5(1) **Crown-related entity**: inserted, on 15 March 2021, by [regulation 5(2)](../2020/315-financial-markets-conduct-amendment-regulations-2020.md#LMS314212) of the Financial Markets Conduct Amendment Regulations 2020 (LI 2020/315).
@@ -691,7 +691,13 @@ If a section of a PDS or other disclosure document is not included because it is
 
 #### 14 Financial service does not include being creditor under credit contract
 
-For the purposes of paragraph (c) of the definition of financial service in [section 6(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Act, the service of being a creditor under a credit contract is declared not to be a financial service for the purposes of any provision of [Part 2](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090947) of the Act.
+<details><summary>Amendment history</summary>
+
+- Regulation 14: revoked, on 1 July 2026, by [section 78(2)](../../../act/public/2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994259) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="LMS1429195"></a>
 
@@ -1299,10 +1305,6 @@ Every register entry for an offer of derivatives must contain all of the informa
 
 #### 42C Requirement to include all material information does not apply to information about depositor compensation scheme
 
-(1) [Section 57(1)(b)(ii)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090996) of the Act does not apply to information about the depositor compensation scheme.
-
-(2) This regulation is revoked on 1 July 2026.
-
 2026-07-01
 
 [Financial Markets Conduct Regulations 2014](#DLM6292900)
@@ -1311,9 +1313,11 @@ refer to section 42C(2). Regulation 42C revoked on 1 July 2026
 
 <details><summary>Amendment history</summary>
 
-- Regulation 42C: inserted, on 1 July 2025, by [regulation 5](../2025/136-financial-markets-conduct-depositor-compensation-scheme-amendment-regulations.md#LMS1445310) of the Financial Markets Conduct (Depositor Compensation Scheme) Amendment Regulations 2025 (SL 2025/136).
+- Regulation 42C: revoked, on 1 July 2026, by regulation 42C(2).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM6293142"></a>
 
@@ -5596,6 +5600,65 @@ The exemption in [section 389(4)(a)](../../../act/public/2013/69-financial-marke
 
 </details>
 
+### Exemptions from creditor licensing requirement
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2026, by [regulation 4](../2026/179-financial-markets-conduct-amendment-regulations-2026.md#LMS1622769) of the Financial Markets Conduct Amendment Regulations 2026 (SL 2026/179).
+
+</details>
+
+<a id="LMS1632564"></a>
+
+#### 183B Licensing exemption for securitisation, covered bond, or similar arrangements
+
+For the purposes of [section 389(4A)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702224) of the Act, a service provided by a person (**C**) is an exempt service to the extent that C provides it in the following circumstances:
+
+- (a) there is a contract, for the purposes of securitisation or covered bond arrangements or similar arrangements, between C and a person (a **contract manager**) that—
+  - (i) provides for the contract manager to collect all payments from every debtor and guarantor under 1 or more consumer credit contracts; and
+  - (ii) provides for the contract manager otherwise to manage those consumer credit contracts and every guarantee; and
+  - (iii) requires the contract manager to comply with the [Credit Contracts and Consumer Finance Act 2003](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211511) as if the contract manager were also a creditor under the consumer credit contracts; and
+  - (iv) provides for the contract manager to deal with every debtor or guarantor for those purposes accordingly; and
+- (b) the contract manager—
+  - (i) holds, or is an authorised body under, a market services licence that covers the service of acting as a creditor under a consumer credit contract; or
+  - (ii) is exempt from the licensing requirement under [section 388(e)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091564) of the Act.
+
+SR 2004/240 [r 27](../2004/240-credit-contracts-and-consumer-finance-regulations-2004.md#LMS564057)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 183B: inserted, on 1 July 2026, by [regulation 4](../2026/179-financial-markets-conduct-amendment-regulations-2026.md#LMS1622769) of the Financial Markets Conduct Amendment Regulations 2026 (SL 2026/179).
+
+</details>
+
+<a id="LMS1632568"></a>
+
+#### 183C Licensing exemption if credit provided, on interim basis, by non-financial service business
+
+(1) For the purposes of [section 389(4A)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702224) of the Act, a service provided by a person (**C**) is an exempt service to the extent that C provides credit under consumer credit contracts in the following circumstances:
+
+- (a) C’s only or principal business is the provision of goods or services that are not financial services (within the meaning of [section 5](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109499) of the Financial Service Providers (Registration and Dispute Resolution) Act 2008); and
+- (b) C provides the credit to its customers in order to facilitate the provision of those goods or services to those customers; and
+- (c) C and another person (**P**) have agreed in writing that—
+  - (i) P will comply with, or ensure that C complies with, the lender responsibilities under [section 9C](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM6501318) of the Credit Contracts and Consumer Finance Act 2003 (the **CCCFA**) before the consumer credit contracts are entered into; and
+  - (ii) P will make the final lending decisions, including being satisfied that it is likely that the test in [section 9C(3)(a) or (5)(a)](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM6501318) of the CCCFA (as the case may be) is met (for example, that it is likely that the credit or finance provided under the agreement will meet the borrower’s requirements and objectives and that the borrower will make the payments under the agreement without suffering substantial hardship); and
+- (d) it is a term of the consumer credit contracts that C will assign the consumer credit contracts to P; and
+- (e) it is within the ordinary course of C’s business for that assignment to take place within 1 working day of providing the credit; and
+- (f) P is registered as a creditor on the register of financial service providers, and is a member of a dispute resolution scheme, under the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400); and
+- (g) P—
+  - (i) holds, or is an authorised body under, a market services licence that covers the service of acting as a creditor under a consumer credit contract; or
+  - (ii) is exempt from the licensing requirement under [section 388(e)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091564) of the Act.
+
+(2) *See* [regulation 23A](../2004/240-credit-contracts-and-consumer-finance-regulations-2004.md#LMS1631497) of the Credit Contracts and Consumer Finance Regulations 2004, which declares P to be a creditor under the consumer credit contracts from the time when the contracts are entered into.
+
+SR 2004/240 [r 28](../2004/240-credit-contracts-and-consumer-finance-regulations-2004.md#LMS564061)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 183C: inserted, on 1 July 2026, by [regulation 4](../2026/179-financial-markets-conduct-amendment-regulations-2026.md#LMS1622769) of the Financial Markets Conduct Amendment Regulations 2026 (SL 2026/179).
+
+</details>
+
 ### Prescribed intermediary services
 
 <a id="DLM6293528"></a>
@@ -6991,7 +7054,7 @@ Alice does not otherwise have to give Claire any of the other information set ou
 
 <a id="LMS469583"></a>
 
-#### 229L Lender’s duty to ensure borrower understands that advice about credit contract or insurance is not regulated financial advice
+#### 229L Lender’s duty to ensure borrower understands that advice about consumer credit contract or insurance is not regulated financial advice
 
 (1) This regulation applies for the purposes of [clause 10(2)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#LMS465878) of Schedule 5 of the Act (which provides that a lender is taken to have complied with clause 10(1)(b) of that schedule if the lender gives the borrower a statement in the prescribed manner).
 
@@ -7016,6 +7079,7 @@ This means that duties and requirements imposed on people who give financial adv
 <details><summary>Amendment history</summary>
 
 - Regulation 229L: inserted, on 15 March 2021, by [regulation 25](../2020/315-financial-markets-conduct-amendment-regulations-2020.md#LMS314255) of the Financial Markets Conduct Amendment Regulations 2020 (LI 2020/315).
+- Regulation 229L heading: amended, on 1 July 2026, by [section 78(2)](../../../act/public/2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994259) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 
 </details>
 
@@ -8507,7 +8571,13 @@ The Registrar must amend the climate-related disclosures register if—
 
 #### 253 Financial service does not include providing credit in definition of restricted communication
 
-For the purposes of paragraph (c) of the definition of financial service in [section 6(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Act, the service of being a creditor under a credit contract is declared not to be a financial service for the purposes of [section 464](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091670) of the Act (which relates to the meaning of restricted communication).
+<details><summary>Amendment history</summary>
+
+- Regulation 253: revoked, on 1 July 2026, by [section 78(2)](../../../act/public/2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994259) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM6293695"></a>
 
@@ -26063,6 +26133,10 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+[Financial Markets Conduct Amendment Regulations 2026](../2026/179-financial-markets-conduct-amendment-regulations-2026.md#LMS1622755) (SL 2026/179)
+
+Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29): [section 78(2)](../../../act/public/2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994259)
+
 [Financial Markets Conduct (Depositor Compensation Scheme) Amendment Regulations 2025](../2025/136-financial-markets-conduct-depositor-compensation-scheme-amendment-regulations.md#LMS1445298) (SL 2025/136)
 
 [Financial Markets Conduct Amendment Regulations 2025](../2025/86-financial-markets-conduct-amendment-regulations-2025.md#LMS1435145) (SL 2025/86)
@@ -26113,6 +26187,6 @@ Interest on Money Claims Act 2016 (2016 No 51): [section 29](../../../act/public
 
 [Financial Markets Conduct Amendment Regulations 2015](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649715) (LI 2015/276)
 
-Financial Markets Conduct Regulations 2014 (LI 2014/326): Schedule 1 [clause 17(7)](#DLM6293863)
+Financial Markets Conduct Regulations 2014 (LI 2014/326): [regulation 42C(2)](#LMS1455922), Schedule 1 [clause 17(7)](#DLM6293863)
 
 Financial Markets Conduct Act 2013 (2013 No 69): [section 547(4)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091808)
