@@ -9,9 +9,9 @@ assent: "1975-06-26"
 
 # Ombudsmen Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2026-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2026-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 June 2026
+**Version as at:** 1 July 2026
 
 **Assent:** 26 June 1975
 
@@ -1123,8 +1123,6 @@ Ministry for Cities, Environment, Regions, and Transport
 
 Ministry for Culture and Heritage
 
-Ministry for the Environment
-
 Ministry for Pacific Peoples
 
 Ministry for Primary Industries
@@ -1145,15 +1143,11 @@ Ministry of Foreign Affairs and Trade
 
 Ministry of Health
 
-Ministry of Housing and Urban Development
-
 Ministry of Justice
 
 Ministry of Māori Development
 
 Ministry of Social Development
-
-Ministry of Transport
 
 New Zealand Customs Service
 
@@ -1215,7 +1209,7 @@ Treasury
 - Schedule 1 Part 1 Mines Department: repealed, on 1 April 1978, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/33-ministry-of-energy-act-1977.md) of the Ministry of Energy Act 1977 (1977 No 33).
 - Schedule 1 Part 1 Ministry for Cities, Environment, Regions, and Transport: inserted, on 1 April 2026, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2026/10-ombudsmen-ministry-for-cities-environment-regions-and-transport-order-2026.md#LMS1571496) of the Ombudsmen (Ministry for Cities, Environment, Regions, and Transport) Order 2026 (SL 2026/10).
 - Schedule 1 Part 1 Ministry for Culture and Heritage: inserted, on 1 October 2000, by [section 12](../2000/32-archives-culture-and-heritage-reform-act-2000.md#DLM67196) of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
-- Schedule 1 Part 1 Ministry for the Environment: inserted, on 17 December 1985, by section 7(3) of the State Services Amendment Act (No 2) 1985 (1985 No 197).
+- Schedule 1 Part 1 Ministry for the Environment: repealed, on 1 July 2026, by [section 18](../2026/22-environment-disestablishment-of-ministry-for-the-environment-amendment-act-2026.md#LMS1573413) of the Environment (Disestablishment of Ministry for the Environment) Amendment Act 2026 (2026 No 22).
 - Schedule 1 Part 1 Ministry for Pacific Peoples: inserted, on 1 December 2015, by [clause 3(2)](../../../secondary-legislation/pco-drafted/2015/246-ombudsmen-act-schedule-1ministry-for-pacific-peoples-order-2015.md#DLM6627335) of the Ombudsmen Act (Schedule 1—Ministry for Pacific Peoples) Order 2015 (LI 2015/246).
 - Schedule 1 Part 1 Ministry for Primary Industries: inserted, on 30 April 2012, by [clause 3(2)](../../../secondary-legislation/pco-drafted/2012/56-ombudsmen-act-schedule-1ministry-for-primary-industries-order-2012.md#DLM4361558) of the Ombudsmen Act (Schedule 1—Ministry for Primary Industries) Order 2012 (SR 2012/56).
 - Schedule 1 Part 1 Ministry for Regulation: inserted, on 1 March 2024, by [clause 4](../../../secondary-legislation/pco-drafted/2024/6-ombudsmen-ministry-for-regulation-order-2024.md#LMS936819) of the Ombudsmen (Ministry for Regulation) Order 2024 (SL 2024/6).
@@ -1240,7 +1234,7 @@ Treasury
 - Schedule 1 Part 1 Ministry of Forestry: repealed, on 1 March 1998, by [section 4](../1997/100-ministries-of-agriculture-and-forestry-restructuring-act-1997.md#DLM418617) of the Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100).
 - Schedule 1 Part 1 Ministry of Health: inserted, on 1 July 1993, by [section 30(2)(b)](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295176) of the Health Sector (Transfers) Act 1993 (1993 No 23).
 - Schedule 1 Part 1 Ministry of Housing: repealed, on 1 November 2004, by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/351-ombudsmen-schedule-1-order-2004.md) of the Ombudsmen (Schedule 1) Order 2004 (SR 2004/351).
-- Schedule 1 Part 1 Ministry of Housing and Urban Development: inserted, on 1 August 2018, by [clause 3](../../../secondary-legislation/pco-drafted/2018/106-ombudsmen-act-schedule-1ministry-of-housing-and-urban-development-order-2018.md#LMS51669) of the Ombudsmen Act (Schedule 1—Ministry of Housing and Urban Development) Order 2018 (LI 2018/106).
+- Schedule 1 Part 1 Ministry of Housing and Urban Development: repealed, on 1 July 2026, by [clause 4(2)](../../../secondary-legislation/pco-drafted/2026/10-ombudsmen-ministry-for-cities-environment-regions-and-transport-order-2026.md#LMS1571496) of the Ombudsmen (Ministry for Cities, Environment, Regions, and Transport) Order 2026 (SL 2026/10).
 - Schedule 1 Part 1 Ministry of Justice: inserted, on 1 October 1995, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 - Schedule 1 Part 1 Ministry of Maori Affairs: repealed, on 1 January 1992, by [section 9(1)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786) of the Ministry of Maori Development Act 1991 (1991 No 145).
 - Schedule 1 Part 1 Ministry of Māori Development: inserted, on 1 January 1992, by [section 9(1)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786) of the Ministry of Maori Development Act 1991 (1991 No 145).
@@ -1250,6 +1244,7 @@ Treasury
 - Schedule 1 Part 1 Ministry of Research, Science, and Technology: repealed, on 1 February 2011, by [section 18](../2010/131-research-science-and-technology-act-2010.md#DLM3431046) of the Research, Science, and Technology Act 2010 (2010 No 131).
 - Schedule 1 Part 1 Ministry of Science and Innovation: repealed, on 1 July 2012, by [clause 3(1)](../../../secondary-legislation/pco-drafted/2012/90-ombudsmen-act-schedule-1ministry-of-business-innovation-and-employment-order.md#DLM4441506) of the Ombudsmen Act (Schedule 1—Ministry of Business, Innovation, and Employment) Order 2012 (SR 2012/90).
 - Schedule 1 Part 1 Ministry of Social Development: inserted (with effect on 1 October 2001), on 2 August 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
+- Schedule 1 Part 1 Ministry of Transport: repealed, on 1 July 2026, by [clause 4(3)](../../../secondary-legislation/pco-drafted/2026/10-ombudsmen-ministry-for-cities-environment-regions-and-transport-order-2026.md#LMS1571496) of the Ombudsmen (Ministry for Cities, Environment, Regions, and Transport) Order 2026 (SL 2026/10).
 - Schedule 1 Part 1 Ministry of Women’s Affairs: repealed, on 1 December 2015, by [clause 3(1)](../../../secondary-legislation/pco-drafted/2015/247-ombudsmen-act-schedule-1ministry-for-women-order-2015.md#DLM6627352) of the Ombudsmen Act (Schedule 1—Ministry for Women) Order 2015 (LI 2015/247).
 - Schedule 1 Part 1 Ministry of Works and Development: repealed, on 1 April 1988, by [section 2(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/77-ombudsmen-amendment-act-1988.md) of the Ombudsmen Amendment Act 1988 (1988 No 77).
 - Schedule 1 Part 1 Ministry of Youth Affairs: repealed, on 1 November 2004, by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/351-ombudsmen-schedule-1-order-2004.md) of the Ombudsmen (Schedule 1) Order 2004 (SR 2004/351).
@@ -1327,7 +1322,7 @@ Treasury
 
 | **Interdepartmental executive board** | **Servicing department** |
 | --- | --- |
-| Climate Change Chief Executives Board | Ministry for the Environment |
+| Climate Change Chief Executives Board | Ministry for Cities, Environment, Regions, and Transport |
 | Digital Executive Board | Department of Internal Affairs |
 | Executive Board for the Elimination of Family Violence and Sexual Violence | Ministry of Justice |
 
@@ -1335,6 +1330,7 @@ Treasury
 
 - Schedule 1 Part 1B Border Executive Board: repealed, on 1 January 2026, by [clause 4](../../../secondary-legislation/pco-drafted/2025/269-ombudsmen-border-executive-board-order-2025.md#LMS1545020) of the Ombudsmen (Border Executive Board) Order 2025 (SL 2025/269).
 - Schedule 1 Part 1B Climate Change Chief Executives Board: inserted, on 29 July 2022, by [clause 4](../../../secondary-legislation/pco-drafted/2022/205-ombudsmen-climate-change-chief-executives-board-order-2022.md#LMS706295) of the Ombudsmen (Climate Change Chief Executives Board) Order 2022 (SL 2022/205).
+- Schedule 1 Part 1B Climate Change Chief Executives Board: amended, on 1 July 2026, by [clause 4(4)](../../../secondary-legislation/pco-drafted/2026/10-ombudsmen-ministry-for-cities-environment-regions-and-transport-order-2026.md#LMS1571496) of the Ombudsmen (Ministry for Cities, Environment, Regions, and Transport) Order 2026 (SL 2026/10).
 - Schedule 1 Part 1B Digital Executive Board: inserted, on 8 September 2022, by [clause 4](../../../secondary-legislation/pco-drafted/2022/229-ombudsmen-digital-executive-board-order-2022.md#LMS726939) of the Ombudsmen (Digital Executive Board) Order 2022 (SL 2022/229).
 - Schedule 1 Part 1B Executive Board for the Elimination of Family Violence and Sexual Violence: inserted, on 24 March 2022, by [clause 4](../../../secondary-legislation/pco-drafted/2022/43-ombudsmen-executive-board-for-the-elimination-of-family-violence-and-sexual.md#LMS641483) of the Ombudsmen (Executive Board for the Elimination of Family Violence and Sexual Violence) Order 2022 (SL 2022/43).
 - Schedule 1 Part 1B Spatial Planning Board: repealed, on 30 June 2024, by [clause 4](../../../secondary-legislation/pco-drafted/2024/63-ombudsmen-spatial-planning-board-disestablishment-order-2024.md#LMS951551) of the Ombudsmen (Spatial Planning Board Disestablishment) Order 2024 (SL 2024/63).
@@ -2342,6 +2338,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26): [section 87](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438126)
 
+Environment (Disestablishment of Ministry for the Environment) Amendment Act 2026 (2026 No 22): [section 18](../2026/22-environment-disestablishment-of-ministry-for-the-environment-amendment-act-2026.md#LMS1573413)
+
 Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15): [section 23](../2026/15-local-government-auckland-council-transport-governance-amendment-act-2026.md#LMS1444726)
 
 Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12): [section 16](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530046)
@@ -2465,8 +2463,6 @@ Trusts Act 2019 (2019 No 38): [section 161](../2019/38-trusts-act-2019.md#DLM738
 Education Amendment Act 2018 (2018 No 40): [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/40-education-amendment-act-2018.md)
 
 Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35): [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md)
-
-[Ombudsmen Act (Schedule 1—Ministry of Housing and Urban Development) Order 2018](../../../secondary-legislation/pco-drafted/2018/106-ombudsmen-act-schedule-1ministry-of-housing-and-urban-development-order-2018.md#LMS51664) (LI 2018/106)
 
 Families Commission Act Repeal Act 2018 (2018 No 10): [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/10-families-commission-act-repeal-act-2018.md)
 
