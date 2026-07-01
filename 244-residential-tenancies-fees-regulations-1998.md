@@ -10,9 +10,9 @@ gazetted: "1998-08-27"
 
 # Residential Tenancies (Fees) Regulations 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/244-residential-tenancies-fees-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/244-residential-tenancies-fees-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/244-residential-tenancies-fees-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/244/en/2025-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/244-residential-tenancies-fees-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/244-residential-tenancies-fees-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/244-residential-tenancies-fees-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/244/en/2026-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2025
+**Version as at:** 1 July 2026
 
 Michael Hardie Boys, Governor-General
 
@@ -44,14 +44,14 @@ Pursuant to [section 140](../../../act/public/1986/120-residential-tenancies-act
 
 #### 2 Tenancy Tribunal application fee
 
-(1) The fee payable for the filing of an application with the Tenancy Tribunal under [section 86](../../../act/public/1986/120-residential-tenancies-act-1986.md#DLM95591) of the Residential Tenancies Act 1986 (except an application that relates to a unit title dispute within the meaning of [section 171](../../../act/public/2010/22-unit-titles-act-2010.md#DLM1160794) of the Unit Titles Act 2010) is $28.
+(1) The fee payable for the filing of an application with the Tenancy Tribunal under [section 86](../../../act/public/1986/120-residential-tenancies-act-1986.md#DLM95591) of the Residential Tenancies Act 1986 (except an application that relates to a unit title dispute within the meaning of [section 171](../../../act/public/2010/22-unit-titles-act-2010.md#DLM1160794) of the Unit Titles Act 2010) is $29.
 
 (2) The fee must be paid before the application is lodged.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 2(1): substituted, on 20 June 2011, by [regulation 4](../2011/125-residential-tenancies-fees-amendment-regulations-2011.md#DLM3697723) of the Residential Tenancies (Fees) Amendment Regulations 2011 (SR 2011/125).
-- Regulation 2(1): amended, on 1 July 2025, by [regulation 4](../2025/109-residential-tenancies-fees-amendment-regulations-2025.md#LMS1436942) of the Residential Tenancies (Fees) Amendment Regulations 2025 (SL 2025/109).
+- Regulation 2(1): amended, on 1 July 2026, by [regulation 4](../2026/119-residential-tenancies-fees-amendment-regulations-2026.md#LMS1600277) of the Residential Tenancies (Fees) Amendment Regulations 2026 (SL 2026/119).
 
 </details>
 
@@ -93,7 +93,7 @@ The Tenancy Tribunal application fee may be paid—
 
 #### 5 Fees for transcribing and copying of proceedings
 
-(1) The fee for transcribing an audio tape of any proceedings of the Tribunal is $35 for each hour or part of an hour of the hearing of those proceedings.
+(1) The fee for transcribing an audio tape of any proceedings of the Tribunal is $36 for each hour or part of an hour of the hearing of those proceedings.
 
 (2) The fee for copying an audio tape of any proceedings of the Tribunal is $15 for each hour or part of an hour of the hearing of those proceedings.
 
@@ -101,7 +101,7 @@ The Tenancy Tribunal application fee may be paid—
 
 <details><summary>Amendment history</summary>
 
-- Regulation 5(1): amended, on 1 July 2025, by [regulation 6(1)](../2025/109-residential-tenancies-fees-amendment-regulations-2025.md#LMS1436944) of the Residential Tenancies (Fees) Amendment Regulations 2025 (SL 2025/109).
+- Regulation 5(1): amended, on 1 July 2026, by [regulation 5](../2026/119-residential-tenancies-fees-amendment-regulations-2026.md#LMS1600278) of the Residential Tenancies (Fees) Amendment Regulations 2026 (SL 2026/119).
 - Regulation 5(2): amended, on 1 July 2025, by [regulation 6(2)](../2025/109-residential-tenancies-fees-amendment-regulations-2025.md#LMS1436944) of the Residential Tenancies (Fees) Amendment Regulations 2025 (SL 2025/109).
 
 </details>
@@ -136,10 +136,12 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+[Residential Tenancies (Fees) Amendment Regulations 2026](../2026/119-residential-tenancies-fees-amendment-regulations-2026.md#LMS1600271) (SL 2026/119)
+
 [Residential Tenancies (Fees) Amendment Regulations 2025](../2025/109-residential-tenancies-fees-amendment-regulations-2025.md#LMS1436936) (SL 2025/109)
 
 [Residential Tenancies (Fees) Amendment Regulations 2024](../2024/112-residential-tenancies-fees-amendment-regulations-2024.md#LMS961615) (SL 2024/112)
 
-[Residential Tenancies (Fees) Amendment Regulations 2011](../2011/125-residential-tenancies-fees-amendment-regulations-2011.md#DLM3697716) (2011/125)
+[Residential Tenancies (Fees) Amendment Regulations 2011](../2011/125-residential-tenancies-fees-amendment-regulations-2011.md#DLM3697716) (SR 2011/125)
 
 Westpac New Zealand Act 2006 (2006 No 3 (P)): [section 23(1)](../../../act/private/2006/3-westpac-new-zealand-act-2006.md#DLM123501)
