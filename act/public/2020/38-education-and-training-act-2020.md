@@ -9,9 +9,9 @@ assent: "2020-07-31"
 
 # Education and Training Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/38-education-and-training-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/38-education-and-training-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/38-education-and-training-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/38/en/2026-06-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/38-education-and-training-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/38-education-and-training-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/38-education-and-training-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/38/en/2026-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 June 2026
+**Version as at:** 1 July 2026
 
 **Assent:** 31 July 2020
 
@@ -22781,7 +22781,12 @@ On and after the date of conversion, every reference to a wānanga that was a ca
 (1) Despite [section 45J](../1989/44-public-finance-act-1989.md#DLM162713) of the Public Finance Act 1989,—
 
 - (a) a wānanga that is a category B wānanga and that is converted from a wānanga that was a category A wānanga or category C wānanga must provide a final report to the Minister in relation to the wānanga that was a category A wānanga or category C wānanga in accordance with [section 45J(1)](../1989/44-public-finance-act-1989.md#DLM162713) of that Act; and
-- (b) the Minister may specify the contents of the final report and the date or dates by which the contents of the report must be provided.
+- (b) the Minister may specify—
+  - (i) the contents of the final report; and
+  - (ii) the information in the final report that is required to be audited; and
+  - (iii) the date by which the wānanga must provide the information that is required to be audited to the auditor of the wānanga; and
+  - (iv) the date by which the auditor of the wānanga must provide the audit report to the wānanga, after consulting with the Auditor-General about the proposed date; and
+  - (v) the date by which the wānanga must provide the final report and the audit report to the Minister.
 
 (2) [Section 45L](../1989/44-public-finance-act-1989.md#DLM162717) of the Public Finance Act 1989 does not apply to a wānanga that was a category A wānanga or category C wānanga and that is converted into a category B wānanga under [clause 94(2)](#LMS892155).
 
@@ -22792,6 +22797,7 @@ On and after the date of conversion, every reference to a wānanga that was a ca
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 106: inserted, on 23 August 2023, by [section 37(a)](../2023/45-education-and-training-amendment-act-2023.md#LMS823967) of the Education and Training Amendment Act 2023 (2023 No 45).
+- Schedule 1 clause 106(1)(b): replaced, on 1 July 2026, by [section 44](../2026/9-public-finance-amendment-act-2026.md#LMS1577702) of the Public Finance Amendment Act 2026 (2026 No 9).
 
 </details>
 
@@ -35196,6 +35202,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 Public Service Amendment Act 2026 (2026 No 23): [section 58](../2026/23-public-service-amendment-act-2026.md#LMS1461365)
 
 [Education (Free Kindergarten Associations) Order 2026](../../../secondary-legislation/pco-drafted/2026/94-education-free-kindergarten-associations-order-2026.md#LMS1592359) (SL 2026/94)
+
+Public Finance Amendment Act 2026 (2026 No 9): [section 44](../2026/9-public-finance-amendment-act-2026.md#LMS1577702)
 
 Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70): [Part 1](../2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461580)
 
