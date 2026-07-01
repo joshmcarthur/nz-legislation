@@ -10,9 +10,9 @@ gazetted: "2002-06-20"
 
 # Sentencing Regulations 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/178-sentencing-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/178-sentencing-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/178-sentencing-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/178/en/2025-06-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/178-sentencing-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/178-sentencing-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/178-sentencing-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/178/en/2026-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 June 2025
+**Version as at:** 1 July 2026
 
 Silvia Cartwright, Governor-General
 
@@ -53,6 +53,18 @@ In these regulations, unless the context otherwise requires, **Act** means the [
 <details><summary>Amendment history</summary>
 
 - Regulation 3: replaced, on 1 August 2012, by [regulation 4](../2012/132-sentencing-amendment-regulations-2012.md#DLM4508846) of the Sentencing Amendment Regulations 2012 (SR 2012/132).
+
+</details>
+
+<a id="LMS1634925"></a>
+
+#### 3A Amount of levy
+
+For the purposes of [section 105D](../../../act/public/2002/9-sentencing-act-2002.md#DLM3051114) of the Act, the amount of the levy payable under [section 105B](../../../act/public/2002/9-sentencing-act-2002.md#DLM3051112) of the Act is $100.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3A: inserted, on 1 July 2026, by [regulation 4](../2026/168-sentencing-offender-levy-amendment-regulations-2026.md#LMS1614336) of the Sentencing (Offender Levy) Amendment Regulations 2026 (SL 2026/168).
 
 </details>
 
@@ -2627,6 +2639,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Sentencing (Offender Levy) Amendment Regulations 2026](../2026/168-sentencing-offender-levy-amendment-regulations-2026.md#LMS1614329) (SL 2026/168)
 
 [Sentencing (Reinstating Three Strikes) Amendment Regulations 2025](../2025/79-sentencing-reinstating-three-strikes-amendment-regulations-2025.md#LMS1025480) (SL 2025/79)
 
