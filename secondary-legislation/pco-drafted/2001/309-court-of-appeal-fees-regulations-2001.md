@@ -10,9 +10,9 @@ gazetted: "2001-10-11"
 
 # Court of Appeal Fees Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/309-court-of-appeal-fees-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/309-court-of-appeal-fees-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/309-court-of-appeal-fees-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/309/en/2025-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/309-court-of-appeal-fees-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/309-court-of-appeal-fees-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/309-court-of-appeal-fees-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/309/en/2026-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2025
+**Version as at:** 1 July 2026
 
 Silvia Cartwright, Governor-General
 
@@ -337,26 +337,26 @@ In respect of proceedings commenced before 1 July 2013,—
 | **Category** |  | **Item** | **Matter for which fee is payable** |  | **Fee ($)** |
 | --- | --- | --- | --- | --- | --- |
 | *Filing fees* |  | 1 | Filing— |  |  |
-|  |  |  | - (a) an application for leave to appeal |  | 1,482 |
-|  |  |  | - (b) an application for special leave to appeal |  | 1,482 |
-|  |  |  | - (c) an application for leave to appeal out of time |  | 1,482 |
-|  |  |  | - (d) a notice of appeal (unless a fee has been paid under paragraph (a), (b), or (c) in respect of the same matter) |  | 1,482 |
-|  |  |  | - (e) an application for judicial review |  | 1,482 |
+|  |  |  | - (a) an application for leave to appeal |  | 1,515 |
+|  |  |  | - (b) an application for special leave to appeal |  | 1,515 |
+|  |  |  | - (c) an application for leave to appeal out of time |  | 1,515 |
+|  |  |  | - (d) a notice of appeal (unless a fee has been paid under paragraph (a), (b), or (c) in respect of the same matter) |  | 1,515 |
+|  |  |  | - (e) an application for judicial review |  | 1,515 |
 |  |  |  | - (f) an application for a review of a Registrar's decision |  | no fee |
-|  |  | 2 | Filing an interlocutory application not specified in item 1 |  | 539 |
+|  |  | 2 | Filing an interlocutory application not specified in item 1 |  | 551 |
 |  |  |  |  |  |  |
 | *Scheduling* |  | 3 | For scheduling the hearing date for an application or proceeding,— |  |  |
 |  |  |  | - (a) in the case of an interlocutory application |  | no fee |
 |  |  |  | - (b) in the case of an application specified in item 1(a), (b), or (c) |  | no fee |
-|  |  |  | - (c) in any other case |  | 3,638 |
+|  |  |  | - (c) in any other case |  | 3,720 |
 |  |  |  |  |  |  |
 | *Hearings* |  | 4 | Hearing a proceeding relating to an application specified in item 1(a), (b), or (c) or 2 |  | no fee |
-|  |  | 5 | Hearing any other proceeding, for each half-day or part of a half-day after the first day |  | 1,819 |
+|  |  | 5 | Hearing any other proceeding, for each half-day or part of a half-day after the first day |  | 1,860 |
 |  |  |  |  |  |  |
-| *Administrative fees* |  | 6 | Sealing an order or a judgment and providing, at the same time, any duplicate or certified copy of that order or judgment |  | 67 |
+| *Administrative fees* |  | 6 | Sealing an order or a judgment and providing, at the same time, any duplicate or certified copy of that order or judgment |  | 69 |
 |  | 7 |  | Copying a judgment,— |  |  |
 |  |  |  | - (a) for the first copy that is provided to a party to the proceeding or that party's counsel |  | no fee |
-|  |  |  | - (b) where paragraph (a) does not apply |  | 40 |
+|  |  |  | - (b) where paragraph (a) does not apply |  | 41 |
 |  |  | 8 | Copying any document (other than a judgment),— |  |  |
 |  |  |  | - (a) for the first copy of any part or parts of the court file or any document relating to the appeal that is provided to a party to the proceeding or that party's counsel |  | no fee |
 |  |  |  | - (b) where paragraph (a) does not apply,— |  |  |
@@ -364,16 +364,30 @@ In respect of proceedings commenced before 1 July 2013,—
 |  |  |  |  | - (ii) for each colour page | 0.50 |
 |  |  |  |  | - (iii) for documents in electronic form | actual and reasonable costs |
 |  |  |  |  |  |  |
-| *Searching and accessing court records* |  | 9 | Searching or inspecting the formal court record kept in the registry of the court under the [Court of Appeal (Access to Court Documents) Rules 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/401-court-of-appeal-access-to-court-documents-rules-2009.md),— |  |  |
-|  |  |  | - (a) for the first name or case searched |  | 40 |
+| *Searching and accessing court records* |  | 9 | Searching or inspecting the formal court record kept in the registry of the court under the [Senior Courts (Access to Court Documents) Rules 2017](../2017/193-senior-courts-access-to-court-documents-rules-2017.md#DLM7379844),— |  |  |
+|  |  |  | - (a) for the first name or case searched |  | 41 |
 |  |  |  | - (b) for each additional name or case searched |  | 7 |
-|  |  | 10 | Requesting access to a document under [rule 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/401-court-of-appeal-access-to-court-documents-rules-2009.md) of the Court of Appeal (Access to Court Documents) Rules 2009 or applying under [rule 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/401-court-of-appeal-access-to-court-documents-rules-2009.md) of those rules for permission to access documents, a court file, or the formal court record,— |  |  |
+|  |  | 10 | Requesting access to a document under [rule 11](../2017/193-senior-courts-access-to-court-documents-rules-2017.md#DLM7379817) of the Senior Courts (Access to Court Documents) Rules 2017 or applying under [rule 8](../2017/193-senior-courts-access-to-court-documents-rules-2017.md#DLM7378417) or [9](../2017/193-senior-courts-access-to-court-documents-rules-2017.md#DLM7379809) of those rules for permission to access documents, a court file, or the formal court record,— |  |  |
 |  |  |  | - (a) if a fee has been paid under item 9 in respect of the document, court file, or formal court record |  | no fee |
-|  |  |  | - (b) in any other case |  | 40 |
+|  |  |  | - (b) in any other case |  | 41 |
 
 <details><summary>Amendment history</summary>
 
-- Schedule: amended, on 1 July 2025, by [regulation 4](../2025/94-court-of-appeal-fees-amendment-regulations-2025.md#LMS1437065) of the Court of Appeal Fees Amendment Regulations 2025 (SL 2025/94).
+- Schedule item 1(a): amended, on 1 July 2026, by [regulation 4(3)](../2026/98-court-of-appeal-fees-amendment-regulations-2026.md#LMS1600772) of the Court of Appeal Fees Amendment Regulations 2026 (SL 2026/98).
+- Schedule item 1(b): amended, on 1 July 2026, by [regulation 4(3)](../2026/98-court-of-appeal-fees-amendment-regulations-2026.md#LMS1600772) of the Court of Appeal Fees Amendment Regulations 2026 (SL 2026/98).
+- Schedule item 1(c): amended, on 1 July 2026, by [regulation 4(3)](../2026/98-court-of-appeal-fees-amendment-regulations-2026.md#LMS1600772) of the Court of Appeal Fees Amendment Regulations 2026 (SL 2026/98).
+- Schedule item 1(d): amended, on 1 July 2026, by [regulation 4(3)](../2026/98-court-of-appeal-fees-amendment-regulations-2026.md#LMS1600772) of the Court of Appeal Fees Amendment Regulations 2026 (SL 2026/98).
+- Schedule item 1(e): amended, on 1 July 2026, by [regulation 4(3)](../2026/98-court-of-appeal-fees-amendment-regulations-2026.md#LMS1600772) of the Court of Appeal Fees Amendment Regulations 2026 (SL 2026/98).
+- Schedule item 2: amended, on 1 July 2026, by [regulation 4(3)](../2026/98-court-of-appeal-fees-amendment-regulations-2026.md#LMS1600772) of the Court of Appeal Fees Amendment Regulations 2026 (SL 2026/98).
+- Schedule item 3(c): amended, on 1 July 2026, by [regulation 4(3)](../2026/98-court-of-appeal-fees-amendment-regulations-2026.md#LMS1600772) of the Court of Appeal Fees Amendment Regulations 2026 (SL 2026/98).
+- Schedule item 5: amended, on 1 July 2026, by [regulation 4(3)](../2026/98-court-of-appeal-fees-amendment-regulations-2026.md#LMS1600772) of the Court of Appeal Fees Amendment Regulations 2026 (SL 2026/98).
+- Schedule item 6: amended, on 1 July 2026, by [regulation 4(3)](../2026/98-court-of-appeal-fees-amendment-regulations-2026.md#LMS1600772) of the Court of Appeal Fees Amendment Regulations 2026 (SL 2026/98).
+- Schedule item 7(b): amended, on 1 July 2026, by [regulation 4(3)](../2026/98-court-of-appeal-fees-amendment-regulations-2026.md#LMS1600772) of the Court of Appeal Fees Amendment Regulations 2026 (SL 2026/98).
+- Schedule item 9: amended, on 1 July 2026, by [regulation 4(1)](../2026/98-court-of-appeal-fees-amendment-regulations-2026.md#LMS1600772) of the Court of Appeal Fees Amendment Regulations 2026 (SL 2026/98).
+- Schedule item 9(a): amended, on 1 July 2026, by [regulation 4(3)](../2026/98-court-of-appeal-fees-amendment-regulations-2026.md#LMS1600772) of the Court of Appeal Fees Amendment Regulations 2026 (SL 2026/98).
+- Schedule item 10: amended, on 1 July 2026, by [regulation 4(2)(a)](../2026/98-court-of-appeal-fees-amendment-regulations-2026.md#LMS1600772) of the Court of Appeal Fees Amendment Regulations 2026 (SL 2026/98).
+- Schedule item 10: amended, on 1 July 2026, by [regulation 4(2)(b)](../2026/98-court-of-appeal-fees-amendment-regulations-2026.md#LMS1600772) of the Court of Appeal Fees Amendment Regulations 2026 (SL 2026/98).
+- Schedule item 10(b): amended, on 1 July 2026, by [regulation 4(3)](../2026/98-court-of-appeal-fees-amendment-regulations-2026.md#LMS1600772) of the Court of Appeal Fees Amendment Regulations 2026 (SL 2026/98).
 
 </details>
 
@@ -401,7 +415,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-[Court of Appeal Fees Amendment Regulations 2025](../2025/94-court-of-appeal-fees-amendment-regulations-2025.md#LMS1437059) (SL 2025/94)
+[Court of Appeal Fees Amendment Regulations 2026](../2026/98-court-of-appeal-fees-amendment-regulations-2026.md#LMS1600766) (SL 2026/98)
 
 [Court of Appeal Fees Amendment Regulations 2024](../2024/97-court-of-appeal-fees-amendment-regulations-2024.md#LMS961546) (SL 2024/97)
 
