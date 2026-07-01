@@ -9,9 +9,9 @@ assent: "2003-10-13"
 
 # Credit Contracts and Consumer Finance Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/52/en/2026-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/52/en/2026-07-01B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 June 2026
+**Version as at:** 1 July 2026
 
 **Assent:** 13 October 2003
 
@@ -79,13 +79,13 @@ This Act is the Credit Contracts and Consumer Finance Act 2003.
   - (i) rules that apply in relation to the creditor's rights to repossess consumer goods; and
   - (ii) corresponding rights for consumers and third parties that are affected by the exercise of the creditor's rights; and
 - (h) applies, as appropriate, the requirements, disclosure obligations, rules, and remedies specified in paragraphs (a) to (g) in relation to guarantors; and
-- (i) requires creditors under consumer credit contracts and mobile traders to be certified; and
+- (i) *\[Repealed\]*
 - (j) provides for the disclosure of certain information about debt collection to debtors under credit contracts.
 
 <details><summary>Amendment history</summary>
 
 - Section 3: replaced, on 6 June 2015, by [section 4](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6108902) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
-- Section 3(3)(i): inserted, on 1 December 2021, by [section 4](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184174) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Section 3(3)(i): repealed, on 1 July 2026, by [section 4](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994160) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 - Section 3(3)(j): inserted, on 1 December 2021, by [section 4](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184174) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
 
 </details>
@@ -101,9 +101,24 @@ In this Act,—
 - (b) [Part 2](#DLM212746) contains provisions relating to consumer credit contracts, including provisions relating to when a credit contract is a consumer credit contract, when a lease of goods is to be treated as a consumer credit contract (instead of a consumer lease), disclosure, interest charges, fees, payments, and changes to consumer credit contracts on the grounds of unforeseen hardship:
 - (c) [Part 3](#DLM213124) contains provisions relating to consumer leases, credit-related insurance, repayment waivers, extended warranties, and buy-back transactions of land:
 - (ca) [Part 3A](#DLM6501334) contains provisions relating to repossession of consumer goods under consumer credit contracts:
-- (d) [Part 4](#DLM213157) contains provisions relating to civil remedies, injunctions, offences, a defence, enforceable undertakings, pecuniary penalties, and certain provisions concerning the Commerce Commission:
+- (d) [Part 4](#DLM213157) provides for enforcement and liability matters, including—
+  - (i) statutory damages:
+  - (ii) providing the FMA and the courts with certain powers in connection with breaches of this Act:
+  - (iii) prohibitions on the enforcement of consumer credit contracts, guarantees, consumer leases, and buy-back transactions in certain situations:
+  - (iv) offences:
+  - (v) a reasonable mistake defence:
+  - (vi) pecuniary penalties:
+
+  **Example**
+
+  **Guidance note**
+
+  *See also* the [Financial Markets Authority Act 2011](../2011/5-financial-markets-authority-act-2011.md#DLM3231004), which provides for—
+
+  - this Act to be financial markets legislation; and
+  - the FMA to perform or exercise various functions, powers, and duties in relation to this Act.
 - (e) [Part 5](#DLM213506) contains provisions relating to the reopening of oppressive credit contracts, consumer leases, and buy-back transactions of land:
-- (ea) [Part 5A](#LMS502540) requires creditors under consumer credit contracts and mobile traders to be certified:
+- (ea) *\[Repealed\]*
 - (f) [Part 6](#DLM213522) contains miscellaneous provisions, including provisions relating to disclosure about debt collection, contracting out, regulations, consequential amendments, and transitional arrangements.
 
 <details><summary>Amendment history</summary>
@@ -111,8 +126,8 @@ In this Act,—
 - Section 4(ab): inserted, on 6 June 2015, by [section 5(1)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6108904) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 4(ca): inserted, on 6 June 2015, by [section 5(2)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6108904) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 4(ca): amended, on 13 January 2020, by [section 18](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS207577) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
-- Section 4(d): amended, on 1 June 2020, by [section 5(1)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184175) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
-- Section 4(ea): inserted, on 1 October 2021, by [section 5(2)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184175) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Section 4(d): replaced, on 1 July 2026, by [section 5(1)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994162) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+- Section 4(ea): repealed, on 1 July 2026, by [section 5(2)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994162) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 - Section 4(f): amended, on 1 December 2021, by [section 5(3)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184175) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
 
 </details>
@@ -155,8 +170,6 @@ In this Act, unless the context otherwise requires,—
 
 - (a) the lowest price at which a person could have purchased that property or those services from the vendor, lessor, or provider on the basis of payment in full at the time the contract was made; or
 - (b) if there is no price in accordance with paragraph (a), the fair market value of that property or those services at the time the contract was made
-
-**certified** means certified under [Part 5A](#LMS502540)
 
 **charge for an optional service** means a fee or charge for a service or benefit that is offered to the debtor in connection with a credit contract if the debtor does not have to accept the service or benefit as a condition of entering into the contract
 
@@ -221,8 +234,8 @@ In this Act, unless the context otherwise requires,—
 
 - (a) means a person who provides, or may provide, credit under a credit contract; and
 - (b) if the rights of that person are transferred by assignment or by operation of law, includes the person for the time being entitled to those rights; and
-- (c) includes a person declared by regulations to be a creditor; but
-- (d) does not include a person exempted by regulations from being a creditor
+- (c) includes a person declared to be a creditor, or a person of a class of persons declared to be creditors, by regulations made under [section 138(1)(abb)](#DLM213530)
+- (d) *\[Repealed\]*
 
 **creditor's agent** means a person authorised by a creditor to repossess consumer goods on behalf of the creditor, and includes such a person who is an employee of the creditor
 
@@ -250,14 +263,13 @@ In this Act, unless the context otherwise requires,—
 
 **estate** means a fee simple estate, a leasehold estate, or a stratum estate
 
+**express trust** has the same meaning as in [section 12](../2019/38-trusts-act-2019.md#DLM7382877) of the Trusts Act 2019
+
 **extended warranty** means an agreement between a creditor or lessor and a debtor or lessee under which the creditor or lessor, for an additional consideration, agrees to repair or replace defective goods outside of the warranty period that would otherwise apply
 
-**family trust** means a trust that is established primarily to benefit either or both of the following:
-
-- (a) a natural person for whom the settlor has natural love and affection:
-- (b) an organisation or a trust whose income is exempt under section CB 4(1)(c) or (e) of the Income Tax Act 1994
-
 **financing statement**, in [Part 3A](#DLM6501334), has the same meaning as in [section 135](../1999/126-personal-property-securities-act-1999.md#DLM47136) of the Personal Property Securities Act 1999
+
+**FMA** means the Financial Markets Authority established by [Part 2](../2011/5-financial-markets-authority-act-2011.md#DLM3231062) of the Financial Markets Authority Act 2011
 
 **full costs** includes reasonable costs incurred between solicitor and client, fees, and other expenses
 
@@ -386,7 +398,7 @@ In this Act, unless the context otherwise requires,—
 - Section 5 **advance**: replaced, on 6 June 2015, by [section 6(1)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6108905) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 5 **associated person**: repealed, on 25 August 2005, by [section 75](../2005/82-overseas-investment-act-2005.md#DLM358540) of the Overseas Investment Act 2005 (2005 No 82).
 - Section 5 **buy-back fees**: amended, on 6 June 2015, by [section 6(3)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6108905) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
-- Section 5 **certified**: inserted, on 1 May 2020, by [section 6(1)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184194) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Section 5 **certified**: repealed, on 1 July 2026, by [section 6(1)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994166) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 - Section 5 **consumer goods**: inserted, on 6 June 2015, by [section 6(7)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6108905) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 5 **costs of borrowing**: inserted, on 6 June 2015, by [section 6(7)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6108905) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 5 **costs of borrowing**: amended, on 13 January 2020, by [section 19](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS207585) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
@@ -395,12 +407,17 @@ In this Act, unless the context otherwise requires,—
 - Section 5 **credit fees**: replaced, on 6 June 2015, by [section 6(2)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6108905) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 5 **credit fees** paragraph (b)(vi): inserted, on 1 May 2020, by [section 6(2)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184194) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
 - Section 5 **creditor**: replaced, on 1 May 2020, by [section 6(3)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184194) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Section 5 **creditor** paragraph (c): replaced, on 1 July 2026, by [section 6(2)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994166) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+- Section 5 **creditor** paragraph (d): repealed, on 1 July 2026, by [section 6(2)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994166) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 - Section 5 **creditor's agent**: inserted, on 6 June 2015, by [section 6(7)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6108905) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 5 **debt collection**: inserted, on 1 May 2020, by [section 6(1)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184194) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
 - Section 5 **default**: inserted, on 6 June 2015, by [section 6(7)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6108905) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 5 **director**: inserted, on 1 May 2020, by [section 6(1)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184194) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
 - Section 5 **dispute resolution scheme**: inserted, on 6 June 2015, by [section 6(7)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6108905) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 5 **express trust**: inserted, on 1 July 2026, by [section 6(3)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994166) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+- Section 5 **family trust**: repealed, on 1 July 2026, by [section 6(1)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994166) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 - Section 5 **financing statement**: inserted, on 6 June 2015, by [section 6(7)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6108905) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 5 **FMA**: inserted, on 1 July 2026, by [section 6(3)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994166) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 - Section 5 **guarantee**: inserted, on 6 June 2015, by [section 6(4)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6108905) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 5 **guarantor**: replaced, on 6 June 2015, by [section 6(4)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6108905) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 5 **high-cost consumer credit contract**: inserted, on 1 May 2020, by [section 6(1)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184194) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
@@ -452,6 +469,14 @@ In this Act, unless the context otherwise requires, **credit** is provided under
 (1) In this Act, unless the context otherwise requires, **credit contract** means a contract under which credit is or may be provided.
 
 (2) If, because of any contract or contracts (none of which by itself constitutes a credit contract) or any arrangement, there is a transaction that is in substance or effect a credit contract, the contract, contracts, or arrangement must, for the purposes of this Act, be treated as a credit contract made at the time when the contract, or the last of those contracts, or the arrangement, was made, as the case may be.
+
+(3) A particular arrangement or facility, or an arrangement or a facility of a class, declared by the FMA under [section 138A(1)(a)](#LMS1639891) is not a credit contract if the person who relies on the declaration complies with the terms and conditions (if any) that apply to the declaration.
+
+<details><summary>Amendment history</summary>
+
+- Section 7(3): inserted, on 1 July 2026, by [section 7](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS1469404) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+
+</details>
 
 <a id="DLM212736"></a>
 
@@ -570,7 +595,8 @@ This Act binds the Crown.
 
 (2) In relation to those principles, this Act provides for—
 
-- (a) the court to make compensation and other orders, or to grant an injunction, in respect of a breach of the principles (*see* [sections 93(aa)](#DLM213172), [96(1)(aa)](#DLM213176), [98A](#LMS347752), [98B](#LMS347754), and [107A](#LMS301454)):
+- (aaa) the FMA to make stop orders or direction orders in respect of a breach of the principles (*see* [subpart 2A](#LMS1638260) of Part 4):
+- (a) the court to make compensation and other orders, or to grant an injunction, in respect of a breach of the principles (*see* [sections 93(aa)](#DLM213172), [96(1)(aa)](#DLM213176), and [107A](#LMS301454)):
 - (aa) the debtor to be entitled to recover statutory damages if the creditor breaches certain of the principles (*see* [section 88](#DLM213165)):
 - (b) creditors to make decisions on hardship applications under [section 55](#DLM213108) in compliance with the principles (*see* [section 57A](#DLM6502097)):
 - (c) creditors to comply with the principles in relation to a repossession of consumer goods (*see* [sections 83E(1)(c)](#DLM6501341) and [83Q](#DLM6501366)):
@@ -582,6 +608,8 @@ This Act binds the Crown.
 <details><summary>Amendment history</summary>
 
 - Section 9A: inserted, on 6 June 2015, by [section 9](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6108971) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 9A(2)(aaa): inserted, on 1 July 2026, by [section 8(1)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994167) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+- Section 9A(2)(a): amended, on 1 July 2026, by [section 8(2)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994167) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 - Section 9A(2)(a): amended, on 1 June 2020, by [section 8(1)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184197) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
 - Section 9A(2)(aa): inserted, on 1 June 2020, by [section 8(2)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184197) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
 - Section 9A(2)(d): amended, on 1 June 2020, by [section 8(3)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184197) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
@@ -628,7 +656,12 @@ This Act binds the Crown.
 - (a) a creditor under a consumer credit contract:
 - (b) a transferee under a buy-back transaction
 
-**relevant guarantee** means a guarantee given, or proposed to be given, by a natural person in respect of a consumer credit contract, but does not include a guarantee under which the guarantor is a trustee acting in their capacity as a trustee of a family trust or as a partner of a partnership under the [Partnership Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/139-partnership-act-1908.md)
+**relevant guarantee**—
+
+- (a) means a guarantee given, or proposed to be given, by a natural person in respect of a consumer credit contract; but
+- (b) does not include a guarantee under which the guarantor is acting in their capacity as—
+  - (i) a trustee of an express trust; or
+  - (ii) a partner of a partnership under the [Partnership Law Act 2019](../2019/53-partnership-law-act-2019.md#LMS205946)
 
 **relevant insurance contract** means, in relation to a lender, a credit-related insurance contract entered into, or to be entered into, by a borrower if—
 
@@ -642,7 +675,7 @@ This Act binds the Crown.
 - (c) the lender receives a commission in relation to the insurance:
 - (d) the lender requires the borrower to obtain the insurance from a particular insurer or particular insurers:
 - (e) the lender has in place any arrangement that has the effect of requiring the borrower to obtain the insurance from a particular insurer or particular insurers:
-- (f) the insurance is financed under the agreement entered into by the borrower and the lender.
+- (f) the insurance is financed under the agreement entered into by the borrower and the lender, and the lender knows, at the time the agreement is entered into, that the insurance will be financed under the agreement.
 
 (3) If a security interest is or may be taken in connection with an agreement, the contract or arrangement that creates or provides for the security interest is to be treated as forming part of the agreement for the purposes of this Part.
 
@@ -655,7 +688,8 @@ This Act binds the Crown.
 - Section 9B(1) **agreement** paragraph (a): amended, on 13 January 2020, by [section 20(1)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS207587) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 - Section 9B(1) **distribute**: inserted, on 1 December 2021, by [section 9(1)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184201) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
 - Section 9B(1) **lender** paragraph (a): amended, on 13 January 2020, by [section 20(2)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS207587) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
-- Section 9B(1) **relevant guarantee**: replaced, on 1 June 2020, by [section 9(2)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184201) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Section 9B(1) **relevant guarantee**: replaced, on 1 July 2026, by [section 9(1)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS1007903) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+- Section 9B(2)(f): amended, on 1 July 2026, by [section 9(2)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS1007903) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 
 </details>
 
@@ -706,9 +740,9 @@ This Act binds the Crown.
   - (i) the agreement is not oppressive:
   - (ii) the lender does not exercise a right or power conferred by the agreement in an oppressive manner:
   - (iii) the lender does not induce the borrower to enter into the agreement by oppressive means; and
-- (f) meet all the lender's legal obligations to the borrower, including under this Act, the [Fair Trading Act 1986](../1986/121-fair-trading-act-1986.md#DLM96438), the [Consumer Guarantees Act 1993](../1993/91-consumer-guarantees-act-1993.md#DLM311052), the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400), and [subpart 5A](../2013/69-financial-markets-conduct-act-2013.md#LMS465835) of Part 6 of the Financial Markets Conduct Act 2013, which include—
+- (f) meet all the lender's legal obligations to the borrower, including under this Act, the [Fair Trading Act 1986](../1986/121-fair-trading-act-1986.md#DLM96438), the [Consumer Guarantees Act 1993](../1993/91-consumer-guarantees-act-1993.md#DLM311052), the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400), and the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503), which include—
   - (i) obligations in relation to disclosure, credit fees, unforeseen hardship applications, and credit repossession under this Act; and
-  - (ii) prohibitions on false or misleading representations and unfair contract terms under the [Fair Trading Act 1986](../1986/121-fair-trading-act-1986.md#DLM96438); and
+  - (ii) prohibitions on false or misleading representations and unfair contract terms; and
   - (iii) the guarantee that the service of providing credit and any other services will be carried out with reasonable care and skill under the [Consumer Guarantees Act 1993](../1993/91-consumer-guarantees-act-1993.md#DLM311052).
 
 (4) The lender responsibilities are also that a lender must, in relation to a relevant guarantee that is taken by the lender,—
@@ -748,6 +782,11 @@ This Act binds the Crown.
 - (b) the lender exercises a power under the agreement to increase a credit limit under the agreement:
 - (c) the lender makes an additional advance that the lender did not take into account when previously satisfying itself as to the matters in subsection (3)(a).
 
+(9) However, neither of the following involves a **material change** for the purposes of subsection (3)(a):
+
+- (a) a lender paying unpaid rates under [section 62](../2002/6-local-government-rating-act-2002.md#DLM132720) of the Local Government (Rating) Act 2002 (and the treatment of an amount paid under section 62(3) of that Act):
+- (b) a lender paying or advancing an amount as referred to in [section 87](../2007/91-property-law-act-2007.md#DLM969248) of the Property Law Act 2007 (and interest accruing as referred to in section 87(2) of that Act).
+
 <details><summary>Amendment history</summary>
 
 - Section 9C: inserted, on 6 June 2015, by [section 9](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6108971) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
@@ -755,12 +794,15 @@ This Act binds the Crown.
 - Section 9C(3)(a): amended, on 1 December 2021, by [section 10(1)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184203) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
 - Section 9C(3)(b)(i): replaced, on 1 June 2020, by [section 10(2)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184203) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
 - Section 9C(3)(b)(iv): inserted, on 1 December 2021, by [section 10(3)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184203) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Section 9C(3)(f): amended, on 1 July 2026, by [section 10(1)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994168) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 - Section 9C(3)(f): amended, on 15 March 2021, by [section 98](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386624) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 9C(3)(f)(ii): amended, on 1 July 2026, by [section 10(2)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994168) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 - Section 9C(4)(b)(iii): inserted, on 1 December 2021, by [section 10(4)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184203) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
 - Section 9C(5)(b)(i): amended, on 1 December 2021, by [section 10(5)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184203) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
 - Section 9C(5A): inserted, on 1 June 2020, by [section 10(6)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184203) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
 - Section 9C(7): repealed, on 1 December 2021, by [section 10(7)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184203) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
 - Section 9C(8): inserted, on 1 December 2021, by [section 10(8)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184203) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Section 9C(9): inserted, on 1 July 2026, by [section 10(3)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994168) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 
 </details>
 
@@ -772,7 +814,7 @@ This Act binds the Crown.
 
 (2) Those records must demonstrate how the lender has satisfied itself as to the matters in [section 9C(3)(a), (4)(a), and (5)(a)](#DLM6501318).
 
-(3) The lender must make those records available to the Commission, on request by the Commission.
+(3) The lender must make those records available to the FMA, on request by the FMA.
 
 (4) The lender must make available to a person responsible for an approved dispute resolution scheme, on request by that person, the records that relate to an agreement or a relevant insurance contract that is the subject of a dispute under that scheme.
 
@@ -780,9 +822,9 @@ This Act binds the Crown.
 
 (6) The lender must make available to a guarantor, on request by that guarantor and free of charge, the records about the inquiries made by the lender under [section 9C(4)(a)](#DLM6501318) that relate to a relevant guarantee to which the guarantor is a party.
 
-(7) The lender must provide the records within 20 working days of the date on which the request is received by the lender or, in the case of records being provided to the Commission, within any longer period of time specified by the Commission.
+(7) The lender must provide the records within 20 working days of the date on which the request is received by the lender or, in the case of records being provided to the FMA, within any longer period of time specified by the FMA.
 
-(8) The Commission does not need to use its powers under [section 98](../1986/5-commerce-act-1986.md#DLM89917) of the Commerce Act 1986 to make a request under subsection (3).
+(8) *\[Repealed\]*
 
 (9) The lender must keep the records for a period of at least 7 years after the date on which the inquiry was made.
 
@@ -791,6 +833,9 @@ This Act binds the Crown.
 <details><summary>Amendment history</summary>
 
 - Section 9CA: inserted, on 1 December 2021, by [section 11](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184205) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Section 9(CA)(3): amended, on 1 July 2026, by [section 55](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994224) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+- Section 9(CA)(7): amended, on 1 July 2026, by [section 55](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994224) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+- Section 9CA(8): repealed, on 1 July 2026, by [section 11](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994169) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 - Section 9CA(10): inserted, on 27 November 2025, by [section 35](../2025/74-statutes-amendment-act-2025.md#LMS990638) of the Statutes Amendment Act 2025 (2025 No 74).
 
 </details>
@@ -1094,7 +1139,7 @@ This Part applies to consumer credit contracts.
 
 (1B) The reference to intention in subsections (1)(b) and (1A) is a reference to the debtor's intention.
 
-(1C) An arrangement or a facility is also a consumer credit contract if regulations declare it to be a consumer credit contract.
+(1C) An arrangement or a facility is also a consumer credit contract if it is of a class declared by the FMA under [section 138A(1)(b)](#LMS1639891).
 
 (2) This section is subject to [sections 14](#DLM212752) and [15](#DLM212753).
 
@@ -1105,7 +1150,7 @@ Consumer Credit Code (Appendix to Consumer Credit (Queensland) Act 1994) s 6(1) 
 - Section 11(1)(b): replaced, on 6 June 2015, by [section 10(1)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109006) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 11(1A): inserted, on 6 June 2015, by [section 10(2)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109006) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 11(1B): inserted, on 6 June 2015, by [section 10(2)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109006) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
-- Section 11(1C): inserted, on 1 June 2020, by [section 14](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184207) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Section 11(1C): replaced, on 1 July 2026, by [section 12](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS1465562) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 
 </details>
 
@@ -1154,7 +1199,7 @@ Consumer Credit Code (Appendix to Consumer Credit (Queensland) Act 1994) s 11(2)
 - (b) a contract that is a credit contract merely because a person's account with a creditor is debited and—
   - (i) the effect of the debit is to put the account into overdraft; and
   - (ii) the creation of the overdraft has not been agreed between the creditor and the person before the debit of the account:
-- (c) a credit contract under which the debtor is a trustee acting in his or her capacity as a trustee of a family trust:
+- (c) a credit contract under which the debtor is a trustee acting in his or her capacity as a trustee of an express trust:
 - (ca) a loan contract (as defined in [section 4(1)](../2011/62-student-loan-scheme-act-2011.md#DLM3179936) of the Student Loan Scheme Act 2011):
 - (d) a contract of any class prescribed by regulations to be a class of contract that is exempted from being a consumer credit contract if the person who relies on the exemption complies with the terms and conditions (if any) that apply to the exemption.
 
@@ -1166,6 +1211,7 @@ Consumer Credit Code (Appendix to Consumer Credit (Queensland) Act 1994) s 11(2)
 <details><summary>Amendment history</summary>
 
 - Section 15(1)(a): amended, on 6 June 2015, by [section 12](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109008) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 15(1)(c): amended, on 1 July 2026, by [section 12](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS1465562) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 - Section 15(1)(ca): inserted, on 30 August 2011, by [section 222](../2011/62-student-loan-scheme-act-2011.md#DLM3180445) of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section 15(1)(ca): amended, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
 
@@ -1357,6 +1403,13 @@ Consumer Credit Code (Appendix to Consumer Credit (Queensland) Act 1994) s 33(1)
   - (ii) the debtor consents to the information set out in [section 19](#DLM212760) being disclosed in the manner set out in subparagraph (i); or
 - (c) neither interest charges nor credit fees are payable under the consumer credit contract.
 
+(1A) The requirement in subsection (1)(b)(i) must be treated as satisfied to the extent that it relates to the information set out in [section 19(1)(b)](#DLM212760) if, in connection with a consumer credit contract, the creditor maintains (at all reasonable times) a website that does either or both of the following:
+
+- (a) the website allows the debtor to access information about the unpaid balance after each transaction is credited or debited to the debtor’s account:
+- (b) the website allows the debtor to access information about the unpaid balance as at the end of each day in which a transaction is credited or debited to the debtor’s account.
+
+(1B) In subsection (1A), **transaction** means any advance, interest charge, amount paid or credited, fee, or charge referred to in [section 19(1)(c), (d), (e), or (f)](#DLM212760).
+
 (2) Disclosure under [section 18](#DLM212759) is not required in relation to a particular period if—
 
 - (a) the creditor cannot reasonably locate the debtor; or
@@ -1371,6 +1424,8 @@ Consumer Credit Code (Appendix to Consumer Credit (Queensland) Act 1994) s 33(1)
 <details><summary>Amendment history</summary>
 
 - Section 21(1)(a): repealed, on 6 June 2015, by [section 17](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109017) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 21(1A): inserted, on 1 July 2026, by [section 14](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS1013725) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+- Section 21(1B): inserted, on 1 July 2026, by [section 14](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS1013725) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 
 </details>
 
@@ -1391,6 +1446,9 @@ Consumer Credit Code (Appendix to Consumer Credit (Queensland) Act 1994) s 33(1)
 
 - (a) reduces the obligations that the debtor would otherwise have, unless the obligations are reduced following an application under [section 55](#DLM213108); or
 - (b) extends the time for payment of any payment to be made under the contract, unless the time for payment is extended following an application under [section 55](#DLM213108); or
+- (ba) reduces the amount of each payment due under the contract for a period not exceeding 3 months, where—
+  - (i) the creditor considers on reasonable grounds that any consequential increase to the total amount of interest charges payable, and to the total number of payments, under the contract is immaterial; and
+  - (ii) the reduction is not made following an application under [section 55](#DLM213108); or
 - (c) releases the whole or any part of a security interest relating to the contract; or
 - (d) increases or decreases any credit limit under the consumer credit contract.
 
@@ -1406,6 +1464,7 @@ Consumer Credit Code (Appendix to Consumer Credit (Queensland) Act 1994) s 33(1)
 <details><summary>Amendment history</summary>
 
 - Section 22(3): amended, on 6 June 2015, by [section 18(1)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109018) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 22(3)(ba): inserted, on 1 July 2026, by [section 15](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS1008491) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 - Section 22(3)(d): replaced, on 6 June 2015, by [section 18(2)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109018) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 22(3)(d): amended, on 20 December 2019, by [section 16(1)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184212) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
 - Section 22(4): inserted, on 6 June 2015, by [section 18(3)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109018) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
@@ -1589,6 +1648,21 @@ Consumer Credit Code (Appendix to Consumer Credit (Queensland) Act 1994) s 33(1)
 
 - Section 26A: inserted, on 6 June 2015, by [section 22](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109022) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 26A(4): inserted, on 20 December 2019, by [section 19](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS240952) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+
+</details>
+
+<a id="LMS1638202"></a>
+
+#### 26AB Disclosure not required for guarantor who is trustee or partner
+
+[Sections 24 to 26A](#DLM212767) do not require disclosure to be made to a guarantor who is—
+
+- (a) a trustee acting in their capacity as a trustee of an express trust; or
+- (b) a person acting in their capacity as a partner of a partnership under the [Partnership Law Act 2019](../2019/53-partnership-law-act-2019.md#LMS205946).
+
+<details><summary>Amendment history</summary>
+
+- Section 26AB: inserted, on 1 July 2026, by [section 16](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS1008055) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 
 </details>
 
@@ -1978,19 +2052,22 @@ A consumer credit contract must not provide for a credit fee or a default fee th
 - (a) review a credit fee or a default fee if the creditor knows, or ought reasonably to know, that there has been a change that is likely to materially affect the reasonableness of the fee (for example, a change in the creditor’s business or costs); and
 - (b) reduce the fee if the result of the review is that the fee is now unreasonable.
 
-(4) The creditor must make the records required by this section available to the Commission, on request by the Commission.
+(4) The creditor must make the records required by this section available to the FMA, on request by the FMA.
 
 (5) The creditor must make available to a dispute resolution scheme, on request by that scheme, the records that relate to a contract that is the subject of a dispute under that scheme.
 
-(6) The creditor must provide the records within 20 working days of the date on which the request is received by the creditor or, in the case of records being provided to the Commission, within any longer period of time specified by the Commission.
+(6) The creditor must provide the records within 20 working days of the date on which the request is received by the creditor or, in the case of records being provided to the FMA, within any longer period of time specified by the FMA.
 
-(7) The Commission does not need to use its powers under [section 98](../1986/5-commerce-act-1986.md#DLM89917) of the Commerce Act 1986 to make a request under subsection (4).
+(7) *\[Repealed\]*
 
 (8) The creditor must keep the records for a period of at least 7 years after the date on which the fee is calculated or reviewed.
 
 <details><summary>Amendment history</summary>
 
 - Section 41A: inserted, on 1 December 2021, by [section 24](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184219) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Section 41A(4): amended, on 1 July 2026, by [section 55](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994224) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+- Section 41A(6): amended, on 1 July 2026, by [section 55](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994224) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+- Section 41A(7): repealed, on 1 July 2026, by [section 21](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994170) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 
 </details>
 
@@ -2191,13 +2268,14 @@ In this Act, unless the context otherwise requires,—
 
   A creditor’s normal annual interest rate is 40% pa, and an additional default interest charge of 20% pa is applied to the part of the unpaid balance that is in default. The annual interest rate and any default interest charge rate are together 60% pa on the part of the unpaid balance in default. The contract is therefore a high-cost consumer credit contract.
 
-- (d) a contract declared by regulations to be a type of contract that is a high-cost consumer credit contract
+- (d) a contract of a class declared by the FMA under [section 138A(1)(d)](#LMS1639891)
 
 **interest rate that defines a high-cost consumer credit contract** means the interest rate set out in paragraphs (a) to (c) of the definition of high-cost consumer credit contract.
 
 <details><summary>Amendment history</summary>
 
 - Section 45C: inserted, on 1 May 2020, by [section 25](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS250721) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Section 45C **high-cost consumer credit contract** paragraph (d): amended, on 1 July 2026, by [section 22](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS1465583) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 
 </details>
 
@@ -2212,7 +2290,7 @@ In this Act, unless the context otherwise requires,—
 - (a) is satisfied that the increase is no greater than is necessary to take account of a rise in market interest rates; and
 - (b) is satisfied that the increase is necessary or desirable in order to avoid harm or disruption to credit markets that would otherwise be caused by the rise in market interest rates (that is, because more credit contracts would be within the bracket than would be the case if the rise in market rates had not occurred); and
 - (c) is satisfied that the increase is not inconsistent with the purpose of this subpart; and
-- (d) has consulted the Reserve Bank of New Zealand and the Commission.
+- (d) has consulted the Reserve Bank of New Zealand and the FMA.
 
 (3) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
@@ -2229,6 +2307,7 @@ In this Act, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 45D: inserted, on 1 June 2020, by [section 25](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS250721) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Section 45D(2)(d): amended, on 1 July 2026, by [section 55](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994224) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 - Section 45D(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -2278,7 +2357,7 @@ In this Act, unless the context otherwise requires,—
   - (i) that begins with a high-cost consumer credit contract being entered into; and
   - (ii) that ends with the expiry of 15 continuous days during which there was no unpaid balance on any of the consumer credit contracts entered into since the start of the period,—
 
-and includes a contract declared by regulations to be a type of contract that is a related consumer credit contract.
+and includes a contract of a class declared by the FMA under [section 138A(1)(e)](#LMS1639891).
 
 **Example**
 
@@ -2297,6 +2376,7 @@ In addition, C is liable in other ways, for example, to a pecuniary penalty, sta
 <details><summary>Amendment history</summary>
 
 - Section 45E: inserted, on 1 May 2020, by [section 25](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS250721) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Section 45E(5) **related consumer credit contract**: amended, on 1 July 2026, by [section 23](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS1465584) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 
 </details>
 
@@ -2407,7 +2487,7 @@ In addition, C is liable in other ways, for example, to a pecuniary penalty, sta
 (6) The power in subsection (5) to make regulations may be used only on the recommendation of the Minister, and the Minister may make a recommendation only if the Minister—
 
 - (a) has had regard to the purpose of this subpart; and
-- (b) has consulted the Commission and the persons or representatives of the persons who the Minister considers will be substantially affected by the regulations.
+- (b) has consulted the FMA and the persons or representatives of the persons who the Minister considers will be substantially affected by the regulations.
 
 (7) If no regulations have been made, the prescribed amount is $30.
 
@@ -2426,6 +2506,7 @@ In addition, C is liable in other ways, for example, to a pecuniary penalty, sta
 <details><summary>Amendment history</summary>
 
 - Section 45J: inserted, on 1 May 2020, by [section 25](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS250721) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Section 45J(6)(b): amended, on 1 July 2026, by [section 55](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994224) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 - Section 45J(8): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -2843,7 +2924,7 @@ A consumer credit insurance contract financed under a consumer credit contract i
 
 <details><summary>Amendment history</summary>
 
-- Subpart 9: inserted, on 1 December 2021, by [section 27](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184233) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Subpart 9: repealed, on 1 July 2026, by [section 24](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994171) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 
 </details>
 
@@ -2851,30 +2932,13 @@ A consumer credit insurance contract financed under a consumer credit contract i
 
 #### 59B Duty of directors and senior managers of creditors
 
-(1) Every director and senior manager of a creditor under a consumer credit contract must exercise due diligence to ensure that the creditor complies with its duties and obligations under this Act.
-
-(2) For the purposes of subsection (1), the director or senior manager must exercise the care, diligence, and skill that a reasonable director or senior manager (as the case may be) would exercise in the same circumstances, taking into account (without limitation)—
-
-- (a) the nature of the business (for example,—
-  - (i) its size:
-  - (ii) the nature of the credit provided); and
-- (b) the position of the director or senior manager and the nature of the responsibilities undertaken by the director or senior manager.
-
-(3) In this section, **due diligence** includes taking reasonable steps to ensure that the creditor—
-
-- (a) requires its employees and agents to follow procedures, or has implemented automated procedures, that are designed to ensure compliance with this Act and the regulations; and
-- (b) has in place methods for systematically identifying deficiencies in the effectiveness of the procedures for compliance; and
-- (c) promptly remedies any deficiencies discovered.
-
-(4) In any circumstances prescribed under [section 138(1)(da)](#DLM213530) (being circumstances that relate to securitisation or covered bond arrangements or similar arrangements), this section applies as stated in the regulations.
-
-2015 No 70 [s 44](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976912)
-
 <details><summary>Amendment history</summary>
 
-- Section 59B: inserted, on 1 December 2021, by [section 27](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184233) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Section 59B: repealed, on 1 July 2026, by [section 24](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994171) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM213124"></a>
 
@@ -3456,7 +3520,7 @@ This Part sets out, in relation to a consumer credit contract,—
 (1) Every creditor intending to repossess consumer goods must, before repossessing those goods, serve a notice (a **repossession warning notice**) on—
 
 - (a) the debtor; and
-- (b) every guarantor of the debtor in respect of the relevant credit contract; and
+- (b) every guarantor of the debtor in respect of the relevant credit contract (other than a guarantor referred to in subsection (7)); and
 - (c) if [section 83I(1)](#DLM6501348) applies, each of the persons referred to in [section 129(1)](../1999/126-personal-property-securities-act-1999.md#DLM47126) of the Personal Property Securities Act 1999; and
 - (d) every person who—
   - (i) is known by the creditor to have a security interest in the consumer goods; or
@@ -3483,11 +3547,18 @@ This Part sets out, in relation to a consumer credit contract,—
 
 (6) Nothing in subsection (4) prevents a creditor from serving a further repossession warning notice that complies with this section.
 
+(7) For the purposes of subsection (1)(b), this subsection refers to a guarantor who is—
+
+- (a) a trustee acting in their capacity as a trustee of an express trust; or
+- (b) a person acting in their capacity as a partner of a partnership under the [Partnership Law Act 2019](../2019/53-partnership-law-act-2019.md#LMS205946).
+
 1997 No 85 [ss 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/85-credit-repossession-act-1997.md), [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/85-credit-repossession-act-1997.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 83G: inserted, on 6 June 2015, by [section 51](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109067) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 83G(1)(b): amended, on 1 July 2026, by [section 25(1)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS1008057) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+- Section 83G(7): inserted, on 1 July 2026, by [section 25(2)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS1008057) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 
 </details>
 
@@ -4441,14 +4512,16 @@ For the purposes of this Part, a creditor or lessor has a **compliance programme
 The High Court may hear and determine the following matters:
 
 - (a) appeals from any proceedings in the District Court under this Act:
+- (aa) appeals under [section 92K](#LMS1638259):
 - (b) applications for injunctions under [section 96](#DLM213176):
 - (c) applications for orders under any of the provisions of this Act (except [sections 108](#DLM213193) and [115](#DLM213504)).
 
-1986 No 121 s 37
+1986 No 121 [s 37](#DLM212783)
 
 <details><summary>Amendment history</summary>
 
 - Section 85(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 85(aa): inserted, on 1 July 2026, by [section 26](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS1017307) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 
 </details>
 
@@ -4545,13 +4618,10 @@ This subpart does not limit the jurisdiction of a dispute resolution scheme in r
 - (a) [section 9C(1)](#DLM6501318) with respect to the lender responsibilities in section 9C(3)(a) to (e) or (5):
 - (b) [sections 17 to 24](#DLM212757), [32 to 40](#DLM212777), and [70](#DLM213140):
 - (c) [subpart 6A](#LMS347749) of Part 2 (provisions relating to debtors under high-cost consumer credit contracts):
-- (d) [section 131B](#LMS564343) (when person needs to be certified):
+- (d) *\[Repealed\]*
 - (e) [section 132A](#LMS626653) (disclosure about debt collection).
 
-(1AA) In the case of a breach of [section 131B](#LMS564343) (when person needs to be certified), references in this Part to—
-
-- (a) the creditor include references to a mobile trader:
-- (b) the debtor under a consumer credit contract include references to a person to whom a mobile trader service is provided.
+(1AA) *\[Repealed\]*
 
 (1A) The debtor under a credit contract is entitled to recover from—
 
@@ -4577,7 +4647,8 @@ This subpart does not limit the jurisdiction of a dispute resolution scheme in r
 
 - Section 88 heading: amended, on 6 June 2015, by [section 55(1)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109153) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 88(1): replaced, on 20 December 2019, by [section 30(1)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184234) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
-- Section 88(1AA): inserted, on 20 December 2019, by [section 30(1)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184234) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Section 88(1)(d): repealed, on 1 July 2026, by [section 27](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994172) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+- Section 88(1AA): repealed, on 1 July 2026, by [section 27](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994172) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 - Section 88(1A): inserted, on 6 June 2015, by [section 55(2)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109153) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 88(1B): inserted, on 6 June 2015, by [section 55(2)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109153) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 88(2): amended, on 20 December 2019, by [section 30(2)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184234) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
@@ -4633,19 +4704,21 @@ This subpart does not limit the jurisdiction of a dispute resolution scheme in r
 
 #### 90 Enforcement of statutory damages
 
-(1) The court may, on the application of the Commission or any party to a consumer credit contract or other credit contract, guarantee, consumer lease, or buy-back transaction, make an order directing a creditor, a creditor's agent, a lessor, a transferee, or a buy-back promoter to pay any statutory damages that are payable under [section 88](#DLM213165).
+(1) The court may, on the application of the FMA or any party to a consumer credit contract or other credit contract, guarantee, consumer lease, or buy-back transaction, make an order directing a creditor, a creditor's agent, a lessor, a transferee, or a buy-back promoter to pay any statutory damages that are payable under [section 88](#DLM213165).
 
 (2) An order under subsection (1) may be made whether or not any person has suffered, or is likely to suffer, any loss or damage as a result of the breach referred to in [section 88](#DLM213165).
 
 (3) An application under this section may be made at any time within 3 years after the matter giving rise to the breach was discovered or ought reasonably to have been discovered.
 
-(4) An application by the Commission under this section may be made by the Commission on behalf of a person or a class of persons.
+(4) An application by the FMA under this section may be made by the FMA on behalf of a person or a class of persons.
 
 <details><summary>Amendment history</summary>
 
+- Section 90(1): amended, on 1 July 2026, by [section 55](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994224) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 - Section 90(1): amended, on 6 June 2015, by [section 57(1)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109155) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 90(1): amended, on 6 June 2015, by [section 57(2)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109155) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 90(3): replaced, on 6 June 2015, by [section 57(3)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109155) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 90(4): amended, on 1 July 2026, by [section 55](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994224) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 
 </details>
 
@@ -4682,6 +4755,296 @@ In deciding whether to make an order under [section 91](#DLM213168) and the term
 
 </details>
 
+<a id="LMS1638260"></a>
+
+### Subpart 2A FMA’s enforcement powers
+
+<details><summary>Amendment history</summary>
+
+- Subpart 2A: inserted, on 1 July 2026, by [section 28](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994197) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+
+</details>
+
+<a id="LMS1638240"></a>
+
+#### 92A Interpretation in this subpart
+
+In this subpart,—
+
+**disclosure statement** means—
+
+- (a) a disclosure statement under [Part 2](#DLM212746) or [3](#DLM213124); or
+- (b) a disclosure statement under [section 132A](#LMS626653); or
+- (c) a repossession warning notice or a post-repossession notice; or
+- (d) a notice under [section 83L(2)(b)](#DLM6501356)
+
+**distribute** has the meaning set out in [section 9B(1)](#DLM6501304)
+
+**provider** means a provider of a relevant CCCFA service
+
+**relevant CCCFA service** means any of the following:
+
+- (a) acting as a creditor under a consumer credit contract or other credit contract:
+- (b) acting as a creditor’s agent:
+- (c) acting as a lessor under a consumer lease:
+- (d) acting as a transferee under a buy-back transaction or as a buy-back promoter:
+- (e) acting as a debt collector (as defined in [section 132A(4)](#LMS626653)):
+- (f) acting as a mobile trader
+
+**restricted communication**—
+
+- (a) means a form of communication—
+  - (i) that—
+    - (A) directly or indirectly refers to the supply, or possible supply, of a relevant CCCFA service; or
+    - (B) is reasonably likely to induce persons to request the supply of a relevant CCCFA service; and
+  - (ii) that is authorised or instigated by, or on behalf of, the provider, or an associated person of the provider, or that is prepared with the co-operation of, or by arrangement with, any of those persons; and
+  - (iii) that is to be, or has been, distributed to a person; and
+- (b) includes any advertising within the meaning of [section 9B(1)](#DLM6501304).
+
+<details><summary>Amendment history</summary>
+
+- Section 92A: inserted, on 1 July 2026, by [section 28](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994197) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+
+</details>
+
+### Stop orders
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2026, by [section 28](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994197) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+
+</details>
+
+<a id="LMS1638243"></a>
+
+#### 92B When FMA may make stop orders
+
+(1) The FMA may make a stop order if it is satisfied that—
+
+- (a) any of the provisions of [section 9C](#DLM6501318), [9CA](#LMS626450), [9J](#DLM6501328), or [9K](#DLM6501329) or of [Part 2](#DLM212746), [3](#DLM213124), or [3A](#DLM6501334) have been, or are likely to be, breached in relation to a relevant CCCFA service; or
+- (b) a restricted communication relating to the supply, or possible supply, of a relevant CCCFA service,—
+  - (i) is false or misleading, or is likely to mislead or confuse, in a material particular; or
+  - (ii) is materially inconsistent with any disclosure statement referred to in it; or
+  - (iii) contains any material misdescription, material error, or material matter that is not clearly legible; or
+  - (iv) does not comply with this Act or the regulations; or
+- (c) a disclosure statement given by a provider of a relevant CCCFA service—
+  - (i) is false or misleading, or is likely to mislead or confuse, in a material particular; or
+  - (ii) contains any material misdescription, material error, or material matter that is not clearly legible; or
+  - (iii) does not comply with this Act or the regulations.
+
+(2) If the FMA is satisfied that a provision is likely to be breached by a person (**A**) in the future, the FMA may make a stop order—
+
+- (a) whether or not A has previously breached the provision; and
+- (b) whether or not there is an imminent danger of substantial damage to any person if the provision is breached.
+
+2013 No 69 [s 462](../2013/69-financial-markets-conduct-act-2013.md#DLM4091668)
+
+<details><summary>Amendment history</summary>
+
+- Section 92B: inserted, on 1 July 2026, by [section 28](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994197) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+
+</details>
+
+<a id="LMS1638244"></a>
+
+#### 92C Terms of stop order
+
+A stop order may, in relation to the relevant CCCFA service referred to in [section 92B(1)](#LMS1638243), do 1 or more of the following:
+
+- (a) prohibit the supply of relevant CCCFA services specified in the order from being made while the order is in force:
+- (b) prohibit the distribution of 1 or more of the following while the order is in force:
+  - (i) a disclosure statement:
+  - (ii) a restricted communication referred to in [section 92B(1)(b)](#LMS1638243):
+  - (iii) any restricted communication that relates to the supply of relevant CCCFA services specified in the order.
+
+2013 No 69 [s 463](../2013/69-financial-markets-conduct-act-2013.md#DLM4091669)
+
+<details><summary>Amendment history</summary>
+
+- Section 92C: inserted, on 1 July 2026, by [section 28](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994197) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+
+</details>
+
+<a id="LMS1638246"></a>
+
+#### 92D FMA may make interim stop order pending exercise of powers
+
+(1) The FMA may make an interim order (an **interim stop order**) of the kind referred to in [section 92C](#LMS1638244) that is in force for the period referred to in subsection (2) if—
+
+- (a) the FMA is considering, at any time, whether it may exercise a power under [section 92B](#LMS1638243); and
+- (b) the FMA considers that making an interim stop order is desirable in the public interest.
+
+(2) An interim stop order is in force from the time at which it is made until the close of—
+
+- (a) the date that is 15 working days after the day on which it is made; or
+- (b) a later date specified by the FMA by notice to the provider to which the order relates.
+
+(3) For the purposes of subsection (2)(b),—
+
+- (a) the FMA may specify a later date if the FMA is of the opinion that it is not reasonably practicable for it to complete its consideration as referred to in subsection (1)(a) within the 15-working-day period referred to in subsection (2)(a); and
+- (b) the later date must be a date that is no more than 30 working days after the day on which the interim stop order is made.
+
+(4) The FMA—
+
+- (a) may act under subsection (1) or (2)(b) without giving the provider to which the order relates an opportunity to make submissions to, or be heard before, the FMA in respect of the matter (and, accordingly, [section 475](../2013/69-financial-markets-conduct-act-2013.md#DLM4091687) of the Financial Markets Conduct Act 2013 (as applied by [section 92I](#LMS1638256)) does not apply); but
+- (b) must, after acting under subsection (1) or (2)(b), give that provider or that person's representative an opportunity to make written submissions and to be heard on the matter.
+
+2013 No 69 [s 465](../2013/69-financial-markets-conduct-act-2013.md#DLM4091673)
+
+<details><summary>Amendment history</summary>
+
+- Section 92D: inserted, on 1 July 2026, by [section 28](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994197) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+
+</details>
+
+<a id="LMS1638247"></a>
+
+#### 92E Persons to whom stop orders and interim stop orders may apply
+
+(1) A stop order or an interim stop order of the kind referred to in—
+
+- (a) [section 92C(a)](#LMS1638244) may apply to any person specified in the order:
+- (b) [section 92C(b)](#LMS1638244) may apply to 1 or more providers or any associated persons of a provider.
+
+(2) If a stop order or an interim stop order of the kind referred to in [section 92C(b)](#LMS1638244) extends to associated persons of the provider, the order may require—
+
+- (a) all, or any specified class or classes, of the associated persons to comply with the order (including associated persons that may be incorporated or formed after the date of the order); and
+- (b) the provider to provide a copy of the order to all or any of those associated persons.
+
+(3) For the purposes of subsection (2), the order is not required to refer to the associated persons by name.
+
+2013 No 69 [s 466](../2013/69-financial-markets-conduct-act-2013.md#DLM4091676)
+
+<details><summary>Amendment history</summary>
+
+- Section 92E: inserted, on 1 July 2026, by [section 28](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994197) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+
+</details>
+
+<a id="LMS1638249"></a>
+
+#### 92F Extended application of subpart
+
+(1) The FMA may make a stop order or an interim stop order in respect of a restricted communication that is distributed or to be distributed to a person outside New Zealand by a person resident, incorporated, registered, or carrying on business in New Zealand.
+
+(2) In this section, **registered** means registered under the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400).
+
+2013 No 69 [s 467](../2013/69-financial-markets-conduct-act-2013.md#DLM4702256)
+
+<details><summary>Amendment history</summary>
+
+- Section 92F: inserted, on 1 July 2026, by [section 28](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994197) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+
+</details>
+
+### Direction orders
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2026, by [section 28](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994197) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+
+</details>
+
+<a id="LMS1638252"></a>
+
+#### 92G When FMA may make direction orders
+
+(1) The FMA may make a direction order if it is satisfied that, by engaging in any conduct, a person (the **relevant person**) has breached, or is likely to breach,—
+
+- (a) any of the provisions of [section 9C](#DLM6501318), [9CA](#LMS626450), [9J](#DLM6501328), or [9K](#DLM6501329) or of [Part 2](#DLM212746), [3](#DLM213124), or [3A](#DLM6501334); or
+- (b) a term or condition of an exemption or a declaration prescribed, granted, or made under [Part 6](#DLM213522).
+
+(2) If the FMA is satisfied that, by engaging in any conduct, the relevant person is likely to breach a provision referred to in subsection (1) in the future, the FMA may make a direction order—
+
+- (a) whether or not the relevant person has previously breached the provision; and
+- (b) whether or not there is an imminent danger of substantial damage to any person if the provision is breached.
+
+2013 No 69 [s 468](../2013/69-financial-markets-conduct-act-2013.md#DLM4091678)
+
+<details><summary>Amendment history</summary>
+
+- Section 92G: inserted, on 1 July 2026, by [section 28](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994197) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+
+</details>
+
+<a id="LMS1638254"></a>
+
+#### 92H Terms of direction orders
+
+A direction order may—
+
+- (a) direct the relevant person to comply with the relevant provision referred to in [section 92G](#LMS1638252) (the **provision**):
+- (b) set out any reasonable steps that the relevant person must take in order to comply with the provision or to avoid or mitigate any actual or potential adverse effects of a breach, including (without limitation)—
+  - (i) disclosing, in accordance with the order, information for the purpose of securing compliance with the provision:
+  - (ii) publishing, at the relevant person's own expense and in the manner and at the times specified in the order, corrective statements that are specified in, or are to be determined in accordance with, the order:
+  - (iii) complying in accordance with the order with a prohibition or restriction on the making of any statement or the distribution of any document by, or on behalf of, the relevant person for the purpose of preventing a breach or further breach of the provision:
+- (c) in the case of [section 92G(1)(b)](#LMS1638252), prohibit the relevant person from relying on an exemption:
+- (d) require the relevant person to report to the FMA within the time specified in the order stating how and when the order has been or will be implemented.
+
+2013 No 69 [s 469](../2013/69-financial-markets-conduct-act-2013.md#DLM4091681)
+
+<details><summary>Amendment history</summary>
+
+- Section 92H: inserted, on 1 July 2026, by [section 28](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994197) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+
+</details>
+
+### General provisions
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2026, by [section 28](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994197) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+
+</details>
+
+<a id="LMS1638256"></a>
+
+#### 92I Process for FMA’s orders
+
+[Sections 475 to 478](../2013/69-financial-markets-conduct-act-2013.md#DLM4091687) of the Financial Markets Conduct Act 2013 apply with all necessary modifications to an order under this subpart, including treating a reference to a stop order under [section 463(c)](../2013/69-financial-markets-conduct-act-2013.md#DLM4091669) as a reference to a stop order under [section 92C(b)](#LMS1638244) of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 92I: inserted, on 1 July 2026, by [section 28](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994197) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+
+</details>
+
+<a id="LMS1638257"></a>
+
+#### 92J Consequences of failing to comply with FMA’s orders
+
+(1) If an order made by the FMA under this subpart applies to a person, the person must comply with the order (*see* [sections 93](#DLM213172) and [107A](#LMS301454), which provide for the court to make an order in relation to a breach of this provision).
+
+(2) A person who refuses or fails, without reasonable excuse, to comply with an order made by the FMA under this subpart commits an offence and is liable on conviction to a fine not exceeding $300,000.
+
+2013 No 69 [s 479](../2013/69-financial-markets-conduct-act-2013.md#DLM4091692)
+
+<details><summary>Amendment history</summary>
+
+- Section 92J: inserted, on 1 July 2026, by [section 28](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994197) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+
+</details>
+
+### Appeal
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2026, by [section 28](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994197) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+
+</details>
+
+<a id="LMS1638259"></a>
+
+#### 92K Appeals against other decisions of FMA on questions of law only
+
+An aggrieved person that considers that a decision of the FMA under this subpart is wrong in law may appeal to the High Court against the decision on a question of law only.
+
+<details><summary>Amendment history</summary>
+
+- Section 92K: inserted, on 1 July 2026, by [section 28](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994197) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+
+</details>
+
 <a id="DLM213170"></a>
 
 ### Subpart 3 Orders, injunctions, and prohibited enforcement
@@ -4692,26 +5055,31 @@ In deciding whether to make an order under [section 91](#DLM213168) and the term
 
 #### 93 Court's general power to make orders
 
-The court may make all or any of the orders referred to in [section 94](#DLM213173) if the court finds that a person (whether or not that person is a party to any proceedings) has suffered loss or damage by conduct of any creditor, creditor's agent, lessor, transferee, buy-back promoter, paid adviser, or broker that constitutes, or would constitute,—
+The court may make all or any of the orders referred to in [section 94](#DLM213173) if the court finds that a person (whether or not that person is a party to any proceedings) has suffered loss or damage by conduct of any creditor, creditor's agent, lessor, transferee, buy-back promoter, paid adviser, broker, or mobile trader that constitutes, or would constitute,—
 
 - (aa) a breach of any of the provisions of [section 9C](#DLM6501318) (lender responsibility principles) or of [sections 9J](#DLM6501328) and [9K](#DLM6501329):
-- (a) a breach of any of the provisions of [Part 2](#DLM212746), [3](#DLM213124), [3A](#DLM6501334), or [5A](#LMS502540):
-- (b) aiding, abetting, counselling, or procuring any other person to breach any of the provisions of [section 9C](#DLM6501318), [9J](#DLM6501328), or [9K](#DLM6501329) or of [Part 2](#DLM212746), [3](#DLM213124), or [3A](#DLM6501334):
-- (c) inducing, or attempting to induce, any other person, whether by threats, promises or otherwise, to breach any of the provisions of [section 9C](#DLM6501318), [9J](#DLM6501328), or [9K](#DLM6501329) or of [Part 2](#DLM212746), [3](#DLM213124), or [3A](#DLM6501334):
-- (d) being in any way, directly or indirectly, knowingly concerned in, or party to, the breach by any other person of any of the provisions of [section 9C](#DLM6501318), [9J](#DLM6501328), or [9K](#DLM6501329) or of [Part 2](#DLM212746), [3](#DLM213124), or [3A](#DLM6501334):
-- (e) conspiring with any other person to breach any of the provisions of [section 9C](#DLM6501318), [9J](#DLM6501328), or [9K](#DLM6501329) or of [Part 2](#DLM212746), [3](#DLM213124), or [3A](#DLM6501334).
+- (a) a breach of any of the provisions of [Part 2](#DLM212746), [3](#DLM213124), or [3A](#DLM6501334) or of [section 92J](#LMS1638257):
+- (b) aiding, abetting, counselling, or procuring any other person to breach any of the provisions of [section 9C](#DLM6501318), [9J](#DLM6501328), [9K](#DLM6501329), or [92J](#LMS1638257) or of [Part 2](#DLM212746), [3](#DLM213124), or [3A](#DLM6501334):
+- (c) inducing, or attempting to induce, any other person, whether by threats, promises or otherwise, to breach any of the provisions of [section 9C](#DLM6501318), [9J](#DLM6501328), [9K](#DLM6501329), or [92J](#LMS1638257) or of [Part 2](#DLM212746), [3](#DLM213124), or [3A](#DLM6501334):
+- (d) being in any way, directly or indirectly, knowingly concerned in, or party to, the breach by any other person of any of the provisions of [section 9C](#DLM6501318), [9J](#DLM6501328), [9K](#DLM6501329), or [92J](#LMS1638257) or of [Part 2](#DLM212746), [3](#DLM213124), or [3A](#DLM6501334):
+- (e) conspiring with any other person to breach any of the provisions of [section 9C](#DLM6501318), [9J](#DLM6501328), [9K](#DLM6501329), or [92J](#LMS1638257) or of [Part 2](#DLM212746), [3](#DLM213124), or [3A](#DLM6501334).
 
 1986 No 121 [s 43(1)](../1986/121-fair-trading-act-1986.md#DLM97304)
 
 <details><summary>Amendment history</summary>
 
+- Section 93: amended, on 1 July 2026, by [section 29(1)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994198) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 - Section 93: amended, on 6 June 2015, by [section 59(1)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109157) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 93(aa): inserted, on 6 June 2015, by [section 59(2)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109157) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 93(a): replaced, on 6 June 2015, by [section 59(2)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109157) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
-- Section 93(a): amended, on 1 June 2021, by [section 33](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184237) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Section 93(a): amended, on 1 July 2026, by [section 29(2)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994198) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+- Section 93(b): amended, on 1 July 2026, by [section 29(3)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994198) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 - Section 93(b): amended, on 6 June 2015, by [section 59(3)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109157) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 93(c): amended, on 1 July 2026, by [section 29(3)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994198) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 - Section 93(c): amended, on 6 June 2015, by [section 59(3)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109157) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 93(d): amended, on 1 July 2026, by [section 29(3)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994198) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 - Section 93(d): amended, on 6 June 2015, by [section 59(3)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109157) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 93(e): amended, on 1 July 2026, by [section 29(3)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994198) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 - Section 93(e): amended, on 6 June 2015, by [section 59(3)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109157) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 
 </details>
@@ -4741,6 +5109,7 @@ The court may make all or any of the orders referred to in [section 94](#DLM2131
   - (i) the insurance, repayment waiver, or extended warranty be annulled on any terms and conditions that the court thinks fit:
   - (ii) all or part of the premium or any other amount payable in relation to the insurance, repayment waiver, or extended warranty be reimbursed to the debtor or lessee by the creditor or lessor:
 - (cc) any other order that the court thinks fit for the purpose of giving effect to an order under paragraph (ca) or (cb):
+- (cd) in the case of a breach of a provision referred to in [section 94AA(1)](#LMS1638310), an order of the kind referred to in section 94AA(3):
 - (d) an order for any consequential relief that the court thinks fit.
 
 (2) The court must not make an order under subsection (1)(c) if a penalty has been imposed against the person in relation to the same conduct under [section 103](#DLM213185).
@@ -4755,7 +5124,72 @@ The court may make all or any of the orders referred to in [section 94](#DLM2131
 - Section 94(1)(ca): inserted, on 6 June 2015, by [section 60](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109158) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 94(1)(cb): inserted, on 6 June 2015, by [section 60](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109158) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 94(1)(cc): inserted, on 6 June 2015, by [section 60](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109158) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 94(1)(cd): inserted, on 1 July 2026, by [section 30](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS1024411) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 - Section 94(3): inserted, on 20 December 2019, by [section 34(2)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184238) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+
+</details>
+
+<a id="LMS1638310"></a>
+
+#### 94AA Court orders in relation to costs of borrowing, costs of lease, and costs of buy-back transaction
+
+(1) This section applies if the court finds, in a proceeding under [section 93](#DLM213172), that—
+
+- (a) a creditor has breached [section 17](#DLM212757) or [22](#DLM212764); or
+- (b) a lessor has breached [section 64](#DLM213132) or [65](#DLM213133); or
+- (c) a transferee has breached [section 72](#DLM213143) or [77](#DLM213150).
+
+(2) The court may, in a proceeding under [section 93](#DLM213172), make an order referred to in subsection (3) if the court is satisfied, after having regard to the matters set out in [section 94AC](#LMS1638313), that it is just and equitable to make the order.
+
+(3) The kinds of orders that the court may make against the person who engaged in the conduct referred to in subsection (1) are as follows:
+
+- (a) in the case of subsection (1)(a), an order that the debtor and any other person are not liable for any or all of the costs of borrowing in relation to the consumer credit contract and the period that—
+  - (i) starts on the date of the breach of [section 17](#DLM212757) or [22](#DLM212764); and
+  - (ii) ends at the close of the day (if any) on which the disclosure under [section 17](#DLM212757) or [22](#DLM212764) is made:
+- (b) in the case of subsection (1)(b), an order that the lessee and any other person are not liable for any or all of the costs of the lease in relation to the consumer lease and the period that—
+  - (i) starts on the date of the breach of [section 64](#DLM213132) or [65](#DLM213133); and
+  - (ii) ends at the close of the day (if any) on which the disclosure under [section 64](#DLM213132) or [65](#DLM213133) is made:
+- (c) in the case of subsection (1)(c), an order that the occupier and any other person are not liable for any or all of the costs of the buy-back transaction in relation to the buy-back transaction and the period that—
+  - (i) starts on the date of the breach of [section 72](#DLM213143) or [77](#DLM213150); and
+  - (ii) ends at the close of the day (if any) on which the disclosure under [section 72](#DLM213143) or [77](#DLM213150) is made:
+- (d) any other order that the court thinks fit for the purpose of giving effect to an order under paragraph (a), (b), or (c).
+
+<details><summary>Amendment history</summary>
+
+- Section 94AA: inserted, on 1 July 2026, by [section 31](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS1024409) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+
+</details>
+
+<a id="LMS1638312"></a>
+
+#### 94AB Costs of borrowing, lease, or buy-back transaction do not include fees or charges that are passed on
+
+(1) In [section 94AA(3)(a)](#LMS1638310), the costs of borrowing do not include fees or charges payable to another person, body, or agency as referred to in [section 45](#DLM212794) unless the other person, body, or agency is an associated person of the creditor.
+
+(2) In [section 94AA(3)(b)](#LMS1638310), the costs of the lease do not include fees or charges payable by a lessee for an amount payable, or to reimburse an amount paid, by the lessor to another person, body, or agency unless the person, body, or agency is an associated person of the lessor.
+
+(3) In [section 94AA(3)(c)](#LMS1638310), the costs of the buy-back transaction do not include fees or charges payable to another person, body, or agency as referred to in [section 81](#DLM213154) unless that person, body, or agency is an associated person of the transferee.
+
+<details><summary>Amendment history</summary>
+
+- Section 94AB: inserted, on 1 July 2026, by [section 31](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS1024409) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+
+</details>
+
+<a id="LMS1638313"></a>
+
+#### 94AC Court must have regard to certain matters under section 94AA
+
+The matters the court must have regard to under [section 94AA(2)](#LMS1638310) are as follows:
+
+- (a) the role that [section 94AA](#LMS1638310) has in providing incentives for compliance with this Act:
+- (b) whether the person referred to in [section 94AA(1)](#LMS1638310) had an appropriate compliance programme:
+- (c) the extent to which any person has been prejudiced by the breach or breaches:
+- (d) any other matters as the court thinks fit.
+
+<details><summary>Amendment history</summary>
+
+- Section 94AC: inserted, on 1 July 2026, by [section 31](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS1024409) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 
 </details>
 
@@ -4791,20 +5225,22 @@ The court may make all or any of the orders referred to in [section 94](#DLM2131
 
 #### 95 Miscellaneous provisions concerning court's general power to make orders
 
-(1) An order under [section 93](#DLM213172) or [94A](#DLM6503174) may be made on the application of the Commission or any party to a consumer credit contract, other credit contract, guarantee, consumer lease, or buy-back transaction, as the case may be.
+(1) An order under [section 93](#DLM213172) or [94A](#DLM6503174) may be made on the application of the FMA or any party to a consumer credit contract, other credit contract, guarantee, consumer lease, or buy-back transaction, as the case may be.
 
 (2) An application for an order under [section 93](#DLM213172) or [94A](#DLM6503174) may be made at any time within 3 years after the date on which the loss or damage was discovered or ought reasonably to have been discovered.
 
-(3) An application made by the Commission for an order under [section 93](#DLM213172) or [94A](#DLM6503174) may be made on behalf of a person or a class of persons.
+(3) An application made by the FMA for an order under [section 93](#DLM213172) or [94A](#DLM6503174) may be made on behalf of a person or a class of persons.
 
 (4) Nothing in [section 93](#DLM213172) or [94A](#DLM6503174) or this section limits or affects [subpart 5](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844158) of Part 2 of the Contract and Commercial Law Act 2017.
 
 <details><summary>Amendment history</summary>
 
+- Section 95(1): amended, on 1 July 2026, by [section 55](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994224) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 - Section 95(1): amended, on 6 June 2015, by [section 62(1)(a)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109161) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 95(1): amended, on 6 June 2015, by [section 62(1)(b)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109161) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 95(1): amended, on 6 June 2015, by [section 62(1)(c)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109161) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 95(2): replaced, on 6 June 2015, by [section 62(2)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109161) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 95(3): amended, on 1 July 2026, by [section 55](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994224) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 - Section 95(3): amended, on 6 June 2015, by [section 62(3)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109161) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 95(4): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
 - Section 95(4): amended, on 6 June 2015, by [section 62(4)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109161) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
@@ -4814,6 +5250,17 @@ The court may make all or any of the orders referred to in [section 94](#DLM2131
 <a id="LMS301354"></a>
 
 #### 95A Court may reduce effect of failure to make disclosure
+
+(1AA) This section and [section 95B](#LMS301357) apply for the purposes of [section 48](#DLM212799) and for the purposes of [sections 99(1A)](#DLM213180), [101(2)](#DLM213182), and [102(2)](#DLM213183) as in force before their repeal by the [Credit Contracts and Consumer Finance Amendment Act 2026](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994153) (and a reference to those provisions is a reference to those provisions as in force before their repeal).
+
+**Example**
+
+**Guidance note**
+
+*See* [clauses 14](#LMS1640110) and [15](#LMS1640112) of Schedule 1AA. Those transitional provisions provide for—
+
+- [sections 99(1A)](#DLM213180), [101(2)](#DLM213182), and [102(2)](#DLM213183), as in force before their repeal, to continue to apply to existing agreements; and
+- [sections 95A](#LMS301354) and [95B](#LMS301357) to retrospectively apply to certain agreements entered into on or after 6 June 2015.
 
 (1) The court may, on the application of a creditor under a class of consumer credit contracts, order that the effect under [section 48](#DLM212799) or [99(1A)](#DLM213180) of a failure to make initial disclosure under [section 17](#DLM212757), or variation disclosure under [section 22](#DLM212764), be extinguished or reduced to an amount specified by the court if the court considers that it is just and equitable that an order be made.
 
@@ -4826,6 +5273,7 @@ The court may make all or any of the orders referred to in [section 94](#DLM2131
 <details><summary>Amendment history</summary>
 
 - Section 95A: inserted, on 20 December 2019, by [section 35](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184241) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Section 95(1AA): inserted, on 1 July 2026, by [section 32](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994203) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 
 </details>
 
@@ -4856,33 +5304,41 @@ In deciding whether to make an order under [section 95A](#LMS301354) and the ter
 
 #### 96 Injunctions
 
-(1) The court may, on the application of the Commission or any other person, grant an injunction restraining a person from engaging in conduct that constitutes, or would constitute, any of the following:
+(1) The court may, on the application of the FMA or any other person, grant an injunction restraining a person from engaging in conduct that constitutes, or would constitute, any of the following:
 
 - (aa) a breach of any of the provisions of [section 9C](#DLM6501318) (lender responsibility principles) or of [sections 9J](#DLM6501328) and [9K](#DLM6501329):
-- (a) a breach of any of the provisions of [Parts 2](#DLM212746), [3](#DLM213124), [3A](#DLM6501334), and [5A](#LMS502540):
-- (b) any attempt to breach any of the provisions of [section 9C](#DLM6501318), [9J](#DLM6501328), or [9K](#DLM6501329) or of [Part 2](#DLM212746), [3](#DLM213124), [3A](#DLM6501334), or [5A](#LMS502540):
-- (c) aiding, abetting, counselling, or procuring any other person to breach any of the provisions of [section 9C](#DLM6501318), [9J](#DLM6501328), or [9K](#DLM6501329) or of [Part 2](#DLM212746), [3](#DLM213124), or [3A](#DLM6501334):
-- (d) inducing, or attempting to induce, any other person, whether by threats, promises or otherwise, to breach any of the provisions of [section 9C](#DLM6501318), [9J](#DLM6501328), or [9K](#DLM6501329) or of [Part 2](#DLM212746), [3](#DLM213124), or [3A](#DLM6501334):
-- (e) being in any way, directly or indirectly, knowingly concerned in, or party to, the breach by any other person of any of the provisions of [section 9C](#DLM6501318), [9J](#DLM6501328), or [9K](#DLM6501329) or of [Part 2](#DLM212746), [3](#DLM213124), or [3A](#DLM6501334):
-- (f) conspiring with any other person to breach any of the provisions of [section 9C](#DLM6501318), [9J](#DLM6501328), or [9K](#DLM6501329) or of [Part 2](#DLM212746), [3](#DLM213124), or [3A](#DLM6501334).
+- (a) a breach of any of the provisions of [Parts 2](#DLM212746), [3](#DLM213124), and 3A or of [section 92J](#LMS1638257):
+- (b) any attempt to breach any of the provisions of [section 9C](#DLM6501318), [9J](#DLM6501328), [9K](#DLM6501329), or [92J](#LMS1638257) or of [Part 2](#DLM212746), [3](#DLM213124), or [3A](#DLM6501334):
+- (c) aiding, abetting, counselling, or procuring any other person to breach any of the provisions of [section 9C](#DLM6501318), [9J](#DLM6501328), [9K](#DLM6501329), or [92J](#LMS1638257) or of [Part 2](#DLM212746), [3](#DLM213124), or [3A](#DLM6501334):
+- (d) inducing, or attempting to induce, any other person, whether by threats, promises or otherwise, to breach any of the provisions of [section 9C](#DLM6501318), [9J](#DLM6501328), [9K](#DLM6501329), or [92J](#LMS1638257) or of [Part 2](#DLM212746), [3](#DLM213124), or [3A](#DLM6501334):
+- (e) being in any way, directly or indirectly, knowingly concerned in, or party to, the breach by any other person of any of the provisions of [section 9C](#DLM6501318), [9J](#DLM6501328), [9K](#DLM6501329), or [92J](#LMS1638257) or of [Part 2](#DLM212746), [3](#DLM213124), or [3A](#DLM6501334):
+- (f) conspiring with any other person to breach any of the provisions of [section 9C](#DLM6501318), [9J](#DLM6501328), [9K](#DLM6501329), or [92J](#LMS1638257) or of [Part 2](#DLM212746), [3](#DLM213124), or [3A](#DLM6501334).
 
 (2) The court may rescind or vary an injunction granted under this section.
 
-(3) An application made by the Commission for the grant of an injunction may be made on behalf of a person or a class of persons.
+(3) An application made by the FMA for the grant of an injunction may be made on behalf of a person or a class of persons.
 
 1986 No 121 [s 41(1), (2)](../1986/121-fair-trading-act-1986.md#DLM97300)
 
 <details><summary>Amendment history</summary>
 
+- Section 96(1): amended, on 1 July 2026, by [section 55](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994224) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 - Section 96(1)(aa): inserted, on 6 June 2015, by [section 63(1)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109162) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 96(1)(a): replaced, on 6 June 2015, by [section 63(1)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109162) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
-- Section 96(1)(a): amended, on 1 June 2021, by [section 36(1)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184242) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Section 96(1)(a): amended, on 1 July 2026, by [section 33(1)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994206) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+- Section 96(1)(b): amended, on 1 July 2026, by [section 33(2)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994206) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+- Section 96(1)(b): amended, on 1 July 2026, by [section 33(3)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994206) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 - Section 96(1)(b): amended, on 1 June 2021, by [section 36(2)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184242) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
 - Section 96(1)(b): amended, on 6 June 2015, by [section 63(2)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109162) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 96(1)(c): amended, on 1 July 2026, by [section 33(3)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994206) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 - Section 96(1)(c): amended, on 6 June 2015, by [section 63(2)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109162) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 96(1)(d): amended, on 1 July 2026, by [section 33(3)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994206) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 - Section 96(1)(d): amended, on 6 June 2015, by [section 63(2)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109162) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 96(1)(e): amended, on 1 July 2026, by [section 33(3)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994206) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 - Section 96(1)(e): amended, on 6 June 2015, by [section 63(2)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109162) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 96(1)(f): amended, on 1 July 2026, by [section 33(3)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994206) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 - Section 96(1)(f): amended, on 6 June 2015, by [section 63(2)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109162) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 96(3): amended, on 1 July 2026, by [section 55](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994224) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 
 </details>
 
@@ -4912,17 +5368,25 @@ In deciding whether to make an order under [section 95A](#LMS301354) and the ter
 - (a) whether or not the person has previously engaged in conduct of that kind; and
 - (b) whether or not there is an imminent danger of substantial damage to any person if that person engages in conduct of that kind.
 
-(3) If the Commission applies to the court for the grant of an interim injunction, the court must not, as a condition of granting an interim injunction, require the Commission to give an undertaking as to damages.
+(3) If the FMA applies to the court for the grant of an interim injunction, the court must not, as a condition of granting an interim injunction, require the FMA to give an undertaking as to damages.
 
-(4) However, in determining the Commission's application for the grant of an interim injunction, the court must not take into account that the Commission is not required to give an undertaking as to damages.
+(4) However, in determining the FMA’s application for the grant of an interim injunction, the court must not take into account that the FMA is not required to give an undertaking as to damages.
 
 1986 No 121 [s 41(3), (4)](../1986/121-fair-trading-act-1986.md#DLM97300); 1986 No 5 [s 88A](../1986/5-commerce-act-1986.md#DLM89493)
+
+<details><summary>Amendment history</summary>
+
+- Section 98(3): amended, on 1 July 2026, by [section 55](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994224) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+- Section 98(4): amended, on 1 July 2026, by [section 34](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994207) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+- Section 98(4): amended, on 1 July 2026, by [section 55](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994224) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+
+</details>
 
 ### Compliance and similar orders
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 1 May 2020, by [section 37](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184246) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Heading: repealed, on 1 July 2026, by [section 35](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994208) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 
 </details>
 
@@ -4930,44 +5394,25 @@ In deciding whether to make an order under [section 95A](#LMS301354) and the ter
 
 #### 98A Compliance orders
 
-(1) The court may, on the application of the Commission, make an order to do 1 or more of the things in subsection (2) if, in the opinion of the court, a person has engaged in conduct, or is likely to engage in conduct, that constitutes, or would constitute, any of the things referred to in [section 96](#DLM213176) (a **breach**).
-
-(2) An order may—
-
-- (a) direct a person to comply with a provision referred to in [section 96](#DLM213176):
-- (b) require a person to remedy or mitigate any adverse effect arising from the breach:
-- (c) require a person to do something that, in the opinion of the court, is necessary or desirable in order to comply with that provision or to avoid, remedy, or mitigate any actual or likely adverse effect arising from the breach.
-
-(3) A compliance order may be made on any terms and conditions as the court thinks fit.
-
-2003 No 114 [s 110A](114-wine-act-2003.md#LMS20185); 2013 No 69 [s 469](../2013/69-financial-markets-conduct-act-2013.md#DLM4091681)
-
 <details><summary>Amendment history</summary>
 
-- Section 98A: inserted, on 1 May 2020, by [section 37](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184246) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Section 98A: repealed, on 1 July 2026, by [section 35](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994208) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS347754"></a>
 
 #### 98B Order to disclose information or publish advertisement
 
-(1) The court may, on the application of the Commission, make an order that a person do 1 or more of the things in subsection (2) if, in the opinion of the court, the person has engaged in conduct, or is likely to engage in conduct, that constitutes, or would constitute, any of the things referred to in [section 96](#DLM213176) (a **breach**).
-
-(2) An order may—
-
-- (a) require that person, or any other person involved in the contravention, to disclose, at that person’s own expense, to the public, or to a particular person or to persons included in a particular class of persons, in the manner specified in the order, the information, or information of a kind, that is specified, being information that is in the possession of the person to whom the order is directed or to which that person has access:
-- (b) require that person, or any other person involved in the contravention, to publish, at that person’s own expense, in the manner and at the times that are specified in the order, corrective statements the terms of which are specified in, or are to be determined in accordance with, the order.
-
-(3) The court may hear and determine an application under subsection (1) in conjunction with any other proceedings under this Act.
-
-1986 No 121 [s 42](../1986/121-fair-trading-act-1986.md#DLM97302)
-
 <details><summary>Amendment history</summary>
 
-- Section 98B: inserted, on 1 May 2020, by [section 37](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184246) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Section 98B: repealed, on 1 July 2026, by [section 35](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994208) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 
 </details>
+
+*\[Repealed\]*
 
 ### Prohibited enforcement
 
@@ -4983,14 +5428,11 @@ In deciding whether to make an order under [section 95A](#LMS301354) and the ter
 - (bb) require the debtor or any other person to make a full prepayment or a part prepayment on the basis of a failure by the debtor or other person to pay the costs of borrowing; or
 - (c) enforce any security interest taken in connection with the contract.
 
-(1A) Neither the debtor nor any other person is liable for the costs of borrowing in relation to any period during which the creditor has failed to comply with [section 17](#DLM212757) or [22](#DLM212764).
+(1A) *\[Repealed\]*
 
-(1B) The period referred to in subsection (1A)—
+(1B) *\[Repealed\]*
 
-- (a) starts on the date of the failure; and
-- (b) ends only at the close of the day on which the disclosure under [section 17](#DLM212757) or [22](#DLM212764) is made.
-
-(1C) However, subsection (1A) does not apply in relation to fees or charges payable as referred to in [section 45](#DLM212794) unless the other person, body, or agency referred to in that section is an associated person of the creditor.
+(1C) *\[Repealed\]*
 
 (2) This section does not limit any rights that a person has in connection with a bill of exchange.
 
@@ -5000,9 +5442,9 @@ In deciding whether to make an order under [section 95A](#LMS301354) and the ter
 
 - Section 99(1)(ba): inserted, on 6 June 2015, by [section 64(1)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109163) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 99(1)(bb): inserted, on 6 June 2015, by [section 64(1)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109163) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
-- Section 99(1A): inserted, on 6 June 2015, by [section 64(2)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109163) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
-- Section 99(1B): inserted, on 6 June 2015, by [section 64(2)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109163) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
-- Section 99(1C): inserted, on 6 June 2015, by [section 64(2)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109163) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 99(1A): repealed, on 1 July 2026, by [section 36](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994209) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+- Section 99(1B): repealed, on 1 July 2026, by [section 36](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994209) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+- Section 99(1C): repealed, on 1 July 2026, by [section 36](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994209) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 
 </details>
 
@@ -5094,22 +5536,19 @@ If the notice requirements under [section 83G](#DLM6501345) or [83V](#DLM6501383
 - (bb) require the lessee or any other person to make a payment of an amount before that amount is payable under the lease on the basis of a failure by the lessee or other person to pay the costs of the lease; or
 - (c) enforce any security interest taken in connection with the lease.
 
-(2) Neither the lessee nor any other person is liable for the costs of the lease in relation to any period during which the lessor has failed to comply with [section 64](#DLM213132) or [65](#DLM213133).
+(2) *\[Repealed\]*
 
-(3) The period referred to in subsection (2)—
+(3) *\[Repealed\]*
 
-- (a) starts on the date of the failure; and
-- (b) ends only at the close of the day on which the disclosure under [section 64](#DLM213132) or [65](#DLM213133) is made.
-
-(4) However, subsection (2) does not apply in relation to fees or charges payable by a lessee for an amount payable, or to reimburse an amount paid, by the lessor to another person, body, or agency unless the person, body, or agency is an associated person of the lessor.
+(4) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 101(1)(ba): inserted, on 6 June 2015, by [section 66(1)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109167) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 101(1)(bb): inserted, on 6 June 2015, by [section 66(1)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109167) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
-- Section 101(2): inserted, on 6 June 2015, by [section 66(2)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109167) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
-- Section 101(3): inserted, on 6 June 2015, by [section 66(2)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109167) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
-- Section 101(4): inserted, on 6 June 2015, by [section 66(2)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109167) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 101(2): repealed, on 1 July 2026, by [section 37](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS1006672) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+- Section 101(3): repealed, on 1 July 2026, by [section 37](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS1006672) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+- Section 101(4): repealed, on 1 July 2026, by [section 37](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS1006672) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 
 </details>
 
@@ -5125,22 +5564,19 @@ If the notice requirements under [section 83G](#DLM6501345) or [83V](#DLM6501383
 - (bb) require the occupier or any other person to make a payment of an amount before that amount is payable under the buy-back transaction on the basis of a failure by the occupier or other person to pay the costs of the buy-back transaction; or
 - (c) enforce any security interest taken in connection with the buy-back transaction.
 
-(2) Neither the occupier nor any other person is liable for the costs of the buy-back transaction in relation to any period during which the transferee has failed to comply with [section 72](#DLM213143) or [77](#DLM213150).
+(2) *\[Repealed\]*
 
-(3) The period referred to in subsection (2)—
+(3) *\[Repealed\]*
 
-- (a) starts on the date of the failure; and
-- (b) ends only at the close of the day on which the disclosure under [section 72](#DLM213143) or [77](#DLM213150) is made.
-
-(4) However, subsection (2) does not apply in relation to fees or charges payable to another person, body, or agency as referred to in [section 81](#DLM213154) unless that person, body, or agency is an associated person of the transferee.
+(4) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 102(1)(ba): inserted, on 6 June 2015, by [section 67(1)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109168) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 102(1)(bb): inserted, on 6 June 2015, by [section 67(1)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109168) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
-- Section 102(2): inserted, on 6 June 2015, by [section 67(2)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109168) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
-- Section 102(3): inserted, on 6 June 2015, by [section 67(2)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109168) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
-- Section 102(4): inserted, on 6 June 2015, by [section 67(2)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109168) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 102(2): repealed, on 1 July 2026, by [section 38](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS1006673) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+- Section 102(3): repealed, on 1 July 2026, by [section 38](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS1006673) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+- Section 102(4): repealed, on 1 July 2026, by [section 38](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS1006673) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 
 </details>
 
@@ -5222,7 +5658,7 @@ If the notice requirements under [section 83G](#DLM6501345) or [83V](#DLM6501383
 
 #### 103 Other offences
 
-(1) Every creditor, lender, creditor's agent, lessor, transferee, or buy-back promoter who breaches any of the provisions of sections [9J](#DLM6501328), [9K](#DLM6501329), [17 to 74](#DLM212757) (except [sections 41](#DLM212789) and [41A](#LMS626455), [subpart 6A](#LMS347749) of Part 2, and [section 59B](#LMS626460)), [76 to 82](#DLM213149), [83E](#DLM6501341), [83F](#DLM6501343), [83G](#DLM6501345), [83O](#DLM6501364), [83P](#DLM6501365), [83S](#DLM6501368), [83T](#DLM6501369), [83ZN](#DLM6501408), and [132A](#LMS626653) commits an offence and is liable on conviction,—
+(1) Every creditor, lender, creditor's agent, lessor, transferee, or buy-back promoter who breaches any of the provisions of sections [9J](#DLM6501328), [9K](#DLM6501329), [17 to 74](#DLM212757) (except [sections 41](#DLM212789) and [41A](#LMS626455) and [subpart 6A](#LMS347749) of Part 2), [76 to 82](#DLM213149), [83E](#DLM6501341), [83F](#DLM6501343), [83G](#DLM6501345), [83O](#DLM6501364), [83P](#DLM6501365), [83S](#DLM6501368), [83T](#DLM6501369), [83ZN](#DLM6501408), and [132A](#LMS626653) commits an offence and is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $200,000; and
 - (b) in the case of a body corporate, to a fine not exceeding $600,000.
@@ -5241,20 +5677,17 @@ If the notice requirements under [section 83G](#DLM6501345) or [83V](#DLM6501383
 
 (5) Conduct that constitutes an offence under [section 102A](#DLM6503373) does not constitute an offence under this section.
 
-(6) Every person commits an offence if, with respect to a document required by or for the purposes of [Part 5A](#LMS502540), the person makes, or authorises the making of, a statement in the document that is false or misleading in a material particular if the person knows it to be false or misleading, and is liable on conviction,—
-
-- (a) in the case of an individual, to a fine not exceeding $200,000; and
-- (b) in the case of a body corporate, to a fine not exceeding $600,000.
+(6) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 103: replaced, on 6 June 2015, by [section 68](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109169) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 103(1): amended, on 1 July 2026, by [section 40(1)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994211) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 - Section 103(1): amended, on 1 December 2021, by [section 40(2)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184251) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
 - Section 103(1): amended, on 1 May 2020, by [section 40(1)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184251) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
 - Section 103(1): amended, on 13 January 2020, by [section 33(1)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85595) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 - Section 103(1): amended, on 13 January 2020, by [section 33(2)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85595) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
-- Section 103(6): inserted, on 1 June 2021, by [section 40(3)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184251) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
-- Section 103(6): amended, on 6 June 2026, by [section 40(2)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994211) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+- Section 103(6): repealed, on 1 July 2026, by [section 40(3)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994211) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 
 </details>
 
@@ -5321,9 +5754,9 @@ Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-a
 
 #### 105C Issue of infringement notice
 
-(1) The Commission may issue an infringement notice to a person if the Commission believes on reasonable grounds that the person is committing, or has committed, an infringement offence.
+(1) The FMA may issue an infringement notice to a person if the FMA believes on reasonable grounds that the person is committing, or has committed, an infringement offence.
 
-(2) The Commission may revoke an infringement notice before the infringement fee is paid, or before an order for payment of a fine is made or deemed to be made by a court under [section 21](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957.
+(2) The FMA may revoke an infringement notice before the infringement fee is paid, or before an order for payment of a fine is made or deemed to be made by a court under [section 21](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957.
 
 (3) An infringement notice is revoked by giving written notice to the person to whom it was issued that the notice is revoked.
 
@@ -5332,6 +5765,8 @@ Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-a
 <details><summary>Amendment history</summary>
 
 - Section 105C: inserted, on 6 June 2015, by [section 70](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109180) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 105C(1): amended, on 1 July 2026, by [section 55](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994224) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+- Section 105C(2): amended, on 1 July 2026, by [section 55](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994224) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 
 </details>
 
@@ -5371,15 +5806,17 @@ Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-a
 
 <a id="DLM6503535"></a>
 
-#### 105E What Commission does with infringement fees
+#### 105E What FMA does with infringement fees
 
-The Commission must pay all infringement fees received into a Crown Bank Account.
+The FMA must pay all infringement fees received into a Crown Bank Account.
 
 1992 No 122 [s 165D](../1992/122-electricity-act-1992.md#DLM2864913)
 
 <details><summary>Amendment history</summary>
 
 - Section 105E: inserted, on 6 June 2015, by [section 70](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109180) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 105E heading: amended, on 1 July 2026, by [section 55](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994224) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+- Section 105E: amended, on 1 July 2026, by [section 55](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994224) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 
 </details>
 
@@ -5460,7 +5897,7 @@ The court must, in determining whether the breach is due to a reasonable mistake
 
 #### 107A Pecuniary penalties
 
-(1) The court may, on the application of the Commission, order a person to pay to the Crown the pecuniary penalty that the court determines to be appropriate if the court is satisfied that the person—
+(1) The court may, on the application of the FMA, order a person to pay to the Crown the pecuniary penalty that the court determines to be appropriate if the court is satisfied that the person—
 
 - (a) has contravened any of the following provisions:
   - (i) [section 9C(1)](#DLM6501318) (lender responsibility principles), except to the extent that that provision relates to section 9C(3)(f):
@@ -5468,24 +5905,29 @@ The court must, in determining whether the breach is due to a reasonable mistake
   - (iii) [section 41](#DLM212789) (unreasonable credit fee or default fee):
   - (iv) [section 41A](#LMS626455) (duties in respect of records and reviews about how fees calculated):
   - (v) [subpart 6A](#LMS347749) of Part 2 (provisions relating to debtors under high-cost consumer credit contracts):
-  - (vi) [section 59B(1)](#LMS626460) (duty of directors and senior managers of creditors):
-  - (vii) [section 131B](#LMS564343) (when person needs to be certified):
-  - (viii) [section 131D](#LMS502515) (prohibitions on holding out that person is certified):
-  - (ix) [section 131R](#LMS502536) (duty to notify changes):
-  - (x) an order made under [section 98A](#LMS347752) (compliance orders) or [section 98B](#LMS347754) (order to disclose information or publish advertisement); or
+  - (vi) [section 92J](#LMS1638257) (duty to comply with stop order or direction order); or
+  - (vii) *\[Repealed\]*
+  - (viii) *\[Repealed\]*
+  - (ix) *\[Repealed\]*
+  - (x) *\[Repealed\]*
 - (b) has attempted to contravene such a provision; or
 - (c) has aided, abetted, counselled, or procured any other person to contravene such a provision; or
 - (d) has induced, or attempted to induce, any other person, whether by threats or promises or otherwise, to contravene such a provision; or
 - (e) has been in any way, directly or indirectly, knowingly concerned in, or party to, the contravention by any other person of such a provision; or
 - (f) has conspired with any other person to contravene such a provision.
 
-(2) In determining an appropriate penalty under this section, the court must have regard to all relevant matters, in particular,—
+(2) In determining an appropriate pecuniary penalty that a person (**A**) must pay under this section, the court must have regard to all relevant matters, in particular,—
 
-- (a) any exemplary damages awarded under [section 94(1)(c)](#DLM213173); and
-- (b) the nature and extent of the contravention; and
-- (c) the nature and extent of any loss or damage suffered by any person because of the contravention; and
-- (d) any gains made or losses avoided by the person in contravention; and
-- (e) the circumstances in which the contravention took place (including whether the contravention was intentional, inadvertent, or caused by negligence).
+- (a) the purposes set out in [section 3](#DLM211518) and any other purpose set out in this Act that applies to the provision to which the proceeding relates; and
+- (b) any exemplary damages awarded under [section 94(1)(c)](#DLM213173); and
+- (c) the nature and extent of A’s conduct; and
+- (d) the nature and extent of any loss or damage suffered by any person because of A’s conduct; and
+- (e) any gains made or losses avoided by A; and
+- (f) the circumstances in which A’s conduct took place (including whether any contravention was intentional, inadvertent, or caused by negligence); and
+- (g) whether A has previously been found by the court in proceedings under this Act, or any other legislation, to have engaged in any similar conduct; and
+- (h) the relationship of the parties to the transaction constituting the contravention.
+
+(2A) In this section, A’s **conduct** means the conduct of A for which A is liable to the pecuniary penalty.
 
 (3) The amount of any pecuniary penalty must not, in respect of each act or omission, exceed,—
 
@@ -5496,11 +5938,22 @@ The court must, in determining whether the breach is due to a reasonable mistake
 
 (5) Where conduct by any person constitutes a contravention of 2 or more provisions referred to in subsection (1)(a), proceedings may be instituted under this Act against that person in relation to the contravention of any 1 or more of the provisions; but no person is liable to more than 1 pecuniary penalty under this section in respect of the same conduct.
 
+(6) If the court orders that a person pay a pecuniary penalty, the court must also order that the penalty must be applied first to pay the FMA’s actual costs in bringing the proceedings.
+
 1986 No 5 [s 80](../1986/5-commerce-act-1986.md#DLM89442)
 
 <details><summary>Amendment history</summary>
 
 - Section 107A: inserted, on 20 December 2019, by [section 43](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184262) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Section 107A(1): amended, on 1 July 2026, by [section 55](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994224) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+- Section 107A(1)(a)(vi): replaced, on 1 July 2026, by [section 41(1)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994212) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+- Section 107A(1)(a)(vii): repealed, on 1 July 2026, by [section 41(1)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994212) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+- Section 107A(1)(a)(viii): repealed, on 1 July 2026, by [section 41(1)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994212) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+- Section 107A(1)(a)(ix): repealed, on 1 July 2026, by [section 41(1)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994212) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+- Section 107A(1)(a)(x): repealed, on 1 July 2026, by [section 41(1)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994212) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+- Section 107A(2): replaced, on 1 July 2026, by [section 41(2)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994212) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+- Section 107A(2A): inserted, on 1 July 2026, by [section 41(2)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994212) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+- Section 107A(6): inserted, on 1 July 2026, by [section 41(3)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994212) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 
 </details>
 
@@ -5511,13 +5964,14 @@ The court must, in determining whether the breach is due to a reasonable mistake
 In any proceedings under this subpart for a pecuniary penalty,—
 
 - (a) the standard of proof is the standard of proof that applies in civil proceedings; and
-- (b) the Commission may, by order of the court, obtain discovery and administer interrogatories.
+- (b) the FMA may, by order of the court, obtain discovery and administer interrogatories.
 
 1986 No 5 [s 79A](../1986/5-commerce-act-1986.md#DLM1687324)
 
 <details><summary>Amendment history</summary>
 
 - Section 107B: inserted, on 20 December 2019, by [section 43](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184262) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Section 107B(b): amended, on 1 July 2026, by [section 55](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994224) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 
 </details>
 
@@ -5577,6 +6031,67 @@ In any proceedings under this subpart for a pecuniary penalty,—
 
 </details>
 
+<a id="LMS1639033"></a>
+
+### Subpart 5B Declarations of breach
+
+<details><summary>Amendment history</summary>
+
+- Subpart 5B: inserted, on 1 July 2026, by [section 42](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS1001408) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+
+</details>
+
+<a id="LMS1639030"></a>
+
+#### 107F When court may make declarations of breach
+
+(1) The court may, on the application of the FMA or any other person, make a declaration of breach if it is satisfied that a person—
+
+- (a) has breached any of the provisions referred to in [section 107A(1)(a)](#LMS301454); or
+- (b) has attempted to breach such a provision; or
+- (c) has aided, abetted, counselled, or procured any other person to breach such a provision; or
+- (d) has induced, or attempted to induce, any other person, whether by threats or promises or otherwise, to breach such a provision; or
+- (e) has been in any way, directly or indirectly, knowingly concerned in, or party to, the breach by any other person of such a provision; or
+- (f) has conspired with any other person to breach such a provision.
+
+(2) In this subpart, a person has an **involvement in the breach** if the person has acted as referred to in subsection (1)(b) to (f).
+
+<details><summary>Amendment history</summary>
+
+- Section 107F: inserted, on 1 July 2026, by [section 42](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS1001408) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+
+</details>
+
+<a id="LMS1639031"></a>
+
+#### 107G Purpose and effect of declarations
+
+(1) The purpose of a declaration of breach is to enable an applicant for an order under subpart 3 to rely on the declaration in the proceedings for that order, and not be required to prove the breach or involvement in the breach.
+
+(2) Accordingly, a declaration of breach is conclusive evidence of the matters that must be stated in it under [section 107H](#LMS1639032).
+
+<details><summary>Amendment history</summary>
+
+- Section 107G: inserted, on 1 July 2026, by [section 42](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS1001408) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+
+</details>
+
+<a id="LMS1639032"></a>
+
+#### 107H What declarations must state
+
+A declaration of breach must state the following:
+
+- (a) the provision to which the breach or involvement in the breach relates; and
+- (b) the person who engaged in the breach or involvement in the breach; and
+- (c) the conduct that constituted the breach or the involvement in the breach and, if a transaction constituted the breach, the transaction.
+
+<details><summary>Amendment history</summary>
+
+- Section 107H: inserted, on 1 July 2026, by [section 42](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS1001408) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+
+</details>
+
 <a id="DLM213192"></a>
 
 ### Subpart 6 Prohibition on certain creditors, lessors, transferees, and buy-back promoters
@@ -5596,7 +6111,8 @@ In any proceedings under this subpart for a pecuniary penalty,—
   - (va) has failed to comply with any of the provisions of any of the following Acts or of any equivalent overseas legislation:
     - (A) the [Fair Trading Act 1986](../1986/121-fair-trading-act-1986.md#DLM96438):
     - (B) the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400):
-    - (C) the [Secondhand Dealers and Pawnbrokers Act 2004](../2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305111); or
+    - (C) the [Secondhand Dealers and Pawnbrokers Act 2004](../2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305111):
+    - (D) the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503); or
   - (vi) was a director or principal officer of a body corporate at the time the body corporate acted in the manner referred to in subparagraphs (i) to (va); and
 - (b) in the opinion of the District Court, the person is not a fit and proper person to—
   - (i) enter into consumer credit contracts as a creditor; or
@@ -5623,6 +6139,7 @@ In any proceedings under this subpart for a pecuniary penalty,—
 - Section 108(1)(a)(v): replaced, on 6 June 2015, by [section 71(1)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109192) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 108(1)(a)(v): amended, on 1 June 2020, by [section 44(1)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184263) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
 - Section 108(1)(a)(va): inserted, on 1 June 2020, by [section 44(2)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184263) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Section 108(1)(a)(va)(D): inserted, on 1 July 2026, by [section 43](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994213) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 - Section 108(1)(a)(vi): amended, on 1 June 2020, by [section 44(3)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184263) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
 - Section 108(1A): repealed, on 1 June 2020, by [section 44(4)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184263) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
 
@@ -5632,7 +6149,7 @@ In any proceedings under this subpart for a pecuniary penalty,—
 
 #### 109 Who may apply and nature of order
 
-(1) Any person (including the Commission) may apply to the District Court for an order under [section 108](#DLM213193).
+(1) Any person (including the FMA) may apply to the District Court for an order under [section 108](#DLM213193).
 
 (2) An order under [section 108](#DLM213193)—
 
@@ -5643,6 +6160,7 @@ In any proceedings under this subpart for a pecuniary penalty,—
 
 <details><summary>Amendment history</summary>
 
+- Section 109(1): amended, on 1 July 2026, by [section 55](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994224) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 - Section 109(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
@@ -5661,127 +6179,83 @@ In any proceedings under this subpart for a pecuniary penalty,—
 
 ### Subpart 7 Application of Commerce Act 1986 and provisions relating to Commerce Commission
 
+<details><summary>Amendment history</summary>
+
+- Subpart 7: repealed, on 1 July 2026, by [section 45](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994214) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+
+</details>
+
 <a id="DLM213197"></a>
 
 #### 111 Role and functions of Commission under this Act
 
-(1) The role of the Commission under this Act is to promote compliance with this Act.
-
-(2) The functions of the Commission, in relation to this Act, are to—
-
-- (a) monitor trade practices in credit markets, consumer lease markets, and buy-back transaction markets; and
-- (ab) monitor the conduct of creditors and creditors' agents in the exercise of their rights under [Part 3A](#DLM6501334) and under the relevant credit contract; and
-- (ac) issue infringement notices for infringement offences; and
-- (b) take prosecutions in relation to breaches of this Act; and
-- (c) take civil proceedings under this Act (including proceedings under [Part 5](#DLM213506)); and
-- (ca) exercise the powers in [Part 5A](#LMS502540) (certification); and
-- (d) make available appropriate information for the guidance of consumers, creditors, debtors, lessors, transferees, and other interested persons in relation to promoting compliance with this Act.
-
-(3) Nothing in this Act imposes on the Commission any duty or obligation to take any proceedings under this Act or to exercise any power conferred by this Act in respect of any particular person.
-
 <details><summary>Amendment history</summary>
 
-- Section 111(2)(ab): inserted, on 6 June 2015, by [section 72(1)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109193) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
-- Section 111(2)(ac): inserted, on 6 June 2015, by [section 72(1)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109193) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
-- Section 111(2)(ca): inserted, on 1 June 2021, by [section 45](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184264) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
-- Section 111(2)(d): amended, on 6 June 2015, by [section 72(2)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109193) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 111: repealed, on 1 July 2026, by [section 45](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994214) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM213198"></a>
 
 #### 112 Commission's rights to appear and adduce evidence
 
-(1) The Commission may appear and be heard, in person or by a barrister or solicitor, in any proceedings brought (in whole or in part) under this Act in the District Court, the High Court, the Court of Appeal, or the Supreme Court.
-
-(2) That right applies whether or not the Commission was a party to the proceeding at any earlier stage in the proceedings.
-
-(3) The Commission has the right to adduce evidence and the right to cross-examine witnesses if the Commission appears under this section, unless the proceedings are by way of appeal.
-
-(4) This section does not affect the court's power to make any order (including any order as to costs).
-
 <details><summary>Amendment history</summary>
 
-- Section 112(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
-- Section 112(1): amended, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
+- Section 112: repealed, on 1 July 2026, by [section 45](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994214) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM213500"></a>
 
 #### 113 Application of Commerce Act 1986
 
-The following provisions of the [Commerce Act 1986](../1986/5-commerce-act-1986.md#DLM87622) apply with all necessary modifications:
-
-- (a) [sections 15 to 17](../1986/5-commerce-act-1986.md#DLM88206) (proceedings of the Commission):
-- (aa) [sections 74A to 74C](../1986/5-commerce-act-1986.md#DLM89406) (enforceable undertakings):
-- (b) [section 90](../1986/5-commerce-act-1986.md#DLM89496) (conduct by servants or agents):
-- (c) [section 98](../1986/5-commerce-act-1986.md#DLM89917) (Commission may require person to supply information or documents or give evidence):
-- (d) [sections 98A](../1986/5-commerce-act-1986.md#DLM89919) and [98G](../1986/5-commerce-act-1986.md#DLM89932) (Commission's powers of search and seizure):
-- (e) [section 99](../1986/5-commerce-act-1986.md#DLM89937) (powers of Commission to take evidence):
-- (ea) [sections 99B to 99P](../1986/5-commerce-act-1986.md#DLM4854102) (assistance to overseas regulators), as if—
-  - (i) references in those sections to competition law were references to consumer credit law; and
-  - (ii) references in those sections to the Minister were references to the Minister of Consumer Affairs:
-- (f) [section 100](../1986/5-commerce-act-1986.md#DLM89944) (powers of Commission to prohibit disclosure of information, documents, and evidence):
-- (g) [section 100A](../1986/5-commerce-act-1986.md#DLM89946) (Commission may state case for opinion of High Court):
-- (h) [sections 101](../1986/5-commerce-act-1986.md#DLM89948) (notices) and [102](../1986/5-commerce-act-1986.md#DLM89950) (service of notices):
-- (i) [section 103](../1986/5-commerce-act-1986.md#DLM89951) (offences):
-- (j) [section 104](../1986/5-commerce-act-1986.md#DLM89955) (determinations of Commission):
-- (k) *\[Repealed\]*
-- (l) [section 106](../1986/5-commerce-act-1986.md#DLM89961) (proceedings privileged):
-- (m) [section 106A](../1986/5-commerce-act-1986.md#DLM89967) (judicial notice):
-- (n) [section 109](../1986/5-commerce-act-1986.md#DLM89981) (Commission may prescribe forms).
-
 <details><summary>Amendment history</summary>
 
-- Section 113(a): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 113(aa): inserted, on 20 December 2019, by [section 46](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184265) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
-- Section 113(d): amended, on 1 October 2012, by [section 314(2)](../2012/24-search-and-surveillance-act-2012.md#DLM2137101) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 113(ea): inserted, on 24 October 2012, by [section 4](../2012/85-credit-contracts-and-consumer-finance-international-co-operation-amendment-act.md#DLM4484206) of the Credit Contracts and Consumer Finance (International Co-operation) Amendment Act 2012 (2012 No 85).
-- Section 113(k): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 113: repealed, on 1 July 2026, by [section 45](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994214) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM213503"></a>
 
 #### 114 Additional proceedings
 
-Proceedings brought under this Act are in addition to any proceedings brought under any other Act.
+<details><summary>Amendment history</summary>
+
+- Section 114: repealed, on 1 July 2026, by [section 45](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994214) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM213504"></a>
 
 #### 115 Disposal of things seized
 
-(1) In any proceedings relating to any thing seized under warrant, the court may order, either at the trial or hearing or on an application, that the thing be delivered to the person appearing to the court to be entitled to it, or that it be otherwise disposed of in any manner that the court thinks fit.
+<details><summary>Amendment history</summary>
 
-(2) The Commission may, at any time, unless an order has been made under subsection (1), return the thing to the person from whom it was seized, or apply to a District Court Judge for an order for its disposal.
+- Section 115: repealed, on 1 July 2026, by [section 45](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994214) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 
-(3) On any application under subsection (2), the District Court Judge may make any order that a court may make under subsection (1).
+</details>
 
-(4) If proceedings relating to the thing are not brought within a period of 3 months of its seizure, any person claiming to be entitled to the thing may, after the expiry of that period, apply to a District Court Judge for an order that it be delivered to him or her.
-
-(5) On any application under subsection (4), the District Court Judge may—
-
-- (a) adjourn the application, on any terms that he or she thinks fit, for proceedings to be brought; or
-- (b) make any order that a court may make under subsection (1).
+*\[Repealed\]*
 
 <a id="DLM213505"></a>
 
 #### 116 Court order for disposal of things seized to be suspended on conviction
 
-(1) If any person is convicted in any proceedings for an offence relating to anything for which a warrant has been issued, and any order is made under [section 115](#DLM213504), the operation of the order is suspended,—
-
-- (a) in any case, until the expiration of the time prescribed by the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902) for the filing of a notice of appeal or an application for leave to appeal; and
-- (b) if a notice of appeal is filed within the time so prescribed, until the determination of the appeal; and
-- (c) if application for leave to appeal is filed within the time so prescribed, until the application is determined, and, if leave to appeal is granted, until the determination of the appeal.
-
-(2) If the operation of any order is suspended until the determination of the appeal, the court determining the appeal may, by order, cancel or vary the order.
-
 <details><summary>Amendment history</summary>
 
-- Section 116(1)(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 116: repealed, on 1 July 2026, by [section 45](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994214) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS626623"></a>
 
@@ -5801,7 +6275,7 @@ Proceedings brought under this Act are in addition to any proceedings brought un
 
 <details><summary>Amendment history</summary>
 
-- Subpart 8: inserted, on 1 December 2021, by [section 48](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184268) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Subpart 8: replaced, on 1 July 2026, by [section 46](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994220) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 
 </details>
 
@@ -5809,26 +6283,92 @@ Proceedings brought under this Act are in addition to any proceedings brought un
 
 #### 116A Directors and senior managers may also be liable for statutory damages or compensation
 
-(1) This section applies if, in a proceeding under [subpart 2](#DLM213164) or [3](#DLM213170), the court is satisfied that there has been—
+<details><summary>Amendment history</summary>
 
-- (a) a breach of any provision of this Act in respect of which the debtor is entitled to recover from the creditor an amount of statutory damages under [section 88](#DLM213165); or
-- (b) a breach referred to in [section 93](#DLM213172).
+- Section 116A: repealed, on 1 July 2026, by [section 46](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994220) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 
-(2) If the court is satisfied that a director or senior manager has breached [section 59B](#LMS626460) in respect of the matter, the court may order that the director or manager is liable to pay statutory damages under [section 90](#DLM213167) in respect of the matter or to pay an amount under [section 94](#DLM213173) (as the case may be).
+</details>
 
-(3) *See* [section 106](#DLM213190), which provides a defence to a claim for statutory damages under [section 88](#DLM213165).
+*\[Repealed\]*
 
-(4) *See* also [section 107A(1)(a)(vi)](#LMS301454) (civil pecuniary penalties).
+<a id="LMS1639614"></a>
 
-(5) The liability of the director or manager is a joint and several liability with that of the creditor or any other person against whom an order under [section 90](#DLM213167) or [94](#DLM213173) is made.
+#### 111 State of mind of directors, employees, or agents attributed to body corporate or other principal
 
-(6) If this section applies, a director or senior manager may apply to the court under [section 91](#DLM213168) and the court must take directors and senior managers into account under [section 92(e)](#DLM213169).
+(1) If, in a proceeding under this Act in respect of any conduct engaged in by a body corporate, being conduct in relation to which any provision of this Act applies, it is necessary to establish the state of mind of the body corporate, it is sufficient to show that a director, an employee, or an agent of the body corporate, acting within the scope of their actual or apparent authority, had that state of mind.
 
-2013 No 69 [s 534](../2013/69-financial-markets-conduct-act-2013.md#DLM4702285)
+(2) If, in a proceeding (other than a proceeding for an offence) under this Act in respect of any conduct engaged in by a person other than a body corporate, being conduct in relation to which any provision of this Act applies, it is necessary to establish the state of mind of the person, it is sufficient to show that an employee or agent of the person, acting within the scope of their actual or apparent authority, had that state of mind.
+
+(3) In this Act, **state of mind**, in relation to a person, includes the knowledge, intention, opinion, belief, or purpose of the person and the person’s reasons for that intention, opinion, belief, or purpose.
+
+1986 No 5 [s 90(1), (3), (5)](../1986/5-commerce-act-1986.md#DLM89496); 2013 No 69 [s 535](../2013/69-financial-markets-conduct-act-2013.md#DLM4679204)
 
 <details><summary>Amendment history</summary>
 
-- Section 116A: inserted, on 1 December 2021, by [section 48](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184268) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Section 111: inserted, on 1 July 2026, by [section 46](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994220) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+
+</details>
+
+<a id="LMS1639618"></a>
+
+#### 112 Conduct of directors, employees, or agents attributed to body corporate or other principal
+
+(1) Conduct engaged in on behalf of a body corporate by any of the following must be treated, for the purposes of this Act, as having been engaged in also by the body corporate:
+
+- (a) a director, an employee, or an agent of the body corporate, acting within the scope of their actual or apparent authority:
+- (b) any other person at the direction or with the consent or agreement (whether express or implied) of a director, an employee, or an agent of the body corporate, given within the scope of the actual or apparent authority of the director, employee, or agent.
+
+(2) Conduct engaged in on behalf of a person other than a body corporate (**A**) by any of the following must be treated, for the purposes of this Act, as having been engaged in also by A:
+
+- (a) an employee or agent of A acting within the scope of their actual or apparent authority:
+- (b) any other person at the direction or with the consent or agreement (whether express or implied) either of A or of an employee or agent of A, given within the scope of the actual or apparent authority of the employee or agent.
+
+1986 No 5 [s 90(2), (4)](../1986/5-commerce-act-1986.md#DLM89496); 2013 No 69 [s 536](../2013/69-financial-markets-conduct-act-2013.md#DLM4679206)
+
+<details><summary>Amendment history</summary>
+
+- Section 112: inserted, on 1 July 2026, by [section 46](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994220) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+
+</details>
+
+<a id="LMS1639619"></a>
+
+#### 113 Disposal of things seized
+
+(1) In any proceedings relating to any thing seized under a warrant, the court may order, either at the trial or hearing or on an application, that the thing be delivered to the person appearing to the court to be entitled to it, or that it be otherwise disposed of in any manner that the court thinks fit.
+
+(2) The FMA may, at any time, unless an order has been made under subsection (1), return the thing to the person from whom it was seized, or apply to a District Court Judge for an order for its disposal.
+
+(3) On any application under subsection (2), the District Court Judge may make any order that a court may make under subsection (1).
+
+(4) If proceedings relating to the thing are not brought within a period of 3 months of its seizure, any person claiming to be entitled to the thing may, after the expiry of that period, apply to a District Court Judge for an order that it be delivered to the person.
+
+(5) On any application under subsection (4), the District Court Judge may—
+
+- (a) adjourn the application, on any terms that the Judge thinks fit, for proceedings to be brought; or
+- (b) make any order that a court may make under subsection (1).
+
+<details><summary>Amendment history</summary>
+
+- Section 113: inserted, on 1 July 2026, by [section 46](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994220) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+
+</details>
+
+<a id="LMS1639620"></a>
+
+#### 114 Court order for disposal of things seized to be suspended on conviction
+
+(1) If any person is convicted in any proceedings for an offence relating to anything for which a warrant has been issued, and any order is made under [section 113](#LMS1639619), the operation of the order is suspended,—
+
+- (a) in any case, until the expiration of the time prescribed by the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902) for the filing of a notice of appeal or an application for leave to appeal; and
+- (b) if a notice of appeal is filed within the time so prescribed, until the determination of the appeal; and
+- (c) if application for leave to appeal is filed within the time so prescribed, until the application is determined and, if leave to appeal is granted, until the determination of the appeal.
+
+(2) If the operation of any order is suspended until the determination of the appeal, the court determining the appeal may, by order, cancel or vary the order.
+
+<details><summary>Amendment history</summary>
+
+- Section 114: inserted, on 1 July 2026, by [section 46](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994220) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 
 </details>
 
@@ -5954,7 +6494,7 @@ A credit contract, a consumer lease, a buy-back transaction, a term of a credit 
 
 #### 125 When reopening proceedings may be commenced
 
-(1) Proceedings seeking the reopening of a credit contract, consumer lease, or buy-back transaction may be commenced in the court by the Commission, any party to the contract, lease, or transaction, or any guarantor under a guarantee relating to the credit contract, at any time earlier than,—
+(1) Proceedings seeking the reopening of a credit contract, consumer lease, or buy-back transaction may be commenced in the court by the FMA, any party to the contract, lease, or transaction, or any guarantor under a guarantee relating to the credit contract, at any time earlier than,—
 
 - (a) in the case of a buy-back transaction, 3 years after the due date for the performance of the last obligation required to be performed under the transaction; or
 - (b) in the case of a contract or lease that is terminated by either party, 1 year after the date on which the contract or lease is terminated; or
@@ -5971,11 +6511,18 @@ A credit contract, a consumer lease, a buy-back transaction, a term of a credit 
 
 (4) Proceedings seeking the reopening of a credit contract, consumer lease, or buy-back transaction may not be commenced at any other time.
 
-(5) The Commission may commence proceedings on behalf of a person or a class of persons.
+(5) The FMA may commence proceedings on behalf of a person or a class of persons.
 
 (6) This section applies despite any other enactment or rule of law.
 
 1981 No 27 s 12
+
+<details><summary>Amendment history</summary>
+
+- Section 125(1): amended, on 1 July 2026, by [section 55](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994224) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+- Section 125(5): amended, on 1 July 2026, by [section 55](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994224) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+
+</details>
 
 <a id="DLM213516"></a>
 
@@ -6056,7 +6603,7 @@ Nothing in this Part limits [section 41](#DLM212789) or [section 80](#DLM213153)
 
 <details><summary>Amendment history</summary>
 
-- Part 5A: inserted, on 1 June 2021, by [section 50](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184304) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Part 5A: repealed, on 1 July 2026, by [section 47](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994221) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 
 </details>
 
@@ -6064,23 +6611,19 @@ Nothing in this Part limits [section 41](#DLM212789) or [section 80](#DLM213153)
 
 #### 131A Interpretation for this Part
 
-In this Part, unless the context otherwise requires,—
-
-**licensed provider** has the same meaning as in [section 4](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109434) of the Financial Service Providers (Registration and Dispute Resolution) Act 2008
-
-**Registrar** has the same meaning as in [section 4](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109434) of the Financial Service Providers (Registration and Dispute Resolution) Act 2008.
-
 <details><summary>Amendment history</summary>
 
-- Section 131A: inserted, on 1 June 2021, by [section 50](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184304) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Section 131A: repealed, on 1 July 2026, by [section 47](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994221) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 
 </details>
+
+*\[Repealed\]*
 
 ### Requirement for certification
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 1 June 2021, by [section 50](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184304) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Heading: repealed, on 1 July 2026, by [section 47](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994221) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 
 </details>
 
@@ -6088,59 +6631,43 @@ In this Part, unless the context otherwise requires,—
 
 #### 131B When person needs to be certified
 
-(1) A person must not provide any of the following services without holding a certification that covers that service:
-
-- (a) being a creditor under a consumer credit contract:
-- (b) being a mobile trader.
-
-(2) Subsection (1) applies unless an exemption applies under [section 131C](#LMS564345).
-
-2013 No 69 [s 388](../2013/69-financial-markets-conduct-act-2013.md#DLM4091564)
-
 <details><summary>Amendment history</summary>
 
-- Section 131B: inserted, on 1 October 2021, by [section 50](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184304) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Section 131B: repealed, on 1 July 2026, by [section 47](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994221) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS564345"></a>
 
 #### 131C Exemptions from need for certification
 
-(1) A person is exempt from the certification requirement under [section 131B](#LMS564343) to the extent that the person—
-
-- (a) is a licensed provider that is licensed, registered, authorised, or otherwise approved to provide a licensed service by a licensing authority listed in [Schedule 2](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1585437) of the Financial Service Providers (Registration and Dispute Resolution) Act 2008; or
-- (b) is a prescribed exempt person.
-
-(2) A person is also exempt from the certification requirement in respect of a service to the extent that a service is a prescribed exempt service.
-
-2013 No 69 [s 389](../2013/69-financial-markets-conduct-act-2013.md#DLM4702224)
-
 <details><summary>Amendment history</summary>
 
-- Section 131C: inserted, on 1 October 2021, by [section 50](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184304) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Section 131C: repealed, on 1 July 2026, by [section 47](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994221) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS502515"></a>
 
 #### 131D Prohibitions on holding out that person is certified
 
-A person must not hold out that the person is certified under this Part if that is not the case.
-
-2013 No 69 [s 391](../2013/69-financial-markets-conduct-act-2013.md#DLM4091568)
-
 <details><summary>Amendment history</summary>
 
-- Section 131D: inserted, on 1 June 2021, by [section 50](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184304) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Section 131D: repealed, on 1 July 2026, by [section 47](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994221) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 
 </details>
+
+*\[Repealed\]*
 
 ### Issue of certifications
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 1 June 2021, by [section 50](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184304) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Heading: repealed, on 1 July 2026, by [section 47](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994221) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 
 </details>
 
@@ -6148,134 +6675,79 @@ A person must not hold out that the person is certified under this Part if that 
 
 #### 131E Commission may issue certification
 
-The Commission may issue a certification in accordance with this Part.
-
-2013 No 69 [s 394](../2013/69-financial-markets-conduct-act-2013.md#DLM4091572)
-
 <details><summary>Amendment history</summary>
 
-- Section 131E: inserted, on 1 June 2021, by [section 50](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184304) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Section 131E: repealed, on 1 July 2026, by [section 47](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994221) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS502518"></a>
 
 #### 131F Application for certification
 
-(1) A person may apply for certification in the manner that is specified by the Commission.
-
-(2) The application may be for a certification in respect of being a creditor under a consumer credit contract, or being a mobile trader, or both.
-
-(3) An applicant must provide to the Commission the information that is required by the Commission to assist it in determining the application.
-
-(4) An applicant may request that 1 or more conditions be imposed on their certification.
-
-2013 No 69 [s 395](../2013/69-financial-markets-conduct-act-2013.md#DLM4091573)
-
 <details><summary>Amendment history</summary>
 
-- Section 131F: inserted, on 1 June 2021, by [section 50](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184304) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Section 131F: repealed, on 1 July 2026, by [section 47](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994221) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS502519"></a>
 
 #### 131G When certification must be issued
 
-(1) The Commission must, after receiving an application under [section 131F](#LMS502518), issue a certification if the Commission is satisfied that the applicant’s directors, senior managers, and proposed directors and senior managers, are fit and proper persons to hold their respective positions.
-
-(2) *See* [section 131L](#LMS502526) for the Commission’s power to impose conditions when it issues a certification.
-
-2013 No 69 [s 396](../2013/69-financial-markets-conduct-act-2013.md#DLM4091574)
-
 <details><summary>Amendment history</summary>
 
-- Section 131G: inserted, on 1 June 2021, by [section 50](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184304) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Section 131G: repealed, on 1 July 2026, by [section 47](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994221) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS502521"></a>
 
 #### 131H Procedural requirements
 
-(1) This section applies to a decision of the Commission as to whether to issue certification under [section 131G](#LMS502519) or to impose conditions under [section 131L(1)(a)](#LMS502526).
-
-(2) The Commission must have regard to the prescribed matters (if any) before making a decision.
-
-(3) The Commission must make the decision in the prescribed manner (if any).
-
-(4) Subsections (5) and (6) apply if the Commission proposes to—
-
-- (a) refuse to issue a certification; or
-- (b) impose a condition when the applicant has not requested a condition; or
-- (c) impose a condition that is materially more restrictive than that requested in the application.
-
-(5) The Commission must give the applicant no less than 10 working days’ written notice of the following matters before it exercises the power:
-
-- (a) that the Commission may refuse to issue the certification or impose the condition; and
-- (b) the reasons why it may exercise that power.
-
-(6) The Commission must give the applicant or the applicant’s representative an opportunity to make written submissions on the matter within that notice period.
-
-(7) In this section, **applicant** means—
-
-- (a) the person applying for certification (for example, the entity that will provide the service); and
-- (b) any director, senior manager, or proposed director or senior manager who the Commission is not satisfied is a fit and proper person to hold their respective position.
-
-2013 No 69 [ss 319](../2013/69-financial-markets-conduct-act-2013.md#DLM4091469), [397](../2013/69-financial-markets-conduct-act-2013.md#DLM4091575)
-
 <details><summary>Amendment history</summary>
 
-- Section 131H: inserted, on 1 June 2021, by [section 50](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184304) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Section 131H: repealed, on 1 July 2026, by [section 47](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994221) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS502522"></a>
 
 #### 131I Notice of decision
 
-(1) The Commission must give written notice of a decision referred to in [section 131H](#LMS502521) to—
-
-- (a) the applicant; and
-- (b) every other prescribed person.
-
-(2) If the Commission refuses to issue a certification or imposes a condition referred to in [section 131H(4)](#LMS502521), the written notice must include a statement of the Commission’s reasons for exercising the power.
-
-2013 No 69 [s 398](../2013/69-financial-markets-conduct-act-2013.md#DLM4091577)
-
 <details><summary>Amendment history</summary>
 
-- Section 131I: inserted, on 1 June 2021, by [section 50](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184304) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Section 131I: repealed, on 1 July 2026, by [section 47](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994221) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS502523"></a>
 
 #### 131J Commission must send certification details to Registrar
 
-(1) The Commission must send the details specified in subsection (2) to the Registrar after making a decision referred to in [section 131H](#LMS502521).
-
-(2) The details, for each certification, are—
-
-- (a) the name of the certified person; and
-- (b) any conditions of the certification; and
-- (c) any other prescribed information.
-
-(3) The Commission may publicly notify any details about a certification as it thinks fit.
-
-2013 No 69 [s 401](../2013/69-financial-markets-conduct-act-2013.md#DLM4091580)
-
 <details><summary>Amendment history</summary>
 
-- Section 131J: inserted, on 1 June 2021, by [section 50](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184304) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Section 131J: repealed, on 1 July 2026, by [section 47](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994221) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 
 </details>
+
+*\[Repealed\]*
 
 ### Conditions of certification
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 1 June 2021, by [section 50](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184304) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Heading: repealed, on 1 July 2026, by [section 47](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994221) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 
 </details>
 
@@ -6283,82 +6755,55 @@ The Commission may issue a certification in accordance with this Part.
 
 #### 131K Conditions of certification
 
-(1) The certification is subject to the conditions imposed by the Commission under [section 131L](#LMS502526) and any conditions imposed by regulations (if any).
-
-(2) The certified person must comply with the conditions imposed on the person’s certification.
-
-2013 No 69 [s 402](../2013/69-financial-markets-conduct-act-2013.md#DLM4091582)
-
 <details><summary>Amendment history</summary>
 
-- Section 131K: inserted, on 1 June 2021, by [section 50](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184304) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Section 131K: repealed, on 1 July 2026, by [section 47](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994221) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS502526"></a>
 
 #### 131L When Commission may impose conditions
 
-(1) The Commission may, by written notice to the applicant or certified person,—
-
-- (a) impose conditions on a certification when the certification is issued; and
-- (b) vary, revoke, add to, or substitute any conditions of certification imposed under this section at any time after the certification is issued.
-
-(2) A condition referred to in subsection (1) may only—
-
-- (a) relate to the requirements referred to in [section 131G](#LMS502519) (for example, to ensure that those requirements continue to be satisfied and to require verification that those requirements continue to be satisfied); or
-- (b) specify a date of expiry of the certification.
-
-(3) This section is subject to any regulations made under [section 138(1)(hb)](#DLM213530).
-
-2013 No 69 [s 403](../2013/69-financial-markets-conduct-act-2013.md#DLM4091583)
-
 <details><summary>Amendment history</summary>
 
-- Section 131L: inserted, on 1 June 2021, by [section 50](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184304) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Section 131L: repealed, on 1 July 2026, by [section 47](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994221) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS502527"></a>
 
 #### 131M Certified person may apply for variation of conditions
 
-(1) A certified person may apply, in the manner that is specified by the Commission, for the Commission to exercise a power under [section 131L(1)(b)](#LMS502526).
-
-(2) A certified person must provide to the Commission the information that is required by the Commission to assist it in determining the application.
-
-2013 No 69 [s 404](../2013/69-financial-markets-conduct-act-2013.md#DLM4091585)
-
 <details><summary>Amendment history</summary>
 
-- Section 131M: inserted, on 1 June 2021, by [section 50](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184304) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Section 131M: repealed, on 1 July 2026, by [section 47](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994221) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS502528"></a>
 
 #### 131N Procedure for variation of conditions
 
-The Commission must not exercise a power under [section 131L(1)(b)](#LMS502526) (except on an application under [section 131M](#LMS502527)), or refuse an application for a variation under section 131M, unless—
-
-- (a) the Commission gives the certified person no less than 10 working days’ written notice of the following matters before it exercises the power:
-  - (i) that the Commission may exercise the power; and
-  - (ii) the reasons why it may exercise the power; and
-- (b) the Commission gives the certified person or their representative an opportunity to make written submissions on the matter within that notice period.
-
-2013 No 69 [s 405](../2013/69-financial-markets-conduct-act-2013.md#DLM4091586)
-
 <details><summary>Amendment history</summary>
 
-- Section 131N: inserted, on 1 June 2021, by [section 50](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184304) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Section 131N: repealed, on 1 July 2026, by [section 47](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994221) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 
 </details>
+
+*\[Repealed\]*
 
 ### Expiry, suspension, or cancellation of certifications
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 1 June 2021, by [section 50](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184304) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Heading: repealed, on 1 July 2026, by [section 47](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994221) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 
 </details>
 
@@ -6366,71 +6811,43 @@ The Commission must not exercise a power under [section 131L(1)(b)](#LMS502526) 
 
 #### 131O Duration of certification
 
-(1) A certification continues in force (unless it is cancelled before then) until the earlier of the following dates (the **termination date**):
-
-- (a) the date that is 5 years after the date on which it is issued:
-- (b) its expiry date (if any).
-
-(2) Subsection (3) applies if—
-
-- (a) a certified person applies for a new certification no later than 2 months before the termination date of an existing certification that the new certification is intended to supersede; and
-- (b) the application is not disposed of before the termination date.
-
-(3) The existing certification continues in force until the application is disposed of.
-
-2013 No 69 [s 407](../2013/69-financial-markets-conduct-act-2013.md#DLM4091589)
-
 <details><summary>Amendment history</summary>
 
-- Section 131O: inserted, on 1 June 2021, by [section 50](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184304) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Section 131O: repealed, on 1 July 2026, by [section 47](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994221) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS502532"></a>
 
 #### 131P When Commission may suspend or cancel certification
 
-The Commission may suspend (for a specified period or until a specified requirement is met) or cancel a certification—
-
-- (a) if the certified person, by written notice, requests the Commission to do so; or
-- (b) if the certified person does not meet, or no longer meets, the requirements referred to in [section 131G](#LMS502519); or
-- (c) if the Commission is satisfied that the certified person is incapacitated, has ceased to exist, or has become subject to an insolvency event within the meaning of [section 6(4)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013; or
-- (d) if the Commission is satisfied that the certified person has materially contravened a condition of the certification.
-
-2013 No 69 [s 408](../2013/69-financial-markets-conduct-act-2013.md#DLM4091590)
-
 <details><summary>Amendment history</summary>
 
-- Section 131P: inserted, on 1 June 2021, by [section 50](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184304) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Section 131P: repealed, on 1 July 2026, by [section 47](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994221) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS502534"></a>
 
 #### 131Q Procedural requirements on suspension or cancellation of certification
 
-(1) The Commission must not suspend or cancel a certification unless—
-
-- (a) the Commission gives the certified person no less than 10 working days’ written notice of the following matters before it exercises the power:
-  - (i) that the Commission may suspend or cancel the certification; and
-  - (ii) the reasons why it may exercise that power; and
-- (b) the Commission gives the certified person or their representative an opportunity to make written submissions on the matter within that notice period.
-
-(2) In this section, **certified person** includes any director or senior manager, or proposed director or senior manager, who the Commission is not satisfied is a fit and proper person to hold their respective position and who is the reason why the Commission proposes to suspend or cancel the certification.
-
-2013 No 69 [s 397](../2013/69-financial-markets-conduct-act-2013.md#DLM4091575)
-
 <details><summary>Amendment history</summary>
 
-- Section 131Q: inserted, on 1 June 2021, by [section 50](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184304) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Section 131Q: repealed, on 1 July 2026, by [section 47](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994221) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 
 </details>
+
+*\[Repealed\]*
 
 ### Changes relating to certified persons
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 1 June 2021, by [section 50](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184304) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Heading: repealed, on 1 July 2026, by [section 47](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994221) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 
 </details>
 
@@ -6438,25 +6855,19 @@ The Commission may suspend (for a specified period or until a specified requirem
 
 #### 131R Duty to notify changes
 
-(1) A certified person must notify the Commission about any prescribed change in circumstances (for example, a change in directors or senior managers) relating to a certified person.
-
-(2) The time within which a person must notify the Commission under subsection (1) is 10 working days from the date on which the person comes to know about the change.
-
-(3) A certified person must provide to the Commission the information that is required by the Commission to assist it in determining whether the certified person continues to meet, or no longer meets, the requirements referred to in [section 131G](#LMS502519).
-
-2008 No 97 [s 17](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109516)
-
 <details><summary>Amendment history</summary>
 
-- Section 131R: inserted, on 1 June 2021, by [section 50](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184304) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Section 131R: repealed, on 1 July 2026, by [section 47](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994221) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 
 </details>
+
+*\[Repealed\]*
 
 ### Other provisions about certifications
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 1 June 2021, by [section 50](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184304) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Heading: repealed, on 1 July 2026, by [section 47](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994221) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 
 </details>
 
@@ -6464,36 +6875,25 @@ The Commission may suspend (for a specified period or until a specified requirem
 
 #### 131S Appeals against certification decisions
 
-A person may appeal to the District Court against a decision of the Commission under this Part to—
-
-- (a) refuse to issue a certification to the person; or
-- (b) impose conditions on the person’s certification or proposed certification or vary, revoke, add to, or substitute any conditions on the person’s certification; or
-- (c) refuse an application to vary the conditions of the person’s certification; or
-- (d) suspend or cancel the person’s certification.
-
-2013 No 69 [s 531](../2013/69-financial-markets-conduct-act-2013.md#DLM4091789)
-
 <details><summary>Amendment history</summary>
 
-- Section 131S: inserted, on 1 June 2021, by [section 50](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184304) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Section 131S: repealed, on 1 July 2026, by [section 47](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994221) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS502539"></a>
 
 #### 131T Fees, charges, and costs in connection with this subpart
 
-(1) The Commission may refuse to perform or exercise a function, power, or duty until any fee, charge, or cost prescribed under [section 138(1)(hb)](#DLM213530) is paid.
-
-(2) Any fee, charge, or cost payable to the Commission is recoverable by the Commission in any court of competent jurisdiction as a debt due to the Commission.
-
-2011 No 5 [s 67(3), (4)](../2011/5-financial-markets-authority-act-2011.md#DLM3637804)
-
 <details><summary>Amendment history</summary>
 
-- Section 131T: inserted, on 1 June 2021, by [section 50](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184304) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Section 131T: repealed, on 1 July 2026, by [section 47](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994221) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM213522"></a>
 
@@ -6529,28 +6929,49 @@ A person may appeal to the District Court against a decision of the Commission u
 
 (4) In this section, unless the context otherwise requires,—
 
-**debt collection** means an act to recover (or attempt to recover) any money that is owing by a debtor under a credit contract as a result of the debtor’s breach of the contract
+**debt collection**—
 
-**debt collector**, in respect of a contract, means a creditor or any other person engaging in debt collection in respect of the contract.
+- (a) means an act to recover (or attempt to recover) any money that is owing by a debtor under a credit contract as a result of the debtor’s breach of the contract; but
+- (b) does not include—
+  - (i) making an application, or doing any other act, under the [Insolvency Act 2006](../2006/55-insolvency-act-2006.md#DLM385298); or
+  - (ii) any other act of a kind prescribed by the regulations
+
+**debt collector**, in respect of a contract,—
+
+- (a) means a creditor or any other person engaging in debt collection in respect of the contract; but
+- (b) does not include any of the following:
+  - (i) a guarantor:
+  - (ii) a person who provides a budgeting or financial advice service to the debtor:
+  - (iii) a person acting on behalf of the debtor:
+  - (iv) a person of the kind prescribed by the regulations.
 
 **Exceptions**
 
 (5) However, this section does not apply—
 
-- (a) if the act to recover (or attempt to recover) money is either of the following:
-  - (i) a payment reminder provided by the creditor who made the advance under the credit contract:
-  - (ii) a payment reminder provided by a person to whom the rights of a creditor have been transferred by assignment or operation of law (the **assignee**), if the assignment did not occur for the purpose of the assignee undertaking debt collection:
+- (a) if the act to recover (or attempt to recover) money is 1 or more of the following:
+  - (i) a payment reminder, or a credit limit notice, provided by the creditor who made the advance under the credit contract:
+  - (ii) a payment reminder, or a credit limit notice, provided by a person to whom the rights of a creditor have been transferred by assignment or operation of law (the **assignee**), if the assignment did not occur for the purpose of the assignee undertaking debt collection:
 - (b) if the creditor has complied with [section 119](../2007/91-property-law-act-2007.md#DLM969290) of the Property Law Act 2007 (notice must be given to current mortgagor of mortgaged land of exercise of powers, etc):
 - (c) if the creditor has served a repossession warning notice in accordance with [section 83G](#DLM6501345):
 - (d) if the action is in respect of a repossession of goods that are at risk (*see* [section 83E(2)](#DLM6501341)).
 
 (6) In this section, unless the context otherwise requires,—
 
+**credit limit notice**—
+
+- (a) means a communication that—
+  - (i) is made within 6 months of a debtor causing a credit limit under the contract to be exceeded; and
+  - (ii) does only either or both of the following (subject to subsection (6A)):
+    - (A) notifies the debtor that the credit limit has been exceeded:
+    - (B) requests a payment so that the credit limit is no longer exceeded; but
+- (b) excludes in-person visits to the debtor, the debtor’s residence, or the debtor’s place of work
+
 **payment reminder**—
 
 - (a) means a communication that—
   - (i) is made within 6 months of a default in payment; and
-  - (ii) only requests a payment that is overdue; but
+  - (ii) only requests a payment that is overdue (subject to subsection (6A)); but
 - (b) excludes—
   - (i) a notice demanding payment of any amount in addition to the overdue payments (for example, a notice demanding that the unpaid balance be repaid in full):
   - (ii) in-person visits to the debtor, the debtor’s residence, or the debtor’s place of work:
@@ -6563,6 +6984,8 @@ A person may appeal to the District Court against a decision of the Commission u
 - (a) includes default fees and default interest charges in respect of an overdue amount:
 - (b) does not include an amount payable under an acceleration clause (being an express or implied term in a credit contract which provides that, if there is a default, any amounts become payable (or may be called up as becoming payable) earlier than would be the case if there had not been a default).
 
+(6A) A payment reminder and a credit limit notice may be included in the same communication (in which case the communication may include any information that is permitted in either of those notices).
+
 **How it works**
 
 (7) [Subpart 4](#DLM212776) of Part 2 applies with necessary modifications.
@@ -6572,6 +6995,13 @@ A person may appeal to the District Court against a decision of the Commission u
 <details><summary>Amendment history</summary>
 
 - Section 132A: inserted, on 1 December 2021, by [section 51](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184312) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Section 132A(4): replaced, on 1 July 2026, by [section 48(1)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS1008246) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+- Section 132A(5)(a): amended, on 1 July 2026, by [section 48(2)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS1008246) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+- Section 132A(5)(a)(i): amended, on 1 July 2026, by [section 48(3)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS1008246) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+- Section 132A(5)(a)(ii): amended, on 1 July 2026, by [section 48(3)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS1008246) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+- Section 132A(6) **credit limit notice**: inserted, on 1 July 2026, by [section 48(4)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS1008246) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+- Section 132A(6) **payment reminder** paragraph (a)(ii): amended, on 1 July 2026, by [section 48(5)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS1008246) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+- Section 132A(6A): inserted, on 1 July 2026, by [section 48(6)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS1008246) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 
 </details>
 
@@ -6647,7 +7077,7 @@ This Act applies to a credit contract, guarantee, lease, or buy-back transaction
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 20 December 2019, by [section 52](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS251587) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Heading: repealed, on 1 July 2026, by [section 49](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS1006863) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 
 </details>
 
@@ -6655,112 +7085,37 @@ This Act applies to a credit contract, guarantee, lease, or buy-back transaction
 
 #### 137A Class declarations about credit contracts and consumer credit contracts
 
-(1) The Governor-General may, by Order in Council, make regulations for all or any of the following purposes:
-
-- (a) declaring that any class of arrangements or facilities are not credit contracts:
-- (b) declaring any class of arrangements or facilities that has, or is intended to have, the effect of a person receiving a loan, or goods or services with deferred payment, to be consumer credit contracts:
-- (c) declaring any class of consumer credit contracts to be high-cost consumer credit contracts or related consumer credit contracts for the purposes of [subpart 6A](#LMS347749) of Part 2 (provisions relating to debtors under high-cost consumer credit contracts).
-
-(2) A power in this section to make regulations may be used only on the recommendation of the Minister, and the Minister may make a recommendation only if the Minister—
-
-- (a) is satisfied, in the case of subsection (1)(a), that the declaration—
-  - (i) is necessary or desirable to promote certainty about whether this Act applies; and
-  - (ii) is not inconsistent with the purposes of this Act set out in [section 3](#DLM211518); and
-  - (iii) would not cause significant detriment to consumers; and
-- (b) is satisfied, in the case of subsection (1)(b), that the regulations are necessary or desirable in order to promote the purposes of the Act set out in [section 3](#DLM211518); and
-- (c) is satisfied, in the case of subsection (1)(c), that the regulations are necessary or desirable in order to promote the purpose of [subpart 6A](#LMS347749) of Part 2; and
-- (d) has had regard to the economic substance of the relevant arrangement or facility; and
-- (e) has consulted the persons or representatives of the persons who the Minister considers will be substantially affected by the regulations.
-
-(3) If the Minister makes a recommendation, the Minister’s reasons for making the recommendation (including why the declaration is appropriate) must be published together with the regulations.
-
-(4) If a declaration is made under subsection (1)(b) or (c), this Act applies with any modifications specified in the regulations and with all other necessary modifications.
-
-(5) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
-
-**Example**
-
-|  |  |  |
-| --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
-
 <details><summary>Amendment history</summary>
 
-- Section 137A: inserted, on 20 December 2019, by [section 52](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS251587) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
-- Section 137A(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 137A: repealed, on 1 July 2026, by [section 49](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS1006863) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS301510"></a>
 
 #### 137B Declarations about particular arrangements or facilities
 
-(1) The Minister may declare that the following are not credit contracts:
-
-- (a) a particular arrangement or facility:
-- (b) a class of arrangements or facilities associated with or involving 1 or more particular persons (for example, a type of product offered by a particular person or group of companies).
-
-(2) A power in this section may be exercised only if the Minister—
-
-- (a) is satisfied that the declaration—
-  - (i) is necessary or desirable to promote certainty about whether this Act applies; and
-  - (ii) is not inconsistent with the purposes of this Act set out in [section 3](#DLM211518); and
-  - (iii) would not cause significant detriment to consumers; and
-- (b) has had regard to the economic substance of the relevant arrangement or facility; and
-- (c) has consulted—
-  - (i) the Commission; and
-  - (ii) the persons or representatives of the persons who the Minister considers will be substantially affected by the declaration.
-
-(3) *\[Repealed\]*
-
-(4) The Minister’s reasons for making a declaration under this section (including why the declaration is appropriate) must be published together with the declaration.
-
-(5) A declaration under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
-
-**Example**
-
-|  |  |  |
-| --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
-|  | • notify it in the *Gazette* |  |
-|  | • publish it on an Internet site maintained by, or on behalf of, the Ministry |  |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
-
 <details><summary>Amendment history</summary>
 
-- Section 137B: inserted, on 20 December 2019, by [section 52](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS251587) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
-- Section 137B(3): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
-- Section 137B(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 137B: repealed, on 1 July 2026, by [section 49](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS1006863) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS301511"></a>
 
 #### 137C General provisions about all declarations
 
-(1) A declaration under [section 137A](#LMS301509) or [137B](#LMS301510) may be made subject to terms and conditions, including (without limitation) terms and conditions relating to—
-
-- (a) the circumstances in which the declaration applies, whether by reference to any persons, arrangements, or facilities, or any other circumstances:
-- (b) transitional matters.
-
-(2) Nothing in this section prevents the granting of an exemption under [section 138](#DLM213530) that applies to a matter that is the subject of a declaration.
-
-(3) A failure to consult as required by [section 137A](#LMS301509) or [137B](#LMS301510) does not affect the validity of a declaration.
-
-(4) A declaration under [section 137A](#LMS301509) that something is a consumer credit contract prevails over a statement to the contrary in [section 15](#DLM212753).
-
 <details><summary>Amendment history</summary>
 
-- Section 137C: inserted, on 20 December 2019, by [section 52](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS251587) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Section 137C: repealed, on 1 July 2026, by [section 49](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS1006863) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 
 </details>
+
+*\[Repealed\]*
 
 ### Regulations
 
@@ -6768,11 +7123,13 @@ This Act applies to a credit contract, guarantee, lease, or buy-back transaction
 
 #### 138 Regulations
 
-(1) The Governor-General may, by Order in Council, make regulations for all or any of the following purposes:
+(1) The Governor-General may, by Order in Council, on the recommendation of the Minister, make regulations for all or any of the following purposes:
 
 - (a) prescribing any class of credit contract that is exempted from being a consumer credit contract and the terms and conditions (if any) applying to the exemption:
-- (ab) exempting any credit contract or other agreement or class of credit contract or other agreement from the application of any provision or provisions of this Act, and prescribing the terms and conditions (if any) of the exemption:
-- (aba) exempting any person or class of persons from being a creditor under a consumer credit contract or class of consumer credit contracts for the purpose of this Act or applying any provision or provisions of this Act, and prescribing the terms and conditions (if any) of the exemption:
+- (ab) exempting any of the following from the application of any provision or provisions of this Act, and prescribing the terms and conditions (if any) of the exemption:
+  - (i) any credit contract, consumer lease, buy-back transaction, or other agreement; or
+  - (ii) any class of credit contracts, consumer leases, buy-back transactions, or other agreements:
+- (aba) exempting any person or class of persons from compliance with any provision or provisions of this Act, and prescribing the terms and conditions (if any) of the exemption:
 - (abb) declaring any person or class of persons to be creditors under a consumer credit contract or class of consumer credit contracts:
 - (abc) setting advertising standards for the purposes of [section 9C(3)(b)(i)](#DLM6501318) (lender responsibility principles), which may include—
   - (i) what advertisements must or must not contain:
@@ -6789,7 +7146,7 @@ This Act applies to a credit contract, guarantee, lease, or buy-back transaction
 - (d) prescribing any class of change to a matter to which [section 23(5)](#DLM212765) applies:
 - (da) in the case of circumstances that relate to securitisation or covered bond arrangements or similar arrangements,—
   - (i) prescribing circumstances for the purposes of [section 26A(3)](#DLM6502038) and how [Part 3A](#DLM6501334) applies in those circumstances (which may include treating a contract manager as if they were a creditor for all or any purposes of Part 3A):
-  - (ii) prescribing circumstances for the purposes of [section 59B(4)](#LMS626460) and how section 59B applies in those circumstances (which may include requiring the directors and senior managers of a contract manager to exercise due diligence to ensure that a creditor complies with its duties under this Act):
+  - (ii) *\[Repealed\]*
   - (iii) prescribing modifications to other provisions that relate to the application, effect, or enforcement of those provisions:
 - (db) prescribing matters for the purposes of [section 32(1)(ba)](#DLM212777), including prescribing—
   - (i) 1 or more forms:
@@ -6810,20 +7167,11 @@ This Act applies to a credit contract, guarantee, lease, or buy-back transaction
 - (g) prescribing a procedure or procedures for calculating a reasonable estimate of a creditor's loss arising from full prepayment:
 - (h) prescribing, for the purposes of [section 52](#DLM213104), the procedure for calculating a proportionate rebate of any premium paid for any consumer credit insurance product financed under a consumer credit contract:
 - (ha) prescribing, for the purposes of [section 52A](#DLM6502084) or [52B](#DLM6502085), the procedure for calculating a proportionate rebate of any additional consideration paid for a repayment waiver or extended warranty:
-- (hb) prescribing matters relating to [Part 5A](#LMS502540) (certification and fit and proper person requirements), including—
-  - (i) persons who, or services that, are exempt for the purposes of [section 131C](#LMS564345):
-  - (ii) matters that the Commission must have regard to for the purposes of [section 131H(2)](#LMS502521):
-  - (iii) conditions that certifications are subject to, the kinds of conditions that the Commission may impose on those certifications, or matters to which conditions imposed by the Commission may relate, for the purposes of [sections 131K](#LMS502525) and [131L](#LMS502526):
-  - (iv) persons for the purposes of [section 131I](#LMS502522) (notice of decisions):
-  - (v) information for the purposes of [section 131J(2)(c)](#LMS502523) (Commission must send certification details to Registrar):
-  - (vi) changes in circumstances for the purposes of [section 131R(1)](#LMS502536):
-  - (vii) requiring the payment to the Commission of fees and charges in connection with applications and notices under [Part 5A](#LMS502540) and the amounts of those fees and charges or the manner in which those fees and charges are to be calculated:
-  - (viii) authorising the Commission to require payment of any costs incurred by the Commission in connection with an application or a notice referred to in subparagraph (vii):
-  - (ix) authorising the Commission, in its discretion or on any grounds that are prescribed, to refund or waive all or any part of a prescribed fee, charge, or cost payable in connection with an application or a notice referred to in subparagraph (vii):
+- (hb) *\[Repealed\]*
 - (i) prescribing the procedure for determining the maximum amount payable by a lessee on the termination of a consumer lease before the end of its term:
 - (j) prescribing the form of the certificate that must be given under [section 73](#DLM213144):
 - (ja) prescribing consumer goods or documents for the purposes of [section 83ZN(1)(c)](#DLM6501408):
-- (jb) prescribing requirements in relation to annual returns for the purposes of [section 116AAA](#LMS626623), including the date by which the return must be provided and the 12-month period to which it must relate (by reference to annual dates):
+- (jb) *\[Repealed\]*
 - (jc) prescribing information that must be disclosed under [section 132A](#LMS626653) (disclosure about debt collection):
 - (jd) prescribing, for the purposes of any provision of this Act that requires a thing to be done in a prescribed manner (or for the purposes of any other regulations empowered to prescribe the manner in which something must be done), the manner in which the thing must be done, including prescribing—
   - (i) by whom, when, where, and how the thing must be done:
@@ -6831,29 +7179,33 @@ This Act applies to a credit contract, guarantee, lease, or buy-back transaction
   - (iii) what information or other evidence or documents must be provided in connection with the thing:
   - (iv) requirements with which information, evidence, or documents that are provided in connection with the thing must comply:
   - (v) that fees or charges must be paid in connection with doing the thing:
-  - (vi) that the Commission may determine or prescribe any of the matters under subparagraphs (i) to (iv):
+  - (vi) that the FMA may determine or prescribe any of the matters under subparagraphs (i) to (iv):
 - (k) prescribing, for the purposes of [Schedule 1](#DLM213543), any other information or warnings as key information concerning a consumer credit contract:
 - (l) prescribing, for the purposes of [Schedule 2](#DLM213546), any other information or warnings as information concerning a consumer lease:
 - (m) prescribing, for the purposes of [Schedule 3](#DLM213547), any other information or warnings as information concerning a buy-back transaction:
 - (n) providing for any other matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
 
-(1A) Regulations may be made under subsection (1)(a) to (aba) only on the recommendation of the Minister, and the Minister may make a recommendation only if he or she—
+(1AA) The Minister must consult the FMA before making a recommendation under this section.
+
+(1A) The Minister must not recommend regulations under subsection (1)(a) to (aba) unless the Minister—
 
 - (a) has had regard to the purposes of this Act set out in [section 3](#DLM211518); and
 - (b) is satisfied that the exemption would not cause significant detriment to debtors under credit contracts, lessees under consumer leases, or occupiers under buy-back transactions; and
-- (c) is satisfied, in the case of—
-  - (i) subsection (1)(a) or (aba), that compliance with the provisions of this Act relating to consumer credit contracts would, in the circumstances, require a creditor or a class of creditors to comply with requirements that are unduly onerous or burdensome:
-  - (ii) subsection (1)(ab), that compliance with the relevant provision or provisions would, in the circumstances, require a creditor, lessor, or transferee or a class of creditors, lessors, or transferees to comply with requirements that are unduly onerous or burdensome.
+- (c) is satisfied that the exemption is necessary or desirable to promote 1 or more of the purposes of this Act, including by doing either or both of the following:
+  - (i) avoiding unnecessary compliance costs:
+  - (ii) promoting innovation and flexibility in the markets for credit.
 
-(1B) If the Minister makes a recommendation under subsection (1A) relating to an exemption in regulations made under subsection (1)(a) to (aba), the Minister’s reasons for making the recommendation (including why the exemption is appropriate) must be published together with the regulations.
+(1B) If the Minister makes a recommendation relating to an exemption in regulations made under subsection (1)(a) to (aba), the Minister’s reasons for making the recommendation (including why the exemption is appropriate) must be published together with the regulations.
 
-(1BA) Regulations may be made under subsection (1)(abb) (declaring any person or class of persons to be creditors) or (abc) (advertising) or (abd) (inquiries) only on the recommendation of the Minister, and the Minister may make a recommendation only after consulting the persons or representatives of the persons who the Minister considers will be substantially affected by the regulations.
+(1BAA) The breach of a term or condition of an exemption under subsection (1)(ab) and (aba) is a breach of the provision to which the exemption relates (unless the terms of the exemption otherwise provide).
 
-(1BB) Regulations may be made under subsection (1)(jb) only on the recommendation of the Minister, and the Minister may make a recommendation only after consulting the Commission and representatives of the creditors that would be affected.
+(1BA) The Minister must not recommend regulations under subsection (1)(abb), (abc), or (abd) unless the Minister has consulted the persons or representatives of the persons who the Minister considers will be substantially affected by the regulations.
+
+(1BB) *\[Repealed\]*
 
 (1BC) A failure to consult as required by this section does not affect the validity of any regulation.
 
-(1C) Regulations may be made under subsection (1)(da) only on the recommendation of the Minister, and the Minister may make a recommendation only if he or she is satisfied that the circumstances that are prescribed relate to a securitisation or covered bond arrangement or any similar arrangement.
+(1C) The Minister must not recommend regulations under subsection (1)(da) unless the Minister is satisfied that the circumstances that are prescribed relate to a securitisation or covered bond arrangement or any similar arrangement.
 
 (1D) For the purposes of subsection (1)(db) to (de), regulations may prescribe different requirements for different types or classes of disclosure, persons who are required to make disclosure, contracts, leases, transactions, or other circumstances.
 
@@ -6891,14 +7243,16 @@ This Act applies to a credit contract, guarantee, lease, or buy-back transaction
 
 <details><summary>Amendment history</summary>
 
-- Section 138(1)(ab): inserted, on 7 June 2014, by [section 77(1)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109199) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
-- Section 138(1)(aba): inserted, on 20 December 2019, by [section 53(1)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184313) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Section 138(1): amended, on 1 July 2026, by [section 50(1)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994222) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+- Section 138(1)(ab): replaced, on 1 July 2026, by [section 50(2)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994222) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+- Section 138(1)(aba): replaced, on 1 July 2026, by [section 50(2)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994222) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 - Section 138(1)(abb): inserted, on 20 December 2019, by [section 53(1)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184313) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
 - Section 138(1)(abc): inserted, on 20 December 2019, by [section 53(1)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184313) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
 - Section 138(1)(abd): inserted, on 20 December 2019, by [section 53(1)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184313) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
 - Section 138(1)(ac): inserted, on 7 June 2014, by [section 77(1)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109199) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 138(1)(d): replaced, on 7 June 2014, by [section 77(2)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109199) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 138(1)(da): replaced, on 20 December 2019, by [section 53(2)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184313) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Section 138(1)(da)(ii): repealed, on 1 July 2026, by [section 50(3)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994222) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 - Section 138(1)(db): inserted, on 7 June 2014, by [section 77(3)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109199) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 138(1)(dba): inserted, on 20 December 2019, by [section 53(3)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184313) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
 - Section 138(1)(dc): inserted, on 7 June 2014, by [section 77(3)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109199) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
@@ -6909,23 +7263,247 @@ This Act applies to a credit contract, guarantee, lease, or buy-back transaction
 - Section 138(1)(fb): inserted, on 20 December 2019, by [section 53(4)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184313) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
 - Section 138(1)(fc): inserted, on 20 December 2019, by [section 53(4)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184313) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
 - Section 138(1)(ha): inserted, on 7 June 2014, by [section 77(5)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109199) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
-- Section 138(1)(hb): inserted, on 20 December 2019, by [section 53(5)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184313) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Section 138(1)(hb): repealed, on 1 July 2026, by [section 50(3)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994222) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 - Section 138(1)(ja): inserted, on 7 June 2014, by [section 77(6)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109199) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
-- Section 138(1)(jb): inserted, on 20 December 2019, by [section 53(6)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184313) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Section 138(1)(jb): repealed, on 1 July 2026, by [section 50(3)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994222) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 - Section 138(1)(jc): inserted, on 20 December 2019, by [section 53(6)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184313) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
 - Section 138(1)(jd): inserted, on 20 December 2019, by [section 53(6)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184313) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Section 138(1)(jd)(vi): amended, on 1 July 2026, by [section 55](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994224) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+- Section 138(1AA): inserted, on 1 July 2028, by [section 50(4)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994222) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 - Section 138(1A): inserted, on 7 June 2014, by [section 77(7)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109199) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
-- Section 138(1A): amended, on 20 December 2019, by [section 53(7)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184313) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
-- Section 138(1A)(c)(i): amended, on 20 December 2019, by [section 53(8)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184313) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Section 138(1A): amended, on 1 July 2026, by [section 50(5)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994222) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+- Section 138(1A)(c): replaced, on 1 July 2026, by [section 50(6)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994222) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 - Section 138(1B): inserted, on 7 June 2014, by [section 77(7)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109199) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 138(1B): amended, on 1 July 2026, by [section 50(7)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994222) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 - Section 138(1B): amended, on 20 December 2019, by [section 53(9)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184313) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
-- Section 138(1BA): inserted, on 20 December 2019, by [section 53(10)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184313) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
-- Section 138(1BB): inserted, on 20 December 2019, by [section 53(10)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184313) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Section 138(1BAA): inserted, on 1 July 2026, by [section 50(8)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994222) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+- Section 138(1BA): replaced, on 1 July 2026, by [section 50(9)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994222) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+- Section 138(1BB): repealed, on 1 July 2026, by [section 50(3)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994222) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 - Section 138(1BC): inserted, on 20 December 2019, by [section 53(10)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184313) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
 - Section 138(1C): inserted, on 7 June 2014, by [section 77(7)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109199) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 138(1C): amended, on 1 July 2026, by [section 50(10)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994222) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 - Section 138(1D): inserted, on 7 June 2014, by [section 77(7)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109199) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 138(4): inserted, on 20 December 2019, by [section 53(11)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184313) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
 - Section 138(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
+### Declarations
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2026, by [section 51](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS1006864) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+
+</details>
+
+<a id="LMS1639891"></a>
+
+#### 138A FMA’s declaration power
+
+(1) The FMA may—
+
+- (a) declare that the following are not credit contracts:
+  - (i) a particular arrangement or facility:
+  - (ii) a class of arrangements or facilities:
+- (b) declare any class of arrangements or facilities to be consumer credit contracts:
+- (c) if a declaration is made under paragraph (b), declare that any person or class of persons is, or is to become, the creditor under the relevant consumer credit contracts:
+- (d) declare any class of consumer credit contracts to be high-cost consumer credit contracts for the purposes of [subpart 6A](#LMS347749) of Part 2 (provisions relating to debtors under high-cost consumer credit contracts):
+- (e) declare any class of consumer credit contracts to be related consumer credit contracts for the purposes of [subpart 6A](#LMS347749) of Part 2 (provisions relating to debtors under high-cost consumer credit contracts).
+
+(2) The FMA’s reasons for making a declaration (including why the declaration is appropriate) must be published together with the declaration.
+
+(3) If a declaration is made under this section, this Act applies with any modifications specified in the declaration and with all other necessary modifications.
+
+(4) A declaration made under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in accordance with the [Legislation (Publication) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md#LMS470228) | LA19 [s 74(1)(aa)](../2019/58-legislation-act-2019.md#LMS260122) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 138A: inserted, on 1 July 2026, by [section 51](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS1006864) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+
+</details>
+
+<a id="LMS1639892"></a>
+
+#### 138B Procedural requirements for declarations
+
+(1) The FMA must not make a declaration under [section 138A](#LMS1639891) unless the FMA—
+
+- (a) is satisfied, in the case of [section 138A(1)(a)](#LMS1639891), that the declaration—
+  - (i) is necessary or desirable to promote certainty about whether this Act applies; and
+  - (ii) is not inconsistent with the purposes of this Act set out in section 3; and
+- (b) is satisfied, in the case of [section 138A(1)(b) or (c)](#LMS1639891), that—
+  - (i) the declaration is necessary or desirable in order to promote any of the purposes of this Act set out in [section 3](#DLM211518); and
+  - (ii) an arrangement or a facility of the class to which the declaration relates has, or is intended to have, the effect of a person receiving a loan or goods or services with deferred payment; and
+- (c) is satisfied, in the case of [section 138A(1)(d) or (e)](#LMS1639891), that the declaration—
+  - (i) is necessary or desirable to promote certainty about whether [subpart 6A](#LMS347749) of Part 2 applies; and
+  - (ii) is not inconsistent with the purposes of that subpart; and
+- (d) has had regard to the economic substance of the arrangements or facilities to which the declaration relates; and
+- (e) has consulted the persons or representatives of the persons who the FMA considers will be substantially affected by the declaration.
+
+(2) A failure to comply with subsection (1)(e) does not affect the validity of the declaration.
+
+<details><summary>Amendment history</summary>
+
+- Section 138B: inserted, on 1 July 2026, by [section 51](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS1006864) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+
+</details>
+
+<a id="LMS1639893"></a>
+
+#### 138C General provisions about declarations
+
+(1) A declaration made under [section 138A](#LMS1639891) may be made subject to terms and conditions, including (without limitation) terms and conditions relating to—
+
+- (a) the circumstances in which the declaration applies, whether by reference to any persons, arrangements, or facilities, or any other circumstances:
+- (b) transitional matters.
+
+(2) Nothing in [section 138A](#LMS1639891), [138B](#LMS1639892), or this section prevents the granting of an exemption under [section 138](#DLM213530) or [138F](#LMS1639897) that applies to a matter that is the subject of a declaration.
+
+(3) A declaration made under [section 138A](#LMS1639891) that something is a consumer credit contract prevails over a statement to the contrary in [section 15](#DLM212753).
+
+<details><summary>Amendment history</summary>
+
+- Section 138C: inserted, on 1 July 2026, by [section 51](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS1006864) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+
+</details>
+
+<a id="LMS1639894"></a>
+
+#### 138D FMA may make interim orders pending exercise of powers
+
+(1) The FMA may make an interim order that no goods or services specified in the order may be supplied, while the interim order is in force, if—
+
+- (a) the supply of the goods or services involves an arrangement or a facility; and
+- (b) the FMA is considering, at any time, whether it may exercise a power under [section 138A](#LMS1639891) in respect of the arrangement or facility; and
+- (c) the FMA considers that making an interim order is desirable in the public interest; and
+- (d) the FMA considers that the extent of the interim order is not broader than is reasonably necessary to address the matters that gave rise to the order.
+
+(2) An interim order—
+
+- (a) must specify the supplier or suppliers of the goods or services to which the order applies; and
+- (b) may require—
+  - (i) all, or any specified class or classes, of the associated persons of the supplier or suppliers to comply with the order (including associated persons that may be incorporated or formed after the date of the order); and
+  - (ii) a supplier to provide a copy of the order to all or any of those associated persons.
+
+(3) For the purposes of subsection (2), the order is not required to refer to the associated persons by name.
+
+(4) The FMA—
+
+- (a) may act under subsection (1) or [section 138E(1)(b)](#LMS1639895) without giving the supplier to which the order relates an opportunity to make submissions to, or be heard before, the FMA in respect of the matter; but
+- (b) must, after acting under subsection (1) or [section 138E(1)(b)](#LMS1639895), give that supplier or that person’s representative an opportunity to make written submissions and be heard on the matter.
+
+(5) The FMA must, immediately after making the order, notify each supplier to which the order relates that the order has been made and the reasons for the order.
+
+(6) [Section 478](../2013/69-financial-markets-conduct-act-2013.md#DLM4091691) of the Financial Markets Conduct Act 2013 applies with all necessary modifications to an order under this section.
+
+(7) A person who refuses or fails, without reasonable excuse, to comply with an order made by the FMA under this section commits an offence and is liable on conviction to a fine not exceeding $300,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 138D: inserted, on 1 July 2026, by [section 51](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS1006864) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+
+</details>
+
+<a id="LMS1639895"></a>
+
+#### 138E Period in which interim order is in force
+
+(1) An interim order under [section 138D](#LMS1639894) is in force from the time at which it is made until the close of—
+
+- (a) the date that is 15 working days after the day on which it is made; or
+- (b) a later date specified by the FMA by notice to the supplier to which the order relates.
+
+(2) For the purposes of subsection (1)(b),—
+
+- (a) the FMA may specify a later date if the FMA is of the opinion that it is not reasonably practicable for it to complete its consideration as referred to in [section 138D(1)(b)](#LMS1639894) within the 15-working-day period referred to in subsection (1)(a):
+- (b) the later date must be a date that is no more than 30 working days after the day on which the interim order is made.
+
+<details><summary>Amendment history</summary>
+
+- Section 138E: inserted, on 1 July 2026, by [section 51](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS1006864) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+
+</details>
+
+### Exemptions
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2026, by [section 51](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS1006864) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+
+</details>
+
+<a id="LMS1639897"></a>
+
+#### 138F FMA’s exemption power
+
+(1) The FMA may, on the terms and conditions (if any) that it thinks fit,—
+
+- (a) exempt from the application of any provision or provisions of this Act—
+  - (i) any credit contract, consumer lease, buy-back transaction, or other agreement; or
+  - (ii) any class of credit contracts, consumer leases, buy-back transactions, or other agreements:
+- (b) exempt any person or class of persons from compliance with any provision or provisions of this Act.
+
+(2) The FMA’s reasons for granting an exemption (including why the exemption is appropriate) must be published together with the exemption.
+
+(3) An exemption granted under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in accordance with the [Legislation (Publication) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md#LMS470228) | LA19 [s 74(1)(aa)](../2019/58-legislation-act-2019.md#LMS260122) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 138F: inserted, on 1 July 2026, by [section 51](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS1006864) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+
+</details>
+
+<a id="LMS1639898"></a>
+
+#### 138G Procedural requirements for exemptions
+
+The FMA must not grant an exemption under [section 138F](#LMS1639897) unless the FMA—
+
+- (a) has had regard to the purposes of this Act set out in section 3; and
+- (b) is satisfied that the exemption would not cause significant detriment to debtors under credit contracts, lessees under consumer leases, or occupiers under buy-back transactions; and
+- (c) is satisfied that the exemption is necessary or desirable to promote 1 or more of the purposes of this Act, including by doing either or both of the following:
+  - (i) avoiding unnecessary compliance costs:
+  - (ii) promoting innovation and flexibility in the markets for credit; and
+- (d) is satisfied that the extent of the exemption is not broader than is reasonably necessary to address the matters that gave rise to the exemption; and
+- (e) has had regard to whether the matter to which the exemption relates would be more appropriately dealt with by way of regulations made under [section 138(1)(a) to (aba)](#DLM213530).
+
+<details><summary>Amendment history</summary>
+
+- Section 138G: inserted, on 1 July 2026, by [section 51](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS1006864) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+
+</details>
+
+<a id="LMS1639899"></a>
+
+#### 138H General provisions about exemptions
+
+(1) An exemption granted under [section 138F](#LMS1639897) may continue in force for not more than 5 years (and at the close of the date that is 5 years after the exemption first comes into force, the exemption must be treated as having been revoked unless it is sooner revoked or expires).
+
+(2) The breach of a term or condition of an exemption granted under [section 138F](#LMS1639897) is a breach of the provision to which the exemption relates (unless the terms of the exemption otherwise provide).
+
+<details><summary>Amendment history</summary>
+
+- Section 138H: inserted, on 1 July 2026, by [section 51](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS1006864) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 
 </details>
 
@@ -7114,7 +7692,7 @@ In this schedule,—
 
 (2) The existing agreements are those agreements—
 
-- (a) to which Part 3A (as in force immediately before the commencement of the Regulatory Systems Act 2019) would have applied if the agreements had been entered into on or after the date on which [Part 3A](#DLM6501334) came into force; and
+- (a) to which [Part 3A](#DLM6501334) (as in force immediately before the commencement of the Regulatory Systems Act 2019) would have applied if the agreements had been entered into on or after the date on which Part 3A came into force; and
 - (b) in respect of which neither a creditor nor a debtor has taken any action (such as issuing a pre-possession notice) under the principal Act or the Credit (Repossession) Act 1997, as in force immediately before the commencement of [Part 3A](#DLM6501334); and
 - (c) in respect of which any creditor under the agreement has given notice to every debtor under the agreement—
   - (i) stating that [Part 3A](#DLM6501334) will apply to the agreement; and
@@ -7200,7 +7778,7 @@ In [clauses 7 to 11](#LMS301566), unless the context otherwise requires,—
 
 #### 7 General rule: existing agreements
 
-Except as provided for in [clauses 8 to 10](#LMS301567),—
+Except as provided for in [clauses 8 to 10](#LMS301567) and [15](#LMS1640112),—
 
 - (a) an amendment to the principal Act in the 2019 Act does not apply to existing agreements:
 - (b) the principal Act continues to apply for the purpose of existing agreements, and for the completion of a matter or thing or the bringing or completion of proceedings that relate to existing agreements, as if the relevant provision of the 2019 Act had not commenced.
@@ -7208,6 +7786,7 @@ Except as provided for in [clauses 8 to 10](#LMS301567),—
 <details><summary>Amendment history</summary>
 
 - Schedule 1AA clause 7: inserted, on 20 December 2019, by [section 54](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184314) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Schedule 1AA clause 7: amended, on 1 July 2026, by [section 53(2)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994223) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 
 </details>
 
@@ -7232,15 +7811,9 @@ Except as provided for in [clauses 8 to 10](#LMS301567),—
 
 (5) The amendments made by [sections 30](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184234), [31](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184235), [32](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184236), and [34(2)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184238) of the 2019 Act apply in respect of existing agreements for breaches that occur after commencement.
 
-(6) The amendments made by [section 35](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184241) of the 2019 Act apply to existing agreements on or after commencement to the extent that [section 95A](#LMS301354) (court may reduce effect of failure to make disclosure) applies to the costs of borrowing, costs of the lease, or costs of the buy-back transaction (as the case may be) in relation to any period after commencement.
+(6) The amendments made by [section 35](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994208) of the 2019 Act apply to existing agreements in accordance with [clauses 14](#LMS1640110) and [15](#LMS1640112).
 
-**Example**
-
-**Example**
-
-A creditor (**C**) and Ms S entered into a consumer credit agreement on 1 July 2019.
-
-C failed to make initial disclosure. C can rely after commencement on section 95A in respect of that failure, but only in respect of costs of borrowing in relation to the period after commencement.
+(6A) *See* [clause 15(4)](#LMS1640112), which provides for subclause (6) (as in force immediately before the commencement of clause 15) to continue to apply to the proceeding referred to in clause 15(3)(c).
 
 (7) The amendments made by [section 43](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184262) (pecuniary penalties) of the 2019 Act apply in respect of existing agreements for breaches or possible breaches that occur after commencement.
 
@@ -7249,6 +7822,8 @@ C failed to make initial disclosure. C can rely after commencement on section 95
 <details><summary>Amendment history</summary>
 
 - Schedule 1AA clause 8: inserted, on 20 December 2019, by [section 54](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184314) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Schedule 1AA clause 8(6): replaced, on 1 July 2026, by [section 53(3)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994223) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+- Schedule 1AA clause 8(6A): inserted, on 1 July 2026, by [section 53(3)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994223) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 
 </details>
 
@@ -7412,6 +7987,234 @@ The requirement in [section 116AAA](#LMS626623) ceases to apply to 12-month peri
 <details><summary>Amendment history</summary>
 
 - Schedule 1AA clause 12A: inserted, on 6 June 2026, by [section 52](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS1615742) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+
+</details>
+
+### Credit Contracts and Consumer Finance Amendment Act 2026
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2026, by [section 53(1)(a)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994223) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+
+</details>
+
+<a id="LMS1640108"></a>
+
+#### 13 Interpretation
+
+In [clauses 14 to 21](#LMS1640110), unless the context otherwise requires,—
+
+**2026 Act** means the [Credit Contracts and Consumer Finance Amendment Act 2026](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994153)
+
+**agreement** means any credit contract, security agreement, lease, buy-back transaction, or other contract or arrangement to which the principal Act applies.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 13: inserted, on 1 July 2026, by [section 53(1)(a)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994223) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+
+</details>
+
+<a id="LMS1640110"></a>
+
+#### 14 Application of amendments to existing agreements
+
+(1) Except as provided for in subclauses (2) and (3) and [clause 15](#LMS1640112),—
+
+- (a) an amendment to the principal Act in a provision of the 2026 Act does not apply to an agreement entered into before the commencement of the provision; and
+- (b) the principal Act, as in force immediately before the commencement of that provision, continues to apply for the purposes of those agreements.
+
+**Example**
+
+**Example**
+
+[Section 99(1A) to (1C)](#DLM213180) is repealed by [section 36](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994209) of the 2026 Act. Section 99(1A) provided that a debtor was not liable for the costs of borrowing in relation to a period during which the creditor failed to comply with its disclosure obligations.
+
+The repeal of [section 99(1A)](#DLM213180) does not apply to existing agreements. Instead, section 99(1A), as in force before its repeal, continues to apply to those agreements.
+
+*See*, however, [clause 15](#LMS1640112). Clause 15 provides for [sections 95A](#LMS301354) and [95B](#LMS301357) to apply to certain agreements. Sections 95A and 95B allow the court to reduce the effect of section 99(1A).
+
+(2) The amendments referred to in subclause (1) apply in relation to existing agreements as follows:
+
+- (a) the amendments made by [section 10(3)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994168) of the 2026 Act (lender responsibility principles) apply only to material changes made on or after the commencement of that provision:
+- (b) the amendments made by [section 14](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS1013725) of the 2026 Act (continuing disclosure statements) apply only to continuing disclosure statements that are, or are required to be, given or sent on or after the commencement of that provision:
+- (c) the amendments made by [section 15](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS1008491) of the 2026 Act (disclosure of agreed changes) apply only to disclosure statements that are, or are required to be, given or sent on or after the commencement of that provision:
+- (d) the amendments made by the 2026 Act in connection with transferring any function of the Commission in relation to this Act to the FMA apply in relation to all existing agreements.
+
+(3) Nothing in this clause limits the FMA’s functions, powers, or duties under this Act or any other legislation in relation to any existing agreement.
+
+(4) In this clause, **existing agreement** means an agreement entered into before the commencement of the relevant provision.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 14: inserted, on 1 July 2026, by [section 53(1)(a)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994223) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+
+</details>
+
+<a id="LMS1640112"></a>
+
+#### 15 Application of court powers in sections 95A and 95B
+
+(1) [Sections 95A](#LMS301354) and [95B](#LMS301357) apply to—
+
+- (a) any agreement entered into on or after 6 June 2015 (and to which any provision of [sections 99(1A)](#DLM213180), [101(2)](#DLM213182), or [102(2)](#DLM213183) applies); and
+- (b) any costs of borrowing, costs of a lease, or costs of a buy-back transaction under that agreement (as the case may be) in relation to any period on or after 6 June 2015.
+
+(2) Subclause (1) applies—
+
+- (a) despite any provision in this Act or any other legislation or other rule of law to the contrary (and, in particular, subclause (1) applies with retrospective effect despite [section 12](../2019/58-legislation-act-2019.md#DLM7298195) of the Legislation Act 2019); and
+- (b) in relation to all existing proceedings; and
+- (c) regardless of whether a failure to comply with any of [sections 17](#DLM212757), [22](#DLM212764), [64](#DLM213132), [65](#DLM213133), [72](#DLM213143), and [77](#DLM213150) occurred before or after the commencement of this clause or the commencement of [sections 95A](#LMS301354) and [95B](#LMS301357); and
+- (d) regardless of any right, interest, title, immunity, duty, status, or capacity that exists before the commencement of this clause or the commencement of [sections 95A](#LMS301354) and [95B](#LMS301357).
+
+(3) Despite subclauses (1) and (2), subclause (1) does not affect any of the following:
+
+- (a) any settlement agreement entered into between 2 or more persons (including between the Commission and 1 or more other persons) in relation to a failure to comply or allegations of a failure to comply with any of [sections 17](#DLM212757), [22](#DLM212764), [64](#DLM213132), [65](#DLM213133), [72](#DLM213143), and [77](#DLM213150) (and that settlement agreement continues to be binding on all of the parties to that settlement agreement):
+- (b) any enforceable undertaking in relation to a failure or allegations of a failure of a kind referred to in paragraph (a) that is accepted by the Commission under [section 74A](../1986/5-commerce-act-1986.md#DLM89406) of the Commerce Act 1986 (as applied by [section 113(aa)](#DLM213500) of this Act (as in force before its repeal by [section 45](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994214) of the 2026 Act)):
+- (c) the proceeding *Simons & Ors v ANZ Bank New Zealand Limited and ASB Bank Limited* CIV 2021-404-1190 (including any settlement of the proceeding in relation to any respondent).
+
+(4) Nothing in the 2026 Act limits the application of [section 33](../2019/58-legislation-act-2019.md#DLM7298283) of the Legislation Act 2019 to the proceeding referred to in subclause (3)(c). In particular, [clause 8(6)](#LMS301567) (as in force immediately before the commencement of this clause) continues to apply to the proceeding as if the 2026 Act had not been enacted.
+
+**Example**
+
+**Guidance note**
+
+Subclause (4) confirms that [section 33](../2019/58-legislation-act-2019.md#DLM7298283) of the Legislation Act 2019 applies to the proceeding *Simons & Ors v ANZ Bank New Zealand Limited and ASB Bank Limited*.
+
+This means that the amendments made by the 2026 Act do not affect the completion of the proceeding. The principal Act continues to have effect for that purpose as if it had not been amended.
+
+In particular, the original 2019 transitional provision relating to [sections 95A](#LMS301354) and [95B](#LMS301357) that was in force before the main commencement of the 2026 Act ([clause 8(6)](#LMS301567)) continues to apply to the proceeding.
+
+(5) In this clause, **existing proceeding**—
+
+- (a) means a proceeding that has not been settled, discontinued, or finally disposed of by the court of first instance before this clause comes into force that involves a failure to comply or allegations of a failure to comply with any of [sections 17](#DLM212757), [22](#DLM212764), [64](#DLM213132), [65](#DLM213133), [72](#DLM213143), and [77](#DLM213150); but
+- (b) does not include *Simons & Ors v ANZ Bank New Zealand Limited and ASB Bank Limited* CIV 2021-404-1190 (or any settlement of the proceeding in relation to any respondent).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 15: inserted, on 1 July 2026, by [section 53(1)(a)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994223) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+
+</details>
+
+<a id="LMS1640113"></a>
+
+#### 16 Consequences of transfers of functions under Act
+
+(1) This clause applies to a function of the Commission in relation to the principal Act that is transferred to the FMA as a consequence of the amendments made by the 2026 Act.
+
+(2) On and after the commencement of [section 70](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994247) of the 2026 Act (which provides for this Act to be financial markets legislation),—
+
+- (a) all information that relates solely or principally to the function and that is transferred by the Commission to the FMA is held by the FMA; and
+- (b) all rights, liabilities, entitlements, and engagements of the Commission in relation to the function become the rights, liabilities, entitlements, and engagements of the FMA; and
+- (c) all directions to the Commission that relate to the function and that are in force immediately before the commencement of [section 70](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994247) of the 2026 Act become directions to the FMA; and
+- (d) anything done, or omitted to be done, or that is to be done, in relation to the function by, or in relation to, the Commission is to be treated as having been done, or having been omitted to be done, or to be done, by, or in relation to, the FMA; and
+- (e) the commencement, continuation, or enforcement of a proceeding relating to the function by or against the Commission may instead be carried out by or against the FMA without amendment to the proceeding if the Commission and the FMA agree; and
+- (f) a matter or thing relating to the function that would, but for this clause, have been completed by the Commission may be completed by the FMA.
+
+(3) On and after the commencement of [section 70](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994247) of the 2026 Act, property identified by the Commission as being owned by the Commission solely or principally for the purposes of the function and that should be transferred to the FMA is vested in the FMA.
+
+(4) The transfer of information from the Commission to the FMA under subclause (2)(a) does not constitute an action that is an interference with the privacy of an individual under [section 69](../2020/31-privacy-act-2020.md#LMS23442) of the Privacy Act 2020.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 16: inserted, on 1 July 2026, by [section 53(1)(a)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994223) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+
+</details>
+
+<a id="LMS1640115"></a>
+
+#### 17 Restriction on compensation for technical redundancy
+
+(1) An employee of the Commission is not entitled to receive any payment or other benefit on the ground that the position held by the employee in the Commission has ceased to exist if—
+
+- (a) the position ceases to exist as a result of a transfer of a function from the Commission to the FMA as referred to in [clause 16](#LMS1640113); and
+- (b) in connection with that transfer of a function,—
+  - (i) the employee is offered equivalent employment in the FMA (whether or not the employee accepts the offer); or
+  - (ii) the employee is offered, and accepts, other employment in the FMA.
+
+(2) In subclause (1), **equivalent employment**, in relation to the employee’s employment in the Commission, is employment in the FMA that is—
+
+- (a) in substantially the same position; and
+- (b) in the same general locality; and
+- (c) on terms and conditions of employment that are no less favourable than those that applied to the employee immediately before the transfer of the function (including any service-related, redundancy, and superannuation conditions).
+
+(3) This clause overrides [Part 6A](../2000/24-employment-relations-act-2000.md#DLM59172) of the Employment Relations Act 2000.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 17: inserted, on 1 July 2026, by [section 53(1)(a)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994223) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+
+</details>
+
+<a id="LMS1640117"></a>
+
+#### 18 Employment of transferred employee to be treated as continuous employment
+
+(1) The employment of a transferred employee by the FMA is to be treated as continuous employment for the purposes of any legislation.
+
+(2) In this clause, **transferred employee** means a person referred to in [clause 17](#LMS1640115) who has been offered and has accepted employment in the FMA.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 18: inserted, on 1 July 2026, by [section 53(1)(a)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994223) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+
+</details>
+
+<a id="LMS1640118"></a>
+
+#### 19 Declaration of buy now, pay later contracts as consumer credit contracts continues in force
+
+(1) [Regulation 5B](../../../secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md#LMS986336) of the Credit Contracts and Consumer Finance Regulations 2004 continues in force as if the 2026 Act had not been enacted.
+
+(2) Regulations under [section 137A](#LMS301509) of this Act (as in force immediately before the commencement of [section 49](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS1006863) of the 2026 Act) may be made under [section 138](#DLM213530) for the purpose of amending or revoking [regulation 5B](../../../secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md#LMS986336).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 19: inserted, on 1 July 2026, by [section 53(1)(a)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994223) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+
+</details>
+
+<a id="LMS1640120"></a>
+
+#### 20 Credit Contracts and Consumer Finance (Crown Infrastructure Partners Limited Milldale Development) Declaration 2020 continues in force
+
+(1) The Credit Contracts and Consumer Finance (Crown Infrastructure Partners Limited Milldale Development) Declaration 2020 (the **2020 declaration**) continues in force as if the 2026 Act had not been enacted.
+
+(2) The Minister may make a declaration under [section 137B](#LMS301510) of this Act (as in force immediately before the commencement of [section 49](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS1006863) of the 2026 Act) for the purpose of amending or revoking the 2020 declaration.
+
+(3) A declaration made under this clause is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this clause** |  |  |
+| **Publication** | The maker must publish it in accordance with the [Legislation (Publication) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md#LMS470228) | LA19 [s 74(1)(aa)](../2019/58-legislation-act-2019.md#LMS260122) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 20: inserted, on 1 July 2026, by section 53(1)(a) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+
+</details>
+
+<a id="LMS1640121"></a>
+
+#### 21 Pending application for certification
+
+(1) This clause applies if,—
+
+- (a) before the commencement of [section 47](#DLM212798) of the 2026 Act, a person has applied for certification under [section 131F](#LMS502518); but
+- (b) on the commencement of [section 47](#DLM212798) of the 2026 Act, the Commission has not yet made a decision referred to in [section 131H](#LMS502521).
+
+(2) The application must be treated as withdrawn (and, accordingly, the Commission is not required to consider the application further).
+
+(3) The Commission need not refund any fee paid under this Act in relation to the application.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 21: inserted, on 1 July 2026, by [section 53(1)(a)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994223) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 
 </details>
 
@@ -7999,12 +8802,6 @@ District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-ac
 
 Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
 
-[Credit Contracts and Consumer Finance (International Co-operation) Amendment Act 2012](../2012/85-credit-contracts-and-consumer-finance-international-co-operation-amendment-act.md#DLM4484200) (2012 No 85)
-
-Search and Surveillance Act 2012 (2012 No 24): [section 314](../2012/24-search-and-surveillance-act-2012.md#DLM2137101)
-
-Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
-
 Student Loan Scheme Act 2011 (2011 No 62): [sections 222](../2011/62-student-loan-scheme-act-2011.md#DLM3180445), [223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446)
 
 Disputes Tribunals Amendment Act 2009 (2009 No 22): [section 8](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919616)
@@ -8016,9 +8813,5 @@ Lawyers and Conveyancers Act 2006 (2006 No 1): [section 348](../2006/1-lawyers-a
 Overseas Investment Act 2005 (2005 No 82): [section 75](../2005/82-overseas-investment-act-2005.md#DLM358540)
 
 Relationships (Statutory References) Act 2005 (2005 No 3): [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795)
-
-Crown Entities Act 2004 (2004 No 115): [section 200](../2004/115-crown-entities-act-2004.md#DLM331111)
-
-Supreme Court Act 2003 (2003 No 53): [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md)
 
 Credit Contracts and Consumer Finance Act 2003 (2003 No 52): [sections 9G(3B)](#DLM6501324), [9H(2B)](#DLM6501325)
