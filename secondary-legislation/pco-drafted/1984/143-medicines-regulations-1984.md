@@ -10,9 +10,9 @@ gazetted: "1984-06-07"
 
 # Medicines Regulations 1984
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1984/143/en/2026-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1984/143/en/2026-07-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 February 2026
+**Version as at:** 3 July 2026
 
 David Beattie, Governor-General
 
@@ -2084,6 +2084,10 @@ The certificate of an analyst given for the purposes of [section 70](../../../ac
 
 (5) The fee to accompany an application made under [section 21](../../../act/public/1981/118-medicines-act-1981.md#DLM55057) of the Act (as applied by [section 96(1)](../../../act/public/1981/118-medicines-act-1981.md#DLM56502) of the Act) for the Minister's consent under [section 20](../../../act/public/1981/118-medicines-act-1981.md#DLM55054) of the Act in relation to a related product shall be $5,731.
 
+(5A) The fee to accompany an application made under [section 22C(1)](../../../act/public/1981/118-medicines-act-1981.md#LMS1555616) of the Act for the Director-General’s compliance decision under section 22C(2) of the Act is $1,730.
+
+(5B) The fee to accompany an application made under [section 22C(1)](../../../act/public/1981/118-medicines-act-1981.md#LMS1555616) of the Act for the Minister’s consent by verification under [section 22D](../../../act/public/1981/118-medicines-act-1981.md#LMS1555617) of the Act is $42,601.
+
 (6) The fee to accompany an application made under [section 23](../../../act/public/1981/118-medicines-act-1981.md#DLM55061) of the Act for the Minister's provisional consent shall be $85,202.
 
 (7) The fee to accompany a notice deposited with the Director-General under [section 24](../../../act/public/1981/118-medicines-act-1981.md#DLM55089) of the Act shall be $79,877.
@@ -2103,6 +2107,8 @@ The certificate of an analyst given for the purposes of [section 70](../../../ac
 - Regulation 61(3): amended, on 21 August 2006, by [regulation 5(2)](../2006/188-medicines-fees-amendment-regulations-2006.md#DLM396674) of the Medicines (Fees) Amendment Regulations 2006 (SR 2006/188).
 - Regulation 61(4): amended, on 1 July 2022, by [regulation 6(1)](../2022/116-medicines-amendment-regulations-2022.md#LMS676366) of the Medicines Amendment Regulations 2022 (SL 2022/116).
 - Regulation 61(5): amended, on 1 July 2022, by [regulation 6(2)](../2022/116-medicines-amendment-regulations-2022.md#LMS676366) of the Medicines Amendment Regulations 2022 (SL 2022/116).
+- Regulation 61(5A): inserted, on 3 July 2026, by [regulation 4](../2026/164-medicines-fees-amendment-regulations-2026.md#LMS1613939) of the Medicines (Fees) Amendment Regulations 2026 (SL 2026/164).
+- Regulation 61(5B): inserted, on 3 July 2026, by [regulation 4](../2026/164-medicines-fees-amendment-regulations-2026.md#LMS1613939) of the Medicines (Fees) Amendment Regulations 2026 (SL 2026/164).
 - Regulation 61(6): amended, on 1 July 2022, by [regulation 6(3)](../2022/116-medicines-amendment-regulations-2022.md#LMS676366) of the Medicines Amendment Regulations 2022 (SL 2022/116).
 - Regulation 61(7): amended, on 1 July 2022, by [regulation 6(4)](../2022/116-medicines-amendment-regulations-2022.md#LMS676366) of the Medicines Amendment Regulations 2022 (SL 2022/116).
 - Regulation 61(8): amended, on 21 August 2006, by [regulation 5(6)](../2006/188-medicines-fees-amendment-regulations-2006.md#DLM396674) of the Medicines (Fees) Amendment Regulations 2006 (SR 2006/188).
@@ -5902,6 +5908,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Medicines (Fees) Amendment Regulations 2026](../2026/164-medicines-fees-amendment-regulations-2026.md#LMS1613933) (SL 2026/164)
 
 [Medicines (Administration and Supply of Medicines in Approved Immunisation Programmes) Amendment Regulations 2025](../2025/318-medicines-administration-and-supply-of-medicines-in-approved-immunisation.md#LMS1555390) (SL 2025/318)
 
