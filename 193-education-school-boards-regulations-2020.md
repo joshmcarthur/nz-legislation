@@ -10,9 +10,9 @@ gazetted: "2020-08-13"
 
 # Education (School Boards) Regulations 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/193-education-school-boards-regulations-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/193-education-school-boards-regulations-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/193-education-school-boards-regulations-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/193/en/2024-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/193-education-school-boards-regulations-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/193-education-school-boards-regulations-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/193-education-school-boards-regulations-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/193/en/2026-07-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2024
+**Version as at:** 6 July 2026
 
 Patsy Reddy, Governor-General
 
@@ -408,7 +408,7 @@ The board of a school must promote healthy food and nutrition for all of the sch
 
 - (a) be written in plain language; and
 - (b) include the student’s progress and achievement—
-  - (i) across any relevant foundation curriculum policy statements and national curriculum statements made under [section 90](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171470) of the Act; and
+  - (i) across any relevant curriculum statements made under [section 90](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171470) of the Act; and
   - (ii) in literacy and mathematics or te reo matatini and pāngarau; and
 - (c) be provided at least twice per year.
 
@@ -417,6 +417,7 @@ The board of a school must promote healthy food and nutrition for all of the sch
 <details><summary>Amendment history</summary>
 
 - Regulation 21: inserted, on 1 January 2023, by [regulation 5](../2022/290-education-school-boards-amendment-regulations-2022.md#LMS778054) of the Education (School Boards) Amendment Regulations 2022 (SL 2022/290).
+- Regulation 21(2)(b): amended, on 6 July 2026, by [section 77](../../../act/public/2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546762) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
 
 </details>
 
@@ -467,6 +468,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Education and Training (System Reform) Amendment Act 2026 (2026 No 32):[section 77](../../../act/public/2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850195)
 
 Education and Training Amendment Act 2024 (2024 No 40): [section 77](../../../act/public/2024/40-education-and-training-amendment-act-2024.md#LMS965405)
 
