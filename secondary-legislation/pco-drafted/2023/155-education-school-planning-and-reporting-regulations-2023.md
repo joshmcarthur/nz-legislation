@@ -10,9 +10,9 @@ gazetted: "2023-06-29"
 
 # Education (School Planning and Reporting) Regulations 2023
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/155-education-school-planning-and-reporting-regulations-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2023/155-education-school-planning-and-reporting-regulations-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2023/155-education-school-planning-and-reporting-regulations-2023.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/155/en/2025-11-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/155-education-school-planning-and-reporting-regulations-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2023/155-education-school-planning-and-reporting-regulations-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2023/155-education-school-planning-and-reporting-regulations-2023.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/155/en/2026-07-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 November 2025
+**Version as at:** 6 July 2026
 
 Cindy Kiro, Governor-General
 
@@ -135,7 +135,7 @@ A board must submit a strategic plan to the Secretary and publish it before 1 Ma
 - (d) information relating to the link between the board’s strategic goals and—
   - (i) *\[Revoked\]*
   - (ii) any relevant national education strategies or plans, including Ka Hikitia, the Action Plan for Pacific Education, and the oranga tamariki action plan; and
-  - (iii) the foundation curriculum policy statements and national curriculum statements made under [section 90](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171470) of the Act:
+  - (iii) any national curriculum statements made under [section 90](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171470) of the Act:
 - (e) the board’s strategies for achieving or making progress towards its strategic goals based on the identities, needs, and aspirations of its school community, including, without limitation, strategies for identifying and catering to students whose needs have not yet been well met:
 - (f) the board’s strategies for—
   - (i) seeking to achieve equitable outcomes for Māori students; and
@@ -158,6 +158,7 @@ A board must submit a strategic plan to the Secretary and publish it before 1 Ma
 - Regulation 7(1)(b): amended, on 19 November 2025, by [section 35](../../../act/public/2025/65-education-and-training-amendment-act-2025.md#LMS1426342) of the Education and Training Amendment Act 2025 (2025 No 65).
 - Regulation 7(1)(d)(i): revoked, on 19 November 2025, by [section 35](../../../act/public/2025/65-education-and-training-amendment-act-2025.md#LMS1426342) of the Education and Training Amendment Act 2025 (2025 No 65).
 - Regulation 7(1)(d)(ii): amended, on 19 November 2025, by [section 35](../../../act/public/2025/65-education-and-training-amendment-act-2025.md#LMS1426342) of the Education and Training Amendment Act 2025 (2025 No 65).
+- Regulation 7(1)(d)(iii): amended, on 6 July 2026, by [section 77](../../../act/public/2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546762) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
 - Regulation 7(1)(f): replaced, on 19 November 2025, by [section 35](../../../act/public/2025/65-education-and-training-amendment-act-2025.md#LMS1426342) of the Education and Training Amendment Act 2025 (2025 No 65).
 
 </details>
@@ -205,13 +206,14 @@ A board must prepare and publish its annual implementation plan for each year be
 
 (1) For the purposes of [section 134(2)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS262217) of the Act, a board’s annual report must include—
 
-- (a) an evaluation and analysis in plain language of the school’s students’ progress and achievement as assessed against expectations across any foundation curriculum policy statements and national curriculum statements issued under [section 90](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171470) of the Act, and based on good quality assessment or aromatawai information, including an evaluation and analysis in plain language of the progress and achievement of students whose needs have not yet been well met:
+- (a) an evaluation and analysis in plain language of the school’s students’ progress and achievement as assessed against expectations across any national curriculum statements issued under [section 90](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171470) of the Act, and based on good quality assessment or aromatawai information, including an evaluation and analysis in plain language of the progress and achievement of students whose needs have not yet been well met:
 - (b) *\[Revoked\]*
 
 (2) In subclause (1)(a), **good quality**, in relation to assessment or aromatawai information, means that the information draws on a range of evidence to evaluate the progress and achievement of each student and build a comprehensive picture of that student’s learning.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 10(1)(a): amended, on 6 July 2026, by [section 77](../../../act/public/2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546762) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
 - Regulation 10(1)(b): revoked, on 19 November 2025, by [section 35](../../../act/public/2025/65-education-and-training-amendment-act-2025.md#LMS1426342) of the Education and Training Amendment Act 2025 (2025 No 65).
 
 </details>
@@ -291,5 +293,7 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Education and Training (System Reform) Amendment Act 2026 (2026 No 32): [section 77](../../../act/public/2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546762)
 
 Education and Training Amendment Act 2025 (2025 No 65): [sections 34](../../../act/public/2025/65-education-and-training-amendment-act-2025.md#LMS1461183), [35](../../../act/public/2025/65-education-and-training-amendment-act-2025.md#LMS1426342)
