@@ -9,9 +9,9 @@ assent: "2020-07-31"
 
 # Education and Training Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/38-education-and-training-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/38-education-and-training-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/38-education-and-training-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/38/en/2026-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/38-education-and-training-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/38-education-and-training-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/38-education-and-training-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/38/en/2026-07-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2026
+**Version as at:** 6 July 2026
 
 **Assent:** 31 July 2020
 
@@ -322,6 +322,13 @@ The purpose of this Act is to establish and regulate an education system that—
 - (b) has not been reconstituted under [clause 90(1)](#LMS892149) of Schedule 1 or converted under [clause 94(2)](#LMS892155) of Schedule 1; and
 - (c) is a Crown entity
 
+**central government education agency** means—
+
+- (a) a school board as defined in [section 7(1)(d)](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004; and
+- (b) an agency that has functions in relation to education or infrastructure, and that is either of the following:
+  - (i) a Crown agent as defined in [section 10(1)](../2004/115-crown-entities-act-2004.md#DLM329649) of the Crown Entities Act 2004:
+  - (ii) a public service agency as defined in [section 5](40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020
+
 **Charter School Agency** or **Agency** means the Charter School Agency established under [section 23](40-public-service-act-2020.md#LMS356883) of the Public Service Act 2020
 
 **charter school contract** means,—
@@ -366,6 +373,10 @@ The purpose of this Act is to establish and regulate an education system that—
 
 **contributing school** means a school that offers education to students in years 1 to 6
 
+**conversion date**, in relation to a converted school, means the date on which a State school becomes a charter school
+
+**converted school** means a former State school that has become a charter school in accordance with an approval granted to a sponsor under [section 212I](#LMS997644)
+
 **converting school** means a State school that proposes to convert to a charter school
 
 **council**, in relation to an institution, means the body that governs the institution in accordance with [section 271](#LMS253566)
@@ -378,7 +389,7 @@ The purpose of this Act is to establish and regulate an education system that—
 
 **designated character school** means a school designated in accordance with [sections 204](#LMS278599) and [205](#LMS278600)
 
-**Director of Regulation** or **Director** means the person appointed under [section 27A](#LMS1575066)
+**Director of Regulation** or **Director** means the person appointed under section 621A
 
 **Directory of Assessment and Skill Standards** means the Directory of Assessment and Skill Standards described in [section 437](#LMS172277)
 
@@ -442,6 +453,14 @@ The purpose of this Act is to establish and regulate an education system that—
 
 **early childhood service** means an early childhood education and care centre, a home-based education and care service, or a hospital-based education and care service
 
+**education property** means land, buildings, or associated infrastructure that is—
+
+- (a) occupied or used by a board for the operation of a State school or purposes incidental to that operation; or
+- (b) owned by, or leased to, the Crown for—
+  - (i) the operation of an early childhood education and care centre or purposes incidental to that operation; or
+  - (ii) other education purposes (for example, property leased to a sponsor under [section 212R](#LMS997657)); but
+- (c) does not include land, buildings, or associated infrastructure primarily used for the operation of a tertiary education organisation
+
 **education with a special character** means education within the framework of a particular or general religious or philosophical belief, and associated with observances or traditions relating to that belief
 
 **educational outcome** means a credit, grade, mark, or other measure of student achievement that contributes towards the student gaining—
@@ -464,7 +483,7 @@ The purpose of this Act is to establish and regulate an education system that—
 
 **employment agreement** has the same meaning as in the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316)
 
-**employment-based trainee teacher** means a person who is undertaking an initial teacher education programme that includes a period of employment by a board
+**employment-based trainee teacher** means a person who is undertaking a teacher education programme that includes a period of employment by a board
 
 **employment-based trainee teaching position** means a position established by the Secretary under [section 615(1)](#LMS172533)
 
@@ -487,6 +506,8 @@ The purpose of this Act is to establish and regulate an education system that—
   - (i) if the Minister has specified a day for the purpose, with that day; and
   - (ii) with 30 June in every other case
 
+**forecast financial statements** has the meaning given in [section 2(1)](../1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989
+
 **free kindergarten** means an early childhood education and care centre controlled by a free kindergarten association founded for the purpose of establishing and maintaining a kindergarten or kindergartens
 
 **free kindergarten association** means an organisation that is for the time being specified in [Schedule 2A](#LMS732026)
@@ -494,6 +515,8 @@ The purpose of this Act is to establish and regulate an education system that—
 **full primary school** means a school that offers education to students in years 1 to 8
 
 **funding approval** means a decision made by TEC under [section 425](#LMS172387) to fund (in whole or in part) some or all of the tertiary education programmes and activities described in an organisation's proposed plan under [clause 4(d)](#LMS172374) of Schedule 18
+
+**generally accepted accounting practice** has the meaning given in [section 8](../2013/101-financial-reporting-act-2013.md#DLM4632894) of the Financial Reporting Act 2013
 
 **governing member**, in relation to a private training establishment, means—
 
@@ -503,6 +526,8 @@ The purpose of this Act is to establish and regulate an education system that—
 - (d) if the establishment is a partnership, any partner:
 - (e) any senior manager:
 - (f) any shareholder with a controlling interest in the establishment
+
+**Government policy statement** or **GPS** means the Government policy statement issued under section 517T
 
 **government training establishment** means—
 
@@ -544,8 +569,6 @@ The purpose of this Act is to establish and regulate an education system that—
 
 **industry skills board** means an industry skills board established under [section 362](#LMS253763)
 
-**initial teacher education programme** means a training programme recognised by the Teaching Council as suitable for people who want to teach
-
 **institution** means—
 
 - (a) a polytechnic:
@@ -576,6 +599,8 @@ The purpose of this Act is to establish and regulate an education system that—
 
 **licensed hospital-based education and care service** means a hospital-based education and care service in respect of which the service provider holds a current licence issued under regulations made under [section 636](#LMS171321)
 
+**licensed hostel** means a hostel that has been granted or renewed a licence that has not expired or been suspended or cancelled
+
 **listed skill standard** means a skill standard that is listed on the Directory of Assessment and Skill Standards
 
 **lone board** means a board that administers 1 school only
@@ -602,11 +627,17 @@ The purpose of this Act is to establish and regulate an education system that—
 
 **multiple timetable arrangement** means an arrangement under which more than 1 timetable is run on the same day (whether consecutively or concurrently)
 
+**multi-school contract** means a charter school contract that allows a sponsor to operate 2 or more charter schools
+
 **NCEA** means national certificate of educational achievement
+
+**New Zealand School Property Agency** or **NZSPA** means the entity established by section 517B
 
 **NZQA** means the New Zealand Qualifications Authority continued by [section 430](#LMS172320)
 
 **overcrowding**, in relation to a school, means the attendance at the school of more students than its site or facilities can reasonably be expected to take
+
+**owner**, in relation to a hostel, means the person who is lawfully entitled to occupy, and is operating a hostel at, the hostel’s premises
 
 **parent**, in relation to an individual, means,—
 
@@ -738,9 +769,19 @@ The purpose of this Act is to establish and regulate an education system that—
 
 **regular teacher** means a teacher who is not a relieving teacher or an employment-based trainee teacher
 
+**regulated entity**, for the purposes of subpart 5A of Part 5, means—
+
+- (a) a State school board; and
+- (b) a proprietor occupying education property; and
+- (c) a sponsor occupying education property
+
+**regulatory officer** means a person designated under section 621C
+
 **related entity**, in relation to an institution, means a person or body that is a related party for the purpose of any financial reporting standard that applies to the institution under generally accepted accounting practice
 
 **relevant industry** means the industry described in the levy order or proposed levy order
+
+**relevant person**, for the purposes of subpart 5A of Part 5, means an occupier of education property or person in charge of that property
 
 **relevant school** means—
 
@@ -758,6 +799,8 @@ The purpose of this Act is to establish and regulate an education system that—
 
 **relieving teacher** means a teacher employed by a board to undertake some or all of the duties of a regular teacher who, at that time, is absent from work but remains employed (on salary) by the board
 
+**responsible person**, in relation to a licensed hostel, means a person directly involved in, and primarily responsible for, the boarders’ day-to-day care, comfort, health, and safety
+
 **review officer** means a person designated under [section 465](#LMS172330), and includes the Chief Review Officer
 
 **school community**, in relation to a school, means—
@@ -765,6 +808,12 @@ The purpose of this Act is to establish and regulate an education system that—
 - (a) the parents, families, and whānau of the school’s students; and
 - (b) the Māori community associated with the school; and
 - (c) any other person, or group of persons, who the board or a sponsor considers is part of the school community for the purposes of the relevant provision
+
+**school property portfolio** means land, buildings, or associated infrastructure that is—
+
+- (a) occupied or used by a board for the operation of a State school or purposes incidental to that operation; and
+- (b) owned by, or leased to, the Crown for education purposes (for example, property leased to a sponsor under [section 212R](#LMS997657)); but
+- (c) does not include land, buildings, or associated infrastructure primarily used for the operation of an early childhood education and care centre or tertiary education organisation
 
 **school risk management scheme** means the school risk management scheme established under [section 576](#LMS172509)
 
@@ -844,6 +893,12 @@ The purpose of this Act is to establish and regulate an education system that—
 
 **specified industries**, in relation to an industry skills board, means the 1 or more specified industries covered by the industry skills board
 
+**specified kura board**, for the purposes of [subpart 4A](#LMS1634891) of Part 6, means the board of any of the following:
+
+- (a) a Kura Kaupapa Māori:
+- (b) a designated character school with a character that is hapū- or iwi-based, or that affiliates with Ngā Kura ā Iwi o Aotearoa:
+- (c) a State integrated school with a special character that is hapū- or iwi-based
+
 **specified user** means—
 
 - (a) an education provider (as defined in [clause 1](#LMS271588) of Schedule 24); and
@@ -869,6 +924,8 @@ The purpose of this Act is to establish and regulate an education system that—
 - (b) is a former domestic tertiary student or a former international student enrolled by the provider or signatory provider; or
 - (c) intends to be, or is in the process of being, enrolled by the provider or signatory provider as a domestic tertiary student or an international student
 
+**system monitoring study** means a study notified by the Minister under [section 618A](#LMS1634892)
+
 **Te Aho Matua** means a statement that sets out an approach to teaching and learning that applies to schools designated under [section 201](#LMS177837)
 
 **te kaitiaki o Te Aho Matua** means the body commonly known as Te Rūnanga Nui o Nga Kura Kaupapa Māori o Aotearoa, being the most suitable to be responsible for determining the content of Te Aho Matua and for ensuring that it is not changed to the detriment of Māori
@@ -881,6 +938,8 @@ The purpose of this Act is to establish and regulate an education system that—
 - (b) a former registered teacher; and
 - (c) a person who holds a limited authority to teach; and
 - (d) a person who formerly held a limited authority to teach
+
+**teacher education programme** means a training programme recognised by the Teaching Council as suitable for people who want to teach
 
 **Teaching Council** means the Teaching Council of Aotearoa New Zealand continued by [section 474(1)](#LMS172209)
 
@@ -1119,6 +1178,7 @@ The purpose of this Act is to establish and regulate an education system that—
 - Section 10(1) **category A wānanga**: inserted, on 23 August 2023, by [section 5(2)](../2023/45-education-and-training-amendment-act-2023.md#LMS861961) of the Education and Training Amendment Act 2023 (2023 No 45).
 - Section 10(1) **category B wānanga**: inserted, on 23 August 2023, by [section 5(2)](../2023/45-education-and-training-amendment-act-2023.md#LMS861961) of the Education and Training Amendment Act 2023 (2023 No 45).
 - Section 10(1) **category C wānanga**: inserted, on 23 August 2023, by [section 5(2)](../2023/45-education-and-training-amendment-act-2023.md#LMS861961) of the Education and Training Amendment Act 2023 (2023 No 45).
+- Section 10(1) **central government education agency**: inserted, on 6 July 2026, by [section 5(1)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546631) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
 - Section 10(1) **Charter School Agency** or **Agency**: inserted, on 1 October 2024, by [section 4(4)](../2024/40-education-and-training-amendment-act-2024.md#LMS965283) of the Education and Training Amendment Act 2024 (2024 No 40).
 - Section 10(1) **charter school contract**: inserted, on 1 October 2024, by [section 4(4)](../2024/40-education-and-training-amendment-act-2024.md#LMS965283) of the Education and Training Amendment Act 2024 (2024 No 40).
 - Section 10(1) **charter school/kura hourua** or **charter school**: inserted, on 1 October 2024, by [section 4(4)](../2024/40-education-and-training-amendment-act-2024.md#LMS965283) of the Education and Training Amendment Act 2024 (2024 No 40).
@@ -1127,10 +1187,12 @@ The purpose of this Act is to establish and regulate an education system that—
 - Section 10(1) **code administrator**: amended, on 1 August 2022, by [section 6(4)](../2022/38-education-and-training-amendment-act-2022.md#LMS608006) of the Education and Training Amendment Act 2022 (2022 No 38).
 - Section 10(1) **consensual methods**: inserted, on 1 August 2022, by [section 6(1)](../2022/38-education-and-training-amendment-act-2022.md#LMS608006) of the Education and Training Amendment Act 2022 (2022 No 38).
 - Section 10(1) **contract of enrolment**: amended, on 1 October 2024, by [section 4(1)](../2024/40-education-and-training-amendment-act-2024.md#LMS965283) of the Education and Training Amendment Act 2024 (2024 No 40).
+- Section 10(1) **conversion date**: inserted, on 6 July 2026, by [section 5(1)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546631) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Section 10(1) **converted school**: inserted, on 6 July 2026, by [section 5(1)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546631) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
 - Section 10(1) **converting school**: inserted, on 1 October 2024, by [section 4(4)](../2024/40-education-and-training-amendment-act-2024.md#LMS965283) of the Education and Training Amendment Act 2024 (2024 No 40).
 - Section 10(1) **council**: replaced, on 22 October 2025, by [section 39](../2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md#LMS1438876) of the Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56).
 - Section 10(1) **Crown agent**: inserted, on 1 October 2024, by [section 4(4)](../2024/40-education-and-training-amendment-act-2024.md#LMS965283) of the Education and Training Amendment Act 2024 (2024 No 40).
-- Section 10(1) **Director of Regulation** or **Director**: inserted, on 23 February 2026, by [section 4](../2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461561) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
+- Section 10(1) **Director of Regulation** or **Director**: replaced, on 6 July 2026, by [section 5(2)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546631) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
 - Section 10(1) **Directory of Assessment Standards**: repealed, on 1 August 2022, by [section 6(5)](../2022/38-education-and-training-amendment-act-2022.md#LMS608006) of the Education and Training Amendment Act 2022 (2022 No 38).
 - Section 10(1) **Directory of Assessment and Skill Standards**: inserted, on 1 August 2022, by [section 6(5)](../2022/38-education-and-training-amendment-act-2022.md#LMS608006) of the Education and Training Amendment Act 2022 (2022 No 38).
 - Section 10(1) **domestic student** paragraph (b): amended, on 23 August 2023, by [section 19(1)](../2023/45-education-and-training-amendment-act-2023.md#LMS823941) of the Education and Training Amendment Act 2023 (2023 No 45).
@@ -1140,20 +1202,30 @@ The purpose of this Act is to establish and regulate an education system that—
 - Section 10(1) **early childhood education**: inserted, on 23 February 2026, by [section 4](../2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461561) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
 - Section 10(1) **early childhood education and care centre** paragraph (c)(iv): replaced, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 10(1) **early childhood education and care centre** paragraph (c)(iv): amended, on 30 June 2024, by [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 10(1) **education property**: inserted, on 6 July 2026, by [section 5(1)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546631) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
 - Section 10(1) **educational outcome**: replaced, on 1 August 2022, by [section 73](../2022/38-education-and-training-amendment-act-2022.md#LMS608105) of the Education and Training Amendment Act 2022 (2022 No 38).
 - Section 10(1) **employer** paragraph (aa): inserted, on 1 October 2024, by [section 4(2)](../2024/40-education-and-training-amendment-act-2024.md#LMS965283) of the Education and Training Amendment Act 2024 (2024 No 40).
+- Section 10(1) **employment-based trainee teacher**: amended, on 6 July 2026, by [section 5(3)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546631) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
 - Section 10(1) **excluded early childhood service**: repealed, on 1 October 2024, by [section 4(3)](../2024/40-education-and-training-amendment-act-2024.md#LMS965283) of the Education and Training Amendment Act 2024 (2024 No 40).
 - Section 10(1) **Federation of Polytechnics Committee** or **Federation Committee**: inserted, on 22 October 2025, by [section 5(5)](../2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md#LMS1438746) of the Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56).
 - Section 10(1) **federation polytechnic**: inserted, on 22 October 2025, by [section 5(5)](../2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md#LMS1438746) of the Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56).
+- Section 10(1) **forecast financial statements**: inserted, on 6 July 2026, by [section 5(1)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546631) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
 - Section 10(1) **free kindergarten association**: inserted, on 1 August 2022, by [section 6(1)](../2022/38-education-and-training-amendment-act-2022.md#LMS608006) of the Education and Training Amendment Act 2022 (2022 No 38).
+- Section 10(1) **generally accepted accounting practice**: inserted, on 6 July 2026, by [section 5(1)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546631) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Section 10(1) **Government policy statement** or **GPS**: inserted, on 6 July 2026, by [section 5(1)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546631) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
 - Section 10(1) **industry skills board**: inserted, on 22 October 2025, by [section 5(5)](../2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md#LMS1438746) of the Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56).
+- Section 10(1) **initial teacher education programme**: repealed, on 6 July 2026, by [section 5(4)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546631) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
 - Section 10(1) **institution** paragraph (a): replaced, on 22 October 2025, by [section 5(1)](../2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md#LMS1438746) of the Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56).
 - Section 10(1) **Kura Kaupapa Māori**: inserted, on 23 August 2023, by [section 19(2)](../2023/45-education-and-training-amendment-act-2023.md#LMS823941) of the Education and Training Amendment Act 2023 (2023 No 45).
+- Section 10(1) **licensed hostel**: inserted, on 6 July 2026, by [section 5(1)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546631) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
 - Section 10(1) **listed skill standard**: amended, on 1 August 2022, by [section 73](../2022/38-education-and-training-amendment-act-2022.md#LMS608105) of the Education and Training Amendment Act 2022 (2022 No 38).
 - Section 10(1) **micro-credential**: inserted, on 1 August 2022, by [section 6(1)](../2022/38-education-and-training-amendment-act-2022.md#LMS608006) of the Education and Training Amendment Act 2022 (2022 No 38).
 - Section 10(1) **Minister**: amended, on 1 August 2022, by [section 6(6)](../2022/38-education-and-training-amendment-act-2022.md#LMS608006) of the Education and Training Amendment Act 2022 (2022 No 38).
+- Section 10(1) **multi-school contract**: inserted, on 6 July 2026, by [section 5(1)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546631) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
 - Section 10(1) **New Zealand Institute of Skills and Technology or NZIST**: repealed, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 10(1) **New Zealand School Property Agency** or **NZSPA**: inserted, on 6 July 2026, by [section 5(1)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546631) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
 - Section 10(1) **NZIST subsidiary**: repealed, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 10(1) **owner**: inserted, on 6 July 2026, by [section 5(1)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546631) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
 - Section 10(1) **person responsible for teaching and learning**: inserted, on 1 October 2024, by [section 4(4)](../2024/40-education-and-training-amendment-act-2024.md#LMS965283) of the Education and Training Amendment Act 2024 (2024 No 40).
 - Section 10(1) **polytechnic**: inserted, on 22 October 2025, by [section 5(5)](../2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md#LMS1438746) of the Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56).
 - Section 10(1) **programme**: amended, on 22 October 2025, by [section 39](../2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md#LMS1438876) of the Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56).
@@ -1166,15 +1238,23 @@ The purpose of this Act is to establish and regulate an education system that—
 - Section 10(1) **refund period** paragraph (b): amended, on 1 August 2022, by [section 73](../2022/38-education-and-training-amendment-act-2022.md#LMS608105) of the Education and Training Amendment Act 2022 (2022 No 38).
 - Section 10(1) **refund period** paragraph (b)(i): amended, on 1 August 2022, by [section 73](../2022/38-education-and-training-amendment-act-2022.md#LMS608105) of the Education and Training Amendment Act 2022 (2022 No 38).
 - Section 10(1) **registered school**: amended, on 1 October 2024, by [section 4(5)](../2024/40-education-and-training-amendment-act-2024.md#LMS965283) of the Education and Training Amendment Act 2024 (2024 No 40).
+- Section 10(1) **regulated entity**: inserted, on 6 July 2026, by [section 5(1)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546631) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Section 10(1) **regulatory officer**: inserted, on 6 July 2026, by [section 5(1)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546631) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Section 10(1) **relevant person**: inserted, on 6 July 2026, by [section 5(1)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546631) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
 - Section 10(1) **relevant school** paragraph (e): inserted, on 1 October 2024, by [section 4(6)](../2024/40-education-and-training-amendment-act-2024.md#LMS965283) of the Education and Training Amendment Act 2024 (2024 No 40).
 - Section 10(1) **relevant services**: inserted, on 22 October 2025, by [section 5(5)](../2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md#LMS1438746) of the Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56).
+- Section 10(1) **responsible person**: inserted, on 6 July 2026, by [section 5(1)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546631) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
 - Section 10(1) **school community** paragraph (c): amended, on 1 October 2024, by [section 4(7)](../2024/40-education-and-training-amendment-act-2024.md#LMS965283) of the Education and Training Amendment Act 2024 (2024 No 40).
+- Section 10(1) **school property portfolio**: inserted, on 6 July 2026, by [section 5(1)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546631) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
 - Section 10(1) **signatory provider**: replaced, on 1 August 2022, by [section 6(7)](../2022/38-education-and-training-amendment-act-2022.md#LMS608006) of the Education and Training Amendment Act 2022 (2022 No 38).
 - Section 10(1) **skill standard**: replaced, on 1 August 2022, by [section 6(8)](../2022/38-education-and-training-amendment-act-2022.md#LMS608006) of the Education and Training Amendment Act 2022 (2022 No 38).
 - Section 10(1) **specified industries**: replaced, on 22 October 2025, by [section 5(2)](../2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md#LMS1438746) of the Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56).
+- Section 10(1) **specified kura board**: inserted, on 6 July 2026, by [section 5(1)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546631) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
 - Section 10(1) **specified user** paragraph (a): amended, on 1 August 2022, by [section 6(9)](../2022/38-education-and-training-amendment-act-2022.md#LMS608006) of the Education and Training Amendment Act 2022 (2022 No 38).
 - Section 10(1) **sponsor**: inserted, on 1 October 2024, by [section 4(4)](../2024/40-education-and-training-amendment-act-2024.md#LMS965283) of the Education and Training Amendment Act 2024 (2024 No 40).
 - Section 10(1) **student claimant** paragraph (b): amended, on 1 August 2022, by [section 73](../2022/38-education-and-training-amendment-act-2022.md#LMS608105) of the Education and Training Amendment Act 2022 (2022 No 38).
+- Section 10(1) **system monitoring study**: inserted, on 6 July 2026, by [section 5(1)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546631) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Section 10(1) **teacher education programme**: inserted, on 6 July 2026, by [section 5(1)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546631) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
 - Section 10(1) **teaching position** paragraph (c): amended, on 1 August 2022, by [section 6(10)](../2022/38-education-and-training-amendment-act-2022.md#LMS608006) of the Education and Training Amendment Act 2022 (2022 No 38).
 - Section 10(1) **Te Pūkenga—New Zealand Institute of Skills and Technology**: repealed, on 22 October 2025, by [section 39](../2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md#LMS1438876) of the Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56).
 - Section 10(1) **Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary**: repealed, on 22 October 2025, by [section 39](../2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md#LMS1438876) of the Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56).
@@ -3236,29 +3316,27 @@ The purpose of [sections 79 to 89](#LMS176232) relating to the standing-down, su
 
 <a id="LMS171470"></a>
 
-#### 90 Curriculum statements and national performance measures
+#### 90 National curriculum statements and national performance measures
 
 (1) The Minister may make the following:
 
-- (a) **foundation curriculum policy statements**, which are statements of policy concerning teaching, learning, and assessment that are made for the purposes of underpinning and giving direction to—
-  - (i) the way in which curriculum and assessment responsibilities are to be managed in schools:
-  - (ii) national curriculum statements and locally developed curricula:
-- (b) **national curriculum statements**, which are statements of—
-  - (i) the areas of knowledge and understanding to be covered by students during the years of schooling; and
-  - (ii) the skills to be developed by students during the years of schooling; and
-  - (iii) desirable levels of knowledge, understanding, and skill to be achieved by students during the years of schooling:
-- (c) **national performance measures**, which are targets against which the performance of boards can be measured.
+- (a) **national curriculum statements**, which are statements of—
+  - (i) what students are to be taught and are expected to learn during the years of schooling; and
+  - (ii) how the curriculum is to be taught and learnt (for example, through assessment or aromatawai); and
+  - (iii) expectations and priorities for the curriculum, including for the design of teaching and learning programmes under [section 164](#LMS262183):
+- (b) **national performance measures**, which are targets against which the performance of boards can be measured.
 
 (2) Without limiting subsection (1), a national curriculum statement may—
 
 - (a) specify different commencement dates for different provisions or different purposes, which dates may differ according to the classification or designation of a school, the group or year level of students attending a school, or any combination of those classifications, designations, groups, and levels:
-- (b) specify a transitional period during which a board may elect to comply with an existing curriculum statement or the new curriculum statement, and specify a date on which a board must begin complying with the new curriculum statement.
+- (b) specify a transitional period during which a board may elect to comply with an existing curriculum statement or the new curriculum statement, and specify a date on which a board must begin complying with the new curriculum statement:
+- (c) differ according to the classification or designation of a school, the group or year level of students attending a school, or any combination of those classifications, designations, groups, and levels.
 
 (3) The following instruments under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements):
 
-- (a) foundation curriculum policy statements:
-- (b) national curriculum statements:
-- (c) national performance measures.
+- (a) national curriculum statements:
+- (b) national performance measures.
+- (c) *\[Repealed\]*
 
 1989 No 80 [s 60A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md); 2017 No 20 [s 41(2), (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md)
 
@@ -3276,40 +3354,103 @@ The purpose of [sections 79 to 89](#LMS176232) relating to the standing-down, su
 
 <details><summary>Amendment history</summary>
 
-- Section 90(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 90 heading: amended, on 6 July 2026, by [section 14(1)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546637) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Section 90(1): replaced, on 6 July 2026, by [section 14(2)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546637) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Section 90(2)(c): inserted, on 6 July 2026, by [section 14(3)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546637) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
 - Section 90(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 90(3)(a): replaced, on 6 July 2026, by [section 14(4)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546637) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Section 90(3)(b): replaced, on 6 July 2026, by [section 14(4)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546637) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Section 90(3)(c): repealed, on 6 July 2026, by [section 14(4)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546637) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
+
+<a id="LMS1633883"></a>
+
+#### 90A Review of national curriculum statements by Secretary
+
+(1) The Secretary must, on an ongoing basis,—
+
+- (a) plan for a rolling cycle of reviews of learning areas, subjects, and wāhanga ako referred to in a national curriculum statement made under [section 90](#LMS171470); and
+- (b) conduct those reviews.
+
+(2) The Secretary must ensure that a plan under subsection (1) provides for a review of each learning area, subject, and wāhanga ako in a national curriculum statement at least once every 5 years.
+
+(3) In conducting a review, the Secretary must have regard to—
+
+- (a) information about the educational achievement of students in the reviewed learning areas, subjects, and wāhanga ako; and
+- (b) relevant evidence, for example, from new developments in educational research; and
+- (c) international practice relating to the setting of curricula.
+
+(4) As soon as practicable after conducting a review under subsection (1) or [section 90C(2)](#LMS1633889), the Secretary must prepare for the Minister a written report that includes—
+
+- (a) the findings of the review; and
+- (b) the Secretary’s recommendations for any amendments that should be made to the national curriculum statement.
+
+<details><summary>Amendment history</summary>
+
+- Section 90A: inserted, on 6 July 2026, by [section 15](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546640) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
+
+<a id="LMS1633888"></a>
+
+#### 90B Amendment of national curriculum statements by Minister
+
+(1) The Minister may amend a national curriculum statement made under section 90 after having regard to—
+
+- (a) the Secretary’s report under [section 90A(4)](#LMS1633883) (if any); and
+- (b) information about the educational achievement of students in the reviewed learning areas, subjects, and wāhanga ako; and
+- (c) relevant evidence, for example, from new developments in educational research; and
+- (d) international practice relating to the setting of curricula.
+
+(2) However, the Minister may amend a national curriculum statement without having regard to the matters set out in subsection (1)(a) to (d) if the changes are minor or technical.
+
+(3) The Ministry must give public notice of any amendments made under this section.
+
+(4) The Minister may exercise the power in subsection (1) whether or not the Secretary has reviewed the national curriculum statement, or reported on it under [section 90A](#LMS1633883).
+
+<details><summary>Amendment history</summary>
+
+- Section 90B: inserted, on 6 July 2026, by [section 15](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546640) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
+
+<a id="LMS1633889"></a>
+
+#### 90C Minister may direct Secretary to review national curriculum statement
+
+(1) Despite [section 90A](#LMS1633883), the Minister may direct the Secretary to review 1 or more learning areas, subjects, or wāhanga ako in a national curriculum statement.
+
+(2) The Secretary must commence the review as soon as is reasonably practicable after receiving the direction.
+
+<details><summary>Amendment history</summary>
+
+- Section 90C: inserted, on 6 July 2026, by [section 15](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546640) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
 
 </details>
 
 <a id="LMS171475"></a>
 
-#### 91 Board of State school must consult about delivery of health curriculum
+#### 91 Board of State school must inform school community about delivery of health curriculum
 
-(1) The board of a State school must, at least once every 2 years, after consulting the school community, adopt a statement on the delivery of the health curriculum.
+(1) The board of a State school must inform the school community—
 
-(2) The purpose of the consultation is to—
+- (a) about the content of the health curriculum and how it will be delivered; and
+- (b) that a parent of a student enrolled at the school may ask the principal in writing under [section 51](#LMS177678) to ensure that the student is released from tuition in specified parts of the health curriculum related to sexuality education.
 
-- (a) inform the school community about the content of the health curriculum; and
-- (b) ascertain the wishes of the school community regarding the way in which the health curriculum should be implemented given the views, beliefs, and customs of the members of that community; and
-- (c) determine, in broad terms, the health education needs of the students at the school.
+(2) The board must carry out the duty in subsection (1) on a regular basis, but at least once every 3 years or whenever the health curriculum is changed, whichever occurs sooner.
 
-(3) The board may adopt any method of consultation that it thinks fit to best achieve the purpose, but it may not adopt a statement on the delivery of the health curriculum until it has—
+(3) In this section, **school community** means,—
 
-- (a) prepared the statement in draft; and
-- (b) given members of the school community an adequate opportunity to comment on the draft statement; and
-- (c) considered any comments received.
-
-(4) In this section,—
-
-**school community** means,—
-
-- (a) for a State integrated school, the parents of students enrolled at the school, and the school's proprietors:
+- (a) for a State integrated school, the parents of students enrolled at the school, and the school’s proprietors:
 - (b) for any other State school, the parents of students enrolled at the school:
-- (c) in every case, any other person who the board considers is part of the school community for the purpose of this section
+- (c) in every case, any other person who the board considers is part of the school community for the purposes of this section.
 
-**statement on the delivery of the health curriculum** means a written statement of how the school intends to implement the health education components of the relevant national curriculum statements.
+<details><summary>Amendment history</summary>
 
-1989 No 80 [s 60B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+- Section 91: replaced, on 6 July 2026, by [section 16](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546643) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
 
 ### Restrictions on appointment and continued employment of teaching staff
 
@@ -4052,7 +4193,7 @@ Other provisions relating to boards are set out in the following schedules:
 (2) To meet the paramount objective, the board must meet the following supporting objectives:
 
 - (a) to give effect to its obligation to take all reasonable steps to ensure that the school’s students attend the school when it is open:
-- (b) to ensure that the school uses good quality assessment and aromatawai information to monitor and evaluate students’ progress and achievement, including any assessment or aromatawai specified in a foundation curriculum policy statement:
+- (b) to ensure that the school uses good quality assessment and aromatawai information to monitor and evaluate students’ progress and achievement, including any assessment or aromatawai specified in a national curriculum statement:
 - (c) to ensure that the school—
   - (i) is a physically and emotionally safe place for all students and staff; and
   - (ii) gives effect to relevant student rights set out in this Act, the [New Zealand Bill of Rights Act 1990](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM224791), and the [Human Rights Act 1993](../1993/82-human-rights-act-1993.md#DLM304211); and
@@ -4063,7 +4204,7 @@ Other provisions relating to boards are set out in the following schedules:
   - (ii) takes all reasonable steps to provide for students to be taught, and to learn, in te reo Māori on request of their parents or immediate caregivers; and
   - (iii) takes reasonable steps to ensure that the policies and practices for the school reflect New Zealand’s cultural diversity:
 - (f) to give effect to its obligations in relation to—
-  - (i) any foundation curriculum statements, national curriculum statements, and national performance measures; and
+  - (i) any national curriculum statement; and
   - (ii) teaching and learning programmes; and
   - (iii) monitoring and reporting students’ progress:
 - (g) to perform its functions and exercise its powers in a way that is financially responsible:
@@ -4079,6 +4220,8 @@ Other provisions relating to boards are set out in the following schedules:
 <details><summary>Amendment history</summary>
 
 - Section 127: replaced, on 19 November 2025, by [section 8](../2025/65-education-and-training-amendment-act-2025.md#LMS1426303) of the Education and Training Amendment Act 2025 (2025 No 65).
+- Section 127(2)(b): amended, on 6 July 2026, by [section 19(1)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1553998) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Section 127(2)(f)(i): replaced, on 6 July 2026, by [section 19(2)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1553998) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
 
 </details>
 
@@ -4815,13 +4958,14 @@ Except as provided in [section 159](#LMS289491), a board may not acquire an inte
 
 The board of a school must ensure that the school’s principal and staff develop and implement teaching and learning programmes that—
 
-- (a) give effect to any foundation curriculum policy statements and national curriculum statements made under [section 90](#LMS171470); and
+- (a) give effect to any  national curriculum statements made under [section 90](#LMS171470); and
 - (b) give the school’s students access to a nationally and internationally recognised qualifications system.
 
 2017 No 20 [s 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md)
 
 <details><summary>Amendment history</summary>
 
+- Section 164(a): amended, on 6 July 2026, by [section 23](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546647) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
 - Section 164(a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -4834,7 +4978,7 @@ The board of a school must ensure that the school’s principal and staff develo
 
 (2) Monitoring and evaluating must include, but is not limited to, monitoring and evaluating the performance of the students in relation to—
 
-- (a) any foundation curriculum policy statements and national curriculum statements made under [section 90](#LMS171470); and
+- (a) any  national curriculum statements made under [section 90](#LMS171470); and
 - (b) any qualifications system referred to in [section 164(b)](#LMS262183) that is offered at the school.
 
 (3) The board must ensure that information about a student’s performance is given to a parent of the student in a timely manner and in a form that is readily understandable.
@@ -4845,6 +4989,7 @@ The board of a school must ensure that the school’s principal and staff develo
 
 <details><summary>Amendment history</summary>
 
+- Section 165(2)(a): amended, on 6 July 2026, by [section 24](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546648) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
 - Section 165(2)(a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -4972,6 +5117,65 @@ A board, by resolution, may specify additional standards of conduct for its memb
 
 1989 No 80 [s 101D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
+### State schools of serious concern
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 6 July 2026, by [section 25](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546653) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
+
+<a id="LMS1633982"></a>
+
+#### 170A Notification by Chief Review Officer
+
+(1) This section applies if the Chief Review Officer forms a view, following the performance of 1 or more of their functions under [section 463](#LMS172329), that a State school may be of serious concern.
+
+(2) The Chief Review Officer must notify the Secretary and the Minister of their view within 2 working days after forming that view.
+
+<details><summary>Amendment history</summary>
+
+- Section 170A: inserted, on 6 July 2026, by [section 25](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546653) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
+
+<a id="LMS1633983"></a>
+
+#### 170B Report by Chief Review Officer
+
+(1) The Chief Review Officer must give the Secretary and the Minister a written report—
+
+- (a) stating whether the school notified under [section 170A](#LMS1633982) is of serious concern to the Chief Review Officer; and
+- (b) recommending 1 or more interventions under [section 171](#LMS171555) that may address the matter (if the report states that the school is of serious concern to the Chief Review Officer).
+
+(2) The report must be given within 28 working days after the Secretary and the Minister receive the notification under [section 170A](#LMS1633982).
+
+<details><summary>Amendment history</summary>
+
+- Section 170B: inserted, on 6 July 2026, by [section 25](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546653) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
+
+<a id="LMS1633984"></a>
+
+#### 170C Report by Secretary
+
+(1) This section applies if the Secretary receives a report under [section 170B](#LMS1633983) stating that a school is of serious concern to the Chief Review Officer.
+
+(2) The Secretary must give the Chief Review Officer and the Minister a written report that sets out—
+
+- (a) what action (if any) the Secretary has taken in relation to the school; or
+- (b) what action the Secretary intends to take in relation to the school, and the time frame for that action; or
+- (c) what action the Secretary recommends that the Minister take in relation to the school, with reasons for the recommendation.
+
+(3) The report must be given within 30 working days after the Secretary receives the report under [section 170B](#LMS1633983).
+
+<details><summary>Amendment history</summary>
+
+- Section 170C: inserted, on 6 July 2026, by [section 25](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546653) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
+
 ### Interventions in State schools
 
 <a id="LMS171555"></a>
@@ -4995,6 +5199,10 @@ A board, by resolution, may specify additional standards of conduct for its memb
 
 (3) The Secretary or the Minister may use an intervention described in subsection (1)(g) to (i) in relation to a school only if the Secretary or the Minister has reasonable grounds to believe that there is a risk to the operation of the school or to the welfare or educational performance of its students.
 
+(3A) In considering whether reasonable grounds are established under subsection (2) or (3), the Minister or the Secretary may rely on and take into account information in a report given under [section 170B](#LMS1633983).
+
+(3B) Subsection (3A) does not limit the information that the Minister or the Secretary can rely on or take into account for the purposes of subsection (2) or (3).
+
 (4) The Secretary or the Minister may use an intervention described in subsection (1) in relation to a school if either of the following requests the intervention:
 
 - (a) the board:
@@ -5011,6 +5219,8 @@ A board, by resolution, may specify additional standards of conduct for its memb
 - Section 171(1)(i): amended, on 16 December 2021, by [section 14](../2021/58-education-and-training-amendment-act-2021.md#LMS485356) of the Education and Training Amendment Act 2021 (2021 No 58).
 - Section 171(1)(j): replaced, on 16 December 2021, by [section 14](../2021/58-education-and-training-amendment-act-2021.md#LMS485356) of the Education and Training Amendment Act 2021 (2021 No 58).
 - Section 171(2): amended, on 16 December 2021, by [section 8](../2021/58-education-and-training-amendment-act-2021.md#LMS485345) of the Education and Training Amendment Act 2021 (2021 No 58).
+- Section 171(3A): inserted, on 6 July 2026, by [section 26](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546654) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Section 171(3B): inserted, on 6 July 2026, by [section 26](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546654) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
 
 </details>
 
@@ -5349,6 +5559,8 @@ This subpart concerns—
 
 (2) A decision to establish a school under subsection (1) is in the Minister’s absolute discretion.
 
+(2A) Despite subsection (2), the Minister must establish a State school if required to do so under [section 212ZEB](#LMS1634701).
+
 (3) A school established under this section must be established as a primary, an intermediate, a secondary, or a composite school, and the notice establishing it must specify what classification of school it is.
 
 (4) A notice under subsection (1) establishing a school may specify the year levels for which education may be given at the school and may provide for different year levels to be phased in over a specified period or periods.
@@ -5360,6 +5572,12 @@ This subpart concerns—
 (7) This section is subject to [section 209](#LMS171714) (which sets out consultation requirements).
 
 1989 No 80 [s 146](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 190(2A): inserted, on 6 July 2026, by [section 27](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546655) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
 
 <a id="LMS176296"></a>
 
@@ -6063,7 +6281,7 @@ The provisions of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2
 
 **General criteria**
 
-(1) The Authorisation Board may approve a sponsor to operate a charter school if satisfied that the proposed sponsor and every governing member of the proposed sponsor are fit and proper persons (after considering the criteria set out in [section 212J](#LMS997645)).
+(1) The Authorisation Board may approve a sponsor to operate 1 or more charter schools if satisfied that the proposed sponsor and every governing member of the proposed sponsor are fit and proper persons (after considering the criteria set out in [section 212J](#LMS997645)).
 
 (2) When deciding whether to approve a proposed sponsor, the Authorisation Board must take into account the following matters:
 
@@ -6094,9 +6312,28 @@ The provisions of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2
 - (a) must consult the school board, school community, school staff, and students; and
 - (b) may consult any other person it thinks fit.
 
+**Additional criteria for multi-school contracts**
+
+(6) In the case of a sponsor proposing to enter into a multi-school contract, the Authorisation Board must also take into account the following matters:
+
+- (a) the overall operating model of the schools the sponsor proposes to operate, including how the sponsor intends to allocate resources between them:
+- (b) if applicable, how each school that the sponsor is currently operating is performing.
+
+**Amendment of approval**
+
+(7) The Authorisation Board may, with the agreement of the sponsor, amend an existing approval to—
+
+- (a) add 1 or more charter schools; or
+- (b) remove 1 or more charter schools.
+
 <details><summary>Amendment history</summary>
 
 - Section 212I: inserted, on 1 October 2024, by [section 41](../2024/40-education-and-training-amendment-act-2024.md#LMS965363) of the Education and Training Amendment Act 2024 (2024 No 40).
+- Section 212I(1): amended, on 6 July 2026, by [section 28(1)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546656) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Section 212I(6) heading: inserted, on 6 July 2026, by [section 28(2)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546656) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Section 212I(6): inserted, on 6 July 2026, by [section 28(2)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546656) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Section 212I(7) heading: inserted, on 6 July 2026, by [section 28(2)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546656) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Section 212I(7): inserted, on 6 July 2026, by [section 28(2)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546656) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
 
 </details>
 
@@ -6178,7 +6415,7 @@ The provisions of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2
 
 #### 212L Charter school contracts
 
-(1) The Agency may, in the name and on behalf of the Crown, enter into a contract with a sponsor that allows the sponsor to operate a charter school.
+(1) The Agency may, in the name and on behalf of the Crown, enter into a contract with a sponsor that allows the sponsor to operate 1 or more charter schools.
 
 (2) If the Agency is unable to conclude a contract with the sponsor within a reasonable time, it must refer the matter back to the Authorisation Board for further consideration.
 
@@ -6210,6 +6447,21 @@ The provisions of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2
 - (o) the process that the Authorisation Board must follow in applying an intervention under [section 212ZF](#LMS997676):
 - (p) in the case of a converting school, the conversion date for the school.
 
+(5A) In the case of a multi-school contract, the contract must set out the matters referred to in the following provisions in relation to each school covered by the contract:
+
+- (a) subsection (5)(a):
+- (b) subsection (5)(d) and (e):
+- (c) subsection (5)(g):
+- (d) subsection (5)(h) to (j):
+- (e) if applicable, subsection (6).
+
+(5B) Despite subsection (5A), the contract may, in relation to the matters referred to in subsection (5)(g), provide for a single self-audit report for all the schools covered by the contract with school-specific sections.
+
+(5C) The Agency and a sponsor may, by agreement, vary a multi-school contract to—
+
+- (a) add 1 or more charter schools; or
+- (b) remove 1 or more charter schools.
+
 **Additional requirements for charter schools that offer or provide distance learning**
 
 (6) The charter school contract for a charter school that offers or provides distance learning must also set out, or provide for, the following matters:
@@ -6222,6 +6474,10 @@ The provisions of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2
 <details><summary>Amendment history</summary>
 
 - Section 212L: inserted, on 1 October 2024, by [section 41](../2024/40-education-and-training-amendment-act-2024.md#LMS965363) of the Education and Training Amendment Act 2024 (2024 No 40).
+- Section 212L(1): amended, on 6 July 2026, by [section 29(1)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546657) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Section 212L(5A): inserted, on 6 July 2026, by [section 29(2)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546657) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Section 212L(5B): inserted, on 6 July 2026, by [section 29(2)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546657) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Section 212L(5C): inserted, on 6 July 2026, by [section 29(2)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546657) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
 
 </details>
 
@@ -6241,19 +6497,22 @@ The provisions of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2
 
 (2) A notice under subsection (1) must specify—
 
-- (a) the name and location of the charter school to which the contract relates; and
-- (b) the name of the sponsor; and
-- (c) whether the charter school is to be a primary, secondary, or composite school; and
-- (d) if the charter school will offer or provide distance learning and, if so, whether the school’s main mode of curriculum delivery will be distance learning; and
-- (e) the year levels for which education may be given at the school; and
-- (f) any religious, philosophical, or other distinguishing characteristics of the school; and
-- (g) whether all or any (and if so, which) year levels are to be single-sex.
+- (a) whether the charter school is covered by a multi-school contract; and
+- (b) in relation to each charter school covered by a charter school contract,—
+  - (i) the name and location of the charter school to which the contract relates; and
+  - (ii) the name of the sponsor; and
+  - (iii) whether the charter school is to be a primary, secondary, or composite school; and
+  - (iv) whether the charter school will offer or provide distance learning and, if so, whether the school’s main mode of curriculum delivery will be distance learning; and
+  - (v) the year levels for which education may be given at the school; and
+  - (vi) any religious, philosophical, or other distinguishing characteristics of the school; and
+  - (vii) whether all or any (and if so, which) year levels are to be single-sex.
 
 (3) A notice under subsection (1) may provide for different year levels to be phased in over a specified period.
 
 <details><summary>Amendment history</summary>
 
 - Section 212M: inserted, on 1 October 2024, by [section 41](../2024/40-education-and-training-amendment-act-2024.md#LMS965363) of the Education and Training Amendment Act 2024 (2024 No 40).
+- Section 212M(2): replaced, on 6 July 2026, by [section 30](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546658) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
 
 </details>
 
@@ -6283,7 +6542,7 @@ The provisions of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2
 
 #### 212O Duties of sponsors
 
-A sponsor must—
+(1) A sponsor must, in relation to each charter school covered by the contract,—
 
 - (a) govern the school so as to ensure that every student is able to attain the highest possible standard of educational achievement; and
 - (b) ensure that every governing member of the sponsor remains a fit and proper person to operate the school; and
@@ -6302,11 +6561,15 @@ A sponsor must—
   - (ii) engagement with the school community; and
 - (l) ensure that any complaints against the school are responded to promptly.
 
+(2) However, in the case of a multi-school contract, the sponsor may appoint a chief executive to be responsible for the day-to-day management of all the schools covered by the contract.
+
 <details><summary>Amendment history</summary>
 
 - Section 212O: inserted, on 1 October 2024, by [section 41](../2024/40-education-and-training-amendment-act-2024.md#LMS965363) of the Education and Training Amendment Act 2024 (2024 No 40).
-- Section 212O(f): replaced, on 19 November 2025, by [section 11(1)](../2025/65-education-and-training-amendment-act-2025.md#LMS1426310) of the Education and Training Amendment Act 2025 (2025 No 65).
-- Section 212O(g): repealed, on 19 November 2025, by [section 11(2)](../2025/65-education-and-training-amendment-act-2025.md#LMS1426310) of the Education and Training Amendment Act 2025 (2025 No 65).
+- Section 212O(1): amended, on 6 July 2026, by [section 31(1)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546659) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Section 212O(1)(f): replaced, on 19 November 2025, by [section 11(1)](../2025/65-education-and-training-amendment-act-2025.md#LMS1426310) of the Education and Training Amendment Act 2025 (2025 No 65).
+- Section 212O(1)(g): repealed, on 19 November 2025, by [section 11(2)](../2025/65-education-and-training-amendment-act-2025.md#LMS1426310) of the Education and Training Amendment Act 2025 (2025 No 65).
+- Section 212O(2): inserted, on 6 July 2026, by [section 31(2)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546659) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
 
 </details>
 
@@ -6314,9 +6577,9 @@ A sponsor must—
 
 #### 212P Sponsor to control management of charter school
 
-(1) A sponsor has complete discretion to control the management of the school as the sponsor thinks fit.
+(1) A sponsor has complete discretion to control the management of each school covered by the charter school contract as the sponsor thinks fit.
 
-(2) A sponsor may make any bylaws that the sponsor thinks necessary or desirable for the control and management of the school.
+(2) A sponsor may make any bylaws that the sponsor thinks necessary or desirable for the control and management of each school covered by the charter school contract.
 
 (3) Subsections (1) and (2) are subject to this Act, any other legislation, the general law of New Zealand, and the charter school contract.
 
@@ -6325,6 +6588,8 @@ A sponsor must—
 <details><summary>Amendment history</summary>
 
 - Section 212P: inserted, on 1 October 2024, by [section 41](../2024/40-education-and-training-amendment-act-2024.md#LMS965363) of the Education and Training Amendment Act 2024 (2024 No 40).
+- Section 212P(1): amended, on 6 July 2026, by [section 32](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546660) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Section 212P(2): amended, on 6 July 2026, by [section 32](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546660) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
 
 </details>
 
@@ -6661,6 +6926,69 @@ If, in accordance with [section 212ZB](#LMS997670), an advertisement for a posit
 
 </details>
 
+### Replacement of converted school with State school
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 6 July 2026, by [section 33](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546664) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
+
+<a id="LMS1634700"></a>
+
+#### 212ZEA Authorisation Board to find replacement sponsor
+
+(1) This section applies if the sponsor of a converted school gives—
+
+- (a) written notice of termination of its charter school contract to the Agency and the Authorisation Board; or
+- (b) written notice to the Agency and the Authorisation Board that it will not exercise any right of renewal of the contract.
+
+(2) After receiving notice under subsection (1), the Authorisation Board must take reasonable steps to find a replacement sponsor.
+
+(3) [Sections 212I](#LMS997644), [212J](#LMS997645), and [212K](#LMS997646) apply, with any necessary modifications, to the approval of a replacement sponsor.
+
+(4) [Section 212L](#LMS997648) applies, with any necessary modifications, to a replacement sponsor.
+
+<details><summary>Amendment history</summary>
+
+- Section 212ZEA: inserted, on 6 July 2026, by [section 33](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546664) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
+
+<a id="LMS1634701"></a>
+
+#### 212ZEB Minister must establish replacement State school
+
+(1) This section applies if the Authorisation Board is unable to find a replacement sponsor for the charter school before the date of termination or expiry of the charter school contract.
+
+**State integrated school**
+
+(2) If the converted school was, immediately before the conversion date, a State integrated school, the Minister must accept an application from the former proprietor of that school to negotiate integration.
+
+(3) Despite subsection (2), the Minister is not required to establish a replacement State integrated school if, in the Minister’s opinion, 1 or more of the following apply:
+
+- (a) establishing the school would have significant implications for the Crown’s finances that are not justified in the circumstances:
+- (b) establishing the school would not benefit the network of State schools by allowing students access to quality schooling and providing choice about the type of education they receive:
+- (c) there is insufficient community support for integration of the school.
+
+(4) After the Minister accepts an application under subsection (2), the Minister must offer terms that are substantially similar to those in the previous integration agreement relating to the school.
+
+**State school other than State integrated school**
+
+(5) If the converted school was, immediately before the conversion date, a State school other than a State integrated school, the Minister must, under section 190, establish a replacement State school of the same type that the converted school was before the date of conversion.
+
+(6) Despite subsection (5), the Minister is not required to establish a replacement State school if, in the Minister’s opinion, 1 or more of the following apply:
+
+- (a) establishing the school would have significant implications for the Crown’s finances that are not justified in the circumstances:
+- (b) establishing the school would not benefit the network of State schools by allowing students access to quality schooling and providing choice about the type of education they receive:
+- (c) there is insufficient community support for the replacement school.
+
+<details><summary>Amendment history</summary>
+
+- Section 212ZEB: inserted, on 6 July 2026, by [section 33](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546664) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
+
 ### Interventions
 
 <details><summary>Amendment history</summary>
@@ -6685,13 +7013,16 @@ If, in accordance with [section 212ZB](#LMS997670), an advertisement for a posit
   - (i) carry out a specified action:
   - (ii) provide the chief executive of the Agency with a report (for example, a progress report and a final report) on the action taken:
 - (d) terminate the charter school contract with a sponsor:
-- (e) terminate the charter school contract with a sponsor and replace the sponsor with another sponsor.
+- (e) terminate the charter school contract with a sponsor and replace the sponsor with another sponsor:
+- (f) in the case of a multi-school contract,—
+  - (i) remove 1 or more charter schools from the contract; or
+  - (ii) remove 1 or more charter schools from the contract and replace the sponsor with another sponsor.
 
 **Grounds for intervention**
 
 (2) The Authorisation Board may apply an intervention described in subsection (1)(a), (b), or (c) if permitted under the relevant charter school contract.
 
-(3) The Authorisation Board may apply an intervention described in subsection (1)(d) or (e) only if it considers that a less serious intervention is not sufficient to deal with the matter, and either of the following circumstances applies:
+(3) The Authorisation Board may apply an intervention described in subsection (1)(d), (e), or (f) only if it considers that a less serious intervention is not sufficient to deal with the matter, and either of the following circumstances applies:
 
 - (a) the Authorisation Board has reasonable grounds to believe that the sponsor—
   - (i) has failed to comply with any of its contractual or legislative obligations in respect of the charter school; and
@@ -6706,7 +7037,7 @@ If, in accordance with [section 212ZB](#LMS997670), an advertisement for a posit
 
 **Process for applying specified interventions**
 
-(5) The Authorisation Board’s written notice to the sponsor terminating the charter school contract must contain the following information:
+(5) The Authorisation Board’s written notice to the sponsor terminating the charter school contract or exercising the power in subsection (1)(f) must contain the following information:
 
 - (a) details of the contractual or legislative obligation the sponsor has failed to comply with; and
 - (b) the grounds for the Authorisation Board’s belief that the sponsor is at risk of failing to comply with specified contractual or legislative obligations; and
@@ -6720,6 +7051,9 @@ If, in accordance with [section 212ZB](#LMS997670), an advertisement for a posit
 <details><summary>Amendment history</summary>
 
 - Section 212ZF: inserted, on 1 October 2024, by [section 41](../2024/40-education-and-training-amendment-act-2024.md#LMS965363) of the Education and Training Amendment Act 2024 (2024 No 40).
+- Section 212ZF(1)(f): inserted, on 6 July 2026, by [section 34(1)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546665) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Section 212ZF(3): amended, on 6 July 2026, by [section 34(2)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546665) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Section 212ZF(5): amended, on 6 July 2026, by [section 34(3)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546665) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
 
 </details>
 
@@ -6830,11 +7164,18 @@ The [Public Service Act 2020](40-public-service-act-2020.md#LMS106157) does not 
 
 <a id="LMS276044"></a>
 
-#### 213 Secretary may require application for registration of school
+#### 213 Director may require application for registration of school
 
-The Secretary may require the managers of a private entity that is not registered under [section 214](#LMS202073) to apply for its registration as a private school under that section if the Secretary considers that the entity is operating as a school, whether or not any exemption certificates issued under [section 38](#LMS176208) are held in respect of any or all of the students being taught there.
+The Director of Regulation may require the managers of a private entity that is not registered under [section 214](#LMS202073) to apply for its registration as a private school under that section if the Director of Regulation considers that the entity is operating as a school, whether or not any exemption certificates issued under [section 38](#LMS176208) are held in respect of any or all of the students being taught there.
 
 1989 No 80 [s 35B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 213 heading: amended, on 6 July 2026, by [section 35(1)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546666) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Section 213: amended, on 6 July 2026, by [section 35(2)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546666) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
 
 <a id="LMS202073"></a>
 
@@ -6842,11 +7183,18 @@ The Secretary may require the managers of a private entity that is not registere
 
 (1) This section applies if the managers of an existing school or proposed school wish the school to be registered as a private school under this section.
 
-(2) The managers must apply to the Secretary, on a form provided by the Secretary for the purpose, for its provisional registration as a primary, secondary, or special private school, or as a school of 2 or all of those descriptions.
+(2) The managers must apply to the Director of Regulation, on a form approved by the Director of Regulation for the purpose, for its provisional registration as a primary, secondary, or special private school, or as a school of 2 or all of those descriptions.
 
 (3) The provisional and full registration of private schools, and the operation of private schools, must be done in accordance with [Schedule 7](#LMS182508).
 
 1989 No 80 [s 35A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 214(2): amended, on 6 July 2026, by [section 36(a)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546667) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Section 214(2): amended, on 6 July 2026, by [section 36(b)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546667) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
 
 <a id="LMS276051"></a>
 
@@ -7233,11 +7581,17 @@ A member of a dispute resolution panel and any mediator appointed by the panel i
 
 <a id="LMS258474"></a>
 
-#### 239 Offence relating to failure to comply with notice given under section 46
+#### 239 Offence relating to failure to comply with Secretary’s direction under section 82(1)(c)
 
-A parent who fails to comply with a notice given under [section 46(1)](#LMS171459) commits an offence and is liable on conviction to a fine not exceeding $3,000.
+(1) A parent commits an offence if the parent fails to comply with a direction given by the Secretary under [section 82(1)(c)](#LMS177665).
 
-1989 No 80 [s 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+(2) The parent is liable on conviction to a fine not exceeding $3,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 239: replaced, on 6 July 2026, by [section 37](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546669) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
 
 <a id="LMS258481"></a>
 
@@ -7357,11 +7711,17 @@ A fine recovered under [section 243](#LMS176215) or [244](#LMS176221) must be pa
 
 (2) A manager of a private school that is registered as a school of a particular description or particular descriptions commits an offence if the school operates as a school of another description or of other descriptions.
 
-(3) A manager of a private school commits an offence if the school ceases to operate before the managers tell the Secretary that it is to cease to operate.
+(3) A manager of a private school commits an offence if the school ceases to operate before the managers tell the Director of Regulation that it is to cease to operate.
 
 (4) A person who commits an offence against any of subsections (1) to (3) is liable on conviction to a fine not exceeding $200 for every day or part of a day on which the offence took place.
 
 1989 No 80 [s 35R](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 249(3): amended, on 6 July 2026, by [section 38](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546670) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
 
 <a id="LMS202503"></a>
 
@@ -8370,7 +8730,7 @@ The functions of an institution’s council are—
 - (h) any of the matters stated in [section 279](#LMS267895):
 - (i) any other matter required or permitted by this Act to be provided for by statutes.
 
-(2) This section does not apply to a polytechnic (for which [section 320](#LMS253373) provides).
+(2) Subsection (1)(h) does not apply to a polytechnic (for which [section 320](#LMS253373) provides).
 
 (3) If an institution’s council makes a statute under subsection (1)(b) providing for the imposition of penalties upon staff or students of the institution, the statute must provide for the council, if so requested by a member of the staff or a student upon whom a penalty is imposed, to review, or arrange for the review of, the amount of the penalty, the imposition of the penalty, or both.
 
@@ -8383,6 +8743,7 @@ The functions of an institution’s council are—
 - Section 284(1)(c): amended, on 1 August 2022, by [section 73](../2022/38-education-and-training-amendment-act-2022.md#LMS608105) of the Education and Training Amendment Act 2022 (2022 No 38).
 - Section 284(1)(d): amended, on 1 August 2022, by [section 73](../2022/38-education-and-training-amendment-act-2022.md#LMS608105) of the Education and Training Amendment Act 2022 (2022 No 38).
 - Section 284(2): replaced, on 22 October 2025, by [section 17](../2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md#LMS1438760) of the Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56).
+- Section 284(2): amended, on 6 July 2026, by [section 39](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1600657) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
 
 </details>
 
@@ -13936,7 +14297,7 @@ NZQA has the power to carry out any research activities that it considers releva
   - (ii) the manner in which the records must be kept:
   - (iii) how long the records must be kept:
 - (r) prescribing reporting requirements that institutions or industry skills boards must comply with in relation to a student’s record of achievement that is maintained by NZQA:
-- (s) for the purposes of rules made under paragraph (r), specifying the qualifications and standards for which institutions or industry skills boards are required to report the credits gained by students who are undertaking or who have undertaken study or training towards those qualifications or standards:
+- (s) for the purposes of rules made under paragraph (r), specifying the qualifications, micro-credentials, and standards for which institutions or industry skills boards are required to report the credits gained by students who are undertaking or who have undertaken study or training towards those qualifications, micro-credentials, or standards:
 - (t) prescribing the quality assurance requirements for tertiary education bodies in respect of which NZQA grants approvals or consents under this subpart:
 - (u) prescribing the types of programmes and micro-credentials that are exempt from the requirements specified in [section 356(1)](#LMS202445):
 - (ua) prescribing the process that an institution must follow in order to make any 1 of the following types of transitions:
@@ -13993,6 +14354,7 @@ NZQA has the power to carry out any research activities that it considers releva
 - Section 452(1)(l): amended, on 1 August 2022, by [section 73](../2022/38-education-and-training-amendment-act-2022.md#LMS608105) of the Education and Training Amendment Act 2022 (2022 No 38).
 - Section 452(1)(r): replaced, on 22 October 2025, by [section 30(2)](../2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md#LMS1438865) of the Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56).
 - Section 452(1)(s): replaced, on 22 October 2025, by [section 30(2)](../2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md#LMS1438865) of the Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56).
+- Section 452(1)(s): amended, on 6 July 2026, by [section 41](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546672) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
 - Section 452(1)(u): amended, on 1 August 2022, by [section 73](../2022/38-education-and-training-amendment-act-2022.md#LMS608105) of the Education and Training Amendment Act 2022 (2022 No 38).
 - Section 452(1)(ua): inserted, on 1 August 2022, by [section 36(6)](../2022/38-education-and-training-amendment-act-2022.md#LMS608039) of the Education and Training Amendment Act 2022 (2022 No 38).
 - Section 452(2)(b): amended, on 1 August 2022, by [section 73](../2022/38-education-and-training-amendment-act-2022.md#LMS608105) of the Education and Training Amendment Act 2022 (2022 No 38).
@@ -14508,47 +14870,16 @@ A review officer who exercises any power under [section 472](#LMS172341) must, b
 
 #### 475 Composition of Teaching Council
 
-(1) The Teaching Council comprises 13 members as follows:
+(1) The Teaching Council consists of at least 7, but not more than 9, members appointed by the Minister in accordance with [section 476](#LMS172255).
 
-- (a) 7 members appointed by the Minister in accordance with [section 476](#LMS172255):
-- (b) 6 elected members, being—
-  - (i) 1 teacher representing the early childhood education sector, elected by teachers from that sector; and
-  - (ii) 1 teacher representing the primary education sector, elected by teachers from that sector; and
-  - (iii) 1 teacher representing the secondary education sector, elected by teachers from that sector; and
-  - (iv) *\[Repealed\]*
-  - (v) 1 principal representing the primary education sector, elected by principals from that sector; and
-  - (vi) 1 principal representing the secondary education sector, elected by principals from that sector; and
-  - (vii) 1 early childhood education service leader, representing leadership in the early childhood education sector, elected by leaders from that sector.
+(2) The Minister—
 
-(2) Each of the elected members must be a registered teacher holding a current practising certificate.
-
-(3) The Minister—
-
-- (a) must appoint one of the members appointed or elected under this section as chairperson; and
-- (b) may appoint one of the members appointed or elected under this section as a deputy chairperson.
-
-(4) The elected members of the Teaching Council must be nominated and elected in accordance with rules made under [section 486](#LMS172221).
-
-(5) However,—
-
-- (a) elections must be held at least 4 months before members take office; and
-- (b) the Teaching Council must provide confirmation of the election results to the Minister at least 3 months before members take office.
-
-(6) The electors specified in subsection (1)(b)(i), (ii), (iii), (v), and (vi) must be—
-
-- (a) registered teachers with current practising certificates; or
-- (b) currently authorised persons.
-
-(7) The electors specified in subsection (1)(b)(vii) must be early childhood education service leaders who are registered teachers with current practising certificates.
-
-1989 No 80 [s 380](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+- (a) must appoint one of the members appointed under this section as chairperson; and
+- (b) may appoint one of the members appointed under this section as a deputy chairperson.
 
 <details><summary>Amendment history</summary>
 
-- Section 475(1)(a): amended, on 19 November 2025, by [section 16(1)](../2025/65-education-and-training-amendment-act-2025.md#LMS1541584) of the Education and Training Amendment Act 2025 (2025 No 65).
-- Section 475(1)(b): amended, on 19 November 2025, by [section 16(2)](../2025/65-education-and-training-amendment-act-2025.md#LMS1541584) of the Education and Training Amendment Act 2025 (2025 No 65).
-- Section 475(1)(b)(iv): repealed, on 19 November 2025, by [section 16(3)](../2025/65-education-and-training-amendment-act-2025.md#LMS1541584) of the Education and Training Amendment Act 2025 (2025 No 65).
-- Section 475(2): replaced, on 19 November 2025, by [section 16(4)](../2025/65-education-and-training-amendment-act-2025.md#LMS1541584) of the Education and Training Amendment Act 2025 (2025 No 65).
+- Section 475: replaced, on 6 July 2026, by [section 42](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1600659) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
 
 </details>
 
@@ -14556,23 +14887,38 @@ A review officer who exercises any power under [section 472](#LMS172341) must, b
 
 #### 476 Ministerial appointment as member
 
-(1) The members of the Teaching Council appointed by the Minister must be persons nominated after notification of the Teaching Council vacancy in the *Gazette* and consultation by the Minister undertaken in accordance with subsection (3).
+(1) The members of the Teaching Council appointed by the Minister must be persons nominated after the Teaching Council vacancy has been publicly notified.
 
-(2) A *Gazette* notice must specify the appointment process and must list the criteria for appointment specified in subsections (3) and (4).
+(2) The public notice must—
 
-(3) At least 1 of the appointed members must be appointed after the Minister consults, as the Minister thinks fit, representatives of parent and community interest groups in relation to schools and early childhood services.
+- (a) specify the appointment process; and
+- (b) list the criteria for appointment specified in subsection (4).
+
+(3) *\[Repealed\]*
 
 (4) When considering whether to appoint a member of the Teaching Council, the Minister must—
 
 - (a) take into account each candidate’s ability to carry out the duties of a member of the Teaching Council and represent the public interest; and
 - (b) have regard to the collective skills, experience, and knowledge of members of the Teaching Council, including (without limitation) the candidate’s knowledge and experience in any of the following areas:
-  - (i) education:
-  - (ii) governance:
-  - (iii) leadership experience and skills:
-  - (iv) financial skills:
-  - (v) understanding of the partnership principles of [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834).
+  - (i) governance:
+  - (ii) finance and risk management:
+  - (iii) regulatory compliance:
+  - (iv) disciplinary processes:
+  - (v) understanding of the partnership principles of Te Tiriti o Waitangi.
+
+(5) The Minister must appoint at least 3 members who each have at least 5 years’ experience in the education sector.
 
 1989 No 80 Schedule 21 [cl 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 476(1): replaced, on 6 July 2026, by [section 43(1)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546674) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Section 476(2): replaced, on 6 July 2026, by [section 43(1)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546674) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Section 476(3): repealed, on 6 July 2026, by [section 43(2)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546674) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Section 476(4)(b): replaced, on 6 July 2026, by [section 43(3)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546674) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Section 476(5): inserted, on 6 July 2026, by [section 43(4)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546674) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
 
 <a id="LMS172256"></a>
 
@@ -14606,16 +14952,17 @@ A review officer who exercises any power under [section 472](#LMS172341) must, b
 
 <a id="LMS324557"></a>
 
-#### 478 Purpose of Teaching Council
+#### 478 Purposes of Teaching Council
 
-The purpose of the Teaching Council is to ensure safe and high-quality leadership, teaching, and learning for children and young people in early childhood, primary, and secondary schooling in English-medium and Māori-medium settings, and settings of other languages, through raising the status of the profession.
+The purposes of the Teaching Council are to—
 
-1989 No 80 [s 377](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+- (a) provide regulatory oversight of teachers’ fitness to practise and professional competence; and
+- (b) through the performance of its functions set out in [section 479(1)](#LMS172214), ensure the safety of children and young people in early childhood, primary, and secondary education settings; and
+- (c) provide assurance about the quality of initial teacher education programmes and their providers in order to ensure that graduates are prepared for the workforce.
 
 <details><summary>Amendment history</summary>
 
-- Section 478: amended, on 1 August 2022, by [section 42(1)](../2022/38-education-and-training-amendment-act-2022.md#LMS608048) of the Education and Training Amendment Act 2022 (2022 No 38).
-- Section 478: amended, on 1 August 2022, by [section 42(2)](../2022/38-education-and-training-amendment-act-2022.md#LMS608048) of the Education and Training Amendment Act 2022 (2022 No 38).
+- Section 478: replaced, on 6 July 2026, by [section 44](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1600679) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
 
 </details>
 
@@ -14623,46 +14970,32 @@ The purpose of the Teaching Council is to ensure safe and high-quality leadershi
 
 #### 479 Functions and powers of Teaching Council
 
-(1) The functions that the Teaching Council must perform are as follows:
+(1) The functions of the Teaching Council are to—
 
-- (a) to provide direction for teachers:
-- (b) to enhance the status of teachers:
-- (c) to identify and disseminate best practice in teaching and foster the teaching profession’s continued development in light of research and evidence of changes in society and technology:
-- (d) to carry out the functions under [Schedule 3](#LMS261224) relating to teacher registration:
-- (e) to establish and maintain any criteria for teacher registration under [Schedule 3](#LMS261224) that the Teaching Council considers necessary or desirable:
-- (f) to review, at any time, the criteria for teacher registration established under paragraph (e) and, after consulting the Minister,—
-  - (i) vary, delete, or replace 1 or more of the criteria; or
-  - (ii) add 1 or more criteria; or
-  - (iii) delete all of the criteria and substitute new criteria:
-- (g) to establish and maintain standards for qualifications that lead to teacher registration:
-- (h) to review, at any time, the standards for qualifications established under paragraph (g) and, after consulting the Minister,—
-  - (i) vary, delete, or replace 1 or more of the standards; or
-  - (ii) add 1 or more standards; or
-  - (iii) delete all of the standards and substitute new standards:
-- (i) to conduct, in conjunction with quality assurance agencies, approvals of teacher education programmes:
-- (j) to establish and maintain—
-  - (i) standards for ongoing practice; and
-  - (ii) criteria for the issue of practising certificates of different kinds:
-- (ja) to review, at any time, the standards for ongoing practice or criteria for the issue of practising certificates established under paragraph (j), and, after consulting the Minister,—
-  - (i) vary, delete, or replace 1 or more of the standards or criteria; or
-  - (ii) add 1 or more standards or criteria; or
-  - (iii) delete all the standards or criteria and substitute new standards or criteria:
-- (k) to establish and maintain a code of conduct for teachers under [section 485](#LMS172220):
-- (l) to monitor and enforce the requirements relating to mandatory reporting in this subpart and [Schedule 3](#LMS261224):
-- (m) to perform the disciplinary functions in this subpart relating to teacher misconduct and reports of teacher convictions:
-- (n) to set the criteria for reporting serious misconduct and for reporting on competence issues:
-- (o) to perform the functions in this subpart relating to teacher competence:
-- (p) to co-ordinate a system providing for the vetting by the Police of all teachers:
-- (pa) to prosecute, as the Teaching Council considers appropriate, breaches of the requirements of this Act relating to mandatory reports to the Teaching Council, teacher registration, practising certificates, and limited authorities to teach:
-- (q) to perform any other functions conferred on it by this Act or any other enactment.
+- (a) carry out the functions under [Schedule 3](#LMS261224) relating to teacher registration:
+- (b) conduct, in conjunction with quality assurance agencies,—
+  - (i) approvals of teacher education programmes; and
+  - (ii) monitoring and review of delivery of those programmes:
+- (c) monitor and enforce the requirements relating to mandatory reporting in this subpart and [Schedule 3](#LMS261224):
+- (d) perform the disciplinary functions in this subpart relating to teacher misconduct and reports of teacher convictions:
+- (e) set the criteria for reporting serious misconduct and for reporting on competence issues:
+- (f) perform the functions in this subpart relating to teacher competence:
+- (g) co-ordinate a system providing for the vetting by the Police of all teachers:
+- (h) prosecute, as the Teaching Council considers appropriate, breaches of the requirements of this Act relating to mandatory reports to the Council, teacher registration, practising certificates, and limited authorities to teach:
+- (i) perform any other functions conferred on it by this Act or any other legislation.
 
-(2) The functions that the Teaching Council may perform, with the written approval of the Minister, are as follows:
-
-- (a) to provide leadership to the education profession:
-- (b) to enhance the status of education leaders:
-- (c) to identify and disseminate best practice in education leadership.
+(2) *\[Repealed\]*
 
 (3) The Teaching Council may, by written notice to a governing body, require the governing body to give the Teaching Council, within a time specified in the notice, any information specified in the notice, and the governing body must within that time give the Teaching Council in writing all information so required that is reasonably necessary or desirable for the Teaching Council to have for the proper administration of this subpart.
+
+(3A) For the purpose of carrying out its functions in subsection (1)(b), the Teaching Council may, by written notice, require a teacher education programme provider to give the Council any information specified in the notice within a specified time.
+
+(3B) The Teaching Council may do 1 or more of the following after consulting the Secretary:
+
+- (a) impose conditions on the approval of a teacher education programme when approving the programme:
+- (b) impose new conditions on the approval:
+- (c) amend or revoke any existing conditions:
+- (d) cancel a programme approval.
 
 (4) The Teaching Council has and may exercise all other powers conferred by this Act or reasonably necessary for the purpose of performing its functions.
 
@@ -14670,7 +15003,7 @@ The purpose of the Teaching Council is to ensure safe and high-quality leadershi
 
 (6) When performing its functions and exercising its powers, the Teaching Council must act in accordance with the rules of natural justice.
 
-(7) When performing its functions under subsection (1)(g), (h), or (i), the Teaching Council must—
+(7) When performing its functions under subsection (1)(b), the Teaching Council must—
 
 - (a) consult the Secretary; and
 - (b) have regard to any advice given by the Secretary.
@@ -14680,19 +15013,16 @@ The purpose of the Teaching Council is to ensure safe and high-quality leadershi
 <details><summary>Amendment history</summary>
 
 - Section 479 heading: amended, on 20 November 2021, by [section 4(1)](../2021/47-education-and-training-teaching-council-fees-levies-and-costs-amendment-act-2021.md#LMS532613) of the Education and Training (Teaching Council Fees, Levies, and Costs) Amendment Act 2021 (2021 No 47).
-- Section 479(1): amended, on 20 November 2021, by [section 4(2)](../2021/47-education-and-training-teaching-council-fees-levies-and-costs-amendment-act-2021.md#LMS532613) of the Education and Training (Teaching Council Fees, Levies, and Costs) Amendment Act 2021 (2021 No 47).
-- Section 479(1)(a): replaced, on 20 November 2021, by [section 4(3)](../2021/47-education-and-training-teaching-council-fees-levies-and-costs-amendment-act-2021.md#LMS532613) of the Education and Training (Teaching Council Fees, Levies, and Costs) Amendment Act 2021 (2021 No 47).
-- Section 479(1)(b): replaced, on 20 November 2021, by [section 4(3)](../2021/47-education-and-training-teaching-council-fees-levies-and-costs-amendment-act-2021.md#LMS532613) of the Education and Training (Teaching Council Fees, Levies, and Costs) Amendment Act 2021 (2021 No 47).
-- Section 479(1)(c): replaced, on 20 November 2021, by [section 4(3)](../2021/47-education-and-training-teaching-council-fees-levies-and-costs-amendment-act-2021.md#LMS532613) of the Education and Training (Teaching Council Fees, Levies, and Costs) Amendment Act 2021 (2021 No 47).
-- Section 479(1)(ja): inserted, on 19 November, by [section 18(1)](../2025/65-education-and-training-amendment-act-2025.md#LMS1426321) of the Education and Training Amendment Act 2025 (2025 No 65).
-- Section 479(1)(pa): inserted, on 1 August 2022, by [section 43](../2022/38-education-and-training-amendment-act-2022.md#LMS608049) of the Education and Training Amendment Act 2022 (2022 No 38).
-- Section 479(1)(pa): amended, on 19 November 2025, by [section 18(2)](../2025/65-education-and-training-amendment-act-2025.md#LMS1426321) of the Education and Training Amendment Act 2025 (2025 No 65).
-- Section 479(2): replaced, on 20 November 2021, by [section 4(4)](../2021/47-education-and-training-teaching-council-fees-levies-and-costs-amendment-act-2021.md#LMS532613) of the Education and Training (Teaching Council Fees, Levies, and Costs) Amendment Act 2021 (2021 No 47).
+- Section 479(1): replaced, on 6 July 2026, by [section 45(1)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546676) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Section 479(2): repealed, on 6 July 2026, by [section 45(2)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546676) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
 - Section 479(3): inserted, on 20 November 2021, by [section 4(4)](../2021/47-education-and-training-teaching-council-fees-levies-and-costs-amendment-act-2021.md#LMS532613) of the Education and Training (Teaching Council Fees, Levies, and Costs) Amendment Act 2021 (2021 No 47).
+- Section 479(3A): inserted, on 6 July 2026, by [section 45(3)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546676) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Section 479(3B): inserted, on 6 July 2026, by [section 45(3)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546676) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
 - Section 479(4): inserted, on 20 November 2021, by [section 4(4)](../2021/47-education-and-training-teaching-council-fees-levies-and-costs-amendment-act-2021.md#LMS532613) of the Education and Training (Teaching Council Fees, Levies, and Costs) Amendment Act 2021 (2021 No 47).
 - Section 479(5): inserted, on 20 November 2021, by [section 4(4)](../2021/47-education-and-training-teaching-council-fees-levies-and-costs-amendment-act-2021.md#LMS532613) of the Education and Training (Teaching Council Fees, Levies, and Costs) Amendment Act 2021 (2021 No 47).
 - Section 479(6): inserted, on 20 November 2021, by [section 4(4)](../2021/47-education-and-training-teaching-council-fees-levies-and-costs-amendment-act-2021.md#LMS532613) of the Education and Training (Teaching Council Fees, Levies, and Costs) Amendment Act 2021 (2021 No 47).
 - Section 479(7): inserted, on 19 November 2025, by [section 18(3)](../2025/65-education-and-training-amendment-act-2025.md#LMS1426321) of the Education and Training Amendment Act 2025 (2025 No 65).
+- Section 479(7): amended, on 6 July 2026, by [section 45(4)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546676) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
 - Section 479 compare note: replaced, on 20 November 2021, by [section 4(5)](../2021/47-education-and-training-teaching-council-fees-levies-and-costs-amendment-act-2021.md#LMS532613) of the Education and Training (Teaching Council Fees, Levies, and Costs) Amendment Act 2021 (2021 No 47).
 
 </details>
@@ -14720,7 +15050,7 @@ The purpose of the Teaching Council is to ensure safe and high-quality leadershi
 
 (4) Before issuing a notice under subsection (1), the Teaching Council must—
 
-- (a) consult registered teachers and holders of a limited authority to teach on any proposed fees or levies; and
+- (a) consult the Minister, registered teachers, and holders of a limited authority to teach on any proposed fees or levies; and
 - (b) receive the views presented to it with an open mind and give those views due consideration when making a decision on the proposed fees or levies.
 
 (5) The Teaching Council may also charge a fee for any goods or services it provides in accordance with its functions under [section 479(1)](#LMS172214).
@@ -14748,18 +15078,77 @@ The purpose of the Teaching Council is to ensure safe and high-quality leadershi
 <details><summary>Amendment history</summary>
 
 - Section 480: replaced, on 20 November 2021, by [section 5](../2021/47-education-and-training-teaching-council-fees-levies-and-costs-amendment-act-2021.md#LMS532615) of the Education and Training (Teaching Council Fees, Levies, and Costs) Amendment Act 2021 (2021 No 47).
+- Section 480(4)(a): amended, on 6 July 2026, by [section 46](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546677) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
+
+<a id="LMS1634684"></a>
+
+#### 480A Functions of Secretary
+
+(1) The functions of the Secretary are to—
+
+**Teacher registration**
+
+- (a) establish and maintain criteria for teacher registration under [Schedule 3](#LMS261224) that the Secretary considers necessary or desirable:
+
+**Standards and criteria for qualifications, ongoing practice, and practising certificates**
+
+- (b) establish and maintain standards for qualifications that lead to teacher registration:
+- (c) establish and maintain—
+  - (i) standards for ongoing practice; and
+  - (ii) criteria for the issue of practising certificates of different kinds:
+
+**Code of conduct**
+
+- (d) establish and maintain a code of conduct for teachers under [section 485](#LMS172220):
+
+**Reviews and subsequent action**
+
+- (e) review the following in accordance with subsection (2):
+  - (i) the criteria for teacher registration established under paragraph (a):
+  - (ii) the standards and criteria for qualifications, ongoing practice, and practising certificates established under paragraphs (b) and (c):
+  - (iii) the code of conduct established under [section 485](#LMS172220):
+- (f) vary, delete, add to, or replace 1 or more criteria or standards established under paragraphs (a) to (c) after—
+  - (i) a review under paragraph (e); and
+  - (ii) consulting the Teaching Council and the organisations of employees affected by the criteria or standards:
+- (g) vary, add to, or replace the code of conduct established under [section 485](#LMS172220) after a review under paragraph (e).
+
+(2) The Secretary must carry out the reviews referred to in subsection (1)(e)—
+
+- (a) at least once every 7 years; or
+- (b) at shorter intervals if the Secretary thinks there is good reason to do so.
+
+<details><summary>Amendment history</summary>
+
+- Section 480A: inserted, on 6 July 2026, by [section 47](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546679) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
 
 </details>
 
 <a id="LMS172217"></a>
 
-#### 481 Ministerial powers
+#### 481 Powers of Minister and Secretary
 
 (1) For the purpose of ascertaining whether the Teaching Council is complying, or has complied, with this subpart and [Schedule 3](#LMS261224), the Minister may commission an independent audit of the conduct of the Teaching Council’s functions.
 
-(2) The Minister may, by written notice to the Teaching Council, require the Teaching Council to provide to the Minister any financial, statistical, or other information, including information relating to the performance of the functions of the Teaching Council or any of its committees.
+(2) The Minister or the Secretary may, by written notice to the Teaching Council, require the Teaching Council to provide to the Minister or the Secretary any financial, statistical, or other information, including information relating to the performance of the functions of the Teaching Council or any of its committees.
+
+(3) Despite anything in this subpart, the Minister may not give a direction or intervene in any matter that relates to any specific registration, competence, conduct, or disciplinary matter being considered by any of the following:
+
+- (a) the Teaching Council:
+- (b) the Complaints Assessment Committee:
+- (c) the Disciplinary Tribunal:
+- (d) the Competence Authority.
 
 1989 No 80 [s 384](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 481 heading: replaced, on 6 July 2026, by [section 48(1)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1600680) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Section 481(2): amended, on 6 July 2026, by [section 48(2)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1600680) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Section 481(3): inserted, on 6 July 2026, by [section 48(3)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1600680) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
 
 <a id="LMS280243"></a>
 
@@ -14777,7 +15166,7 @@ The purpose of the Teaching Council is to ensure safe and high-quality leadershi
 
 (4) A statement of Government policy comes into effect on the date specified in the *Gazette* notice, which date must be on or after the date of the notice and is to be treated as the date on which the statement is issued.
 
-(5) When performing its functions, the Teaching Council must have regard to any relevant statement of Government policy.
+(5) When performing its functions, the Teaching Council must give effect to any relevant statement of Government policy.
 
 (6) A statement of Government policy may be amended, revoked, or replaced in the same way as it is given.
 
@@ -14787,29 +15176,142 @@ The purpose of the Teaching Council is to ensure safe and high-quality leadershi
 
 <details><summary>Amendment history</summary>
 
+- Section 482(5): amended, on 6 July 2026, by [section 49](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1609130) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
 - Section 482(7): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
+### Reporting and financial obligations
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 6 July 2026, by [section 50](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1609136) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
+
+<a id="LMS1634702"></a>
+
+#### 482A Obligation to prepare statement of intent
+
+(1) The Teaching Council must prepare a statement of intent at least once in every 3-year period.
+
+(2) A statement of intent must relate to the next financial year and at least the following 3 financial years.
+
+(3) A statement of intent must, for the period to which it relates,—
+
+- (a) set out the strategic objectives that the Teaching Council intends to achieve or contribute to:
+- (b) explain the nature and scope of the Teaching Council’s functions and intended operations:
+- (c) explain how the Teaching Council intends to manage its functions and operations to meet its strategic intentions:
+- (d) explain how the Teaching Council proposes to manage its organisational health and capability:
+- (e) explain how the Teaching Council proposes to assess its performance:
+- (f) set out and explain any other matters that—
+  - (i) are reasonably necessary to achieve an understanding of the Teaching Council’s strategic intentions and capability:
+  - (ii) the Teaching Council is required to include in its statement of intent under this Act or another Act.
+
+**Ministerial involvement in statement of intent**
+
+(4) The Minister may, if the Minister considers it necessary or desirable,—
+
+- (a) require the Teaching Council to provide the Minister with a draft statement of intent:
+- (b) make comments on a draft statement of intent:
+- (c) agree with the Teaching Council that information additional to that referred to in subsection (3) be included in a statement of intent:
+- (d) by written notice, require the Teaching Council to—
+  - (i) amend information included in a statement of intent:
+  - (ii) provide a new statement of intent that complies with this section:
+  - (iii) follow a particular process or time frame in relation to the matters referred to in paragraphs (a) to (d)(ii).
+
+(5) Despite subsection (2), the Minister may require the new statement of intent to relate to the remainder of the current financial year in addition to the next financial year and at least the following 3 financial years.
+
+<details><summary>Amendment history</summary>
+
+- Section 482A: inserted, on 6 July 2026, by [section 50](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1609136) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
+
+<a id="LMS1634703"></a>
+
+#### 482B Obligation to publish and present statement of intent
+
+(1) The Teaching Council must, as soon as practicable, publish a statement of intent prepared under [section 482A](#LMS1634702) on an Internet site maintained by or on behalf of the Council.
+
+(2) The Teaching Council must, as soon as practicable after preparing a statement of intent, present it to the House of Representatives.
+
+<details><summary>Amendment history</summary>
+
+- Section 482B: inserted, on 6 July 2026, by [section 50](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1609136) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
+
+<a id="LMS1634704"></a>
+
+#### 482C Obligation to prepare statement of performance expectations
+
+(1) Before the start of each financial year, the Teaching Council must prepare a statement of performance expectations for the financial year.
+
+(2) A statement of performance expectations must—
+
+- (a) identify the nature of key outputs that the Teaching Council intends to deliver; and
+- (b) include an explanation of what the outputs are intended to achieve and how delivery of the outputs will be assessed against the statement of intent; and
+- (c) contain forecast financial statements prepared in accordance with generally accepted accounting practice.
+
+(3) In preparing a statement of performance expectations under subsection (1), the Teaching Council must have regard to any expectations of the Minister that are communicated to the Council in writing and that relate to—
+
+- (a) the Teaching Council’s work programme; or
+- (b) engagement with the Minister or the Ministry.
+
+**Ministerial involvement in statement of performance expectations**
+
+(4) The Minister may, if the Minister considers it necessary or desirable,—
+
+- (a) require the Teaching Council to provide the Minister with a draft statement of performance expectations:
+- (b) make comments on a draft statement of performance expectations:
+- (c) agree with the Teaching Council that information additional to that referred to in subsection (2) be included in a statement of performance expectations:
+- (d) by written notice, require the Teaching Council to—
+  - (i) amend information included in a statement of performance expectations:
+  - (ii) provide a new statement of performance expectations that complies with this section:
+  - (iii) follow a particular process or time frame in relation to the matters referred to in paragraphs (a) to (d)(ii).
+
+<details><summary>Amendment history</summary>
+
+- Section 482C: inserted, on 6 July 2026, by [section 50](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1609136) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
+
+<a id="LMS1634705"></a>
+
+#### 482D Obligation to publish and present statement of performance expectations
+
+(1) The Teaching Council must, as soon as practicable, publish a statement of performance expectations prepared under [section 482C](#LMS1634704) on an Internet site maintained by or on behalf of the Council.
+
+(2) The Teaching Council must, as soon as practicable after preparing a statement of performance expectations, present it to the House of Representatives.
+
+<details><summary>Amendment history</summary>
+
+- Section 482D: inserted, on 6 July 2026, by [section 50](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1609136) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
 
 </details>
 
 <a id="LMS172218"></a>
 
-#### 483 Reports
+#### 483 Annual report on operations
 
-(1) At least every 3 years, following consultation with teachers, the Government, and the public, the Teaching Council must publish on an Internet site maintained by or on behalf of the Teaching Council a report setting out its strategic direction for the next 5 years.
+(1) The Teaching Council must, as soon as practicable after the end of each financial year, prepare an annual report on its operations.
 
-(2) The Teaching Council must present to the House of Representatives an annual report on its operations.
+(2) The Teaching Council must publish an annual report on an Internet site maintained by or on behalf of the Teaching Council.
 
-(3) The annual report must include (without limitation)—
+(3) The Teaching Council must, as soon as practicable after preparing an annual report, present it to the House of Representatives.
 
-- (a) the audited financial statements of the Teaching Council; and
-- (b) a report on how the Teaching Council has complied with the requirement under [section 482(5)](#LMS280243) to have regard to any relevant statement of Government policy.
+(4) The annual report must include (without limitation)—
 
-1989 No 80 [s 385](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+- (a) a statement of performance for the financial year, including the outputs achieved, as compared with the outputs intended to be delivered (which were included in the statement of performance expectations); and
+- (b) the financial statements of the Teaching Council that have been audited by a qualified auditor (within the meaning of [section 35](../2013/101-financial-reporting-act-2013.md#DLM4632944) of the Financial Reporting Act 2013); and
+- (c) an audit report from the person who audited the financial statements; and
+- (d) a report on how the Teaching Council has complied with the requirement under [section 482(5)](#LMS280243) to give effect to any relevant statement of Government policy; and
+- (e) any other matters that relate to or affect the Teaching Council’s operations that the Teaching Council is otherwise required, or has undertaken, to report on in its annual report.
 
 <details><summary>Amendment history</summary>
 
-- Section 483(2): replaced, on 19 November 2025, by [section 19](../2025/65-education-and-training-amendment-act-2025.md#LMS1426322) of the Education and Training Amendment Act 2025 (2025 No 65).
-- Section 483(3): inserted, on 19 November 2025, by [section 19](../2025/65-education-and-training-amendment-act-2025.md#LMS1426322) of the Education and Training Amendment Act 2025 (2025 No 65).
+- Section 483: replaced, on 6 July 2026, by [section 51](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1609138) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
 
 </details>
 
@@ -14825,20 +15327,25 @@ The Teaching Council may establish advisory committees for specific aspects of i
 
 #### 485 Code of conduct
 
-(1) The Teaching Council must establish and maintain a code of conduct for teachers.
+(1) The Secretary must establish and maintain a code of conduct for teachers.
 
-(2) When preparing the code of conduct (and any amendments to it), the Teaching Council—
+(1A) Despite [clause 2](40-public-service-act-2020.md#LMS356992) of Schedule 6 of the Public Service Act 2020, the Secretary must not delegate to any person the functions or duties under this section.
 
-- (a) must take all reasonable steps—
-  - (i) to consult those who are to be bound by it; and
-  - (ii) to consult the Public Service Commissioner; and
-- (b) must have regard to any relevant minimum standards of integrity and conduct or code of conduct that the Public Service Commissioner sets or issues under [section 17](40-public-service-act-2020.md#LMS356879) of the Public Service Act 2020.
+(2) When preparing the code of conduct (and any amendments to it), the Secretary—
 
-(3) The chairperson of the Teaching Council must sign the code of conduct.
+- (a) must take all reasonable steps to consult—
+  - (i) those who are bound by it; and
+  - (ii) the Teaching Council; and
+  - (iii) the Public Service Commissioner; and
+- (b) must have regard to—
+  - (i) any relevant minimum standards of integrity and conduct or code of conduct that the Public Service Commissioner sets or issues under [section 17](40-public-service-act-2020.md#LMS356879) of the Public Service Act 2020; and
+  - (ii) any code of conduct that the Secretary issues under [section 598](#LMS267846).
+
+(3) *\[Repealed\]*
 
 (4) The code of conduct, or an amendment to the code of conduct, is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
-(5) The Teaching Council must take all reasonable steps to ensure that those bound by the code of conduct are aware of its existence and where it is available.
+(5) The Secretary must take all reasonable steps to ensure that those bound by the code of conduct are aware of its existence and where it is available.
 
 (6) The code of conduct prepared under this section is binding on all teachers who hold a practising certificate and on all authorised persons.
 
@@ -14859,11 +15366,13 @@ The Teaching Council may establish advisory committees for specific aspects of i
 
 <details><summary>Amendment history</summary>
 
-- Section 485(2)(a)(ii): amended, on 7 August 2020, by [section 135](40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
-- Section 485(2)(b): amended, on 7 August 2020, by [section 135](40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
-- Section 485(3): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 485(1): amended, on 6 July 2026, by [section 52(1)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546680) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Section 485(1A): inserted, on 6 July 2026, by [section 52(2)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546680) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Section 485(2): replaced, on 6 July 2026, by [section 52(3)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546680) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Section 485(3): repealed, on 6 July 2026, by [section 52(4)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546680) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
 - Section 485(4): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 485(5): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 485(5): amended, on 6 July 2026, by [section 52(1)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546680) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
 
 </details>
 
@@ -14873,7 +15382,7 @@ The Teaching Council may establish advisory committees for specific aspects of i
 
 (1) The Teaching Council must make rules providing for—
 
-- (a) the conduct of elections for electing members to the Teaching Council, including the election process; and
+- (a) *\[Repealed\]*
 - (b) a Complaints Assessment Committee to—
   - (i) investigate complaints of misconduct about, and reports of convictions of, teachers; and
   - (ii) carry out any other function, and exercise any power, given under this Act or delegated to it by the Teaching Council; and
@@ -14906,6 +15415,7 @@ The Teaching Council may establish advisory committees for specific aspects of i
 
 <details><summary>Amendment history</summary>
 
+- Section 486(1)(a): repealed, on 6 July 2026, by [section 53](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1600681) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
 - Section 486(1)(c): amended, on 1 August 2022, by [section 73](../2022/38-education-and-training-amendment-act-2022.md#LMS608105) of the Education and Training Amendment Act 2022 (2022 No 38).
 - Section 486(4): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 486(5): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
@@ -14923,20 +15433,35 @@ The Teaching Council may establish advisory committees for specific aspects of i
 - (a) to appoint a chief executive:
 - (b) to make rules:
 - (c) relating to voluntary deregistration:
-- (d) relating to cancellation of registration, practising certificates, or limited authorities to teach:
-- (e) to establish and maintain a code of conduct for teachers under [section 485](#LMS172220).
+- (d) relating to cancellation of registration, practising certificates, or limited authorities to teach.
+- (e) *\[Repealed\]*
 
 1989 No 80 [s 389](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 487(2)(e): repealed, on 6 July 2026, by [section 54](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546681) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
 
 <a id="LMS172223"></a>
 
 #### 488 Chief executive and employees
 
-(1) The Teaching Council may appoint a chief executive and any other employees it thinks necessary for the efficient performance of its functions.
+(1) The Teaching Council may appoint a chief executive—
 
-(2) A person appointed under subsection (1) may not be a member of the Teaching Council.
+- (a) for a term not exceeding 5 years; and
+- (b) who is not a member of the Teaching Council.
 
-1989 No 80 [s 390](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+(2) The chief executive may be reappointed.
+
+(3) The Teaching Council may appoint any other employees it thinks necessary or desirable for the efficient performance of its functions.
+
+<details><summary>Amendment history</summary>
+
+- Section 488: replaced, on 6 July 2026, by [section 55](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1600685) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
 
 ### Mandatory reporting
 
@@ -15056,7 +15581,7 @@ The Teaching Council may establish advisory committees for specific aspects of i
 
 #### 495 Complaints about conduct
 
-(1) A person who wishes to make a complaint about the conduct of a teacher, including complaints about possible breaches of the code of conduct prepared by the Teaching Council under [section 485](#LMS172220), must first make the complaint to the teacher’s employer, unless one of the circumstances in subsection (2) applies.
+(1) A person who wishes to make a complaint about the conduct of a teacher, including complaints about possible breaches of the code of conduct prepared by the Secretary under [section 485](#LMS172220), must first make the complaint to the teacher’s employer, unless one of the circumstances in subsection (2) applies.
 
 (2) Any person (including a parent, an employer, or a member of the Teaching Council) may make a written complaint to the Teaching Council about the conduct of a teacher—
 
@@ -15068,6 +15593,12 @@ The Teaching Council may establish advisory committees for specific aspects of i
 (3) A complaint by an employer or a former employer must include a report of any action that the employer or former employer has taken in relation to it.
 
 1989 No 80 [s 399](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 495(1): amended, on 6 July 2026, by [section 56](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546682) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
 
 <a id="LMS172235"></a>
 
@@ -16936,7 +17467,11 @@ A person who intentionally contravenes [section 455(1)](#LMS260409) commits an o
 
 (5) [Subpart 4](#LMS240416) concerns employment matters.
 
+(5A) [Subpart 4A](#LMS1634891) sets out provisions concerning system monitoring studies.
+
 (6) [Subpart 5](#LMS258106) concerns information and reporting.
+
+(6A) Subpart 5A sets out provisions concerning the Director of Regulation.
 
 (7) [Subpart 6](#LMS258046) concerns entry and inspection.
 
@@ -16947,6 +17482,13 @@ A person who intentionally contravenes [section 455(1)](#LMS260409) commits an o
 (10) [Subpart 9](#LMS237919) sets out consequential amendments and repeals.
 
 1989 No 80 [s 308](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 547(5A): inserted, on 6 July 2026, by [section 58(1)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546716) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Section 547(6A): inserted, on 6 July 2026, by [section 58(2)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546716) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
 
 <a id="LMS258030"></a>
 
@@ -18260,7 +18802,9 @@ Education service chief executives and employees are not personally liable for a
 
 - (a) representatives of the employers whose employees are to be bound by the code of conduct, which representatives must be employers, or organisations of employers, of persons employed in the education service; and
 - (b) the organisations of employees employed in the education service that represent the employees who are to be bound by the code of conduct; and
-- (c) the Public Service Commissioner, and must have regard to any code of conduct issued by the Commissioner under [section 17](40-public-service-act-2020.md#LMS356879) of the Public Service Act 2020.
+- (c) the Public Service Commissioner, and must have regard to—
+  - (i) any code of conduct that the Commissioner has issued under [section 17](40-public-service-act-2020.md#LMS356879) of the Public Service Act 2020; and
+  - (ii) any code of conduct that the Secretary has issued under [section 485](#LMS172220).
 
 (4) Nothing in this section prevents an employer from prescribing standards of integrity or conduct that are to apply to that employer's employees (being standards that are not inconsistent with any code of conduct issued by the Secretary under this section and that apply in relation to employees of that employer).
 
@@ -18270,7 +18814,7 @@ Education service chief executives and employees are not personally liable for a
 
 <details><summary>Amendment history</summary>
 
-- Section 598(3)(c): amended, on 7 August 2020, by [section 135](40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 598(3)(c): replaced, on 6 July 2026, by [section 60](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546718) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
 
 </details>
 
@@ -18582,6 +19126,81 @@ The council, for just cause or excuse, may remove the chief executive from offic
 (2) Any additional criteria developed by the board must not be inconsistent with any eligibility criteria issued by the Minister under [section 617](#LMS272537).
 
 (3) In developing any additional criteria, the board must consult its school community.
+
+<a id="LMS1634891"></a>
+
+### Subpart 4A System monitoring studies
+
+<details><summary>Amendment history</summary>
+
+- Subpart 4A: inserted, on 6 July 2026, by [section 61](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546723) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
+
+<a id="LMS1634892"></a>
+
+#### 618A Minister to notify system monitoring studies
+
+The Minister may, by notice in the *Gazette*, specify—
+
+- (a) 1 or more system monitoring studies that registered schools must participate in if selected (a **notified study**); and
+- (b) the dates on which the schools must participate in those studies.
+
+<details><summary>Amendment history</summary>
+
+- Section 618A: inserted, on 6 July 2026, by [section 61](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546723) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
+
+<a id="LMS1634895"></a>
+
+#### 618B Registered school must participate in system monitoring studies
+
+(1) The following persons must ensure that a registered school participates in a system monitoring study notified under [section 618A](#LMS1634892) if the school is selected to take part in that study:
+
+- (a) in the case of a State school, the board of the school:
+- (b) in the case of a charter school, the sponsor:
+- (c) in the case of a private school, the managers.
+
+(2) If a registered school is selected to take part in a notified study, persons in that school holding a teaching position and students selected to participate must make best endeavours to answer questions associated with the study.
+
+(3) However, subsections (1) and (2) do not apply to—
+
+- (a) a specified kura board:
+- (b) a registered school that does not provide instruction in the language of the notified study:
+- (c) a registered school that has been granted an exemption under [section 618C](#LMS1634896).
+
+<details><summary>Amendment history</summary>
+
+- Section 618B: inserted, on 6 July 2026, by [section 61](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546723) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
+
+<a id="LMS1634896"></a>
+
+#### 618C Minister may grant exemption
+
+(1) The Minister may, by notice, exempt a specified registered school from the obligation to comply with [section 618B(1) and (2)](#LMS1634895).
+
+(2) The Minister may grant the exemption only if—
+
+- (a) the Minister is satisfied that—
+  - (i) participating in the study would cause undue hardship to the school, its staff, or students; or
+  - (ii) there has been an unforeseen event affecting the school, its staff, or students; or
+- (b) the Minister considers there is another acceptable reason for granting the exemption.
+
+(3) The Minister may grant the exemption unconditionally or subject to any conditions that the Minister may specify in the notice.
+
+(4) The exemption notice must—
+
+- (a) identify the specified school that is exempt from the obligation to comply with [section 618B(1) and (2)](#LMS1634895); and
+- (b) give reasons for the exemption.
+
+<details><summary>Amendment history</summary>
+
+- Section 618C: inserted, on 6 July 2026, by [section 61](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546723) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
 
 <a id="LMS258106"></a>
 
@@ -22954,15 +23573,17 @@ In this subpart,—
 
 In this subpart,—
 
-**conversion date**, in relation to a converted school, means the date on which the State school became a charter school
+**conversion date** has the meaning given in [section 10(1)](#LMS171311)
 
-**converted school** means a former State school that has become a charter school in accordance with an approval granted to a sponsor under [section 212I](#LMS997644)
+**converted school** has the meaning given in [section 10(1)](#LMS171311)
 
 **sponsor** has the meaning given in [section 10(1)](#LMS171311).
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 114: inserted, on 1 October 2024, by [section 63(2)(a)](../2024/40-education-and-training-amendment-act-2024.md#LMS965389) of the Education and Training Amendment Act 2024 (2024 No 40).
+- Schedule 1 clause 114 **conversion date**: replaced, on 6 July 2026, by [section 67(2)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546749) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Schedule 1 clause 114 **converted school**: replaced, on 6 July 2026, by [section 67(2)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546749) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
 
 </details>
 
@@ -23913,13 +24534,17 @@ The disestablishment of NZIST does not, by itself, affect any of the following m
 
 #### 152 Application of clauses 153 to 162
 
-(1) [Clauses 153 to 162](#LMS1538262) apply during the period beginning on commencement and ending on the close of 31 December 2027.
+(1) [Clauses 153 to 162](#LMS1538262) (other than [clause 155A](#LMS1635008)) apply during the period beginning on commencement and ending on the close of 31 December 2027.
+
+(1A) [Clause 155A](#LMS1635008) applies during the period beginning on 6 July 2026 and ending on the close of 31 December 2027.
 
 (2) The modification of this Act by [clause 153](#LMS1538262) does not affect the text of this Act, but requires it to be read as if amended in the manner indicated by that clause.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 152: inserted, on 22 October 2025, by [section 33(a)](../2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md#LMS1438870) of the Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56).
+- Schedule 1 clause 152(1): amended, on 6 July 2026, by [section 67(3)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546749) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Schedule 1 clause 152(1A): inserted, on 6 July 2026, by [section 67(4)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546749) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
 
 </details>
 
@@ -23965,6 +24590,20 @@ Despite [section 10(5)(a)](#LMS171311), an industry skills board that provides t
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 155: inserted, on 22 October 2025, by [section 33(a)](../2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md#LMS1438870) of the Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56).
+
+</details>
+
+<a id="LMS1635008"></a>
+
+#### 155A Industry skills board may be part of secondary–tertiary programme
+
+(1) Despite [clause 1(1)](#LMS176626) of Schedule 8, the Minister may, by notice in the *Gazette*, recognise as a provider group of secondary–tertiary programmes a group of organisations that includes 1 or more industry skills boards that provide training activities.
+
+(2) Despite [clause 5](#LMS177915) of Schedule 8, the Minister may, by notice in the *Gazette*, recognise as a lead provider of secondary–tertiary programmes an industry skills board that provides training activities.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 155A: inserted, on 6 July 2026, by [section 67(5)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546749) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
 
 </details>
 
@@ -25057,6 +25696,176 @@ Personal information that was held by the Secretary before the commencement date
 
 </details>
 
+<a id="LMS1634982"></a>
+
+## Part 10 Provisions relating to Education and Training (System Reform) Amendment Act 2026
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 10: inserted, on 6 July 2026, by [section 67(1)(a)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546749) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
+
+<a id="LMS1634928"></a>
+
+#### 204 Interpretation
+
+In this Part, **amendment Act** means the [Education and Training (System Reform) Amendment Act 2026](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546568).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 204: inserted, on 6 July 2026, by [section 67(1)(a)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546749) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
+
+<a id="LMS1634936"></a>
+
+### Subpart 1 Transitional provisions relating to transfer of Teaching Council functions
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 10 subpart 1: inserted, on 6 July 2026, by [section 67(1)(a)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546749) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
+
+<a id="LMS1634933"></a>
+
+#### 205 Interpretation
+
+In this subpart,—
+
+**commencement date** means the date on which this subpart comes into force
+
+**transferred function** means a function of the Teaching Council that, on and after the commencement date, becomes a function of the Secretary under [section 480A(1)](#LMS1634684).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 205: inserted, on 6 July 2026, by [section 67(1)(a)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546749) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
+
+<a id="LMS1634934"></a>
+
+#### 206 Consequences of transfer of functions of Teaching Council to Secretary
+
+On and after the commencement date,—
+
+- (a) information (including personal information) held by the Teaching Council in relation to a transferred function before the commencement date is to be treated as having been held by the Secretary; and
+- (b) anything done or omitted to be done or that is to be done by, or in relation to, the Teaching Council in relation to a transferred function must be treated as having been done or omitted or to be done by, or in relation to, the Secretary; and
+- (c) the Secretary may complete any matter or thing that would, but for the amendment Act, have been completed by the Teaching Council; and
+- (d) a reference to the Teaching Council (whether express or implied) in legislation (other than this Act), proceedings, or other documents must, in relation to a transferred function, be read as a reference to the Secretary unless the context otherwise requires.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 206: inserted, on 6 July 2026, by [section 67(1)(a)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546749) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
+
+<a id="LMS1634935"></a>
+
+#### 207 Code of conduct, standards, and criteria
+
+(1) This clause applies to—
+
+- (a) a code of conduct established or maintained under [section 485](#LMS172220) (as it read immediately before the commencement date) and in force before the commencement date; and
+- (b) standards or criteria issued under [section 479](#LMS172214) (as it read immediately before the commencement date)—
+  - (i) in force immediately before the commencement date; or
+  - (ii) that come into force after the commencement date.
+
+(2) The code of conduct continues in force on and after the commencement date and must be treated as if it were issued under [section 485](#LMS172220) (as amended by the amendment Act).
+
+(3) The standards and criteria must be treated as if they were issued under [section 480A](#LMS1634684).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 207: inserted, on 6 July 2026, by [section 67(1)(a)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546749) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
+
+<a id="LMS1634940"></a>
+
+### Subpart 2 Transitional provisions relating to membership of Teaching Council
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 10 subpart 2: inserted, on 6 July 2026, by [section 67(1)(a)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546749) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
+
+<a id="LMS1634938"></a>
+
+#### 208 Interpretation
+
+In this subpart, **commencement date** means the date on which this subpart comes into force.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 208: inserted, on 6 July 2026, by [section 67(1)(a)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546749) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
+
+<a id="LMS1634939"></a>
+
+#### 209 Membership of Teaching Council
+
+(1) This clause applies to members of the Teaching Council holding office under [section 475(1)(b)](#LMS172210) immediately before the commencement date.
+
+(2) The members remain in office until replaced in accordance with this clause (*see* [clause 4(1)](#LMS172259) of Schedule 19).
+
+(3) As soon as is reasonably practicable after the commencement date, the Minister must appoint members to the Teaching Council in accordance with [section 476](#LMS172255).
+
+(4) All previously appointed members of the Teaching Council cease to hold office when the Minister appoints the members (regardless of the number of members appointed by the Minister).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 209: inserted, on 6 July 2026, by [section 67(1)(a)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546749) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
+
+<a id="LMS1634943"></a>
+
+### Subpart 3 Transitional provisions relating to replacement of converted schools
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 10 subpart 3: inserted, on 6 July 2026, by [section 67(1)(a)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546749) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
+
+<a id="LMS1634942"></a>
+
+#### 210 Employees of converted schools
+
+(1) This clause applies to an employee—
+
+- (a) who is employed by a sponsor at a converted school that is or is to be replaced by a State school under [section 212ZEB](#LMS1634701); and
+- (b) who applies in writing for an equivalent position at that State school.
+
+(2) The employee must be offered the equivalent position unless—
+
+- (a) another employee to whom this clause applies is appointed to that position; or
+- (b) the employee’s appointment would contravene [section 92](#LMS176239) or [93](#LMS177671).
+
+(3) An employee appointed to an equivalent position is not entitled to receive any payment or other benefit on the ground that the position held by the employee in the converted school has ceased to exist.
+
+(4) This clause overrides anything to the contrary in—
+
+- (a) a relevant employment agreement:
+- (b) [Part 6A](../2000/24-employment-relations-act-2000.md#DLM59172) of the Employment Relations Act 2000:
+- (c) [sections 603](#LMS267852) and [604](#LMS267853).
+
+(5) In this clause, **equivalent position** means employment that, relative to the employee’s current position,—
+
+- (a) involves comparable duties and responsibilities; and
+- (b) is in the same general locality or a locality within reasonable commuting distance; and
+- (c) is on terms that treat the period of service with the sponsor of the converted school (and every other period of service recognised for the purposes of the previous position as continuous service) as if it were continuous service with the education service.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 210: inserted, on 6 July 2026, by [section 67(1)(a)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546749) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
+
 <a id="LMS172610"></a>
 
 ## Schedule 2 Special institutions
@@ -25189,12 +25998,18 @@ The Teaching Council must register an applicant under [clause 1](#LMS171845) if 
 - (a) is of good character; and
 - (b) is fit to be a teacher; and
 - (c) is satisfactorily trained to teach; and
-- (d) meets the criteria for teacher registration established under [section 479(1)(e)](#LMS172214); and
+- (d) meets the criteria for teacher registration established under [section 480A(1)(a)](#LMS1634684); and
 - (e) either—
   - (i) has not been convicted of a specified offence as defined in [section 23(1)](../2014/40-vulnerable-children-act-2014.md#DLM5501674) of the Children’s Act 2014; or
   - (ii) has been granted an exemption under [section 35](../2014/40-vulnerable-children-act-2014.md#DLM5501720) of the Children’s Act 2014 in respect of every conviction for a specified offence as defined in [section 23(1)](../2014/40-vulnerable-children-act-2014.md#DLM5501674) of that Act.
 
 1989 No 80 [s 353](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 2(d): amended, on 6 July 2026, by [section 68(1)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546750) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
 
 <a id="LMS171847"></a>
 
@@ -25385,7 +26200,7 @@ The Teaching Council must deregister a person if—
 
 - (a) is registered as a teacher; and
 - (b) has had a satisfactory Police vet within the past 3 years; and
-- (c) meets the standards and criteria for the issue of practising certificates maintained by the Teaching Council under [section 479(1)(j)](#LMS172214).
+- (c) meets the standards and criteria for the issue of practising certificates maintained by the Secretary under [section 480A(1)(c)](#LMS1634684).
 
 (3) A teacher's practising certificate must show clearly that the teacher is registered.
 
@@ -25396,7 +26211,7 @@ The Teaching Council must deregister a person if—
   - (ii) at any earlier time that the Teaching Council specifies, by notice, in respect of any or all kinds of practising certificate (*see* subclause (8A):
 - (b) a practising certificate issued to a teacher who does not already hold a current practising certificate expires—
   - (i) on the third anniversary of the day it is issued; or
-  - (ii) at any earlier time that the Teaching Council decides in accordance with the standards and criteria maintained under [section 479(1)(j)](#LMS172214).
+  - (ii) at any earlier time that the Teaching Council decides in accordance with the standards and criteria maintained under [section 480A(1)(c)](#LMS1634684).
 
 (5) A practising certificate expires when its holder's registration is cancelled.
 
@@ -25406,11 +26221,11 @@ The Teaching Council must deregister a person if—
   - (i) has satisfactory recent teaching experience; and
   - (ii) has had a satisfactory Police vet within the past 3 years; and
   - (iii) has completed satisfactory professional development during the past 3 years; and
-  - (iv) meets the standards and criteria maintained under [section 479(1)(j)](#LMS172214); or
+  - (iv) meets the standards and criteria maintained under [section 480A(1)(c)](#LMS1634684); or
 - (b) if it is satisfied that the teacher—
   - (i) has met the requirements for a refresh process specified under rules made under [section 486](#LMS172221); and
   - (ii) has had a satisfactory Police vet within the past 3 years; and
-  - (iii) meets the standards and criteria maintained under [section 479(1)(j)](#LMS172214).
+  - (iii) meets the standards and criteria maintained under [section 480A(1)(c)](#LMS1634684).
 
 (7) This subclause applies to a renewed practising certificate issued to a person if—
 
@@ -25442,7 +26257,11 @@ The Teaching Council must deregister a person if—
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3 clause 10(2)(c): amended, on 6 July 2026, by [section 68(2)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546750) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
 - Schedule 3 clause 10(4)(a)(ii): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Schedule 3 clause 10(4)(b)(ii): amended, on 6 July 2026, by [section 68(3)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546750) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Schedule 3 clause 10(6)(a)(iv): amended, on 6 July 2026, by [section 68(3)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546750) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Schedule 3 clause 10(6)(b)(iii): amended, on 6 July 2026, by [section 68(3)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546750) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
 - Schedule 3 clause 10(8A): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -26145,7 +26964,15 @@ The Chief Review Officer may review the performance of a community of learning.
 - (a) accept applications to enter into negotiations for integration under this schedule; and
 - (b) after giving any notice to the public that the Minister thinks fit, decide not to consider applications from particular areas.
 
+(4A) Despite subclause (4), the Minister must accept an application to enter into negotiations for integration if required to do so under [section 212ZEB](#LMS1634701).
+
 1989 No 80 [s 418](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 2(4A): inserted, on 6 July 2026, by [section 69](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546751) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
 
 <a id="LMS177856"></a>
 
@@ -28763,11 +29590,13 @@ Despite anything to the contrary in this Act or any other enactment relating to 
 The federation polytechnics and anchor polytechnics are responsible for—
 
 - (a) providing the Federation Committee with a secretariat and other staff to assist the Committee in the performance of its functions and for paying the remuneration and allowances of those staff; and
-- (b) meeting the office overheads and other costs and expenses reasonably incurred by the Committee in performing its functions.
+- (b) meeting the office overheads and other costs and expenses reasonably incurred by the Committee in performing its functions; and
+- (c) paying remuneration to the chairperson of the Federation Committee at a rate determined by the Minister in accordance with the fees framework referred to in [clause 17(3)](#LMS267913) of Schedule 11.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 11A clause 7: inserted, on 22 October 2025, by [section 35](../2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md#LMS1438872) of the Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56).
+- Schedule 11A clause 7(c): inserted, on 6 July 2026, by [section 71](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1600706) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
 
 </details>
 
@@ -30853,54 +31682,46 @@ A significant amendment made to a plan under [clause 22](#LMS172404)—
 
 #### 1 Term of office
 
-(1) The term of office of every member of the Teaching Council is 3 years and—
+(1) The term of office of an appointed member of the Teaching Council is 3 years or a shorter period as specified by the Minister in the member’s notice of appointment.
 
-- (a) an appointed member may be reappointed for 2 more terms; and
-- (b) an elected member may be re-elected for 2 more terms.
-
-(2) The term of office of all members of the Teaching Council—
-
-- (a) begins at the same time (when the term of office of their immediate predecessors expires); and
-- (b) ends at the same time (when their term of office expires).
+(2) An appointed member may be reappointed for 2 more terms.
 
 1989 No 80 [s 380A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 19 clause 1(1): replaced, on 6 July 2026, by [section 72(1)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1600707) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Schedule 19 clause 1(2): replaced, on 6 July 2026, by [section 72(1)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1600707) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
 
 <a id="LMS172212"></a>
 
 #### 2 Removal of members
 
-(1) The Minister may remove an appointed member of the Teaching Council under [clause 1(1)](#LMS172211).
+<details><summary>Amendment history</summary>
 
-(2) The Minister may remove an elected member of the Teaching Council under [clause 1(2)](#LMS177788).
+- Schedule 19 clause 2: repealed, on 6 July 2026, by [section 72(2)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1600707) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
 
-1989 No 80 [s 380B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS172258"></a>
 
 #### 3 Removal from office
 
-(1) The Minister may revoke the appointment of a member of the Teaching Council for just cause.
+(1) The Minister may, at any time and entirely at the Minister’s discretion, remove a member of the Teaching Council from office.
 
-(2) The Minister may, after consulting the Teaching Council, remove an elected member of the Teaching Council for just cause.
+(2) The removal must be made by written notice to the member.
 
-(3) The revocation or removal must be made by written notice to the member with a copy to the Teaching Council.
+(3) The notice must state the date on which the removal takes effect, which must not be earlier than the date on which the notice is received.
 
-(4) The written notice must state—
+(4) A copy of the notice must be given to the Teaching Council.
 
-- (a) the date on which the removal takes effect, which must be no earlier than the date on which the notice is received; and
-- (b) the reasons for the removal.
+(5) The Minister must notify the removal in the *Gazette* as soon as practicable after giving the notice.
 
-(5) In this clause, **just cause**—
-
-- (a) includes misconduct, inability to perform the functions of office, neglect of duty, and breach of any of the collective duties of the Teaching Council or the individual duties of members (depending on the seriousness of the breach); and
-- (b) in the case of a member who held a practising certificate under [clause 10](#LMS171860) of Schedule 3 when appointed, includes—
-  - (i) ceasing to hold the certificate; and
-  - (ii) the suspension of the certificate.
-
-(6) The Minister may remove a member with as little formality and technicality, and as much expedition, as is permitted by—
-
-- (a) the principles of natural justice; and
-- (b) a proper consideration of the matter.
+(6) *\[Repealed\]*
 
 (7) A Judge may be removed as a member in accordance with the removal provisions of this Act for a breach of the Teaching Council’s collective duties, but only if all of the other members are being removed for the same breach at the same time (and the removal does not affect the Judge’s tenure as a Judge).
 
@@ -30908,11 +31729,22 @@ A significant amendment made to a plan under [clause 22](#LMS172404)—
 
 1989 No 80 Schedule 21 [cl 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 19 clause 3(1): replaced, on 6 July 2026, by [section 72(3)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1600707) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Schedule 19 clause 3(2): replaced, on 6 July 2026, by [section 72(3)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1600707) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Schedule 19 clause 3(3): replaced, on 6 July 2026, by [section 72(3)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1600707) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Schedule 19 clause 3(4): replaced, on 6 July 2026, by [section 72(3)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1600707) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Schedule 19 clause 3(5): replaced, on 6 July 2026, by [section 72(3)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1600707) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Schedule 19 clause 3(6): repealed, on 6 July 2026, by [section 72(3)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1600707) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
+
 <a id="LMS172259"></a>
 
 #### 4 Continuation in office
 
-(1) Each member of the Teaching Council continues in office (unless the member ceases to hold office under subclause (4)) until a successor is appointed or elected.
+(1) Each member of the Teaching Council continues in office (unless the member ceases to hold office under subclause (4)) until a successor is appointed.
 
 (2) A member may resign from office by written notice to the Minister (with a copy to the Teaching Council) signed by the member.
 
@@ -30926,31 +31758,33 @@ A significant amendment made to a plan under [clause 22](#LMS172404)—
 
 1989 No 80 Schedule 21 [cl 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 19 clause 4(1): amended, on 6 July 2026, by [section 72(4)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1600707) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
+
 <a id="LMS172260"></a>
 
 #### 5 Extraordinary vacancies
 
 (1) An extraordinary vacancy occurs when a member dies or ceases to hold office.
 
-(2) If an extraordinary vacancy occurs within 6 months of the expiry of the vacating member’s term,—
+(2) If an extraordinary vacancy occurs, the Minister may appoint a replacement or leave the vacancy open.
 
-- (a) the Minister, in the case of an appointed member, may—
-  - (i) appoint a replacement; or
-  - (ii) leave the vacancy open:
-- (b) the Teaching Council, in the case of an elected member, may—
-  - (i) appoint a replacement; or
-  - (ii) leave the vacancy open.
+(3) A person appointed to fill an extraordinary vacancy holds office only for the remainder of the vacating member’s term.
 
-(3) If an extraordinary vacancy occurs more than 6 months before the expiry of the vacating member’s term,—
-
-- (a) the Minister, in the case of an appointed member, must appoint a replacement:
-- (b) the Teaching Council, in the case of an elected member, must—
-  - (i) appoint a replacement; or
-  - (ii) hold an election for a replacement.
-
-(4) A person appointed or elected to fill an extraordinary vacancy holds office only for the remainder of the vacating member’s term.
+(4) *\[Repealed\]*
 
 1989 No 80 Schedule 21 [cl 4A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 19 clause 5(2): replaced, on 6 July 2026, by [section 72(5)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1600707) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Schedule 19 clause 5(3): replaced, on 6 July 2026, by [section 72(5)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1600707) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Schedule 19 clause 5(4): repealed, on 6 July 2026, by [section 72(5)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1600707) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
 
 <a id="LMS172261"></a>
 
@@ -35198,6 +36032,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Education and Training (System Reform) Amendment Act 2026](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546568) (2026 No 32)
 
 Public Service Amendment Act 2026 (2026 No 23): [section 58](../2026/23-public-service-amendment-act-2026.md#LMS1461365)
 
