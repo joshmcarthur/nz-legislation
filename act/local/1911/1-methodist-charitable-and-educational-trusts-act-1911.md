@@ -9,15 +9,15 @@ assent: "1911-09-21"
 
 # Methodist Charitable and Educational Trusts Act 1911
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1911/1-methodist-charitable-and-educational-trusts-act-1911.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1911/1-methodist-charitable-and-educational-trusts-act-1911.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1911/1-methodist-charitable-and-educational-trusts-act-1911.md) · [Official version](https://www.legislation.govt.nz/act/local/1911/1/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1911/1-methodist-charitable-and-educational-trusts-act-1911.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1911/1-methodist-charitable-and-educational-trusts-act-1911.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1911/1-methodist-charitable-and-educational-trusts-act-1911.md) · [Official version](https://www.legislation.govt.nz/act/local/1911/1/en/2026-07-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 January 2021
+**Version as at:** 6 July 2026
 
 **Assent:** 21 September 1911
 
 **Commencement:** 21 September 1911
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint. See the notes at the end of this reprint for further details.
+Changes authorised by [subpart 2](../../public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019 have been made in this consolidation. See the notes at the end of this consolidation for further details.
 
 An Act to incorporate and confer certain powers on the Trustees of the Three Kings Institution, and to make other provisions in regard thereto
 
@@ -353,7 +353,7 @@ provided always that if the Board shall have entered into an integration agreeme
 
 #### 32 Course of instruction
 
-(1) The course of instruction provided at the institution shall be in accordance with the foundation curriculum policy statements and the national curriculum statements issued under [section 90](../../public/2020/38-education-and-training-act-2020.md#LMS171470) of the Education and Training Act 2020:
+(1) The course of instruction provided at the institution shall be in accordance with any national curriculum statements issued under [section 90](../../public/2020/38-education-and-training-act-2020.md#LMS171470) of the Education and Training Act 2020:
 
 provided that the general school programme of the institution shall reflect the special character of the institution as it may be established from time to time.
 
@@ -364,6 +364,7 @@ provided that the general school programme of the institution shall reflect the 
 <details><summary>Amendment history</summary>
 
 - Section 32: replaced, on 11 December 1976, by section 8 of the Methodist Charitable and Educational Trusts Amendment Act 1976 (1976 No 2 (P)).
+- Section 32(1): amended, on 6 July 2026, by [section 77](../../public/2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546762) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
 - Section 32(1): amended, on 1 August 2020, by [section 668](../../public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 
 </details>
@@ -534,17 +535,19 @@ In this Act, unless the context otherwise requires,—
 
 provided that it shall not be necessary to record the change of name against any outstanding duplicate of title.
 
-**Reprint notes**
+**Consolidation notes**
 
 ### 1 General
 
-This is a reprint of the Methodist Charitable and Educational Trusts Act 1911 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Methodist Charitable and Educational Trusts Act 1911 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-### 2 About this reprint
+### 2 About this consolidation
 
-This reprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+This consolidation is not an official version of the legislation under [section 78](../../public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
 
-### 3 Amendments incorporated in this reprint
+### 3 Amendments incorporated in this consolidation
+
+Education and Training (System Reform) Amendment Act 2026 (2026 No 32): [section 77](../../public/2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546762)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../../public/2020/38-education-and-training-act-2020.md#LMS367713)
 
