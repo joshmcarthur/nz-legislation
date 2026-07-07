@@ -10,9 +10,9 @@ gazetted: "2004-11-11"
 
 # Building (Forms) Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/385-building-forms-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/385-building-forms-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/385-building-forms-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/385/en/2026-01-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/385-building-forms-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/385-building-forms-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/385-building-forms-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/385/en/2026-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 January 2026
+**Version as at:** 7 July 2026
 
 Silvia Cartwright, Governor-General
 
@@ -469,6 +469,50 @@ Will the building work include any restricted building work?
 
 **Note**: Continue on another page if necessary.
 
+<a id="LMS1640946"></a>
+
+###### Self-certifiable plumbing
+
+Will the building work include any self-certifiable plumbing that is intended to be self-certified?
+
+\*Yes/\*No
+
+\*If Yes, provide the following details of the self-certification endorsed plumber(s) who will do, assist in doing, or supervise the self-certifiable plumbing \[*If these details are unknown at the time of the application, they must be supplied before the building work begins*.\]:
+
+|  |  |
+| --- | --- |
+| **Name** | **Plumbers, Gasfitters, and Drainlayers Board registration number** |
+
+\*If Yes, provide the following details about the self-certifiable plumbing that is intended to be self-certified:
+
+|  |  |
+| --- | --- |
+| **Description of work** | **Explanation of how work is intended to be carried out** |
+
+**Note**: Continue on another page if necessary.
+
+<a id="LMS1640949"></a>
+
+###### Self-certifiable drainlaying
+
+Will the building work include any self-certifiable drainlaying that is intended to be self-certified?
+
+\*Yes/\*No
+
+\*If Yes, provide the following details of the self-certification endorsed drainlayer(s) who will do, assist in doing, or supervise the self-certifiable drainlaying \[*If these details are unknown at the time of the application, they must be supplied before the building work begins.*\]:
+
+|  |  |
+| --- | --- |
+| **Name** | **Plumbers, Gasfitters, and Drainlayers Board registration number** |
+
+\*If Yes, provide the following details about the self-certifiable drainlaying that is intended to be self-certified:
+
+|  |  |
+| --- | --- |
+| **Description of work** | **Explanation of how work is intended to be carried out** |
+
+**Note**: Continue on another page if necessary.
+
 ###### §Project information memorandum
 
 The following matters are involved in the project:
@@ -499,7 +543,7 @@ The building work will comply with the [building code](../1992/150-building-regu
 
 | **Clause** | **Means of compliance** | **Waiver/modification required** |
 | --- | --- | --- |
-| \[*list relevant clause numbers of [building code](../1992/150-building-regulations-1992.md#DLM162576)*\] | \[*refer to the relevant compliance document(s) or detail of alternative solution in the plans and specifications*\] | \[*state nature of waiver or modification of [building code](../1992/150-building-regulations-1992.md#DLM162576) required*\] |
+| \[*list relevant clause numbers of [building code](../1992/150-building-regulations-1992.md#DLM162576)*\] | \[*refer to the relevant acceptable solution(s), verification method(s), or detail of alternative solution in the plans and specifications*\] | \[*state nature of waiver or modification of [building code](../1992/150-building-regulations-1992.md#DLM162576) required*\] |
 
 ###### ║Compliance schedule
 
@@ -547,6 +591,8 @@ The following documents are attached to this application:
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 Part 2 form 2: amended, on 7 July 2026, by [regulation 4(1)](../2026/172-building-forms-amendment-regulations-2026.md#LMS1611533) of the Building (Forms) Amendment Regulations 2026 (SL 2026/172).
+- Schedule 2 Part 2 form 2: amended, on 7 July 2026, by [regulation 4(2)](../2026/172-building-forms-amendment-regulations-2026.md#LMS1611533) of the Building (Forms) Amendment Regulations 2026 (SL 2026/172).
 - Schedule 2 Part 2 form 2: amended, on 30 September 2024, by [regulation 5(1)](../2024/148-building-forms-amendment-regulations-2024.md#LMS979120) of the Building (Forms) Amendment Regulations 2024 (SL 2024/148).
 - Schedule 2 Part 2 form 2: amended, on 30 September 2024, by [regulation 5(2)](../2024/148-building-forms-amendment-regulations-2024.md#LMS979120) of the Building (Forms) Amendment Regulations 2024 (SL 2024/148).
 - Schedule 2 Part 2 form 2: amended, on 7 September 2022, by [regulation 6(2)](../2022/175-building-forms-amendment-regulations-2022.md#LMS697663) of the Building (Forms) Amendment Regulations 2022 (SL 2022/175).
@@ -1404,6 +1450,10 @@ First point of contact for communications with the building consent authority: \
 
 The following building work is authorised by this building consent:
 
+‡The following self-certifiable plumbing is authorised to be self-certified by this building consent:
+
+‡The following self-certifiable drainlaying is authorised to be self-certified by this building consent:
+
 This building consent is issued under [section 51](../../../act/public/2004/72-building-act-2004.md#DLM306387) of the Building Act 2004. This building consent does not relieve the owner of the building (or proposed building) of any duty or responsibility under any other Act relating to or affecting the building (or proposed building). This building consent also does not permit the construction, alteration, demolition, or removal of the building (or proposed building) if that construction, alteration, demolition, or removal would be in breach of any other Act.
 
 ‡This building consent is subject to the following conditions:
@@ -1445,6 +1495,7 @@ Date:
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 Part 2 form 5: amended, on 7 July 2026, by [regulation 4(3)](../2026/172-building-forms-amendment-regulations-2026.md#LMS1611533) of the Building (Forms) Amendment Regulations 2026 (SL 2026/172).
 - Schedule 2 Part 2 form 5: amended, on 31 March 2005, by [regulation 4(2)](../2005/31-building-forms-amendment-regulations-2005.md#DLM313959) of the Building (Forms) Amendment Regulations 2005 (SR 2005/31).
 
 </details>
@@ -1532,6 +1583,12 @@ The licensed building practitioner(s) who carried out or supervised the restrict
 |  |  |  |  |
 |  |  |  |  |
 
+The self-certification endorsed plumber(s) and/or drainlayer(s) who did, assisted in doing, or supervised the self-certifiable plumbing or self-certifiable drainlaying described in the building consent is/are as follows:
+
+|  |  |  |
+| --- | --- | --- |
+| **Name** | **Plumbers, Gasfitters, and Drainlayers Board registration number** | **Particular work done, assisted with, or supervised** |
+
 The personnel who carried out building work other than restricted building work are as follows: \[*list names, addresses, telephone numbers, and (where relevant and if not provided above) licensed building practitioner numbers or Plumbers, Gasfitters, and Drainlayers Board registration numbers*\]
 
 **Note**: Continue on another page if necessary.
@@ -1558,6 +1615,10 @@ The following documents are attached to this application:
 
 †Memoranda from licensed building practitioner(s) stating what restricted building work they carried out or supervised
 
+¶Certificate(s) of compliance for the self-certifiable plumbing done, assisted with, or supervised
+
+¶Certificate(s) of compliance for the self-certifiable drainlaying done, assisted with, or supervised
+
 ¶Certificates that relate to the energy work
 
 ¶Evidence that specified systems are capable of performing to the performance standards set out in the building consent
@@ -1578,6 +1639,8 @@ The following documents are attached to this application:
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 Part 2 form 6: amended, on 7 July 2026, by [regulation 4(4)](../2026/172-building-forms-amendment-regulations-2026.md#LMS1611533) of the Building (Forms) Amendment Regulations 2026 (SL 2026/172).
+- Schedule 2 Part 2 form 6: amended, on 7 July 2026, by [regulation 4(5)](../2026/172-building-forms-amendment-regulations-2026.md#LMS1611533) of the Building (Forms) Amendment Regulations 2026 (SL 2026/172).
 - Schedule 2 Part 2 form 6: amended, on 7 September 2022, by [regulation 6(3)](../2022/175-building-forms-amendment-regulations-2022.md#LMS697663) of the Building (Forms) Amendment Regulations 2022 (SL 2022/175).
 - Schedule 2 Part 2 form 6: amended, on 12 November 2018, by [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Schedule 2 Part 2 form 6: amended, on 1 March 2012, by [regulation 6(1)](../2011/418-building-forms-amendment-regulations-2011.md#DLM4154530) of the Building (Forms) Amendment Regulations 2011 (SR 2011/418).
@@ -2847,6 +2910,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Building (Forms) Amendment Regulations 2026](../2026/172-building-forms-amendment-regulations-2026.md#LMS1611525) (SL 2026/172)
 
 [Building (Forms) Amendment Regulations 2025](../2025/322-building-forms-amendment-regulations-2025.md#LMS1555428) (SL 2025/322)
 
