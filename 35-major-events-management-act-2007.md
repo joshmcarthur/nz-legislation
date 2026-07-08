@@ -9,9 +9,9 @@ assent: "2007-08-28"
 
 # Major Events Management Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/35-major-events-management-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/35-major-events-management-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/35-major-events-management-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/35/en/2026-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/35-major-events-management-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/35-major-events-management-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/35-major-events-management-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/35/en/2026-07-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 April 2026
+**Version as at:** 8 July 2026
 
 **Assent:** 28 August 2007
 
@@ -1726,6 +1726,8 @@ The [Flags, Emblems, and Names Protection Act 1981](../1981/47-flags-emblems-and
 
 !["GOLDIE" THE OFFICIAL NEW ZEALAND OLYMPIC MASCOT](35-major-events-management-act-2007/majorschpart1g3v2.jpg)
 
+![Goldie the Official New Zealand Olympic Mascot](35-major-events-management-act-2007/majeveg6v1.jpg)
+
 |  |
 | --- |
 | <br>THE OLYMPIC FLAME SYMBOL |
@@ -1735,38 +1737,45 @@ The [Flags, Emblems, and Names Protection Act 1981](../1981/47-flags-emblems-and
 
 |  |
 | --- |
-| <br>THE NEW ZEALAND COMMONWEALTH GAMES SYMBOL |
-| (as depicted below, or in black) |
-
-![THE NEW ZEALAND COMMONWEALTH GAMES SYMBOL](35-major-events-management-act-2007/majorschpart1g5v2.jpg)
-
-|  |
-| --- |
-| <br>THE COMMONWEALTH GAMES FEDERATION EMBLEM |
-| (as depicted below, or in black) |
-
-![THE COMMONWEALTH GAMES FEDERATION EMBLEM](35-major-events-management-act-2007/majorschpart1g6v2.jpg)
-
-![THE COMMONWEALTH GAMES FEDERATION EMBLEM](35-major-events-management-act-2007/majorschpart1g7v2.jpg)
-
-|  |
-| --- |
-| <br>THE COMMONWEALTH GAMES FEDERATION “THE BAR” EMBLEM |
+| THE NEW ZEALAND COMMONWEALTH GAMES SYMBOL |
 | (as depicted below, or in any colours) |
 
-![THE COMMONWEALTH GAMES FEDERATION "THE BAR" EMBLEM](35-major-events-management-act-2007/majorschpart1g8v2.jpg)
+![The New Zealand Commonwealth Games Symbol](35-major-events-management-act-2007/majeveg4v1.jpg)
 
 |  |
 | --- |
-| <br>THE GAME ON! EMBLEM |
+| THE COMMONWEALTH GAMES FEDERATION EMBLEM |
 | (as depicted below, or in any colours) |
 
-![THE GAME ON! EMBLEM](35-major-events-management-act-2007/majorschpart1g9v2.jpg)
+![Commonwealth Games Word Logo](35-major-events-management-act-2007/majeveg1v1.jpg)
 
-![THE GAME ON! EMBLEM](35-major-events-management-act-2007/majorschpart1g10v2.jpg)
+![Commonwealth Sport Word Logo](35-major-events-management-act-2007/majeveg3v1.jpg)
+
+|  |
+| --- |
+| THE COMMONWEALTH GAMES FEDERATION “CELEBRATION DEVICE” EMBLEM |
+| (as depicted below, or in any colours) |
+
+![Commonwealth Games Logo](35-major-events-management-act-2007/majeveg2v1.jpg)
+
+|  |
+| --- |
+| THE OLYMPIC FOUNDATION EMBLEM |
+| (as depicted below, or in any colours) |
+
+![New Zealand Olympic Foundation Logo](35-major-events-management-act-2007/majeveg7v1.jpg)
+
+|  |
+| --- |
+| THE NEW ZEALAND TEAM EMBLEM |
+| (as depicted below, or in any colours) |
+
+![New Zealand Team Emblem](35-major-events-management-act-2007/majeveg5v1.jpg)
 
 <details><summary>Amendment history</summary>
 
+- Schedule Part 1: amended, on 8 July 2026, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2026/209-major-events-management-olympic-games-and-commonwealth-games-emblems-and-words.md#LMS1625899) of the Major Events Management (Olympic Games and Commonwealth Games Emblems and Words) Order 2026 (SL 2026/209).
+- Schedule Part 1: amended, on 8 July 2026, by [clause 4(2)](../../../secondary-legislation/pco-drafted/2026/209-major-events-management-olympic-games-and-commonwealth-games-emblems-and-words.md#LMS1625899) of the Major Events Management (Olympic Games and Commonwealth Games Emblems and Words) Order 2026 (SL 2026/209).
 - Schedule Part 1: amended, on 1 October 2019, by [clause 3(a)](../../../secondary-legislation/pco-drafted/2019/199-major-events-management-olympic-games-and-commonwealth-games-emblems-and-words.md#LMS209204) of the Major Events Management (Olympic Games and Commonwealth Games Emblems and Words) Order 2019 (LI 2019/199).
 
 </details>
@@ -1811,6 +1820,10 @@ New Zealand Youth Olympic Team
 
 New Zealand Youth Olympic Winter Team
 
+Olympic Esports Games
+
+Olympic Foundation
+
 Olympic Games
 
 Olympic Gold
@@ -1819,6 +1832,7 @@ Youth Olympic Games
 
 <details><summary>Amendment history</summary>
 
+- Schedule Part 2 clause 1: amended, on 8 July 2026, by [clause 4(3)](../../../secondary-legislation/pco-drafted/2026/209-major-events-management-olympic-games-and-commonwealth-games-emblems-and-words.md#LMS1625899) of the Major Events Management (Olympic Games and Commonwealth Games Emblems and Words) Order 2026 (SL 2026/209).
 - Schedule Part 2 clause 1: amended, on 1 October 2019, by [clause 3(b)](../../../secondary-legislation/pco-drafted/2019/199-major-events-management-olympic-games-and-commonwealth-games-emblems-and-words.md#LMS209204) of the Major Events Management (Olympic Games and Commonwealth Games Emblems and Words) Order 2019 (LI 2019/199).
 - Schedule Part 2 clause 1: amended, on 1 April 2016, by [clause 3(b)](../../../secondary-legislation/pco-drafted/2016/24-major-events-management-olympic-games-and-commonwealth-games-emblems-and-words.md#DLM6730206) of the Major Events Management (Olympic Games and Commonwealth Games Emblems and Words) Order 2016 (LI 2016/24).
 - Schedule Part 2 clause 1: amended, on 7 June 2012, by [clause 3(3)](../../../secondary-legislation/pco-drafted/2012/80-major-events-management-olympic-games-and-commonwealth-games-emblems-and-words.md#DLM4416506) of the Major Events Management (Olympic Games and Commonwealth Games Emblems and Words) Order 2012 (SR 2012/80).
@@ -1839,47 +1853,68 @@ Youth Olympic Games
 
 <details><summary>Amendment history</summary>
 
-- Schedule Part 3: replaced, on 1 October 2019, by [clause 3(c)](../../../secondary-legislation/pco-drafted/2019/199-major-events-management-olympic-games-and-commonwealth-games-emblems-and-words.md#LMS209204) of the Major Events Management (Olympic Games and Commonwealth Games Emblems and Words) Order 2019 (LI 2019/199).
+- Schedule Part 3: replaced, on 8 July 2026, by [clause 4(4)](../../../secondary-legislation/pco-drafted/2026/209-major-events-management-olympic-games-and-commonwealth-games-emblems-and-words.md#LMS1625899) of the Major Events Management (Olympic Games and Commonwealth Games Emblems and Words) Order 2026 (SL 2026/209).
 
 </details>
 
-- (1) The expressions “Tokyo 2020”, “Lausanne 2020”, “Beijing 2022”, “Dakar 2022”, “Birmingham 2022”, “Paris 2024”, “Los Angeles 2028”, and “LA 2028”.
+- (1) The expressions “Glasgow 2026”, “Dakar 2026”, “Riyadh 2027”, “Dolomiti Valtellina 2028”, “Los Angeles 2028”, “LA 2028”, “French Alps 2030”, “Brisbane 2032”, and “Salt Lake City-Utah 2034”.
 - (2) Any word or words in column A when used in connection with any word or words in column B.
 
   | **Column A** | **Column B** |
   | --- | --- |
-  | Commonwealth | Beijing |
+  | Commonwealth | Glasgow |
   | Games | Dakar |
-  | Olympiad | Lausanne |
-  | Olympian | Birmingham |
-  | Olympic | Paris |
-  | Olympics | Los Angeles |
-  | Winter Olympics | LA |
-  |  | Tokyo |
-  |  | 2020 |
-  |  | 2022 |
-  |  | 2024 |
+  | Olympiad | Los Angeles |
+  | Olympian | LA |
+  | Olympic | Riyadh |
+  | Olympic Esports | Saudi Arabia |
+  | Olympics | Dolomiti Valtellina |
+  | Winter Olympics | Dolomiti |
+  |  | Valtellina |
+  |  | Trentino |
+  |  | Brisbane |
+  |  | French Alps |
+  |  | Utah |
+  |  | Salt Lake City |
+  |  | SLC |
+  |  | 2026 |
+  |  | 2027 |
   |  | 2028 |
-  |  | III |
-  |  | 3rd |
-  |  | Third |
+  |  | 2030 |
+  |  | 2032 |
+  |  | 2034 |
+  |  | I |
+  |  | 1st |
+  |  | First |
   |  | IV |
   |  | 4th |
   |  | Fourth |
-  |  | XXIV |
-  |  | 24th |
-  |  | Twenty-fourth |
-  |  | XXXII |
-  |  | 32nd |
-  |  | Thirty-second |
+  |  | V |
+  |  | 5th |
+  |  | Fifth |
+  |  | XXIII |
+  |  | 23rd |
+  |  | Twenty-third |
+  |  | XXV |
+  |  | 25th |
+  |  | Twenty-fifth |
+  |  | XXVI |
+  |  | 26th |
+  |  | Twenty-sixth |
+  |  | XXVII |
+  |  | 27th |
+  |  | Twenty-seventh |
   |  | XXXIII |
   |  | 33rd |
   |  | Thirty-third |
   |  | XXXIV |
   |  | 34th |
   |  | Thirty-fourth |
+  |  | XXXV |
+  |  | 35th |
+  |  | Thirty-fifth |
 
-- (3) The expressions “Games City”, “Gold Games”, “Citius Altius Fortius”, “Faster Higher Stronger”, and “Earn the Fern”.
+- (3) The expressions “Games City”, “Gold Games”, “Citius Altius Fortius”, “Faster Higher Stronger”, “Earn the Fern”, “Ignite our Future”, and “The Fern is All of Us”.
 - (4) Any abbreviation, extension, or derivation of a word or words in clause 1, 2, or 3.
 - (5) Words that have the same meaning as, or a similar meaning to, a word or words in clause 1, 2, or 3.
 
@@ -1900,6 +1935,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Major Events Management (Olympic Games and Commonwealth Games Emblems and Words) Order 2026](../../../secondary-legislation/pco-drafted/2026/209-major-events-management-olympic-games-and-commonwealth-games-emblems-and-words.md#LMS1625893) (SL 2026/209)
 
 European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10): [section 87](../2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md#LMS922759)
 
