@@ -10,9 +10,9 @@ gazetted: "2009-10-01"
 
 # Climate Change (Stationary Energy and Industrial Processes) Regulations 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/285/en/2026-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/285/en/2026-07-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2026
+**Version as at:** 9 July 2026
 
 Rt Hon Sir Peter Blanchard, Administrator of the Government
 
@@ -26,7 +26,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-These regulations are administered by the Ministry for the Environment.
+These regulations are administered by the Ministry for Cities, Environment, Regions, and Transport.
 
 Pursuant to [section 163](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662740) of the [Climate Change Response Act 2002](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM158583), His Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister for Climate Change Issues, makes the following regulations.
 
@@ -275,6 +275,18 @@ In these regulations, unless the context otherwise requires, **class**,—
 
 - Regulation 4(h): inserted, on 1 January 2011, by [regulation 5](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256603) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
 - Regulation 4(i): replaced, on 1 January 2013, by [section 103](../../../act/public/2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677378) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+
+</details>
+
+<a id="LMS1640829"></a>
+
+#### 4A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS1640844) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4A: inserted, on 9 July 2026, by [regulation 4](../2026/83-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#LMS1581098) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2026 (SL 2026/83).
 
 </details>
 
@@ -2077,7 +2089,7 @@ where—
 
 *EE* is the emissions from each class of opt-in natural gas exported by the person in the year, as calculated under subclause (3), (4), (4A), or (5)
 
-*EF<sub>avge</sub>* is the national average emissions factor for natural gas, which is 59.03
+*EF<sub>avge</sub>* is the national average emissions factor for natural gas, which is 53.71
 
 *EP* is the emissions from each class of opt-in natural gas purchased by the person in the year, as calculated under subclause (3), (4), (4A), or (5)
 
@@ -2095,9 +2107,50 @@ where—
 - Regulation 50(7) formula: replaced (with effect on 1 January 2010), on 25 September 2010, by [regulation 14(1)](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256828) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
 - Regulation 50(7) formula item EE: amended, on 1 January 2016, by [regulation 6(4)](../2015/218-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM6586428) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2015 (LI 2015/218).
 - Regulation 50(7) formula item EF<sub>avge</sub>: inserted (with effect on 1 January 2010), on 25 September 2010, by [regulation 14(2)](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256828) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
+- Regulation 50(7) formula item EF<sub>avge</sub>: amended, on 9 July 2026, by [regulation 5](../2026/83-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#LMS1581099) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2026 (SL 2026/83).
 - Regulation 50(7) formula item EF<sub>avge</sub>: amended, on 1 January 2026, by [regulation 6](../2025/210-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#LMS1512078) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2025 (SL 2025/210).
 - Regulation 50(7) formula item EP: amended, on 1 January 2016, by [regulation 6(5)](../2015/218-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM6586428) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2015 (LI 2015/218).
 - Regulation 50(7) formula item S: replaced (with effect on 1 January 2010), on 25 September 2010, by [regulation 14(3)](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256828) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
+
+</details>
+
+<a id="LMS1640844"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[r 4A](#LMS1640829)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 9 July 2026, by [regulation 6](../2026/83-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#LMS1581100) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2026 (SL 2026/83).
+
+</details>
+
+<a id="LMS1640843"></a>
+
+## Part 1 Provision relating to Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2026
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 1: inserted, on 9 July 2026, by [regulation 6](../2026/83-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#LMS1581100) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2026 (SL 2026/83).
+
+</details>
+
+<a id="LMS1640842"></a>
+
+#### 1 Application of regulation 5 of Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2026
+
+[Regulation 5](../2026/83-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#LMS1581099) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2026 applies from the commencement of 2026.
+
+**Example**
+
+**Guidance note**
+
+[Regulation 5](../2026/83-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#LMS1581099) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2026 amends item EF<sub>avge</sub> (the national average emissions factor for natural gas) of the formula in [regulation 50(7)](#DLM2390339) of these regulations.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 1: inserted, on 9 July 2026, by [regulation 6](../2026/83-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#LMS1581100) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2026 (SL 2026/83).
 
 </details>
 
@@ -2925,6 +2978,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2026](../2026/83-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#LMS1581091) (SL 2026/83)
 
 [Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2025](../2025/210-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#LMS1512070) (SL 2025/210)
 
