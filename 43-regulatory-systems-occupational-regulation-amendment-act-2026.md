@@ -9,7 +9,7 @@ assent: "2026-07-09"
 
 # Regulatory Systems (Occupational Regulation) Amendment Act 2026
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2026/43-regulatory-systems-occupational-regulation-amendment-act-2026.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2026/43-regulatory-systems-occupational-regulation-amendment-act-2026.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2026/43-regulatory-systems-occupational-regulation-amendment-act-2026.md) · [Official version](https://www.legislation.govt.nz/act/public/2026/43/en/2026-07-09B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2026/43-regulatory-systems-occupational-regulation-amendment-act-2026.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2026/43-regulatory-systems-occupational-regulation-amendment-act-2026.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2026/43-regulatory-systems-occupational-regulation-amendment-act-2026.md) · [Official version](https://www.legislation.govt.nz/act/public/2026/43/en/2026-07-09C/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 9 July 2026
 
@@ -27,9 +27,16 @@ This Act is the Regulatory Systems (Occupational Regulation) Amendment Act 2026.
 
 #### 2 Commencement
 
-(1) [Part 3](#LMS1017745) (except [section 18](#LMS1017716)) comes into force 8 months after Royal assent.
+(1) [Part 3](#LMS1017745) (except [section 18](#LMS1017716)) comes into force on 9 March 2027.
 
-(2) The rest of this Act comes into force on the day after Royal assent.
+(2) The rest of this Act comes into force on 10 July 2026.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(1): editorial change made by the PCO, on 24 July 2026, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(m) and (q)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Section 2(2): editorial change made by the PCO, on 24 July 2026, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(m)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="LMS1017706"></a>
 
