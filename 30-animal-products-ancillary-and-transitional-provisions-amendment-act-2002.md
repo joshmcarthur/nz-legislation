@@ -9,9 +9,21 @@ assent: "2002-09-25"
 
 # Animal Products (Ancillary and Transitional Provisions) Amendment Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/30-animal-products-ancillary-and-transitional-provisions-amendment-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/30-animal-products-ancillary-and-transitional-provisions-amendment-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/30-animal-products-ancillary-and-transitional-provisions-amendment-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/30/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/30-animal-products-ancillary-and-transitional-provisions-amendment-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/30-animal-products-ancillary-and-transitional-provisions-amendment-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/30-animal-products-ancillary-and-transitional-provisions-amendment-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/30/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 10 July 2026
 
 **Assent:** 25 September 2002
+
+Changes authorised by [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019 have been made in this consolidation. See the notes at the end of this consolidation for further details.
+
+This Act is administered by the Ministry for Primary Industries.
+
+<details><summary>Amendment history</summary>
+
+- Animal Products (Ancillary and Transitional Provisions) Amendment Act 2002: repealed, on 10 July 2026, pursuant to [section 63](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850175) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -42,34 +54,32 @@ The Long Title of the principal Act is amended—
 
 #### 4 General outline of this Act
 
-(1) Section [2(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) of the principal Act is amended by omitting the expression “1 November 2002”, and substituting the expression “1 July 2006”.
+(1) [Section 2(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) of the principal Act is amended by omitting the expression “1 November 2002”, and substituting the expression “1 July 2006”.
 
-(2) Section [2(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) of the principal Act is amended by repealing subparagraph [(iii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md), and substituting the following subparagraph:
+(2) [Section 2(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) of the principal Act is amended by repealing subparagraph (iii), and substituting the following subparagraph:
 
 > - (iii) provision of a staggered transitional period, ending with 30 June 2006, during which different classes of existing animal product businesses must register risk management programmes (subject to certain exceptions):
-
-.
 
 <a id="DLM148419"></a>
 
 #### 5 Continued application of requirements of existing regimes
 
-Section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) of the principal Act is amended by omitting the expression “1 November 2002”, and substituting the expression “1 July 2006”.
+[Section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) of the principal Act is amended by omitting the expression “1 November 2002”, and substituting the expression “1 July 2006”.
 
 <a id="DLM148420"></a>
 
 #### 6 Repeal of Meat Act 1981 on 1 November 2002
 
-Section [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) of the principal Act is amended—
+[Section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) of the principal Act is amended—
 
 - (a) by omitting from the section heading the expression “1 November 2002”, and substituting the expression “1 July 2006”:
-- (b) by omitting from both subsection [(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) and subsection [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) the expression “1 November 2002”, and substituting in each case the expression “1 July 2006”.
+- (b) by omitting from both subsection (1) and subsection (2) the expression “1 November 2002”, and substituting in each case the expression “1 July 2006”.
 
 <a id="DLM148421"></a>
 
-#### 7 New sections [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) and [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) substituted
+#### 7 New sections 9 and 10 substituted
 
-The principal Act is amended by repealing sections [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) and [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md), and substituting the following sections:
+The principal Act is amended by repealing [sections 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) and [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md), and substituting the following sections:
 
 > #### 9 Existing businesses to register risk management programme by relevant staggered transition date
 >
@@ -112,13 +122,13 @@ The principal Act is amended by repealing sections [9](https://github.com/joshmc
 
 #### 8 Persons who may issue official assurances during transitional period
 
-Section [19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) of the principal Act is amended by omitting from both subsection [(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) and subsection [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) the expression “1 November 2002”, and substituting in each case the expression “1 July 2003”.
+[Section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) of the principal Act is amended by omitting from both subsection (1)(a) and subsection (2) the expression “1 November 2002”, and substituting in each case the expression “1 July 2003”.
 
 <a id="DLM148425"></a>
 
-#### 9 New section [19A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) and heading inserted
+#### 9 New section 19A and heading inserted
 
-The principal Act is amended by inserting, after section [19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md), the following heading and section:
+The principal Act is amended by inserting, after [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md), the following heading and section:
 
 > ### Game estates
 >
@@ -135,53 +145,49 @@ The principal Act is amended by inserting, after section [19](https://github.com
 
 #### 10 Dual operator butchers
 
-Section [21(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) of the principal Act is amended by omitting the expression “1 November 2002”, and substituting the expression “1 July 2005”.
+[Section 21(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) of the principal Act is amended by omitting the expression “1 November 2002”, and substituting the expression “1 July 2005”.
 
 <a id="DLM148429"></a>
 
 #### 11 Part 3A of Meat Act 1981 continues to apply until regulations otherwise provide, etc
 
-Section [23(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) of the principal Act is amended by omitting the expression “31 October 2002”, and substituting the expression “30 June 2006”.
+[Section 23(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) of the principal Act is amended by omitting the expression “31 October 2002”, and substituting the expression “30 June 2006”.
 
 <a id="DLM148430"></a>
 
 #### 12 Avoidance of application of 2 separate cost recovery regimes in respect of single plant
 
-Section [24(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) of the principal Act is amended by repealing paragraph [(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md), and substituting the following paragraph:
+[Section 24(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) of the principal Act is amended by repealing paragraph (b), and substituting the following paragraph:
 
 > - (b) on the relevant transition date fixed under section 9 for animal product businesses of that class (or the latest relevant transition date, if more than 1 applies to the business); or
-
-.
 
 <a id="DLM148431"></a>
 
 #### 13 Regulations in respect of transitional matters
 
-(1) Section [25(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) of the principal Act is amended by omitting the expression “31 October 2002”, and substituting the expression “30 June 2006”.
+(1) [Section 25(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) of the principal Act is amended by omitting the expression “31 October 2002”, and substituting the expression “30 June 2006”.
 
-(2) Section [25(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) of the principal Act is amended by repealing paragraph [(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md), and substituting the following paragraph:
+(2) [Section 25(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) of the principal Act is amended by repealing paragraph (a), and substituting the following paragraph:
 
 > - (a) apply at any time during the transitional period ending with the close of 30 June 2006:
-
-.
 
 <a id="DLM148432"></a>
 
 #### 14 Standardisation of requirements under different Acts during transitional period
 
-Section [27(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) of the principal Act is amended by omitting the words “3-year transitional period ending with 31 October 2002”, and substituting the words “transitional period ending with 30 June 2006”.
+[Section 27(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) of the principal Act is amended by omitting the words “3-year transitional period ending with 31 October 2002”, and substituting the words “transitional period ending with 30 June 2006”.
 
 <a id="DLM148433"></a>
 
 #### 15 Records under Meat Act 1981 to be retained for 3 years
 
-Section [28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) of the principal Act is amended by omitting the words “3-year transitional period ending with 31 October 2002”, and substituting the words “transitional period ending with 30 June 2006”.
+[Section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) of the principal Act is amended by omitting the words “3-year transitional period ending with 31 October 2002”, and substituting the words “transitional period ending with 30 June 2006”.
 
 <a id="DLM148434"></a>
 
-#### 16 New section [29A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) inserted
+#### 16 New section 29A inserted
 
-(1) The principal Act is amended by inserting, after section [29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md), the following section:
+(1) The principal Act is amended by inserting, after [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md), the following section:
 
 > #### 29A Non-Ministry personnel acting as inspectors under Meat Act 1981
 >
@@ -196,27 +202,27 @@ Section [28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/publi
 
 <a id="DLM148436"></a>
 
-#### 17 Part [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) heading amended
+#### 17 Part 4 heading amended
 
-The heading to Part [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) is amended by omitting the expression “1 November 2002”, and substituting the expression “1 July 2006”.
+The heading to [Part 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) is amended by omitting the expression “1 November 2002”, and substituting the expression “1 July 2006”.
 
 <a id="DLM148437"></a>
 
-#### 18 Expiry of Part [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md)
+#### 18 Expiry of Part 5
 
-Section [74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) of the principal Act is amended by omitting the expression “1 November 2002”, and substituting the expression “1 July 2006”.
+[Section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) of the principal Act is amended by omitting the expression “1 November 2002”, and substituting the expression “1 July 2006”.
 
 <a id="DLM148438"></a>
 
-#### 19 Schedule [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) amended
+#### 19 Schedule 1 amended
 
-The heading of Schedule [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) of the principal Act is amended by omitting the expression “1 November 2002”, and substituting the expression “1 July 2006”.
+The heading of [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) of the principal Act is amended by omitting the expression “1 November 2002”, and substituting the expression “1 July 2006”.
 
 <a id="DLM148439"></a>
 
-#### 20 New Schedules [3A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) and [3B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) inserted
+#### 20 New Schedules 3A and 3B inserted
 
-The principal Act is amended by inserting, after Schedule [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md), the Schedules [3A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) and [3B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) set out in the Schedule of this Act.
+The principal Act is amended by inserting, after [Schedule 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md), the [Schedules 3A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) and [3B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) set out in the Schedule of this Act.
 
 <a id="DLM148440"></a>
 
@@ -230,9 +236,9 @@ Section 43AC of the Meat Act 1981 is amended by omitting the expression “1 Nov
 
 <a id="DLM148442"></a>
 
-## Schedule New Schedules [3A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) and [3B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) inserted in principal Act
+## Schedule New Schedules 3A and 3B inserted in principal Act
 
-s [20](#DLM148439)
+[s 20](#DLM148439)
 
 > ## Schedule 3A Existing animal product businesses subject to 1 July 2003 transition date
 >
@@ -462,8 +468,16 @@ s [20](#DLM148439)
 > | Tasman Velvet Processors Limited | PH 39 |
 > | Tsengs Enterprises (NZ) Limited | PH 488 |
 
-**Legislative history**
+**Consolidation notes**
 
-18 September 2002 Divided from Animal Products Amendment Bill (Bill 194-2) as Bill 194-3A
+### 1 General
 
-19 September 2002 Third reading
+This is a consolidation of the Animal Products (Ancillary and Transitional Provisions) Amendment Act 2002 that incorporates all the amendments to that act as at the date of the last amendment to it.
+
+### 2 About this consolidation
+
+This consolidation is not an official version of the legislation under [section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
+
+### 3 Amendments incorporated in this consolidation
+
+Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41): [Part 3](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850176)
