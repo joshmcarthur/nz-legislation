@@ -9,9 +9,9 @@ assent: "1986-12-13"
 
 # Constitution Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/114-constitution-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/114-constitution-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/114-constitution-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/114/en/2025-11-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/114-constitution-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/114-constitution-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/114-constitution-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/114/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 November 2025
+**Version as at:** 10 July 2026
 
 **Assent:** 13 December 1986
 
@@ -125,9 +125,18 @@ An Act to reform the constitutional law of New Zealand, to bring together into o
 (2) Notwithstanding subsection (1),—
 
 - (a) a person who is not a member of Parliament may be appointed and may hold office as a member of the Executive Council or as a Minister of the Crown if that person was a candidate for election at the general election of members of the House of Representatives held immediately preceding that person's appointment as a member of the Executive Council or as a Minister of the Crown but shall vacate office at the expiration of the period of 40 days beginning with the date of the appointment unless, within that period, that person becomes a member of Parliament; and
-- (b) where a person who holds office both as a member of Parliament and as a member of the Executive Council or as a Minister of the Crown ceases to be a member of Parliament, that person may continue to hold office as a member of the Executive Council or as a Minister of the Crown until the expiration of the 28th day after the day on which that person ceases to be a member of Parliament.
+- (b) a person who held office both as a member of Parliament and as a member of the Executive Council or as a Minister of the Crown immediately before having to vacate office as a member of Parliament under [section 54(1)(b) or (2)(b)](../1993/87-electoral-act-1993.md#DLM308529) of the Electoral Act 1993 (the **Act**) may continue to hold office as a member of the Executive Council or as a Minister of the Crown until the close of the day after the day on which the Electoral Commission declares, in accordance with [section 193(5)(a)](../1993/87-electoral-act-1993.md#DLM310045) of the Act, the elected list candidates.
+
+(3) In subsection (2)(b), **list candidate** has the meaning given to it by [section 3(1)](../1993/87-electoral-act-1993.md#DLM307525) of the Electoral Act 1993.
 
 1979 No 33 [s 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/33-civil-list-act-1979.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 6(2)(b): replaced, on 10 July 2026, by [section 4(1)](../2026/45-constitution-amendment-act-2026.md#LMS1460283) of the Constitution Amendment Act 2026 (2026 No 45).
+- Section 6(3): inserted, on 10 July 2026, by [section 4(2)](../2026/45-constitution-amendment-act-2026.md#LMS1460283) of the Constitution Amendment Act 2026 (2026 No 45).
+
+</details>
 
 <a id="DLM94220"></a>
 
@@ -143,9 +152,24 @@ Any function, duty, or power exercisable by or conferred on any Minister of the 
 
 (1) The Governor-General may from time to time, by warrant under the Governor-General's hand, appoint any member of Parliament to be a Parliamentary Under-Secretary in relation to such Ministerial office or offices as are specified in that behalf in the warrant of appointment.
 
-(2) A Parliamentary Under-Secretary shall hold office as such during the pleasure of the Governor-General, but shall in every case vacate that office within 28 days of ceasing to be a member of Parliament.
+(2) A Parliamentary Under-Secretary holds office at the pleasure of the Governor-General while they are a member of Parliament.
+
+(3) However, a Parliamentary Under-Secretary may continue to hold office during the period—
+
+- (a) beginning on the day that they must vacate office as a member of Parliament under [section 54(1)(b) or (2)(b)](../1993/87-electoral-act-1993.md#DLM308529) of the Electoral Act 1993 (the **Act**); and
+- (b) ending on the close of the day after the day on which the Electoral Commission declares, in accordance with [section 193(5)(a)](../1993/87-electoral-act-1993.md#DLM310045) of the Act, the elected list candidates.
+
+(4) In subsection (3), **list candidate** has the meaning given to it by [section 3(1)](../1993/87-electoral-act-1993.md#DLM307525) of the Electoral Act 1993.
 
 1979 No 33 [ss 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/33-civil-list-act-1979.md), [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/33-civil-list-act-1979.md); 1985 No 48 [s 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/48-civil-list-amendment-act-1985.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 8(2): replaced, on 10 July 2026, by [section 5](../2026/45-constitution-amendment-act-2026.md#LMS1460285) of the Constitution Amendment Act 2026 (2026 No 45).
+- Section 8(3): inserted, on 10 July 2026, by [section 5](../2026/45-constitution-amendment-act-2026.md#LMS1460285) of the Constitution Amendment Act 2026 (2026 No 45).
+- Section 8(4): inserted, on 10 July 2026, by [section 5](../2026/45-constitution-amendment-act-2026.md#LMS1460285) of the Constitution Amendment Act 2026 (2026 No 45).
+
+</details>
 
 <a id="DLM94222"></a>
 
@@ -649,6 +673,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Constitution Amendment Act 2026](../2026/45-constitution-amendment-act-2026.md#LMS1460269) (2026 No 45)
 
 Parliament (Repeals and Amendments) Act 2025 (2025 No 63): [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868)
 
