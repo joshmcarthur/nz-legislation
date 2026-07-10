@@ -9,9 +9,9 @@ assent: "2014-12-15"
 
 # Ngāti Hauā Claims Settlement Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/75-ngati-haua-claims-settlement-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/75-ngati-haua-claims-settlement-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/75-ngati-haua-claims-settlement-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/75/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/75-ngati-haua-claims-settlement-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/75-ngati-haua-claims-settlement-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/75-ngati-haua-claims-settlement-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/75/en/2026-07-10B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 April 2025
+**Version as at:** 10 July 2026
 
 **Assent:** 15 December 2014
 
@@ -21,7 +21,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-This Act is administered by the Ministry of Justice.
+This Act is administered by the Ministry of Māori Development—Te Puni Kōkiri.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -174,7 +174,7 @@ This Act binds the Crown.
 
 #### 9 Acknowledgements
 
-(1) In the Waikato-Tainui Deed of Settlement and the Waikato Raupatu Claims Settlement Act 1995, the Crown acknowledged the grave injustice of its actions during the Waikato War of 1863–1864 upon 33 groups descending from the Tainui waka, including Ngāti Hauā. In particular, the Crown acknowledged that its representatives and advisers acted unjustly and in breach of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) in its dealings with the Kīngitanga, which included Ngāti Hauā, in sending its forces across the Mangatawhiri River in July 1863, and in occupying and subsequently confiscating land in the Waikato region, and that these actions resulted in Ngāti Hauā being unfairly labelled as rebels.
+(1) In the Waikato-Tainui Deed of Settlement and the [Waikato Raupatu Claims Settlement Act 1995](../1995/58-waikato-raupatu-claims-settlement-act-1995.md#DLM369892), the Crown acknowledged the grave injustice of its actions during the Waikato War of 1863–1864 upon 33 groups descending from the Tainui waka, including Ngāti Hauā. In particular, the Crown acknowledged that its representatives and advisers acted unjustly and in breach of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) in its dealings with the Kīngitanga, which included Ngāti Hauā, in sending its forces across the Mangatawhiri River in July 1863, and in occupying and subsequently confiscating land in the Waikato region, and that these actions resulted in Ngāti Hauā being unfairly labelled as rebels.
 
 (2) In the Waikato-Tainui Waikato River Deed of Settlement signed in 2009 and the [Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010](../2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md#DLM1630000), the Crown acknowledged that—
 
@@ -228,9 +228,9 @@ This Act binds the Crown.
 
 **He Whakaaturanga**
 
-(14) I te Whakataunga o Waikato-Tainui me te Ture Whakatau i te Kereeme Raupatu a Waikato-Tainui 1995 e whakaatu ana Te Karauna i toona hara nui i te waa o te pakanga i Waikato i ngaa tau 1863-1864 ki ngaa hunga e toru tekau maa toru noo te waka o Tainui, tae atu ana ki a Ngaati Hauaa. Eerangi rawa ia, e whakaatu ana anoo Te Karauna i te hee o oona maangai me aana kaitohutohu, ki te takahi i [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) i aana whakapaanga ki Te Kiingitanga, tae atu ana ki a Ngaati Hauaa, i tana tuku i ana hooia ki te whakawhiti i te Awa o Mangataawhiri i te Huurae o te tau 1863, aa, noo te nohoanga me te raupatu i ngaa whenua o Waikato rohe o muri mai, ka puta ai te hee o te kii he whakakeke a Ngaati Hauaa.
+(14) I te Whakataunga o Waikato-Tainui me [te Ture Whakatau i te Kereeme Raupatu a Waikato-Tainui 1995](../1995/58-waikato-raupatu-claims-settlement-act-1995.md#DLM369892) e whakaatu ana Te Karauna i toona hara nui i te waa o te pakanga i Waikato i ngaa tau 1863-1864 ki ngaa hunga e toru tekau maa toru noo te waka o Tainui, tae atu ana ki a Ngaati Hauaa. Eerangi rawa ia, e whakaatu ana anoo Te Karauna i te hee o oona maangai me aana kaitohutohu, ki te takahi i [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) i aana whakapaanga ki Te Kiingitanga, tae atu ana ki a Ngaati Hauaa, i tana tuku i ana hooia ki te whakawhiti i te Awa o Mangataawhiri i te Huurae o te tau 1863, aa, noo te nohoanga me te raupatu i ngaa whenua o Waikato rohe o muri mai, ka puta ai te hee o te kii he whakakeke a Ngaati Hauaa.
 
-(15) I te Whakataunga o Te Awa o Waikato o te tau 2009 me te Ture Whakatau i ngaa Kereeme a Waikato-Tainui (Te Awa o Waikato) 2010 e whakaatu ana Te Karauna—
+(15) I te Whakataunga o Te Awa o Waikato o te tau 2009 me [te Ture Whakatau i ngaa Kereeme a Waikato-Tainui (Te Awa o Waikato) 2010](../2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md#DLM1630000) e whakaatu ana Te Karauna—
 
 - (a) i te hee o tana noho tonu me tana raupatu i ngaa whenua o Waikato i muri mai, ka takahia ai e ia [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013), ka whakakorehia ai hoki ngaa mootika, ngaa paanga, me te mana whakahaere o ngaa hapuu o Waikato-Tainui, tae atu ana ki a Ngaati Hauaa, i Te Awa o Waikato:
 - (b) moo Waikato-Tainui, tae atu ana ki a Ngaati Hauaa, naa too raatou huaangatanga me too raatou whakaawe ki Te Awa o Waikato i tupu ake ai aa raatou kawenga ki te manaaki i te mana me te mauri o Te Awa, heoti raa too raatou mana whakahaere e ai ki aa raatou tikanga mai raa anoo:
@@ -296,7 +296,7 @@ This Act binds the Crown.
 (2) Ko ia teenei te whakapaaha a Te Karauna ki a Ngaati Hauaa, ki oo raatou tuupuna, ki oo raatou uri—
 
 - (a) ka nui te poouri o Te Karauna moona i takahi nei i [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) me oona maataapono, naa reira i noho tata kore-whenua ai a Ngaati Hauaa. Ka nui hoki te whakapaaha a Te Karauna moo te rironga o te whenua i raruraru nui ai ngaa tuuaapapa aa-papori, aa-ahurea o Ngaati Hauaa, me too koutou aahei ki te whakahaere i aa koutou tikanga aa-iwi me aa koutou kawenga aa-mana whakahaere ki runga o aa koutou rawa me ngaa waahi mana o too koutou rohe:
-- (b) kei te maarama Te Karauna ki te toimaha o te whai a ngaa whakatupuranga o Ngaati Hauaa ki te whakatika i ngaa hee a Te Karauna. Naa Wiremu Tamehana i kookiri, aa taka mai ki teenei raa, kei aana petihana ngaa whakamaarama moo ngaa whakaparahako a Te Karauna ki runga i a Ngaati Hauaa. Mai i te waa i a Wiremu Tamehana me taana tama a Tupu Taingaakawa, kei too koutou iwi taua tikanga mauroa o te whai huaangatanga tuuturu me Te Karauna i raro i Te Tiriti me oona maataapono:
+- (b) kei te maarama Te Karauna ki te toimaha o te whai a ngaa whakatupuranga o Ngaati Hauaa ki te whakatika i ngaa hee a Te Karauna. Naa Wiremu Tamehana i kookiri, aa taka mai ki teenei raa, kei aana petihana ngaa whakamaarama moo ngaa whakaparahako a Te Karauna ki runga i a Ngaati Hauaa. Mai i te waa i a Wiremu Tamehana me taana tama a Tupu Taingaakawa, kei too koutou iwi taua tikanga mauroa o te whai huaangatanga tuuturu me Te Karauna i raro i [Te Tiriti](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) me oona maataapono:
 - (c) ka whia tau nei Te Karauna e kore e whakautu ana i aa koutou whakapae i runga i te tootika tuuturu, noo reira ka nui taana whakapaaha moo toona hee ki te kore e whakahoonore i te mana me te rangatiratanga o Ngaati Hauaa me oona rangatira:
 - (d) kei te tino tuumanako Te Karauna ka noho teenei whakataunga hei tohu i te tiimatatanga o teetehi huaangatanga i waenga i Te Karauna me Ngaati Hauaa, ko toona tuuaapapa, ko te piripono a teetehi ki teetehi, ko te mahi ngaatahi, me te whakaawe ki [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) me oona maataapono.
 
@@ -2293,11 +2293,12 @@ The Crown may dispose of RFR land—
 
 #### 126 Disposal by Health New Zealand
 
-Health New Zealand (established by [section 11](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575490) of the Pae Ora (Healthy Futures) Act 2022), or any of its subsidiaries, may dispose of RFR land to any person if the Minister of Health has given notice to the trustees that, in the Minister's opinion, the disposal will achieve, or assist in achieving, Health New Zealand's objectives.
+Health New Zealand (established by [section 11](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575490) of the Healthy Futures (Pae Ora) Act 2022), or any of its subsidiaries, may dispose of RFR land to any person if the Minister of Health has given notice to the trustees that, in the Minister's opinion, the disposal will achieve, or assist in achieving, Health New Zealand's objectives.
 
 <details><summary>Amendment history</summary>
 
 - Section 126: replaced, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 126: amended, on 10 July 2026, by [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 
 </details>
 
@@ -2345,7 +2346,7 @@ Health New Zealand (established by [section 11](../2022/30-pae-ora-healthy-futur
 - (b) the reference for any computer register for the land; and
 - (c) the street address for the land (if applicable); and
 - (d) the name of the person to whom the land is being disposed of; and
-- (e) an explanation of how the disposal complies with section 110; and
+- (e) an explanation of how the disposal complies with [section 110](#DLM5658257); and
 - (f) if the disposal is to be made under [section 110(d)](#DLM5658257), a copy of any written contract for the disposal.
 
 <a id="DLM5658283"></a>
@@ -2785,6 +2786,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40): [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628)
 
 Civil Aviation Act 2023 (2023 No 10): [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163)
 
