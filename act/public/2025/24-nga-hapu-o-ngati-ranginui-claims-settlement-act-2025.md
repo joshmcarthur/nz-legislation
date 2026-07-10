@@ -9,11 +9,19 @@ assent: "2025-05-21"
 
 # Ngā Hapū o Ngāti Ranginui Claims Settlement Act 2025
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/24-nga-hapu-o-ngati-ranginui-claims-settlement-act-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/24-nga-hapu-o-ngati-ranginui-claims-settlement-act-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/24-nga-hapu-o-ngati-ranginui-claims-settlement-act-2025.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/24/en/2025-05-21B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/24-nga-hapu-o-ngati-ranginui-claims-settlement-act-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/24-nga-hapu-o-ngati-ranginui-claims-settlement-act-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/24-nga-hapu-o-ngati-ranginui-claims-settlement-act-2025.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/24/en/2026-07-10B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 10 July 2026
 
 **Assent:** 21 May 2025
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Ministry of Māori Development—Te Puni Kōkiri.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -446,7 +454,7 @@ In this Act, unless the context otherwise requires,—
 
 (1) This section amends the [Treaty of Waitangi Act 1975](../1975/114-treaty-of-waitangi-act-1975.md#DLM435367).
 
-(2) In Schedule 3, insert in its appropriate alphabetical order “Ngā Hapū o Ngāti Ranginui Claims Settlement Act 2025, section 14(4) and (5)”.
+(2) In [Schedule 3](../1975/114-treaty-of-waitangi-act-1975.md#DLM1347539), insert in its appropriate alphabetical order “Ngā Hapū o Ngāti Ranginui Claims Settlement Act 2025, section 14(4) and (5)”.
 
 2025-05-22
 
@@ -632,7 +640,7 @@ In this subpart,—
 
 (2) A name specified in the second column of the table in clause 5.17.2 of the deed of settlement is the official geographic name of the feature described in the third and fourth columns of that table.
 
-(3) Each official geographic name is to be treated as if it were an official geographic name that takes effect on the settlement date by virtue of a determination of the Board made under section 19 of the Act.
+(3) Each official geographic name is to be treated as if it were an official geographic name that takes effect on the settlement date by virtue of a determination of the Board made under [section 19](../2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md#DLM1065495) of the Act.
 
 <a id="LMS950068"></a>
 
@@ -1931,7 +1939,13 @@ The Crown may dispose of RFR land—
 
 #### 108 Disposal by Health New Zealand
 
-Health New Zealand (established by [section 11(1)](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575490) of the Pae Ora (Healthy Futures) Act 2022), or any of its subsidiaries, may dispose of RFR land to any person if the Minister of Health has given notice to the trustees that, in the Minister's opinion, the disposal will achieve, or assist in achieving, Health New Zealand’s objectives.
+Health New Zealand (established by [section 11(1)](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575490) of the Healthy Futures (Pae Ora) Act 2022), or any of its subsidiaries, may dispose of RFR land to any person if the Minister of Health has given notice to the trustees that, in the Minister's opinion, the disposal will achieve, or assist in achieving, Health New Zealand’s objectives.
+
+<details><summary>Amendment history</summary>
+
+- Section 108: amended, on 10 July 2026, by [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
+
+</details>
 
 ### RFR landowner obligations
 
@@ -2236,14 +2250,22 @@ Despite [clause 1](#LMS950279), a notice that must be given in writing and signe
 - (a) after 5 pm on a working day; or
 - (b) on a day that is not a working day.
 
-**Legislative history**
+**Notes**
 
-2024-04-03 Divided from Tauranga Moana Iwi Collective Redress and Ngā Hapū o Ngāti Ranginui Claims Settlement Bill (Bill 84–2) by Māori Affairs Committee
+### 1 General
 
-2024-04-08 Reported from Māori Affairs Committee (Bill 84–3B)
+This is a consolidation of the Ngā Hapū o Ngāti Ranginui Claims Settlement Act 2025 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-2025-05-14 Second reading, committee of the whole House, third reading
+### 2 Legal status
 
-2025-05-21 Royal assent
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-This Act is administered by the Office for Māori Crown Relations–Te Arawhiti.
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40): [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628)
