@@ -9,9 +9,9 @@ assent: "2010-04-19"
 
 # Unit Titles Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/22-unit-titles-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/22-unit-titles-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/22-unit-titles-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/22/en/2024-05-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/22-unit-titles-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/22-unit-titles-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/22-unit-titles-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/22/en/2026-07-10C/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 9 May 2024
+**Version as at:** 10 July 2026
 
 **Assent:** 19 April 2010
 
@@ -21,7 +21,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-This Act is administered by the Ministry of Justice, the Ministry of Housing and Urban Development, and Land Information New Zealand.
+This Act is administered by Land Information New Zealand, the Ministry for Cities, Environment, Regions, and Transport, and the Ministry of Justice.
 
 <a id="DLM1160443"></a>
 
@@ -4277,7 +4277,7 @@ The owner of a future development unit in a unit title development to which this
 
 <a id="DLM1160800"></a>
 
-#### 176 Certain provisions of Residential Tenancies Act 1986 to apply
+#### 176 Certain provisions of Residential Tenancies Act 1986 and associated rules to apply
 
 (1) [Part 3](../1986/120-residential-tenancies-act-1986.md#DLM95545) of the Residential Tenancies Act 1986 applies with all necessary modifications in respect of the hearing and determination of a unit title dispute by a Tenancy Tribunal except the following sections:
 
@@ -4291,6 +4291,8 @@ The owner of a future development unit in a unit title development to which this
 
 (1A) For the purposes of subsection (1), reasonable costs referred to in [section 102(3)(b)](../1986/120-residential-tenancies-act-1986.md#DLM95921) of the Residential Tenancies Act 1986 that are legal costs must be determined in accordance with regulations made under [section 176A](#LMS959342) if the regulations are in force.
 
+(1B) Without limiting subsection (1), rules made under [section 116](../1986/120-residential-tenancies-act-1986.md#DLM95952) of the Residential Tenancies Act 1986, and that are expressed to apply to proceedings for a unit title dispute, apply in respect of the hearing and determination of a unit title dispute by a Tenancy Tribunal.
+
 (2) Without limiting subsection (1), every reference in [Part 3](../1986/120-residential-tenancies-act-1986.md#DLM95545) of the Residential Tenancies Act 1986 to “this Act” is to be read as a reference to “the Unit Titles Act 2010”.
 
 OIC (SR 2011/121) 2011-06-20
@@ -4301,11 +4303,13 @@ OIC (SR 2011/121) 2011-06-20
 
 <details><summary>Amendment history</summary>
 
+- Section 176 heading: amended, on 10 July 2026, by [section 43(1)](../2026/42-regulatory-systems-tribunals-amendment-act-2026.md#LMS1017447) of the Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42).
 - Section 176(1)(aa): inserted, on 27 August 2019, by [section 25(2)](../2019/37-residential-tenancies-amendment-act-2019.md#DLM7247561) of the Residential Tenancies Amendment Act 2019 (2019 No 37).
 - Section 176(1)(ab): inserted, on 11 February 2021, by [section 82](../2020/59-residential-tenancies-amendment-act-2020.md#LMS298976) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
 - Section 176(1)(ba): inserted, on 11 February 2021, by [section 82](../2020/59-residential-tenancies-amendment-act-2020.md#LMS298976) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
 - Section 176(1)(d): inserted, on 11 February 2021, by [section 82](../2020/59-residential-tenancies-amendment-act-2020.md#LMS298976) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
 - Section 176(1A): inserted, on 9 May 2024, by [section 37](../2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md#LMS625794) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
+- Section 176(1B): inserted, on 10 July 2026, by [section 43(2)](../2026/42-regulatory-systems-tribunals-amendment-act-2026.md#LMS1017447) of the Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42).
 
 </details>
 
@@ -5837,7 +5841,7 @@ In this Part,—
 
 #### 6 Pecuniary penalties
 
-Sections 176B to 176E do not apply to acts or omissions before the commencement of [section 38](../2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md#LMS551641) of the 2022 Act.
+[Sections 176B to 176E](#LMS959388) do not apply to acts or omissions before the commencement of [section 38](../2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md#LMS551641) of the 2022 Act.
 
 <details><summary>Amendment history</summary>
 
@@ -5861,7 +5865,7 @@ An amendment does not apply to proceedings commenced before a court or the Tribu
 
 #### 8 Documents to be retained and produced by body corporate or body corporate manager
 
-Section 202A applies to any documents (or copies of them) in the possession or control of a body corporate or a body corporate manager on or after the commencement of regulations that specify any prescribed document or class of prescribed document for the purpose of section 202A, whether the documents (or copies) were created before, on, or after that date.
+[Section 202A](#LMS959380) applies to any documents (or copies of them) in the possession or control of a body corporate or a body corporate manager on or after the commencement of regulations that specify any prescribed document or class of prescribed document for the purpose of section 202A, whether the documents (or copies) were created before, on, or after that date.
 
 <details><summary>Amendment history</summary>
 
@@ -5873,7 +5877,7 @@ Section 202A applies to any documents (or copies of them) in the possession or c
 
 #### 9 Only 1 penalty order for same conduct
 
-Section 176E applies to conduct whether the conduct is engaged in before, on, or after the commencement of [section 38](../2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md#LMS551641) of the 2022 Act.
+[Section 176E](#LMS959391) applies to conduct whether the conduct is engaged in before, on, or after the commencement of [section 38](../2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md#LMS551641) of the 2022 Act.
 
 <details><summary>Amendment history</summary>
 
@@ -5885,7 +5889,7 @@ Section 176E applies to conduct whether the conduct is engaged in before, on, or
 
 #### 10 Power to issue improvement notices
 
-Section 176F applies to a contravention of a provision of this Act or of regulations made under this Act that occurs on or after the commencement of [section 39](../2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md#LMS551420) of the 2022 Act.
+[Section 176F](#LMS959370) applies to a contravention of a provision of this Act or of regulations made under this Act that occurs on or after the commencement of [section 39](../2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md#LMS551420) of the 2022 Act.
 
 <details><summary>Amendment history</summary>
 
@@ -5897,7 +5901,7 @@ Section 176F applies to a contravention of a provision of this Act or of regulat
 
 #### 11 Tribunal may authorise inspections
 
-The Tribunal may make an order under section 202D(2) whether the breach of this Act is believed on reasonable grounds to have occurred before, on, or after the commencement of [section 41](../2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md#LMS560897) of the 2022 Act.
+The Tribunal may make an order under [section 202D(2)](#LMS959400) whether the breach of this Act is believed on reasonable grounds to have occurred before, on, or after the commencement of [section 41](../2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md#LMS560897) of the 2022 Act.
 
 <details><summary>Amendment history</summary>
 
@@ -5909,7 +5913,7 @@ The Tribunal may make an order under section 202D(2) whether the breach of this 
 
 #### 12 Chief executive may take proceedings in place of specified person
 
-The chief executive may act under section 202E in respect of proceedings that were brought or could have been brought on or after the commencement of [section 41](../2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md#LMS560897) of the 2022 Act.
+The chief executive may act under [section 202E](#LMS959402) in respect of proceedings that were brought or could have been brought on or after the commencement of [section 41](../2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md#LMS560897) of the 2022 Act.
 
 <details><summary>Amendment history</summary>
 
@@ -6335,6 +6339,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42): [Part 5](../2026/42-regulatory-systems-tribunals-amendment-act-2026.md#LMS1017448)
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
