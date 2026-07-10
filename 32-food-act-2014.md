@@ -9,9 +9,9 @@ assent: "2014-06-06"
 
 # Food Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/32-food-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/32-food-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/32-food-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/32/en/2024-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/32-food-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/32-food-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/32-food-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/32/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 December 2024
+**Version as at:** 10 July 2026
 
 **Assent:** 6 June 2014
 
@@ -520,7 +520,7 @@ This Act binds the Crown.
 
 **verification agency** means a recognised agency whose specified functions and activities include managing and carrying out verification functions and activities
 
-**verifier** means a recognised person whose specified functions and activities include carrying out verification functions and activities
+**verifier** means a recognised person or recognised class whose specified functions and activities include carrying out verification functions and activities
 
 **written** or **in writing** means printed, typewritten, or otherwise visibly represented, copied, or reproduced, including by fax, email, or other electronic means.
 
@@ -544,6 +544,7 @@ This Act binds the Crown.
 
 - Section 8(1) **authorised place** paragraph (b)(ii): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 8(1) **Customs**: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 8(1) **verifier**: amended, on 10 July 2026, by [section 259](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS968030) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 8(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -1100,6 +1101,8 @@ A person or food business that is not subject to, or required to operate under, 
 - (e) the appropriateness of regulatory control in comparison with controls specified for similar food sectors or types or descriptions of food business:
 - (f) any other matters that the chief executive considers relevant.
 
+(3A) Subsections (2) and (3) do not apply if the test in [section 443B](#LMS1644806) is met.
+
 (4) An exemption—
 
 - (a) must be granted by notice under [section 405](#DLM2996554); and
@@ -1138,6 +1141,7 @@ A person or food business that is not subject to, or required to operate under, 
 
 <details><summary>Amendment history</summary>
 
+- Section 33(3A): inserted, on 10 July 2026, by [section 260](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850384) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 33(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -4580,10 +4584,7 @@ A territorial authority—
 
 (6) Before recommending the making of regulations under this section, the Minister must be satisfied that there has been appropriate consultation on the regulations in accordance with [section 379](#DLM2996518).
 
-(7) Regulations under this section—
-
-- (a) are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
-- (b) must be confirmed by an Act (*see* subpart 3 of [Part 5](../2019/58-legislation-act-2019.md#DLM7298426) of the Legislation Act 2019).
+(7) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 **Example**
 
@@ -4597,7 +4598,7 @@ A territorial authority—
 
 <details><summary>Amendment history</summary>
 
-- Section 207(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 207(7): replaced, on 10 July 2026, by [section 261](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850385) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 
 </details>
 
@@ -4611,9 +4612,14 @@ A territorial authority—
 - (b) authorise the chief executive to grant an exemption, waiver, or refund in any particular case or class of case:
 - (c) authorise a territorial authority to grant an exemption, waiver, or refund in any particular case or class of case.
 
-(2) Regulations made under this section must—
+(2) Regulations made under subsection (1)(a) must—
 
 - (a) expire within a specified period not exceeding 5 years; and
+- (b) set out the circumstances in which the exemption, waiver, or refund may be granted.
+
+(2A) Regulations made under subsection (1)(b) or (c) must—
+
+- (a) provide that any exemption, waiver, or refund granted by the chief executive or the territorial authority expires within a specified period not exceeding 5 years; and
 - (b) set out the circumstances in which the exemption, waiver, or refund may be granted.
 
 (3) Before recommending the making of regulations under this section, the Minister must be satisfied that there has been appropriate consultation on the regulations in accordance with [section 379](#DLM2996518).
@@ -4647,6 +4653,8 @@ A territorial authority—
 
 <details><summary>Amendment history</summary>
 
+- Section 208(2): amended, on 10 July 2026, by [section 262(1)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850386) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 208(2A): inserted, on 10 July 2026, by [section 262(2)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850386) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 208(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 208(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
@@ -4708,7 +4716,7 @@ A territorial authority—
 
 #### 212 Penalties for failure to pay fee, charge, or levy
 
-(1) If a person has failed to pay to the chief executive by the due date any fee, charge, or levy payable under this subpart,—
+(1) If a person who operates a registered food control plan or food business subject to a national programme, or imports food for the purpose of sale, has failed to pay to the chief executive by the due date any fee, charge, or levy payable under this subpart,—
 
 - (a) [section 215](#DLM2996326) applies to increase the amount payable; and
 - (b) [section 216](#DLM2996328) applies to allow the chief executive, in appropriate cases, to waive the payment of all or any of the amount of any such increase; and
@@ -4718,11 +4726,18 @@ A territorial authority—
 
 - (a) withhold or suspend any approval under this Act:
 - (b) refuse to perform any function under this Act in relation to the person in default:
-- (c) withhold the registration of any food control plan.
+- (c) withhold the registration of any food control plan, food business subject to a national programme, or importer of food for the purposes of sale or require the suspension of any relevant operations of the operator of the plan or the business, or of the importer.
 
 (3) If the withdrawal of any approval or registration under this section, or any suspension of operations, requires the chief executive to provide any further service, perform any further function, or incur any further costs in the interests of ensuring the fitness, for the intended purpose, of the food involved in the withdrawal or suspension, the chief executive may recover any reasonable amount for the additional service, function, or costs as a debt due from the person who owns or is responsible for the operation concerned.
 
 (4) This section does not apply to any debt owed to the Ministry by a territorial authority.
+
+<details><summary>Amendment history</summary>
+
+- Section 212(1): amended, on 10 July 2026, by [section 263(1)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850387) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 212(2)(c): replaced, on 10 July 2026, by [section 263(2)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850387) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+
+</details>
 
 <a id="DLM2996323"></a>
 
@@ -6384,6 +6399,8 @@ A court may make an order under any of [sections 269 to 273](#DLM2996390) in add
 - (a) must be satisfied that the document, material, or facility is appropriate, safe, and suitable for a purpose for which a requirement of this Act may require it to be used; and
 - (b) must take into account the criteria prescribed in regulations made under [section 386](#DLM2996528), if there are any such regulations.
 
+(4A) Subsections (4) and (5) do not apply if the test in [section 443B](#LMS1644806) is met.
+
 (5) Before approving a person or class of persons, the chief executive—
 
 - (a) must be satisfied that the person or class of persons has the competencies, training, qualifications, and experience that are suitable for a purpose for which a requirement of this Act may require the person or class of person to be used; and
@@ -6407,6 +6424,12 @@ A court may make an order under any of [sections 269 to 273](#DLM2996390) in add
 (12) The chief executive may suspend or withdraw an approval by issuing a notice under [section 405](#DLM2996554).
 
 (13) For the purposes of subsection (12), [Parts 3](#DLM2996834) and [4](#DLM2996844) of Schedule 4 apply to the suspension or withdrawal of approval to the extent that they are relevant and with all necessary modifications.
+
+<details><summary>Amendment history</summary>
+
+- Section 291(4A): inserted, on 10 July 2026, by [section 264](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850388) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+
+</details>
 
 ### Information collection by chief executive
 
@@ -7633,6 +7656,8 @@ Before recommending the making of regulations under [section 345](#DLM2996484), 
 - (b) be satisfied that, if appropriate, the risks in relation to the safety and suitability of food are managed by an applicable risk management programme or regulated control scheme under the [Animal Products Act 1999](../1999/93-animal-products-act-1999.md#DLM33501) or any other applicable risk-based measure; and
 - (c) take into account the requirements of the overseas market or overseas markets to which the food is to be exported.
 
+(2A) Subsection (2) does not apply if the test in [section 443B](#LMS1644806) is met.
+
 (3) An exemption under subsection (1)—
 
 - (a) must be specific to a particular market or markets and to a particular food; and
@@ -7659,6 +7684,7 @@ Before recommending the making of regulations under [section 345](#DLM2996484), 
 
 <details><summary>Amendment history</summary>
 
+- Section 347(2A): inserted, on 10 July 2026, by [section 265](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850389) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 347(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -8120,6 +8146,7 @@ The chief executive must enter the outcome of each review of a decision describe
 
 - (a) this Act; or
 - (b) the [Health Act 1956](../1956/65-health-act-1956.md#DLM305839); or
+- (ba) the [Misuse of Drugs Act 1975](../1975/116-misuse-of-drugs-act-1975.md#DLM436100); or
 - (c) the [Testing Laboratory Registration Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/36-testing-laboratory-registration-act-1972.md); or
 - (d) the [Medicines Act 1981](../1981/118-medicines-act-1981.md#DLM53789); or
 - (e) the [Fair Trading Act 1986](../1986/121-fair-trading-act-1986.md#DLM96438); or
@@ -8163,6 +8190,7 @@ The chief executive must enter the outcome of each review of a decision describe
 <details><summary>Amendment history</summary>
 
 - Section 368(2)(a): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Section 368(3)(ba): inserted, on 10 July 2026, by [section 266](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850390) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 368(3)(g): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 368(3)(i): replaced, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 368(3)(l): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
@@ -8499,6 +8527,7 @@ The chief executive must enter the outcome of each review of a decision describe
 - (26) the Minister's power under [section 394](#DLM2996536) (regulations for purposes of [section 368](#DLM2996507)) to recommend the making of regulations:
 - (27) the Minister's power under [section 395](#DLM2996537) (regulations about other matters) to recommend the making of regulations:
 - (28) the Minister's power under [section 404(1)](#DLM2996550) (Minister may issue domestic food standards) to issue domestic food standards:
+- (28A) the Minister’s power under [section 421(6)](#DLM2996584) (pre-commencement standards) to amend specified food standards:
 - (29) the Minister's responsibility under [section 441](#DLM2996609) (consultation about proposed regulations) to consult before recommending the making of regulations under [subpart 7](#DLM2996560) of Part 5.
 
 (2) The chief executive must consult about a proposal to exercise the power.
@@ -8519,11 +8548,27 @@ The chief executive must enter the outcome of each review of a decision describe
 
 (6) This section does not apply if the Minister considers it necessary or desirable in the public interest that the power be exercised urgently.
 
+(6A) This section does not apply in respect of [section 404(1)](#DLM2996550) or [421(6)](#DLM2996584) if—
+
+- (a) the test in [section 443B](#LMS1644806) is met; or
+- (b) in respect of an amendment, the amendment corrects an error or omission in that standard.
+
 (7) Any regulations made on the recommendation of the Minister under the circumstances described in subsection (6) expire on the day that is 12 months after the date on which those regulations come into force.
 
 (8) A failure to comply with this section does not affect the validity of the document resulting from the Minister's exercise of the power.
 
-(9) This section does not apply to the Minister's power to issue an emergency notice under [section 410](#DLM2996557).
+(9) This section does not apply to—
+
+- (a) the Minister’s power to issue a temporary food standard under [section 404A](#LMS1644741); or
+- (b) the Minister’s power to issue an emergency notice under [section 410](#DLM2996557).
+
+<details><summary>Amendment history</summary>
+
+- Section 379(1)(28A): inserted, on 10 July 2026, by [section 267(1)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850391) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 379(6A): inserted, on 10 July 2026, by [section 267(2)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850391) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 379(9): replaced, on 10 July 2026, by [section 267(3)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850391) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+
+</details>
 
 <a id="DLM2996519"></a>
 
@@ -8547,9 +8592,17 @@ The chief executive must enter the outcome of each review of a decision describe
 
 (5) This section does not apply if the chief executive considers it necessary or desirable in the public interest that the power be exercised urgently.
 
+(5A) This section does not apply if the test in [section 443B](#LMS1644806) is met.
+
 (6) A failure to comply with this section does not affect the validity of specifications or requirements set out in the notice.
 
 (7) This section does not apply to the chief executive's power to issue emergency notices under [section 410](#DLM2996557).
+
+<details><summary>Amendment history</summary>
+
+- Section 380(5A): inserted, on 10 July 2026, by [section 268](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850392) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+
+</details>
 
 <a id="DLM2996521"></a>
 
@@ -9460,24 +9513,38 @@ Despite [clause 5](../2020/40-public-service-act-2020.md#LMS356993) of Schedule 
 
 *\[Repealed\]*
 
-### Domestic food standards
+### Domestic and temporary food standards
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 10 July 2026, by [section 269](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850395) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+
+</details>
 
 <a id="DLM2996549"></a>
 
-#### 403 Purpose of section 404
+#### 403 Purpose of sections 404 and 404A
 
-The purpose of [section 404](#DLM2996550) is to allow, in certain limited and exceptional circumstances, for food standards to be issued separately from those set out in the Australia New Zealand Food Standards Code and to be given the force of law in New Zealand only.
+The purpose of [sections 404](#DLM2996550) and [404A](#LMS1644741) is to allow, in certain limited and exceptional circumstances, for food standards to be issued separately from those set out in the Australia New Zealand Food Standards Code and to be given the force of law in New Zealand only.
+
+<details><summary>Amendment history</summary>
+
+- Section 403: replaced, on 10 July 2026, by [section 269](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850395) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+
+</details>
 
 <a id="DLM2996550"></a>
 
 #### 404 Minister may issue domestic food standards
 
-(1) The Minister may, by notice, issue food standards (**domestic food standards**) for food manufactured or prepared for sale or sold in New Zealand, or imported into, or exported from, New Zealand, if—
+(1) The Minister may, by notice, issue food standards (**domestic food standards**) for food manufactured or prepared for sale or sold in New Zealand, or imported into, or exported from, New Zealand if—
 
-- (a) standards have been or are being developed under the Australia–New Zealand Joint Food Standards Agreement for inclusion in the Australia New Zealand Food Standards Code, but New Zealand has chosen, under an annex of the Agreement, to opt out of the standards; and
-- (b) subsection (2) is complied with.
+- (a) standards have been or are being developed under the Australia–New Zealand Joint Food Standards Agreement for inclusion in the Australia New Zealand Food Standards Code, but New Zealand has chosen, under an annex of the Agreement, to opt out of the standards; or
+- (b) standards have not been and are not being developed under the Australia–New Zealand Joint Food Standards Agreement for inclusion in the Australia New Zealand Food Standards Code and—
+  - (i) the Minister is satisfied that there is no joint interest for such standards to be developed; and
+  - (ii) specific conditions in New Zealand require a domestic standard.
 
-(2) In issuing domestic food standards under subsection (1), the Minister must take into account the following matters:
+(2) Before issuing domestic food standards under subsection (1), the Minister must take into account the following matters:
 
 - (a) the need to protect public health:
 - (b) the desirability of avoiding unnecessary restrictions on trade:
@@ -9485,9 +9552,14 @@ The purpose of [section 404](#DLM2996550) is to allow, in certain limited and ex
 - (d) the need to give effect to New Zealand's obligations under any relevant international treaty, agreement, convention, or protocol:
 - (e) any other matters that the Minister considers relevant.
 
-(3) The Minister must not issue a domestic food standard under subsection (1) unless he or she is satisfied that there has been appropriate consultation on the domestic food standard in accordance with [section 379](#DLM2996518).
+(3) *See* [section 379](#DLM2996518) for the requirement to consult before issuing a domestic food standard.
 
-(4) [Sections 397 to 401](#DLM2996541) apply, subject to any necessary modifications, in respect of a domestic food standard issued under subsection (1).
+(4) The effect of issuing a domestic food standard is that a person who manufactures or prepares food for sale in New Zealand, or sells food in New Zealand, or imports food into, or exports food from, New Zealand must comply with the requirements of the domestic food standard in relation to that food.
+
+(4A) Subsection (2) does not apply if—
+
+- (a) the test in [section 443B](#LMS1644806) is met; or
+- (b) in respect of an amendment to a domestic food standard, the amendment corrects an error or omission in that standard.
 
 (5) A domestic food standard is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
@@ -9506,8 +9578,75 @@ The purpose of [section 404](#DLM2996550) is to allow, in certain limited and ex
 
 <details><summary>Amendment history</summary>
 
-- Section 404(1): amended, on 2 March 2018, by [section 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 404(1): replaced, on 10 July 2026, by [section 270(1)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850397) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 404(2): amended, on 10 July 2026, by [section 270(2)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850397) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 404(3): replaced, on 10 July 2026, by [section 270(3)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850397) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 404(4): replaced, on 10 July 2026, by [section 270(4)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850397) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 404(4A): inserted, on 10 July 2026, by [section 270(4)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850397) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 404(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
+<a id="LMS1644741"></a>
+
+#### 404A Minister may issue temporary food standards
+
+(1) The Minister may, by notice, issue temporary food standards for food manufactured or prepared for sale or sold in New Zealand, or imported into, or exported from, New Zealand, in circumstances permitted by an annex to the Australia–New Zealand Joint Food Standards Agreement.
+
+(2) Before issuing temporary food standards, the Minister must take into account the following matters:
+
+- (a) the need to protect public health:
+- (b) the desirability of avoiding unnecessary restrictions on trade:
+- (c) the desirability of maintaining consistency between domestic food standards and those standards that apply internationally:
+- (d) the need to give effect to New Zealand’s obligations under any relevant international treaty, agreement, convention, or protocol:
+- (e) any other matters that the Minister considers relevant.
+
+(3) The Minister must not issue a temporary food standard under subsection (1) unless they are satisfied that there has been appropriate consultation on the temporary food standard that is reasonable and practical in the circumstances.
+
+(4) Subsections (2) and (3) do not apply if—
+
+- (a) the test in [section 443B](#LMS1644806) is met; or
+- (b) in respect of an amendment to a temporary food standard, the amendment corrects an error or omission in that standard.
+
+(5) A temporary food standard issued under subsection (1) expires on the earlier of—
+
+- (a) the date on which an applicable standard is developed under the Australia–New Zealand Joint Food Standards Agreement and included in the Australia New Zealand Food Standards Code; and
+- (b) 2 years from the date on which the temporary food standard is issued.
+
+(6) Despite subsection (5)(b), the Minister may extend the period for which a temporary food standard is in force by a specified period of not more than 2 years if—
+
+- (a) an applicable standard has not been developed under the Australia–New Zealand Joint Food Standards Agreement and included in the Australia New Zealand Food Standards Code; and
+- (b) the requirements of subsections (2) and (3) are complied with.
+
+(7) The effect of issuing a temporary food standard is that a person who manufactures or prepares food for sale in New Zealand, or sells food in New Zealand, or imports food into, or exports food from, New Zealand must comply with the requirements of the temporary food standard in relation to that food.
+
+(8) A temporary food standard issued under subsection (1) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in accordance with the [Legislation (Publication) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md#LMS470228) | LA19 [s 74(1)(aa)](../2019/58-legislation-act-2019.md#LMS260122) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 404A: inserted, on 10 July 2026, by [section 271](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850400) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+
+</details>
+
+<a id="LMS1644751"></a>
+
+#### 404B Minister must not delegate power to issue domestic or temporary food standards
+
+Despite [clause 5](../2020/40-public-service-act-2020.md#LMS356993) of Schedule 6 of the Public Service Act 2020, the Minister must not delegate to any other person the power under [section 404](#DLM2996550) or [404A](#LMS1644741) to issue domestic or temporary food standards.
+
+<details><summary>Amendment history</summary>
+
+- Section 404B: inserted, on 10 July 2026, by [section 271](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850400) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 
 </details>
 
@@ -9533,6 +9672,8 @@ The purpose of [section 404](#DLM2996550) is to allow, in certain limited and ex
 - (c) sets out how requirements imposed by the regulations may or must be met; or
 - (d) otherwise supplements matters of general principle set out in the regulations.
 
+(2A) Subsection (2) does not apply if the test in [section 443B](#LMS1644806) is met.
+
 (3) If a notice issued under this section is inconsistent with the regulations, the regulations prevail to the extent of the inconsistency.
 
 (4) A notice under this section is not secondary legislation unless it is stated to be secondary legislation by another provision of this Act.
@@ -9540,6 +9681,7 @@ The purpose of [section 404](#DLM2996550) is to allow, in certain limited and ex
 <details><summary>Amendment history</summary>
 
 - Section 405: replaced, on 2 March 2018, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 405(2A): inserted, on 10 July 2026, by [section 272](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850401) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 405(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -9560,7 +9702,13 @@ The purpose of [section 404](#DLM2996550) is to allow, in certain limited and ex
 
 #### 407 Notices: consultation
 
-The chief executive must consult under [section 380](#DLM2996519) before issuing a notice under [section 405](#DLM2996554).
+Subject to [section 380(5A)](#DLM2996519), the chief executive must consult under [section 380](#DLM2996519) before issuing a notice under [section 405](#DLM2996554).
+
+<details><summary>Amendment history</summary>
+
+- Section 407: amended, on 10 July 2026, by [section 273](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850402) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+
+</details>
 
 <a id="DLM2996556"></a>
 
@@ -9654,6 +9802,8 @@ The chief executive must consult under [section 380](#DLM2996519) before issuing
 
 (3) The person who proposes to issue an emergency notice, whether the Minister or the chief executive, must, before issuing it, consult about the content of the proposed notice anyone the person considers appropriate in a government department, Crown entity, territorial authority, representative group in the food industry, or representative groups in another industry or anyone else the person considers appropriate.
 
+(3A) Subsection (3) does not apply if the test in [section 443B](#LMS1644806) is met.
+
 (4) Neither the Minister nor the chief executive may delegate the power in this section.
 
 (5) The following are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements):
@@ -9679,6 +9829,7 @@ The chief executive must consult under [section 380](#DLM2996519) before issuing
 
 <details><summary>Amendment history</summary>
 
+- Section 410(3A): inserted, on 10 July 2026, by [section 274](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850403) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 410(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -9977,10 +10128,17 @@ unless revoked earlier by regulations made under this Act, the regulations conti
 
 - (a) is satisfied that the amendment could have been made under [section 11C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md) of the Food Act 1981 (had it been in force); and
 - (b) is satisfied that the amendment does not have the effect of extending the application of the standard; and
-- (c) has taken into account the matters described in [section 404(2)](#DLM2996550); and
-- (d) is satisfied that there has been appropriate consultation on the amendment in accordance with [section 379](#DLM2996518).
+- (c) subject to [section 404(4A)](#DLM2996550), has taken into account the matters described in [section 404(2)](#DLM2996550).
+- (d) *\[Repealed\]*
 
-(7) [Sections 397 to 401](#DLM2996541) apply, subject to any necessary modifications, in respect of an amendment made under subsection (6).
+(7) *See* [section 379](#DLM2996518) for the requirement to consult before amending a food standard under subsection (6).
+
+(7A) The effect of a food standard amended under subsection (6) is that a person who manufactures or prepares food for sale in New Zealand, or sells food in New Zealand, or imports food into, or exports food from, New Zealand must comply with the requirements of the food standard in relation to that food.
+
+(7B) Subsection (6)(c) does not apply if—
+
+- (a) the test in [section 443B](#LMS1644806) is met; or
+- (b) in respect of an amendment to a food standard, the amendment corrects an error or omission in that standard.
 
 (8) An amendment under subsection (6) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
@@ -10000,7 +10158,11 @@ unless revoked earlier by regulations made under this Act, the regulations conti
 <details><summary>Amendment history</summary>
 
 - Section 421(6): inserted, on 2 March 2018, by [section 52](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
-- Section 421(7): inserted, on 2 March 2018, by [section 52](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 421(6)(c): amended, on 10 July 2026, by [section 275(1)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850404) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 421(6)(d): repealed, on 10 July 2026, by [section 275(2)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850404) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 421(7): replaced, on 10 July 2026, by [section 275(3)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850404) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 421(7A): inserted, on 10 July 2026, by [section 275(3)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850404) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 421(7B): inserted, on 10 July 2026, by [section 275(3)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850404) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 421(8): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -10444,6 +10606,23 @@ Further provisions relating to the public registers are in [Schedule 5](#DLM2996
 <details><summary>Amendment history</summary>
 
 - Section 443A: inserted, on 30 November 2022, by [section 58](../2022/75-statutes-amendment-act-2022.md#LMS600139) of the Statutes Amendment Act 2022 (2022 No 75).
+
+</details>
+
+<a id="LMS1644806"></a>
+
+#### 443B Making instruments that make minor amendments or correct minor or technical errors
+
+(1) The test in this section is met if the maker of an instrument is satisfied that—
+
+- (a) the instrument that is to be made (the **new instrument**) amends or replaces an instrument made under this Act (the **affected instrument**); and
+- (b) the amendment or replacement of the affected instrument is minor in effect or corrects a minor or technical error.
+
+(2) However, if the maker considers that 1 or more parts of the new instrument do not meet the test in subsection (1)(b), the full requirements for making the instrument apply in respect of those parts only.
+
+<details><summary>Amendment history</summary>
+
+- Section 443B: inserted, on 10 July 2026, by [section 276](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850408) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 
 </details>
 
@@ -13392,6 +13571,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41): [Part 9](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850420)
 
 Therapeutic Products Act Repeal Act 2024 (2024 No 55): [sections 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/55-therapeutic-products-act-repeal-act-2024.md), [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/55-therapeutic-products-act-repeal-act-2024.md)
 
