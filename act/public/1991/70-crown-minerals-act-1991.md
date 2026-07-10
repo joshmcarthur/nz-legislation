@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Crown Minerals Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/70-crown-minerals-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/70-crown-minerals-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/70-crown-minerals-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/70/en/2026-05-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/70-crown-minerals-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/70-crown-minerals-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/70-crown-minerals-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/70/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 May 2026
+**Version as at:** 10 July 2026
 
 **Assent:** 22 July 1991
 
@@ -275,6 +275,8 @@ to the extent that it does not involve any activity that results in impacts of g
 
 **offshore** means anywhere that is the seaward side of the mean high-water mark
 
+**ORE designated area** has the meaning given in [section 60](../2026/39-offshore-renewable-energy-act-2026.md#LMS1594123) of the Offshore Renewable Energy Act 2026
+
 **owner** means—
 
 - (a) in relation to Crown land, the appropriate Minister within the meaning of subsection (2); and
@@ -460,6 +462,7 @@ and, except in [sections 10](#DLM246310) and [11](#DLM246311), includes any petr
 - Section 2(1) **occupier** paragraph (b): amended, on 24 May 2013, by [section 9(10)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756127) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) **offshore**: inserted, on 24 May 2013, by [section 9(1)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756127) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) **onshore Taranaki region**: repealed, on 6 August 2025, by [section 5(2)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993445) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 2(1) **ORE designated area**: inserted, on 10 July 2026, by [section 180](../2026/39-offshore-renewable-energy-act-2026.md#LMS1594171) of the Offshore Renewable Energy Act 2026 (2026 No 39).
 - Section 2(1) **owner** paragraph (b): amended, on 28 September 1993, by section 2(2)(e) of the Crown Minerals Amendment Act 1993 (1993 No 139).
 - Section 2(1) **participating interest**: replaced, on 2 December 2021, by [section 4(2)](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS508556) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
 - Section 2(1) **permit**: amended, on 2 December 2021, by [section 4(3)](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS508556) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
@@ -965,7 +968,8 @@ The Minister must, as soon as practicable, prepare a draft minerals programme fo
 
 - (a) correct any error and the effect of the change is minor; or
 - (b) reflect and give effect to the amendments made by the [Crown Minerals Amendment Act 2023](../2023/53-crown-minerals-amendment-act-2023.md#LMS788094); or
-- (c) reflect and give effect to the amendments made by the [Crown Minerals Amendment Act 2025](../2025/40-crown-minerals-amendment-act-2025.md#LMS993428).
+- (c) reflect and give effect to the amendments made by the [Crown Minerals Amendment Act 2025](../2025/40-crown-minerals-amendment-act-2025.md#LMS993428); or
+- (d) reflect and give effect to a designation notice under [subpart 5](../2026/39-offshore-renewable-energy-act-2026.md#LMS1594131) of Part 2 of the Offshore Renewable Energy Act 2026.
 
 (4) Subsection (5) applies if the Minister decides not to proceed with a proposed change to a minerals programme and no recommendation is made to the Governor-General under [section 19(1)](#DLM246321).
 
@@ -979,6 +983,7 @@ The Minister must, as soon as practicable, prepare a draft minerals programme fo
 - Section 16: replaced, on 24 May 2013, by [section 18](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756195) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 16(3): replaced, on 31 August 2023, by [section 6](../2023/53-crown-minerals-amendment-act-2023.md#LMS788106) of the Crown Minerals Amendment Act 2023 (2023 No 53).
 - Section 16(3)(c): inserted, on 6 August 2025, by [section 13](../2025/40-crown-minerals-amendment-act-2025.md#LMS993461) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 16(3)(d): inserted, on 10 July 2026, by [section 181](../2026/39-offshore-renewable-energy-act-2026.md#LMS1594172) of the Offshore Renewable Energy Act 2026 (2026 No 39).
 
 </details>
 
@@ -1100,10 +1105,34 @@ The Minister must notify every person who made a submission on the draft program
 - (a) the date on which the proposed change takes effect (in accordance with the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104)); or
 - (b) if the Minister decides not to proceed with the change, the date on which the Minister publicly notifies his or her decision under [section 16(5)](#DLM246318).
 
+(3) Subsection (4) applies if—
+
+- (a) a designation notice is made under the [Offshore Renewable Energy Act 2026](../2026/39-offshore-renewable-energy-act-2026.md#LMS991998) in respect of an area; and
+- (b) the chief executive has received an application of one of the following types in respect of all or part of the ORE designated area:
+  - (i) an application under [section 23A](#DLM5227519) for a permit for minerals other than petroleum:
+  - (ii) an application under [section 24](#DLM246327) for a permit for minerals other than petroleum through a public tender:
+  - (iii) an application under [section 36(1)(b)](#DLM246348) to change a permit for minerals other than petroleum by extending the land of the permit into the ORE designated area in accordance with section 36(2)(b):
+  - (iv) an application under [section 36(1)(b)](#DLM246348) to change a permit for petroleum by changing the minerals to which the permit relates to include other minerals as well as (or instead of) petroleum (that is, a change under section 36(2)(c)); and
+- (c) that application has not yet been determined by the Minister.
+
+(4) The Minister may defer their consideration of the application until after the designation notice under [subpart 5](../2026/39-offshore-renewable-energy-act-2026.md#LMS1594131) of Part 2 of the Offshore Renewable Energy Act 2026 ceases to have effect.
+
+(5) Subsection (4) applies regardless of whether the application referred to in subsection (3)(b) was made before or after the commencement of that Act.
+
+**Example**
+
+**Guidance note**
+
+*See also* [clause 52](#LMS1642934) of Schedule 1 (which relates to certain undetermined applications for minerals permits).
+
 <details><summary>Amendment history</summary>
 
 - Section 21: replaced, on 24 May 2013, by [section 18](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756195) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 21(2)(a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 21(3): inserted, on 10 July 2026, by [section 182](../2026/39-offshore-renewable-energy-act-2026.md#LMS1594173) of the Offshore Renewable Energy Act 2026 (2026 No 39).
+- Section 21(4): inserted, on 10 July 2026, by [section 182](../2026/39-offshore-renewable-energy-act-2026.md#LMS1594173) of the Offshore Renewable Energy Act 2026 (2026 No 39).
+- Section 21(5): inserted, on 10 July 2026, by [section 182](../2026/39-offshore-renewable-energy-act-2026.md#LMS1594173) of the Offshore Renewable Energy Act 2026 (2026 No 39).
+- Section 21 guidance note: inserted, on 10 July 2026, by [section 182](../2026/39-offshore-renewable-energy-act-2026.md#LMS1594173) of the Offshore Renewable Energy Act 2026 (2026 No 39).
 
 </details>
 
@@ -1163,12 +1192,12 @@ The Minister must notify every person who made a submission on the draft program
 
 (1) Any person or persons may apply to the chief executive for a permit in respect of a mineral in land, whether or not there is a minerals programme for the mineral.
 
-(2) *\[Repealed\]*
+(2) However, if a designation notice has effect under [subpart 5](../2026/39-offshore-renewable-energy-act-2026.md#LMS1594131) of Part 2 of the Offshore Renewable Energy Act 2026, no person may apply for a permit for minerals other than petroleum in respect of any of the ORE designated areas despite anything to the contrary in this Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 23A: inserted, on 24 May 2013, by [section 19](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081532) of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 23A(2): repealed, on 6 August 2025, by [section 14](../2025/40-crown-minerals-amendment-act-2025.md#LMS993463) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 23A(2): inserted, on 10 July 2026, by [section 183](../2026/39-offshore-renewable-energy-act-2026.md#LMS1594174) of the Offshore Renewable Energy Act 2026 (2026 No 39).
 
 </details>
 
@@ -1195,7 +1224,7 @@ The Minister must notify every person who made a submission on the draft program
 
 (5) The Minister may decline to grant any permit pursuant to a tender.
 
-(5A) *\[Repealed\]*
+(5A) If a designation notice has effect under [subpart 5](../2026/39-offshore-renewable-energy-act-2026.md#LMS1594131) of Part 2 of the Offshore Renewable Energy Act 2026, the Minister must decline to grant a permit for minerals other than petroleum pursuant to a tender in respect of any of the ORE designated areas despite anything to the contrary in this Act.
 
 (6) A permit granted pursuant to a tender shall be subject to the relevant conditions specified in the notice, unless otherwise agreed with the applicant.
 
@@ -1205,7 +1234,7 @@ The Minister must notify every person who made a submission on the draft program
 - Section 24(2)(ca): inserted, on 24 May 2013, by [section 20A(1)](../2013/14-crown-minerals-amendment-act-2013.md#DLM5218700) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 24(2)(cb): inserted, on 24 May 2013, by [section 20A(1)](../2013/14-crown-minerals-amendment-act-2013.md#DLM5218700) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 24(4A): inserted, on 24 May 2013, by [section 20A(2)](../2013/14-crown-minerals-amendment-act-2013.md#DLM5218700) of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 24(5A): repealed, on 6 August 2025, by [section 15](../2025/40-crown-minerals-amendment-act-2025.md#LMS993464) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 24(5A): inserted, on 10 July 2026, by [section 184](../2026/39-offshore-renewable-energy-act-2026.md#LMS1594175) of the Offshore Renewable Energy Act 2026 (2026 No 39).
 
 </details>
 
@@ -1250,6 +1279,8 @@ The Minister must notify every person who made a submission on the draft program
 
 (7) If an existing privilege exists, the Minister must not grant a permit in respect of all or part of the land and the mineral to which the privilege relates without the consent of the current holder of the privilege.
 
+(7A) If a designation notice has effect under [subpart 5](../2026/39-offshore-renewable-energy-act-2026.md#LMS1594131) of Part 2 of the Offshore Renewable Energy Act 2026, the Minister must not grant a prospecting, exploration, or mining permit for minerals other than petroleum in respect of any of the ORE designated areas despite anything to the contrary in this Act.
+
 (8) Subsection (1) is subject to [section 5A(3)](../1964/28-continental-shelf-act-1964.md#DLM351675) of the Continental Shelf Act 1964.
 
 <details><summary>Amendment history</summary>
@@ -1261,6 +1292,7 @@ The Minister must notify every person who made a submission on the draft program
 - Section 25(6)(c): inserted, on 19 May 2026, by [section 134(2)](../2026/18-ngati-rahiri-tumutumu-claims-settlement-act-2026.md#LMS1536886) of the Ngāti Rāhiri Tumutumu Claims Settlement Act 2026 (2026 No 18).
 - Section 25(6)(d): inserted, on 19 May 2026, by [section 104(2)](../2026/19-ngati-tara-tokanui-claims-settlement-act-2026.md#LMS773731) of the Ngāti Tara Tokanui Claims Settlement Act 2026 (2026 No 19).
 - Section 25(6)(e): inserted, on 19 May 2026, by [section 162(2)](../2026/20-ngati-hei-claims-settlement-act-2026.md#LMS798578) of the Ngāti Hei Claims Settlement Act 2026 (2026 No 20).
+- Section 25(7A): inserted, on 10 July 2026, by [section 185](../2026/39-offshore-renewable-energy-act-2026.md#LMS1594176) of the Offshore Renewable Energy Act 2026 (2026 No 39).
 
 </details>
 
@@ -1995,7 +2027,10 @@ The Minister may—
 - (c) change the minerals to which the permit relates:
 - (d) extend the duration of the permit.
 
-(2A) *\[Repealed\]*
+(2A) However, if a designation notice has effect under [subpart 5](../2026/39-offshore-renewable-energy-act-2026.md#LMS1594131) of Part 2 of the Offshore Renewable Energy Act 2026, despite anything to the contrary in this Act,—
+
+- (a) the land to which a prospecting, exploration, or mining permit for minerals other than petroleum relates cannot be extended to include any of the ORE designated areas; and
+- (b) a permit for petroleum cannot be changed to relate to minerals other than petroleum in the ORE designated areas.
 
 (3) An application under subsection (1)(b) to extend the duration of an exploration permit for petroleum may only be made as provided by [section 35A](#DLM5228925) or to enable the holder of a permit relating to petroleum to complete their decommissioning obligations under [subpart 2](#LMS622158) of Part 1B, or the holder of a permit relating to minerals to complete mine-closure activities and rehabilitation work.
 
@@ -2044,7 +2079,7 @@ and any such extension shall be only for such period as the Minister considers r
 
 - Section 36(1): replaced, on 24 May 2013, by [section 29(1)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756229) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 36(2): replaced, on 24 May 2013, by [section 29(1)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756229) of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 36(2A): repealed, on 6 August 2025, by [section 24(1)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993475) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 36(2A): inserted, on 10 July 2026, by [section 186](../2026/39-offshore-renewable-energy-act-2026.md#LMS1594177) of the Offshore Renewable Energy Act 2026 (2026 No 39).
 - Section 36(3): replaced, on 24 May 2013, by [section 29(1)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756229) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 36(3): amended, on 6 August 2025, by [section 24(2)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993475) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 - Section 36(3): amended, on 2 December 2021, by [section 10(1)](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS561348) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
@@ -9153,6 +9188,35 @@ If a permit holder or licence holder obtained 1 or more financial securities bef
 
 </details>
 
+<a id="LMS1642935"></a>
+
+## Part 7 Provision relating to Offshore Renewable Energy Act 2026
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 7: inserted, on 10 July 2026, by [section 187(a)](../2026/39-offshore-renewable-energy-act-2026.md#LMS1594178) of the Offshore Renewable Energy Act 2026 (2026 No 39).
+
+</details>
+
+<a id="LMS1642934"></a>
+
+#### 52 Certain undetermined applications for minerals permits
+
+(1) Subclause (2) applies if—
+
+- (a) an application is made, or has been made, for any prospecting, exploration, or mining permit for minerals other than petroleum that are in or below the seabed in an area; and
+- (b) the application has not been determined before the date on which that area becomes an ORE designated area under [subpart 5](../2026/39-offshore-renewable-energy-act-2026.md#LMS1594131) of Part 2 of the Offshore Renewable Energy Act 2026.
+
+(2) The application is stayed, and cannot be granted, to the extent of the area for which any designation notice has effect.
+
+(3) Subclause (2) applies regardless of whether the application was made before or after the commencement of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 52: inserted, on 10 July 2026, by [section 187(a)](../2026/39-offshore-renewable-energy-act-2026.md#LMS1594178) of the Offshore Renewable Energy Act 2026 (2026 No 39).
+
+</details>
+
 <a id="DLM247369"></a>
 
 ## Schedule 2 Regulations revoked
@@ -9477,6 +9541,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Offshore Renewable Energy Act 2026 (2026 No 39): Part 5 [subpart 1](../2026/39-offshore-renewable-energy-act-2026.md#LMS1594179)
 
 Ngāti Hei Claims Settlement Act 2026 (2026 No 20): [section 162](../2026/20-ngati-hei-claims-settlement-act-2026.md#LMS798578)
 
