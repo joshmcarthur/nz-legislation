@@ -9,9 +9,9 @@ assent: "2016-12-05"
 
 # Compensation for Live Organ Donors Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/96-compensation-for-live-organ-donors-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/96-compensation-for-live-organ-donors-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/96-compensation-for-live-organ-donors-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/96/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/96-compensation-for-live-organ-donors-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/96-compensation-for-live-organ-donors-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/96-compensation-for-live-organ-donors-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/96/en/2026-07-10B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2022
+**Version as at:** 10 July 2026
 
 **Assent:** 5 December 2016
 
@@ -194,7 +194,7 @@ This Act binds the Crown.
 
 - (a) the person will forgo earnings as a result of taking unpaid leave or otherwise ceasing employment to allow for his or her recuperation from the surgery; and
 - (b) both the donor surgery and the surgery to implant the organ will be carried out in New Zealand; and
-- (c) the recipient of the organ is eligible to receive services funded under the [Pae Ora (Healthy Futures) Act 2022](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399); and
+- (c) the recipient of the organ is eligible to receive services funded under the [Healthy Futures (Pae Ora) Act 2022](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399); and
 - (d) the organ will be collected, implanted, and dealt with lawfully.
 
 (2) For the purposes of subsection (1)(d), the Director-General may assume the organ will be collected, implanted, and dealt with lawfully in the absence of information to the contrary.
@@ -206,7 +206,7 @@ This Act binds the Crown.
 
 <details><summary>Amendment history</summary>
 
-- Section 9(1)(c): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 9(1)(c): amended, on 10 July 2026, by [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 - Section 9(3): inserted, on 17 November 2019, by [section 5](../2019/65-organ-donors-and-related-matters-act-2019.md#LMS166629) of the Organ Donors and Related Matters Act 2019 (2019 No 65).
 
 </details>
@@ -1471,7 +1471,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
+Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40): [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628)
 
 Reserve Bank of New Zealand Act 2021 (2021 No 31): [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594)
 
