@@ -9,9 +9,9 @@ assent: "2001-11-30"
 
 # Health and Disability Services (Safety) Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/93-health-and-disability-services-safety-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/93-health-and-disability-services-safety-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/93-health-and-disability-services-safety-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/93/en/2023-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/93-health-and-disability-services-safety-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/93-health-and-disability-services-safety-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/93-health-and-disability-services-safety-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/93/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 April 2023
+**Version as at:** 10 July 2026
 
 **Assent:** 30 November 2001
 
@@ -132,7 +132,7 @@ The purpose of this Act is to—
   - (ii) collecting, storing, or transporting human tissue or human bodily substances for the purposes of, or in connection with, the provision or prospective provision of health or disability services:
   - (iii) services, provided to people with disabilities or people who are frail (whether because of their age or for some other reason), for their care or support or to promote their independence; and
 - (b) includes services intended to prevent, or lessen the prevalence or severity of, illness or injury; and
-- (c) includes any services within the meaning of the [Pae Ora (Healthy Futures) Act 2022](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399); and
+- (c) includes any services within the meaning of the [Healthy Futures (Pae Ora) Act 2022](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399); and
 - (d) includes services intended to enable the detection, the diagnosis, the determination of the nature or extent or prognosis, or the monitoring, of any illness, injury, or other condition, the treatment of which (or the treatment of the effects of which) is or would be providing health or disability services of any kind, for example—
   - (i) biochemical, chemical, cytogenetic, cytological, haematological, histopathological, immunological, microbiological, sensory, or serological analysis, examination, scanning, screening, or testing:
   - (ii) examining, scanning, screening, or testing people using electro-magnetic or ionising radiation, magnetism, or sound; and
@@ -142,7 +142,7 @@ The purpose of this Act is to—
 
 <details><summary>Amendment history</summary>
 
-- Section 5(1)(c): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 5(1)(c): amended, on 10 July 2026, by [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 
 </details>
 
@@ -1780,6 +1780,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40): [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628)
 
 Coroners Amendment Act 2023 (2023 No 8): [section 36](../2023/8-coroners-amendment-act-2023.md#LMS737324)
 
