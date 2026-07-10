@@ -9,9 +9,9 @@ assent: "2008-09-16"
 
 # Real Estate Agents Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/66-real-estate-agents-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/66-real-estate-agents-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/66-real-estate-agents-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/66/en/2026-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/66-real-estate-agents-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/66-real-estate-agents-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/66-real-estate-agents-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/66/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2026
+**Version as at:** 10 July 2026
 
 **Assent:** 16 September 2008
 
@@ -275,13 +275,24 @@ This section establishes the Real Estate Agents Authority.
 
 (2) Members of the Authority are the board for the purposes of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
 
-(3) The Minister must appoint 1 member to be the chairperson of the board and that member must be a lawyer of not less than 7 years' legal experience.
+(3) The Minister must appoint 1 member to be the chairperson of the board.
 
-(4) The Minister must appoint at least 2 members who are licensees or former licensees.
+(4) The Minister must appoint—
 
-(5) The Minister must consult with REINZ when making the first appointment of licensees or former licensees under subsection (4).
+- (a) at least 2 members who are licensees or former licensees:
+- (b) at least 1 member who is a lawyer of not less than 7 years’ legal experience.
+
+(5) *\[Repealed\]*
 
 (6) In addition to the criteria for appointments set out in [section 29](../2004/115-crown-entities-act-2004.md#DLM329955) of the Crown Entities Act 2004, the Minister must, when making any appointment, consider the need for the Authority to represent the views of a broad range of interests, including consumer and industry interests.
+
+<details><summary>Amendment history</summary>
+
+- Section 13(3): amended, on 10 July 2026, by [section 18(1)](../2026/43-regulatory-systems-occupational-regulation-amendment-act-2026.md#LMS1017716) of the Regulatory Systems (Occupational Regulation) Amendment Act 2026 (2026 No 43).
+- Section 13(4): replaced, on 10 July 2026, by [section 18(2)](../2026/43-regulatory-systems-occupational-regulation-amendment-act-2026.md#LMS1017716) of the Regulatory Systems (Occupational Regulation) Amendment Act 2026 (2026 No 43).
+- Section 13(5): repealed, on 10 July 2026, by [section 18(3)](../2026/43-regulatory-systems-occupational-regulation-amendment-act-2026.md#LMS1017716) of the Regulatory Systems (Occupational Regulation) Amendment Act 2026 (2026 No 43).
+
+</details>
 
 ### Practice rules
 
@@ -3336,6 +3347,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Occupational Regulation) Amendment Act 2026 (2026 No 43): [Part 3](../2026/43-regulatory-systems-occupational-regulation-amendment-act-2026.md#LMS1017745)
 
 Statutes Amendment Act 2025 (2025 No 74): [Part 34](../2025/74-statutes-amendment-act-2025.md#LMS990811)
 
