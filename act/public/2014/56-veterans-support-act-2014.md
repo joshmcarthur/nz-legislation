@@ -9,9 +9,9 @@ assent: "2014-08-07"
 
 # Veterans' Support Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/56-veterans-support-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/56-veterans-support-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/56-veterans-support-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/56/en/2022-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/56-veterans-support-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/56-veterans-support-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/56-veterans-support-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/56/en/2026-07-10B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 November 2022
+**Version as at:** 10 July 2026
 
 **Assent:** 7 August 2014
 
@@ -2081,7 +2081,7 @@ This Part applies to veterans to whom [Part 3](#DLM5537946) or [4](#DLM5537985) 
 (2) However, VANZ is not responsible for paying or contributing to the cost of treatment if—
 
 - (a) the veteran is a member of the armed forces and the Defence Force is paying or contributing to the cost of the treatment; or
-- (b) the treatment is available under the [Pae Ora (Healthy Futures) Act 2022](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399); or
+- (b) the treatment is available under the [Healthy Futures (Pae Ora) Act 2022](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399); or
 - (c) ACC is paying or contributing to the cost of the treatment.
 
 <details><summary>Amendment history</summary>
@@ -2089,7 +2089,7 @@ This Part applies to veterans to whom [Part 3](#DLM5537946) or [4](#DLM5537985) 
 - Section 107(1A): inserted, on 1 October 2020, by [section 17(1)](../2020/54-veterans-support-amendment-act-2020.md#LMS324741) of the Veterans’ Support Amendment Act 2020 (2020 No 54).
 - Section 107(1B): inserted, on 1 October 2020, by [section 17(1)](../2020/54-veterans-support-amendment-act-2020.md#LMS324741) of the Veterans’ Support Amendment Act 2020 (2020 No 54).
 - Section 107(2)(a): amended, on 1 October 2020, by [section 17(2)](../2020/54-veterans-support-amendment-act-2020.md#LMS324741) of the Veterans’ Support Amendment Act 2020 (2020 No 54).
-- Section 107(2)(b): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 107(2)(b): amended, on 10 July 2026, by [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 - Section 107(2)(c): amended, on 1 October 2020, by [section 17(2)](../2020/54-veterans-support-amendment-act-2020.md#LMS324741) of the Veterans’ Support Amendment Act 2020 (2020 No 54).
 
 </details>
@@ -3416,7 +3416,7 @@ A veteran’s pension commences on the later of—
 
 (4) In subsection (3), any **benefit**,—
 
-- (a) has, under [section 158(2)(b)](#DLM5537989) of this Act, the meaning given to it in [Schedule 2](../2018/32-social-security-act-2018.md#DLM6784375) of the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102); and so
+- (a) has, under [section 158(2)(b)](#DLM5537989) of this Act, the meaning given to it in [Schedule 2](../2018/32-social-security-act-2018.md#DLM6784375) of the Social Security Act 2018; and so
 - (b) includes, for example, an accommodation supplement (as is explained in the guide in [section 17A](../2018/32-social-security-act-2018.md#LMS789869) of that Act).
 
 1954 No 54 [s 74BA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md)
@@ -8011,11 +8011,11 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40): [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628)
+
 Social Security (Accommodation Supplement) Amendment Act 2022 (2022 No 65): [section 11](../2022/65-social-security-accommodation-supplement-amendment-act-2022.md#LMS787977)
 
 Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
-
-Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
 
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
@@ -8061,4 +8061,4 @@ Customs and Excise (Tobacco Products—Budget Measures) Amendment Act 2016 (2016
 
 Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md)
 
-Social Assistance (Portability to Cook Islands, Niue, and Tokelau) Act 2015 (2015 No 61): [subpart 2](../2015/61-social-assistance-portability-to-cook-islands-niue-and-tokelau-act-2015.md#DLM6222922)
+Social Assistance (Portability to Cook Islands, Niue, and Tokelau) Act 2015 (2015 No 61): Part 2 [subpart 2](../2015/61-social-assistance-portability-to-cook-islands-niue-and-tokelau-act-2015.md#DLM6222922)
