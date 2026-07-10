@@ -10,9 +10,9 @@ gazetted: "1984-06-07"
 
 # Medicines Regulations 1984
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1984/143/en/2026-07-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1984/143/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 July 2026
+**Version as at:** 10 July 2026
 
 David Beattie, Governor-General
 
@@ -101,7 +101,7 @@ whether natural or synthetic, that is intended for diagnostic, prophylactic, or 
 
 **general sale medicine** has the meaning given to it by [section 99(2)](../../../act/public/1981/118-medicines-act-1981.md#DLM56555) of the Act
 
-**Pharmac** means the Pharmaceutical Management Agency continued by [section 67](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575559) of the Pae Ora (Healthy Futures) Act 2022
+**Pharmac** means the Pharmaceutical Management Agency continued by [section 67](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575559) of the Healthy Futures (Pae Ora) Act 2022
 
 **Pharmacy Council** means the Pharmacy Council established by [section 114(5)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003
 
@@ -153,6 +153,7 @@ whether natural or synthetic, that is intended for diagnostic, prophylactic, or 
 - Regulation 2(1) **dispensary technician**: substituted, on 1 August 2011, by [regulation 4(2)](../2011/245-medicines-amendment-regulations-2011.md#DLM3831907) of the Medicines Amendment Regulations 2011 (SR 2011/245).
 - Regulation 2(1) **general sale medicine**: inserted, on 1 August 2011, by [regulation 4(3)](../2011/245-medicines-amendment-regulations-2011.md#DLM3831907) of the Medicines Amendment Regulations 2011 (SR 2011/245).
 - Regulation 2(1) **Pharmac**: inserted, on 29 November 2012, by [regulation 4(2)](../2012/329-medicines-amendment-regulations-2012.md#DLM4803245) of the Medicines Amendment Regulations 2012 (SR 2012/329).
+- Regulation 2(1) **Pharmac**: amended, on 10 July 2026, by [section 41(2)](../../../act/public/2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 - Regulation 2(1) **Pharmac**: amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Regulation 2(1) **Pharmacy Council**: inserted, on 1 August 2011, by [regulation 4(4)](../2011/245-medicines-amendment-regulations-2011.md#DLM3831907) of the Medicines Amendment Regulations 2011 (SR 2011/245).
 - Regulation 2(1) **pharmacy graduate**: substituted, on 1 August 2011, by [regulation 4(5)](../2011/245-medicines-amendment-regulations-2011.md#DLM3831907) of the Medicines Amendment Regulations 2011 (SR 2011/245).
@@ -418,7 +419,7 @@ Every advertisement for a medical device, other than a label or a price list, sh
 
 - (a) is intended to provide a practitioner with details of—
   - (i) a major therapeutic indication of a medicine; or
-  - (ii) the listing of a medicine in the pharmaceutical schedule (within the meaning of [section 4](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of the Pae Ora (Healthy Futures) Act 2022); or
+  - (ii) the listing of a medicine in the pharmaceutical schedule (within the meaning of [section 4](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of the Healthy Futures (Pae Ora) Act 2022); or
   - (iii) a new or changed strength of a medicine; and
 - (b) does not enable the practitioner to reach a prescribing decision.
 
@@ -431,6 +432,7 @@ Every advertisement for a medical device, other than a label or a price list, sh
 <details><summary>Amendment history</summary>
 
 - Regulation 11: substituted, on 1 August 2011, by [regulation 7](../2011/245-medicines-amendment-regulations-2011.md#DLM3831930) of the Medicines Amendment Regulations 2011 (SR 2011/245).
+- Regulation 11(3)(a)(ii): amended, on 10 July 2026, by [section 41(2)](../../../act/public/2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 - Regulation 11(3)(a)(ii): amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 
 </details>
@@ -5908,6 +5910,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40): [section 41(2)](../../../act/public/2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628)
 
 [Medicines (Fees) Amendment Regulations 2026](../2026/164-medicines-fees-amendment-regulations-2026.md#LMS1613933) (SL 2026/164)
 
