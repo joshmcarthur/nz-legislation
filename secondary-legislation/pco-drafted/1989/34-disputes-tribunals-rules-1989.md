@@ -10,9 +10,9 @@ gazetted: "1989-02-23"
 
 # Disputes Tribunal Rules 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/34-disputes-tribunals-rules-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1989/34-disputes-tribunals-rules-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1989/34-disputes-tribunals-rules-1989.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1989/34/en/2026-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/34-disputes-tribunals-rules-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1989/34-disputes-tribunals-rules-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1989/34-disputes-tribunals-rules-1989.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1989/34/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2026
+**Version as at:** 10 July 2026
 
 **Former title:** Disputes Tribunals Rules 1989
 
@@ -772,14 +772,11 @@ A Registrar may keep an applicant’s residential address and other contact deta
 
 <a id="DLM129305"></a>
 
-#### 36 Advertising for candidates
+#### 36 Application process for candidates
 
-(1) For the purpose of encouraging the nomination, as candidates for appointment as Referees, of men and women from diverse backgrounds and diverse ethnic and age groups, the chief executive shall cause every notice under [section 8(1)(a)](../../../act/public/1988/110-disputes-tribunals-act-1988.md#DLM133632) of the Act—
+(1) *\[Revoked\]*
 
-- (a) to be advertised in the area served or to be served by the office of the Tribunal in respect of which the appointment or reappointment is proposed to be made; and
-- (b) to be publicised by such other means, including contact with community groups operating in the area, as appear to the Secretary to be necessary to ensure that it reaches a wide section of the community in the area.
-
-(2) The Secretary for Justice shall, on receiving from members of the public the names of any persons whom they consider would be suitable for appointment as Referees, refer those names to the assessment panel appointed under [section 8(1)(b)](../../../act/public/1988/110-disputes-tribunals-act-1988.md#DLM133632) of the Act.
+(2) The Secretary for Justice must, on receiving the names of persons who have expressed interest in being appointed or reappointed as a Referee, refer those names to the assessment panel appointed under [section 8(1)](../../../act/public/1988/110-disputes-tribunals-act-1988.md#DLM133632) of the Act.
 
 (3) The assessment panel shall invite the persons whose names are referred to it to forward to the panel, by a date specified by the panel, an application for appointment or, as the case may be, reappointment as a Referee.
 
@@ -789,9 +786,9 @@ A Registrar may keep an applicant’s residential address and other contact deta
 
 <details><summary>Amendment history</summary>
 
-- Rule 36(1): amended, on 14 September 2018, by [rule 31(1)](../2018/139-disputes-tribunal-amendment-rules-2018.md#LMS71575) of the Disputes Tribunal Amendment Rules 2018 (LI 2018/139).
-- Rule 36(1)(a): amended, on 14 September 2018, by [rule 31(2)](../2018/139-disputes-tribunal-amendment-rules-2018.md#LMS71575) of the Disputes Tribunal Amendment Rules 2018 (LI 2018/139).
-- Rule 36(1)(a): amended, on 1 October 2012, by [rule 8](../2012/213-disputes-tribunals-amendment-rules-2012.md#DLM4631812) of the Disputes Tribunals Amendment Rules 2012 (SR 2012/213).
+- Rule 36 heading: amended, on 10 July 2026, by [section 8(1)](../../../act/public/2026/42-regulatory-systems-tribunals-amendment-act-2026.md#LMS1017400) of the Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42).
+- Rule 36(1): revoked, on 10 July 2026, by [section 8(2)](../../../act/public/2026/42-regulatory-systems-tribunals-amendment-act-2026.md#LMS1017400) of the Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42).
+- Rule 36(2): replaced, on 10 July 2026, by [section 8(3)](../../../act/public/2026/42-regulatory-systems-tribunals-amendment-act-2026.md#LMS1017400) of the Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42).
 - Rule 36(4): amended, on 14 September 2018, by [rule 31(3)](../2018/139-disputes-tribunal-amendment-rules-2018.md#LMS71575) of the Disputes Tribunal Amendment Rules 2018 (LI 2018/139).
 
 </details>
@@ -825,7 +822,7 @@ A Registrar may keep an applicant’s residential address and other contact deta
 
 #### 38 Criteria for assessment of candidates
 
-(1) In assessing a candidate for appointment or reappointment as a Referee, an assessment panel appointed under [section 8(1)(b)](../../../act/public/1988/110-disputes-tribunals-act-1988.md#DLM133632) of the Act shall consider the candidate's personal attributes, knowledge, and experience.
+(1) In assessing a candidate for appointment or reappointment as a Referee, an assessment panel appointed under [section 8(1)](../../../act/public/1988/110-disputes-tribunals-act-1988.md#DLM133632) of the Act shall consider the candidate's personal attributes, knowledge, and experience.
 
 (2) In considering a candidate's personal attributes, the panel shall consider the following matters:
 
@@ -852,6 +849,12 @@ A Registrar may keep an applicant’s residential address and other contact deta
 - (f) any skill or interest:
 - (g) any community organisation or voluntary organisation:
 - (h) any other matter the panel considers relevant.
+
+<details><summary>Amendment history</summary>
+
+- Rule 38(1): amended, on 10 July 2026, by [section 9](../../../act/public/2026/42-regulatory-systems-tribunals-amendment-act-2026.md#LMS1432044) of the Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42).
+
+</details>
 
 ### Revocations
 
@@ -1064,6 +1067,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42): [sections 8](../../../act/public/2026/42-regulatory-systems-tribunals-amendment-act-2026.md#LMS1017400), [9](../../../act/public/2026/42-regulatory-systems-tribunals-amendment-act-2026.md#LMS1432044)
 
 [Disputes Tribunal Amendment Rules 2026](../2026/100-disputes-tribunal-amendment-rules-2026.md#LMS1600503) (SL 2026/100)
 
