@@ -9,9 +9,9 @@ assent: "1993-08-26"
 
 # Biosecurity Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/95-biosecurity-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/95-biosecurity-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/95-biosecurity-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/95/en/2025-04-05C/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/95-biosecurity-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/95-biosecurity-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/95-biosecurity-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/95/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 April 2025
+**Version as at:** 10 July 2026
 
 **Assent:** 26 August 1993
 
@@ -832,6 +832,18 @@ that may be transmitted by any animal to which the [Wild Animal Control Act 1977
 
 </details>
 
+<a id="LMS1639547"></a>
+
+#### 7G Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS1641730) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 7G: inserted, on 10 July 2026, by [section 86](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850208) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+
+</details>
+
 <a id="DLM315238"></a>
 
 ## Part 2 Functions, powers, and duties
@@ -1223,7 +1235,7 @@ An importer of risk goods must—
 
 **Persons who carry out duties**
 
-(3) The duties in subsections (6), (7), (9), and (10) must be carried out by the person who is in charge of the craft.
+(3) The duties in subsections (6) to (10C) must be carried out by the person who is in charge of the craft.
 
 (4) The following persons may carry out the duties on behalf of the person who is in charge of the craft:
 
@@ -1270,6 +1282,23 @@ An importer of risk goods must—
 
 (10) After giving notice under subsection (9), the person must ensure that the craft goes directly to, and arrives in New Zealand at, the notified port or destination.
 
+**Change of intended port or destination**
+
+(10A) Subsections (10B) and (10C) apply when—
+
+- (a) the person has given the first or second notice; and
+- (b) the craft has subsequently entered New Zealand territory; and
+- (c) the person learns that it is now impossible or impracticable for the craft to go to the port or destination stated in the notice.
+
+(10B) The person must give the Director-General notice of the following matters:
+
+- (a) where, approximately, the craft is; and
+- (b) in relation to the craft’s arrival in New Zealand,—
+  - (i) the approved port at which it is now intended that the craft will arrive, if it is possible and practicable for the craft to go to an approved port; or
+  - (ii) the destination at which it is now intended that the craft will arrive, if it is impossible or impracticable for the craft to go to an approved port.
+
+(10C) After giving notice under subsection (10B), the person must ensure that the craft goes directly to, and arrives in New Zealand at, the notified port or destination.
+
 **Regulations may elaborate duties**
 
 (11) Regulations may—
@@ -1291,8 +1320,13 @@ An importer of risk goods must—
 <details><summary>Amendment history</summary>
 
 - Section 17: replaced, on 18 September 2012, by [section 18](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388210) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 17(3): replaced, on 10 July 2026, by [section 87(1)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850209) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 17(5) heading: amended, on 24 June 2014, by [section 5(1)](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965812) of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
 - Section 17(5A): inserted, on 24 June 2014, by [section 5(2)](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965812) of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
+- Section 17(10A) heading: inserted, on 10 July 2026, by [section 87(2)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850209) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 17(10A): inserted, on 10 July 2026, by [section 87(2)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850209) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 17(10B): inserted, on 10 July 2026, by [section 87(2)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850209) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 17(10C): inserted, on 10 July 2026, by [section 87(2)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850209) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 
 </details>
 
@@ -1662,7 +1696,9 @@ and every person disembarking from the craft shall, on request by an inspector, 
 - (a) proposed amendments to an import health standard:
 - (b) a proposal to revoke an import health standard.
 
-(2) However, if a chief technical officer considers that the standard needs to be amended or revoked urgently or that a proposed amendment is minor, the officer is not required to comply with [section 23(3)](#DLM315284).
+(2) However, if a chief technical officer considers that the standard needs to be amended or revoked urgently, the officer is not required to comply with [section 23(3)](#DLM315284).
+
+(2A) The officer is not required to comply with [sections 23(1) to (4)](#DLM315284) if the test in [section 166B](#LMS1641628) is met.
 
 **General suspension**
 
@@ -1691,19 +1727,22 @@ and every person disembarking from the craft shall, on request by an inspector, 
 
 **Reinstatement after general suspension**
 
-(6) Subsections (7) and (8) apply if a chief technical officer believes on reasonable grounds that circumstances or knowledge have changed in such a way as to cause the requirements in a suspended import health standard to again enable the purposes of this Part to be achieved.
+(6) Subsections (7) and (8) apply if a chief technical officer believes on reasonable grounds that circumstances or knowledge have changed in such a way,—
 
-(7) The officer may recommend to the Director-General the reinstatement of the standard.
+- (a) for a reinstatement, as to cause the requirements in a suspended import health standard to again enable the purposes of this Part to be achieved; or
+- (b) for a partial reinstatement, as to cause the requirements in part of a suspended import health standard to again enable the purposes of this Part to be achieved.
 
-(8) After receiving the officer's recommendation, the Director-General may reinstate the standard.
+(7) The officer may recommend to the Director-General the reinstatement or partial reinstatement of the standard.
+
+(8) After receiving the officer's recommendation, the Director-General may reinstate or partially reinstate the standard.
 
 **Reinstatement after partial suspension**
 
 (9) Subsections (10) and (11) apply if a chief technical officer believes on reasonable grounds that circumstances or knowledge have changed in such a way as to cause the requirements in an import health standard to again enable the purposes of this Part to be achieved in relation to 1 or more goods in respect of which the standard is suspended.
 
-(10) The officer may recommend to the Director-General the reinstatement of the standard in relation to those goods.
+(10) The officer may recommend to the Director-General the reinstatement or partial reinstatement of the standard in relation to those goods.
 
-(11) After receiving the officer’s recommendation, the Director-General may reinstate the standard in relation to those goods.
+(11) After receiving the officer’s recommendation, the Director-General may reinstate or partially reinstate the standard in relation to those goods.
 
 **Secondary legislation**
 
@@ -1726,6 +1765,8 @@ and every person disembarking from the craft shall, on request by an inspector, 
 <details><summary>Amendment history</summary>
 
 - Section 24B: inserted, on 18 September 2012, by [section 20](../2012/73-biosecurity-law-reform-act-2012.md#DLM3774813) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 24B(2): replaced, on 10 July 2026, by [section 88(1)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850211) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 24B(2A): inserted, on 10 July 2026, by [section 88(1)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850211) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 24B(3) heading: replaced, on 8 September 2018, by [section 14(1)](../2018/27-statutes-amendment-act-2018.md#DLM7227056) of the Statutes Amendment Act 2018 (2018 No 27).
 - Section 24B(5A) heading: inserted, on 8 September 2018, by [section 14(2)](../2018/27-statutes-amendment-act-2018.md#DLM7227056) of the Statutes Amendment Act 2018 (2018 No 27).
 - Section 24B(5A): inserted, on 8 September 2018, by [section 14(2)](../2018/27-statutes-amendment-act-2018.md#DLM7227056) of the Statutes Amendment Act 2018 (2018 No 27).
@@ -1733,10 +1774,15 @@ and every person disembarking from the craft shall, on request by an inspector, 
 - Section 24B(5C): inserted, on 8 September 2018, by [section 14(2)](../2018/27-statutes-amendment-act-2018.md#DLM7227056) of the Statutes Amendment Act 2018 (2018 No 27).
 - Section 24B(5D): inserted, on 8 September 2018, by [section 14(2)](../2018/27-statutes-amendment-act-2018.md#DLM7227056) of the Statutes Amendment Act 2018 (2018 No 27).
 - Section 24B(6) heading: replaced, on 8 September 2018, by [section 14(3)](../2018/27-statutes-amendment-act-2018.md#DLM7227056) of the Statutes Amendment Act 2018 (2018 No 27).
+- Section 24B(6): replaced, on 10 July 2026, by [section 88(2)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850211) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 24B(7): amended, on 10 July 2026, by [section 88(3)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850211) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 24B(8): amended, on 10 July 2026, by [section 88(4)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850211) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 24B(9) heading: inserted, on 8 September 2018, by [section 14(4)](../2018/27-statutes-amendment-act-2018.md#DLM7227056) of the Statutes Amendment Act 2018 (2018 No 27).
 - Section 24B(9): inserted, on 8 September 2018, by [section 14(4)](../2018/27-statutes-amendment-act-2018.md#DLM7227056) of the Statutes Amendment Act 2018 (2018 No 27).
 - Section 24B(10): inserted, on 8 September 2018, by [section 14(4)](../2018/27-statutes-amendment-act-2018.md#DLM7227056) of the Statutes Amendment Act 2018 (2018 No 27).
+- Section 24B(10): amended, on 10 July 2026, by [section 88(5)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850211) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 24B(11): inserted, on 8 September 2018, by [section 14(4)](../2018/27-statutes-amendment-act-2018.md#DLM7227056) of the Statutes Amendment Act 2018 (2018 No 27).
+- Section 24B(11): amended, on 10 July 2026, by [section 88(6)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850211) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 24B(12) heading: inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 24B(12): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
@@ -1914,7 +1960,9 @@ and every person disembarking from the craft shall, on request by an inspector, 
 - (a) proposed amendments to a craft risk management standard:
 - (b) a proposal to revoke a craft risk management standard.
 
-(2) However, if a chief technical officer considers that the standard needs to be amended or revoked urgently or that a proposed amendment is minor, the officer is not required to comply with [section 24F(3)](#DLM4757521).
+(2) However, if a chief technical officer considers that the standard needs to be amended or revoked urgently, the officer is not required to comply with [section 24F(3)](#DLM4757521).
+
+(2A) The officer is not required to comply with [sections 24F(1) to (4)](#DLM4757521) if the test in [section 166B](#LMS1641628) is met.
 
 **Suspension**
 
@@ -1924,13 +1972,34 @@ and every person disembarking from the craft shall, on request by an inspector, 
 
 (5) After receiving the officer's recommendation, the Director-General may suspend the standard.
 
+**Partial suspension**
+
+(5A) Subsections (5B) to (5D) apply if a chief technical officer believes on reasonable grounds that circumstances or knowledge have changed in such a way as to cause the requirements in a craft risk management standard to no longer enable the purposes of this Part to be achieved in relation to 1 or more craft covered by the standard.
+
+(5B) The officer may, in accordance with subsection (5D), recommend to the Director-General the suspension of the standard in relation to craft of a specified class or description.
+
+(5C) After receiving the officer’s recommendation, the Director-General may suspend the standard in relation to the craft.
+
+(5D) The officer must not recommend the suspension of the standard in relation to all craft covered by the standard.
+
 **Reinstatement**
 
-(6) Subsections (7) and (8) apply if a chief technical officer believes on reasonable grounds that circumstances or knowledge have changed in such a way as to cause the requirements in a suspended craft risk management standard to again enable the purposes of this Part to be achieved.
+(6) Subsections (7) and (8) apply if a chief technical officer believes on reasonable grounds that circumstances or knowledge have changed in such a way,—
 
-(7) The officer may recommend to the Director-General the reinstatement of the standard.
+- (a) for a reinstatement, as to cause the requirements in a suspended craft risk management standard to again enable the purposes of this Part to be achieved; or
+- (b) for a partial reinstatement, as to cause the requirements in part of a suspended craft risk management standard to again enable the purposes of this Part to be achieved.
 
-(8) After receiving the officer's recommendation, the Director-General may reinstate the standard.
+(7) The officer may recommend to the Director-General the reinstatement or partial reinstatement of the standard.
+
+(8) After receiving the officer's recommendation, the Director-General may reinstate or partially reinstate the standard.
+
+**Reinstatement of partial suspension**
+
+(8A) Subsections (8B) and (8C) apply if a chief technical officer believes on reasonable grounds that circumstances or knowledge have changed in such a way as to cause the requirements in a craft risk management standard to again enable the purposes of this Part to be achieved in relation to 1 or more craft in respect of which the standard is suspended.
+
+(8B) The officer may recommend to the Director-General the reinstatement or partial reinstatement of the standard in relation to the craft.
+
+(8C) After receiving the officer’s recommendation, the Director-General may reinstate or partially reinstate the standard in relation to the craft.
 
 **Secondary legislation**
 
@@ -1952,6 +2021,20 @@ and every person disembarking from the craft shall, on request by an inspector, 
 <details><summary>Amendment history</summary>
 
 - Section 24H: inserted, on 18 September 2012, by [section 20](../2012/73-biosecurity-law-reform-act-2012.md#DLM3774813) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 24H(2): replaced, on 10 July 2026, by [section 89(1)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850213) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 24H(2A): inserted, on 10 July 2026, by [section 89(1)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850213) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 24H(5A) heading: inserted, on 10 July 2026, by [section 89(2)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850213) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 24H(5A): inserted, on 10 July 2026, by [section 89(2)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850213) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 24H(5B): inserted, on 10 July 2026, by [section 89(2)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850213) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 24H(5C): inserted, on 10 July 2026, by [section 89(2)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850213) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 24H(5D): inserted, on 10 July 2026, by [section 89(2)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850213) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 24H(6): replaced, on 10 July 2026, by [section 89(3)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850213) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 24H(7): amended, on 10 July 2026, by [section 89(4)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850213) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 24H(8): amended, on 10 July 2026, by [section 89(5)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850213) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 24H(8A) heading: inserted, on 10 July 2026, by [section 89(6)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850213) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 24H(8A): inserted, on 10 July 2026, by [section 89(6)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850213) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 24H(8B): inserted, on 10 July 2026, by [section 89(6)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850213) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 24H(8C): inserted, on 10 July 2026, by [section 89(6)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850213) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 24H(9) heading: inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 24H(9): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
@@ -2130,14 +2213,16 @@ An operator, or the person in charge, of a craft to which a craft risk managemen
 (3) The Director-General must ensure that the following information is available on an Internet site maintained by or on behalf of the Ministry:
 
 - (a) the guidelines and directions referred to in subsection (1)(b)(iii) and (d)(iii):
-- (b) the following details about decisions to give a clearance to goods under subsection (1)(d):
-  - (i) the goods given clearance; and
+- (b) the following details about decisions to give a clearance to goods or classes of goods under subsection (1)(d):
+  - (i) the goods or classes of goods given clearance; and
   - (ii) the nature of the non-compliance with the requirements in an applicable import health standard; and
   - (iii) the reasons for giving the clearance.
 
 <details><summary>Amendment history</summary>
 
 - Section 27: replaced, on 18 September 2012, by [section 23](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388228) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 27(3)(b): amended, on 10 July 2026, by [section 90(1)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850214) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 27(3)(b)(i): amended, on 10 July 2026, by [section 90(2)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850214) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 
 </details>
 
@@ -2476,11 +2561,15 @@ compliance with those regulations shall be deemed to be a sufficient compliance 
 
 (3) A person in a biosecurity control area must, if asked to do so by an inspector, provide the inspector with the person's passport or any evidence of identity that the person has that is not a passport.
 
-(4) An inspector to whom a passport or evidence of identity is provided under subsection (3)—
+(3A) A person in a biosecurity control area must, if asked to do so by an inspector, provide the inspector with any documentation relating to imported goods.
+
+(3B) The purpose for which the inspector may ask for information under subsection (3A) is to determine whether biosecurity clearance can be given for imported goods.
+
+(4) An inspector to whom a passport or evidence of identity is provided under subsection (3) or documentation is provided under subsection (3A)—
 
 - (a) may take a copy; and
 - (b) may keep the copy for a lawful purpose; and
-- (c) must return the passport or evidence immediately after—
+- (c) must return the passport, evidence, or documentation immediately after—
   - (i) inspecting it; or
   - (ii) inspecting and copying it.
 
@@ -2493,6 +2582,10 @@ compliance with those regulations shall be deemed to be a sufficient compliance 
 <details><summary>Amendment history</summary>
 
 - Section 35: replaced, on 18 September 2012, by [section 29](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388236) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 35(3A): inserted, on 10 July 2026, by [section 91(1)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850215) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 35(3B): inserted, on 10 July 2026, by [section 91(1)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850215) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 35(4): amended, on 10 July 2026, by [section 91(2)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850215) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 35(4)(c): amended, on 10 July 2026, by [section 91(3)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850215) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 
 </details>
 
@@ -2577,6 +2670,8 @@ Any person who moves risk goods within a biosecurity control area shall comply w
 - (a) may, for the purpose of subsection (1), approve standards relating to the operation of arrangements, facilities, and systems at a port to be approved as a place of first arrival; and
 - (b) must, before approving the standard, consult the persons that the Director-General considers representative of the classes of persons likely to have an interest in a proposed standard.
 
+(10A) Subsection (10)(b) does not apply if the test in [section 166B](#LMS1641628) is met.
+
 (11) If the Director-General approves a standard under subsection (10)(a), the Director-General must—
 
 - (a) decide on the date on which the standard is to come into force; and
@@ -2602,6 +2697,7 @@ Any person who moves risk goods within a biosecurity control area shall comply w
 - Section 37: replaced, on 26 November 1997, by [section 19](../1997/89-biosecurity-amendment-act-1997.md#DLM415950) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 37(3A): inserted, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 37(10): inserted, on 8 September 2018, by [section 16](../2018/27-statutes-amendment-act-2018.md#DLM7227058) of the Statutes Amendment Act 2018 (2018 No 27).
+- Section 37(10A): inserted, on 10 July 2026, by [section 92](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850216) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 37(11): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 37(12): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
@@ -2742,7 +2838,7 @@ the Director-General may approve the place as a transitional facility for the pu
 
 (3B) The Director-General may amend conditions in an approval, remove conditions from an approval, or add conditions to an approval when he or she considers it necessary or desirable to do so.
 
-(4) A transitional facility approval given in accordance with this section must, where the approval specifies, expire at a time specified in the approval or upon the occurrence of an event specified in the approval.
+(4) A transitional facility approval and a containment facility approval given in accordance with this section must, where the approval specifies, expire at a time specified in the approval or upon the occurrence of an event specified in the approval.
 
 (5) A transitional facility approval given in accordance with this section may specify the uncleared goods that may be held in the facility.
 
@@ -2762,6 +2858,8 @@ the Director-General may approve the place as a transitional facility for the pu
 (10) The Director-General may approve standards for building, maintaining, or operating transitional facilities.
 
 (11) The Director-General must consult the persons the Director-General considers representative of the classes of persons likely to have an interest in a proposed standard before approving the standard.
+
+(11A) Subsection (11) does not apply if the test in [section 166B](#LMS1641628) is met.
 
 (12) If the Director-General approves a standard, the Director-General must—
 
@@ -2797,10 +2895,12 @@ the Director-General may approve the place as a transitional facility for the pu
 - Section 39(3A): inserted, on 18 September 2012, by [section 33(4)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388240) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 39(3A): amended, on 8 September 2018, by [section 17](../2018/27-statutes-amendment-act-2018.md#DLM7227059) of the Statutes Amendment Act 2018 (2018 No 27).
 - Section 39(3B): inserted, on 18 September 2012, by [section 33(4)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388240) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 39(4): amended, on 10 July 2026, by [section 93(1)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850217) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 39(7): amended, on 18 September 2012, by [section 33(5)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388240) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 39(10) heading: inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 39(10): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 39(11): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 39(11A): inserted, on 10 July 2026, by [section 93(2)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850217) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 39(12): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 39(13): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
@@ -3503,22 +3603,25 @@ Any information acquired by a chief technical officer under this Part may be pub
 
 #### 52 Communication of pest or unwanted organism
 
-No person shall knowingly communicate, cause to be communicated, release, or cause to be released, or otherwise spread any pest or unwanted organism except—
+No person (other than an inspector, an authorised person, or an accredited person) shall knowingly communicate, cause to be communicated, release, or cause to be released, or otherwise spread any pest or unwanted organism except—
 
 - (a) in the course of and in accordance with a pest management plan; or
 - (b) as provided in an emergency regulation made under [section 150](#DLM316704); or
 - (c) for a scientific purpose carried out with the authority of the Minister; or
-- (d) as permitted either generally or specifically by a chief technical officer.
+- (d) as permitted either generally or specifically by a chief technical officer; or
+- (e) if this occurs when the person is complying with a direction, permission, or authorisation issued by an inspector or authorised person under this Act.
 
 1967 No 50 s 38; 1967 No 147 s 111
 
 <details><summary>Amendment history</summary>
 
 - Section 52 heading: amended, on 26 November 1997, by [section 27(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM415966) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 52: amended, on 10 July 2026, by [section 94(1)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS967957) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 52: amended, on 26 November 1997, by [section 27(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM415966) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 52(a): amended, on 18 September 2012, by [section 38(1)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388249) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 52(c): amended, on 18 September 2012, by [section 38(2)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388249) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 52(d): inserted, on 26 November 1997, by [section 27(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM415966) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 52(e): inserted, on 10 July 2026, by [section 94(2)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS967957) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 
 </details>
 
@@ -3526,7 +3629,7 @@ No person shall knowingly communicate, cause to be communicated, release, or cau
 
 #### 53 Duties of owners of organisms
 
-(1) Subject to subsection (2), the owner or person in charge of an organism which that person knows or suspects constitutes, contains, or harbours a pest or unwanted organism must not—
+(1) Subject to subsection (2), the owner or person in charge of an organism (other than an inspector, an authorised person, or an accredited person) which that person knows or suspects constitutes, contains, or harbours a pest or unwanted organism must not—
 
 - (a) cause or permit that organism to be in a place where organisms are offered for sale or are exhibited; or
 - (b) sell or offer that organism for sale; or
@@ -3536,13 +3639,17 @@ No person shall knowingly communicate, cause to be communicated, release, or cau
 
 (3) Permission given under this section must be given either by notice in the *Gazette* or in writing to the owner or person in charge of an organism.
 
+(4) The prohibitions in this section do not apply to a person who is complying with a direction, permission, or authorisation issued by an inspector or authorised person under this Act.
+
 1967 No 50 s 49; 1970 No 151 [s 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/151-plants-act-1970.md); 1978 No 15 s 49
 
 <details><summary>Amendment history</summary>
 
 - Section 53(1): replaced, on 26 November 1997, by [section 28(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM415967) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 53(1): amended, on 10 July 2026, by [section 95(1)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS967960) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 53(2): replaced, on 26 November 1997, by [section 28(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM415967) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 53(3): inserted, on 26 November 1997, by [section 28(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM415967) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 53(4): inserted, on 10 July 2026, by [section 95(2)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS967960) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 
 </details>
 
@@ -4080,6 +4187,8 @@ If the Minister is satisfied that [section 64](#DLM315397) has been complied wit
 
 (4) The Minister may grant an exemption under subsection (3) only if the Minister is satisfied that events have occurred that make the requirement unnecessary or inappropriate.
 
+(4A) Subsections (2) and (4) do not apply if the test in [section 166B](#LMS1641628) is met.
+
 (5) Conditions on which the Minister grants an exemption must be consistent with the purpose of this Part and must be no more onerous than the requirement from which the exemption is granted.
 
 (6) The Minister must determine the period of an exemption that the Minister grants.
@@ -4112,6 +4221,7 @@ If the Minister is satisfied that [section 64](#DLM315397) has been complied wit
 <details><summary>Amendment history</summary>
 
 - Section 67: replaced, on 18 September 2012, by [section 39](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388250) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 67(4A): inserted, on 10 July 2026, by [section 96](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850218) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 67(7): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 67(8)(e): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 67(9): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
@@ -4846,7 +4956,7 @@ If the Minister is satisfied that [section 84](#DLM315780) has been complied wit
 - (d) Fire and Emergency New Zealand:
 - (e) *\[Repealed\]*
 - (f) *\[Repealed\]*
-- (g) Health New Zealand, as defined in [section 4](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of the Pae Ora (Healthy Futures) Act 2022.
+- (g) Health New Zealand, as defined in [section 4](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of the Healthy Futures (Pae Ora) Act 2022.
 
 (2) An emergency is,—
 
@@ -4872,6 +4982,8 @@ If the Minister is satisfied that [section 84](#DLM315780) has been complied wit
 (5) The Minister may exempt all persons, a specified class of persons, persons in a specified place, or persons responsible for specified goods or things from a requirement in a rule, without conditions or on conditions that the Minister considers appropriate.
 
 (6) The Minister may grant an exemption under subsection (5) only if the Minister is satisfied that events have occurred that make the requirement unnecessary or inappropriate.
+
+(6A) Subsections (4) and (6) do not apply if the test in [section 166B](#LMS1641628) is met.
 
 (7) Conditions on which the Minister grants an exemption must be consistent with the purpose of this Part and must be no more onerous than the requirement from which the exemption is granted.
 
@@ -4908,7 +5020,9 @@ If the Minister is satisfied that [section 84](#DLM315780) has been complied wit
 - Section 87(1)(d): replaced, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Section 87(1)(e): repealed, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Section 87(1)(f): repealed, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+- Section 87(1)(g): amended, on 10 July 2026, by [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 - Section 87(1)(g): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 87(6A): inserted, on 10 July 2026, by [section 97](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850219) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 87(9): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 87(10)(e): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 86(11): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
@@ -5294,7 +5408,7 @@ If the council is satisfied that [section 93](#DLM316003) has been complied with
 - (d) Fire and Emergency New Zealand:
 - (e) *\[Repealed\]*
 - (f) *\[Repealed\]*
-- (g) Health New Zealand, as defined in [section 4](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of the Pae Ora (Healthy Futures) Act 2022.
+- (g) Health New Zealand, as defined in [section 4](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of the Healthy Futures (Pae Ora) Act 2022.
 
 (2) An emergency is,—
 
@@ -5348,6 +5462,7 @@ If the council is satisfied that [section 93](#DLM316003) has been complied with
 - Section 98(1)(d): replaced, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Section 98(1)(e): repealed, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Section 98(1)(f): repealed, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+- Section 98(1)(g): amended, on 10 July 2026, by [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 - Section 98(1)(g): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 
 </details>
@@ -5729,12 +5844,13 @@ A plan ceases to have effect when the earliest of the following occurs:
 
 (4) If there is a dispute about eligibility for, or the amount of, compensation,—
 
-- (a) the dispute must be submitted to arbitration; and
+- (a) the dispute must be submitted to arbitration within 3 months after the claimant is notified of the final assessment of the claim; and
 - (b) the arbitration must be conducted under the [Arbitration Act 1996](../1996/99-arbitration-act-1996.md#DLM403276).
 
 <details><summary>Amendment history</summary>
 
 - Section 100I: inserted, on 18 September 2012, by [section 39](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388250) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 100I(4)(a): amended, on 10 July 2026, by [section 98](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850220) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 
 </details>
 
@@ -5809,10 +5925,7 @@ A management agency must not spend funds to meet the costs of implementing a pla
 
 (6) A levy order may be made from time to time.
 
-(7) An order under this section—
-
-- (a) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
-- (b) must be confirmed by an Act (*see* [subpart 3](../2019/58-legislation-act-2019.md#DLM7298438) of Part 5 of the Legislation Act 2019).
+(7) An order made under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 **Example**
 
@@ -5827,7 +5940,7 @@ A management agency must not spend funds to meet the costs of implementing a pla
 <details><summary>Amendment history</summary>
 
 - Section 100L: inserted, on 18 September 2012, by [section 39](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388250) of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 100L(7): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 100L(7): replaced, on 10 July 2026, by [section 99](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850221) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 
 </details>
 
@@ -5877,7 +5990,9 @@ A management agency must not spend funds to meet the costs of implementing a pla
   - (v) a right of appeal to a District Court Judge against decisions of arbitrators; and
   - (vi) the procedures governing the exercise of the right of appeal; and
   - (vii) any other matters relating to the resolution of disputes; and
-- (k) the remuneration payable to an auditor appointed under [section 100P](#DLM4758118).
+- (k) in respect of an auditor appointed under [section 100P](#DLM4758118),—
+  - (i) the remuneration payable; or
+  - (ii) the process by which their remuneration must be determined.
 
 (2) A levy order may specify—
 
@@ -5895,6 +6010,7 @@ A management agency must not spend funds to meet the costs of implementing a pla
 <details><summary>Amendment history</summary>
 
 - Section 100N: inserted, on 18 September 2012, by [section 39](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388250) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 100N(1)(k): replaced, on 10 July 2026, by [section 100](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850222) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 
 </details>
 
@@ -6372,10 +6488,7 @@ The purpose of this Part is to provide a framework that enables the government a
 
 (8) A levy order may be made from time to time.
 
-(9) The order—
-
-- (a) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
-- (b) must be confirmed by an Act (*see* [subpart 3](../2019/58-legislation-act-2019.md#DLM7298438) of Part 5 of the Legislation Act 2019).
+(9) The order is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 **Example**
 
@@ -6390,7 +6503,7 @@ The purpose of this Part is to provide a framework that enables the government a
 <details><summary>Amendment history</summary>
 
 - Section 100ZB: inserted, on 18 September 2012, by [section 39](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388250) of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 100ZB(9): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 100ZB(9): replaced, on 10 July 2026, by [section 101](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850223) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 
 </details>
 
@@ -6452,7 +6565,9 @@ The purpose of this Part is to provide a framework that enables the government a
   - (v) a right of appeal to a District Court Judge against decisions of arbitrators; and
   - (vi) the procedures governing the exercise of the right of appeal; and
   - (vii) any other matters relating to the resolution of disputes; and
-- (k) the remuneration payable to an auditor appointed under [section 100ZF](#DLM4758152).
+- (k) in respect of an auditor appointed under [section 100ZF](#DLM4758152),—
+  - (i) the remuneration payable; or
+  - (ii) the process by which their remuneration must be determined.
 
 (2) A readiness or response levy order may specify—
 
@@ -6470,6 +6585,7 @@ The purpose of this Part is to provide a framework that enables the government a
 <details><summary>Amendment history</summary>
 
 - Section 100ZD: inserted, on 18 September 2012, by [section 39](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388250) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 100ZD(1)(k): replaced, on 10 July 2026, by [section 102](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850224) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 
 </details>
 
@@ -6823,8 +6939,8 @@ but may not accredit a person for a particular function unless satisfied that th
 
 (3) Auditors conduct audits of the following kinds as to the previous and current positions and as to the likely future position:
 
-- (a) audits of the effectiveness and appropriateness of standards issued under this Act in achieving the objectives of the standards:
-- (b) audits of compliance with standards issued under this Act:
+- (a) audits of the effectiveness and appropriateness of standards issued under this Act or approved under [section 11(1)(fc)](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM383104) of the Hazardous Substances and New Organisms Act 1996 in achieving the objectives of the standards:
+- (b) audits of compliance with standards issued under this Act or approved under [section 11(1)(fc)](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM383104) of the Hazardous Substances and New Organisms Act 1996:
 - (c) audits of the effectiveness and appropriateness of the Ministry’s internal systems and procedures for the administration of this Act:
 - (d) audits of compliance with the Ministry’s internal systems and procedures for the administration of this Act:
 - (e) audits of the exercise of powers or carrying out of functions or duties of statutory officers appointed under this Act:
@@ -6836,6 +6952,8 @@ but may not accredit a person for a particular function unless satisfied that th
 <details><summary>Amendment history</summary>
 
 - Section 105C: inserted, on 18 September 2012, by [section 41](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388402) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 105C(3)(a): amended, on 10 July 2026, by [section 103(1)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850225) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 105C(3)(b): amended, on 10 July 2026, by [section 103(2)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850225) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 
 </details>
 
@@ -7160,7 +7278,7 @@ may search the person, and take possession of any uncleared risk goods or unauth
 - (b) that is or may be evidence of the commission of an offence against this Act punishable by imprisonment; or
 - (c) that is intended to be used for the commission of an offence against this Act punishable by imprisonment,—
 
-may issue, unconditionally or subject to conditions, a warrant (in the prescribed form) authorising the entry and search of the place, at any reasonable time on 1 occasion within 14 days of the issue of the warrant.
+may issue, unconditionally or subject to conditions, a warrant authorising the entry and search of the place, at any reasonable time on 1 occasion within 14 days of the issue of the warrant.
 
 (2) The inspector or authorised person applying for a warrant under subsection (1)—
 
@@ -7169,12 +7287,12 @@ may issue, unconditionally or subject to conditions, a warrant (in the prescribe
   - (ii) the result of each application; and
 - (b) shall disclose on the application for the warrant the results of the inquiries.
 
-(3) Every warrant under subsection (1) shall be directed to and exercisable only by—
+(3) Every warrant under subsection (1) is directed to and exercisable only by—
 
-- (a) a constable specified in the warrant; or
-- (b) an inspector or authorised person specified in the warrant, if accompanied by a constable; or
-- (c) any constable; or
-- (d) any inspector or authorised person, if accompanied by a constable.
+- (a) a constable or an inspector specified in the warrant; or
+- (b) an authorised person specified in the warrant, if accompanied by a constable; or
+- (c) any constable or inspector; or
+- (d) any authorised person, if accompanied by a constable.
 
 (4) Where a warrant under subsection (1) has been issued subject to conditions, the person exercising it—
 
@@ -7187,15 +7305,11 @@ may issue, unconditionally or subject to conditions, a warrant (in the prescribe
 
 <details><summary>Amendment history</summary>
 
+- Section 111(1): amended, on 10 July 2026, by [section 104(1)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850226) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 111(1): amended, on 1 October 2012, by [section 203(5)](../2012/24-search-and-surveillance-act-2012.md#DLM2136929) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 111(1): amended, on 26 November 1997, by [section 75(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM416559) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 111(2): amended, on 26 November 1997, by [section 75(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM416559) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 111(3)(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 111(3)(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 111(3)(b): amended, on 26 November 1997, by [section 75(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM416559) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 111(3)(c): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 111(3)(d): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 111(3)(d): amended, on 26 November 1997, by [section 75(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM416559) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 111(3): replaced, on 10 July 2026, by [section 104(2)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850226) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 111(6): inserted, on 1 October 2012, by [section 203(6)](../2012/24-search-and-surveillance-act-2012.md#DLM2136929) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
@@ -7269,12 +7383,24 @@ An inspector or authorised person who has lawfully entered a place under [sectio
 
 (4) Nothing in this section derogates from any provision of the [Civil Aviation Act 2023](../2023/10-civil-aviation-act-2023.md#LMS49344) or any rule or regulation made under that Act.
 
-(5) Subject to subsection (6), public notice for the purposes of this section is given by publishing, at least 2 weeks before the intended date when the article or substance is to be applied, in a newspaper circulating in the area in which the place is situated, a notice specifying the following information:
+(5) Subject to subsection (6), public notice for the purposes of this section is given by publishing, at least 2 weeks before the intended date when the article or substance is to be applied, in accordance with subsection (5A), a notice specifying the following information:
 
 - (a) the date on which, or as soon as practicable after which, it is intended to apply the article or substance:
 - (b) the article or substance to be applied:
 - (c) a clear description by reference to its boundaries (including districts, roads, and other commonly known features) of the place to which the article or substance is to be applied:
 - (d) the name and address of the person or body responsible for the application of the article or substance.
+
+(5A) A public notice must be published in 1 or more of the following ways, as determined by the chief technical officer:
+
+- (a) by notice in the *Gazette*:
+- (b) by publication in all major metropolitan daily newspapers on at least 2 occasions:
+- (c) by publication, either temporarily or permanently, on the Ministry’s public Internet site:
+- (d) in any other manner that the chief technical officer is reasonably satisfied will ensure that the matter is sufficiently notified to the public.
+
+(5B) In deciding which methods of notification are most appropriate in any particular case, the chief technical officer must consider—
+
+- (a) the nature and significance of the matter required to be notified; and
+- (b) the characteristics and geographical spread of members of the public with an interest in the matter.
 
 (6) If the chief technical officer is satisfied that compliance with the 2 weeks' notice requirement under subsection (5) would significantly prejudice the chances of eradicating or containing an organism of a kind described in subsection (7),—
 
@@ -7294,7 +7420,10 @@ An inspector or authorised person who has lawfully entered a place under [sectio
 
 - Section 114A: inserted, on 26 November 1997, by [section 78](../1997/89-biosecurity-amendment-act-1997.md#DLM416564) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 114A(4): amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
+- Section 114A(5): amended, on 10 July 2026, by [section 105(1)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850227) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 114A(5): amended, on 8 July 2003, by [section 18(1)](../2003/38-biosecurity-amendment-act-2003.md#DLM199751) of the Biosecurity Amendment Act 2003 (2003 No 38).
+- Section 114A(5A): inserted, on 10 July 2026, by [section 105(2)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850227) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 114A(5B): inserted, on 10 July 2026, by [section 105(2)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850227) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 114A(6): inserted, on 8 July 2003, by [section 18(2)](../2003/38-biosecurity-amendment-act-2003.md#DLM199751) of the Biosecurity Amendment Act 2003 (2003 No 38).
 - Section 114A(7): inserted, on 8 July 2003, by [section 18(2)](../2003/38-biosecurity-amendment-act-2003.md#DLM199751) of the Biosecurity Amendment Act 2003 (2003 No 38).
 
@@ -7321,10 +7450,11 @@ to assist in the exercise of the power.
 
 #### 116 Power to seize and dispose of unauthorised goods
 
-(1) Any inspector lawfully exercising a power under any of [sections 19(2)](#DLM315275), [30A](#DLM315305), [31](#DLM315308), [34(5)](#DLM315313), [109](#DLM316083), [111](#DLM316300), [113](#DLM316306), [114](#DLM316307), or [120](#DLM316320) may seize—
+(1) Any inspector lawfully exercising a power under any of [sections 19(2)](#DLM315275), [30A](#DLM315305), [31](#DLM315308), [34(5)](#DLM315313), [109](#DLM316083), [111](#DLM316300), [113](#DLM316306), [114](#DLM316307), and [120](#DLM316320) or any authorised person lawfully exercising a power under any of [sections 109](#DLM316083), [111](#DLM316300), [113](#DLM316306), [114](#DLM316307), and [120](#DLM316320) may seize—
 
 - (a) any unauthorised goods:
-- (b) any goods where an inspector has reasonable grounds to suspect—
+- (b) any container, package, or thing in which unauthorised goods are or have been contained:
+- (c) any goods if an inspector or authorised person has reasonable grounds to suspect—
   - (i) those goods are in contact with, or have been in contact with, unauthorised goods; and
   - (ii) pests or unwanted organisms could have been transmitted from the unauthorised goods to those goods.
 
@@ -7341,7 +7471,7 @@ to assist in the exercise of the power.
 <details><summary>Amendment history</summary>
 
 - Section 116: replaced, on 26 November 1997, by [section 80](../1997/89-biosecurity-amendment-act-1997.md#DLM416567) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 116(1): amended, on 20 September 2007, by [section 5](../2007/41-biosecurity-amendment-act-2007.md#DLM968027) of the Biosecurity Amendment Act 2007 (2007 No 41).
+- Section 116(1): replaced, on 10 July 2026, by [section 106](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850228) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 
 </details>
 
@@ -7485,7 +7615,7 @@ to assist in the exercise of the power.
 - (h) test:
 - (i) apply any other treatment or procedure.
 
-(2) Every owner or person in control of any organism, and every occupier of a place in which any organism is present, shall, whenever required by an inspector or authorised person by written notice to do so, submit the organism specified in the notice for the purposes of subsection (1A).
+(2) Every owner or person in control of any organism, and every occupier of a place in which any organism is present, must, whenever required by an inspector or authorised person, submit the organism for the purposes of subsection (1A).
 
 (3) Where an inspector or authorised person has under subsection (2) required the submission of any organism an inspector or authorised person may direct the owner or person in control of the organism, or the occupier of any place where it is present, to bring it—
 
@@ -7510,7 +7640,7 @@ to assist in the exercise of the power.
 - Section 121(1): replaced, on 18 September 2012, by [section 49(1)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388421) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 121(1A): inserted, on 18 September 2012, by [section 49(1)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388421) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 121(1B): inserted, on 18 September 2012, by [section 49(1)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388421) of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 121(2): amended, on 18 September 2012, by [section 49(2)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388421) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 121(2): replaced, on 10 July 2026, by [section 107](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850229) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 121(4)(a): replaced, on 18 September 2012, by [section 49(3)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388421) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 121(4)(b)(i): amended, on 18 September 2012, by [section 49(4)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388421) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 121(4)(b)(ii): amended, on 8 July 2003, by [section 19(2)](../2003/38-biosecurity-amendment-act-2003.md#DLM199752) of the Biosecurity Amendment Act 2003 (2003 No 38).
@@ -7585,13 +7715,14 @@ to assist in the exercise of the power.
 - (b) to destroy any pest or unwanted organism or any organism or organic material or thing that there are reasonable grounds to believe harbours a pest or unwanted organism; or
 - (c) to take steps to prevent the spread of any pest or unwanted organism.
 
-(2) An inspector or authorised person may, by notice in writing, direct any person who has failed to comply with a rule included in a pest management strategy to comply with that rule.
+(2) An inspector or authorised person may direct any person who has failed to comply with a rule included in a pest management strategy to comply with that rule.
 
 (3) An inspector or authorised person may direct the owner or person in charge of risk goods or a craft to take steps to avoid, remedy, or mitigate an effect of non-compliance with a pathway management plan.
 
 <details><summary>Amendment history</summary>
 
 - Section 122: replaced, on 26 November 1997, by [section 83](../1997/89-biosecurity-amendment-act-1997.md#DLM416574) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 122(2): amended, on 10 July 2026, by [section 108](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850230) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 122(3): inserted, on 18 September 2012, by [section 52](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388424) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 
 </details>
@@ -7629,20 +7760,36 @@ An inspector may by notice in writing direct that any risk goods specified in th
 
 #### 126 Inspection of and intervention in transitional facilities and containment facilities
 
-(1) An inspector authorised in writing by the Director-General may at any reasonable time enter a transitional facility or a containment facility for the purpose of confirming that the facility complies with the standards set in accordance with [section 39](#DLM315329) or [section 11(1)(fc)](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM383104) of the Hazardous Substances and New Organisms Act 1996 or that the operator is approved as the facility operator for that facility, and the provisions of [section 112](#DLM316304) apply to any such entry.
+(1) An inspector authorised in writing by the Director-General may at any reasonable time enter a transitional facility or a containment facility for the purpose of confirming that—
+
+- (a) the facility complies with—
+  - (i) the standards set in accordance with [section 11(1)(fc)](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM383104) or [39](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM383562) of the Hazardous Substances and New Organisms Act 1996; or
+  - (ii) any conditions imposed on the approval of the facility under [section 39](#DLM315329); or
+- (b) the operator—
+  - (i) is approved as the facility operator for that facility; or
+  - (ii) complies with any conditions imposed on their approval under [section 40](#DLM315334).
+
+(1A) [Section 112](#DLM316304) applies to an entry under subsection (1).
 
 (2) An inspector may exercise a power described in subsection (3) if (and only if) the inspector has reasonable grounds to suspect that—
 
-- (a) a transitional facility or containment facility does not comply with the standards approved for a facility of that kind; or
-- (b) the facility operator is not complying with the standards approved for operating that facility; or
+- (a) a transitional facility or containment facility does not comply with—
+  - (i) the standards approved for a facility of that kind; or
+  - (ii) any conditions imposed on the approval of the facility under [section 39](#DLM315329); or
+- (b) the facility operator is not complying with—
+  - (i) the standards approved for operating that facility; or
+  - (ii) any conditions imposed on their approval to operate the facility under [section 40](#DLM315334); or
 - (c) the terms (including any controls imposed under [section 45(2)](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM383582) of the Hazardous Substances and New Organisms Act 1996) upon which an organism is confined to the facility are not being complied with.
 
 (3) An inspector may—
 
 - (a) give a direction in writing to the facility operator specifying the suspected failure to comply or unsatisfactory circumstances, stating what the operator is required to do to remedy the situation and specifying the time within which the direction must be complied with; or
-- (b) if a chief technical officer considers that emergency or other special circumstances so require, intervene summarily in the management or operation of the transitional facility or containment facility to ensure—
-  - (i) compliance with the standards for that facility; or
-  - (ii) compliance with the terms (including any controls imposed under [section 45(2)](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM383582) of the Hazardous Substances and New Organisms Act 1996) upon which the organism is confined to the facility.
+- (b) if a chief technical officer considers it necessary because of emergency or other special circumstances, intervene summarily in the management or operation of the transitional facility or containment facility to ensure compliance with—
+  - (i) the standards approved for a facility of that kind; or
+  - (ii) any conditions imposed on the approval of the facility under [section 39](#DLM315329); or
+  - (iii) the standards approved for operating that facility; or
+  - (iv) any conditions imposed on the approval of the facility operator under [section 40](#DLM315334); or
+  - (v) the terms (including any controls imposed under [section 45(2)](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM383582) of the Hazardous Substances and New Organisms Act 1996) upon which the organism is confined to the facility.
 
 (4) A direction given under this section may be cancelled or varied by a subsequent notice in writing.
 
@@ -7653,13 +7800,13 @@ An inspector may by notice in writing direct that any risk goods specified in th
 <details><summary>Amendment history</summary>
 
 - Section 126: replaced, on 26 November 1997, by [section 85](../1997/89-biosecurity-amendment-act-1997.md#DLM416577) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 126(1): amended, on 18 September 2012, by [section 53(1)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388425) of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 126(1): amended, on 18 September 2012, by [section 53(2)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388425) of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 126(2)(a): amended, on 18 September 2012, by [section 53(3)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388425) of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 126(2)(b): amended, on 18 September 2012, by [section 53(4)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388425) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 126(1): replaced, on 10 July 2026, by [section 109(1)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850231) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 126(1A): inserted, on 10 July 2026, by [section 109(1)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850231) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 126(2)(a): replaced, on 10 July 2026, by [section 109(2)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850231) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 126(2)(b): replaced, on 10 July 2026, by [section 109(2)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850231) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 126(2)(c): amended, on 8 July 2003, by [section 21(1)](../2003/38-biosecurity-amendment-act-2003.md#DLM199754) of the Biosecurity Amendment Act 2003 (2003 No 38).
 - Section 126(3)(a): amended, on 18 September 2012, by [section 53(5)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388425) of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 126(3)(b)(ii): amended, on 8 July 2003, by [section 21(2)](../2003/38-biosecurity-amendment-act-2003.md#DLM199754) of the Biosecurity Amendment Act 2003 (2003 No 38).
+- Section 126(3)(b): replaced, on 10 July 2026, by [section 109(3)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850231) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 126(6): amended, on 18 September 2012, by [section 53(6)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388425) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 
 </details>
@@ -7750,10 +7897,11 @@ All costs recoverable by a chief technical officer, principal officer, or manage
 
 (2) A notice shall be in a form approved for the purpose by a chief technical officer, a principal officer, or a management agency.
 
-(3) A notice shall be given by serving a copy on the occupier of each place included in the area of the restricted place except that—
+(3) The notice must be given by serving a copy on the occupier of each place included in the area of the restricted place or by delivering a copy of the notice to the occupier in accordance with [section 164A(1)](#DLM316747) (which includes delivery by sending the notice by fax or email to the person’s fax number or email address).
 
-- (a) a copy need not be served on the occupier of any part of the place if the inspector or authorised person cannot with reasonable diligence discover an occupier of that place who can be found quickly; and
-- (b) notice may be given publicly if it is impractical to give notice in accordance with the preceding provisions of this subsection.
+(3A) However, a notice may be given in accordance with [section 164A(2)](#DLM316747) if the inspector or authorised person cannot with reasonable diligence discover an occupier of the place, or any part of that place, who can be found quickly.
+
+(3B) [Section 164A(3)](#DLM316747), which provides for when a notice delivered by post is deemed to be given or made, applies to a written notice that is delivered in accordance with this section by post.
 
 (4) While a notice under subsection (1) is in force, no person shall, without the permission of an inspector or authorised person,—
 
@@ -7764,6 +7912,8 @@ All costs recoverable by a chief technical officer, principal officer, or manage
   from the place to which the notice relates; or
 
 - (b) introduce any goods of any kind to the place.
+
+(4AA) An inspector or authorised person may permit an action under subsection (4) subject to any conditions that they consider to be reasonable in the circumstances.
 
 (4A) Where the agent or employee of an occupier to whom a notice has been given under subsection (1) acts in breach of subsection (4), that action is deemed to be an action of the occupier unless the occupier had given a copy of the notice under subsection (1) to that agent or employee before the agent or employee breached subsection (4).
 
@@ -7778,6 +7928,10 @@ All costs recoverable by a chief technical officer, principal officer, or manage
 
 - Section 130(1): replaced, on 26 November 1997, by [section 89(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM416582) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 130(2): amended, on 26 November 1997, by [section 89(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM416582) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 130(3): replaced, on 10 July 2026, by [section 110(1)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850232) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 130(3A): inserted, on 10 July 2026, by [section 110(1)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850232) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 130(3B): inserted, on 10 July 2026, by [section 110(1)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850232) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 130(4AA): inserted, on 10 July 2026, by [section 110(2)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850232) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 130(4A): inserted, on 26 November 1997, by [section 89(3)](../1997/89-biosecurity-amendment-act-1997.md#DLM416582) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 130(5): replaced, on 8 July 2003, by [section 22](../2003/38-biosecurity-amendment-act-2003.md#DLM199755) of the Biosecurity Amendment Act 2003 (2003 No 38).
 
@@ -7813,14 +7967,26 @@ Section 130A: is repealed when the Epidemic Preparedness (COVID-19) Notice 2020 
 - (d) facilitate the access of New Zealand products to overseas markets; or
 - (e) monitor risks associated with the movement of organisms from parts of New Zealand the pest status of which is unknown.
 
-(2) A chief technical officer or a management agency may, by public notice in a newspaper, or by radio or television announcement, or otherwise as the chief technical officer or management agency considers effective and appropriate, declare any specified area (which may be the whole or any specified part or parts of New Zealand) to be an area that is controlled for the purposes of this section.
+(2) A chief technical officer or a management agency may, by public notice given in accordance with subsection (3A), declare any specified area (which may be the whole or any specified part or parts of New Zealand) to be an area that is controlled for the purposes of this section.
 
-(3) At any time while the declaration of a controlled area is in force, the chief technical officer or management agency, as the case may require, may, by public notice in a newspaper, or by radio or television announcement, or otherwise as the chief technical officer or management agency considers effective and appropriate, give notice of either or both of the following matters:
+(3) At any time while the declaration of a controlled area is in force, the chief technical officer or management agency, as the case may require, may, by public notice given in accordance with subsection (3A), give notice of either or both of the following matters:
 
 - (a) the movement into, within, or from the controlled area of such organisms, organic material, risk goods or other goods as are specified in the notice is restricted, regulated, or prohibited in the manner, to the extent and subject to the conditions specified in the notice:
 - (b) the organisms, organic material, risk goods, or other goods within the controlled area that are specified in the notice, must be subject to such treatment and procedures as are specified in the notice.
 
-(4) A notice given under subsection (2) or (3) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements). (However, section 161A(4) of the Local Government Act 2002 applies if the notice is given by a management agency that is a council or territorial authority.)
+(3A) A public notice must be published in 1 or more of the following ways, as determined by the chief technical officer or management agency:
+
+- (a) by notice in the *Gazette*:
+- (b) by publication in all major metropolitan daily newspapers on at least 2 occasions:
+- (c) by publication, either temporarily or permanently, on the Ministry’s public Internet site:
+- (d) in any other manner that the chief technical officer or management agency is reasonably satisfied will ensure that the matter is sufficiently notified to the public.
+
+(3B) In deciding which methods of notification are most appropriate in any particular case, the chief technical officer or management agency must consider—
+
+- (a) the nature and significance of the matter required to be notified; and
+- (b) the characteristics and geographical spread of members of the public with an interest in the matter.
+
+(4) A notice given under subsection (2) or (3) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements). (However, [section 161A(4)](../2002/84-local-government-act-2002.md#LMS599195) of the Local Government Act 2002 applies if the notice is given by a management agency that is a council or territorial authority.)
 
 (5) If, under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104), the notice is not required to be published,—
 
@@ -7843,8 +8009,12 @@ Section 130A: is repealed when the Epidemic Preparedness (COVID-19) Notice 2020 
 
 <details><summary>Amendment history</summary>
 
+- Section 131(2): amended, on 10 July 2026, by [section 111(1)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850233) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 131(2): amended, on 8 July 2003, by [section 23](../2003/38-biosecurity-amendment-act-2003.md#DLM199756) of the Biosecurity Amendment Act 2003 (2003 No 38).
+- Section 131(3): amended, on 10 July 2026, by [section 111(2)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850233) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 131(3)(b): replaced, on 26 November 1997, by [section 90](../1997/89-biosecurity-amendment-act-1997.md#DLM416583) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 131(3A): inserted, on 10 July 2026, by [section 111(3)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850233) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 131(3B): inserted, on 10 July 2026, by [section 111(3)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850233) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 131(4): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 131(4): amended, on 28 October 2021, by [regulation 17](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS508165) of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
 - Section 131(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
@@ -7945,6 +8115,8 @@ A declaration of a restricted place or a controlled area shall remain in force u
 - (a) resist or obstruct the performance of, or fail to comply with, any direction of a constable who is acting in the performance of duties under [section 132](#DLM316359); or
 - (b) move, or direct or arrange the movement of, any organism, organic material, risk goods, or other goods in contravention of a notice under [section 131(3)](#DLM316356), unless permitted by an inspector or authorised person.
 
+(1AA) An inspector or authorised person may permit a movement under subsection (1)(b) subject to any conditions that they consider to be reasonable in the circumstances.
+
 (1A) Every owner or person in control of an organism, organic material, risk goods, or other goods in respect of which treatment and procedures are specified by a notice under [section 131(3)](#DLM316356) must carry out the treatment and procedures specified in the notice.
 
 (2) All organisms, organic material, risk goods, or other goods that are removed or moved in contravention of subsection (1) may be seized by an inspector or authorised person and destroyed, treated, or otherwise dealt with, if it is reasonable in the circumstances to do so.
@@ -7957,6 +8129,7 @@ A declaration of a restricted place or a controlled area shall remain in force u
 
 - Section 134(1)(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 134(1)(b): replaced, on 8 July 2003, by [section 24](../2003/38-biosecurity-amendment-act-2003.md#DLM199757) of the Biosecurity Amendment Act 2003 (2003 No 38).
+- Section 134(1AA): inserted, on 10 July 2026, by [section 112](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850234) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 134(1A): inserted, on 26 November 1997, by [section 92(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM416585) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 134(2): amended, on 26 November 1997, by [section 92(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM416585) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 134(3): amended, on 26 November 1997, by [section 92(3)(a)](../1997/89-biosecurity-amendment-act-1997.md#DLM416585) of the Biosecurity Amendment Act 1997 (1997 No 89).
@@ -9222,8 +9395,8 @@ The purpose of this Part is to provide for the effective prevention, eradication
 
 - (a) they are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements):
 - (b) they commence when the regulations are made or at a later time specified in the regulations, even if they are not yet published:
-- (c) they must be presented to the House of Representatives no later than the second sitting day after they are made:
-- (d) they must be confirmed by an Act (*see* [subpart 3](../2019/58-legislation-act-2019.md#DLM7298438) of Part 5 of the Legislation Act 2019).
+- (c) they must be presented to the House of Representatives no later than the second sitting day after they are made.
+- (d) *\[Repealed\]*
 
 (5) *\[Repealed\]*
 
@@ -9247,6 +9420,7 @@ The purpose of this Part is to provide for the effective prevention, eradication
 - Section 150(3)(d): repealed, on 1 October 1998, by [section 106(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM417012) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 150(3)(e): repealed, on 1 October 1998, by [section 106(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM417012) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 150(4): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 150(4)(d): repealed, on 10 July 2026, by [section 113](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850235) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 150(5): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -9395,7 +9569,7 @@ The person against whom a compliance order is made must—
 
 #### 154D Change or cancellation
 
-(1) A compliance order may be changed or cancelled under subsection (2) or cancelled under subsection (3) by the appointer of the inspector or authorised person who made the order.
+(1) A compliance order may be changed or cancelled under subsection (2) or cancelled under subsection (3) by the holder of the office authorised under [section 103](#DLM316059) to appoint the person who made the order (the **appointer**).
 
 (2) If the appointer receives a written application from the person against whom the order was made to change or cancel the order, the appointer—
 
@@ -9414,6 +9588,7 @@ The person against whom a compliance order is made must—
 <details><summary>Amendment history</summary>
 
 - Section 154D: inserted, on 18 September 2012, by [section 66](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388458) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 154D(1): amended, on 10 July 2026, by [section 114](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850237) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 
 </details>
 
@@ -9438,14 +9613,14 @@ The person against whom a compliance order is made must—
 
 - (a) whether to hear—
   - (i) the person:
-  - (ii) the appointer of the inspector or authorised person whose compliance order is appealed against; and
+  - (ii) the holder of the office authorised under [section 103](#DLM316059) to appoint the person whose compliance order is appealed against; and
 - (b) the likely effect of granting a stay on human health or natural and physical resources; and
 - (c) whether it is unreasonable for the person to comply with the compliance order pending the decision on the appeal; and
 - (d) any other matters that the court thinks fit.
 
 (6) The court may grant or refuse a stay and may impose any terms or conditions that the court thinks fit.
 
-(7) The stay has legal effect once a copy of it is served on the appointer of the inspector or authorised person whose compliance order is appealed against.
+(7) The stay has legal effect once a copy of it is served on the holder of the office authorised under [section 103](#DLM316059) to appoint the person whose compliance order is appealed against.
 
 (8) The stay remains in force until the District Court orders it lifted.
 
@@ -9461,6 +9636,8 @@ The person against whom a compliance order is made must—
 
 - Section 154E: inserted, on 18 September 2012, by [section 66](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388458) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 154E(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 154E(5)(a)(ii): amended, on 10 July 2026, by [section 115](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850238) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 154E(7): amended, on 10 July 2026, by [section 115](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850238) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 154E(9): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
@@ -9496,12 +9673,13 @@ The person against whom a compliance order is made must—
 
 An appeal under [section 154E or 154F](#DLM4759446) has the following effects:
 
-- (a) the appointer of the inspector or authorised person whose compliance order is appealed against must not cancel the order while the order is the subject of an appeal or while the time for the person's appeal rights is running; and
+- (a) the holder of the office authorised under [section 103](#DLM316059) to appoint the person whose compliance order is appealed against must not cancel the order while the order is the subject of an appeal or while the time for the person's appeal rights is running; and
 - (b) the person who appeals must comply with the order if compliance is required as the result of the person exercising the person's appeal rights.
 
 <details><summary>Amendment history</summary>
 
 - Section 154G: inserted, on 18 September 2012, by [section 66](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388458) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 154G(a): amended, on 10 July 2026, by [section 116](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850239) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 
 </details>
 
@@ -9994,9 +10172,15 @@ Where it is proved in any proceeding under this Act or the regulations that a pe
 
 #### 156 Liability of principals and agents
 
-(1) If an offence is committed against any of the provisions of this Act by any person acting as the agent or employee of another person, that other person shall, without prejudice to the liability of the first-mentioned person, be liable under this Act, in the same manner and to the same extent as if he or she had personally committed the offence, if it is proved that the act that constituted the offence took place with his or her authority, permission, or consent, or that he or she knew the offence was to be or was being committed and failed to take all reasonable steps to prevent or stop it.
+(1) An offence committed against any of the provisions of this Act by an agent or employee is treated as also having been committed by the agent’s principal or the employee’s employer, if it is proved that the act that constituted the offence took place with the principal’s or the employer’s authority, permission, or consent, or that the principal or the employer knew the offence was to be or was being committed and failed to take all reasonable steps to prevent or stop it.
 
 (2) Where any body corporate is convicted of an offence against this Act, every person, being a director or a person concerned in the management of the body corporate, shall be guilty of the same offence if it is proved that the act that constituted the offence took place with that person's authority, permission, or consent, or that the person knew the offence was to be or was being committed and failed to take all reasonable steps to prevent or stop it.
+
+<details><summary>Amendment history</summary>
+
+- Section 156(1): replaced, on 10 July 2026, by [section 117](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850241) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+
+</details>
 
 <a id="DLM316723"></a>
 
@@ -10104,7 +10288,7 @@ Where it is proved in any proceeding under this Act or the regulations that a pe
 (2) Any inspector (not necessarily the inspector who issued the notice), the authorised person (the authorised person who issued the notice), or an authorised person appointed by the same appointer as appointed the authorised person who issued the notice—
 
 - (a) may deliver it (or a copy of it) to the defendant personally; or
-- (b) may send it (or a copy of it) to the defendant by post addressed to the defendant's last known place of residence or business; and in that case it (or the copy) shall be deemed to have been served on the defendant when it was posted.
+- (b) may send it (or a copy of it) to the defendant by post addressed to the defendant's last known place of residence or business; and in that case it (or the copy) is treated, in the absence of evidence to the contrary, as having been served on the defendant when it would have been delivered to the defendant in the ordinary course of the post.
 
 (3) Every infringement notice shall be in a form prescribed by regulations made under this Act; and shall specify—
 
@@ -10127,6 +10311,7 @@ Where it is proved in any proceeding under this Act or the regulations that a pe
 - Section 159(1B): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 159(1C): inserted, on 18 September 2012, by [section 69(2)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388483) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 159(2): amended, on 18 September 2012, by [section 69(3)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388483) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 159(2)(b): amended, on 10 July 2026, by [section 118](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850242) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 159(2)(b): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 159(3)(b): replaced, on 22 April 2010, by [section 6(3)](../2009/66-biosecurity-amendment-act-2009.md#DLM2307016) of the Biosecurity Amendment Act 2009 (2009 No 66).
 
@@ -10150,7 +10335,7 @@ Where it is proved in any proceeding under this Act or the regulations that a pe
 - (a) may deliver an infringement notice (or a copy of it) to the defendant personally; or
 - (b) may send it (or a copy of it) to the defendant by post addressed to the defendant's last known place of residence or business.
 
-(3) For the purposes of subsection (6), an infringement notice sent to a person by post is deemed to have been served on the defendant when it was posted.
+(3) For the purposes of subsection (6), an infringement notice sent to a person by post is treated, in the absence of evidence to the contrary, as having been served on the defendant when it would have been delivered to the defendant in the ordinary course of the post.
 
 (4) An infringement notice under this section must be in the prescribed form, and must specify—
 
@@ -10197,6 +10382,7 @@ Where it is proved in any proceeding under this Act or the regulations that a pe
 - Section 159A(1A): inserted, on 18 September 2012, by [section 70](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388485) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 159A(1A): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 159A(1B): inserted, on 18 September 2012, by [section 70](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388485) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 159A(3): amended, on 10 July 2026, by [section 119](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850243) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 159A(4)(b): replaced, on 22 April 2010, by [section 7(3)](../2009/66-biosecurity-amendment-act-2009.md#DLM2307017) of the Biosecurity Amendment Act 2009 (2009 No 66).
 - Section 159A(6): replaced, on 1 March 2007, by [section 31](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372294) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 159A(7): replaced, on 1 March 2007, by [section 31](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372294) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
@@ -10724,7 +10910,7 @@ The definition of **craft** in [section 2](#DLM314629) applies as if “is impor
 
 (1) This section applies when—
 
-- (a) powers under this Act are exercised for the purpose of eradicating or managing an organism; and
+- (a) powers under this Act are exercised in good faith (whether or not they are exercised lawfully) for the purpose of eradicating or managing an organism; and
 - (b) the powers are not exercised to implement a pest management plan or pathway management plan; and
 - (c) the exercise of the powers causes loss to a person as a result of—
   - (i) damage to or destruction of the person's property; or
@@ -10747,14 +10933,15 @@ The definition of **craft** in [section 2](#DLM314629) applies as if “is impor
 
 (4) The amount of compensation paid must put the person to whom it is paid in no better or worse position than a person whose property or goods are not directly affected by the exercise of the powers.
 
-(5) The period for making a claim for compensation after the date on which the loss suffered by the person ought reasonably to have been verifiable is—
+(5) A person must make a claim for compensation within 1 year after the date on which the loss suffered by the person ought reasonably to have been verifiable.
 
-- (a) within 1 year from the date; or
-- (b) after 1 year from the date, if the person was unable to make a claim within 1 year because of circumstances beyond the person's control.
+(5A) A claim for compensation received after the period specified in subsection (5) must not be declined on the basis that the claim is late, unless the claim’s lateness prejudices the decision maker in their ability to assess the claim.
+
+(5B) Despite subsection (5A), compensation is not payable for a claim for compensation received later than 3 years after the date on which the loss suffered by the person ought reasonably to have been verifiable.
 
 (6) If there is a dispute about eligibility for, or the amount of, compensation,—
 
-- (a) the dispute must be submitted to arbitration; and
+- (a) the dispute must be submitted to arbitration within 3 months after the claimant is notified of the final assessment of the claim; and
 - (b) the arbitration must be conducted under the [Arbitration Act 1996](../1996/99-arbitration-act-1996.md#DLM403276).
 
 (7) Compensation payable by a Minister or a chief executive is payable from money appropriated by Parliament for the purpose.
@@ -10762,6 +10949,11 @@ The definition of **craft** in [section 2](#DLM314629) applies as if “is impor
 <details><summary>Amendment history</summary>
 
 - Section 162A: replaced, on 18 September 2012, by [section 74](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388518) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 162A(1)(a): amended, on 10 July 2026, by [section 120(1)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850244) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 162A(5): replaced, on 10 July 2026, by [section 120(2)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850244) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 162A(5A): inserted, on 10 July 2026, by [section 120(2)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850244) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 162A(5B): inserted, on 10 July 2026, by [section 120(2)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850244) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 162A(6)(a): amended, on 10 July 2026, by [section 120(3)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850244) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 
 </details>
 
@@ -10800,38 +10992,44 @@ The Crown shall not be under any civil liability in respect of any loss or damag
   - (i) by delivering the notice to the person; or
   - (ii) by delivering the notice to the person's usual or last known place of residence or business; or
   - (iii) by sending the notice by pre-paid post to the person at the usual or last known place of residence or business of the person; or
-  - (iv) by sending the notice by fax or email to the person's fax number or email address:
+  - (iv) by sending the notice by electronic means to the person:
 - (b) to a body (whether incorporated or not),—
   - (i) by delivering the notice to an officer of the body; or
   - (ii) by delivering the notice to the usual or last known place of residence or business of an officer of the body; or
   - (iii) by sending the notice by pre-paid post to an officer of the body at the usual or last known place of residence or business of that person; or
   - (iv) by delivery of the notice to the registered office of the body; or
   - (v) by sending the notice by pre-paid post addressed to the body at the registered office of the body; or
-  - (vi) by sending the notice by fax or email to the fax number or email address of the body's registered office:
+  - (vi) by sending the notice by electronic means to the contact electronic address of the body’s registered office:
 - (c) to a partnership,—
   - (i) by delivering the notice to any one of the partners; or
   - (ii) by delivering the notice to the usual or last known place of residence or business of any one of the partners; or
   - (iii) by sending the notice by pre-paid post to any one of the partners at the usual or last known place of residence or business of that person; or
   - (iv) by delivery of the notice to the usual or last known place of business of the partnership; or
   - (v) by sending the notice by pre-paid post addressed to the usual or last known place of business of the partnership; or
-  - (vi) by sending the notice by fax or email to the partnership's fax number or email address:
+  - (vi) by sending the notice by electronic means to the partnership’s contact electronic address:
 - (d) to a Minister of the Crown,—
   - (i) by personal delivery to the chief executive of the appropriate department; or
   - (ii) by delivery to the head office of the appropriate department; or
   - (iii) by sending the notice by pre-paid post addressed to the head office of the appropriate department; or
-  - (iv) by sending the notice by fax or email to the fax number or email address of the head office of the appropriate department.
+  - (iv) by sending the notice by electronic means to the head office of the appropriate department:
 
 (2) Where reasonable attempts have been made to find the occupier of a place and no occupier can be found, a written notice under this section may be delivered to the occupier of that place by affixing the notice in some conspicuous location in or on the place.
 
 (3) Where a written notice is delivered in accordance with this section by post, the direction or requirement contained in the notice is deemed to be given or made at the time at which the notice would have been delivered in the ordinary course of the post in the absence of evidence to the contrary.
 
+(4) For the purposes of this section, a **contact electronic address** is any of the following:
+
+- (a) an email or other electronic address provided to the Ministry:
+- (b) an email or other electronic address that is otherwise available, if there are reasonable grounds to suppose that the body or the partnership will receive the communication.
+
 <details><summary>Amendment history</summary>
 
 - Section 164A: inserted, on 26 November 1997, by [section 107](../1997/89-biosecurity-amendment-act-1997.md#DLM417014) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 164A(1)(a)(iv): amended, on 18 September 2012, by [section 76(1)](../2012/73-biosecurity-law-reform-act-2012.md#DLM4486522) of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 164A(1)(b)(vi): amended, on 18 September 2012, by [section 76(2)](../2012/73-biosecurity-law-reform-act-2012.md#DLM4486522) of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 164A(1)(c)(vi): amended, on 18 September 2012, by [section 76(3)](../2012/73-biosecurity-law-reform-act-2012.md#DLM4486522) of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 164A(1)(d)(iv): amended, on 18 September 2012, by [section 76(4)](../2012/73-biosecurity-law-reform-act-2012.md#DLM4486522) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 164A(1)(a)(iv): replaced, on 10 July 2026, by [section 121(1)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850246) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 164A(1)(b)(vi): replaced, on 10 July 2026, by [section 121(2)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850246) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 164A(1)(c)(vi): replaced, on 10 July 2026, by [section 121(3)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850246) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 164A(1)(d)(iv): replaced, on 10 July 2026, by [section 121(4)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850246) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 164A(4): inserted, on 10 July 2026, by [section 121(5)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850246) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 
 </details>
 
@@ -11212,14 +11410,14 @@ from any requirement of those regulations, or any other regulations made under t
 
 (1) The responsible Minister or the Director-General (the **maker**) may at any time apply this section to any secondary legislation that—
 
-- (a) the maker has made, or may make, under a provision of this Act, or of regulations made under this Act, by satisfying the same requirements for publishing the secondary legislation; and
+- (a) the maker has made, or may make, under a provision of this Act, or of regulations made under this Act, and that is subject to the same requirements for publishing the secondary legislation; and
 - (b) is not drafted by the PCO (*see* [section 67](../2019/58-legislation-act-2019.md#DLM7298346) of the Legislation Act 2019).
 
 **Other instruments made by same maker with same publishing requirements**
 
 (2) The responsible Minister, the Director-General, a chief technical officer, or a management agency (the **maker**) may at any time apply this section to any instruments that—
 
-- (a) the maker has made, or may make, under any provisions of this Act, or of regulations made under this Act, by satisfying the same requirements for publishing the instruments; and
+- (a) the maker has made, or may make, under any provisions of this Act, or of regulations made under this Act, and that are subject to the same requirements for publishing the instruments; and
 - (b) are not secondary legislation.
 
 **Once this section is applied to specific instruments**
@@ -11262,6 +11460,25 @@ from any requirement of those regulations, or any other regulations made under t
 <details><summary>Amendment history</summary>
 
 - Section 166A: inserted, on 30 November 2022, by [section 16](../2022/75-statutes-amendment-act-2022.md#LMS600063) of the Statutes Amendment Act 2022 (2022 No 75).
+- Section 166A(1)(a): amended, on 10 July 2026, by [section 122(1)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850247) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 166A(2)(a): amended, on 10 July 2026, by [section 122(2)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850247) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+
+</details>
+
+<a id="LMS1641628"></a>
+
+#### 166B Making instruments that make minor amendments or correct minor or technical errors
+
+(1) The test in this section is met if the maker of an instrument is satisfied that—
+
+- (a) the instrument that is to be made (the **new instrument**) amends or replaces an instrument made under this Act (the **affected instrument**); and
+- (b) the amendment or replacement of the affected instrument is minor in effect or corrects a minor or technical error.
+
+(2) However, if the maker considers that 1 or more parts of the new instrument do not meet the test in subsection (1)(b), the full requirements for making the instrument apply in respect of those parts only.
+
+<details><summary>Amendment history</summary>
+
+- Section 166B: inserted, on 10 July 2026, by [section 123](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850251) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 
 </details>
 
@@ -11562,6 +11779,60 @@ Notwithstanding the repeal of section 13A of the Animals Act 1967, every notice 
 
 - Section 185A: inserted, on 29 July 1998, by [section 129](../1997/89-biosecurity-amendment-act-1997.md#DLM417046) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 185A(4): inserted, on 29 July 1998, by [section 4](../1998/12-biosecurity-rabbit-calicivirus-amendment-act-1998.md#DLM424999) of the Biosecurity (Rabbit Calicivirus) Amendment Act 1998 (1998 No 12).
+
+</details>
+
+<a id="LMS1641730"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[s 7G](#LMS1639547)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 10 July 2026, by [section 124](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850252) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+
+</details>
+
+<a id="LMS1641782"></a>
+
+## Part 1 Provisions relating to Regulatory Systems (Primary Industries) Amendment Act 2026
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 1: inserted, on 10 July 2026, by [section 124](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850252) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+
+</details>
+
+<a id="LMS1641780"></a>
+
+#### 1 Interpretation
+
+In this Part,—
+
+**amendment Act** means the [Regulatory Systems (Primary Industries) Amendment Act 2026](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850027)
+
+**commencement date** means the day after the date on which the amendment Act receives the Royal assent.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 1: inserted, on 10 July 2026, by [section 124](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850252) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+
+</details>
+
+<a id="LMS1641781"></a>
+
+#### 2 Arbitration of compensation claims
+
+(1) This clause applies to a claim for compensation under [section 100I](#DLM4758108) or [162A](#DLM316743) if the claimant has been notified of the final assessment of the claim before the commencement date.
+
+(2) [Section 100I(4)(a)](#DLM4758108) applies to a dispute as if it had not been amended by [section 98](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850220) of the amendment Act.
+
+(3) [Section 162A(6)(a)](#DLM316743) applies to a dispute as if it had not been amended by [section 120](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850244) of the amendment Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 2: inserted, on 10 July 2026, by [section 124](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850252) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 
 </details>
 
@@ -12371,6 +12642,10 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41): [Part 5](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850258)
+
+Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40): [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628)
+
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
 Civil Aviation Act 2023 (2023 No 10): [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163)
@@ -12452,8 +12727,6 @@ Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../2008/72-policing-act-200
 [Biosecurity Amendment Act (No 2) 2008](../2008/21-biosecurity-amendment-act-no-2-2008.md#DLM1147700) (2008 No 21)
 
 [Biosecurity Amendment Act 2008](../2008/6-biosecurity-amendment-act-2008.md#DLM1207800) (2008 No 6)
-
-[Biosecurity Amendment Act 2007](../2007/41-biosecurity-amendment-act-2007.md#DLM968019) (2007 No 41)
 
 Summary Proceedings Amendment Act 2006 (2006 No 13): [section 31](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372294)
 
