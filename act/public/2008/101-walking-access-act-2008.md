@@ -1,5 +1,5 @@
 ---
-title: "Walking Access Act 2008"
+title: "Outdoor Access Act 2008"
 work: "act/public/2008/101"
 number: "2008 No 101"
 assent: "2008-09-29"
@@ -7,11 +7,13 @@ assent: "2008-09-29"
 
 <a id="DLM1244000"></a>
 
-# Walking Access Act 2008
+# Outdoor Access Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/101-walking-access-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/101-walking-access-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/101-walking-access-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/101/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/101-walking-access-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/101-walking-access-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/101-walking-access-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/101/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 10 July 2026
+
+**Former title:** Walking Access Act 2008
 
 **Assent:** 29 September 2008
 
@@ -23,13 +25,25 @@ Note 4 at the end of this version provides a list of the amendments included in 
 
 This Act is administered by the Ministry for Primary Industries.
 
+<details><summary>Amendment history</summary>
+
+- Act title: amended, on 10 July 2026, by [section 337](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS968038) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+
+</details>
+
 The Parliament of New Zealand enacts as follows:
 
 <a id="DLM1244019"></a>
 
 #### 1 Title
 
-This Act is the Walking Access Act 2008.
+This Act is the Outdoor Access Act 2008.
+
+<details><summary>Amendment history</summary>
+
+- Section 1: amended, on 10 July 2026, by [section 337](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS968038) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+
+</details>
 
 <a id="DLM1244020"></a>
 
@@ -48,9 +62,15 @@ This Act comes into force on the day after the date on which it receives the Roy
 The purpose of this Act is—
 
 - (a) to provide the New Zealand public with free, certain, enduring, and practical walking access to the outdoors (including around the coast and lakes, along rivers, and to public resources) so that the public can enjoy the outdoors; and
-- (b) to establish the New Zealand Walking Access Commission with responsibility for leading and supporting the negotiation, establishment, maintenance, and improvement of—
+- (b) to continue the New Zealand Walking Access Commission as the Outdoor Access Commission with responsibility for leading and supporting the negotiation, establishment, maintenance, and improvement of—
   - (i) walking access (including walkways, which are one form of walking access) over public and private land; and
   - (ii) types of access that may be associated with walking access, such as access with firearms, dogs, bicycles, or motor vehicles.
+
+<details><summary>Amendment history</summary>
+
+- Section 3(b): amended, on 10 July 2026, by [section 338](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS968052) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+
+</details>
 
 <a id="DLM1244023"></a>
 
@@ -110,11 +130,11 @@ In this Act, unless the context otherwise requires,—
 
 **Minister** means the Minister who, under the authority of a warrant or with the authority of the Prime Minister, is responsible for the administration of this Act
 
-**New Zealand Walking Access Commission** or **Commission** means the New Zealand Walking Access Commission established by [section 6](#DLM1244105)
-
 **occupier**, in relation to land, means a person who has a right to occupy the land under a lease
 
 **offence** means an offence against a provision of this Act or any regulation or bylaw made under this Act
+
+**Outdoor Access Commission** or **Commission** means the Outdoor Access Commission continued under [section 6](#DLM1244105)
 
 **personal mobility device** means—
 
@@ -179,6 +199,8 @@ In this Act, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 4 **department**: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 4 **New Zealand Walking Access Commission** or **Commission**: repealed, on 10 July 2026, by [section 339(2)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS968053) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 4 **Outdoor Access Commission** or **Commission**: inserted, on 10 July 2026, by [section 339(1)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS968053) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 4 **register**: replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 4 **Registrar-General**: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
@@ -190,21 +212,59 @@ In this Act, unless the context otherwise requires,—
 
 This Act binds the Crown.
 
+<a id="LMS1646201"></a>
+
+#### 5A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS1646286) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 5A: inserted, on 10 July 2026, by [section 340](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS995614) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+
+</details>
+
 <a id="DLM1244102"></a>
 
-## Part 2 New Zealand Walking Access Commission
+## Part 2 Outdoor Access Commission
+
+<details><summary>Amendment history</summary>
+
+- Part 2 heading: replaced, on 10 July 2026, by [section 341](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS968058) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+
+</details>
 
 <a id="DLM1244103"></a>
 
-### Subpart 1 Establishment, objective, and functions of Commission
+### Subpart 1 Continuation, objective, and functions of Commission
 
-### Establishment of Commission
+<details><summary>Amendment history</summary>
+
+- Subpart 1 heading: amended, on 10 July 2026, by [section 342](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS1003193) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+
+</details>
+
+### Continuation of Commission
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 10 July 2026, by [section 343](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS1003194) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+
+</details>
 
 <a id="DLM1244105"></a>
 
-#### 6 New Zealand Walking Access Commission established
+#### 6 New Zealand Walking Access Commission continued as Outdoor Access Commission
 
-This section establishes the New Zealand Walking Access Commission.
+(1) This section continues the New Zealand Walking Access Commission as the Outdoor Access Commission.
+
+(2) The Outdoor Access Commission is the same body as the New Zealand Walking Access Commission constituted under this Act before its amendment by the [Regulatory Systems (Primary Industries) Amendment Act 2026](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850027).
+
+<details><summary>Amendment history</summary>
+
+- Section 6: replaced, on 10 July 2026, by [section 344](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS968059) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+
+</details>
 
 <a id="DLM1244106"></a>
 
@@ -360,10 +420,13 @@ The Commission may issue the code at a time, and in a manner and form, that the 
 
 #### 19 Availability of code
 
-The Commission must ensure that copies of the code are readily available to members of the public—
+The Commission must ensure that copies of the code are readily available to members of the public for inspection.
 
-- (a) for inspection; and
-- (b) for purchase at a reasonable price.
+<details><summary>Amendment history</summary>
+
+- Section 19: replaced, on 10 July 2026, by [section 345](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850498) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+
+</details>
 
 <a id="DLM1244125"></a>
 
@@ -700,8 +763,14 @@ The Commission's powers in relation to walkways include the power to—
 
 - (a) must notify the Commission of a closure—
   - (i) in advance of the closure (if advance notice is reasonably practicable); or
-  - (ii) immediately after the closure (if advance notice is not reasonably practicable); and
+  - (ii) within 48 hours of the closure (if advance notice is not reasonably practicable); and
 - (b) must notify members of the public of a closure in accordance with [section 39](#DLM1244152).
+
+<details><summary>Amendment history</summary>
+
+- Section 38(4)(a)(ii): amended, on 10 July 2026, by [section 346](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850499) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+
+</details>
 
 <a id="DLM1244152"></a>
 
@@ -1386,22 +1455,23 @@ For the purposes of applying the [Government Superannuation Fund Act 1956](../19
 
 ### Review of Act
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 10 July 2026, pursuant to [section 347](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850500) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+
+</details>
+
 <a id="DLM1244213"></a>
 
 #### 80 Minister must review Act
 
-(1) The Minister must, as soon as is reasonably practicable after the expiry of the period of 10 years from the commencement of this Act,—
+<details><summary>Amendment history</summary>
 
-- (a) prepare the terms of reference for a review of the Act, after consultation with the Commission; and
-- (b) commence a review in accordance with those terms of reference to consider—
-  - (i) the need for this Act; and
-  - (ii) its operation and effectiveness; and
-  - (iii) whether any amendments to this Act are necessary or desirable.
+- Section 80: repealed, on 10 July 2026, by [section 347](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850500) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 
-(2) Within 11 years of the commencement of this Act, the Minister must—
+</details>
 
-- (a) report on the findings of the review and any recommendations relating to this Act; and
-- (b) present a copy of the report to the House of Representatives.
+*\[Repealed\]*
 
 ### Repeal and amendments
 
@@ -1425,9 +1495,71 @@ The Acts specified in the [Schedule](#DLM1244217) are amended in the manner indi
 
 [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) [Crown Pastoral Land Act 1998](../1998/65-crown-pastoral-land-act-1998.md#DLM426893) [Hauraki Gulf Marine Park Act 2000](../2000/1-hauraki-gulf-marine-park-act-2000.md#DLM52557) [Litter Act 1979](../1979/41-litter-act-1979.md#DLM33081) [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983) [Summit Road (Canterbury) Protection Act 2001](../../local/2001/3-summit-road-canterbury-protection-act-2001.md#DLM85720)
 
+<a id="LMS1646286"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[s 5A](#LMS1646201)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 10 July 2026, by [section 348](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS995604) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+
+</details>
+
+<a id="LMS1646285"></a>
+
+## Part 1 Provisions relating to Regulatory Systems (Primary Industries) Amendment Act 2026
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 1: inserted, on 10 July 2026, by [section 348](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS995604) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+
+</details>
+
+<a id="LMS1646282"></a>
+
+#### 1 Interpretation
+
+In this Part,—
+
+**amendment Act** means the [Regulatory Systems (Primary Industries) Amendment Act 2026](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850027)
+
+**commencement date** means the day after the date on which the amendment Act receives the Royal assent.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 1: inserted, on 10 July 2026, by [section 348](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS995604) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+
+</details>
+
+<a id="LMS1646283"></a>
+
+#### 2 References to previous Title
+
+Every reference in legislation and in any document to the Walking Access Act 2008 must, unless the context otherwise requires, be read as a reference to the Outdoor Access Act 2008.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 2: inserted, on 10 July 2026, by [section 348](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS995604) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+
+</details>
+
+<a id="LMS1646284"></a>
+
+#### 3 References to Walking Access Commission
+
+Every reference in legislation and in any document to the Walking Access Commission must, unless the context otherwise requires, be read as a reference to the Outdoor Access Commission.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 3: inserted, on 10 July 2026, by [section 348](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS995604) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+
+</details>
+
 <a id="DLM1244217"></a>
 
-## Schedule Acts amended
+## Schedule 1 Acts amended
 
 [s 82](#DLM1244216)
 
@@ -1532,7 +1664,7 @@ Definition of **walkway** in [section 4(1)](../../local/2001/3-summit-road-cante
 
 ### 1 General
 
-This is a consolidation of the Walking Access Act 2008 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+This is a consolidation of the Outdoor Access Act 2008 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
@@ -1545,6 +1677,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41): [Part 20](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850501)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
