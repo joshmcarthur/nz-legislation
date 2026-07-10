@@ -9,9 +9,9 @@ assent: "2003-06-27"
 
 # Prostitution Reform Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/28-prostitution-reform-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/28-prostitution-reform-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/28-prostitution-reform-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/28/en/2026-05-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/28-prostitution-reform-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/28-prostitution-reform-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/28-prostitution-reform-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/28/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 May 2026
+**Version as at:** 10 July 2026
 
 **Assent:** 27 June 2003
 
@@ -635,18 +635,19 @@ Every person commits an offence, and is liable on conviction to a fine not excee
   - (i) [section 98A](../1961/43-crimes-act-1961.md#DLM328596) (participation in an organised criminal group):
   - (ii) [sections 127 to 144C](../1961/43-crimes-act-1961.md#DLM329049) (includes sexual crimes):
   - (iii) [Part 8](../1961/43-crimes-act-1961.md#DLM329288) (includes murder, manslaughter, assault, and abduction):
-  - (iv) [sections 234 to 244](../1961/43-crimes-act-1961.md#DLM330250) (robbery, extortion, and burglary):
-  - (v) [section 243](../1961/43-crimes-act-1961.md#DLM330289) (money laundering):
+  - (iv) [sections 231 to 239](../1961/43-crimes-act-1961.md#DLM330242) (burglary, robbery, and blackmail):
+  - (v) [sections 243 to 245](../1961/43-crimes-act-1961.md#DLM330289) (money laundering):
 - (c) an offence under the [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) that is punishable by imprisonment:
 - (d) in relation to the [Misuse of Drugs Act 1975](../1975/116-misuse-of-drugs-act-1975.md#DLM436100),—
   - (i) an offence under [section 6](../1975/116-misuse-of-drugs-act-1975.md#DLM436222) (other than possession of a Class C controlled drug):
-  - (ii) an offence under [section 9](../1975/116-misuse-of-drugs-act-1975.md#DLM436264), [section 12A](../1975/116-misuse-of-drugs-act-1975.md#DLM436279), [section 12AB](../1975/116-misuse-of-drugs-act-1975.md#DLM436281), or [section 12B](../1975/116-misuse-of-drugs-act-1975.md#DLM436285):
+  - (ii) an offence under [section 9](../1975/116-misuse-of-drugs-act-1975.md#DLM436264), [section 12A](../1975/116-misuse-of-drugs-act-1975.md#DLM436279), or [section 12AB](../1975/116-misuse-of-drugs-act-1975.md#DLM436281):
   - (iii) an offence under any other section, but only if it relates to a Class A or a Class B controlled drug.
 
 <details><summary>Amendment history</summary>
 
-- Section 36(2)(b)(v): editorial change made by the PCO, on 27 May 2025, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(iii)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
-- Section 36(2)(d)(ii): amended, on 22 June 2005, by [section 23](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356263) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
+- Section 36(2)(b)(iv): replaced, on 10 July 2026, by [section 13(1)](../2026/43-regulatory-systems-occupational-regulation-amendment-act-2026.md#LMS1017708) of the Regulatory Systems (Occupational Regulation) Amendment Act 2026 (2026 No 43).
+- Section 36(2)(b)(v): replaced, on 10 July 2026, by [section 13(1)](../2026/43-regulatory-systems-occupational-regulation-amendment-act-2026.md#LMS1017708) of the Regulatory Systems (Occupational Regulation) Amendment Act 2026 (2026 No 43).
+- Section 36(2)(d)(ii): amended, on 10 July 2026, by [section 13(2)](../2026/43-regulatory-systems-occupational-regulation-amendment-act-2026.md#LMS1017708) of the Regulatory Systems (Occupational Regulation) Amendment Act 2026 (2026 No 43).
 
 </details>
 
@@ -965,6 +966,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Regulatory Systems (Occupational Regulation) Amendment Act 2026 (2026 No 43): [section 13](../2026/43-regulatory-systems-occupational-regulation-amendment-act-2026.md#LMS1017708)
+
 Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21): [section 132](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1457454)
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
@@ -984,5 +987,3 @@ Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-proc
 Immigration Act 2009 (2009 No 51): [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347)
 
 Policing Act 2003 (2008 No 72): [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349)
-
-Misuse of Drugs Amendment Act 2005 (2005 No 81): [section 23](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356263)
