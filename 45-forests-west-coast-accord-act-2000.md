@@ -9,9 +9,9 @@ assent: "2000-10-20"
 
 # Forests (West Coast Accord) Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/45-forests-west-coast-accord-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/45-forests-west-coast-accord-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/45-forests-west-coast-accord-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/45/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/45-forests-west-coast-accord-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/45-forests-west-coast-accord-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/45-forests-west-coast-accord-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/45/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 10 July 2026
 
 **Assent:** 20 October 2000
 
@@ -22,6 +22,12 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry for Primary Industries.
+
+<details><summary>Amendment history</summary>
+
+- Forests (West Coast Accord) Act 2000: repealed, on 10 July 2026, by [section 293](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850454) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+
+</details>
 
 <a id="DLM73813"></a>
 
@@ -110,7 +116,7 @@ No compensation is payable by the Crown to any person for any loss or damage ari
 - (a) the responsible Ministers must not make a declaration under that provision unless the Minister of Conservation recommends that they do so:
 - (b) the Minister of Conservation must not make a recommendation under paragraph (a) except on the recommendation of the New Zealand Conservation Authority made after consultation with the appropriate Conservation Board:
 - (c) an investigation of the proposal may occur under [section 8](../1980/66-national-parks-act-1980.md#DLM37909) of the National Parks Act 1980 as if it were a proposal to add land to a national park under [section 7(1)(b)](../1980/66-national-parks-act-1980.md#DLM37904) of that Act:
-- (d) during an investigation (if any) under [section 8](../1980/66-national-parks-act-1980.md#DLM37909) of the National Parks Act 1980, a declaration may be made under subsection (1)(a) or (b) of this section, and the proposal may continue to be dealt with under [sections 7(1)(b)](../1980/66-national-parks-act-1980.md#DLM37904), 7(2), and 8 of the National Parks Act 1980.
+- (d) during an investigation (if any) under [section 8](../1980/66-national-parks-act-1980.md#DLM37909) of the National Parks Act 1980, a declaration may be made under subsection (1)(a) or (b) of this section, and the proposal may continue to be dealt with under [sections 7(1)(b)](../1980/66-national-parks-act-1980.md#DLM37904), [7(2)](../1980/66-national-parks-act-1980.md#DLM37904), and [8](../1980/66-national-parks-act-1980.md#DLM37909) of the National Parks Act 1980.
 
 <a id="DLM73835"></a>
 
@@ -364,5 +370,7 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41): [Part 13](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850456)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
