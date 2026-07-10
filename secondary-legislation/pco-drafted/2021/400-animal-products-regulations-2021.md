@@ -10,9 +10,9 @@ gazetted: "2021-12-02"
 
 # Animal Products Regulations 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/400-animal-products-regulations-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/400-animal-products-regulations-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/400-animal-products-regulations-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/400/en/2022-10-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/400-animal-products-regulations-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/400-animal-products-regulations-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/400-animal-products-regulations-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/400/en/2026-07-10B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 October 2022
+**Version as at:** 10 July 2026
 
 Cindy Kiro, Governor-General
 
@@ -216,6 +216,18 @@ In these regulations, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Regulation 3A: inserted, on 6 October 2022, by [regulation 5](../2022/252-animal-products-amendment-regulations-2022.md#LMS744526) of the Animal Products Amendment Regulations 2022 (SL 2022/252).
+
+</details>
+
+<a id="LMS1642967"></a>
+
+#### 3B Operations that categorise person as primary processor
+
+For the purposes of the definition of primary processor in [section 4(1)](../../../act/public/1999/93-animal-products-act-1999.md#DLM33515) of the Act, a person performing an operation or process specified in [Schedule 1A](#LMS1642978) in relation to a specified animal or animal material is a primary processor of that animal or animal material.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3B: inserted, on 10 July 2026, by [section 51](../../../act/public/2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850156) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 
 </details>
 
@@ -3544,15 +3556,7 @@ This Part—
   - (ii) the address or location of the premises listed; and
   - (iii) the name and contact details of the person responsible for the premises or thing.
 
-(4) The purposes of the list include the following:
-
-- (a) enabling members of the public to know—
-  - (i) who is authorised to carry out particular activities under the Act, regulations, notices issued under [section 167(1)](../../../act/public/1999/93-animal-products-act-1999.md#DLM36133) of the Act, and supplementary notices; and
-  - (ii) what things are authorised to be used in the carrying out of activities under the Act, regulations, notices issued under [section 167(1)](../../../act/public/1999/93-animal-products-act-1999.md#DLM36133) of the Act, and supplementary notices; and
-  - (iii) what premises are authorised as places for carrying out those activities:
-- (b) facilitating the compliance, audit, and other supporting administrative functions of the Ministry under the Act:
-- (c) facilitating the ability of the Director-General to advise persons required to be listed of related requirements that apply to them:
-- (d) facilitating the object of the Act.
+(4) *\[Revoked\]*
 
 (5) The Director-General must—
 
@@ -3560,6 +3564,12 @@ This Part—
 - (b) supply a copy of information contained in the list at no more than a reasonable cost to a person who requests the information.
 
 (6) Despite subclause (5), the Director-General may direct that a person’s name or address (as entered in the list) must not be available for public inspection or otherwise disclosed if the Director-General is satisfied, on the person’s application, that the disclosure of the person’s name or physical address (as entered in the list) would be prejudicial to the personal safety of the person or the person’s family.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 223(4): revoked, on 10 July 2026, by [section 52](../../../act/public/2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850157) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+
+</details>
 
 ### Listing process
 
@@ -4685,6 +4695,100 @@ This subpart is revoked on 1 November 2027.
 
 </details>
 
+<a id="LMS1642978"></a>
+
+## Schedule 1A Operations that categorise person as primary processor
+
+[r 3B](#LMS1642967)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1A: inserted, on 10 July 2026, by [section 53](../../../act/public/2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850158) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+
+</details>
+
+<a id="LMS1642973"></a>
+
+#### 1 Avian eggs
+
+(1) This clause applies in relation to any bird that is—
+
+- (a) a layer hen (*Gallus gallus domesticus*); or
+- (b) a member of any other bird species, including quail, geese, ducks, ostriches, and emus.
+
+(2) If eggs produced by any bird to which this clause applies are intended for human or animal consumption, the candling of those eggs, in addition to their harvesting, constitutes primary processing.
+
+(3) In this clause, **candling** means the testing of eggs for freshness, fertility, or defects by use of light, electronic means, or any other commercially accepted means.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1A clause 1: inserted, on 10 July 2026, by [section 53](../../../act/public/2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850158) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+
+</details>
+
+<a id="LMS1642974"></a>
+
+#### 2 Deer velvet
+
+In addition to the matters specified in the definition of primary processor in [section 4(1)](../../../act/public/1999/93-animal-products-act-1999.md#DLM33515) of the Act, the following operations or processes in relation to deer velvet constitute primary processing of the velvet:
+
+- (a) drying:
+- (b) slicing:
+- (c) grinding:
+- (d) preserving.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1A clause 2: inserted, on 10 July 2026, by [section 53](../../../act/public/2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850158) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+
+</details>
+
+<a id="LMS1642976"></a>
+
+#### 3 Fish: on-shore processing
+
+(1) The primary processing of fish on-shore occurs at the place where—
+
+- (a) the first methodical assessment of the suitability of the fish for processing is made; and
+- (b) the fish are processed.
+
+(2) Without limiting the generality of subclause (1), the following operations carried out on-shore also constitute primary processing of the relevant type of fish (whether or not coupled with a methodical assessment of suitability for processing):
+
+- (a) deheading, gutting, or filleting of finfish:
+- (b) tubing of squid:
+- (c) wet-storage, depuration, or shucking of shellfish:
+- (d) removing of roe from kina:
+- (e) holding of crustaceans live (otherwise than in a marine farming operation), or their tailing:
+- (f) in relation to fish to be sold whole or after processing at sea, any steps (including washing, chilling, freezing, or packing) taken to ensure their delivery to a buyer in good condition.
+
+(3) For the purposes of subclause (1)(a), **assessment** may include a visual check to ensure that the fish are in a satisfactory condition for processing into a product fit for human or animal consumption, or any other check provided for under the Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1A clause 3: inserted, on 10 July 2026, by [section 53](../../../act/public/2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850158) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+
+</details>
+
+<a id="LMS1642977"></a>
+
+#### 4 Fish: processing at sea
+
+(1) The following operations carried out at sea constitute primary processing of fish:
+
+- (a) filleting of finfish (but not deheading, gutting, or scaling):
+- (b) in respect of fish of any species processed at sea for the purposes of export that are not to be delivered to an on-shore primary processor, any other process normally applied to fish, including—
+  - (i) washing, chilling, freezing, and preserving:
+  - (ii) deheading, gutting, scaling, and tubing:
+  - (iii) packing, transport, and storage.
+
+(2) Subclause (1)(a) does not include filleting of finfish that are to be consumed by the crew of, or workers on, the vessel concerned.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1A clause 4: inserted, on 10 July 2026, by [section 53](../../../act/public/2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850158) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+
+</details>
+
 <a id="LMS521452"></a>
 
 ## Schedule 2 Product-specific exemptions from requirement to have registered risk management programme
@@ -5233,5 +5337,7 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41): [sections 51–53](../../../act/public/2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850156)
 
 [Animal Products Amendment Regulations 2022](../2022/252-animal-products-amendment-regulations-2022.md#LMS744500) (SL 2022/252)
