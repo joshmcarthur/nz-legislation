@@ -9,9 +9,9 @@ assent: "1992-06-15"
 
 # Mental Health (Compulsory Assessment and Treatment) Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/46/en/2025-01-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/46/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 January 2025
+**Version as at:** 10 July 2026
 
 **Assent:** 15 June 1992
 
@@ -152,7 +152,7 @@ and **mentally disordered**, in relation to any such person, has a corresponding
 
 **service** means a service for the treatment and rehabilitation of persons with mental disorders, being a service—
 
-- (a) funded by the Crown under the New Zealand Health Plan within the meaning of [section 4](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of the Pae Ora (Healthy Futures) Act 2022; or
+- (a) funded by the Crown under the New Zealand Health Plan within the meaning of [section 4](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of the Healthy Futures (Pae Ora) Act 2022; or
 - (b) a service provided by, or managed by, an institution that was, immediately before the commencement of this Act, a licensed institution under section 9 of the Mental Health Act 1969
 
 **special patient** means—
@@ -210,6 +210,7 @@ and **mentally disordered**, in relation to any such person, has a corresponding
 - Section 2(1) **second period**: inserted, on 1 April 2000, by [section 2(4)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM48978) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 - Section 2(1) **service**: replaced, on 1 July 1993, by [section 32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182) of the Health Sector (Transfers) Act 1993 (1993 No 23).
 - Section 2(1) **service** paragraph (a): replaced, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 2(1) **service** paragraph (a): amended, on 10 July 2026, by [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 - Section 2(1) **special patient**: replaced, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 2(1) **special patient** paragraph (a)(ii): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 2(1) **special patient** paragraph (da): inserted, on 1 July 2009, by [section 81](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034362) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
@@ -1381,14 +1382,16 @@ Subject to [sections 34](#DLM263062) and [34A](#LMS919662), every compulsory tre
 
 (2) The consent of the patient must be—
 
-- (a) given on the advice of a solicitor; and
+- (a) given on the advice of a lawyer; and
 - (b) provided in writing to the court and the Director of Area Mental Health Services.
 
-(3) In this section, **solicitor** has the meaning given to it by [section 6](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the Lawyers and Conveyancers Act 2006.
+(3) In this section, **lawyer** has the meaning given to it by [section 6](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the Lawyers and Conveyancers Act 2006.
 
 <details><summary>Amendment history</summary>
 
 - Section 34D: inserted, on 29 October 2023, by [section 8](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463543) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
+- Section 34D(2)(a): amended, on 10 July 2026, by Schedule 1 [clause 6(1)](../2026/44-mental-health-act-2026.md#LMS1035728) of the Mental Health Act 2026 (2026 No 44).
+- Section 34D(3): amended, on 10 July 2026, by Schedule 1 [clause 6(2)](../2026/44-mental-health-act-2026.md#LMS1035728) of the Mental Health Act 2026 (2026 No 44).
 
 </details>
 
@@ -5189,6 +5192,10 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Mental Health Act 2026 (2026 No 44): Schedule 1 [clause 6](../2026/44-mental-health-act-2026.md#LMS1035728)
+
+Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40): [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628)
 
 Inspector-General of Defence Act 2023 (2023 No 42): [section 56](../2023/42-inspector-general-of-defence-act-2023.md#LMS717728)
 
