@@ -10,9 +10,9 @@ gazetted: "2011-09-22"
 
 # Agricultural Compounds and Veterinary Medicines (Exemptions and Prohibited Substances) Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/327-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/327-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/327-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/327/en/2025-03-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/327-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/327-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/327-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/327/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 March 2025
+**Version as at:** 10 July 2026
 
 Jerry Mateparae, Governor-General
 
@@ -90,7 +90,7 @@ In these regulations, unless the context otherwise requires,—
 
 **food crops** means plants used as food or for food production for humans
 
-**inhibitor substance** means a substance declared to be an agricultural compound by the [Agricultural Compounds and Veterinary Medicines (Inhibitor Substances) Order 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/191-agricultural-compounds-and-veterinary-medicines-inhibitor-substances-order-2022.md)
+**inhibitor** means an agricultural compound applied (either directly or indirectly) to plants or animals or land to mitigate adverse impacts on the environment or to mitigate emissions that contribute to climate change
 
 **intra-ruminal device** means a device designed to be administered orally to a ruminant animal to provide prolonged and sustained release of animal nutrients or therapeutic or pharmacological substances or preparations
 
@@ -136,7 +136,8 @@ In these regulations, unless the context otherwise requires,—
 - Regulation 3 **antibiotic**: inserted, on 23 July 2020, by [regulation 4(2)](../2020/130-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md#LMS355888) of the Agricultural Compounds and Veterinary Medicines (Exemptions and Prohibited Substances) Amendment Regulations 2020 (LI 2020/130).
 - Regulation 3 **fertiliser**: replaced, on 23 July 2020, by [regulation 4(4)](../2020/130-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md#LMS355888) of the Agricultural Compounds and Veterinary Medicines (Exemptions and Prohibited Substances) Amendment Regulations 2020 (LI 2020/130).
 - Regulation 3 **fertiliser additive**: revoked, on 23 July 2020, by [regulation 4(1)](../2020/130-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md#LMS355888) of the Agricultural Compounds and Veterinary Medicines (Exemptions and Prohibited Substances) Amendment Regulations 2020 (LI 2020/130).
-- Regulation 3 **inhibitor substance**: inserted, on 18 July 2022, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/192-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md) of the Agricultural Compounds and Veterinary Medicines (Exemptions and Prohibited Substances) Amendment Regulations 2022 (SL 2022/192).
+- Regulation 3 **inhibitor**: inserted, on 10 July 2026, by [section 15(1)](../../../act/public/2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850097) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Regulation 3 **inhibitor substance**: revoked, on 10 July 2026, by [section 15(2)](../../../act/public/2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850097) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Regulation 3 **intra-ruminal device**: amended, on 23 July 2020, by [regulation 4(3)](../2020/130-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md#LMS355888) of the Agricultural Compounds and Veterinary Medicines (Exemptions and Prohibited Substances) Amendment Regulations 2020 (LI 2020/130).
 - Regulation 3 **non-medicated**: revoked, on 23 July 2020, by [regulation 4(1)](../2020/130-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md#LMS355888) of the Agricultural Compounds and Veterinary Medicines (Exemptions and Prohibited Substances) Amendment Regulations 2020 (LI 2020/130).
 - Regulation 3 **nutrient**: revoked, on 23 July 2020, by [regulation 4(1)](../2020/130-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md#LMS355888) of the Agricultural Compounds and Veterinary Medicines (Exemptions and Prohibited Substances) Amendment Regulations 2020 (LI 2020/130).
@@ -180,6 +181,12 @@ In these regulations, unless the context otherwise requires,—
 - (b) substance generally recognised as safe under [section 8B](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM1100247) of the Act; or
 - (c) agricultural compound exempt from registration under [section 8C](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM1100249) of the Act.
 
+2029-06-30
+
+[Agricultural Compounds and Veterinary Medicines (Exemptions and Prohibited Substances) Regulations 2011](#DLM3982847)
+
+Regulation 5 is revoked when clause 6 of the Agricultural Compounds and Veterinary Medicines Act 1997 (1997 No 87) expires. If this regulation is revoked before 30 June 2029, clauses 6 and 8 of 1997 No 87 expire on that date.
+
 <a id="DLM3982817"></a>
 
 #### 6 Combined agricultural compounds exempt from registration
@@ -188,6 +195,12 @@ An agricultural compound is exempt from registration under [section 21](../../..
 
 - (a) the conditions applicable to each compound are complied with as described in [regulation 5(2)](#DLM3982217); and
 - (b) the combined agricultural compound complies with the applicable conditions in [regulations 7 to 15](#DLM3982210), subject to any express provision in column 2 of [Schedule 2](#DLM3982204) in relation to a particular exempt compound in the combination that has the effect of excluding, modifying, or adding to the requirements in regulations 7 to 15.
+
+2029-06-30
+
+[Agricultural Compounds and Veterinary Medicines (Exemptions and Prohibited Substances) Regulations 2011](#DLM3982847)
+
+Regulation 6 is revoked when clause 6 of the Agricultural Compounds and Veterinary Medicines Act 1997 (1997 No 87) expires. If this regulation is revoked before 30 June 2029, clauses 6 and 8 of 1997 No 87 expire on that date.
 
 ### Conditions of general application to exempt agricultural compounds
 
@@ -450,7 +463,7 @@ Toxaphene
 | - (6) Agricultural compounds used to control the characteristics of water where—<br>- (a) the water is used on or in relation to animals or plants; and<br>- (b) the characteristic must be controlled to maintain the animals or plants in a healthy state or to facilitate the management of the animals or plants |  |
 | - (7) Sterilisers, sanitisers, and disinfectants (excluding fumigants) used to maintain hygienic conditions for the purposes of hygiene in places where animals and plants are housed or cultivated | Animals and plants must not be exposed to the substance or compound |
 | - (8) Agricultural compounds with a solely mechanical mode of action applied to the environment in which animals or plants are kept, to control invertebrate pests of animals or plants | Must not contain any biologically active ingredients |
-| - (8A) Inhibitor substances | The exemption applies to an inhibitor substance for sale in New Zealand on 18 July 2022, unless the inhibitor substance is registered as a trade name product under the Act |
+| - (8A) Inhibitor | The exemption applies to an inhibitor for sale in New Zealand, unless the inhibitor is registered as a trade name product under the Act |
 | *Part B. Exemptions relating to agricultural compounds that could be used in relation to animals* |  |
 | - (9) Preparations scheduled as medicines under the [Medicines Act 1981](../../../act/public/1981/118-medicines-act-1981.md#DLM53789), and used as veterinary medicines | Must not be used on animals except under the direct care, or with the authorisation, of a veterinarian<br>The conditions in [regulations 9 to 13](#DLM3982224) do not apply<br>Must not be advertised for sale for use on animals<br>The label information must include a statement that, if the preparation fails to alleviate the condition being treated, the user should seek veterinary advice |
 | - (10) Compounded veterinary preparations | Must not be used on animals except under the direct care of the compounding veterinarian<br>Preparations may be used only on animals specified by the compounding veterinarian or animals of a type specified by the compounding veterinarian<br>Must not be advertised for sale for use on animals<br>The label information must include a statement that, if the preparation fails to alleviate the condition being treated, the user should seek veterinary advice |
@@ -492,7 +505,7 @@ Toxaphene
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 item 8A: inserted, on 18 July 2022, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/192-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md) of the Agricultural Compounds and Veterinary Medicines (Exemptions and Prohibited Substances) Amendment Regulations 2022 (SL 2022/192).
+- Schedule 2 item 8A: replaced, on 10 July 2026, by [section 16](../../../act/public/2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850099) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 
 </details>
 
@@ -532,9 +545,9 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-[Agricultural Compounds and Veterinary Medicines (Exemptions and Prohibited Substances) Amendment Regulations 2025](../2025/46-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md#LMS1028379) (SL 2025/46)
+Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41): [sections 15](../../../act/public/2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850097), [16](../../../act/public/2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850099)
 
-[Agricultural Compounds and Veterinary Medicines (Exemptions and Prohibited Substances) Amendment Regulations 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/192-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md) (SL 2022/192)
+[Agricultural Compounds and Veterinary Medicines (Exemptions and Prohibited Substances) Amendment Regulations 2025](../2025/46-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md#LMS1028379) (SL 2025/46)
 
 Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248): [regulations 8](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS509144), [9](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS473401)
 
