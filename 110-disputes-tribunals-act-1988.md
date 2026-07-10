@@ -9,9 +9,9 @@ assent: "1988-07-28"
 
 # Disputes Tribunal Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/110-disputes-tribunals-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/110-disputes-tribunals-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/110-disputes-tribunals-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/110/en/2026-01-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/110-disputes-tribunals-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/110-disputes-tribunals-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/110-disputes-tribunals-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/110/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 January 2026
+**Version as at:** 10 July 2026
 
 **Former title:** Disputes Tribunals Act 1988
 
@@ -406,30 +406,29 @@ that, in the opinion of the Governor-General, will not impair the proper dischar
 
 #### 8 Selection of candidates for appointment or reappointment as Referees
 
-(1) Where it is proposed to make an appointment or reappointment under [section 7](#DLM133630), the chief executive shall—
+(1) If it is proposed to make an appointment or reappointment under [section 7](#DLM133630), the chief executive must appoint an assessment panel for the purpose of assessing the candidates for appointment or reappointment as Referees.
 
-- (a) by notice publicised in the area served or to be served by the Tribunal in respect of which the appointment or reappointment is proposed to be made, invite members of the public to submit to the chief executive the names of any persons whom they consider would be suitable for appointment as Referees; and
-- (b) appoint an assessment panel for the purpose of assessing the candidates for appointment or reappointment as Referees.
-
-(2) Every assessment panel appointed under subsection (1)(b) shall consist of—
+(2) An assessment panel must consist of—
 
 - (a) the Disputes Tribunal Registrar or a Registrar of the District Court; and
 - (b) the Principal Disputes Referee or a Referee nominated by him or her; and
 - (c) not more than 2 other persons, who shall be appointed to the panel by the chief executive by reason of their expertise, training, and experience.
 
-(3) Every assessment panel appointed under subsection (1)(b) shall, in accordance with the criteria and procedures prescribed in rules made under this Act, assess the candidates for the appointment or reappointment in respect of which that panel was appointed, and shall—
+(3) An assessment panel must, in accordance with the criteria and procedures prescribed in rules made under this Act, assess the candidates for the appointment or reappointment in respect of which that panel was appointed, and must—
 
 - (a) advise the Minister of the name of the person that it recommends for appointment or reappointment as a Referee; or
 - (b) advise the Minister that it makes no recommendation for appointment or reappointment in that particular case.
 
 <details><summary>Amendment history</summary>
 
-- Section 8(1): amended, on 14 November 2018, by [section 34(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374222) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
-- Section 8(1)(a): amended, on 14 November 2018, by [section 34(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374222) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 8(1): replaced, on 10 July 2026, by [section 4(1)](../2026/42-regulatory-systems-tribunals-amendment-act-2026.md#LMS1017395) of the Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42).
+- Section 8(2): amended, on 10 July 2026, by [section 4(2)](../2026/42-regulatory-systems-tribunals-amendment-act-2026.md#LMS1017395) of the Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42).
 - Section 8(2)(a): amended, on 14 November 2018, by [section 34(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374222) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 8(2)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 8(2)(b): replaced, on 14 November 2018, by [section 34(3)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374222) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 8(2)(c): amended, on 14 November 2018, by [section 34(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374222) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 8(3): amended, on 10 July 2026, by [section 4(2)](../2026/42-regulatory-systems-tribunals-amendment-act-2026.md#LMS1017395) of the Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42).
+- Section 8(3): amended, on 10 July 2026, by [section 4(3)](../2026/42-regulatory-systems-tribunals-amendment-act-2026.md#LMS1017395) of the Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42).
 
 </details>
 
@@ -1485,6 +1484,12 @@ the Tribunal may order the first-mentioned party to pay to the party who commenc
 - (d) the fee paid by the latter party in respect of the filing of those proceedings in the District Court; and
 - (e) any solicitor's costs incurred by the latter party in respect of the preparation of the documents necessary for the filing of those proceedings, which costs shall not exceed the amount prescribed in relation to that matter under rules made under the [District Court Act 2016](../2016/49-district-court-act-2016.md#DLM6942200).
 
+(5) In any other case, the Tribunal may order a respondent to pay an applicant the cost of any filing fee paid by the applicant under [section 24](#DLM133667) if the applicant’s claim succeeds in whole or in part.
+
+(6) However, the Tribunal must not make an order under subsection (5) if the Tribunal has, under [section 18(3)](#DLM133656), approved a settlement agreed by the applicant and the respondent in relation to the claim.
+
+(7) The monetary restrictions provided for by [sections 10(1A) and (3)](#DLM133638) and [19(4) to (6)](#DLM133657) do not apply in respect of any costs claimed, payable, or ordered to be paid under this section.
+
 1976 No 35 s 29
 
 <details><summary>Amendment history</summary>
@@ -1495,6 +1500,9 @@ the Tribunal may order the first-mentioned party to pay to the party who commenc
 - Section 43(4)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 43(4)(c): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 43(4)(e): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 43(5): inserted, on 10 July 2026, by [section 5](../2026/42-regulatory-systems-tribunals-amendment-act-2026.md#LMS1017396) of the Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42).
+- Section 43(6): inserted, on 10 July 2026, by [section 5](../2026/42-regulatory-systems-tribunals-amendment-act-2026.md#LMS1017396) of the Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42).
+- Section 43(7): inserted, on 10 July 2026, by [section 5](../2026/42-regulatory-systems-tribunals-amendment-act-2026.md#LMS1017396) of the Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42).
 
 </details>
 
@@ -1870,15 +1878,13 @@ The following information must be published on an Internet site maintained by or
 
 #### 59 Referee to be employee for accident compensation purposes
 
-A Referee, while acting as such, is an employee employed by the Crown for the purposes of the [Injury Prevention, Rehabilatation, and Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493).
-
-1976 No 35 s 42
-
 <details><summary>Amendment history</summary>
 
-- Section 59: amended, on 1 April 2002, by [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
+- Section 59: repealed, on 10 July 2026, by [section 6](../2026/42-regulatory-systems-tribunals-amendment-act-2026.md#LMS1017397) of the Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM134115"></a>
 
@@ -2475,6 +2481,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42): [sections 4–6](../2026/42-regulatory-systems-tribunals-amendment-act-2026.md#LMS1017395)
+
 Disputes Tribunal Amendment Act 2025 (2025 No 60): [Part 1](../2025/60-disputes-tribunal-amendment-act-2025.md#LMS1006173)
 
 Customer and Product Data Act 2025 (2025 No 14): [section 148](../2025/14-customer-and-product-data-act-2025.md#LMS943712)
@@ -2520,8 +2528,6 @@ Motor Vehicle Sales Act 2003 (2003 No 12): [section 145](../2003/12-motor-vehicl
 Trade Marks Act 2002 (2002 No 49): [section 201](../2002/49-trade-marks-act-2002.md#DLM165256)
 
 Sentencing Act 2002 (2002 No 9): [section 186](../2002/9-sentencing-act-2002.md#DLM137267)
-
-Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49): [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117)
 
 Hire Purchase Amendment Act 1999 (1999 No 6): section 3(a)
 
