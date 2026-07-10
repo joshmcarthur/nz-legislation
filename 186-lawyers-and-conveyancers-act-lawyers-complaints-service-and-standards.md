@@ -10,7 +10,9 @@ gazetted: "2008-07-03"
 
 # Lawyers and Conveyancers Act (Lawyers: Complaints Service and Standards Committees) Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/186-lawyers-and-conveyancers-act-lawyers-complaints-service-and-standards.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/186-lawyers-and-conveyancers-act-lawyers-complaints-service-and-standards.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/186-lawyers-and-conveyancers-act-lawyers-complaints-service-and-standards.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/186/en/2008-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/186-lawyers-and-conveyancers-act-lawyers-complaints-service-and-standards.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/186-lawyers-and-conveyancers-act-lawyers-complaints-service-and-standards.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/186-lawyers-and-conveyancers-act-lawyers-complaints-service-and-standards.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/186/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 10 July 2026
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -20,7 +22,13 @@ At Wellington this 30th day of June 2008
 
 Present:<br>Her Excellency the Administrator of the Government in Council
 
-Pursuant to [sections 94](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366122), [108](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366136), and [122](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366158) of the Lawyers and Conveyancers Act 2006, Her Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by the Ministry of Justice.
+
+Pursuant to [sections 94](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366122), [108](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366136), and [122](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366158) of the [Lawyers and Conveyancers Act 2006](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938), Her Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -144,20 +152,28 @@ The Law Society may, in writing, delegate (either generally or specifically) to 
 
 <a id="DLM1377634"></a>
 
-#### 9 Procedure on receipt of complaint
+#### 9 Administrative provisions relating to receipt of complaint
 
 (1) When a complaint is received, the complaints service must—
 
 - (a) acknowledge receipt of that complaint in writing; and
-- (b) as soon as is reasonably practicable, refer the complaint to a Standards Committee; and
-- (c) notify the firm to which, or the person or persons to whom, the complaint relates; and
-- (d) provide a copy of the complaint to that firm, that person, or those persons.
+- (b) as soon as is reasonably practicable, undertake an initial assessment of the complaint and decide how to proceed with the complaint in accordance with [section 135A](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#LMS1640896).
 
-(2) When a complaint is referred to a Standards Committee, the complaints service must advise the firm to which, or the person or persons to whom, the complaint relates of their right to make a written submission to the Committee.
+(2) If a complaint is referred to a Standards Committee in accordance with [section 135A(a)](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#LMS1640896) of the Act, the complaints service must—
 
-(3) If a complaint relates to matters that arose during the course of a person's employment by a lawyer or an incorporated law firm, the complaints service must also provide a copy of the complaint to that lawyer or that incorporated law firm unless, in the opinion of the complaints service, there are special circumstances that make it inappropriate to do so.
+- (a) advise the firm to which, or the person or persons to whom, the complaint relates of their right to make a written submission to the Standards Committee; and
+- (b) notify the firm to which, or the person or persons to whom, the complaint relates; and
+- (c) provide a copy of the complaint to that firm, that person, or those persons.
 
-2006 No 1[s 135(1)](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366173)
+(3) If a complaint is referred to a Standards Committee in accordance with [section 135A(a)](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#LMS1640896) of the Act and it relates to matters that arose during the course of a person’s employment by a lawyer or an incorporated law firm, the complaints service must also provide a copy of the complaint to that lawyer or that incorporated law firm unless, in the opinion of the complaints service, there are special circumstances that make it inappropriate to do so.
+
+2006 No 1 [s 135(1)](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366173)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9: replaced, on 10 July 2026, by [section 11](../../../act/public/2026/43-regulatory-systems-occupational-regulation-amendment-act-2026.md#LMS1017705) of the Regulatory Systems (Occupational Regulation) Amendment Act 2026 (2026 No 43).
+
+</details>
 
 <a id="DLM1377635"></a>
 
@@ -455,60 +471,26 @@ A Standards Committee may revoke the appointment of an investigator at any time 
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-<a id="DLM1377664"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 1 August 2008, relate to the complaints service and Standards Committees of the New Zealand Law Society (the **Society**).
-
-### Preliminary provisions
-
-*[Part 1](#DLM1377606)* contains preliminary provisions of general application. *[Regulation 3](#DLM1377607)* is an interpretation provision, and *[regulation 4](#DLM1377627)* allows the Society to delegate its functions and powers. *[Regulation 5](#DLM1377628)* relates to complaints about former lawyers, former employees, and former incorporated law firms. It provides that requirements to notify and provide copies of documents to persons in these categories do not apply unless an address for the person is known, or can reasonably be ascertained.
-
-### Complaints service
-
-*[Regulation 6](#DLM1377630)* establishes the complaints service, and provides that the public must be given access to that service at the Society's head office and at each of its branch offices. The Society must also provide a telephone line dedicated to inquiries about complaints.
-
-*[Regulation 7](#DLM1377631)* obliges the Society to publish information about the complaints service, including how to access the service and how to make a complaint.
-
-*[Regulation 8](#DLM1377633)* specifies how a complaint is to be made, and requires the complaints service to give reasonable assistance to persons who wish to make a complaint. *[Regulation 9](#DLM1377634)* sets out what the complaints service must do when a complaint is received. In particular, the complaints service must acknowledge receipt of the complaint, and provide a copy to the firm, or person or persons, to whom the complaint relates. The complaints service must refer the complaint to the Standards Committee as soon as is reasonably practicable.
-
-*[Regulation 10](#DLM1377635)* provides that the Society must take reasonable steps to ensure the complaints service deals with complaints consistently throughout New Zealand, and in a fair, efficient, and effective manner. It also empowers the Society to make practice notes concerning the operation and procedures of the complaints service.
-
-*[Regulation 11](#DLM1377636)* specifies certain information that the Society must provide to the Minister, annually, in relation to the outcomes and performance of the complaints service.
-
-### Standards Committees
-
-*[Regulation 12](#DLM1377638)* establishes—
-
-- 18 local Standards Committees that will provide services in specified localities; and
-- 2 national Standards Committees based in Wellington; and
-- 15 reserve Standards Committees.
-
-Not all the Standards Committees established under *regulation 12* will be operational at the time when these regulations come into force. *Regulation 12* empowers the Board to appoint members to the Standards Committees as and when it determines, and to declare Standards Committees to be operational. *[Regulation 13](#DLM1377639)* sets out the membership requirements for operational standards committees, each of which must have between 2 and 7 lawyer members and 1 or 2 lay members.
-
-*[Regulations 14](#DLM1377640) to 25* provide for the appointment, tenure, and removal of members of Standards Committees.
-
-*[Regulation 26](#DLM1377653)* sets out the procedures to be followed at meetings of Standards Committees.
-
-*[Regulations 27](#DLM1377654) and [28](#DLM1377655)* empower the Law Society to make practice notes concerning the procedures to be followed by Standards Committees, and require Standards Committees to comply with those practice notes.
-
-*[Regulation 29](#DLM1377656)* prevents consideration of a complaint about a bill of costs, if the bill does not exceed $2,000, or if it was rendered more than 2 years prior to the complaint, unless there are special circumstances.
-
-*[Regulation 30](#DLM1377657)* allows a Standards Committee, with Board approval, to publish the identity of a person who is the subject of a censure order.
-
-*[Regulation 31](#DLM1377658)* provides that decisions of Standards Committees are confidential, unless a direction is made under [section 142(2)](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366180) of the Lawyers and Conveyancers Act 2006 or under *[regulation 30](#DLM1377657)*.
-
-*[Regulation 32](#DLM1377659)* limits the amount of compensation that a Standards Committee may order to $25,000.
-
-### Investigators
-
-*[Regulation 33](#DLM1377661)* allows for the appointment of investigators to assist Standards Committees in the investigation of complaints, and *[regulation 34](#DLM1377662)* sets out when an investigator's appointment may be revoked.
-
-Issued under the authority of the Acts and Regulations Publication Act 1989.
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 3 July 2008.
 
-These regulations are administered by the Ministry of Justice.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Lawyers and Conveyancers Act (Lawyers: Complaints Service and Standards Committees) Regulations 2008 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Occupational Regulation) Amendment Act 2026 (2026 No 43): [section 11](../../../act/public/2026/43-regulatory-systems-occupational-regulation-amendment-act-2026.md#LMS1017705)
