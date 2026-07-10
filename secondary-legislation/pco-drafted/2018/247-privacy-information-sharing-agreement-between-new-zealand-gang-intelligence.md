@@ -10,9 +10,9 @@ gazetted: "2018-12-06"
 
 # Privacy (Information Sharing Agreement between New Zealand Gang Intelligence Centre Agencies) Order 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/247-privacy-information-sharing-agreement-between-new-zealand-gang-intelligence.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/247-privacy-information-sharing-agreement-between-new-zealand-gang-intelligence.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/247-privacy-information-sharing-agreement-between-new-zealand-gang-intelligence.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/247/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/247-privacy-information-sharing-agreement-between-new-zealand-gang-intelligence.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/247-privacy-information-sharing-agreement-between-new-zealand-gang-intelligence.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/247-privacy-information-sharing-agreement-between-new-zealand-gang-intelligence.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/247/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2022
+**Version as at:** 10 July 2026
 
 Patsy Reddy, Governor-General
 
@@ -111,7 +111,7 @@ In this order, unless the context otherwise requires,—
 
 - (a) Working for Families tax credits payable under the [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md#DLM1512300) and the [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md#DLM348342); and
 - (b) community services cards available under regulations made (or deemed to have been made) under 1 or both of—
-  - (i) [section 102](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575629) of the Pae Ora (Healthy Futures) Act 2022; and
+  - (i) [section 102](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575629) of the Healthy Futures (Pae Ora) Act 2022; and
   - (ii) [section 437](../../../act/public/2018/32-social-security-act-2018.md#DLM6784009) of the Social Security Act 2018; and
 - (c) student loans payable under the student loan scheme as defined in [section 4(1)](../../../act/public/2011/62-student-loan-scheme-act-2011.md#DLM3179936) of the Student Loan Scheme Act 2011; and
 - (d) student allowances payable under the [Education and Training Act 2020](../../../act/public/2020/38-education-and-training-act-2020.md#LMS170674); and
@@ -130,6 +130,7 @@ In this order, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Clause 3 **subsidies** paragraph (b)(i): amended, on 10 July 2026, by [section 41(2)](../../../act/public/2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 - Clause 3 **subsidies** paragraph (b)(i): amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Clause 3 **subsidies** paragraph (d): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Clause 3 **subsidies** paragraph (f): amended, on 1 October 2019, by [section 33](../../../act/public/2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
@@ -540,6 +541,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40): [section 41(2)](../../../act/public/2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628)
 
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
 
