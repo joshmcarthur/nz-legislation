@@ -9,9 +9,9 @@ assent: "2003-04-09"
 
 # Motor Vehicle Sales Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/12/en/2025-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/12/en/2026-07-10B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 November 2025
+**Version as at:** 10 July 2026
 
 **Assent:** 9 April 2003
 
@@ -1724,7 +1724,7 @@ A search of the list for personal information that has not been carried out in a
 
 (3) Each Disputes Tribunal must consist of—
 
-- (a) an adjudicator who must be a barrister or solicitor of the High Court of not less than 5 years' practice; and
+- (a) an adjudicator who has held a practising certificate as a barrister or barrister and solicitor for at least 5 years (which need not be consecutive), whether or not the person currently holds such a certificate; and
 - (b) an assessor appointed by the adjudicator for the purposes of each hearing from a panel maintained by the Minister under [section 88](#DLM188864).
 
 (4) The provisions of [Schedule 1](#DLM188976) apply to every Disputes Tribunal.
@@ -1733,6 +1733,15 @@ A search of the list for personal information that has not been carried out in a
 
 - (a) disestablish a Disputes Tribunal; and
 - (b) direct how the records of that Disputes Tribunal are to be dealt with.
+
+(6) In this section, **practising certificate** has the meaning given in [section 6](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the Lawyers and Conveyancers Act 2006.
+
+<details><summary>Amendment history</summary>
+
+- Section 82(3)(a): replaced, on 10 July 2026, by [section 11(1)](../2026/42-regulatory-systems-tribunals-amendment-act-2026.md#LMS1017404) of the Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42).
+- Section 82(6): inserted, on 10 July 2026, by [section 11(2)](../2026/42-regulatory-systems-tribunals-amendment-act-2026.md#LMS1017404) of the Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42).
+
+</details>
 
 ### Adjudicators
 
@@ -3806,6 +3815,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42): [Part 2](../2026/42-regulatory-systems-tribunals-amendment-act-2026.md#LMS1017405)
 
 Statutes Amendment Act 2025 (2025 No 74): [Part 27](../2025/74-statutes-amendment-act-2025.md#LMS990752)
 
