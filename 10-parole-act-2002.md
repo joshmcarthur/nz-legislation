@@ -9,9 +9,9 @@ assent: "2002-05-05"
 
 # Parole Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/10-parole-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/10-parole-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/10-parole-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/10/en/2025-06-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/10-parole-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/10-parole-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/10-parole-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/10/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 June 2025
+**Version as at:** 10 July 2026
 
 **Assent:** 5 May 2002
 
@@ -75,6 +75,8 @@ The purpose of this Act is to reform the law relating to the release from detent
 #### 4 Interpretation
 
 (1) In this Act, unless the context otherwise requires,—
+
+**Authority** has the meaning given in [section 2](../1977/110-higher-salaries-commission-act-1977.md#DLM15645) of the Remuneration Authority Act 1977
 
 **biometric information** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996
 
@@ -214,7 +216,8 @@ The purpose of this Act is to reform the law relating to the release from detent
 
 <details><summary>Amendment history</summary>
 
-- Section 4(1) **biometric information**: inserted, on 22 August 2017, by [section 50](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887964)of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
+- Section 4(1) **Authority**: inserted, on 10 July 2026, by [section 13](../2026/42-regulatory-systems-tribunals-amendment-act-2026.md#LMS1017409) of the Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42).
+- Section 4(1) **biometric information**: inserted, on 22 August 2017, by [section 50](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887964) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
 - Section 4(1) **bodily sample**: inserted, on 15 May 2017, by [section 4](../2016/84-parole-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017109) of the Parole (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 84).
 - Section 4(1) **controlled drug**: inserted, on 15 May 2017, by [section 4](../2016/84-parole-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017109) of the Parole (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 84).
 - Section 4(1) **detention conditions**: repealed, on 1 October 2007, by [section 4(4)](../2007/28-parole-amendment-act-2007.md#DLM411037) of the Parole Amendment Act 2007 (2007 No 28).
@@ -5058,16 +5061,22 @@ Every witness giving evidence before the Board has the same privileges and immun
 
 <a id="DLM140114"></a>
 
-#### 122 Remuneration and expenses of members
+#### 122 Remuneration of members
 
-(1) The remuneration of any member who is a District Court Judge or a Judge of the High Court must, so far as it relates to the Judge's membership of the Board, be determined by the Higher Salaries Commission.
+(1) The Authority must determine the remuneration of members of the Board.
 
-(2) Every other member must be paid fees and expenses in accordance with the framework determined by the Government from time to time for the classification and remuneration of statutory and other bodies.
+(2) The appointment of a Judge as a member of the Board does not affect the person’s judicial office, rank, title, status, precedence, salary, annual or other allowances, or other rights or privileges that the person has as a Judge, including matters relating to superannuation.
+
+(2A) The time a Judge serves as a member of the Board must be taken as service as a Judge.
 
 (3) A person is not employed in the service of the Crown, for the purposes of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) or the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000), merely as a result of being a member of the Board.
 
 <details><summary>Amendment history</summary>
 
+- Section 122 heading: replaced, on 10 July 2026, by [section 14(1)](../2026/42-regulatory-systems-tribunals-amendment-act-2026.md#LMS1017410) of the Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42).
+- Section 122(1): replaced, on 10 July 2026, by [section 14(2)](../2026/42-regulatory-systems-tribunals-amendment-act-2026.md#LMS1017410) of the Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42).
+- Section 122(2): replaced, on 10 July 2026, by [section 14(3)](../2026/42-regulatory-systems-tribunals-amendment-act-2026.md#LMS1017410) of the Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42).
+- Section 122(2A): inserted, on 10 July 2026, by [section 14(3)](../2026/42-regulatory-systems-tribunals-amendment-act-2026.md#LMS1017410) of the Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42).
 - Section 122(3): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
@@ -5305,6 +5314,46 @@ In this Part,—
 
 </details>
 
+<a id="LMS1642638"></a>
+
+## Part 5 Provisions relating to Regulatory Systems (Tribunals) Amendment Act 2026
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 5: inserted, on 10 July 2026, by [section 15(a)](../2026/42-regulatory-systems-tribunals-amendment-act-2026.md#LMS1017411) of the Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42).
+
+</details>
+
+<a id="LMS1642665"></a>
+
+#### 11 Interpretation
+
+In this Part,—
+
+**amendment Act** means the [Regulatory Systems (Tribunals) Amendment Act 2026](../2026/42-regulatory-systems-tribunals-amendment-act-2026.md#LMS1017383)
+
+**commencement date** means the date on which the amendment Act comes into force.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 11: inserted, on 10 July 2026, by [section 15(a)](../2026/42-regulatory-systems-tribunals-amendment-act-2026.md#LMS1017411) of the Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42).
+
+</details>
+
+<a id="LMS1642666"></a>
+
+#### 12 Existing remuneration to continue until determination made
+
+(1) This clause applies to a member of the Board whose remuneration has been determined before the commencement date.
+
+(2) The member continues to be remunerated in accordance with that determination until the Authority has made a determination under [section 122](#DLM140114).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 12: inserted, on 10 July 2026, by [section 15(a)](../2026/42-regulatory-systems-tribunals-amendment-act-2026.md#LMS1017411) of the Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42).
+
+</details>
+
 <a id="DLM140119"></a>
 
 ## Schedule 2 Amendments to other enactments
@@ -5468,6 +5517,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42): [sections 13–15](../2026/42-regulatory-systems-tribunals-amendment-act-2026.md#LMS1017409)
 
 Sentencing (Reinstating Three Strikes) Amendment Act 2024 (2024 No 54): Part 2 [subpart 4](../2024/54-sentencing-reinstating-three-strikes-amendment-act-2024.md#LMS970198)
 
