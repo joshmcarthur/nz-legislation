@@ -9,9 +9,9 @@ assent: "2004-12-21"
 
 # Crown Entities Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/115-crown-entities-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/115-crown-entities-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/115-crown-entities-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/115/en/2026-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/115-crown-entities-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/115-crown-entities-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/115-crown-entities-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/115/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 June 2026
+**Version as at:** 10 July 2026
 
 **Assent:** 21 December 2004
 
@@ -4345,7 +4345,7 @@ Note: A tick alongside the name of a statutory entity means that the statutory e
 | New Zealand Tourism Board |  |  |  |  |  |
 | New Zealand Trade and Enterprise |  |  |  |  |  |
 | New Zealand Transport Agency |  |  |  |  |  |
-| New Zealand Walking Access Commission |  |  |  |  | ✓ |
+| Outdoor Access Commission |  |  |  |  | ✓ |
 | Pharmaceutical Management Agency |  |  |  |  |  |
 | Real Estate Agents Authority |  |  |  |  |  |
 | Social Workers Registration Board |  |  |  |  |  |
@@ -4382,7 +4382,8 @@ Note: A tick alongside the name of a statutory entity means that the statutory e
 - Schedule 1 Part 1 New Zealand Blood Service: repealed, on 27 November 2025, by [section 45](../2025/74-statutes-amendment-act-2025.md#LMS990652) of the Statutes Amendment Act 2025 (2025 No 74).
 - Schedule 1 Part 1 New Zealand Fire Service Commission: repealed, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Schedule 1 Part 1 New Zealand Transport Agency: inserted, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Schedule 1 Part 1 New Zealand Walking Access Commission: inserted, on 30 September 2008, by [section 82](../2008/101-walking-access-act-2008.md#DLM1244216) of the Walking Access Act 2008 (2008 No 101).
+- Schedule 1 Part 1 New Zealand Walking Access Commission: repealed, on 10 July 2026, by [section 350](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS1009316) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Schedule 1 Part 1 Outdoor Access Commission: inserted, on 10 July 2026, by [section 350](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS1009316) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Schedule 1 Part 1 Real Estate Agents Authority: inserted, on 16 November 2009, by [section 173](../2008/66-real-estate-agents-act-2008.md#DLM1152186) of the Real Estate Agents Act 2008 (2008 No 66).
 - Schedule 1 Part 1 Residual Health Management Unit: repealed, on 17 May 2005, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/63-new-zealand-public-health-and-disability-amendment-act-2005.md) of the New Zealand Public Health and Disability Amendment Act 2005 (2005 No 63).
 - Schedule 1 Part 1 Taumata Arowai–the Water Services Regulator: repealed, on 27 August 2025, by [section 111(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463582) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
@@ -5317,6 +5318,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41): [section 350](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS1009316)
+
 Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26): [section 85](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438123)
 
 [Crown Entities (New Zealand Institute for Advanced Technology Limited) Order 2026](../../../secondary-legislation/pco-drafted/2026/13-crown-entities-new-zealand-institute-for-advanced-technology-limited-order-2026.md#LMS1571009) (SL 2026/13)
@@ -5432,8 +5435,6 @@ Electricity Industry Act 2010 (2010 No 116): [section 166](../2010/116-electrici
 [Crown Entities Amendment Act 2010](../2010/60-crown-entities-amendment-act-2010.md#DLM3041600) (2010 No 60)
 
 [Crown Entities (New Zealand Fast Forward Fund Limited) Order 2009](../../../secondary-legislation/pco-drafted/2009/353-crown-entities-new-zealand-fast-forward-fund-limited-order-2009.md#DLM2540004) (SR 2009/353)
-
-Walking Access Act 2008 (2008 No 101): [section 82](../2008/101-walking-access-act-2008.md#DLM1244216)
 
 Real Estate Agents Act 2008 (2008 No 66): [section 173](../2008/66-real-estate-agents-act-2008.md#DLM1152186)
 
