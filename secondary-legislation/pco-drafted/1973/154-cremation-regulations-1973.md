@@ -10,9 +10,9 @@ gazetted: "1973-06-21"
 
 # Cremation Regulations 1973
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1973/154-cremation-regulations-1973.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1973/154-cremation-regulations-1973.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1973/154-cremation-regulations-1973.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1973/154/en/2026-05-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1973/154-cremation-regulations-1973.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1973/154-cremation-regulations-1973.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1973/154-cremation-regulations-1973.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1973/154/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 May 2026
+**Version as at:** 10 July 2026
 
 Denis Blundell, Governor-General
 
@@ -222,7 +222,7 @@ provided that it shall not be necessary for any such approval to be obtained in 
 
 (2) The Medical Referee shall, in every case where he considers it necessary, require to be delivered to him a statutory declaration or other evidence as to the identity of the deceased.
 
-(3) The Medical Referee shall not act in any case in which he attended the deceased as a medical practitioner during the deceased's last illness, but this subclause shall not apply in the case of a person dying in a hospital carried on by Health New Zealand established by the [Pae Ora (Healthy Futures) Act 2022](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399), of which the Medical Referee is the medical superintendent, if the deceased has been attended also by another medical practitioner, whether a member of the hospital staff or not.
+(3) The Medical Referee shall not act in any case in which he attended the deceased as a medical practitioner during the deceased's last illness, but this subclause shall not apply in the case of a person dying in a hospital carried on by Health New Zealand established by the [Healthy Futures (Pae Ora) Act 2022](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399), of which the Medical Referee is the medical superintendent, if the deceased has been attended also by another medical practitioner, whether a member of the hospital staff or not.
 
 (4) The Medical Referee shall discharge the following further duties:
 
@@ -255,6 +255,7 @@ the Medical Referee is not satisfied that the cause of death has been definitely
 - Regulation 7(1)(a): amended, on 31 January 2018, by [section 11](../../../act/public/2016/74-burial-and-cremation-amendment-act-2016.md#DLM6983832) of the Burial and Cremation Amendment Act 2016 (2016 No 74).
 - Regulation 7(1)(a): amended, on 25 January 2009, by [regulation 6(2)](../2008/410-cremation-amendment-regulations-2008.md#DLM1689120) of the Cremation Amendment Regulations 2008 (SR 2008/410).
 - Regulation 7(1A): inserted, on 7 May 2026, by [regulation 6(1)](../2026/81-cremation-amendment-regulations-2026.md#LMS1582367) of the Cremation Amendment Regulations 2026 (SL 2026/81).
+- Regulation 7(3): amended, on 10 July 2026, by [section 41(2)](../../../act/public/2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 - Regulation 7(3): amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Regulation 7(4)(a): amended, on 7 May 2026, by [regulation 6(2)](../2026/81-cremation-amendment-regulations-2026.md#LMS1582367) of the Cremation Amendment Regulations 2026 (SL 2026/81).
 - Regulation 7(4)(c): amended, on 20 November 2008, by [regulation 6(3)(a)](../2008/410-cremation-amendment-regulations-2008.md#DLM1689120) of the Cremation Amendment Regulations 2008 (SR 2008/410).
@@ -935,6 +936,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40): [section 41(2)](../../../act/public/2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628)
 
 [Cremation Amendment Regulations 2026](../2026/81-cremation-amendment-regulations-2026.md#LMS1582353) (SL 2026/81)
 
