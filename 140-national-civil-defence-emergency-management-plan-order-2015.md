@@ -10,9 +10,9 @@ gazetted: "2015-06-04"
 
 # National Civil Defence Emergency Management Plan Order 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/140-national-civil-defence-emergency-management-plan-order-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/140-national-civil-defence-emergency-management-plan-order-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/140-national-civil-defence-emergency-management-plan-order-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/140/en/2025-10-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/140-national-civil-defence-emergency-management-plan-order-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/140-national-civil-defence-emergency-management-plan-order-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/140-national-civil-defence-emergency-management-plan-order-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/140/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 October 2025
+**Version as at:** 10 July 2026
 
 Jerry Mateparae, Governor-General
 
@@ -145,7 +145,7 @@ This plan—
 
 **GNS Science** means the Institute of Geological and Nuclear Sciences Limited
 
-**Health New Zealand** has the meaning in [section 4](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of the Pae Ora (Healthy Futures) Act 2022
+**Health New Zealand** has the meaning in [section 4](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of the Healthy Futures (Pae Ora) Act 2022
 
 **lead agency** means the agency with the primary mandate for managing the response to an emergency, as specified in Appendix 1
 
@@ -196,6 +196,7 @@ This plan—
 - Schedule clause 2(1) **group area**: revoked, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
 - Schedule clause 2(1) **health and disability services**: revoked, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
 - Schedule clause 2(1) **Health New Zealand**: inserted, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Schedule clause 2(1) **Health New Zealand**: amended, on 10 July 2026, by [section 41(2)](../../../act/public/2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 - Schedule clause 2(1) **MCDEM**: revoked, on 1 December 2019, by [clause 4(1)](../2019/277-national-civil-defence-emergency-management-plan-amendment-order-2019.md#LMS284018) of the National Civil Defence Emergency Management Plan Amendment Order 2019 (LI 2019/277).
 - Schedule clause 2(1) **NEMA**: inserted, on 1 December 2019, by [clause 4(2)](../2019/277-national-civil-defence-emergency-management-plan-amendment-order-2019.md#LMS284018) of the National Civil Defence Emergency Management Plan Amendment Order 2019 (LI 2019/277).
 - Schedule clause 2(1) **PHU**: amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
@@ -3663,6 +3664,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40): [section 41(2)](../../../act/public/2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628)
 
 Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56): [section 51](../../../act/public/2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md#LMS1438899)
 
