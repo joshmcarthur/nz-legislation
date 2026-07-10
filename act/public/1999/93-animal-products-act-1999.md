@@ -9,9 +9,9 @@ assent: "1999-09-08"
 
 # Animal Products Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/93-animal-products-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/93-animal-products-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/93-animal-products-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/93/en/2023-04-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/93-animal-products-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/93-animal-products-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/93-animal-products-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/93/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 April 2023
+**Version as at:** 10 July 2026
 
 **Assent:** 8 September 1999
 
@@ -46,7 +46,7 @@ An Act to replace the Meat Act 1981 and the Dairy Industry Act 1952, and to refo
 
 (4) To the extent not previously brought into force under subsection (3), [Part 2](#DLM34308) comes into force on 1 November 2002.
 
-(5) The application of any provision brought into force by or under this section may, until 1 July 2006, be subject to the [Animal Products (Ancillary and Transitional Provisions) Act 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md).
+(5) *\[Repealed\]*
 
 (6) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
@@ -63,7 +63,7 @@ An Act to replace the Meat Act 1981 and the Dairy Industry Act 1952, and to refo
 <details><summary>Amendment history</summary>
 
 - Section 1(3): Part 2 brought into force, on 20 November 2000, by [clause 2](../../../secondary-legislation/pco-drafted/2000/206-animal-products-act-commencement-order-2000.md#DLM9542) of the Animal Products Act Commencement Order 2000 (SR 2000/206).
-- Section 1(5): amended, on 26 September 2002, by [section 3](../2002/29-animal-products-amendment-act-2002.md#DLM148005) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 1(5): repealed, on 10 July 2026, by [section 28](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850122) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 1(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -145,6 +145,8 @@ The object of this Act is to—
 
 (1) In this Act, unless the context otherwise requires,—
 
+**adopted joint food standard** has the meaning given to it by [section 397](../2014/32-food-act-2014.md#DLM2996541) of the Food Act 2014
+
 **animal** means any member of the animal kingdom, and includes—
 
 - (a) any mammal, bird, finfish, shellfish, reptile, amphibian, insect, or invertebrate:
@@ -188,13 +190,13 @@ and **contaminated** has a corresponding meaning
 - (a) the extraction of milk from milking animals for the purposes of export or sale:
 - (b) transport of dairy material from a farm dairy to a place where processing or manufacturing involving the dairy material occurs:
 - (c) processing of dairy material, including heat treatment, cooling, separation, concentration, filtering, blending, and extraction of milk components:
-- (d) the addition of other material (including food, ingredients, additives, or processing aids as defined in the Food Standards Code) or other dairy material to dairy material:
+- (d) the addition of other material (including food, ingredients, additives, or processing aids as defined in the adopted joint food standards, domestic food standards, or temporary food standards) or other dairy material to dairy material:
 - (e) the manufacture of products, including milk, butter, cream, milk-fat products, cheese, processed cheese, whey cheese, dried milks, milk-based infant formula, evaporated milks, condensed milks, whey, whey powder, whey products, casein, milk protein products, ice cream, low dairy fat ice cream-like products, yoghurt, other fermented milks, dairy desserts, lactose, and colostrum products:
 - (f) the packaging of dairy material:
 - (g) the storage, transportation, and handling of dairy material prior to—
   - (i) delivery of the material at the place of sale for consumption or for end use for purposes other than consumption; or
   - (ii) its export:
-- (h) further processing of dairy material that was previously dairy product with or without the addition of other material (including food, ingredients, additives, or processing aids as defined in the Food Standards Code), including reprocessing, repacking, reconstitution with water, and recombination of dairy products with or without water to make any dairy products
+- (h) further processing of dairy material that was previously dairy product with or without the addition of other material (including food, ingredients, additives, or processing aids as defined in the adopted joint food standards, domestic food standards, or temporary food standards), including reprocessing, repacking, reconstitution with water, and recombination of dairy products with or without water to make any dairy products
 
 **dairy processor** means a person who, for reward (otherwise than as an employee) or for purposes of trade, carries out dairy processing; and—
 
@@ -220,6 +222,8 @@ and **contaminated** has a corresponding meaning
 - (b) includes **dairy produce** within the meaning of the Dairy Industry Act 1952 (as in force before its repeal by [section 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) of the Animal Products (Ancillary and Transitional Provisions) Act 1999)
 
 **Director-General** means the chief executive of the Ministry
+
+**domestic food standard** has the meaning given to it by [section 404](../2014/32-food-act-2014.md#DLM2996550) of the Food Act 2014
 
 **dual operator butcher**, or **dual operator**, means a retail butcher who—
 
@@ -252,8 +256,6 @@ and **contaminated** has a corresponding meaning
 **Food Act regime** means the regime under the [Food Act 2014](../2014/32-food-act-2014.md#DLM2995802)
 
 **food control plan** has the meaning given to it in the [Food Act 2014](../2014/32-food-act-2014.md#DLM2995802)
-
-**Food Standards Code** has the same meaning as adopted joint food standard under the [Food Act 2014](../2014/32-food-act-2014.md#DLM2995802)
 
 **game estate** has the meaning given it by [section 65B](#DLM34855)
 
@@ -318,18 +320,10 @@ and **homekill product** has a corresponding meaning
 - (b) dresses mammals or birds that are killed wild animals or are killed as if they were wild animals; or
 - (c) removes or extracts or harvests any animal material from live animals for the purpose of processing for human or animal consumption; or
 - (ca) is a dairy processor; or
-- (d) in the case of—
+- (d) carries out processes specified in regulations in respect of—
   - (i) finfish or shellfish, or animal material derived from finfish or shellfish; or
-  - (ii) a mammal or bird, or animal material derived from a mammal or bird, if in the opinion of the Minister it is appropriate that the primary processing of that mammal or bird or animal material should extend beyond the matters referred to in paragraphs (a) and (b); or
-  - (iii) any other animal, or animal material derived from any other animal,—
-
-  processes those animals or that animal material to the extent specified by the Minister by notice (*see* subsection (4)) after consultation in accordance with [section 163](#DLM36118) and after having regard to the following matters:
-
-  - (iv) industry practice in relation to the animal material concerned:
-  - (v) the degree of processing and number of processing operations required in relation to the animal material:
-  - (vi) the risk factors involved in processing the animal material:
-  - (vii) whether or not the processing of the animal material is or may be appropriately addressed by any legislative regime other than this Act:
-  - (viii) such other matters as the Minister considers relevant in the particular circumstances;—
+  - (ii) a mammal or bird, or animal material derived from a mammal or bird; or
+  - (iii) any other animal, or animal material derived from any other animal—
 
 but does not include hunters within the meaning of paragraph (b) of the definition of primary producer
 
@@ -410,6 +404,8 @@ and **recreational catch product** has a corresponding meaning
 
 **supplementary notice** means a notice issued under [section 167(2)](#DLM36133)
 
+**temporary food standard** means a temporary food standard issued under [section 404A](../2014/32-food-act-2014.md#LMS1644741) of the Food Act 2014
+
 **topically** means applying a substance externally to a part of the body of a human or animal
 
 **trade** means sell for human or animal consumption or use; and includes—
@@ -431,7 +427,7 @@ and **recreational catch product** has a corresponding meaning
 - (b) in relation to animal material or animal products for whose export an official assurance is required, whether the animal material or animal products have been produced or processed in a way that meets the requirements for the official assurance:
 - (c) whether a regulated person has complied with a requirement imposed by or under this Act
 
-**verifier** means a recognised person whose specified functions and activities include carrying out verification functions and activities
+**verifier** means a recognised person or recognised class whose specified functions and activities include carrying out verification functions and activities
 
 **verifying agency** means a recognised agency whose specified functions and activities include managing and carrying out verification functions and activities
 
@@ -444,15 +440,25 @@ and **recreational catch product** has a corresponding meaning
 
 (2) For the purposes of this Act,—
 
-- (a) references to the requirements of [Parts 2 to 4](#DLM34308) include references to the requirements of any regulations, standards, Ministerial orders, notices, or directions made or given for the purposes of those Parts; and similarly, references to the requirements of any other Part or provision include references to the requirements of any regulations, standards, notices, or directions made for the purposes of that Part or provision:
-- (b) references to any regulations under, or made under, a particular Part include references to regulations made under any other section of this Act or [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) of the Animal Products (Ancillary and Transitional Provisions) Act 1999, for the purposes of that Part.
+- (a) references to the requirements of [Parts 2 to 4](#DLM34308) include references to the requirements of any regulations, standards, Ministerial orders, notices, or directions made or given for the purposes of those Parts; and
+- (b) references to the requirements of any other Part or provision include references to the requirements of any regulations, standards, notices, or directions made for the purposes of that Part or provision.
+
+(2A) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations specifying the processes in respect of the processing of animals or animal material that qualify a person as a primary processor.
+
+(2B) Before making a recommendation under subsection (2A), the Minister must consult in accordance with [section 163](#DLM36118) and have regard to the following matters:
+
+- (a) industry practice in relation to the animal material concerned:
+- (b) the degree of processing and number of processing operations required in relation to the animal material:
+- (c) the risk factors involved in processing the animal material:
+- (d) whether or not the processing of the animal material is or may be appropriately addressed by any legislative regime other than this Act:
+- (e) such other matters that the Minister considers relevant in the particular circumstances.
 
 (3) The categorisation of any person as a primary producer, a primary processor, a secondary processor, an exporter, or a homekill or recreational catch service provider relates to the identification of the person in that capacity only, and does not prevent the person from being identified also, and accordingly treated as being, a person in any of the other categories.
 
 (4) The following are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements):
 
 - (a) a declaration under paragraph (b) of the definition of animal in subsection (1):
-- (b) a notice under paragraph (d) of the definition of primary processor in subsection (1).
+- (b) regulations made under subsection (2A).
 
 (5) Unless the context otherwise requires, parts of speech and grammatical forms of terms defined in this section have corresponding meanings in this Act.
 
@@ -461,19 +467,17 @@ and **recreational catch product** has a corresponding meaning
 |  |  |  |
 | --- | --- | --- |
 | **Legislation Act 2019 requirements for secondary legislation referred to in subsection (4)(a)** |  |  |
-| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
-| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [s 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [s 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
-
-**Example**
 
 |  |  |  |
 | --- | --- | --- |
 | **Legislation Act 2019 requirements for secondary legislation referred to in subsection (4)(b)** |  |  |
 | **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [s 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
@@ -481,22 +485,26 @@ and **recreational catch product** has a corresponding meaning
 - Section 4(1) **accredited person**: repealed, on 2 March 2018, by [section 58(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 4(1) **accredited risk management programme verifier**: repealed, on 2 March 2018, by [section 58(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 4(1) **accredited verifier**: repealed, on 26 September 2002, by [section 5(1)](../2002/29-animal-products-amendment-act-2002.md#DLM148007) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 4(1) **adopted joint food standard**: inserted, on 10 July 2026, by [section 29(2)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850125) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 4(1) **animal** paragraph (b): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 4(1) **animal product standard**: replaced, on 2 March 2018, by [section 58(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 4(1) **automated electronic system**: inserted, on 2 March 2018, by [section 58(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 4(1) **client hunter**: inserted, on 26 September 2002, by [section 5(2)](../2002/29-animal-products-amendment-act-2002.md#DLM148007) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 4(1) **dairy material**: inserted, on 1 June 2005, by [section 5(2)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 4(1) **dairy processing**: inserted, on 1 June 2005, by [section 5(2)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 4(1) **dairy processing** paragraph (d): amended, on 10 July 2026, by [section 29(3)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850125) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 4(1) **dairy processing** paragraph (h): amended, on 10 July 2026, by [section 29(3)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850125) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 4(1) **dairy processor**: inserted, on 1 June 2005, by [section 5(2)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 4(1) **dairy processor** paragraph (b): replaced, on 2 March 2018, by [section 58(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 4(1) **dairy product**: inserted, on 1 June 2005, by [section 5(2)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 4(1) **domestic food standard**: inserted, on 10 July 2026, by [section 29(2)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850125) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 4(1) **export requirements**: inserted, on 2 March 2018, by [section 58(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 4(1) **farm dairy**: inserted, on 1 June 2005, by [section 5(3)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 4(1) **farm dairy operator**: inserted, on 1 June 2005, by [section 5(3)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 4(1) **Food Act regime**: replaced, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
 - Section 4(1) **food control plan**: inserted, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
 - Section 4(1) **food safety programme**: repealed, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
-- Section 4(1) **Food Standards Code**: replaced, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
+- Section 4(1) **Food Standards Code**: repealed, on 10 July 2026, by [section 29(1)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850125) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 4(1) **game estate**: inserted, on 26 September 2002, by [section 5(2)](../2002/29-animal-products-amendment-act-2002.md#DLM148007) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 4(1) **infringement fee**: inserted, on 2 March 2018, by [section 58(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 4(1) **infringement offence**: inserted, on 2 March 2018, by section 58(2) of the Food Safety Law Reform Act 2018 (2018 No 3).
@@ -509,9 +517,7 @@ and **recreational catch product** has a corresponding meaning
 - Section 4(1) **permissible functions and activities** paragraph (b): repealed, on 2 March 2018, by [section 58(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 4(1) **primary processor** paragraph (b): substituted, on 26 September 2002, by [section 5(3)](../2002/29-animal-products-amendment-act-2002.md#DLM148007) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 4(1) **primary processor** paragraph (ca): inserted, on 1 June 2005, by [section 5(6)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 4(1) **primary processor** paragraph (d): substituted, on 26 September 2002, by [section 5(4)](../2002/29-animal-products-amendment-act-2002.md#DLM148007) of the Animal Products Amendment Act 2002 (2002 No 29).
-- Section 4(1) **primary processor** paragraph (d): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
-- Section 4(1) **primary processor** paragraph (d): amended, on 2 March 2018, by [section 58(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 4(1) **primary processor** paragraph (d): replaced, on 10 July 2026, by [section 29(4)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850125) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 4(1) **public register**: inserted, on 31 August 2012, by [section 4(2)](../2012/59-animal-products-amendment-act-2012.md#DLM4443707) of the Animal Products Amendment Act 2012 (2012 No 59).
 - Section 4(1) **recognised agency**: replaced, on 31 August 2012, by [section 4(1)](../2012/59-animal-products-amendment-act-2012.md#DLM4443707) of the Animal Products Amendment Act 2012 (2012 No 59).
 - Section 4(1) **recognised class**: inserted, on 31 August 2012, by [section 4(2)](../2012/59-animal-products-amendment-act-2012.md#DLM4443707) of the Animal Products Amendment Act 2012 (2012 No 59).
@@ -528,12 +534,15 @@ and **recreational catch product** has a corresponding meaning
 - Section 4(1) **risk factors**: amended, on 26 September 2002, by [section 5(8)](../2002/29-animal-products-amendment-act-2002.md#DLM148007) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 4(1) **specified functions and activities**: inserted, on 31 August 2012, by [section 4(2)](../2012/59-animal-products-amendment-act-2012.md#DLM4443707) of the Animal Products Amendment Act 2012 (2012 No 59).
 - Section 4(1) **supplementary notice**: inserted, on 2 March 2018, by [section 58(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 4(1) **temporary food standard**: inserted, on 10 July 2026, by [section 29(2)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850125) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 4(1) **verification**: replaced, on 2 March 2018, by [section 58(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 4(1) **verifier**: inserted, on 2 March 2018, by [section 58(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 4(1): **verifier**: amended, on 10 July 2026, by [section 29(5)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850125) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 4(1) **verifying agency**: inserted, on 2 March 2018, by [section 58(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
-- Section 4(2)(a): amended, on 2 March 2018, by [section 58(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
-- Section 4(2)(b): amended, on 2 March 2018, by [section 58(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
-- Section 4(4): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 4(2): replaced, on 10 July 2026, by [section 29(6)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850125) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 4(2A): inserted, on 10 July 2026, by [section 29(6)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850125) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 4(2B): inserted, on 10 July 2026, by [section 29(6)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850125) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 4(4): replaced, on 10 July 2026, by [section 29(7)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850125) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 
 </details>
 
@@ -553,16 +562,13 @@ The phrase **fit for intended purpose**, used in relation to animal product that
 
 #### 6 References to this Act include references to Animal Products (Ancillary and Transitional Provisions) Act 1999, etc
 
-Except where the context otherwise requires,—
-
-- (a) references to **this Act** include references to the [Animal Products (Ancillary and Transitional Provisions) Act 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md), and to regulations or specifications or other requirements made or imposed under either Act:
-- (b) references in other Acts to this Act also include references to the [Animal Products (Ancillary and Transitional Provisions) Act 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) and to regulations or specifications or other requirements made or imposed under that Act or this Act.
-
 <details><summary>Amendment history</summary>
 
-- Section 6: substituted, on 1 June 2005, by [section 6](../2005/26-animal-products-amendment-act-2005.md#DLM338062) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 6: repealed, on 10 July 2026, by [section 30](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850126) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM6167700"></a>
 
@@ -628,11 +634,12 @@ Except where the context otherwise requires,—
 
 (1) The transitional, savings, and related provisions set out in [Schedule 1](#LMS19824) have effect according to their terms.
 
-(2) The [Animal Products (Ancillary and Transitional Provisions) Act 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) contains transitional, savings, and related provisions relating to the enactment of this Act.
+(2) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 6C: inserted, on 2 March 2018, by [section 60](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 6C(2): repealed, on 10 July 2026, by [section 31](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850127) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 
 </details>
 
@@ -835,14 +842,14 @@ hazards and other risk factors in relation to the production and processing of a
 
 (2) The Director-General may not grant an exemption under subsection (1) unless satisfied that the risk to human or animal health of providing the exemption is negligible (having regard, if appropriate, to the period of the exemption or the conditions imposed).
 
-(3) *\[Repealed\]*
+(3) Subsection (2) does not apply if the test in [section 167C](#LMS1645508) is met.
 
 (4) An exemption under subsection (1) may have retrospective effect.
 
 <details><summary>Amendment history</summary>
 
 - Section 14(1): amended, on 2 March 2018, by [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
-- Section 14(3): repealed, on 26 September 2002, by [section 10(a)](../2002/29-animal-products-amendment-act-2002.md#DLM148023) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 14(3): inserted, on 10 July 2026, by [section 32](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850128) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 14(4): amended, on 26 September 2002, by [section 10(b)](../2002/29-animal-products-amendment-act-2002.md#DLM148023) of the Animal Products Amendment Act 2002 (2002 No 29).
 
 </details>
@@ -1263,19 +1270,20 @@ The register of risk management programmes must contain the following particular
 
 #### 26 Notification of minor amendments to risk management programmes
 
-(1) For the purpose of ensuring that a registered risk management programme continues to comply with the requirements of [section 17](#DLM34328), every operator of a risk management programme must from time to time notify the Director-General of all amendments to the risk management programme that—
+(1) For the purpose of ensuring that a registered risk management programme continues to comply with the requirements of [section 17](#DLM34328), every operator of a risk management programme must notify the Director-General in accordance with subsection (2) of amendments to the risk management programme (**minor amendments**) that—
 
 - (a) are of such a nature as not to require registration under [section 25](#DLM34359); and
 - (b) have not been previously notified to the Director-General under this section.
 
-(2) Notification of such amendments must—
+(2) Notification must—
 
-- (a) be made in a form or manner approved by the Director-General; and
-- (b) be made at the intervals set out in the regulations or any supplementary notice; and
-- (c) be accompanied by—
+- (a) be in respect of minor amendments specified in regulations; and
+- (b) be made within the time frame and at the intervals set out in the regulations; and
+- (c) be in a form or manner approved by the Director-General; and
+- (d) be accompanied by—
   - (i) any information and other material required by the regulations or any supplementary notice; and
   - (ii) the prescribed fee (if any); and
-- (d) comply with any requirements in the regulations or any supplementary notice.
+- (e) comply with any other requirements in the regulations or any supplementary notice.
 
 (3) On being satisfied that the requirements of this section have been complied with, and that the registered risk management programme concerned continues to comply with the requirements of [section 17](#DLM34328), the Director-General must register the fact that the programme has been updated under this section.
 
@@ -1284,10 +1292,8 @@ The register of risk management programmes must contain the following particular
 <details><summary>Amendment history</summary>
 
 - Section 26 heading: amended, on 2 March 2018, by [section 77(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
-- Section 26(2)(a): amended, on 2 March 2018, by [section 77(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
-- Section 26(2)(b): replaced, on 2 March 2018, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
-- Section 26(2)(c): replaced, on 2 March 2018, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
-- Section 26(2)(d): replaced, on 2 March 2018, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 26(1): replaced, on 10 July 2026, by [section 33](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850130) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 26(2): replaced, on 10 July 2026, by [section 33](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850130) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 26(4): repealed, on 2 March 2018, by [section 77(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 
 </details>
@@ -1735,12 +1741,15 @@ The object of this Part is to provide for regulated control schemes which are sp
   - (i) export requirements have been specified under [section 60](#DLM34835); and
   - (ii) the Director-General is satisfied that the risk management measures imposed by the scheme are necessary or desirable to meet those export requirements.
 
+(3) Subsection (2)(b)(ii) does not apply if the test in [section 167C](#LMS1645508) is met.
+
 <details><summary>Amendment history</summary>
 
 - Section 38(1)(a): amended, on 26 September 2002, by [section 5(10)](../2002/29-animal-products-amendment-act-2002.md#DLM148007) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 38(1)(b): amended, on 26 September 2002, by [section 5(10)](../2002/29-animal-products-amendment-act-2002.md#DLM148007) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 38(1)(c): amended, on 2 March 2018, by [section 90(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 38(2): replaced, on 2 March 2018, by [section 90(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 38(3): inserted, on 10 July 2026, by [section 34](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850131) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 
 </details>
 
@@ -1842,7 +1851,7 @@ The object of this Part is to provide for regulated control schemes which are sp
 
 (7) In the case of inconsistency between a Ministerial order under this section and any other regulated control scheme, the Ministerial order prevails.
 
-(8) A Ministerial order may be amended  in the same manner as it was made.
+(8) A Ministerial order may be amended in the same manner as it was made.
 
 (9) Despite anything in [clause 5](../2020/40-public-service-act-2020.md#LMS356868) of Schedule 6 of the Public Service Act 2020, the Minister may not delegate to any other person the power to make orders under this section, or to extend or revoke such orders.
 
@@ -2178,19 +2187,21 @@ The object of this Part is to facilitate sustainable international trade in anim
 
 (1) The Director-General may, by notice under [section 167(1)](#DLM36133), exempt from all or any of the requirements of this Part any particular consignment or animal material or product or person, or class of consignments or animal material or products or persons, if the Director-General is satisfied that the consignment or animal material or product to be exported is—
 
-- (a) to be used for the purposes of research or development; or
+- (a) to be used for the purposes of testing, research, or development; or
 - (b) to be used as a trade sample or otherwise to assess any overseas market for the initial development of that market; or
-- (c) for the personal use or other non-commercial use of the person travelling with the consignment; or
+- (c) for personal use or other non-commercial use; or
 - (d) of a kind that the regulations permit, or an Order in Council made under [section 9](#DLM34305) permits, to be exempted under this section.
 
-(2) *\[Repealed\]*
+(2) The requirement that the Director-General be satisfied of the matters in subsection (1)(a) to (d) does not apply if the test in [section 167C](#LMS1645508) is met.
 
 <details><summary>Amendment history</summary>
 
 - Section 50 heading: amended, on 2 March 2018, by [section 101(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 50(1): amended, on 2 March 2018, by [section 101(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 50(1)(a): amended, on 10 July 2026, by [section 35(1)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850132) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 50(1)(c): replaced, on 10 July 2026, by [section 35(2)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850132) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 50(1)(d): replaced, on 2 March 2018, by [section 101(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
-- Section 50(2): repealed, on 2 March 2018, by [section 101(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 50(2): inserted, on 10 July 2026, by [section 35(3)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850132) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 
 </details>
 
@@ -2403,6 +2414,8 @@ If a person acting under the delegated authority of the Director-General refuses
 - (b) is in accordance with the requirements of the relevant authority of the importing country, or can reasonably be expected to satisfy the requirements of the relevant authority of the importing country; or
 - (c) is necessary or desirable to safeguard assurances provided by New Zealand.
 
+(1A) The requirement that the Director-General be satisfied of the matters in subsection (1)(a) to (c) does not apply if the test in [section 167C](#LMS1645508) is met.
+
 (2) The Director-General may, in the notice, specify the manner in which the export requirements may or must be met, when this may or must occur, who is responsible for ensuring the requirements are met, and any recording requirements that are to be complied with.
 
 (3) The Director-General may, in the notice, specify requirements that the Director-General is satisfied are necessary or desirable for the purpose of maintaining consistency with any standards, requirements, or recommended practices that apply or are accepted internationally.
@@ -2411,6 +2424,7 @@ If a person acting under the delegated authority of the Director-General refuses
 
 - Section 60: substituted, on 1 June 2005, by [section 17](../2005/26-animal-products-amendment-act-2005.md#DLM338075) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 60(1): amended, on 2 March 2018, by [section 106(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 60(1A): inserted, on 10 July 2026, by [section 36](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850133) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 60(2): amended, on 2 March 2018, by [section 106(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 60(3): amended, on 2 March 2018, by [section 106(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 
@@ -2445,6 +2459,8 @@ If a person acting under the delegated authority of the Director-General refuses
 
 (2) The Director-General may do so only if satisfied that it is appropriate to do so having regard to the requirements of the relevant overseas market.
 
+(2A) Subsection (2) does not apply if the test in [section 167C](#LMS1645508) is met.
+
 (3) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations granting exemptions of the kind referred to in subsection (1).
 
 (4) The Minister may not recommend the making of regulations under subsection (3) unless satisfied that it is appropriate to do so having regard to the requirements of the relevant overseas market.
@@ -2464,6 +2480,7 @@ If a person acting under the delegated authority of the Director-General refuses
 <details><summary>Amendment history</summary>
 
 - Section 60B: replaced, on 2 March 2018, by [section 108](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 60B(2A): inserted, on 10 July 2026, by [section 37](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850134) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 60B(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -3192,12 +3209,14 @@ A person who is subject to verification requirements under this Act must—
 
 - (a) risk management programmes:
 - (b) regulated control schemes:
-- (c) animal material or animal products for whose export an official assurance is required:
+- (c) animal material or animal products for export:
 - (d) compliance by regulated persons with requirements imposed by or under this Act.
 
 (2) The regulations may (without limitation) do any or all of the following:
 
-- (a) in relation to verification of risk management programmes or regulated control schemes, specify the operations, or the parts of the operations, that must be verified:
+- (a) specify the operations, or the parts of the operations, that must be verified in relation to verification of—
+  - (i) risk management programmes or regulated control schemes; or
+  - (ii) animal material or animal products for export:
 - (b) set requirements relating to the frequency, intensity, and cost of verification:
 - (c) specify matters in relation to verification that must be included in risk management programmes (*see* [section 17](#DLM34328)):
 - (d) set out matters relating to the rights of verifiers and verifying agencies in relation to the undertaking of verification activities:
@@ -3219,6 +3238,8 @@ A person who is subject to verification requirements under this Act must—
 <details><summary>Amendment history</summary>
 
 - Section 77F: inserted, on 2 March 2018, by [section 121](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 77F(1)(c): amended, on 10 July 2026, by [section 38(1)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS967771) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 77F(2)(a): replaced, on 10 July 2026, by [section 38(2)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS967771) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 77F(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -3429,10 +3450,13 @@ The Director-General may issue notices under [section 167](#DLM36133).
 - (b) the desirability of facilitating market access for animals, animal material, and animal products:
 - (c) the desirability of maintaining consistency between New Zealand animal product standards and any relevant standards, requirements, or recommended practices that apply or are accepted internationally.
 
+(5) Subsection (4) does not apply if the test in [section 167C](#LMS1645508) is met.
+
 <details><summary>Amendment history</summary>
 
 - Section 81A: inserted, on 26 September 2002, by [section 36](../2002/29-animal-products-amendment-act-2002.md#DLM148066) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 81A(1): amended, on 2 March 2018, by [section 125](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 81A(5): inserted, on 10 July 2026, by [section 39](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850135) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 
 </details>
 
@@ -3609,6 +3633,79 @@ The Director-General may delegate under [clauses 2](../2020/40-public-service-ac
 
 - Section 86: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 86: amended, on 2 March 2018, by [section 130](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
+
+<a id="LMS1645656"></a>
+
+#### 86AAA Approvals by Director-General
+
+(1) This section applies if a specified requirement of this Act requires any of the following to be used:
+
+- (a) an approved document, material, or facility:
+- (b) an approved person or approved class of persons.
+
+(2) The Director-General may approve—
+
+- (a) a document, material, or facility; or
+- (b) a person or a class of persons.
+
+(3) Examples of the kinds of documents, materials, or facilities that the Director-General may approve are—
+
+- (a) compounds:
+- (b) devices:
+- (c) documents:
+- (d) equipment:
+- (e) identification systems:
+- (f) laboratories:
+- (g) methodologies:
+- (h) places:
+- (i) sampling techniques:
+- (j) security devices:
+- (k) systems:
+- (l) techniques.
+
+(4) Before approving a document, material, or facility, the Director-General—
+
+- (a) must be satisfied that the document, material, or facility is appropriate, safe, and suitable for a purpose for which a specified requirement of this Act may require it to be used; and
+- (b) must take into account the criteria prescribed in regulations made under [section 167AA](#LMS1645658), if there are any such regulations.
+
+(5) Before approving a person or class of persons, the Director-General—
+
+- (a) must be satisfied that the person or class of persons has the competencies, training, qualifications, and experience that are suitable for a purpose for which regulations may require the person or class of persons to be used; and
+- (b) must take into account the criteria prescribed in regulations made under [section 167AA](#LMS1645658), if there are any such regulations.
+
+(6) Subsections (4) and (5) do not apply if the test in [section 167C](#LMS1645508) is met.
+
+(7) The Director-General may give an approval under this section subject to conditions.
+
+(8) In the case of an approved laboratory, a condition may include reporting requirements relating to certain test results.
+
+(9) An approval must end within 3 years from the date of approval.
+
+(10) The Director-General gives approval by issuing a notice under [section 167(1)](#DLM36133).
+
+(11) The notice must state—
+
+- (a) any conditions subject to which the approval is given; and
+- (b) the date on which the approval ends.
+
+(12) Before an approval ends, the Director-General may issue a new notice under [section 167(1)](#DLM36133) approving the document, material, or facility or the person or class of persons for a period of up to 3 years.
+
+(13) The Director-General may suspend or withdraw an approval by issuing a notice under [section 167(1)](#DLM36133).
+
+(14) For the purposes of subsection (13), [sections 27](#DLM34363) and [28](#DLM34365) apply to the suspension or withdrawal of approval to the extent that they are relevant and with all necessary modifications.
+
+(15) In this section, **specified requirement of this Act** means a requirement in any of the following:
+
+- (a) regulations made under this Act:
+- (b) an order made under [section 41](#DLM34395):
+- (c) an order made under [section 46](#DLM34801):
+- (d) a notice made under [section 167](#DLM36133).
+
+<details><summary>Amendment history</summary>
+
+- Section 86AAA: inserted, on 10 July 2026, by [section 40](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850138) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 
 </details>
 
@@ -4163,7 +4260,7 @@ In this Part,—
 - (a) any officer or employee of the Ministry:
 - (b) any officer or employee of any department as defined in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020.
 
-(2) [Section 103(2)](#DLM4715469) and (3) apply to subsection (1) accordingly, with all necessary modifications.
+(2) [Section 103(2) and (3)](#DLM4715469) apply to subsection (1) accordingly, with all necessary modifications.
 
 <details><summary>Amendment history</summary>
 
@@ -5194,35 +5291,33 @@ The methods by which costs may be recovered under this Part are as follows:
 - (d) require, or empower the Director-General to require, the provision of information and returns in relation to levies:
 - (e) require the keeping of separate trust accounts for levy money received or deducted by persons responsible for collecting levies, and prescribe matters in relation to such trust accounts:
 - (f) prescribe a method of arbitration or mediation in the case of disputes as to—
-  - (i) whether or not any person is required to pay, or collect, the levy concerned; or
-  - (ii) the amount of levy any person is required to pay or collect;—
-
-  and provide for related matters, including procedures and remuneration for arbitrators or mediators.
+  - (i) whether any person is required to pay, or collect, the levy concerned; or
+  - (ii) the amount of levy any person is required to pay or collect:
+- (g) provide for matters related to those described in paragraph (f), including procedures relating to arbitrators and mediators and the setting of their remuneration.
 
 (4) The Minister may not recommend the making of regulations under this section unless satisfied that, to the extent appropriate in the circumstances, the requirements of [sections 113](#DLM35717) and [115](#DLM35720) have been met.
 
 (5) Where regulations prescribe a formula for determining a levy, the formula may specify the value of 1 or more of its components as being an amount or amounts notified for those components by the Director-General by notice under [section 167(1)](#DLM36133).
 
-(6) Regulations under this section—
-
-- (a) are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
-- (b) must be confirmed by an Act (*see* [subpart 3](../2019/58-legislation-act-2019.md#DLM7298438) of Part 5 of the Legislation Act 2019).
+(6) Regulations made under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 **Example**
 
 |  |  |  |
 | --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under subsection (1)** |  |  |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
 | **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 118(1): replaced, on 2 March 2018, by [section 146(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 118(3)(f): replaced, on 10 July 2026, by [section 41(1)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850139) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 118(3)(g): inserted, on 10 July 2026, by [section 41(1)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850139) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 118(5): inserted, on 2 March 2018, by [section 146(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
-- Section 118(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 118(6): replaced, on 10 July 2026, by [section 41(2)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850139) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 
 </details>
 
@@ -5799,10 +5894,16 @@ who is acting in the exercise or performance of a function, power, or duty under
 - (a) the breach or failure concerned was due to the act or omission of another person, or to an accident or some other cause outside the defendant's control; and
 - (b) the defendant took reasonable precautions and exercised due diligence to avoid the breach or failure, or breaches or failures of that kind.
 
-(2) A defence under subsection (1) is available only if, at least 14 days before the date on which the hearing of the proceedings commences or within such further time as the court may allow, the defendant delivers to the prosecutor a written notice that—
+(2) A defence under subsection (1) is available only if, at least 14 days before the date on which the hearing of the proceedings commences or within such lesser time as the court may allow, the defendant delivers to the prosecutor a written notice that—
 
 - (a) states that the defendant intends to rely on the relevant defence; and
 - (b) specifies the nature of the act or omission constituting the relevant breach or failure and the precautions taken against such breaches or failures.
+
+<details><summary>Amendment history</summary>
+
+- Section 136(2): amended, on 10 July 2026, by [section 42](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850140) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+
+</details>
 
 <a id="DLM35760"></a>
 
@@ -6210,6 +6311,8 @@ Except where the court making the order appealed from otherwise directs,—
 - (b) not create confusion with any other generally used systems or devices; and
 - (c) minimise the risk of misuse of approved systems and devices.
 
+(2A) Subsection (2) does not apply if the test in [section 167C](#LMS1645508) is met.
+
 (3) The Director-General may also, by notice under [section 167(1)](#DLM36133), do all or any of the following:
 
 - (a) set out persons or classes of persons who may operate or use approved systems or devices:
@@ -6229,6 +6332,7 @@ Except where the court making the order appealed from otherwise directs,—
 <details><summary>Amendment history</summary>
 
 - Section 158: replaced, on 2 March 2018, by [section 157](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 158(2A): inserted, on 10 July 2026, by [section 43](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850141) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 
 </details>
 
@@ -6445,7 +6549,10 @@ Except where the court making the order appealed from otherwise directs,—
 - (h) [section 77H](#LMS18566) (Regulations and notices relating to record keeping and reporting):
 - (i) [section 118](#DLM35725) (Levies):
 - (j) [section 125E](#LMS19236) (Regulations about infringement offences):
-- (k) [section 166](#DLM36129) (Regulations).
+- (k) [section 166](#DLM36129) (Regulations):
+- (l) [section 167AA](#LMS1645658) (regulations about approved documents, materials, or facilities, or persons or classes of persons).
+
+(2A) Subsection (1A) does not apply if the test in [section 167C](#LMS1645508) is met.
 
 (3) The Director-General must—
 
@@ -6468,6 +6575,8 @@ Except where the court making the order appealed from otherwise directs,—
 - Section 163(1): amended, on 2 March 2018, by [section 160(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 163(1A): inserted, on 2 March 2018, by [section 160(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 163(2): replaced, on 2 March 2018, by [section 160(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 163(2)(l): inserted, on 10 July 2026, by [section 44(1)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850142) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 163(2A): inserted, on 10 July 2026, by [section 44(2)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850142) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 163(3)(a): amended, on 2 March 2018, by [section 160(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 163(3)(b): amended, on 2 March 2018, by [section 160(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 163(4)(a): amended, on 2 March 2018, by [section 160(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
@@ -6647,6 +6756,8 @@ Except where the court making the order appealed from otherwise directs,—
   - (iv) how accompanying information and material is to be provided to the Director-General:
   - (v) other requirements relating to registration of significant amendments:
 - (ad) prescribing, in relation to minor amendments to registered risk management programmes (*see* [section 26](#DLM34362)),—
+  - (iaaa) the minor amendments that must be notified to the Director-General:
+  - (iaab) when minor amendments must be notified to the Director-General:
   - (i) the intervals at which notification must be given to the Director-General:
   - (ii) information and other material that must accompany a notification:
   - (iii) other requirements relating to notification of minor amendments:
@@ -6655,6 +6766,15 @@ Except where the court making the order appealed from otherwise directs,—
   - (ii) requirements for determining whether all or any classes of registered food control plans are to be subject to the verification regime of this Act or the [Food Act 2014](../2014/32-food-act-2014.md#DLM2995802):
   - (iii) any other requirements relating to elections to operate under a risk management programme under [section 34](#DLM34379):
   - (iv) matters relating to the registration of food control plans as risk management programmes:
+- (af) requiring any person, premises, or thing to be listed for the following purposes:
+  - (i) enabling members of the public to know—
+    - (A) who is authorised to carry out particular activities under the Act, regulations, notices issued under [section 167(1)](#DLM36133) of the Act, and supplementary notices; and
+    - (B) what things are authorised to be used in the carrying out of activities under the Act, regulations, notices issued under [section 167(1)](#DLM36133) of the Act, and supplementary notices; and
+    - (C) what premises are authorised as places for carrying out those activities:
+  - (ii) facilitating the compliance, audit, and other supporting administrative functions of the Ministry under the Act:
+  - (iii) facilitating the ability of the Director-General to advise persons required to be listed of related requirements that apply to them:
+  - (iv) facilitating the object of this Act:
+- (ag) prescribing, in respect of persons, premises, and things required by regulations to be listed, procedures and requirements relating to the listing:
 - (b) *\[Repealed\]*
 - (c) *\[Repealed\]*
 - (d) prescribing, in relation to exports,—
@@ -6712,7 +6832,11 @@ Except where the court making the order appealed from otherwise directs,—
 - Section 166(1)(ab): inserted, on 2 March 2018, by [section 163(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 166(1)(ac): inserted, on 2 March 2018, by [section 163(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 166(1)(ad): inserted, on 2 March 2018, by [section 163(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 166(1)(ad)(iaaa): inserted, on 10 July 2026, by [section 45(1)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850143) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 166(1)(ad)(iaab): inserted, on 10 July 2026, by [section 45(1)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850143) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 166(1)(ae): inserted, on 2 March 2018, by [section 163(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 166(1)(af): inserted, on 10 July 2026, by [section 45(2)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850143) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 166(1)(ag): inserted, on 10 July 2026, by [section 45(2)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850143) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 166(1)(b): repealed, on 2 March 2018, by [section 163(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 166(1)(c): repealed, on 2 March 2018, by [section 163(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 166(1)(d): replaced, on 2 March 2018, by [section 163(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
@@ -6801,6 +6925,8 @@ Except where the court making the order appealed from otherwise directs,—
 
 (4) If a provision of this Act requires the Minister to be satisfied of any matter before recommending the making of regulations, the Director-General may not issue a notice under subsection (2) to supplement those regulations unless the Director-General is satisfied of that matter.
 
+(4A) Subsections (3) and (4) do not apply if the test in [section 167C](#LMS1645508) is met.
+
 (5) A notice may—
 
 - (a) apply generally, or in relation to any specified, or specified class of, animal materials, animal products, persons, businesses, activities, or other matters or things:
@@ -6866,6 +6992,7 @@ Except where the court making the order appealed from otherwise directs,—
 <details><summary>Amendment history</summary>
 
 - Section 167: replaced, on 2 March 2018, by [section 164](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 167(4A): inserted, on 10 July 2026, by [section 46](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850144) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 167(6): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 167(6A): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
@@ -6887,6 +7014,41 @@ Except where the court making the order appealed from otherwise directs,—
 <details><summary>Amendment history</summary>
 
 - Section 167A: replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
+<a id="LMS1645658"></a>
+
+#### 167AA Regulations about approved documents, materials, or facilities, or persons or classes of person
+
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations setting out criteria that the Director-General must take into account before approving a document, material, or facility, or a person or class of persons under [section 86AAA](#LMS1645656).
+
+(2) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations that require an approved document, material, or facility, or an approved person or an approved class of persons to be used.
+
+(3) Before the Minister recommends that the Governor-General make regulations under subsection (2), the Minister must take the following matters into account:
+
+- (a) the risk to human or animal health arising from the production and processing of animal material and products for domestic and overseas markets:
+- (b) whether it is desirable to require the use of an approved document, material, or facility, or an approved person or an approved class of persons to maintain consistency in approaches, methodology, and technology:
+- (c) whether it is desirable to require the use of an approved document, material, or facility, or an approved person or an approved class of persons to make cost and efficiency gains:
+- (d) any other matters that the Minister considers relevant to the question of whether an approved document, material, or facility, or an approved person or an approved class of persons must be used.
+
+(4) Before recommending the making of regulations under this section, the Minister must be satisfied that there has been appropriate consultation on the regulations in accordance with [section 163](#DLM36118).
+
+(5) Regulations made under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 167AA: inserted, on 10 July 2026, by [section 47](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850146) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 
 </details>
 
@@ -6948,6 +7110,23 @@ Except where the court making the order appealed from otherwise directs,—
 <details><summary>Amendment history</summary>
 
 - Section 167B: inserted, on 30 November 2022, by [section 6](../2022/75-statutes-amendment-act-2022.md#LMS600016) of the Statutes Amendment Act 2022 (2022 No 75).
+
+</details>
+
+<a id="LMS1645508"></a>
+
+#### 167C Making instruments that make minor amendments or correct minor or technical errors
+
+(1) The test in this section is met if the maker of an instrument is satisfied that—
+
+- (a) the instrument that is to be made (the **new instrument**) amends or replaces an instrument made under this Act (the **affected instrument**); and
+- (b) the amendment or replacement of the affected instrument is minor in effect or corrects a minor or technical error.
+
+(2) However, if the maker considers that 1 or more parts of the new instrument do not meet the test in subsection (1)(b), the full requirements for making the instrument apply in respect of those parts only.
+
+<details><summary>Amendment history</summary>
+
+- Section 167C: inserted, on 10 July 2026, by [section 48](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850150) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 
 </details>
 
@@ -7019,29 +7198,23 @@ Except where the court making the order appealed from otherwise directs,—
 
 ### Repeals, amendments, and transitional provisions
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 10 July 2026, by [section 49](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850151) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+
+</details>
+
 <a id="DLM36145"></a>
 
 #### 169 Repeals, amendments, and transitional provisions appear in Animal Products (Ancillary and Transitional Provisions) Act 1999
 
-(1) The following matters ancillary to this Act appear in the [Animal Products (Ancillary and Transitional Provisions) Act 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md):
-
-- (a) repeal of the Meat Act 1981 with effect on and from 1 July 2006:
-- (b) amendments to the Meat Act 1981 pending its repeal:
-- (c) associated repeals, revocations, and amendments to other Acts and regulations (including a restatement of provisions of the Apiaries Act 1969 saved by [section 171](../1993/95-biosecurity-act-1993.md#DLM316775) of the Biosecurity Act 1993 and [section 111](../1997/89-biosecurity-amendment-act-1997.md#DLM417022) of the [Biosecurity Amendment Act 1997](../1997/89-biosecurity-amendment-act-1997.md#DLM415483)):
-- (d) transitional provisions applying up until 1 July 2006:
-- (e) repeal of the Dairy Industry Act 1952 (with effect on the commencement of the [Animal Products (Ancillary and Transitional Provisions) Amendment Act 2005](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/27-animal-products-ancillary-and-transitional-provisions-amendment-act-2005.md)), together with associated revocations, amendments, and savings and transitional provisions.
-
-(2) For the purposes of [sections 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md), [21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) and [22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) of the Interpretation Act 1999, this Act, together with the [Animal Products (Ancillary and Transitional Provisions) Act 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md), is to be treated as having repealed the Meat Act 1981 and the Apiaries Act 1969 and (with effect on the commencement of the [Animal Products Amendment Act 2005](../2005/26-animal-products-amendment-act-2005.md#DLM338029)) the Dairy Industry Act 1952 and having been passed in substitution for those Acts (but without preventing the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622) from being similarly treated in relation to relevant provisions of the Apiaries Act 1969).
-
 <details><summary>Amendment history</summary>
 
-- Section 169(1)(a): amended, on 26 September 2002, by [section 49](../2002/29-animal-products-amendment-act-2002.md#DLM148083) of the Animal Products Amendment Act 2002 (2002 No 29).
-- Section 169(1)(d): amended, on 26 September 2002, by [section 49](../2002/29-animal-products-amendment-act-2002.md#DLM148083) of the Animal Products Amendment Act 2002 (2002 No 29).
-- Section 169(1)(e): added, on 1 June 2005, by [section 27(1)](../2005/26-animal-products-amendment-act-2005.md#DLM338092) of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 169(2): amended, on 1 June 2005, by [section 27(2)](../2005/26-animal-products-amendment-act-2005.md#DLM338092) of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 169(2): amended, on 1 November 1999, pursuant to [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) of the Interpretation Act 1999 (1999 No 85).
+- Section 169: repealed, on 10 July 2026, by [section 49](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850151) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS19824"></a>
 
@@ -7249,6 +7422,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41): [Part 2](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850174)
+
 Organic Products and Production Act 2023 (2023 No 14): [section 160](../2023/14-organic-products-and-production-act-2023.md#LMS522680)
 
 Statutes Amendment Act 2022 (2022 No 75): [Part 2](../2022/75-statutes-amendment-act-2022.md#LMS600018)
@@ -7302,5 +7477,3 @@ District Courts Amendment Act 2002 (2002 No 63): [section 4](https://github.com/
 Animal Welfare Act 1999 (1999 No 142): [section 194](142-animal-welfare-act-1999.md#DLM51965)
 
 Animal Products Act 1999 (1999 No 93): Schedule 1 [clause 1(5)](#LMS19809)
-
-Interpretation Act 1999 (1999 No 85): [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md)
