@@ -9,9 +9,9 @@ assent: "1975-06-26"
 
 # Ombudsmen Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2026-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2026
+**Version as at:** 10 July 2026
 
 **Assent:** 26 June 1975
 
@@ -1530,8 +1530,6 @@ National Animal Welfare Advisory Committee
 
 National Pacific Radio Trust
 
-The Network for Learning Limited
-
 New Zealand 1990 Commission
 
 New Zealand Antarctic Institute
@@ -1580,7 +1578,7 @@ New Zealand Trade and Enterprise and any subsidiary of New Zealand Trade and Ent
 
 New Zealand Transport Agency
 
-New Zealand Walking Access Commission
+Outdoor Access Commission
 
 Pacific Islands Polynesian Education Foundation Board
 
@@ -1647,6 +1645,8 @@ Teaching Council of Aotearoa New Zealand
 Television New Zealand Limited
 
 Tertiary Education Commission
+
+The Network for Learning Limited
 
 Toka Tū Ake – Natural Hazards Commission
 
@@ -1864,7 +1864,6 @@ WorkSafe New Zealand
 - Schedule 1 Part 2 National Provident Management Company Limited: repealed, on 17 April 1992, by [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/93-finance-act-1991.md) of the Finance Act 1991 (1991 No 93).
 - Schedule 1 Part 2 National Roads Board: repealed, on 1 October 1989, by [section 116(4)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Government Roading Powers Act 1989 (1989 No 75).
 - Schedule 1 Part 2 National Water and Soil Conservation Authority: repealed, on 1 April 1988, by [section 2(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/77-ombudsmen-amendment-act-1988.md) of the Ombudsmen Amendment Act 1988 (1988 No 77).
-- Schedule 1 Part 2 The Network for Learning Limited: inserted, on 27 September 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/223-ombudsmen-act-schedule-1the-network-for-learning-limited-order-2012.md#DLM4673912) of the Ombudsmen Act (Schedule 1—The Network for Learning Limited) Order 2012 (SR 2012/223).
 - Schedule 1 Part 2 New Zealand 1990 Commission: inserted, on 10 December 1988, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/168-new-zealand-1990-commission-act-1988.md) of the New Zealand 1990 Commission Act 1988 (1988 No 168).
 - Schedule 1 Part 2 New Zealand Antarctic Institute: inserted, on 1 July 1996, by [section 18](../1996/38-new-zealand-antarctic-institute-act-1996.md#DLM391307) of the New Zealand Antarctic Institute Act 1996 (1996 No 38).
 - Schedule 1 Part 2 New Zealand Army: repealed, on 1 July 1993, by [section 5(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/34-ombudsmen-amendment-act-1993.md) of the Ombudsmen Amendment Act 1993 (1993 No 34).
@@ -1913,8 +1912,9 @@ WorkSafe New Zealand
 - Schedule 1 Part 2 New Zealand Trades Certification Board: repealed, on 1 January 2003, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2002/385-ombudsmen-first-schedule-order-2002.md#DLM171048) of the Ombudsmen (Schedule 1) Order 2002 (SR 2002/385).
 - Schedule 1 Part 2 New Zealand Transport Agency: inserted, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Schedule 1 Part 2 New Zealand Venture Investment Fund Limited: repealed, on 27 November 2025, by [section 49](../2025/74-statutes-amendment-act-2025.md#LMS990656) of the Statutes Amendment Act 2025 (2025 No 74).
-- Schedule 1 Part 2 New Zealand Walking Access Commission: inserted, on 30 September 2008, by [section 82](../2008/101-walking-access-act-2008.md#DLM1244216) of the Walking Access Act 2008 (2008 No 101).
+- Schedule 1 Part 2 New Zealand Walking Access Commission: repealed, on 10 July 2026, by [section 362](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS1009328) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Schedule 1 Part 2 Office of Film and Literature Classification: repealed, on 6 June 2026, by [section 87](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438126) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
+- Schedule 1 Part 2 Outdoor Access Commission: inserted, on 10 July 2026, by [section 362](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS1009328) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Schedule 1 Part 2 Parent Advocacy Council: repealed, on 1 January 2003, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2002/385-ombudsmen-first-schedule-order-2002.md#DLM171048) of the Ombudsmen (Schedule 1) Order 2002 (SR 2002/385).
 - Schedule 1 Part 2 Parliamentary Service: inserted, on 1 July 2000, by [section 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/17-parliamentary-service-act-2000.md) of the Parliamentary Service Act 2000 (2000 No 17).
 - Schedule 1 Part 2 Parliamentary Service Commission: repealed, on 1 July 2000, by [section 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/17-parliamentary-service-act-2000.md) of the Parliamentary Service Act 2000 (2000 No 17).
@@ -1998,6 +1998,7 @@ WorkSafe New Zealand
 - Schedule 1 Part 2 Tertiary Education Commission: inserted, on 1 January 2003, by [section 59](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 - Schedule 1 Part 2 Tertiary Research Board: repealed, on 1 January 2003, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2002/385-ombudsmen-first-schedule-order-2002.md#DLM171048) of the Ombudsmen (Schedule 1) Order 2002 (SR 2002/385).
 - Schedule 1 Part 2 Testing Laboratory Registration Council: repealed, on 21 October 2015, by [section 45(2)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001) of the Standards and Accreditation Act 2015 (2015 No 91).
+- Schedule 1 Part 2 The Network for Learning Limited: inserted, on 27 September 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/223-ombudsmen-act-schedule-1the-network-for-learning-limited-order-2012.md#DLM4673912) of the Ombudsmen Act (Schedule 1—The Network for Learning Limited) Order 2012 (SR 2012/223).
 - Schedule 1 Part 2 Timberlands West Coast Limited: repealed, on 1 December 2015, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/93-finance-act-1991.md) of the Finance Act 1991 (1991 No 93).
 - Schedule 1 Part 2 Toka Tū Ake – Natural Hazards Commission: inserted, on 1 July 2024, by [section 163](../2023/1-natural-hazards-insurance-act-2023.md#LMS544756) of the Natural Hazards Insurance Act 2023 (2023 No 1).
 - Schedule 1 Part 2 Trade Union Education Authority: repealed, on 4 December 1992, by [section 12](../1992/102-union-representatives-education-leave-act-repeal-act-1992.md#DLM280654) of the Union Representatives Education Leave Act Repeal Act 1992 (1992 No 102).
@@ -2336,6 +2337,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41): [section 362](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS1009328)
+
 Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26): [section 87](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438126)
 
 Environment (Disestablishment of Ministry for the Environment) Amendment Act 2026 (2026 No 22): [section 18](../2026/22-environment-disestablishment-of-ministry-for-the-environment-amendment-act-2026.md#LMS1573413)
@@ -2573,8 +2576,6 @@ Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): [sect
 [Ombudsmen Act (Schedule 1) Order 2009](../../../secondary-legislation/pco-drafted/2009/354-ombudsmen-act-schedule-1-order-2009.md#DLM2539525) (SR 2009/354)
 
 Māori Trustee Amendment Act 2009 (2009 No 12): [section 30(1), (2)(b)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888)
-
-Walking Access Act 2008 (2008 No 101): [section 82](../2008/101-walking-access-act-2008.md#DLM1244216)
 
 Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349)
 
