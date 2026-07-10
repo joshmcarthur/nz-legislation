@@ -10,9 +10,9 @@ gazetted: "2013-12-12"
 
 # Fisheries (Amateur Fishing) Regulations 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/482/en/2026-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/482/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 April 2026
+**Version as at:** 10 July 2026
 
 Jerry Mateparae, Governor-General
 
@@ -403,8 +403,7 @@ In these regulations, unless the context otherwise requires,—
 
 - (a) *Crassostrea gigas* (known as Pacific oyster):
 - (b) *Saccostrea glomerata* (known as rock oyster):
-- (c) *Ostrea chilensis* (known as dredge oyster):
-- (d) *Tiostrea chilensis* (formerly known as *Ostrea lutaria*)
+- (c) *Ostrea chilensis* (formerly known as *Ostrea lutaria* and known as dredge oyster)
 
 **packhorse rock lobster** means a crustacean of the species *Sagmariasus verreauxi*
 
@@ -511,6 +510,8 @@ In these regulations, unless the context otherwise requires,—
 
 - Regulation 8 **albacore**: inserted, on 8 August 2014, by [section 29(2)](../../../act/public/2014/59-kaikoura-te-tai-o-marokura-marine-management-act-2014.md#DLM5851252) of the Kaikōura (Te Tai o Marokura) Marine Management Act 2014 (2014 No 59).
 - Regulation 8 **baitfish**: inserted, on 5 May 2022, by [regulation 4](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666349) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022 (SL 2022/96).
+- Regulation 8 **oyster** paragraph (c): amended, on 10 July 2026, by [section 204](../../../act/public/2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS1009300) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Regulation 8 **oyster** paragraph (d): revoked, on 10 July 2026, by [section 204](../../../act/public/2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS1009300) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Regulation 8 **pilchard** or **sardine**: amended, on 21 February 2014, by [regulation 4(1)](../2014/16-fisheries-amateur-fishing-amendment-regulations-2014.md#DLM5907207) of the Fisheries (Amateur Fishing) Amendment Regulations 2014 (LI 2014/16).
 - Regulation 8 **southern bluefin tuna**: inserted, on 5 May 2022, by [regulation 4](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666349) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022 (SL 2022/96).
 - Regulation 8 **trevally**: amended, on 21 February 2014, by [regulation 4(2)](../2014/16-fisheries-amateur-fishing-amendment-regulations-2014.md#DLM5907207) of the Fisheries (Amateur Fishing) Amendment Regulations 2014 (LI 2014/16).
@@ -7628,6 +7629,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41): [section 204](../../../act/public/2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS1009300)
 
 [Fisheries (Amateur Fishing) Amendment Regulations 2025](../2025/166-fisheries-amateur-fishing-amendment-regulations-2025.md#LMS1460950) (SL 2025/166)
 
