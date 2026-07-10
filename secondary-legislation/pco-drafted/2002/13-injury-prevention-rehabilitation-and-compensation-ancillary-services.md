@@ -10,9 +10,9 @@ gazetted: "2002-02-14"
 
 # Accident Compensation (Ancillary Services) Regulations 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/13-injury-prevention-rehabilitation-and-compensation-ancillary-services.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/13-injury-prevention-rehabilitation-and-compensation-ancillary-services.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/13-injury-prevention-rehabilitation-and-compensation-ancillary-services.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/13/en/2025-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/13-injury-prevention-rehabilitation-and-compensation-ancillary-services.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/13-injury-prevention-rehabilitation-and-compensation-ancillary-services.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/13-injury-prevention-rehabilitation-and-compensation-ancillary-services.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/13/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 November 2025
+**Version as at:** 10 July 2026
 
 Silvia Cartwright, Governor-General
 
@@ -139,7 +139,7 @@ The Corporation must pay, or contribute towards, the cost of specified ancillary
 
 - (a) the amount payable under the contract or arrangement (if any) between the transport provider and the Corporation for the provision of the transport; or
 - (b) if no such contract or arrangement exists, the lesser of—
-  - (i) the amount that the transport provider would have charged the Crown or Health New Zealand or other person under an agreement (if any) in force under the [Pae Ora (Healthy Futures) Act 2022](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399) if the transport had been provided for the claimant for a reason other than his or her suffering personal injury; or
+  - (i) the amount that the transport provider would have charged the Crown or Health New Zealand or other person under an agreement (if any) in force under the [Healthy Futures (Pae Ora) Act 2022](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399) if the transport had been provided for the claimant for a reason other than his or her suffering personal injury; or
   - (ii) the amount charged for the transport by the transport provider; or
   - (iii) an amount equal to the lowest amount that would have been payable if the transport had been provided under a contract or arrangement with the Corporation.
 
@@ -164,6 +164,7 @@ The Corporation must pay, or contribute towards, the cost of specified ancillary
 
 <details><summary>Amendment history</summary>
 
+- Regulation 6(1)(b)(i): amended, on 10 July 2026, by [section 41(2)](../../../act/public/2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 - Regulation 6(1)(b)(i): amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Regulation 6(3): revoked, on 1 April 2014, by [regulation 6](../2014/29-accident-compensation-ancillary-services-amendment-regulations-2014.md#DLM5935611) of the Accident Compensation (Ancillary Services) Amendment Regulations 2014 (LI 2014/29).
 
@@ -443,6 +444,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40): [section 41(2)](../../../act/public/2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628)
 
 [Accident Compensation (Ancillary Services) Amendment Regulations 2025](../2025/239-accident-compensation-ancillary-services-amendment-regulations-2025.md#LMS1530911) (SL 2025/239)
 
