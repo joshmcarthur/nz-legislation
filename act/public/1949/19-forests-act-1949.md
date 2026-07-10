@@ -9,9 +9,9 @@ assent: "1949-10-10"
 
 # Forests Act 1949
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1949/19-forests-act-1949.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1949/19-forests-act-1949.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1949/19-forests-act-1949.md) · [Official version](https://www.legislation.govt.nz/act/public/1949/19/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1949/19-forests-act-1949.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1949/19-forests-act-1949.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1949/19-forests-act-1949.md) · [Official version](https://www.legislation.govt.nz/act/public/1949/19/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 April 2025
+**Version as at:** 10 July 2026
 
 **Assent:** 11 October 1949
 
@@ -113,7 +113,7 @@ This Act may be cited as the Forests Act 1949 and shall come into force on 1 Jan
 **salvaged timber** means—
 
 - (a) timber from trees that have fallen naturally:
-- (b) timber from trees that were felled to waste before 3 July 1989:
+- (b) timber from trees that were felled before 3 July 1989:
 - (c) stumps remaining from any timber felled before that date:
 - (d) roots remaining from any timber felled before that date;—
 
@@ -216,6 +216,7 @@ and **salvaged stump** and **salvaged root** have corresponding meanings
 - Section 2(1) **registered** paragraph (a): amended, on 30 March 1995, by section 2(5) of the Forests Amendment Act 1995 (1995 No 10).
 - Section 2(1) **registered** paragraph (c): repealed, on 30 June 2024, by [section 4(2)](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963707) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 - Section 2(1) **salvaged timber**: replaced, on 30 March 1995, by section 2(3) of the Forests Amendment Act 1995 (1995 No 10).
+- Section 2(1) **salvaged timber** paragraph (b): amended, on 10 July 2026, by [section 286](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850425) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 2(1) **sawmill**: inserted, on 1 July 1993, by [section 2(1)](../1993/7-forests-amendment-act-1993.md#DLM293066) of the Forests Amendment Act 1993 (1993 No 7).
 - Section 2(1) **sawmill**: amended, on 1 July 1994, by section 2 of the Forests Amendment Act 1994 (1994 No 33).
 - Section 2(1) **Secretary**: replaced, on 1 March 1998, by [section 4](../1997/100-ministries-of-agriculture-and-forestry-restructuring-act-1997.md#DLM418617) of the Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100).
@@ -2567,18 +2568,18 @@ Where any land is specified in a registered sustainable forest management plan o
 
 #### 67G Notice requirements
 
-Where the Secretary—
+(1) If the Secretary approves, amends, or grants an exemption in respect of the beech coupe size provisions in a sustainable forest management plan and that approval, amendment, or exemption enables beech to be harvested in coupes of more than 0.5 hectares, the Secretary must notify that approval, amendment, or exemption by a notice in writing to the owner in accordance with subsection (2).
 
-- (a) approves; or
-- (b) amends; or
-- (c) grants any exemption in respect of,—
+(2) The approval, amendment, or exemption must be notified in 1 or more of the following ways:
 
-the beech coupe size provisions in a sustainable forest management plan, and that approval, amendment, or exemption enables beech to be harvested in coupes of more than 0.5 hectares, he or she shall notify that approval, amendment, or exemption by a notice in writing to the owner and by a notice to the public published in 1 or more daily newspapers circulating in the area concerned.
+- (a) by notice in the *Gazette*:
+- (b) by a notice to the public published in 1 or more daily newspapers circulating in the area concerned:
+- (c) by publication, either temporarily or permanently, on the Ministry’s public Internet site:
+- (d) in any other manner that the Secretary is reasonably satisfied will ensure that the matter is sufficiently notified to the public in the area concerned.
 
 <details><summary>Amendment history</summary>
 
-- Section 67G: inserted, on 1 July 1993, by [section 3](../1993/7-forests-amendment-act-1993.md#DLM293067) of the Forests Amendment Act 1993 (1993 No 7).
-- Section 67G: amended, on 20 May 2004, by [section 10](../2004/49-forests-amendment-act-2004.md#DLM294816) of the Forests Amendment Act 2004 (2004 No 49).
+- Section 67G: replaced, on 10 July 2026, by [section 287](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850430) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 
 </details>
 
@@ -3507,6 +3508,84 @@ Nothing in this Part derogates from any provision of the [Resource Management Ac
 
 </details>
 
+<a id="LMS1642431"></a>
+
+#### 72AA Certain secondary legislation or published instruments may be consolidated
+
+**Secondary legislation made by same maker and with same publishing requirements**
+
+(1) A maker may at any time apply this section to any secondary legislation that—
+
+- (a) the maker has made, or may make, under a provision of this Act, or of regulations made under this Act, and that is subject to the same requirements for publishing the secondary legislation; and
+- (b) is not drafted by the PCO (*see* [section 67](../2019/58-legislation-act-2019.md#DLM7298346) of the Legislation Act 2019).
+
+**Other instruments made by same maker and with same publishing requirements**
+
+(2) A maker may at any time apply this section to any instruments that—
+
+- (a) the maker has made, or may make, under any provisions of this Act, or of regulations made under this Act, and that are subject to the same requirements for publishing the instruments; and
+- (b) are not secondary legislation.
+
+**Once this section is applied to specific instruments**
+
+(3) The powers of the maker to amend or replace the specific instruments (whether given by a specific empowering provision, [section 48](../2019/58-legislation-act-2019.md#DLM7298307) of the Legislation Act 2019, or otherwise) authorise the maker to—
+
+- (a) revoke any specific instrument that has been made (a **revoked instrument**); and
+- (b) make an instrument under any of the specific empowering provisions (the **new instrument**) that—
+  - (i) has the same effect that all or part of the revoked instrument or instruments had immediately before being revoked; and
+  - (ii) otherwise has any further effect (if any) authorised by the specific empowering provisions (the **new or amended parts**).
+
+(4) For each part of the new instrument (the **replacement part**) that has the same effect as part of a revoked instrument (the **revoked part**),—
+
+- (a) the replacement part must be treated as being made under the specific empowering provision under which the revoked part was made; and
+- (b) any requirements for making the replacement part or for revoking the revoked part, other than the requirements for publication, must be treated as being satisfied to the extent that the requirements for making the revoked part were satisfied when it was made.
+
+(5) To avoid doubt,—
+
+- (a) the new or amended parts of the new instrument (if any) are made under the relevant specific empowering provisions; and
+- (b) any requirements of the relevant specific empowering provisions must be satisfied in making those parts.
+
+(6) A revoked instrument continues to have effect, as if it had not been revoked, in relation to any matter in a period to which the revoked instrument applied.
+
+(7) In this section,—
+
+**instrument** has the meaning given in [section 5(1)](../2019/58-legislation-act-2019.md#DLM7298133) of the Legislation Act 2019
+
+**maker**, in relation to an instrument, means the person empowered to make it
+
+**specific empowering provisions** means the provisions of this Act, or of regulations, that—
+
+- (a) empower the making of the specific instruments; and
+- (b) are referred to in the subsection under which the maker applies this section to the specific instruments
+
+**specific instruments** means the 1 or more instruments to which the maker applies this section, whether the instruments—
+
+- (a) have been made (and are to be revoked); or
+- (b) are able to be made.
+
+<details><summary>Amendment history</summary>
+
+- Section 72AA: inserted, on 10 July 2026, by [section 288](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850449) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+
+</details>
+
+<a id="LMS1642444"></a>
+
+#### 72AB Making instruments that make minor amendments or correct minor or technical errors
+
+(1) The test in this section is met if the maker of an instrument is satisfied that—
+
+- (a) the instrument that is to be made (the **new instrument**) amends or replaces an instrument made under this Act (the **affected instrument**); and
+- (b) the amendment or replacement of the affected instrument is minor in effect or corrects a minor or technical error.
+
+(2) However, if the maker considers that 1 or more parts of the new instrument do not meet the test in subsection (1)(b), the full requirements for making the instrument apply in respect of those parts only.
+
+<details><summary>Amendment history</summary>
+
+- Section 72AB: inserted, on 10 July 2026, by [section 288](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850449) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+
+</details>
+
 <a id="DLM257421"></a>
 
 #### 72A Remuneration and expenses
@@ -4065,6 +4144,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41): [sections 286–288](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850425)
 
 Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25): [Part 1](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963713)
 
