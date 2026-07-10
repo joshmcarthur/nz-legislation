@@ -9,11 +9,19 @@ assent: "2025-03-12"
 
 # Te Korowai o Wainuiārua Claims Settlement Act 2025
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/5-te-korowai-o-wainuiarua-claims-settlement-act-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/5-te-korowai-o-wainuiarua-claims-settlement-act-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/5-te-korowai-o-wainuiarua-claims-settlement-act-2025.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/5/en/2025-03-12B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/5-te-korowai-o-wainuiarua-claims-settlement-act-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/5-te-korowai-o-wainuiarua-claims-settlement-act-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/5-te-korowai-o-wainuiarua-claims-settlement-act-2025.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/5/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 10 July 2026
 
 **Assent:** 12 March 2025
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Ministry of Māori Development—Te Puni Kōkiri.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -4049,7 +4057,13 @@ The Crown may dispose of RFR land,—
 
 #### 202 Disposal by Health New Zealand
 
-Health New Zealand (established by [section 11(1)](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575490) of the Pae Ora (Healthy Futures) Act 2022) or any of its subsidiaries may dispose of RFR land to any person if the Minister of Health has given notice to the trustees of an offer trust that, in the Minister’s opinion, the disposal will achieve, or assist in achieving, Health New Zealand’s objectives.
+Health New Zealand (established by [section 11(1)](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575490) of the Healthy Futures (Pae Ora) Act 2022) or any of its subsidiaries may dispose of RFR land to any person if the Minister of Health has given notice to the trustees of an offer trust that, in the Minister’s opinion, the disposal will achieve, or assist in achieving, Health New Zealand’s objectives.
+
+<details><summary>Amendment history</summary>
+
+- Section 202: amended, on 10 July 2026, by [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
+
+</details>
 
 ### RFR landowner obligations
 
@@ -4415,16 +4429,22 @@ Despite [clause 1](#LMS891302), a notice given in accordance with clause 1(a) ma
 - (a) after 5 pm on a working day; or
 - (b) on a day that is not a working day.
 
-**Legislative history**
+**Notes**
 
-2023-08-29 Introduction (Bill 286–1)
+### 1 General
 
-2024-04-11 First reading and referral to Māori Affairs Committee
+This is a consolidation of the Te Korowai o Wainuiārua Claims Settlement Act 2025 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-2024-10-01 Reported from Māori Affairs Committee (Bill 286–2)
+### 2 Legal status
 
-2025-03-05 Second reading, committee of the whole House, third reading
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-2025-03-12 Royal assent
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-This Act is administered by the Office for Māori Crown Relations—Te Arawhiti.
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40): [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628)
