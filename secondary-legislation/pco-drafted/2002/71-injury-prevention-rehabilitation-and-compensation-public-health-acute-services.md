@@ -10,9 +10,9 @@ gazetted: "2002-03-21"
 
 # Injury Prevention, Rehabilitation, and Compensation (Public Health Acute Services) Regulations 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/71-injury-prevention-rehabilitation-and-compensation-public-health-acute-services.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/71-injury-prevention-rehabilitation-and-compensation-public-health-acute-services.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/71-injury-prevention-rehabilitation-and-compensation-public-health-acute-services.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/71/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/71-injury-prevention-rehabilitation-and-compensation-public-health-acute-services.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/71-injury-prevention-rehabilitation-and-compensation-public-health-acute-services.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/71-injury-prevention-rehabilitation-and-compensation-public-health-acute-services.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/71/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2022
+**Version as at:** 10 July 2026
 
 Silvia Cartwright, Governor-General
 
@@ -58,7 +58,7 @@ These regulations come into force on 1 July 2002.
 
 **outpatient** has the meaning set out in subclause (2)
 
-**personal health services** has the same meaning as in [section 4](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of the Pae Ora (Healthy Futures) Act 2022; and **services** has a corresponding meaning.
+**personal health services** has the same meaning as in [section 4](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of the Healthy Futures (Pae Ora) Act 2022; and **services** has a corresponding meaning.
 
 (2) A person is an **outpatient** in relation to a healthcare facility if—
 
@@ -69,6 +69,7 @@ These regulations come into force on 1 July 2002.
 <details><summary>Amendment history</summary>
 
 - Regulation 3(1) **emergency transport**: amended, on 1 April 2014, by [regulation 7](../2014/29-accident-compensation-ancillary-services-amendment-regulations-2014.md#DLM5935612) of the Accident Compensation (Ancillary Services) Amendment Regulations 2014 (LI 2014/29).
+- Regulation 3(1) **personal health services**: amended, on 10 July 2026, by [section 41(2)](../../../act/public/2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 - Regulation 3(1) **personal health services**: amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Regulation 3(2)(a): amended, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Regulation 3(2)(c): amended, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
@@ -125,6 +126,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40): [section 41(2)](../../../act/public/2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628)
 
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
 
