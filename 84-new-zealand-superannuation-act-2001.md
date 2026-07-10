@@ -9,9 +9,9 @@ assent: "2001-10-11"
 
 # New Zealand Superannuation and Retirement Income Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/84/en/2026-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/84/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2026
+**Version as at:** 10 July 2026
 
 **Former title:** New Zealand Superannuation Act 2001
 
@@ -726,7 +726,7 @@ The appropriate rate of New Zealand superannuation to which a person who is livi
 
 #### 19 Hospital rates of New Zealand superannuation
 
-(1) For the purposes of this section, **hospital** means a hospital operated by Health New Zealand established by [section 11](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575490) of the Pae Ora (Healthy Futures) Act 2022; and includes a psychiatric security institution within the meaning of the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175).
+(1) For the purposes of this section, **hospital** means a hospital operated by Health New Zealand established by [section 11](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575490) of the Healthy Futures (Pae Ora) Act 2022; and includes a psychiatric security institution within the meaning of the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175).
 
 (2) This section applies to a person who is married or in a civil union or in a de facto relationship and who has no dependent children, and a single person who receives New Zealand superannuation, or who becomes entitled to receive New Zealand superannuation.
 
@@ -767,6 +767,7 @@ The appropriate rate of New Zealand superannuation to which a person who is livi
 
 <details><summary>Amendment history</summary>
 
+- Section 19(1): amended, on 10 July 2026, by [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 - Section 19(1): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 19(1): amended, on 9 November 2020, by [section 18(1)](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242800) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
 - Section 19(2): amended, on 1 April 2007, by [section 4](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336343) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
@@ -3790,6 +3791,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40): [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628)
 
 Social Security (Rates of Benefits and Allowances) Order 2026 (SL 2026/36): [clauses 6](../../../secondary-legislation/pco-drafted/2026/36-social-security-rates-of-benefits-and-allowances-order-2026.md#LMS1573999), [7(2)–(3)](../../../secondary-legislation/pco-drafted/2026/36-social-security-rates-of-benefits-and-allowances-order-2026.md#LMS1574000)
 
