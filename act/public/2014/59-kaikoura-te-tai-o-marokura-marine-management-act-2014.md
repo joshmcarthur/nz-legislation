@@ -9,9 +9,9 @@ assent: "2014-08-07"
 
 # Kaikōura (Te Tai o Marokura) Marine Management Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/59-kaikoura-te-tai-o-marokura-marine-management-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/59-kaikoura-te-tai-o-marokura-marine-management-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/59-kaikoura-te-tai-o-marokura-marine-management-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/59/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/59-kaikoura-te-tai-o-marokura-marine-management-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/59-kaikoura-te-tai-o-marokura-marine-management-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/59-kaikoura-te-tai-o-marokura-marine-management-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/59/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 10 July 2026
 
 **Assent:** 7 August 2014
 
@@ -416,19 +416,29 @@ The marine reserve declared by section [9](#DLM5851227) is to be treated as if i
 
 #### 24 Appointment of Tangata Tiaki/Kaitiaki for mātaitai reserves
 
-(1) Te Rūnanga o Kaikōura may nominate Tangata Tiaki/Kaitiaki for each mātaitai reserve declared by sections [21](#DLM5851239), [22](#DLM5851237), and [23](#DLM5851238) by using [form 1](../../../secondary-legislation/pco-drafted/1999/342-fisheries-south-island-customary-fishing-regulations-1999.md#DLM297677) in the Schedule of the Fisheries (South Island Customary Fishing) Regulations 1999, modified as necessary.
+<details><summary>Amendment history</summary>
 
-(2) The Minister of the Crown who, with the authority of the Prime Minister, is for the time being responsible for the administration of the [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191) must appoint the Tangata Tiaki/Kaitiaki nominated by Te Rūnanga o Kaikōura within 20 working days of receiving the nominations.
+- Section 24: repealed, on 10 July 2026, by [section 297](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850460) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM5851241"></a>
 
 #### 25 Effect of declaration of mātaitai reserve
 
-(1) A mātaitai reserve declared by section [21](#DLM5851239), [22](#DLM5851237), or [23](#DLM5851238) is to be treated as if it were declared by a notice in the *Gazette* given under [regulation 20](../../../secondary-legislation/pco-drafted/1999/342-fisheries-south-island-customary-fishing-regulations-1999.md#DLM297643) of the Fisheries (South Island Customary Fishing) Regulations 1999 in accordance with those regulations.
+The [Fisheries (South Island Customary Fishing) Regulations 1999](../../../secondary-legislation/pco-drafted/1999/342-fisheries-south-island-customary-fishing-regulations-1999.md#DLM296892) apply to a mātaitai reserve declared by [section 21](#DLM5851239), [22](#DLM5851237), or [23](#DLM5851238) as if—
 
-(2) An appointment of a Tangata Tiaki/Kaitiaki under section [24](#DLM5851240) is to be treated as if it were an appointment under [regulation 21](../../../secondary-legislation/pco-drafted/1999/342-fisheries-south-island-customary-fishing-regulations-1999.md#DLM297644) of the Fisheries (South Island Customary Fishing) Regulations 1999 in accordance with those regulations.
+- (a) Te Rūnanga o Kaikōura applied for the mātaitai reserve under [regulation 17](../../../secondary-legislation/pco-drafted/1999/342-fisheries-south-island-customary-fishing-regulations-1999.md#DLM297640) of those regulations; and
+- (b) the Minister decided to establish the mātaitai reserve under [regulation 20](../../../secondary-legislation/pco-drafted/1999/342-fisheries-south-island-customary-fishing-regulations-1999.md#DLM297643) of those regulations; and
+- (c) the establishment of the mātaitai reserve has been declared by notice under [regulation 22](../../../secondary-legislation/pco-drafted/1999/342-fisheries-south-island-customary-fishing-regulations-1999.md#DLM297645) of those regulations.
 
-(3) [Regulation 22(1)(a) and (b) and (2)](../../../secondary-legislation/pco-drafted/1999/342-fisheries-south-island-customary-fishing-regulations-1999.md#DLM297645) of the Fisheries (South Island Customary Fishing) Regulations 1999 does not apply to the mātaitai reserves.
+<details><summary>Amendment history</summary>
+
+- Section 25: replaced, on 10 July 2026, by [section 298](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850462) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+
+</details>
 
 ### Taiāpure-local fisheries declared
 
@@ -975,5 +985,7 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41): [Part 15](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850463)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
