@@ -10,9 +10,9 @@ gazetted: "2018-10-18"
 
 # Social Security Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2026-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2026
+**Version as at:** 10 July 2026
 
 Patsy Reddy, Governor-General
 
@@ -467,7 +467,7 @@ A person’s cash assets, under [sections 68(2)(c)](../../../act/public/2018/32-
   - (iii) the maximum weekly rate of jobseeker support that would have been payable in respect of the beneficiary’s spouse or partner:
 - (i) for a non-beneficiary who is a community spouse or partner (as defined in [Schedule 2](../../../act/public/2018/32-social-security-act-2018.md#DLM6784375) of the Act), the base rate that would apply to them under paragraph (f) or (g) if they were single (and their other circumstances were unchanged).
 
-1964 No 136 [s 61E(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), definitions of beneficiary and non-beneficiary, [Schedule 18, Part 1, cl 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), definition of base rate, cl 4A
+1964 No 136 [s 61E(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), definitions of beneficiary and non-beneficiary, [Schedule 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), Part 1, cl 1, definition of base rate, [cl 4A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
 <details><summary>Amendment history</summary>
 
@@ -484,7 +484,7 @@ A person’s cash assets, under [sections 68(2)(c)](../../../act/public/2018/32-
 
 (1) This regulation applies to the amount of accommodation supplement assessed—
 
-- (a) under [subpart 10 of Part 2](../../../act/public/2018/32-social-security-act-2018.md#DLM6783241) and [Part 7 of Schedule 4](../../../act/public/2018/32-social-security-act-2018.md#DLM6784877) of the Act and these regulations; and
+- (a) under [subpart 10](../../../act/public/2018/32-social-security-act-2018.md#DLM6783241) of Part 2 and [Part 7](../../../act/public/2018/32-social-security-act-2018.md#DLM6784877) of Schedule 4 of the Act and these regulations; and
 - (b) for a non-beneficiary (as defined in [regulation 17](#LMS96264)).
 
 (2) That amount must be reduced by 25 cents for every $1 of the relevant weekly income (*see* subclause (2A)) in excess of the income level specified in subclause (3).
@@ -502,7 +502,7 @@ A person’s cash assets, under [sections 68(2)(c)](../../../act/public/2018/32-
 - (b) for a sole parent, at the appropriate maximum rate in clause 1(e) or (f) of [Part 1](../../../act/public/2018/32-social-security-act-2018.md#DLM6784850) of Schedule 4 of the Act as if Income Test 3 applied to that rate instead of Income Test 1; or
 - (c) for any other applicant, at the appropriate maximum rate in [Part 1](../../../act/public/2018/32-social-security-act-2018.md#DLM6784850) of Schedule 4 of the Act.
 
-1964 No 136 [s 61E(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), definitions of beneficiary and non-beneficiary, [Schedule 18, Part 1, cl 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+1964 No 136 [s 61E(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), definitions of beneficiary and non-beneficiary, [Schedule 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), Part 1, cl 2
 
 <details><summary>Amendment history</summary>
 
@@ -515,11 +515,11 @@ A person’s cash assets, under [sections 68(2)(c)](../../../act/public/2018/32-
 
 #### 19 Rounding
 
-(1) This regulation applies to every accommodation supplement assessed under [subpart 10 of Part 2](../../../act/public/2018/32-social-security-act-2018.md#DLM6783241) and [Part 7 of Schedule 4](../../../act/public/2018/32-social-security-act-2018.md#DLM6784877) of the Act and these regulations.
+(1) This regulation applies to every accommodation supplement assessed under [subpart 10](../../../act/public/2018/32-social-security-act-2018.md#DLM6783241) of Part 2 and [Part 7](../../../act/public/2018/32-social-security-act-2018.md#DLM6784877) of Schedule 4 of the Act and these regulations.
 
 (2) The accommodation supplement must be rounded up to the complete dollar.
 
-1964 No 136 [Schedule 18, Part 1, cl 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+1964 No 136 [Schedule 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), Part 1, cl 4
 
 <a id="LMS96331"></a>
 
@@ -2313,7 +2313,7 @@ A compliant drug test of a person is—
 
 (2) MSD may use the result for all or any of the following purposes:
 
-- (a) for the purposes of all or any of [sections 124 to 140](../../../act/public/2018/32-social-security-act-2018.md#DLM6783357), and [subpart 2 of Part 5](../../../act/public/2018/32-social-security-act-2018.md#DLM6783615), of the Act:
+- (a) for the purposes of all or any of [sections 124 to 140](../../../act/public/2018/32-social-security-act-2018.md#DLM6783357), and [subpart 2](../../../act/public/2018/32-social-security-act-2018.md#DLM6783615) of Part 5, of the Act:
 - (b) for the purposes of a review or an appeal against a decision under all or any of the provisions specified in paragraph (a).
 
 (3) MSD must not use or communicate the result for any other purpose.
@@ -2844,7 +2844,7 @@ SR 1998/270 [r 8C](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
   - (ii) whose spouse or partner is not granted a benefit in the spouse’s or partner’s own right:
 - (b) the accommodation supplement, temporary additional support, or both (if any), to which the applicant and the applicant’s spouse or partner would apart from this subclause be entitled—half of the otherwise applicable rate or rates.
 
-(4) Subclause (3) overrides other regulations of these regulations but does not preclude a review under [subpart 3 of Part 6](../../../act/public/2018/32-social-security-act-2018.md#DLM6783773) of the Act (review of entitlement to, or rate of, benefit granted).
+(4) Subclause (3) overrides other regulations of these regulations but does not preclude a review under [subpart 3](../../../act/public/2018/32-social-security-act-2018.md#DLM6783773) of Part 6 of the Act (review of entitlement to, or rate of, benefit granted).
 
 1964 No 136 [s 11H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
@@ -2936,7 +2936,7 @@ For the purposes of these regulations, the amount of an income-related insurance
 
 #### 117 Effect on liabilities of insurance payments
 
-This subpart does not limit or affect [Part 5 of Schedule 3](../../../act/public/2018/32-social-security-act-2018.md#DLM6784843) of the Act.
+This subpart does not limit or affect [Part 5](../../../act/public/2018/32-social-security-act-2018.md#DLM6784843) of Schedule 3 of the Act.
 
 <a id="LMS96553"></a>
 
@@ -3176,7 +3176,7 @@ SR 1996/317 [r 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (1) In these regulations, **alternative arrangement** means an arrangement, made under [section 190](../../../act/public/2018/32-social-security-act-2018.md#DLM6783505) of the Act by MSD with an eligible overseas pensioner (as that term is defined in [regulation 129](#LMS96591)), that includes—
 
-- (a) the condition that no payment may be made under [section 190](../../../act/public/2018/32-social-security-act-2018.md#DLM6783505) of the Act before 26 November 2018 (or, for an arrangement saved by [clause 30(2) of Schedule 1](../../../act/public/2018/32-social-security-act-2018.md#DLM6784331) of the Act, that no payment may be made under [section 70(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 before 1 April 1997); and
+- (a) the condition that no payment may be made under [section 190](../../../act/public/2018/32-social-security-act-2018.md#DLM6783505) of the Act before 26 November 2018 (or, for an arrangement saved by [clause 30(2)](../../../act/public/2018/32-social-security-act-2018.md#DLM6784331) of Schedule 1 of the Act, that no payment may be made under [section 70(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 before 1 April 1997); and
 - (b) the condition that the disposition by the overseas pensioner of the overseas pensioner’s overseas pension to MSD is made in consideration of MSD making payments to the overseas pensioner under [section 190](../../../act/public/2018/32-social-security-act-2018.md#DLM6783505) of the Act; and
 - (c) the conditions set out in subclause (2).
 
@@ -3651,7 +3651,7 @@ MSD may, in its discretion, pay a supported living payment granted on the ground
 
 (2) Those sections ensure that section 114 (obligation to notify absence from New Zealand) and section 219 (general rule: benefit not payable while beneficiary absent from New Zealand) of the Act do not apply to a benefit payable under—
 
-- (a) [subpart 11 of Part 2](../../../act/public/2018/32-social-security-act-2018.md#LMS4449) (winter energy payment) of the Act; or
+- (a) [subpart 11](../../../act/public/2018/32-social-security-act-2018.md#LMS4449) of Part 2 (winter energy payment) of the Act; or
 - (b) [sections 21 to 35](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM114251) of the New Zealand Superannuation and Retirement Income Act 2001; or
 - (c) [sections 176 to 196](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537705) of the Veterans’ Support Act 2014; or
 - (d) any adopted reciprocity agreement.
@@ -3752,7 +3752,7 @@ SR 2013/249 [r 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 This regulation applies to every beneficiary who is being paid a benefit at the rate of benefit specified in—
 
-- (a) [Part 12 of Schedule 4](../../../act/public/2018/32-social-security-act-2018.md#DLM6784888) of the Act (which specifies rates of benefits payable to long-term hospital patients); or
+- (a) [Part 12](../../../act/public/2018/32-social-security-act-2018.md#DLM6784888) of Schedule 4 of the Act (which specifies rates of benefits payable to long-term hospital patients); or
 - (b) clause 3 of [Schedule 1](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM115004) of the New Zealand Superannuation and Retirement Income Act 2001 (which specifies a hospital rate payable under [section 19](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM114237) of that Act to a person who is married or in a civil union or in a de facto relationship and who has no dependent children, or who is a single person, who receives New Zealand superannuation).
 
 SR 2013/249 [r 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/249-social-security-effect-on-benefit-of-warrant-to-arrestexcluded-beneficiaries.md)
@@ -4764,7 +4764,7 @@ In this regulation and [regulations 183 to 185](#LMS96720),—
   - (v) young parent payment:
   - (vi) emergency benefit:
   - (vii) accommodation supplement under [section 65](../../../act/public/2018/32-social-security-act-2018.md#DLM6783242) of the Act:
-  - (viii) widow’s benefit and domestic purposes benefit (as saved by [clause 55 of Schedule 1](../../../act/public/2018/32-social-security-act-2018.md#DLM6784359) of the Act):
+  - (viii) widow’s benefit and domestic purposes benefit (as saved by [clause 55](../../../act/public/2018/32-social-security-act-2018.md#DLM6784359) of Schedule 1 of the Act):
 - (b) the amount of any tax withheld or deducted under [section RD 11(3)](../../../act/public/2007/97-income-tax-act-2007.md#DLM1519963) of the Income Tax Act 2007 for all or any of those benefits
 
 **redundancy payment** means a payment (before the deduction of income tax) made in relation to the termination of a person’s employment if—
@@ -5708,8 +5708,8 @@ In this subpart, unless the context otherwise requires,—
 **applicable payment** means any of the following:
 
 - (a) an advance payment of all or part of 1 or more instalments of a benefit under [section 347](../../../act/public/2018/32-social-security-act-2018.md#DLM6783833) of the Act:
-- (b) a payment under the Special Needs Grants Programme (excluding Parts 5, 6, and 6A) established and approved on 18 December 1998 (and continued under [clause 21 of Schedule 1](../../../act/public/2018/32-social-security-act-2018.md#DLM6784321) of the Act):
-- (c) a payment under the Recoverable Assistance Programme (excluding Part 3A) established and approved on 15 February 1999 (and continued under [clause 21 of Schedule 1](../../../act/public/2018/32-social-security-act-2018.md#DLM6784321) of the Act)
+- (b) a payment under the Special Needs Grants Programme (excluding Parts 5, 6, and 6A) established and approved on 18 December 1998 (and continued under [clause 21](../../../act/public/2018/32-social-security-act-2018.md#DLM6784321) of Schedule 1 of the Act):
+- (c) a payment under the Recoverable Assistance Programme (excluding Part 3A) established and approved on 15 February 1999 (and continued under [clause 21](../../../act/public/2018/32-social-security-act-2018.md#DLM6784321) of Schedule 1 of the Act)
 
 **applicant** means—
 
@@ -6152,7 +6152,7 @@ In this subpart,—
 - (b) is recoverable, from the person’s estate, under [regulation 212(2)](#LMS96772) (recovery from estate of deceased beneficiary of excess amount beneficiary obtained); or
 - (c) is recoverable, from the person’s estate, under [regulation 213(2)](#LMS96775) (recovery from estate of beneficiary’s deceased spouse or partner of excess amount beneficiary obtained); or
 - (d) may be recovered from the person as a debt due to the Crown under [section 27X](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 (as that section is saved by [section 256(1)](../../../act/public/1991/142-child-support-act-1991.md#DLM257729) of the Child Support Act 1991); or
-- (e) is an amount of maintenance debt within the meaning of [section 61CA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 (as that section is saved by [clause 49 of Schedule 1](../../../act/public/2018/32-social-security-act-2018.md#DLM6784351) of the Act) that may be recovered from the person
+- (e) is an amount of maintenance debt within the meaning of [section 61CA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 (as that section is saved by [clause 49](../../../act/public/2018/32-social-security-act-2018.md#DLM6784351) of Schedule 1 of the Act) that may be recovered from the person
 
 **salary or wages** includes commission, and any other remuneration from employment.
 
@@ -9153,7 +9153,7 @@ In this schedule, unless the context otherwise requires,—
 
 **ex gratia payment** means a payment made without an acknowledgement of legal liability
 
-**Health New Zealand** has the meaning in [section 4](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of the Pae Ora (Healthy Futures) Act 2022
+**Health New Zealand** has the meaning in [section 4](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of the Healthy Futures (Pae Ora) Act 2022
 
 **health services** has the same meaning as in [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000
 
@@ -9168,6 +9168,7 @@ SR 2011/287 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - Schedule 8 clause 5 **Crown** paragraph (d): amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Schedule 8 clause 5 **DHB**: revoked, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Schedule 8 clause 5 **Health New Zealand**: inserted, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Schedule 8 clause 5 **Health New Zealand**: amended, on 10 July 2026, by [section 41(2)](../../../act/public/2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 - Schedule 8 clause 5 **predecessor in title**: amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 
 </details>
@@ -10509,6 +10510,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40): [section 41(2)](../../../act/public/2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628)
 
 Social Security (Modernisation) Amendment Act 2026 (2026 No 27): Part 1 [subpart 2](../../../act/public/2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612758), Part 2 [subpart 2](../../../act/public/2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612767)
 
