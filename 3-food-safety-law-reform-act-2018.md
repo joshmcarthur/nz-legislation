@@ -9,11 +9,25 @@ assent: "2018-03-01"
 
 # Food Safety Law Reform Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/3-food-safety-law-reform-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/3-food-safety-law-reform-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/3/en/2018-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/3-food-safety-law-reform-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/3-food-safety-law-reform-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/3/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 10 July 2026
 
 **Assent:** 1 March 2018
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Ministry for Primary Industries.
+
+<details><summary>Amendment history</summary>
+
+- Food Safety Law Reform Act 2018: repealed, on 10 July 2026, by [section 284](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850421) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -1138,7 +1152,7 @@ Replace [section 28A](../1999/93-animal-products-act-1999.md#DLM34368) with:
 
 > (2) Sections 20(2) to (4) and 21 to 23 apply to the application as if it were an application under section 20(1).
 
-(3) Replace section [34(3)(b) and (c)](../1999/93-animal-products-act-1999.md#DLM34379) with:
+(3) Replace [section 34(3)(b) and (c)](../1999/93-animal-products-act-1999.md#DLM34379) with:
 
 > - (b) during or in respect of matters occurring during any period when the operator operates under the plan as a risk management programme, unless the regulations or any supplementary notice provides otherwise,—
 >   - (i) the operator is to be treated as a person who is required to have a risk management programme in respect of those operations; and
@@ -4163,20 +4177,22 @@ Insert the Schedule 1 set out in [Schedule 2](#DLM6846226) of this Act as the fi
 >
 > (3) An Order in Council cannot be made under this clause on or after the 4-year date.
 
-**Legislative history**
+**Notes**
 
-2016-06-02 Introduction (Bill 135–1)
+### 1 General
 
-2016-08-16 First reading and referral to Primary Production Committee
+This is a consolidation of the Food Safety Law Reform Act 2018 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-2016-12-19 Reported from Primary Production Committee (Bill 135–2)
+### 2 Legal status
 
-2017-06-22 Second reading
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-2018-02-14 Committee of the whole House (Bill 135–3)
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-2018-02-22 Third reading
+### 3 Editorial and format changes
 
-2018-03-01 Royal assent
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-This Act is administered by the Ministry for Primary Industries.
+### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41): [Part 10](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850422)
