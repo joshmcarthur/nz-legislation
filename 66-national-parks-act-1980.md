@@ -9,9 +9,9 @@ assent: "1980-12-17"
 
 # National Parks Act 1980
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/66-national-parks-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/66-national-parks-act-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1980/66-national-parks-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/66/en/2026-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/66-national-parks-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/66-national-parks-act-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1980/66-national-parks-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/66/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2026
+**Version as at:** 10 July 2026
 
 **Assent:** 17 December 1980
 
@@ -1246,12 +1246,12 @@ may, subject to the relevant conservation management strategy or management plan
 
 (6) Nothing in this section authorises any person to do anything on or in respect of any private land.
 
-(7) This section is subject to [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/45-forests-west-coast-accord-act-2000.md) of the Forests (West Coast Accord) Act 2000, in relation to land that is added to a national park as a result of a declaration under [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/45-forests-west-coast-accord-act-2000.md) of that Act.
+(7) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 49: replaced, on 1 July 1996, by [section 5(1)](../1996/4-national-parks-amendment-act-1996.md#DLM373626) of the National Parks Amendment Act 1996 (1996 No 4).
-- Section 49(7): inserted, on 21 October 2000, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/45-forests-west-coast-accord-act-2000.md) of the Forests (West Coast Accord) Act 2000 (2000 No 45).
+- Section 49(7): repealed, on 10 July 2026, by [section 294](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850455) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 
 </details>
 
@@ -2608,7 +2608,7 @@ All actions and proceedings by or on behalf of the Crown in connection with any 
 
 #### 76 Records of title in respect of national parks
 
-(1) The  Registrar-General of Land must, on completion of such surveys (if any) as may be necessary, and on being requested in writing to do so by the Director-General, issue a record or records of title under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) in the name of the Sovereign in respect of any such land.
+(1) The Registrar-General of Land must, on completion of such surveys (if any) as may be necessary, and on being requested in writing to do so by the Director-General, issue a record or records of title under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) in the name of the Sovereign in respect of any such land.
 
 (2) Subsection (1) shall not oblige any person to register any lease or licence granted under this Act.
 
@@ -2917,6 +2917,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41): [section 294](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850455)
+
 Game Animal Council (Herds of Special Interest) Amendment Act 2026 (2026 No 36): [Part 2](../2026/36-game-animal-council-herds-of-special-interest-amendment-act-2026.md#LMS1519636)
 
 Te Ture Whakatupua mō Te Kāhui Tupua 2025/Taranaki Maunga Collective Redress Act 2025 (2025 No 1): [section 127](../2025/1-te-ture-whakatupua-mo-te-kahui-tupua-2025-taranaki-maunga-collective-redress.md#LMS899837)
@@ -2970,8 +2972,6 @@ Local Government Act 2002 (2002 No 84): [section 262](../2002/84-local-governmen
 Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 (2002 No 11): [section 38(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md)
 
 Royal New Zealand Foundation of the Blind Act 2002 (2002 No 3 (P)): [section 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/2002/3-royal-new-zealand-foundation-of-the-blind-act-2002.md)
-
-Forests (West Coast Accord) Act 2000 (2000 No 45):[section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/45-forests-west-coast-accord-act-2000.md)
 
 Animal Welfare Act 1999 (1999 No 142): [section 194](../1999/142-animal-welfare-act-1999.md#DLM51965)
 
