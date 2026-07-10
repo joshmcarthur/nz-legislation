@@ -9,9 +9,9 @@ assent: "2000-08-19"
 
 # Employment Relations Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2026-06-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 June 2026
+**Version as at:** 10 July 2026
 
 **Assent:** 19 August 2000
 
@@ -13018,12 +13018,12 @@ The manufacture or supply of surgical and dialysis solutions.
 
 #### 13
 
-The manufacture or supply of a pharmaceutical that is for the time being listed in the pharmaceutical schedule under the [Pae Ora (Healthy Futures) Act 2022](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399).
+The manufacture or supply of a pharmaceutical that is for the time being listed in the pharmaceutical schedule under the [Healthy Futures (Pae Ora) Act 2022](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399).
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 Part A clause 13: substituted, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
-- Schedule 1 Part A clause 13: amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Schedule 1 Part A clause 13: amended, on 10 July 2026, by [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 
 </details>
 
@@ -13217,7 +13217,7 @@ In this code, unless the context otherwise requires,—
 
 **services**—
 
-- (a) has the same meaning as in [section 4](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of the Pae Ora (Healthy Futures) Act 2022; and
+- (a) has the same meaning as in [section 4](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of the Healthy Futures (Pae Ora) Act 2022; and
 - (b) to avoid doubt,—
   - (i) includes cleaning services, food catering services, laundry services, and orderly services; but
   - (ii) does not include building construction services.
@@ -13229,6 +13229,7 @@ In this code, unless the context otherwise requires,—
 - Schedule 1B clause 3 **life preserving services** paragraph (e): added, on 22 December 2006, by [clause 4](../../../secondary-legislation/pco-drafted/2006/395-employment-relations-code-of-good-faith-for-public-health-sector-order-2006.md#DLM423943) of the Employment Relations (Code of Good Faith for Public Health Sector) Order 2006 (SR 2006/395).
 - Schedule 1B clause 3 **life preserving services** paragraph (f): added, on 22 December 2006, by [clause 4](../../../secondary-legislation/pco-drafted/2006/395-employment-relations-code-of-good-faith-for-public-health-sector-order-2006.md#DLM423943) of the Employment Relations (Code of Good Faith for Public Health Sector) Order 2006 (SR 2006/395).
 - Schedule 1B clause 3 **services** paragraph (a): replaced, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Schedule 1B clause 3 **services** paragraph (a): amended, on 10 July 2026, by [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 
 </details>
 
@@ -13278,13 +13279,13 @@ Every employer must be a good employer.
 
 #### 7 Health sector principles
 
-The parties must recognise and support the health sector principles in [section 7(1)](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575484) of the Pae Ora (Healthy Futures) Act 2022.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1B clause 7: replaced, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Schedule 1B clause 7: repealed, on 10 July 2026, by [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 
 </details>
+
+*\[Repealed\]*
 
 ### Collective bargaining
 
@@ -15211,6 +15212,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40): [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628)
 
 Public Service Amendment Act 2026 (2026 No 23): [section 60](../2026/23-public-service-amendment-act-2026.md#LMS1461368)
 
