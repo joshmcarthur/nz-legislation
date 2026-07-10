@@ -9,9 +9,9 @@ assent: "1997-11-21"
 
 # Agricultural Compounds and Veterinary Medicines Act 1997
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/87/en/2022-11-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/87/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 November 2022
+**Version as at:** 10 July 2026
 
 **Assent:** 21 November 1997
 
@@ -81,11 +81,14 @@ An Act to reform and restate the law relating to agricultural compounds, and to 
   - (v) diagnosing the condition of animals; or
   - (vi) preventing or treating conditions of animals; or
   - (vii) enhancing the effectiveness of an agricultural compound used for the treatment of plants and animals; or
-  - (viii) marking animals; and
+  - (viii) marking animals; or
+  - (ix) mitigating adverse impacts on the environment; or
+  - (x) mitigating emissions that contribute to climate change; and
 - (b) includes—
   - (i) any veterinary medicine, substance, mixture of substances, or biological compound used for post-harvest treatment of raw primary produce; and
   - (ii) anything used or intended to be used as feed for animals; and
-  - (iii) any substance, mixture of substances, or biological compound declared to be an agricultural compound for the purposes of this Act by Order in Council made under subsection (2)
+  - (iii) any substance, mixture of substances, or biological compound declared to be an agricultural compound for the purposes of this Act by Order in Council made under subsection (2); and
+  - (iv) any substance, mixture of substances, or biological compound used, or intended for use, for a purpose specified by Order in Council made under subsection (2)
 
 **agricultural security** means the exclusion, eradication, and effective management of—
 
@@ -204,13 +207,12 @@ An Act to reform and restate the law relating to agricultural compounds, and to 
 - (ab) if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
 - (b) a day in the period commencing on 20 December in any year and ending with 15 January in the following year.
 
-(2) The Governor-General may from time to time, by Order in Council, declare—
+(2) The Governor-General may from time to time, by Order in Council, for the purposes of this Act,—
 
-- (a) any substance to be an agricultural compound; or
-- (b) any entity to be a pest; or
-- (c) any entity not to be a pest—
-
-for the purposes of this Act.
+- (a) declare any substance, mixture of substances, or biological compound to be an agricultural compound; or
+- (b) specify for the purpose of paragraph (b)(iv) of the definition of **agricultural compound** a purpose for which a substance, mixture of substances, or biological compound is used or intended to be used; or
+- (c) declare any entity to be a pest; or
+- (d) declare any entity not to be a pest.
 
 (3) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
@@ -229,6 +231,9 @@ for the purposes of this Act.
 - Section 2(1) **accredited person**: repealed, on 18 October 2007, by [section 4(1)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970079) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 2(1) **ACVM officer**: inserted, on 18 October 2007, by [section 4(2)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970079) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 2(1) **agricultural compound**: replaced, on 18 October 2007, by [section 4(3)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970079) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 2(1) **agricultural compound** paragraph (a)(ix): inserted, on 10 July 2026, by [section 4(1)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850078) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 2(1) **agricultural compound** paragraph (a)(x): inserted, on 10 July 2026, by [section 4(1)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850078) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 2(1) **agricultural compound** paragraph (b)(iv): inserted, on 10 July 2026, by [section 4(2)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850078) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 2(1) **authorised person**: repealed, on 18 October 2007, by [section 4(4)(a)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970079) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 2(1) **authorised place**: amended, on 18 October 2007, by [section 4(4)(b)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970079) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 2(1) **code of practice**: repealed, on 18 October 2007, by [section 4(4)(c)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970079) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
@@ -248,6 +253,7 @@ for the purposes of this Act.
 - Section 2(1) **veterinarian**: amended, on 22 December 2005, by [section 105](../2005/126-veterinarians-act-2005.md#DLM364675) of the Veterinarians Act 2005 (2005 No 126).
 - Section 2(1) **working day** paragraph (a): replaced, on 12 April 2022, by [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838) o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848) of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
 - Section 2(1) **working day** paragraph (ab): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
+- Section 2(2): replaced, on 10 July 2026, by [section 4(3)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850078) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 2(3): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -615,9 +621,12 @@ The importer of any goods may, for the purposes of [section 6(3)(a)(i)](#DLM4150
 
 (2) The registrant may apply to the Director-General to vary 1 or more of the conditions on a registered trade name product.
 
+(3) Subsection (1)(b) does not apply to a substance, mixture of substances, or biological compound that is exempt from registration as an agricultural compound under [section 8A](#DLM1100239) for a limited period of time.
+
 <details><summary>Amendment history</summary>
 
 - Section 9(1)(b): amended, on 18 October 2007, by [section 12](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970105) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 9(3): inserted, on 10 July 2026, by [section 5](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS1002008) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 
 </details>
 
@@ -888,7 +897,7 @@ The Director-General must, when evaluating the risks and benefits under [section
 
 (1) The registration of a trade name product remains in force until—
 
-- (a) the registration expires in accordance with [section 21(2)](#DLM415087) or [section 27(3)](#DLM415094); or
+- (a) the registration expires in accordance with [section 21(2)](#DLM415087), [22B(2)](#LMS1646705), or [section 27(3)](#DLM415094); or
 - (b) the registration is cancelled in accordance with [section 27(6)](#DLM415094) or [32A](#DLM4724127); or
 - (c) the trade name product is reassessed in accordance with [section 29](#DLM415098) or [section 30](#DLM415099), and declined; or
 - (d) the registration is surrendered by the registrant in accordance with [section 34(1)](#DLM415105); or
@@ -912,9 +921,58 @@ The Director-General must, when evaluating the risks and benefits under [section
 
 <details><summary>Amendment history</summary>
 
+- Section 22(1)(a): amended, on 10 July 2026, by [section 6](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850079) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 22(1)(b): amended, on 31 August 2012, by [section 5](../2012/58-agricultural-compounds-and-veterinary-medicines-amendment-act-2012.md#DLM3453040) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).
 - Section 22(2)(b): amended, on 18 October 2007, by [section 15(1)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970108) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 22(3): replaced, on 18 October 2007, by [section 15(2)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970108) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+
+</details>
+
+<a id="LMS1643862"></a>
+
+#### 22A Renewal of registration
+
+(1) A registrant may apply to renew the registration of a trade name product in accordance with [section 10](#DLM415072) if—
+
+- (a) the registration of the trade name product is in force; and
+- (b) the registration details held by the Director-General are current and the product remains compliant with the conditions and approvals granted as part of the registration.
+
+(2) If the Director-General receives an application for renewal that meets the requirements of [section 10](#DLM415072), the registration for which renewal is sought does not expire until,—
+
+- (a) for an application granted under [section 22B(1)](#LMS1646705), the date on which the application is granted; and
+- (b) for an application refused under [section 22B(3)](#LMS1646705), the later of the following:
+  - (i) the date on which the application is refused:
+  - (ii) the date on which registration expires in accordance with [section 21(2)](#DLM415087) or [27(3)](#DLM415094).
+
+(3) [Sections 11](#DLM415073) and [12](#DLM415074) apply to an application for renewal.
+
+(4) [Sections 9](#DLM415071) and [13 to 21](#DLM415077) do not apply to an application for renewal.
+
+<details><summary>Amendment history</summary>
+
+- Section 22A: inserted, on 10 July 2026, by [section 7](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850082) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+
+</details>
+
+<a id="LMS1646705"></a>
+
+#### 22B Decision on application for renewal
+
+(1) The Director-General may grant an application made under [section 22A](#LMS1643862) if the Director-General is satisfied that—
+
+- (a) the registration of the trade name product was in force at the time when the application was received; and
+- (b) the registration details held by the Director-General are current and the product remains compliant with the conditions and approvals granted as part of the registration.
+
+(2) The decision to grant an application may provide—
+
+- (a) that the registration expires on a fixed date; or
+- (b) that the registration expires when the purpose of the registration has been achieved.
+
+(3) If the Director-General is not satisfied that the requirements in subsection (1)(a) or (b) have been met, the Director-General must refuse to grant the application and the registration expires in accordance with [section 22A(2)(b)](#LMS1643862).
+
+<details><summary>Amendment history</summary>
+
+- Section 22B: inserted, on 10 July 2026, by [section 7](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850082) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 
 </details>
 
@@ -1221,8 +1279,8 @@ For the purposes of [sections 29](#DLM415098) and [30](#DLM415099), **new inform
 
 (4) The registration may be cancelled if—
 
-- (a) fees or charges under this Act or under regulations are payable for the registration or for the trade name product; and
-- (b) the fees or charges are not paid within 20 working days after the Director-General sends a written demand for payment to the person liable to pay.
+- (a) fees, charges, or levies under this Act or under regulations are payable for the registration or for the trade name product; and
+- (b) the fees, charges, or levies are not paid within 20 working days after the Director-General sends a written demand for payment to the person liable to pay.
 
 (5) If the Director-General decides to cancel any registration under this section, he or she must give written notice of the decision to the registrant, specifying—
 
@@ -1239,6 +1297,8 @@ For the purposes of [sections 29](#DLM415098) and [30](#DLM415099), **new inform
 <details><summary>Amendment history</summary>
 
 - Section 32A: inserted, on 31 August 2012, by [section 9](../2012/58-agricultural-compounds-and-veterinary-medicines-amendment-act-2012.md#DLM3453044) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).
+- Section 32A(4)(a): amended, on 10 July 2026, by [section 8](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850083) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 32A(4)(b): amended, on 10 July 2026, by [section 8](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850083) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 
 </details>
 
@@ -1254,11 +1314,13 @@ No compensation or damages are payable to any person for any loss whatsoever ari
 - (d) the suspension of the registration of a trade name product under [section 30A](#DLM1101343); or
 - (e) the cancellation of the registration of a trade name product under [section 32A](#DLM4724127); or
 - (f) the revocation of the registration of a trade name product under [section 57](#DLM415133); or
-- (g) the issuance of a prohibition order under [section 57A](#DLM1102911).
+- (g) the issuance of a prohibition order under [section 57A](#DLM1102911); or
+- (h) the withdrawal of or refusal to provide a service under [section 81J(1)(c)](#DLM1103811).
 
 <details><summary>Amendment history</summary>
 
 - Section 33: replaced, on 31 August 2012, by [section 10](../2012/58-agricultural-compounds-and-veterinary-medicines-amendment-act-2012.md#DLM3453046) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).
+- Section 33(h): inserted, on 10 July 2026, by [section 9](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850084) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 
 </details>
 
@@ -1596,7 +1658,7 @@ In this Part,—
 
 - (a) this Act; or
 - (b) regulations; or
-- (c) a notice issued under [section 44ZN](#DLM4724702) or [76A](#DLM1102969)
+- (c) a notice issued under [section 44ZN](#DLM4724702) or [76A](#LMS1646653)
 
 **specified conviction** means—
 
@@ -2546,7 +2608,7 @@ If the Director-General is required to consult a person or a category or class o
   - (iii) by a recognised agency, recognised person, or recognised class:
 - (c) performance standards or other requirements that must be met by a recognised agency when it is managing or carrying out, or a recognised person or recognised class when it is carrying out, its specified functions and activities.
 
-(2) Notices must be issued in accordance with the process set out in [section 76A(2) to (4B)](#DLM1102969) (applied with all necessary modifications).
+(2) Notices must be issued in accordance with the process set out in [section 76A(2) to (8)](#LMS1646653) (applied with all necessary modifications).
 
 (3) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
@@ -2558,7 +2620,7 @@ If the Director-General is required to consult a person or a category or class o
 | **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
 |  | • publish it in the *Gazette*; or |  |
 |  | • notify it in the *Gazette* specifying where copies of it may be inspected or obtained and make it available for inspection free of charge, and for purchase at a reasonable cost, at the head office of the Ministry and at such other places as the Director-General determines |  |
-|  | • The Director-General must also comply with [section 76A(4B)](#DLM1102969) |  |
+|  | • The Director-General must also comply with [section 76A(4B)](#LMS1646653) |  |
 | **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
@@ -2566,6 +2628,7 @@ If the Director-General is required to consult a person or a category or class o
 <details><summary>Amendment history</summary>
 
 - Section 44ZN: inserted, on 31 August 2012, by [section 11](../2012/58-agricultural-compounds-and-veterinary-medicines-amendment-act-2012.md#DLM3453048) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).
+- Section 44ZN(2): amended, on 10 July 2026, by [section 10](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850085) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 44ZN(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 44ZN(3): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
@@ -3524,71 +3587,13 @@ In this Part, **protected period** means,—
 
 #### 76A Director-General may set specifications and other detailed requirements
 
-(1) The Director-General may from time to time issue notices setting specifications and other detailed requirements that—
-
-- (a) are specified or contemplated by or necessary to give effect to any regulation made under [section 75](#DLM415171); or
-- (b) are necessary or desirable to amplify the manner in which the requirements of any such regulation may or must be achieved.
-
-(2) Before issuing a notice under this section, the Director-General must do everything reasonably practicable to consult with the organisations for the time being considered by the Director-General to represent the interests of persons who will or may be affected by the specifications or other detailed requirements contained in the notice.
-
-(3) Subsection (2) does not apply where the Director-General considers it desirable in the public interest that the notice be issued urgently.
-
-(4) A failure to comply with subsection (2) does not affect the validity of a notice issued under this section.
-
-**Secondary legislation**
-
-(4A) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements), unless the notice applies only to 1 or more named persons.
-
-(4B) In addition to complying with the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104), the Director-General must, if the Director-General considers it practicable, cause a notice that is secondary legislation to be brought to the attention of persons likely to be affected by it by notice or publication in any newspaper or trade journal, or by any other practicable means (including electronic means).
-
-**Other notices**
-
-(4C) Subsections (5) to (7) apply if a notice is not secondary legislation.
-
-(5) The Director-General must—
-
-- (a) notify the persons affected by the notice individually in writing, whether personally by post or facsimile addressed to the person, or by electronic means acceptable to the person; and
-- (b) either—
-  - (i) supply them with a copy of the specifications or other requirements; or
-  - (ii) notify them where they may inspect a copy free of charge (which may include inspection by electronic means) or obtain a copy on payment of a reasonable charge.
-
-(6) Where it is not possible or practicable to notify a matter in accordance with subsection (5), the Director-General must—
-
-- (a) either publish the specifications or other requirements in the *Gazette*, or notify their making or existence in the *Gazette*; and
-- (b) where the Director-General considers it practicable, cause them to be brought to the attention of persons likely to be affected by them by notice or publication in any newspaper or trade journal, or by any other practicable means (including electronic means).
-
-(7) If the specifications or other requirements are notified only, and not published, in the *Gazette*—
-
-- (a) the Director-General must make copies available for inspection free of charge, and for purchase at a reasonable cost, at the head office of the Ministry and at such other places as the Director-General determines; and
-- (b) the *Gazette* notice must specify where a copy may be inspected or obtained.
-
-**Example**
-
-|  |  |  |
-| --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
-|  | • publish it in the *Gazette*; or |  |
-|  | • notify it in the *Gazette* specifying where copies of it may be inspected or obtained and make it available for inspection free of charge, and for purchase at a reasonable cost, at the head office of the Ministry and at such other places as the Director-General determines |  |
-|  | • The Director-General must also comply with subsection (4B) |  |
-|  | The Ministry of Foreign Affairs and Trade considers that the secondary legislation may have international transparency obligations under the CPTPP. As a result the maker may also have to comply with [s 75](../2019/58-legislation-act-2019.md#LMS260406) of the Legislation Act 2019 | LA19 [ss 74(2)](../2019/58-legislation-act-2019.md#LMS260122), [75](../2019/58-legislation-act-2019.md#LMS260406) |
-| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
-
 <details><summary>Amendment history</summary>
 
-- Section 76A: inserted, on 18 October 2007, by [section 45](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970156) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 76A(2): amended, on 31 August 2012, by [section 17](../2012/58-agricultural-compounds-and-veterinary-medicines-amendment-act-2012.md#DLM3453116) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).
-- Section 76A(4A) heading: inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
-- Section 76A(4A): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
-- Section 76A(4B): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
-- Section 76A(4C) heading: inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
-- Section 76A(4C): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
-- Section 76A(5): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
-- Section 76A(5)(a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 76A: repealed, on 10 July 2026, by [section 11](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850086) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM415172"></a>
 
@@ -3598,6 +3603,75 @@ The Minister must recommend the making of an Order in Council under [section 75(
 
 - (a) that the likely cost of assessing and registering an agricultural compound as a trade name product is greater than the likely risks from the use of that agricultural compound without registration; or
 - (b) the likely risks of that substance, mixture of substances, or biological compound if used as an agricultural compound are already adequately managed by restrictions placed on that substance, mixture of substances, or biological compound under any other Act.
+
+<a id="LMS1646653"></a>
+
+#### 76A Director-General may set specifications and other detailed requirements
+
+(1) The Director-General may from time to time issue notices setting specifications and other detailed requirements that—
+
+- (a) are specified or contemplated by, or necessary to give effect to, any regulation made under [section 75](#DLM415171); or
+- (b) are necessary or desirable to amplify the manner in which the requirements of any such regulation may or must be achieved.
+
+(2) Before issuing a notice under this section, the Director-General must do everything reasonably practicable to consult the organisations for the time being considered by the Director-General to represent the interests of persons who will or may be affected by the specifications or other detailed requirements contained in the notice.
+
+(3) Subsection (2) does not apply if the Director-General considers it desirable in the public interest that the notice be issued urgently.
+
+(4) Subsection (2) does not apply if—
+
+- (a) the notice (the **new notice**) amends or replaces a notice (the **affected notice**); and
+- (b) the Director-General considers that the amendment or replacement of the affected notice is minor in effect or corrects a minor or technical error.
+
+(5) However, if 1 or more parts of a new notice do not meet the test in subsection (4)(b), subsection (2) applies in respect of those parts only.
+
+(6) A failure to comply with subsection (2) does not affect the validity of a notice issued under this section.
+
+**Secondary legislation**
+
+(7) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements), unless the notice applies only to 1 or more named persons.
+
+(8) In addition to complying with the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104), the Director-General must, if the Director-General considers it practicable, cause a notice that is secondary legislation to be brought to the attention of persons likely to be affected by it by notice or publication in any newspaper or trade journal, or by any other practicable means (including electronic means).
+
+**Other notices**
+
+(9) Subsections (10) to (12) apply if a notice is not secondary legislation.
+
+(10) The Director-General must—
+
+- (a) notify the persons affected by the notice individually in writing, whether by post or facsimile addressed to the person or by electronic means acceptable to the person; and
+- (b) either—
+  - (i) supply them with a copy of the specifications or other requirements; or
+  - (ii) notify them where they may inspect a copy free of charge (which may include inspection by electronic means) or obtain a copy on payment of a reasonable charge.
+
+(11) If it is not possible or practicable to notify a matter in accordance with subsection (10), the Director-General must—
+
+- (a) either—
+  - (i) publish the specifications or other requirements in the *Gazette*; or
+  - (ii) notify their making or existence in the *Gazette*; and
+- (b) if the Director-General considers it practicable, cause them to be brought to the attention of persons likely to be affected by them by notice or publication in any newspaper or trade journal, or by any other practicable means (including electronic means).
+
+(12) If the specifications or other requirements are notified only, and not published, in the *Gazette*,—
+
+- (a) the Director-General must make copies available for inspection free of charge, and for purchase at a reasonable cost, at the head office of the Ministry and at such other places as the Director-General determines; and
+- (b) the *Gazette* notice must specify where a copy may be inspected or obtained.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in accordance with the [Legislation (Publication) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md#LMS470228) | LA19 [s 74(1)(aa)](../2019/58-legislation-act-2019.md#LMS260122) |
+|  | Subsection (6) must also be complied with |  |
+|  | The Ministry of Foreign Affairs and Trade considers that the secondary legislation may have international transparency obligations under the CPTPP. As a result, the maker may also have to comply with [s 75](../2019/58-legislation-act-2019.md#LMS260406) of the Legislation Act 2019 | LA19 [ss 74(2)](../2019/58-legislation-act-2019.md#LMS260122), [75](../2019/58-legislation-act-2019.md#LMS260406) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 76A: inserted, on 10 July 2026, by [section 12](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850090) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+
+</details>
 
 <a id="DLM415173"></a>
 
@@ -3938,10 +4012,7 @@ The methods by which costs may be recovered under the cost recovery sections are
 
 (4) The Minister may not recommend the making of regulations under this section unless satisfied that, to the extent appropriate in the circumstances, the requirements of [sections 81](#DLM415179) and [81B](#DLM1102995) have been met.
 
-(5) Regulations under this section—
-
-- (a) are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
-- (b) must be confirmed by an Act (*see* [subpart 3](../2019/58-legislation-act-2019.md#DLM7298438) of Part 5 of the Legislation Act 2019).
+(5) Regulations made under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 **Example**
 
@@ -3956,7 +4027,7 @@ The methods by which costs may be recovered under the cost recovery sections are
 <details><summary>Amendment history</summary>
 
 - Section 81E: inserted, on 18 October 2007, by [section 51](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970164) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 81E(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 81E(5): replaced, on 10 July 2026, by [section 13](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850091) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 
 </details>
 
@@ -5062,6 +5133,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41): [Part 1](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850119)
 
 Statutes Amendment Act 2022 (2022 No 75): [section 4](../2022/75-statutes-amendment-act-2022.md#LMS599997)
 
