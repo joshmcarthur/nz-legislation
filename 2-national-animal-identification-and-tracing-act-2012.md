@@ -9,9 +9,9 @@ assent: "2012-02-20"
 
 # National Animal Identification and Tracing Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/2-national-animal-identification-and-tracing-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/2-national-animal-identification-and-tracing-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/2-national-animal-identification-and-tracing-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/2/en/2022-11-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/2-national-animal-identification-and-tracing-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/2-national-animal-identification-and-tracing-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/2-national-animal-identification-and-tracing-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/2/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 November 2022
+**Version as at:** 10 July 2026
 
 **Assent:** 20 February 2012
 
@@ -544,7 +544,7 @@ The Minister may, by notice in writing to the NAIT organisation, state the Gover
 (3) However, the Minister is not required to consult if the Minister is satisfied that—
 
 - (a) the policy or standard needs to be issued, amended, or revoked urgently; or
-- (b) the amendment to the policy or standard is minor and will not adversely affect the substantial interests of any person.
+- (b) the test in [section 70B](#LMS1646352) is met.
 
 (4) If the Minister issues, amends, or revokes a policy, the Minister must give notice of the issue, amendment, or revocation—
 
@@ -572,6 +572,7 @@ The Minister may, by notice in writing to the NAIT organisation, state the Gover
 
 <details><summary>Amendment history</summary>
 
+- Section 12(3)(b): replaced, on 10 July 2026, by [section 300](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850465) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 12(4): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 12(5)(a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 12(5)(b): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
@@ -616,10 +617,9 @@ The Minister may, by notice in writing to the NAIT organisation, state the Gover
 - (b) consult those persons that the NAIT organisation reasonably considers to be representative of the interests of persons or classes of persons likely to be substantially affected by the NAIT animal identification standard; and
 - (c) be satisfied that the standard, in the context of the NAIT scheme, is efficient, effective, and appropriate.
 
-(4) However, the NAIT organisation is not required to consult under subsection (3)(b) if the NAIT organisation is satisfied that—
+(3A) Subsection (3) does not apply if the test in [section 70B](#LMS1646352) is met.
 
-- (a) the NAIT animal identification standard needs to be issued, amended, or revoked urgently; or
-- (b) an amendment to the NAIT animal identification standard is minor and will not adversely affect the substantial interests of any person.
+(4) However, the NAIT organisation is not required to consult under subsection (3)(b) if the NAIT organisation is satisfied that the NAIT animal identification standard needs to be issued, amended, or revoked urgently.
 
 (5) Any consultation undertaken by NAIT Limited before the commencement of subsection (3)(b) in respect of a NAIT animal identification standard is to be treated as consultation by the NAIT organisation for the purposes of subsection (3)(b).
 
@@ -639,6 +639,8 @@ The Minister may, by notice in writing to the NAIT organisation, state the Gover
 
 <details><summary>Amendment history</summary>
 
+- Section 14(3A): inserted, on 10 July 2026, by [section 301(1)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850466) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 14(4): replaced, on 10 July 2026, by [section 301(2)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850466) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 14(6): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -749,10 +751,9 @@ An information provider may, on behalf of a PICA, perform 1 or more of the follo
 - (a) consult those persons that the NAIT organisation reasonably considers to be representative of the interests of persons or classes of persons likely to be substantially affected by the accreditation standard; and
 - (b) be satisfied that the accreditation standard, in the context of the NAIT scheme, is efficient, effective, and appropriate.
 
-(4) However, the NAIT organisation is not required to consult under subsection (3)(a) if the NAIT organisation is satisfied that—
+(3A) Subsection (3) does not apply if the test in [section 70B](#LMS1646352) is met.
 
-- (a) the accreditation standard needs to be issued, amended, or revoked urgently; or
-- (b) an amendment to the accreditation standard is minor and will not adversely affect the substantial interests of any person.
+(4) However, the NAIT organisation is not required to consult under subsection (3)(a) if the NAIT organisation is satisfied that the accreditation standard needs to be issued, amended, or revoked urgently.
 
 (5) Any consultation undertaken by NAIT Limited before the commencement of subsection (3)(a) in respect of an accreditation standard is to be treated as consultation by the NAIT organisation for the purposes of subsection (3)(a).
 
@@ -772,6 +773,8 @@ An information provider may, on behalf of a PICA, perform 1 or more of the follo
 
 <details><summary>Amendment history</summary>
 
+- Section 19(3A): inserted, on 10 July 2026, by [section 302(1)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850467) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 19(4): replaced, on 10 July 2026, by [section 302(2)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850467) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 19(6): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -1908,10 +1911,7 @@ In making decisions under [section 57](#DLM3331500), the Minister must have rega
 
 (4) If an exemption is provided under subsection (2)(g), the reasons for it must be set out in the regulations' explanatory note.
 
-(5) Regulations under this section—
-
-- (a) are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
-- (b) must be confirmed by an Act (*see* [subpart 3](../2019/58-legislation-act-2019.md#DLM7298438) of Part 5 of the Legislation Act 2019).
+(5) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 **Example**
 
@@ -1925,7 +1925,7 @@ In making decisions under [section 57](#DLM3331500), the Minister must have rega
 
 <details><summary>Amendment history</summary>
 
-- Section 62(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 62(5): replaced, on 10 July 2026, by [section 303](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850469) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 
 </details>
 
@@ -2007,7 +2007,7 @@ In making decisions under [section 57](#DLM3331500), the Minister must have rega
 
 (2A) An order under subsection (1) or (2) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
-(2B) An order under subsection (2) must be confirmed by an Act (*see* [subpart 3](../2019/58-legislation-act-2019.md#DLM7298438) of Part 5 of the Legislation Act 2019).
+(2B) *\[Repealed\]*
 
 (3) The Minister must take the following steps to consult on the Minister's proposal to make the recommendation, before making it:
 
@@ -2082,7 +2082,7 @@ In making decisions under [section 57](#DLM3331500), the Minister must have rega
 <details><summary>Amendment history</summary>
 
 - Section 67(2A): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
-- Section 67(2B): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 67(2B): repealed, on 10 July 2026, by [section 304](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850470) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 
 </details>
 
@@ -2246,6 +2246,31 @@ In making decisions under [section 57](#DLM3331500), the Minister must have rega
 
 </details>
 
+### Making instruments that make minor amendments or correct minor or technical errors
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 10 July 2026, by [section 305](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850475) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+
+</details>
+
+<a id="LMS1646352"></a>
+
+#### 70B Making instruments that make minor amendments or correct minor or technical errors
+
+(1) The test in this section is met if the maker of an instrument is satisfied that—
+
+- (a) the instrument that is to be made (the **new instrument**) amends or replaces an instrument made under this Act (the **affected instrument**); and
+- (b) the amendment or replacement of the affected instrument is minor in effect or corrects a minor or technical error.
+
+(2) However, if the maker considers that 1 or more parts of the new instrument do not meet the test in subsection (1)(b), the full requirements for making the instrument apply in respect of those parts only.
+
+<details><summary>Amendment history</summary>
+
+- Section 70B: inserted, on 10 July 2026, by [section 305](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850475) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+
+</details>
+
 ### Transitional provisions
 
 <a id="DLM3430567"></a>
@@ -2378,8 +2403,14 @@ A PICA who purchased animal identification devices before the commencement date 
 
 |  |  |
 | --- | --- |
-| Cattle | All members of the subfamily Bovinae (including bison and buffalo that are farmed or kept in captivity) |
+| Cattle | All members of the subfamily Bovinae (including bison and buffalo) that are farmed or kept in captivity |
 | Deer | All members of the family Cervidae that are farmed or kept in captivity |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Cattle: replaced, on 10 July 2026, by [section 306](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850477) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+
+</details>
 
 <a id="DLM3752709"></a>
 
@@ -2450,11 +2481,11 @@ A PICA who purchased animal identification devices before the commencement date 
 
 (2) A fee or charge may be charged to recover the cost of the inspection or audit.
 
-(3) Before commencing an inspection or audit, the NAIT officer or NAIT authorised person must notify the PICA, the PICA’s delegate, and the PICA’s information provider (if any) that—
+(3) A fee or charge may be charged under subclause (2) only if, before commencing an inspection or audit, the NAIT officer or NAIT authorised person notifies the PICA, the PICA’s delegate, and the PICA’s information provider (if any) that—
 
 - (a) an inspection or audit (as the case may require) is to be carried out; and
 - (b) the inspection or audit may be conducted on a cost-recovery basis; and
-- (c) the PICA, the PICA's delegate, or the PICA's information provider may make a written submission before an adverse report is issued on the basis of the inspection or audit.
+- (c) the PICA, the PICA’s delegate, or the PICA’s information provider may make a written submission before an adverse report is issued on the basis of the inspection or audit.
 
 (4) This clause is subject to [section 138](24-search-and-surveillance-act-2012.md#DLM2136847) of the Search and Surveillance Act 2012 (which provides for a privilege against self-incrimination).
 
@@ -2463,6 +2494,7 @@ A PICA who purchased animal identification devices before the commencement date 
 <details><summary>Amendment history</summary>
 
 - Schedule 2 clause 2: replaced, on 14 December 2019, by [section 26](../2019/74-national-animal-identification-and-tracing-amendment-act-2019.md#LMS231012) of the National Animal Identification and Tracing Amendment Act 2019 (2019 No 74).
+- Schedule 2 clause 2(3): replaced, on 10 July 2026, by [section 307(1)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850478) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 
 </details>
 
@@ -2658,11 +2690,14 @@ Any duty imposed on a NAIT officer under this Part may be carried out instead by
 
 (2) In this clause, **issuing officer** has the meaning given in [section 3(1)](24-search-and-surveillance-act-2012.md#DLM2136542) of the Search and Surveillance Act 2012.
 
+(3) The provisions of [Part 4](24-search-and-surveillance-act-2012.md#DLM2136770) of the Search and Surveillance Act 2012 (except for [sections 118](24-search-and-surveillance-act-2012.md#DLM2136813) and [119](24-search-and-surveillance-act-2012.md#DLM2136815)) apply.
+
 2012 No 2 Schedule 2 cl 34
 
 <details><summary>Amendment history</summary>
 
 - Schedule 2 clause 9: replaced, on 14 December 2019, by [section 26](../2019/74-national-animal-identification-and-tracing-amendment-act-2019.md#LMS231012) of the National Animal Identification and Tracing Amendment Act 2019 (2019 No 74).
+- Schedule 2 clause 9(3): inserted, on 10 July 2026, by [section 307(2)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850478) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 
 </details>
 
@@ -2795,7 +2830,7 @@ Any duty imposed on a NAIT officer under this Part may be carried out instead by
 - (b) to the extent that the information is already in the public domain; or
 - (c) to the extent that the information is used for the purposes of, or in connection with, the exercise of powers conferred by this Act; or
 - (d) as provided for, by, or under this Act; or
-- (e) in connection with an investigation or inquiry concerning proceedings for an offence against this Act.
+- (e) in connection with an investigation or inquiry concerning proceedings for an offence against this Act (including any regulations made or standards issued under this Act) or any other Act.
 
 (3) A person who contravenes subclause (2) commits an offence and is liable on conviction,—
 
@@ -2807,6 +2842,7 @@ Any duty imposed on a NAIT officer under this Part may be carried out instead by
 <details><summary>Amendment history</summary>
 
 - Schedule 2 clause 14: replaced, on 14 December 2019, by [section 26](../2019/74-national-animal-identification-and-tracing-amendment-act-2019.md#LMS231012) of the National Animal Identification and Tracing Amendment Act 2019 (2019 No 74).
+- Schedule 2 clause 14(2)(e): replaced, on 10 July 2026, by [section 307(3)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850478) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 
 </details>
 
@@ -2868,14 +2904,14 @@ Any duty imposed on a NAIT officer under this Part may be carried out instead by
 
 #### 17 Offences relating to fitting NAIT devices
 
-(1) A PICA for a NAIT location or other location commits an offence who, contrary to the requirements prescribed by regulations made under this Act,—
+(1) A PICA for a NAIT location or other location commits an offence who, contrary to the requirements prescribed by this Act or regulations made under this Act,—
 
 - (a) fails to fit a NAIT device to a NAIT animal born in that location before the animal is first moved from the location or within the time specified in regulations made under this Act, whichever is the sooner, unless an exemption applies:
 - (b) in a case where a NAIT device is lost or becomes detached from a NAIT animal in that location, before the animal is moved from that location, fails—
   - (i) to apply a replacement device; and
   - (ii) to reregister that animal:
 - (c) fits a NAIT device prescribed for 1 species or sub-group of species to an animal of another species or sub-group of species:
-- (d) fits a NAIT device on an animal in a location other than a registered location:
+- (d) fits a NAIT device on an animal outside the registered location for the device:
 - (e) unless an exemption applies, when a NAIT animal arrives at that location without a NAIT device, fails either to—
   - (i) return the animal to the PICA who consigned the animal to the location; or
   - (ii) fit a replacement device to the animal and reregister it in the manner, and within the time, specified in regulations made under this Act.
@@ -2894,6 +2930,8 @@ Any duty imposed on a NAIT officer under this Part may be carried out instead by
 <details><summary>Amendment history</summary>
 
 - Schedule 2 clause 17: replaced, on 14 December 2019, by [section 26](../2019/74-national-animal-identification-and-tracing-amendment-act-2019.md#LMS231012) of the National Animal Identification and Tracing Amendment Act 2019 (2019 No 74).
+- Schedule 2 clause 17(1): amended, on 10 July 2026, by [section 307(4)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850478) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Schedule 2 clause 17(1)(d): replaced, on 10 July 2026, by [section 307(5)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850478) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 
 </details>
 
@@ -3296,10 +3334,17 @@ If a body corporate is convicted of an offence against this Act, a director or m
 
 (1) A copy of material incorporated by reference in regulations or standards made under this Act, including any amendment to or replacement of the material, must be—
 
-- (a) certified as a correct copy of the material by the chief executive of the Ministry or, in the case of standards made by the NAIT organisation, by the chief executive of that organisation; and
-- (b) retained by the chief executive of the Ministry or of the NAIT organisation, as the case requires.
+- (a) certified as a correct copy of the material by the Director-General or, in the case of standards made by the NAIT organisation, by the chief executive of that organisation; and
+- (b) retained by the Director-General or the chief executive of the NAIT organisation, as the case requires.
 
 (2) The production in proceedings of a certified copy of the material is, in the absence of evidence to the contrary, sufficient evidence of the incorporation of the material in the regulations or standards.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 3(1)(a): amended, on 10 July 2026, by [section 308(1)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850479) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Schedule 3 clause 3(1)(b): amended, on 10 July 2026, by [section 308(2)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850479) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+
+</details>
 
 <a id="DLM4274911"></a>
 
@@ -3310,7 +3355,7 @@ If a body corporate is convicted of an offence against this Act, a director or m
 - (a) the material would amend or replace existing material incorporated by reference, and the regulations or standards provide that references to that existing material include references to any amendment to or replacement of the material; or
 - (b) the Minister is satisfied that the NAIT organisation already uses, or has been adequately consulted on, the material proposed to be incorporated by reference.
 
-(2) Before regulations or standards are made that incorporate material by reference (including amendment or replacement material), the chief executive of the Ministry must—
+(2) Before regulations or standards are made that incorporate material by reference (including amendment or replacement material), the Director-General must—
 
 - (a) make copies of the material available for inspection during working hours for a reasonable period, free of charge, at the head office of the Ministry or of the NAIT organisation, as the case requires; and
 - (b) ensure that copies of the material are available for purchase; and
@@ -3322,20 +3367,33 @@ If a body corporate is convicted of an offence against this Act, a director or m
 
 (4) A failure to comply with subclause (2) does not invalidate regulations or standards that incorporate material by reference.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 4(2): amended, on 10 July 2026, by [section 308(1)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850479) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+
+</details>
+
 <a id="DLM4274912"></a>
 
 #### 5 Access to material incorporated by reference
 
-(1) The chief executive of the Ministry or of the NAIT organisation, as the case requires,—
+(1) The Director-General or the chief executive of the NAIT organisation, as the case requires,—
 
 - (a) must make any material that is incorporated by reference into regulations or standards made under this Act available for inspection at the head office of the Ministry or of the NAIT organisation, as the case requires, during working hours, free of charge; and
 - (b) must ensure that copies of the material are available for purchase; and
-- (c) may make copies of the material available in any other way that the chief executive considers appropriate (for example, on an Internet site); and
+- (c) may make copies of the material available in any other way that the Director-General or the chief executive of the NAIT organisation, as the case requires, considers appropriate (for example, on an Internet site); and
 - (d) must give notice in the *Gazette*—
   - (i) stating that the material is incorporated in the regulations or standards and giving the date on which they were made; and
   - (ii) setting out where and when the material may be inspected free of charge, and how it may be purchased.
 
 (2) A failure to comply with subclause (1) does not invalidate the regulations or standards that incorporate the material by reference.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 5(1): amended, on 10 July 2026, by [section 308(2)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850479) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Schedule 3 clause 5(1)(c): amended, on 10 July 2026, by [section 308(3)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850479) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+
+</details>
 
 <a id="DLM4274913"></a>
 
@@ -3416,6 +3474,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41): [Part 16](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850489)
 
 Statutes Amendment Act 2022 (2022 No 75): [Part 25](../2022/75-statutes-amendment-act-2022.md#LMS600198)
 
