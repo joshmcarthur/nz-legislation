@@ -10,9 +10,9 @@ gazetted: "1986-09-04"
 
 # Fisheries (Challenger Area Commercial Fishing) Regulations 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/218-fisheries-challenger-area-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/218-fisheries-challenger-area-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/218-fisheries-challenger-area-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/218/en/2025-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/218-fisheries-challenger-area-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/218-fisheries-challenger-area-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/218-fisheries-challenger-area-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/218/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 September 2025
+**Version as at:** 10 July 2026
 
 Paul Reeves, Governor-General
 
@@ -96,7 +96,7 @@ Pursuant to [section 89](https://github.com/joshmcarthur/nz-legislation/blob/gui
 
 **dredge** means a device towed on or over or capable of being towed on or over the seabed primarily for the collection of shellfish; and includes a box dredge or ring dredge
 
-**dredge oyster** means a shellfish of the species *Tiostrea chilensis*
+**dredge oyster** means a shellfish of the species *Ostrea chilensis*
 
 **frostfish** means a fish of the species *Lepidopus caudatus*
 
@@ -145,7 +145,7 @@ Pursuant to [section 89](https://github.com/joshmcarthur/nz-legislation/blob/gui
 
 **overall length** means the length of a vessel measured by a straight middle line from the extreme forward end to the extreme aft end of the hull of the vessel
 
-**oyster** includes the kinds of molluscs known as *Saccostrea glomerata* (formerly known as *Crassostrea glomerata* or *Saxostrea glomerata*) and *Crassostrea gigas*, commonly known as the rock oyster and Pacific oyster respectively; and *Tiostrea lutaria* (formerly known as *Ostrea lutaria*), commonly known as the dredge oyster
+**oyster** includes the kinds of molluscs known as *Saccostrea glomerata* (formerly known as *Crassostrea glomerata* or *Saxostrea glomerata*) and *Crassostrea gigas*, commonly known as the rock oyster and Pacific oyster respectively; and *Ostrea chilensis* (formerly known as *Ostrea lutaria*), commonly known as the dredge oyster
 
 **Pacific oyster** means a mollusc of the species *Crassostrea gigas*
 
@@ -166,7 +166,7 @@ Pursuant to [section 89](https://github.com/joshmcarthur/nz-legislation/blob/gui
   - (ii) once the fish are surrounded, a vessel or some other means is used to scare the fish into the net; and
 - (b) has a buoyancy system on the top edge and is weighted on the bottom edge
 
-**rock lobster** means the fish that has the scientific name *Jasus edwardsii* (commonly known as the spiny or red rock lobster) or *Jasus verreauxi* (commonly known as the packhorse or green rock lobster)
+**rock lobster** means the fish that has the scientific name *Jasus edwardsii* (commonly known as the spiny or red rock lobster) or *Sagmariasus verreauxi* (commonly known as the packhorse or green rock lobster)
 
 **rock lobster pot** means any pot, whether baited or not, that is capable of catching or holding rock lobsters; and includes any other device capable of catching, holding, or storing rock lobsters
 
@@ -228,6 +228,7 @@ but does not include a Danish seine net
 - Regulation 2(1) **deepwater crab**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83214) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 2(1) **dog cockle**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83214) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 2(1) **dredge oyster**: substituted, on 1 October 1994, by regulation 2 of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 16 (SR 1994/177).
+- Regulation 2(1) **dredge oyster**: amended, on 10 July 2026, by [section 210](../../../act/public/2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS1009306) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Regulation 2(1) **durvillea**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83214) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 2(1) **ecklonia**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83214) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 2(1) **flying fish**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83214) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
@@ -248,6 +249,7 @@ but does not include a Danish seine net
 - Regulation 2(1) **macrocystis**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83214) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 2(1) **mechanical cockle harvester**: inserted, on 1 October 2002, by [regulation 3](../2002/276-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2002.md#DLM156364) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2002 (SR 2002/276).
 - Regulation 2(1) **mud snail**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83214) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
+- Regulation 2(1) **oyster**: amended, on 10 July 2026, by [section 210](../../../act/public/2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS1009306) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Regulation 2(1) **periwinkle**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83214) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 2(1) **pipi**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83214) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 2(1) **porae**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83214) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
@@ -256,6 +258,7 @@ but does not include a Danish seine net
 - Regulation 2(1) **ray's bream**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83214) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 2(1) **red snapper**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83214) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 2(1) **ring net**: inserted, on 1 October 2020, by [regulation 30(2)](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382971) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
+- Regulation 2(1) **rock lobster**: amended, on 10 July 2026, by [section 210](../../../act/public/2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS1009306) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Regulation 2(1) **saury**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83214) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 2(1) **scampi**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83214) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 2(1) **school shark**: inserted, on 30 September 1993, by regulation 2(2) of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 14 (SR 1993/281).
@@ -1570,6 +1573,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41): [section 210](../../../act/public/2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS1009306)
 
 [Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2025](../2025/165-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2025.md#LMS1460972) (SL 2025/165)
 
