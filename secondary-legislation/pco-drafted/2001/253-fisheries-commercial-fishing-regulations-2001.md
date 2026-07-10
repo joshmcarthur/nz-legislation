@@ -10,9 +10,9 @@ gazetted: "2001-09-20"
 
 # Fisheries (Commercial Fishing) Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/253/en/2025-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/253/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2025
+**Version as at:** 10 July 2026
 
 Silvia Cartwright, Governor-General
 
@@ -247,9 +247,9 @@ In these regulations, unless the context otherwise requires,—
 
 - (a) *Saccostrea glomerata* (formerly known as *Crassostrea glomerata* or *Saxostrea glomerata* and also known as the rock oyster):
 - (b) *Crassostrea gigas* (also known as the Pacific oyster):
-- (c) *Tiostrea chilensis* (formerly known as *Ostrea lutaria* and also known as the dredge oyster)
+- (c) *Ostrea chilensis* (formerly known as *Ostrea lutaria* and also known as the dredge oyster)
 
-**packhorse rock lobster** means a crustacean of the species *Jasus verreauxi* (also known as the green rock lobster); and includes any part of that fish
+**packhorse rock lobster** means a crustacean of the species *Sagmariasus verreauxi* (also known as the green rock lobster); and includes any part of that fish
 
 **paddle crab** means a shellfish of the species *Ovalipes catharus*
 
@@ -397,6 +397,8 @@ In these regulations, unless the context otherwise requires,—
 - Regulation 3 **method of strengthening**: inserted, on 6 October 2023, by [regulation 66](../2023/243-fisheries-amendment-regulations-2023.md#LMS892008) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 - Regulation 3 **naturally attached**: inserted, on 1 October 2014, by [regulation 4](../2014/279-fisheries-commercial-fishing-amendment-regulations-no-2-2014.md#DLM6240999) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2014 (LI 2014/279).
 - Regulation 3 **New Zealand authorities**: amended, on 1 July 2005, by [section 11(4)](../../../act/public/2004/98-maritime-transport-amendment-act-2004.md#DLM322600) of the Maritime Transport Amendment Act 2004 (2004 No 98).
+- Regulation 3 **oyster** paragraph (c): amended, on 10 July 2026, by [section 212](../../../act/public/2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS1009308) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Regulation 3 **packhorse rock lobster**: amended, on 10 July 2026, by [section 212](../../../act/public/2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS1009308) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Regulation 3 **pilchard**: amended, on 21 February 2014, by [regulation 4(2)](../2014/17-fisheries-commercial-fishing-amendment-regulations-2014.md#DLM5906907) of the Fisheries (Commercial Fishing) Amendment Regulations 2014 (LI 2014/17).
 - Regulation 3 **prawn killer**: inserted, on 1 October 2007, by [regulation 4](../2007/252-fisheries-commercial-fishing-amendment-regulations-no-2-2007.md#DLM972171) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2007 (SR 2007/252).
 - Regulation 3 **ring net**: inserted, on 1 October 2020, by [regulation 33(1)](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382979) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
@@ -3287,6 +3289,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41): [section 212](../../../act/public/2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS1009308)
 
 [Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2025](../2025/184-fisheries-commercial-fishing-amendment-regulations-no-2-2025.md#LMS1468418) (SL 2025/184)
 
