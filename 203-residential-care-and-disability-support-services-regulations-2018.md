@@ -10,9 +10,9 @@ gazetted: "2018-10-18"
 
 # Residential Care and Disability Support Services Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/203/en/2026-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/203/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2026
+**Version as at:** 10 July 2026
 
 Patsy Reddy, Governor-General
 
@@ -568,9 +568,9 @@ In this schedule, unless the context otherwise requires,—
 - (c) Crown entities as defined in [section 7(1)](../../../act/public/2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004 (for example, Health New Zealand):
 - (d) every other instrument of the Crown in respect of the Government of New Zealand, whether the instrument is or was an agency, corporation, department, division, enterprise, service, or otherwise (for example, every predecessor in title of Health New Zealand)
 
-**disability support services** has the same meaning as in [section 4](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of the Pae Ora (Healthy Futures) Act 2022
+**disability support services** has the same meaning as in [section 4](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of the Healthy Futures (Pae Ora) Act 2022
 
-**Health New Zealand** has the meaning in [section 4](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of the Pae Ora (Healthy Futures) Act 2022
+**Health New Zealand** has the meaning in [section 4](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of the Healthy Futures (Pae Ora) Act 2022
 
 **health services** has the same meaning as in [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000
 
@@ -584,8 +584,10 @@ SR 2005/183 [r 10(1B)](https://github.com/joshmcarthur/nz-legislation/blob/guide
 - Schedule 3 clause 2 **Crown** paragraph (c): amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Schedule 3 clause 2 **Crown** paragraph (d): amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Schedule 3 clause 2 **DHB**: revoked, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Schedule 3 clause 2 **disability support services**: amended, on 10 July 2026, by [section 41(2)](../../../act/public/2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 - Schedule 3 clause 2 **disability support services**: amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Schedule 3 clause 2 **Health New Zealand**: inserted, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Schedule 3 clause 2 **Health New Zealand**: amended, on 10 July 2026, by [section 41(2)](../../../act/public/2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 - Schedule 3 clause 2 **predecessor in title**: amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 
 </details>
@@ -1495,6 +1497,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40): [section 41(2)](../../../act/public/2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628)
 
 [Residential Care and Disability Support Services Amendment Regulations (No 2) 2026](../2026/136-residential-care-and-disability-support-services-amendment-regulations-no-2-2026.md#LMS1604988) (SL 2026/136)
 
