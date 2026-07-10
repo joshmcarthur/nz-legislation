@@ -9,9 +9,9 @@ assent: "1975-10-09"
 
 # Misuse of Drugs Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/116-misuse-of-drugs-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/116/en/2025-11-27B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/116-misuse-of-drugs-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/116/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 November 2025
+**Version as at:** 10 July 2026
 
 **Assent:** 10 October 1975
 
@@ -907,13 +907,13 @@ provided that, where any person is convicted of an offence against subsection (1
 
 - (a) any medical practitioner, dentist, or veterinarian may prescribe, produce, manufacture, supply, or administer controlled drugs:
 - (b) any pharmacist or any person with the authority and under the immediate supervision of a pharmacist may produce, manufacture, or supply controlled drugs—
-  - (i) listed in the pharmaceutical schedule within the meaning of the [Pae Ora (Healthy Futures) Act 2022](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399) for the purposes of a person eligible for a subsidy for the supply of controlled drugs; or
+  - (i) listed in the pharmaceutical schedule within the meaning of the [Healthy Futures (Pae Ora) Act 2022](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399) for the purposes of a person eligible for a subsidy for the supply of controlled drugs; or
   - (ii) for the purposes of the hospital in which he or she is employed; or
   - (iii) pursuant to a prescription or order issued by a medical practitioner, dentist, nurse practitioner, optometrist, midwife, designated prescriber, or veterinarian:
 - (c) any person for whom a controlled drug is supplied by a medical practitioner or dentist, or prescribed by a medical practitioner or dentist and lawfully supplied, may administer that drug to himself or herself in accordance with the advice of the medical practitioner or dentist who supplied or prescribed it:
 - (d) any person having the care of a patient for whom a controlled drug is supplied by a medical practitioner or dentist, or prescribed by a medical practitioner or dentist and lawfully supplied, may administer that drug to that patient in accordance with the advice of the medical practitioner or dentist who supplied or prescribed it:
 - (e) any person having the care of an animal for which a controlled drug is supplied by a veterinarian, or prescribed by a veterinarian and lawfully supplied, may administer that drug to that animal in accordance with the advice of the veterinarian who supplied or prescribed it:
-- (f) Health New Zealand established by [section 11](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575490) of the Pae Ora (Healthy Futures) Act 2022 or other corporate body, and any individual person who is the manager or person licensed to carry on a hospital or any other institution, that has the care of patients for whom controlled drugs are lawfully prescribed or supplied may possess those drugs for the purposes of the treatment of those patients:
+- (f) Health New Zealand established by [section 11](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575490) of the Healthy Futures (Pae Ora) Act 2022 or other corporate body, and any individual person who is the manager or person licensed to carry on a hospital or any other institution, that has the care of patients for whom controlled drugs are lawfully prescribed or supplied may possess those drugs for the purposes of the treatment of those patients:
 - (g) any person in the service of the Crown, or any Medical Officer of Health or any pharmacist approved by a Medical Officer of Health, may procure and possess a controlled drug for the purposes of and in connection with his or her official duties:
 - (h) any carrier may possess a controlled drug in the course of carriage to such extent as is necessary or incidental to the carrier’s business:
 - (i) any person who is permitted by or under this Act to import, export, supply, or administer a controlled drug may procure that drug from a person lawfully entitled to supply it and may possess that drug in the manner and for the purposes expressed or implied in that authority:
@@ -962,7 +962,9 @@ provided that, where any person is convicted of an offence against subsection (1
 <details><summary>Amendment history</summary>
 
 - Section 8: replaced, on 31 January 2018, by [section 6](../2016/80-misuse-of-drugs-amendment-act-2016.md#DLM6984415) of the Misuse of Drugs Amendment Act 2016 (2016 No 80).
+- Section 8(1)(b)(i): amended, on 10 July 2026, by [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 - Section 8(1)(b)(i): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 8(1)(f): amended, on 10 July 2026, by [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 - Section 8(1)(f): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 8(6A): inserted, on 18 December 2018, by [section 7](../2018/54-misuse-of-drugs-medicinal-cannabis-amendment-act-2018.md#LMS69329) of the Misuse of Drugs (Medicinal Cannabis) Amendment Act 2018 (2018 No 54).
 
@@ -1590,7 +1592,7 @@ Every person commits an offence against this Act who wilfully obstructs, hinders
 
 (3) The classes of persons referred to in subsection (1) are as follows:
 
-- (a) employees of Health New Zealand established by [section 11](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575490) of the Pae Ora (Healthy Futures) Act 2022:
+- (a) employees of Health New Zealand established by [section 11](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575490) of the Healthy Futures (Pae Ora) Act 2022:
 - (aa) *\[Repealed\]*
 - (b) a hospital care operator within the meaning of [section 58(4)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001:
 - (c) managers of prisons within the meaning of the [Corrections Act 2004](../2004/50-corrections-act-2004.md#DLM294848):
@@ -1613,6 +1615,7 @@ Every person commits an offence against this Act who wilfully obstructs, hinders
 <details><summary>Amendment history</summary>
 
 - Section 20(3)(a): replaced, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 20(3)(a): amended, on 10 July 2026, by [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 - Section 20(3)(aa): repealed, on 1 July 1993, by[section 32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182) of the Health Sector (Transfers) Act 1993 (1993 No 23).
 - Section 20(3)(b): replaced, on 1 October 2002, by [section 58(1)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
 - Section 20(3)(c): replaced, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
@@ -6091,6 +6094,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40): [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628)
 
 [Misuse of Drugs (Classification and Presumption of Supply) Order 2025](../../../secondary-legislation/pco-drafted/2025/28-misuse-of-drugs-classification-and-presumption-of-supply-order-2025.md#LMS1028771) (SL 2025/28)
 
