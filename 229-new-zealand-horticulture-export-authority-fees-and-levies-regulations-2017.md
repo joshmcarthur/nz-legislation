@@ -10,9 +10,9 @@ gazetted: "2017-08-17"
 
 # New Zealand Horticulture Export Authority (Fees and Levies) Regulations 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/229-new-zealand-horticulture-export-authority-fees-and-levies-regulations-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/229-new-zealand-horticulture-export-authority-fees-and-levies-regulations-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/229-new-zealand-horticulture-export-authority-fees-and-levies-regulations-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/229/en/2023-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/229-new-zealand-horticulture-export-authority-fees-and-levies-regulations-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/229-new-zealand-horticulture-export-authority-fees-and-levies-regulations-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/229-new-zealand-horticulture-export-authority-fees-and-levies-regulations-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/229/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 September 2023
+**Version as at:** 10 July 2026
 
 Patsy Reddy, Governor-General
 
@@ -168,6 +168,21 @@ where—
 - (b) the category of fee that applies under [regulation 7](#DLM7395615) to each tier of export licence for a prescribed product.
 
 (2) The amounts and categories of fee must be notified on the Authority’s Internet site so that they are publicly available at all reasonable times.
+
+<a id="LMS1642086"></a>
+
+#### 8A Exemption or refund of fees
+
+The Authority may exempt a person, in whole or in part, from the requirement to pay an annual monitoring of compliance fee, or refund the fee in whole or in part, if the Authority is satisfied that—
+
+- (a) a climatic or other event has resulted in a loss of export produce for a fee payer; and
+- (b) as a result, the fee payer has been unable to benefit from the services provided by the Authority.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 8A: inserted, on 10 July 2026, by [section 318](../../../act/public/2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS1003151) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+
+</details>
 
 <a id="DLM7395611"></a>
 
@@ -533,5 +548,7 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41): [section 318](../../../act/public/2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS1003151)
 
 [New Zealand Horticulture Export Authority (Fees and Levies) Amendment Regulations 2023](../2023/229-new-zealand-horticulture-export-authority-fees-and-levies-amendment-regulations.md#LMS856951) (SL 2023/229)
