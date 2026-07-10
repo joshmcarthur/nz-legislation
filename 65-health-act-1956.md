@@ -9,9 +9,9 @@ assent: "1956-10-24"
 
 # Health Act 1956
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/65-health-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/65-health-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/65-health-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/65/en/2025-11-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/65-health-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/65-health-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/65-health-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/65/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 November 2025
+**Version as at:** 10 July 2026
 
 **Assent:** 25 October 1956
 
@@ -75,7 +75,7 @@ An Act to consolidate and amend the law relating to public health
 
 **epidemic notice** means a notice under [section 5(1)](../2006/85-epidemic-preparedness-act-2006.md#DLM404483) of the Epidemic Preparedness Act 2006
 
-**Health New Zealand** has the meaning in [section 4](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of the Pae Ora (Healthy Futures) Act 2022
+**Health New Zealand** has the meaning in section 4 of the Healthy Futures (Pae Ora) Act 2022
 
 **health practitioner** has the same meaning as in [section 5(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203321) of the Health Practitioners Competence Assurance Act 2003
 
@@ -114,9 +114,9 @@ An Act to consolidate and amend the law relating to public health
 
 **passenger**, in relation to a craft means any person in or on it who is not a member of its crew
 
-**personal health** has the meaning in [section 4](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of the Pae Ora (Healthy Futures) Act 2022
+**personal health** has the meaning in [section 4](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of the Healthy Futures (Pae Ora) Act 2022
 
-**personal health services** has the meaning in [section 4](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of the Pae Ora (Healthy Futures) Act 2022
+**personal health services** has the meaning in [section 4](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of the Healthy Futures (Pae Ora) Act 2022
 
 **potable water** means water that—
 
@@ -127,7 +127,7 @@ An Act to consolidate and amend the law relating to public health
 
 **prescribed** means prescribed by this Act or by regulations or bylaws thereunder
 
-**public health** has the meaning in [section 4](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of the Pae Ora (Healthy Futures) Act 2022
+**public health** has the meaning in [section 4](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of the Healthy Futures (Pae Ora) Act 2022
 
 **public health order** means an order made under [section 92Z](#DLM7086341)
 
@@ -136,7 +136,7 @@ An Act to consolidate and amend the law relating to public health
 - (a) the nature of the infectious disease, including, without limitation, the transmissibility and mode of transmission of the infectious disease; and
 - (b) the relevant circumstances of the particular case
 
-**public health services** has the meaning in [section 4](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of the Pae Ora (Healthy Futures) Act 2022
+**public health services** has the meaning in [section 4](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of the Healthy Futures (Pae Ora) Act 2022
 
 **quarantinable disease** means a disease stated in [Part 3](#DLM308744) of Schedule 1
 
@@ -189,6 +189,7 @@ An Act to consolidate and amend the law relating to public health
 - Section 2(1) **epidemic management notice**: inserted, on 19 December 2006, by [section 4(1)](../2006/86-health-amendment-act-2006.md#DLM404618) of the Health Amendment Act 2006 (2006 No 86).
 - Section 2(1) **epidemic notice**: inserted, on 19 December 2006, by [section 4(1)](../2006/86-health-amendment-act-2006.md#DLM404618) of the Health Amendment Act 2006 (2006 No 86).
 - Section 2(1) **Health New Zealand**: inserted, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 2(1) **Health New Zealand**: amended, on 10 July 2026, by [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 - Section 2(1) **health practitioner**: inserted, on 4 January 2017, by [section 4(4)](../2016/35-health-protection-amendment-act-2016.md#DLM6223015) of the Health (Protection) Amendment Act 2016 (2016 No 35).
 - Section 2(1) **health protection officer**: replaced, on 1 July 1993, by [section 2(3)](../1993/24-health-amendment-act-1993.md#DLM295792) of the Health Amendment Act 1993 (1993 No 24).
 - Section 2(1) **health provider**: inserted, on 4 January 2017, by [section 4(4)](../2016/35-health-protection-amendment-act-2016.md#DLM6223015) of the Health (Protection) Amendment Act 2016 (2016 No 35).
@@ -208,14 +209,18 @@ An Act to consolidate and amend the law relating to public health
 - Section 2(1) **owner**: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 2(1) **passenger**: inserted, on 19 December 2006, by [section 4(1)](../2006/86-health-amendment-act-2006.md#DLM404618) of the Health Amendment Act 2006 (2006 No 86).
 - Section 2(1) **personal health**: replaced, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 2(1) **personal health**: amended, on 10 July 2026, by [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 - Section 2(1) **personal health services**: replaced, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 2(1) **personal health services**: amended, on 10 July 2026, by [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 - Section 2(1) **port health officer**: repealed, on 26 November 1982, by section 2(b) of the Health Amendment Act 1982 (1982 No 34).
 - Section 2(1) **potable water**: inserted, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 - Section 2(1) **premises**: replaced, on 4 January 2017, by [section 4(3)](../2016/35-health-protection-amendment-act-2016.md#DLM6223015) of the Health (Protection) Amendment Act 2016 (2016 No 35).
 - Section 2(1) **public health**: replaced, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 2(1) **public health**: amended, on 10 July 2026, by [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 - Section 2(1) **public health order**: inserted, on 4 January 2017, by [section 4(4)](../2016/35-health-protection-amendment-act-2016.md#DLM6223015) of the Health (Protection) Amendment Act 2016 (2016 No 35).
 - Section 2(1) **public health risk**: inserted, on 4 January 2017, by [section 4(4)](../2016/35-health-protection-amendment-act-2016.md#DLM6223015) of the Health (Protection) Amendment Act 2016 (2016 No 35).
 - Section 2(1) **public health services**: replaced, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 2(1) **public health services**: amended, on 10 July 2026, by [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 - Section 2(1) **quarantinable disease**: replaced, on 19 December 2006, by [section 4(1)](../2006/86-health-amendment-act-2006.md#DLM404618) of the Health Amendment Act 2006 (2006 No 86).
 - Section 2(1) **Taumata Arowai**: repealed, on 27 August 2025, by [section 111(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463582) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 2(1) **venereal disease**: repealed, on 4 January 2017, by [section 4(5)](../2016/35-health-protection-amendment-act-2016.md#DLM6223015) of the Health (Protection) Amendment Act 2016 (2016 No 35).
@@ -831,7 +836,7 @@ In this section and [sections 22C to 22H](#DLM306636), unless the context otherw
 - (b) where the individual is under the age of 16 years, that individual's parent or guardian:
 - (c) subject to paragraphs (a) and (b), where the individual is unable to give his or her consent or authority, a person appearing to be lawfully acting on the individual's behalf or in that individual's interests
 
-**services** has the same meaning as in [section 4](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of the Pae Ora (Healthy Futures) Act 2022.
+**services** has the same meaning as in [section 4](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of the Healthy Futures (Pae Ora) Act 2022.
 
 <details><summary>Amendment history</summary>
 
@@ -850,6 +855,7 @@ In this section and [sections 22C to 22H](#DLM306636), unless the context otherw
 - Section 22B **purchaser**: repealed, on 1 July 1998, by section 5(4) of the Health and Disability Services Amendment Act 1998 (1998 No 74).
 - Section 22B **regional health authority**: repealed, on 1 July 1998, by section 5(4) of the Health and Disability Services Amendment Act 1998 (1998 No 74).
 - Section 22B **services**: inserted, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 22B **services**: amended, on 10 July 2026, by [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 - Section 22B **services**: amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 
 </details>
@@ -880,9 +886,9 @@ In this section and [sections 22C to 22H](#DLM306636), unless the context otherw
   - (ii) compiling statistics for health purposes:
 - (h) any employee of the Ministry of Agriculture and Forestry authorised by the chief executive of that Ministry to receive the information, for the purposes of administering the Meat Act 1981 or the [Animal Products Act 1999](../1999/93-animal-products-act-1999.md#DLM33501):
 - (i) any employee of the New Zealand Transport Agency, for statistical or research purposes in relation to road safety or the environment:
-- (j) an employee of Health New Zealand, for the purposes of exercising or performing any of that entity’s powers, duties, or functions under the [Pae Ora (Healthy Futures) Act 2022](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399):
+- (j) an employee of Health New Zealand, for the purposes of exercising or performing any of that entity’s powers, duties, or functions under the [Healthy Futures (Pae Ora) Act 2022](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399):
 - (k) *\[Repealed\]*
-- (l) an employee of the New Zealand Blood and Organ Service, for the purposes of exercising or performing any of that entity’s powers, duties, or functions under the [Pae Ora (Healthy Futures) Act 2022](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399):
+- (l) an employee of the New Zealand Blood and Organ Service, for the purposes of exercising or performing any of that entity’s powers, duties, or functions under the [Healthy Futures (Pae Ora) Act 2022](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399):
 - (m) the Inspector-General of Defence, for the purposes of exercising or performing any of that person’s powers, duties, or functions under the [Inspector-General of Defence Act 2023](../2023/42-inspector-general-of-defence-act-2023.md#LMS717591).
 
 (3) For the purposes of information privacy principle 11(1)(c) set out in [section 22](../2020/31-privacy-act-2020.md#LMS23342) of the Privacy Act 2020, the disclosure of health information about an individual may be authorised—
@@ -909,8 +915,10 @@ In this section and [sections 22C to 22H](#DLM306636), unless the context otherw
 - Section 22C(2)(h): replaced, on 1 November 1999, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) of the Animal Products (Ancillary and Transitional Provisions) Act 1999 (1999 No 94).
 - Section 22C(2)(i): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 22C(2)(j): replaced, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 22C(2)(j): amended, on 10 July 2026, by [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 - Section 22C(2)(k): repealed, on 30 June 2024, by [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Section 22C(2)(l): inserted, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 22C(2)(l): amended, on 10 July 2026, by [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 - Section 22C(2)(m): inserted, on 26 January 2025, by [section 56](../2023/42-inspector-general-of-defence-act-2023.md#LMS717728) of the Inspector-General of Defence Act 2023 (2023 No 42).
 - Section 22C(3): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Section 22C(4): inserted, on 4 January 2017, by [section 6](../2016/35-health-protection-amendment-act-2016.md#DLM6459803) of the Health (Protection) Amendment Act 2016 (2016 No 35).
@@ -1003,7 +1011,7 @@ shall constitute a lawful excuse for not disclosing information under this secti
 
 (1) In this section, **provider** means a person who has claimed payment for services from 1 or more of the following:
 
-- (a) a department of the Crown that funds services within the meaning of [section 4](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of the Pae Ora (Healthy Futures) Act 2022:
+- (a) a department of the Crown that funds services within the meaning of [section 4](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of the Healthy Futures (Pae Ora) Act 2022:
 - (b) a district health board:
 - (c) the Health Funding Authority or a person authorised by the Health Funding Authority to make payments:
 - (d) a regional health authority or a person authorised by a regional health authority to make payments:
@@ -1027,6 +1035,7 @@ shall constitute a lawful excuse for not disclosing information under this secti
 - Section 22G: inserted, on 1 July 1993, by section 2 of the Health Amendment Act (No 2) 1993 (1993 No 32).
 - Section 22G(1): replaced, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - Section 22G(1)(a): replaced, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 22G(1)(a): amended, on 10 July 2026, by [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 - Section 22G(1)(j): inserted, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 22G(1)(k): repealed, on 30 June 2024, by [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Section 22G(2): replaced, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
@@ -9142,6 +9151,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40): [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628)
 
 Parliament (Repeals and Amendments) Act 2025 (2025 No 63): [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868)
 
