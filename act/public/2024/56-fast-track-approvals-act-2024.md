@@ -9,9 +9,9 @@ assent: "2024-12-23"
 
 # Fast-track Approvals Act 2024
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/56-fast-track-approvals-act-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2024/56-fast-track-approvals-act-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2024/56-fast-track-approvals-act-2024.md) · [Official version](https://www.legislation.govt.nz/act/public/2024/56/en/2026-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/56-fast-track-approvals-act-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2024/56-fast-track-approvals-act-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2024/56-fast-track-approvals-act-2024.md) · [Official version](https://www.legislation.govt.nz/act/public/2024/56/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2026
+**Version as at:** 10 July 2026
 
 **Assent:** 23 December 2024
 
@@ -409,8 +409,8 @@ The purpose of this Act is to facilitate the delivery of infrastructure and deve
   - (i) a prohibited activity under the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410) or regulations made under that Act; or
   - (ii) an activity that is described in [section 15B](../1991/69-resource-management-act-1991.md#DLM231985) of the Resource Management Act 1991 and is a prohibited activity under that Act or regulations made under it; or
   - (iii) an activity that is prohibited by [section 15C](../1991/69-resource-management-act-1991.md#DLM231988) of the Resource Management Act 1991:
-- (m) a decommissioning-related activity (which is an activity described in [section 38(3)](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3956189) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012):
-- (n) an activity undertaken for the purposes of an offshore renewable energy project.
+- (m) a decommissioning-related activity (which is an activity described in [section 38(3)](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3956189) or [38C(1)](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#LMS1644019) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012):
+- (n) an ORE infrastructure activity as defined in [section 4](../2026/39-offshore-renewable-energy-act-2026.md#LMS992132) of the Offshore Renewable Energy Act 2026 (whether under the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410) or the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)) unless the applicant is the holder of a current feasibility permit or commercial permit under the [Offshore Renewable Energy Act 2026](../2026/39-offshore-renewable-energy-act-2026.md#LMS991998) in respect of the ORE generation infrastructure activities that comprise all or part of the development.
 
 (2) The agreement referred to in subsection (1)(a), (b), (j), or (k) is not required for an activity that is prospecting, exploration, mining, or mining operations of Crown-owned minerals undertaken below the surface of any land or area referred to in that subsection (the **land**) if the activity—
 
@@ -434,6 +434,13 @@ The purpose of this Act is to facilitate the delivery of infrastructure and deve
 (6) In subsection (2), **exploration**, **mining**, **mining operations**, and **prospecting** have the meanings given to those terms in [section 2(1)](../1991/70-crown-minerals-act-1991.md#DLM242543) of the Crown Minerals Act 1991.
 
 1991 No 70 [s 57](../1991/70-crown-minerals-act-1991.md#DLM246710); 2020 No 35 [s 18(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md); 2023 No 46 Schedule 10 [cl 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 5(1)(m): amended, on 10 July 2026, by [section 195(1)](../2026/39-offshore-renewable-energy-act-2026.md#LMS1036371) of the Offshore Renewable Energy Act 2026 (2026 No 39).
+- Section 5(1)(n): replaced, on 10 July 2026, by [section 195(2)](../2026/39-offshore-renewable-energy-act-2026.md#LMS1036371) of the Offshore Renewable Energy Act 2026 (2026 No 39).
+
+</details>
 
 <a id="LMS943261"></a>
 
@@ -7010,6 +7017,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Offshore Renewable Energy Act 2026 (2026 No 39): Part 5 [subpart 3](../2026/39-offshore-renewable-energy-act-2026.md#LMS1036372)
 
 [Fast-track Approvals (Buller Plateaux Continuation and Other Projects) Order 2026](../../../secondary-legislation/pco-drafted/2026/183-fast-track-approvals-buller-plateaux-continuation-and-other-projects-order-2026.md#LMS1621432) (SL 2026/183)
 
