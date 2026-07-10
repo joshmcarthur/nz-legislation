@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Resource Management Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2026-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2026
+**Version as at:** 10 July 2026
 
 **Assent:** 22 July 1991
 
@@ -9608,6 +9608,42 @@ The consent authority that would have determined the application had the Environ
 - Section 88(6): inserted, on 19 April 2017, by [section 188(6)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669501) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 88(7): inserted, on 24 August 2023, by [section 805(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 88(8): inserted, on 24 August 2023, by [section 805(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
+
+<a id="LMS1642852"></a>
+
+#### 88AA Applicants for resource consents related to ORE generation infrastructure activities must hold permit under Offshore Renewable Energy Act 2026
+
+(1) This section applies to an applicant for a resource consent for any ORE generation infrastructure activities (excluding decommissioning activities) within the meaning of the [Offshore Renewable Energy Act 2026](../2026/39-offshore-renewable-energy-act-2026.md#LMS991998).
+
+(2) The applicant must be the permit holder of a current feasibility permit or commercial permit granted under the [Offshore Renewable Energy Act 2026](../2026/39-offshore-renewable-energy-act-2026.md#LMS991998) that applies to the area to which the consent applies, and the details of the feasibility or commercial permit must be provided in the application.
+
+(3) A consent authority may, at any time, determine that the application is incomplete if the applicant does not comply with subsection (2).
+
+**Example**
+
+**Guidance note**
+
+*See also* [sections 12](../2026/39-offshore-renewable-energy-act-2026.md#LMS998862) and [151](../2026/39-offshore-renewable-energy-act-2026.md#LMS998000) of the Offshore Renewable Energy Act 2026, which prohibit a person from giving effect to a resource consent by undertaking ORE generation infrastructure activities unless the person is a holder of a commercial permit under that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 88AA: inserted, on 10 July 2026, by [section 199](../2026/39-offshore-renewable-energy-act-2026.md#LMS992388) of the Offshore Renewable Energy Act 2026 (2026 No 39).
+
+</details>
+
+<a id="LMS1642853"></a>
+
+#### 88AB Resource consents related to ORE generation infrastructure activities cancelled if commercial permit under Offshore Renewable Energy Act 2026 expires or is revoked or surrendered in full
+
+(1) This section applies to a resource consent for any ORE generation infrastructure activities (excluding decommissioning activities) within the meaning of the [Offshore Renewable Energy Act 2026](../2026/39-offshore-renewable-energy-act-2026.md#LMS991998).
+
+(2) The consent is automatically cancelled if and when the holder of the consent ceases to be the permit holder of a current commercial permit granted under the [Offshore Renewable Energy Act 2026](../2026/39-offshore-renewable-energy-act-2026.md#LMS991998) that relates to the area subject to the consent by reason of the expiry or revocation or surrender in full of the commercial permit.
+
+<details><summary>Amendment history</summary>
+
+- Section 88AB: inserted, on 10 July 2026, by [section 199](../2026/39-offshore-renewable-energy-act-2026.md#LMS992388) of the Offshore Renewable Energy Act 2026 (2026 No 39).
 
 </details>
 
@@ -37659,6 +37695,30 @@ Nothing in the amendment Act affects the validity of anything done or omitted un
 
 </details>
 
+<a id="LMS1642856"></a>
+
+## Part 11 Provision relating to Offshore Renewable Energy Act 2026
+
+<details><summary>Amendment history</summary>
+
+- Schedule 12 Part 11: inserted, on 10 July 2026, by [section 200(a)](../2026/39-offshore-renewable-energy-act-2026.md#LMS992392) of the Offshore Renewable Energy Act 2026 (2026 No 39).
+
+</details>
+
+<a id="LMS1642866"></a>
+
+#### 67 Stay on applications made before permit granted under Offshore Renewable Energy Act 2026
+
+(1) This clause applies to an application for a resource consent in respect of any offshore renewable energy generation infrastructure activities, within the meaning of the [Offshore Renewable Energy Act 2026](../2026/39-offshore-renewable-energy-act-2026.md#LMS991998), that is made before the commencement of that Act.
+
+(2) The application is stayed, and cannot be granted, until the applicant is the holder of a current feasibility permit or commercial permit that has been granted under that Act in respect of those activities.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 12 clause 67: inserted, on 10 July 2026, by [section 200(a)](../2026/39-offshore-renewable-energy-act-2026.md#LMS992392) of the Offshore Renewable Energy Act 2026 (2026 No 39).
+
+</details>
+
 **Resource Management Amendment Act 2003**
 
 2003-05-19
@@ -38185,6 +38245,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Offshore Renewable Energy Act 2026 (2026 No 39):[sections 199](../2026/39-offshore-renewable-energy-act-2026.md#LMS992388), [200](../2026/39-offshore-renewable-energy-act-2026.md#LMS992392)
 
 Environment (Disestablishment of Ministry for the Environment) Amendment Act 2026 (2026 No 22): [section 18](../2026/22-environment-disestablishment-of-ministry-for-the-environment-amendment-act-2026.md#LMS1573413)
 
