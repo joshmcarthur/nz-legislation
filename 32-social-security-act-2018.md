@@ -9,9 +9,9 @@ assent: "2018-09-28"
 
 # Social Security Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/32-social-security-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/32-social-security-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/32-social-security-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/32/en/2026-07-01B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/32-social-security-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/32-social-security-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/32-social-security-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/32/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2026
+**Version as at:** 10 July 2026
 
 **Assent:** 28 September 2018
 
@@ -1385,7 +1385,7 @@ A person (**P**) is ineligible for an accommodation supplement (on the ground of
   - (iii) would be eligible to receive one of those grants were it not for the level of income of P or of P’s parent or parents or spouse or partner; or
 - (c) P is a resident assessed as requiring care in respect of whom a funder is paying some or all of the cost of contracted care services under [section 54](33-residential-care-and-disability-support-services-act-2018.md#LMS41641), [55](33-residential-care-and-disability-support-services-act-2018.md#LMS41642), [56](33-residential-care-and-disability-support-services-act-2018.md#LMS41647), [57](33-residential-care-and-disability-support-services-act-2018.md#LMS41648), or [58](33-residential-care-and-disability-support-services-act-2018.md#LMS41649) of the Residential Care and Disability Support Services Act 2018; or
 - (d) P has a psychiatric, intellectual, physical, or sensory disability, and—
-  - (i) P’s accommodation costs are wholly or partly funded under the [Pae Ora (Healthy Futures) Act 2022](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399); or
+  - (i) P’s accommodation costs are wholly or partly funded under the [Healthy Futures (Pae Ora) Act 2022](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399); or
   - (ii) P’s care (other than care in P’s own home) is funded wholly or partly under that Act; or
 - (e) P is receiving New Zealand superannuation or a veteran’s pension and—
   - (i) if P is not a community spouse or partner (as defined in Schedule 2), the total income of P and P’s spouse or partner (if any) is more than the applicable amount specified in [Part 2](#DLM6784893) of Schedule 5; or
@@ -1397,7 +1397,7 @@ A person (**P**) is ineligible for an accommodation supplement (on the ground of
 
 - Section 67 heading: replaced, on 2 March 2026, by [section 7](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1442958) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
 - Section 67(b)(i): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
-- Section 67(d)(i): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 67(d)(i): amended, on 10 July 2026, by [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 - Section 67(e): replaced, on 26 November 2022, by [section 5](../2022/65-social-security-accommodation-supplement-amendment-act-2022.md#LMS787964) of the Social Security (Accommodation Supplement) Amendment Act 2022 (2022 No 65).
 
 </details>
@@ -1529,7 +1529,7 @@ In this subpart, [section 220](#LMS4643), and [Part 8](#LMS4728) of Schedule 4, 
 - (c) the person is aged 65 years or over, is a qualifying person as defined in [section 12](33-residential-care-and-disability-support-services-act-2018.md#LMS41555) of the Residential Care and Disability Support Services Act 2018, and must under [section 17](33-residential-care-and-disability-support-services-act-2018.md#LMS41563) of that Act pay a contribution based on income towards the cost of that person’s LTR contracted care that is less than the maximum contribution (as defined in [section 15(2)](33-residential-care-and-disability-support-services-act-2018.md#LMS41561) of that Act); or
 - (ca) the person is aged 50 to 64 years, is a 50+ single person as defined in [section 21](33-residential-care-and-disability-support-services-act-2018.md#LMS41571) of the Residential Care and Disability Support Services Act 2018, and is under [section 22](33-residential-care-and-disability-support-services-act-2018.md#LMS41574) of that Act liable to make a contribution based on income towards the cost of the person’s LTR contracted care that is less than the maximum contribution (as defined in [section 15(2)](33-residential-care-and-disability-support-services-act-2018.md#LMS41561) of that Act); or
 - (d) neither paragraph (c) nor paragraph (ca) applies to the person, and the person is—
-  - (i) receiving, in relation to the person’s disability or long-term chronic health condition, residential care services that are partly funded under the [Pae Ora (Healthy Futures) Act 2022](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399); and
+  - (i) receiving, in relation to the person’s disability or long-term chronic health condition, residential care services that are partly funded under the [Healthy Futures (Pae Ora) Act 2022](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399); and
   - (ii) contributing to the cost of those services by a payment redirected under [section 339(1)(a) or (c)(i)](#DLM6783824), or [sections 341](#DLM6783826) and [344](#DLM6783831), of this Act; or
 - (e) the person has made, and not revoked, an election not to receive the payment (*see* [section 73](#LMS4445)).
 
@@ -1542,7 +1542,7 @@ In this subpart, [section 220](#LMS4643), and [Part 8](#LMS4728) of Schedule 4, 
 - Section 72(2)(c): replaced, on 1 May 2019, by [section 4](../2019/13-social-security-winter-energy-payment-amendment-act-2019.md#LMS165796) of the Social Security (Winter Energy Payment) Amendment Act 2019 (2019 No 13).
 - Section 72(2)(ca): inserted, on 1 May 2019, by [section 4](../2019/13-social-security-winter-energy-payment-amendment-act-2019.md#LMS165796) of the Social Security (Winter Energy Payment) Amendment Act 2019 (2019 No 13).
 - Section 72(2)(d): replaced, on 1 May 2019, by [section 4](../2019/13-social-security-winter-energy-payment-amendment-act-2019.md#LMS165796) of the Social Security (Winter Energy Payment) Amendment Act 2019 (2019 No 13).
-- Section 72(2)(d)(i): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 72(2)(d)(i): amended, on 10 July 2026, by [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 
 </details>
 
@@ -1766,7 +1766,7 @@ In this subpart, **disability** has the same meaning as in [section 21(1)(h)](..
 - (a) expenses arising from the disability of a person who is a resident assessed as requiring care in respect of whom a funder is paying some or all of the cost of contracted care services under [section 54](33-residential-care-and-disability-support-services-act-2018.md#LMS41641), [55](33-residential-care-and-disability-support-services-act-2018.md#LMS41642), [56](33-residential-care-and-disability-support-services-act-2018.md#LMS41647), [57](33-residential-care-and-disability-support-services-act-2018.md#LMS41648), or [58](33-residential-care-and-disability-support-services-act-2018.md#LMS41649) of the Residential Care and Disability Support Services Act 2018; or
 - (b) expenses arising from the disability of a person that are costs of residential care services provided to the person if—
   - (i) the person has a psychiatric, intellectual, physical, or sensory disability; and
-  - (ii) the person’s accommodation costs or care (other than care in the person’s own home) is wholly or partly funded under the [Pae Ora (Healthy Futures) Act 2022](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399).
+  - (ii) the person’s accommodation costs or care (other than care in the person’s own home) is wholly or partly funded under the [Healthy Futures (Pae Ora) Act 2022](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399).
 
 (2) Regulations made under [section 426](#DLM6783996) (use of disability allowance to fund specified expenses) must not be inconsistent with this section.
 
@@ -1774,7 +1774,7 @@ In this subpart, **disability** has the same meaning as in [section 21(1)(h)](..
 
 <details><summary>Amendment history</summary>
 
-- Section 86(b)(ii): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 86(1)(b)(ii): amended, on 10 July 2026, by [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 
 </details>
 
@@ -1949,8 +1949,8 @@ The purpose of temporary additional support is to provide temporary financial as
 
 (2) However, temporary additional support must not be granted in respect of the cost of residential care services supplied to a person who has a psychiatric, intellectual, physical, or sensory disability if—
 
-- (a) the person’s accommodation costs are wholly or partly funded under the [Pae Ora (Healthy Futures) Act 2022](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399); or
-- (b) the person’s care (other than care in the person’s own home) is wholly or partly funded under the [Pae Ora (Healthy Futures) Act 2022](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399).
+- (a) the person’s accommodation costs are wholly or partly funded under the [Healthy Futures (Pae Ora) Act 2022](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399); or
+- (b) the person’s care (other than care in the person’s own home) is wholly or partly funded under the [Healthy Futures (Pae Ora) Act 2022](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399).
 
 (3) Temporary additional support granted under subsection (1) must be granted in the prescribed amount and for the prescribed period.
 
@@ -1960,8 +1960,8 @@ The purpose of temporary additional support is to provide temporary financial as
 
 <details><summary>Amendment history</summary>
 
-- Section 96(2)(a): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
-- Section 96(2)(b): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 96(2)(a): amended, on 10 July 2026, by [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
+- Section 96(2)(b): amended, on 10 July 2026, by [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 
 </details>
 
@@ -10244,11 +10244,12 @@ An applicant or beneficiary or other person may appeal to the appeal authority a
 This Act does not affect appeals under other enactments to the appeal authority (or appeals in respect of determinations by the appeal authority of those appeals), for example,—
 
 - (a) appeals under [section 133](../1992/76-housing-restructuring-act-1992.md#DLM6091028), and in accordance with regulations made under [section 136](../1992/76-housing-restructuring-act-1992.md#DLM5772851), of the Public and Community Housing Management Act 1992; or
-- (b) appeals provided for by regulations made, or deemed to have been made, under [section 102(1)(i)](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575629) of the Pae Ora (Healthy Futures) Act 2022.
+- (b) appeals provided for by regulations made, or deemed to have been made, under [section 102(1)(i)](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575629) of the Healthy Futures (Pae Ora) Act 2022.
 
 <details><summary>Amendment history</summary>
 
 - Section 402(a): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 402(b): amended, on 10 July 2026, by [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 - Section 402(b): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 
 </details>
@@ -15009,7 +15010,7 @@ In this Act, unless the context otherwise requires,—
 **hospital**—
 
 - (a) means a hospital care institution as defined in [section 58(4)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001; but
-- (b) in [sections 206](#DLM6783545) and [207](#DLM6783547), means a hospital operated by Health New Zealand within the meaning of [section 4](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of the Pae Ora (Healthy Futures) Act 2022
+- (b) in [sections 206](#DLM6783545) and [207](#DLM6783547), means a hospital operated by Health New Zealand within the meaning of [section 4](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of the Healthy Futures (Pae Ora) Act 2022
 
 **housing assistance** is defined in [section 108A(6)](#LMS1576990) for the purposes of section 108A
 
@@ -15355,7 +15356,7 @@ In this Act, unless the context otherwise requires,—
 - (d) services that support daily living (including financial management and gardening); or
 - (e) personal care services (including toileting, bathing, hair washing, teeth cleaning, nail care, feeding, and mobility); or
 - (f) services within that home intended to provide satisfying activity to the person (including the provision of educational, social, recreational, and other activities); or
-- (g) clinical support services, including personal health services (within the meaning of the [Pae Ora (Healthy Futures) Act 2022](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399)), consultations with a medical practitioner, pharmaceuticals, incontinence aids, and other treatment costs
+- (g) clinical support services, including personal health services (within the meaning of the [Healthy Futures (Pae Ora) Act 2022](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399)), consultations with a medical practitioner, pharmaceuticals, incontinence aids, and other treatment costs
 
 **residential requirement** is defined in [section 16](#DLM6783138) for the purposes of [Part 2](#DLM6783135)
 
@@ -15654,6 +15655,7 @@ The person’s obligation under [section 147(1)](#DLM6783388) to undertake and p
 - Schedule 2 **general provisions child support payment**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Schedule 2 **Guaranteed Childcare Assistance Payment Programme**: inserted, on 1 July 2026, by [section 41(8)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612709) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
 - Schedule 2 **hospital** paragraph (b): replaced, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Schedule 2 **hospital** paragraph (b): amended, on 10 July 2026, by [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 - Schedule 2 **housing assistance**: inserted, on 2 March 2026, by [section 13(2)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443018) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
 - Schedule 2 **incentive payment**: amended, on 22 February 2024, by [section 7(2)](../2024/3-social-security-benefits-adjustment-and-income-tax-minimum-family-tax-credit.md#LMS937104) of the Social Security (Benefits Adjustment) and Income Tax (Minimum Family Tax Credit) Amendment Act 2024 (2024 No 3).
 - Schedule 2 **income-related rent**: inserted, on 2 March 2026, by [section 13(2)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443018) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
@@ -15696,7 +15698,7 @@ The person’s obligation under [section 147(1)](#DLM6783388) to undertake and p
 - Schedule 2 **relevant deadline**: inserted, on 1 July 2026, by [section 41(11)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612709) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
 - Schedule 2 **relevant period**: inserted, on 1 July 2026, by [section 41(11)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612709) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
 - Schedule 2 **review start deadline**: inserted, on 1 July 2026, by [section 41(11)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612709) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
-- Schedule 2 **residential care services** paragraph (g): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Schedule 2 **residential care services** paragraph (g): amended, on 10 July 2026, by [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 - Schedule 2 **responsible department** paragraph (b): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Schedule 2 **report job search**: inserted, on 20 October 2025, by [section 63(6)](../2025/25-social-security-amendment-act-2025.md#LMS1014414) of the Social Security Amendment Act 2025 (2025 No 25).
 - Schedule 2 **section 252A notice**: inserted, on 26 May 2025, by [section 63(1)](../2025/25-social-security-amendment-act-2025.md#LMS1014414) of the Social Security Amendment Act 2025 (2025 No 25).
@@ -20969,6 +20971,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40): [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628)
 
 Social Security (Modernisation) Amendment Act 2026 (2026 No 27): Part 1 [subpart 1](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612716), Part 2 [subpart 1](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612764)
 
