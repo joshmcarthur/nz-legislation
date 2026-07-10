@@ -10,9 +10,9 @@ gazetted: "2023-06-15"
 
 # Commodity Levies (Rock Lobster) Order 2023
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/138-commodity-levies-rock-lobster-order-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2023/138-commodity-levies-rock-lobster-order-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2023/138-commodity-levies-rock-lobster-order-2023.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/138/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/138-commodity-levies-rock-lobster-order-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2023/138-commodity-levies-rock-lobster-order-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2023/138-commodity-levies-rock-lobster-order-2023.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/138/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 December 2023
+**Version as at:** 10 July 2026
 
 Cindy Kiro, Governor-General
 
@@ -85,9 +85,15 @@ In this order, unless the context otherwise requires,—
 **rock lobster** means—
 
 - (a) spiny rock lobster of the species *Jasus edwardsii*; or
-- (b) packhorse rock lobster of the species *Jasus verreauxi*
+- (b) packhorse rock lobster of the species *Sagmariasus verreauxi*
 
 **stock** has the meaning given to it by [section 2(1)](../../../act/public/1996/88-fisheries-act-1996.md#DLM394199) of the Fisheries Act 1996.
+
+<details><summary>Amendment history</summary>
+
+- Clause 3 **rock lobster** paragraph (b): amended, on 10 July 2026, by [section 137](../../../act/public/2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS1009298) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+
+</details>
 
 ### Levy imposed
 
@@ -407,20 +413,6 @@ The [Commodity Levies (Rock Lobster) Order 2013](https://github.com/joshmcarthur
 
 Rachel Hayward,<br>Clerk of the Executive Council.
 
-<a id="LMS851493"></a>
-
-## Explanatory note
-
-**This note is not part of the order, but is intended to indicate its general effect.**
-
-This order, which comes into force on 1 October 2023, revokes and replaces the [Commodity Levies (Rock Lobster) Order 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/27-commodity-levies-rock-lobster-order-2013.md).
-
-This order imposes a levy on wild-caught rock lobster. The levy is payable to NZ Rock Lobster Industry Council Limited. A person who owns quota in rock lobster stocks under the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191) is primarily responsible for paying the levy.
-
-This order must be confirmed by an Act before the close of 30 June 2024. If it is not confirmed, it will be revoked at the close of that date. *See* [subpart 3](../../../act/public/2019/58-legislation-act-2019.md#DLM7298438) of Part 5 of the Legislation Act 2019.
-
-If the order is confirmed, it will be revoked at the close of 30 September 2029, unless it is extended under [section 13(2)](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227338) of the Commodity Levies Act 1990.
-
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 15 June 2023.
@@ -442,5 +434,7 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41): [section 137](../../../act/public/2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS1009298)
 
 Secondary Legislation Confirmation Act 2023 (2023 No 67): [section 8(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/67-secondary-legislation-confirmation-act-2023.md)
