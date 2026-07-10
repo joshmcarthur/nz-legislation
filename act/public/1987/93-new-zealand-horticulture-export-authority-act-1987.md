@@ -9,9 +9,9 @@ assent: "1987-06-18"
 
 # New Zealand Horticulture Export Authority Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/93-new-zealand-horticulture-export-authority-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/93-new-zealand-horticulture-export-authority-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/93-new-zealand-horticulture-export-authority-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/93/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/93-new-zealand-horticulture-export-authority-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/93-new-zealand-horticulture-export-authority-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/93-new-zealand-horticulture-export-authority-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/93/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 10 July 2026
 
 **Assent:** 18 June 1987
 
@@ -1941,13 +1941,19 @@ The Authority must ensure that, within 5 months after the end of the financial y
 - (d) may prescribe requirements for notifying the amount of a fee—
   - (i) for which a maximum amount is specified; or
   - (ii) that is determined by a method of calculation; and
-- (e) may exempt persons from having to pay a fee by reference to—
-  - (i) a category of persons; or
-  - (ii) the type or quantity of product, service, or matter in respect of which the fee would otherwise be payable.
+- (e) may provide for exemptions from, or waivers or refunds of, a fee, in whole or in part, in any particular case or class of case; and
+- (f) may authorise the Authority or another person to grant an exemption, waiver, or refund, in whole or in part, in any particular case or class of case, if the Authority is satisfied that—
+  - (i) a climatic or other event has resulted in a loss of export produce for a fee payer; and
+  - (ii) as a result, the fee payer has been unable to benefit from the services provided by the Authority.
 
 (3) If the regulations exempt persons from having to pay a fee, the reasons for the exemption must be set out in the explanatory note of the regulations.
 
 (4) Before recommending that regulations be made under this section, the Minister must take reasonable steps to consult the persons who may have to pay the fee.
+
+(4A) If regulations made under this section authorise the Authority or another person to grant an exemption, waiver, or refund, in whole or in part in any class of case,—
+
+- (a) an instrument exercising that authority is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements), unless it applies only to 1 or more named persons; and
+- (b) the regulations must contain a statement to that effect.
 
 (5) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
@@ -1961,9 +1967,22 @@ The Authority must ensure that, within 5 months after the end of the financial y
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
 
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (4A)** |  |  |
+| **Publication** | The maker must publish it in accordance with the [Legislation (Publication) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md#LMS470228), unless it is published by PCO | LA19 [ss 69](../2019/58-legislation-act-2019.md#DLM7298353), [73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(aa)](../2019/58-legislation-act-2019.md#LMS260122) |
+| **Presentation** | The Minister must present it to the House of Representatives, unless it is excluded by [section 114(2)](../2019/58-legislation-act-2019.md#DLM7298429) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives, unless it is excluded by [section 115](../2019/58-legislation-act-2019.md#DLM7298431) of the Legislation Act 2019 | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 62: replaced, on 13 December 2016, by [section 31](../2016/99-new-zealand-horticulture-export-authority-amendment-act-2016.md#DLM6675698) of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
+- Section 62(2)(e): replaced, on 10 July 2026, by [section 316(1)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS1003147) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 62(2)(f): inserted, on 10 July 2026, by [section 316(1)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS1003147) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 62(4A): inserted, on 10 July 2026, by [section 316(2)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS1003147) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 62(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -2200,6 +2219,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 40): [Part 17](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS1003042)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
