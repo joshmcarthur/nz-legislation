@@ -10,9 +10,9 @@ gazetted: "1986-09-04"
 
 # Fisheries (South-East Area Commercial Fishing) Regulations 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/219/en/2025-04-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/219/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 April 2025
+**Version as at:** 10 July 2026
 
 Paul Reeves, Governor-General
 
@@ -196,7 +196,7 @@ Pursuant to [section 89](https://github.com/joshmcarthur/nz-legislation/blob/gui
 
 **overall length** means the length of a vessel measured by a straight middle line from the extreme forward end to the extreme aft end of the hull of the vessel
 
-**oyster** includes the kinds of molluscs known as *Saccostrea glomerata* (formerly known as *Crassostrea glomerata* or *Saxostrea glomerata*) and *Crassostrea gigas*, commonly known as the rock oyster and Pacific oyster respectively; and *Tiostrea chilensis* (formerly known as *Ostrea lutaria*), commonly known as the dredge oyster
+**oyster** includes the kinds of molluscs known as *Saccostrea glomerata* (formerly known as *Crassostrea glomerata* or *Saxostrea glomerata*) and *Crassostrea gigas*, commonly known as the rock oyster and Pacific oyster respectively; and *Ostrea chilensis* (formerly known as *Ostrea lutaria*), commonly known as the dredge oyster
 
 **paddle crab** means the crab that has the scientific name *Ovalipes catharus*
 
@@ -344,7 +344,7 @@ but does not include a Danish seine net
 - Regulation 2(1) **Otago Concession Area**: revoked, on 1 October 2013, by [regulation 4(1)](../2013/327-fisheries-south-east-area-commercial-fishing-amendment-regulations-2013.md#DLM5544707) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2013 (SR 2013/327).
 - Regulation 2(1) **Otago Concession Buffer Zone**: revoked, on 1 October 2013, by [regulation 4(1)](../2013/327-fisheries-south-east-area-commercial-fishing-amendment-regulations-2013.md#DLM5544707) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2013 (SR 2013/327).
 - Regulation 2(1) **Otago Region**: inserted, on 1 October 2013, by [regulation 4(2)](../2013/327-fisheries-south-east-area-commercial-fishing-amendment-regulations-2013.md#DLM5544707) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2013 (SR 2013/327).
-- Regulation 2(1) **oyster**: amended, on 1 October 1994, by regulation 2 of the Fisheries (South-East Area Commercial Fishing) Regulations 1986, Amendment No 17 (SR 1994/174).
+- Regulation 2(1) **oyster**: amended, on 10 July 2026, by [section 214](../../../act/public/2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS1009310) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Regulation 2(1) **pilchard**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/273-fisheries-south-east-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM84027) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/273).
 - Regulation 2(1) **place or port of domicile**: revoked, on 1 October 2013, by [regulation 4(1)](../2013/327-fisheries-south-east-area-commercial-fishing-amendment-regulations-2013.md#DLM5544707) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2013 (SR 2013/327).
 - Regulation 2(1) **place or port of registry**: amended, on 1 October 2001, by [regulation 3(4)(c)](../2001/273-fisheries-south-east-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM84027) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/273).
@@ -2009,6 +2009,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41): [section 214](../../../act/public/2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS1009310)
+
 [Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2025](../2025/38-fisheries-south-east-area-commercial-fishing-amendment-regulations-2025.md#LMS1029929) (SL 2025/38)
 
 Fisheries Amendment Regulations 2023 (SL 2023/243): [Part 12](../2023/243-fisheries-amendment-regulations-2023.md#LMS892094)
@@ -2074,8 +2076,6 @@ Fisheries (South-East Area Commercial Fishing) Regulations 1986, Amendment No 20
 Fisheries Amendment Act 1995 (1995 No 51): [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/51-fisheries-amendment-act-1995.md)
 
 Fisheries (South-East Area Commercial Fishing) Regulations 1986, Amendment No 19 (SR 1995/175)
-
-Fisheries (South-East Area Commercial Fishing) Regulations 1986, Amendment No 17 (SR 1994/174)
 
 Fisheries (South-East Area Commercial Fishing) Regulations 1986, Amendment No 15 (SR 1993/355)
 
