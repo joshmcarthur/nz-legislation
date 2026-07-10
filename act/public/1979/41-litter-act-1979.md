@@ -9,9 +9,9 @@ assent: "1979-11-02"
 
 # Litter Act 1979
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/41-litter-act-1979.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1979/41-litter-act-1979.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1979/41-litter-act-1979.md) · [Official version](https://www.legislation.govt.nz/act/public/1979/41/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/41-litter-act-1979.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1979/41-litter-act-1979.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1979/41-litter-act-1979.md) · [Official version](https://www.legislation.govt.nz/act/public/1979/41/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 April 2025
+**Version as at:** 10 July 2026
 
 **Assent:** 2 November 1979
 
@@ -21,7 +21,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-This Act is administered by the Ministry for the Environment.
+This Act is administered by the Ministry for Cities, Environment, Regions, and Transport.
 
 An Act to make better provision for the abatement and control of litter
 
@@ -73,7 +73,7 @@ This Act may be cited as the Litter Act 1979.
 - (i) any cemetery within the meaning of [section 2](../1964/75-burial-and-cremation-act-1964.md#DLM355084) of the Burial and Cremation Act 1964:
 - (j) any land vested in or controlled by any local authority (within the meaning of [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002) or the Crown, being land that is not occupied pursuant to any lease, licence, or other authority by any private person:
 - (k) any national park constituted under the [National Parks Act 1980](../1980/66-national-parks-act-1980.md#DLM36962):
-- (l) any other place whether public or private in the open air, including any walkway within the meaning of [section 4](../2008/101-walking-access-act-2008.md#DLM1244023) of the Walking Access Act 2008, to which the public has access, whether with or without payment of any fee,—
+- (l) any other place whether public or private in the open air, including any walkway within the meaning of [section 4](../2008/101-walking-access-act-2008.md#DLM1244023) of the Outdoor Access Act 2008, to which the public has access, whether with or without payment of any fee,—
 
 but does not include any site for the disposal of litter, or any receptacle installed in any such public place pursuant to this Act or any other Act
 
@@ -108,6 +108,7 @@ but does not include any site for the disposal of litter, or any receptacle inst
 - Section 2(1) **public place** paragraph (h): replaced, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 2(1) **public place** paragraph (j): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) **public place** paragraph (k): amended, on 1 April 1981, by [section 80(1)](../1980/66-national-parks-act-1980.md#DLM38526) of the National Parks Act 1980 (1980 No 66).
+- Section 2(1) **public place** paragraph (l): amended, on 10 July 2026, by [section 358](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS1009324) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 2(1) **public place** paragraph (l): amended, on 30 September 2008, by [section 82](../2008/101-walking-access-act-2008.md#DLM1244216) of the Walking Access Act 2008 (2008 No 101).
 - Section 2(1) **territorial authority**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) **traffic officer**: substituted, on 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) of the Land Transport Act 1998 (1998 No 110).
@@ -170,7 +171,7 @@ Keep New Zealand Beautiful Incorporated shall be the body primarily responsible 
 - (c) every warranted officer within the meaning of the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609):
 - (d) every officer within the meaning of [section 93(5)](../1977/66-reserves-act-1977.md#DLM444968) of the Reserves Act 1977 while he is acting in the exercise of his powers or the discharge of his duties in any public, nature, or scientific reserve (being in each case a reserve to which this Act applies) in respect of which he is for the time being authorised to act:
 - (e) every harbourmaster appointed under [Part 3A](../1994/104-maritime-transport-act-1994.md#DLM5689750) of the Maritime Transport Act 1994 or pursuant to the Lake Taupo Regulations 1976 while acting in the exercise of his powers or the discharge of his duties in the harbour in respect of which he was appointed:
-- (f) every enforcement officer and honorary enforcement officer within the meaning of the [Walking Access Act 2008](../2008/101-walking-access-act-2008.md#DLM1244000) while that officer is acting in the exercise of his or her powers and the discharge of his or her duties on any walkway:
+- (f) every enforcement officer and honorary enforcement officer within the meaning of the [Outdoor Access Act 2008](../2008/101-walking-access-act-2008.md#DLM1244000) while that officer is acting in the exercise of his or her powers and the discharge of his or her duties on any walkway:
 - (g) any officer appointed pursuant to [section 196](../1996/88-fisheries-act-1996.md#DLM398601) or [section 197](../1996/88-fisheries-act-1996.md#DLM398602) of the Fisheries Act 1996, and any ranger appointed pursuant to [section 38](../1953/31-wildlife-act-1953.md#DLM277803) of the Wildlife Act 1953:
 - (h) every ranger appointed under [section 40](../1980/66-national-parks-act-1980.md#DLM37984) of the National Parks Act 1980 while he is acting in the exercise of his powers and the discharge of his duties in any national park in respect of which he is authorised to act:
 - (i) every warranted officer and honorary warranted officer who is warranted for the purposes of the [Te Urewera Act 2014](../2014/51-te-urewera-act-2014.md#DLM6183600), while acting in the exercise and performance of powers and duties conferred and imposed by the Te Urewera Act 2014.
@@ -199,6 +200,7 @@ Keep New Zealand Beautiful Incorporated shall be the body primarily responsible 
 - Section 6(1)(c): substituted, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 6(1)(e): amended, on 23 October 2013, by [section 90](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698973) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 6(1)(f): substituted, on 30 September 2008, by [section 82](../2008/101-walking-access-act-2008.md#DLM1244216) of the Walking Access Act 2008 (2008 No 101).
+- Section 6(1)(f): amended, on 10 July 2026, by [section 358](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS1009324) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 6(1)(g): amended, on 1 October 2001, pursuant to [section 314(1)(v)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
 - Section 6(1)(h): substituted, on 1 April 1981, by [section 80(1)](../1980/66-national-parks-act-1980.md#DLM38526) of the National Parks Act 1980 (1980 No 66).
 - Section 6(1)(i): inserted, on 28 July 2014, by [section 138](../2014/51-te-urewera-act-2014.md#DLM6183949) of the Te Urewera Act 2014 (2014 No 51).
@@ -692,6 +694,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41): [section 358](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS1009324)
 
 Civil Aviation Act 2023 (2023 No 10): [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163)
 
