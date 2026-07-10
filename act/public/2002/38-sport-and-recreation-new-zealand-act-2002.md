@@ -9,9 +9,9 @@ assent: "2002-10-17"
 
 # Sport and Recreation New Zealand Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/38-sport-and-recreation-new-zealand-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/38-sport-and-recreation-new-zealand-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/38-sport-and-recreation-new-zealand-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/38/en/2024-07-01B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/38-sport-and-recreation-new-zealand-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/38-sport-and-recreation-new-zealand-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/38-sport-and-recreation-new-zealand-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/38/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2024
+**Version as at:** 10 July 2026
 
 **Assent:** 17 October 2002
 
@@ -101,7 +101,7 @@ In this Act, unless the context otherwise requires,—
 
 **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
-**New Zealand health strategy** means the New Zealand Health Strategy referred to in [section 4](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of the Pae Ora (Healthy Futures) Act 2022
+**New Zealand health strategy** means the New Zealand Health Strategy referred to in [section 4](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of the Healthy Futures (Pae Ora) Act 2022
 
 **transferred employee** means a person who,—
 
@@ -122,6 +122,7 @@ In this Act, unless the context otherwise requires,—
 - Section 5 **Inland Revenue Acts**: editorial change made by the PCO, on 18 March 2026, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(o)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 5 **member**: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 5 **New Zealand health strategy**: replaced, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 5 **New Zealand health strategy**: amended, on 10 July 2026, by [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 - Section 5 **previous employer**: editorial change made by the PCO, on 18 March 2026, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(o)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 
 </details>
@@ -1069,6 +1070,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40): [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628)
 
 Integrity Sport and Recreation Act 2023 (2023 No 48): [section 61](../2023/48-integrity-sport-and-recreation-act-2023.md#LMS787151)
 
