@@ -9,9 +9,9 @@ assent: "2023-05-19"
 
 # Forests (Legal Harvest Assurance) Amendment Act 2023
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/20-forests-legal-harvest-assurance-amendment-act-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2023/20-forests-legal-harvest-assurance-amendment-act-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2023/20-forests-legal-harvest-assurance-amendment-act-2023.md) · [Official version](https://www.legislation.govt.nz/act/public/2023/20/en/2025-07-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/20-forests-legal-harvest-assurance-amendment-act-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2023/20-forests-legal-harvest-assurance-amendment-act-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2023/20-forests-legal-harvest-assurance-amendment-act-2023.md) · [Official version](https://www.legislation.govt.nz/act/public/2023/20/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 July 2025
+**Version as at:** 10 July 2026
 
 **Assent:** 19 May 2023
 
@@ -1187,6 +1187,8 @@ After [Part 4](../1949/19-forests-act-1949.md#DLM257163), insert:
 >
 > (4) The Secretary must not approve the template unless satisfied that the template complies with any requirements set in regulations.
 >
+> (4A) Subsections (3) and (4) do not apply if the test in section 72AB is met.
+>
 > (5) As soon as practicable after the Secretary approves a template, the Secretary must—
 >
 > - (a) publish the approval notice, or notify its making, in the *Gazette*; and
@@ -1392,6 +1394,8 @@ After [Part 4](../1949/19-forests-act-1949.md#DLM257163), insert:
 > (4) The Secretary may, in the notice, specify requirements that the Secretary is satisfied are necessary or desirable for the purpose of maintaining consistency with any standards, requirements, or recommended practices that apply or are accepted internationally.
 >
 > (5) Before imposing an export requirement under subsection (1), other than subsection (1)(b), the Secretary must consult persons or organisations that the Secretary considers are reasonably likely to have an interest in the proposed change.
+>
+> (5A) Subsections (2) and (5) do not apply if the test in section 72AB is met.
 >
 > (6) A notice made under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 >
@@ -2134,6 +2138,20 @@ After [Part 4](../1949/19-forests-act-1949.md#DLM257163), insert:
 >
 > (2) The breach of a term or condition of an exemption is a breach of the provision to which the exemption relates (unless the terms or conditions of the exemption otherwise provide).
 >
+> #### 154A Regulations may require public listing
+>
+> (1) Regulations may require any person, premises, or thing to be listed for the following purposes:
+>
+> - (a) enabling members of the public to know—
+>   - (i) who is authorised to carry out particular activities under this Act and under secondary legislation; and
+>   - (ii) what things are authorised to be used in the carrying out of activities under this Act and under secondary legislation; and
+>   - (iii) what premises are authorised as places for carrying out those activities:
+> - (b) facilitating the compliance, audit, and other supporting administrative functions of the Ministry under this Act:
+> - (c) facilitating the ability of the Secretary to advise persons required to be listed of related requirements that apply to them:
+> - (d) facilitating the object of this Act.
+>
+> (2) Regulations may prescribe, in respect of persons, premises, and things required by regulations to be listed, procedures and requirements relating to the listing.
+>
 > #### 155 Regulations may set fees and charges
 >
 > (1) Regulations may do any of the following:
@@ -2229,7 +2247,7 @@ After [Part 4](../1949/19-forests-act-1949.md#DLM257163), insert:
 >
 > (3) The Secretary must not make rules under this section unless satisfied that consultation has been carried out with affected persons or representatives of persons substantially affected, including representatives of tangata whenua and forestry industry bodies.
 >
-> (4) Consultation is not required for matters involving minor corrections or updating, or otherwise of a minor or technical nature.
+> (4) Subsection (3) does not apply if the test in section 72AB is met.
 >
 > (5) A failure to consult does not affect the validity of the rules.
 >
@@ -2754,6 +2772,10 @@ refer to section 2(2). Those provisions which are not stated in 2(2)(a) and (b) 
 
 <details><summary>Amendment history</summary>
 
+- Section 49: amended, on 10 July 2026, by [section 292(1)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS1002616) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 49: amended, on 10 July 2026, by [section 292(2)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS1002616) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 49: amended, on 10 July 2026, by [section 292(3)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS1002616) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 49: amended, on 10 July 2026, by [section 292(4)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS1002616) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 49: amended, on 30 June 2024, by [section 15(1)](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963736) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 - Section 49: amended, on 30 June 2024, by [section 15(2)](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963736) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 - Section 49: amended, on 30 June 2024, by [section 15(3)](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963736) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
@@ -2907,6 +2929,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41): [Part 12](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS1002614)
 
 Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39): [section 27(2)](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991253)
 
