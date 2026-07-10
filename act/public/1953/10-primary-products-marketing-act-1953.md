@@ -9,9 +9,9 @@ assent: "1953-04-30"
 
 # Primary Products Marketing Act 1953
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/10-primary-products-marketing-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/10-primary-products-marketing-act-1953.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1953/10-primary-products-marketing-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/10/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/10-primary-products-marketing-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/10-primary-products-marketing-act-1953.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1953/10-primary-products-marketing-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/10/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2022
+**Version as at:** 10 July 2026
 
 **Assent:** 30 April 1953
 
@@ -134,8 +134,8 @@ any creditor of the person required to keep the account.
 (12) Regulations under subsection (1)—
 
 - (a) are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
-- (b) must be presented to the House of Representatives not later than the 16th sitting day after the day on which they are made; and
-- (c) must be confirmed by an Act (*see* [subpart 3](../2019/58-legislation-act-2019.md#DLM7298438) of Part 5 of the Legislation Act 2019).
+- (b) must be presented to the House of Representatives not later than the 16th sitting day after the day on which they are made.
+- (c) *\[Repealed\]*
 
 **Example**
 
@@ -167,6 +167,7 @@ any creditor of the person required to keep the account.
 - Section 3(10): inserted, on 17 December 1997, by [section 2](../1997/108-primary-products-marketing-amendment-act-1997.md#DLM422492) of the Primary Products Marketing Amendment Act 1997 (1997 No 108).
 - Section 3(11): inserted, on 17 December 1997, by [section 2](../1997/108-primary-products-marketing-amendment-act-1997.md#DLM422492) of the Primary Products Marketing Amendment Act 1997 (1997 No 108).
 - Section 3(12): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 3(12)(c): repealed, on 10 July 2026, by [section 333](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850491) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 
 </details>
 
@@ -405,6 +406,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41): [Part 19](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850495)
 
 Reserve Bank of New Zealand Act 2021 (2021 No 31): [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594)
 
