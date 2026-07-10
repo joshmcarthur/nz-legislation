@@ -9,9 +9,9 @@ assent: "2018-09-28"
 
 # Residential Care and Disability Support Services Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/33-residential-care-and-disability-support-services-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/33-residential-care-and-disability-support-services-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/33-residential-care-and-disability-support-services-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/33/en/2026-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/33-residential-care-and-disability-support-services-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/33-residential-care-and-disability-support-services-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/33-residential-care-and-disability-support-services-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/33/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2026
+**Version as at:** 10 July 2026
 
 **Assent:** 28 September 2018
 
@@ -111,9 +111,9 @@ In this Act and in [Schedules 1 to 3](#LMS41699), unless the context otherwise r
 
 **exempt assets** has, for the purpose of an assets assessment conducted under [section 34](#LMS41594), in relation to the person being means assessed, the meaning given in [clause 4](#LMS41711) of Schedule 2
 
-**funder** means an entity responsible under the [Pae Ora (Healthy Futures) Act 2022](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399) for paying, in accordance with this Act, some or all of the cost of contracted care services provided to a qualifying person or a special case person
+**funder** means an entity responsible under the [Healthy Futures (Pae Ora) Act 2022](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399) for paying, in accordance with this Act, some or all of the cost of contracted care services provided to a qualifying person or a special case person
 
-**Health New Zealand** has the meaning in [section 4](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of the Pae Ora (Healthy Futures) Act 2022
+**Health New Zealand** has the meaning in [section 4](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of the Healthy Futures (Pae Ora) Act 2022
 
 **hospital** means a hospital care institution as defined in [section 58(4)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001
 
@@ -155,7 +155,7 @@ In this Act and in [Schedules 1 to 3](#LMS41699), unless the context otherwise r
 
 **section 94 notice** means a notice—
 
-- (a) given under [section 94](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575617) of the Pae Ora (Healthy Futures) Act 2022; and
+- (a) given under [section 94](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575617) of the Healthy Futures (Pae Ora) Act 2022; and
 - (b) in respect of the provision of LTR care
 
 **service agreement** means a service agreement—
@@ -175,12 +175,14 @@ In this Act and in [Schedules 1 to 3](#LMS41699), unless the context otherwise r
 
 - Section 5 **accommodation costs**: amended, on 2 March 2026, by [section 17](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443046) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
 - Section 5 **DHB**: repealed, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 5 **funder**: amended, on 10 July 2026, by [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 - Section 5 **Health New Zealand**: inserted, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
-- Section 5 **funder**: amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 5 **Health New Zealand**: amended, on 10 July 2026, by [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 - Section 5 **MSD** paragraph (b)(ii): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 5 **responsible department** paragraph (b): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 5 **section 88 notice**: repealed, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 5 **section 94 notice**: inserted, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 5 **section 94 notice** paragraph (a): amended, on 10 July 2026, by [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 - Section 5 **service agreement** paragraph (a): replaced, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 -
 
@@ -289,11 +291,12 @@ A **qualifying person** is a person who—
 
 #### 13 Funding eligible
 
-A person is funding eligible if the person belongs to a class of eligible people specified in regulations made under [section 102](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575629) of the Pae Ora (Healthy Futures) Act 2022 or is eligible under a ministerial direction continued under [clause 30](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575679) of Schedule 1 of that Act.
+A person is funding eligible if the person belongs to a class of eligible people specified in regulations made under [section 102](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575629) of the Healthy Futures (Pae Ora) Act 2022 or is eligible under a ministerial direction continued under [clause 30](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575679) of Schedule 1 of that Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 13: replaced, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 13: amended, on 10 July 2026, by [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 
 </details>
 
@@ -943,12 +946,12 @@ A funder’s liability for the cost of the LTR contracted care of a 50+ single p
 - (b) is not a child; and
 - (c) is not entitled to be the holder of—
   - (i) a community services card issued under the [Health Entitlement Cards Regulations 1993](../../../secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md#DLM176252); or
-  - (ii) a corresponding card issued under corresponding regulations made or deemed to have been under either or both of [section 102(1)](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575629) of the Pae Ora (Healthy Futures) Act 2022 and [section 437](32-social-security-act-2018.md#DLM6784009) of the Social Security Act 2018.
+  - (ii) a corresponding card issued under corresponding regulations made or deemed to have been under either or both of [section 102(1)](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575629) of the Healthy Futures (Pae Ora) Act 2022 and [section 437](32-social-security-act-2018.md#DLM6784009) of the Social Security Act 2018.
 
 (2) For the purposes of this Part and [Schedules 1](#LMS41699) and [3](#LMS41730), **home-based disability support services** means disability services that are supplied to a person, and that are services—
 
 - (a) in relation to the person’s domestic affairs (other than medical services, personal care services, attendant care services, and relief care services) that support and allow the person to remain in the person’s home; and
-- (b) of a kind that are funded under the [Pae Ora (Healthy Futures) Act 2022](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399).
+- (b) of a kind that are funded under the [Healthy Futures (Pae Ora) Act 2022](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399).
 
 (3) For the purposes of this Part and [Schedules 1](#LMS41699) and [3](#LMS41730),—
 
@@ -969,8 +972,9 @@ A funder’s liability for the cost of the LTR contracted care of a 50+ single p
 <details><summary>Amendment history</summary>
 
 - Section 59(1)(a): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 59(1)(c)(ii): amended, on 10 July 2026, by [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 - Section 59(1)(c)(ii): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
-- Section 59(2)(b): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 59(2)(b): amended, on 10 July 2026, by [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 
 </details>
 
@@ -1641,6 +1645,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40): [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628)
 
 [Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2026](../../../secondary-legislation/pco-drafted/2026/135-residential-care-and-disability-support-services-annual-adjustment-of.md#LMS1604963) (SL 2026/135)
 
