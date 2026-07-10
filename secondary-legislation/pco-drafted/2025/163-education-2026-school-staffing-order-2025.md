@@ -10,9 +10,9 @@ gazetted: "2025-08-07"
 
 # Education (2026 School Staffing) Order 2025
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/163-education-2026-school-staffing-order-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2025/163-education-2026-school-staffing-order-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2025/163-education-2026-school-staffing-order-2025.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2025/163/en/2026-04-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/163-education-2026-school-staffing-order-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2025/163-education-2026-school-staffing-order-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2025/163-education-2026-school-staffing-order-2025.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2025/163/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 April 2026
+**Version as at:** 10 July 2026
 
 Rt Hon Dame Helen Winkelmann, Administrator of the Government
 
@@ -1182,13 +1182,14 @@ where—
 
 #### 55A Principal’s nominee allowance
 
-(1) A high school or a specialist school to which NZQA has granted consent to assess against standards has an allowance of 0.04 FTTE for the teacher nominated by the school’s principal to be responsible for the assessment process.
+(1) A high school, an area school, or a specialist school to which NZQA has granted consent to assess against standards has an allowance of 0.04 FTTE for the teacher nominated by the school’s principal to be responsible for the assessment process.
 
 (2) If the principal’s nominee role is shared, the allowance may not exceed 0.04 FTTE in total.
 
 <details><summary>Amendment history</summary>
 
 - Clause 55A: inserted, on 23 April 2026, by [clause 5](../2026/59-education-2026-school-staffing-amendment-order-2026.md#LMS1581070) of the Education (2026 School Staffing) Amendment Order 2026 (SL 2026/59).
+- Clause 55A(1): amended, on 10 July 2026, by [clause 4](../2026/173-education-2026-school-staffing-amendment-order-no-2-2026.md#LMS1617598) of the Education (2026 School Staffing) Amendment Order (No 2) 2026 (SL 2026/173).
 
 </details>
 
@@ -1838,5 +1839,7 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Education (2026 School Staffing) Amendment Order (No 2) 2026](../2026/173-education-2026-school-staffing-amendment-order-no-2-2026.md#LMS1617592) (SL 2026/173)
 
 [Education (2026 School Staffing) Amendment Order 2026](../2026/59-education-2026-school-staffing-amendment-order-2026.md#LMS1581062) (SL 2026/59)
