@@ -9,9 +9,9 @@ assent: "1981-10-22"
 
 # Medicines Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/118-medicines-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/118-medicines-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/118-medicines-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/118/en/2025-11-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/118-medicines-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/118-medicines-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/118-medicines-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/118/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 November 2025
+**Version as at:** 10 July 2026
 
 **Assent:** 23 October 1981
 
@@ -1737,13 +1737,15 @@ Medicines Act 1968 ss 12, 56 (UK)
 - (a) that has not been granted consent by the Minister under [section 20](#DLM55054), [22D](#LMS1555617), or [23](#DLM55061) of this Act; and
 - (b) that is listed in the pharmaceutical schedule by Pharmac as an alternative to a medicine that has been granted consent by the Minister under those provisions, because the consented medicine is in short supply
 
-**Pharmac** has the meaning given in [section 4](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of the Pae Ora (Healthy Futures) Act 2022
+**Pharmac** has the meaning given in [section 4](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of the Healthy Futures (Pae Ora) Act 2022
 
-**pharmaceutical schedule** has the meaning given in [section 4](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of the Pae Ora (Healthy Futures) Act 2022.
+**pharmaceutical schedule** has the meaning given in [section 4](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of the Healthy Futures (Pae Ora) Act 2022.
 
 <details><summary>Amendment history</summary>
 
 - Section 29A: inserted, on 19 November 2025, by [section 12](../2025/66-medicines-amendment-act-2025.md#LMS1035439) of the Medicines Amendment Act 2025 (2025 No 66).
+- Section 29A(2) **Pharmac**: amended, on 10 July 2026, by [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
+- Section 29A(2) **pharmaceutical schedule**: amended, on 10 July 2026, by [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 
 </details>
 
@@ -2496,7 +2498,7 @@ SR 1964/64 r 20A; SR 1969/45 r 6
 (3) The classes of persons referred to in subsection (1) are as follows:
 
 - (a) officers:
-- (b) officers and employees of Health New Zealand established by [section 11](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575490) of the Pae Ora (Healthy Futures) Act 2022:
+- (b) officers and employees of Health New Zealand established by [section 11](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575490) of the Healthy Futures (Pae Ora) Act 2022:
 - (c) people providing, or employed in providing, hospital care (within the meaning of the [Health and Disability Services (Safety) Act 2001](../2001/93-health-and-disability-services-safety-act-2001.md#DLM119974)):
 - (d) managers of prisons within the meaning of the [Corrections Act 2004](../2004/50-corrections-act-2004.md#DLM294848):
 - (e) managers of treatment centres within the meaning of the [Substance Addiction (Compulsory Assessment and Treatment) Act 2017](../2017/4-substance-addiction-compulsory-assessment-and-treatment-act-2017.md#DLM6609041):
@@ -2516,6 +2518,7 @@ SR 1964/64 r 20A; SR 1969/45 r 6
 - Section 49A: inserted, on 23 February 1987, by section 4 of the Medicines Amendment Act 1987 (1987 No 9).
 - Section 49A(3)(a): substituted, on 1 July 1993, by [section 32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182) of the Health Sector (Transfers) Act 1993 (1993 No 23).
 - Section 49A(3)(b): replaced, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 49A(3)(b): amended, on 10 July 2026, by [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 - Section 49A(3)(c): substituted, on 1 October 2002, by [section 58(1)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
 - Section 49A(3)(d): substituted, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 49A(3)(e): replaced, on 21 February 2018, by [section 122(1)](../2017/4-substance-addiction-compulsory-assessment-and-treatment-act-2017.md#DLM6609286) of the Substance Addiction (Compulsory Assessment and Treatment) Act 2017 (2017 No 4).
@@ -2846,7 +2849,7 @@ It is a condition of every licence to operate a pharmacy that the holder of the 
 
 (4) Subsection (3) is subject to [sections 55D](#DLM56019) and [55E](#DLM56022).
 
-(5) Subsection (1) does not apply to Health New Zealand established by [section 11](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575490) of the Pae Ora (Healthy Futures) Act 2022.
+(5) Subsection (1) does not apply to Health New Zealand established by [section 11](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575490) of the Healthy Futures (Pae Ora) Act 2022.
 
 1970 No 143 s 45
 
@@ -2854,6 +2857,7 @@ It is a condition of every licence to operate a pharmacy that the holder of the 
 
 - Section 55F: inserted, on 18 September 2004, by [section 17](../2003/50-medicines-amendment-act-2003.md#DLM207472) of the Medicines Amendment Act 2003 (2003 No 50).
 - Section 55F(5): inserted, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 55F(5): amended, on 10 July 2026, by [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 
 </details>
 
@@ -4982,6 +4986,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40): [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628)
 
 [Medicines Amendment Act 2025](../2025/66-medicines-amendment-act-2025.md#LMS1035392) (2025 No 66)
 
