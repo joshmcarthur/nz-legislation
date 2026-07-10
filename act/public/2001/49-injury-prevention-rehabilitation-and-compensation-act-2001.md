@@ -9,9 +9,9 @@ assent: "2001-09-19"
 
 # Accident Compensation Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2026-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 March 2026
+**Version as at:** 10 July 2026
 
 **Former title:** Injury Prevention, Rehabilitation, and Compensation Act 2001
 
@@ -252,7 +252,7 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 
 **health and safety regulator** has the same meaning as regulator in [section 16](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976687) of the Health and Safety at Work Act 2015
 
-**Health New Zealand or other provider** means Health New Zealand established by [section 11](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575490) of the Pae Ora (Healthy Futures) Act 2022 or another person who is a provider as defined by [section 4](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of that Act
+**Health New Zealand or other provider** means Health New Zealand established by [section 11](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575490) of the Healthy Futures (Pae Ora) Act 2022 or another person who is a provider as defined by [section 4](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of that Act
 
 **health practitioner**—
 
@@ -488,6 +488,7 @@ irrespective of whether or not the particular person qualifies for New Zealand s
 - Section 6(1) **government agency**: amended, on 30 June 2024, by [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Section 6(1) **health and safety regulator**: inserted, on 4 April 2016, by [section 5](../2015/71-accident-compensation-amendment-act-2015.md#DLM6564810) of the Accident Compensation Amendment Act 2015 (2015 No 71).
 - Section 6(1) **Health New Zealand or other provider**: inserted, on 30 June 2024, by [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 6(1) **Health New Zealand or other provider**: amended, on 10 July 2026, by [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 - Section 6(1) **Health New Zealand, the Māori Health Authority, or other provider**: repealed, on 30 June 2024, by [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Section 6(1) **health practitioner**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 6(1) **identified population group**: inserted, on 7 June 2023, by [section 5](../2023/26-accident-compensation-access-reporting-and-other-matters-amendment-act-2023.md#LMS823857) of the Accident Compensation (Access Reporting and Other Matters) Amendment Act 2023 (2023 No 26).
@@ -11006,7 +11007,7 @@ if the costs have been incurred because the claimant has neglected, abused, or m
 
 (6) The Corporation may provide an aid or appliance by way of approving its hire by the claimant for a term it approves, if that hire is a cost effective alternative to the purchase of the aid or appliance.
 
-(7) If the claimant pays for any aid or appliance approved by the Corporation, the Corporation is liable to reimburse the claimant at the same rate that the Corporation normally purchases the aid or appliance, but may deduct any subsidy payable by a funder under the [Pae Ora (Healthy Futures) Act 2022](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399) for that aid or appliance.
+(7) If the claimant pays for any aid or appliance approved by the Corporation, the Corporation is liable to reimburse the claimant at the same rate that the Corporation normally purchases the aid or appliance, but may deduct any subsidy payable by a funder under the [Healthy Futures (Pae Ora) Act 2022](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399) for that aid or appliance.
 
 1998 No 114 Schedule 1 cl 42
 
@@ -11018,7 +11019,7 @@ if the costs have been incurred because the claimant has neglected, abused, or m
 - Schedule 1 clause 13(3): amended, on 1 July 2005, by [section 60(1)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347253) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 - Schedule 1 clause 13(4): amended, on 1 July 2005, by [section 60(1)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347253) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 - Schedule 1 clause 13(5): amended, on 1 July 2005, by [section 60(1)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347253) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
-- Schedule 1 clause 13(7): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Schedule 1 clause 13(7): amended, on 10 July 2026, by [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 
 </details>
 
@@ -14534,6 +14535,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40): [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628)
 
 Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026 (2026 No 8): [section 237](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1582112)
 
