@@ -10,9 +10,9 @@ gazetted: "2003-12-18"
 
 # Accident Compensation (Liability to Pay or Contribute to Cost of Treatment) Regulations 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/388-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/388-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/388-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/388/en/2024-12-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/388-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/388-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/388-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/388/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 December 2024
+**Version as at:** 10 July 2026
 
 **Former title:** Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Regulations 2003
 
@@ -69,7 +69,7 @@ In these regulations, unless the context otherwise requires,—
 **community services card** means—
 
 - (a) a community services card issued under the [Health Entitlement Cards Regulations 1993](../1993/169-health-entitlement-cards-regulations-1993.md#DLM176252); or
-- (b) a corresponding card issued under corresponding regulations made or deemed to have been made under either or both of [section 102(1)](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575629) of the Pae Ora (Healthy Futures) Act 2022 and [section 437](../../../act/public/2018/32-social-security-act-2018.md#DLM6784009) of the Social Security Act 2018
+- (b) a corresponding card issued under corresponding regulations made or deemed to have been made under either or both of [section 102(1)](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575629) of the Healthy Futures (Pae Ora) Act 2022 and [section 437](../../../act/public/2018/32-social-security-act-2018.md#DLM6784009) of the Social Security Act 2018
 
 **Corporation**—
 
@@ -137,6 +137,7 @@ In these regulations, unless the context otherwise requires,—
 
 - Regulation 3 **Act**: amended, on 3 March 2010, pursuant to [section 5(1)(b)](../../../act/public/2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Regulation 3 **community services card**: inserted, on 1 December 2018, by [regulation 4](../2018/215-accident-compensation-liability-to-pay-or-contribute-to-cost-of-treatment.md#LMS114433) of the Accident Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2018 (LI 2018/215).
+- Regulation 3 **community services card** paragraph (b): amended, on 10 July 2026, by [section 41(2)](../../../act/public/2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 - Regulation 3 **community services card** paragraph (b): amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Regulation 3 **dependent child**: inserted, on 1 December 2018, by [regulation 4](../2018/215-accident-compensation-liability-to-pay-or-contribute-to-cost-of-treatment.md#LMS114433) of the Accident Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2018 (LI 2018/215).
 - Regulation 3 **nurse**: revoked, on 19 September 2004, by [regulation 3(1)](../2004/318-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM287584) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2004 (SR 2004/318).
@@ -338,7 +339,7 @@ In these regulations, unless the context otherwise requires,—
 
 (5) If the practitioner travels to the claimant and the claimant receives emergency treatment, the Corporation is liable to pay—
 
-- (a) a travelling fee at the rate of 73 cents per kilometre (if in the same circumstances the cost of travel would be payable under the [Pae Ora (Healthy Futures) Act 2022](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399)); plus
+- (a) a travelling fee at the rate of 73 cents per kilometre (if in the same circumstances the cost of travel would be payable under the [Healthy Futures (Pae Ora) Act 2022](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399)); plus
 - (b) $49.27 an hour if the Corporation is liable to pay a travelling fee under paragraph (a); plus
 - (c) the amount payable under subclause (2).
 
@@ -359,7 +360,7 @@ In these regulations, unless the context otherwise requires,—
 - Regulation 13(2)(a)(ii): amended, on 1 June 2024, by [regulation 6(2)](../2024/36-accident-compensation-liability-to-pay-or-contribute-to-cost-of-treatment.md#LMS945952) of the Accident Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2024 (SL 2024/36).
 - Regulation 13(2)(a)(iii): amended, on 1 June 2024, by [regulation 6(3)](../2024/36-accident-compensation-liability-to-pay-or-contribute-to-cost-of-treatment.md#LMS945952) of the Accident Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2024 (SL 2024/36).
 - Regulation 13(2)(a)(iv): amended, on 1 June 2024, by [regulation 6(4)](../2024/36-accident-compensation-liability-to-pay-or-contribute-to-cost-of-treatment.md#LMS945952) of the Accident Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2024 (SL 2024/36).
-- Regulation 13(5)(a): amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Regulation 13(5)(a): amended, on 10 July 2026, by [section 41(2)](../../../act/public/2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 - Regulation 13(5)(a): amended, on 1 July 2012, by [regulation 11(3)](../2012/11-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM4300667) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2012 (SR 2012/11).
 - Regulation 13(5)(b): amended, on 1 June 2024, by [regulation 6(5)](../2024/36-accident-compensation-liability-to-pay-or-contribute-to-cost-of-treatment.md#LMS945952) of the Accident Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2024 (SL 2024/36).
 
@@ -1117,6 +1118,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40): [section 41(2)](../../../act/public/2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628)
 
 [Accident Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations (No 3) 2024](../2024/231-accident-compensation-liability-to-pay-or-contribute-to-cost-of-treatment.md#LMS1002011) (SL 2024/231)
 
