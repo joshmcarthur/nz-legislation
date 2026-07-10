@@ -10,9 +10,9 @@ gazetted: "2015-05-14"
 
 # Food (Fees, Charges, and Levies) Regulations 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/96-food-fees-and-charges-regulations-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/96-food-fees-and-charges-regulations-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/96-food-fees-and-charges-regulations-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/96/en/2026-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/96-food-fees-and-charges-regulations-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/96-food-fees-and-charges-regulations-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/96-food-fees-and-charges-regulations-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/96/en/2026-07-10B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2026
+**Version as at:** 10 July 2026
 
 **Former title:** Food (Fees and Charges) Regulations 2015
 
@@ -207,7 +207,7 @@ The levies in [regulations 3A](#LMS978824), [3B](#LMS1453791), and [3C](#LMS1453
 - (c) the chief executive is satisfied that it would be unreasonable or unfair to require payment of the fee, charge, or levy:
 - (d) the chief executive considers that more efficient processes can be used, resulting in lower costs.
 
-(2) An exemption, a waiver, or a refund granted under this regulation is secondary legislation (*see* [Part 3](../../../act/public/2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements), unless it applies only to a particular case.
+(2) *\[Revoked\]*
 
 (3) This regulation is revoked on the close of 30 June 2029.
 
@@ -217,19 +217,10 @@ The levies in [regulations 3A](#LMS978824), [3B](#LMS1453791), and [3C](#LMS1453
 
 Regulation 4 self revoked by regulation 4(3)
 
-**Example**
-
-|  |  |  |
-| --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this regulation** |  |  |
-| **Publication** | It is not required to be published | LA19 [s 73(2)](../../../act/public/2019/58-legislation-act-2019.md#LMS260120) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../../../act/public/2019/58-legislation-act-2019.md#DLM7298429) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../../../act/public/2019/58-legislation-act-2019.md#DLM7298431), [116](../../../act/public/2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the secondary legislation.* |  |  |
-
 <details><summary>Amendment history</summary>
 
 - Regulation 4: inserted, on 1 July 2024, by [regulation 10](../2024/87-food-fees-charges-and-levies-amendment-regulations-2024.md#LMS963352) of the Food (Fees, Charges, and Levies) Amendment Regulations 2024 (SL 2024/87).
+- Regulation 4(2): revoked, on 10 July 2026, by [section 280](../../../act/public/2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850414) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 
 </details>
 
@@ -274,7 +265,7 @@ this regulation 4 self revocation
 - (c) the territorial authority is satisfied that it would be unreasonable or unfair to require payment of the fee:
 - (d) the territorial authority considers that more efficient processes can be used, resulting in lower costs.
 
-(2) This regulation is revoked on the close of 30 June 2029.
+(2) *\[Revoked\]*
 
 2029-07-01
 
@@ -285,6 +276,7 @@ Regulation 5 self revoked by regulation 5(2)
 <details><summary>Amendment history</summary>
 
 - Regulation 5: inserted, on 1 July 2024, by [regulation 10](../2024/87-food-fees-charges-and-levies-amendment-regulations-2024.md#LMS963352) of the Food (Fees, Charges, and Levies) Amendment Regulations 2024 (SL 2024/87).
+- Regulation 5(2): revoked, on 10 July 2026, by [section 280](../../../act/public/2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850414) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 
 </details>
 
@@ -317,6 +309,18 @@ this regulation 5 self revocation
 </details>
 
 *\[Revoked\]*
+
+<a id="LMS1643839"></a>
+
+#### 6 Exemption or waiver to expire on specified date
+
+An exemption or a waiver granted under [regulation 4](#LMS978826) or [5](#LMS978827) expires on the date specified in it, which must not be more than 5 years after the date on which the exemption or waiver is granted.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6: inserted, on 10 July 2026, by [section 280](../../../act/public/2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850414) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+
+</details>
 
 <a id="DLM6763214"></a>
 
@@ -513,6 +517,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41): [section 280](../../../act/public/2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850414)
 
 Food (Fees, Charges, and Levies) Amendment Regulations 2025 (SL 2025/129): [regulations 4–6](../2025/129-food-fees-charges-and-levies-amendment-regulations-2025.md#LMS1440975)
 
