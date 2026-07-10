@@ -9,9 +9,9 @@ assent: "2001-10-08"
 
 # Summit Road (Canterbury) Protection Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/2001/3-summit-road-canterbury-protection-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/2001/3-summit-road-canterbury-protection-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/2001/3-summit-road-canterbury-protection-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/local/2001/3/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/2001/3-summit-road-canterbury-protection-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/2001/3-summit-road-canterbury-protection-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/2001/3-summit-road-canterbury-protection-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/local/2001/3/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 December 2023
+**Version as at:** 10 July 2026
 
 **Assent:** 8 October 2001
 
@@ -114,7 +114,7 @@ The purposes of this Act are as follows:
 
 **territorial authority** has the same meaning as in [section 2(1)](../../public/1974/66-local-government-act-1974.md#DLM415539) of the Local Government Act 1974
 
-**walkway** has the same meaning as in [section 4](../../public/2008/101-walking-access-act-2008.md#DLM1244023) of the Walking Access Act 2008
+**walkway** has the same meaning as in [section 4](../../public/2008/101-walking-access-act-2008.md#DLM1244023) of the Outdoor Access Act 2008
 
 **working day** means any day except—
 
@@ -137,6 +137,7 @@ The purposes of this Act are as follows:
 - Section 4(1) **Environment Court**: replaced, on 23 December 2023, by [section 6](../../public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 4(1) **subdivision**: amended, on 23 December 2023, by [section 6](../../public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 4(1) **walkway**: substituted, on 30 September 2008, by [section 82](../../public/2008/101-walking-access-act-2008.md#DLM1244216) of the Walking Access Act 2008 (2008 No 101).
+- Section 4(1) **walkway**: amended, on 10 July 2026, by [section 364](../../public/2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS1009330) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 4(1) **working day** paragraph (a): replaced, on 12 April 2022, by [wehenga 7](../../public/2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838) o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/[section 7](../../public/2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848) of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
 - Section 4(1) **working day** paragraph (ab): inserted, on 1 January 2014, by [section 8](../../public/2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 
@@ -969,6 +970,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41): [section 364](../../public/2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS1009330)
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../../public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
