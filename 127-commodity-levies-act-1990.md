@@ -9,9 +9,9 @@ assent: "1990-09-07"
 
 # Commodity Levies Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/127-commodity-levies-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/127-commodity-levies-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/127-commodity-levies-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/127/en/2022-09-01B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/127-commodity-levies-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/127-commodity-levies-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/127-commodity-levies-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/127/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2022
+**Version as at:** 10 July 2026
 
 **Assent:** 7 September 1990
 
@@ -152,58 +152,7 @@ This Act binds the Crown.
 
 (1) Subject to [section 5](#DLM227327), the Governor-General may from time to time, on the recommendation of a Minister, by Order in Council impose on a commodity a levy payable to a body corporate.
 
-(2) An order under this section—
-
-- (a) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
-- (b) must be confirmed by an Act (*see* [subpart 3](../2019/58-legislation-act-2019.md#DLM7298438) of Part 5 of the Legislation Act 2019).
-
-2027-07-01
-
-[Commodity Levies (Passionfruit) Order 2026](../../../secondary-legislation/pco-drafted/2026/203-commodity-levies-passionfruit-order-2026.md#LMS1608226)
-
-This order deemed revoked on the close of 30 June 2027 unless confirmed prior to that date.
-
-2027-07-01
-
-[Commodity Levies (Summerfruit) Order 2026](../../../secondary-legislation/pco-drafted/2026/202-commodity-levies-summerfruit-order-2026.md#LMS1623054)
-
-This order deemed revoked on the close of 30 June 2027 unless confirmed prior to that date.
-
-2027-01-01
-
-[Commodity Levies (Citrus Fruit) Order 2025](../../../secondary-legislation/pco-drafted/2025/254-commodity-levies-citrus-fruit-order-2025.md#LMS1469263)
-
-This order deemed revoked on the close of 31 December 2026 unless confirmed prior to that date.
-
-2027-01-01
-
-[Commodity Levies (Harvested Wood Material) Order 2025](../../../secondary-legislation/pco-drafted/2025/198-commodity-levies-harvested-wood-material-order-2025.md#LMS1510843)
-
-This order deemed revoked on the close of 31 December 2026 unless confirmed prior to that date.
-
-2027-01-01
-
-[Commodity Levies (Blackcurrants) Order 2025](../../../secondary-legislation/pco-drafted/2025/173-commodity-levies-blackcurrants-order-2025.md#LMS1465388)
-
-This order deemed revoked on the close of 31 December 2026 unless confirmed prior to that date.
-
-2027-07-01
-
-[Commodity Levies (Strawberries) Order 2026](../../../secondary-legislation/pco-drafted/2026/28-commodity-levies-strawberries-order-2026.md#LMS1572466)
-
-This order deemed revoked on the close of 30 June 2027 unless confirmed prior to that date.
-
-2027-07-01
-
-[Commodity Levies (Wheat Grain) Order 2026](../../../secondary-legislation/pco-drafted/2026/193-commodity-levies-wheat-grain-order-2026.md#LMS1621732)
-
-This order deemed revoked on the close of 30 June 2027 unless confirmed prior to that date.
-
-2027-07-01
-
-[Commodity Levies (Non-proprietary Herbage Seeds) Order 2026](../../../secondary-legislation/pco-drafted/2026/194-commodity-levies-non-proprietary-herbage-seeds-order-2026.md#LMS1621933)
-
-This order deemed revoked on the close of 30 June 2027 unless confirmed prior to that date.
+(2) An order made under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 **Example**
 
@@ -217,7 +166,7 @@ This order deemed revoked on the close of 30 June 2027 unless confirmed prior to
 
 <details><summary>Amendment history</summary>
 
-- Section 4(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 4(2): replaced, on 10 July 2026, by [section 129](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850260) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 
 </details>
 
@@ -251,10 +200,17 @@ This order deemed revoked on the close of 30 June 2027 unless confirmed prior to
 - (ae) that the support referendum was so held that potential levy payers were given a reasonable opportunity to participate in it; and
 - (af) that the voting in the support referendum was conducted on the basis of one of the matters specified in subparagraphs (i) to (iv) of paragraph (ac) (but not necessarily the matter that the ballot paper indicated was the proposed basis of the levy's imposition); and
 - (ag) that more than half of the participants in the support referendum were supporters; and
-- (ah) where voting in the support referendum was conducted on the basis of production of the commodity, that during the 12 months before the support referendum was held the total amount of the commodity produced by supporters was more than half of the total amount of the commodity produced of all participants; and
-- (ai) where voting in the support referendum was conducted on the basis of the value of the commodity, that during the 12 months before the support referendum was held the value of the total amount of the commodity produced by supporters was more than half of the value of the total amount of the commodity produced of all participants; and
-- (aj) where voting in the support referendum was conducted on the basis of the area of land devoted to the production of the commodity, that during the 12 months before the support referendum was held the total area of land devoted to the production of the commodity by supporters was more than half of the total area of land devoted to the production of the commodity by all participants; and
-- (ak) where voting in the support referendum was conducted on the basis of the number, quantity, or capacity, or a thing or things of a specified kind used in connection with the production of the commodity, that during the 12 months before the support referendum was held the total number of those things, quantity of that thing, or capacity of those things, used in connection with the production of the commodity by supporters was more than half of the total number, quantity, or capacity of that thing or those things so used by all participants; and
+- (ah) where voting in the support referendum was conducted on the basis of production of the commodity, that the total amount of the commodity produced by supporters was more than half of the total amount of the commodity produced by all participants during one of the following (as specified on the ballot paper):
+  - (i) the 12 months before the support referendum was held:
+  - (ii) the full season (not exceeding 12 months) immediately preceding the date on which the support referendum was held; and
+- (ai) where voting in the support referendum was conducted on the basis of the value of the commodity, that the value of the total amount of the commodity produced by supporters was more than half of the value of the total amount of the commodity produced by all participants during one of the following (as specified on the ballot paper):
+  - (i) the 12 months before the support referendum was held:
+  - (ii) the full season (not exceeding 12 months) immediately preceding the date on which the support referendum was held; and
+- (aj) where voting in the support referendum was conducted on the basis of the area of land devoted to the production of the commodity, that the total area of land devoted to the production of the commodity by supporters was more than half of the total area of land devoted to the production of the commodity by all participants on a date specified on the ballot paper that is within the 12-month period before the support referendum was held; and
+- (ak) where voting in the support referendum was conducted on the basis of the number, quantity, or capacity, or a thing or things of a specified kind used in connection with the production of the commodity, that the total number of those things, quantity of that thing, or capacity of those things used in connection with the production of the commodity by supporters was more than half of the total number, quantity, or capacity of that thing or those things so used by all participants during or on one of the following (as specified on the ballot paper):
+  - (i) the 12 months before the support referendum was held:
+  - (ii) the full season (not exceeding 12 months) immediately preceding the date on which the support referendum was held:
+  - (iii) a date that is within the 12-month period before the support referendum was held; and
 - (al) where the basis on which voting in the support referendum was conducted was not the proposed basis of the levy's imposition, that the impact of imposing the levy on that proposed basis will be substantially similar to the impact of imposing it on the basis on which voting was conducted; and
 - (am) that the matters specified in the order pursuant to [section 6(1)](#DLM227329) do not differ in any material way from those specified in the ballot paper pursuant to paragraph (ac); and
 - (a) that the organisation has consulted adequately persons (other than persons entitled to participate in the support referendum) likely to be affected by the payment or collection of the levy; and
@@ -292,10 +248,10 @@ This order deemed revoked on the close of 30 June 2027 unless confirmed prior to
 - Section 5(2)(ae): inserted, on 29 September 1993, by section 2(1) of the Commodity Levies Amendment Act 1993 (1993 No 151).
 - Section 5(2)(af): inserted, on 29 September 1993, by section 2(1) of the Commodity Levies Amendment Act 1993 (1993 No 151).
 - Section 5(2)(ag): inserted, on 29 September 1993, by section 2(1) of the Commodity Levies Amendment Act 1993 (1993 No 151).
-- Section 5(2)(ah): inserted, on 29 September 1993, by section 2(1) of the Commodity Levies Amendment Act 1993 (1993 No 151).
-- Section 5(2)(ai): inserted, on 29 September 1993, by section 2(1) of the Commodity Levies Amendment Act 1993 (1993 No 151).
-- Section 5(2)(aj): inserted, on 29 September 1993, by section 2(1) of the Commodity Levies Amendment Act 1993 (1993 No 151).
-- Section 5(2)(ak): inserted, on 29 September 1993, by section 2(1) of the Commodity Levies Amendment Act 1993 (1993 No 151).
+- Section 5(2)(ah): replaced, on 10 July 2026, by [section 130(1)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS1002109) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 5(2)(ai): replaced, on 10 July 2026, by [section 130(2)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS1002109) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 5(2)(aj): replaced, on 10 July 2026, by [section 130(3)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS1002109) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 5(2)(ak): replaced, on 10 July 2026, by [section 130(4)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS1002109) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 5(2)(al): inserted, on 29 September 1993, by section 2(1) of the Commodity Levies Amendment Act 1993 (1993 No 151).
 - Section 5(2)(am): inserted, on 29 September 1993, by section 2(1) of the Commodity Levies Amendment Act 1993 (1993 No 151).
 - Section 5(2)(a): substituted, on 29 September 1993, by section 2(1) of the Commodity Levies Amendment Act 1993 (1993 No 151).
@@ -489,15 +445,13 @@ Every levy order shall provide for—
 
 #### 12 Minister must indicate whether orders to continue in force
 
-(1) The Minister on whose recommendation a levy order was made must indicate the Minister's intentions with regard to the levy order continuing in force by publishing a notice in the *Gazette* at least 6 months before the deadline that applies under [subpart 3](../2019/58-legislation-act-2019.md#DLM7298438) of Part 5 of the Legislation Act 2019 (the **6-month date**).
-
-(2) However, subsection (1) does not apply if the levy order has already been revoked, disallowed under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298430) of Part 5 of the Legislation Act 2019, or confirmed by an Act before the 6-month date.
-
 <details><summary>Amendment history</summary>
 
-- Section 12: replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 12: repealed, on 10 July 2026, by [section 131](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850261) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM227338"></a>
 
@@ -505,19 +459,18 @@ Every levy order shall provide for—
 
 (1) A levy order is in force for a period of 6 years and, unless extended under subsection (2) or sooner revoked, is revoked at the end of that 6-year period.
 
-(2) The Governor-General may extend the period for which a levy order is in force by a specified period of not more than 5 years by Order in Council made—
+(2) The Governor-General may extend the period for which a levy order is in force by a specified period of not more than 6 years by Order in Council made—
 
-- (a) on the recommendation of a Minister, given after complying with the requirements of [section 5](#DLM227327) (except section 5(1)(b)); and
-- (b) at least 12 months before the levy order would otherwise be revoked.
+- (a) on the recommendation of a Minister, given after complying with all requirements of [section 5](#DLM227327) except the following:
+  - (i) [section 5(1)(b)](#DLM227327):
+  - (ii) [section 5(2)(a)](#DLM227327) in respect of persons collecting levies, unless the extension would impact those persons; and
+- (b) at least 28 days before the levy order would otherwise be revoked.
 
 (3) The Governor-General may make multiple Orders in Council under subsection (2) in respect of the same levy order.
 
-(4) [Section 12](#DLM227337) applies to a levy order that is extended under subsection (2) as if the extension is the making of the order.
+(4) An Order in Council made under subsection (2) may, in addition to extending the period for which a levy order is in force, amend the levy order if the Minister is satisfied that the amendment is minor in effect or corrects a minor or technical error.
 
-(5) An order under subsection (2)—
-
-- (a) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
-- (b) must be confirmed by an Act (*see* [subpart 3](../2019/58-legislation-act-2019.md#DLM7298438) of Part 5 of the Legislation Act 2019).
+(5) An order under subsection (2) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 2020-02-24
 
@@ -901,49 +854,55 @@ If confirmed, this order will be revoked on the close of 9 June 2031 (6 years fr
 
 [Commodity Levies (Blackcurrants) Order 2025](../../../secondary-legislation/pco-drafted/2025/173-commodity-levies-blackcurrants-order-2025.md#LMS1465388)
 
-If confirmed, this order will be revoked on the close of 30 September 2031 (6 years from commencement), unless sooner revoked/extended.
+If confirmed, this order will be revoked on the close of 30 September 2031 (6 years from commencement), unless sooner revoked/extended. Order confirmed on 1 October 2026 by section 8(a) of the Subordinate Legislation Confirmation Act 2026
 
 2031-11-18
 
 [Commodity Levies (Harvested Wood Material) Order 2025](../../../secondary-legislation/pco-drafted/2025/198-commodity-levies-harvested-wood-material-order-2025.md#LMS1510843)
 
-If confirmed, this order will be revoked on the close of 17 November 2031 (6 years from commencement), unless sooner revoked/extended.
+If confirmed, this order will be revoked on the close of 17 November 2031 (6 years from commencement), unless sooner revoked/extended. Order confirmed on 1 October 2026 by section 8(c) of the Subordinate Legislation Confirmation Act 2026
 
 2032-02-24
 
 [Commodity Levies (Citrus Fruit) Order 2025](../../../secondary-legislation/pco-drafted/2025/254-commodity-levies-citrus-fruit-order-2025.md#LMS1469263)
 
-If confirmed, this order will be revoked on the close of 23 February 2032 (6 years from commencement), unless sooner revoked/extended.
+If confirmed, this order will be revoked on the close of 23 February 2032 (6 years from commencement), unless sooner revoked/extended. Order confirmed on 1 October 2026 by section 8(b) of the Subordinate Legislation Confirmation Act 2026
 
 2032-04-01
 
 [Commodity Levies (Strawberries) Order 2026](../../../secondary-legislation/pco-drafted/2026/28-commodity-levies-strawberries-order-2026.md#LMS1572466)
 
-If confirmed, this order will be revoked on the close of 31 March 2032 (6 years from commencement), unless sooner revoked/extended.
+If confirmed, this order will be revoked on the close of 31 March 2032 (6 years from commencement), unless sooner revoked/extended. Order confirmed on 1 October 2026 by section 8(f) of the Subordinate Legislation Confirmation Act 2026
 
 2032-08-11
 
 [Commodity Levies (Wheat Grain) Order 2026](../../../secondary-legislation/pco-drafted/2026/193-commodity-levies-wheat-grain-order-2026.md#LMS1621732)
 
-If confirmed, this order will be revoked on the close of 10 August 2032 (6 years from commencement), unless sooner revoked/extended.
+If confirmed, this order will be revoked on the close of 10 August 2032 (6 years from commencement), unless sooner revoked/extended. Order confirmed on 1 October 2026 by section 8(h) of the Subordinate Legislation Confirmation Act 2026
 
 2032-08-11
 
 [Commodity Levies (Passionfruit) Order 2026](../../../secondary-legislation/pco-drafted/2026/203-commodity-levies-passionfruit-order-2026.md#LMS1608226)
 
-If confirmed, this order will be revoked on the close of 10 August 2032 (6 years from commencement), unless sooner revoked/extended.
+If confirmed, this order will be revoked on the close of 10 August 2032 (6 years from commencement), unless sooner revoked/extended. Order confirmed on 1 October 2026 by section 8(e) of the Subordinate Legislation Confirmation Act 2026
 
 2032-08-18
 
 [Commodity Levies (Summerfruit) Order 2026](../../../secondary-legislation/pco-drafted/2026/202-commodity-levies-summerfruit-order-2026.md#LMS1623054)
 
-If confirmed, this order will be revoked on the close of 17 August 2032 (6 years from commencement), unless sooner revoked/extended.
+If confirmed, this order will be revoked on the close of 17 August 2032 (6 years from commencement), unless sooner revoked/extended. Order confirmed on 1 October 2026 by section 8(g) of the Subordinate Legislation Confirmation Act 2026
 
 2032-12-08
 
 [Commodity Levies (Non-proprietary Herbage Seeds) Order 2026](../../../secondary-legislation/pco-drafted/2026/194-commodity-levies-non-proprietary-herbage-seeds-order-2026.md#LMS1621933)
 
-If confirmed, this order will be revoked on the close of 7 December 2032 (6 years from commencement), unless sooner revoked/extended.
+If confirmed, this order will be revoked on the close of 7 December 2032 (6 years from commencement), unless sooner revoked/extended. Order confirmed on 1 October 2026 by section 8(d) of the Subordinate Legislation Confirmation Act 2026.
+
+2032-12-01
+
+[Commodity Levies (Milksolids) Order 2026](../../../secondary-legislation/pco-drafted/2026/213-commodity-levies-milksolids-order-2026.md#LMS1637315)
+
+This order will be revoked on the close of 30 November 2032 (6 years from commencement), unless sooner revoked/extended.
 
 **Example**
 
@@ -958,7 +917,11 @@ If confirmed, this order will be revoked on the close of 7 December 2032 (6 year
 <details><summary>Amendment history</summary>
 
 - Section 13: replaced, on 17 December 2016, by [section 18](../2016/104-statutes-amendment-act-2016.md#DLM6623766) of the Statutes Amendment Act 2016 (2016 No 104).
-- Section 13(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 13(2): amended, on 10 July 2026, by [section 132(1)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850262) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 13(2)(a): replaced, on 10 July 2026, by [section 132(2)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850262) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 13(2)(b): amended, on 10 July 2026, by [section 132(3)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850262) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 13(4): replaced, on 10 July 2026, by [section 132(4)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850262) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 13(5): replaced, on 10 July 2026, by [section 132(5)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850262) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 
 </details>
 
@@ -1167,12 +1130,12 @@ and the organisation shall ensure that the statements are audited within 90 days
 
 (2) Notwithstanding any enactment to the contrary, an industry organisation that is required by subsection (1) to prepare statements in respect of any year shall include them in its annual report for that year.
 
-(3) Subject to subsection (4), an industry organisation that is required by subsection (2) to include statements in its annual report shall, as soon as the report has been completed, give a Minister a copy; and the Minister shall table it in the House of Representatives not later than 6 sitting days after receiving it.
+(3) Subject to subsection (4), an industry organisation that is required by subsection (2) to include statements in its annual report shall, as soon as the report has been completed, give a Minister a copy; and the Minister shall present it to the House of Representatives not later than 6 sitting days after receiving it.
 
 (4) Where an enactment other than this Act—
 
 - (a) requires an industry organisation to give a Minister a copy of its annual report; and
-- (b) requires the Minister to table it in the House of Representatives,—
+- (b) requires the Minister to present it to the House of Representatives,—
 
 the organisation shall, to the extent that the enactment and subsection (3) impose different requirements, comply with that enactment and not that subsection.
 
@@ -1180,6 +1143,13 @@ the organisation shall, to the extent that the enactment and subsection (3) impo
 
 - (a) as soon as is reasonably practicable after the report has been completed; and
 - (b) whether or not they are members of the organisation.
+
+<details><summary>Amendment history</summary>
+
+- Section 25(3): amended, on 10 July 2026, by [section 133(1)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850263) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 25(4)(b): amended, on 10 July 2026, by [section 133(2)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850263) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+
+</details>
 
 <a id="DLM227356"></a>
 
@@ -1282,6 +1252,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41): [Part 6](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850267)
 
 Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
 
