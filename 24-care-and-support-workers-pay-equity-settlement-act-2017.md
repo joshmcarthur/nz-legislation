@@ -9,9 +9,9 @@ assent: "2017-06-14"
 
 # Support Workers (Pay Equity) Settlements Act 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/24-care-and-support-workers-pay-equity-settlement-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/24-care-and-support-workers-pay-equity-settlement-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/24-care-and-support-workers-pay-equity-settlement-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/24/en/2026-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/24-care-and-support-workers-pay-equity-settlement-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/24-care-and-support-workers-pay-equity-settlement-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/24-care-and-support-workers-pay-equity-settlement-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/24/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2026
+**Version as at:** 10 July 2026
 
 **Former title:** Care and Support Workers (Pay Equity) Settlement Act 2017
 
@@ -169,7 +169,7 @@ In this Act, unless the context otherwise requires,—
   - (ii) Individual Residential Support Services; or
   - (iii) Residential Support Services
 
-**Health New Zealand** has the meaning in [section 4](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of the Pae Ora (Healthy Futures) Act 2022
+**Health New Zealand** has the meaning in [section 4](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of the Healthy Futures (Pae Ora) Act 2022
 
 **health practitioner** has the same meaning as in [section 5(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203321) of the Health Practitioners Competence Assurance Act 2003
 
@@ -290,6 +290,7 @@ In this Act, unless the context otherwise requires,—
 - Section 5 **funding agreement** paragraph (a): amended, on 7 August 2020, by [section 7(6)(b)](../2020/50-support-workers-pay-equity-settlements-amendment-act-2020.md#LMS178705) of the Support Workers (Pay Equity) Settlements Amendment Act 2020 (2020 No 50).
 - Section 5 **funding agreement** paragraph (a): amended, on 7 August 2020, by [section 7(6)(c)](../2020/50-support-workers-pay-equity-settlements-amendment-act-2020.md#LMS178705) of the Support Workers (Pay Equity) Settlements Amendment Act 2020 (2020 No 50).
 - Section 5 **Health New Zealand**: inserted, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 5 **Health New Zealand**: amended, on 10 July 2026, by [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 - Section 5 **health practitioner**: inserted, on 7 August 2020, by [section 7(3)](../2020/50-support-workers-pay-equity-settlements-amendment-act-2020.md#LMS178705) of the Support Workers (Pay Equity) Settlements Amendment Act 2020 (2020 No 50).
 - Section 5 **level 2 qualification** paragraph (b): amended, on 1 January 2026, by [section 51](../2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md#LMS1438899) of the Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56).
 - Section 5 **level 2 qualification** paragraph (b): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
@@ -890,6 +891,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40): [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628)
 
 Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56): [section 51](../2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md#LMS1438899)
 
