@@ -9,9 +9,9 @@ assent: "2001-09-26"
 
 # Dairy Industry Restructuring Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/51-dairy-industry-restructuring-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/51-dairy-industry-restructuring-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/51-dairy-industry-restructuring-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/51/en/2025-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/51-dairy-industry-restructuring-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/51-dairy-industry-restructuring-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/51-dairy-industry-restructuring-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/51/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2025
+**Version as at:** 10 July 2026
 
 **Assent:** 26 September 2001
 
@@ -3831,10 +3831,10 @@ For the purposes of [section 109D(1)(c)](#DLM4639268), the notice given by new c
 - (aa) fails, without reasonable excuse, to comply with a requirement to provide periodic returns or periodic forecasts specified in regulations made under [section 115](#DLM109519); or
 - (a) fails, without reasonable excuse, to comply with any information disclosure requirements prescribed in regulations made under [section 116](#DLM109520); or
 - (b) fails, without reasonable excuse, to comply with the requirements of [section 117(1) and (3)](#DLM109521):
-- (c) fails, without reasonable excuse, to comply with the requirements of [section 109LA](#LMS853753); and
+- (c) fails, without reasonable excuse, to comply with the requirements of [section 109LA](#LMS853753); or
 - (c) *\[Repealed\]*
-- (d) fails, without reasonable excuse, to comply with the requirements of [section 109LB](#LMS853765); and
-- (e) fails, without reasonable excuse, to comply with the requirements of [section 135A](#LMS853846):
+- (d) fails, without reasonable excuse, to comply with the requirements of [section 109LB](#LMS853765); or
+- (e) fails, without reasonable excuse, to comply with the requirements of [section 135A](#LMS853846); or
 - (f) fails, without reasonable excuse, to comply with the requirements of a notice given under [section 150ZF(2)(a), (b), or (c)](#LMS854021).
 
 (2) Every person commits an offence against this section who makes a false declaration under [section 117(4)](#DLM109521) in relation to any information, statement, or report supplied under section 117(1) or (3).
@@ -3848,9 +3848,12 @@ For the purposes of [section 109D(1)(c)](#DLM4639268), the notice given by new c
 - Section 118(1)(aa): inserted, on 27 July 2012, by [section 9](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4544203) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 - Section 118(1)(b): amended, on 20 February 2018, by [section 7(1)](../2018/2-dairy-industry-restructuring-amendment-act-2018.md#DLM7518517) of the Dairy Industry Restructuring Amendment Act 2018 (2018 No 2).
 - Section 118(1)(c): inserted, on 1 June 2023, by [section 8](../2022/67-dairy-industry-restructuring-fonterra-capital-restructuring-amendment-act-2022.md#LMS750918) of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).
+- Section 118(1)(c): amended, on 10 July 2026, by [section 139(1)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850269) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 118(1)(c): repealed, on 20 February 2018, by [section 7(2)](../2018/2-dairy-industry-restructuring-amendment-act-2018.md#DLM7518517) of the Dairy Industry Restructuring Amendment Act 2018 (2018 No 2).
 - Section 118(1)(d): inserted, on 1 June 2023, by [section 8](../2022/67-dairy-industry-restructuring-fonterra-capital-restructuring-amendment-act-2022.md#LMS750918) of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).
+- Section 118(1)(d): amended, on 10 July 2026, by [section 139(2)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850269) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 118(1)(e): inserted, on 1 June 2023, by [section 8](../2022/67-dairy-industry-restructuring-fonterra-capital-restructuring-amendment-act-2022.md#LMS750918) of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).
+- Section 118(1)(e): amended, on 10 July 2026, by [section 139(3)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850269) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 118(1)(f): inserted, on 1 June 2023, by [section 8](../2022/67-dairy-industry-restructuring-fonterra-capital-restructuring-amendment-act-2022.md#LMS750918) of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).
 - Section 118(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 118(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
@@ -4620,6 +4623,8 @@ An application or notice sent electronically is made or given at the time that t
 - (a) is in addition to the obligation in subsection (2); and
 - (b) applies regardless of how a position or relationship referred to in subsection (2A)(a) to (c) is described in new co-op’s constitution or any other document.
 
+(2C) The functions, duties, and powers of the panel are not affected by any vacancy in its membership.
+
 (3) If, without reasonable excuse, new co-op contravenes subsection (1), (1A), (2), or (2A), it commits an offence and is liable on conviction to a fine not exceeding $200,000 and a fine of $10,000 for each day that the offence continues.
 
 <details><summary>Amendment history</summary>
@@ -4629,6 +4634,7 @@ An application or notice sent electronically is made or given at the time that t
 - Section 150E(1A): replaced, on 1 June 2023, by [section 16(1)](../2022/67-dairy-industry-restructuring-fonterra-capital-restructuring-amendment-act-2022.md#LMS750930) of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).
 - Section 150E(2A): inserted, on 1 June 2023, by [section 16(2)](../2022/67-dairy-industry-restructuring-fonterra-capital-restructuring-amendment-act-2022.md#LMS750930) of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).
 - Section 150E(2B): inserted, on 1 June 2023, by [section 16(2)](../2022/67-dairy-industry-restructuring-fonterra-capital-restructuring-amendment-act-2022.md#LMS750930) of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).
+- Section 150E(2C): inserted, on 10 July 2026, by [section 140](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS1002360) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 150E(3): amended, on 1 June 2023, by [section 16(3)](../2022/67-dairy-industry-restructuring-fonterra-capital-restructuring-amendment-act-2022.md#LMS750930) of the Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022 (2022 No 67).
 - Section 150E(3): amended, on 1 June 2021, by [section 37(2)](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243558) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 - Section 150E(3): amended, on 4 October 2013, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
@@ -6894,6 +6900,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41): [Part 7](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850270)
 
 [Dairy Industry Restructuring (Export Licences Allocation) Amendment Act 2025](../2025/16-dairy-industry-restructuring-export-licences-allocation-amendment-act-2025.md#LMS997416) (2025 No 16)
 
