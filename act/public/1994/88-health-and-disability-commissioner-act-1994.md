@@ -9,9 +9,9 @@ assent: "1994-10-20"
 
 # Health and Disability Commissioner Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/88-health-and-disability-commissioner-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/88-health-and-disability-commissioner-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/88-health-and-disability-commissioner-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/88/en/2025-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/88-health-and-disability-commissioner-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/88-health-and-disability-commissioner-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/88-health-and-disability-commissioner-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/88/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 November 2025
+**Version as at:** 10 July 2026
 
 **Assent:** 20 October 1994
 
@@ -268,14 +268,16 @@ The purpose of this Act is to promote and protect the rights of health consumers
 
 In exercising or performing any power or function under this Act, every person must—
 
-- (a) take into account the Government Policy Statement on Health, and any health strategy issued under the [Pae Ora (Healthy Futures) Act 2022](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399), so far as those strategies are applicable to the circumstances of the particular case; and
-- (b) take into account the objectives of Health New Zealand set out in [section 13](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575492) of the Pae Ora (Healthy Futures) Act 2022.
+- (a) take into account the Government Policy Statement on Health, and any health strategy issued under the [Healthy Futures (Pae Ora) Act 2022](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399), so far as those strategies are applicable to the circumstances of the particular case; and
+- (b) take into account the objectives of Health New Zealand set out in [section 13](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575492) of the Healthy Futures (Pae Ora) Act 2022.
 
 <details><summary>Amendment history</summary>
 
 - Section 7: substituted, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - Section 7(a): replaced, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 7(a): amended, on 10 July 2026, by [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 - Section 7(b): replaced, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 7(b): amended, on 10 July 2026, by [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 - Section 7(b): amended, on 30 June 2024, by [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 
 </details>
@@ -2125,6 +2127,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40): [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628)
 
 Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71): [section 17](../2025/71-crimes-countering-foreign-interference-amendment-act-2025.md#LMS1003105)
 
