@@ -10,9 +10,9 @@ gazetted: "2015-09-17"
 
 # Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Notice 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/211/en/2026-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/211/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 March 2026
+**Version as at:** 10 July 2026
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -138,9 +138,16 @@ A commercial fisher has ACE of 100 kg and reported catch of 150 kg for a quota m
 
 (1) This clause applies if a quota management stock has a fishstock code with entries marked “\*” in columns 4 to 6 of [Schedule 1](#DLM6581959).
 
-(2) Those entries apply only to any of the stock landed in, and received by a licensed fish receiver in, the Chatham Islands.
+(2) Those entries apply only to any of the stock that is taken by a commercial fisher who resides in the Chatham Islands and that is landed in, and received by a licensed fish receiver in, the Chatham Islands.
 
-(3) If the fishstock code for the stock is marked “\*” in an item in [Schedule 2](#DLM6581961), that item applies only to any of the stock landed in, and received by a licensed fish receiver in, the Chatham Islands.
+(3) If the fishstock code for the stock is marked “\*” in an item in [Schedule 2](#DLM6581961), that item applies only to any of the stock that is taken by a commercial fisher who resides in the Chatham Islands and that is landed in, and received by a licensed fish receiver in, the Chatham Islands.
+
+<details><summary>Amendment history</summary>
+
+- Clause 8(2): amended, on 10 July 2026, by [section 220](../../../act/public/2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850337) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Clause 8(3): amended, on 10 July 2026, by [section 220](../../../act/public/2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850337) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+
+</details>
 
 <a id="DLM6581958"></a>
 
@@ -1298,6 +1305,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41): [section 220](../../../act/public/2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850337)
 
 [Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice 2026](../2026/54-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1579962) (SL 2026/54)
 
