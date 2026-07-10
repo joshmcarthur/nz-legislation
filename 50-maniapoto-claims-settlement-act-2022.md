@@ -9,11 +9,19 @@ assent: "2022-09-27"
 
 # Maniapoto Claims Settlement Act 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/50-maniapoto-claims-settlement-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/50-maniapoto-claims-settlement-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/50-maniapoto-claims-settlement-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/50/en/2022-09-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/50-maniapoto-claims-settlement-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/50-maniapoto-claims-settlement-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/50-maniapoto-claims-settlement-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/50/en/2026-07-10B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 10 July 2026
 
 **Assent:** 27 September 2022
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Ministry of Māori Development—Te Puni Kōkiri.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -699,8 +707,8 @@ It is the intention of Parliament that the provisions of this Act are interprete
 
 **conservation legislation** means—
 
-- (a) the Conservation Act 1987; and
-- (b) the enactments listed in Schedule 1 of that Act
+- (a) the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609); and
+- (b) the enactments listed in [Schedule 1](../1987/65-conservation-act-1987.md#DLM107200) of that Act
 
 **conservation management plan** has the meaning given in [section 2(1)](../1987/65-conservation-act-1987.md#DLM103616) of the Conservation Act 1987
 
@@ -869,16 +877,16 @@ It is the intention of Parliament that the provisions of this Act are interprete
 - (a) predominantly in relation to the area of interest at any time after 6 February 1840; and
 - (b) by virtue of being descended from—
   - (i) Rereahu, a descendant of Hoturoa, the commander of the Tainui waka; or
-  - (ii) his children, namely, those listed in Part 1 of [Schedule 1](#LMS430996); or
+  - (ii) his children, namely, those listed in [Part 1](#LMS431148) of Schedule 1; or
   - (iii) either of the 2 contemporaries of Hoturoa also associated with the Tainui waka, namely—
     - (A) Hiaroa; and
     - (B) Rakataura; or
-  - (iv) a recognised ancestor of any of the groups listed in Part 2 of [Schedule 1](#LMS430996)
+  - (iv) a recognised ancestor of any of the groups listed in [Part 2](#LMS431149) of Schedule 1
 
 **ngā toronga o Maniapoto** means—
 
-- (a) every whānau, hapū, iwi, or group comprising individuals descended from a Maniapoto tupuna, including those listed in Part 2 of [Schedule 1](#LMS430996); and
-- (b) the groups listed in Part 3 of [Schedule 1](#LMS430996) who affirm historical and contemporary affiliations with other iwi; and
+- (a) every whānau, hapū, iwi, or group comprising individuals descended from a Maniapoto tupuna, including those listed in [Part 2](#LMS431149) of Schedule 1; and
+- (b) the groups listed in [Part 3](#LMS431150) of Schedule 1 who affirm historical and contemporary affiliations with other iwi; and
 - (c) Ngāti Apakura, including Ngāti Hinetū, as huānga (relatives), being a group that maintains its identity while affirming its whakapapa and other historical connections to Maniapoto.
 
 <a id="LMS295770"></a>
@@ -905,8 +913,8 @@ It is the intention of Parliament that the provisions of this Act are interprete
 
 (3) The historical claims include—
 
-- (a) a claim to the Waitangi Tribunal that relates exclusively to Maniapoto or a representative entity, including each of the claims listed in Part 1 of [Schedule 2](#LMS430997), to the extent that subsection (2) applies to the claim:
-- (b) every other claim to the Waitangi Tribunal, including each of the claims listed in Part 2 of [Schedule 2](#LMS430997), to the extent that subsection (2) applies to the claim and the claim relates to Maniapoto or a representative entity.
+- (a) a claim to the Waitangi Tribunal that relates exclusively to Maniapoto or a representative entity, including each of the claims listed in [Part 1](#LMS431152) of Schedule 2, to the extent that subsection (2) applies to the claim:
+- (b) every other claim to the Waitangi Tribunal, including each of the claims listed in [Part 2](#LMS431153) of Schedule 2, to the extent that subsection (2) applies to the claim and the claim relates to Maniapoto or a representative entity.
 
 (4) However, the historical claims do not include—
 
@@ -1377,7 +1385,7 @@ The only purposes of the statutory acknowledgement are—
 
 #### 40 Issuing and amending deed of recognition
 
-(1) This section applies in respect of the statutory areas listed in Part 2 of [Schedule 3](#LMS296083).
+(1) This section applies in respect of the statutory areas listed in [Part 2](#LMS296082) of Schedule 3.
 
 (2) The Minister of Conservation and the Director-General must issue a deed of recognition in the form set out in part 3 of the documents schedule for the statutory areas administered by the Department of Conservation.
 
@@ -1568,14 +1576,14 @@ The protection principles are intended to prevent the values stated in the state
 
 (1) The Governor-General may, by Order in Council made on the recommendation of the Minister of Conservation, make regulations for 1 or more of the following purposes:
 
-- (a) to provide for the implementation of objectives included in a strategy or plan under section 53(1):
+- (a) to provide for the implementation of objectives included in a strategy or plan under [section 53(1)](#LMS295855):
 - (b) to regulate or prohibit activities or conduct by members of the public in relation to an overlay area:
 - (c) to create offences for breaches of regulations made under paragraph (b):
 - (d) to prescribe the following fines for an offence referred to in paragraph (c):
   - (i) a fine not exceeding $5,000; and
   - (ii) if the offence is a continuing one, an additional amount not exceeding $500 for every day on which the offence continues.
 
-(2) Regulations made under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104) for publication requirements).
+(2) Regulations made under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 **Example**
 
@@ -1691,7 +1699,7 @@ In this subpart,—
 
 (1) A name specified in the second column of the table in clause 5.43 of the deed of settlement is the official geographic name of the feature described in the third and fourth columns of that table.
 
-(2) Each official geographic name is to be treated as if it were an official geographic name that takes effect on the settlement date by virtue of a determination of the Board made under section 19 of the Act.
+(2) Each official geographic name is to be treated as if it were an official geographic name that takes effect on the settlement date by virtue of a determination of the Board made under [section 19](../2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md#DLM1065495) of the Act.
 
 <a id="LMS295871"></a>
 
@@ -2488,11 +2496,11 @@ Each cultural redress property vested under this subpart is subject to, or has t
 
 (2) [Sections 78(1)(a)](../1977/66-reserves-act-1977.md#DLM444920), [79 to 81](../1977/66-reserves-act-1977.md#DLM444929), and [88](../1977/66-reserves-act-1977.md#DLM444949) of the Reserves Act 1977 do not apply in relation to a reserve property.
 
-(3) If the reservation of a reserve property under this subpart is revoked under [section 24](../1977/66-reserves-act-1977.md#DLM444632) of the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) for all or part of the property, [section 25(2)](../1977/66-reserves-act-1977.md#DLM444648) of that Act applies to the revocation, but not the rest of [section 25](../1977/66-reserves-act-1977.md#DLM444648) of that Act.
+(3) If the reservation of a reserve property under this subpart is revoked under [section 24](../1977/66-reserves-act-1977.md#DLM444632) of the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) for all or part of the property, [section 25(2)](../1977/66-reserves-act-1977.md#DLM444648) of that Act applies to the revocation, but not the rest of section 25 of that Act.
 
 (4) A reserve property is not a Crown protected area under the [New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008](../2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md#DLM1065400), despite anything in that Act.
 
-(5) A reserve property must not have a name assigned to it or have its name changed under [section 16(10)](../1977/66-reserves-act-1977.md#DLM444492) of the Reserves Act 1977 without the written consent of the owners of the property, and [section 16(10A)](../1977/66-reserves-act-1977.md#DLM444492) of that Act does not apply to the proposed name.
+(5) A reserve property must not have a name assigned to it or have its name changed under [section 16(10)](../1977/66-reserves-act-1977.md#DLM444492) of the Reserves Act 1977 without the written consent of the owners of the property, and section 16(10A) of that Act does not apply to the proposed name.
 
 <a id="LMS426424"></a>
 
@@ -2652,7 +2660,7 @@ In this subpart,—
 
 #### 119 Requirements relating to Waikato Conservation Management Strategy
 
-On and after the date on which the Director-General notifies the trustees under [section 120](#LMS301721), and for all subsequent reviews of, or amendments to, the Waikato Conservation Management Strategy under [section 17H](../1987/65-conservation-act-1987.md#DLM104613) or [17I](../1987/65-conservation-act-1987.md#DLM104615) of the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609),—
+On and after the date on which the Director-General notifies the trustees under [section 120](#LMS301721), and for all subsequent reviews of, or amendments to, the Waikato Conservation Management Strategy under [section 17H](../1987/65-conservation-act-1987.md#DLM104613) or [17I](../1987/65-conservation-act-1987.md#DLM104615) of the Conservation Act 1987,—
 
 - (a) the Waikato Conservation Management Strategy must include Tō Pūniu ki Mōkau Takiwā Chapter; and
 - (b) despite [sections 17D](../1987/65-conservation-act-1987.md#DLM104299) and [17F](../1987/65-conservation-act-1987.md#DLM104608) of the Conservation Act 1987, the trustees and the Director-General must jointly prepare, amend, or review Tō Pūniu ki Mōkau Takiwā Chapter; and
@@ -2691,7 +2699,7 @@ The Director-General must, within 5 years of the settlement date, notify the tru
 
 #### 123 Director-General’s obligation if acting under sections 17D and 17F of Conservation Act 1987
 
-(1) This section applies if a conservation management strategy that has effect within the area of interest of Maniapoto is to be prepared, reviewed, or amended under the Conservation Act 1987.
+(1) This section applies if a conservation management strategy that has effect within the area of interest of Maniapoto is to be prepared, reviewed, or amended under the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609).
 
 (2) The Director-General must, when performing or exercising the functions, powers, or duties of the Director-General under [sections 17D](../1987/65-conservation-act-1987.md#DLM104299) and [17F](../1987/65-conservation-act-1987.md#DLM104608) of the Conservation Act 1987, have particular regard to the environmental plan, to the extent that its contents relate to a relevant conservation management strategy.
 
@@ -2768,7 +2776,7 @@ The Director-General must, within 5 years of the settlement date, notify the tru
 The Crown acknowledges that—
 
 - (a) the marine environment is highly valued and important to the culture, tradition, and history of the people of Maniapoto; and
-- (b) the Maniapoto interest described in [section 125(1)](#LMS306557) is an existing interest in that part of the exclusive economic zone described in [section 125(2)](#LMS306557) and shown in the area coloured green on the deed plan OMCR-049–69 included in the attachments, but only for the purposes of the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410).
+- (b) the Maniapoto interest described in [section 125(1)](#LMS306557) is an existing interest in that part of the exclusive economic zone described in section 125(2) and shown in the area coloured green on the deed plan OMCR-049–69 included in the attachments, but only for the purposes of the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410).
 
 <a id="LMS437210"></a>
 
@@ -2834,7 +2842,7 @@ The cultural materials plan must set out the terms and conditions on which the t
 
 #### 131 Possession of dead protected wildlife
 
-Despite the Wildlife Act 1953 or regulations made under that Act, a member of Maniapoto may possess dead protected wildlife if the member—
+Despite the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813) or regulations made under that Act, a member of Maniapoto may possess dead protected wildlife if the member—
 
 - (a) holds a written authorisation issued under [section 130(1)](#LMS437339); and
 - (b) has acted in accordance with—
@@ -2931,7 +2939,7 @@ In this Part,—
   - (iv) the encouragement and empowerment of active involvement of Maniapoto in the expression of their kaitiaki responsibilities:
 - (e) *Recognition of the mana of Maniapoto:* respect for the mana of Maniapoto and recognition of the significance of Ngā Wai o Maniapoto and the wider environment to the mana of Maniapoto:
 - (f) *Recognition of Maniapoto as kaitiaki and rangatira:* recognition of the status and role of Maniapoto as rangatira and kaitiaki within resource management and decision making:
-- (g) *[Te Tiriti o Waitangi](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM430698)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834):* recognition and respect for Maniapoto and the Crown as Treaty partners under te [Tiriti o Waitangi](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM430698)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834), and the roles and responsibilities of local authorities to act in accordance with provisions that refer to the principles of te [Tiriti o Waitangi](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM430698)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834).
+- (g) *[Te Tiriti o Waitangi](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM430698)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834):* recognition and respect for Maniapoto and the Crown as Treaty partners under te Tiriti o Waitangi/the Treaty of Waitangi, and the roles and responsibilities of local authorities to act in accordance with provisions that refer to the principles of te Tiriti o Waitangi/the Treaty of Waitangi.
 
 **Aspirations of Maniapoto**
 
@@ -2983,11 +2991,11 @@ In this Part,—
   - (ii) activities within the catchments affecting Ngā Wai o Maniapoto; and
   - (iii) any other matters, as provided for in subsection (3), that the councils and the trustees may agree.
 
-(3) The Agreement must provide for the councils and the trustees to work together to exercise or perform the following functions, powers, and duties under the Resource Management Act 1991:
+(3) The Agreement must provide for the councils and the trustees to work together to exercise or perform the following functions, powers, and duties under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264):
 
 - (a) monitoring and enforcement (*see* [section 139](#LMS450075)); and
 - (b) preparation, review, variation, or change of a planning document (*see* [section 140](#LMS450077)); and
-- (c) the functions, powers, and duties under [Part 6](../1991/69-resource-management-act-1991.md#DLM233845) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) in relation to resource consents (*see* [section 141](#LMS450078)).
+- (c) the functions, powers, and duties under [Part 6](../1991/69-resource-management-act-1991.md#DLM233845) of the Resource Management Act 1991 in relation to resource consents (*see* [section 141](#LMS450078)).
 
 (4) The Agreement may cover additional matters agreed under [section 148](#LMS611376).
 
@@ -3085,7 +3093,7 @@ In this Part,—
 
 - (a) before beginning the process to prepare, review, change, or vary a planning document, the councils and the trustees must convene a joint working party to discuss and recommend to the councils—
   - (i) the process to be adopted for the preparation, review, change, or variation; and
-  - (ii) the general form and content of any document to be drafted for the purposes of consultation or notification under [clause 5](../1991/69-resource-management-act-1991.md#DLM241213) of Schedule 1 of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); and
+  - (ii) the general form and content of any document to be drafted for the purposes of consultation or notification under [clause 5](../1991/69-resource-management-act-1991.md#DLM241213) of Schedule 1 of the Resource Management Act 1991; and
 - (b) the councils and the trustees must decide jointly on the final recommendation to councils on whether to commence a review of, or to amend, a planning document; and
 - (c) the councils and the trustees must decide jointly on the final recommendation to the councils on the content of a planning document to be notified under [clause 5](../1991/69-resource-management-act-1991.md#DLM241213) of Schedule 1 of the Resource Management Act 1991; and
 - (d) the councils and the trustees must discuss the potential for the trustees to participate in making decisions on the provisions and matters raised in submissions on a planning document under [clause 10](../1991/69-resource-management-act-1991.md#DLM241242) of Schedule 1 of the Resource Management Act 1991.
@@ -3097,7 +3105,7 @@ In this Part,—
 - (a) any statutory requirement to review or amend the planning document; and
 - (b) any relevant statutory time frames.
 
-(5) The part of the Agreement on preparing, reviewing, changing, or varying a planning document must also provide a mechanism for the trustees to participate in processes under [Parts 2](../1991/69-resource-management-act-1991.md#DLM241513) and [4](../1991/69-resource-management-act-1991.md#DLM7240122) of Schedule 1 of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
+(5) The part of the Agreement on preparing, reviewing, changing, or varying a planning document must also provide a mechanism for the trustees to participate in processes under [Parts 2](../1991/69-resource-management-act-1991.md#DLM241513) and [4](../1991/69-resource-management-act-1991.md#DLM7240122) of Schedule 1 of the Resource Management Act 1991.
 
 (6) The councils and the trustees each bear their own costs of complying with this section.
 
@@ -3137,7 +3145,7 @@ In this Part,—
   - (iv) [section 88(3)](../1991/69-resource-management-act-1991.md#DLM233858) (incomplete application for resource consent):
   - (v) [section 91](../1991/69-resource-management-act-1991.md#DLM233881) (deferral pending additional consents):
   - (vi) [section 92](../1991/69-resource-management-act-1991.md#DLM233884) (requests for further information):
-  - (vii) [sections 95](../1991/69-resource-management-act-1991.md#DLM234326) to [95F](../1991/69-resource-management-act-1991.md#DLM2416414) (notification of applications for resource consent):
+  - (vii) [sections 95 to 95F](../1991/69-resource-management-act-1991.md#DLM234326) (notification of applications for resource consent):
   - (viii) [sections 127](../1991/69-resource-management-act-1991.md#DLM235220) and [128](../1991/69-resource-management-act-1991.md#DLM235230) (change, cancellation, or review of consent conditions).
 
 (3) The criteria developed and agreed under subsection (2)(c)—
@@ -3534,7 +3542,7 @@ To give effect to part 6 of the deed of settlement, the Crown (acting by and thr
 
 (1) This section applies if the lease referred to in [section 161(1)(c)](#LMS295993) (or a renewal of that lease) terminates, or expires without being renewed, in relation to all or part of the property that is transferred subject to the lease.
 
-(2) The transfer of the property is no longer exempt from [section 24](../1987/65-conservation-act-1987.md#DLM104699) (except subsection (2A)) of the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) in relation to all or that part of the property.
+(2) The transfer of the property is no longer exempt from [section 24](../1987/65-conservation-act-1987.md#DLM104699) (except subsection (2A)) of the Conservation Act 1987 in relation to all or that part of the property.
 
 (3) The registered owners of the property must apply in writing to the Registrar-General,—
 
@@ -3834,7 +3842,7 @@ The RFR landowner may, by notice to the trustees, withdraw an offer at any time 
 - (a) the Crown; or
 - (b) a Crown body.
 
-(2) To avoid doubt, the Crown may dispose of RFR land to a Crown body in accordance with section 563 of the Education and Training Act 2020.
+(2) To avoid doubt, the Crown may dispose of RFR land to a Crown body in accordance with [section 563](../2020/38-education-and-training-act-2020.md#LMS172541) of the Education and Training Act 2020.
 
 <a id="LMS296044"></a>
 
@@ -3941,7 +3949,13 @@ The Crown may dispose of RFR land,—
 
 #### 188 Disposal by Health New Zealand
 
-Health New Zealand (established by [section 11](30-pae-ora-healthy-futures-act-2022.md#LMS575490) of the Pae Ora (Healthy Futures) Act 2022), or any of its subsidiaries, may dispose of RFR land to any person if the Minister of Health has given notice to the trustees that, in the Minister’s opinion, the disposal will achieve, or assist in achieving, Health New Zealand’s objectives.
+Health New Zealand (established by [section 11](30-pae-ora-healthy-futures-act-2022.md#LMS575490) of the Healthy Futures (Pae Ora) Act 2022), or any of its subsidiaries, may dispose of RFR land to any person if the Minister of Health has given notice to the trustees that, in the Minister’s opinion, the disposal will achieve, or assist in achieving, Health New Zealand’s objectives.
+
+<details><summary>Amendment history</summary>
+
+- Section 188: amended, on 10 July 2026, by [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
+
+</details>
 
 ### RFR landowner obligations
 
@@ -4154,7 +4168,7 @@ This Part (except [section 204](#LMS429504)) takes effect only if the trustees a
 
 #### 203 Reclassification of Huiputea property
 
-(1) Immediately after the transfer referred to in [section 202(1)](#LMS429502), the Huiputea property is declared a reserve and classified as a local purpose (historic) reserve, subject to section 23 of the Reserves Act 1977.
+(1) Immediately after the transfer referred to in [section 202(1)](#LMS429502), the Huiputea property is declared a reserve and classified as a local purpose (historic) reserve, subject to [section 23](../1977/66-reserves-act-1977.md#DLM444626) of the Reserves Act 1977.
 
 (2) The reserve created by subsection (1) is named the Huiputea Local Purpose (Historic) Reserve.
 
@@ -4200,7 +4214,7 @@ For the purposes of [section 201](#LMS429501), the Ōtorohanga District Council 
 
 **Maniapoto Fisheries Trust** and **Trust** mean the charitable trust of that name established by the Maniapoto Fisheries Trust Deed dated 28 July 2008
 
-**Maniapoto Maori Trust Board** and **Board** mean the Board constituted for the purposes of the [Maori Trust Boards Act 1955](../1955/37-maori-trust-boards-act-1955.md#DLM289314) by section 4 of the Maniapoto Maori Trust Board Act 1988
+**Maniapoto Maori Trust Board** and **Board** mean the Board constituted for the purposes of the [Maori Trust Boards Act 1955](../1955/37-maori-trust-boards-act-1955.md#DLM289314) by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/229-maniapoto-maori-trust-board-act-1988.md) of the Maniapoto Maori Trust Board Act 1988
 
 **relevant subsidiary** means Te Kupenga o Maniapoto Limited
 
@@ -4326,7 +4340,7 @@ On and from the commencement date,—
 
 (1) Te Nehenehenui is not required to comply with [Kaupapa 1](../2004/78-maori-fisheries-act-2004.md#DLM1969422) of Schedule 7 of the Maori Fisheries Act 2004.
 
-(2) However, subsection (1) applies only to the extent that Kaupapa 1 of Schedule 7 of the Maori Fisheries Act 2004 requires the adult members of Maniapoto to have individual voting rights in elections for the appointment of trustees, directors, or office holders of a mandated organisation for Maniapoto.
+(2) However, subsection (1) applies only to the extent that [Kaupapa 1](../2004/78-maori-fisheries-act-2004.md#DLM1969422) of Schedule 7 of the Maori Fisheries Act 2004 requires the adult members of Maniapoto to have individual voting rights in elections for the appointment of trustees, directors, or office holders of a mandated organisation for Maniapoto.
 
 <a id="LMS426767"></a>
 
@@ -4560,7 +4574,7 @@ where—
 
 (1) This section applies if the relevant subsidiary—
 
-- (a) makes an election under section HF 11 of the Income Tax Act 2007 to become a Māori authority; and
+- (a) makes an election under [section HF 11](../2007/97-income-tax-act-2007.md#DLM1517497) of the Income Tax Act 2007 to become a Māori authority; and
 - (b) at the time when the election is made, has an undistributed charitable amount arising from income that was exempt income under [sections CW 41](../2007/97-income-tax-act-2007.md#DLM1513269) and [CW 42](../2007/97-income-tax-act-2007.md#DLM1513271) of the Income Tax Act 2007 at the time when the income was derived.
 
 (2) The undistributed charitable amount must be calculated on the date on which the relevant subsidiary ceases to be a tax charity under [section 209(1)](#LMS427963).
@@ -4726,7 +4740,7 @@ The following groups are ngā toronga o Maniapoto comprising individuals with hi
 
 ### Part 1 Claims relating exclusively to Maniapoto
 
-The following [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) claims relate exclusively to Maniapoto:
+The following Treaty of Waitangi claims relate exclusively to Maniapoto:
 
 - (1) Wai 74 (Kawhia Fisheries claim):
 - (2) Wai 399 (Te Rongoroa A7 claim):
@@ -4841,7 +4855,7 @@ The following [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DL
 
 ### Part 2 Other claims relating to Maniapoto
 
-The following [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) claims are historical claims, to the extent that [section 14(2)](#LMS295770) applies to them:
+The following Treaty of Waitangi claims are historical claims, to the extent that [section 14(2)](#LMS295770) applies to them:
 
 - (1) Wai 48 (Whanganui Ki Maniapoto claim):
 - (2) Wai 50 (Rangitoto Tuhua 55A Block claim):
@@ -5076,7 +5090,7 @@ A notice by or to an RFR landowner or the trustees under [subpart 4](#LMS296075)
 
 #### 2 Use of electronic transmission
 
-Despite clause 1, a notice given in accordance with clause 1(a) may be given by electronic means as long as the notice is given with an electronic signature that satisfies [section 226(1)(a) and (b)](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844474) of the Contract and Commercial Law Act 2017.
+Despite [clause 1](#LMS296091), a notice given in accordance with clause 1(a) may be given by electronic means as long as the notice is given with an electronic signature that satisfies [section 226(1)(a) and (b)](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844474) of the Contract and Commercial Law Act 2017.
 
 <a id="LMS296093"></a>
 
@@ -5093,18 +5107,22 @@ Despite clause 1, a notice given in accordance with clause 1(a) may be given by 
 - (a) after 5 pm on a working day; or
 - (b) on a day that is not a working day.
 
-**Legislative history**
+**Notes**
 
-2021-12-03 Introduction (Bill 104–1)
+### 1 General
 
-2021-12-14 First reading and referral to Māori Affairs Committee
+This is a consolidation of the Maniapoto Claims Settlement Act 2022 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-2022-06-15 Reported from Māori Affairs Committee (Bill 104–2)
+### 2 Legal status
 
-2022-08-10 Second reading
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-2022-09-21 Committee of the whole House, third reading
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-2022-09-27 Royal assent
+### 3 Editorial and format changes
 
-This Act is administered by the Office for Māori Crown Relations—Te Arawhiti.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40): [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628)
