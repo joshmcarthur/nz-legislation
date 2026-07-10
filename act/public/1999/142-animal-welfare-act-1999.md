@@ -9,9 +9,9 @@ assent: "1999-10-14"
 
 # Animal Welfare Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/142-animal-welfare-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/142-animal-welfare-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/142-animal-welfare-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/142/en/2025-12-17B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/142-animal-welfare-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/142-animal-welfare-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/142-animal-welfare-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/142/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 December 2025
+**Version as at:** 10 July 2026
 
 **Assent:** 14 October 1999
 
@@ -1226,6 +1226,8 @@ A person commits an offence who, without reasonable excuse and for the purpose o
 - (a) remove, or cause to be removed, any live animal found in that trap; or
 - (b) attend properly to the care of the animal or, without delay, kill the animal.
 
+(2A) A person who, without reasonable excuse, fails to comply with subsection (1) commits an offence and is liable on conviction to a fine not exceeding $900.
+
 (3) A person who, without reasonable excuse, fails to comply with subsection (1) commits an infringement offence.
 
 (4) A person who, without reasonable excuse, fails to comply with subsection (2) commits an offence and is liable on conviction,—
@@ -1237,6 +1239,7 @@ A person commits an offence who, without reasonable excuse and for the purpose o
 
 - Section 36: replaced, on 10 May 2015, by [section 21](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM6165706) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 - Section 36(1): replaced, on 8 September 2018, by [section 4](../2018/27-statutes-amendment-act-2018.md#DLM7227049) of the Statutes Amendment Act 2018 (2018 No 27).
+- Section 36(2A): inserted, on 10 July 2026, by [section 65](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850178) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 
 </details>
 
@@ -1373,6 +1376,7 @@ The provisions of this Part do not limit the other provisions of this Act.
 
 - (a) the manner in which the welfare of any animals previously exported by the applicant was attended to on the journey between New Zealand and the country to which they were exported:
 - (b) the capability, skills, and experience of the applicant in relation to the export of animals:
+- (ba) any history of breaches by the applicant of conditions on an animal welfare export certificate:
 - (c) the species or type of animal and the number of animals proposed to be exported:
 - (d) the ages, and the physiological state, of the animals proposed to be exported:
 - (e) the mode of transport proposed and the facilities provided:
@@ -1395,6 +1399,7 @@ The provisions of this Part do not limit the other provisions of this Act.
 
 <details><summary>Amendment history</summary>
 
+- Section 43(1)(ba): inserted, on 10 July 2026, by [section 66](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850179) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 43(1)(ka): inserted, on 25 August 2016, by [section 24(1)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174851) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 - Section 43(1)(kb): inserted, on 25 August 2016, by [section 24(1)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174851) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 - Section 43(2): inserted, on 25 August 2016, by [section 24(2)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174851) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
@@ -1852,10 +1857,7 @@ A code of welfare may relate to 1 or more of the following:
 - (a) give the person its reasons in writing for not proceeding; and
 - (b) notify the Minister of its decision.
 
-(3) The National Animal Welfare Advisory Committee must publicly notify the draft code of welfare—
-
-- (a) by publishing, in 1 or more daily newspapers circulating in the cities of Auckland, Wellington, Christchurch, and Dunedin, a notice complying with subsection (4); and
-- (b) by giving such further notice (if any) as the National Animal Welfare Advisory Committee considers appropriate, having regard to the persons likely to have an interest in the draft code.
+(3) The Committee must give public notice of the draft code of welfare.
 
 (4) Every notice published or given under subsection (3) must—
 
@@ -1866,9 +1868,9 @@ A code of welfare may relate to 1 or more of the following:
   - (ii) those aspects that the submission opposes; and
   - (iii) the reasons for supporting the aspects supported and the reasons for opposing the aspects opposed; and
   - (iv) any alternatives to provisions of the draft code that the person wishes to recommend; and
-- (d) a list of the places where the draft code may be obtained or inspected; and
-- (e) the closing date for the receipt by the National Animal Welfare Advisory Committee of submissions on the draft code, being a date no earlier than 30 working days after the date on which the notice is first published in a daily newspaper in accordance with subsection (3)(a); and
-- (f) the address of the place to which submissions on the draft code may be delivered or sent.
+- (d) list the places where the draft code may be obtained or inspected; and
+- (e) state the closing date for the National Animal Welfare Advisory Committee to receive submissions on the draft code, which must be a date no earlier than 30 working days after the date on which public notice is given; and
+- (f) state the address of the place to which submissions on the draft code may be delivered or sent.
 
 (5) Subsection (1)(b) must be treated as being met in relation to proposed standards and recommendations in a draft code of welfare if the National Animal Welfare Advisory Committee is satisfied that they are needed to give effect to, or for consistency with, any of [regulations 25 to 27](../../../secondary-legislation/pco-drafted/2018/50-animal-welfare-care-and-procedures-regulations-2018.md#LMS22866) of the Animal Welfare (Care and Procedures) Regulations 2018.
 
@@ -1876,6 +1878,10 @@ A code of welfare may relate to 1 or more of the following:
 
 - Section 71(1): replaced, on 10 May 2015, by [section 30](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174856) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 - Section 71(2): replaced, on 10 May 2015, by [section 30](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174856) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 71(3): replaced, on 10 July 2026, by [section 67(1)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS967486) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 71(4)(d): amended, on 10 July 2026, by [section 67(2)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS967486) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 71(4)(e): replaced, on 10 July 2026, by [section 67(3)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS967486) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 71(4)(f): amended, on 10 July 2026, by [section 67(4)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS967486) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 71(5): inserted, on 17 December 2025, by [section 4](../2025/79-animal-welfare-regulations-for-management-of-pigs-amendment-act-2025.md#LMS1523221) of the Animal Welfare (Regulations for Management of Pigs) Amendment Act 2025 (2025 No 79).
 
 </details>
@@ -1977,7 +1983,7 @@ A code of welfare may relate to 1 or more of the following:
 | --- | --- | --- |
 | **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
 | **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
-|  | • publish it in the *Gazette* with a statement of the places at which it is available for inspection and purchase |  |
+|  | • notify it in the *Gazette* with a statement of the places at which it is available for inspection and purchase |  |
 |  | • make it available for inspection free of charge |  |
 |  | • make it available for sale at a reasonable price |  |
 | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
@@ -2012,7 +2018,7 @@ A code of welfare may relate to 1 or more of the following:
 | --- | --- | --- |
 | **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
 | **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
-|  | • publish it in the *Gazette* with a statement of the places at which it is available for inspection and purchase |  |
+|  | • notify it in the *Gazette* with a statement of the places at which it is available for inspection and purchase |  |
 |  | • make it available for inspection free of charge |  |
 |  | • make it available for sale at a reasonable price |  |
 | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
@@ -2124,14 +2130,19 @@ A code of welfare may relate to 1 or more of the following:
 
 #### 81 Effect of this Part
 
-(1) Nothing in [Parts 1](#DLM50295) and [2](#DLM50426) prevents animals being used in research, testing, or teaching in accordance with this Part.
+(1) Nothing in [Parts 1](#DLM50295) and [2](#DLM50426), or regulations made under this Act, prevents animals from being used in research, testing, or teaching in accordance with this Part.
 
-(2) The limitation imposed by subsection (1) on the application of [Parts 1](#DLM50295) and [2](#DLM50426) does not apply in any case where any animal is used in research, testing, or teaching other than in accordance with this Part or other than in accordance with the conditions of any project approval.
+(2) The limitation imposed by subsection (1) on the application of [Parts 1](#DLM50295) and [2](#DLM50426) and regulations made under this Act does not apply—
+
+- (a) in any case where any animal is used in research, testing, or teaching other than in accordance with this Part or other than in accordance with the conditions of any project approval; or
+- (b) if regulations prohibit an activity or a procedure from being undertaken in the course of research, testing, or teaching.
 
 (3) To avoid doubt, nothing in this Part applies in relation to the use of animals for any purpose that does not involve research, testing, or teaching.
 
 <details><summary>Amendment history</summary>
 
+- Section 81(1): replaced, on 10 July 2026, by [section 68](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850180) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 81(2): replaced, on 10 July 2026, by [section 68](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850180) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 81(3): inserted, on 10 May 2015, by [section 36](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM6165709) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 
 </details>
@@ -2318,7 +2329,7 @@ A code of welfare may relate to 1 or more of the following:
 - (b) evidence, in the form of independent references and appropriate academic qualifications, that the applicant, or the persons employed or engaged to do the work, have the capability, skills, and experience to carry out the type of research, testing, or teaching to which the application relates; and
 - (c) where the application relates to a second or subsequent period of research, testing, or teaching, a report—
   - (i) made by an accredited reviewer; and
-  - (ii) showing that the work carried out during the previous period of research, testing, or teaching was satisfactory in terms of [section 106(1)](#DLM51232).
+  - (ii) showing that the work carried out during the previous period of research, testing, or teaching was satisfactory in terms of [section 116(1)](#DLM51242), or that the applicant has taken the actions required under section 116(2) to achieve a satisfactory level of compliance.
 
 (3) The Director-General must refer to the National Animal Ethics Advisory Committee for its comments every application made under [section 87](#DLM51209) and must consult with that Committee with regard to every such application.
 
@@ -2328,6 +2339,7 @@ A code of welfare may relate to 1 or more of the following:
 
 - Section 89(1)(a): amended, on 10 May 2015, by [section 39](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174864) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 - Section 89(1)(c)(x): amended, on 22 December 2005, by [section 105](../2005/126-veterinarians-act-2005.md#DLM364675) of the Veterinarians Act 2005 (2005 No 126).
+- Section 89(2)(c)(ii): amended, on 10 July 2026, by [section 69](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850181) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 
 </details>
 
@@ -2397,9 +2409,15 @@ every such assignment or transfer has the effect of revoking the approval of the
 
 #### 94 Duration of approval
 
-(1) Every approval under [section 91](#DLM51214) of a code of ethical conduct has effect for such period, not exceeding the period of 5 years beginning with the date of the publication in the *Gazette* of notice of the approval of that code, as the Director-General specifies in that notice.
+(1) Every approval under [section 91](#DLM51214) of a code of ethical conduct has effect for such period, not exceeding the period of 5 years beginning with the date of the publication in the *Gazette* of notice of the approval of that code, or any other commencement date, as the Director-General specifies in that notice.
 
 (2) Subsection (1) is subject to [sections 95](#DLM51218) and [96](#DLM51219).
+
+<details><summary>Amendment history</summary>
+
+- Section 94(1): amended, on 10 July 2026, by [section 70](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850182) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+
+</details>
 
 <a id="DLM51218"></a>
 
@@ -4579,6 +4597,140 @@ exceeds any over-recovery of costs in respect of the preceding 2-year period.
 
 </details>
 
+<a id="LMS1645855"></a>
+
+#### 182A Fees and charges to constitute debt
+
+(1) Any fee or charge that has become payable to the Crown is—
+
+- (a) a debt due to the Director-General; and
+- (b) recoverable as a debt by the Director-General in any court of competent jurisdiction.
+
+(2) Until the fee or charge is paid in full, it remains a debt due to the Director-General.
+
+<details><summary>Amendment history</summary>
+
+- Section 182A: inserted, on 10 July 2026, by [section 71](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850190) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+
+</details>
+
+<a id="LMS1645861"></a>
+
+#### 182B Penalties for failure to pay fee or charge
+
+(1) If a person has failed to pay to the Director-General by the due date any fee or charge payable under this Act,—
+
+- (a) [section 182D](#LMS1645864) applies to increase the amount payable; and
+- (b) [section 182E](#LMS1645865) applies to allow the Director-General, in appropriate cases, to waive the payment of all or any of the amount of any such increase; and
+- (c) [section 182F](#LMS1645866) applies to allow the Director-General to withdraw, or refuse to provide the person in default with, any service of the kind to which the debt relates.
+
+(2) For the purposes of subsection (1)(c) and [section 182F](#LMS1645866), and without limiting [section 182E](#LMS1645865), the references in those provisions to the withdrawal of or refusal to provide any service are to be treated as also authorising the Director-General, in an appropriate case, to—
+
+- (a) withhold or suspend any approval under this Act:
+- (b) refuse to perform any function under this Act in relation to the person in default.
+
+(3) If the withdrawal or suspension of any approval under this section requires the Director-General to provide any further service, perform any further function, or incur any further costs, the Director-General may recover any reasonable amount for the additional service, function, or costs as a debt due from the person who owns or is responsible for the operation concerned.
+
+<details><summary>Amendment history</summary>
+
+- Section 182B: inserted, on 10 July 2026, by [section 71](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850190) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+
+</details>
+
+<a id="LMS1645862"></a>
+
+#### 182C Dispute does not suspend obligation to pay fee, charge, or penalty
+
+A dispute between a person and the Director-General about the person’s liability to pay a fee, charge, or penalty under this Act does not suspend—
+
+- (a) the obligation of the person to pay the fee, charge, or penalty; or
+- (b) the right of the Director-General to receive and recover the fee, charge, or penalty.
+
+<details><summary>Amendment history</summary>
+
+- Section 182C: inserted, on 10 July 2026, by [section 71](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850190) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+
+</details>
+
+<a id="LMS1645864"></a>
+
+#### 182D Penalty for failure to pay statutory debt
+
+(1) In this section and in [sections 182E](#LMS1645865) and [182F](#LMS1645866), **statutory debt** means any fee or charge required to be paid to the Ministry or the holder of any specified office by or under this Act.
+
+(2) If, after the expiry of the time provided for by or under this Act or by subsection (4), all or any part of a statutory debt remains unpaid, the debt increases by an amount calculated in accordance with subsection (3).
+
+(3) The amount by which an unpaid statutory debt, or any unpaid part of a statutory debt, increases is the sum of—
+
+- (a) 10% of the debt (or of that part of the debt that remained unpaid after the expiry of the time provided for the debt’s payment); and
+- (b) for every complete period of 6 months after that expiry during which the debt or any part of it (including any deemed increase calculated under this subsection) has remained unpaid, 10% of the debt or that part.
+
+(4) If a time for payment is not provided for by or under this Act, the debt must be paid within 20 working days after the written demand for payment from the Ministry is received by the person responsible for payment in the ordinary course of post.
+
+(5) When the Ministry notifies a person that a statutory debt is incurred, it must also notify that person of the consequences of non-payment under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 182D: inserted, on 10 July 2026, by [section 71](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850190) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+
+</details>
+
+<a id="LMS1645865"></a>
+
+#### 182E Waiver of penalty
+
+(1) The Director-General may waive the payment of all or any part of the penalty added to the debt under [section 182D](#LMS1645864) if they are satisfied that the failure or refusal of a person to pay all or any part of a statutory debt was a result of a genuine dispute between the person and the Ministry as to either or both of the following:
+
+- (a) the person’s liability to pay the debt:
+- (b) the amount of the debt.
+
+(2) The Director-General may also waive the payment of all or any part of the penalty if they are satisfied that there is some other good reason for waiving payment.
+
+(3) In any action for the recovery of a statutory debt, the court may waive the payment of all or any part of the penalty added to the debt under [section 182D](#LMS1645864) if the court is satisfied that the failure or refusal of a person to pay all or any part of a statutory debt was a result of a genuine dispute between the person and the Ministry as to either or both of the following:
+
+- (a) the person’s liability to pay the debt:
+- (b) the amount of the debt.
+
+<details><summary>Amendment history</summary>
+
+- Section 182E: inserted, on 10 July 2026, by [section 71](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850190) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+
+</details>
+
+<a id="LMS1645866"></a>
+
+#### 182F Services may be withdrawn until debt paid
+
+(1) If the Director-General is satisfied under subsection (2), they may give written notice to the person liable to pay the statutory debt stating that service of the kind to which the debt relates may be withdrawn or no longer provided to the person unless—
+
+- (a) the debt is paid within 20 working days; or
+- (b) the Director-General agrees that the debt or part of the debt is not payable.
+
+(2) The Director-General must be satisfied that—
+
+- (a) a statutory debt has been correctly calculated; and
+- (b) the time provided by or under this Act (or by [section 182D(4)](#LMS1645864)) for the debt’s payment has expired; and
+- (c) the debt has not been paid.
+
+(3) The Director-General may withdraw or refuse to provide the service concerned if—
+
+- (a) 20 or more working days have expired since the Director-General gave any person notice under subsection (1); and
+- (b) the person concerned has not—
+  - (i) paid the statutory debt or part of the statutory debt concerned; or
+  - (ii) satisfied the Director-General that it is not payable.
+
+(4) If the Director-General has withdrawn or refused to supply a service under subsection (3), the Director-General is not required to reinstate or supply it until a court holds that—
+
+- (a) the debt or part of the debt concerned is paid; or
+- (b) the debt or part of the debt is not payable; or
+- (c) some lesser amount is payable, and the amount is so paid.
+
+<details><summary>Amendment history</summary>
+
+- Section 182F: inserted, on 10 July 2026, by [section 71](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850190) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+
+</details>
+
 ### Regulations
 
 <a id="DLM51943"></a>
@@ -5106,39 +5258,13 @@ The enactments specified in [Schedule 6](#DLM52516) are repealed.
 
 #### 199 Certain regulations to continue in force
 
-(1) Despite the repeal of the Animals Protection Act 1960 by [section 198](#DLM51970), the regulations specified in [Schedule 7](#DLM52517), while ceasing to have effect as regulations, continue to have effect, with all necessary modifications, as if they were a code of welfare issued under [Part 5](#DLM50482), and may be amended or revoked by the Minister under Part 5.
-
-(2) Subject to this section, the following regulations and circular are revoked:
-
-- (a) clauses 1(a) and 2, and the heading preceding clause 2, of Part 7 of Schedule 1 of the Fish Export Processing Regulations 1995 (SR 1995/54):
-- (b) regulation 80(1) of the Game Regulations 1975 (SR 1975/174):
-- (c) regulation 76 of the Meat Regulations 1969 (SR 1969/192):
-- (d) the Slaughter of Stock, Game, and Poultry Regulations 1969 (SR 1969/194):
-- (e) New Zealand Fishing Industry Agreed Implementation Standards 003.4 Live Eels and Rock Lobsters Circular 1995.
-
-(3) Despite subsection (2), the regulations and circular specified in that subsection, while ceasing to have effect as such, continue to have effect subject to the modifications listed in subsection (4) as if they were minimum standards of a code of welfare (to be known as the Animal Welfare (Commercial Slaughter) Code of Welfare 2002) issued under [Part 5](#DLM50482), and may be amended or revoked by the Minister under Part 5.
-
-(4) The modifications referred to in subsection (3) are as follows:
-
-- (a) references in the Slaughter of Stock, Game, and Poultry Regulations 1969 (the **Slaughter Regulations**) to slaughtering places and to establishments include references to—
-  - (i) premises and places used for primary processing within the meaning of the [Animal Products Act 1999](93-animal-products-act-1999.md#DLM33501); and
-  - (ii) permanent slaughterhouses operated by homekill or recreational catch service providers within the meaning of that Act:
-- (b) the requirements of the Slaughter Regulations, as well as applying to the animals specified in regulation 3(1) of those regulations, apply also to—
-  - (i) farmed deer (except to the extent that any other method has been approved by the Director-General as a safe and humane means of slaughter of deer); and
-  - (ii) stock as defined in clause 3 of the Meat (Game and Stock) Order 1998:
-- (c) regulation 9 of the Slaughter Regulations (which relates to poultry) is excluded from the deemed code, and regulation 8 of those regulations does not apply to poultry:
-- (d) the circular specified in subsection (2)(e) applies only to primary processors of eels or rock lobsters who are required to operate under either a registered risk management programme or a regulated control scheme under the [Animal Products Act 1999](93-animal-products-act-1999.md#DLM33501).
-
-(5) Subsections (2) to (4) apply according to their tenor despite anything in [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) or any other provision of the Animal Products (Ancillary and Transitional Provisions) Act 1999.
-
 <details><summary>Amendment history</summary>
 
-- Section 199(2): added, on 19 December 2002, by [section 15(1)](../2002/53-animal-welfare-amendment-act-2002.md#DLM167430) of the Animal Welfare Amendment Act 2002 (2002 No 53).
-- Section 199(3): added, on 19 December 2002, by [section 15(1)](../2002/53-animal-welfare-amendment-act-2002.md#DLM167430) of the Animal Welfare Amendment Act 2002 (2002 No 53).
-- Section 199(4): added, on 19 December 2002, by [section 15(1)](../2002/53-animal-welfare-amendment-act-2002.md#DLM167430) of the Animal Welfare Amendment Act 2002 (2002 No 53).
-- Section 199(5): added, on 19 December 2002, by [section 15(1)](../2002/53-animal-welfare-amendment-act-2002.md#DLM167430) of the Animal Welfare Amendment Act 2002 (2002 No 53).
+- Section 199: repealed, on 10 July 2026, by [section 72](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS967484) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM51974"></a>
 
@@ -5768,6 +5894,40 @@ In this Part, **amendment Act** means the [Animal Welfare Amendment Act (No 2) 2
 
 </details>
 
+<a id="LMS1645903"></a>
+
+## Part 4 Provisions relating to Regulatory Systems (Primary Industries) Amendment Act 2026
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 Part 4: inserted, on 10 July 2026, by [section 73(a)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850191) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+
+</details>
+
+<a id="LMS1645901"></a>
+
+#### 9 Interpretation
+
+In this Part, **commencement date** means the date on which [subpart 1](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850192) of Part 4 of the Regulatory Systems (Primary Industries) Amendment Act 2026 comes into force.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 9: inserted, on 10 July 2026, by [section 73](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850191) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+
+</details>
+
+<a id="LMS1645902"></a>
+
+#### 10 Penalty for failure to pay statutory debt
+
+[Section 182D](#LMS1645864) applies only in respect of statutory debts that arise after the commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 10: inserted, on 10 July 2026, by [section 73](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850191) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+
+</details>
+
 <a id="DLM52513"></a>
 
 ## Schedule 5 Enactments amended
@@ -5902,13 +6062,11 @@ In this Part, **amendment Act** means the [Animal Welfare Amendment Act (No 2) 2
 
 [s 199](#DLM51972)
 
-<a id="DLM1859835"></a>
+<details><summary>Amendment history</summary>
 
-#### Animals Protection (Docking of Tails) Regulations 1972 (SR 1972/45)
+- Schedule 7: repealed, on 10 July 2026, by [section 74](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS967485) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 
-<a id="DLM1859836"></a>
-
-#### Animals Protection (Docking of Tails) Regulations 1972, Amendment No 1 (SR 1976/10)
+</details>
 
 **Notes**
 
@@ -5927,6 +6085,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41): [Part 4](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850204)
 
 Animal Welfare (Regulations for Management of Pigs) Amendment Act 2025 (2025 No 79): [Part 1](../2025/79-animal-welfare-regulations-for-management-of-pigs-amendment-act-2025.md#LMS1523231)
 
