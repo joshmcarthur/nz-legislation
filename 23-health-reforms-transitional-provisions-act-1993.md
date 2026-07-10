@@ -9,9 +9,9 @@ assent: "1993-05-10"
 
 # Health Sector (Transfers) Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/23-health-reforms-transitional-provisions-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/23-health-reforms-transitional-provisions-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/23-health-reforms-transitional-provisions-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/23/en/2024-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/23-health-reforms-transitional-provisions-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/23-health-reforms-transitional-provisions-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/23-health-reforms-transitional-provisions-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/23/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 June 2024
+**Version as at:** 10 July 2026
 
 **Former title:** Health Reforms (Transitional Provisions) Act 1993
 
@@ -47,7 +47,7 @@ Title
 
 (2) Except as provided in subsections (3) and (4) and in [sections 26(3)](#DLM295163) and [28(2)](#DLM295171), this Act shall come into force on the day after the date on which this Act receives the Royal assent.
 
-(3) [Sections 2](#DLM294922), [3](#DLM294991), and [13](#DLM295135)  shall be deemed to have come into force on 1 April 1993.
+(3) [Sections 2](#DLM294922), [3](#DLM294991), and [13](#DLM295135) shall be deemed to have come into force on 1 April 1993.
 
 (4) [Sections 16 to 24](#DLM295141), [26(1)](#DLM295163), [27(3) and (4)](#DLM295169), [30(2) and (4)](#DLM295176), and [31](#DLM295179) and [32](#DLM295182), and [Schedules 2](#DLM295705), [4](#DLM295712), and [5](#DLM295778) shall come into force on 1 July 1993.
 
@@ -135,7 +135,7 @@ Title
 
 and the word **transferred** has a corresponding meaning
 
-**transfer date** means, in relation to an agreement entered into under [section 4](#DLM294993)  or a proposal approved under [section 5](#DLM294994), the date specified in the agreement or proposal as the date upon which the transfer of assets or liabilities, or both, referred to in the agreement or proposal takes effect (whether or not all formalities required to complete the transfer are completed by that date)
+**transfer date** means, in relation to an agreement entered into under [section 4](#DLM294993) or a proposal approved under [section 5](#DLM294994), the date specified in the agreement or proposal as the date upon which the transfer of assets or liabilities, or both, referred to in the agreement or proposal takes effect (whether or not all formalities required to complete the transfer are completed by that date)
 
 **transferee** means any of the following:
 
@@ -154,7 +154,7 @@ and the word **transferred** has a corresponding meaning
 
 **transferring Ministers** means the Minister of Finance and the Minister of Health.
 
-(2) Unless the context otherwise requires, terms defined in [section 4](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of the Pae Ora (Healthy Futures) Act 2022 have the same meanings in this Act.
+(2) Unless the context otherwise requires, terms defined in [section 4](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of the Healthy Futures (Pae Ora) Act 2022 have the same meanings in this Act.
 
 (3) Unless the context otherwise requires, in this Act,—
 
@@ -202,6 +202,7 @@ and the word **transferred** has a corresponding meaning
 - Section 2(1) **transferee**: substituted, on 1 January 2001, by [section 5(1)](../2000/92-health-sector-transfers-amendment-act-2000.md#DLM83574) of the Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
 - Section 2(1) **transferor**: substituted, on 1 January 2001, by [section 5(1)](../2000/92-health-sector-transfers-amendment-act-2000.md#DLM83574) of the Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
 - Section 2(2): substituted, on 1 January 2001, by [section 5(4)](../2000/92-health-sector-transfers-amendment-act-2000.md#DLM83574) of the Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
+- Section 2(2): amended, on 10 July 2026, by [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 - Section 2(2): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 2(6): added, on 1 January 2001, by [section 5(5)](../2000/92-health-sector-transfers-amendment-act-2000.md#DLM83574) of the Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
 - Section 2(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
@@ -478,7 +479,7 @@ For the avoidance of doubt, it is hereby declared that, subject to [sections 11 
 
 #### 11A Power of Health New Zealand to deal with trust land
 
-(1) Subject to this section and [section 99](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575626) of the Pae Ora (Healthy Futures) Act 2022, the powers of Health New Zealand to sell, exchange, mortgage, or charge land may be exercised by Health New Zealand in respect of land held in trust for any purpose, despite the terms of that trust.
+(1) Subject to this section and [section 99](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575626) of the Healthy Futures (Pae Ora) Act 2022, the powers of Health New Zealand to sell, exchange, mortgage, or charge land may be exercised by Health New Zealand in respect of land held in trust for any purpose, despite the terms of that trust.
 
 (2) The proceeds of any sale effected pursuant to subsection (1), and the land or money obtained by any exchange effected pursuant to subsection (1), are to be subject, so far as may be practicable, to the same trusts as the land so disposed of, or to any similar trusts that the Attorney-General may approve.
 
@@ -501,6 +502,7 @@ For the avoidance of doubt, it is hereby declared that, subject to [sections 11 
 - Section 11A heading: amended, on 30 June 2024, by [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Section 11A heading: amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 11A(1): replaced, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 11A(1): amended, on 10 July 2026, by [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 - Section 11A(1): amended, on 30 June 2024, by [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Section 11A(6): amended, on 30 June 2024, by [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Section 11A(6): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
@@ -516,7 +518,7 @@ For the avoidance of doubt, it is hereby declared that, subject to [sections 11 
 (2) Where a notice is given by the Minister of Health under subsection (1), from the date of the notice the land—
 
 - (a) ceases to be subject to the Crown endowment; and
-- (b) subject to [section 99](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575626) of the Pae Ora (Healthy Futures) Act 2022, may be sold, exchanged, mortgaged, charged, or otherwise dealt with by Health New Zealand free from the terms of the Crown endowment.
+- (b) subject to [section 99](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575626) of the Healthy Futures (Pae Ora) Act 2022, may be sold, exchanged, mortgaged, charged, or otherwise dealt with by Health New Zealand free from the terms of the Crown endowment.
 
 (3) The Attorney-General may declare any land vested in Health New Zealand to be Crown endowment land for the purposes of subsection (1) even if either or both of the following applies:
 
@@ -529,6 +531,7 @@ For the avoidance of doubt, it is hereby declared that, subject to [sections 11 
 - Section 11B(1): amended, on 30 June 2024, by [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Section 11B(1): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 11B(2)(b): replaced, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 11B(2)(b): amended, on 10 July 2026, by [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 - Section 11B(2)(b): amended, on 30 June 2024, by [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Section 11B(3): amended, on 30 June 2024, by [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Section 11B(3): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
@@ -607,8 +610,8 @@ Nothing in this Act prevents Health New Zealand from exercising the rights confe
 
 (8) The granting of a lease or licence under subsection (7) is subject to,—
 
-- (a) if granted by a publicly-owned health and disability organisation or a subsidiary of such an organisation, [section 99](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575626) of the Pae Ora (Healthy Futures) Act 2022, as the case may require; and
-- (b) if granted by a transferee that is not a publicly-owned health and disability organisation or a subsidiary of such an organisation, [section 99](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575626) of the Pae Ora (Healthy Futures) Act 2022, as if that clause applied, with all necessary modifications, to the transferee.
+- (a) if granted by a publicly-owned health and disability organisation or a subsidiary of such an organisation, [section 99](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575626) of the Healthy Futures (Pae Ora) Act 2022, as the case may require; and
+- (b) if granted by a transferee that is not a publicly-owned health and disability organisation or a subsidiary of such an organisation, [section 99](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575626) of the Healthy Futures (Pae Ora) Act 2022, as if that clause applied, with all necessary modifications, to the transferee.
 
 (9) Any payment under a lease or licence over a health sector reserve may be paid to the transferee in whom the reserve is vested, and may be applied for the purposes of the transferee.
 
@@ -617,7 +620,9 @@ Nothing in this Act prevents Health New Zealand from exercising the rights confe
 <details><summary>Amendment history</summary>
 
 - Section 11E: inserted, on 1 January 2001, by [section 10](../2000/92-health-sector-transfers-amendment-act-2000.md#DLM83598) of the Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
+- Section 11E(8)(a): amended, on 10 July 2026, by [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 - Section 11E(8)(a): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 11E(8)(b): amended, on 10 July 2026, by [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 - Section 11E(8)(b): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 
 </details>
@@ -658,7 +663,7 @@ Nothing in [sections 11A to 11E](#DLM295116) limits the application of—
 (2) The provisions of [Part 4A](../1987/65-conservation-act-1987.md#DLM104697) of the Conservation Act 1987 do not apply in relation to any sale or other disposition of land by a transferee if the land sold or otherwise disposed of—
 
 - (a) is land that,—
-  - (i) before being transferred to, or vested in, the transferee under this Act or the [Pae Ora (Healthy Futures) Act 2022](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399) had been given to the Crown, Health New Zealand, or any predecessors in title of Health New Zealand; and
+  - (i) before being transferred to, or vested in, the transferee under this Act or the [Healthy Futures (Pae Ora) Act 2022](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399) had been given to the Crown, Health New Zealand, or any predecessors in title of Health New Zealand; and
   - (ii) is being sold or disposed of to the donor of the land or to the successor of the donor of the land (being the person who would have been entitled to the land under the will or intestacy of the donor had the donor owned the land at the date of the donor's death); or
 - (b) is land acquired by the transferee other than land acquired by virtue of—
   - (i) the operation of [section 95](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000; or
@@ -680,6 +685,7 @@ Nothing in [sections 11A to 11E](#DLM295116) limits the application of—
 
 - Section 11H: inserted, on 1 January 2001, by [section 10](../2000/92-health-sector-transfers-amendment-act-2000.md#DLM83598) of the Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
 - Section 11H(2)(a)(i): replaced, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 11H(2)(a)(i): amended, on 10 July 2026, by [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 - Section 11H(2)(a)(i): amended, on 30 June 2024, by [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Section 11H(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 11H(4)(d): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
@@ -2255,6 +2261,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40): [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628)
 
 Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5): [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877)
 
