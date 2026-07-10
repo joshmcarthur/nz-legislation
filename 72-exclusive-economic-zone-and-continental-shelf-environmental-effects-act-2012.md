@@ -9,9 +9,9 @@ assent: "2012-09-03"
 
 # Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/72/en/2025-10-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/72/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 October 2025
+**Version as at:** 10 July 2026
 
 **Assent:** 3 September 2012
 
@@ -21,7 +21,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-This Act is administered by the Ministry for the Environment.
+This Act is administered by the Ministry for Cities, Environment, Regions, and Transport.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -190,7 +190,7 @@ This Act is the Exclusive Economic Zone and Continental Shelf (Environmental Eff
 
 **abatement notice** means a notice served under [section 125](#DLM4464021)
 
-**accepted decommissioning plan** means a decommissioning plan accepted under [section 100B](#DLM7286038)
+**accepted decommissioning plan** means a decommissioning plan accepted under [section 100B](#DLM7286038) or [100F](#LMS1644020)
 
 **activity**,—
 
@@ -331,7 +331,7 @@ This Act is the Exclusive Economic Zone and Continental Shelf (Environmental Eff
 
 - (a) is described in regulations as non-notified; or
 - (b) is an activity for which regulations provide that an application for a marine consent is not to be publicly notified; or
-- (c) is the subject of an application to which [section 38(3)](#DLM3956189) applies
+- (c) is the subject of an application to which [section 38(3)](#DLM3956189) or [38C](#LMS1644019) applies
 
 **notice of review** means a notice served under [section 78](#DLM3956233)
 
@@ -425,6 +425,7 @@ This Act is the Exclusive Economic Zone and Continental Shelf (Environmental Eff
 <details><summary>Amendment history</summary>
 
 - Section 4(1) **accepted decommissioning plan**: inserted, on 1 June 2017, by [section 210(11)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669560) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 4(1) **accepted decommissioning plan**: amended, on 10 July 2026, by [section 189(1)](../2026/39-offshore-renewable-energy-act-2026.md#LMS992371) of the Offshore Renewable Energy Act 2026 (2026 No 39).
 - Section 4(1) **activity**: replaced, on 31 October 2015, by [section 5(2)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644767) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 4(1) **applicant**: amended, on 1 June 2017, by [section 210(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669560) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 4(1) **customary marine title group**: inserted, on 28 February 2014, by [section 5(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644767) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
@@ -452,6 +453,7 @@ This Act is the Exclusive Economic Zone and Continental Shelf (Environmental Eff
 - Section 4(1) **non-notified activity**: inserted, on 28 February 2014, by [section 5(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644767) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 4(1) **non-notified activity** paragraph (b): amended, on 1 June 2017, by [section 210(5)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669560) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 4(1) **non-notified activity** paragraph (c): inserted, on 1 June 2017, by [section 210(6)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669560) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 4(1) **non-notified activity** paragraph (c): amended, on 10 July 2026, by [section 189(2)](../2026/39-offshore-renewable-energy-act-2026.md#LMS992371) of the Offshore Renewable Energy Act 2026 (2026 No 39).
 - Section 4(1) **offshore installation**: inserted, on 28 February 2014, by [section 5(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644767) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 4(1) **permitted activity**: amended, on 1 June 2017, by [section 210(7)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669560) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 4(1) **prohibited activity**: amended, on 1 June 2017, by [section 210(8)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669560) of the Resource Legislation Amendment Act 2017 (2017 No 15).
@@ -745,7 +747,7 @@ In order to recognise and respect the Crown's responsibility to give effect to t
 
 #### 14 Restriction on ministerial direction to Environmental Protection Authority
 
-The Minister may not give a direction under [section 103](../2004/115-crown-entities-act-2004.md#DLM330351) of the Crown Entities Act 2004 that relates to the exercise of any power, duty, or function of the Environmental Protection Authority under [section 13(a) and (c)](#DLM3956161), and  [Parts 3A](#DLM7285164) and [4](#DLM3956276).
+The Minister may not give a direction under [section 103](../2004/115-crown-entities-act-2004.md#DLM330351) of the Crown Entities Act 2004 that relates to the exercise of any power, duty, or function of the Environmental Protection Authority under [section 13(a) and (c)](#DLM3956161), and [Parts 3A](#DLM7285164) and [4](#DLM3956276).
 
 <details><summary>Amendment history</summary>
 
@@ -1634,9 +1636,9 @@ To avoid doubt,—
 
 (1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations prescribing 1 or more of the following:
 
-- (a) information that must be included in a decommissioning plan under [section 100A(2)](#DLM7286037):
-- (b) the process for dealing with a decommissioning plan under [section 100B(1)(a)](#DLM7286038):
-- (c) the criteria against which a decommissioning plan must be assessed under [section 100B(1)(b)](#DLM7286038).
+- (a) information that must be included in a decommissioning plan under [section 100A(2)](#DLM7286037) or [100E(2)](#LMS1644013):
+- (b) the process for dealing with a decommissioning plan under [section 100B(1)(a)](#DLM7286038) or [100F(1)(a)](#LMS1644020):
+- (c) the criteria against which a decommissioning plan must be assessed under [section 100B(1)(b)](#DLM7286038) or [100F(1)(b)](#LMS1644020).
 
 (2) However, the Minister must not recommend the making of regulations under this section unless [section 32](#DLM3956179) has been complied with.
 
@@ -1655,6 +1657,9 @@ To avoid doubt,—
 <details><summary>Amendment history</summary>
 
 - Section 29E: inserted, on 1 June 2017, by [section 223](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132764) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 29E(1)(a): amended, on 10 July 2026, by [section 190(1)](../2026/39-offshore-renewable-energy-act-2026.md#LMS992372)of the Offshore Renewable Energy Act 2026 (2026 No 39).
+- Section 29E(1)(b): amended, on 10 July 2026, by [section 190(2)](../2026/39-offshore-renewable-energy-act-2026.md#LMS992372) of the Offshore Renewable Energy Act 2026 (2026 No 39).
+- Section 29E(1)(c): amended, on 10 July 2026, by [section 190(3)](../2026/39-offshore-renewable-energy-act-2026.md#LMS992372) of the Offshore Renewable Energy Act 2026 (2026 No 39).
 - Section 29E(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -2120,6 +2125,59 @@ An EEZ policy statement may incorporate material by reference under [sections 15
 <details><summary>Amendment history</summary>
 
 - Section 38: replaced, on 1 June 2017, by [section 227](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669581) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
+<a id="LMS1644009"></a>
+
+#### 38A Applicants for marine consents related to ORE generation infrastructure activities must hold permit under Offshore Renewable Energy Act 2026
+
+(1) This section applies to an applicant for a marine consent for any ORE generation infrastructure activities (excluding decommissioning activities) within the meaning of the [Offshore Renewable Energy Act 2026](../2026/39-offshore-renewable-energy-act-2026.md#LMS991998).
+
+(2) The applicant must be the permit holder of a current feasibility permit or commercial permit granted under the [Offshore Renewable Energy Act 2026](../2026/39-offshore-renewable-energy-act-2026.md#LMS991998) that applies to the area to which the consent applies, and the details of the feasibility or commercial permit must be provided in the application.
+
+(3) A consent authority may, at any time, determine that the application is incomplete if the applicant does not comply with subsection (2).
+
+**Example**
+
+**Guidance note**
+
+*See also* [sections 12](../2026/39-offshore-renewable-energy-act-2026.md#LMS998862) and [151](../2026/39-offshore-renewable-energy-act-2026.md#LMS998000) of the Offshore Renewable Energy Act 2026, which prohibit a person from giving effect to a marine consent by undertaking ORE generation infrastructure activities unless the person is a holder of a commercial permit under that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 38A: inserted, on 10 July 2026, by [section 191](../2026/39-offshore-renewable-energy-act-2026.md#LMS992375) of the Offshore Renewable Energy Act 2026 (2026 No 39).
+
+</details>
+
+<a id="LMS1644018"></a>
+
+#### 38B Marine consents related to ORE generation infrastructure activities cancelled if commercial permit under Offshore Renewable Energy Act 2026 expires or is revoked or surrendered in full
+
+(1) This section applies to a marine consent for any ORE generation infrastructure activities (excluding decommissioning activities) within the meaning of the [Offshore Renewable Energy Act 2026](../2026/39-offshore-renewable-energy-act-2026.md#LMS991998).
+
+(2) The consent is automatically cancelled if and when the holder of the consent ceases to be the permit holder of a current commercial permit granted under the [Offshore Renewable Energy Act 2026](../2026/39-offshore-renewable-energy-act-2026.md#LMS991998) that relates to the area subject to the consent by reason of the expiry or revocation or surrender in full of the commercial permit.
+
+<details><summary>Amendment history</summary>
+
+- Section 38B: inserted, on 10 July 2026, by [section 191](../2026/39-offshore-renewable-energy-act-2026.md#LMS992375) of the Offshore Renewable Energy Act 2026 (2026 No 39).
+
+</details>
+
+<a id="LMS1644019"></a>
+
+#### 38C Application for decommissioning offshore renewable energy infrastructure
+
+(1) If an application for a marine consent relates to an activity to decommission ORE infrastructure within the meaning of that term in the [Offshore Renewable Energy Act 2026](../2026/39-offshore-renewable-energy-act-2026.md#LMS991998),—
+
+- (a) the application must include an accepted decommissioning plan that covers the activity for the purposes of this Act; and
+- (b) the proposed carrying out of the activity must be in accordance with that plan.
+
+(2) *See* [sections 100E to 100H](#LMS1644013) (which relate to assessment, acceptance, and amendment of the decommissioning plan).
+
+<details><summary>Amendment history</summary>
+
+- Section 38C: inserted, on 10 July 2026, by [section 191](../2026/39-offshore-renewable-energy-act-2026.md#LMS992375) of the Offshore Renewable Energy Act 2026 (2026 No 39).
 
 </details>
 
@@ -4109,6 +4167,96 @@ A person who intends to undertake a cross-boundary activity may—
 <details><summary>Amendment history</summary>
 
 - Section 100D: inserted, on 1 June 2017, by [section 260](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669672) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
+<a id="LMS1644013"></a>
+
+#### 100E Submitting decommissioning plan for offshore renewable energy infrastructure
+
+(1) The owner or operator of any ORE infrastructure within the meaning of the [Offshore Renewable Energy Act 2026](../2026/39-offshore-renewable-energy-act-2026.md#LMS991998) may submit a decommissioning plan to the Environmental Protection Authority for acceptance.
+
+(2) The decommissioning plan must—
+
+- (a) identify the infrastructure that is to be decommissioned; and
+- (b) fully describe how it is to be decommissioned; and
+- (c) if it is a revised decommissioning plan referred to in [section 100G](#LMS1644022), identify the changes from the accepted decommissioning plan that it is intended to replace; and
+- (d) include any other information required by the regulations.
+
+(3) The regulations may elaborate on what information is required to be included in the plan under subsection (2)(a) to (c).
+
+<details><summary>Amendment history</summary>
+
+- Section 100E: inserted, on 10 July 2026, by [section 192](../2026/39-offshore-renewable-energy-act-2026.md#LMS992383) of the Offshore Renewable Energy Act 2026 (2026 No 39).
+
+</details>
+
+<a id="LMS1644020"></a>
+
+#### 100F Assessment and acceptance of decommissioning plan for offshore renewable energy infrastructure
+
+(1) When a decommissioning plan is submitted under [section 100E](#LMS1644013), the Environmental Protection Authority must—
+
+- (a) deal with the plan in accordance with the process prescribed by the regulations; and
+- (b) assess the plan against the criteria prescribed by the regulations.
+
+(2) Having assessed the plan, the EPA must,—
+
+- (a) if it is satisfied that the plan meets those criteria, accept the plan as the accepted decommissioning plan for the infrastructure to which it relates; or
+- (b) otherwise refuse to accept the plan.
+
+(3) To avoid doubt, the EPA may refuse to accept a plan if it considers that it does not have adequate information to determine whether it meets the criteria.
+
+(4) The EPA must give to the owner or operator of the infrastructure—
+
+- (a) written notice of its decision under subsection (2); and
+- (b) if it refuses to accept the plan, written reasons for that decision.
+
+<details><summary>Amendment history</summary>
+
+- Section 100F: inserted, on 10 July 2026, by [section 192](../2026/39-offshore-renewable-energy-act-2026.md#LMS992383) of the Offshore Renewable Energy Act 2026 (2026 No 39).
+
+</details>
+
+<a id="LMS1644022"></a>
+
+#### 100G Amendment of accepted decommissioning plan for offshore renewable energy infrastructure
+
+(1) If the owner or operator of any ORE infrastructure wishes to amend the decommissioning plan accepted under [section 100F](#LMS1644020) (the **current plan**), it may submit a revised decommissioning plan to the Environmental Protection Authority under [section 100E](#LMS1644013).
+
+(2) If the EPA accepts the revised plan under [section 100F(2)(a)](#LMS1644020),—
+
+- (a) the current plan ceases to be the accepted decommissioning plan; and
+- (b) the revised plan becomes the accepted decommissioning plan in its place.
+
+<details><summary>Amendment history</summary>
+
+- Section 100G: inserted, on 10 July 2026, by [section 192](../2026/39-offshore-renewable-energy-act-2026.md#LMS992383) of the Offshore Renewable Energy Act 2026 (2026 No 39).
+
+</details>
+
+<a id="LMS1644023"></a>
+
+#### 100H Requirement for public consultation on decommissioning plan for offshore renewable energy infrastructure
+
+(1) Regulations made for the purposes of [section 100F](#LMS1644020) must provide for public consultation in relation to a decommissioning plan that has been submitted for acceptance.
+
+(2) However, in relation to a revised decommissioning plan referred to in [section 100G](#LMS1644022), the regulations may provide for either of the following:
+
+- (a) that public consultation is required only in relation to the changes from the current plan (as defined in [section 100G](#LMS1644022)) to the revised plan; or
+- (b) that public consultation is not required if the EPA is satisfied that the effect on the environment and existing interests of implementing the revised decommissioning plan would not be materially different from, or would be less than, the effect of implementing the current plan.
+
+(3) Regulations are to be regarded as providing for public consultation in relation to a plan if the regulations—
+
+- (a) require the EPA to publicly notify the plan; and
+- (b) allow any person who wishes to make a submission about the plan a reasonable opportunity to do so; and
+- (c) require the owner or operator of the infrastructure to consider each submission and—
+  - (i) amend the plan in response to the submission; or
+  - (ii) explain to the EPA why it does not propose to amend the plan in response to the submission.
+
+<details><summary>Amendment history</summary>
+
+- Section 100H: inserted, on 10 July 2026, by [section 192](../2026/39-offshore-renewable-energy-act-2026.md#LMS992383) of the Offshore Renewable Energy Act 2026 (2026 No 39).
 
 </details>
 
@@ -6443,6 +6591,30 @@ Brought into force on 28 June 2013 by SR 2013/282
 
 </details>
 
+<a id="LMS1644064"></a>
+
+## Part 3 Provision relating to Offshore Renewable Energy Act 2026
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 3: inserted, on 10 July 2026, by [section 193(a)](../2026/39-offshore-renewable-energy-act-2026.md#LMS992384) of the Offshore Renewable Energy Act 2026 (2026 No 39).
+
+</details>
+
+<a id="LMS1644063"></a>
+
+#### 4 Stay on applications made before permit granted under Offshore Renewable Energy Act 2026
+
+(1) This clause applies to an application for a marine consent in respect of any offshore renewable energy generation infrastructure activities, within the meaning of the [Offshore Renewable Energy Act 2026](../2026/39-offshore-renewable-energy-act-2026.md#LMS991998), that is made before the commencement of that Act.
+
+(2) The application is stayed, and cannot be granted, until the applicant is the holder of a current feasibility permit or commercial permit that has been granted under that Act in respect of those activities.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 4: inserted, on 10 July 2026, by [section 193(a)](../2026/39-offshore-renewable-energy-act-2026.md#LMS992384) of the Offshore Renewable Energy Act 2026 (2026 No 39).
+
+</details>
+
 <a id="DLM5968419"></a>
 
 ## Schedule 2 Hearings of applications for marine consents for non-notified activities
@@ -6523,7 +6695,7 @@ Brought into force on 28 June 2013 by SR 2013/282
 
 #### 5 Control of hearings
 
-The Environmental Protection Authority may exercise a power under clause 6 or 7 after considering whether the scale and significance of the hearing makes the exercise of the power appropriate.
+The Environmental Protection Authority may exercise a power under [clause 6](#DLM5968425) or [7](#DLM5968426) after considering whether the scale and significance of the hearing makes the exercise of the power appropriate.
 
 <a id="DLM5968425"></a>
 
@@ -6942,6 +7114,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Offshore Renewable Energy Act 2026 (2026 No 39): Part 5 [subpart 2](../2026/39-offshore-renewable-energy-act-2026.md#LMS992385)
 
 Hauraki Gulf / Tīkapa Moana Marine Protection Act 2025 (2025 No 54): [section 78](../2025/54-hauraki-gulf-tikapa-moana-marine-protection-act-2025.md#LMS882886)
 
