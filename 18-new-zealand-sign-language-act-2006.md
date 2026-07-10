@@ -9,9 +9,9 @@ assent: "2006-04-10"
 
 # New Zealand Sign Language Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/18-new-zealand-sign-language-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/18-new-zealand-sign-language-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/18-new-zealand-sign-language-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/18/en/2023-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/18-new-zealand-sign-language-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/18-new-zealand-sign-language-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/18-new-zealand-sign-language-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/18/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 April 2023
+**Version as at:** 10 July 2026
 
 **Assent:** 10 April 2006
 
@@ -180,11 +180,12 @@ New Zealand Sign Language is declared to be an official language of New Zealand.
 
 (1) The Minister may from time to time report on the progress being made in implementing the principles set out in [section 9](#DLM372786).
 
-(2) A report under subsection (1) may be included in any report referred to in [clause 7](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575655) of Schedule 1 of the Pae Ora (Healthy Futures) Act 2022 on the progress being made in implementing the New Zealand disability strategy.
+(2) A report under subsection (1) may be included in any report referred to in [clause 7](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575655) of Schedule 1 of the Healthy Futures (Pae Ora) Act 2022 on the progress being made in implementing the New Zealand disability strategy.
 
 <details><summary>Amendment history</summary>
 
 - Section 10(2): replaced, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 10(2): amended, on 10 July 2026, by [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 
 </details>
 
@@ -288,6 +289,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40): [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628)
 
 Coroners Amendment Act 2023 (2023 No 8): [section 36](../2023/8-coroners-amendment-act-2023.md#LMS737324)
 
