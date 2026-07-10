@@ -9,9 +9,9 @@ assent: "1977-12-23"
 
 # Reserves Act 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/66-reserves-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/66-reserves-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/66-reserves-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/66/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/66-reserves-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/66-reserves-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/66-reserves-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/66/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 April 2025
+**Version as at:** 10 July 2026
 
 **Assent:** 23 December 1977
 
@@ -2431,12 +2431,12 @@ may, subject to the relevant conservation management strategy or conservation ma
 
 (8) This section does not apply to any reserve vested in an administering body under [section 26](#DLM444650).
 
-(9) This section is subject to [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/45-forests-west-coast-accord-act-2000.md) of the Forests (West Coast Accord) Act 2000, in relation to land that is a reserve, or added to an existing reserve, as a result of a declaration under [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/45-forests-west-coast-accord-act-2000.md) of that Act.
+(9) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 59A: replaced, on 1 July 1996, by [section 11(1)](../1996/3-reserves-amendment-act-1996.md#DLM373387) of the Reserves Amendment Act 1996 (1996 No 3).
-- Section 59A(9): inserted, on 21 October 2000, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/45-forests-west-coast-accord-act-2000.md) of the Forests (West Coast Accord) Act 2000 (2000 No 45).
+- Section 59A(9): repealed, on 10 July 2026, by [section 294](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850455) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 
 </details>
 
@@ -4855,6 +4855,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41): [section 294](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850455)
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
