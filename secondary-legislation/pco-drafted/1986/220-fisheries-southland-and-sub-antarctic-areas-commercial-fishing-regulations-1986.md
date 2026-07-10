@@ -10,9 +10,9 @@ gazetted: "1986-09-04"
 
 # Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/220/en/2025-04-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/220/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 April 2025
+**Version as at:** 10 July 2026
 
 Paul Reeves, Governor-General
 
@@ -174,7 +174,7 @@ Pursuant to [section 89](https://github.com/joshmcarthur/nz-legislation/blob/gui
 
 **overall length** means the length of a vessel measured by a straight middle line from the extreme forward end to the extreme aft end of the hull of the vessel
 
-**oyster** includes the kinds of molluscs known as *Saccostrea glomerata* (formerly known as *Crassostrea glomerata* or *Saxostrea glomerata*), and *Crassostrea gigas*, commonly known as the rock oyster and Pacific oyster respectively; and *Tiostrea chilensis* (formerly known as *Ostrea lutaria*), commonly known as the dredge oyster
+**oyster** includes the kinds of molluscs known as *Saccostrea glomerata* (formerly known as *Crassostrea glomerata* or *Saxostrea glomerata*), and *Crassostrea gigas*, commonly known as the rock oyster and Pacific oyster respectively; and *Ostrea chilensis* (formerly known as *Ostrea lutaria*), commonly known as the dredge oyster
 
 **paddle crab** or **swimming crab** means the crab that has the scientific name *Ovalipes catharus*
 
@@ -309,7 +309,7 @@ but does not include a Danish seine net
 - Regulation 2(1) **mako shark**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83282) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271).
 - Regulation 2(1) **munida**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83282) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271).
 - Regulation 2(1) **New Zealand cancer crab**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83282) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271).
-- Regulation 2(1) **oyster**: amended, on 1 October 1994, by regulation 2 of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986, Amendment No 19 (SR 1994/176).
+- Regulation 2(1) **oyster**: amended, on 10 July 2026, by [section 216](../../../act/public/2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS1009312) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Regulation 2(1) **pilchard**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83282) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271).
 - Regulation 2(1) **place or port of registry**: amended, on 1 October 2001, by [regulation 3(4)(b)](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83282) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271).
 - Regulation 2(1) **porphyra**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83282) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271).
@@ -2022,6 +2022,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41): [section 216](../../../act/public/2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS1009312)
 
 [Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2025](../2025/40-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#LMS1029621) (SL 2025/40)
 
