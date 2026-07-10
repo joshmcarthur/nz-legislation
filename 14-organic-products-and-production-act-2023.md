@@ -9,11 +9,19 @@ assent: "2023-04-05"
 
 # Organic Products and Production Act 2023
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/14-organic-products-and-production-act-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2023/14-organic-products-and-production-act-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2023/14-organic-products-and-production-act-2023.md) · [Official version](https://www.legislation.govt.nz/act/public/2023/14/en/2023-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/14-organic-products-and-production-act-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2023/14-organic-products-and-production-act-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2023/14-organic-products-and-production-act-2023.md) · [Official version](https://www.legislation.govt.nz/act/public/2023/14/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 10 July 2026
 
 **Assent:** 5 April 2023
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Ministry for Primary Industries.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -1745,7 +1753,13 @@ A person who breaches [section 63(3)](#LMS312796) commits an offence and is liab
 
 - (a) states that the defendant intends to rely on the defence; and
 - (b) specifies the circumstances relating to subsection (1) that the defendant intends to rely on as a defence under this section; and
-- (c) is delivered at least 10 working days before the hearing is held in regard to the offence, or within such further time that the court allows.
+- (c) is delivered at least 10 working days before the hearing is held in regard to the offence, or within such lesser time that the court allows.
+
+<details><summary>Amendment history</summary>
+
+- Section 112(3)(c): amended, on 10 July 2026, by [section 320](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS1003154) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+
+</details>
 
 ### Prosecution administration requirements
 
@@ -2072,6 +2086,8 @@ Regulations made under this Act may do either or both of the following:
 
 (5) Before making an order under this section, the Minister must ensure that such consultation as is reasonable and practicable in the circumstances has been undertaken, but [section 128](#LMS508902) does not apply to an order under this section.
 
+(5A) Subsections (1)(a) and (b) and (5) do not apply if the test in [section 148A](#LMS1646133) is met.
+
 (6) In the case of inconsistency between a ministerial order under this section and any organic product standard or supplementary notice, the ministerial order prevails.
 
 (7) A ministerial order may be amended in the same manner as it was made.
@@ -2092,6 +2108,12 @@ Regulations made under this Act may do either or both of the following:
 | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 132(5A): inserted, on 10 July 2026, by [section 321](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS1002636) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+
+</details>
 
 ### General regulation-making powers
 
@@ -2145,6 +2167,18 @@ Regulations made under this Act may do either or both of the following:
 - (g) prescribing matters about which records must be kept, the period for which the records must be kept, and the manner in which the records must be kept:
 - (h) prescribing persons that the operator or entity must provide with information under [section 59](#LMS312792):
 
+**Public register, information, and records**
+
+- (ha) requiring any person, premises, or thing to be listed for the following purposes:
+  - (i) enabling members of the public to know—
+    - (A) who is authorised to carry out particular activities under this Act, regulations, and notices issued under [section 142(1)](#LMS651815) or [143(1)](#LMS512871); and
+    - (B) what things are authorised to be used in the carrying out of activities under this Act, regulations, and notices issued under [section 142(1)](#LMS651815) or [143(1)](#LMS512871); and
+    - (C) what premises are authorised as places for carrying out those activities:
+  - (ii) facilitating the compliance, audit, and other supporting administrative functions of the Ministry under this Act:
+  - (iii) facilitating the ability of the Director-General to advise persons required to be listed of related requirements that apply to them:
+  - (iv) facilitating the purpose of this Act:
+- (hb) prescribing, in respect of persons, premises, and things required by regulations to be listed, procedures and requirements relating to the listing:
+
 **Importers and exporters**
 
 - (i) prescribing requirements for, and obligations that must be met by, importers and exporters:
@@ -2197,6 +2231,14 @@ Regulations made under this Act may do either or both of the following:
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
 
+<details><summary>Amendment history</summary>
+
+- Section 133(1)(ha) heading: inserted, on 10 July 2026, by [section 322](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS1002725) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 133(1)(ha): inserted, on 10 July 2026, by [section 322](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS1002725) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 133(1)(hb): inserted, on 10 July 2026, by [section 322](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS1002725) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+
+</details>
+
 ### Regulations relating to tracing and recall, and verification
 
 <a id="LMS679669"></a>
@@ -2238,7 +2280,7 @@ Regulations made under this Act may do either or both of the following:
 
 - (a) specify operators, and specify other persons and classes of persons referred to in [section 26(2)](#LMS678217):
 - (b) specify how changes to an operator’s approval, renewal, suspension, withdrawal, or conditions will be notified to its verifier or verifying agency:
-- (c) prescribe the verification requirements and processes for products that are described as organic, whether or not they are restricted by an organic standard, for the export of which an official assurance may be sought:
+- (c) prescribe the verification requirements and processes for products that are described as organic, whether or not they are restricted by an organic standard, and that are for export:
 - (d) prescribe the verification requirements and processes to monitor compliance by operators, and by other persons and classes of persons referred to in [section 26(2)](#LMS678217), with requirements imposed by or under this Act, secondary legislation made under it, or directions given under it:
 - (e) specify the operations, or parts of the operations, that must be verified:
 - (f) set requirements relating to the frequency, intensity, and cost of verification:
@@ -2260,6 +2302,12 @@ Regulations made under this Act may do either or both of the following:
 | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 135(2)(c): amended, on 10 July 2026, by [section 323](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS1003164) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+
+</details>
 
 ### Regulations for disclosure of information
 
@@ -2419,9 +2467,10 @@ Regulations made under this Act may do either or both of the following:
 - (e) set out a maximum rate when using a formula or other method of calculation:
 - (f) require, or empower the relevant chief executive to require, the provision of information and returns in relation to levies:
 - (g) require the keeping of separate trust accounts for levy money received or deducted by persons responsible for collecting levies, and prescribe matters in relation to those trust accounts:
-- (h) prescribe a method of arbitration or mediation for disputes about the following, and provide for related matters, including procedures and remuneration for arbitrators or mediators:
-  - (i) whether or not a person is required to pay, or collect, the levy concerned:
-  - (ii) the amount of levy a person is required to pay or collect.
+- (h) prescribe a method of arbitration or mediation in the case of disputes as to—
+  - (i) whether any person is required to pay, or collect, the levy concerned; or
+  - (ii) the amount of levy any person is required to pay or collect:
+- (i) provide for matters related to those described in paragraph (h), including procedures relating to arbitrators and mediators and the setting of their remuneration.
 
 (5) If regulations prescribe a formula for determining a levy, the value to be attributed to a component of that formula may be—
 
@@ -2441,6 +2490,13 @@ Regulations made under this Act may do either or both of the following:
 | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 140(4)(h): replaced, on 10 July 2026, by [section 324](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS1003158) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 140(4)(i): inserted, on 10 July 2026, by [section 324](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS1003158) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+
+</details>
 
 <a id="LMS312890"></a>
 
@@ -2466,6 +2522,41 @@ Regulations made under this Act may do either or both of the following:
 | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
+
+<a id="LMS1645849"></a>
+
+#### 141A Regulations about approved documents, materials, or facilities, or persons or classes of persons
+
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations setting out criteria that the Director-General must take into account before approving a document, material, or facility, or a person or class of persons under [section 148B](#LMS1646135).
+
+(2) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations that require an approved document, material, or facility, or an approved person or an approved class of persons, to be used.
+
+(3) Before the Minister recommends that the Governor-General make regulations under subsection (2), the Minister must take the following matters into account:
+
+- (a) whether it is desirable to require the use of an approved document, material, or facility, or an approved person or an approved class of persons, to assist with compliance with organic standards or other prescribed requirements:
+- (b) whether it is desirable to require the use of an approved document, material, or facility, or an approved person or an approved class of persons, to maintain consistency in approaches, methodology, and technology:
+- (c) whether it is desirable to require the use of an approved document, material, or facility, or an approved person or an approved class of persons, to make cost and efficiency gains:
+- (d) any other matters that the Minister considers relevant to the question of whether an approved document, material, or facility, or an approved person or an approved class of persons, must be used.
+
+(4) Before recommending the making of regulations under this section, the Minister must be satisfied that there has been appropriate consultation on the regulations in accordance with [section 128](#LMS508902).
+
+(5) Regulations made under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 141A: inserted, on 10 July 2026, by [section 325](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS1002706) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+
+</details>
 
 <a id="LMS312895"></a>
 
@@ -2512,6 +2603,8 @@ Regulations made under this Act may do either or both of the following:
 - (b) [section 128](#LMS508902), in relation to notices referred to in [section 139(5)(b)](#LMS312887):
 - (c) [section 128](#LMS508902), in relation to notices referred to in [section 140(5)(b)](#LMS312889).
 
+(5A) Subsections (3) and (4) do not apply if the test in [section 148A](#LMS1646133) is met.
+
 (6) If a notice issued under this section is inconsistent with the regulations, the regulations prevail to the extent of the inconsistency.
 
 (7) A notice issued under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements), unless it applies only to 1 or more named persons.
@@ -2528,6 +2621,12 @@ Regulations made under this Act may do either or both of the following:
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
 
+<details><summary>Amendment history</summary>
+
+- Section 143(5A): inserted, on 10 July 2026, by [section 326](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS1002655) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+
+</details>
+
 <a id="LMS512934"></a>
 
 #### 144 Giving of notices, etc, by Minister, chief executive, or organic products officer
@@ -2542,6 +2641,9 @@ Regulations made under this Act may do either or both of the following:
 - (b) may give notice by—
   - (i) personal delivery to a person that is not a body corporate:
   - (ii) personal delivery to a person that is a body corporate, if the personal delivery is made to the person’s office during working hours:
+  - (iia) sending the notice by electronic means to the contact electronic address of a body’s registered office (whether incorporated or not):
+  - (iib) sending the notice by electronic means to the partnership’s contact electronic address:
+  - (iic) sending the notice by electronic means to the head office of the appropriate department:
   - (iii) an electronic means of communication to the person, if the Minister, the chief executive, or the organic products officer complies with [Part 4](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844429) of the Contract and Commercial Law Act 2017:
   - (iv) post to—
     - (A) the street address of the person’s usual or last known place of residence; or
@@ -2550,13 +2652,27 @@ Regulations made under this Act may do either or both of the following:
 
 (3) A notice given by post under subsection (2)(b)(iv) is to be treated as having been given at the time the notice would have been delivered in the ordinary course of the post.
 
+(4) For the purposes of this section, a **contact electronic address** is either of the following:
+
+- (a) an email or other electronic address provided to the Ministry:
+- (b) an email or other electronic address that is otherwise available, if there are reasonable grounds to suppose that the body or the partnership will receive the communication.
+
+<details><summary>Amendment history</summary>
+
+- Section 144(2)(b)(iia): inserted, on 10 July 2026, by [section 327(1)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS1003159) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 144(2)(b)(iib): inserted, on 10 July 2026, by [section 327(1)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS1003159) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 144(2)(b)(iic): inserted, on 10 July 2026, by [section 327(1)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS1003159) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 144(4): inserted, on 10 July 2026, by [section 327(2)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS1003159) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+
+</details>
+
 ### Notices: exemptions
 
 <a id="LMS312893"></a>
 
 #### 145 Exemption for named person
 
-(1) The relevant chief executive may, by notice issued under [section 143(1)](#LMS512871), grant a named person an exemption from a requirement of or an obligation under this Act, secondary legislation made under it, or directions given under it if the chief executive considers the criteria in subsection (4) are met.
+(1) The relevant chief executive may, by notice issued under [section 143(1)](#LMS512871), grant a named person an exemption from a requirement of or an obligation under this Act, secondary legislation made under it, or directions given under it.
 
 (2) A person wishing to be granted an exemption under this section must apply in the manner prescribed by regulation to the chief executive.
 
@@ -2576,7 +2692,16 @@ Regulations made under this Act may do either or both of the following:
   - (ii) result in consumers being misled; and
 - (c) the requirements or obligations to which the exemption relates are unreasonably burdensome and disproportionate to the benefit that the person might gain from it.
 
+(4A) Subsection (4) does not apply if the test in [section 148A](#LMS1646133) is met.
+
 (5) Despite subsection (1), a relevant chief executive must not grant an exemption under this section from a requirement of or an obligation under this Act to meet any relevant organic standard.
+
+<details><summary>Amendment history</summary>
+
+- Section 145(1): amended, on 10 July 2026, by [section 328(1)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS1002656) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 145(4A): inserted, on 10 July 2026, by [section 328(2)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS1002656) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+
+</details>
 
 <a id="LMS695951"></a>
 
@@ -2591,18 +2716,34 @@ Regulations made under this Act may do either or both of the following:
   - (i) have an adverse impact on New Zealand’s reputation; or
   - (ii) result in consumers being misled.
 
+(2A) Subsection (2) does not apply if the test in [section 148A](#LMS1646133) is met.
+
 (3) A notice issued under this section must be given to the named person it applies to.
+
+<details><summary>Amendment history</summary>
+
+- Section 146(2A): inserted, on 10 July 2026, by [section 329](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS1002658) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+
+</details>
 
 <a id="LMS312894"></a>
 
 #### 147 Exemption for certain operators or products
 
-The relevant chief executive may, by notice issued under [section 143(1)](#LMS512871), grant an operator, or a product, whether restricted or not, that is described as organic, an exemption from a requirement or an obligation that relates to exporters and exported products under this Act, secondary legislation made under it, or directions given under it (other than the requirement to meet any relevant organic standard) if the chief executive is satisfied that the product is exported for 1 or more of the following purposes:
+(1) The relevant chief executive may, by notice issued under [section 143(1)](#LMS512871), grant an operator, or a product, whether restricted or not, that is described as organic, an exemption from a requirement or an obligation that relates to exporters and exported products under this Act, secondary legislation made under it, or directions given under it (other than the requirement to meet any relevant organic standard) if the chief executive is satisfied that the product is exported for 1 or more of the following purposes:
 
 - (a) for research and development:
 - (b) as a trade sample or to assess an overseas market for the initial development of that market:
 - (c) for personal use or other non-commercial use of the person travelling with the consignment:
 - (d) for consumption during transit by a passenger or crew on a vessel or an aircraft leaving New Zealand.
+
+(2) The requirement to be satisfied that the product is exported for 1 or more of the purposes in subsection (1)(a) to (d) does not apply if the test in [section 148A](#LMS1646133) is met.
+
+<details><summary>Amendment history</summary>
+
+- Section 147(2): inserted, on 10 July 2026, by [section 330](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS1002659) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+
+</details>
 
 ### Consolidation of certain secondary legislation or published instruments
 
@@ -2660,6 +2801,105 @@ The relevant chief executive may, by notice issued under [section 143(1)](#LMS51
 
 - (a) have been made (and are to be revoked); or
 - (b) are able to be made.
+
+### Minor amendments or correcting minor or technical errors in secondary legislation
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 10 July 2026, by [section 331](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS1002631) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+
+</details>
+
+<a id="LMS1646133"></a>
+
+#### 148A Making instruments that make minor amendments or correct minor or technical errors
+
+(1) The test in this section is met if the maker of an instrument is satisfied that—
+
+- (a) the instrument that is to be made (the **new instrument**) amends or replaces an instrument made under this Act (the **affected instrument**); and
+- (b) the amendment or replacement of the affected instrument is minor in effect or corrects a minor or technical error.
+
+(2) However, if the maker considers that 1 or more parts of the new instrument do not meet the test in subsection (1)(b), the full requirements for making the instrument apply in respect of those parts only.
+
+<details><summary>Amendment history</summary>
+
+- Section 148A: inserted, on 10 July 2026, by [section 331](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS1002631) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+
+</details>
+
+### Approvals by Director-General
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 10 July 2026, by [section 331](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS1002631) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+
+</details>
+
+<a id="LMS1646135"></a>
+
+#### 148B Approvals by Director-General
+
+(1) This section applies if secondary legislation made under this Act requires any of the following to be used:
+
+- (a) an approved document, material, or facility:
+- (b) an approved person or approved class of persons.
+
+(2) The Director-General may approve—
+
+- (a) a document, material, or facility; or
+- (b) a person or a class of persons.
+
+(3) Examples of the kinds of documents, materials, or facilities that the Director-General may approve are—
+
+- (a) compounds:
+- (b) devices:
+- (c) documents:
+- (d) equipment:
+- (e) identification systems:
+- (f) laboratories:
+- (g) methodologies:
+- (h) places:
+- (i) sampling techniques:
+- (j) security devices:
+- (k) systems:
+- (l) techniques.
+
+(4) Before approving a document, material, or facility, the Director-General—
+
+- (a) must be satisfied that the document, material, or facility is appropriate for a purpose for which a specified requirement of this Act may require it to be used; and
+- (b) must take into account the criteria prescribed in regulations made under [section 141A](#LMS1645849), if there are any such regulations.
+
+(5) Before approving a person or class of persons, the Director-General—
+
+- (a) must be satisfied that the person or class of persons has the competencies, training, qualifications, and experience that are suitable for a purpose for which regulations may require the person or class of persons to be used; and
+- (b) must take into account the criteria prescribed in regulations made under [section 141A](#LMS1645849), if there are any such regulations.
+
+(6) Subsections (4) and (5) do not apply if the test in [section 148A](#LMS1646133) is met.
+
+(7) The Director-General may give an approval under this section subject to conditions.
+
+(8) In the case of an approved laboratory, a condition may include reporting requirements relating to certain test results.
+
+(9) An approval must end within 3 years from the date of approval.
+
+(10) The Director-General gives approval by issuing a notice under [section 143(1)](#LMS512871).
+
+(11) The notice must state—
+
+- (a) any conditions subject to which the approval is given; and
+- (b) the date on which the approval ends.
+
+(12) Before an approval ends, the Director-General may issue a new notice under [section 143(1)](#LMS512871) approving the document, material, or facility or the person or class of persons for a period of up to 3 years.
+
+(13) The Director-General may suspend or withdraw an approval by issuing a notice under [section 143(1)](#LMS512871).
+
+(14) For the purposes of subsection (13), [sections 29](#LMS726803) and [30](#LMS312751) apply to the suspension or withdrawal of approval to the extent that they are relevant and with all necessary modifications.
+
+<details><summary>Amendment history</summary>
+
+- Section 148B: inserted, on 10 July 2026, by [section 331](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS1002631) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+
+</details>
 
 <a id="LMS312897"></a>
 
@@ -3112,18 +3352,22 @@ For the purposes of [section 60](#LMS507526), information supplied or obtained u
 > |  | 84 | Entry under search warrant | All (except subparts 2, 3, 6, and 8 and sections 118 and 119) |
 > |  | 90 | Relevant chief executive may request information | Subpart 5 |
 
-**Legislative history**
+**Notes**
 
-2020-02-27 Introduction (Bill 221–1)
+### 1 General
 
-2020-03-19 First reading and referral to Primary Production Committee
+This is a consolidation of the Organic Products and Production Act 2023 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-2021-03-01 Reported from Primary Production Committee (Bill 221–2)
+### 2 Legal status
 
-2022-10-27 Second reading
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-2023-03-28 Committee of the whole House, third reading
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-2023-04-05 Royal assent
+### 3 Editorial and format changes
 
-This Act is administered by the Ministry for Primary Industries.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41): [Part 18](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS1002624)
