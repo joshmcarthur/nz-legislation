@@ -9,9 +9,21 @@ assent: "2005-03-24"
 
 # Animal Products (Ancillary and Transitional Provisions) Amendment Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/27-animal-products-ancillary-and-transitional-provisions-amendment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/27-animal-products-ancillary-and-transitional-provisions-amendment-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/27-animal-products-ancillary-and-transitional-provisions-amendment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/27/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/27-animal-products-ancillary-and-transitional-provisions-amendment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/27-animal-products-ancillary-and-transitional-provisions-amendment-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/27-animal-products-ancillary-and-transitional-provisions-amendment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/27/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 10 July 2026
 
 **Assent:** 24 March 2005
+
+Changes authorised by [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019 have been made in this consolidation. See the notes at the end of this consolidation for further details.
+
+This Act is administered by the Ministry for Primary Industries.
+
+<details><summary>Amendment history</summary>
+
+- Animal Products (Ancillary and Transitional Provisions) Amendment Act 2005: repealed, on 10 July 2026, pursuant to [section 63](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850175) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -38,8 +50,6 @@ The Parliament of New Zealand enacts as follows:
 The Title of the principal Act is amended by inserting, after paragraph (b), the following paragraph:
 
 > - (ba) repeal the Dairy Industry Act 1952 on 1 June 2005; and
-
-.
 
 <a id="DLM338535"></a>
 
@@ -68,8 +78,6 @@ Section [9(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/
 > - (iia) all renderers to whom paragraph (b)(iii) does not apply; and
 > - (iii) all petfood processors (whether or not licensed under section 20(1)(b) of the Meat Act 1981); and
 
-.
-
 <a id="DLM338540"></a>
 
 #### 6 New businesses
@@ -84,7 +92,7 @@ Section [61(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/pu
 
 <a id="DLM338542"></a>
 
-#### 8 New Part [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) inserted
+#### 8 New Part 6 inserted
 
 The principal Act is amended by inserting, after section [74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md), the following Part:
 
@@ -194,19 +202,17 @@ The principal Act is amended by inserting, after section [74](https://github.com
 
 <a id="DLM338554"></a>
 
-#### 9 New Schedule [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) added
+#### 9 New Schedule 6 added
 
 The principal Act is amended by adding the Schedule [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) set out in Schedule [1](#DLM338557) of this Act.
 
 <a id="DLM338555"></a>
 
-#### 10 [Food Act 1981](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md) amended
+#### 10 Food Act 1981 amended
 
 (1) Section [8AA(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md) of the [Food Act 1981](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md) is amended by inserting, after paragraph [(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md), the following paragraph:
 
 > - (ba) dairy processors (as defined in section 4(1) of the Animal Products Act 1999):
-
-.
 
 (2) Section [11A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md) of the [Food Act 1981](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md) is amended by omitting the expression “subsection (2)”, and substituting the expression “subsections (2) and (3)”.
 
@@ -234,11 +240,11 @@ The principal Act is amended by adding the Schedule [6](https://github.com/joshm
 - (d) the [Animal Products Regulations 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/207-animal-products-regulations-2000.md) (SR 2000/207):
 - (e) the [Food Hygiene Regulations 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/169-food-hygiene-regulations-1974.md).
 
-(2) Subsection [(1)(e)](#DLM338556) comes into force on 1 June 2006.
+(2) Subsection (1)(e) comes into force on 1 June 2006.
 
 <a id="DLM338557"></a>
 
-## Schedule 1 New Schedule [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) added to principal Act
+## Schedule 1 New Schedule 6 added to principal Act
 
 s [9](#DLM338554)
 
@@ -448,8 +454,6 @@ Insert in their appropriate alphabetical order the following definitions:
 >
 > **ice cream** means a sweet frozen food, generally aerated, made from dairy material and other foods
 
-.
-
 <a id="DLM338731"></a>
 
 ###### Clause [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/209-animal-products-exemptions-and-inclusions-order-2000.md)
@@ -529,8 +533,6 @@ Insert in clause [17(1)](https://github.com/joshmcarthur/nz-legislation/blob/gui
 
 > - (aa) formulated caffeinated beverages and alcoholic beverages:
 
-.
-
 <a id="DLM338741"></a>
 
 ###### New clause [20A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/209-animal-products-exemptions-and-inclusions-order-2000.md)
@@ -578,16 +580,12 @@ Insert after the definition of **food premises** the following definition:
 
 > **frozen confection** means a frozen product prepared from sugars or honey and other foods, but does not include ice-cream
 
-.
-
 Omit the definition of **milk** and substitute the following definition:
 
 > **milk** includes any liquid form of milk from a milking animal, but does not include—
 >
 > - (a) sealed packages of ultra-heat-treated milk; or
 > - (b) milk sold in tins that are hermetically sealed
-
-.
 
 Omit from the definition of **readily perishable food** the words “perishable food that consists” and substitute the words “food for sale that consists”.
 
@@ -625,8 +623,16 @@ Omit from the heading the words “ice-cream or”.
 
 Omit the words “ice-cream or” where they occur before paragraph [(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/169-food-hygiene-regulations-1974.md) and in paragraphs [(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/169-food-hygiene-regulations-1974.md), [(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/169-food-hygiene-regulations-1974.md), [(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/169-food-hygiene-regulations-1974.md) (twice), and [(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/169-food-hygiene-regulations-1974.md).
 
-**Legislative history**
+**Consolidation notes**
 
-10 March 2005 Divided from Animal Products (Dairy Products and Other Matters) Bill as Bill 123-3B
+### 1 General
 
-15 March 2005 Third reading
+This is a consolidation of the Animal Products (Ancillary and Transitional Provisions) Amendment Act 2005 that incorporates all the amendments to that act as at the date of the last amendment to it.
+
+### 2 About this consolidation
+
+This consolidation is not an official version of the legislation under [section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
+
+### 3 Amendments incorporated in this consolidation
+
+Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41): [Part 3](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850176)
