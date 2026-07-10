@@ -10,9 +10,9 @@ gazetted: "2021-12-02"
 
 # Wine Regulations 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/401-wine-regulations-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/401-wine-regulations-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/401-wine-regulations-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/401/en/2026-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/401-wine-regulations-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/401-wine-regulations-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/401-wine-regulations-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/401/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2026
+**Version as at:** 10 July 2026
 
 Cindy Kiro, Governor-General
 
@@ -1270,11 +1270,17 @@ This Part applies to New Zealand grape wine that is made to be, or is, exported 
 
 <a id="LMS585497"></a>
 
-#### 88 Application for export eligibility certificate
+#### 88 Application for export eligibility statement
 
-(1) Before exporting wine to which this Part applies, a wine business must apply to the Director-General for, and be issued with, an export eligibility certificate (*see* [section 38(6)](../../../act/public/2003/114-wine-act-2003.md#DLM222978) of the Act).
+(1) Before exporting wine to which this Part applies, a wine business must apply to the Director-General for, and be issued with, an export eligibility statement (*see* [section 38(6)](../../../act/public/2003/114-wine-act-2003.md#DLM222978) of the Act).
 
 (2) The wine business must apply in the manner and form specified in a supplementary notice.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 88: replaced, on 10 July 2026, by [section 390](../../../act/public/2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850531) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+
+</details>
 
 ### Record-keeping
 
@@ -2341,6 +2347,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41): [section 390](../../../act/public/2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850531)
 
 [Wine Amendment Regulations 2026](../2026/156-wine-amendment-regulations-2026.md#LMS1614118) (SL 2026/156)
 
