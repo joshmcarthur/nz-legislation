@@ -9,9 +9,9 @@ assent: "2006-03-20"
 
 # Lawyers and Conveyancers Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/1/en/2026-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/1/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 April 2026
+**Version as at:** 10 July 2026
 
 **Assent:** 20 March 2006
 
@@ -1007,7 +1007,7 @@ unless the first-mentioned person or, as the case requires, that other person is
 
 #### 31 Exceptions to section 30
 
-(1) Despite anything in [section 30](#DLM365739), a lawyer may, at any time, commence practice on his or her own account, whether in partnership or otherwise, if, immediately before the commencement of this section, he or she would have been entitled to do so under the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) had this Act not been passed; and, for the purposes of this subsection, [section 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of that Act has effect as if it had not been repealed.
+(1) *\[Repealed\]*
 
 (2) [Section 30](#DLM365739) does not restrict the right of a lawyer—
 
@@ -1027,6 +1027,7 @@ that lawyer is not entitled to practise on his or her own account as a barrister
 
 <details><summary>Amendment history</summary>
 
+- Section 31(1): repealed, on 10 July 2026, by [section 4](../2026/43-regulatory-systems-occupational-regulation-amendment-act-2026.md#LMS1017688) of the Regulatory Systems (Occupational Regulation) Amendment Act 2026 (2026 No 43).
 - Section 31(4): amended, on 1 July 2011, by [section 144](../2011/4-legal-services-act-2011.md#DLM3143015) of the Legal Services Act 2011 (2011 No 4).
 
 </details>
@@ -1178,6 +1179,33 @@ that lawyer is not entitled to practise on his or her own account as a barrister
 (3) Despite subsection (2), if, in the case of a conveyancing practitioner to whom subsection (2) applies, more than 10 years have elapsed since that conveyancing practitioner last practised on his or her own account as a landbroker or conveyancing practitioner, that conveyancing practitioner is not entitled to practise on his or her own account as a conveyancing practitioner until he or she has received adequate instruction to the satisfaction of the Council of the New Zealand Society of Conveyancers in the duties of a conveyancing practitioner.
 
 1982 No 123 [s 55(7), (8)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+
+<a id="LMS1640892"></a>
+
+#### 38A Undertakings given by conveyancing practitioner to be enforceable
+
+(1) An affected person may make an application for summary judgment in relation to an undertaking given by a conveyancing practitioner that has not been carried out.
+
+(2) The High Court may, if satisfied that the undertaking has not been carried out, make 1 or more orders the court thinks fit to remedy the breach or to put the affected person as near as practicable in the position the person would have been in if the undertaking had been carried out, including (without limitation) the following:
+
+- (a) an order that the conveyancing practitioner do the act or refrain from doing the act:
+- (b) an order requiring the conveyancing practitioner to pay to the affected person or to a client of the conveyancing practitioner (or both) who has suffered, or is likely to suffer, loss because the undertaking has not been carried out, compensation for the loss:
+- (c) any other order or relief that the court thinks fit in the circumstances.
+
+(3) In this section,—
+
+**affected person**, in relation to an undertaking, means—
+
+- (a) the person to whom the undertaking was given; and
+- (b) if the person to whom the undertaking was given was acting as the agent of a principal, the principal
+
+**undertaking** means a promise or guarantee, given by a conveyancing practitioner in the course of carrying on business as a conveyancer, that an act will be done, or will not be done, by the conveyancing practitioner or another person.
+
+<details><summary>Amendment history</summary>
+
+- Section 38A: inserted, on 10 July 2026, by [section 5](../2026/43-regulatory-systems-occupational-regulation-amendment-act-2026.md#LMS1017694) of the Regulatory Systems (Occupational Regulation) Amendment Act 2026 (2026 No 43).
+
+</details>
 
 ### Practising certificates
 
@@ -3321,9 +3349,36 @@ A complaint is made by giving written notice of the complaint to the appropriate
 
 #### 135 Appropriate complaints service
 
-(1) If the complaint relates to a lawyer or former lawyer or an incorporated law firm or former incorporated law firm, or an employee or former employee of a lawyer or incorporated law firm, the appropriate complaints service, for the purposes of [sections 132](#DLM366170) and [134](#DLM366172), is the complaints service established under [section 121(1)](#DLM366157) by the New Zealand Law Society and the complaint must be referred by that service to a Lawyers Standards Committee.
+(1) If the complaint relates to a lawyer or former lawyer or an incorporated law firm or former incorporated law firm, or an employee or former employee of a lawyer or incorporated law firm, the appropriate complaints service, for the purposes of [sections 132](#DLM366170), [134](#DLM366172), and [135A](#LMS1640896), is the complaints service established under [section 121(1)](#DLM366157) by the New Zealand Law Society and the complaint may be referred by that service to a Lawyers Standards Committee.
 
 (2) If the complaint relates to a conveyancing practitioner or former conveyancing practitioner or an incorporated conveyancing firm or a former incorporated conveyancing practitioner, or an employee or former employee of a conveyancing practitioner or incorporated conveyancing firm, the appropriate complaints service, for the purposes of [sections 132](#DLM366170) and [134](#DLM366172), is the complaints service established under [section 121(2)](#DLM366157) by the New Zealand Society of Conveyancers and the complaint must be referred by that service to a Conveyancers Standards Committee.
+
+<details><summary>Amendment history</summary>
+
+- Section 135(1): amended, on 10 July 2026, by [section 6](../2026/43-regulatory-systems-occupational-regulation-amendment-act-2026.md#LMS1017695) of the Regulatory Systems (Occupational Regulation) Amendment Act 2026 (2026 No 43).
+
+</details>
+
+<a id="LMS1640896"></a>
+
+#### 135A Complaints service to undertake initial assessment on receipt of complaint
+
+On receiving a complaint under [section 135(1)](#DLM366173), the complaints service must undertake an initial assessment of the complaint and, following that assessment, decide whether to—
+
+- (a) refer the complaint to a Lawyers Standards Committee for consideration; or
+- (b) take no action, or, as the case requires, no further action on the complaint if the service considers that—
+  - (i) the length of time that has elapsed between the date when the subject matter of the complaint arose and the date when the complaint was made is such that an investigation of the complaint is no longer practicable or desirable; or
+  - (ii) the subject matter of the complaint is trivial; or
+  - (iii) the complaint is frivolous or vexatious or is not made in good faith; or
+  - (iv) the person alleged to be aggrieved does not desire that action be taken or, as the case may be, continued; or
+  - (v) the complainant does not have sufficient personal interest in the subject matter of the complaint; or
+  - (vi) there is in all the circumstances an adequate remedy or right of appeal, other than the right to petition the House of Representatives or to make a complaint to an Ombudsman, that it would be reasonable for the person aggrieved to exercise.
+
+<details><summary>Amendment history</summary>
+
+- Section 135A: inserted, on 10 July 2026, by [section 7](../2026/43-regulatory-systems-occupational-regulation-amendment-act-2026.md#LMS1017697) of the Regulatory Systems (Occupational Regulation) Amendment Act 2026 (2026 No 43).
+
+</details>
 
 <a id="DLM366174"></a>
 
@@ -6051,6 +6106,22 @@ unless it is proved to the satisfaction of the court before which any proceeding
 
 1982 No 123 [s 137](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
+<a id="LMS1640966"></a>
+
+#### 272A Certain persons not providing regulated services
+
+(1) This section applies to every member of a Lawyers Standards Committee, an investigator appointed under [section 144](#DLM366182), and every staff member or officer of the New Zealand Law Society who holds a practising certificate as a lawyer.
+
+(2) The person **is not providing regulated services** when performing duties or functions or exercising powers under [Part 7](#DLM366154) of this Act.
+
+(3) To avoid doubt, subsection (2) does not prevent a complaint from being laid under this Act against a person to whom this section applies in relation to conduct described in [section 7(1)(b)(ii)](#DLM365705) or [12(c)](#DLM365712).
+
+<details><summary>Amendment history</summary>
+
+- Section 272A: inserted, on 10 July 2026, by [section 8](../2026/43-regulatory-systems-occupational-regulation-amendment-act-2026.md#LMS1017700) of the Regulatory Systems (Occupational Regulation) Amendment Act 2026 (2026 No 43).
+
+</details>
+
 <a id="DLM367334"></a>
 
 ## Part 8 New Zealand Council of Legal Education
@@ -8462,9 +8533,15 @@ Whenever a power of attorney is given in respect of the practice of any practiti
 
 (4) No such release may be given by the Council of the appropriate society until it is satisfied by such proof as it requires that it is proper in all the circumstances to do so.
 
-(5) A power of attorney given by a practitioner to whom this schedule applies by virtue of [section 44(1)(a) or section 44(1)(c)](#DLM365759) is revoked by operation of law when the practitioner to whose practice it relates commences practice in partnership with any other practitioner or practitioners.
+(5) A power of attorney given by a practitioner to whom this schedule applies by virtue of [section 44(1)(a), (b), or (c)](#DLM365759) is revoked by operation of law when the practitioner to whose practice it relates commences practice as a co-director or in partnership with any other practitioner (or practitioners).
 
 1982 No 123 [s 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 22(5): replaced, on 10 July 2026, by [section 9](../2026/43-regulatory-systems-occupational-regulation-amendment-act-2026.md#LMS1017701) of the Regulatory Systems (Occupational Regulation) Amendment Act 2026 (2026 No 43).
+
+</details>
 
 <a id="DLM368138"></a>
 
@@ -9703,6 +9780,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Occupational Regulation) Amendment Act 2026 (2026 No 43): [Part 1](../2026/43-regulatory-systems-occupational-regulation-amendment-act-2026.md#LMS1017706)
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
