@@ -9,9 +9,9 @@ assent: "1948-12-01"
 
 # Land Act 1948
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1948/64-land-act-1948.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1948/64-land-act-1948.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1948/64-land-act-1948.md) · [Official version](https://www.legislation.govt.nz/act/public/1948/64/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1948/64-land-act-1948.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1948/64-land-act-1948.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1948/64-land-act-1948.md) · [Official version](https://www.legislation.govt.nz/act/public/1948/64/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 December 2023
+**Version as at:** 10 July 2026
 
 **Assent:** 2 December 1948
 
@@ -609,7 +609,7 @@ The Commissioner may, under [clauses 2](../2020/40-public-service-act-2020.md#LM
 - (g) to determine any determinable contracts respecting Crown land:
 - (h) to resume possession of Crown land on non-performance of contracts:
 - (i) to recover rents, purchase moneys, and other moneys due to the Crown in respect of any sales, leases, licences, or other disposition of Crown land:
-- (ia) to support the New Zealand Walking Access Commission as far as practicable in meeting its public access objective where that relates to pastoral land:
+- (ia) to support the Outdoor Access Commission as far as practicable in meeting its public access objective where that relates to pastoral land:
 - (j) such other duties as may from time to time be assigned to him by the Board.
 
 (2) Subject to any general or special directions given by the Board, the Commissioner may delegate to any officer of the department any of the powers set out in the last preceding subsection. The provisions of subsections (3), (4), (5), and (6) of [section 15](#DLM251161) shall apply, with the necessary modifications, to any delegation by the Commissioner under this subsection.
@@ -630,6 +630,7 @@ The Commissioner may, under [clauses 2](../2020/40-public-service-act-2020.md#LM
 - Section 24(1)(e): editorial change made by the PCO, on 7 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 24(1)(e): amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
 - Section 24(1)(ia): inserted, on 17 November 2022, by [section 21(1)](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371593) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+- Section 24(1)(ia): amended, on 10 July 2026, by [section 356](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS1009322) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 24(2A): inserted, on 17 November 2022, by [section 21(2)](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371593) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
 - Section 24(2A): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 24(3): editorial change made by the PCO, on 7 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
@@ -2835,7 +2836,7 @@ the new, renewed, or substituted lease or licence is subject to (or has the bene
 
 (3) On completion of all necessary surveys (if any) the chief executive within the meaning of [section 4](../2002/12-cadastral-survey-act-2002.md#DLM142402) of the Cadastral Survey Act 2002 or the Surveyor-General may file in the office of the Registrar-General of Land a certificate in the form set out in [Schedule 2](#DLM253256) of this Act certified as correct by the chief executive within the meaning of section 4 of the Cadastral Survey Act 2002 or the Surveyor-General. Every such certificate has the same effect as a warrant issued under [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952, and the Registrar-General of Land must issue a record of title for the land under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002).
 
-(4) The land comprised in any record of title issued pursuant to such a certificate by the Director-General within the meaning of  section 2 of the Survey Act 1986 or any Chief Surveyor shall be deemed to be subject to the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) as from the date fixed by the last-mentioned certificate as the date of acquisition of title thereto, and that date shall for all purposes whatsoever be deemed the antevesting date in the same manner as if the antevesting date had been inserted in a Crown grant of the land.
+(4) The land comprised in any record of title issued pursuant to such a certificate by the Director-General within the meaning of section 2 of the Survey Act 1986 or any Chief Surveyor shall be deemed to be subject to the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) as from the date fixed by the last-mentioned certificate as the date of acquisition of title thereto, and that date shall for all purposes whatsoever be deemed the antevesting date in the same manner as if the antevesting date had been inserted in a Crown grant of the land.
 
 (5) The date fixed by the certificate of the Director-General within the meaning of section 2 of the Survey Act 1986 or any Chief Surveyor as the date of acquisition of title to the land comprised in that certificate shall,—
 
@@ -4995,6 +4996,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41): [section 356](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS1009322)
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
