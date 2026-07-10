@@ -9,9 +9,9 @@ assent: "1998-06-23"
 
 # Crown Pastoral Land Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/65-crown-pastoral-land-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/65-crown-pastoral-land-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/65-crown-pastoral-land-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/65/en/2026-06-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/65-crown-pastoral-land-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/65-crown-pastoral-land-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/65-crown-pastoral-land-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/65/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 June 2026
+**Version as at:** 10 July 2026
 
 **Assent:** 23 June 1998
 
@@ -181,7 +181,7 @@ and **natural resource** has a corresponding meaning
 
 **protective mechanism** means—
 
-- (a) easement under [section 12](../1977/66-reserves-act-1977.md#DLM444476) of the Reserves Act 1977, [section 7(2)](../1987/65-conservation-act-1987.md#DLM104251) of the Conservation Act 1987, or [sections 26 to 29](../2008/101-walking-access-act-2008.md#DLM1244135) of the Walking Access Act 2008; or
+- (a) easement under [section 12](../1977/66-reserves-act-1977.md#DLM444476) of the Reserves Act 1977, [section 7(2)](../1987/65-conservation-act-1987.md#DLM104251) of the Conservation Act 1987, or [sections 26 to 29](../2008/101-walking-access-act-2008.md#DLM1244135) of the Outdoor Access Act 2008; or
 - (b) covenant under [section 22](../1977/102-queen-elizabeth-the-second-national-trust-act-1977.md#DLM9005) of the Queen Elizabeth the Second National Trust Act 1977, [section 77](../1977/66-reserves-act-1977.md#DLM444912) of the Reserves Act 1977, [section 27](../1987/65-conservation-act-1987.md#DLM106603) of the Conservation Act 1987, or [section 39](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005548) of the Heritage New Zealand Pouhere Taonga Act 2014; or
 - (c) sustainable management covenant
 
@@ -272,6 +272,7 @@ and **natural resource** has a corresponding meaning
 - Section 2 **pastoral lease**: inserted, on 6 July 2012, by [section 4(1)](../2012/36-crown-pastoral-land-rent-for-pastoral-leases-amendment-act-2012.md#DLM3404613) of the Crown Pastoral Land (Rent for Pastoral Leases) Amendment Act 2012 (2012 No 36).
 - Section 2 **permitted pastoral activity**: inserted, on 17 November 2022, by [section 6(1)](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371506) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
 - Section 2 **prohibited pastoral activity**: inserted, on 17 November 2022, by [section 6(1)](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371506) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+- Section 2 **protective mechanism** paragraph (a): amended, on 10 July 2026, by [section 352](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS1009318) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 2 **protective mechanism** paragraph (a): amended, on 30 September 2008, by [section 82](../2008/101-walking-access-act-2008.md#DLM1244216) of the Walking Access Act 2008 (2008 No 101).
 - Section 2 **protective mechanism** paragraph (b): amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 2 **rent review date**: inserted, on 6 July 2012, by [section 4(1)](../2012/36-crown-pastoral-land-rent-for-pastoral-leases-amendment-act-2012.md#DLM3404613) of the Crown Pastoral Land (Rent for Pastoral Leases) Amendment Act 2012 (2012 No 36).
@@ -3842,12 +3843,12 @@ On receiving an approved plan, the Commissioner must lodge it and a copy of the 
   - (ii) must promptly agree with the Minister of Conservation that the Minister should acquire an easement for conservation purposes over it, on the terms and conditions specified in the substantive proposal concerned; and
 - (b) the Minister must promptly do all acts necessary to acquire the easement.
 
-(3) When an approved plan designating any land as land over which an easement under [sections 26 to 29](../2008/101-walking-access-act-2008.md#DLM1244135) of the Walking Access Act 2008 is to be created has been registered,—
+(3) When an approved plan designating any land as land over which an easement under [sections 26 to 29](../2008/101-walking-access-act-2008.md#DLM1244135) of the Outdoor Access Act 2008 is to be created has been registered,—
 
 - (a) the Commissioner—
-  - (i) is deemed for the purposes of that section to be the owner of the land; and
-  - (ii) must promptly give the New Zealand Walking Access Commission (established by [section 6](../2008/101-walking-access-act-2008.md#DLM1244105) of that Act) an easement over it to enable it to be used for a walkway, on the terms and conditions specified in the substantive proposal concerned; and
-- (b) the New Zealand Walking Access Commission must promptly do all acts necessary to enable the creation of the easement.
+  - (i) is deemed for the purposes of those sections to be the owner of the land; and
+  - (ii) must promptly give the Outdoor Access Commission (continued by [section 6](../2008/101-walking-access-act-2008.md#DLM1244105) of the Outdoor Access Act 2008) an easement over it to enable it to be used for a walkway, on the terms and conditions specified in the substantive proposal concerned; and
+- (b) the Outdoor Access Commission must promptly do all acts necessary to enable the creation of the easement.
 
 (4) When an approved plan designating any land as land over which a covenant under [section 22](../1977/102-queen-elizabeth-the-second-national-trust-act-1977.md#DLM9005) of the Queen Elizabeth the Second National Trust Act 1977 is to be created has been registered,—
 
@@ -3869,6 +3870,10 @@ On receiving an approved plan, the Commissioner must lodge it and a copy of the 
 <details><summary>Amendment history</summary>
 
 - Schedule 1AC clause 80: inserted, on 18 May 2022, by [section 17(2)](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371588) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+- Schedule 1AC clause 80(3): amended, on 10 July 2026, by [section 352](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS1009318) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Schedule 1AC clause 80(3)(a)(i): amended, on 10 July 2026, by [section 352](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS1009318) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Schedule 1AC clause 80(3)(a)(ii): amended, on 10 July 2026, by [section 352](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS1009318) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Schedule 1AC clause 80(3)(b): amended, on 10 July 2026, by [section 352](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS1009318) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 
 </details>
 
@@ -3988,6 +3993,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41): [section 352](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS1009318)
 
 Public Service Amendment Act 2026 (2026 No 23): [section 53](../2026/23-public-service-amendment-act-2026.md#LMS1461355)
 
