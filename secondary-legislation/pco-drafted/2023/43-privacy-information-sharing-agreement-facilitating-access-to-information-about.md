@@ -10,7 +10,9 @@ gazetted: "2023-03-23"
 
 # Privacy (Information Sharing Agreement Facilitating Access to Information about Deaths) Order 2023
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/43-privacy-information-sharing-agreement-facilitating-access-to-information-about.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2023/43-privacy-information-sharing-agreement-facilitating-access-to-information-about.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2023/43-privacy-information-sharing-agreement-facilitating-access-to-information-about.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/43/en/2023-03-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/43-privacy-information-sharing-agreement-facilitating-access-to-information-about.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2023/43-privacy-information-sharing-agreement-facilitating-access-to-information-about.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2023/43-privacy-information-sharing-agreement-facilitating-access-to-information-about.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/43/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 10 July 2026
 
 Cindy Kiro, Governor-General
 
@@ -19,6 +21,12 @@ Cindy Kiro, Governor-General
 At Wellington this 20th day of March 2023
 
 Present:<br>Her Excellency the Governor-General in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This order is administered by the Department of Internal Affairs.
 
 This order is made under [sections 145 to 147](../../../act/public/2020/31-privacy-act-2020.md#LMS23577) of the [Privacy Act 2020](../../../act/public/2020/31-privacy-act-2020.md#LMS23193)—
 
@@ -101,7 +109,7 @@ This order comes into force on 20 April 2023.
 
 **mortality review** means a review of specified classes of deaths of persons, or deaths of persons of specified classes, with a view to reducing the numbers of deaths of those classes or persons
 
-**mortality review committee** means a committee appointed under [section 82](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575587) of the Pae Ora (Healthy Futures) Act 2022
+**mortality review committee** means a committee appointed under [section 82](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575587) of the Healthy Futures (Pae Ora) Act 2022
 
 **named party** means a party listed in [clause 5(1)(a) to (l)](#LMS821366)
 
@@ -153,6 +161,12 @@ This order comes into force on 20 April 2023.
 **trustee corporation** means the Public Trust and a trustee company within the meaning of the [Trustee Companies Act 1967](../../../act/public/1967/35-trustee-companies-act-1967.md#DLM381179).
 
 (2) Any term that is used but not defined in this order has the same meaning as in [subpart 1](../../../act/public/2020/31-privacy-act-2020.md#LMS23595) of Part 7 of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Clause 3(1) **mortality review committee**: amended, on 10 July 2026, by [section 41(2)](../../../act/public/2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
+
+</details>
 
 <a id="LMS821364"></a>
 
@@ -616,62 +630,26 @@ Added parties that are intermediaries can reasonably be expected to take any of 
 
 Rachel Hayward,<br>Clerk of the Executive Council.
 
-<a id="LMS821427"></a>
-
-## Explanatory note
-
-**This note is not part of the order, but is intended to indicate its general effect.**
-
-This order, which comes into force on 20 April 2023, approves an information sharing agreement entered into under the [Privacy Act 2020](../../../act/public/2020/31-privacy-act-2020.md#LMS23193) (the **Act**) between the following:
-
-- the Civil Aviation Authority of New Zealand:
-- the Department of Internal Affairs (**DIA**):
-- the Department of the Prime Minister and Cabinet:
-- Fire and Emergency New Zealand:
-- the Māori Trustee:
-- the Ministry for Ethnic Communities:
-- the Ministry for Pacific Peoples:
-- the Ministry for Women:
-- the Ministry of Foreign Affairs and Trade:
-- the Registrar-General of Births, Deaths, Marriages, and Relationships:
-- Veterans’ Affairs New Zealand:
-- WorkSafe New Zealand:
-- any party that belongs to one of the specified classes of agencies to which the agreement may apply (*see* *[clause 6](#LMS821369)*) and has been named as a party in a schedule to the agreement.
-
-DIA is the lead agency for the agreement and, after the agreement is entered into, DIA may—
-
-- agree to an agency that is a member of a class of agencies listed in *[clause 6](#LMS821369)* becoming a party to the agreement; and
-- name that agency as a party in a schedule to the agreement.
-
-Under the agreement, the Ministry of Foreign Affairs and Trade may share information about deaths outside New Zealand with the Registrar-General and DIA, and the Registrar-General may share death information and overseas death information with other parties to the agreement. The Registrar-General may also share information about births, marriages, civil unions, and non-disclosure directions with any party that is a mortality review committee.
-
-The sharing of this information between the parties is intended to facilitate—
-
-- the assessment of eligibility for and entitlement to receive public services; and
-- the accurate and efficient delivery of public services by the Registrar-General and the other public sector agencies that are parties; and
-- the provision by the Registrar-General of accurate death information and overseas death information to parties that are New Zealand private sector agencies for their use in accordance with the agreement and *[clause 10](#LMS821376)*; and
-- the conduct of mortality reviews by mortality review committees; and
-- the prevention, detection, investigation, and prosecution of offences, and the conduct of civil proceedings, including judicial review.
-
-The purposes for which the personal information may be shared (*see* *[clause 7](#LMS821371)*) include ensuring that a person associated with an individual is not required to provide a party with death records when the individual dies, enabling records to be updated, and ceasing or changing a product, service, or personal entitlement or other thing that was being provided to the individual who has died or to a person associated with that individual. Other purposes include conducting mortality reviews and enabling the prevention, detection, investigation, and prosecution of offences and the conduct of civil proceedings.
-
-The agreement replaces existing information matching agreements and memoranda of understanding between the Registrar-General and certain agencies. Some of the purposes for which information may be used under the agreement are new or differ from those in the agreements being replaced. For example, the prevention, detection, investigation, and prosecution of offences, and the conduct of civil proceedings is a new purpose for which information may be shared.
-
-Various types of information shared under the agreement may be subject to other specific requirements relating to privacy. For example, [section 82](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575587) and [Schedule 5](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575993) of the Pae Ora (Healthy Futures) Act 2022 impose requirements relating to information required by, and provided to, a mortality review committee, and the agreement does not affect those.
-
-This order inserts into [Schedule 2](../../../act/public/2020/31-privacy-act-2020.md#LMS23733) of the Act information regarding the agreement that is required to be inserted under [section 147](../../../act/public/2020/31-privacy-act-2020.md#LMS23580) of the Act.
-
-**Regulatory impact statement**
-
-The Department of Internal Affairs produced a regulatory impact statement on 27 July 2021 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-A copy of this regulatory impact statement can be found at—
-
-- https://www.dia.govt.nz/diawebsite.nsf/wpg\_URL/Resource-material-Regulatory-Impact-Statements-Index
-- https://treasury.govt.nz/publications/informationreleases/ris
-
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 23 March 2023.
 
-This order is administered by the Department of Internal Affairs.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Privacy (Information Sharing Agreement Facilitating Access to Information about Deaths) Order 2023 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40): [section 41(2)](../../../act/public/2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628)
