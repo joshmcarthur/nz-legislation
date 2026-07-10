@@ -9,9 +9,9 @@ assent: "1990-08-28"
 
 # Smokefree Environments and Regulated Products Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/108-smoke-free-environments-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/108-smoke-free-environments-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/108-smoke-free-environments-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/108/en/2025-06-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/108-smoke-free-environments-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/108-smoke-free-environments-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/108-smoke-free-environments-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/108/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 June 2025
+**Version as at:** 10 July 2026
 
 **Former title:** Smoke-free Environments Act 1990
 
@@ -5204,7 +5204,7 @@ In proceedings for an offence against any of [sections 17(3) to (6) and (8C)](#D
 
 (1) The Director-General must appoint to enforce this Act people who are—
 
-- (a) employees of the Ministry, a local authority under the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872), or Health New Zealand established by the [Pae Ora (Healthy Futures) Act 2022](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399); or
+- (a) employees of the Ministry, a local authority under the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872), or Health New Zealand established by the [Healthy Futures (Pae Ora) Act 2022](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399); or
 - (b) employees or officers of some other person or body; or
 - (c) officers designated under [section 7A](../1956/65-health-act-1956.md#DLM306518) of the Health Act 1956; or
 - (d) inspectors appointed under [section 163](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977147) of the Health and Safety at Work Act 2015.
@@ -5233,6 +5233,7 @@ In proceedings for an offence against any of [sections 17(3) to (6) and (8C)](#D
 <details><summary>Amendment history</summary>
 
 - Section 91: inserted, on 11 November 2020, by [section 27](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS314075) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
+- Section 91(1)(a): amended, on 10 July 2026, by [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 - Section 91(1)(a): amended, on 1 January 2023, by [section 51](../2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS784189) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
 - Section 91(1)(a): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 
@@ -6015,6 +6016,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40): [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628)
 
 Smokefree Environments and Regulated Products Amendment Act (No 2) 2024 (2024 No 53): [Part 1](../2024/53-smokefree-environments-and-regulated-products-amendment-act-no-2-2024.md#LMS986736)
 
