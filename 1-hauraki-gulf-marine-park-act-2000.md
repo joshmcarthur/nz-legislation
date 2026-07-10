@@ -9,9 +9,9 @@ assent: "2000-02-27"
 
 # Hauraki Gulf Marine Park Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/1-hauraki-gulf-marine-park-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/1-hauraki-gulf-marine-park-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/1-hauraki-gulf-marine-park-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/1/en/2026-05-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/1-hauraki-gulf-marine-park-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/1-hauraki-gulf-marine-park-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/1-hauraki-gulf-marine-park-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/1/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 May 2026
+**Version as at:** 10 July 2026
 
 **Assent:** 27 February 2000
 
@@ -338,7 +338,7 @@ The Forum has the following purposes:
   - (ii) a local board of the Auckland Council elected in accordance with the Local Electoral Act 2001; and
 - (b) include 1 member of each of the Great Barrier Island and Waiheke Island local boards.
 
-(3) The representatives appointed in accordance with subsection (2)(d) or  (5) must be members of the local authority elected in accordance with the [Local Electoral Act 2001](../2001/35-local-electoral-act-2001.md#DLM93300).
+(3) The representatives appointed in accordance with subsection (2)(d) or (5) must be members of the local authority elected in accordance with the [Local Electoral Act 2001](../2001/35-local-electoral-act-2001.md#DLM93300).
 
 (4) *\[Repealed\]*
 
@@ -956,6 +956,8 @@ Marine Farming Act 1971
 
 [Native Plants Protection Act 1934](../1934/15-native-plants-protection-act-1934.md#DLM216730)
 
+[Outdoor Access Act 2008](../2008/101-walking-access-act-2008.md#DLM1244000)
+
 [Queen Elizabeth the Second National Trust Act 1977](../1977/102-queen-elizabeth-the-second-national-trust-act-1977.md#DLM8800)
 
 [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304)
@@ -966,20 +968,18 @@ Marine Farming Act 1971
 
 [Trade in Endangered Species Act 1989](../1989/18-trade-in-endangered-species-act-1989.md#DLM145965)
 
-[Walking Access Act 2008](../2008/101-walking-access-act-2008.md#DLM1244000)
-
 [Wild Animal Control Act 1977](../1977/111-wild-animal-control-act-1977.md#DLM16622)
 
 [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 10 July 2026, by [section 354](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS1009320) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Schedule 1: amended, on 25 October 2025, by [section 78](../2025/54-hauraki-gulf-tikapa-moana-marine-protection-act-2025.md#LMS882886) of the Hauraki Gulf / Tīkapa Moana Marine Protection Act 2025 (2025 No 54).
 - Schedule 1: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Schedule 1: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Schedule 1: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Schedule 1: amended, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
-- Schedule 1: amended, on 30 September 2008, by [section 82](../2008/101-walking-access-act-2008.md#DLM1244216) of the Walking Access Act 2008 (2008 No 101).
 - Schedule 1: amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 
 </details>
@@ -1126,6 +1126,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41): [section 354](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS1009320)
 
 Ngāti Hei Claims Settlement Act 2026 (2026 No 20): [section 72](../2026/20-ngati-hei-claims-settlement-act-2026.md#LMS798323)
 
