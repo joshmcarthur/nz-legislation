@@ -9,9 +9,9 @@ assent: "2017-05-11"
 
 # Fire and Emergency New Zealand Act 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/17/en/2026-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/17/en/2026-07-10B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 June 2026
+**Version as at:** 10 July 2026
 
 **Assent:** 11 May 2017
 
@@ -521,10 +521,17 @@ The principal objectives of FENZ are—
 **offshore marine structure** includes—
 
 - (a) an offshore installation that is an artificial structure used or intended to be used in or on, or anchored or attached to, the seabed for the purpose of exploration for, or the exploitation or associated processing of, any mineral; and
+- (aa) ORE infrastructure (within the meaning of [section 4](../2026/39-offshore-renewable-energy-act-2026.md#LMS992132) of the Offshore Renewable Energy Act 2026); and
 - (b) an artificial island; and
 - (c) a floating platform; and
 - (d) a submarine cable; and
 - (e) a submarine pipeline.
+
+<details><summary>Amendment history</summary>
+
+- Section 12(5) **offshore marine structure** paragraph (aa): inserted, on 10 July 2026, by [section 197](../2026/39-offshore-renewable-energy-act-2026.md#LMS1366303) of the Offshore Renewable Energy Act 2026 (2026 No 39).
+
+</details>
 
 ### Operating principles
 
@@ -5726,6 +5733,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Offshore Renewable Energy Act 2026 (2026 No 39): [section 197](../2026/39-offshore-renewable-energy-act-2026.md#LMS1366303)
 
 Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26): [sections 91–94](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438147)
 
