@@ -9,9 +9,9 @@ assent: "2019-10-28"
 
 # Legislation Act 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/58-legislation-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/58-legislation-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/58-legislation-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/58/en/2026-03-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/58-legislation-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/58-legislation-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/58-legislation-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/58/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 March 2026
+**Version as at:** 10 July 2026
 
 **Assent:** 28 October 2019
 
@@ -3693,19 +3693,13 @@ A failure to comply with this schedule does not invalidate secondary legislation
 
 | **Act** | **Empowering section(s)**<br> | **Limits on what requires confirmation (if any)** |
 | --- | --- | --- |
-| Agricultural Compounds and Veterinary Medicines Act 1997 | [81E](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM1103801) |  |
-| Animal Products Act 1999 | [118](../1999/93-animal-products-act-1999.md#DLM35725) |  |
 | Antarctica (Environmental Protection) Act 1994 | [55(2)](../1994/119-antarctica-environmental-protection-act-1994.md#DLM343622) |  |
 | Arms Act 1983 | [74A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) |  |
 | Banking (Prudential Supervision) Act 1989 | [152](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM201544) and [173](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202409) | Only if the regulations confer on the Bank, or a statutory manager of a registered bank, ancillary or additional powers necessary or desirable for the purposes of [Part 5](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM200324) |
-| Biosecurity Act 1993 | [100L](../1993/95-biosecurity-act-1993.md#DLM4758114) |  |
-| Biosecurity Act 1993 | [100ZB](../1993/95-biosecurity-act-1993.md#DLM4758148) |  |
 | Biosecurity Act 1993 | [137](../1993/95-biosecurity-act-1993.md#DLM316373) |  |
-| Biosecurity Act 1993 | [150](../1993/95-biosecurity-act-1993.md#DLM316704) |  |
 | Civil Aviation Act 1990 | [42A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) |  |
 | Climate Change Response Act 2002 | [162(1)](../2002/40-climate-change-response-act-2002.md#DLM1662739) |  |
 | Climate Change Response Act 2002 | [202(1)](../2002/40-climate-change-response-act-2002.md#DLM1662808) |  |
-| Commodity Levies Act 1990 | [4](../1990/127-commodity-levies-act-1990.md#DLM227326) (apart from, or with, [section 305](../1996/88-fisheries-act-1996.md#DLM399938) of the Fisheries Act 1996, or [section 111](../2003/114-wine-act-2003.md#DLM223266) of the Wine Act 2003) |  |
 | Companies Act 1993 | [405](../1993/105-companies-act-1993.md#LMS791483) |  |
 | Contract and Commercial Law Act 2017 | [239(2)](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844491) | Only if the order makes an addition to [Schedule 5](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844926) |
 | Criminal Procedure Act 2011 | [387(1)(i)](../2011/81-criminal-procedure-act-2011.md#DLM3360606) |  |
@@ -3718,17 +3712,12 @@ A failure to comply with this schedule does not invalidate secondary legislation
 | Education and Training Act 2020 | [382(1)](../2020/38-education-and-training-act-2020.md#LMS253774) |  |
 | Energy (Fuels, Levies, and References) Act 1989 | [33(1)](../1989/140-ministry-of-energy-abolition-act-1989.md#DLM195049) |  |
 | Energy Resources Levy Act 1976 | [5(1)](../1976/71-energy-resources-levy-act-1976.md#DLM439852) |  |
-| Fisheries Act 1996 | [74(7)](../1996/88-fisheries-act-1996.md#DLM396517) |  |
-| Food Act 2014 | [207](../2014/32-food-act-2014.md#DLM2996317) |  |
-| Forests Act 1949 | [67ZM](../1949/19-forests-act-1949.md#DLM257145) |  |
 | Gambling Act 2003 | [319(1)](../2003/51-gambling-act-2003.md#DLM210257) |  |
 | KiwiSaver Act 2006 | [65(1)](../2006/40-kiwisaver-act-2006.md#DLM379039) |  |
 | Land Transport Act 1998 | [167(1)(j)](../1998/110-land-transport-act-1998.md#DLM435407) | Only if the regulations prescribe fees or charges that are identified as land transport revenue for the purposes of the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229) |
 | Land Transport Act 1998 | [167AAA(1)](../1998/110-land-transport-act-1998.md#LMS835463) |  |
 | Land Transport Act 1998 | [269](../1998/110-land-transport-act-1998.md#DLM2214275) or [269A](../1998/110-land-transport-act-1998.md#DLM6087601) | Only if the regulations prescribe fees or charges that are identified, or are to be treated, as land transport revenue for the purposes of the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229) |
 | Maritime Security Act 2004 | [78(4)(b)](../2004/16-maritime-security-act-2004.md#DLM241880) |  |
-| National Animal Identification and Tracing Act 2012 | [62](../2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3331503) |  |
-| National Animal Identification and Tracing Act 2012 | [67(2)](../2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430562) |  |
 | New Zealand Horticulture Export Authority Act 1987 | [62B](../1987/93-new-zealand-horticulture-export-authority-act-1987.md#DLM7070875) |  |
 | New Zealand Superannuation and Retirement Income Act 2001 | [15(2)](../2001/84-new-zealand-superannuation-act-2001.md#DLM114207) |  |
 | New Zealand Superannuation and Retirement Income Act 2001 | [30(2)](../2001/84-new-zealand-superannuation-act-2001.md#DLM114268) |  |
@@ -3736,7 +3725,6 @@ A failure to comply with this schedule does not invalidate secondary legislation
 | Parental Leave and Employment Protection Act 1987 | [73(1)(ae)](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121784) |  |
 | Petroleum Demand Restraint Act 1981 | [4(1)](../1981/12-petroleum-demand-restraint-act-1981.md#DLM44028) |  |
 | Policing Act 2008 | [27(1)](../2008/72-policing-act-2008.md#DLM1102211) |  |
-| Primary Products Marketing Act 1953 | [3(1)](../1953/10-primary-products-marketing-act-1953.md#DLM276340) |  |
 | Road User Charges Act 2012 | [85(1)](../2012/1-road-user-charges-act-2012.md#DLM3395071) |  |
 | Social Security Act 2018 | [423(1)(c)](../2018/32-social-security-act-2018.md#DLM6783993) |  |
 | Social Security Act 2018 | [452(1)](../2018/32-social-security-act-2018.md#DLM6784026) (apart from, or with, [clause 55(6)](../2018/32-social-security-act-2018.md#DLM6784359) of Schedule 1) |  |
@@ -3745,20 +3733,28 @@ A failure to comply with this schedule does not invalidate secondary legislation
 | Tax Administration Act 1994 | [225B(1)(b)](../1994/166-tax-administration-act-1994.md#DLM1265215) |  |
 | Veterans' Support Act 2014 | [190(2)](../2014/56-veterans-support-act-2014.md#DLM5538047) |  |
 | Waste Minimisation Act 2008 | [41(1)(e)](../2008/89-waste-minimisation-act-2008.md#DLM1154618) |  |
-| Wine Act 2003 | [89](../2003/114-wine-act-2003.md#DLM223241) |  |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 4 Part 1 Agricultural Compounds and Veterinary Medicines Act 1997: repealed, on 10 July 2026, by [section 20](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850106) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Schedule 4 Part 1 Animal Products Act 1999: repealed, on 10 July 2026, by [section 56](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850163) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Schedule 4 Part 1 Banking (Prudential Supervision) Act 1989: amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+- Schedule 4 Part 1 Biosecurity Act 1993: amended, on 10 July 2026, by [section 127](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850257) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Schedule 4 Part 1 Commodity Levies Act 1990: repealed, on 10 July 2026, by [section 135](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850266) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Schedule 4 Part 1 Companies Act 1993: inserted, on 29 November 2022, by [section 405(7)](../1993/105-companies-act-1993.md#LMS791483) of the Companies Act 1993 (1993 No 105).
 - Schedule 4 Part 1 Education Act 1989: repealed, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Schedule 4 Part 1 Education and Training Act 2020: inserted, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
-- Schedule 4 Part 1 Forests Act 1949: amended, on 30 June 2024, by [section 20](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963745) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
+- Schedule 4 Part 1 Fisheries Act 1996: repealed, on 10 July 2026, by [section 202](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850334) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Schedule 4 Part 1 Food Act 2014: repealed, on 10 July 2026, by [section 278](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850411) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Schedule 4 Part 1 Forests Act 1949: repealed, on 10 July 2026, by [section 290](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850452) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Schedule 4 Part 1 Industry Training and Apprenticeships Act 1992: repealed, on 1 April 2020, by [section 78(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
 - Schedule 4 Part 1 Land Transport Act 1998: amended, on 11 March 2023, by [section 42(2)](../2022/5-land-transport-drug-driving-amendment-act-2022.md#LMS495530) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
 - Schedule 4 Part 1 Land Transport Act 1998: amended, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
 - Schedule 4 Part 1 Land Transport Management Act 2003: repealed, on 1 July 2024, by [section 14](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS934111) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
+- Schedule 4 Part 1 National Animal Identification and Tracing Act 2012: repealed, on 10 July 2026, by [section 310](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850482) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Schedule 4 Part 1 New Zealand Horticulture Export Authority Act 1987: inserted, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
+- Schedule 4 Part 1 Primary Products Marketing Act 1953: repealed, on 10 July 2026, by [section 335](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850494) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Schedule 4 Part 1 Wine Act 2003: repealed, on 10 July 2026, by [section 388](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850528) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 
 </details>
 
@@ -3793,13 +3789,13 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41): [sections 20](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850106), [56](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850163), [127](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850257), [135](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850266), [202](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850334), [278](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850411), [290](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850452), [310](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850482), [335](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850494), and [388](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850528)
+
 [Legislation Amendment Act 2026](../2026/7-legislation-amendment-act-2026.md#LMS1009407) (2026 No 7)
 
 Parliament (Repeals and Amendments) Act 2025 (2025 No 63): [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868)
 
 Local Government (Water Services Preliminary Arrangements) Act 2024 (2024 No 31): [section 117](../2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS975443)
-
-Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25): [section 20](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963745)
 
 Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9): [section 14](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS934111)
 
