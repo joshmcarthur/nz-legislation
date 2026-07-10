@@ -9,9 +9,9 @@ assent: "2010-09-20"
 
 # Private Security Personnel and Private Investigators Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/115/en/2026-05-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/115/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 May 2026
+**Version as at:** 10 July 2026
 
 **Assent:** 20 September 2010
 
@@ -56,7 +56,11 @@ The purpose of this Act is to ensure that persons offering specified private sec
 
 In this Act, unless the context otherwise requires,—
 
+**authorised person** means a person authorised by the chief investigator
+
 **certificate of approval** means a certificate of approval issued under [section 54](#DLM1594577), or a temporary certificate of approval issued under [section 60](#DLM1594583); and **certificate holder** means a person who holds a certificate of approval
+
+**chief investigator** means the chief investigator of the Complaints, Investigation, and Prosecution Unit
 
 **Complaints, Investigation, and Prosecution Unit** means the unit established under [section 100](#DLM1594633)
 
@@ -151,6 +155,8 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Section 4 **authorised person**: inserted, on 10 July 2026, by [section 19](../2026/42-regulatory-systems-tribunals-amendment-act-2026.md#LMS1017421) of the Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42).
+- Section 4 **chief investigator**: inserted, on 10 July 2026, by [section 19](../2026/42-regulatory-systems-tribunals-amendment-act-2026.md#LMS1017421) of the Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42).
 - Section 4 **consumer goods**: inserted, on 6 March 2015, by [section 82](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM5146630) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 4 **creditor**: inserted, on 6 March 2015, by [section 82](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM5146630) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 4 **Licensing Authority** or **Authority**: replaced, on 14 November 2018, by [section 180(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374465) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
@@ -587,13 +593,16 @@ Except as provided in [section 22](#DLM1594521), this Act binds the Crown.
 (1) On receipt of an application under [section 24](#DLM1594531) or [25](#DLM1594532), a Licensing Authority—
 
 - (a) may make whatever inquiries it considers necessary in order to determine whether or not the application should be granted; and
-- (b) without limiting paragraph (a), may provide a copy of the application to the chief investigator of the Complaints, Investigation, and Prosecution Unit and request the chief investigator to cause a report on the application to be prepared by the unit for the Licensing Authority.
+- (b) without limiting paragraph (a), may provide a copy of the application to the chief investigator and request the chief investigator to cause a report on the application to be prepared by the Complaints, Investigation, and Prosecution Unit for the Licensing Authority.
 
-(2) For the purpose of preparing a report under subsection (1)(b) the chief investigator of the Complaints, Investigation, and Prosecution Unit and any person authorised by the chief investigator may make whatever inquiries he or she considers necessary in order to verify the information contained in the application.
+(2) For the purpose of preparing a report under subsection (1)(b) the chief investigator or an authorised person may make whatever inquiries he or she considers necessary in order to verify the information contained in the application.
 
 <details><summary>Amendment history</summary>
 
 - Section 26(1): amended, on 14 November 2018, by [section 228](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374531) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 26(1)(b): amended, on 10 July 2026, by [section 20(1)(a)](../2026/42-regulatory-systems-tribunals-amendment-act-2026.md#LMS1017422) of the Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42).
+- Section 26(1)(b): amended, on 10 July 2026, by [section 20(1)(b)](../2026/42-regulatory-systems-tribunals-amendment-act-2026.md#LMS1017422) of the Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42).
+- Section 26(2): amended, on 10 July 2026, by [section 20(2)](../2026/42-regulatory-systems-tribunals-amendment-act-2026.md#LMS1017422) of the Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42).
 
 </details>
 
@@ -694,11 +703,11 @@ Except as provided in [section 22](#DLM1594521), this Act binds the Crown.
 
 - (a) the applicant; and
 - (b) any person who has filed a notice of objection in accordance with [section 28](#DLM1594536) or [29](#DLM1594537); and
-- (c) if it receives a report on the application from the Complaints, Investigation, and Prosecution Unit, the chief investigator of the unit.
+- (c) if it receives a report on the application from the Complaints, Investigation, and Prosecution Unit, the chief investigator.
 
 (2) If a Licensing Authority receives a report requested under [section 26(1)(b)](#DLM1594533) and suspects on the basis of that report that there may be grounds for refusing the application, the Authority must, not later than 10 working days before the date of the hearing, provide the applicant with a statement of the reasons for that suspicion.
 
-(3) At the hearing, the applicant, every objector, and, if a Licensing Authority received a report on the application from the Complaints, Investigation, and Prosecution Unit, the chief investigator of the unit or a person authorised by the chief investigator—
+(3) At the hearing, the applicant, every objector, and, if a Licensing Authority received a report on the application from the Complaints, Investigation, and Prosecution Unit, the chief investigator or an authorised person—
 
 - (a) is entitled to appear, be heard, call evidence, and cross-examine and re-examine witnesses; and
 - (b) may conduct his or her case personally or may be represented by counsel.
@@ -708,7 +717,9 @@ Except as provided in [section 22](#DLM1594521), this Act binds the Crown.
 <details><summary>Amendment history</summary>
 
 - Section 31(1): replaced, on 14 November 2018, by [section 186](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374483) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 31(1)(c): amended, on 10 July 2026, by [section 21(1)](../2026/42-regulatory-systems-tribunals-amendment-act-2026.md#LMS1017423) of the Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42).
 - Section 31(2): replaced, on 14 November 2018, by [section 186](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374483) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 31(3): amended, on 10 July 2026, by [section 21(2)](../2026/42-regulatory-systems-tribunals-amendment-act-2026.md#LMS1017423) of the Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42).
 - Section 31(3): amended, on 14 November 2018, by [section 228](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374531) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 31(4): amended, on 14 November 2018, by [section 228](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374531) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
@@ -1070,13 +1081,16 @@ A Licensing Authority must, after issuing a licence, notify the Commissioner of 
 (1) On receipt of an application, a Licensing Authority—
 
 - (a) may make whatever inquiries it considers necessary in order to determine whether or not the application should be granted; and
-- (b) without limiting paragraph (a), may provide a copy of the application to the chief investigator of the Complaints, Investigation, and Prosecution Unit and request the chief investigator to cause a report on the application to be prepared by the unit for the Licensing Authority.
+- (b) without limiting paragraph (a), may provide a copy of the application to the chief investigator and request the chief investigator to cause a report on the application to be prepared by the Complaints, Investigation, and Prosecution Unit for the Licensing Authority.
 
-(2) For the purpose of preparing a report under subsection (1)(b) the chief investigator of the Complaints, Investigation, and Prosecution Unit and any person authorised by the chief investigator may make whatever inquiries he or she considers necessary in order to verify the information contained in the application.
+(2) For the purpose of preparing a report under subsection (1)(b) the chief investigator or an authorised person may make whatever inquiries he or she considers necessary in order to verify the information contained in the application.
 
 <details><summary>Amendment history</summary>
 
 - Section 47(1): amended, on 14 November 2018, by [section 228](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374531) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 47(1)(b): amended, on 10 July 2026, by [section 22(1)(a)](../2026/42-regulatory-systems-tribunals-amendment-act-2026.md#LMS1017424) of the Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42).
+- Section 47(1)(b): amended, on 10 July 2026, by [section 22(1)(b)](../2026/42-regulatory-systems-tribunals-amendment-act-2026.md#LMS1017424) of the Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42).
+- Section 47(2): amended, on 10 July 2026, by [section 22(2)](../2026/42-regulatory-systems-tribunals-amendment-act-2026.md#LMS1017424) of the Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42).
 
 </details>
 
@@ -1149,13 +1163,14 @@ A Licensing Authority must, after issuing a licence, notify the Commissioner of 
 
 - (a) the applicant; and
 - (b) if the Police have filed a notice of objection, the Police; and
-- (c) if the Licensing Authority has received a report on the application from the Complaints, Investigation, and Prosecution Unit, the chief investigator of the unit.
+- (c) if the Licensing Authority has received a report on the application from the Complaints, Investigation, and Prosecution Unit, the chief investigator.
 
 (2) [Section 31](#DLM2840729) applies, with any necessary modifications, in respect of the hearing in the same way as if it were an oral hearing of an application for a licence.
 
 <details><summary>Amendment history</summary>
 
 - Section 51(1): amended, on 14 November 2018, by [section 194](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374489) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 51(1)(c): amended, on 10 July 2026, by [section 23](../2026/42-regulatory-systems-tribunals-amendment-act-2026.md#LMS1432061) of the Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42).
 
 </details>
 
@@ -1485,7 +1500,7 @@ The grounds of disqualification for an individual applicant for a licence, or an
 
 - (a) a Licensing Authority; or
 - (b) any constable; or
-- (c) a person authorised by the chief investigator of the Complaints, Investigation, and Prosecution Unit; or
+- (c) an authorised person; or
 - (d) any person with whom the licensee is dealing when carrying on or attempting to carry on any private security business to which the licence relates.
 
 (2) If the licensee is a company, it is sufficient compliance with the requirements of subsection (1) if the licence is kept in the company's registered office and is made available for inspection on demand by any of the persons referred to in that subsection.
@@ -1497,6 +1512,7 @@ The grounds of disqualification for an individual applicant for a licence, or an
 <details><summary>Amendment history</summary>
 
 - Section 65(1)(a): amended, on 14 November 2018, by [section 228](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374531) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 65(1)(c): amended, on 10 July 2026, by [section 24](../2026/42-regulatory-systems-tribunals-amendment-act-2026.md#LMS1017425) of the Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42).
 - Section 65(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -1509,7 +1525,7 @@ The grounds of disqualification for an individual applicant for a licence, or an
 
 - (a) a Licensing Authority; or
 - (b) any constable; or
-- (c) a person authorised by the chief investigator of the Complaints, Investigation, and Prosecution Unit; or
+- (c) an authorised person; or
 - (d) any person with whom the certificate holder is dealing in the course of performing his or her duties as a responsible employee.
 
 (2) A certificate holder must, on demand by any person specified in subsection (1), inform that person of the name and address of the person by whom the holder is employed or engaged as a responsible employee.
@@ -1521,6 +1537,7 @@ The grounds of disqualification for an individual applicant for a licence, or an
 <details><summary>Amendment history</summary>
 
 - Section 66(1)(a): amended, on 14 November 2018, by [section 228](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374531) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 66(1)(c): amended, on 10 July 2026, by [section 25](../2026/42-regulatory-systems-tribunals-amendment-act-2026.md#LMS1017426) of the Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42).
 - Section 66(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -1579,7 +1596,7 @@ A licensee or certificate holder or person who employs or engages any repossessi
 
 #### 70 Access by Police and Complaints, Investigation, and Prosecution Unit to records
 
-(1) A licensee or certificate holder or person who employs or engages any repossession employee or crowd controller employee must, when required to do so by a constable or a person authorised by the chief investigator of the Complaints, Investigation, and Prosecution Unit (**authorised person**),—
+(1) A licensee or certificate holder or person who employs or engages any repossession employee or crowd controller employee must, when required to do so by a constable or an authorised person,—
 
 - (a) show the constable or authorised person without delay any record or document that is required by regulations made under this Act to be kept by the licensee or certificate holder:
 - (b) make a copy of all or specified parts of a record or document of a kind referred to in paragraph (a) and give it to the constable or authorised person, or if that is impracticable, give the constable or authorised person the record or document or specified part of it.
@@ -1593,6 +1610,7 @@ A licensee or certificate holder or person who employs or engages any repossessi
 
 <details><summary>Amendment history</summary>
 
+- Section 70(1): amended, on 10 July 2026, by [section 26](../2026/42-regulatory-systems-tribunals-amendment-act-2026.md#LMS1017427) of the Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42).
 - Section 70(1): amended, on 6 March 2015, by [section 82](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM5146630) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 70(2): amended, on 6 March 2015, by [section 82](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM5146630) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 70(3): amended, on 6 March 2015, by [section 82](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM5146630) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
@@ -1644,6 +1662,37 @@ A licensee or certificate holder or person who employs or engages any repossessi
 
 ### Complaints
 
+<a id="LMS1641608"></a>
+
+#### 73AAA Complaint against unlicensed persons, etc
+
+(1) This section applies to a written complaint relating to either of the following:
+
+- (a) a person who is or may be in breach of [section 23](#DLM1594525) (persons who must hold licence):
+- (b) a person who is or may be in breach of [section 44](#DLM1594559) (persons who must hold certificate of approval).
+
+(2) The following persons may file a written complaint with a Licensing Authority:
+
+- (a) a constable:
+- (b) a person other than a constable with the leave of a Licensing Authority.
+
+(3) The Licensing Authority may grant leave under subsection (2)(b) only if the Authority is satisfied that the complainant has an interest, greater than that of the public generally, in the subject matter of the complaint, and that the complaint is made in good faith and is not frivolous or vexatious.
+
+(4) The complaint must specify in sufficient detail the matter to which it relates.
+
+(5) The Licensing Authority may require the complainant to provide further information regarding the complaint.
+
+(6) The Licensing Authority must serve a copy of the complaint on the person who is the subject of the complaint—
+
+- (a) within 5 working days of receiving the complaint if the complaint is filed by a constable; or
+- (b) within 5 working days of granting leave to file the complaint if the complaint is filed by someone other than a constable.
+
+<details><summary>Amendment history</summary>
+
+- Section 73AAA: inserted, on 10 July 2026, by [section 27](../2026/42-regulatory-systems-tribunals-amendment-act-2026.md#LMS1017429) of the Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42).
+
+</details>
+
 <a id="DLM1594599"></a>
 
 #### 73 Complaint against licensee
@@ -1652,19 +1701,24 @@ A licensee or certificate holder or person who employs or engages any repossessi
 
 (2) A person other than a constable may at any time, with the leave of a Licensing Authority, file a written complaint with that Authority against a licensee.
 
-(3) The Authority must refuse leave under subsection (2) unless the Authority is satisfied that the complainant has an interest, greater than that of the public generally, in the subject matter of the complaint, and that the complaint is made in good faith and is not frivolous or vexatious.
+(3) The Authority may grant leave under subsection (2) only if the Authority is satisfied that the complainant has an interest, greater than that of the public generally, in the subject matter of the complaint, and that the complaint is made in good faith and is not frivolous or vexatious.
 
 (4) No complaint may be made under this section except on 1 or more of the following grounds:
 
 - (a) that 1 or more grounds of disqualification under [section 62](#DLM2840738) or [63](#DLM2840740), as the case may be, now apply to the licensee:
 - (b) that there are 1 or more grounds for cancelling the licence under [section 80](#DLM1594608):
 - (c) that the licensee has contravened any provision of this Act or regulations made under this Act:
-- (d) that the licensee or, if the licensee is a company, any officer of the company, has been guilty of unsatisfactory conduct or misconduct or gross negligence:
+- (d) that the licensee or, if the licensee is a company, any officer of the company, has been guilty of unsatisfactory conduct:
 - (e) that a false statement was made in the application for the licence.
 
 (5) The complaint must specify the grounds on which it is made.
 
-(6) The complainant must, within 5 working days after filing the complaint with a Licensing Authority, serve a copy of the complaint on the licensee.
+(5A) The Licensing Authority may require the complainant to provide further information regarding the complaint.
+
+(6) The Licensing Authority must serve a copy of the complaint on the licensee—
+
+- (a) within 5 working days of receiving the complaint if the complaint is filed by a constable; or
+- (b) within 5 working days of granting leave to file the complaint if the complaint is filed by a person other than a constable.
 
 1974 No 48 [s 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/48-private-investigators-and-security-guards-act-1974.md)
 
@@ -1672,10 +1726,12 @@ A licensee or certificate holder or person who employs or engages any repossessi
 
 - Section 73(1): amended, on 14 November 2018, by [section 228](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374531) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 73(2): replaced, on 29 October 2019, by [section 198(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374493) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 73(3): amended, on 10 July 2026, by [section 28(1)](../2026/42-regulatory-systems-tribunals-amendment-act-2026.md#LMS1017430) of the Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42).
+- Section 73(4)(d): amended, on 10 July 2026, by [section 28(2)](../2026/42-regulatory-systems-tribunals-amendment-act-2026.md#LMS1017430) of the Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42).
 - Section 73(4)(d): amended, on 29 October 2019, by [section 198(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374493) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 73(4)(d): amended, on 29 October 2019, by [section 198(3)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374493) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
-- Section 73(6): amended, on 29 October 2019, by [section 198(4)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374493) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
-- Section 73(6): amended, on 14 November 2018, by [section 228](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374531) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 73(5A): inserted, on 10 July 2026, by [section 28(3)](../2026/42-regulatory-systems-tribunals-amendment-act-2026.md#LMS1017430) of the Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42).
+- Section 73(6): replaced, on 10 July 2026, by [section 28(4)](../2026/42-regulatory-systems-tribunals-amendment-act-2026.md#LMS1017430) of the Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42).
 
 </details>
 
@@ -1687,19 +1743,24 @@ A licensee or certificate holder or person who employs or engages any repossessi
 
 (2) A person other than a constable may at any time, with the leave of a Licensing Authority, file a written complaint with that Authority against a certificate holder.
 
-(3) The Authority must refuse leave under subsection (2) unless the Authority is satisfied that the complainant has an interest, greater than that of the public generally, in the subject matter of the complaint, and that the complaint is made in good faith and is not frivolous or vexatious.
+(3) The Authority may grant leave under subsection (2) only if unless the Authority is satisfied that the complainant has an interest, greater than that of the public generally, in the subject matter of the complaint, and that the complaint is made in good faith and is not frivolous or vexatious.
 
 (4) No complaint may be made under this section except on 1 or more of the following grounds:
 
 - (a) that 1 or more grounds of disqualification under [section 62](#DLM2840738) now apply to the certificate holder:
 - (b) that there are 1 or more grounds for cancelling the certificate of approval under [section 83](#DLM1594612):
 - (c) that the certificate holder has contravened any provision of this Act or regulations made under this Act:
-- (d) that the certificate holder has been guilty of unsatisfactory conduct or misconduct or gross negligence:
+- (d) that the certificate holder has been guilty of unsatisfactory conduct:
 - (e) that a false statement was made in the application for the certificate of approval.
 
 (5) The complaint must specify the grounds on which it is made.
 
-(6) The complainant must, within 5 working days after filing the complaint with a Licensing Authority, serve a copy of the complaint on the certificate holder.
+(5A) The Licensing Authority may require the complainant to provide further information regarding the complaint.
+
+(6) The Licensing Authority must serve a copy of the complaint on the certificate holder—
+
+- (a) within 5 working days of receiving the complaint if the complaint is filed by a constable; or
+- (b) within 5 working days of granting leave to file the complaint if the complaint is filed by a person other than a constable.
 
 1974 No 48 [s 59](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/48-private-investigators-and-security-guards-act-1974.md)
 
@@ -1707,10 +1768,12 @@ A licensee or certificate holder or person who employs or engages any repossessi
 
 - Section 74(1): amended, on 14 November 2018, by [section 228](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374531) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 74(2): replaced, on 29 October 2019, by [section 199(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374494) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 74(3): amended, on 10 July 2026, by [section 29(1)](../2026/42-regulatory-systems-tribunals-amendment-act-2026.md#LMS1017431) of the Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42).
+- Section 74(4)(d): amended, on 10 July 2026, by [section 29(2)](../2026/42-regulatory-systems-tribunals-amendment-act-2026.md#LMS1017431) of the Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42).
 - Section 74(4)(d): amended, on 29 October 2019, by [section 199(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374494) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 74(4)(d): amended, on 29 October 2019, by [section 199(3)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374494) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
-- Section 74(6): amended, on 29 October 2019, by [section 199(4)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374494) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
-- Section 74(6): amended, on 14 November 2018, by [section 228](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374531) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 74(5A): inserted, on 10 July 2026, by [section 29(3)](../2026/42-regulatory-systems-tribunals-amendment-act-2026.md#LMS1017431) of the Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42).
+- Section 74(6): replaced, on 10 July 2026, by [section 29(4)](../2026/42-regulatory-systems-tribunals-amendment-act-2026.md#LMS1017431) of the Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42).
 
 </details>
 
@@ -1718,20 +1781,22 @@ A licensee or certificate holder or person who employs or engages any repossessi
 
 #### 75 Licensing Authority may refer matter to Police or to Complaints, Investigation, and Prosecution Unit
 
-(1) On receipt of a complaint from a person under [section 73(2)](#DLM1594599) or [74(2)](#DLM1594600), a Licensing Authority may—
+(1) On receipt of a complaint from a person under [section 73AAA(2)(b)](#LMS1641608), [73(2)](#DLM1594599), or [74(2)](#DLM1594600), a Licensing Authority may—
 
 - (a) send a copy of the complaint to the Commissioner of Police and request the Commissioner to cause a report on the complaint to be prepared by the Police for the Licensing Authority; or
 - (b) send a copy of the complaint to the person in charge of the Complaints, Investigation, and Prosecution Unit and request the chief investigator to cause a report on the complaint to be prepared for the Licensing Authority.
 
-(2) In any other case where a Licensing Authority suspects on reasonable grounds that there may be any grounds for complaint against a licensee or certificate holder, the Authority may—
+(2) In any other case where a Licensing Authority suspects on reasonable grounds that there may be any grounds for complaint against a licensee, certificate holder, or person referred to in [section 73AAA(1)(a) or (b)](#LMS1641608), the Authority may—
 
 - (a) send a copy of the complaint to the Commissioner of Police and request the Commissioner to cause a report on the complaint to be prepared by the Police for the Authority; or
 - (b) send a copy of the complaint to the person in charge of the Complaints, Investigation, and Prosecution Unit and request the chief investigator to cause a report on the complaint to be prepared for the Authority.
 
 <details><summary>Amendment history</summary>
 
+- Section 75(1): amended, on 10 July 2026, by [section 30(1)](../2026/42-regulatory-systems-tribunals-amendment-act-2026.md#LMS1017432) of the Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42).
 - Section 75(1): amended, on 14 November 2018, by [section 228](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374531) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 75(2): replaced, on 14 November 2018, by [section 200](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374495) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 75(2): amended, on 10 July 2026, by [section 30(2)](../2026/42-regulatory-systems-tribunals-amendment-act-2026.md#LMS1017432) of the Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42).
 
 </details>
 
@@ -1800,7 +1865,7 @@ A licensee or certificate holder or person who employs or engages any repossessi
 - (a) to the licensee or certificate holder; and
 - (b) to the complainant (if any); and
 - (c) if the Licensing Authority wishes the Police to attend, to the Commissioner of Police; and
-- (d) if the Licensing Authority received a report from the Complaints, Investigation, and Prosecution Unit, the chief investigator of the unit.
+- (d) if the Licensing Authority received a report from the Complaints, Investigation, and Prosecution Unit, to the chief investigator.
 
 (4) If a Licensing Authority is holding a hearing under subsection (1)(b), the Licensing Authority must, not later than 10 working days before the date of the hearing, provide the licensee or certificate holder with a statement of the reasons for this.
 
@@ -1809,7 +1874,7 @@ A licensee or certificate holder or person who employs or engages any repossessi
 - (a) the complainant (if any); and
 - (b) the licensee or certificate holder; and
 - (c) the Commissioner of Police or any other constable on the Commissioner's behalf; and
-- (d) the chief investigator of the Complaints, Investigation, and Prosecution Unit or any other person authorised by the chief investigator.
+- (d) the chief investigator or an authorised person.
 
 (6) Any party at the hearing may conduct his or her case personally or may be represented by counsel.
 
@@ -1824,7 +1889,9 @@ A licensee or certificate holder or person who employs or engages any repossessi
 - Section 77(1): amended, on 14 November 2018, by [section 228](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374531) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 77(2): amended, on 14 November 2018, by [section 228](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374531) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 77(3): amended, on 14 November 2018, by [section 228](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374531) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 77(3)(d): amended, on 10 July 2026, by [section 31(1)](../2026/42-regulatory-systems-tribunals-amendment-act-2026.md#LMS1017433) of the Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42).
 - Section 77(4): amended, on 14 November 2018, by [section 202(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374497) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 77(5)(d): amended, on 10 July 2026, by [section 31(2)](../2026/42-regulatory-systems-tribunals-amendment-act-2026.md#LMS1017433) of the Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42).
 - Section 77(7): amended, on 14 November 2018, by [section 228](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374531) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 77(8): inserted, on 14 November 2018, by [section 202(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374497) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 77(9): inserted, on 14 November 2018, by [section 202(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374497) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
@@ -1940,7 +2007,7 @@ A licensee or certificate holder or person who employs or engages any repossessi
 - (a) the licensee; and
 - (b) the Commissioner of Police; and
 - (c) any complainant; and
-- (d) the chief investigator of the Complaints, Investigation, and Prosecution Unit.
+- (d) the chief investigator.
 
 (7) If a Licensing Authority makes an order under subsection (1)(c)(viii), it must as soon as practicable also give notice in writing of the order to the officer to whom it relates.
 
@@ -1952,6 +2019,7 @@ A licensee or certificate holder or person who employs or engages any repossessi
 - Section 78(2): amended, on 14 November 2018, by [section 228](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374531) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 78(5): amended, on 14 November 2018, by [section 228](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374531) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 78(6): amended, on 14 November 2018, by [section 228](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374531) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 78(6)(d): amended, on 10 July 2026, by [section 32](../2026/42-regulatory-systems-tribunals-amendment-act-2026.md#LMS1017434) of the Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42).
 - Section 78(7): amended, on 14 November 2018, by [section 228](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374531) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
@@ -1998,7 +2066,7 @@ A licensee or certificate holder or person who employs or engages any repossessi
 - (b) a person specified in subsection (2) has been convicted of an offence under any of the provisions specified in [Schedule 1](#DLM1594663):
 - (c) a person specified in subsection (2) in the course of carrying on the business to which the licence relates uses any dog and, in respect of that dog, is convicted of an offence against any of the provisions of the [Dog Control Act 1996](../1996/13-dog-control-act-1996.md#DLM374409):
 - (d) a person specified in subsection (2), having been convicted of an offence against this Act is, within 3 years after the date of the conviction, again convicted of an offence against this Act:
-- (e) a person specified in subsection (2) has been guilty of misconduct or gross negligence in the course of the business to which the licence relates:
+- (e) a person specified in subsection (2) has been guilty of misconduct or gross negligence (whether or not in the course of the business to which the licence relates):
 - (f) a person specified in subsection (2) has—
   - (i) been convicted outside New Zealand of an offence; or
   - (ii) had an order imposed in relation to him or her by any court or tribunal outside New Zealand, instead of passing sentence, that he or she be treated or cared for in relation to his or her mental impairment:
@@ -2016,6 +2084,7 @@ A licensee or certificate holder or person who employs or engages any repossessi
 
 - Section 80(1): amended, on 14 November 2018, by [section 228](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374531) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 80(1)(aa): inserted, on 29 October 2019, by [section 206](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374504) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 80(1)(e): replaced, on 10 July 2026, by [section 33](../2026/42-regulatory-systems-tribunals-amendment-act-2026.md#LMS1017435) of the Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42).
 
 </details>
 
@@ -2074,7 +2143,7 @@ A licensee or certificate holder or person who employs or engages any repossessi
 - (b) the person by whom he or she is for the time being employed; and
 - (c) the Commissioner of Police; and
 - (d) the complainant (if any) if the complainant is not a constable; and
-- (e) the chief investigator of the Complaints, Investigation, and Prosecution Unit.
+- (e) the chief investigator.
 
 <details><summary>Amendment history</summary>
 
@@ -2084,6 +2153,7 @@ A licensee or certificate holder or person who employs or engages any repossessi
 - Section 81(2): amended, on 14 November 2018, by [section 228](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374531) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 81(5): amended, on 14 November 2018, by [section 228](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374531) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 81(6): amended, on 14 November 2018, by [section 228](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374531) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 81(6)(e): amended, on 10 July 2026, by [section 34](../2026/42-regulatory-systems-tribunals-amendment-act-2026.md#LMS1017436) of the Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42).
 
 </details>
 
@@ -2114,7 +2184,7 @@ This section applies (and, under [section 81](#DLM1594610), an Authority may can
 - (b) the certificate holder has been convicted of an offence under any of the provisions specified in [Schedule 1](#DLM1594663):
 - (c) the certificate holder, in the course of carrying on the business to which the certificate relates, uses any dog and, in respect of that dog, is convicted of an offence against any of the provisions of the [Dog Control Act 1996](../1996/13-dog-control-act-1996.md#DLM374409):
 - (d) the certificate holder, having been convicted of an offence against this Act is, within 3 years after the date of the conviction, again convicted of an offence against this Act:
-- (e) the certificate holder has been guilty of misconduct or gross negligence in the course of carrying out the work to which the certificate relates:
+- (e) the certificate holder has been guilty of misconduct or gross negligence (whether or not in the course of the business to which the certificate of approval relates):
 - (f) the certificate holder has—
   - (i) been convicted outside New Zealand of an offence; or
   - (ii) had an order imposed in relation to him or her by any court or tribunal outside New Zealand, instead of passing sentence, that he or she be treated or cared for in relation to his or her mental impairment:
@@ -2126,6 +2196,7 @@ This section applies (and, under [section 81](#DLM1594610), an Authority may can
 - Section 83: amended, on 14 November 2018, by [section 209(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374507) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 83: amended, on 14 November 2018, by [section 228](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374531) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 83(ab): inserted, on 29 October 2019, by [section 209(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374507) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 83(e): replaced, on 10 July 2026, by [section 35](../2026/42-regulatory-systems-tribunals-amendment-act-2026.md#LMS1017437) of the Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42).
 
 </details>
 
@@ -2593,9 +2664,16 @@ A written statement of either of the following kinds signed by a Licensing Autho
 
 (1) The chief executive of the department of State designated by the Prime Minister must provide a Complaints, Investigation, and Prosecution Unit consisting of employees of that department.
 
-(2) The chief executive of the department designated under subsection (1) must designate an employee of that department to be the chief investigator of the unit.
+(2) The chief executive of the department designated under subsection (1) must designate an employee of that department to be the chief investigator.
 
-(3) The chief investigator of the unit, and persons authorised by the chief investigator, have the powers conferred on them by this Act.
+(3) The chief investigator and authorised persons have the powers conferred on them by this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 100(2): amended, on 10 July 2026, by [section 36(1)](../2026/42-regulatory-systems-tribunals-amendment-act-2026.md#LMS1017438) of the Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42).
+- Section 100(3): amended, on 10 July 2026, by [section 36(2)](../2026/42-regulatory-systems-tribunals-amendment-act-2026.md#LMS1017438) of the Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42).
+
+</details>
 
 <a id="DLM2840747"></a>
 
@@ -2605,13 +2683,17 @@ The functions of the Complaints, Investigation, and Prosecution Unit are—
 
 - (a) to prepare reports on applications for licences and certificates of approval when requested under [Part 2](#DLM1594522):
 - (b) to take part in oral hearings of applications for licences and certificates of approval as provided for in [Part 2](#DLM1594522):
-- (c) to prepare reports on complaints against licensees and certificate holders and matters referred by an Authority when requested under [Part 4](#DLM1594597):
+- (c) to prepare reports on complaints against licensees, certificate holders, and persons referred to in [section 73AAA(1)(a) or (b)](#LMS1641608) and matters referred by an Authority when requested under [Part 4](#DLM1594597):
 - (d) to take part in disciplinary hearings as provided for in [Part 4](#DLM1594597):
-- (e) to institute prosecutions for contraventions of this Act, and regulations made under this Act, in the cases that the chief investigator of the unit considers appropriate.
+- (e) to institute prosecutions for contraventions of this Act, and regulations made under this Act, in the cases that the chief investigator considers appropriate:
+- (f) to carry out investigations necessary or desirable for the performing of functions under paragraphs (a) to (e).
 
 <details><summary>Amendment history</summary>
 
+- Section 101(c): amended, on 10 July 2026, by [section 37(1)](../2026/42-regulatory-systems-tribunals-amendment-act-2026.md#LMS1017439) of the Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42).
 - Section 101(c): amended, on 14 November 2018, by [section 228](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374531) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 101(e): amended, on 10 July 2026, by [section 37(2)](../2026/42-regulatory-systems-tribunals-amendment-act-2026.md#LMS1017439) of the Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42).
+- Section 101(f): inserted, on 10 July 2026, by [section 37(3)](../2026/42-regulatory-systems-tribunals-amendment-act-2026.md#LMS1017439) of the Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42).
 
 </details>
 
@@ -2673,18 +2755,18 @@ If a party to proceedings before the District Court under [section 102](#DLM1594
 
 <a id="DLM1594637"></a>
 
-#### 104 Power of Police and Complaints, Investigation, and Prosecution Unit to require information
+#### 104 Power of Police and Complaints, Investigation, and Prosecution Unit to require information for law enforcement purposes
 
-(1) Any constable or a person authorised by the chief investigator of the Complaints, Investigation, and Prosecution Unit (**authorised person**) who has reasonable cause to suspect that a person has committed or is committing or is attempting to commit any offence against this Act may require that person to give particulars of his or her—
+(1) Any constable, the chief investigator, or an authorised person who has reasonable cause to suspect that a person has committed or is committing or is attempting to commit any offence against this Act may require that person to give particulars of his or her—
 
 - (a) name and address; and
 - (b) date of birth.
 
-(2) If the constable or authorised person has reasonable grounds to suspect that any particulars provided under subsection (1) are false, he or she may require the person to supply satisfactory evidence of those particulars.
+(2) If the constable, chief investigator, or authorised person has reasonable grounds to suspect that any particulars provided under subsection (1) are false, he or she may require the person to supply satisfactory evidence of those particulars.
 
-(3) If any person, without reasonable excuse, refuses or fails to supply any particulars or evidence when required to do so by any constable or authorised person under this section, and persists in that refusal or failure after being cautioned by the constable or authorised person, that person may be arrested, without warrant, by any constable.
+(3) If any person, without reasonable excuse, refuses or fails to supply any particulars or evidence when required to do so by a constable, the chief investigator, or an authorised person under this section, and persists in that refusal or failure after being cautioned by the constable, chief investigator, or authorised person, that person may be arrested, without warrant, by any constable.
 
-(4) A person commits an offence who, having been required by a constable or authorised person to supply particulars or evidence under this section, without reasonable excuse,—
+(4) A person commits an offence who, having been required by a constable, the chief investigator, or an authorised person to supply particulars or evidence under this section, without reasonable excuse,—
 
 - (a) refuses or fails to supply the particulars or evidence; or
 - (b) knowingly or recklessly supplies any particulars or evidence that are false in a material respect.
@@ -2693,7 +2775,41 @@ If a party to proceedings before the District Court under [section 102](#DLM1594
 
 <details><summary>Amendment history</summary>
 
+- Section 104 heading: amended, on 10 July 2026, by [section 38(1)](../2026/42-regulatory-systems-tribunals-amendment-act-2026.md#LMS1017440) of the Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42).
+- Section 104(1): amended, on 10 July 2026, by [section 38(2)](../2026/42-regulatory-systems-tribunals-amendment-act-2026.md#LMS1017440) of the Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42).
+- Section 104(2): amended, on 10 July 2026, by [section 38(3)](../2026/42-regulatory-systems-tribunals-amendment-act-2026.md#LMS1017440) of the Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42).
+- Section 104(3): amended, on 10 July 2026, by [section 38(4)](../2026/42-regulatory-systems-tribunals-amendment-act-2026.md#LMS1017440) of the Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42).
+- Section 104(3): amended, on 10 July 2026, by [section 38(5)](../2026/42-regulatory-systems-tribunals-amendment-act-2026.md#LMS1017440) of the Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42).
+- Section 104(4): amended, on 10 July 2026, by [section 38(6)](../2026/42-regulatory-systems-tribunals-amendment-act-2026.md#LMS1017440) of the Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42).
 - Section 104(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
+<a id="LMS1641966"></a>
+
+#### 104A Power of Complaints, Investigation, and Prosecution Unit to require information for regulatory purposes
+
+(1) The chief investigator or an authorised person may, by written notice, require a person to produce documents or other information in the possession or control of the person.
+
+(2) However, notice may only be given if the chief investigator or authorised person is satisfied that the documents or information are reasonably necessary for carrying out 1 or more of the functions of the Complaints, Investigation, and Prosecution Unit in [section 101](#DLM2840747).
+
+(3) The written notice must contain the following information:
+
+- (a) what information or documents must be provided:
+- (b) when and to whom the information or documents must be provided.
+
+(4) The notice may specify the manner or format in which the information or documents are to be provided.
+
+(5) A person commits an offence if the person, without reasonable excuse, refuses or fails to comply with a requirement to provide information or documents in accordance with a notice under this section.
+
+(6) A person who commits an offence is liable on conviction,—
+
+- (a) in the case of an individual, to a fine not exceeding $10,000; or
+- (b) in the case of a body corporate, to a fine not exceeding $20,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 104A: inserted, on 10 July 2026, by [section 39](../2026/42-regulatory-systems-tribunals-amendment-act-2026.md#LMS1017442) of the Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42).
 
 </details>
 
@@ -2703,12 +2819,13 @@ If a party to proceedings before the District Court under [section 102](#DLM1594
 
 A person commits an offence, and is liable on conviction to a fine not exceeding $20,000, who—
 
-- (a) is required by or under this Act to provide information to a Licensing Authority, a person authorised by the chief investigator of the Complaints, Investigation, and Prosecution Unit, or a constable; and
+- (a) is required by or under this Act to provide information to a Licensing Authority, the chief investigator, an authorised person, or a constable; and
 - (b) gives false information knowing that it is false or being reckless as to whether it is false.
 
 <details><summary>Amendment history</summary>
 
 - Section 105: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 105(a): amended, on 10 July 2026, by [section 40](../2026/42-regulatory-systems-tribunals-amendment-act-2026.md#LMS1017443) of the Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42).
 - Section 105(a): amended, on 14 November 2018, by [section 228](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374531) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
@@ -2973,13 +3090,25 @@ If a Licensing Authority is satisfied that a holder of a licence or certificate 
 - (b) in the case of a licensee, at his or her registered office, principal place of business, or at any other place of business specified in his or her licence; or
 - (c) in the case of a certificate holder, at the place of business at which he or she is employed or engaged.
 
-(3) In the absence of proof to the contrary, a notice or other document sent by post in accordance with subsection (1) or (2) must be treated as having been given to the person at the time when the letter would have been delivered in the ordinary course of post.
+(2A) A written notice under [section 104A](#LMS1641966) may be served on a person (other than a holder of a licence or certificate of approval) by—
+
+- (a) delivering it in person; or
+- (b) leaving it or sending it by post addressed to the person at the person’s usual or last known place of residence or the place of business at which the person is employed or engaged.
+
+(3) In the absence of proof to the contrary, a notice or other document sent by post in accordance with subsection (1), (2), or (2A) must be treated as having been given to the person at the time when the letter would have been delivered in the ordinary course of post.
 
 (4) In proving service of the notice, it is sufficient to prove that it was properly addressed and posted.
 
 (5) Where under this Act any notice or other document is to be given to or served on the Police, it may be given to or served on the senior member, for the time being, of the police in the district or place of residence of the applicant, or holder of the licence or certificate of approval, to whom the notice or other document relates.
 
 1974 No 48 [s 72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/48-private-investigators-and-security-guards-act-1974.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 116(2A): inserted, on 10 July 2026, by [section 41(1)](../2026/42-regulatory-systems-tribunals-amendment-act-2026.md#LMS1017444) of the Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42).
+- Section 116(3): amended, on 10 July 2026, by [section 41(2)](../2026/42-regulatory-systems-tribunals-amendment-act-2026.md#LMS1017444) of the Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42).
+
+</details>
 
 <a id="DLM1594652"></a>
 
@@ -3318,6 +3447,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42): [Part 4](../2026/42-regulatory-systems-tribunals-amendment-act-2026.md#LMS1017445)
 
 Crimes Legislation (Stalking and Harassment) Amendment Act 2025 (2025 No 72): Part 2 [subpart 5](../2025/72-crimes-legislation-stalking-and-harassment-amendment-act-2025.md#LMS1015387)
 
