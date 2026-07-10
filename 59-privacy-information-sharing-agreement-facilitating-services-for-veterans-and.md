@@ -10,7 +10,9 @@ gazetted: "2024-05-09"
 
 # Privacy (Information Sharing Agreement Facilitating Services for Veterans and Other Claimants) Order 2024
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/59-privacy-information-sharing-agreement-facilitating-services-for-veterans-and.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2024/59-privacy-information-sharing-agreement-facilitating-services-for-veterans-and.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2024/59-privacy-information-sharing-agreement-facilitating-services-for-veterans-and.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2024/59/en/2024-05-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/59-privacy-information-sharing-agreement-facilitating-services-for-veterans-and.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2024/59-privacy-information-sharing-agreement-facilitating-services-for-veterans-and.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2024/59-privacy-information-sharing-agreement-facilitating-services-for-veterans-and.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2024/59/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 10 July 2026
 
 Cindy Kiro, Governor-General
 
@@ -19,6 +21,12 @@ Cindy Kiro, Governor-General
 At Wellington this 7th day of May 2024
 
 Present:<br>The Right Hon Christopher Luxon presiding in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This order is administered by the New Zealand Defence Force.
 
 This order is made under [sections 145 to 147](../../../act/public/2020/31-privacy-act-2020.md#LMS23577) of the [Privacy Act 2020](../../../act/public/2020/31-privacy-act-2020.md#LMS23193)—
 
@@ -78,7 +86,7 @@ In this order, unless the context otherwise requires,—
 
 **Health Information Privacy Code** means the Health Information Privacy Code 2020 issued by the Privacy Commissioner under [section 33](../../../act/public/2020/31-privacy-act-2020.md#LMS23369) of the Act
 
-**Health NZ** means Health New Zealand established under [section 11](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575490) of the Pae Ora (Healthy Futures) Act 2022
+**Health NZ** means Health New Zealand established under [section 11](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575490) of the Healthy Futures (Pae Ora) Act 2022
 
 **information privacy principle** means an information privacy principle in [section 22](../../../act/public/2020/31-privacy-act-2020.md#LMS23342) of the Act
 
@@ -112,7 +120,7 @@ In this order, unless the context otherwise requires,—
 
 - (a) a Working For Families tax credit payable under the [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md#DLM1512300) and the [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md#DLM348342):
 - (b) a community services card available under regulations made, or deemed to have been made, under 1 or both of—
-  - (i) [section 102](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575629) of the Pae Ora (Healthy Futures) Act 2022; and
+  - (i) [section 102](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575629) of the Healthy Futures (Pae Ora) Act 2022; and
   - (ii) [section 437](../../../act/public/2018/32-social-security-act-2018.md#DLM6784009) of the Social Security Act 2018:
 - (c) a student loan payable under the student loan scheme as defined in [section 4(1)](../../../act/public/2011/62-student-loan-scheme-act-2011.md#DLM3179936) of the Student Loan Scheme Act 2011:
 - (d) a student allowance payable under the [Education and Training Act 2020](../../../act/public/2020/38-education-and-training-act-2020.md#LMS170674):
@@ -123,6 +131,13 @@ In this order, unless the context otherwise requires,—
 **veteran** has the same meaning as in [section 7](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537730) of the Veterans’ Support Act 2014
 
 **Veterans’ Affairs** means the unit of the NZDF established under [section 198](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5538062) of the Veterans’ Support Act 2014.
+
+<details><summary>Amendment history</summary>
+
+- Clause 3 **Health NZ**: amended, on 10 July 2026, by [section 41(2)](../../../act/public/2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
+- Clause 3 **subsidy** paragraph (b)(i): amended, on 10 July 2026, by [section 41(2)](../../../act/public/2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
+
+</details>
 
 <a id="LMS954473"></a>
 
@@ -707,50 +722,26 @@ The Registrar-General may share the personal information about an individual spe
 
 Rachel Hayward,<br>Clerk of the Executive Council.
 
-<a id="LMS954555"></a>
-
-## Explanatory note
-
-**This note is not part of the order but is intended to indicate its general effect.**
-
-This order, which comes into force on 6 June 2024, approves an information sharing agreement entered into under the [Privacy Act 2020](../../../act/public/2020/31-privacy-act-2020.md#LMS23193) (the **Act**) between the following:
-
-- the Accident Compensation Corporation:
-- the Department of Corrections:
-- the Department of Internal Affairs:
-- Health New Zealand:
-- the New Zealand Customs Service:
-- the New Zealand Defence Force:
-- the Ministry of Education:
-- the Ministry of Health:
-- the Ministry of Social Development:
-- the Registrar-General of Births, Deaths, Marriages, and Relationships:
-- Veterans’ Affairs New Zealand.
-
-Veterans’ Affairs New Zealand is the lead agency for the agreement.
-
-Under the agreement, a party can share with another party the personal information it holds as set out in *new Schedules 1 to 11*.
-
-The sharing of this information between the parties is intended to facilitate—
-
-- the accurate and efficient assessment of eligibility for and entitlement to receive services that a veteran or other claimant applies for or elects to utilise; and
-- the accurate and efficient delivery of services that a veteran or other claimant applies for or elects to utilise.
-
-The purposes for which the personal information may be shared (*see clause 6*) include notifying an individual of services that they may be eligible for or entitled to access, assessing or reassessing the eligibility or entitlement of a veteran or other claimant for services, and facilitating the rehabilitation and treatment of a veteran.
-
-This order inserts into [Schedule 2](../../../act/public/2020/31-privacy-act-2020.md#LMS23733) of the Act information regarding the agreement that is required to be inserted under 147 of the Act.
-
-**Regulatory impact statement**
-
-Veterans’ Affairs New Zealand produced a regulatory impact statement on 28 April 2023 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-A copy of this regulatory impact statement can be found at—
-
-- https://www.nzdf.mil.nz/media-centre/search-our-libraries/documents/
-- https://treasury.govt.nz/publications/informationreleases/ris
-
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 9 May 2024.
 
-This order is administered by the New Zealand Defence Force.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Privacy (Information Sharing Agreement Facilitating Services for Veterans and Other Claimants) Order 2024 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40): [section 41(2)](../../../act/public/2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628)
