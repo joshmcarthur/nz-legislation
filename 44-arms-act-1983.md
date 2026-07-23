@@ -9,9 +9,9 @@ assent: "1983-11-29"
 
 # Arms Act 1983
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1983/44-arms-act-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1983/44-arms-act-1983.md) · [Official version](https://www.legislation.govt.nz/act/public/1983/44/en/2026-05-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1983/44-arms-act-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1983/44-arms-act-1983.md) · [Official version](https://www.legislation.govt.nz/act/public/1983/44/en/2026-07-23B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 May 2026
+**Version as at:** 23 July 2026
 
 **Assent:** 29 November 1983
 
@@ -153,6 +153,8 @@ Title
 
 **firearms prohibition order** or **FPO** means an order made against a person by a court under [section 39A](#LMS784850)
 
+**foreign in-flight security officer** has the same meaning as in [section 5](../2023/10-civil-aviation-act-2023.md#LMS49500) of the Civil Aviation Act 2023
+
 **gang** has the meaning given to it by [section 4](../2024/36-gangs-act-2024.md#LMS939379) of the Gangs Act 2024
 
 **health practitioner** means a health practitioner registered with the Medical Council of New Zealand, a nurse practitioner registered with the Nursing Council of New Zealand, a psychologist registered with the New Zealand Psychologists Board, or a duly authorised officer under the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175)
@@ -160,6 +162,8 @@ Title
 **imitation firearm** means anything that has the appearance of being a firearm capable of discharging any shot, bullet, missile, or other projectile, whether or not it is capable of discharging any shot, bullet, missile, or other projectile
 
 **improvement notice** means a notice issued under [section 60](#DLM73311)
+
+**in-flight security officer** has the same meaning as in [section 5](../2023/10-civil-aviation-act-2023.md#LMS49500) of the Civil Aviation Act 2023
 
 **kea gun** means a single shot pistol that is chambered for a .410 inch shot cartridge
 
@@ -311,9 +315,11 @@ Title
 - Section 2(1) **exempt person**: amended, on 25 June 2020, by [section 6(4)](../2020/23-arms-legislation-act-2020.md#LMS256614) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 2(1) **explosive** paragraph (d): substituted, on 2 July 2001, by [section 149](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385160) of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
 - Section 2(1) **firearms prohibition order** or **FPO**: inserted, on 15 November 2022, by [section 4](../2022/41-firearms-prohibition-orders-legislation-act-2022.md#LMS618357) of the Firearms Prohibition Orders Legislation Act 2022 (2022 No 41).
+- Section 2(1) **foreign in-flight security officer**: inserted, on 23 July 2026, by [section 7](../2023/11-civil-aviation-amendment-act-2023.md#LMS825990) of the Civil Aviation Amendment Act 2023 (2023 No 11).
 - Section 2(1) **gang**: inserted, on 2 March 2025, by [section 4](../2024/34-firearms-prohibition-orders-legislation-amendment-act-2024.md#LMS939500) of the Firearms Prohibition Orders Legislation Amendment Act 2024 (2024 No 34).
 - Section 2(1) **health practitioner**: inserted, on 25 June 2020, by [section 6(1)](../2020/23-arms-legislation-act-2020.md#LMS256614) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 2(1) **improvement notice**: inserted, on 25 June 2020, by [section 6(1)](../2020/23-arms-legislation-act-2020.md#LMS256614) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 2(1) **in-flight security officer**: inserted, on 23 July 2026, by [section 7](../2023/11-civil-aviation-amendment-act-2023.md#LMS825990) of the Civil Aviation Amendment Act 2023 (2023 No 11).
 - Section 2(1) **manufacture**: inserted, on 25 June 2020, by [section 6(1)](../2020/23-arms-legislation-act-2020.md#LMS256614) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 2(1) **member of the Police**: substituted, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 - Section 2(1) **military style semi-automatic firearm**: repealed, on 12 April 2019, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
@@ -460,7 +466,8 @@ In this Act, **prohibited ammunition** means any ammunition declared by the Gove
   - (va) a civilian employee of the Ministry of Defence, so long as the person carries or possesses any firearms or other items regulated by or under this Act under the direct supervision of a member of the New Zealand Defence Force; or
   - (vb) a Customs officer; or
   - (vi) an employee of the body that, immediately before the commencement of the [Arms Amendment Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/53-arms-amendment-act-2000.md) was known as the Institute of Environmental Science and Research Ltd; or
-  - (vii) a person working in any forensic laboratory or facility that provides forensic services to the Police:
+  - (vii) a person working in any forensic laboratory or facility that provides forensic services to the Police; or
+  - (viii) an in-flight security officer or a foreign in-flight security officer:
 - (ab) by a member of the New Zealand Defence Force or a member of the Police in the course of exercising any power or performing any function under the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920):
 - (ac) by a member of the New Zealand Defence Force or a constable who is an enforcement officer as defined in [section 4(1)](../2022/23-maritime-powers-act-2022.md#LMS424564) of the Maritime Powers Act 2022 in the course of exercising any power or performing any function under that Act:
 - (b) by any other person authorised pursuant to regulations made under this Act to carry or possess arms items, ammunition, or explosives belonging to the Crown.
@@ -506,6 +513,8 @@ In this Act, **prohibited ammunition** means any ammunition declared by the Gove
 - Section 3(2)(a)(v): replaced, on 25 June 2020, by [section 9(3)](../2020/23-arms-legislation-act-2020.md#LMS256615) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 3(2)(a)(va): inserted, on 25 June 2020, by [section 9(3)](../2020/23-arms-legislation-act-2020.md#LMS256615) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 3(2)(a)(vb): inserted, on 25 June 2020, by [section 9(3)](../2020/23-arms-legislation-act-2020.md#LMS256615) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 3(2)(a)(vii): amended, on 23 July 2026, by [section 7](../2023/11-civil-aviation-amendment-act-2023.md#LMS825990) of the Civil Aviation Amendment Act 2023 (2023 No 11).
+- Section 3(2)(a)(viii): inserted, on 23 July 2026, by [section 7](../2023/11-civil-aviation-amendment-act-2023.md#LMS825990) of the Civil Aviation Amendment Act 2023 (2023 No 11).
 - Section 3(2)(ab): inserted, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 3(2)(ac): inserted, on 21 May 2022, by [section 48](../2022/23-maritime-powers-act-2022.md#LMS424635) of the Maritime Powers Act 2022 (2022 No 23).
 - Section 3(2)(b): amended, on 25 June 2020, by [section 9(4)](../2020/23-arms-legislation-act-2020.md#LMS256615) of the Arms Legislation Act 2020 (2020 No 23).
@@ -7449,6 +7458,8 @@ Crimes Legislation (Stalking and Harassment) Amendment Act 2025 (2025 No 72): Pa
 [Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Act 2025](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/15-arms-shooting-clubs-shooting-ranges-and-other-matters-amendment-act-2025.md) (2025 No 15)
 
 Firearms Prohibition Orders Legislation Amendment Act 2024 (2024 No 34): [Part 1](../2024/34-firearms-prohibition-orders-legislation-amendment-act-2024.md#LMS939521)
+
+Civil Aviation Amendment Act 2023 (2023 No 11): [section 7](../2023/11-civil-aviation-amendment-act-2023.md#LMS825990)
 
 Criminal Activity Intervention Legislation Act 2023 (2023 No 7): Part 1 [subpart 2](../2023/7-criminal-activity-intervention-legislation-act-2023.md#LMS754022)
 
