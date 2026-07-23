@@ -9,15 +9,13 @@ assent: "2007-09-25"
 
 # Aviation Crimes Amendment Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/88-aviation-crimes-amendment-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/88-aviation-crimes-amendment-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/88-aviation-crimes-amendment-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/88/en/2008-04-11B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/88-aviation-crimes-amendment-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/88-aviation-crimes-amendment-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/88-aviation-crimes-amendment-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/88/en/2026-07-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 11 April 2008
+**Version as at:** 23 July 2026
 
 **Assent:** 25 September 2007
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
-
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+Changes authorised by [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019 have been made in this consolidation. See the notes at the end of this consolidation for further details.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -37,7 +35,8 @@ This Act is the Aviation Crimes Amendment Act 2007.
 
 <details><summary>Amendment history</summary>
 
-- Section 2(2): sections 7 and 8 brought into force, on 11 April 2008, by the [Aviation Crimes Amendment Act 2007 Commencement Order 2008](../../../secondary-legislation/pco-drafted/2008/61-aviation-crimes-amendment-act-2007-commencement-order-2008.md#DLM1195700) (SR 2008/61).
+- Section 2(2): sections 4(1), 9, and 10 brought into force, on 23 July 2026, by [clause 2](../../../secondary-legislation/pco-drafted/2026/192-aviation-crimes-amendment-act-2007-commencement-order-2026.md#LMS1621548) of the Aviation Crimes Amendment Act 2007 Commencement Order 2026 (SL 2026/192).
+- Section 2(2): sections 7 and 8 brought into force, on 11 April 2008, by [clause 2](../../../secondary-legislation/pco-drafted/2008/61-aviation-crimes-amendment-act-2007-commencement-order-2008.md#DLM1195705) of the Aviation Crimes Amendment Act 2007 Commencement Order 2008 (SR 2008/61).
 
 </details>
 
@@ -45,7 +44,7 @@ This Act is the Aviation Crimes Amendment Act 2007.
 
 #### 3 Principal Act amended
 
-Sections [4 to 10](#DLM968767) amend the Aviation Crimes Act 1972.
+[Sections 4 to 10](#DLM968767) amend the [Aviation Crimes Act 1972](../1972/137-aviation-crimes-act-1972.md#DLM409116).
 
 2007-09-26
 
@@ -69,31 +68,37 @@ OIC
 
 #### 4 Interpretation
 
-(1) Section 2(1) is amended by inserting the following definitions in their appropriate alphabetical order:
+(1) [Section 2(1)](../1972/137-aviation-crimes-act-1972.md#DLM409123) is amended by inserting the following definitions in their appropriate alphabetical order:
 
-> **foreign in-flight security officer** has the same meaning as in section 2 of the Civil Aviation Act 1990
+> **foreign in-flight security officer** has the same meaning as in section 5 of the Civil Aviation Act 2023
 >
-> **in-flight security officer** has the same meaning as in section 2 of the Civil Aviation Act 199
+> **in-flight security officer** means a constable authorised under section 15A
 
-(2) Section 2(1) is amended by inserting the following definition in its appropriate alphabetical order:
+(2) [Section 2(1)](../1972/137-aviation-crimes-act-1972.md#DLM409123) is amended by inserting the following definition in its appropriate alphabetical order:
 
 > **security enhanced area** has the same meaning as in section 2 of the Civil Aviation Act 1990
 
-(3) Section 2(1) is amended by inserting the following definition in its appropriate alphabetical order:
+(3) [Section 2(1)](../1972/137-aviation-crimes-act-1972.md#DLM409123) is amended by inserting the following definition in its appropriate alphabetical order:
 
 > **sterile area** has the same meaning as in section 2 of the Civil Aviation Act 1990
+
+<details><summary>Amendment history</summary>
+
+- Section 4(1): amended, on 23 July 2026, by [section 7](../2023/11-civil-aviation-amendment-act-2023.md#LMS825990) of the Civil Aviation Amendment Act 2023 (2023 No 11).
+
+</details>
 
 <a id="DLM968776"></a>
 
 #### 5 Taking firearms, explosives, etc, on to aircraft
 
-(1) The heading to section 11 is amended by adding “**or into sterile area or security enhanced area**”.
+(1) The heading to [section 11](../1972/137-aviation-crimes-act-1972.md#DLM409201) is amended by adding “**or into sterile area or security enhanced area**”.
 
-(2) Section 11(1) is amended by adding “; or” and the following paragraph:
+(2) [Section 11(1)](../1972/137-aviation-crimes-act-1972.md#DLM409201) is amended by adding “; or” and the following paragraph:
 
 > - (e) an imitation of an item or substance specified in paragraphs (a) to (d).
 
-(3) Section 11 is amended by inserting the following subsections after subsection (1):
+(3) [Section 11](../1972/137-aviation-crimes-act-1972.md#DLM409201) is amended by inserting the following subsections after subsection (1):
 
 > (1A) Every person commits an offence and is liable on conviction on indictment to imprisonment for a term not exceeding 5 years, who, without lawful authority or reasonable excuse, takes, or attempts to take, into a sterile area or a security enhanced area an item or substance specified in subsection (1).
 >
@@ -104,7 +109,7 @@ OIC
 >   - (i) causing bodily injury or of endangering the safety of an aircraft or an airport when combined with another item or substance; or
 >   - (ii) activating another item or substance that is capable of causing bodily injury or of endangering the safety of an aircraft or an airport
 
-(4) Section 11 is amended by adding the following subsection:
+(4) [Section 11](../1972/137-aviation-crimes-act-1972.md#DLM409201) is amended by adding the following subsection:
 
 > (3) For the purposes of this section, **dangerous or offensive weapon** means any item or substance capable of being used to endanger the safety of an aircraft or cause bodily injury.
 
@@ -112,7 +117,7 @@ OIC
 
 #### 6 New section 12 substituted
 
-Section 12 is repealed and the following section substituted:
+[Section 12](../1972/137-aviation-crimes-act-1972.md#DLM409204) is repealed and the following section substituted:
 
 > #### 12 Search of passengers, baggage, and cargo
 >
@@ -162,9 +167,9 @@ Section 12 is repealed and the following section substituted:
 
 #### 7 Search of persons declining to allow search
 
-(1) Section 13(1) is amended by omitting “paragraph (a), paragraph (b), paragraph (c), or paragraph (d) of section 11 of this Act” and substituting “paragraph (a), (b), (c), (d), or (e) of section 11(1)”.
+(1) [Section 13(1)](../1972/137-aviation-crimes-act-1972.md#DLM409207) is amended by omitting “paragraph (a), paragraph (b), paragraph (c), or paragraph (d) of section 11 of this Act” and substituting “paragraph (a), (b), (c), (d), or (e) of section 11(1)”.
 
-(2) Section 13 is amended by adding the following subsection after subsection (3):
+(2) [Section 13](../1972/137-aviation-crimes-act-1972.md#DLM409207) is amended by adding the following subsection after subsection (3):
 
 > (4) With respect to a search made under subsection (1), a member of the police may use any aid or device that is reasonably necessary to facilitate the search, including (but not limited to) a dog, chemical substance, or x-ray or imaging equipment, or some other mechanical, electrical, or electronic device.
 
@@ -172,21 +177,21 @@ Section 12 is repealed and the following section substituted:
 
 #### 8 Evidence of offences
 
-Section 14(1) is amended by inserting “or sections 80, 80B, and 80C of the Civil Aviation Act 1990” after “section 13 of this Act”.
+[Section 14(1)](../1972/137-aviation-crimes-act-1972.md#DLM409209) is amended by inserting “or sections 80, 80B, and 80C of the Civil Aviation Act 1990” after “section 13 of this Act”.
 
 <a id="DLM968783"></a>
 
 #### 9 Powers of aircraft commander
 
-(1) Section 15(6) is amended by omitting “of this section” and substituting “or to enable an in-flight security officer to deliver a person under section 15D(4)”.
+(1) [Section 15(6)](../1972/137-aviation-crimes-act-1972.md#DLM409213) is amended by omitting “of this section” and substituting “or to enable an in-flight security officer to deliver a person under section 15D(4)”.
 
-(2) Section 15(7) is amended by omitting “of this section” and substituting “or intends to enable an in-flight security officer to deliver a person under section 15D(4)”.
+(2) [Section 15(7)](../1972/137-aviation-crimes-act-1972.md#DLM409213) is amended by omitting “of this section” and substituting “or intends to enable an in-flight security officer to deliver a person under section 15D(4)”.
 
 <a id="DLM968784"></a>
 
 #### 10 New sections 15A to 15G inserted
 
-The following sections are inserted after section 15:
+The following sections are inserted after [section 15](../1972/137-aviation-crimes-act-1972.md#DLM409213):
 
 > #### 15A Commissioner of Police may authorise members of police to be in-flight security officers
 >
@@ -196,12 +201,17 @@ The following sections are inserted after section 15:
 >
 > (3) When forming his or her views, the Director of Civil Aviation must, as he or she considers appropriate, have regard to the views of representative groups in the aviation industry.
 >
-> #### 15B In-flight security officers may possess, carry, and use firearms, weapons, ammunition, and other equipment on board certain aircraft in certain circumstances
+> #### 15B In-flight security officers may possess, carry, and use firearms, weapons, ammunition, and other equipment in certain circumstances
 >
-> Despite section 11, an in-flight security officer may, on board an aircraft operated by an operator certified under Part 119 of the Civil Aviation Rules, possess, carry, and use a firearm, weapon, ammunition, or other equipment that the Director of Civil Aviation has approved under section 77D of the Civil Aviation Act 1990 if—
+> (1) Despite section 11, an in-flight security officer may, on board an aircraft operated by an operator certified under Part 119 of the Civil Aviation Rules, possess, carry, and use a firearm, a weapon, ammunition, or other equipment that the Director of Civil Aviation has approved under section 162A of the Civil Aviation Act 2023 if—
 >
 > - (a) the officer is on duty; and
 > - (b) the aircraft is in flight.
+>
+> (2) Despite section 11(1A), an in-flight security officer may, in a landside security area, a sterile area, or a security enhanced area declared by the Director in accordance with Part 5 of the Civil Aviation Act 2023, possess, carry, and use a firearm, a weapon, ammunition, or other equipment that the Director of Civil Aviation has approved under section 162A of the Civil Aviation Act 2023 if the officer—
+>
+> - (a) is on duty; and
+> - (b) is accompanying a foreign in-flight security officer or class of foreign in-flight security officers authorised under section 162B of the Civil Aviation Act 2023.
 >
 > #### 15C In-flight security officers may take action or measures reasonably necessary to restore or preserve control of aircraft
 >
@@ -269,16 +279,26 @@ The following sections are inserted after section 15:
 > - (a) the person acts in good faith; and
 > - (b) the force is reasonable.
 
-**Notes**
+<details><summary>Amendment history</summary>
+
+- Section 10: amended, on 23 July 2026, by [section 7](../2023/11-civil-aviation-amendment-act-2023.md#LMS825990) of the Civil Aviation Amendment Act 2023 (2023 No 11).
+
+</details>
+
+**Consolidation notes**
 
 ### 1 General
 
-This is an eprint of the Aviation Crimes Amendment Act 2007. It incorporates all the amendments to the Aviation Crimes Amendment Act 2007 as at 11 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 5 November 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is a consolidation of the Aviation Crimes Amendment Act 2007 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-### 2 About this eprint
+### 2 About this consolidation
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This consolidation is not an official version of the legislation under [section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+### 3 Amendments incorporated in this consolidation
+
+[Aviation Crimes Amendment Act 2007 Commencement Order 2026](../../../secondary-legislation/pco-drafted/2026/192-aviation-crimes-amendment-act-2007-commencement-order-2026.md#LMS1621544) (SL 2026/192)
+
+Civil Aviation Amendment Act 2023 (2023 No 11): [section 7](../2023/11-civil-aviation-amendment-act-2023.md#LMS825990)
 
 [Aviation Crimes Amendment Act 2007 Commencement Order 2008](../../../secondary-legislation/pco-drafted/2008/61-aviation-crimes-amendment-act-2007-commencement-order-2008.md#DLM1195700) (SR 2008/61)
