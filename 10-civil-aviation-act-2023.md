@@ -9,9 +9,9 @@ assent: "2023-04-05"
 
 # Civil Aviation Act 2023
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/10-civil-aviation-act-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2023/10-civil-aviation-act-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2023/10-civil-aviation-act-2023.md) · [Official version](https://www.legislation.govt.nz/act/public/2023/10/en/2026-05-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/10-civil-aviation-act-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2023/10-civil-aviation-act-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2023/10-civil-aviation-act-2023.md) · [Official version](https://www.legislation.govt.nz/act/public/2023/10/en/2026-07-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 May 2026
+**Version as at:** 23 July 2026
 
 **Assent:** 5 April 2023
 
@@ -21,7 +21,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-This Act is administered by the Ministry of Transport.
+This Act is administered by the Ministry for Cities, Environment, Regions, and Transport.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -89,7 +89,7 @@ In this Act, unless the context otherwise requires,—
 
 **accounting period**, in [Part 7](#LMS352512), has the meaning given to it in [section 218](#LMS352478)
 
-**accredited medical conclusion**, in [Schedule 2](#LMS143411), has the meaning given to it in [clause 1(1) of Schedule 2](#LMS143428)
+**accredited medical conclusion**, in [Schedule 2](#LMS143411), has the meaning given to it in [clause 1(1)](#LMS143428) of Schedule 2
 
 **accredited verification body**, in [subpart 3](#LMS309662) of Part 6, has the meaning given to it in [section 205](#LMS309688)
 
@@ -316,6 +316,11 @@ In this Act, unless the context otherwise requires,—
 
 **flight information service** means an air traffic service provided for the purpose of giving advice and information intended for the safe and efficient conduct of flights
 
+**foreign in-flight security officer** means an enforcement officer or authorised person from a country other than New Zealand who is—
+
+- (a) authorised to act on an aircraft that is in flight by the State that has issued the air operating certificate (or its equivalent) under which the air operation is conducted; and
+- (b) subject to an in-flight security officer arrangement or agreement between New Zealand and the State that has issued the air operating certificate (or its equivalent) under which the air operation is conducted
+
 **foreign international airline**, in [subpart 1](#LMS183420) of Part 6, has the meaning given to it in [section 174](#LMS49840)
 
 **Guadalajara Convention**, in [subpart 2](#LMS49941) of Part 8, has the meaning given to it in [section 254](#LMS49925)
@@ -333,6 +338,8 @@ In this Act, unless the context otherwise requires,—
 **identified aerodrome activity**, in [Part 7](#LMS352512) and [section 411](#LMS187849), has the meaning given to it in [section 218](#LMS352478)
 
 **incident** means any occurrence, other than an accident, that is associated with the operation of an aircraft and affects, or could affect, the safety of operation
+
+**in-flight security officer** means a constable authorised under [section 15A](../1972/137-aviation-crimes-act-1972.md#LMS1646990) of the Aviation Crimes Act 1972
 
 **infringement fee**, in relation to an infringement offence, means the infringement fee specified in this Act for the offence or prescribed in regulations
 
@@ -515,6 +522,13 @@ In this Act, unless the context otherwise requires,—
 - (b) includes an offence to which [section 391](#LMS49778) applies
 
 **Warsaw Convention**, in [subpart 2](#LMS49941) of Part 8, has the meaning given to it in [section 254](#LMS49925).
+
+<details><summary>Amendment history</summary>
+
+- Section 5 **foreign in-flight security officer**: inserted, on 23 July 2026, by [section 4](11-civil-aviation-amendment-act-2023.md#LMS825984) of the Civil Aviation Amendment Act 2023 (2023 No 11).
+- Section 5 **in-flight security officer**: inserted, on 23 July 2026, by [section 4](11-civil-aviation-amendment-act-2023.md#LMS825984) of the Civil Aviation Amendment Act 2023 (2023 No 11).
+
+</details>
 
 <a id="LMS49502"></a>
 
@@ -714,16 +728,16 @@ The transitional, savings, and related provisions set out in [Schedule 1](#LMS50
 - (k) powers of a court to grant injunctions against breaches of civil aviation legislation (*see* [subpart 12](#LMS187846)):
 - (l) powers of the Minister to intervene on grounds of national security in relation to participation in the civil aviation system (*see* [subpart 13](#LMS159018)):
 - (m) general offences (*see* [subpart 14](#LMS159024)) and a penalty for offences involving commercial gain (*see* [subpart 15](#LMS159025)):
-- (n) infringement offences (*see* [subpart 16](#LMS159027)) and other miscellaneous matters concerning offence proceedings (*see* [subparts 17](#LMS159028) to [19](#LMS184668)):
+- (n) infringement offences (*see* [subpart 16](#LMS159027)) and other miscellaneous matters concerning offence proceedings (*see* [subparts 17 to 19](#LMS159028)):
 - (o) unruly passenger offences (*see* [subpart 20](#LMS49816)).
 
 (10) [Part 10](#LMS50165) provides various regulation-making powers and miscellaneous provisions, including—
 
-- (a) powers to make regulations, airworthiness directives, and transport instruments (*see* [subparts 1](#LMS50070) to [3](#LMS146053)):
+- (a) powers to make regulations, airworthiness directives, and transport instruments (*see* [subparts 1 to 3](#LMS50070)):
 - (b) the application of the Cape Town Convention and Aircraft Protocol in New Zealand (*see* [subpart 4](#LMS50002)):
 - (c) provisions establishing a process for an applicant to review certain decisions made by the Director under this Act or a person to whom the Director has delegated powers or functions under this Act:
-- (d) provisions conferring rights of appeal under the Act (*see* subpart 6):
-- (e) provisions about the delegation of powers and functions of the Minister and the Director, the disclosure or publication of information, and information sharing (*see* subpart 7):
+- (d) provisions conferring rights of appeal under the Act (*see* [subpart 6](#LMS49647)):
+- (e) provisions about the delegation of powers and functions of the Minister and the Director, the disclosure or publication of information, and information sharing (*see* [subpart 7](#LMS50164)):
 - (f) consequential and other amendments to other legislation, repeals, and revocations.
 
 (11) This section is only a guide to the provisions of this Act.
@@ -943,12 +957,12 @@ The CAA has the following functions:
 
 #### 24 Duties of CAA in relation to search and rescue
 
-The CAA must, if directed to do so by the Minister under section 199A of the Maritime Transport Act 1994, do any or all of the following:
+The CAA must, if directed to do so by the Minister under [section 199A](../1994/104-maritime-transport-act-1994.md#LMS1431415) of the Maritime Transport Act 1994, do any or all of the following:
 
-- (a) operate and maintain the search and rescue co-ordination centre established under section 199(1)(a) of the Maritime Transport Act 1994:
-- (b) co-ordinate, or participate in the co-ordination of, any search and rescue operation specified in section 199(1)(a) of the Maritime Transport Act 1994:
-- (c) perform, or participate in the performance of, any search and rescue operation specified in section 199(1)(a) of the Maritime Transport Act 1994:
-- (d) exercise any or all of the powers of the Minister under section 199(1)(b) and (c) and (2) of the Maritime Transport Act 1994.
+- (a) operate and maintain the search and rescue co-ordination centre established under [section 199(1)(a)](../1994/104-maritime-transport-act-1994.md#LMS1431414) of the Maritime Transport Act 1994:
+- (b) co-ordinate, or participate in the co-ordination of, any search and rescue operation specified in [section 199(1)(a)](../1994/104-maritime-transport-act-1994.md#LMS1431414) of the Maritime Transport Act 1994:
+- (c) perform, or participate in the performance of, any search and rescue operation specified in [section 199(1)(a)](../1994/104-maritime-transport-act-1994.md#LMS1431414) of the Maritime Transport Act 1994:
+- (d) exercise any or all of the powers of the Minister under [section 199(1)(b) and (c) and (2)](../1994/104-maritime-transport-act-1994.md#LMS1431414) of the Maritime Transport Act 1994.
 
 1990 No 98 [s 72B(2A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
@@ -1573,9 +1587,18 @@ The Minister may under [section 52](#LMS50073) make all or any of the following 
   - (i) specifying security tiers in addition to tier 1; and
   - (ii) providing for the security requirements applicable to tier 1 and any other security tier:
 - (e) rules providing for security tiers for navigation installations and for the requirements applicable to each tier:
-- (f) rules relating to security areas at aerodromes, including prescribing the persons or classes of persons who may enter, pass through, and remain in different types of security area.
+- (f) rules relating to security areas at aerodromes, including prescribing the persons or classes of persons who may enter, pass through, and remain in different types of security area:
+- (g) rules providing for in-flight safety and security, including, but not limited to, the following:
+  - (i) the possession, carriage, and use of a firearm, a weapon, ammunition, or any other equipment by an in-flight security officer on board an aircraft operated by an operator certified under Part 119 of the rules:
+  - (ii) the carriage of a firearm, a weapon, ammunition, or any other equipment by a foreign in-flight security officer while entering, transiting, or departing from New Zealand.
 
 1990 No 98 [s 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 56(g): inserted, on 23 July 2026, by [section 5](11-civil-aviation-amendment-act-2023.md#LMS825985) of the Civil Aviation Amendment Act 2023 (2023 No 11).
+
+</details>
 
 <a id="LMS50077"></a>
 
@@ -2639,7 +2662,7 @@ The provisions of [Schedule 2](#LMS143411) apply to medical certification.
 
 - (a) makes or causes to be made a fraudulent statement, or knowingly or recklessly makes or causes to be made a false or misleading statement,—
   - (i) for the purpose of obtaining a medical certificate under [Schedule 2](#LMS143411); or
-  - (ii) during an investigation under [clause 10](#LMS143599) or [11](#LMS143600) of [Schedule 2](#LMS143411) or a review under [clauses 19](#LMS143610) to [21](#LMS143612) of that schedule or an assessment under [clause 4](#LMS143588) of that schedule; or
+  - (ii) during an investigation under [clause 10](#LMS143599) or [11](#LMS143600) of [Schedule 2](#LMS143411) or a review under [clauses 19 to 21](#LMS143610) of that schedule or an assessment under [clause 4](#LMS143588) of that schedule; or
 - (b) makes or causes to be made a fraudulent entry, or knowingly or recklessly makes or causes to be made a false or misleading entry, in any logbook, record, form, or report that is required to be kept, made, or used to show compliance with any conditions, restrictions, or endorsements placed on a medical certificate under [Schedule 2](#LMS143411); or
 - (c) makes or causes to be made a reproduction or alteration for fraudulent purposes of a medical certificate issued under [Schedule 2](#LMS143411).
 
@@ -3738,6 +3761,54 @@ Except as provided in this subpart,—
 
 1990 No 98 [s 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
+### In-flight security
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 23 July 2026, by [section 6](11-civil-aviation-amendment-act-2023.md#LMS825989) of the Civil Aviation Amendment Act 2023 (2023 No 11).
+
+</details>
+
+<a id="LMS1647032"></a>
+
+#### 162A Director may approve firearms, weapons, ammunition, and other equipment for carriage and use by in-flight security officers
+
+The Director may approve firearms, weapons, ammunition, and other equipment for carriage and use on board an aircraft by an in-flight security officer.
+
+<details><summary>Amendment history</summary>
+
+- Section 162A: inserted, on 23 July 2026, by [section 6](11-civil-aviation-amendment-act-2023.md#LMS825989) of the Civil Aviation Amendment Act 2023 (2023 No 11).
+
+</details>
+
+<a id="LMS1647033"></a>
+
+#### 162B Foreign in-flight security officers
+
+(1) Despite [section 11](../1972/137-aviation-crimes-act-1972.md#DLM409201) of the Aviation Crimes Act 1972, the Director may, in accordance with any requirements of the rules, authorise a person or class of persons described in subsection (2) to—
+
+- (a) disembark from an aircraft:
+- (b) board an aircraft:
+- (c) pass through a—
+  - (i) security area:
+  - (ii) security enhanced area:
+  - (iii) sterile area.
+
+(2) The authorisation under subsection (1) may be of—
+
+- (a) a foreign in-flight security officer who is accompanied by a constable and is carrying a firearm, a weapon, ammunition, or any other equipment; or
+- (b) a class of foreign in-flight security officers who are accompanied by a constable and are carrying a firearm, a weapon, ammunition, or any other equipment.
+
+(3) Before granting an authorisation under subsection (1), the Director must consult the Commissioner of Police and other affected parties that the Director considers appropriate.
+
+(4) To avoid doubt, the authorisation of a foreign in-flight security officer by the State that has issued the air operating certificate (or its equivalent) under which the air operation is conducted applies only while the aircraft is in flight.
+
+<details><summary>Amendment history</summary>
+
+- Section 162B: inserted, on 23 July 2026, by [section 6](11-civil-aviation-amendment-act-2023.md#LMS825989) of the Civil Aviation Amendment Act 2023 (2023 No 11).
+
+</details>
+
 ### Powers of Police under this Act
 
 <a id="LMS49713"></a>
@@ -4473,7 +4544,7 @@ After the Minister makes a final decision to grant or decline an authorisation, 
 
 #### 204 Application of Commerce Act 1986
 
-(1) Nothing in [sections 27](../1986/5-commerce-act-1986.md#DLM88263), [30](#LMS50113), and [30C to 33](../1986/5-commerce-act-1986.md#DLM7416028) of the Commerce Act 1986 applies to, or in respect of,—
+(1) Nothing in [sections 27](../1986/5-commerce-act-1986.md#DLM88263), [30](../1986/5-commerce-act-1986.md#DLM88271), and [30C to 33](../1986/5-commerce-act-1986.md#DLM7416028) of the Commerce Act 1986 applies to, or in respect of,—
 
 - (a) the negotiation or conclusion of any contract, arrangement, or understanding—
   - (i) if, and to the extent that, it contains a provision relating to international carriage by air; and
@@ -16001,3 +16072,5 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21): [sections 129–130](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1456850)
 
 Civil Aviation (Montreal Convention) Order 2024 (SL 2024/269): [clause 6](../../../secondary-legislation/pco-drafted/2024/269-civil-aviation-montreal-convention-order-2024.md#LMS1013737)
+
+[Civil Aviation Amendment Act 2023](11-civil-aviation-amendment-act-2023.md#LMS825974) (2023 No 11)
