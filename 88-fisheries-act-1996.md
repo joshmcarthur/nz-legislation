@@ -9,9 +9,9 @@ assent: "1996-08-13"
 
 # Fisheries Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2026-07-26B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 July 2026
+**Version as at:** 26 July 2026
 
 **Assent:** 13 August 1996
 
@@ -2641,9 +2641,9 @@ Any owner of quota who does not also hold any fishing permit, international fish
 - (c) transfer any individual transferable quota or provisional catch history held by or on behalf of the Crown:
 - (d) cancel any provisional catch history held by the Crown (and notify the Registrar accordingly).
 
-(1A) Despite subsection (1), if settlement quota is held by the Crown as a result of forfeiture under this Act, the chief executive must, as soon as practicable after the date of forfeiture, endeavour to sell the quota to Te Ohu Kai Moana Trustee Limited or to 1 or more mandated iwi organisations in accordance with [sections 161](../2004/78-maori-fisheries-act-2004.md#DLM313035) (except subsection (2)) and [163](../2004/78-maori-fisheries-act-2004.md#DLM313038) of the Maori Fisheries Act 2004.
+(1A) Despite subsection (1), if settlement quota is held by the Crown as a result of forfeiture under this Act, the chief executive must, as soon as practicable after the date of forfeiture, endeavour to sell the quota to Te Ohu Kai Moana Trustee Limited or to 1 or more mandated iwi organisations in accordance with [section 161](../2004/78-maori-fisheries-act-2004.md#DLM313035) of the Māori Fisheries Act 2004.
 
-(1B) If, within 18 months of the date of forfeiture, all of the settlement quota referred to in subsection (1A) has not been sold by the Crown in accordance with [sections 161](../2004/78-maori-fisheries-act-2004.md#DLM313035) (except subsection (2)) and [163](../2004/78-maori-fisheries-act-2004.md#DLM313038) of the Maori Fisheries Act 2004, the chief executive must transfer the remaining settlement quota to Te Ohu Kai Moana Trustee Limited.
+(1B) If, within 18 months of the date of forfeiture, all of the settlement quota referred to in subsection (1A) has not been sold by the Crown in accordance with [section 161](../2004/78-maori-fisheries-act-2004.md#DLM313035) of the Māori Fisheries Act 2004, the chief executive must transfer the remaining settlement quota to Te Ohu Kai Moana Trustee Limited.
 
 (1C) If settlement quota is transferred by the chief executive under subsection (1B), Te Ohu Kai Moana Trustee Limited must pay to the Crown a sum equivalent to the total of the cost recovery levies paid by the Crown in respect of the settlement quota for the period that the quota was held by the Crown.
 
@@ -2656,7 +2656,9 @@ Any owner of quota who does not also hold any fishing permit, international fish
 - Section 50(1) heading: substituted, on 1 October 2001, by [section 14](../1998/67-fisheries-remedial-issues-amendment-act-1998.md#DLM427248) of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
 - Section 50(1): substituted, on 1 October 2001, by [section 14](../1998/67-fisheries-remedial-issues-amendment-act-1998.md#DLM427248) of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
 - Section 50(1A): inserted, on 29 November 2004, by [section 214](../2004/78-maori-fisheries-act-2004.md#DLM313622) of the Maori Fisheries Act 2004 (2004 No 78).
+- Section 50(1A): amended, on 26 July 2026, by [section 101](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801436) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
 - Section 50(1B): inserted, on 29 November 2004, by [section 214](../2004/78-maori-fisheries-act-2004.md#DLM313622) of the Maori Fisheries Act 2004 (2004 No 78).
+- Section 50(1B): amended, on 26 July 2026, by [section 101](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801436) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
 - Section 50(1C): inserted, on 29 November 2004, by [section 214](../2004/78-maori-fisheries-act-2004.md#DLM313622) of the Maori Fisheries Act 2004 (2004 No 78).
 
 </details>
@@ -4362,7 +4364,7 @@ whichever happens first.
     - (A) Te Putea Whakatupu Trust; or
     - (B) Te Wai Maori Trust; or
     - (C) Te Ohu Kai Moana; and
-- (ab) Aotearoa Fisheries Limited is not to be regarded as being included with any other person merely because the other person holds, or benefits from, income shares in Aotearoa Fisheries Limited; and
+- (ab) Aotearoa Fisheries Limited is not to be regarded as being included with any other person merely because the other person holds, or benefits from, ordinary shares in Aotearoa Fisheries Limited; and
 - (b) no person is regarded as being included with another person merely because either or both of those persons would be included with Te Ohu Kai Moana Trustee Limited but for paragraph (a); and
 - (c) no bank registered under the [Banking (Prudential Supervision) Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363) is to be regarded as being included with any other person merely because the bank has, in the ordinary course of its business as a financier, been granted any interest in quota owned by that person.
 
@@ -4373,6 +4375,7 @@ whichever happens first.
 - Section 78(5): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 78(12)(a): substituted, on 29 November 2004, by [section 214](../2004/78-maori-fisheries-act-2004.md#DLM313622) of the Maori Fisheries Act 2004 (2004 No 78).
 - Section 78(12)(ab): inserted, on 29 November 2004, by [section 214](../2004/78-maori-fisheries-act-2004.md#DLM313622) of the Maori Fisheries Act 2004 (2004 No 78).
+- Section 78(12)(ab): amended, on 26 July 2026, by [section 101](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801436) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
 - Section 78(12)(b): amended, on 29 November 2004, by [section 214](../2004/78-maori-fisheries-act-2004.md#DLM313622) of the Maori Fisheries Act 2004 (2004 No 78).
 - Section 78(12)(c): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 
@@ -4483,7 +4486,7 @@ but any delay or failure to give that notification or make that record does not 
     - (A) Te Ohu Kai Moana:
     - (B) Te Putea Whakatupu Trust:
     - (C) Te Wai Maori Trust; and
-- (b) Aotearoa Fisheries Limited is not to be regarded as being included with another person merely because the other person holds, or benefits from, income shares in Aotearoa Fisheries Limited; and
+- (b) Aotearoa Fisheries Limited is not to be regarded as being included with another person merely because the other person holds, or benefits from, ordinary shares in Aotearoa Fisheries Limited; and
 - (c) no bank registered under the [Banking (Prudential Supervision) Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363) is to be regarded as being included with any other person merely because the bank has, in the ordinary course of its business as a financier, been granted any interest in quota owned by that person.
 
 (7) *\[Repealed\]*
@@ -4503,6 +4506,7 @@ Repeal of subsections (1A), (1B), (2A), and (7)
 - Section 79(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 79(6)(a): substituted, on 29 November 2004, by [section 214](../2004/78-maori-fisheries-act-2004.md#DLM313622) of the Maori Fisheries Act 2004 (2004 No 78).
 - Section 79(6)(b): substituted, on 29 November 2004, by [section 214](../2004/78-maori-fisheries-act-2004.md#DLM313622) of the Maori Fisheries Act 2004 (2004 No 78).
+- Section 79(6)(b): amended, on 26 July 2026, by [section 101](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801436) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
 - Section 79(6)(c): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 79(7): repealed, on 1 October 2021, by section 79(7).
 
@@ -7655,7 +7659,7 @@ and is satisfied that, in the circumstances of the dispute, the importance of pr
 
 - (a) the transferor owns the individual transferable quota shares to be transferred; and
 - (b) the quota shares to be transferred are not subject to any caveat or mortgage registered under this Act; and
-- (c) in the case of quota shares subject to a settlement quota interest registered under [section 152A](#DLM397690), the transfer is authorised by Te Ohu Kai Moana Trustee Limited under [section 158](../2004/78-maori-fisheries-act-2004.md#DLM313031) of the Maori Fisheries Act 2004; and
+- (c) in the case of quota shares subject to a settlement quota interest registered under [section 152A](#DLM397690), the transfer is under [section 158](../2004/78-maori-fisheries-act-2004.md#DLM313031) of the Māori Fisheries Act 2004; and
 - (d) the person is not an overseas person or, if an overseas person, either has obtained consent under the overseas investment fishing provisions to acquire quota or is exempt from the requirement for that consent.
 
 (2) A part of an individual transferable quota share is not transferable.
@@ -7667,8 +7671,7 @@ and is satisfied that, in the circumstances of the dispute, the importance of pr
 <details><summary>Amendment history</summary>
 
 - Section 132(1)(b): amended, on 29 November 2004, by [section 214](../2004/78-maori-fisheries-act-2004.md#DLM313622) of the Maori Fisheries Act 2004 (2004 No 78).
-- Section 132(1)(c): added, on 29 November 2004, by [section 214](../2004/78-maori-fisheries-act-2004.md#DLM313622) of the Maori Fisheries Act 2004 (2004 No 78).
-- Section 132(1)(c): amended, on 25 August 2005, by [section 75](../2005/82-overseas-investment-act-2005.md#DLM358540) of the Overseas Investment Act 2005 (2005 No 82).
+- Section 132(1)(c): replaced, on 26 July 2026, by [section 101](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801436) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
 - Section 132(1)(d): added, on 25 August 2005, by [section 75](../2005/82-overseas-investment-act-2005.md#DLM358540) of the Overseas Investment Act 2005 (2005 No 82).
 - Section 132(3): amended, on 9 September 1999, pursuant to [section 90(2)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM41015) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 132(4): added, on 1 October 2001, by [section 14](../2001/33-fisheries-remedial-issues-amendment-act-2001.md#DLM92739) of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
@@ -7811,7 +7814,11 @@ unless and until the mortgagee serves on the mortgagor a notice that complies wi
 
 (5) In addition to giving the notice under subsection (1), if any of the quota shares are subject to a caveat registered under this Act and the mortgagee has actual notice of the name and address of the caveator, the mortgagee shall forthwith, after serving notice on the quota owner, serve a copy of the notice on the caveator; but failure to comply with this subsection does not in itself prevent any of the powers referred to in subsection (1) from becoming or being deemed to have become exercisable and does not prevent any money secured by a mortgage from becoming or being deemed to have become payable.
 
-(5A) In addition to giving the notice under subsection (1), if any of the quota shares are subject to a settlement quota interest registered under [section 152A](#DLM397690), the mortgagee must, after serving notice on the quota owner, immediately serve a copy of the notice on Te Ohu Kai Moana Trustee Limited; however, failure to comply with this subsection does not in itself prevent money secured by a mortgage from being payable, or being deemed to have become payable.
+(5A) In addition to giving the notice under subsection (1), if any of the quota shares are subject to a settlement quota interest registered under [section 152A](#DLM397690), the mortgagee must, after serving notice on the quota owner, immediately serve a copy of the notice on the chief executive.
+
+(5B) If the mortgagee fails or refuses to serve a copy of the notice on the chief executive as required by subsection (5A), the power conferred by the mortgage to sell the quota shares that are subject to that registered settlement quota interest does not become, or is not deemed to have become, exercisable under subsection (1).
+
+(5C) Despite subsection (5B), failure to comply with subsection (5A) does not in itself prevent money secured by a mortgage from being payable, or being deemed to have become payable.
 
 (6) For the purposes of subsection (1), the entering into of a contract to sell or the granting of an option to purchase quota shares shall not be regarded as the exercise of a power of sale if the contract or option is conditional (either solely or together with other conditions) on the failure by the owner to remedy a default specified in a notice under this section served either before or after the contract is entered into or the option is granted, as the case may be.
 
@@ -7826,7 +7833,9 @@ unless and until the mortgagee serves on the mortgagor a notice that complies wi
 
 <details><summary>Amendment history</summary>
 
-- Section 140(5A): inserted, on 29 November 2004, by [section 214](../2004/78-maori-fisheries-act-2004.md#DLM313622) of the Maori Fisheries Act 2004 (2004 No 78).
+- Section 140(5A): replaced, on 26 July 2026, by [section 101](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801436) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 140(5B): inserted, on 26 July 2026, by [section 101](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801436) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 140(5C): inserted, on 26 July 2026, by [section 101](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801436) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
 
 </details>
 
@@ -7834,13 +7843,14 @@ unless and until the mortgagee serves on the mortgagor a notice that complies wi
 
 #### 140A Restriction on transfer by mortgagee
 
-(1) Despite [sections 139](#DLM397662) and [140](#DLM397664), if a mortgagee exercises a power of sale over settlement quota, the mortgagee must transfer the settlement quota in accordance with [sections 161](../2004/78-maori-fisheries-act-2004.md#DLM313035) (except subsection (2)) and [163](../2004/78-maori-fisheries-act-2004.md#DLM313038) of the Maori Fisheries Act 2004 as if the mortgagee were a mandated iwi organisation.
+(1) Despite [sections 139](#DLM397662) and [140](#DLM397664), if a mortgagee exercises a power of sale over settlement quota, the mortgagee must transfer the settlement quota in accordance with [section 161](../2004/78-maori-fisheries-act-2004.md#DLM313035) of the Māori Fisheries Act 2004 as if the mortgagee were a mandated iwi organisation.
 
 (2) Despite [section 145(1)](#DLM397672), the transfer of quota under subsection (1) does not remove the settlement quota interest.
 
 <details><summary>Amendment history</summary>
 
 - Section 140A: inserted, on 29 November 2004, by [section 214](../2004/78-maori-fisheries-act-2004.md#DLM313622) of the Maori Fisheries Act 2004 (2004 No 78).
+- Section 140A(1): amended, on 26 July 2026, by [section 101](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801436) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
 
 </details>
 
@@ -8041,12 +8051,13 @@ Any person who lodges a caveat and who, when that caveat is no longer needed to 
 
 The chief executive must register a settlement quota interest against the quota shares notified by Te Ohu Kai Moana Trustee Limited as soon as reasonably practicable after receiving—
 
-- (a) a request in accordance with [section 160(2)](../2004/78-maori-fisheries-act-2004.md#DLM313033) of the Maori Fisheries Act 2004; and
+- (a) a request in accordance with [section 160(2) or (2A)](../2004/78-maori-fisheries-act-2004.md#DLM313033) of the Māori Fisheries Act 2004; and
 - (b) payment by Te Ohu Kai Moana Trustee Limited of the prescribed fee.
 
 <details><summary>Amendment history</summary>
 
 - Section 152A: inserted, on 29 November 2004, by [section 214](../2004/78-maori-fisheries-act-2004.md#DLM313622) of the Maori Fisheries Act 2004 (2004 No 78).
+- Section 152A(a): amended, on 26 July 2026, by [section 101](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801436) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
 
 </details>
 
@@ -8059,7 +8070,7 @@ The chief executive must register a settlement quota interest against the quota 
 (2) While there is a settlement quota interest registered against quota, no transfer of that quota may be registered unless—
 
 - (a) the transfer is—
-  - (i) authorised by Te Ohu Kai Moana Trustee Limited and the owner under [section 160](../2004/78-maori-fisheries-act-2004.md#DLM313033) of the Maori Fisheries Act 2004; or
+  - (i) in accordance with [section 160(1)(b)](../2004/78-maori-fisheries-act-2004.md#DLM313033) of the Māori Fisheries Act 2004, or authorised by Te Ohu Kai Moana Trustee Limited and the registered owner under [section 160(1)(a) or (c)](../2004/78-maori-fisheries-act-2004.md#DLM313033) of the Māori Fisheries Act 2004; or
   - (ii) ordered by the court; or
 - (b) the settlement quota is forfeit to the Crown under [section 61](#DLM396349) or [sections 255 to 255E](#DLM398847).
 
@@ -8072,6 +8083,7 @@ The chief executive must register a settlement quota interest against the quota 
 <details><summary>Amendment history</summary>
 
 - Section 152B: inserted, on 29 November 2004, by [section 214](../2004/78-maori-fisheries-act-2004.md#DLM313622) of the Maori Fisheries Act 2004 (2004 No 78).
+- Section 152B(2)(a)(i): replaced, on 26 July 2026, by [section 101](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801436) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
 
 </details>
 
@@ -12602,7 +12614,7 @@ and, subject to subsection (8), make an order or orders providing relief (either
 - (d) the delivery of some or all of the forfeit property to a person with an interest in the property, with or without directions as to payment of a sum of money to specified persons (including the Crown) prior to such delivery:
 - (e) the reinstatement (notwithstanding the forfeiture) of any interest that was forfeit or cancelled as a result of a forfeiture.
 
-(11A) If the court makes an order under subsection (11) that relates to settlement quota, the person taking possession of that quota by order of the court may only dispose of the quota in accordance with [sections 161](../2004/78-maori-fisheries-act-2004.md#DLM313035) (except subsection (2)) and [163](../2004/78-maori-fisheries-act-2004.md#DLM313038) of the Maori Fisheries Act 2004, as if he or she were a mandated iwi organisation.
+(11A) If the court makes an order under subsection (11) that relates to settlement quota, the person taking possession of that quota by order of the court may only dispose of the quota in accordance with [section 161](../2004/78-maori-fisheries-act-2004.md#DLM313035) of the Māori Fisheries Act 2004, as if he or she were a mandated iwi organisation.
 
 (12) This section does not require the Crown to pay, or secure the payment of, any sum of money to any person claiming an interest in forfeit property, other than the net proceeds of sale of forfeit property under a court order made under subsection (7).
 
@@ -12632,6 +12644,7 @@ and, subject to subsection (8), make an order or orders providing relief (either
 - Section 256(9): repealed, on 1 October 2001, by [section 60(8)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39994) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 256(10): repealed, on 1 October 2001, by [section 60(8)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39994) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 256(11A): inserted, on 29 November 2004, by [section 214](../2004/78-maori-fisheries-act-2004.md#DLM313622) of the Maori Fisheries Act 2004 (2004 No 78).
+- Section 256(11A): amended, on 26 July 2026, by [section 101](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801436) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
 - Section 256(14): amended, on 1 October 2001, by [section 60(9)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39994) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 
 </details>
@@ -21192,6 +21205,8 @@ Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41): [Part 8
 Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81): [section 41](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449619)
 
 Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18): [Part 1](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819724)
+
+Māori Fisheries Amendment Act 2024 (2024 No 27): [section 101](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801436)
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
