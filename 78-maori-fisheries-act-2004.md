@@ -1,5 +1,5 @@
 ---
-title: "Maori Fisheries Act 2004"
+title: "Māori Fisheries Act 2004"
 work: "act/public/2004/78"
 number: "2004 No 78"
 assent: "2004-09-25"
@@ -7,11 +7,13 @@ assent: "2004-09-25"
 
 <a id="DLM311463"></a>
 
-# Maori Fisheries Act 2004
+# Māori Fisheries Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/78-maori-fisheries-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/78-maori-fisheries-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/78-maori-fisheries-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/78/en/2024-07-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/78-maori-fisheries-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/78-maori-fisheries-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/78-maori-fisheries-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/78/en/2026-07-26B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 July 2024
+**Version as at:** 26 July 2026
+
+**Former title:** Maori Fisheries Act 2004
 
 **Assent:** 25 September 2004
 
@@ -23,17 +25,25 @@ Note 4 at the end of this version provides a list of the amendments included in 
 
 This Act is administered by the Ministry for Primary Industries.
 
+<details><summary>Amendment history</summary>
+
+- Act title: amended, on 26 July 2026, by [section 5](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801229) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
+
 <a id="DLM311466"></a>
 
 ## Preamble
 
-(1) By the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834), the Queen of England confirmed and guaranteed to the chiefs, tribes, and individual Maori the full, exclusive, and undisturbed possession of their fisheries for so long as they wished to retain them:
+#### Background to Act as enacted
 
-(2) Maori claimed in proceedings in the High Court and in various claims to the Waitangi Tribunal that the quota management system introduced by the Fisheries Amendment Act 1986 was unlawful and in breach of the principles of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834), or had no application to Maori fisheries (including commercial fisheries):
+(1) By [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834), the Queen of England confirmed and guaranteed to the chiefs, tribes, and individual Maori the full, exclusive, and undisturbed possession of their fisheries for so long as they wished to retain them:
+
+(2) Maori claimed in proceedings in the High Court and in various claims to the Waitangi Tribunal that the quota management system introduced by the Fisheries Amendment Act 1986 was unlawful and in breach of the principles of [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834), or had no application to Maori fisheries (including commercial fisheries):
 
 (3) In legal proceedings, Maori obtained from the High Court and the Court of Appeal, by way of interim relief, a declaration that the Crown ought not to take further steps to bring the fisheries within the quota management system:
 
-(4) The Maori Fisheries Act 1989 was enacted to make better provision for the recognition of Maori commercial fishing rights secured by the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834). The Act provided that the Maori Fisheries Commission was to be provided with 10% of all quota holdings then subject to the quota management system, or the equivalent value in cash as compensation for commercial fishing claims:
+(4) The Maori Fisheries Act 1989 was enacted to make better provision for the recognition of Maori commercial fishing rights secured by [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834). The Act provided that the Maori Fisheries Commission was to be provided with 10% of all quota holdings then subject to the quota management system, or the equivalent value in cash as compensation for commercial fishing claims:
 
 (5) A Deed of Settlement dated 23 September 1992 was entered into between the Crown and representatives of the New Zealand Maori Council, the National Maori Congress, and iwi:
 
@@ -66,11 +76,53 @@ This Act is administered by the Ministry for Primary Industries.
 
 (15) The enactment of this legislation will complete implementation of the agreements in the Deed of Settlement between the Crown and Maori in respect of Maori claims to commercial fisheries, as outlined in the Preamble to that Deed and in the [Preamble](../1992/121-treaty-of-waitangi-fisheries-claims-settlement-act-1992.md#DLM281436) of the Treaty of Waitangi (Fisheries Claims) Settlement Act 1992.
 
+#### Background to amendments made by Māori Fisheries Amendment Act 2024
+
+(16) The first review of entities established under this Act was required by [section 114(2)](#DLM312734) to be completed no later than the end of the 11th year after the commencement of this Act:
+
+(17) An independent review of the entities was completed in 2015, and a written report under [section 125](#DLM312752) was prepared by the reviewer:
+
+(18) As contemplated by [section 126(1)](#DLM312753), each affected entity (except Te Pūtea Whakatupu Trustee Limited) prepared a plan specifying actions it intended to take to address the findings and recommendations of the reviewer:
+
+(19) Te Ohu Kai Moana Trustee Limited convened a general meeting as required by [section 127(1)](#DLM312754):
+
+(20) At that general meeting, and at later general meetings, various resolutions were approved, as contemplated by [section 127](#DLM312754):
+
+(21) Amendments to this Act were necessary to give effect to some resolutions that had the level of mandated iwi organisations support required by [section 127(3)](#DLM312754):
+
+(22) As required by [section 127(3)(b)](#DLM312754), Te Ohu Kai Moana Trustee Limited, in reports made in 2016 and 2017 to the Minister (and that [section 4A](#LMS1647078) requires to be made publicly available), requested the Minister to promote those necessary amendments, and certain other amendments that were considered desirable:
+
+(23) The enactment of the [Māori Fisheries Amendment Act 2024](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801210) will implement those necessary or desirable amendments from that first review.
+
+<details><summary>Amendment history</summary>
+
+- Preamble recital (1) heading: inserted, on 26 July 2026, by [section 4(1)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801227) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Preamble recital (1): amended, on 26 July 2026, by [section 4(2)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801227) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Preamble recital (2): amended, on 26 July 2026, by [section 4(2)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801227) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Preamble recital (4): amended, on 26 July 2026, by [section 4(2)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801227) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Preamble recital (16) heading: inserted, on 26 July 2026, by [section 4(3)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801227) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Preamble recital (16): inserted, on 26 July 2026, by [section 4(3)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801227) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Preamble recital (17): inserted, on 26 July 2026, by [section 4(3)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801227) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Preamble recital (18): inserted, on 26 July 2026, by [section 4(3)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801227) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Preamble recital (19): inserted, on 26 July 2026, by [section 4(3)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801227) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Preamble recital (20): inserted, on 26 July 2026, by [section 4(3)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801227) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Preamble recital (21): inserted, on 26 July 2026, by [section 4(3)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801227) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Preamble recital (22): inserted, on 26 July 2026, by [section 4(3)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801227) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Preamble recital (23): inserted, on 26 July 2026, by [section 4(3)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801227) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
+
 <a id="DLM311469"></a>
 
 #### 1 Title
 
-This Act is the Maori Fisheries Act 2004.
+This Act is the Māori Fisheries Act 2004.
+
+<details><summary>Amendment history</summary>
+
+- Section 1: amended, on 26 July 2026, by [section 5](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801229) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
 
 <a id="DLM311470"></a>
 
@@ -106,27 +158,66 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 (1) This section and [sections 30](#DLM312079), [129](#DLM312758), [155](#DLM313026), [177](#DLM313061), and [188](#DLM313077) are a guide to the general scheme of the Parts of this Act, but do not affect the interpretation or application of the other provisions of this Act.
 
-(2) This Act replaces the Maori Fisheries Act 1989.
+(2) This Act replaces the [Maori Fisheries Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/159-maori-fisheries-act-1989.md).
 
-(3) The [Preamble](#DLM311466) sets out the background to this Act.
+(3) The [Preamble](#DLM311466) sets out—
 
-(4) Following the Title and commencement clauses, Part 1 contains—
+- (a) the background to this Act as enacted; and
+- (b) the background to the amendments made by the [Māori Fisheries Amendment Act 2024](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801210) (*see also* [section 4A](#LMS1647078)).
 
-- (a) subpart 1, which includes the purpose and interpretation provisions; and
+(4) Following the Title and commencement clauses, [Part 1](#DLM311471) contains—
+
+- (a) [subpart 1](#DLM311472), which includes the purpose and interpretation provisions; and
 - (b) [subpart 2](#DLM312040), which sets out the key concepts for the allocation of settlement assets, namely, provisions for the classification of quota, the determination of iwi population, and the determination of iwi coastline entitlements, including interim and supplementary coastline entitlements; and
 - (c) [subpart 3](#DLM312050), which relates to the nature and role of iwi organisations involved with the allocation of settlement assets, including provisions allowing for the reorganisation of joint mandated iwi organisations.
 
 (5) The schedules set out—
 
-- (a) the quota shares provided to the Treaty of Waitangi Fisheries Commission under section 40 of the Maori Fisheries Act 1989 (the interim settlement) and those since allocated to the Treaty of Waitangi Fisheries Commission under [section 44](../1996/88-fisheries-act-1996.md#DLM395969) of the Fisheries Act 1996; and
+- (aa) transitional, savings, and related provisions (other than transitional provisions about this Act as enacted, which are set out in [Part 6](#DLM313076)); and
+- (a) the quota shares provided to the Treaty of Waitangi Fisheries Commission under [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/159-maori-fisheries-act-1989.md) of the Maori Fisheries Act 1989 (the interim settlement) and those since allocated to the Treaty of Waitangi Fisheries Commission under [section 44](../1996/88-fisheries-act-1996.md#DLM395969) of the Fisheries Act 1996; and
 - (b) the relevant harbours and harbour quota for allocation in relation to those harbours; and
 - (c) iwi listed by groups and the notional population of each iwi; and
 - (d) organisations that are recognised iwi organisations; and
 - (e) the representative Maori organisations; and
 - (f) the method for determining coastline entitlements; and
 - (g) the kaupapa that apply to the constitutional documents of mandated iwi organisations; and
-- (h) procedures for Te Kawai Taumata, including provisions for the appointment of members and alternate members; and
+- (h) *\[Repealed\]*
 - (i) consequential amendments.
+
+<details><summary>Amendment history</summary>
+
+- Section 4(3): replaced, on 26 July 2026, by [section 6(1)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801231) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 4(5)(aa): inserted, on 26 July 2026, by [section 6(2)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801231) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 4(5)(h): repealed, on 26 July 2026, by [section 6(3)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801231) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
+
+<a id="LMS1647078"></a>
+
+#### 4A Duty to make available reports on amendments to Act
+
+(1) The chief executive must make publicly available the reports—
+
+- (a) on amendments to this Act; and
+- (b) made in 2016 and 2017 by Te Ohu Kai Moana Trustee Limited to the Minister; and
+- (c) mentioned in paragraph (22) of the [Preamble](#DLM311466) to this Act.
+
+(2) In this section,—
+
+**chief executive** means the chief executive of the Ministry
+
+**Ministry** means the department of State that is, with the authority of the Prime Minister, for the time being responsible for the administration of this Act
+
+**publicly available** means—
+
+- (a) available free of charge on an Internet site administered by or on behalf of the Ministry and publicly available as far as practicable and free of charge; and
+- (b) available for inspection free of charge, and for purchase at a reasonable price, at an office of the Ministry in Wellington and open to the public at reasonable times on working days.
+
+<details><summary>Amendment history</summary>
+
+- Section 4A: inserted, on 26 July 2026, by [section 7](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801239) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
 
 <a id="DLM311475"></a>
 
@@ -135,6 +226,8 @@ This Act comes into force on the day after the date on which it receives the Roy
 (1) In this Act, unless the context otherwise requires,—
 
 **adult member** means a person 18 years of age or over
+
+**AFL Group** means Aotearoa Fisheries Limited and its subcompanies
 
 **allocate**,—
 
@@ -146,7 +239,7 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 **annual catch entitlement** has the meaning given to it in [section 2(1)](../1996/88-fisheries-act-1996.md#DLM394199) of the Fisheries Act 1996
 
-**Aotearoa Fisheries Limited** means the company established in accordance with [section 60](#DLM312325)
+**Aotearoa Fisheries Limited** means the company established in accordance with [section 60](#DLM312325) (and *see also* section 60(3), which requires references to Aotearoa Fisheries Limited, if the company changes its name, to be read as references to the company under its new name)
 
 **appointed day** means the day specified as the appointed day by the Governor-General by [Order in Council](../../../secondary-legislation/pco-drafted/2004/401-maori-fisheries-appointed-day-order-2004.md#DLM300218) made on the recommendation of the Minister at the request of the Treaty of Waitangi Fisheries Commission, being a day not later than 45 working days after the commencement of this Act (*see* subsection (2))
 
@@ -158,11 +251,11 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 **beneficiary of the Deed of Settlement** means iwi and, through iwi, ultimately all Maori
 
+**charitable status**, in relation to an entity, means that the entity is a charitable entity under the [Charities Act 2005](../2005/39-charities-act-2005.md#DLM344367)
+
 **Chatham zone** has the meaning set out in [section 142](#DLM312785)
 
 **coastline entitlement** means a registered coastline entitlement obtained in accordance with [Schedule 6](#DLM313659)
-
-**committee of representatives** means a committee established under [section 116](#DLM312737) with the functions provided for by [section 118](#DLM312739)
 
 **constitutional documents**, in relation to a company, trust, or other entity set up for the purposes of this Act, means the constitution, trust deed, or rules adopted for the governance of the company, trust, or other entity
 
@@ -204,13 +297,11 @@ This Act comes into force on the day after the date on which it receives the Roy
 **general meeting** means an annual or special meeting that,—
 
 - (a) in the case of a meeting convened by Te Ohu Kai Moana Trustee Limited, is open to—
-  - (i) all mandated iwi organisations and the members of the iwi represented by each mandated iwi organisation; and
+  - (i) all mandated iwi organisations and recognised iwi organisations and the members of the iwi represented by each mandated iwi organisation and each recognised iwi organisation; and
   - (ii) all representative Maori organisations and their members; and
-  - (iii) the members and alternate members of Te Kawai Taumata; and
+  - (iii) *\[Repealed\]*
 - (b) in the case of a meeting convened by a mandated iwi organisation, is open to all members of the iwi; and
 - (c) in each case, complies with the constitutional documents of the organisation convening the meeting
-
-**general power of sale** means a power included in the constitutional documents of Te Ohu Kai Moana Trustee Limited or any entity within Te Ohu Kai Moana Group to provide by special resolution for the sale, in accordance with any specified terms and conditions, of income shares or settlement quota, but without obtaining a specific power of sale by special resolution
 
 **harbour quota** means—
 
@@ -218,8 +309,6 @@ This Act comes into force on the day after the date on which it receives the Roy
 - (b) the number of quota shares of any new quota management stocks brought into the quota management system under [section 18](../1996/88-fisheries-act-1996.md#DLM395538) of the Fisheries Act 1996 that Te Ohu Kai Moana Trustee Limited determines to be harbour quota under [section 7](#DLM312042)
 
 **He Kawai Amokura** means the report to the Minister of Fisheries referred to in paragraph (13) of the [Preamble](#DLM311466)
-
-**income share** means an income share in Aotearoa Fisheries Limited
 
 **individual transferable quota** has the meaning given to it in [section 2(1)](../1996/88-fisheries-act-1996.md#DLM394199) of the Fisheries Act 1996
 
@@ -250,7 +339,10 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 **mandated iwi organisation**, in relation to an iwi, means an organisation recognised by Te Ohu Kai Moana Trustee Limited under [section 13(1)](#DLM312053) as the representative organisation of that iwi under this Act, and a reference to a mandated iwi organisation includes a reference to a recognised iwi organisation to the extent provided for by [section 27](#DLM312075)
 
-**Maori** has the meaning given to it in [section 4](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289897) of Te Ture Whenua Maori Act 1993
+**Māori**—
+
+- (a) means a person of the Māori race of New Zealand; and
+- (b) includes a descendant of any such person
 
 **member of an iwi** means a person who affiliates to the iwi through descent from a primary ancestor of the iwi, or a person granted that status in accordance with kaupapa 6 of [Schedule 7](#DLM313695)
 
@@ -264,18 +356,27 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 **Ngati Kahungunu** means the iwi listed under the heading “G—TAKITIMU” in [Schedule 3](#DLM313653)
 
+**notional iwi population**, in relation to any iwi or mandated iwi organisation, means the population of the relevant iwi as shown in column 2 of [Schedule 3](#DLM313653) (subject to [sections 20(3)(a)](#DLM312065), [21(1)(b)](#DLM312066), and [23(3)(b)](#DLM312070))
+
+**ordinary share** means a share in Aotearoa Fisheries Limited that—
+
+- (a) becomes an ordinary share under [clause 2](#LMS1651039) of Schedule 1AA; or
+- (b) is later issued as an ordinary share in accordance with the constitution of Aotearoa Fisheries Limited
+
 **panui** means a notice or other form of written communication **population of an iwi** has the meaning set out in [section 10](#DLM312048)
+
+**percentage**, for a notional iwi population, means the percentage (of total notional iwi population) shown for that notional iwi population in column 3 of [Schedule 3](#DLM313653) (*see* [sections 10(3)](#DLM312048), [54C(1)(f)](#LMS1647805), and [54H(5)(b)](#LMS1647811))
 
 **private notice** means a notice—
 
 - (a) sent by any means that is private to the recipient; and
-- (b) in the case of a notice given by a mandated iwi organisation, complies with kaupapa 4 of [Schedule 7](#DLM313695)
+- (b) in the case of a notice given by a mandated iwi organisation, complies with [kaupapa 4](#DLM1969426) of Schedule 7
 
 **public notice** means a notice that—
 
 - (a) is published in a newspaper generally circulating in the relevant area or areas; and
 - (b) may also be published by panui or electronic media, including radio or television; and
-- (c) in the case of a notice given by a mandated iwi organisation, complies with kaupapa 4 of [Schedule 7](#DLM313695)
+- (c) in the case of a notice given by a mandated iwi organisation, complies with [kaupapa 4](#DLM1969426) of Schedule 7
 
 **quota** has the meaning given to it in [section 2(1)](../1996/88-fisheries-act-1996.md#DLM394199) of the Fisheries Act 1996
 
@@ -289,7 +390,7 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 **recognised iwi organisation** means an organisation recognised by Te Ohu Kai Moana Trustee Limited under [section 27](#DLM312075) as the recognised iwi organisation for an iwi, and includes organisations listed in [Schedule 4](#DLM313656)
 
-**register of iwi members** means the register required by kaupapa 5 of [Schedule 7](#DLM313695)
+**register of iwi members** means the register required by [kaupapa 5](#DLM1969428) of Schedule 7
 
 **registered coastline entitlement** means the proportion and equivalent number of quota shares for a particular stock that—
 
@@ -311,9 +412,11 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 **settlement quota interest** has the meaning given to it in [section 2(1)](../1996/88-fisheries-act-1996.md#DLM394199) of the Fisheries Act 1996
 
-**special resolution**, in respect of Te Ohu Kai Moana Trustee Limited, means a resolution approved by 75% or more of the directors entitled to vote on the motion
+**special resolution**,—
 
-**specific power of sale** means a power included in the constitutional documents of Te Ohu Kai Moana Trustee Limited or any entity within Te Ohu Kai Moana Group to provide by special resolution for the sale, in accordance with any specified terms and conditions, of specified income shares or settlement quota
+- (a) for the purposes of [sections 115(1A)](#DLM312735), [116](#DLM312737), [117](#DLM312738), and [122(1A)](#DLM312744) (which relate to review of entities), means a resolution approved by 75% or more of the total of the votes of mandated iwi organisations and recognised iwi organisations entitled to vote and voting on the question; and
+- (b) for Te Ohu Kai Moana Trustee Limited acting under [section 13(1)](#DLM312053) or [35(1)(c)](#DLM312087) (*see also* [section 38(3)(c)](#DLM312091)), or acting under [section 54G(1)](#LMS1647810) or [54H(1)](#LMS1647811), means a resolution approved by 75% or more of its directors entitled to vote and voting on the question; and
+- (c) for any company (including, without limitation, Aotearoa Fisheries Limited or any of its subcompanies, Te Ohu Kai Moana Trustee Limited, Te Pūtea Whakatupu Trustee Limited, or Te Wai Māori Trustee Limited) acting under any other provision of this Act, means a resolution approved by 75% or, if a higher percentage is required by the constitution, that higher percentage, or more of the total of the votes of those shareholders entitled to vote and voting on the question
 
 **statutory declaration** means a declaration made before a person authorised under the [Oaths and Declarations Act 1957](../1957/88-oaths-and-declarations-act-1957.md#DLM314552) to take a declaration
 
@@ -330,11 +433,9 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 **subsidiary** has the meaning given to it in [section 5](../1993/105-companies-act-1993.md#DLM319999) of the Companies Act 1993
 
-**Te Kawai Taumata** means the members of the group (or their alternate members) established in accordance with [section 55](#DLM312318)
-
 **Te Ohu Kai Moana** means the trust established in accordance with [section 31](#DLM312082)
 
-**Te Ohu Kai Moana Group** means Te Ohu Kai Moana Trustee Limited and every subsidiary, trust, or other entity over which it has effective control, including Aotearoa Fisheries Limited and its subcompanies, because in relation to that subsidiary, trust, or other entity, Te Ohu Kai Moana Trustee Limited—
+**Te Ohu Kai Moana Group** means Te Ohu Kai Moana Trustee Limited and every subsidiary, trust, or other entity over which it has effective control, because in relation to that subsidiary, trust, or other entity, Te Ohu Kai Moana Trustee Limited—
 
 - (a) controls, directly or indirectly, 50% or more of the votes; or
 - (b) appoints 50% or more of the directors, trustees, or office holders, as the case may be
@@ -349,13 +450,11 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 **Te Wai Maori Trustee Limited** means the company established in accordance with [section 93](#DLM312397)
 
-**tikanga Maori** has the meaning given to it in [section 4](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289897) of Te Ture Whenua Maori Act 1993
+**tikanga Māori** means Māori customary values and practices
 
 **total allowable commercial catch** has the meaning given to it in [section 2(1)](../1996/88-fisheries-act-1996.md#DLM394199) of the Fisheries Act 1996
 
 **Treaty of Waitangi Fisheries Commission** means the Commission established under section 4 of the Maori Fisheries Act 1989
-
-**voting share** means a voting share in Aotearoa Fisheries Limited
 
 **wānanga** has the same meaning as in [section 10(1)](../2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020.
 
@@ -373,8 +472,27 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 <details><summary>Amendment history</summary>
 
+- Section 5(1) **AFL Group**: inserted, on 26 July 2026, by [section 8(1)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801268) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 5(1) **Aotearoa Fisheries Limited**: amended, on 26 July 2026, by [section 8(2)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801268) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
 - Section 5(1) **appointed day**: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 5(1) **charitable status**: inserted, on 26 July 2026, by [section 8(3)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801268) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 5(1) **committee of representatives**: repealed, on 26 July 2026, by [section 8(4)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801268) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 5(1) **general meeting** paragraph (a)(i): amended, on 26 July 2026, by [section 8(5)(a)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801268) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 5(1) **general meeting** paragraph (a)(i): amended, on 26 July 2026, by [section 8(5)(b)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801268) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 5(1) **general meeting** paragraph (a)(iii): repealed, on 26 July 2026, by [section 8(5)(c)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801268) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 5(1) **general power of sale**: repealed, on 26 July 2026, by [section 8(6)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801268) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 5(1) **income share**: repealed, on 26 July 2026, by [section 8(7)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801268) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 5(1) **Māori**: replaced, on 26 July 2026, by [section 8(8)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801268) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 5(1) **notional iwi population**: inserted, on 26 July 2026, by [section 8(9)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801268) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 5(1) **ordinary share**: inserted, on 26 July 2026, by [section 8(9)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801268) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 5(1) **percentage**: inserted, on 26 July 2026, by [section 8(9)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801268) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
 - Section 5(1) **settlement assets**: substituted, on 8 December 2009, by [section 87(2)](../2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595609) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 5(1) **special resolution**: replaced, on 26 July 2026, by [section 8(10)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801268) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 5(1) **specific power of sale**: repealed, on 26 July 2026, by [section 8(11)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801268) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 5(1) **Te Kawai Taumata**: repealed, on 26 July 2026, by [section 8(12)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801268) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 5(1) **Te Ohu Kai Moana Group**: amended, on 26 July 2026, by [section 8(13)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801268) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 5(1) **tikanga Māori**: replaced, on 26 July 2026, by [section 8(14)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801268) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 5(1) **voting share**: repealed, on 26 July 2026, by [section 8(15)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801268) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
 - Section 5(1) **wānanga**: replaced, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 5(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
@@ -495,7 +613,7 @@ where—
 
 (1) In this Act,—
 
-- (a) the population of an iwi is the notional iwi population as stated in column 2 of [Schedule 3](#DLM313653); and
+- (a) the population of an iwi is the notional iwi population as stated in column 2 of [Schedule 3](#DLM313653) (subject to [sections 20(3)(a)](#DLM312065), [21(1)(b)](#DLM312066), and [23(3)(b)](#DLM312070)); and
 - (b) the notional iwi population—
   - (i) binds all iwi; and
   - (ii) applies irrespective of any multiple iwi affiliations or other census or other data.
@@ -504,9 +622,16 @@ where—
 
 - (a) bind the iwi to which it relates or any other iwi in any matter that is before the Waitangi Tribunal, the Maori Land Court, or any other court, other than under this Act; or
 - (b) bind, compromise, advantage or disadvantage, or operate as a precedent for any other matter; or
-- (c) affect any customary rights, aboriginal title rights, or any rights arising under the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) in relation to any other matter.
+- (c) affect any customary rights, aboriginal title rights, or any rights arising under [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) in relation to any other matter.
 
 (3) Column 3 of [Schedule 3](#DLM313653) sets out the percentage that the notional population of each iwi bears to the total notional iwi population.
+
+<details><summary>Amendment history</summary>
+
+- Section 10(1)(a): amended, on 26 July 2026, by [section 10(1)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801271) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 10(2)(c): amended, on 26 July 2026, by [section 10(2)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801271) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
 
 <a id="DLM312049"></a>
 
@@ -525,7 +650,13 @@ where—
 
 - (a) bind the iwi to which they relate or any other iwi in any matter that is before the Waitangi Tribunal, the Maori Land Court, or any other court, other than under this Act; or
 - (b) bind, compromise, advantage or disadvantage, or operate as a precedent for any other matter; or
-- (c) affect any customary rights, aboriginal title rights, or any rights arising under the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) in relation to any other matter.
+- (c) affect any customary rights, aboriginal title rights, or any rights arising under [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) in relation to any other matter.
+
+<details><summary>Amendment history</summary>
+
+- Section 11(4)(c): amended, on 26 July 2026, by [section 11](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801272) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
 
 <a id="DLM312050"></a>
 
@@ -540,10 +671,8 @@ where—
 (1) Under this Act, a mandated iwi organisation must—
 
 - (a) act for the benefit of all the members of the iwi, irrespective of where those members reside; and
-- (b) perform the functions and duties conferred on it by or under this Act; and
-- (c) except as restricted by [section 23(2)](#DLM312070), represent its iwi by voting at any meeting convened under—
-  - (i) [clause 1](#DLM314216) or [clause 6](#DLM1969443) of Schedule 8 to appoint or remove a member or alternate member of Te Kawai Taumata:
-  - (ii) [clause 1](#DLM314216) of Schedule 8 to appoint a member of a committee of representatives; and
+- (b) represent the iwi (for example, by attending, speaking, and voting at meetings) as contemplated by this Act; and
+- (c) perform the other functions and duties conferred on it by or under this Act; and
 - (d) ensure that it has 1 or more asset-holding companies that, in each case,—
   - (i) is wholly owned by the mandated iwi organisation; and
   - (ii) performs the functions and complies with the requirements set out in [sections 16 to 18](#DLM312056).
@@ -559,6 +688,13 @@ where—
     - (B) freshwater quota under [section 148](#DLM313009):
 - (d) establish companies to undertake fishing and fisheries-related activities, including, but not limited to, any activity related to the seafood industry:
 - (e) perform other functions provided for by or under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 12(1)(b): replaced, on 26 July 2026, by [section 12](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801273) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 12(1)(c): replaced, on 26 July 2026, by [section 12](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801273) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
 
 <a id="DLM312053"></a>
 
@@ -581,7 +717,7 @@ The criteria for recognition and continuing recognition of a mandated iwi organi
 - (b) the constitutional documents of the organisation comply with [section 17](#DLM312057); and
 - (c) the directors, trustees, or office holders, as the case may be, are able to demonstrate that, for the purposes of their responsibilities under this Act, they have been duly elected or appointed in accordance with the constitutional documents of the organisation; and
 - (d) the organisation has a register of iwi members that—
-  - (i) complies with kaupapa 5 of [Schedule 7](#DLM313695); and
+  - (i) complies with [kaupapa 5](#DLM1969428) of Schedule 7; and
   - (ii) has no fewer than the minimum number of members specified in column 4 of [Schedule 3](#DLM313653).
 
 <a id="DLM312055"></a>
@@ -590,12 +726,18 @@ The criteria for recognition and continuing recognition of a mandated iwi organi
 
 Te Ohu Kai Moana Trustee Limited must, if requested, recognise an iwi governance entity as a mandated iwi organisation under [section 13(1)](#DLM312053) if, before the commencement of this Act, that entity meets the following criteria:
 
-- (a) it has been approved as a governance entity of the iwi for the purposes of the settlement of the historical Treaty of Waitangi claims of that iwi, as perfected through the enactment of legislation; and
+- (a) it has been approved as a governance entity of the iwi for the purposes of the settlement of the historical Tiriti o Waitangi/Treaty of Waitangi claims of that iwi, as perfected through the enactment of legislation; and
 - (b) it represents an iwi listed in [Schedule 3](#DLM313653); and
 - (c) it complies with [section 14(a)](#DLM312054); and
 - (d) it has established 1 or more asset-holding companies as required by [section 12(1)(d)](#DLM312052); and
 - (e) it has directors, trustees, or office holders, as the case may be, who are elected in a manner that complies with the kaupapa of [Schedule 7](#DLM313695); and
-- (f) it has a dispute resolution mechanism that complies with kaupapa 8 of [Schedule 7](#DLM313695).
+- (f) it has a dispute resolution mechanism that complies with [kaupapa 8](#DLM1969432) of Schedule 7.
+
+<details><summary>Amendment history</summary>
+
+- Section 15(a): amended, on 26 July 2026, by [section 13](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801274) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
 
 <a id="DLM312056"></a>
 
@@ -603,16 +745,16 @@ Te Ohu Kai Moana Trustee Limited must, if requested, recognise an iwi governance
 
 (1) An asset-holding company required by [section 12(1)(d)](#DLM312052) must—
 
-- (a) be and remain wholly owned by the mandated iwi organisation that established the company; and
+- (a) be and remain wholly owned by the mandated iwi organisation that established the company, or another mandated iwi organisation of the same iwi if all of the shares of the asset-holding company have been transferred under [section 18E](#DLM4038043); and
 - (b) have constitutional documents that comply with [section 17](#DLM312057); and
-- (c) receive and hold, on behalf of the mandated iwi organisation that owns the company, for so long as they are to be retained, all settlement quota and income shares allocated by Te Ohu Kai Moana Trustee Limited to, or otherwise acquired by, the iwi under this Act; and
+- (c) receive and hold, on behalf of the mandated iwi organisation that owns the company, for so long as they are to be retained, all settlement quota and ordinary shares allocated by Te Ohu Kai Moana Trustee Limited to, or otherwise acquired by, the iwi under this Act (including, without limitation, settlement assets transferred to that asset-holding company under [sections 18B(5)(b)(ii)](#DLM4038018) and [18E(1)(b) and (3)](#DLM4038043)); and
 - (d) provide dividends solely to the mandated iwi organisation owning the asset-holding company; and
 - (e) not undertake fishing or hold a fishing permit.
 
 (2) However, an asset-holding company—
 
-- (a) must not enter into any transaction relating to or affecting the income shares it holds unless the mandated iwi organisation has complied with its obligations under [sections 69 to 72](#DLM312339); and
-- (b) in its function of receiving and holding settlement quota and income shares, is bound by all the requirements specified for mandated iwi organisations in relation to those matters.
+- (a) must not sell or enter into any transaction affecting any settlement quota other than in accordance with a specific or general direction from the mandated iwi organisation owning the asset-holding company as required by [sections 162](#DLM313036) and [167](#DLM313042) and [kaupapa 11](#DLM1969437) of Schedule 7; and
+- (b) in its function of receiving and holding settlement quota and ordinary shares, is bound by all the requirements specified for mandated iwi organisations in relation to those matters.
 
 (3) An asset-holding company may—
 
@@ -622,16 +764,35 @@ Te Ohu Kai Moana Trustee Limited must, if requested, recognise an iwi governance
 (4) A subsidiary established under subsection (3)(a) must—
 
 - (a) be and remain wholly owned by the asset-holding company that established it, and
-- (b) receive and hold, on behalf of the asset-holding company, settlement quota and income shares transferred to it by the asset-holding company under subsection (3)(b); and
+- (b) receive and hold, on behalf of the asset-holding company, settlement quota and ordinary shares transferred to it by the asset-holding company under subsection (3)(b); and
 - (c) provide dividends solely to the mandated iwi organisation owning the asset-holding company that established the subsidiary; and
-- (d) comply with subsection (2); and
+- (d) comply with subsection (2) as if it were an asset-holding company; and
 - (e) not undertake fishing or hold a fishing permit.
+
+<details><summary>Amendment history</summary>
+
+- Section 16(1)(a): replaced, on 26 July 2026, by [section 14(1)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801275) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 16(1)(c): amended, on 26 July 2026, by [section 14(2)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801275) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 16(1)(c): amended, on 26 July 2026, by [section 14(3)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801275) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 16(2)(a): replaced, on 26 July 2026, by [section 14(4)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801275) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 16(2)(b): amended, on 26 July 2026, by [section 14(2)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801275) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 16(4)(b): amended, on 26 July 2026, by [section 14(2)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801275) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 16(4)(d): amended, on 26 July 2026, by [section 14(5)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801275) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
 
 <a id="DLM312057"></a>
 
 #### 17 Constitutional documents
 
 (1) Every mandated iwi organisation, asset-holding company, and subsidiary of an asset-holding company must have 1 or more constitutional documents that comply with, and implement, the kaupapa set out in [Schedule 7](#DLM313695).
+
+(1A) The constitutional document of a mandated iwi organisation must provide for—
+
+- (a) the types of circumstances in which the organisation may authorise sales of settlement quota—
+  - (i) by the mandated iwi organisation; or
+  - (ii) by an asset-holding company, or by a subsidiary of an asset-holding company, that is owned by the mandated iwi organisation; and
+- (b) the process for approval, by the mandated iwi organisation, of those sales.
 
 (2) The constitutional documents referred to in subsection (1) are of no effect under this Act until—
 
@@ -644,7 +805,7 @@ Te Ohu Kai Moana Trustee Limited must, if requested, recognise an iwi governance
     - (B) by postal ballot; and
   - (ii) in the case of each asset-holding company and subsidiary of an asset-holding company, by not less than 75% of the directors, trustees, or office holders of the mandated iwi organisation that owns the asset-holding company.
 
-(3) Notice of the meeting referred to in subsection (2)(b)(i)(A) must comply with kaupapa 4(2) of [Schedule 7](#DLM313695).
+(3) Notice of the meeting referred to in subsection (2)(b)(i)(A) must comply with [kaupapa 4(2)](#DLM1969426) of Schedule 7.
 
 (4) As soon as is reasonably practicable after the constitutional documents of an asset-holding company or subsidiary of an asset-holding company have been approved in accordance with subsection (2)(a)(ii) and ratified in accordance with subsection (2)(b)(ii), the mandated iwi organisation that owns the asset-holding company must—
 
@@ -657,6 +818,12 @@ Te Ohu Kai Moana Trustee Limited must, if requested, recognise an iwi governance
 
 - (a) an asset-holding company of a mandated iwi organisation referred to in subsection (5); and
 - (b) any subsidiary of that asset-holding company.
+
+<details><summary>Amendment history</summary>
+
+- Section 17(1A): inserted, on 26 July 2026, by [section 15](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801276) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
 
 <a id="DLM312058"></a>
 
@@ -689,15 +856,21 @@ In [sections 18A to 18G](#DLM4038012),—
 
 **new organisation** has the meaning given by [section 18B(1)](#DLM4038018)
 
-**specified income shares** means the income shares received under this Act and held by an asset-holding company of the existing organisation
+**specified ordinary shares** means the ordinary shares—
 
-**specified settlement assets** means the specified settlement quota and specified income shares of the existing organisation
+- (a) received under this Act; and
+- (b) held by an asset-holding company of the existing organisation
+
+**specified settlement assets** means the specified settlement quota and specified ordinary shares of the existing organisation
 
 **specified settlement quota** means the settlement quota received under this Act and held by an asset-holding company of the existing organisation.
 
 <details><summary>Amendment history</summary>
 
 - Section 18A: inserted, on 16 September 2011, by [section 4](../2011/74-maori-fisheries-amendment-act-2011.md#DLM4009607) of the Maori Fisheries Amendment Act 2011 (2011 No 74).
+- Section 18A **specified income shares**: repealed, on 26 July 2026, by [section 16(1)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801281) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 18A **specified ordinary shares**: inserted, on 26 July 2026, by [section 16(2)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801281) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 18A **specified settlement assets**: amended, on 26 July 2026, by [section 16(3)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801281) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
 
 </details>
 
@@ -712,7 +885,10 @@ In [sections 18A to 18G](#DLM4038012),—
 - (a) meet the criteria in [section 14](#DLM312054), and have 1 or more asset-holding companies (as required by [section 12(1)(d)](#DLM312052)); or
 - (b) have met the criteria in [section 15](#DLM312055) before the commencement of this Act.
 
-(3) The 1 or more asset-holding companies of the new organisation that are to receive the transfer of the specified settlement assets under [section 18E(3)](#DLM4038043) must comply with [section 17(1)](#DLM312057).
+(3) The following must comply with [section 17(1)](#DLM312057):
+
+- (a) the 1 or more asset-holding companies of the new organisation, after they receive the transfer of the specified settlement assets under [section 18E(3)](#DLM4038043):
+- (b) the new organisation, after the existing organisation transfers all its shares in an asset-holding company to the new organisation under [section 18E(3)](#DLM4038043).
 
 (4) The existing organisation must—
 
@@ -726,11 +902,15 @@ In [sections 18A to 18G](#DLM4038012),—
 - (a) specify the name of the new organisation; and
 - (b) state that, if the proposal is approved and Te Ohu Kai Moana Trustee Limited is satisfied that the requirements for recognition are met and authorises the transfer of the relevant settlement assets, the following things may happen:
   - (i) the new organisation is recognised as the mandated iwi organisation for the iwi in place of the existing organisation; and
-  - (ii) the settlement quota and income shares received under this Act and held by an asset-holding company of the existing organisation are transferred to an asset-holding company of the new organisation.
+  - (ii) the settlement quota and ordinary shares received under this Act and held by an asset-holding company of the existing organisation are transferred—
+    - (A) to 1 or more asset-holding companies of the new organisation; or
+    - (B) when the existing organisation transfers all its shares in an asset-holding company to the new organisation.
 
 <details><summary>Amendment history</summary>
 
 - Section 18B: inserted, on 16 September 2011, by [section 4](../2011/74-maori-fisheries-amendment-act-2011.md#DLM4009607) of the Maori Fisheries Amendment Act 2011 (2011 No 74).
+- Section 18B(3): replaced, on 26 July 2026, by [section 17(1)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801282) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 18B(5)(b)(ii): replaced, on 26 July 2026, by [section 17(2)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801282) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
 
 </details>
 
@@ -764,11 +944,12 @@ In [sections 18A to 18G](#DLM4038012),—
 
 (2) The existing organisation may, after receiving the written notice, give Te Ohu Kai Moana Trustee Limited at least 3 months' written notice of the date on which the specified settlement assets are proposed to be transferred under [section 18E(3)](#DLM4038043) (the **proposed transfer date**).
 
-(3) The proposed transfer date must be no later than 15 months after the date upon which the proposal to have the new organisation recognised was approved under [section 18B(4)](#DLM4038018).
+(3) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 18D: inserted, on 16 September 2011, by [section 4](../2011/74-maori-fisheries-amendment-act-2011.md#DLM4009607) of the Maori Fisheries Amendment Act 2011 (2011 No 74).
+- Section 18D(3): repealed, on 26 July 2026, by [section 18](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801283) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
 
 </details>
 
@@ -780,8 +961,12 @@ In [sections 18A to 18G](#DLM4038012),—
 
 - (a) the existing organisation has given notice of a proposed transfer date under [section 18D(2)](#DLM4038039); and
 - (b) before the proposed transfer date, Te Ohu Kai Moana Trustee Limited—
-  - (i) has authorised (for the purposes of [section 158(1)(a)](#DLM313031)) the transfer of the specified settlement quota to 1 or more asset-holding companies of the new organisation; and
-  - (ii) has authorised the transfer of the specified income shares to 1 or more asset-holding companies of the new organisation.
+  - (i) has authorised (for the purposes of [section 18B(5)(b)](#DLM4038018)) the transfer of the specified settlement quota—
+    - (A) to 1 or more asset-holding companies of the new organisation; or
+    - (B) when the existing organisation transfers all its shares in an asset-holding company to the new organisation; and
+  - (ii) has authorised (for the purposes of [section 18B(5)(b)](#DLM4038018)) the transfer of the specified ordinary shares—
+    - (A) to 1 or more asset-holding companies of the new organisation; or
+    - (B) when the existing organisation transfers all its shares in an asset-holding company to the new organisation.
 
 (2) Te Ohu Kai Moana Trustee Limited must, on the proposed transfer date,—
 
@@ -790,15 +975,13 @@ In [sections 18A to 18G](#DLM4038012),—
   - (ii) record its recognition of the new organisation in the iwi register; and
 - (b) remove its recognition of the existing organisation from the iwi register.
 
-(3) The existing organisation must ensure that all the specified settlement assets are transferred to the 1 or more asset-holding companies of the new organisation on the proposed transfer date in accordance with the authorisations referred to in subsection (1)(b).
+(3) The existing organisation must ensure that all the specified settlement assets are transferred to 1 or more of the asset-holding companies of the new organisation, or that the existing organisation transfers all its shares in an asset-holding company to the new organisation, in accordance with the authorisations referred to in subsection (1)(b)(i) and (ii).
 
-(4) Te Ohu Kai Moana Trustee Limited must contribute its part of the joint application required by [section 158(2)](#DLM313031) to transfer the specified settlement quota.
-
-(5) The new organisation must, as soon as is reasonably practicable after the specified income shares have been transferred, give written notice of the transfer to Aotearoa Fisheries Limited.
+(4) The new organisation must, as soon as is reasonably practicable after the specified ordinary shares have been transferred, give written notice of the transfer to Aotearoa Fisheries Limited.
 
 <details><summary>Amendment history</summary>
 
-- Section 18E: inserted, on 16 September 2011, by [section 4](../2011/74-maori-fisheries-amendment-act-2011.md#DLM4009607) of the Maori Fisheries Amendment Act 2011 (2011 No 74).
+- Section 18E: replaced, on 26 July 2026, by [section 19](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801285) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
 
 </details>
 
@@ -816,11 +999,13 @@ In [sections 18A to 18G](#DLM4038012),—
 
 (3) [Subpart 2](#DLM312317) of Part 4 does not apply to, and [section 136(1)(a)](#DLM312773) does not prevent, the transfer of the specified settlement quota under [section 18E(3)](#DLM4038043).
 
-(4) [Sections 69 to 73](#DLM312339) do not apply to the transfer of the specified income shares under [section 18E(3)](#DLM4038043).
+(4) [Sections 69](#DLM312339), [72](#DLM312342), and [73](#DLM312344) do not apply to the transfer of the specified ordinary shares under [section 18E(3)](#DLM4038043).
 
 <details><summary>Amendment history</summary>
 
 - Section 18F: inserted, on 16 September 2011, by [section 4](../2011/74-maori-fisheries-amendment-act-2011.md#DLM4009607) of the Maori Fisheries Amendment Act 2011 (2011 No 74).
+- Section 18F(4): amended, on 26 July 2026, by [section 20(a)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801286) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 18F(4): amended, on 26 July 2026, by [section 20(b)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801286) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
 
 </details>
 
@@ -914,12 +1099,21 @@ In this Act,—
 - (b) the division of settlement assets that must be made between the joint mandated iwi organisation and a withdrawing group, including the proportion that the withdrawing group is entitled to receive of—
   - (i) the settlement assets of the joint mandated iwi organisation, on the date when the withdrawal is complete; and
   - (ii) other settlement assets that the joint mandated iwi organisation receives—
-    - (A) under [sections 36(1)(f)(ii)](#DLM312089), [43](#DLM312301), [84(1)(g)](#DLM312375), and [96(1)(g)](#DLM312701); and
+    - (A) under [sections 36(1)(f)(ii)](#DLM312089), [84(1)(g)](#DLM312375), and [96(1)(g)](#DLM312701); and
     - (B) as a consequence of the allocation and transfer of settlement assets under [subparts 1](#DLM312759) and [2](#DLM312779) of Part 3, including quota shares in respect of new species introduced into the quota management system and transferred to Te Ohu Kai Moana Trustee Limited under [section 44](../1996/88-fisheries-act-1996.md#DLM395969) of the Fisheries Act 1996.
 
 (4) In determining the amount of the notional iwi population to be attributed to a withdrawing group under subsection (3)(a) and the proportion of the settlement assets that a withdrawing group must receive under subsection (3)(b), a joint mandated iwi organisation and a withdrawing group may use any relevant information, including the relevant data from the census of 2001 or 2006 (but no other census data).
 
+(4A) A joint mandated iwi organisation and a withdrawing group who determine the amount of the notional iwi population to be attributed to a withdrawing group under subsection (3)(a) must notify that amount to Te Ohu Kai Moana Trustee Limited.
+
 (5) If a withdrawing group chooses to withdraw from its joint mandated iwi organisation, it must commence the process of withdrawal, in accordance with the process provided for under subsection (2)(a), not later than 5 years after the recognition of the relevant joint mandated iwi organisation under [section 13(1)](#DLM312053).
+
+<details><summary>Amendment history</summary>
+
+- Section 20(3)(b)(ii)(A): amended, on 26 July 2026, by [section 21(1)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801287) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 20(4A): inserted, on 26 July 2026, by [section 21(2)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801287) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
 
 <a id="DLM312066"></a>
 
@@ -943,7 +1137,13 @@ In this Act,—
 
   - (ii) it has an asset-holding company, as required by [section 12(1)(d)](#DLM312052).
 
-(2) Despite subsection (1), if a group has withdrawn from a joint mandated iwi organisation as provided for under [section 20](#DLM312065), settlement assets must be distributed under [section 36(1)(f)(ii)](#DLM312089), allocated and transferred under [section 43](#DLM312301) or [Part 3](#DLM312757), or payments must be made under [section 84(1)(g)](#DLM312375) or [section 96(1)(g)](#DLM312701), as the case may be, to the relevant joint mandated iwi organisation as if no group had withdrawn from that joint mandated iwi organisation.
+(2) Despite subsection (1), if a group has withdrawn from a joint mandated iwi organisation as provided for under [section 20](#DLM312065), settlement assets must be distributed under [section 36(1)(f)(ii)](#DLM312089), allocated and transferred under [Part 3](#DLM312757), or payments must be made under [section 84(1)(g)](#DLM312375) or [section 96(1)(g)](#DLM312701), as the case may be, to the relevant joint mandated iwi organisation as if no group had withdrawn from that joint mandated iwi organisation.
+
+<details><summary>Amendment history</summary>
+
+- Section 21(2): amended, on 26 July 2026, by [section 22](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801288) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
 
 <a id="DLM312069"></a>
 
@@ -965,15 +1165,19 @@ In this Act,—
 - (a) has all the voting rights of a mandated iwi organisation under this Act; and
 - (b) may exercise those rights from the date when it has completed the process of withdrawal.
 
-(2) However, only the joint mandated iwi organisation may exercise voting rights in respect of an appointment or removal at a meeting convened under—
+(2) *\[Repealed\]*
 
-- (a) [clause 1](#DLM314216) or [clause 6](#DLM1969443) of Schedule 8 to appoint or remove a member or alternate member of Te Kawai Taumata; or
-- (b) [clause 1](#DLM314216) of Schedule 8 to appoint a member of a committee of representatives, as provided for by [section 117(1)](#DLM312738).
-
-(3) For the purposes of [sections 115(2)](#DLM312735), [127(3)](#DLM312754), [137(2)(b)](#DLM312775), and [138(3)(b)](#DLM312776),—
+(3) For the purposes of [sections 54C(1)(f)](#LMS1647805), [54D(4)](#LMS1647806), [54G(2)](#LMS1647810), [54H(5)(b)](#LMS1647811), and [127(3) to (5A)](#DLM312754),—
 
 - (a) the notional iwi population represented by the mandated iwi organisation of any withdrawing group is the amount attributed to the withdrawing group under [section 20(3)(a)](#DLM312065), and
 - (b) the notional iwi population represented by the joint mandated iwi organisation is the number stated in column 2 of [Schedule 3](#DLM313653), after subtracting the amount attributed, under [section 20(3)(a)](#DLM312065), to the withdrawing group.
+
+<details><summary>Amendment history</summary>
+
+- Section 23(2): repealed, on 26 July 2026, by [section 23(1)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801289) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 23(3): amended, on 26 July 2026, by [section 23(2)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801289) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
 
 <a id="DLM312071"></a>
 
@@ -1015,17 +1219,21 @@ For the purpose of recognising and continuing to recognise mandated iwi organisa
 (3) A recognised iwi organisation has the functions and powers of a mandated iwi organisation, including the right—
 
 - (a) to receive all documents, reports, and notices that must be provided to mandated iwi organisations under [Part 2](#DLM312078); and
-- (b) to participate in the process for offering annual catch entitlement provided for in [section 152](#DLM313019); and
-- (c) to participate in the process for resolving a dispute referred to in [section 180(1)(b), (d), (e), (g), (h), (i), (k), or (l)](#DLM313066); and
-- (d) to represent the iwi in consultation, negotiation, and proceedings relating to a matter listed in this subsection; and
-- (e) to represent its iwi by voting at any meeting convened under [clause 1](#DLM314216) or [clause 6](#DLM1969443) of Schedule 8 to appoint or remove a member or alternate member of Te Kawai Taumata.
+- (b) to approve a strategic plan of Te Ohu Kai Moana Trustee Limited under [section 36A(3)(b)](#LMS1647671); and
+- (c) to determine the number of, and appoint, directors of Te Ohu Kai Moana Trustee Limited under [section 44(2)(b) and (c)](#DLM312303); and
+- (d) to remove directors of Te Ohu Kai Moana Trustee Limited under [section 44(2)(fa)](#DLM312303); and
+- (e) to vote at general meetings of Te Ohu Kai Moana Trustee Limited under [sections 36(1)(ca)](#DLM312089) and [44(2)(ma)](#DLM312303); and
+- (f) to receive surplus levy funding returned under [section 54G(2)](#LMS1647810); and
+- (g) to participate in the process for offering annual catch entitlement provided for in [section 152](#DLM313019); and
+- (h) to participate in the process for resolving a dispute referred to in [section 180(1)(b), (d), (e), (g), (h), (i), (k), or (l)](#DLM313066); and
+- (i) to represent the iwi in consultation, negotiation, and proceedings relating to a matter specified in this subsection.
 
 (4) However, a recognised iwi organisation does not have the right—
 
 - (a) to receive settlement quota; or
 - (b) to receive money under [section 149](#DLM313015) or [section 150](#DLM313016); or
 - (c) to purchase settlement quota; or
-- (d) to receive or purchase income shares, or to receive dividends relating to income shares; or
+- (d) to receive or purchase ordinary shares, or to receive dividends relating to ordinary shares; or
 - (e) to enter into binding agreements with other iwi over coastline claims; or
 - (f) to submit coastline claims to Te Ohu Kai Moana Trustee Limited for determination under [section 11](#DLM312049); or
 - (g) to enter into agreements for freshwater quota or harbour quota; or
@@ -1033,6 +1241,13 @@ For the purpose of recognising and continuing to recognise mandated iwi organisa
   - (i) Te Ohu Kai Moana, as provided for under [section 36(1)(f)(ii)](#DLM312089):
   - (ii) Te Putea Whakatupu Trust, as provided for under [section 84(1)(g)](#DLM312375):
   - (iii) Te Wai Maori Trust, as provided for under [section 96(1)(g)](#DLM312701).
+
+<details><summary>Amendment history</summary>
+
+- Section 27(3): replaced, on 26 July 2026, by [section 24(1)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801290) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 27(4)(d): amended, on 26 July 2026, by [section 24(2)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801290) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
 
 <a id="DLM312076"></a>
 
@@ -1048,26 +1263,56 @@ For the purpose of recognising and continuing to recognise mandated iwi organisa
 
 (1) The organisations specified in [Schedule 5](#DLM313658) are representative Maori organisations under this Act.
 
-(2) A representative Maori organisation is entitled to participate in the procedures—
+(2) A representative Māori organisation is entitled to attend and to speak at, but not to vote at, a general meeting of Te Ohu Kai Moana Trustee Limited, except that a representative Māori organisation may vote at such a general meeting in accordance with—
 
-- (a) to appoint or remove a member or alternate member of Te Kawai Taumata, as provided for in [Schedule 8](#DLM314213); and
-- (b) to appoint a member of any committee of representatives established under [section 116](#DLM312737).
+- (a) [section 44(2)(b)](#DLM312303) (which relates to determining the number of directors on the board); or
+- (b) [section 44(2)(c)](#DLM312303) (which relates to appointing each director); or
+- (c) [section 44(2)(fa)](#DLM312303) (which relates to removing a director).
+
+**Example**
+
+**Guidance note**
+
+*See also* [section 44(2)(ma) to (nd)](#DLM312303), which relates to a general meeting of Te Ohu Kai Moana Trustee Limited.
+
+<details><summary>Amendment history</summary>
+
+- Section 29(2): replaced, on 26 July 2026, by [section 25](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801291) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
 
 <a id="DLM312078"></a>
 
-## Part 2 Establishment and review of new entities
+## Part 2 Establishment and review of entities
+
+<details><summary>Amendment history</summary>
+
+- Part 2 heading: amended, on 26 July 2026, by [section 26](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801293) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
 
 <a id="DLM312079"></a>
 
 #### 30 Outline of this Part
 
-This Part provides, in 6 subparts, for the establishment, audit, and review of the following new entities:
+(1) This Part provides for the establishment, audit, and review of the following entities:
 
 - (a) Te Ohu Kai Moana and Te Ohu Kai Moana Trustee Limited; and
-- (b) Te Kawai Taumata; and
+- (b) *\[Repealed\]*
 - (c) Aotearoa Fisheries Limited; and
 - (d) Te Putea Whakatupu Trust and Te Putea Whakatupu Trustee Limited; and
 - (e) Te Wai Maori Trust and Te Wai Maori Trustee Limited.
+
+(2) This Part also provides for the funding of Te Ohu Kai Moana Trustee Limited.
+
+<details><summary>Amendment history</summary>
+
+- Section 30(1): amended, on 26 July 2026, by [section 27(1)(a)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801294) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 30(1): amended, on 26 July 2026, by [section 27(1)(b)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801294) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 30(1)(b): repealed, on 26 July 2026, by [section 27(2)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801294) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 30(2): inserted, on 26 July 2026, by [section 27(3)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801294) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
 
 <a id="DLM312080"></a>
 
@@ -1100,8 +1345,14 @@ The purpose of Te Ohu Kai Moana is to advance the interests of iwi individually 
 
 - (a) ultimately benefit the members of iwi and Maori generally; and
 - (b) further the agreements made in the Deed of Settlement; and
-- (c) assist the Crown to discharge its obligations under the Deed of Settlement and the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834); and
+- (c) assist the Crown to discharge its obligations under the Deed of Settlement and [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834); and
 - (d) contribute to the achievement of an enduring settlement of the claims and grievances referred to in the Deed of Settlement.
+
+<details><summary>Amendment history</summary>
+
+- Section 32(c): amended, on 26 July 2026, by [section 28](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801295) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
 
 <a id="DLM312084"></a>
 
@@ -1127,18 +1378,26 @@ Te Ohu Kai Moana Trustee Limited must administer the settlement assets in accord
 - (d) to manage on a transitional basis, collectively or separately as Te Ohu Kai Moana Trustee Limited considers appropriate, the settlement assets to be allocated to an iwi, until they are transferred to the mandated iwi organisation of the iwi; and
 - (e) to determine the coastline entitlements of iwi under [section 11](#DLM312049) and [Schedule 6](#DLM313659); and
 - (f) to maintain the iwi register required by [section 40](#DLM312093) and to record the matters relating to mandated iwi organisations required by or under this Act; and
-- (g) if Te Ohu Kai Moana Trustee Limited is satisfied that each commercial fisher is wholly owned by 1 or more mandated iwi organisations, to advise the chief executive of the Ministry of Fisheries as to those commercial fishers who are approved entities for the purposes of [section 74(2A)](../1996/88-fisheries-act-1996.md#DLM396517) of the Fisheries Act 1996; and
+- (g) if Te Ohu Kai Moana Trustee Limited is satisfied that each commercial fisher is wholly owned by 1 or more mandated iwi organisations, to advise the chief executive of the Ministry (as those terms are defined in [section 2(1)](../1996/88-fisheries-act-1996.md#DLM394199) of the Fisheries Act 1996) as to those commercial fishers who are approved entities for the purposes of [section 74(2A)](../1996/88-fisheries-act-1996.md#DLM396517) of the Fisheries Act 1996; and
 - (h) to make extracts of the iwi register available, on request, to mandated iwi organisations or members of iwi, in accordance with any policy prepared under [section 53](#DLM312314); and
 - (i) to assist recognised iwi organisations to establish a register of iwi members that includes the contact details and date of birth for every person included in that register; and
 - (j) to assist iwi to meet the requirements of [sections 14](#DLM312054), [17](#DLM312057), and [130(3)](#DLM312761); and
 - (k) where the lack of a mandated iwi organisation for an iwi prevents the mandated iwi organisation of another iwi from making its coastline claims under [clause 3](#DLM314218) of Schedule 6, Te Ohu Kai Moana Trustee Limited must give priority to assisting the iwi that does not have a mandated iwi organisation, as provided for in paragraph (j); and
 - (l) to the extent that they relate to matters provided for by or under this Act, to approve constitutional documents under [section 17](#DLM312057) and any changes made under [section 18](#DLM312058) or required under [section 25](#DLM312072); and
-- (m) to appoint the directors of Aotearoa Fisheries Limited; and
+- (m) *\[Repealed\]*
 - (n) to establish Te Putea Whakatupu Trust, appoint the directors of Te Putea Whakatupu Trustee Limited, and make the payments required by [section 90(1) and (3)](#DLM312384); and
 - (o) to establish Te Wai Maori Trust, appoint the directors of Te Wai Maori Trustee Limited, and make the payments required by [section 103(1), (3), and (4)](#DLM312711); and
 - (p) to consider and, if satisfied, approve the annual plans of Te Putea Whakatupu Trustee Limited and Te Wai Maori Trustee Limited; and
-- (q) to prepare the final financial statements of the Treaty of Waitangi Fisheries Commission, as provided for in [section 197](#DLM313094); and
+- (q) *\[Repealed\]*
 - (r) to perform any other duties prescribed by or under this Act or any other enactment.
+
+<details><summary>Amendment history</summary>
+
+- Section 34(g): amended, on 26 July 2026, by [section 29(1)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801296) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 34(m): repealed, on 26 July 2026, by [section 29(2)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801296) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 34(q): repealed, on 26 July 2026, by [section 29(3)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801296) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
 
 <a id="DLM312087"></a>
 
@@ -1148,12 +1407,12 @@ Te Ohu Kai Moana Trustee Limited must administer the settlement assets in accord
 
 - (a) foster, promote, commission, or fund research into the sustainable management of fisheries:
 - (b) in relation to fisheries, fishing, and fisheries-related activities, act to protect and enhance the interests of iwi and Maori in those activities:
-- (c) in relation to other activities, so long as the nature of the business activities of Te Ohu Kai Moana Group, taken as a whole, is not significantly changed from the primary focus on fisheries, fishing, or fisheries-related activities,—
+- (c) in relation to other activities, so long as the nature of the business activities of Te Ohu Kai Moana Group, taken as a whole, is not significantly changed from the primary focus on fisheries, fishing, or fisheries-related activities, by special resolution,—
   - (i) approve other activities, including, but not limited to, activities related to the seafood industry:
   - (ii) give prior approvals to specified entities of Te Ohu Kai Moana Group to conduct other activities up to thresholds specified by Te Ohu Kai Moana Trustee Limited:
 - (d) require mandated iwi organisations to demonstrate their progress in meeting the criteria and requirements set out in [section 14](#DLM312054), [17](#DLM312057), or [section 130(3)(b)](#DLM312761), as the case may be, before granting assistance under [section 34(i) or (j)](#DLM312086):
-- (e) in accordance with the provisions of [Part 4](#DLM313025), acquire or dispose of income shares, settlement quota, and quota other than settlement quota, and sell annual catch entitlement generated by settlement quota or by quota other than settlement quota:
-- (f) perform the functions of the voting shareholder of Aotearoa Fisheries Limited:
+- (e) in accordance with the provisions of [Part 4](#DLM313025), acquire or dispose of ordinary shares, settlement quota, and quota other than settlement quota, and sell annual catch entitlement generated by settlement quota or by quota other than settlement quota:
+- (f) *\[Repealed\]*
 - (g) apply the funds of the trust by way of payments to—
   - (i) mandated iwi organisations:
   - (ii) Te Putea Whakatupu Trustee Limited and Te Wai Maori Trustee Limited as specified in [sections 90(5)](#DLM312384) and [103(6)](#DLM312711) respectively:
@@ -1167,6 +1426,14 @@ Te Ohu Kai Moana Trustee Limited must administer the settlement assets in accord
 
 (3) This section and [section 34](#DLM312086) do not limit the activities (other than fishing or holding a fishing permit) that Te Ohu Kai Moana Trustee Limited may undertake to further the purpose of Te Ohu Kai Moana.
 
+<details><summary>Amendment history</summary>
+
+- Section 35(1)(c): amended, on 26 July 2026, by [section 30(1)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801297) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 35(1)(e): amended, on 26 July 2026, by [section 30(2)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801297) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 35(1)(f): repealed, on 26 July 2026, by [section 30(3)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801297) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
+
 ### Trust deed
 
 <a id="DLM312089"></a>
@@ -1178,22 +1445,31 @@ Te Ohu Kai Moana Trustee Limited must administer the settlement assets in accord
 - (a) specify the purpose of Te Ohu Kai Moana as stated in [section 32](#DLM312083); and
 - (b) require Te Ohu Kai Moana Trustee Limited to develop—
   - (i) an annual plan; and
-  - (ii) a 5-year strategic plan that is updated annually; and
-- (c) require Te Ohu Kai Moana Trustee Limited to circulate drafts of the plans referred to in paragraph (b) for comment, prior to their adoption by Te Ohu Kai Moana Trustee Limited, to—
+  - (ii) a strategic plan (*see also* [section 36A](#LMS1647671)); and
+- (c) require Te Ohu Kai Moana Trustee Limited to circulate a draft of the annual plan referred to in paragraph (b)(i) for comment, before its adoption by Te Ohu Kai Moana Trustee Limited (*see also* [sections 37(f) and (g)](#DLM312090), [38(4)(b)(ii)](#DLM312091), and [44(2)(faa)](#DLM312303)), to—
   - (i) mandated iwi organisations; and
-  - (ii) representative Maori organisations; and
+  - (ii) recognised iwi organisations; and
+  - (iii) representative Māori organisations; and
+- (ca) require that the constitution of Te Ohu Kai Moana Trustee Limited provides that at any general meeting of the company only mandated iwi organisations and recognised iwi organisations may vote, and each mandated iwi organisation and each recognised iwi organisation has 1 vote, except that representative Māori organisations may also vote at such a general meeting in accordance with [section 29(2)](#DLM312077) and with [section 44(2)(b), (c), or (fa)](#DLM312303) (*see also* section 44(2)(ma)); and
 - (d) provide for the manner in which the trust deed may be varied and any restrictions on its variation; and
-- (e) provide for fees or remuneration for attendance at meetings, as the case may be, and reimbursing allowances or actual and reasonable expenses to be paid, in accordance with the provisions included in the annual plan of Te Ohu Kai Moana Trustee Limited under [section 37(d) to (g)](#DLM312090), to—
-  - (i) the directors of Te Ohu Kai Moana Trustee Limited; and
-  - (ii) the directors of Te Putea Whakatupu Trustee Limited and Te Wai Maori Trustee Limited; and
-  - (iii) the members and alternate members of Te Kawai Taumata; and
-  - (iv) the members of a committee of representatives; and
+- (e) provide for fees or remuneration for attendance at meetings, as the case may be, and reimbursing allowances or actual and reasonable expenses to be paid, in accordance with the provisions included in the annual plan of Te Ohu Kai Moana Trustee Limited under [section 37(f) and (g)](#DLM312090), to—
+  - (i) the directors and alternate directors of Te Ohu Kai Moana Trustee Limited; and
+  - (ii) the directors and alternate directors of Te Putea Whakatupu Trustee Limited and Te Wai Maori Trustee Limited; and
+  - (iii) *\[Repealed\]*
+  - (iv) *\[Repealed\]*
 - (f) provide for—
   - (i) the termination of Te Ohu Kai Moana; and
   - (ii) on termination of that Trust, the distribution of the assets of the Trust, including capital and accumulated income, in the percentages specified in column 3 of [Schedule 3](#DLM313653),—
     - (A) to each mandated iwi organisation that has charitable status; or
     - (B) in the case of a mandated iwi organisation that does not have charitable status, to an entity with charitable status nominated by the mandated iwi organisation to benefit the relevant iwi and its members; or
     - (C) if no mandated iwi organisation exists or no nomination is made under subsubparagraph (B), to an entity with charitable status nominated by Te Ohu Kai Moana Trustee Limited to benefit the relevant iwi and its members.
+
+(1A) The trust deed must also include the contents required by—
+
+- (a) [section 37](#DLM312090) (matters to be included in annual plan); and
+- (b) [section 38](#DLM312091) (annual report of Te Ohu Kai Moana Trustee Limited); and
+- (c) [section 39](#DLM312092) (consultation and other reporting obligations); and
+- (d) [section 40](#DLM312093) (obligation to establish and maintain iwi register).
 
 (2) The trust deed may—
 
@@ -1205,6 +1481,45 @@ Te Ohu Kai Moana Trustee Limited must administer the settlement assets in accord
 
 (3) A provision of the trust deed or an amendment to it has no effect to the extent that it is inconsistent with this Act.
 
+<details><summary>Amendment history</summary>
+
+- Section 36(1)(b)(ii): replaced, on 26 July 2026, by [section 31(1)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801298) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 36(1)(c): replaced, on 26 July 2026, by [section 31(2)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801298) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 36(1)(ca): inserted, on 26 July 2026, by [section 31(2)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801298) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 36(1)(e): amended, on 26 July 2026, by [section 31(3)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801298) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 36(1)(e)(i): amended, on 26 July 2026, by [section 31(4)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801298) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 36(1)(e)(ii): amended, on 26 July 2026, by [section 31(4)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801298) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 36(1)(e)(iii): repealed, on 26 July 2026, by [section 31(5)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801298) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 36(1)(e)(iv): repealed, on 26 July 2026, by [section 31(5)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801298) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 36(1A): inserted, on 26 July 2026, by [section 31(6)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801298) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
+
+<a id="LMS1647671"></a>
+
+#### 36A Strategic plan
+
+(1) This section applies to the strategic plan—
+
+- (a) of Te Ohu Kai Moana Trustee Limited; and
+- (b) required by the trust deed of Te Ohu Kai Moana to be developed by Te Ohu Kai Moana Limited (*see* [section 36(1)(b)(ii)](#DLM312089)).
+
+(2) The strategic plan must indicate whether there is a likely need for a funding levy under [subpart 1A](#LMS1647812).
+
+(3) Te Ohu Kai Moana Limited must submit the strategic plan for approval—
+
+- (a) at a general meeting of Te Ohu Kai Moana Trustee Limited; and
+- (b) by mandated iwi organisations and recognised iwi organisations; and
+- (c) at least once every 3 years.
+
+(4) If the strategic plan is, when submitted for approval as required by subsection (3), not approved, the current strategic plan (if any) remains in force until a new strategic plan is approved at a general meeting of Te Ohu Kai Moana Trustee Limited.
+
+<details><summary>Amendment history</summary>
+
+- Section 36A: inserted, on 26 July 2026, by [section 32](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801300) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
+
 <a id="DLM312090"></a>
 
 #### 37 Matters to be included in annual plan
@@ -1213,18 +1528,29 @@ The trust deed of Te Ohu Kai Moana must require Te Ohu Kai Moana Trustee Limited
 
 - (a) whether Te Ohu Kai Moana Trustee Limited will hold and account separately or collectively for—
   - (i) the net proceeds of sales referred to in [section 152(4)](#DLM313019); and
-  - (ii) income shares and dividends referred to in [section 153(1)](#DLM313022); and
+  - (ii) ordinary shares and dividends referred to in [section 153(1)](#DLM313022); and
 - (b) the matters referred to in [section 152(5)(a)](#DLM313019) (which relates to the sale of annual catch entitlement) for the year to which the plan applies, unless those matters have been included in a panui; and
 - (c) the budget for Te Ohu Kai Moana Trustee Limited; and
-- (d) the budget to be paid by Te Ohu Kai Moana Trustee Limited for Te Kawai Taumata, as provided for under [clause 19](#DLM1969460) of Schedule 8, including the daily rate for meetings payable to the members and alternate members of Te Kawai Taumata under [clause 18](#DLM1969459) of Schedule 8; and
-- (e) when relevant, the budget for—
-  - (i) a review under [section 114(2) and (3)(a)](#DLM312734); and
-  - (ii) a committee of representatives, as provided for under [section 115(1)](#DLM312735), including the daily rate for meetings payable to the members of a committee under [section 120(4)](#DLM312741); and
-- (f) the scale of fees (expressed in bands of $10,000) that applies for—
-  - (i) the directors of Te Ohu Kai Moana Trustee Limited, to be paid by Te Ohu Kai Moana Trustee Limited; and
-  - (ii) the directors of Te Putea Whakatupu Trustee Limited, to be paid by Te Putea Whakatupu Trustee Limited; and
-  - (iii) the directors of Te Wai Maori Trustee Limited, to be paid by Te Wai Maori Trustee Limited; and
-- (g) the policy that must apply to the payments referred to in paragraphs (d), (e), and (f) of reimbursing allowances to, or actual and reasonable expenses of, the directors, members, and alternate members, as the case may be.
+- (d) *\[Repealed\]*
+- (e) when relevant, the budget for a review under [subpart 6](#DLM312712) of Part 2 (*see* [section 114](#DLM312734)); and
+- (f) the fees that apply for—
+  - (i) the directors and alternate directors of Te Ohu Kai Moana Trustee Limited, to be paid by Te Ohu Kai Moana Trustee Limited; and
+  - (ii) the directors and alternate directors of Te Putea Whakatupu Trustee Limited, to be paid by Te Putea Whakatupu Trustee Limited; and
+  - (iii) the directors and alternate directors of Te Wai Maori Trustee Limited, to be paid by Te Wai Maori Trustee Limited; and
+- (g) the policy that must apply to reimbursing allowances to, or actual and reasonable expenses of, the directors, or alternate directors, as the case may be.
+
+<details><summary>Amendment history</summary>
+
+- Section 37(a)(ii): amended, on 26 July 2026, by [section 33(1)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801301) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 37(d): repealed, on 26 July 2026, by [section 33(2)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801301) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 37(e): replaced, on 26 July 2026, by [section 33(3)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801301) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 37(f): amended, on 26 July 2026, by [section 33(4)(a)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801301) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 37(f)(i): amended, on 26 July 2026, by [section 33(4)(b)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801301) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 37(f)(ii): amended, on 26 July 2026, by [section 33(4)(b)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801301) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 37(f)(iii): amended, on 26 July 2026, by [section 33(4)(b)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801301) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 37(g): replaced, on 26 July 2026, by [section 33(5)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801301) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
 
 <a id="DLM312091"></a>
 
@@ -1232,38 +1558,48 @@ The trust deed of Te Ohu Kai Moana must require Te Ohu Kai Moana Trustee Limited
 
 (1) The trust deed of Te Ohu Kai Moana must set out the reporting obligations of Te Ohu Kai Moana Trustee Limited, as provided for in this section and [section 39](#DLM312092).
 
-(2) In measuring its performance against the annual plan and strategic plan referred to in [section 36(1)(b)](#DLM312089), Te Ohu Kai Moana Trustee Limited must report annually, not later than 5 months after the end of each financial year, to—
+(2) In measuring its performance against the annual and strategic plans referred to in [section 36(1)(b)](#DLM312089), Te Ohu Kai Moana Trustee Limited must report annually, not later than 5 months after the end of each financial year, to—
 
-- (a) mandated iwi organisations and representative Maori organisations; and
-- (b) the members and alternate members of Te Kawai Taumata.
+- (a) mandated iwi organisations; and
+- (b) recognised iwi organisations; and
+- (c) representative Māori organisations.
 
 (3) In each annual report required by subsection (2), Te Ohu Kai Moana Trustee Limited must—
 
 - (a) describe any amendments made to the trust deed of Te Ohu Kai Moana; and
 - (b) describe the key activities undertaken by—
   - (i) Te Ohu Kai Moana Trustee Limited; and
-  - (ii) any subsidiary set up by Te Ohu Kai Moana Trustee Limited, including Aotearoa Fisheries Limited; and
+  - (ii) any subsidiary set up by Te Ohu Kai Moana Trustee Limited; and
   - (iii) Te Putea Whakatupu Trustee Limited and Te Wai Maori Trustee Limited; and
-- (c) describe any special resolution passed or approval granted during that year in respect of the matters referred to in [section 35(1)(c)](#DLM312087); and
+- (c) describe any special resolution approved or approval granted during that year in respect of the matters referred to in [section 35(1)(c)](#DLM312087); and
 - (d) separately describe each of the funds it has reserved under [section 35(1)(i)](#DLM312087), the reason why each reserve fund is held, and any proposed applications of those reserves; and
-- (e) separately describe each sale of income shares sold under [section 71](#DLM312341); and
+- (e) *\[Repealed\]*
 - (f) describe how the revenue from annual catch entitlements sold in the previous year was used; and
-- (g) describe separately or collectively, as provided for in the annual plan, the income shares and dividends held under [section 153(1)](#DLM313022); and
-- (h) describe separately, in relation to any loan referred to in [section 75(4)(f)](#DLM312347),—
-  - (i) the capital sum of the loans; and
-  - (ii) the money received, in each case by way of capital repayments or interest; and
-  - (iii) loans written off or discharged; and
-- (i) list any appointments made by Te Ohu Kai Moana Trustee Limited to the board of directors of Aotearoa Fisheries Limited, Te Putea Whakatupu Trustee Limited; and Te Wai Maori Trustee Limited.
+- (g) describe separately or collectively, as provided for in the annual plan, the ordinary shares and dividends held under [section 153(1)](#DLM313022); and
+- (h) *\[Repealed\]*
+- (i) list any appointments made by Te Ohu Kai Moana Trustee Limited to the board of directors of Te Pūtea Whakatupu Trustee Limited and Te Wai Māori Trustee Limited.
 
 (4) The annual report must include—
 
 - (a) the audited financial statements of Te Ohu Kai Moana and Te Ohu Kai Moana Trustee Limited; and
 - (b) a statement of—
   - (i) the payments made under [section 35(1)(g)](#DLM312087); and
-  - (ii) the fees (expressed in bands of $10,000) and the reimbursing allowances or actual and reasonable expenses paid to each of the directors of Te Ohu Kai Moana Trustee Limited, Te Putea Whakatupu Trustee Limited, and Te Wai Maori Trustee Limited; and
-  - (iii) the remuneration and reimbursing allowances or actual and reasonable expenses paid, collectively, to—
-    - (A) the members and alternate members of Te Kawai Taumata; and
-    - (B) the members of a committee of representatives.
+  - (ii) the fees and the reimbursing allowances or actual and reasonable expenses paid to each of the directors and alternate directors of Te Ohu Kai Moana Trustee Limited, Te Pūtea Whakatupu Trustee Limited, and Te Wai Māori Trustee Limited (*see also* [sections 36(1)(b)(i) and (c)](#DLM312089), [37(f) and (g)](#DLM312090), and [44(2)(faa)](#DLM312303)).
+  - (iii) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 38(2): replaced, on 26 July 2026, by [section 34(1)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801302) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 38(3)(b)(ii): amended, on 26 July 2026, by [section 34(2)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801302) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 38(3)(c): amended, on 26 July 2026, by [section 34(3)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801302) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 38(3)(e): repealed, on 26 July 2026, by [section 34(4)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801302) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 38(3)(g): amended, on 26 July 2026, by [section 34(5)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801302) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 38(3)(h): repealed, on 26 July 2026, by [section 34(4)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801302) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 38(3)(i): amended, on 26 July 2026, by [section 34(6)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801302) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 38(4)(b)(ii): replaced, on 26 July 2026, by [section 34(7)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801302) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 38(4)(b)(iii): repealed, on 26 July 2026, by [section 34(7)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801302) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
 
 <a id="DLM312092"></a>
 
@@ -1272,12 +1608,18 @@ The trust deed of Te Ohu Kai Moana must require Te Ohu Kai Moana Trustee Limited
 (1) The trust deed must require Te Ohu Kai Moana Trustee Limited—
 
 - (a) to hold a general meeting, not later than 8 months after the end of each financial year, to discuss and address issues arising from the annual report; and
-- (b) to provide, in a timely manner, to mandated iwi organisations, representative Maori organisations, and the members and alternate members of Te Kawai Taumata—
+- (b) to provide, in a timely manner, to mandated iwi organisations, recognised iwi organisations, and representative Māori organisations—
   - (i) the minutes of every general meeting; and
   - (ii) the annual report required by [section 38](#DLM312091), together with information on where the report is publicly available; and
   - (iii) the annual and strategic plans referred to in [section 36(1)(b)](#DLM312089).
 
 (2) This section does not limit any reporting obligations arising under any other enactment or rule of law.
+
+<details><summary>Amendment history</summary>
+
+- Section 39(1)(b): amended, on 26 July 2026, by [section 35](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801303) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
 
 <a id="DLM312093"></a>
 
@@ -1309,44 +1651,37 @@ The trust deed of Te Ohu Kai Moana must require Te Ohu Kai Moana Trustee Limited
 
 #### 41 Review of revenue requirements
 
-(1) In this section and [sections 42](#DLM312300) and [43](#DLM312301),—
+<details><summary>Amendment history</summary>
 
-**loan funds** means the funds identified in [section 42(1)(c)](#DLM312300)
+- Section 41: repealed, on 26 July 2026, by [section 36](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801304) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
 
-**revenue review** means the review conducted in accordance with those sections.
+</details>
 
-(2) The trust deed of Te Ohu Kai Moana must include an obligation on Te Ohu Kai Moana Trustee Limited to commence and complete, during the 12th year after the commencement of this Act, a review of the revenue requirements of Te Ohu Kai Moana Trustee Limited.
-
-(3) Te Ohu Kai Moana Trustee Limited must include, in the next annual report after the completion of the revenue review, a report on the findings and conclusions of the review.
+*\[Repealed\]*
 
 <a id="DLM312300"></a>
 
 #### 42 Scope of revenue review
 
-(1) The revenue review conducted under [section 41](#DLM312095) must consider and report on the following matters:
+<details><summary>Amendment history</summary>
 
-- (a) the activities that Te Ohu Kai Moana Trustee Limited must undertake in carrying out its duties and functions under this Act; and
-- (b) the revenue that is necessary to enable Te Ohu Kai Moana Trustee Limited to carry out the activities identified under paragraph (a); and
-- (c) whether, in order to meet the revenue requirements identified under paragraph (b), it is necessary for Te Ohu Kai Moana Trustee Limited to continue to hold and receive any of the funds relating to the loans referred to in [section 75(4)(f)](#DLM312347), as follows:
-  - (i) the capital funds of the loans:
-  - (ii) the income from the capital funds:
-  - (iii) the accumulated income from the loans.
+- Section 42: repealed, on 26 July 2026, by [section 36](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801304) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
 
-(2) If Te Ohu Kai Moana Trustee Limited determines under subsection (1)(c) that it is necessary that it continue to hold and receive some or all of the loan funds, it must—
+</details>
 
-- (a) state the period of time for which it will continue to do so; and
-- (b) complete a further revenue review before the expiry of the period of time provided for under paragraph (a).
-
-(3) In conducting the revenue review, Te Ohu Kai Moana Trustee Limited must—
-
-- (a) consult with mandated iwi organisations and representative Maori organisations; and
-- (b) take their views into account.
+*\[Repealed\]*
 
 <a id="DLM312301"></a>
 
 #### 43 Allocation and transfer of surplus loan funds
 
-If Te Ohu Kai Moana Trustee Limited determines, in the revenue review conducted under [section 41](#DLM312095), that some or all of the loan funds are not necessary to meet its revenue requirements identified under [section 42(1)(b)](#DLM312300), Te Ohu Kai Moana Trustee Limited must allocate and transfer the surplus loan funds to mandated iwi organisations in the percentage specified for each iwi in column 3 of [Schedule 3](#DLM313653).
+<details><summary>Amendment history</summary>
+
+- Section 43: repealed, on 26 July 2026, by [section 36](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801304) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
+
+*\[Repealed\]*
 
 ### Te Ohu Kai Moana Trustee Limited
 
@@ -1364,94 +1699,155 @@ If Te Ohu Kai Moana Trustee Limited determines, in the revenue review conducted 
 (2) The constitution must provide—
 
 - (a) that the role of Te Ohu Kai Moana Trustee Limited is restricted to acting as the trustee of Te Ohu Kai Moana; and
-- (b) that Te Ohu Kai Moana Trustee Limited must have a board that consists of at least 6, and not more than 7, directors; and
-- (c) that an extraordinary vacancy of a director does not create a breach of the constitution, so long as—
-  - (i) there is an alternate for that director; and
-  - (ii) a new director is appointed within 6 months of the vacancy arising; and
-- (d) that, in accordance with [sections 46 to 49](#DLM312306), Te Kawai Taumata—
-  - (i) must appoint the directors (except the first directors) of Te Ohu Kai Moana Trustee Limited; and
-  - (ii) may remove any director; and
+- (b) that Te Ohu Kai Moana Trustee Limited must have a board that consists of a number of directors that is—
+  - (i) at least 5, and not more than 7; and
+  - (ii) determined, at a general meeting, by mandated iwi organisations, recognised iwi organisations, and representative Māori organisations, and in accordance with procedures specified in the constitution (including, without limitation, a minimum level of support, and voting on a 1-vote-per-mandated iwi organisation, -recognised iwi organisation, and -representative Māori organisation basis); and
+- (c) that each director must (unless this Act provides otherwise) be appointed, at a general meeting, by mandated iwi organisations, recognised iwi organisations, and representative Māori organisations, and in accordance with procedures specified in the constitution (including, without limitation, a minimum level of support, and voting on a 1-vote-per-mandated iwi organisation, -recognised iwi organisation, and -representative Māori organisation basis); and
+- (d) *\[Repealed\]*
 - (e) that each of the directors of Te Ohu Kai Moana Trustee Limited must be a Maori; and
-- (f) that, having regard to the purpose of Te Ohu Kai Moana, the directors of Te Ohu Kai Moana Trustee Limited collectively must have commercial expertise and business skills, and be well versed in matters of tikanga Maori; and
-- (g) a procedure for the appointment of an alternate for a director to attend and vote at meetings on behalf of that director; and
+- (ea) that a director, unless vacating office earlier, holds office for a term of 3 years; and
+- (eb) that a director is eligible for reappointment; and
+- (f) that Te Ohu Kai Moana Trustee Limited must have, and must notify to mandated iwi organisations, recognised iwi organisations, and representative Māori organisations, a policy identifying the skills, experience, and attributes considered desirable for its directors, individually and collectively (and those skills, that experience, and those attributes are, for the purposes of [section 151(2)(g)](../1993/105-companies-act-1993.md#DLM320690) of the Companies Act 1993, taken to be qualifications for directors contained in the constitution of that company); and
+- (faa) that fees for a director or alternate director are determined by a resolution approved by a majority of mandated iwi organisations and recognised iwi organisations entitled to vote and voting on the question at a general meeting of Te Ohu Kai Moana Trustee Limited (*see also* [sections 36(1)(b)(i), (c), and (e)](#DLM312089) and [37(f) and (g)](#DLM312090)); and
+- (fa) that a director may be removed, by mandated iwi organisations, recognised iwi organisations, and representative Māori organisations, and in accordance with procedures specified in the constitution (including, without limitation, a minimum level of support, and voting on a 1-vote-per-mandated iwi organisation, -recognised iwi organisation, and -representative Māori organisation basis); and
+- (fb) that the directors may fill a vacancy in their number by appointing, with at least a minimum level of support specified in the constitution, a person who is qualified (because the person, as well as not being disqualified under [section 151](../1993/105-companies-act-1993.md#DLM320690) of the Companies Act 1993, can be appointed in accordance with the policy required by paragraph (f)) to hold office (unless vacating office earlier) until the next general meeting required to be held—
+  - (i) by the trust deed of Te Ohu Kai Moana (*see* [section 39(1)(a)](#DLM312092)); or
+  - (ii) as provided in the constitution; and
+- (fc) that, if a vacancy means that there are not at least 5 directors, the directors must under [section 50(2)](#DLM312310), as soon as is reasonably practicable, fill that vacancy by appointing, with at least a minimum level of support specified in the constitution, a person who is qualified (because the person, as well as not being disqualified under [section 151](../1993/105-companies-act-1993.md#DLM320690) of the Companies Act 1993, can be appointed in accordance with the policy required by paragraph (f)) to hold office (unless vacating office earlier) until the next general meeting required to be held—
+  - (i) by the trust deed of Te Ohu Kai Moana (*see* [section 39(1)(a)](#DLM312092)); or
+  - (ii) as provided in the constitution; and
+- (g) a procedure for the appointment of an alternate for a director to attend and vote at meetings on behalf of that director, but only while the alternate’s appointment has not been terminated under the constitution; and
 - (h) a method by which the board of Te Ohu Kai Moana Trustee Limited must address conflicts of interest for its directors; and
-- (i) that no director of Te Ohu Kai Moana Trustee Limited may undertake any contract for services for Te Ohu Kai Moana Group; and
-- (j) the restrictions that apply to the chairperson and deputy chairperson of Te Ohu Kai Moana Trustee Limited in relation to any other appointment under this Act; and
+- (i) that a director or alternate director of Te Ohu Kai Moana Trustee Limited must not, directly or indirectly, enter into, or perform, or both, any contract for services for any member of Te Ohu Kai Moana Trustee Group unless the director or alternate director does so in accordance with [sections 139 to 144](../1993/105-companies-act-1993.md#DLM320671) (transactions involving self-interest) of the Companies Act 1993; and
+- (j) *\[Repealed\]*
 - (k) the criteria that must be taken into account when an alternate director is appointed and any restrictions on eligibility that apply to the appointment of an alternate; and
 - (l) a procedure for amending the constitution of Te Ohu Kai Moana Trustee Limited; and
 - (m) that Te Ohu Kai Moana Trustee Limited must convene at least 1 general meeting each financial year; and
-- (n) that Te Ohu Kai Moana Trustee Limited must give public notice of not less than 20 working days that a general meeting is to be held and the agenda for that meeting, with separate written notice to—
-  - (i) each mandated iwi organisation and representative Maori organisation; and
-  - (ii) each member and alternate member of Te Kawai Taumata; and
+- (ma) that at any general meeting of Te Ohu Kai Moana Trustee Limited only mandated iwi organisations and recognised iwi organisations may vote, and each mandated iwi organisation and each recognised iwi organisation has 1 vote (*see also* [section 36(1)(ca)](#DLM312089)), except that representative Māori organisations may also vote at such a general meeting in accordance with [section 29(2)](#DLM312077) and with paragraphs (b), (c), and (fa) of this subsection; and
+- (n) that Te Ohu Kai Moana Trustee Limited must give public notice of not less than 20 working days that a general meeting is to be held and the agenda for that meeting, with separate written notice to each—
+  - (i) mandated iwi organisation; and
+  - (ii) recognised iwi organisation; and
+  - (iii) representative Māori organisation; and
+- (na) that an irregularity in a required written notice of a general meeting (*see* paragraph (n)) is waived if all the mandated iwi organisations, recognised iwi organisations, and representative Māori organisations entitled to attend that meeting do so without protest as to the irregularity, or if all such organisations agree to the waiver; and
+- (nb) that, subject to the constitution, the accidental omission to give notice of a general meeting to, or the failure to receive notice of a general meeting by, a mandated iwi organisation, recognised iwi organisation, or representative Māori organisation does not invalidate the proceedings at that meeting; and
+- (nc) that, subject to the constitution, if a general meeting is adjourned for less than 30 days, it is not necessary to give notice of the time and place of the adjourned general meeting other than by announcement at the general meeting that is adjourned; and
+- (nd) that, except as provided in this Act, and subject to the constitution, a general meeting may regulate its own procedure; and
 - (o) that Te Ohu Kai Moana Trustee Limited must put any written motion to a non-binding vote at a general meeting, provided the motion is supported by not less than 20% of the total number of mandated iwi organisations; and
 - (p) that Te Ohu Kai Moana Trustee Limited may be put into voluntary liquidation only if Te Ohu Kai Moana is terminated; and
 - (q) a process for putting Te Ohu Kai Moana Trustee Limited into voluntary liquidation.
 
-(3) The constitution must provide for a specific power of sale of income shares or settlement quota or both and may provide for a general power of sale of income shares or settlement quota or both, including in each case any terms and conditions as to the exercise of the power.
+(3) *\[Repealed\]*
 
 (4) A provision of the constitution of Te Ohu Kai Moana Trustee Limited is of no effect to the extent that it is inconsistent with this Act.
 
 (5) Te Ohu Kai Moana Trustee Limited has full powers to act in its role as the trustee of Te Ohu Kai Moana.
 
+<details><summary>Amendment history</summary>
+
+- Section 44(2)(b): replaced, on 26 July 2026, by [section 37(1)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801305) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 44(2)(c): replaced, on 26 July 2026, by [section 37(1)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801305) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 44(2)(d): repealed, on 26 July 2026, by [section 37(1)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801305) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 44(2)(ea): inserted, on 26 July 2026, by [section 37(2)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801305) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 44(2)(eb): inserted, on 26 July 2026, by [section 37(2)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801305) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 44(2)(f): replaced, on 26 July 2026, by [section 37(3)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801305) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 44(2)(faa): inserted, on 26 July 2026, by [section 37(3)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801305) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 44(2)(fa): inserted, on 26 July 2026, by [section 37(3)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801305) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 44(2)(fb): inserted, on 26 July 2026, by [section 37(3)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801305) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 44(2)(fc): inserted, on 26 July 2026, by [section 37(3)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801305) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 44(2)(g): replaced, on 26 July 2026, by [section 37(3)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801305) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 44(2)(i): replaced, on 26 July 2026, by [section 37(4)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801305) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 44(2)(j): repealed, on 26 July 2026, by [section 37(5)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801305) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 44(2)(ma): inserted, on 26 July 2026, by [section 37(6)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801305) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 44(2)(n): replaced, on 26 July 2026, by [section 37(6)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801305) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 44(2)(na): inserted, on 26 July 2026, by [section 37(6)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801305) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 44(2)(nb): inserted, on 26 July 2026, by [section 37(6)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801305) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 44(2)(nc): inserted, on 26 July 2026, by [section 37(6)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801305) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 44(2)(nd): inserted, on 26 July 2026, by [section 37(6)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801305) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 44(3): repealed, on 26 July 2026, by [section 37(7)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801305) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
+
 ### Appointment of directors
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 26 July 2026, by [section 38](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801306) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
 
 <a id="DLM312305"></a>
 
 #### 45 First directors of Te Ohu Kai Moana Trustee Limited
 
-(1) The Minister of Maori Affairs must appoint the first directors of Te Ohu Kai Moana Trustee Limited.
+<details><summary>Amendment history</summary>
 
-(2) The directors appointed under subsection (1) must not exercise any powers or functions as directors or take any other action before the appointed day.
+- Section 45: repealed, on 26 July 2026, by [section 38](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801306) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
 
-(3) Each director appointed by the Minister under subsection (1) must, immediately before the appointed day, be a member of the Treaty of Waitangi Fisheries Commission.
+</details>
 
-(4) Despite [section 47(1)](#DLM312307), 3 of the directors appointed under subsection (1) must be appointed for a term not exceeding 2 years, as specified by the Minister.
-
-(5) Before appointing the first directors, the Minister may consult any person he or she considers appropriate.
+*\[Repealed\]*
 
 <a id="DLM312306"></a>
 
 #### 46 Subsequent appointments
 
-(1) Te Kawai Taumata must, in accordance with this Act and the constitution of Te Ohu Kai Moana Trustee Limited, appoint to the board of Te Ohu Kai Moana Trustee Limited—
+<details><summary>Amendment history</summary>
 
-- (a) 3 directors to replace the directors whose terms expire under [section 45(4)](#DLM312305); and
-- (b) all other directors.
+- Section 46: repealed, on 26 July 2026, by [section 38](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801306) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
 
-(2) If at any time Te Kawai Taumata cannot make all the appointments necessary to fill the board of Te Ohu Kai Moana Trustee Limited, the members of Te Kawai Taumata (or their alternates) must nominate which of the directors will not be replaced for the time being.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM312307"></a>
 
 #### 47 Term of office of directors
 
-(1) A director is appointed under [section 45(1)](#DLM312305) or [section 46(1)](#DLM312306) for a term not exceeding 4 years.
+<details><summary>Amendment history</summary>
 
-(2) However, a director—
+- Section 47: repealed, on 26 July 2026, by [section 38](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801306) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
 
-- (a) who has held office for 2 consecutive full terms (disregarding any appointment to fill a vacancy arising during the term of another director) is not eligible to be reappointed as a director within 2 years after ceasing to hold office; and
-- (b) whose term of office expires, continues in office until his or her successor is appointed in accordance with this Act and the constitution of Te Ohu Kai Moana Trustee Limited.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM312308"></a>
 
 #### 48 Eligibility for office of director
 
-(1) A person who is, or who has been within the previous 2 years, a member or alternate member of Te Kawai Taumata is not eligible for appointment as a director or alternate director of Te Ohu Kai Moana Trustee Limited or of a subsidiary of Te Ohu Kai Moana Trustee Limited.
+<details><summary>Amendment history</summary>
 
-(2) If a director of Te Ohu Kai Moana Trustee Limited or of a subsidiary of Te Ohu Kai Moana Trustee Limited becomes a member or alternate member of Te Kawai Taumata, he or she must, within 5 working days, resign as a director or alternate director of Te Ohu Kai Moana Trustee Limited or of the subsidiary, as the case may be.
+- Section 48: repealed, on 26 July 2026, by [section 38](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801306) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM312309"></a>
 
 #### 49 Removal of directors
 
-(1) A director appointed under [section 45(1)](#DLM312305) may be removed from office by the Minister of Maori Affairs, without compensation, for disability affecting the performance of duty, neglect of duty, or misconduct, proved to the satisfaction of the Minister.
+<details><summary>Amendment history</summary>
 
-(2) A director appointed under [section 46(1)](#DLM312306) may be removed from office, without compensation, at any time by Te Kawai Taumata in accordance with the constitution of Te Ohu Kai Moana Trustee Limited and [Schedule 8](#DLM314213).
+- Section 49: repealed, on 26 July 2026, by [section 38](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801306) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM312310"></a>
 
-#### 50 Effect of vacancy in membership of Te Ohu Kai Moana Trustee Limited
+#### 50 Effect of vacancy in membership of board of Te Ohu Kai Moana Trustee Limited
 
-The functions and powers of Te Ohu Kai Moana Trustee Limited are not affected by a vacancy in the membership of the board.
+(1) The functions, duties, and powers of Te Ohu Kai Moana Trustee Limited are not affected by a vacancy in the membership of the board.
+
+(2) However, if the vacancy means that there are not at least 5 directors, the directors must, as soon as is reasonably practicable, fill that vacancy (*see* [section 44(2)(fc)](#DLM312303)).
+
+<details><summary>Amendment history</summary>
+
+- Section 50: replaced, on 26 July 2026, by [section 39](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801308) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
 
 ### Iwi register
 
@@ -1475,10 +1871,17 @@ The functions and powers of Te Ohu Kai Moana Trustee Limited are not affected by
 (1) The iwi register must be available for access upon request by—
 
 - (a) a mandated iwi organisation:
-- (b) a member of an iwi:
-- (c) the members and alternate members of Te Kawai Taumata.
+- (b) a member of an iwi.
+- (c) *\[Repealed\]*
 
 (2) However, access to the iwi register may be restricted under a policy of Te Ohu Kai Moana Trustee Limited prepared under [section 53](#DLM312314).
+
+<details><summary>Amendment history</summary>
+
+- Section 52(1)(b): replaced, on 26 July 2026, by [section 40](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801309) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 52(1)(c): repealed, on 26 July 2026, by [section 40](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801309) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
 
 <a id="DLM312314"></a>
 
@@ -1506,7 +1909,7 @@ The functions and powers of Te Ohu Kai Moana Trustee Limited are not affected by
 
 (1) Te Ohu Kai Moana Trustee Limited may make or amend rules—
 
-- (a) that change the procedures applying to the sale or exchange of settlement quota under [Part 4](#DLM313025):
+- (a) that change the procedures applying to the exchange of settlement quota under [Part 4](#DLM313025):
 - (b) that affect the criteria or other requirements applying to the constitutional documents of mandated iwi organisations in accordance with [section 25](#DLM312072):
 - (c) that restrict access to the iwi register under [section 52](#DLM312313).
 
@@ -1523,76 +1926,298 @@ The functions and powers of Te Ohu Kai Moana Trustee Limited are not affected by
 
 (4) Rules must not be inconsistent with this Act or any other enactment or rule of law.
 
+<details><summary>Amendment history</summary>
+
+- Section 54(1)(a): amended, on 26 July 2026, by [section 41](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801310) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
+
+<a id="LMS1647812"></a>
+
+### Subpart 1A Funding of Te Ohu Kai Moana Trustee Limited
+
+<details><summary>Amendment history</summary>
+
+- Subpart 1A: inserted, on 26 July 2026, by [section 42](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801321) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
+
+<a id="LMS1647803"></a>
+
+#### 54A Application of this subpart
+
+(1) This subpart applies only if—
+
+- (a) Te Ohu Kai Moana Trustee Limited is directed to start the levy funding process, and is directed to do so by a resolution approved by a simple majority of the total mandated iwi organisations and recognised iwi organisations entitled to vote and voting on the question whether to start the levy funding process; or
+- (b) all or a simple majority of the directors of Te Ohu Kai Moana Trustee Limited are satisfied that a funding levy is likely to be needed to enable it to perform its functions and duties efficiently and effectively in any of the years for which the funding levy would be payable.
+
+(2) Subsection (1)(a) applies even if the resolution directs that the process be started in respect of a funding levy proposal that is not for the purpose specified in [section 54B](#LMS1647804).
+
+(3) The directors of Te Ohu Kai Moana Trustee Limited may only form a view under subsection (1)(b) if a likely need for a funding levy is indicated in a strategic plan that is approved when submitted for approval under [section 36A(3)](#LMS1647671).
+
+(4) If this subpart applies, Te Ohu Kai Moana Trustee Limited must—
+
+- (a) prepare a proposal to impose a levy on mandated iwi organisations and recognised iwi organisations; and
+- (b) send the proposal to each organisation.
+
+<details><summary>Amendment history</summary>
+
+- Section 54A: inserted, on 26 July 2026, by [section 42](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801321) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
+
+<a id="LMS1647804"></a>
+
+#### 54B Purpose of funding levy proposal
+
+The purpose of a funding levy proposal is to provide Te Ohu Kai Moana Trustee Limited with enough funding, having regard to its likely other funding sources and likely reserves (if any), to enable it to perform its functions and duties, or any of them specified in the proposal, efficiently and effectively in the years for which the levy would be payable.
+
+<details><summary>Amendment history</summary>
+
+- Section 54B: inserted, on 26 July 2026, by [section 42](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801321) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
+
+<a id="LMS1647805"></a>
+
+#### 54C Funding levy proposal
+
+(1) A funding levy proposal prepared by Te Ohu Kai Moana Trustee Limited must specify—
+
+- (a) the anticipated cost of performing the functions and duties of Te Ohu Kai Moana Trustee Limited in each of the years to which the funding levy would apply, and those years themselves (*see also* subsection (2)); and
+- (b) the assumptions supporting the maximum funding levies including other funding sources, use of reserves, the carrying forward of previous funding levies, and inflation; and
+- (c) the maximum funding levy that would be imposed in respect of each of those years; and
+- (d) the circumstances in which less than the maximum funding levy might be imposed in respect of any year; and
+- (e) the likely impact on the delivery of the current strategic plan if the levy proposal is not implemented; and
+- (f) that the proposed funding levy would be applied to each mandated iwi organisation and recognised iwi organisation according to the percentage that the notional population of the relevant iwi bears to the total notional iwi population; and
+- (g) the likely cost to each mandated iwi organisation and recognised iwi organisation; and
+- (h) the intended due dates for funding levy payments and the interest rate or interest rate formula proposed to be applied to payments in default; and
+- (i) any proposed methods of recovery of unpaid funding levy (including default interest) in addition to those specified in [section 54E](#LMS1647808).
+
+(2) The years to which a funding levy proposal applies, as specified in the proposal, must not exceed 9 years.
+
+<details><summary>Amendment history</summary>
+
+- Section 54C: inserted, on 26 July 2026, by [section 42](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801321) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
+
+<a id="LMS1647806"></a>
+
+#### 54D Notice of consideration and adoption of funding levy proposal
+
+(1) Te Ohu Kai Moana Trustee Limited must, at least 20 working days after sending the funding proposal as required by [section 54A(4)(b)](#LMS1647803), convene a general meeting to consider the proposal.
+
+(2) At the general meeting, the proposal may be adopted without amendment by endorsement by a resolution approved as required by subsection (4).
+
+(3) If, at the general meeting an amendment is proposed by a mandated iwi organisation, or recognised iwi organisation, or Te Ohu Kai Moana Trustee Limited, and endorsed by a resolution approved by a majority of the total mandated iwi organisations and recognised iwi organisations entitled to vote and voting on the question, Te Ohu Kai Moana Trustee Limited must—
+
+- (a) revise the proposal accordingly; and
+- (b) convene a further general meeting within 40 working days to consider the revised proposal and vote on its adoption by endorsement by a resolution approved as required by subsection (4).
+
+(4) A resolution under subsection (2) or (3)(b) to adopt a funding levy proposal requires endorsement by a resolution approved by mandated iwi organisations and recognised iwi organisations—
+
+- (a) that are at least 75% of mandated iwi organisations and recognised iwi organisations; and
+- (b) whose relevant iwi together represent at least 50% of the total notional iwi population.
+
+(5) If a resolution under this section to adopt a funding levy proposal is not approved, mandated iwi organisations and recognised iwi organisations must not direct Te Ohu Kai Moana Trustee Limited under [section 54A(1)(a)](#LMS1647803) to start the levy funding process within the 2 years after the date the resolution was not approved.
+
+(6) A resolution under subsection (2) or (3)(b) to adopt a funding levy proposal, and that is a resolution approved as required by subsection (4), is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+(7) That Act applies as if—
+
+- (a) Te Ohu Kai Moana Trustee Limited were the maker of the resolution; and
+- (b) the resolution were made by Te Ohu Kai Moana Trustee Limited approving it.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in accordance with the [Legislation (Publication) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md#LMS470228) | LA19 [s 74(1)(aa)](../2019/58-legislation-act-2019.md#LMS260122) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 54D: inserted, on 26 July 2026, by [section 42](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801321) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
+
+<a id="LMS1647807"></a>
+
+#### 54DA Duty to pay levy
+
+If a funding levy proposal is adopted, each mandated iwi organisation or recognised iwi organisation must pay to Te Ohu Kai Moana Trustee Limited the adopted funding levy (including any default interest) that applies to that mandated iwi organisation or recognised iwi organisation.
+
+<details><summary>Amendment history</summary>
+
+- Section 54DA: inserted, on 26 July 2026, by [section 42](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801321) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
+
+<a id="LMS1647808"></a>
+
+#### 54E Collection of levy
+
+(1) Te Ohu Kai Moana Trustee Limited may recover any funding levy (including any default interest) from the relevant mandated iwi organisation or recognised iwi organisation—
+
+- (a) by deducting it from any amount that Te Ohu Kai Moana Trustee Limited owes to or would otherwise be paying to the organisation; or
+- (b) as a debt due in any court of competent jurisdiction.
+
+(2) A funding levy may provide that if the Crown, Aotearoa Fisheries Limited, or any other party owes money to a mandated iwi organisation or recognised iwi organisation that is in default of payment of a funding levy (including any default interest) to Te Ohu Kai Moana Trustee Limited, or owes money to the asset-holding company of that mandated iwi organisation,—
+
+- (a) Te Ohu Kai Moana Trustee Limited may request the Crown, Aotearoa Fisheries Limited, or other party to deduct all or part of the amount owed to Te Ohu Kai Moana Trustee Limited from the money payable to the organisation or asset-holding company; and
+- (b) the Crown, Aotearoa Fisheries Limited, or the other party is not obliged to comply with the request under paragraph (a), but if it does so the receipt of the chief executive of Te Ohu Kai Moana Trustee Limited discharges the debt owed by the Crown, Aotearoa Fisheries Limited, or the other party to the mandated iwi organisation, recognised iwi organisation, or asset-holding company to the extent of the amount paid to Te Ohu Kai Moana Trustee Limited.
+
+**Example**
+
+**Example**
+
+A mandated iwi organisation owes Te Ohu Kai Moana $10,000.
+
+The Crown owes the mandated iwi organisation $20,000.
+
+The Crown, complying with a request by Te Ohu Kai Moana to do so, can—
+
+- deduct $10,000 and pay that amount to Te Ohu Kai Moana; and
+- pay the mandated iwi organisation $10,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 54E: inserted, on 26 July 2026, by [section 42](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801321) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
+
+<a id="LMS1647809"></a>
+
+#### 54F Later funding levy proposals
+
+(1) Not earlier than 2 years before the expiry of a funding levy, Te Ohu Kai Moana Trustee Limited must, if it wishes the funding levy to continue in its current or an amended form, prepare and distribute to mandated iwi organisations and recognised iwi organisations a further funding levy proposal that complies with [section 54C](#LMS1647805).
+
+(2) Te Ohu Kai Moana Trustee Limited may include the information referred to in subsection (1) in a strategic plan referred to in [section 36(1)(b)(ii)](#DLM312089).
+
+<details><summary>Amendment history</summary>
+
+- Section 54F: inserted, on 26 July 2026, by [section 42](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801321) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
+
+<a id="LMS1647810"></a>
+
+#### 54G Surplus levy funding
+
+(1) This section applies if Te Ohu Kai Moana Trustee Limited determines by special resolution that it holds levy funding in excess of that necessary or desirable to meet the purpose for which it was collected.
+
+(2) Te Ohu Kai Moana Trustee Limited must return the surplus funding—
+
+- (a) to the mandated iwi organisations and recognised iwi organisations that paid the funding levy; and
+- (b) in the percentage that the notional population of the relevant iwi bears to the total notional iwi population.
+
+<details><summary>Amendment history</summary>
+
+- Section 54G: inserted, on 26 July 2026, by [section 42](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801321) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
+
+<a id="LMS1647811"></a>
+
+#### 54H Distribution of other surplus funds
+
+(1) This section applies if Te Ohu Kai Moana Trustee Limited determines by special resolution that it holds funds (other than levy funding) in excess of those it considers necessary or desirable to meet its current and future requirements.
+
+(2) Te Ohu Kai Moana Trustee Limited must distribute the surplus funds to mandated iwi organisations.
+
+(3) Distributions in respect of mandated iwi organisations under subsection (2) may only be paid—
+
+- (a) to a mandated iwi organisation that has charitable status; or
+- (b) if a mandated iwi organisation does not have charitable status, to an entity with charitable status nominated by the organisation to benefit the relevant iwi and its members.
+
+(4) If a mandated iwi organisation does not have charitable status and no nomination is made under subsection (3)(b), Te Ohu Kai Moana Trustee Limited must retain the relevant surplus funds until it can comply with subsection (3).
+
+(5) Distributions under this section must be made—
+
+- (a) to each mandated iwi organisation; and
+- (b) based on the percentage that the notional population of the relevant iwi bears to the total notional iwi population.
+
+(6) Despite subsection (5), distributions under this section to an iwi listed in [Schedule 3](#DLM313653) that does not comply with [section 130(3)](#DLM312761) are held in trust for the iwi by Te Ohu Kai Moana Trustee Limited under [section 153(4)](#DLM313022).
+
+<details><summary>Amendment history</summary>
+
+- Section 54H: inserted, on 26 July 2026, by [section 42](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801321) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
+
 <a id="DLM312317"></a>
 
 ### Subpart 2 Te Kawai Taumata
+
+<details><summary>Amendment history</summary>
+
+- Subpart 2: repealed, on 26 July 2026, by [section 43](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801322) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
 
 <a id="DLM312318"></a>
 
 #### 55 Establishment of Te Kawai Taumata
 
-(1) The chairperson of the board of Te Ohu Kai Moana Trustee Limited must by written notice request those with responsibility under [clause 1](#DLM314216) of Schedule 8 to commence the process to appoint the members and alternate members of Te Kawai Taumata.
+<details><summary>Amendment history</summary>
 
-(2) The duty under subsection (1) must be completed not later than 6 months before the term of office expires under [section 45(4)](#DLM312305) for 3 directors of Te Ohu Kai Moana Trustee Limited.
+- Section 55: repealed, on 26 July 2026, by [section 43](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801322) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
 
-(3) [Schedule 8](#DLM314213) applies to the members and alternate members of Te Kawai Taumata.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM312319"></a>
 
 #### 56 Sole function of Te Kawai Taumata
 
-(1) The sole function of the members and alternate members of Te Kawai Taumata is to appoint and remove directors of Te Ohu Kai Moana Trustee Limited in accordance with—
+<details><summary>Amendment history</summary>
 
-- (a) the requirements of this Act; and
-- (b) the constitution of Te Ohu Kai Moana Trustee Limited.
+- Section 56: repealed, on 26 July 2026, by [section 43](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801322) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
 
-(2) In carrying out their function under subsection (1), the members and alternate members of Te Kawai Taumata,—
+</details>
 
-- (a) are not subject to directions from the board of Te Ohu Kai Moana Trustee Limited or any of its directors; and
-- (b) may collectively seek advice from any source they consider appropriate; and
-- (c) must act in a manner that is consistent with achieving the purpose of Te Ohu Kai Moana; and
-- (d) must receive audit reports under [section 113](#DLM312732) and review reports under [section 125](#DLM312752), and may comment on the review reports as provided for by [section 127(1)](#DLM312754), to the extent that the review reports are concerned with the role, activities, or performance of Te Kawai Taumata.
+*\[Repealed\]*
 
 <a id="DLM312320"></a>
 
 #### 57 Membership of Te Kawai Taumata
 
-(1) Te Kawai Taumata must have not more than 11 members, and not fewer than 6, together with an alternate member for each member.
+<details><summary>Amendment history</summary>
 
-(2) One member of Te Kawai Taumata, and an alternate for that member, may be appointed, in accordance with [clauses 1 to 3](#DLM314216) of Schedule 8, by—
+- Section 57: repealed, on 26 July 2026, by [section 43](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801322) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
 
-- (a) each of the groups of iwi set out in column 1 of [Schedule 3](#DLM313653); and
-- (b) the group of representative Maori organisations listed in [Schedule 5](#DLM313658).
+</details>
 
-(3) All members of Te Kawai Taumata and their alternates must be Maori.
+*\[Repealed\]*
 
 <a id="DLM312321"></a>
 
 #### 58 Alternate members of Te Kawai Taumata
 
-(1) An alternate member may act in place of the member, but only if the member is unable by illness, absence, or other reason to act as a member.
+<details><summary>Amendment history</summary>
 
-(2) The death, resignation, or removal from office of a member does not cause the removal from office of that member’s alternate member, until the new member and his or her alternate member are appointed, which must not be later than 6 months after the death, resignation, or removal from office of the member.
+- Section 58: repealed, on 26 July 2026, by [section 43](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801322) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM312322"></a>
 
 #### 59 Eligibility for membership of Te Kawai Taumata
 
-(1) Any Maori is eligible for appointment as a member or alternate member of Te Kawai Taumata if,—
+<details><summary>Amendment history</summary>
 
-- (a) in the case of a person appointed by mandated iwi organisations, a majority of the mandated iwi organisations in the group have voted for that person; or
-- (b) in the case of a person appointed by the representative Maori organisations, a majority of those organisations have voted for that person; or
-- (c) in the case of the person appointed by Ngapuhi, a majority of the directors, trustees, or office holders of the Ngapuhi mandated iwi organisation have voted for that person.
+- Section 59: repealed, on 26 July 2026, by [section 43](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801322) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
 
-(2) A person is not eligible to be a member or alternate member of Te Kawai Taumata at the same time as he or she is a director of—
+</details>
 
-- (a) Te Ohu Kai Moana Trustee Limited; or
-- (b) Aotearoa Fisheries Limited or any other subsidiary of Te Ohu Kai Moana Trustee Limited; or
-- (c) a subcompany; or
-- (d) Te Putea Whakatupu Trustee Limited; or
-- (e) Te Wai Maori Trustee Limited.
-
-(3) If subsection (2) is breached, the member or alternate member of Te Kawai Taumata must, within 5 working days, resign as a director of any company listed in that subsection.
+*\[Repealed\]*
 
 <a id="DLM312323"></a>
 
@@ -1606,21 +2231,33 @@ The functions and powers of Te Ohu Kai Moana Trustee Limited are not affected by
 
 (1) Before the appointed day, unless it has done so before the commencement of this Act, the Treaty of Waitangi Fisheries Commission must form a company under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) with the name Aotearoa Fisheries Limited.
 
-(2) Aotearoa Fisheries Limited must have—
+(2) *\[Repealed\]*
 
-- (a) voting shares that have—
-  - (i) all the rights to vote under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), except those under [section 207P](../1993/105-companies-act-1993.md#DLM6041591) of that Act, subject to the decisions taken by income shareholders using their rights under the constitution of Aotearoa Fisheries Limited; but
-  - (ii) no rights to distributions from Aotearoa Fisheries Limited; and
-- (b) income shares that have—
-  - (i) equal distribution rights; and
-  - (ii) sole rights to vote under [section 207P](../1993/105-companies-act-1993.md#DLM6041591) of the Companies Act 1993.
+(3) If Aotearoa Fisheries Limited changes its name, all references (express or implied) in the following to the company must be read as references to the company under its new name:
 
-(3) To avoid doubt, Aotearoa Fisheries Limited is not the company of the same name referred to in section 12 of the Maori Fisheries Act 1989.
+- (a) this Act or any other legislation:
+- (b) any instrument, register, record, notice, security, document, or communication (whether approved, made, given, passed, or executed before, on, or after the commencement of this subsection).
 
 <details><summary>Amendment history</summary>
 
-- Section 60(2)(a)(i): amended, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
-- Section 60(2)(b)(ii): amended, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 60(2): repealed, on 26 July 2026, by [section 44(1)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801323) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 60(3): replaced, on 26 July 2026, by [section 44(2)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801323) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
+
+<a id="LMS1647840"></a>
+
+#### 60A Relationship of mandated iwi organisations and asset-holding companies with Aotearoa Fisheries Limited
+
+(1) In exercising the rights and powers of a shareholder of Aotearoa Fisheries Limited under this Act, the constitution, or the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) (including the sale of ordinary shares), an asset-holding company or subsidiary must act in accordance with the directions of the relevant mandated iwi organisation as referred to in [section 69](#DLM312339) and [kaupapa 11(b)](#DLM1969437) of Schedule 7.
+
+(2) Subsection (1) does not require Aotearoa Fisheries Limited to verify whether an asset-holding company is acting in accordance with a direction referred to in that subsection, or its constitution, but Aotearoa Fisheries Limited may require a statutory declaration or evidence of compliance if it considers that to be appropriate.
+
+(3) A failure to comply with subsection (1) does not invalidate any action taken by the asset-holding company or subsidiary or Aotearoa Fisheries Limited.
+
+<details><summary>Amendment history</summary>
+
+- Section 60A: inserted, on 26 July 2026, by [section 45](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801325) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
 
 </details>
 
@@ -1632,12 +2269,19 @@ The functions and powers of Te Ohu Kai Moana Trustee Limited are not affected by
 
 (1) Aotearoa Fisheries Limited must manage its assets in a commercial manner.
 
-(2) Despite [section 35(2)](#DLM312087), in carrying out its duty under subsection (1), Aotearoa Fisheries Limited and its subcompanies may undertake—
+(2) In carrying out its duty under subsection (1), Aotearoa Fisheries Limited and its subcompanies may undertake—
 
 - (a) fishing and fisheries-related activities:
 - (b) other activities including, but not limited to, activities related to the seafood industry.
 
-(3) However, Aotearoa Fisheries Limited and its subcompanies must not undertake activities referred to in subsection (2)(b) unless they do so in a manner consistent with the terms and conditions of an approval given under [section 35(1)(c)](#DLM312087).
+(3) However, Aotearoa Fisheries Limited and its subcompanies must not undertake activities referred to in subsection (2)(b) without the approval of a special resolution of its holders of ordinary shares.
+
+<details><summary>Amendment history</summary>
+
+- Section 61(2): amended, on 26 July 2026, by [section 46(1)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801326) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 61(3): amended, on 26 July 2026, by [section 46(2)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801326) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
 
 ### Constitution of Aotearoa Fisheries Limited
 
@@ -1647,12 +2291,26 @@ The functions and powers of Te Ohu Kai Moana Trustee Limited are not affected by
 
 (1) Aotearoa Fisheries Limited must have a constitution that includes—
 
-- (a) a provision that prevents Aotearoa Fisheries Limited from passing a special resolution for the purpose of approving any transaction that would be likely to have the effect of breaching [section 35(1)(c)](#DLM312087); and
-- (b) a procedure for the appointment of an alternate for a director to attend and vote at meetings on behalf of that director; and
+- (a) a requirement that a director of Aotearoa Fisheries Limited be appointed by asset-holding companies (*see also* [section 155](../1993/105-companies-act-1993.md#DLM320698) of the Companies Act 1993); and
+- (ab) a requirement that Aotearoa Fisheries Limited must have at least 5, and not more than 8, directors, as determined by its shareholders by ordinary resolution; and
+- (ac) a requirement that a director (unless vacating office earlier, for example, under [section 156](../1993/105-companies-act-1993.md#DLM320699) or [157](../1993/105-companies-act-1993.md#DLM320800) of the Companies Act 1993)—
+  - (i) is appointed for a term not exceeding 3 years; and
+  - (ii) may be reappointed for any number of further terms; and
+  - (iii) continues in office after the expiry of the director’s term until the first to occur of the following:
+    - (A) the end of the next annual general meeting of Aotearoa Fisheries Limited:
+    - (B) the director receives written advice from Aotearoa Fisheries Limited to the effect that the vacancy is not to be filled; and
+- (ad) a requirement that, if an extraordinary vacancy means that there is not at least the minimum number of directors determined under the requirement stated in paragraph (ab), the directors must fill that vacancy within 3 months by appointing a qualified person to hold office until the next annual general meeting is required to be held (unless vacating office earlier, for example, under [section 156](../1993/105-companies-act-1993.md#DLM320699) or [157](../1993/105-companies-act-1993.md#DLM320800) of the Companies Act 1993); and
+- (ae) a requirement that fees for a director or alternate director are determined by its shareholders by ordinary resolution; and
+- (af) a requirement that Aotearoa Fisheries Limited must have a policy about expenses and allowances (not including fees) payable to its directors and alternate directors; and
+- (ag) a requirement that Aotearoa Fisheries Limited must make its policy required by paragraph (af) (about directors’ and alternate directors’ expenses and allowances (not including fees)) available to a shareholder of Aotearoa Fisheries Limited, free of charge, within 10 working days of receiving a request from the shareholder (and that requirement overrides [section 178](../1993/105-companies-act-1993.md#DLM320841) of the Companies Act 1993); and
+- (b) a procedure for the appointment of an alternate for a director to attend and vote at meetings on behalf of that director, but only while that director holds office as a director; and
 - (c) the criteria that must be taken into account when an alternate is appointed, and any restrictions on eligibility that apply to an appointment; and
-- (d) a method by which the board of Aotearoa Fisheries Limited must address conflicts of interest that may arise for its directors; and
-- (e) a provision enabling income shareholders to pass non-binding resolutions relating to the management of the company; and
-- (f) a requirement that Aotearoa Fisheries Limited report to income shareholders with—
+- (ca) a provision that a director or alternate director of Aotearoa Fisheries Limited must not, directly or indirectly, enter into, or perform, or both, any contract for services for any member of AFL Group unless the director or alternate director does so in accordance with [sections 139 to 144](../1993/105-companies-act-1993.md#DLM320671) (transactions involving self-interest) of the Companies Act 1993; and
+- (cb) a provision that a director or alternate director of Aotearoa Fisheries Limited must also comply with [sections 139 to 144](../1993/105-companies-act-1993.md#DLM320671) of the Companies Act 1993 for transactions (other than those covered by paragraph (ca)) in which the director or alternate director is interested (as defined in section 139 of that Act); and
+- (d) a method by which the board of Aotearoa Fisheries Limited must address conflicts of interest (other than those covered by paragraphs (ca) and (cb)) that may arise for its directors and alternate directors; and
+- (da) a requirement that Aotearoa Fisheries Limited must use its best endeavours to ensure requirements similar to those specified in paragraphs (ca), (cb), and (d) are included in the constitutional document of every subcompany in respect of its directors and alternate directors; and
+- (e) *\[Repealed\]*
+- (f) a requirement that Aotearoa Fisheries Limited report to holders of ordinary shares with—
   - (i) formal unaudited half-yearly financial statements; and
   - (ii) audited yearly financial statements; and
   - (iii) an annual report that includes a statement of any change in the value of the company for the financial year, together with a statement of the method by which that value was determined; and
@@ -1660,301 +2318,382 @@ The functions and powers of Te Ohu Kai Moana Trustee Limited are not affected by
   - (v) the minutes of the annual general meeting and any special general meeting; and
 - (g) a requirement that Aotearoa Fisheries Limited use its best endeavours to work co-operatively with iwi on commercial matters; and
 - (h) requirements that Aotearoa Fisheries Limited—
-  - (i) establish a process for the disposal of income shares in accordance with the provisions of [sections 69 to 72](#DLM312339); and
-  - (ii) maintain a register that records—
-    - (A) all income shareholders; and
-    - (B) all transfers of income shares; and
-  - (iii) record transfers of shares in the register if, and only if, the transfers comply with the requirements of [sections 69 to 72](#DLM312339); and
-- (i) a requirement that if Aotearoa Fisheries Limited is put into liquidation, distributions must be made to the income shareholders in proportion to their shareholding at the time of liquidation; and
-- (j) a provision that the constitution must not be amended in a way that affects the rights or entitlements of the income shareholders, unless the shareholders of at least 75% of the income shares approve; and
+  - (i) establish a process for an asset-holding company, or a subsidiary of an asset-holding company, to sell ordinary shares held by the asset-holding company, or subsidiary, to another asset-holding company; and
+  - (ii) establish a process for verifying that transfers of ordinary shares are in accordance with the provisions of [section 69](#DLM312339) and its constitution; and
+  - (iii) maintain on its website a continuous record of all changes in shareholding updated within 1 month of the company being notified of any change (and this requirement does not limit any requirement under [section 87](../1993/105-companies-act-1993.md#DLM320447) of the Companies Act 1993 to maintain a share register); and
+- (i) a requirement that Aotearoa Fisheries Limited must have, and notify to shareholders, a policy—
+  - (i) for disposal, by itself or any of its subcompanies, of specified assets or classes of assets; and
+  - (ii) that gives a priority to mandated iwi organisations or asset-holding companies to acquire them; and
+  - (iii) specifying circumstances in which that policy does not apply; and
+  - (iv) specifying plans or procedures for Aotearoa Fisheries Limited and Sealord Group Limited to discuss, and to make best endeavours to agree on, every proposal for, and the terms of, a preferential or priority disposal of assets in line with that policy; and
+  - (v) stipulating that those plans or procedures do not impose binding requirements on Aotearoa Fisheries Limited and Sealord Group Limited; and
+  - (vi) requiring assets in any disposal of that kind to be offered, for any acquisition, at market value; and
+- (j) *\[Repealed\]*
 - (k) a provision enabling Aotearoa Fisheries Limited—
-  - (i) to issue additional income shares; and
+  - (i) to issue additional ordinary shares; and
+  - (ia) to acquire its own shares; and
   - (ii) to establish subcompanies; and
-- (l) provisions for any other matters that are required by this Act.
+- (l) provisions for any other matters that are required by this Act or the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569).
 
 (2) This section does not limit any reporting obligations arising under another enactment or rule of law.
 
 (3) To the extent that a provision of the constitution of Aotearoa Fisheries Limited or an amendment to it is inconsistent with this Act, that provision has no effect.
 
+<details><summary>Amendment history</summary>
+
+- Section 62(1)(a): replaced, on 26 July 2026, by [section 47(1)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801327) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 62(1)(ab): inserted, on 26 July 2026, by [section 47(1)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801327) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 62(1)(ac): inserted, on 26 July 2026, by [section 47(1)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801327) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 62(1)(ad): inserted, on 26 July 2026, by [section 47(1)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801327) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 62(1)(ae): inserted, on 26 July 2026, by [section 47(1)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801327) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 62(1)(af): inserted, on 26 July 2026, by [section 47(1)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801327) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 62(1)(ag): inserted, on 26 July 2026, by [section 47(1)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801327) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 62(1)(b): amended, on 26 July 2026, by [section 47(2)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801327) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 62(1)(ca): inserted, on 26 July 2026, by [section 47(3)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801327) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 62(1)(cb): inserted, on 26 July 2026, by [section 47(3)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801327) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 62(1)(d): replaced, on 26 July 2026, by [section 47(3)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801327) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 62(1)(da): inserted, on 26 July 2026, by [section 47(3)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801327) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 62(1)(e): repealed, on 26 July 2026, by [section 47(3)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801327) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 62(1)(f): amended, on 26 July 2026, by [section 47(4)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801327) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 62(1)(h): replaced, on 26 July 2026, by [section 47(5)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801327) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 62(1)(i): replaced, on 26 July 2026, by [section 47(5)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801327) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 62(1)(j): repealed, on 26 July 2026, by [section 47(5)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801327) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 62(1)(k): replaced, on 26 July 2026, by [section 47(5)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801327) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 62(1)(l): replaced, on 26 July 2026, by [section 47(5)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801327) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
+
 ### Directors
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 26 July 2026, by [section 48](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801328) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
 
 <a id="DLM312331"></a>
 
 #### 63 Directors of Aotearoa Fisheries Limited
 
-(1) Te Ohu Kai Moana Trustee Limited must appoint, and may remove, the directors of Aotearoa Fisheries Limited.
+<details><summary>Amendment history</summary>
 
-(2) Aotearoa Fisheries Limited must have not fewer than 5, and not more than 8, directors.
+- Section 63: repealed, on 26 July 2026, by [section 48](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801328) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
 
-(3) An extraordinary vacancy of a director does not create a breach of this section if the vacancy is filled within 3 months.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM312332"></a>
 
 #### 64 Restrictions on appointment of directors
 
-(1) Not more than 2 of the directors of Aotearoa Fisheries Limited may be directors or employees of Te Ohu Kai Moana Trustee Limited.
+<details><summary>Amendment history</summary>
 
-(2) Neither the chairperson nor the deputy chairperson of either Te Ohu Kai Moana Trustee Limited or Aotearoa Fisheries Limited may, at the same time, be the chairperson or deputy chairperson of the other.
+- Section 64: repealed, on 26 July 2026, by [section 48](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801328) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
 
-(3) If subsection (1) is breached, the most recently appointed director of Aotearoa Fisheries Limited who is also a director or employee of Te Ohu Kai Moana Trustee Limited must resign, within 5 working days,—
+</details>
 
-- (a) as a director of Aotearoa Fisheries Limited; or
-- (b) as a director or employee of Te Ohu Kai Moana Trustee Limited, as the case may be.
-
-(4) A breach of subsection (1) does not—
-
-- (a) invalidate an action or decision of Aotearoa Fisheries Limited:
-- (b) occur in the case of an extraordinary vacancy of a director, if the vacancy is filled within 3 months.
-
-(5) To avoid doubt, subsection (1) does not apply to the appointment of an alternate for a director, as provided for in the constitution of Aotearoa Fisheries Limited under [section 62(1)(b)](#DLM312329).
-
-(6) A person who is, or who has been within the previous 2 years, a member or alternate member of Te Kawai Taumata is not eligible for appointment as a director of Aotearoa Fisheries Limited.
-
-(7) A director of Aotearoa Fisheries Limited is not eligible to be, at the same time, a director of Te Putea Whakatupu Trustee Limited or of Te Wai Maori Trustee Limited.
+*\[Repealed\]*
 
 <a id="DLM312333"></a>
 
 #### 65 Directors of subcompanies
 
-(1) In this section, if a subcompany of Aotearoa Fisheries Limited is a trust or an entity other than a company, a reference to a director of a subcompany is a reference to a trustee or office holder of the entity.
+<details><summary>Amendment history</summary>
 
-(2) Not more than 2 of the directors of a subcompany of Aotearoa Fisheries Limited may be directors or employees of Te Ohu Kai Moana Trustee Limited.
+- Section 65: repealed, on 26 July 2026, by [section 48](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801328) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
 
-(3) If subsection (2) is breached, the most recently appointed director of the subcompany who is also a director or employee of Te Ohu Kai Moana Trustee Limited must, within 5 working days, resign, as the case may be,—
+</details>
 
-- (a) as a director of the subcompany; or
-- (b) as a director or employee of Te Ohu Kai Moana Trustee Limited.
-
-(4) A breach of subsection (2) does not—
-
-- (a) invalidate an action or decision of the subcompany; or
-- (b) occur in the case of an extraordinary vacancy of a director of the subcompany if the vacancy is filled within 3 months.
-
-(5) A person who is, or who has been within the previous 2 years, a member or alternate member of Te Kawai Taumata is not eligible for appointment as a director of a subcompany of Aotearoa Fisheries Limited.
-
-(6) A director of a subcompany is not eligible to be, at the same time, a director of Te Putea Whakatupu Trustee Limited or of Te Wai Maori Trustee Limited.
+*\[Repealed\]*
 
 ### Voting shares
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 26 July 2026, by [section 48](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801328) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
 
 <a id="DLM312335"></a>
 
 #### 66 Voting shares
 
-(1) On the appointed day, Aotearoa Fisheries Limited must have 125 000 voting shares, all of which it must issue to Te Ohu Kai Moana Trustee Limited, unless it has already done so.
+<details><summary>Amendment history</summary>
 
-(2) Te Ohu Kai Moana Trustee Limited must retain control of all the voting shares in Aotearoa Fisheries Limited.
+- Section 66: repealed, on 26 July 2026, by [section 48](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801328) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
 
-(3) However, if a resolution that is supported under [section 127(3)](#DLM312754) requires the transfer or issue of voting shares to mandated iwi organisations, that requirement must be implemented in accordance with the resolution.
+</details>
+
+*\[Repealed\]*
 
 ### Income shares
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 26 July 2026, by [section 48](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801328) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
 
 <a id="DLM312337"></a>
 
 #### 67 Income shares
 
-(1) On the appointed day, Aotearoa Fisheries Limited must have 125 000 income shares, all of which it must issue to Te Ohu Kai Moana Trustee Limited, unless it has already done so.
+<details><summary>Amendment history</summary>
 
-(2) Income shares in Aotearoa Fisheries Limited must be held only by—
+- Section 67: repealed, on 26 July 2026, by [section 48](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801328) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
 
-- (a) Te Ohu Kai Moana Trustee Limited, either as an owner or trustee; and
-- (b) mandated iwi organisations, through their asset-holding companies.
+</details>
 
-(3) Te Ohu Kai Moana Trustee Limited must—
+*\[Repealed\]*
 
-- (a) retain ownership of 20% of all the income shares issued at any time by Aotearoa Fisheries Limited; and
-- (b) until they are allocated in accordance with [section 139](#DLM312778), hold the other 80% of income shares issued under subsection (1) in trust for iwi.
+### Ordinary shares
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 26 July 2026, by [section 49](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801339) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
+
+<a id="LMS1647940"></a>
+
+#### 67A Who may hold ordinary shares
+
+Ordinary shares in Aotearoa Fisheries Limited must be held only by—
+
+- (a) an asset-holding company of a mandated iwi organisation; or
+- (b) a subsidiary of an asset-holding company of a mandated iwi organisation; or
+- (c) Aotearoa Fisheries Limited, in accordance with [section 68(b)(i)](#DLM312338) or [69(2) or (3)](#DLM312339); or
+- (d) Te Ohu Kai Moana Trustee Limited in trust under [section 153](#DLM313022), and pending transfer under [section 130](#DLM312761).
+
+<details><summary>Amendment history</summary>
+
+- Section 67A: inserted, on 26 July 2026, by [section 49](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801339) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
+
+<a id="LMS1647941"></a>
+
+#### 67B Rights and powers attaching to ordinary shares
+
+(1) All ordinary shares in Aotearoa Fisheries Limited are shares to which [section 36](../1993/105-companies-act-1993.md#DLM320143) of the Companies Act 1993 applies.
+
+(2) In particular,—
+
+- (a) those ordinary shares confer on the holder the rights specified in [section 36(1)](../1993/105-companies-act-1993.md#DLM320143) of the Companies Act 1993; and
+- (b) those rights cannot be negated, altered, or added to in any of the ways specified in [section 36(2)](../1993/105-companies-act-1993.md#DLM320143) of the Companies Act 1993.
+
+(3) This section does not limit, and is not limited by, [clause 2(5) and (6)](#LMS1651039) of Schedule 1AA.
+
+<details><summary>Amendment history</summary>
+
+- Section 67B: inserted, on 26 July 2026, by [section 49](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801339) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
 
 <a id="DLM312338"></a>
 
-#### 68 Additional income shares
+#### 68 Additional ordinary shares
 
-If Aotearoa Fisheries Limited issues additional income shares,—
+If Aotearoa Fisheries Limited issues, or proposes to issue, additional ordinary shares,—
 
-- (a) they must be offered to income shareholders in proportion to the income shares they hold at the date of issue, including income shares held in trust under [section 67(3)(b)](#DLM312337); and
-- (b) in the case of any unsubscribed shares, they must be offered or withdrawn in accordance with the constitution of Aotearoa Fisheries Limited.
+- (a) they must be offered to shareholders in proportion to the ordinary shares they hold at the date of issue, or proposed issue, of the additional shares, including, without limitation,—
+  - (i) ordinary shares transferred to, and held by, 1 or more asset-holding companies of a mandated iwi organisation under [sections 18B(5)(b)(ii)](#DLM4038018) and [18E(1)(b) and (3)](#DLM4038043); and
+  - (ii) ordinary shares held in trust under [section 153](#DLM313022) by Te Ohu Kai Moana Trustee Limited pending transfer under [section 130](#DLM312761); and
+- (b) if they are unsubscribed ordinary shares, they must be offered subject, if the offer is not accepted, to being repurchased, cancelled, or withdrawn, in accordance with the constitution of Aotearoa Fisheries Limited, which must provide that,—
+  - (i) if the shares for which the offer is not accepted have been issued, those shares are deemed repurchased or cancelled (as required); and
+  - (ii) if the shares for which the offer is not accepted have not been issued, those shares must be withdrawn from the proposed issue; and
+  - (iii) in neither case is the offeree entitled to any benefit or payment (whether by way of compensation or otherwise) in respect of those shares.
+
+<details><summary>Amendment history</summary>
+
+- Section 68: replaced, on 26 July 2026, by [section 49](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801339) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
 
 <a id="DLM312339"></a>
 
-#### 69 Disposal of income shares by mandated iwi organisations
+#### 69 Disposal of ordinary shares by mandated iwi organisations or by Aotearoa Fisheries Limited
 
-(1) A mandated iwi organisation may sell its income shares, but only—
+(1) A mandated iwi organisation may authorise and direct its asset-holding company, or a subsidiary of its asset-holding company, to sell ordinary shares held by the asset-holding company or subsidiary, but only—
 
-- (a) to Te Ohu Kai Moana Trustee Limited; or
-- (b) to another mandated iwi organisation; and
-- (c) in accordance with [section 70](#DLM312340) and the process established in the constitution of Aotearoa Fisheries Limited.
+- (a) to an asset-holding company, or a subsidiary of an asset-holding company, of another mandated iwi organisation (*see* [section 74(1)](#DLM312345)); and
+- (b) in accordance with the process established in the constitution of Aotearoa Fisheries Limited.
 
-(2) Despite subsection (1), a mandated iwi organisation must not sell income shares allocated to it under [section 139](#DLM312778) within 2 years after the date on which those shares are transferred to it under [section 130](#DLM312761) or [section 135](#DLM312772).
+(2) Despite subsection (1), ordinary shares may be acquired by Aotearoa Fisheries Limited under—
 
-(3) Income shares—
+- (a) [section 58](../1993/105-companies-act-1993.md#DLM320179) (company may acquire its own shares) of the Companies Act 1993; and
+- (b) the process (if any) established in the constitution of Aotearoa Fisheries Limited.
 
-- (a) must not be gifted; and
-- (b) may be exchanged or otherwise disposed of, but only in accordance with this Act and the process established in the constitution of Aotearoa Fisheries Limited.
+(3) In particular, ordinary shares may be acquired by Aotearoa Fisheries Limited under—
 
-(4) An exchange or other disposal of income shares must be treated as a sale under [sections 69 to 73](#DLM312339).
+- (a) [sections 110 to 112C](../1993/105-companies-act-1993.md#DLM320496) (minority buy-out rights) of the Companies Act 1993; and
+- (b) the process (if any) established in the constitution of Aotearoa Fisheries Limited.
+
+(4) Ordinary shares acquired by Aotearoa Fisheries Limited under subsection (2) or (3) may be transferred, but—
+
+- (a) only—
+  - (i) to an asset-holding company, or a subsidiary of an asset-holding company, of a mandated iwi organisation; and
+  - (ii) in accordance with the process (if any) established in the constitution of Aotearoa Fisheries Limited; and
+- (b) if a third party to a specified transaction exercises a right to sell, or requires the sale of, ordinary shares, only in accordance with [section 72](#DLM312342) (and, for the purposes of this paragraph, section 72 applies to Aotearoa Fisheries Limited as if it—
+  - (i) held the acquired ordinary shares as an asset-holding company of a mandated iwi organisation; and therefore
+  - (ii) were not a third party as that term is defined in [section 72(4)](#DLM312342)).
+
+(5) As soon as is reasonably practicable after an asset-holding company, or a subsidiary of an asset-holding company, of a mandated iwi organisation has sold any ordinary shares held by the asset-holding company or subsidiary, the mandated iwi organisation must—
+
+- (a) notify Aotearoa Fisheries Limited of the sale; and
+- (b) provide documentation to Aotearoa Fisheries Limited to establish that the sale complied with all the requirements of this Act and of the constitution of Aotearoa Fisheries Limited.
+
+(6) The documentation mentioned in subsection (5)(b) must, if Aotearoa Fisheries Limited so requires, be supported by a statutory declaration made by the mandated iwi organisation.
+
+<details><summary>Amendment history</summary>
+
+- Section 69: replaced, on 26 July 2026, by [section 49](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801339) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
 
 <a id="DLM312340"></a>
 
 #### 70 Process for disposal of income shares by mandated iwi organisations
 
-(1) Before a mandated iwi organisation may sell its income shares, it must—
+<details><summary>Amendment history</summary>
 
-- (a) notify its proposal to sell income shares, in accordance with the constitutional documents of the mandated iwi organisation; and
-- (b) obtain the prior approval of at least 75% of the adult members of the iwi who vote—
-  - (i) at a general meeting; or
-  - (ii) in a process prescribed in the constitutional documents of the mandated iwi organisation.
+- Section 70: repealed, on 26 July 2026, by [section 49](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801339) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
 
-(2) A notice given under subsection (1)(a) must specify,—
+</details>
 
-- (a) in a public notice,—
-  - (i) the approximate proportion of the total value of the income shares of the mandated iwi organisation affected by the proposal; and
-  - (ii) the date on which any approval expires; and
-- (b) in a private notice, if required under kaupapa 4 of [Schedule 7](#DLM313695),—
-  - (i) the number of income shares affected by the proposal; and
-  - (ii) a reasonable estimate of the net present value or likely sale price of those shares.
-
-(3) If approval to sell income shares is obtained under subsection (1)(b), the mandated iwi organisation must—
-
-- (a) offer the income shares to—
-  - (i) every mandated iwi organisation; and
-  - (ii) Te Ohu Kai Moana Trustee Limited; and
-- (b) accept the best price reasonably obtainable at the time of the sale, unless the offer permits the mandated iwi organisation to withdraw the income shares from sale.
-
-(4) Approval obtained under subsection (1)(b) to sell income shares is valid for not more than 15 months from the date on which it is given.
-
-(5) As soon as is reasonably practicable after a mandated iwi organisation has sold any income shares under [section 69](#DLM312339), it must—
-
-- (a) notify Aotearoa Fisheries Limited of the sale; and
-- (b) provide documentation to Aotearoa Fisheries Limited, supported by a statutory declaration if Aotearoa Fisheries Limited so requires, to establish that the sale complied with all the requirements of [sections 69](#DLM312339), [70](#DLM312340), and [72](#DLM312342).
+*\[Repealed\]*
 
 <a id="DLM312341"></a>
 
 #### 71 Disposal of income shares by Te Ohu Kai Moana Trustee Limited
 
-(1) Te Ohu Kai Moana Trustee Limited may sell income shares acquired under [section 69](#DLM312339) to a mandated iwi organisation, but only if—
+<details><summary>Amendment history</summary>
 
-- (a) it has passed a special resolution giving it a specific power of sale of income shares, or the sale meets the terms and conditions of a general power of sale; and
-- (b) the shares are offered to every mandated iwi organisation; and
-- (c) it accepts the best price reasonably obtainable at the time of the sale, unless the offer permits Te Ohu Kai Moana Trustee Limited to withdraw the income shares from sale; and
-- (d) it acts in accordance with the constitution of Aotearoa Fisheries Limited.
+- Section 71: repealed, on 26 July 2026, by [section 49](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801339) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
 
-(2) Te Ohu Kai Moana Trustee Limited must not sell income shares held under [section 67(3)](#DLM312337).
+</details>
 
-(3) As soon as is reasonably practicable after Te Ohu Kai Moana Trustee Limited has sold any income shares under subsection (1), it must—
-
-- (a) notify Aotearoa Fisheries Limited of the sale; and
-- (b) provide documentation to Aotearoa Fisheries Limited, supported by a statutory declaration if Aotearoa Fisheries Limited so requires, to establish that the sale complied with all the requirements of this section.
+*\[Repealed\]*
 
 <a id="DLM312342"></a>
 
-#### 72 Other constraints on disposal of income shares
+#### 72 Other constraints on disposal of ordinary shares
 
-(1) [Section 70(1) to (4)](#DLM312340) applies, with the necessary modifications, if a mandated iwi organisation proposes to enter into a transaction with a third party (for example, an option, security, or guarantee) or series of transactions that could result in—
+(1) If a third party to a specified transaction exercises a right to sell, or requires the sale of, ordinary shares,—
 
-- (a) the sale of its income shares; or
-- (b) the iwi being disentitled to the income from the income shares for a period of more than 5 years.
+- (a) the ordinary shares may only be sold—
+  - (i) to an asset-holding company, or a subsidiary of an asset-holding company, of another mandated iwi organisation; and
+  - (ii) in accordance with the process established in the constitution of Aotearoa Fisheries Limited; and
+- (b) the third party proposing to exercise the right to sell, or to require the sale, must notify the proposal to all mandated iwi organisations.
 
-(2) If a third party to a transaction or series of transactions referred to in subsection (1) exercises a right to sell or requires the sale of income shares,—
+(2) As soon as is reasonably practicable after a third party has exercised the right to sell, or required the sale of, ordinary shares under subsection (1), it must—
 
-- (a) [section 69(1)(a) and (b)](#DLM312339) applies as if the vendor were a mandated iwi organisation; and
-- (b) the third party proposing to sell must notify the proposal to—
-  - (i) Te Ohu Kai Moana Trustee Limited; and
-  - (ii) all mandated iwi organisations.
+- (a) notify Aotearoa Fisheries Limited of the sale; and
+- (b) provide documentation to Aotearoa Fisheries Limited to establish that the sale complied with subsection (1) and with the constitution of Aotearoa Fisheries Limited.
 
-(3) As soon as is reasonably practicable after a third party has sold income shares under subsection (2), it must—
+(3) The documentation mentioned in subsection (2)(b) must, if Aotearoa Fisheries Limited so requires, be supported by a statutory declaration made by the third party involved in the specified transaction.
 
-- (a) notify Aotearoa Fisheries Limited; and
-- (b) provide documentation to Aotearoa Fisheries Limited, supported by a statutory declaration if Aotearoa Fisheries Limited so requires, to establish that the sale complied with subsection (2).
+(4) In [section 69(4)(b)](#DLM312339) and this section,—
 
-(4) In this section, **third party** means a party that is not entitled to hold settlement quota or income shares.
+**specified transaction** means a transaction (for example, granting an option, giving a mortgage, giving any other security interest, or giving a guarantee), or series of transactions, with a third party, and that could result in—
+
+- (a) the sale of ordinary shares held by, or on behalf of, a mandated iwi organisation; or
+- (b) the iwi being disentitled to the income from ordinary shares; or
+- (c) the iwi being disentitled to the right to vote, or other rights, in respect of the ordinary shares, for more than 5 years
+
+**third party** means a person other than—
+
+- (a) a mandated iwi organisation; or
+- (b) an asset-holding company, or a subsidiary of an asset-holding company, of a mandated iwi organisation.
+
+<details><summary>Amendment history</summary>
+
+- Section 72: replaced, on 26 July 2026, by [section 49](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801339) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
 
 <a id="DLM312344"></a>
 
-#### 73 Remedy for breach of sections 69 to 72
+#### 73 Remedy for breach of section 69 or 72
 
-(1) If a contract for the sale of income shares, including a transaction or series of transactions referred to in [section 72(1)](#DLM312342), is in breach of [section 67](#DLM312337) or [sections 69 to 72](#DLM312339), the Court may make orders that—
+(1) If a contract for the sale of ordinary shares, or a transaction or series of transactions referred to in section 72(1), results in breach of [section 69](#DLM312339) or [72](#DLM312342), the Court may make orders that—
 
 - (a) cancel the contract or transaction:
-- (b) vest in the vendor the income shares that were the subject of the contract or transaction:
+- (b) vest in the vendor the shares that were the subject of the contract or transaction:
 - (c) vest in the buyer the consideration for the contract or transaction:
-- (d) the Court thinks fit, if the buyer has on-sold, or has granted any interest in, or security over, the income shares:
+- (d) the Court thinks fit, if the buyer has on-sold, or has granted any interest in, or given any security interest over, the shares:
 - (e) the costs of the applicant be met by the parties to the sale or transaction.
 
 (2) Orders made under subsection (1) may be made—
 
 - (a) on the application of—
-  - (i) a party; or
+  - (i) a party to the contract for sale or transaction or series of transactions; or
   - (ii) an adult member of an iwi whose mandated iwi organisation is a party; or
   - (iii) a mandated iwi organisation; or
-  - (iv) Te Ohu Kai Moana Trustee Limited; and
-- (b) on the terms and conditions that the Court thinks fit, so long as the income shares are not vested other than in—
-  - (i) a mandated iwi organisation, to be held in trust by an asset-holding company of the mandated iwi organisation; or
-  - (ii) Te Ohu Kai Moana Trustee Limited.
+  - (iv) Aotearoa Fisheries Limited; and
+- (b) on the terms and conditions that the Court thinks fit, so long as the ordinary shares are not vested other than—
+  - (i) in a mandated iwi organisation; or
+  - (ii) in an asset-holding company, or in a subsidiary of an asset-holding company, of a mandated iwi organisation to be held by the asset-holding company or subsidiary on behalf of the mandated iwi organisation that owns the asset-holding company (*see* [section 16(1)(c) and (3)](#DLM312056)).
 
-(3) In the case of a breach of [section 67(2)](#DLM312337) or [sections 69 to 72](#DLM312339), [subpart 5](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844158) of Part 2 of the Contract and Commercial Law Act 2017 does not apply.
+(3) [Subpart 5](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844158) (illegal contracts) of Part 2 (contracts) of the Contract and Commercial Law Act 2017 does not apply to a breach of [section 69](#DLM312339) or [72](#DLM312342) of this Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 73(3): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
+- Section 73: replaced, on 26 July 2026, by [section 49](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801339) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
 
 </details>
 
 <a id="DLM312345"></a>
 
-#### 74 Exceptions to restrictions on disposal of income shares
+#### 74 Exceptions to restrictions on disposal of ordinary shares
 
-(1) [Sections 69 to 73](#DLM312339) do not apply to transfers of income shares between or among—
+(1) [Section 69](#DLM312339) does not apply to transfers of ordinary shares between or among—
 
 - (a) asset-holding companies wholly owned by the same mandated iwi organisation; or
-- (b) subsidiaries of asset-holding companies that are wholly owned by the same mandated iwi organisation.
+- (b) subsidiaries of asset-holding companies that are wholly owned by asset-holding companies wholly owned by the same mandated iwi organisation; or
+- (c) an asset-holding company wholly owned by a mandated iwi organisation and a subsidiary of an asset-holding company that is wholly owned by an asset-holding company wholly owned by the same mandated iwi organisation.
 
-(2) If an asset-holding company or a subsidiary of an asset-holding company ceases to be wholly owned by its mandated iwi organisation, its income shares must be—
+(2) If an asset-holding company ceases to be wholly owned by a mandated iwi organisation, or a subsidiary of an asset-holding company of a mandated iwi organisation ceases to be wholly owned by an asset-holding company wholly owned by the same mandated iwi organisation, the ordinary shares held by the asset-holding company or by the subsidiary must be—
 
 - (a) treated as the property of the mandated iwi organisation; and
-- (b) held by another asset-holding company of the mandated iwi organisation, as required by [section 16(1)(c)](#DLM312056).
+- (b) held, as required by [section 16(1)(c) and (3)](#DLM312056), by—
+  - (i) another asset-holding company wholly owned by the mandated iwi organisation; or
+  - (ii) another subsidiary of an asset-holding company that is wholly owned by the same mandated iwi organisation.
 
-### Transfer of assets
+<details><summary>Amendment history</summary>
+
+- Section 74: replaced, on 26 July 2026, by [section 49](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801339) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
+
+### Payment of dividends
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 26 July 2026, by [section 50](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801341) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
 
 <a id="DLM312347"></a>
 
 #### 75 Transfer of assets to Aotearoa Fisheries Limited
 
-(1) In this section, **assets** includes any assets, whether in the form of quota shares, interests, rights, or liabilities, that, immediately before the appointed day, are owned, controlled, or held by—
+<details><summary>Amendment history</summary>
 
-- (a) the Treaty of Waitangi Fisheries Commission; or
-- (b) any company or other commercial entity, to the extent that it is owned or controlled by the Treaty of Waitangi Fisheries Commission.
+- Section 75: repealed, on 26 July 2026, by [section 50](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801341) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
 
-(2) Before the appointed day, the Treaty of Waitangi Fisheries Commission may transfer some or all of its assets to Aotearoa Fisheries Limited or to any of its subcompanies.
+</details>
 
-(3) On the appointed day, Te Ohu Kai Moana Trustee Limited must transfer to Aotearoa Fisheries Limited, or to any of its subcompanies, all of the assets that have not been transferred under subsection (2).
-
-(4) However, subsections (2) and (3) do not apply to—
-
-- (a) quota shares listed in [Schedule 1](#DLM313623); or
-- (b) assets described in [section 137(1)](#DLM312775); or
-- (c) any entities in which Te Ohu Kai Moana Trustee Limited has a controlling interest that hold any of the quota listed in [Schedule 1](#DLM313623); or
-- (d) shares in a subsidiary of, or a trust controlled by, Te Ohu Kai Moana Trustee Limited that owns any of the quota shares listed in [Schedule 1](#DLM313623); or
-- (e) the shares in ACE Trader Limited, SafeAce Limited, Whangape Mussels Limited, and Southern Abalone Limited; or
-- (f) any loans issued by the Treaty of Waitangi Fisheries Commission at any time to a company transferred to Aotearoa Fisheries Limited under this Act; or
-- (g) other assets that continue to be held by Te Ohu Kai Moana Trustee Limited, including administrative and research assets and information that it reasonably needs in order to perform its functions and exercise its powers.
-
-(5) To avoid doubt, subsection (3) does not limit [section 66(2)](#DLM312335) or [section 67(3)](#DLM312337).
-
-(6) A transfer made by the Treaty of Waitangi Fisheries Commission under subsection (2) or subsection (3) must be without charge to Aotearoa Fisheries Limited in respect of—
-
-- (a) the value of the assets; or
-- (b) the costs associated with the transfer.
-
-(7) The transfer of assets by the Treaty of Waitangi Fisheries Commission or by Te Ohu Kai Moana Trustee Limited to Aotearoa Fisheries Limited or to a subcompany in accordance with subsections (2) and (3) are not subject to income tax, goods and services tax, gift duty, or a tax, levy, duty, or other charge imposed or provided for under the Inland Revenue Acts or any other enactment.
-
-(8) For the purposes of the Inland Revenue Acts, the value of the assets transferred under subsections (2) and (3) is included in the available subscribed capital of Aotearoa Fisheries Limited or its subcompanies.
+*\[Repealed\]*
 
 <a id="DLM312348"></a>
 
 #### 76 Payment of dividends by Aotearoa Fisheries Limited
 
-(1) Aotearoa Fisheries Limited may pay dividends only to income shareholders.
+(1) Aotearoa Fisheries Limited may pay dividends only to holders of ordinary shares.
 
-(2) Aotearoa Fisheries Limited must ensure that not less than 40% of its consolidated group net profit after tax, as determined in accordance with generally accepted accounting practice, is paid annually to its income shareholders.
+(2) Aotearoa Fisheries Limited must ensure that not less than 40% of its AFL Group net profit after tax, as determined in accordance with generally accepted accounting practice, is paid annually to its holders of ordinary shares.
 
 (3) Aotearoa Fisheries Limited must use its best endeavours to ensure that the constitution of every subcompany requires the subcompany to make payments that provide Aotearoa Fisheries Limited with sufficient money to enable Aotearoa Fisheries Limited to comply with subsection (2).
 
@@ -1962,24 +2701,40 @@ If Aotearoa Fisheries Limited issues additional income shares,—
 
 (5) In subsection (2),—
 
-**consolidated group** means Aotearoa Fisheries Limited and its subcompanies
+**AFL Group** has the meaning given to it in [section 5](#DLM311475)
 
-**consolidated group net profit after tax** does not include—
+**AFL Group net profit after tax** does not include—
 
 - (a) asset revaluations; or
 - (b) unrealised capital gains or losses; or
 - (c) unrealised gains or losses from financial instruments.
 
+(6) However, this section does not apply in respect of any year for which the holders of ordinary shares have so resolved, and in that case the directors may authorise distributions in accordance with [section 52](../1993/105-companies-act-1993.md#DLM320170) of the Companies Act 1993.
+
+(7) A resolution for the purposes of subsection (6) is invalid unless supported by a simple majority of the votes of those shareholders entitled to vote and voting on the question.
+
+<details><summary>Amendment history</summary>
+
+- Section 76(1): amended, on 26 July 2026, by [section 51(1)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801346) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 76(2): amended, on 26 July 2026, by [section 51(1)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801346) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 76(2): amended, on 26 July 2026, by [section 51(2)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801346) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 76(5): replaced, on 26 July 2026, by [section 51(3)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801346) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 76(6): inserted, on 26 July 2026, by [section 51(3)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801346) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 76(7): inserted, on 26 July 2026, by [section 51(3)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801346) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
+
 <a id="DLM312353"></a>
 
 #### 77 Circumstances when payments not required
 
-[Section 76(2)](#DLM312348) does not apply—
+[Section 76(2)](#DLM312348) does not apply to the extent that compliance would put Aotearoa Fisheries Limited, a subcompany, or any directors or alternate directors of either, in breach of any obligation under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569).
 
-- (a) until Te Ohu Kai Moana Trustee Limited has made payments—
-  - (i) under [section 137(1)(a)](#DLM312775) to Te Putea Whakatupu Trustee Limited; and
-  - (ii) under [section 137(1)(b)](#DLM312775) to Te Wai Maori Trustee Limited; or
-- (b) to the extent that compliance would put Aotearoa Fisheries Limited, a subcompany, or any directors of either, in breach of any obligation under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569).
+<details><summary>Amendment history</summary>
+
+- Section 77: replaced, on 26 July 2026, by [section 52](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801348) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
 
 <a id="DLM312354"></a>
 
@@ -2028,13 +2783,14 @@ In this subpart and in [subpart 5](#DLM312385),—
 
 (1) Te Ohu Kai Moana Trustee Limited must, not later than 60 working days after the appointed day, establish by trust deed a trust called Te Putea Whakatupu Trust.
 
-(2) No rule of law or provisions of an Act limiting the duration of a trust, including [section 16](../2019/38-trusts-act-2019.md#DLM7382883) of the Trusts Act 2019,—
+(2) No rules of law or provisions of an Act limiting the duration of a trust, including [section 16](../2019/38-trusts-act-2019.md#DLM7382883) of the Trusts Act 2019,—
 
 - (a) prescribe or restrict the period during which Te Putea Whakatupu Trust may exist in law; or
 - (b) apply to a document entered into to give effect to the Deed of Settlement (including the trust deed required to be entered into under subsection (1)) if the application of that rule or the provisions of that Act would otherwise make a document, or a right or obligation conferred by that document, invalid or ineffective.
 
 <details><summary>Amendment history</summary>
 
+- Section 79(2): amended, on 26 July 2026, by [section 53](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801349) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
 - Section 79(2): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
 
 </details>
@@ -2101,7 +2857,7 @@ In achieving the purpose of Te Putea Whakatupu Trust, Te Putea Whakatupu Trustee
 
 (1) To enable Te Putea Whakatupu Trustee Limited to carry out the purpose of Te Putea Whakatupu Trust, the trust deed must provide—
 
-- (a) that the directors of Te Putea Whakatupu Trustee Limited are entitled to be paid fees and reimbursing allowances or actual and reasonable expenses in accordance with the provisions included in the annual plan of Te Ohu Kai Moana Trustee Limited under [section 37(f) and (g)](#DLM312090); and
+- (a) that the directors and alternate directors of Te Putea Whakatupu Trustee Limited are entitled to be paid fees and reimbursing allowances or actual and reasonable expenses in accordance with the provisions included in the annual plan of Te Ohu Kai Moana Trustee Limited under [section 37(f) and (g)](#DLM312090); and
 - (b) for the powers of investment of the directors of Te Putea Whakatupu Trustee Limited (and any prohibited investments); and
 - (c) for the manner in which the trust deed may be varied and any restrictions on the way it may be varied; and
 - (d) that the directors of Te Putea Whakatupu Trustee Limited may—
@@ -2131,6 +2887,12 @@ In achieving the purpose of Te Putea Whakatupu Trust, Te Putea Whakatupu Trustee
 
 (4) A provision of the trust deed or an amendment to it has no effect to the extent that it is inconsistent with this Act.
 
+<details><summary>Amendment history</summary>
+
+- Section 84(1)(a): amended, on 26 July 2026, by [section 54](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801350) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
+
 <a id="DLM312376"></a>
 
 #### 85 Annual plan of Te Putea Whakatupu Trustee Limited
@@ -2157,11 +2919,20 @@ The trust deed of Te Putea Whakatupu Trust must require Te Putea Whakatupu Trust
   - (i) the distributions made by Te Putea Whakatupu Trustee Limited; and
   - (ii) the cost of administering Te Putea Whakatupu Trust; and
   - (iii) the cost of administering the distributions; and
-  - (iv) the fees (in bands of $10,000) and reimbursing allowances or actual and reasonable expenses paid to the directors of Te Putea Whakatupu Trustee Limited; and
-  - (v) contracts for service entered into by Te Putea Whakatupu Trustee Limited or any of its directors; and
+  - (iv) the fees and reimbursing allowances or actual and reasonable expenses paid to the directors and alternate directors of Te Pūtea Whakatupu Trustee Limited; and
+  - (v) contracts for service entered into between the following parties (whether or not those contracts for service are also entered into by any other party, or by any other parties):
+    - (A) Te Pūtea Whakatupu Trustee Limited; and
+    - (B) all or any of, or a person who contracts to provide the services of all or any of, its directors or alternate directors; and
 - (c) the directors must ensure that the accounts of Te Putea Whakatupu Trust are audited annually.
 
 (2) This section does not limit any reporting obligations of Te Putea Whakatupu Trustee Limited arising under any enactment or rule of law.
+
+<details><summary>Amendment history</summary>
+
+- Section 86(1)(b)(iv): replaced, on 26 July 2026, by [section 55](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801351) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 86(1)(b)(v): replaced, on 26 July 2026, by [section 55](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801351) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
 
 ### Requirements for constitution
 
@@ -2179,21 +2950,39 @@ The trust deed of Te Putea Whakatupu Trust must require Te Putea Whakatupu Trust
 (2) The constitution must provide—
 
 - (a) that the role of Te Putea Whakatupu Trustee Limited is restricted to acting as the trustee of Te Putea Whakatupu Trust; and
-- (b) that Te Putea Whakatupu Trustee Limited must have 3 directors; and
+- (b) that Te Putea Whakatupu Trustee Limited must have at least 3, and not more than 5, directors; and
 - (c) that Te Ohu Kai Moana Trustee Limited must appoint, in accordance with the criteria specified in [section 88](#DLM312381), and may remove, the directors of Te Putea Whakatupu Trustee Limited; and
-- (d) that a director—
-  - (i) is appointed for a term not exceeding 4 years; and
-  - (ii) may be reappointed for 1 further term; and
-  - (iii) continues in office after the expiry of his or her term until his successor is appointed; and
-- (e) that an extraordinary vacancy of a director does not create a breach of the constitution, so long as Te Ohu Kai Moana Trustee Limited appoints a new director within 3 months of the vacancy arising; and
-- (f) a method by which the board of Te Putea Whakatupu Trustee Limited must address conflicts of interest that may arise for its directors; and
+- (d) that a director (unless vacating office earlier, for example, under [section 156](../1993/105-companies-act-1993.md#DLM320699) or [157](../1993/105-companies-act-1993.md#DLM320800) of the Companies Act 1993)—
+  - (i) is appointed for a term not exceeding 3 years; and
+  - (ii) may be reappointed for any number of further terms; and
+  - (iii) continues in office after the expiry of the director’s term until the first to occur of the following:
+    - (A) the end of the next general meeting of Te Ohu Kai Moana Trustee Limited:
+    - (B) the director receives written advice from Te Ohu Kai Moana Trustee Limited to the effect that the vacancy is not to be filled; and
+- (da) a procedure for the appointment of an alternate for a director to attend and vote at meetings on behalf of that director, but only while that director holds office as a director; and
+- (db) that fees for a director or alternate director are determined by a resolution approved by a majority of mandated iwi organisations entitled to vote and voting on the question at a general meeting of Te Ohu Kai Moana Trustee Limited (*see also* [sections 36(1)(b)(i), (c), and (e)](#DLM312089) and [37(f) and (g)](#DLM312090)); and
+- (e) that a director or alternate director of Te Pūtea Whakatupu Trustee Limited must not, directly or indirectly, enter into, or perform, or both, any contract for services for Te Pūtea Whakatupu Trustee Limited unless the director or alternate director does so in accordance with [sections 139 to 144](../1993/105-companies-act-1993.md#DLM320671) (transactions involving self-interest) of the Companies Act 1993; and
+- (ea) that a director or alternate director of Te Pūtea Whakatupu Trustee Limited must also comply with [sections 139 to 144](../1993/105-companies-act-1993.md#DLM320671) of the Companies Act 1993 for transactions (other than those covered by paragraph (e)) in which the director or alternate director is interested (as defined in section 139 of that Act); and
+- (f) a method by which the board of Te Pūtea Whakatupu Trustee Limited must address conflicts of interest (other than those covered by paragraphs (e) and (ea)) that may arise for its directors and alternate directors; and
 - (g) that Te Putea Whakatupu Trustee Limited may regulate its own procedure, so long as it provides that—
-  - (i) the quorum is 3 for the purpose of transacting any business; and
+  - (i) the quorum is a majority of directors for the purpose of transacting any business; and
   - (ii) a meeting may be conducted by teleconference or by any means of communication that allows each director to participate effectively in the proceedings; and
 - (h) a procedure for amending the constitution; and
 - (i) that Te Putea Whakatupu Trustee Limited may be put into voluntary liquidation only if Te Putea Whakatupu Trust is terminated.
 
 (3) A provision of the constitution of Te Putea Whakatupu Trustee Limited or an amendment to it has no effect to the extent that it is inconsistent with this Act or another enactment or rule of law.
+
+<details><summary>Amendment history</summary>
+
+- Section 87(2)(b): amended, on 26 July 2026, by [section 56(1)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801352) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 87(2)(d): replaced, on 26 July 2026, by [section 56(2)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801352) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 87(2)(da): inserted, on 26 July 2026, by [section 56(2)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801352) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 87(2)(db): inserted, on 26 July 2026, by [section 56(2)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801352) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 87(2)(e): replaced, on 26 July 2026, by [section 56(2)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801352) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 87(2)(ea): inserted, on 26 July 2026, by [section 56(2)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801352) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 87(2)(f): replaced, on 26 July 2026, by [section 56(2)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801352) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 87(2)(g)(i): amended, on 26 July 2026, by [section 56(3)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801352) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
 
 ### Directors
 
@@ -2215,21 +3004,13 @@ The trust deed of Te Putea Whakatupu Trust must require Te Putea Whakatupu Trust
 
 #### 89 Eligibility for office of director
 
-(1) Not more than 1 director of Te Ohu Kai Moana Trustee Limited may also be a director of Te Putea Whakatupu Trustee Limited.
+<details><summary>Amendment history</summary>
 
-(2) However, if a director of Te Putea Whakatupu Trustee Limited is a director of Te Ohu Kai Moana Trustee Limited, then that director’s alternate may also be a director of Te Ohu Kai Moana Trustee Limited.
+- Section 89: repealed, on 26 July 2026, by [section 57](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801353) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
 
-(3) A person who is a director of Te Putea Whakatupu Trustee Limited is not eligible to be, at the same time, a director of—
+</details>
 
-- (a) Aotearoa Fisheries Limited; or
-- (b) a subcompany; or
-- (c) Te Wai Maori Trustee Limited.
-
-(4) A person who is a director of an entity listed in subsection (3) must resign as a director of that entity within 5 working days if he or she becomes a director of Te Putea Whakatupu Trustee Limited.
-
-(5) A person who is, or who has been within the previous 2 years, a member or alternate member of Te Kawai Taumata is not eligible for appointment as a director of Te Putea Whakatupu Trustee Limited.
-
-(6) Neither the chairperson nor the deputy chairperson of Te Ohu Kai Moana Trustee Limited or Te Putea Whakatupu Trustee Limited may, at the same time, be the chairperson or deputy chairperson of the other.
+*\[Repealed\]*
 
 ### Payments
 
@@ -2247,7 +3028,13 @@ The trust deed of Te Putea Whakatupu Trust must require Te Putea Whakatupu Trust
 
 (5) Te Ohu Kai Moana Trustee Limited may make payments of other money as trust capital to Te Putea Whakatupu Trustee Limited, subject to the conditions specified in [section 137(2)](#DLM312775) (if that provision applies).
 
-(6) Te Putea Whakatupu Trustee Limited is not entitled to receive allocations of settlement quota or income shares from Te Ohu Kai Moana Trustee Limited.
+(6) Te Putea Whakatupu Trustee Limited is not entitled to receive allocations of settlement quota or ordinary shares from Te Ohu Kai Moana Trustee Limited.
+
+<details><summary>Amendment history</summary>
+
+- Section 90(6): amended, on 26 July 2026, by [section 58](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801354) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
 
 <a id="DLM312385"></a>
 
@@ -2261,13 +3048,19 @@ The trust deed of Te Putea Whakatupu Trust must require Te Putea Whakatupu Trust
 
 In this subpart,—
 
-**freshwater fisheries** means any fishery in freshwater in New Zealand, excluding any sports fishery or unwanted aquatic life or activities conducted under the [Freshwater Fish Farming Regulations 1983](../../../secondary-legislation/pco-drafted/1983/278-freshwater-fish-farming-regulations-1983.md#DLM93755)
+**freshwater fisheries** means any fishery in freshwater in New Zealand, excluding any sports fishery or unwanted aquatic life
 
 **freshwater fishing** means fishing activity in relation to freshwater fisheries
 
 **sports fish** has the meaning given to it in [section 2(1)](../1987/65-conservation-act-1987.md#DLM103616) of the Conservation Act 1987
 
 **unwanted aquatic life** has the meaning given to it in [section 2(1)](../1996/88-fisheries-act-1996.md#DLM394199) of the Fisheries Act 1996.
+
+<details><summary>Amendment history</summary>
+
+- Section 91 **freshwater fisheries**: amended, on 26 July 2026, by [section 59](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801356) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
 
 <a id="DLM312396"></a>
 
@@ -2321,7 +3114,7 @@ In achieving the purpose of Te Wai Maori Trust, Te Wai Maori Trustee Limited mus
 
 (1) To enable Te Wai Maori Trustee Limited to carry out the purpose of Te Wai Maori Trust, the trust deed must provide—
 
-- (a) that the directors of Te Wai Maori Trustee Limited are entitled to be paid fees and reimbursing allowances or actual and reasonable expenses in accordance with the provisions included in the annual plan of Te Ohu Kai Moana Trustee Limited under [section 37(f) and (g)](#DLM312090); and
+- (a) that the directors and alternate directors of Te Wai Maori Trustee Limited are entitled to be paid fees and reimbursing allowances or actual and reasonable expenses in accordance with the provisions included in the annual plan of Te Ohu Kai Moana Trustee Limited under [section 37(f) and (g)](#DLM312090); and
 - (b) for the powers of investment of the directors of Te Wai Maori Trustee Limited (and any prohibited investments); and
 - (c) for the manner in which the trust deed may be varied and any restrictions on the way it may be varied; and
 - (d) for the directors to commission an audit of Te Wai Maori Trustee Limited under [section 105](#DLM312723); and
@@ -2349,6 +3142,12 @@ In achieving the purpose of Te Wai Maori Trust, Te Wai Maori Trustee Limited mus
   - (iv) this Act.
 
 (4) A provision of the trust deed or an amendment to it has no effect to the extent that it is inconsistent with this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 96(1)(a): amended, on 26 July 2026, by [section 60](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801357) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
 
 <a id="DLM312702"></a>
 
@@ -2389,11 +3188,20 @@ The trust deed of Te Wai Maori Trust must require Te Wai Maori Trustee Limited t
   - (i) the distributions made by Te Wai Maori Trustee Limited; and
   - (ii) the cost of administering Te Wai Maori Trust; and
   - (iii) the cost of administering the distributions; and
-  - (iv) the fees (in bands of $10,000) and reimbursing allowances or actual and reasonable expenses paid to the directors of Te Wai Maori Trustee Limited; and
-  - (v) contracts for service entered into by Te Wai Maori Trustee Limited or any of its directors; and
+  - (iv) the fees and reimbursing allowances or actual and reasonable expenses paid to the directors and alternate directors of Te Wai Māori Trustee Limited; and
+  - (v) contracts for service entered into between the following parties (whether or not those contracts for service are also entered into by any other party, or by any other parties):
+    - (A) Te Wai Māori Trustee Limited; and
+    - (B) all or any of, or a person who contracts to provide the services of all or any of, its directors or alternate directors; and
 - (c) the directors must ensure that the accounts of Te Wai Maori Trust are audited annually.
 
 (2) This section does not limit any reporting obligations of Te Wai Maori Trustee Limited arising under any enactment or rule of law.
+
+<details><summary>Amendment history</summary>
+
+- Section 99(1)(b)(iv): replaced, on 26 July 2026, by [section 61](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801358) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 99(1)(b)(v): replaced, on 26 July 2026, by [section 61](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801358) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
 
 ### Requirements for constitution
 
@@ -2411,21 +3219,40 @@ The trust deed of Te Wai Maori Trust must require Te Wai Maori Trustee Limited t
 (2) The constitution must provide—
 
 - (a) that the role of Te Wai Maori Trustee Limited is restricted to acting as the trustee of Te Wai Maori Trust; and
-- (b) that Te Wai Maori Trustee Limited must have 3 directors; and
+- (b) that Te Wai Maori Trustee Limited must have at least 3, and not more than 5, directors; and
 - (c) that Te Ohu Kai Moana Trustee Limited must appoint, in accordance with the criteria specified in [section 101](#DLM312708), and may remove the directors of Te Wai Maori Trustee Limited; and
-- (d) that a director—
-  - (i) is appointed for a term not exceeding 4 years; and
-  - (ii) may be reappointed for 1 further term; and
-  - (iii) continues in office after the expiry of his or her term until his successor is appointed; and
-- (e) that an extraordinary vacancy of a director does not create a breach of the constitution, so long as Te Ohu Kai Moana Trustee Limited appoints a new director within 3 months of the vacancy arising; and
-- (f) a method by which the board of Te Wai Maori Trustee Limited must address conflicts of interest that may arise for its directors; and
+- (d) that a director (unless vacating office earlier, for example, under [section 156](../1993/105-companies-act-1993.md#DLM320699) or [157](../1993/105-companies-act-1993.md#DLM320800) of the Companies Act 1993)—
+  - (i) is appointed for a term not exceeding 3 years; and
+  - (ii) may be reappointed for any number of further terms; and
+  - (iii) continues in office after the expiry of the director’s term until the first to occur of the following:
+    - (A) the end of the next general meeting of Te Ohu Kai Moana Trustee Limited:
+    - (B) the director receives written advice from Te Ohu Kai Moana Trustee Limited to the effect that the vacancy is not to be filled; and
+- (da) a procedure for the appointment of an alternate for a director to attend and vote at meetings on behalf of that director, but only while that director holds office as a director; and
+- (db) that fees for a director or alternate director are determined by a resolution approved by a majority of mandated iwi organisations entitled to vote and voting on the question at a general meeting of Te Ohu Kai Moana Trustee Limited (*see also* [sections 36(1)(b)(i), (c), and (e)](#DLM312089) and [37(f) and (g)](#DLM312090)); and
+- (e) that a director or alternate director of Te Wai Māori Trustee Limited must not, directly or indirectly, enter into, or perform, or both, any contract for services for Te Wai Māori Trustee Limited unless the director or alternate director does so in accordance with [sections 139 to 144](../1993/105-companies-act-1993.md#DLM320671) (transactions involving self-interest) of the Companies Act 1993; and
+- (ea) that a director or alternate director of Te Wai Māori Trustee Limited must also comply with [sections 139 to 144](../1993/105-companies-act-1993.md#DLM320671) of the Companies Act 1993 for transactions (other than those covered by paragraph (e)) in which the director or alternate director is interested (as defined in section 139 of that Act); and
+- (f) a method by which the board of Te Wai Māori Trustee Limited must address conflicts of interest (other than those covered by paragraphs (e) and (ea)) that may arise for its directors and alternate directors; and
 - (g) that Te Wai Maori Trustee Limited may regulate its own procedure, so long as it provides that—
-  - (i) the quorum is 3 for the purpose of transacting any business; and
+  - (i) the quorum is a majority of directors for the purpose of transacting any business; and
   - (ii) a meeting may be conducted by teleconference or by any means of communication that allows each director to participate effectively in the proceedings; and
 - (h) a procedure for amending the constitution; and
-- (i) that Te Wai Maori Trustee Limited may be put into voluntary liquidation only if Te Putea Whakatupu Trust is terminated.
+- (i) that Te Wai Maori Trustee Limited may be put into voluntary liquidation only if Te Wai Māori Trust is terminated.
 
 (3) A provision of the constitution of Te Wai Maori Trustee Limited or an amendment to it has no effect to the extent that it is inconsistent with this Act or another enactment or rule of law.
+
+<details><summary>Amendment history</summary>
+
+- Section 100(2)(b): amended, on 26 July 2026, by [section 62(1)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801359) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 100(2)(d): replaced, on 26 July 2026, by [section 62(2)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801359) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 100(2)(da): inserted, on 26 July 2026, by [section 62(2)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801359) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 100(2)(db): inserted, on 26 July 2026, by [section 62(2)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801359) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 100(2)(e): replaced, on 26 July 2026, by [section 62(2)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801359) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 100(2)(ea): inserted, on 26 July 2026, by [section 62(2)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801359) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 100(2)(f): replaced, on 26 July 2026, by [section 62(2)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801359) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 100(2)(g)(i): amended, on 26 July 2026, by [section 62(3)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801359) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 100(2)(i): amended, on 26 July 2026, by [section 62(4)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801359) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
 
 ### Directors
 
@@ -2445,21 +3272,13 @@ The constitution of Te Wai Maori Trustee Limited must specify that the directors
 
 #### 102 Eligibility for office of director
 
-(1) Not more than 1 director of Te Ohu Kai Moana Trustee Limited may also be a director of Te Wai Maori Trustee Limited.
+<details><summary>Amendment history</summary>
 
-(2) However, if a director of Te Wai Maori Trustee Limited is a director of Te Ohu Kai Moana Trustee Limited, that director’s alternate may also be a director of Te Ohu Kai Moana Trustee Limited.
+- Section 102: repealed, on 26 July 2026, by [section 63](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801360) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
 
-(3) A person who is a director of Te Wai Maori Trustee Limited is not eligible to be, at the same time, a director of—
+</details>
 
-- (a) Aotearoa Fisheries Limited; or
-- (b) a subcompany; or
-- (c) Te Putea Whakatupu Trustee Limited.
-
-(4) A person who is a director of an entity listed in subsection (3) must resign as a director of that entity within 5 working days if he or she becomes a director of Te Wai Maori Trustee Limited.
-
-(5) A person who is, or who has been within the previous 2 years, a member or alternate member of Te Kawai Taumata is not eligible for appointment as a director of Te Wai Maori Trustee Limited.
-
-(6) Neither the chairperson nor the deputy chairperson of Te Ohu Kai Moana Trustee Limited or Te Wai Maori Trustee Limited may, at the same time, be the chairperson or deputy chairperson of the other.
+*\[Repealed\]*
 
 ### Payments
 
@@ -2479,7 +3298,13 @@ The constitution of Te Wai Maori Trustee Limited must specify that the directors
 
 (6) Te Ohu Kai Moana Limited may make payments of other money as trust capital to Te Wai Maori Trustee Limited, subject to the conditions specified in [section 137(2)](#DLM312775) (if that provision applies).
 
-(7) Te Wai Maori Trustee Limited is not entitled to receive allocations of settlement quota or income shares from Te Ohu Kai Moana Trustee Limited.
+(7) Te Wai Maori Trustee Limited is not entitled to receive allocations of settlement quota or ordinary shares from Te Ohu Kai Moana Trustee Limited.
+
+<details><summary>Amendment history</summary>
+
+- Section 103(7): amended, on 26 July 2026, by [section 64](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801361) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
 
 <a id="DLM312712"></a>
 
@@ -2495,12 +3320,18 @@ In this subpart, unless the context otherwise requires,—
 
 **restrictions on the disposal of settlement assets** means either or both, as the case may be,—
 
-- (a) restrictions imposed on the disposal of the income shares of Aotearoa Fisheries Limited under [subpart 3](#DLM312323) of Part 2:
+- (a) restrictions imposed on the disposal of the ordinary shares of Aotearoa Fisheries Limited under [subpart 3](#DLM312323) of Part 2:
 - (b) restrictions on the disposal of settlement quota
 
 **restrictions on the disposal of settlement quota** means the restrictions imposed under [subpart 2](#DLM313034) of Part 4
 
 **reviewer** means a person appointed in accordance with [section 121](#DLM312743).
+
+<details><summary>Amendment history</summary>
+
+- Section 104 **restrictions on the disposal of settlement assets** paragraph (a): amended, on 26 July 2026, by [section 65](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801363) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
 
 ### Audit of entities
 
@@ -2524,7 +3355,13 @@ In this subpart, unless the context otherwise requires,—
 Each of the entities referred to in [section 105](#DLM312723), or 2 or more jointly, must arrange for subsequent audits to be conducted not later than 4 years after the preceding audit, unless,—
 
 - (a) in the case of Te Ohu Kai Moana Trustee Limited, Te Putea Whakatupu Trustee Limited, or Te Wai Maori Trustee Limited, at least 75% of the mandated iwi organisations and representative Maori organisations at a general meeting convened by Te Ohu Kai Moana Trustee Limited, vote not to conduct an audit of 1 or more of the relevant entities; or
-- (b) in the case of Aotearoa Fisheries Limited, the shareholders of at least 75% of the income shares vote at an annual general meeting of Aotearoa Fisheries Limited, not to conduct an audit.
+- (b) in the case of Aotearoa Fisheries Limited, the shareholders of at least 75% of the ordinary shares vote at an annual general meeting of Aotearoa Fisheries Limited, not to conduct an audit.
+
+<details><summary>Amendment history</summary>
+
+- Section 106(b): amended, on 26 July 2026, by [section 66](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801364) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
 
 <a id="DLM312725"></a>
 
@@ -2607,144 +3444,199 @@ In the case of an audit of Te Ohu Kai Moana Trustee Limited, the audit must cons
   - (ii) the recommendations of the auditor; and
 - (b) distribute the audit report to—
   - (i) each entity that is subject to audit; and
-  - (ii) Te Ohu Kai Moana Trustee Limited, in the case of an audit of Aotearoa Fisheries Limited, Te Putea Whakatupu Trustee Limited, or Te Wai Maori Trustee Limited.
+  - (ii) Te Ohu Kai Moana Trustee Limited, in the case of an audit of Te Pūtea Whakatupu Trustee Limited or Te Wai Māori Trustee Limited; and
+  - (iii) all mandated iwi organisations, all recognised iwi organisations, all representative Māori organisations, and Te Ohu Kai Moana Trustee Limited, in the case of an audit of Aotearoa Fisheries Limited.
 
 (2) Not later than 40 working days after receiving an audit report under subsection (1), each entity subject to audit must—
 
 - (a) prepare a plan specifying the actions that it intends to take to address the findings and recommendations of the audit report; and
-- (b) provide a copy of that plan to Te Ohu Kai Moana Trustee Limited.
+- (b) provide a copy of that plan to Te Ohu Kai Moana Trustee Limited and, in the case of an audit of Aotearoa Fisheries Limited, also provide a copy of that plan to all mandated iwi organisations, to all recognised iwi organisations, and to all representative Māori organisations.
 
 (3) After an audit has been completed, an entity subject to audit must include in its next annual report a description of the progress it has made in addressing the matters specified in the plan prepared under subsection (2)(a).
+
+<details><summary>Amendment history</summary>
+
+- Section 112(1)(b): replaced, on 26 July 2026, by [section 67(1)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS845999) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 112(2)(b): replaced, on 26 July 2026, by [section 67(2)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS845999) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
 
 <a id="DLM312732"></a>
 
 #### 113 Procedure for Te Ohu Kai Moana Trustee Limited
 
-(1) Not later than 60 working days after receiving an audit report under [section 112(1)](#DLM312731), Te Ohu Kai Moana Trustee Limited must distribute to the members and alternate members of Te Kawai Taumata, to all mandated iwi organisations, and to all representative Maori organisations—
+(1) Not later than 60 working days after receiving an audit report under [section 112(1)](#DLM312731) in respect of an audit of Te Pūtea Whakatupu Trustee Limited or Te Wai Māori Trustee Limited, Te Ohu Kai Moana Trustee Limited must distribute to all mandated iwi organisations, to all recognised iwi organisations, and to all representative Māori organisations—
 
 - (a) the audit report; and
 - (b) the plan prepared under [section 112(2)](#DLM312731) by each entity that is subject to audit; and
-- (c) in the case of an audit of Aotearoa Fisheries Limited, Te Putea Whakatupu Trustee Limited, or Te Wai Maori Trustee Limited, any further plan prepared by Te Ohu Kai Moana Trustee Limited to address the findings and recommendations of the audit report.
+- (c) any further plan prepared by Te Ohu Kai Moana Trustee Limited to address the findings and recommendations of the audit report.
 
-(2) At its next general meeting after it has received an audit report under [section 112(1)](#DLM312731), Te Ohu Kai Moana Trustee Limited must provide for consideration of—
+(2) At its next general meeting after it has received an audit report under [section 112(1)](#DLM312731) in respect of an audit of Te Pūtea Whakatupu Trustee Limited or Te Wai Māori Trustee Limited, Te Ohu Kai Moana Trustee Limited must provide for consideration of—
 
 - (a) the audit report; and
 - (b) the plans referred to in subsection (1)(b) and (c), as relevant; and
-- (c) any comments from mandated iwi organisations or representative Maori organisations on the audit report or any plans.
+- (c) any comments from mandated iwi organisations or recognised iwi organisations or representative Maori organisations on the audit report or any plans.
+
+<details><summary>Amendment history</summary>
+
+- Section 113(1): amended, on 26 July 2026, by [section 68(1)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801365) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 113(1): amended, on 26 July 2026, by [section 68(2)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801365) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 113(1)(c): amended, on 26 July 2026, by [section 68(3)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801365) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 113(2): amended, on 26 July 2026, by [section 68(1)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801365) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 113(2)(c): amended, on 26 July 2026, by [section 68(4)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801365) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
 
 ### Requirement for review of entities
 
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 26 July 2026, by [section 69](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801389) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
+
 <a id="DLM312734"></a>
 
-#### 114 Review of entities
+#### 114 Independent reviews
 
-(1) Independent reviews must be conducted in accordance with this section and [sections 115 to 127](#DLM312735).
+(1) Independent reviews must be conducted, in accordance with this subpart, and to the extent that they are required under this subpart, of—
 
-(2) For each of the entities listed in subsection (4), the first review must be completed not later than the end of the 11th year after the commencement of this Act.
+- (a) the members of the Te Ohu Kai Moana Group (as defined in [section 5](#DLM311475), and therefore including, without limitation,—
+  - (i) Te Pūtea Whakatupu Trustee Limited (*see* [section 87(1)(a)(ii)](#DLM312379)); and
+  - (ii) Te Wai Māori Trustee Limited (*see* [section 100(1)(a)(ii)](#DLM312706))); and
+- (b) the members of the AFL Group (as so defined).
 
-(3) Subsequent reviews, which may be of 1 of the entities listed in subsection (4) or of 2 or more jointly, must be commenced—
+(2) In this subpart, **principal company** means, depending on which of the Groups the entity under review, or potentially under review, is a member of,—
 
-- (a) not later than the beginning of the fifth year after the date of completion of the review under subsection (2), if the reviewer found, as provided for in [section 124(2)](#DLM312750), that the interests of the beneficiaries of the Deed of Settlement would be better served by changes to [section 161(1)](#DLM313035) or [section 168](#DLM313044) (that restrict the disposal of settlement quota to mandated iwi organisations and Te Ohu Kai Moana Group); or
-- (b) not sooner than the beginning of the fifth year after the completion of the preceding review, if at least 75% of mandated iwi organisations agree, at a general meeting of Te Ohu Kai Moana Trustee Limited, that a review should be conducted in relation to—
-  - (i) a specified entity or entities; or
-  - (ii) the matters set out in [section 122(1)(b)](#DLM312744).
+- (a) Te Ohu Kai Moana Trustee Limited; or
+- (b) Aotearoa Fisheries Limited.
 
-(4) The entities referred to in subsections (2) and (3) are—
+<details><summary>Amendment history</summary>
 
-- (a) Te Ohu Kai Moana Trustee Limited; and
-- (b) Aotearoa Fisheries Limited; and
-- (c) Te Putea Whakatupu Trustee Limited; and
-- (d) Te Wai Maori Trustee Limited.
+- Section 114: replaced, on 26 July 2026, by [section 69](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801389) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
 
 <a id="DLM312735"></a>
 
-#### 115 Funding of reviews
+#### 115 Initiation of reviews
 
-(1) Te Ohu Kai Moana Trustee Limited must provide adequate funding for reviews conducted under [section 114(2) and (3)(a)](#DLM312734), including—
+(1) The relevant principal company must start and proceed with a review under this subpart of each of the entities referred to in subsection (4) in the period—
 
-- (a) the budget for a committee of representatives; and
-- (b) remuneration of the members of that committee for attendance at meetings and reimbursing allowances or actual and reasonable expenses to be paid to the members in undertaking their functions under this Act.
+- (a) starting 7 years after this section’s commencement; and
+- (b) ending 10 years after this section’s commencement.
 
-(2) Mandated iwi organisations must fund reviews conducted under [section 114(3)(b)](#DLM312734), in the proportion that each mandated iwi organisation represents of the notional iwi population specified in column 2 of [Schedule 3](#DLM313653), including—
+(1A) However, a review under this subpart of that entity must be started and proceeded with under subsection (1) unless the shareholders of the relevant principal company determine by a special resolution within those 10 years that the review is not to proceed.
 
-- (a) the budget for a committee of representatives; and
-- (b) remuneration and reimbursing allowances or actual and reasonable expenses for the members of a committee of representatives, in accordance with the provisions included in the annual plan of Te Ohu Kai Moana Trustee Limited under [section 37(e) and (g)](#DLM312090).
+(4) The entities to which this section applies are—
+
+- (a) Te Ohu Kai Moana Trustee Limited, and every other member (for example, Te Pūtea Whakatupu Trustee Limited, and Te Wai Māori Trustee Limited) of the Te Ohu Kai Moana Group (taken together):
+- (b) Aotearoa Fisheries Limited, and every other member of the AFL Group (taken together).
+
+<details><summary>Amendment history</summary>
+
+- Section 115: replaced, on 26 July 2026, by [section 69](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801389) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
 
 ### Committee of representatives
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 26 July 2026, by [section 69](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801389) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
+
 <a id="DLM312737"></a>
 
-#### 116 Committee of representatives
+#### 116 Later reviews
 
-(1) For each review conducted under [section 114](#DLM312734), a committee of representatives must be appointed.
+(1) The relevant principal company must before the deadline start and proceed with a review under this subpart of an entity to which this section applies.
 
-(2) A committee of representatives must consist of not more than 11 and not fewer than 6 members.
+(2) However, the review is not required if the shareholders of the relevant principal company determine by a special resolution before the deadline that the review is not to proceed.
+
+(3) This section applies to—
+
+- (a) an entity that is the subject of a review under [section 115](#DLM312735), in which case the deadline is 6 years after the completion of that review:
+- (b) an entity that would have been the subject of a review under [section 115](#DLM312735) but for a special resolution under section 115(1A), in which case the deadline is 1 October 2035:
+- (c) an entity that is the subject of a review under this section, in which case the deadline is 6 years after the completion of that review:
+- (d) an entity that would have been the subject of a review under this section but for a special resolution under subsection (2), in which case the deadline is 6 years after the deadline for that earlier review under this section that did not proceed.
+
+<details><summary>Amendment history</summary>
+
+- Section 116: replaced, on 26 July 2026, by [section 69](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801389) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
 
 <a id="DLM312738"></a>
 
-#### 117 Appointment procedure
+#### 117 Joint reviews
 
-(1) [Clauses 1](#DLM314216) and [3](#DLM314218) of Schedule 8 apply, with the necessary modifications, to the appointment of a committee of representatives.
+If the shareholders of the relevant principal companies each approve at their annual general meetings an appropriate special resolution under this section, a review over a specified period of all or any members of one group must be conducted jointly with a review over the same specified period of all or any members of the other group.
 
-(2) Not later than 6 months before the commencement of the year referred to in [section 114(2)](#DLM312734), the chairperson of the board of Te Ohu Kai Moana Trustee Limited must, by written notice,—
+<details><summary>Amendment history</summary>
 
-- (a) request those with responsibility under [clause 1](#DLM314216) of Schedule 8 to commence the process to appoint the members of a committee of representatives; and
-- (b) specify the date by which the appointment of the committee of representatives must be complete, which must be not later than 60 working days after the notice is given.
+- Section 117: replaced, on 26 July 2026, by [section 69](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801389) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
 
-(3) In the case of subsequent reviews referred to in [section 114(3)](#DLM312734), not later than 6 months before the commencement of a subsequent review, the chairperson of the board of Te Ohu Kai Moana Trustee Limited must give written notice, as required by subsection (2).
-
-(4) The appointments to a committee of representatives expire on the day after the date on which the review report is distributed by that committee under [section 125(2)](#DLM312752).
+</details>
 
 <a id="DLM312739"></a>
 
-#### 118 Functions of committee of representatives
+#### 118 Costs of reviews
 
-(1) The only functions of a committee of representatives are—
+(1) The costs of each review (other than a joint review) must be met by the relevant company or principal company.
 
-- (a) to set the terms of reference for the review in respect of which the committee has been appointed; and
-- (b) to appoint the reviewer; and
-- (c) to receive and distribute the review report in accordance with [section 125](#DLM312752).
+(2) The costs of each joint review must be met in reasonable shares by both relevant principal companies.
 
-(2) The committee of representatives must complete its functions in subsection (1)(a) and (b) not later than 60 working days after the date specified under [section 117(2)(b)](#DLM312738).
+<details><summary>Amendment history</summary>
+
+- Section 118: replaced, on 26 July 2026, by [section 69](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801389) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
 
 <a id="DLM312740"></a>
 
 #### 119 Terms of reference
 
-(1) The terms of reference required by [section 118(1)](#DLM312739) must include—
+(1) The principal company must set the terms of reference for the review, which must include—
 
-- (a) the date for the commencement of the review (which must be not later than 6 months after the date of the notice given under [section 117(2)(b)](#DLM312738)); and
-- (b) the date by which the review report must be presented under [section 125(1)](#DLM312752) (which must be not later than 6 months after the commencement date set under paragraph (a)).
+- (a) the date for the commencement of the review; and
+- (b) the date by which the review report must be presented under [section 125(1)](#DLM312752) (which must be not later than 9 months after the commencement date set under paragraph (a)).
 
-(2) Before finalising the terms of reference for the review, the committee of representatives must, for the purposes of consultation,—
+(2) Before finalising the terms of reference for the review, the principal company must, for the purposes of consultation,—
 
 - (a) provide the draft terms of reference to—
-  - (i) all mandated iwi organisations and representative Maori organisations; and
-  - (ii) the members of Te Kawai Taumata; and
-  - (iii) the entity under review; and
-- (b) allow 20 working days for written comments to be provided to the committee.
+  - (i) all mandated iwi organisations, recognised iwi organisations, and representative Māori organisations, and the other principal company; and
+  - (ii) every entity under review; and
+- (b) allow 20 working days for written comments to be provided to the principal company.
 
-(3) The terms of reference must be consistent with the requirements of [sections 122 to 124](#DLM312744).
+(3) The terms of reference must be consistent with the requirements of [sections 122](#DLM312744) and [124](#DLM312750).
+
+<details><summary>Amendment history</summary>
+
+- Section 119: replaced, on 26 July 2026, by [section 69](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801389) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
 
 <a id="DLM312741"></a>
 
 #### 120 Procedure and remuneration of committee of representatives
 
-(1) A committee of representatives must regulate its own procedure.
+<details><summary>Amendment history</summary>
 
-(2) However,—
+- Section 120: repealed, on 26 July 2026, by [section 69](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801389) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
 
-- (a) a quorum for a meeting of a committee is 6 members; and
-- (b) a committee must not transact business unless the quorum is present at the meeting.
+</details>
 
-(3) A meeting of a committee may be conducted by teleconference or by any means of communication that allows the members of the committee to participate effectively in the proceedings.
-
-(4) As provided for in [section 115](#DLM312735), the members of a committee are entitled to receive from Te Ohu Kai Moana Trustee Limited or from mandated iwi organisations, as the case may be,—
-
-- (a) remuneration for attendance at meetings; and
-- (b) reimbursing allowances or actual and reasonable expenses incurred in undertaking the functions of a committee of representatives.
+*\[Repealed\]*
 
 ### Conduct of review
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 26 July 2026, by [section 69](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801389) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
 
 <a id="DLM312743"></a>
 
@@ -2752,144 +3644,244 @@ In the case of an audit of Te Ohu Kai Moana Trustee Limited, the audit must cons
 
 (1) Every review conducted under this subpart must be carried out by an independent person—
 
-- (a) appointed by the committee of representatives; and
+- (a) appointed by the principal company or, if there is a joint review, the principal companies; and
 - (b) appropriately qualified to conduct the review.
 
 (2) In carrying out a review, the reviewer must—
 
 - (a) maintain the appropriate degree of impartiality and independence; and
-- (b) take all reasonable steps to ensure that his or her judgment is not impaired by any relationship with, or interest in, the entity under review.
+- (b) take all reasonable steps to ensure that the reviewer’s judgment is not impaired by any relationship with, or interest in, the entity under review.
 
 (3) The independence of a reviewer is not compromised merely because that person has a beneficial interest under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 121: replaced, on 26 July 2026, by [section 69](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801389) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
 
 <a id="DLM312744"></a>
 
 #### 122 Scope of review
 
-(1) Every review conducted under [section 114](#DLM312734) must consider and report on—
+(1) Every review conducted under [section 115](#DLM312735) must consider and report on—
 
 - (a) the effect on the entity under review of the governance arrangements provided for by or under this Act as those arrangements relate to—
   - (i) the performance of that entity in achieving its duties and functions; and
   - (ii) the ability of that entity to deliver benefits to the beneficiaries of the entity; and
-  - (iii) the ability of that entity to contribute to achieving the purposes of the Act; and
+  - (iii) the ability of that entity to contribute to achieving the purposes of this Act and the purpose of Te Ohu Kai Moana; and
 - (b) the effect of the restrictions on the disposal of settlement assets as they relate to the ability of—
   - (i) mandated iwi organisations (and their asset-holding companies and subsidiaries of the asset-holding companies) to deliver benefits to the members of their iwi; and
-  - (ii) Aotearoa Fisheries Limited to deliver benefits to its income shareholders; and
-- (c) whether, without creating an inconsistency with the purposes of this Act or with the purpose of Te Ohu Kai Moana, the interests of the beneficiaries of the Deed of Settlement would be better served by changes to—
+  - (ii) Aotearoa Fisheries Limited to deliver benefits to its shareholders; and
+- (c) whether, without creating an inconsistency with the purposes of this Act or with the purpose of Te Ohu Kai Moana, the interests of the beneficiaries of the Deed of Settlement would be better served by changes to one or both of the following:
   - (i) the governance arrangements of an entity:
-  - (ii) the restrictions on the disposal of settlement assets.
+  - (ii) the restrictions on the disposal of settlement assets; and
+- (d) the desirability or otherwise of winding up all or any of Te Ohu Kai Moana Trustee Limited, Te Pūtea Whakatupu Trustee Limited, Te Wai Māori Trustee Limited and their related trusts, or Aotearoa Fisheries Limited.
+
+(1A) Every review conducted under [section 116](#DLM312737) must consider and report on all of the matters specified in subsection (1) unless any of those matters are specified in a special resolution approved in respect of that review by shareholders of the relevant principal company as matters that are not to be included in the review.
 
 (2) In this section,—
 
 **beneficiary of an entity** means—
 
 - (a) in the case of Te Ohu Kai Moana Trustee Limited, the beneficiaries of the Deed of Settlement; and
-- (b) in the case of Aotearoa Fisheries Limited, its income shareholders; and
-- (c) in the case of Te Putea Whakatupu Trustee Limited and Te Wai Maori Trustee Limited, those individuals and groups entitled to apply for distributions provided for under the distribution policy of the relevant trust deed
+- (b) in the case of Aotearoa Fisheries Limited, its shareholders; and
+- (c) in the case of Te Pūtea Whakatupu Trustee Limited and Te Wai Māori Trustee Limited, those individuals and groups entitled to apply for distributions provided for under the distribution policy of the relevant trust deed
 
 **governance arrangements** include—
 
-- (a) the procedures and criteria to appoint—
-  - (i) the directors of Te Ohu Kai Moana Trustee Limited, Aotearoa Fisheries Limited, Te Putea Whakatupu Trustee Limited, and Te Wai Maori Trustee Limited; and
-  - (ii) the members and alternate members of Te Kawai Taumata; and
+- (a) the procedures and criteria to appoint or remove the directors of Te Ohu Kai Moana Trustee Limited, Aotearoa Fisheries Limited, Te Pūtea Whakatupu Trustee Limited, and Te Wai Māori Trustee Limited; and
 - (b) the ownership structure of each entity, including the shareholding structure of Aotearoa Fisheries Limited; and
-- (c) the procedural requirements that enable the beneficiaries of an entity to hold directors accountable for management performance; and
+- (c) the procedural requirements that enable the beneficiaries of an entity to hold directors accountable for performing their directors’ duties; and
 - (d) the provisions required by this Act for the constitution and the trust deed (if any) of an entity.
+
+<details><summary>Amendment history</summary>
+
+- Section 122: replaced, on 26 July 2026, by [section 69](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801389) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
 
 <a id="DLM312749"></a>
 
 #### 123 Further relevant considerations
 
-Every review conducted under [section 114](#DLM312734) must take into account—
+<details><summary>Amendment history</summary>
 
-- (a) the findings and reports of relevant audits conducted under [section 105](#DLM312723) or [section 106](#DLM312724); and
-- (b) in each case, the plan prepared under [section 112(2)](#DLM312731) by the entity subject to audit.
+- Section 123: repealed, on 26 July 2026, by [section 69](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801389) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM312750"></a>
 
 #### 124 Limits to recommendations that may be made
 
-(1) A reviewer must not recommend a change to the requirement in the trust deeds of Te Ohu Kai Moana, Te Putea Whakatupu Trust, or Te Wai Maori Trust that, upon termination, the trust assets or funds be distributed to iwi in the percentages specified in column 3 of [Schedule 3](#DLM313653).
+(1) A reviewer must not recommend a change to the requirement in the trust deeds of Te Ohu Kai Moana, Te Pūtea Whakatupu Trust, or Te Wai Māori Trust that, upon termination, the trust assets or funds be distributed to iwi in the percentages specified in column 3 of [Schedule 3](#DLM313653).
 
-(2) If, in conducting a review under [section 114(2)](#DLM312734), a reviewer finds that the interests of the beneficiaries of the Deed of Settlement would be better served by changes to [section 161(1)](#DLM313035) or [section 168](#DLM313044) (which restrict the disposal of settlement quota to mandated iwi organisations and Te Ohu Kai Moana Group),—
+(2) If, in conducting a review under [section 115](#DLM312735) or [116](#DLM312737), a reviewer finds that the interests of the beneficiaries of the Deed of Settlement would be better served by changes to [section 161(1)](#DLM313035) or [168](#DLM313044) or both (which impose restrictions on disposal of settlement quota),—
 
 - (a) the reviewer must—
   - (i) include the finding in the review report; but
   - (ii) not recommend that the restrictions be changed; and
-- (b) a subsequent review must be carried out, as provided for by [section 114(3)(a)](#DLM312734), not later than 5 years after the completion of the review under section 114(2).
+- (b) a later review must be carried out, at a time determined by Te Ohu Kai Moana Trustee Limited, but not later than 5 years after the completion of the review that made those findings.
 
-(3) If, in conducting a review of Te Putea Whakatupu Trustee Limited or Te Wai Maori Trustee Limited under [section 114(2) or (3)](#DLM312734), a reviewer finds that the entity continues to fulfil its purpose under this Act, the reviewer must not recommend that the relevant trust be wound up.
+(3) If, in conducting a review of Te Pūtea Whakatupu Trustee Limited or Te Wai Māori Trustee Limited under [section 115](#DLM312735) or [116](#DLM312737), a reviewer finds that the entity continues to fulfil its purpose under this Act, the reviewer must not recommend that the relevant trust be wound up.
 
-(4) If a reviewer makes findings of the kind referred to in subsections (2) or (3), mandated iwi organisations must not amend a recommendation to achieve a change to the restriction.
+(4) If a reviewer makes findings of the kind referred to in subsection (2) or (3), mandated iwi organisations and recognised iwi organisations must not amend a recommendation to achieve a change to the restriction.
+
+<details><summary>Amendment history</summary>
+
+- Section 124: replaced, on 26 July 2026, by [section 69](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801389) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
 
 ### Procedure after completion of review
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 26 July 2026, by [section 69](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801389) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
 
 <a id="DLM312752"></a>
 
 #### 125 Report on review
 
-(1) As soon as practicable after conducting a review under [section 114](#DLM312734), a reviewer must—
+(1) As soon as practicable after conducting a review under [section 115](#DLM312735) or [116](#DLM312737) or [124(2)(b)](#DLM312750), a reviewer must—
 
 - (a) prepare a written report that includes—
   - (i) the findings made in the review; and
   - (ii) the recommendations of the reviewer; and
 - (b) present the review report to—
-  - (i) the committee of representatives; and
+  - (i) the relevant company or principal company or, if there is a joint review, the principal companies; and
   - (ii) each entity under review.
 
-(2) As soon as practicable after receiving the review report, the committee of representatives must distribute the report to—
+(2) As soon as practicable after receiving the review report, the principal company must distribute the report to—
 
-- (a) Te Ohu Kai Moana Trustee Limited; and
-- (b) all mandated iwi organisations and representative Maori organisations; and
-- (c) the members and alternate members of Te Kawai Taumata.
+- (a) the other principal company (unless it is a report on a joint review, and so already presented under subsection (1)(b)(i)); and
+- (b) all mandated iwi organisations, recognised iwi organisations, and representative Māori organisations.
+
+<details><summary>Amendment history</summary>
+
+- Section 125: replaced, on 26 July 2026, by [section 69](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801389) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
 
 <a id="DLM312753"></a>
 
 #### 126 Consideration of review report by entity under review
 
-(1) Not later than 40 working days after receiving a review report under [section 125(1)](#DLM312752), the entity under review may prepare a plan specifying the actions that it intends to take to address the findings and recommendations of the reviewer.
+(1) Not later than 40 working days after receiving a review report under [section 125(1)](#DLM312752), the entity under review may prepare a plan specifying any actions that that entity intends to take to address the findings and recommendations of the reviewer.
 
 (2) A plan prepared under subsection (1) must be distributed to—
 
-- (a) Te Ohu Kai Moana Trustee Limited; and
-- (b) all mandated iwi organisations and representative Maori organisations; and
-- (c) the members and alternate members of Te Kawai Taumata.
+- (a) both principal companies; and
+- (b) all mandated iwi organisations, recognised iwi organisations, and representative Māori organisations.
+
+<details><summary>Amendment history</summary>
+
+- Section 126: replaced, on 26 July 2026, by [section 69](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801389) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
 
 <a id="DLM312754"></a>
 
 #### 127 Consideration of review report
 
-(1) At a general meeting of Te Ohu Kai Moana Trustee Limited convened not later than 60 working days after the distribution of a review report under [section 125(2)](#DLM312752), Te Ohu Kai Moana Trustee Limited must make provision on the agenda for consideration of—
+**General meeting**
+
+(1) At a general meeting of the relevant principal company convened not later than 60 working days after the distribution of a review report under [section 125(2)](#DLM312752) in respect of any entity in the relevant group, that principal company must make provision on the agenda for consideration of—
 
 - (a) the review report; and
 - (b) any plan prepared under [section 126(1)](#DLM312753) by the entity under review; and
-- (c) any comments from mandated iwi organisations on the review report or on any plan; and
-- (d) any comments from members or alternate members of Te Kawai Taumata on the review report, as provided for in [section 56(2)(d)](#DLM312319).
+- (c) any comments from mandated iwi organisations, recognised iwi organisations, representative Māori organisations or the other principal company on the review report or on any plan.
 
-(2) At the meeting referred to in subsection (1), the mandated iwi organisations may resolve to—
+**Te Ohu Kai Moana Trustee Limited**
+
+(2) If the general meeting referred to in subsection (1) is a meeting of Te Ohu Kai Moana Trustee Limited, mandated iwi organisations and recognised iwi organisations may resolve to—
 
 - (a) adopt all or some of the recommendations set out in the review report; or
-- (b) adopt all or part of the plan prepared under [section 126(1)](#DLM312753); or
+- (b) adopt all or part of any plan prepared under [section 126(1)](#DLM312753); or
 - (c) without creating an inconsistency with the purposes of this Act or the purpose of Te Ohu Kai Moana, amend, and adopt as amended, any of those recommendations.
 
-(3) If 75% or more of the mandated iwi organisations, representing over 50% of the total notional iwi population, support a resolution made under subsection (2),—
+(3) Subsections (3A) and (3B) apply if 75% or more of the mandated iwi organisations, representing over 50% of the total notional iwi population, approve a resolution made under subsection (2) in respect of any entity in the Te Ohu Kai Moana Group (*see also* subsection (5) on resolutions under subsection (2) that affect Aotearoa Fisheries Limited).
 
-- (a) the entity under review must—
-  - (i) within a reasonable time implement the resolutions to the extent that they are not inconsistent with this Act or any other enactment or rule of law; and
-  - (ii) include in its next annual plan a description of any action required as a result of the resolutions implemented under subparagraph (i); and
-- (b) if amendments to the Act are required, Te Ohu Kai Moana Trustee Limited must request the Minister to promote the necessary amendments.
+(3A) If this subsection applies in accordance with subsection (3), the entity under review must—
+
+- (a) within a reasonable time seek to implement the resolutions (for example, by seeking shareholder support for a resolution amending the constitution of the entity) to the extent that they are not inconsistent with this Act or any other legislation or rule of law; and
+- (b) include in its next annual plan a description of any action required as a result of the resolutions implemented under paragraph (a).
+
+(3B) If this subsection applies in accordance with subsection (3), and if amendments to the Act are required, Te Ohu Kai Moana Trustee Limited must ask the Minister to promote the necessary amendments.
+
+(3C) The Crown must take all reasonable steps within the Crown’s authority to introduce to the House of Representatives, within 3 years after Te Ohu Kai Moana Trustee Limited asks the Minister to promote the necessary amendments, a Bill whose purpose is, or includes, to promote the necessary amendments.
+
+**Aotearoa Fisheries Limited**
+
+(4) Subsection (4A) applies if—
+
+- (a) the general meeting referred to in subsection (1) is a general meeting of Aotearoa Fisheries Limited; and
+- (b) a resolution in respect of all or any of the matters considered under subsection (1) is approved by 75% or more of the shareholders of Aotearoa Fisheries Limited representing 50% or more of the total notional iwi population.
+
+(4A) If this subsection applies in accordance with subsection (4), Aotearoa Fisheries Limited must implement the resolution unless it is inconsistent with this Act, or any other legislation or rule of law.
+
+(5) Subsection (5A) applies if a resolution under subsection (2) affects Aotearoa Fisheries Limited, whether by requiring amendments to its constitution, or changes to its operation or governance or otherwise.
+
+(5A) If this subsection applies in accordance with subsection (5), Aotearoa Fisheries Limited must put the matter before its next general meeting, and implement the matter if it is—
+
+- (a) not inconsistent with this Act, or any other legislation or rule of law; and
+- (b) approved by a resolution supported by 75% or more of the shareholders of Aotearoa Fisheries Limited representing 50% or more of the total notional iwi population.
+
+(6) If a resolution of Aotearoa Fisheries Limited referred to in subsection (4) or (5) is approved as required by subsection (4)(b) or (5A)(b) but cannot be implemented because it is inconsistent with this Act, Aotearoa Fisheries Limited must notify Te Ohu Kai Moana Trustee Limited, and Te Ohu Kai Moana Trustee Limited must ask the Minister to promote the necessary amendments.
+
+(7) The Crown must take all reasonable steps within the Crown’s authority to introduce to the House of Representatives, within 3 years after Te Ohu Kai Moana Trustee Limited asks the Minister to promote the necessary amendments, a Bill whose purpose is, or includes, to promote the necessary amendments.
+
+<details><summary>Amendment history</summary>
+
+- Section 127: replaced, on 26 July 2026, by [section 69](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801389) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
+
+<a id="LMS1650841"></a>
+
+#### 127A Other reviews not precluded
+
+(1) Nothing in this subpart limits—
+
+- (a) [section 109](../1993/105-companies-act-1993.md#DLM320492) (management review by shareholders) of the Companies Act 1993; or
+- (b) the ability of the directors or shareholders of any member of the Te Ohu Kai Moana Group or the AFL Group, or of Te Pūtea Whakatupu Trustee Limited or Te Wai Māori Trustee Limited, to initiate a review of the structure, operations, or governance of any entity at any time.
+
+(2) A review mentioned in subsection (1)(b) need not be conducted in accordance with this subpart.
+
+<details><summary>Amendment history</summary>
+
+- Section 127A: inserted, on 26 July 2026, by [section 69](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801389) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
 
 ### Requirement to provide information
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 26 July 2026, by [section 69](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801389) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
 
 <a id="DLM312756"></a>
 
 #### 128 Information requested by auditor or reviewer
 
-Information requested by or on behalf of the auditor in relation to an audit conducted under [section 105](#DLM312723) or [section 106](#DLM312724), or by or on behalf of the reviewer in relation to a review conducted under [section 114](#DLM312734), must be provided promptly by the person or entity that—
+Information requested by or on behalf of the auditor in relation to an audit conducted under [section 105](#DLM312723) or [106](#DLM312724), or by or on behalf of the reviewer in relation to a review conducted under [section 115](#DLM312735) or [116](#DLM312737), must be provided promptly by the person or entity that—
 
 - (a) has or controls the information; or
 - (b) is contractually entitled to the information; or
 - (c) can obtain the information by reasonable effort.
+
+<details><summary>Amendment history</summary>
+
+- Section 128: replaced, on 26 July 2026, by [section 69](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801389) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
 
 <a id="DLM312757"></a>
 
@@ -2936,7 +3928,7 @@ Information requested by or on behalf of the auditor in relation to an audit con
 
 - (a) allocate settlement assets to that iwi in accordance with this Part; and
 - (b) transfer the allocated cash assets to the mandated iwi organisation of the iwi; and
-- (c) transfer the settlement quota and income shares to 1 or more of the asset-holding companies of the mandated iwi organisation, so long as the asset-holding companies comply with [section 17(1)](#DLM312057).
+- (c) transfer the settlement quota and ordinary shares to 1 or more of the asset-holding companies of the mandated iwi organisation, so long as the asset-holding companies comply with [section 17(1)](#DLM312057).
 
 (2) A transfer of settlement quota under subsection (1) is subject to [section 151](#DLM313018).
 
@@ -2944,6 +3936,12 @@ Information requested by or on behalf of the auditor in relation to an audit con
 
 - (a) Te Ohu Kai Moana Trustee Limited has recognised a mandated iwi organisation for the iwi under [section 13(1)](#DLM312053); and
 - (b) the mandated iwi organisation holds, for all relevant quota management stocks, registered coastline entitlements as provided for by [section 11](#DLM312049), including separate entitlements for any relevant harbour quota.
+
+<details><summary>Amendment history</summary>
+
+- Section 130(1)(c): amended, on 26 July 2026, by [section 70](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801391) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
 
 ### Further circumstance when Te Ohu Kai Moana Trustee Limited must allocate and transfer settlement assets
 
@@ -3061,42 +4059,25 @@ In [sections 132 to 134](#DLM312768),—
 
 #### 137 Transfer of money
 
-(1) Te Ohu Kai Moana Trustee Limited must transfer settlement asset money it receives under [section 194](#DLM313090) as follows:
+<details><summary>Amendment history</summary>
 
-- (a) $20 million, without the addition of earnings, to Te Putea Whakatupu Trustee Limited in accordance with [section 90(1) and (2)](#DLM312384); and
-- (b) $10 million, without the addition of earnings, to Te Wai Maori Trustee Limited in accordance with [section 103(1) and (2)](#DLM312711); and
-- (c) $5 million, with the addition of earnings, to Te Ohu Kai Moana Trustee Limited as capital of Te Ohu Kai Moana; and
-- (d) amounts of money to iwi, as set out in [sections 149](#DLM313015) and [150](#DLM313016), without the addition of earnings or other adjustments; and
-- (e) $18 million, with the addition of earnings on that amount and on the amounts referred to in paragraphs (a), (b), and (d) until the payments are made under those paragraphs, may be applied by Te Ohu Kai Moana Trustee Limited to fund transitional arrangements, including—
-  - (i) funding to enable Te Ohu Kai Moana Trustee Limited to perform its functions, including assisting iwi and recognised iwi organisations under [section 34](#DLM312086) to meet their obligations under this Act; and
-  - (ii) up to $5 million to Te Putea Whakatupu Trustee Limited under [section 90(3)](#DLM312384); and
-  - (iii) up to $2 million to Te Wai Maori Trustee Limited, under [section 103(4)](#DLM312711); and
-- (f) $20.7 million, plus earnings, under [section 130](#DLM312761) or [section 135](#DLM312772) to mandated iwi organisations in the percentage specified for each iwi in column 3 of [Schedule 3](#DLM313653).
+- Section 137: repealed, on 26 July 2026, by [section 71](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801392) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
 
-(2) Te Ohu Kai Moana Trustee Limited must not make payments of money under [section 90(5)](#DLM312384) or [section 103(6)](#DLM312711) before any obligation under [section 138](#DLM312776) has been discharged, unless—
+</details>
 
-- (a) it first submits to the mandated iwi organisation of each iwi listed in [Schedule 3](#DLM313653) a written proposal to make such a payment; and
-- (b) at least 75% of mandated iwi organisations representing at least 50% of the total notional iwi population specified in column 2 of [Schedule 3](#DLM313653) support the proposal in writing to Te Ohu Kai Moana Trustee Limited not later than 20 working days after the date when Te Ohu Kai Moana Trustee Limited submitted the proposal to mandated iwi organisations.
+*\[Repealed\]*
 
 <a id="DLM312776"></a>
 
 #### 138 Allocation of surplus funds
 
-(1) If the annual plan of Te Ohu Kai Moana Trustee Limited for the year that ends 5 years after the commencement of this Act forecasts an accumulated net positive cash balance, Te Ohu Kai Moana Trustee Limited must comply with subsection (2).
+<details><summary>Amendment history</summary>
 
-(2) The net positive cash balance (if any) that exists at the end of the relevant year must be allocated to mandated iwi organisations—
+- Section 138: repealed, on 26 July 2026, by [section 71](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801392) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
 
-- (a) in accordance with [sections 130](#DLM312761) and [135](#DLM312772); and
-- (b) in the percentage specified for each iwi in column 3 of [Schedule 3](#DLM313653).
+</details>
 
-(3) However, Te Ohu Kai Moana Trustee Limited may retain all or part of any net positive cash balance to use for specified purposes or projects on behalf of all iwi, so long as it—
-
-- (a) submits a written proposal to do so to the mandated iwi organisation of each iwi listed in [Schedule 3](#DLM313653); and
-- (b) at least 75% of mandated iwi organisations, representing at least 50% of the total notional iwi population specified in column 3 of [Schedule 3](#DLM313653), support the proposal in writing to Te Ohu Kai Moana Trustee Limited not later than 20 working days after the date when Te Ohu Kai Moana Trustee Limited submitted the proposal to mandated iwi organisations.
-
-(4) Despite subsections (2) and (3), Te Ohu Kai Moana Trustee Limited may set aside up to $10 million from the net positive cash balance referred to in subsection (2) against its liability to Te Wai Maori Trustee Limited under section 103(3).
-
-(5) In this section the forecast net positive cash balance referred to in subsection (1) must be determined according to generally accepted accounting practice, after taking into account the amounts allocated under [section 137(1)(a) to (d) and (f)](#DLM312775), but yet to be paid.
+*\[Repealed\]*
 
 <a id="DLM2645308"></a>
 
@@ -3120,14 +4101,23 @@ In [sections 132 to 134](#DLM312768),—
 
 ### Income shares
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 26 July 2026, by [section 72](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801393) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
+
 <a id="DLM312778"></a>
 
 #### 139 Allocation of income shares
 
-Te Ohu Kai Moana Trustee Limited must allocate the income shares in Aotearoa Fisheries Limited referred to in [section 67(3)(b)](#DLM312337) to iwi—
+<details><summary>Amendment history</summary>
 
-- (a) in the percentage specified for each iwi in column 3 of [Schedule 3](#DLM313653); and
-- (b) in accordance with the requirements of [sections 130](#DLM312761) and [135](#DLM312772).
+- Section 139: repealed, on 26 July 2026, by [section 72](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801393) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM312779"></a>
 
@@ -3396,8 +4386,15 @@ The number of quota shares listed in the third column of [Schedule 1](#DLM313623
 (3) In relation to settlement quota allocated to an iwi under [section 130](#DLM312761) but not transferred by Te Ohu Kai Moana Trustee Limited, the mandated iwi organisation must, not later than the end of the year which is 4 years after the commencement of this Act, notify Te Ohu Kai Moana Trustee Limited as to whether the members of that iwi wish the allocated settlement quota—
 
 - (a) to continue to be managed by Te Ohu Kai Moana Trustee Limited on behalf of the iwi; or
-- (b) to be transferred to an asset-holding company of the mandated iwi organisation; or
-- (c) to be consolidated with other quota for sale under [section 172](#DLM313051).
+- (b) to be transferred to an asset-holding company of the mandated iwi organisation.
+- (c) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 151(3)(b): replaced, on 26 July 2026, by [section 73](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801394) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 151(3)(c): repealed, on 26 July 2026, by [section 73](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801394) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
 
 <a id="DLM313019"></a>
 
@@ -3440,14 +4437,32 @@ The number of quota shares listed in the third column of [Schedule 1](#DLM313623
 
 <a id="DLM313022"></a>
 
-#### 153 When settlement assets must be held in trust
+#### 153 When settlement assets and surplus funds (other than surplus levy funding) must be held in trust
+
+**Settlement assets**
 
 (1) Unless Te Ohu Kai Moana Trustee Limited exercises its discretion under [section 135(1)](#DLM312772), it must hold in trust for each iwi that does not comply with [section 130(3)](#DLM312761)—
 
-- (a) the income shares that would otherwise be transferred to each mandated iwi organisation; and
+- (a) the ordinary shares that would otherwise be transferred to each mandated iwi organisation; and
 - (b) any dividends that relate to those shares.
 
-(2) Te Ohu Kai Moana Trustee Limited is entitled to withhold from any dividends held in trust under subsection (1)(b) the reasonable costs incurred in administering the income shares and dividends.
+(2) Te Ohu Kai Moana Trustee Limited must hold in trust for each iwi all dividends and associated tax credits to which [clause 4](#LMS1651041) of Schedule 1AA applies until those dividends and associated tax credits are transferred under [clauses 3(3)](#LMS1651040) and 4 of Schedule 1AA.
+
+(3) Te Ohu Kai Moana Trustee Limited is entitled to withhold from any dividends held in trust under subsection (1)(b) or (2) the reasonable costs incurred in administering the ordinary shares and dividends.
+
+**Surplus funds (other than surplus levy funding)**
+
+(4) Te Ohu Kai Moana Trustee Limited must also hold in trust for each iwi that does not comply with [section 130(3)](#DLM312761) any distributions of surplus funds to that iwi under [section 54H](#LMS1647811).
+
+(5) If an iwi mentioned in subsection (4) complies with [section 130(3)](#DLM312761), Te Ohu Kai Moana Trustee Limited must promptly distribute to that iwi’s mandated iwi organisation the funds (including any income on the funds) held in trust under subsection (4).
+
+(6) Te Ohu Kai Moana Trustee Limited is entitled to withhold from any income on funds held in trust under subsection (4) the reasonable costs incurred in administering the funds.
+
+<details><summary>Amendment history</summary>
+
+- Section 153: replaced, on 26 July 2026, by [section 74](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801396) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
 
 ### Status of settlement assets for purposes of Inland Revenue Acts and other enactments
 
@@ -3455,7 +4470,7 @@ The number of quota shares listed in the third column of [Schedule 1](#DLM313623
 
 #### 154 Status of settlement assets
 
-(1) For the purposes of the Inland Revenue Acts, the value of the settlement assets transferred under this Part to a mandated iwi organisation or to an asset-holding company (including settlement quota and income shares) is included in the available subscribed capital of the company, trust, or other body to which the assets are transferred.
+(1) For the purposes of the Inland Revenue Acts, the value of the settlement assets transferred under this Part to a mandated iwi organisation or to an asset-holding company (including settlement quota and ordinary shares) is included in the available subscribed capital of the company, trust, or other body to which the assets are transferred.
 
 (2) Income tax, goods and services tax, gift duty, any tax duty levy, and any other charge imposed or provided for under the Inland Revenue Acts or any other enactment do not apply to allocations or transfers of settlement assets—
 
@@ -3465,6 +4480,12 @@ The number of quota shares listed in the third column of [Schedule 1](#DLM313623
   - (iii) Te Putea Whakatupu Trustee Limited; or
   - (iv) Te Wai Maori Trustee Limited; and
 - (b) by an asset-holding company to any of its subsidiaries established under [section 16(3)](#DLM312056), so long as that allocation or transfer is completed within 12 months of the transfer of settlement assets by Te Ohu Kai Moana Trustee Limited to the relevant asset-holding company under [section 151](#DLM313018).
+
+<details><summary>Amendment history</summary>
+
+- Section 154(1): amended, on 26 July 2026, by [section 75](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801397) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
 
 <a id="DLM313025"></a>
 
@@ -3480,14 +4501,27 @@ This Part provides for the following matters:
 - (b) a general restriction on the transfer of settlement quota; and
 - (c) the basis on which settlement quota may be disposed of; and
 - (d) exceptions to the general constraint on disposal, including provisions for the exchange, of settlement quota; and
-- (e) an option to purchase (right of first refusal), with a procedure for selling bundles of assets that include settlement quota; and
-- (f) a power for Te Ohu Kai Moana Trustee Limited to make further rules for the sale or exchange of settlement quota.
+- (e) *\[Repealed\]*
+- (f) a power for Te Ohu Kai Moana Trustee Limited to make further rules for the exchange of settlement quota.
+
+<details><summary>Amendment history</summary>
+
+- Section 155(e): repealed, on 26 July 2026, by [section 76(1)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801399) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 155(f): amended, on 26 July 2026, by [section 76(2)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801399) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
 
 <a id="DLM313027"></a>
 
 #### 156 Interpretation
 
-In this Part, **bundle of assets** means a bundle that contains 1 or more stocks of settlement quota and may contain other assets, including non-quota settlement assets and non-settlement assets.
+<details><summary>Amendment history</summary>
+
+- Section 156: repealed, on 26 July 2026, by [section 77](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801400) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM313029"></a>
 
@@ -3497,7 +4531,7 @@ In this Part, **bundle of assets** means a bundle that contains 1 or more stocks
 
 #### 157 Registration of settlement quota interests
 
-(1) Te Ohu Kai Moana Trustee Limited must, in accordance with [section 152A](../1996/88-fisheries-act-1996.md#DLM397690) of the Fisheries Act 1996, apply to the chief executive of the Ministry of Fisheries for registration of settlement quota interests—
+(1) Te Ohu Kai Moana Trustee Limited must, in accordance with [section 152A](../1996/88-fisheries-act-1996.md#DLM397690) of the Fisheries Act 1996, apply to the chief executive of the Ministry (as those terms are defined in [section 2(1)](../1996/88-fisheries-act-1996.md#DLM394199) of the Fisheries Act 1996) for registration of settlement quota interests—
 
 - (a) within 20 working days after the appointed day and before any transactions are made involving the specified shares, against—
   - (i) quota shares listed in [Schedule 1](#DLM313623); and
@@ -3506,55 +4540,86 @@ In this Part, **bundle of assets** means a bundle that contains 1 or more stocks
 
 (2) The quota shares referred to in subsection (1) become settlement quota when the settlement quota interest is registered under [section 152A](../1996/88-fisheries-act-1996.md#DLM397690) of the Fisheries Act 1996.
 
+<details><summary>Amendment history</summary>
+
+- Section 157: replaced, on 26 July 2026, by [section 78](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801404) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
+
 <a id="DLM313031"></a>
 
 #### 158 General restriction on transfer of settlement quota
 
 (1) Settlement quota must not be transferred except—
 
-- (a) on application under subsection (2), with the authorisation of Te Ohu Kai Moana Trustee Limited (which must not be withheld if it is satisfied that the requirements of this Part for the transfer have been met by the registered owner of the settlement quota); or
-- (b) as ordered by the Court; or
-- (c) through forfeiture to the Crown under the [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191).
+- (a) by a transfer authorised by Te Ohu Kai Moana Trustee Limited under [section 18E(1)(b)(i)](#DLM4038043) for the purposes of [section 18B(5)(b)](#DLM4038018); or
+- (b) to an entity permitted by [section 161(1)](#DLM313035) to acquire settlement quota; or
+- (c) as ordered by the Court; or
+- (d) through forfeiture to the Crown under the [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191); or
+- (e) in accordance with an approved exchange for non-settlement quota as contemplated by [section 173](#DLM313054).
 
-(2) An application to transfer settlement quota must be submitted to the chief executive of the Ministry of Fisheries by the registered owner and Te Ohu Kai Moana Trustee Limited jointly in the prescribed form.
+(2) Every transfer of settlement quota must be notified—
+
+- (a) by the transferor and transferee jointly; and
+- (b) to the chief executive of the Ministry (as those terms are defined in [section 2(1)](../1996/88-fisheries-act-1996.md#DLM394199) of the Fisheries Act 1996); and
+- (c) in the form, if any, approved for the purposes of this subsection by that chief executive.
+
+<details><summary>Amendment history</summary>
+
+- Section 158: replaced, on 26 July 2026, by [section 78](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801404) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
 
 <a id="DLM313032"></a>
 
 #### 159 Quota may be treated as settlement quota
 
-(1) A mandated iwi organisation may request Te Ohu Kai Moana Trustee Limited in writing to treat any quota owned by the asset-holding company of that mandated iwi organisation as settlement quota.
+(1) A mandated iwi organisation may declare any quota owned by the asset-holding company of that mandated iwi organisation to be settlement quota.
 
-(2) A request must not be made under subsection (1) until the mandated iwi organisation has—
+(2) A declaration must not be made under subsection (1) until the mandated iwi organisation has obtained the approval of any party that holds a mortgage or caveat registered against the quota.
 
-- (a) notified the proposal to the adult members of the iwi in accordance with subclause (3) of kaupapa 4 of [Schedule 7](#DLM313695); and
-- (b) obtained the approval of not less than 75% of the adult members of the iwi who vote—
-  - (i) at a general meeting of the mandated iwi organisation called for the purpose; or
-  - (ii) by postal ballot; and
-- (c) obtained the approval of any party that holds a mortgage or caveat registered against the quota.
+<details><summary>Amendment history</summary>
 
-(3) A public notice given under subsection (2)(a) must specify the quota management stock and the number of quota shares affected by the proposal.
+- Section 159: replaced, on 26 July 2026, by [section 78](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801404) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
 
 <a id="DLM313033"></a>
 
 #### 160 Application for registration
 
-(1) This section applies if Te Ohu Kai Moana Trustee Limited—
+(1) This section applies if—
 
-- (a) is acting in accordance with its duty under [section 157](#DLM313030); or
-- (b) is satisfied that a mandated iwi organisation making a request under [section 159(1)](#DLM313032) has complied with section 159(2) and (3); or
-- (c) has consented to a proposal for an exchange under [section 174](#DLM313055) of settlement quota for quota other than settlement quota.
+- (a) Te Ohu Kai Moana Trustee Limited is acting in accordance with its duty under [section 157](#DLM313030); or
+- (b) a mandated iwi organisation has made a declaration under [section 159(1)](#DLM313032); or
+- (c) Te Ohu Kai Moana Trustee Limited has consented to a proposal for an exchange under [section 174](#DLM313055) of settlement quota for quota other than settlement quota.
 
-(2) Te Ohu Kai Moana Trustee Limited and the registered owner of the quota jointly (or Te Ohu Kai Moana Trustee Limited alone if it is the registered owner of the quota) must—
+(2) If subsection (1)(a) applies, Te Ohu Kai Moana Trustee Limited and the registered owner of the quota jointly (or Te Ohu Kai Moana Trustee Limited alone if it is the registered owner of the quota) must—
 
-- (a) request the chief executive of the Ministry of Fisheries to register a settlement quota interest against the quota shares; and
+- (a) request the chief executive of the Ministry (as those terms are defined in [section 2(1)](../1996/88-fisheries-act-1996.md#DLM394199) of the Fisheries Act 1996) to register a settlement quota interest against the quota shares; and
+- (b) specify which quota management stock is the subject of the request; and
+- (c) specify the number of quota shares to which the request applies.
+
+(2A) If subsection (1)(b) applies, the mandated iwi organisation must notify Te Ohu Kai Moana Trustee Limited of the declaration made under [section 159(1)](#DLM313032), and Te Ohu Kai Moana Trustee Limited must—
+
+- (a) request the chief executive of the Ministry (as those terms are defined in [section 2(1)](../1996/88-fisheries-act-1996.md#DLM394199) of the Fisheries Act 1996) to register a settlement quota interest against the quota shares; and
 - (b) specify which quota management stock is the subject of the request; and
 - (c) specify the number of quota shares to which the request applies.
 
 (3) If, in the case of an exchange contemplated by subsection (1)(c), a request is made to remove a settlement quota interest from settlement quota, Te Ohu Kai Moana Trustee Limited and the registered owner of the quota jointly (or Te Ohu Kai Moana Trustee Limited alone if it is the registered owner of the quota) must—
 
-- (a) request the chief executive of the Ministry of Fisheries to remove the settlement quota interest from the quota shares; and
+- (a) request the chief executive of the Ministry (as those terms are defined in [section 2(1)](../1996/88-fisheries-act-1996.md#DLM394199) of the Fisheries Act 1996) to remove the settlement quota interest from the quota shares; and
 - (b) specify which quota management stock is the subject of the request; and
 - (c) specify the number of quota shares to which the request applies.
+
+<details><summary>Amendment history</summary>
+
+- Section 160(1): replaced, on 26 July 2026, by [section 79(1)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801405) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 160(2): replaced, on 26 July 2026, by [section 79(1)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801405) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 160(2A): inserted, on 26 July 2026, by [section 79(1)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801405) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 160(3)(a): amended, on 26 July 2026, by [section 79(2)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801405) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
 
 <a id="DLM313034"></a>
 
@@ -3564,177 +4629,188 @@ In this Part, **bundle of assets** means a bundle that contains 1 or more stocks
 
 #### 161 Restrictions on disposal of settlement quota
 
+**Disposal by mandated iwi organisation**
+
 (1) A mandated iwi organisation must not—
 
 - (a) sell its settlement quota, except to—
   - (i) another mandated iwi organisation; or
-  - (ii) an entity within Te Ohu Kai Moana Group; or
+  - (ii) an entity within AFL Group; or
 - (b) gift its settlement quota.
 
-(2) A mandated iwi organisation must not sell any settlement quota earlier than 2 years after the date of the first transfer of settlement quota by Te Ohu Kai Moana Trustee Limited to the mandated iwi organisation of the relevant iwi.
+(2) *\[Repealed\]*
 
-(3) If an entity within Te Ohu Kai Moana Group or a mandated iwi organisation sells or relinquishes control over a subsidiary, subcompany, asset-holding company, or subsidiary of an asset-holding company that holds settlement quota, that quota must be treated as the property of Te Ohu Kai Moana Trustee Limited or of the mandated iwi organisation, as appropriate.
+(3) If an entity within AFL Group or a mandated iwi organisation sells or relinquishes control over a subsidiary, subcompany, asset-holding company, or subsidiary of an asset-holding company that holds settlement quota, that quota must be treated as the property of Aotearoa Fisheries Limited or of the mandated iwi organisation, as appropriate.
 
-(4) Unless the exceptions under [subpart 3](#DLM313047) apply, a sale of settlement quota must be made in accordance with—
+**Disposal after transfer as ordered by Court or through forfeiture to Crown**
 
-- (a) this subpart; and
-- (b) any rules made by Te Ohu Kai Moana Trustee Limited under [section 176](#DLM313059).
+(4) Subsections (5) and (6) apply to settlement quota transferred under [section 158(1)(c) or (d)](#DLM313031)—
+
+- (a) as ordered by the Court, and to an entity not permitted by subsection (1) to acquire settlement quota; or
+- (b) through forfeiture to the Crown under the [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191).
+
+(5) The entity or the Crown must not—
+
+- (a) sell that settlement quota, except to—
+  - (i) a mandated iwi organisation; or
+  - (ii) an entity within AFL Group; or
+- (b) gift that settlement quota.
+
+(6) The entity or the Crown must sell that settlement quota under subsection (5) within, or as soon as is reasonably practicable after, 12 months after the date on which it was transferred to the entity or the Crown under [section 158(1)(b) or (c)](#DLM313031).
 
 <details><summary>Amendment history</summary>
 
-- Section 161(2): amended, on 16 September 2011, by [section 8](../2011/74-maori-fisheries-amendment-act-2011.md#DLM4009633) of the Maori Fisheries Amendment Act 2011 (2011 No 74).
+- Section 161(1) heading: inserted, on 26 July 2026, by [section 80(1)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801406) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 161(1)(a)(ii): amended, on 26 July 2026, by [section 80(2)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801406) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 161(2): repealed, on 26 July 2026, by [section 80(3)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801406) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 161(3): replaced, on 26 July 2026, by [section 80(4)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801406) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 161(4) heading: inserted, on 26 July 2026, by [section 80(4)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801406) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 161(4): replaced, on 26 July 2026, by [section 80(4)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801406) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 161(5): inserted, on 26 July 2026, by [section 80(4)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801406) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 161(6): inserted, on 26 July 2026, by [section 80(4)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801406) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
 
 </details>
 
 <a id="DLM313036"></a>
 
-#### 162 Prerequisites to sale of settlement quota
+#### 162 Constitutional document must authorise sale of settlement quota
 
-(1) A mandated iwi organisation may sell settlement quota only if, before sale, the mandated iwi organisation selling the quota has—
+A mandated iwi organisation may sell settlement quota only if—
 
-- (a) notified the proposal to the adult members of the iwi in accordance with subclause (3) of kaupapa 4 of [Schedule 7](#DLM313695); and
-- (b) obtained the prior approval of not less than 75% of the adult members of the iwi who vote—
-  - (i) at a general meeting of the mandated iwi organisation called for the purpose; or
-  - (ii) by postal ballot.
+- (a) its constitutional document expressly permits it to sell settlement quota; and
+- (b) the transaction complies with the requirements of the constitutional document.
 
-(2) A notice given under subsection (1)(a) must specify,—
+<details><summary>Amendment history</summary>
 
-- (a) in the public notice, the approximate proportion of the total value of the settlement quota of the iwi that is affected by the proposal; and
-- (b) in the case of a private notice to an adult member of the iwi,—
-  - (i) the amount of settlement quota of the iwi affected by the proposal; and
-  - (ii) a reasonable estimate of the likely market value of that settlement quota.
+- Section 162: replaced, on 26 July 2026, by [section 81](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801408) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
 
-(3) An approval obtained under subsection (1)(b) may give a power for the mandated iwi organisation to sell—
-
-- (a) specified settlement quota; or
-- (b) settlement quota generally up to a specified limit that must not exceed 10% of the total value of the settlement quota held by the asset-holding companies or any subsidiary of the asset-holding companies of the mandated iwi organisation; or
-- (c) settlement quota approved for sale in accordance with a programme set out in the annual plan approved under kaupapa 11(b)(iii) of [Schedule 7](#DLM313695).
-
-(4) For transactions involving settlement quota, an approval obtained under subsection (1)(b) is valid from the date on which it is given—
-
-- (a) for a term not exceeding 15 months; or
-- (b) in the case of an approval of the kind referred to in subsection (3)(b), for the term specified in the approval, which must not exceed 12 months.
-
-(5) The terms referred to in subsection (4) do not limit the term of a transaction or series of transactions referred to in [section 167](#DLM313042).
+</details>
 
 ### Option to purchase
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 26 July 2026, by [section 82](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801409) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
 
 <a id="DLM313038"></a>
 
 #### 163 Offer of option to purchase
 
-(1) A mandated iwi organisation may sell settlement quota in accordance with this subpart only if it first offers every other mandated iwi organisation and Te Ohu Kai Moana Group an opportunity to bid for the settlement quota.
+<details><summary>Amendment history</summary>
 
-(2) In offering an opportunity to bid under subsection (1), a mandated iwi organisation that wishes to sell, as a single lot, a bundle of assets that includes 1 or more stocks of settlement quota must provide for—
+- Section 163: repealed, on 26 July 2026, by [section 82](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801409) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
 
-- (a) single bids to be made for the total bundle of assets; and
-- (b) a set of bids to be made for lots covering all the assets in the bundle, including separate bids for each individual settlement quota stock.
+</details>
 
-(3) However, a mandated iwi organisation that wishes to sell freshwater settlement quota must not include that quota in a bundle of assets that contains inshore or deepwater settlement quota.
-
-(4) A bid submitted under subsection (1) is binding until the conclusion of the sale process required by this subpart.
+*\[Repealed\]*
 
 <a id="DLM313039"></a>
 
 #### 164 Procedure for selling bundle of assets
 
-If bids have been received under [section 163(1)](#DLM313038) to purchase a bundle of assets as a single lot, the mandated iwi organisation offering to sell must—
+<details><summary>Amendment history</summary>
 
-- (a) calculate the sum of the highest bids received under [section 163(2)(b)](#DLM313038) for each of the asset lots; and
-- (b) either—
-  - (i) notify all bidders of its intention to proceed with the sale as a bundle of assets or as separate lots, whichever yields the higher total cash return based on the bids received; or
-  - (ii) withdraw the settlement quota from sale.
+- Section 164: repealed, on 26 July 2026, by [section 82](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801409) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM313040"></a>
 
 #### 165 Procedure to determine right to purchase
 
-If assets offered for sale under [section 163](#DLM313038) include inshore or freshwater settlement quota, the first option to purchase must be given—
+<details><summary>Amendment history</summary>
 
-- (a) in the case of inshore settlement quota, to Te Ohu Kai Moana Group and every mandated iwi organisation that holds a registered coastline entitlement for any inshore stock offered:
-- (b) in the case of freshwater settlement quota, to Te Ohu Kai Moana Group and every mandated iwi organisation whose territory is wholly or partly within a relevant quota management area.
+- Section 165: repealed, on 26 July 2026, by [section 82](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801409) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM313041"></a>
 
 #### 166 Basis on which sale must proceed
 
-(1) The vendor must sell to a party that, having been offered the settlement quota under [section 165](#DLM313040), matches the highest bid obtained under [section 163(1)](#DLM313038), unless—
+<details><summary>Amendment history</summary>
 
-- (a) the vendor decides not to sell; or
-- (b) an alternative procedure has been provided for in rules made under [section 176](#DLM313059).
+- Section 166: repealed, on 26 July 2026, by [section 82](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801409) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
 
-(2) If the highest bid is matched by bids from more than 1 party referred to in [section 165](#DLM313040), the vendor may—
+</details>
 
-- (a) negotiate with those parties; or
-- (b) conduct a second bidding process between or amongst those other bidders; or
-- (c) withdraw the settlement quota from sale.
-
-(3) If no party referred to in [section 165](#DLM313040) matches the highest bid obtained under [section 163(1)](#DLM313038), the vendor must sell to the party that submitted the highest bid under section 163(1), unless—
-
-- (a) the vendor decides not to sell; or
-- (b) an alternative procedure has been provided for in rules made under [section 176](#DLM313059).
-
-(4) If there are 2 matching highest bids obtained under [section 163(1)](#DLM313038) that are not matched by a party referred to in [section 165](#DLM313040), the vendor may—
-
-- (a) negotiate with those parties; or
-- (b) conduct a second bidding process between or amongst those other bidders; or
-- (c) withdraw the settlement quota from sale.
-
-(5) To avoid doubt, subsections (3) and (4) apply to any sale of settlement quota to which [section 165](#DLM313040) does not apply.
+*\[Repealed\]*
 
 <a id="DLM313042"></a>
 
 #### 167 Other constraints on disposal
 
-(1) [Section 162](#DLM313036) applies if a mandated iwi organisation proposes to enter into a transaction with any party by way of, for example, an option, security, mortgage, or guarantee or series of transactions that could, if the rights under the transaction were exercised, result in—
+(1) [Section 162](#DLM313036) applies if a mandated iwi organisation proposes to enter into a transaction with any party (for example, by way of granting an option, giving a mortgage, giving any other security interest, or giving a guarantee) or series of transactions that could, if the rights under the transaction were exercised, result in—
 
 - (a) the sale of settlement quota; or
-- (b) the iwi being disentitled, for a period of more than 5 years, to—
+- (b) the iwi being disentitled, for a period of more than 10 years, to—
   - (i) the income from annual catch entitlements arising from that quota; or
   - (ii) the control or use of the annual catch entitlements arising from that quota.
 
 (2) [Section 162](#DLM313036) must be complied with before a transaction referred to in subsection (1) is entered into, but the other provisions of this subpart do not apply at that time.
 
-(3) If a third party to a transaction referred to in subsection (1) exercises a right to sell, or requires a sale of, settlement quota, [sections 161(1)](#DLM313035) and [163 to 166](#DLM313038) apply as if the seller were the mandated iwi organisation referred to in subsection (1).
+(2A) In particular, before a transaction referred to in subsection (1) is entered into, [section 162](#DLM313036) (as applied by subsection (2) of this section) must be complied with as follows:
 
-(4) In this section, **third party** means a party not entitled to hold settlement quota.
+- (a) the transaction must be of a type permitted by the mandated iwi organisation’s constitutional document; and
+- (b) the transaction must comply with the requirements of that constitutional document.
+
+(3) If a third party to a transaction referred to in subsection (1) exercises a right to sell, or requires a sale of, settlement quota, [section 161(1)](#DLM313035) applies as if the seller were the mandated iwi organisation referred to in subsection (1).
+
+(4) In this section, **third party** means a person other than—
+
+- (a) a mandated iwi organisation; or
+- (b) an asset-holding company, or a subsidiary of an asset-holding company, of a mandated iwi organisation.
+
+<details><summary>Amendment history</summary>
+
+- Section 167(1): amended, on 26 July 2026, by [section 83(1)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801411) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 167(1)(b): amended, on 26 July 2026, by [section 83(2)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801411) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 167(2A): inserted, on 26 July 2026, by [section 83(3)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801411) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 167(3): amended, on 26 July 2026, by [section 83(4)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801411) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 167(4): replaced, on 26 July 2026, by [section 83(5)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801411) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
 
 <a id="DLM313044"></a>
 
-#### 168 Application of this subpart to Te Ohu Kai Moana Group
+#### 168 Application of this subpart to AFL Group
 
-(1) If an entity within Te Ohu Kai Moana Group acquires settlement quota under this subpart, [sections 161(1)](#DLM313035) and [163 to 166](#DLM313038) apply to that entity as if it were a mandated iwi organisation.
+(1) If an entity within AFL Group acquires settlement quota under this subpart, [section 161(1)](#DLM313035) applies to that entity as if it were a mandated iwi organisation.
 
-(2) An entity within Te Ohu Kai Moana Group must not sell settlement quota unless it—
+(2) *\[Repealed\]*
 
-- (a) passes a special resolution, in compliance with its constitutional documents, authorising it to exercise, in relation to settlement quota, either—
-  - (i) a specific power of sale; or
-  - (ii) a general power of sale; and
-- (b) complies with any rules made under [section 176](#DLM313059).
+<details><summary>Amendment history</summary>
+
+- Section 168 heading: amended, on 26 July 2026, by [section 84(1)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801412) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 168(1): amended, on 26 July 2026, by [section 84(2)(a)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801412) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 168(1): amended, on 26 July 2026, by [section 84(2)(b)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801412) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 168(2): repealed, on 26 July 2026, by [section 84(3)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801412) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
 
 <a id="DLM313045"></a>
 
 #### 169 When sale of settlement quota must be allowed
 
-(1) Te Ohu Kai Moana Trustee Limited must allow a sale of settlement quota if it has ascertained that—
+<details><summary>Amendment history</summary>
 
-- (a) in the case of a sale by a mandated iwi organisation,—
-  - (i) the 2-year period referred to in [section 161(2)](#DLM313035) has elapsed; and
-  - (ii) the mandated iwi organisation has obtained the approval required by [section 162(1)(b)](#DLM313036); and
-- (b) in the case of a sale by a mandated iwi organisation or by an entity within Te Ohu Kai Moana Group, the offer of an option to purchase has been made as required by [sections 163 to 166](#DLM313038).
+- Section 169: repealed, on 26 July 2026, by [section 85](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801413) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
 
-(2) If a mandated iwi organisation or an entity within Te Ohu Kai Moana Group proposes to sell settlement quota, it must provide documentation to Te Ohu Kai Moana Trustee Limited, supported by a statutory declaration if Te Ohu Kai Moana Trustee Limited so requires, to establish the matters relevant under subsection (1).
+</details>
 
-(3) Te Ohu Kai Moana Trustee Limited—
-
-- (a) must include in the iwi register a record of all transfers of settlement quota to or by asset-holding companies or their subsidiaries; and
-- (b) may make or amend rules under [section 176](#DLM313059) regarding the evidence required to establish the matters referred to in subsection (1).
+*\[Repealed\]*
 
 <a id="DLM313046"></a>
 
 #### 170 Remedy for breach of requirements under this subpart
 
-(1) If a contract for the sale of settlement quota, including a transaction or series of transactions referred to in [section 167(1)](#DLM313042), is in breach of [sections 161 to 168](#DLM313035) or rules made under [section 176](#DLM313059), the Court may make orders as it thinks fit, including orders—
+(1) If a contract for the sale of settlement quota, including a transaction or series of transactions referred to in [section 167(1)](#DLM313042), is in breach of [sections 161 to 168](#DLM313035), the Court may make orders as it thinks fit, including orders—
 
 - (a) to cancel the contract or transaction:
 - (b) to vest in the vendor the settlement quota that was the subject of the contract or transaction:
@@ -3751,10 +4827,12 @@ If assets offered for sale under [section 163](#DLM313038) include inshore or fr
   - (iv) an entity within Te Ohu Kai Moana Group; and
 - (b) on the terms and conditions that the Court thinks fit, so long as the quota shares are not vested other than in a mandated iwi organisation or an entity within Te Ohu Kai Moana Group.
 
-(3) In the case of a breach of [sections 161 to 168](#DLM313035) or rules made under [section 176](#DLM313059), [subpart 5](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844158) of Part 2 of the Contract and Commercial Law Act 2017 does not apply.
+(3) In the case of a breach of [sections 161 to 168](#DLM313035), [subpart 5](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844158) of Part 2 of the Contract and Commercial Law Act 2017 does not apply.
 
 <details><summary>Amendment history</summary>
 
+- Section 170(1): amended, on 26 July 2026, by [section 86](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801414) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 170(3): amended, on 26 July 2026, by [section 86](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801414) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
 - Section 170(3): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
 
 </details>
@@ -3765,37 +4843,43 @@ If assets offered for sale under [section 163](#DLM313038) include inshore or fr
 
 ### Quota sold to wholly-owned entities
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 26 July 2026, by [section 87](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801415) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
+
 <a id="DLM313049"></a>
 
 #### 171 Settlement quota sold to wholly-owned entities
 
-[Subpart 2](#DLM313034) does not apply to—
+<details><summary>Amendment history</summary>
 
-- (a) Te Ohu Kai Moana Group if the sales are to 1 or more of the entities within Te Ohu Kai Moana Group; or
-- (b) transfers between or among asset-holding companies wholly owned by the same mandated iwi organisation or subsidiaries of those asset-holding companies.
+- Section 171: repealed, on 26 July 2026, by [section 87](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801415) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
+
+*\[Repealed\]*
 
 ### Small parcels of settlement quota
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 26 July 2026, by [section 87](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801415) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
 
 <a id="DLM313051"></a>
 
 #### 172 Rationalisation of small parcels of settlement quota
 
-(1) In this section, **small parcel of settlement quota** means an amount of settlement quota that has—
+<details><summary>Amendment history</summary>
 
-- (a) an estimated value of less than $100 or a greater amount as set in a rule made under [section 176](#DLM313059); and
-- (b) been allocated to an iwi but not yet transferred to it under [section 130](#DLM312761).
+- Section 172: repealed, on 26 July 2026, by [section 87](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801415) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
 
-(2) A mandated iwi organisation may request Te Ohu Kai Moana Trustee Limited to retain a small parcel of settlement quota allocated to its iwi to be consolidated with other small parcels and subsequently offered for sale by tender.
+</details>
 
-(3) A mandated iwi organisation must, before making a request under this section, comply with [section 162](#DLM313036), but is otherwise not bound by the provisions of [subpart 2](#DLM313034).
-
-(4) Te Ohu Kai Moana Trustee Limited must—
-
-- (a) record in the iwi register—
-  - (i) the number of quota shares of each quota stock retained by it under this section; and
-  - (ii) the iwi to which the quota shares are allocated; and
-- (b) before the end of the year that is 5 years after the commencement of this Act, offer for sale the consolidated settlement quota shares, in accordance with [sections 163 to 166](#DLM313038); and
-- (c) pay the net proceeds of the quota shares sold under paragraph (b) to the mandated iwi organisation of the iwi to which the settlement quota was first allocated, in proportion to the number of quota shares so allocated.
+*\[Repealed\]*
 
 ### Quota exchange
 
@@ -3803,14 +4887,20 @@ If assets offered for sale under [section 163](#DLM313038) include inshore or fr
 
 #### 173 Exception for quota exchanges
 
-(1) [Subpart 2](#DLM313034) does not apply to the exchange of settlement quota for any other quota of the same market value.
+(1) [Subpart 2](#DLM313034) does not apply to the exchange of settlement quota for any other quota of the same market value with a party that is—
 
-(2) A mandated iwi organisation or an entity within the Te Ohu Kai Moana Group, in offering settlement quota in an exchange referred to in subsection (1), may do so only in exchange for quota that is either—
+- (a) not a mandated iwi organisation; and
+- (b) not an entity within the AFL Group.
 
-- (a) entirely settlement quota; or
-- (b) entirely quota other than settlement quota.
+(2) To avoid doubt, settlement quota may be used in exchanges with parties other than those entitled to hold settlement quota.
 
-(3) To avoid doubt, settlement quota may be used in exchanges with parties other than the entities within Te Ohu Kai Moana Group or mandated iwi organisations.
+(3) However, an exchange under this section is subject to [section 174](#DLM313055) (*see also* [section 160(1)(c)](#DLM313033) of this Act and [section 152A](../1996/88-fisheries-act-1996.md#DLM397690) of the Fisheries Act 1996).
+
+<details><summary>Amendment history</summary>
+
+- Section 173: replaced, on 26 July 2026, by [section 88](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801417) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
 
 <a id="DLM313055"></a>
 
@@ -3836,12 +4926,19 @@ If assets offered for sale under [section 163](#DLM313038) include inshore or fr
 
 (4) If Te Ohu Kai Moana Trustee Limited is satisfied that the requirements of subsection (3) are met, and allows the proposed exchange, it must ensure that, after the exchange, settlement quota interests—
 
-- (a) remain registered against any settlement quota received in the exchange:
-- (b) are registered against any non-settlement quota received in the exchange.
+- (a) are registered against any non-settlement quota received in the exchange; and
+- (b) are removed from the settlement quota provided in the exchange.
 
-(5) If the quota received in an exchange was not previously settlement quota, Te Ohu Kai Moana Trustee Limited must ensure that the settlement quota interest is removed from the quota offered for exchange.
+(5) *\[Repealed\]*
 
 (6) Te Ohu Kai Moana Trustee Limited may make or amend rules under [section 176](#DLM313059) regarding the evidence required to establish the matters referred to in subsection (3).
+
+<details><summary>Amendment history</summary>
+
+- Section 174(4): replaced, on 26 July 2026, by [section 89](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801418) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 174(5): repealed, on 26 July 2026, by [section 89](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801418) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
 
 ### Breach of restrictions applying to exchanges
 
@@ -3873,31 +4970,51 @@ If assets offered for sale under [section 163](#DLM313038) include inshore or fr
 
 <a id="DLM313058"></a>
 
-### Subpart 4 Additional rules for quota sales and exchanges
+### Subpart 4 Additional rules for quota exchanges
+
+<details><summary>Amendment history</summary>
+
+- Subpart 4 heading: amended, on 26 July 2026, by [section 90](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801419) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
 
 <a id="DLM313059"></a>
 
 #### 176 Additional rules
 
-(1) Te Ohu Kai Moana Trustee Limited may make and amend, in accordance with [section 54](#DLM312316), rules that must be complied with in every sale or exchange of settlement quota under this Part.
+(1) Te Ohu Kai Moana Trustee Limited may make and amend, in accordance with [section 54](#DLM312316), rules that must be complied with in every exchange of settlement quota under this Part.
 
 (2) The rules may include, but are not limited to, the following matters:
 
-- (a) the notice required to be given to persons eligible to purchase settlement quota, and the form and content of the notice:
-- (b) any methodology for the tender and sale processes, including notice periods and deadlines for responses to offers:
-- (c) identification of the parties referred to in [sections 163 to 166](#DLM313038):
-- (d) express exceptions to the prohibition against mandated iwi organisations accepting any price other than the highest unconditional bid:
-- (e) the sale of bundles of inshore settlement quota by a mandated iwi organisation or Te Ohu Kai Moana Trustee Limited in accordance with [sections 163 to 166](#DLM313038):
-- (f) the means for determining a purchaser, if more than 1 mandated iwi organisation or Te Ohu Kai Moana Trustee Limited bids the same price for the same settlement quota:
+- (a) *\[Repealed\]*
+- (b) *\[Repealed\]*
+- (c) *\[Repealed\]*
+- (d) *\[Repealed\]*
+- (e) *\[Repealed\]*
+- (f) *\[Repealed\]*
 - (g) the means for determining fair market value for settlement quota that is exchanged, and the resolution of disputes as to that value:
-- (h) the recovery of costs by Te Ohu Kai Moana Trustee Limited for the administrative processes required by [sections 158 to 169](#DLM313031) and [173](#DLM313054) and [174](#DLM313055), to be paid by, or deducted from, a mandated iwi organisation:
-- (i) the means for determining the appropriate estimated value for the purpose of [section 172(1)](#DLM313051):
+- (h) the recovery of costs by Te Ohu Kai Moana Trustee Limited for the administrative processes required by sections [160](#DLM313033) and [174](#DLM313055), to be paid by, or deducted from, a mandated iwi organisation:
+- (i) *\[Repealed\]*
 - (j) the information that must be supplied to Te Ohu Kai Moana Trustee Limited to establish compliance with the requirements of this Part, the form of that information, and the time within which it must be supplied.
 
 (3) The matters that are provided for in the rules made under subsection (1) may apply to—
 
 - (a) a named mandated iwi organisation, all mandated iwi organisations, or mandated iwi organisations of a category specified in the notice; and
 - (b) specified settlement quota, all settlement quota, or settlement quota of a category specified in the notice.
+
+<details><summary>Amendment history</summary>
+
+- Section 176(1): amended, on 26 July 2026, by [section 91(1)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801420) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 176(2)(a): repealed, on 26 July 2026, by [section 91(2)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801420) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 176(2)(b): repealed, on 26 July 2026, by [section 91(2)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801420) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 176(2)(c): repealed, on 26 July 2026, by [section 91(2)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801420) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 176(2)(d): repealed, on 26 July 2026, by [section 91(2)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801420) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 176(2)(e): repealed, on 26 July 2026, by [section 91(2)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801420) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 176(2)(f): repealed, on 26 July 2026, by [section 91(2)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801420) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 176(2)(h): amended, on 26 July 2026, by [section 91(3)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801420) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Section 176(2)(i): repealed, on 26 July 2026, by [section 91(2)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801420) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
 
 <a id="DLM313060"></a>
 
@@ -3955,11 +5072,7 @@ This Part provides a process for the resolution of disputes over specified decis
 - (f) a proposal by Te Ohu Kai Moana Trustee Limited to make or amend a rule under [section 25](#DLM312072), between Te Ohu Kai Moana Trustee Limited and an affected mandated iwi organisation:
 - (g) whether a recognised iwi organisation has failed to comply with [section 28(2)](#DLM312076), between Te Ohu Kai Moana Trustee Limited and that recognised iwi organisation:
 - (h) whether a mandated iwi organisation has remedied a breach of the conditions on which assistance was given to it by Te Ohu Kai Moana Trustee Limited under [section 34(i) or (j)](#DLM312086), between Te Ohu Kai Moana Trustee Limited and the mandated iwi organisation to which the conditions applied:
-- (i) compliance with the requirements for calling or conducting meetings under [clause 1](#DLM314216) or [clause 7](#DLM1969444) of Schedule 8, between—
-  - (i) 1 or more mandated iwi organisations; or
-  - (ii) 1 or more representative Maori organisations; or
-  - (iii) any combination of those organisations; or
-  - (iv) a person who has been removed from Te Kawai Taumata and a mandated iwi organisation or a representative Maori organisation:
+- (i) *\[Repealed\]*
 - (j) a decision by Te Ohu Kai Moana Trustee Limited under [section 135(1) or (2)](#DLM312772), between a relevant mandated iwi organisation and Te Ohu Kai Moana Trustee Limited:
 - (k) harbour quota to be allocated to an iwi under [section 143](#DLM312795), between—
   - (i) mandated iwi organisations; or
@@ -3972,6 +5085,12 @@ This Part provides a process for the resolution of disputes over specified decis
   - (ii) the constitutional documents or policies of the mandated iwi organisation.
 
 (2) In this section, **relevant**, in relation to a mandated iwi organisation, means the organisation to which the decision relates directly, but does not include a third party to that decision.
+
+<details><summary>Amendment history</summary>
+
+- Section 180(1)(i): repealed, on 26 July 2026, by [section 92](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801422) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
 
 <a id="DLM313068"></a>
 
@@ -4090,7 +5209,7 @@ Despite [sections 181](#DLM313068) and [182](#DLM313069), Te Ohu Kai Moana Trust
 
 #### 188 Outline of this Part
 
-This Part sets out transitional provisions relating to—
+(1) This Part sets out transitional provisions relating to—
 
 - (a) the transfer of the existing undertaking of the Treaty of Waitangi Fisheries Commission to Te Ohu Kai Moana Trustee Limited; and
 - (b) the saving of various existing agreements and exemptions; and
@@ -4098,6 +5217,14 @@ This Part sets out transitional provisions relating to—
 - (d) the position of the employees and agents of the Treaty of Waitangi Fisheries Commission in the transfer; and
 - (e) the application of the Inland Revenue Acts and other enactments and the protection of specified names; and
 - (f) the repeal of the Maori Fisheries Act 1989, and consequential amendments.
+
+(2) [Schedule 1AA](#LMS980773) sets out transitional, savings, and related provisions from the [Māori Fisheries Amendment Act 2024](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801210) and later amendments.
+
+<details><summary>Amendment history</summary>
+
+- Section 188(2): inserted, on 26 July 2026, by [section 93](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801424) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
 
 <a id="DLM2174115"></a>
 
@@ -4179,8 +5306,14 @@ A consent to an exemption granted to the Treaty of Waitangi Fisheries Commission
 (3) The monies (if any) paid to Te Ohu Kai Moana Trustee Limited under subsection (2)—
 
 - (a) must not be reported in the audited financial statements of Aotearoa Fisheries Limited, or of any company or subsidiary referred to in subsection (1); and
-- (b) to avoid doubt, do not form part of the consolidated group net profit after tax of the consolidated group for the purpose of [section 76(2)](#DLM312348); but
+- (b) to avoid doubt, do not form part of the AFL Group net profit after tax of the AFL Group for the purpose of [section 76(2)](#DLM312348); but
 - (c) must be reported in the audited financial statements of Te Ohu Kai Moana Trustee Limited.
+
+<details><summary>Amendment history</summary>
+
+- Section 195(3)(b): amended, on 26 July 2026, by [section 94](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801425) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
 
 <a id="DLM313092"></a>
 
@@ -4388,7 +5521,7 @@ A transferred employee is not entitled to receive any payment or any other benef
 (1) No person may be incorporated or registered under any enactment or in any other manner using any of the following names:
 
 - (a) Te Ohu Kai Moana; or
-- (b) Te Kawai Taumata; or
+- (b) *\[Repealed\]*
 - (c) Te Putea Whakatupu Trust; or
 - (d) Te Wai Maori Trust.
 
@@ -4403,6 +5536,7 @@ A transferred employee is not entitled to receive any payment or any other benef
 
 <details><summary>Amendment history</summary>
 
+- Section 212(1)(b): repealed, on 26 July 2026, by [section 95](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801426) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
 - Section 212(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -4458,12 +5592,442 @@ On and from the appointed day, the enactments specified in [Schedule 9](#DLM3142
 
 (3) Income shares issued to Te Ohu Kai Moana Trustee Limited under this clause are subject to the following (when in force):
 
-- (a) clause 2 (shares in Aotearoa Fisheries Limited):
-- (b) clause 3 (allocation and transfer of shares held by Te Ohu Kai Moana Trustee Limited).
+- (a) [clause 2](#LMS1651039) (shares in Aotearoa Fisheries Limited):
+- (b) [clause 3](#LMS1651040) (allocation and transfer of shares held by Te Ohu Kai Moana Trustee Limited).
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1AA clause 1: inserted, on 27 July 2024, by [section 96](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801429) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
+
+<a id="LMS1651059"></a>
+
+## Part 2 Provisions relating to Māori Fisheries Amendment Act 2024 and that come into force on second anniversary of Royal assent or earlier date set
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 2: inserted, on 26 July 2026, by [section 97(a)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801430) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
+
+<a id="LMS1651039"></a>
+
+#### 2 Shares in Aotearoa Fisheries Limited
+
+**Voting shares cancelled**
+
+(1) All voting shares in Aotearoa Fisheries Limited are cancelled.
+
+**Available subscribed capital carried instead by income shares**
+
+(2) The **available subscribed capital**, in subclause (3), means available subscribed capital carried by voting shares in Aotearoa Fisheries Limited—
+
+- (a) under section 75(8) of this Act; and
+- (b) immediately before the repeal, on the commencement of this clause, of section 75(8) of this Act.
+
+(3) The available subscribed capital is, after the commencement of this clause, taken to be carried instead by income shares in Aotearoa Fisheries Limited.
+
+(4) Subclause (3) applies despite—
+
+- (a) subclause (1) cancelling all voting shares in Aotearoa Fisheries Limited; and
+- (b) the [Māori Fisheries Amendment Act 2024](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801210) repealing section 75(8) of this Act.
+
+**Income shares become ordinary shares**
+
+(5) All income shares in Aotearoa Fisheries Limited (including those referred to in [clause 1](#LMS980771)) are ordinary shares to which [section 36](../1993/105-companies-act-1993.md#DLM320143) of the Companies Act 1993 applies.
+
+(6) In particular,—
+
+- (a) those ordinary shares confer on the holder the rights specified in [section 36(1)](../1993/105-companies-act-1993.md#DLM320143) of the Companies Act 1993; and
+- (b) those rights cannot be negated, altered, or added to in any of the ways specified in [section 36(2)](../1993/105-companies-act-1993.md#DLM320143) of the Companies Act 1993.
+
+(7) For the purposes of income tax, goods and services tax, any tax duty levy, and any other charge imposed or provided for under the Inland Revenue Acts or any other enactment, subclause (5) is—
+
+- (a) a variation of the shareholder rights of the income shares; and
+- (b) not a cancellation of income shares and issue of ordinary shares.
+
+**Pre-commencement rights and actions unaffected**
+
+(8) Nothing in, or required by, this clause affects the following:
+
+- (a) rights—
+  - (i) of the holder of a voting share, or an income share, in Aotearoa Fisheries Limited; and
+  - (ii) that accrued before the commencement of this clause; and
+  - (iii) whose enjoyment or exercise, before that commencement, is not inconsistent with subclauses (1) and (5):
+- (b) actions taken—
+  - (i) by the holder of a voting share, or an income share, in Aotearoa Fisheries Limited; and
+  - (ii) before the commencement of this clause.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 2: inserted, on 26 July 2026, by [section 97(a)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801430) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
+
+<a id="LMS1651040"></a>
+
+#### 3 Allocation and transfer of shares held by Te Ohu Kai Moana Trustee Limited
+
+**Application**
+
+(1) This clause applies to income shares held by Te Ohu Kai Moana Trustee Limited that become ordinary shares under [clause 2](#LMS1651039).
+
+**Allocation**
+
+(2) The shares must be allocated by Te Ohu Kai Moana Trustee Limited—
+
+- (a) to the other holders of ordinary shares, with each being allocated a proportion the same as the proportion they hold of the total number of ordinary shares; or
+- (b) to the relevant iwi’s mandated iwi organisation and in accordance with [section 130(1)](#DLM312761), if Te Ohu Kai Moana Trustee Limited exercises its discretion under [section 135(1)(a)](#DLM312772) to allocate the shares in accordance with section 130(1) to the relevant iwi’s mandated iwi organisation; or
+- (c) to Te Ohu Kai Moana Trustee Limited to hold on trust under [section 153(1)](#DLM313022) for the relevant iwi, if Te Ohu Kai Moana Trustee Limited—
+  - (i) does not exercise its discretion, described in paragraph (b) of this subsection, under [section 135(1)(a)](#DLM312772); and
+  - (ii) must under [section 153(1)](#DLM313022) hold the shares (and any dividends that relate to the shares) on trust for the relevant iwi.
+
+**Transfer**
+
+(3) Te Ohu Kai Moana Trustee Limited must transfer the allocated shares,—
+
+- (a) if subclause (2)(a) or (b) applies (and despite [section 135(1)(a)](#DLM312772)), on the date on which this clause comes into force; or
+- (b) if subclause (2)(c) applies, on the date on which the relevant iwi becomes entitled to receive them under [section 130(1)(c) and (3)](#DLM312761).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 3: inserted, on 26 July 2026, by [section 97(a)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801430) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
+
+<a id="LMS1651041"></a>
+
+#### 4 Allocation and transfer of dividends and associated tax credits
+
+(1) This clause applies to dividends and associated tax credits received—
+
+- (a) by Te Ohu Kai Moana Trustee Limited; and
+- (b) in respect of shares that must be allocated and transferred under [clause 3(2) and (3)](#LMS1651040); and
+- (c) before allocation or transfer under [clause 3(2) or (3)](#LMS1651040) of those shares.
+
+(2) The dividends and associated tax credits must also be allocated and transferred under [clause 3(2) and (3)](#LMS1651040) in the same way as those shares.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 4: inserted, on 26 July 2026, by [section 97(a)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801430) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
+
+<a id="LMS1651044"></a>
+
+#### 5 Transferee not liable to income tax for transfer itself
+
+(1) This clause applies to a transfer from a transferor (**person A**) to a transferee (**person B**) that is—
+
+- (a) a transfer of shares under [clause 3(3)](#LMS1651040); or
+- (b) a transfer of dividends and associated tax credits under [clauses 3(3)](#LMS1651040) and [4](#LMS1651041).
+
+(2) The transfer itself (disregarding any later dealings with the transferred shares, or the transferred dividends or associated tax credits) is not assessable income (as defined in [sections BD 1(5)](../2007/97-income-tax-act-2007.md#DLM1512361) and [YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007) of person B.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 5: inserted, on 26 July 2026, by [section 97(a)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801430) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
+
+<a id="LMS1651045"></a>
+
+#### 6 Value of transferred shares for purposes of liability to tax for later dealings
+
+(1) This clause applies—
+
+- (a) to ordinary shares the subject of a transfer under [clause 3(3)](#LMS1651040); and
+- (b) for the purposes of determining any person’s liability to pay any kind of tax for any dealings with the ordinary shares after the transfer.
+
+(2) Those ordinary shares must, for those purposes, be taken to have been acquired by the transferee at their market value at the time of the transfer.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 6: inserted, on 26 July 2026, by [section 97(a)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801430) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
+
+<a id="LMS1651046"></a>
+
+#### 7 Shareholder continuity
+
+**Ordinary shares transferred from Te Ohu Kai Moana Trustee Limited**
+
+(1) Subclause (2) applies to ordinary shares that—
+
+- (a) were income shares held by Te Ohu Kai Moana Trustee Limited; and
+- (b) become ordinary shares under [clause 2](#LMS1651039); and
+- (c) a transferee receives under a transfer under [clause 3(3)(a) or (b)](#LMS1651040).
+
+(2) For the purposes of the continuity provisions defined in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007 (the **continuity provisions**), the transferee must be taken, on and after the date of the transfer, to have held the ordinary shares without interruption since the date Te Ohu Kai Moana Trustee Limited acquired the income shares.
+
+**Ordinary shares that were income shares**
+
+(3) Subclause (4) applies to ordinary shares that—
+
+- (a) were income shares held by a holder other than Te Ohu Kai Moana Trustee Limited; and
+- (b) become ordinary shares under [clause 2](#LMS1651039).
+
+(4) For the purposes of the continuity provisions, the holder must be taken, on and after the date the income shares become ordinary shares, to have held the ordinary shares without interruption since the date the holder acquired the income shares.
+
+**Cancelled voting shares**
+
+(5) Subclause (6) applies to the voting shares held by Te Ohu Kai Moana Trustee Limited that are cancelled under [clause 2(1)](#LMS1651039).
+
+(6) For the purposes of the continuity provisions, the holders of the ordinary shares referred to in subclause (3) must be taken, on and after the date of cancellation of the voting shares, to have held the voting shares without interruption from the date Te Ohu Kai Moana Trustee Limited acquired the shares until the date of cancellation, with each being allocated a proportion of the voting shares the same as the proportion they hold of the total number of ordinary shares.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 7: inserted, on 26 July 2026, by [section 97(a)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801430) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
+
+<a id="LMS1651047"></a>
+
+#### 8 Available subscribed capital
+
+The reference in [section 154(1)](#DLM313024) to settlement assets transferred under [Part 3](#DLM312757) of this Act must be taken to include—
+
+- (a) the value—
+  - (i) of ordinary shares that are transferred under [clause 3(3)](#LMS1651040); and
+  - (ii) when they become ordinary shares under [clause 2(2)](#LMS1651039):
+- (b) the value—
+  - (i) of dividends and associated tax credits that are transferred under [clauses 3(3)](#LMS1651040) and [4](#LMS1651041); and
+  - (ii) when they are so transferred.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 8: inserted, on 26 July 2026, by [section 97(a)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801430) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
+
+<a id="LMS1651049"></a>
+
+#### 9 Transitional directors of Te Ohu Kai Moana Trustee Limited
+
+**Transitional directors**
+
+(1) This clause applies to a director (who, in this clause, is called a **transitional director**)—
+
+- (a) of Te Ohu Kai Moana Trustee Limited; and
+- (b) appointed by Te Kawai Taumata; and
+- (c) in office immediately before the commencement of this clause.
+
+(2) The transitional director remains in office until—
+
+- (a) the director’s successor is appointed after the director’s term expires (*see* section 47(2)(b) as repealed by the [Māori Fisheries Amendment Act 2024](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801210)); or
+- (b) the director earlier ceases to hold office (for example, because of resignation, disqualification, death, or any other extraordinary vacancy), or is earlier removed from office under the constitution of Te Ohu Kai Moana Trustee Limited (*see also* [section 44(2)(fa)](#DLM312303)).
+
+(3) Remuneration to the transitional director is subject to a fees for a director determination—
+
+- (a) made by a resolution approved by a majority of mandated iwi organisations and recognised iwi organisations entitled to vote and voting on the question at a general meeting of Te Ohu Kai Moana Trustee Limited (*see* [section 44(2)(faa)](#DLM312303)); and
+- (b) determining those fees with effect from, or from a time after, the making of the determination.
+
+**Alternates of transitional directors**
+
+(4) This clause applies also to an alternate director—
+
+- (a) of a transitional director; and
+- (b) in office immediately before the commencement of this clause.
+
+(5) The alternate director remains in office, and may attend and vote at meetings on behalf of the transitional director, only while the appointment of the alternate director has not been terminated under the constitution of Te Ohu Kai Moana Trustee Limited (*see* [section 44(2)(g)](#DLM312303)).
+
+(6) Remuneration to the alternate director is subject to a fees for an alternate director determination—
+
+- (a) made by a resolution approved by a majority of mandated iwi organisations and recognised iwi organisations entitled to vote and voting on the question at a general meeting of Te Ohu Kai Moana Trustee Limited (*see* [section 44(2)(faa)](#DLM312303)); and
+- (b) determining those fees with effect from, or from a time after, the making of the determination.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 9: inserted, on 26 July 2026, by [section 97(a)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801430) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
+
+<a id="LMS1651050"></a>
+
+#### 10 Te Kawai Taumata dissolved
+
+**Dissolution**
+
+(1) Te Kawai Taumata is dissolved on the commencement of this clause.
+
+**Members and alternate members**
+
+(2) No member, or alternate member, of Te Kawai Taumata—
+
+- (a) continues to hold office after Te Kawai Taumata is dissolved; or
+- (b) is entitled to any compensation for vacating office because Te Kawai Taumata is dissolved.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 10: inserted, on 26 July 2026, by [section 97(a)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801430) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
+
+<a id="LMS1651052"></a>
+
+#### 11 Transitional directors of Aotearoa Fisheries Limited
+
+**Transitional directors**
+
+(1) This clause applies to a director (who, in this clause, is called a **transitional director**)—
+
+- (a) of Aotearoa Fisheries Limited; and
+- (b) appointed under [section 63](#DLM312331) for any term; and
+- (c) in office immediately before the commencement of this clause.
+
+(2) The transitional director remains in office (both before and after determinations are made under the requirement stated in [section 62(1)(ab)](#DLM312329)) until—
+
+- (a) the director’s successor is appointed after the director’s term expires (*see* [section 62(1)(ac)(iii)](#DLM312329)); or
+- (b) the director earlier ceases to hold office (for example, because of resignation, disqualification, death, or any other extraordinary vacancy), or is earlier removed from office under the constitution of Aotearoa Fisheries Limited or [section 156](../1993/105-companies-act-1993.md#DLM320699) of the Companies Act 1993.
+
+(3) The transitional director may be reappointed for any number of further terms.
+
+(4) Remuneration to the transitional director is subject to a fees for a director determination—
+
+- (a) made by shareholders of Aotearoa Fisheries Limited in accordance with the requirement mentioned in [section 62(1)(ae)](#DLM312329); and
+- (b) determining those fees with effect from, or from a time after, the making of the determination.
+
+**Alternates of transitional directors**
+
+(5) This clause applies also to an alternate director—
+
+- (a) of a transitional director; and
+- (b) in office immediately before the commencement of this clause.
+
+(6) The alternate director remains in office, and may attend and vote at meetings on behalf of the transitional director, only while the appointment of the alternate director has not been terminated under the constitution of Aotearoa Fisheries Limited (*see* [section 62(1)(b)](#DLM312329)).
+
+(7) Remuneration to the alternate director is subject to a fees for an alternate director determination—
+
+- (a) made by shareholders of Aotearoa Fisheries Limited in accordance with the requirement mentioned in [section 62(1)(ae)](#DLM312329); and
+- (b) determining those fees with effect from, or from a time after, the making of the determination.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 11: inserted, on 26 July 2026, by [section 97(a)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801430) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
+
+<a id="LMS1651054"></a>
+
+#### 12 Transitional directors of Te Pūtea Whakatupu Trustee Limited
+
+**Transitional directors**
+
+(1) This clause applies to a director (who, in this clause, is called a **transitional director**)—
+
+- (a) of Te Pūtea Whakatupu Trustee Limited; and
+- (b) appointed for a term not exceeding 4 years; and
+- (c) in office immediately before the commencement of this clause.
+
+(2) The transitional director remains in office until—
+
+- (a) the director’s successor is appointed after the director’s term expires (*see* [section 87(2)(d)(iii)](#DLM312379)); or
+- (b) the director earlier ceases to hold office (for example, because of resignation, disqualification, death, or other extraordinary vacancy), or is earlier removed from office under the constitution of Te Pūtea Whakatupu Trustee Limited (*see also* [section 87(2)(c)](#DLM312379)).
+
+(3) The transitional director may be reappointed for any number of further terms (even though, when last appointed, the director could only be reappointed for 1 further term).
+
+(4) Remuneration to the transitional director is subject to a fees for a director determination—
+
+- (a) made by a resolution approved by a majority of mandated iwi organisations entitled to vote and voting on the question at a general meeting of Te Ohu Kai Moana Trustee Limited (*see* [section 87(2)(db)](#DLM312379)); and
+- (b) determining those fees with effect from, or from a time after, the making of the determination.
+
+**Alternates of transitional directors**
+
+(5) This clause applies also to an alternate director—
+
+- (a) of a transitional director; and
+- (b) in office immediately before the commencement of this clause.
+
+(6) The alternate director remains in office, and may attend and vote at meetings on behalf of the transitional director, only while the appointment of the alternate director has not been terminated under the constitution of Te Pūtea Whakatupu Trustee Limited (*see* [section 87(2)(da)](#DLM312379)).
+
+(7) Remuneration to the alternate director is subject to a fees for an alternate director determination—
+
+- (a) made by a resolution approved by a majority of mandated iwi organisations entitled to vote and voting on the question at a general meeting of Te Ohu Kai Moana Trustee Limited (*see* [section 87(2)(db)](#DLM312379)); and
+- (b) determining those fees with effect from, or from a time after, the making of the determination.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 12: inserted, on 26 July 2026, by [section 97(a)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801430) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
+
+<a id="LMS1651056"></a>
+
+#### 13 Transitional directors of Te Wai Māori Trustee Limited
+
+**Transitional directors**
+
+(1) This clause applies to a director (who, in this clause, is called a **transitional director**)—
+
+- (a) of Te Wai Māori Trustee Limited; and
+- (b) appointed for a term not exceeding 4 years; and
+- (c) in office immediately before the commencement of this clause.
+
+(2) The transitional director remains in office until—
+
+- (a) the director’s successor is appointed after the director’s term expires (*see* [section 100(2)(d)(iii)](#DLM312706)); or
+- (b) the director earlier ceases to hold office (for example, because of resignation, disqualification, death, or any other extraordinary vacancy), or is earlier removed from office under the constitution of Te Wai Māori Trustee Limited (*see also* [section 100(2)(c)](#DLM312706)).
+
+(3) The transitional director may be reappointed for any number of further terms (even though, when last appointed, the director could only be reappointed for 1 further term).
+
+(4) Remuneration to the transitional director is subject to a fees for a director determination—
+
+- (a) made by a resolution approved by a majority of mandated iwi organisations entitled to vote and voting on the question at a general meeting of Te Ohu Kai Moana Trustee Limited (*see* [section 100(2)(db)](#DLM312706)); and
+- (b) determining those fees with effect from, or from a time after, the making of the determination.
+
+**Alternates of transitional directors**
+
+(5) This clause applies also to an alternate director—
+
+- (a) of a transitional director; and
+- (b) in office immediately before the commencement of this clause.
+
+(6) The alternate director remains in office, and may attend and vote at meetings on behalf of the transitional director, only while the appointment of the alternate director has not been terminated under the constitution of Te Wai Māori Trustee Limited (*see* [section 100(2)(da)](#DLM312706)).
+
+(7) Remuneration to the alternate director is subject to a fees for an alternate director determination—
+
+- (a) made by a resolution approved by a majority of mandated iwi organisations entitled to vote and voting on the question at a general meeting of Te Ohu Kai Moana Trustee Limited (*see* [section 100(2)(db)](#DLM312706)); and
+- (b) determining those fees with effect from, or from a time after, the making of the determination.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 13: inserted, on 26 July 2026, by [section 97(a)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801430) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
+
+<a id="LMS1651057"></a>
+
+#### 14 Constraints on transactions
+
+(1) [Section 167(1)(b)](#DLM313042) as amended by the [Māori Fisheries Amendment Act 2024](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801210) applies only to transactions entered into on or after the commencement of this clause.
+
+(2) Transactions entered into before that commencement continue to be subject to [section 167(1)(b)](#DLM313042) as in force immediately before that commencement.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 14: inserted, on 26 July 2026, by [section 97(a)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801430) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
+
+<a id="LMS1651058"></a>
+
+#### 15 Rules relating to sale of settlement quota under Part 4
+
+(1) This clause applies to any rules—
+
+- (a) relating to sale of settlement quota under [Part 4](#DLM313025) of this Act; and
+- (b) made before the commencement of this clause; and
+- (c) revoked—
+  - (i) because of the repeal of their empowering provisions; and
+  - (ii) with effect on the commencement of this clause.
+
+(2) The revocation of those rules does not affect their earlier operation.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 15: inserted, on 26 July 2026, by [section 97(a)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801430) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
 
 </details>
 
@@ -4631,7 +6195,7 @@ On and from the appointed day, the enactments specified in [Schedule 9](#DLM3142
 | WAR8 | IN | 9 999 141 | nil |
 | Total |  | 1 444 584 253 | 8,185,701 |
 | \* For allocation of this inshore quota see [sections 144](#DLM312797) and [145](#DLM312798). |  |  |  |
-| † For allocation of this deepwater quota see sections 144 and 145. |  |  |  |
+| † For allocation of this deepwater quota see [sections 144](#DLM312797) and [145](#DLM312798). |  |  |  |
 
 Where fewer than 10 000 000 shares are shown for any quota management stock, see [section 149](#DLM313015). Where the amount shown in column 4 is nil, that is because the value is less than $100.
 
@@ -4937,7 +6501,7 @@ Where fewer than 10 000 000 shares are shown for any quota management stock, see
 | YEM9 | IN | 20 000 000 |
 | Total |  | 5 639 999 076 |
 | \* For the allocation of this inshore quota see [sections 144](#DLM312797) and [145](#DLM312798). |  |  |
-| † For the allocation of this deepwater quota see sections 144 and 145. |  |  |
+| † For the allocation of this deepwater quota see [sections 144](#DLM312797) and [145](#DLM312798). |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -5156,7 +6720,13 @@ Where fewer than 10 000 000 shares are shown for any quota management stock, see
 
 ## Schedule 3 Iwi (listed by groups of iwi) and notional iwi populations
 
-[ss 5](#DLM311475), [10](#DLM312048)
+[ss 5](#DLM311475), [10](#DLM312048), [54H(5)](#LMS1647811)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 heading: amended, on 26 July 2026, by [section 98](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801431) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
 
 | **Name of iwi and group** |  | **Notional iwi population** | **Percentage of total notional iwi population** | **Number of members required on register of iwi members to meet requirements of section 14(d)** |
 | --- | --- | --- | --- | --- |
@@ -5462,7 +7032,7 @@ In this Part,—
 
 **Example relating to clause 3**
 
-Either of the points may be a point on the mean high-water mark taken from the description of the relevant quota management area boundary for the stock, as set out in Part 3 of Schedule 1 of the Fisheries Act 1996 or otherwise defined under that Act.
+Either of the points may be a point on the mean high-water mark taken from the description of the relevant quota management area boundary for the stock, as set out in [Part 3](../1996/88-fisheries-act-1996.md#DLM3209655) of Schedule 1 of the Fisheries Act 1996 or otherwise defined under that Act.
 
 If the 2 specified points mark out the 2 extremities of a claimant’s territory, the percentage claimed would be 100%.
 
@@ -5618,7 +7188,7 @@ Before a mandated iwi organisation submits a claim under [clause 3](#DLM313674) 
 
 (1) Before the determination of a coastline entitlement under this clause, Te Ohu Kai Moana Trustee Limited must determine the length of the relevant quota management area by applying the 2 coastal endpoints for the area as input to the computation model described in [Part 2](#DLM1969420) of this schedule.
 
-(2) When Te Ohu Kai Moana Trustee Limited has verified the matters set out in [clause 10(1)(a) and (b)](#DLM313684) and is satisfied of the matters set out in [clause 10(1)(c)](#DLM313684), it must determine coastline entitlements as follows:
+(2) When Te Ohu Kai Moana Trustee Limited has verified the matters set out in [clause 10(1)(a) and (b)](#DLM313684) and is satisfied of the matters set out in clause 10(1)(c), it must determine coastline entitlements as follows:
 
 - (a) for each coastline claim, the data representing the 2 specified points must be applied as input to the computation model to produce output that represents the coastline length between the 2 points; and
 - (b) using the coastline length of the relevant quota management area determined under subclause (1), the percentage of the quota management area coastline represented by the result obtained from the calculation under paragraph (a) must be determined; and
@@ -5750,7 +7320,7 @@ The kaupapa set out in this schedule—
 
 ###### Kaupapa 1
 
-- (1) All adult members of an iwi must have the opportunity, at intervals not exceeding 3 years, to elect the directors, trustees, or officeholders, as the case may be, of the mandated iwi organisation of the iwi.
+- (1) All adult members of an iwi must have the opportunity, at intervals not exceeding 3 years, to participate in the election of 1 or more of the directors, trustees, or officeholders, as the case may be, of the mandated iwi organisation of the iwi.
 - (2) Elections for individual offices may be held at different times, and for different terms of office. However, no person elected to office may hold office for a period longer than 3 years without facing re-election.
 
 <a id="DLM1969423"></a>
@@ -5760,11 +7330,10 @@ The kaupapa set out in this schedule—
 All adult members of an iwi—
 
 - (a) have voting rights—
-  - (i) in elections for the appointment of directors, trustees, or other officeholders of the mandated iwi organisation; and
+  - (i) in elections for the appointment of 1 or more of the directors, trustees, or other officeholders of the mandated iwi organisation in accordance with the constitutional documents; and
   - (ii) on amendments to the constitutional documents of the mandated iwi organisation; and
-  - (iia) on the recognition of a new mandated iwi organisation in place of the existing mandated iwi organisation; and
-  - (iii) in relation to the disposal of income shares under [section 70](#DLM312340); and
-  - (iv) in relation to the disposal of settlement quota under [sections 159](#DLM313032) and [162](#DLM313036); and
+  - (iii) on the recognition of a new mandated iwi organisation in place of the existing mandated iwi organisation; and
+  - (iv) on any other matter specified in the constitutional documents as a matter on which they have voting rights; and
 - (b) may put forward proposals for constitutional change for the consideration of the directors, trustees, or other officeholders, as the case may be.
 
 <a id="DLM1969424"></a>
@@ -5795,7 +7364,7 @@ All adult members of an iwi—
     - (i) the information required for the public notice; and
     - (ii) a copy of the ballot paper for the vote to be taken at the meeting; and
     - (iii) advice as to the address to which, and the date by which, the completed ballot paper must be returned.
-- (3) In the case of a general meeting of a mandated iwi organisation required by kaupapa 2 (which relates to elections), [section 18](#DLM312058) (which relates to changing a constitutional document), [section 70](#DLM312340) (which relates to the disposal of income shares), or by [sections 159](#DLM313032) or [162](#DLM313036) (which relate to the conversion and disposal of settlement quota), the mandated iwi organisation—
+- (3) In the case of a general meeting of a mandated iwi organisation required by [kaupapa 2](#DLM1969423) (which relates to elections) or by [section 18](#DLM312058) (which relates to changing a constitutional document), the mandated iwi organisation—
   - (a) must give a public notice that includes—
     - (i) the information required under subclause (1)(a); and
     - (ii) the matter or issues on which the vote is to be taken; and
@@ -5828,7 +7397,7 @@ Every mandated iwi organisation must—
 - (b) provide for—
   - (i) adult members of the iwi to register themselves; and
   - (ii) other members to be registered by a parent or legal guardian; and
-  - (iii) persons registering on the register of iwi members to be able to state whether they wish to receive a private notice for general meetings and postal ballot papers relating to the matters listed in subclause (3) of kaupapa 4; and
+  - (iii) persons registering on the register of iwi members to be able to state whether they wish to receive a private notice for general meetings and postal ballot papers relating to the matters listed in subclause (3) of [kaupapa 4](#DLM1969426); and
 - (c) make ongoing efforts to register all iwi members.
 
 <a id="DLM1969429"></a>
@@ -5866,22 +7435,23 @@ Every mandated iwi organisation must—
       - (C) the identity of the purchaser or other party to the exchange; and
       - (D) any transaction with settlement quota that has resulted in a registered interest by way of caveat or mortgage being placed over the quota; and
       - (E) the settlement quota interests that have been registered against the quota shares of the mandated iwi organisation; and
-      - (F) the value of income shares sold, exchanged, or acquired; and
+      - (F) the value of ordinary shares sold, exchanged, or acquired; and
     - (v) a report on the interactions of the mandated iwi organisation in fisheries matters—
       - (A) with other entities within the iwi; and
       - (B) with other mandated iwi organisations; and
       - (C) with Te Ohu Kai Moana Trustee Limited; and
+      - (D) with Aotearoa Fisheries Limited; and
     - (vi) any changes made under [section 18](#DLM312058) to the constitutional documents of the mandated iwi organisation or those of its asset-holding companies or any subsidiaries of the asset-holding companies; and
   - (b) an annual plan for the next financial year, that must include—
     - (i) the objectives of the annual plan; and
-    - (ii) the policy of the mandated iwi organisation in respect of sales and exchanges of settlement quota; and
+    - (ii) the policy of the mandated iwi organisation in respect of sales and exchanges of settlement quota and the acquisition of shares in Aotearoa Fisheries Limited; and
     - (iii) any changes in that policy from the policy for the previous year; and
     - (iv) any proposal to change the constitutional documents of any fishing company owned by the mandated iwi organisation; and
   - (c) in relation to every asset-holding company of a mandated iwi organisation or any subsidiary of an asset-holding company that receives settlement assets,—
     - (i) an annual report on—
       - (A) the performance of that asset-holding company or any of its subsidiaries; and
       - (B) the investment of money of that asset-holding company or any of its subsidiaries; and
-      - (C) the matters set out in paragraph (b) of kaupapa 11; and
+      - (C) the matters set out in paragraph (b) of [kaupapa 11](#DLM1969437); and
     - (ii) any proposal to change the constitutional documents of the asset-holding company or any of its subsidiaries.
 - (3) Information referred to in this kaupapa must be made available in writing on request by any member of the iwi.
 
@@ -5900,7 +7470,7 @@ There must be a dispute resolution mechanism to deal with disputes between membe
 ###### Kaupapa 9
 
 - (1) If a mandated iwi organisation wishes to have its own fishing operation, utilising annual catch entitlement from its settlement quota to harvest, process, or market fish, or to be involved in a joint venture for those purposes, it must establish a fishing enterprise separate from, but responsible to, the mandated iwi organisation to undertake those operations.
-- (2) An enterprise set up to undertake such operations must be a separate entity from the asset-holding company or subsidiary established by an asset-holding company to which any settlement quota or income shares of the iwi are transferred.
+- (2) An enterprise set up to undertake such operations must be a separate entity from the asset-holding company or subsidiary established by an asset-holding company to which any settlement quota or ordinary shares of the iwi are transferred.
 
 <a id="DLM1969435"></a>
 
@@ -5910,26 +7480,35 @@ There must be a dispute resolution mechanism to deal with disputes between membe
 
 ###### Kaupapa 10
 
-The elected directors, trustees, or officeholders, as the case may be, of a mandated iwi organisation must not comprise more than 40% of the total number of directors, trustees, or officeholders of an asset-holding company, a subsidiary established by an asset-holding company, or a fishing enterprise established in accordance with Kaupapa 9.
+*\[Repealed\]*
 
 <a id="DLM1969437"></a>
 
 ###### Kaupapa 11
 
-Every mandated iwi organisation must exercise strategic governance over—
+Every mandated iwi organisation must—
 
-- (a) its asset-holding companies, any subsidiary of an asset-holding company, and any fishing company or joint venture referred to in Kaupapa 9; and
-- (b) the process to examine and approve annual plans that set out—
+- (a) exercise strategic governance over its asset-holding companies, any subsidiary of an asset-holding company, and any fishing company or joint venture referred to in [kaupapa 9](#DLM1969434); and
+- (b) direct the exercise of the rights of a shareholder in Aotearoa Fisheries Limited held by any of its asset-holding companies or their subsidiaries; and
+- (c) exercise strategic governance over the process to examine and approve annual plans that set out—
   - (i) the key strategies for the use and development of iwi fisheries assets:
   - (ii) the expected financial return on the assets:
   - (iii) any programme to—
     - (A) manage the sale of annual catch entitlements derived from the settlement quota held by asset-holding companies or their subsidiaries:
-    - (B) reorganise the settlement quota held by asset-holding companies or their subsidiaries, as by buying and selling settlement quota in accordance with this Act.
+    - (B) reorganise the settlement quota held by asset-holding companies or their subsidiaries by buying and selling or exchanging settlement quota in accordance with this Act.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 7 Kaupapa 2(a)(iia): inserted, on 16 September 2011, by [section 9(1)](../2011/74-maori-fisheries-amendment-act-2011.md#DLM4009634) of the Maori Fisheries Amendment Act 2011 (2011 No 74).
-- Schedule 7 Kaupapa 4(4): added, on 16 September 2011, by [section 9(2)](../2011/74-maori-fisheries-amendment-act-2011.md#DLM4009634) of the Maori Fisheries Amendment Act 2011 (2011 No 74).
+- Schedule 7 kaupapa 1(1): amended, on 26 July 2026, by [section 99(1)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801433) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Schedule 7 kaupapa 2(a): replaced, on 26 July 2026, by [section 99(2)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801433) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Schedule 7 kaupapa 4(3): amended, on 26 July 2026, by [section 99(3)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801433) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Schedule 7 kaupapa 4(4): added, on 16 September 2011, by [section 9(2)](../2011/74-maori-fisheries-amendment-act-2011.md#DLM4009634) of the Maori Fisheries Amendment Act 2011 (2011 No 74).
+- Schedule 7 kaupapa 7(2)(a)(iv)(F): amended, on 26 July 2026, by [section 99(4)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801433) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Schedule 7 kaupapa 7(2)(a)(v)(D): inserted, on 26 July 2026, by [section 99(5)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801433) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Schedule 7 kaupapa 7(2)(b)(ii): amended, on 26 July 2026, by [section 99(6)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801433) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Schedule 7 kaupapa 9(2): amended, on 26 July 2026, by [section 99(7)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801433) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Schedule 7 kaupapa 10: repealed, on 26 July 2026, by [section 99(8)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801433) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+- Schedule 7 kaupapa 11: replaced, on 26 July 2026, by [section 99(9)](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801433) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
 
 </details>
 
@@ -5939,281 +7518,307 @@ Every mandated iwi organisation must exercise strategic governance over—
 
 [s 55](#DLM312318)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 8: repealed, on 26 July 2026, by [section 100](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801434) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
+
 <a id="DLM1969438"></a>
 
 ## Part 1 Procedures for appointments of members and alternate members of Te Kawai Taumata
 
+<details><summary>Amendment history</summary>
+
+- Schedule 8 Part 1: repealed, on 26 July 2026, by [section 100](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801434) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
+
 ### Appointments
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 26 July 2026, by [section 100](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801434) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
 
 <a id="DLM314216"></a>
 
 #### 1 Appointment of Te Kawai Taumata members
 
-(1) This clause applies—
+<details><summary>Amendment history</summary>
 
-- (a) to the initial appointments of members and alternate members under [sections 55](#DLM312318) and [57](#DLM312320); and
-- (b) to subsequent appointments that must be made when—
-  - (i) the term of office of a member or alternate member expires under [clause 5](#DLM1969441); or
-  - (ii) a member or alternate member is removed under [clause 6](#DLM1969443); or
-  - (iii) a member or alternate member dies or resigns.
+- Schedule 8 clause 1: repealed, on 26 July 2026, by [section 100](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801434) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
 
-(2) In the case of the initial appointments referred to in subclause (1)(a), the mandated iwi organisation of the first iwi named in each group of iwi set out in [Schedule 3](#DLM313653) (except Group B—NGAPUHI) must—
+</details>
 
-- (a) appoint a time and place to hold a meeting of the representatives of the mandated iwi organisations of every iwi in the group; and
-- (b) give not less than 10 working days’ notice of the meeting to all mandated iwi organisations in the same group, or other period of notice previously agreed by them; and
-- (c) advise Te Ohu Kai Moana Trustee Limited of the name of the member and the alternate member appointed to Te Kawai Taumata by the mandated iwi organisations of that group of iwi.
-
-(3) In the case of a subsequent appointment referred to in subclause (1)(b), the requirements of subclause (2) apply only to the group of iwi that needs to make an appointment.
-
-(4) In the case of Group B—NGAPUHI, as set out in [Schedule 3](#DLM313653), the mandated iwi organisation must—
-
-- (a) appoint a time and place to hold a meeting of the directors, trustees, or office holders; and
-- (b) give not less than 10 working days’ notice of the meeting to all directors, trustees, or office holders, or any other period of notice previously agreed by them; and
-- (c) advise Te Ohu Kai Moana Trustee Limited of the name of the member and alternate member appointed to Te Kawai Taumata by the directors, trustees, or office holders of the mandated iwi organisation.
-
-(5) The first representative Maori organisation named in [Schedule 5](#DLM313658) must—
-
-- (a) appoint a time and place to hold a meeting of 1 representative from each representative Maori organisation; and
-- (b) give not less than 10 working days’ notice of the meeting to every other representative Maori organisation, or other period of notice previously agreed by them; and
-- (c) advise Te Ohu Kai Moana Trustee Limited of the name of the member and the alternate member appointed to Te Kawai Taumata by the representative Maori organisations.
-
-(6) A notice given under subclause (2)(b) or subclause (4)(b) or subclause (5)(b) may be combined with a notice given under [clause 7](#DLM1969444) or [clause 8](#DLM1969445).
+*\[Repealed\]*
 
 <a id="DLM314217"></a>
 
 #### 2 Purpose of meetings
 
-The only purpose and business of the meetings referred to in [clause 1(2)(a), (4)(a), and (5)(a)](#DLM314216) is to appoint a member of Te Kawai Taumata, an alternate member, or both, unless [clause 6](#DLM1969443) applies.
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 2: repealed, on 26 July 2026, by [section 100](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801434) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM314218"></a>
 
 #### 3 Voting to appoint or remove members or alternate members
 
-(1) At meetings held for the purposes of [clause 1](#DLM314216) or [clause 6](#DLM1969443),—
+<details><summary>Amendment history</summary>
 
-- (a) each mandated iwi organisation has 1 vote:
-- (b) each representative Maori organisation has 1 vote:
-- (c) in the case of Ngapuhi, each director, trustee, or office holder of the mandated iwi organisation of Ngapuhi has 1 vote.
+- Schedule 8 clause 3: repealed, on 26 July 2026, by [section 100](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801434) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
 
-(2) The votes cast on behalf of the iwi of Hauraki and the iwi of Te Arawa must, in each case, represent the majority view of the respective group.
+</details>
 
-(3) If Ngati Hine or Rongomaiwahine withdraws from the mandated iwi organisation of Ngapuhi or Ngati Kahungunu, as the case may be, as provided for by [section 20](#DLM312065), the votes cast on behalf of Ngapuhi or Ngati Kahungunu must, in each case, take into account the view of the withdrawing iwi.
-
-(4) If a group of iwi listed in column 1 of [Schedule 3](#DLM313653) or the representative Maori organisations have not appointed their member and alternate member of Te Kawai Taumata by the date when the members and alternate members of Te Kawai Taumata must appoint directors under [section 46(1)](#DLM312306), the appointed members or alternate members of Te Kawai Taumata must carry out their function of appointing directors without a member or alternate member appointed by the relevant group of iwi or the representative Maori organisation, as the case may be.
-
-(5) A decision to appoint or remove a member or alternate member of Te Kawai Taumata must be based on the votes cast at the meeting, so long as not less than 75% of those entitled to vote are present.
+*\[Repealed\]*
 
 <a id="DLM314219"></a>
 
 #### 4 Vacancies or irregularities in appointment
 
-(1) Despite a vacancy in the membership of Te Kawai Taumata, its appointed members or alternate members may perform their functions, provided there is a quorum.
+<details><summary>Amendment history</summary>
 
-(2) The decisions of the members or alternate members of Te Kawai Taumata are not affected if a member’s appointment, or that of an alternate member, is defective.
+- Schedule 8 clause 4: repealed, on 26 July 2026, by [section 100](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801434) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
+
+*\[Repealed\]*
 
 ### Term of office
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 26 July 2026, by [section 100](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801434) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
 
 <a id="DLM1969441"></a>
 
 #### 5 Term of office of members and alternate members
 
-(1) A member of Te Kawai Taumata and an alternate member—
+<details><summary>Amendment history</summary>
 
-- (a) is appointed for a term of office not exceeding 4 years; and
-- (b) is eligible for reappointment; but
-- (c) may not hold office for more than 2 consecutive terms.
+- Schedule 8 clause 5: repealed, on 26 July 2026, by [section 100](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801434) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
 
-(2) Subject to [clause 6](#DLM1969443), a member and alternate member continues in office until—
+</details>
 
-- (a) he or she is reappointed; or
-- (b) his or her successor is appointed.
-
-(3) However, the term of office of an alternate member expires when the term of office of the relevant member expires.
+*\[Repealed\]*
 
 ### Removal of members
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 26 July 2026, by [section 100](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801434) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
 
 <a id="DLM1969443"></a>
 
 #### 6 Removal of Te Kawai Taumata members
 
-(1) A member or alternate member of Te Kawai Taumata may be removed from office without compensation at any time by a majority, as the case may be, of the mandated iwi organisations, the representative Maori organisations, or the directors, trustees, or office holders of the mandated iwi organisation of Ngapuhi entitled to appoint that member.
+<details><summary>Amendment history</summary>
 
-(2) The procedures of [clauses 7 to 9](#DLM1969444) apply to the removal of a member or alternate member from office.
+- Schedule 8 clause 6: repealed, on 26 July 2026, by [section 100](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801434) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM1969444"></a>
 
 #### 7 Procedure for removal of Te Kawai Taumata members by mandated iwi organisation
 
-(1) A mandated iwi organisation entitled to participate in a meeting convened under [clause 1(2) and (4)](#DLM314216) to appoint a member or alternate member of Te Kawai Taumata may convene a meeting to decide whether that member or alternate member should be removed from office.
+<details><summary>Amendment history</summary>
 
-(2) A mandated iwi organisation that convenes a meeting under subclause (1) must—
+- Schedule 8 clause 7: repealed, on 26 July 2026, by [section 100](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801434) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
 
-- (a) appoint a time and place for the meeting; and
-- (b) give not less than 10 working days’ notice of the meeting to all mandated iwi organisations in the same group of iwi, or another period of notice previously agreed by the parties; and
-- (c) give the member or alternate member concerned not less than 10 working days’ notice of the meeting, its purpose, and a reasonable opportunity to be heard; and
-- (d) advise Te Ohu Kai Moana Trustee Limited of the outcome of the meeting held under subclause (1).
+</details>
 
-(3) In the case of the mandated iwi organisation of Ngapuhi, the procedure set out in subclause (2) must be observed in relation to its directors, trustees, or office holders.
+*\[Repealed\]*
 
 <a id="DLM1969445"></a>
 
 #### 8 Procedure for removal of Te Kawai Taumata member by representative Maori organisation
 
-(1) A representative Maori organisation entitled to participate in a meeting convened under [clause 1(5)](#DLM314216) to appoint a member or alternate member of Te Kawai Taumata may convene a meeting to decide whether that member or alternate member should be removed from office.
+<details><summary>Amendment history</summary>
 
-(2) A representative Maori organisation that convenes a meeting under subclause (1) must—
+- Schedule 8 clause 8: repealed, on 26 July 2026, by [section 100](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801434) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
 
-- (a) appoint a time and place for the meeting; and
-- (b) give not less than 10 working days’ notice of the meeting to every other representative Maori organisation, or another period of notice previously agreed by the parties; and
-- (c) give the member or alternate member concerned not less than 10 working days’ notice of the meeting, its purpose, and a reasonable opportunity to be heard; and
-- (d) advise Te Ohu Kai Moana Trustee Limited of the outcome of the meeting referred to in subclause (1).
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM1969446"></a>
 
 #### 9 Meetings to remove members
 
-(1) The only purposes of the meetings referred to in [clauses 7](#DLM1969444) and [8](#DLM1969445) are—
+<details><summary>Amendment history</summary>
 
-- (a) to remove a member or alternate member of Te Kawai Taumata; and
-- (b) to appoint a new member or alternate member.
+- Schedule 8 clause 9: repealed, on 26 July 2026, by [section 100](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801434) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
 
-(2) Resolutions to remove and appoint members or alternate members must be voted on separately.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM1969447"></a>
 
 ## Part 2 Procedure of Te Kawai Taumata
 
+<details><summary>Amendment history</summary>
+
+- Schedule 8 Part 2: repealed, on 26 July 2026, by [section 100](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801434) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
+
 <a id="DLM1969448"></a>
 
 #### 10 Procedure
 
-Except as otherwise provided in this Act, the members or alternate members of Te Kawai Taumata may regulate the procedures of Te Kawai Taumata.
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 10: repealed, on 26 July 2026, by [section 100](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801434) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
+
+*\[Repealed\]*
 
 ### Chairperson and deputy chairperson of Te Kawai Taumata
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 26 July 2026, by [section 100](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801434) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
 
 <a id="DLM1969450"></a>
 
 #### 11 Chairperson and deputy chairperson
 
-(1) The members of Te Kawai Taumata must elect one member as the chairperson of Te Kawai Taumata, and another member as the deputy chairperson.
+<details><summary>Amendment history</summary>
 
-(2) The chairperson of Te Kawai Taumata (and the deputy chairperson when acting as chairperson) must act only—
+- Schedule 8 clause 11: repealed, on 26 July 2026, by [section 100](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801434) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
 
-- (a) with the authority of the members or their alternate members; and
-- (b) in accordance with their directions.
+</details>
 
-(3) Te Kawai Taumata must elect an existing member to hold the office of chairperson or deputy chairperson if the chairperson or deputy chairperson—
-
-- (a) resigns from office; or
-- (b) vacates office as a member of Te Kawai Taumata; or
-- (c) is removed from office under [clause 6](#DLM1969443).
+*\[Repealed\]*
 
 ### Meetings of Te Kawai Taumata
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 26 July 2026, by [section 100](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801434) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
 
 <a id="DLM1969452"></a>
 
 #### 12 Meetings
 
-(1) The chairperson—
+<details><summary>Amendment history</summary>
 
-- (a) may, as he or she considers necessary, call meetings of Te Kawai Taumata to—
-  - (i) consider whether any action is necessary under [section 46](#DLM312306) or [section 49(2)](#DLM312309); or
-  - (ii) appoint or remove directors of Te Ohu Kai Moana Trustee Limited under [section 46](#DLM312306) or [section 49(2)](#DLM312309), as the case may be; and
-- (b) must, if requested by at least 2 members, call a meeting of Te Kawai Taumata, provided the meeting relates to a matter referred to in subclause (1)(a).
+- Schedule 8 clause 12: repealed, on 26 July 2026, by [section 100](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801434) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
 
-(2) The chairperson of Te Kawai Taumata must determine the date, time, and place of each meeting of Te Kawai Taumata and must give not less than 10 working days’ written notice to the members and alternate members of—
+</details>
 
-- (a) the date, time, and place of the meeting; and
-- (b) the agenda for the meeting.
-
-(3) Notice need not be given under subclause (2)—
-
-- (a) to a member who for the time being is absent from New Zealand; or
-- (b) in respect of an adjourned meeting.
-
-(4) If all members who are entitled to receive notice give their consent, the requirement to notify a meeting may be waived.
-
-(5) A member who is unable to participate in a meeting must notify that fact to—
-
-- (a) the chairperson; and
-- (b) the appropriate alternate member.
-
-(6) An alternate member may only participate in a meeting if the member is unable to do so.
+*\[Repealed\]*
 
 <a id="DLM1969453"></a>
 
 #### 13 Meeting to remove director
 
-If the chairperson of Te Kawai Taumata (or the deputy chairperson when acting as the chairperson) calls a meeting under [clause 12(1)](#DLM1969452) for the purpose of removing a director of Te Ohu Kai Moana Trustee Limited,—
+<details><summary>Amendment history</summary>
 
-- (a) the director concerned must be given not less than 10 working days’ notice of the meeting and its purpose, and must be given a reasonable opportunity to be heard; and
-- (b) [clause 17(4)](#DLM1969457) does not apply.
+- Schedule 8 clause 13: repealed, on 26 July 2026, by [section 100](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801434) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM1969454"></a>
 
 #### 14 Teleconference meetings
 
-(1) A meeting may be conducted by teleconference or by any means of communication that allows each member or his or her alternate member to participate effectively in the proceedings.
+<details><summary>Amendment history</summary>
 
-(2) All the provisions in this schedule relating to the meetings of Te Kawai Taumata apply to a meeting held in accordance with this clause.
+- Schedule 8 clause 14: repealed, on 26 July 2026, by [section 100](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801434) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM1969455"></a>
 
 #### 15 Conduct of meetings
 
-(1) The chairperson of Te Kawai Taumata must preside at all meetings of Te Kawai Taumata.
+<details><summary>Amendment history</summary>
 
-(2) If the chairperson is not present—
+- Schedule 8 clause 15: repealed, on 26 July 2026, by [section 100](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801434) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
 
-- (a) the deputy chairperson, if present, must preside; or
-- (b) if the deputy chairperson is not present, the members present must elect one of their number to preside.
+</details>
 
-(3) A record must be kept in the minute book of all decisions taken at every meeting, signed by the person presiding at the meeting.
-
-(4) The signed minutes of the proceedings of a meeting are evidence—
-
-- (a) of the proceedings; and
-- (b) unless the contrary is proved, that the meeting was properly convened and the proceedings were properly conducted.
+*\[Repealed\]*
 
 <a id="DLM1969456"></a>
 
 #### 16 Quorum
 
-(1) A quorum for a meeting of Te Kawai Taumata is not fewer than 6 members or alternate members present at the meeting and entitled to vote.
+<details><summary>Amendment history</summary>
 
-(2) No business may be transacted at a meeting of Te Kawai Taumata unless a quorum is present.
+- Schedule 8 clause 16: repealed, on 26 July 2026, by [section 100](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801434) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM1969457"></a>
 
 #### 17 Voting to appoint or remove directors of Te Ohu Kai Moana Trustee Limited
 
-(1) Except as provided in subclause (3),—
+<details><summary>Amendment history</summary>
 
-- (a) each member present has 1 vote; and
-- (b) each alternate member present on behalf of a member has 1 vote.
+- Schedule 8 clause 17: repealed, on 26 July 2026, by [section 100](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801434) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
 
-(2) All decisions relating to the appointment or removal of a director of Te Ohu Kai Moana Trustee Limited must be decided by a majority of the votes cast by the members or alternate members present and entitled to vote.
+</details>
 
-(3) Despite [clause 11(2)](#DLM1969450), in the case of an equality of votes, the chairperson or member presiding has a casting vote.
-
-(4) A written resolution signed by all members is effective for all purposes as a resolution passed at a meeting of Te Kawai Taumata and may comprise more than 1 copy of the resolution, each signed by 1 or more of the members of Te Kawai Taumata.
+*\[Repealed\]*
 
 ### Remuneration
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 26 July 2026, by [section 100](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801434) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
 
 <a id="DLM1969459"></a>
 
 #### 18 Remuneration for members of Te Kawai Taumata
 
-The members and alternate members of Te Kawai Taumata are entitled to receive from Te Ohu Kai Moana Trustee Limited—
+<details><summary>Amendment history</summary>
 
-- (a) remuneration for their attendance at meetings; and
-- (b) reimbursing allowances or actual and reasonable expenses incurred in undertaking the function of Te Kawai Taumata.
+- Schedule 8 clause 18: repealed, on 26 July 2026, by [section 100](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801434) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM1969460"></a>
 
 #### 19 Administration
 
-The chairperson of Te Ohu Kai Moana Trustee Limited, after consultation with the chairperson of Te Kawai Taumata, must include in the annual plan of Te Ohu Kai Moana Trustee Limited a budget for the expenses of Te Kawai Taumata, including a budget for the provision of administrative services.
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 19: repealed, on 26 July 2026, by [section 100](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801434) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM314241"></a>
 
@@ -6306,7 +7911,7 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 ### 1 General
 
-This is a consolidation of the Maori Fisheries Act 2004 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+This is a consolidation of the Māori Fisheries Act 2004 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
@@ -6320,7 +7925,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-[Māori Fisheries Amendment Act 2024](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801210) (2024 No 27)
+[Māori Fisheries Amendment Act 2024](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801210) (2024 No 27) (as amended by [Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026](../2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md#LMS1443254) (2026 No 8))
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
@@ -6331,8 +7936,6 @@ Trusts Act 2019 (2019 No 38): [section 161](../2019/38-trusts-act-2019.md#DLM738
 Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
 
 Judicial Review Procedure Act 2016 (2016 No 50): [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157)
-
-Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
