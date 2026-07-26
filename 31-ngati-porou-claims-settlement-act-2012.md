@@ -9,9 +9,9 @@ assent: "2012-04-05"
 
 # Ngati Porou Claims Settlement Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/31-ngati-porou-claims-settlement-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/31-ngati-porou-claims-settlement-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/31-ngati-porou-claims-settlement-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/31/en/2022-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/31-ngati-porou-claims-settlement-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/31-ngati-porou-claims-settlement-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/31-ngati-porou-claims-settlement-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/31/en/2026-07-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 April 2022
+**Version as at:** 26 July 2026
 
 **Assent:** 5 April 2012
 
@@ -97,7 +97,7 @@ This Act binds the Crown.
 - (a) in [subpart 1](#DLM3549124),—
   - (i) making provision for the reorganisation of the governance arrangements of Ngati Porou by the dissolution of Te Runanga and the Porou Ariki Trust; and
   - (ii) the transfer of the assets and liabilities of Te Runanga to the trustee, Te Runanganui o Ngati Porou Trustee Limited; and
-  - (iii) provisions recognising the status of the trustee under the Maori Fisheries Act 2004 and other matters related to the recognition of the trustee as the mandated iwi organisation for Ngati Porou; and
+  - (iii) provisions recognising the status of the trustee under the [Maori Fisheries Act 2004](../2004/78-maori-fisheries-act-2004.md#DLM311463) and other matters related to the recognition of the trustee as the mandated iwi organisation for Ngati Porou; and
 - (b) in [subpart 2](#DLM3549156), transitional taxation arrangements relevant to the reorganisation referred to in paragraph (a)(i) and (ii); and
 - (c) in [subpart 3](#DLM3549165), the repeal, revocations, and consequential amendments required.
 
@@ -425,7 +425,7 @@ In this Act, unless the context otherwise requires,—
 - (a) in relation to a company, control of the composition of its board of directors; and
 - (b) in relation to another body, control of the composition of the group that would be its board of directors if the body were a company
 
-**Crown** has the meaning given in[section 2(1)](../1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989
+**Crown** has the meaning given in [section 2(1)](../1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989
 
 **Crown body** means—
 
@@ -439,7 +439,7 @@ In this Act, unless the context otherwise requires,—
   - (iv) the New Zealand Railways Corporation; and
 - (e) a subsidiary of, or company related to, a company or body referred to in paragraph (d)
 
-**Crown forest land** has the meaning given in [section 2(1)](../1986/124-state-owned-enterprises-act-1986.md#DLM97382) of the Crown Forest Assets Act 1989
+**Crown forest land** has the meaning given in [section 2(1)](../1989/99-crown-forest-assets-act-1989.md#DLM191774) of the Crown Forest Assets Act 1989
 
 **Crown forestry licence**—
 
@@ -1165,7 +1165,7 @@ Protocols do not restrict—
 (2) The noting of the summary of the conservation protocol is—
 
 - (a) for the purpose of public notice only; and
-- (b) not an amendment to the conservation documents for the purposes of [section 17I](../1987/65-conservation-act-1987.md#DLM104615) of the Conservation Act 1987 or section 46 of the National Parks Act 1980.
+- (b) not an amendment to the conservation documents for the purposes of [section 17I](../1987/65-conservation-act-1987.md#DLM104615) of the Conservation Act 1987 or [section 46](../1980/66-national-parks-act-1980.md#DLM38204) of the National Parks Act 1980.
 
 (3) The conservation protocol does not have the effect of granting, creating, or providing evidence of—
 
@@ -1291,7 +1291,7 @@ In this subpart, **river** (including any tributary)—
 (1) Each relevant consent authority must, for a period of 20 years on and from the effective date, provide the following to the trustee for each resource consent application for an activity within, adjacent to, or directly affecting a statutory area:
 
 - (a) a summary of the application, if the application is received by the consent authority; or
-- (b) a copy of the notice, if the application is served on the consent authority under section 145(10) of the Resource Management Act 1991.
+- (b) a copy of the notice, if the application is served on the consent authority under [section 145(10)](../1991/69-resource-management-act-1991.md#DLM235409) of the Resource Management Act 1991.
 
 (2) The information provided under subsection (1)(a) must be—
 
@@ -1817,7 +1817,7 @@ The registered proprietors of a reserve site must not mortgage, or give a securi
 
 (4) The Minister must not change the name of a reserve site under [section 16(10)](../1977/66-reserves-act-1977.md#DLM444492) of the Reserves Act 1977 without the written consent of the administering body of the site, and [section 16(10A)](../1977/66-reserves-act-1977.md#DLM444492) of that Act does not apply to the proposed change.
 
-(5) In this section, **Board**, **Crown protected area**, **Gazetteer**, and **official geographic name** have the meanings given in section 4 of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008.
+(5) In this section, **Board**, **Crown protected area**, **Gazetteer**, and **official geographic name** have the meanings given in [section 4](../2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md#DLM1065420) of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008.
 
 <a id="DLM3549036"></a>
 
@@ -1884,7 +1884,7 @@ The registered proprietors of a reserve site must not mortgage, or give a securi
 
 #### 87 Authorised person may grant covenant for later creation of computer freehold register
 
-(1) For the purposes of [sections 85](#DLM3549040) and [86](#DLM3549042), the authorised person may grant a covenant to arrange for the later creation of a computer freehold register for any land that is to be transferred to the trustee under section 83.
+(1) For the purposes of [sections 85](#DLM3549040) and [86](#DLM3549042), the authorised person may grant a covenant to arrange for the later creation of a computer freehold register for any land that is to be transferred to the trustee under [section 83](#DLM3549038).
 
 (2) Despite the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md),—
 
@@ -1924,7 +1924,7 @@ The registered proprietors of a reserve site must not mortgage, or give a securi
 - (b) Te Kura Kaupapa Maori o Mangatuna:
 - (c) Whangara School.
 
-(2) If a school site is transferred to the trustee under section 83,—
+(2) If a school site is transferred to the trustee under [section 83](#DLM3549038),—
 
 - (a) despite [section 88(3)(a)](#DLM3549044), the rest of [section 24](../1987/65-conservation-act-1987.md#DLM104699) of the Conservation Act 1987 does not apply to the transfer of the school site; and
 - (b) if a lease relating to all or part of a school site, or a renewal of that lease, terminates or expires without being renewed, then the transfer is no longer exempt from the rest of [section 24](../1987/65-conservation-act-1987.md#DLM104699) of that Act in relation to all or part of the school site.
@@ -2642,7 +2642,15 @@ On and from the commencement of this Act,—
 
 #### 133 Approval of constitutional document
 
-On the commencement of this Act, the trust deed of Te Runanganui is approved by Te Ohu Kai Moana Trustee Limited as the constitutional document of Te Runanganui, as if it were approved under [section 17](../2004/78-maori-fisheries-act-2004.md#DLM312057) of the Maori Fisheries Act 2004.
+(1) On the commencement of this Act, the trust deed of Te Runanganui is approved by Te Ohu Kai Moana Trustee Limited as the constitutional document of Te Runanganui, as if it were approved under [section 17](../2004/78-maori-fisheries-act-2004.md#DLM312057) of the Maori Fisheries Act 2004.
+
+(2) Subsection (1) does not affect or limit the application to the constitutional document of Te Runanganui of [section 17(1A)](../2004/78-maori-fisheries-act-2004.md#DLM312057) of the Māori Fisheries Act 2004 (as inserted by the [Māori Fisheries Amendment Act 2024](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801210)).
+
+<details><summary>Amendment history</summary>
+
+- Section 133(2): inserted, on 26 July 2026, by [section 101](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801436) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
 
 <a id="DLM3549151"></a>
 
@@ -2661,7 +2669,7 @@ On the commencement of this Act, the trust deed of Te Runanganui is approved by 
 
 (1) Without further authorisation than this section, Te Ohu Kai Moana Trustee Ltd is deemed to have taken, and must continue to take, all actions necessary, in accordance with the requirements of the [Maori Fisheries Act 2004](../2004/78-maori-fisheries-act-2004.md#DLM311463),—
 
-- (a) to provide administratively for the matters set out in [section 132](../2004/78-maori-fisheries-act-2004.md#DLM312768) as if those matters were done under the Maori Fisheries Act 2004; and
+- (a) to provide administratively for the matters set out in [section 132](../2004/78-maori-fisheries-act-2004.md#DLM312768) as if those matters were done under the [Maori Fisheries Act 2004](../2004/78-maori-fisheries-act-2004.md#DLM311463); and
 - (b) to make the appropriate changes to the iwi register in accordance with that Act.
 
 (2) Te Ohu Kai Moana Trustee Limited is not liable, and no action may be brought against it, for any act described in Part 7 of the deed of settlement that it does or omits to do, in so far as the act or omission is done or omitted in good faith and with reasonable cause.
@@ -3242,7 +3250,7 @@ A notice by or to an RFR landowner, or an RFR holder under [subpart 5](#DLM35490
   - (ii) at least 2 of the directors, trustees, or office holders, in the case of a notice given by an RFR holder; and
 - (b) addressed to the recipient at the street address, postal address, or fax number—
   - (i) specified for the RFR holder in accordance with the deed of settlement, in the case of a notice to the RFR holder:
-  - (ii) specified by the RFR landowner in an offer made under section 101, or specified in a later notice given to the RFR holder, in the case of a notice by the RFR holder to an RFR landowner:
+  - (ii) specified by the RFR landowner in an offer made under [section 101](#DLM3549088), or specified in a later notice given to the RFR holder, in the case of a notice by the RFR holder to an RFR landowner:
   - (iii) of the national office of LINZ, in the case of a notice given to the chief executive of LINZ under [section 118](#DLM3549110) or [120](#DLM3549112); and
 - (c) given by—
   - (i) delivering it by hand to the recipient’s street address; or
@@ -3281,6 +3289,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Māori Fisheries Amendment Act 2024 (2024 No 27): [section 101](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801436)
 
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
