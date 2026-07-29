@@ -1,5 +1,5 @@
 ---
-title: "Outer Space and High-altitude Activities (Licences and Permits) Regulations 2017"
+title: "Outer Space and High-altitude Activities (Licences, Permits, and Authorisations) Regulations 2017"
 work: "secondary-legislation/pco-drafted/2017/250"
 number: "LI 2017/250"
 made: "2017-08-21"
@@ -8,11 +8,13 @@ gazetted: "2017-08-24"
 
 <a id="DLM7364100"></a>
 
-# Outer Space and High-altitude Activities (Licences and Permits) Regulations 2017
+# Outer Space and High-altitude Activities (Licences, Permits, and Authorisations) Regulations 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/250-outer-space-and-high-altitude-activities-licences-and-permits-regulations-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/250-outer-space-and-high-altitude-activities-licences-and-permits-regulations-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/250-outer-space-and-high-altitude-activities-licences-and-permits-regulations-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/250/en/2025-07-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/250-outer-space-and-high-altitude-activities-licences-and-permits-regulations-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/250-outer-space-and-high-altitude-activities-licences-and-permits-regulations-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/250-outer-space-and-high-altitude-activities-licences-and-permits-regulations-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/250/en/2026-07-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 July 2025
+**Version as at:** 29 July 2026
+
+**Former title:** Outer Space and High-altitude Activities (Licences and Permits) Regulations 2017
 
 Patsy Reddy, Governor-General
 
@@ -28,6 +30,12 @@ Note 4 at the end of this version provides a list of the amendments included in 
 
 These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
+<details><summary>Amendment history</summary>
+
+- Regulations title: amended, on 29 July 2026, by [regulation 4](../2026/95-outer-space-and-high-altitude-activities-licences-permits-and-authorisations.md#LMS1590859) of the Outer Space and High-altitude Activities (Licences, Permits, and Authorisations) Amendment Regulations 2026 (SL 2026/95).
+
+</details>
+
 These regulations are made under [section 88](../../../act/public/2017/29-outer-space-and-high-altitude-activities-act-2017.md#DLM6966562) of the [Outer Space and High-altitude Activities Act 2017](../../../act/public/2017/29-outer-space-and-high-altitude-activities-act-2017.md#DLM6966258)—
 
 - (a) on the advice and with the consent of the Executive Council; and
@@ -39,7 +47,13 @@ These regulations are made under [section 88](../../../act/public/2017/29-outer-
 
 #### 1 Title
 
-These regulations are the Outer Space and High-altitude Activities (Licences and Permits) Regulations 2017.
+These regulations are the Outer Space and High-altitude Activities (Licences, Permits, and Authorisations) Regulations 2017.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 1: amended, on 29 July 2026, by [regulation 4](../2026/95-outer-space-and-high-altitude-activities-licences-permits-and-authorisations.md#LMS1590859) of the Outer Space and High-altitude Activities (Licences, Permits, and Authorisations) Amendment Regulations 2026 (SL 2026/95).
+
+</details>
 
 <a id="DLM7364105"></a>
 
@@ -62,7 +76,8 @@ These regulations come into force on 21 December 2017.
 - (c) in relation to a payload permit, the person or persons applying to hold the payload permit:
 - (d) in relation to an overseas payload permit, the person or persons applying to hold the overseas payload permit:
 - (e) in relation to a facility licence, the person or persons applying to hold the facility licence:
-- (f) in relation to a high-altitude licence, the person or persons applying to hold the high-altitude licence
+- (f) in relation to a high-altitude licence, the person or persons applying to hold the high-altitude licence:
+- (g) in relation to a GBSI activity authorisation, the person or persons applying to hold the GBSI activity authorisation
 
 **chief executive** has the same meaning as in [section 4](../../../act/public/2017/29-outer-space-and-high-altitude-activities-act-2017.md#DLM6966282) of the Act
 
@@ -96,6 +111,7 @@ These regulations come into force on 21 December 2017.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 3(1) **applicant** paragraph (g): inserted, on 29 July 2026, by [regulation 5](../2026/95-outer-space-and-high-altitude-activities-licences-permits-and-authorisations.md#LMS1590861) of the Outer Space and High-altitude Activities (Licences, Permits, and Authorisations) Amendment Regulations 2026 (SL 2026/95).
 - Regulation 3(1) **protective security arrangements**: revoked, on 29 July 2025, by [section 27](../../../act/public/2025/38-outer-space-and-high-altitude-activities-amendment-act-2025.md#LMS1444952) of the Outer Space and High-altitude Activities Amendment Act 2025 (2025 No 38).
 
 </details>
@@ -116,18 +132,24 @@ The transitional, savings, and related provisions (if any) set out in [Schedule 
 
 #### 5 How application must be made
 
-An application to the Minister under [section 8](../../../act/public/2017/29-outer-space-and-high-altitude-activities-act-2017.md#DLM6966444), [16](../../../act/public/2017/29-outer-space-and-high-altitude-activities-act-2017.md#DLM6966453), [24](../../../act/public/2017/29-outer-space-and-high-altitude-activities-act-2017.md#DLM6966462), [32](../../../act/public/2017/29-outer-space-and-high-altitude-activities-act-2017.md#DLM6966471), [39](../../../act/public/2017/29-outer-space-and-high-altitude-activities-act-2017.md#DLM6966479), or [46](../../../act/public/2017/29-outer-space-and-high-altitude-activities-act-2017.md#DLM6966489) of the Act must—
+An application to the Minister under [section 8](../../../act/public/2017/29-outer-space-and-high-altitude-activities-act-2017.md#DLM6966444), [16](../../../act/public/2017/29-outer-space-and-high-altitude-activities-act-2017.md#DLM6966453), [24](../../../act/public/2017/29-outer-space-and-high-altitude-activities-act-2017.md#DLM6966462), [32](../../../act/public/2017/29-outer-space-and-high-altitude-activities-act-2017.md#DLM6966471), [39](../../../act/public/2017/29-outer-space-and-high-altitude-activities-act-2017.md#DLM6966479), [46](../../../act/public/2017/29-outer-space-and-high-altitude-activities-act-2017.md#DLM6966489), or [49B](../../../act/public/2017/29-outer-space-and-high-altitude-activities-act-2017.md#LMS1461714) of the Act must—
 
 - (a) be in writing and in English; and
 - (b) be lodged with the chief executive—
   - (i) by post; or
   - (ii) by electronic means.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 5: amended, on 29 July 2026, by [regulation 6](../2026/95-outer-space-and-high-altitude-activities-licences-permits-and-authorisations.md#LMS1590862) of the Outer Space and High-altitude Activities (Licences, Permits, and Authorisations) Amendment Regulations 2026 (SL 2026/95).
+
+</details>
+
 <a id="DLM7364121"></a>
 
 #### 6 Content of applications
 
-(1) An application to the Minister under [section 8](../../../act/public/2017/29-outer-space-and-high-altitude-activities-act-2017.md#DLM6966444), [16](../../../act/public/2017/29-outer-space-and-high-altitude-activities-act-2017.md#DLM6966453), [24](../../../act/public/2017/29-outer-space-and-high-altitude-activities-act-2017.md#DLM6966462), [32](../../../act/public/2017/29-outer-space-and-high-altitude-activities-act-2017.md#DLM6966471), [39](../../../act/public/2017/29-outer-space-and-high-altitude-activities-act-2017.md#DLM6966479), or [46](../../../act/public/2017/29-outer-space-and-high-altitude-activities-act-2017.md#DLM6966489) of the Act must contain—
+(1) An application to the Minister under [section 8](../../../act/public/2017/29-outer-space-and-high-altitude-activities-act-2017.md#DLM6966444), [16](../../../act/public/2017/29-outer-space-and-high-altitude-activities-act-2017.md#DLM6966453), [24](../../../act/public/2017/29-outer-space-and-high-altitude-activities-act-2017.md#DLM6966462), [32](../../../act/public/2017/29-outer-space-and-high-altitude-activities-act-2017.md#DLM6966471), [39](../../../act/public/2017/29-outer-space-and-high-altitude-activities-act-2017.md#DLM6966479), [46](../../../act/public/2017/29-outer-space-and-high-altitude-activities-act-2017.md#DLM6966489), or [49B](../../../act/public/2017/29-outer-space-and-high-altitude-activities-act-2017.md#LMS1461714) of the Act must contain—
 
 - (a) the information required under any of [regulations 7 to 11](#DLM7364123); and
 - (b) a statement that confirms that the contents of the application are true and accurate.
@@ -146,6 +168,12 @@ An application to the Minister under [section 8](../../../act/public/2017/29-out
 - (b) the Minister can obtain from another source.
 
 (5) An applicant who withholds information under subclause (4) must state the reason for withholding the information.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6(1): amended, on 29 July 2026, by [regulation 7](../2026/95-outer-space-and-high-altitude-activities-licences-permits-and-authorisations.md#LMS1590863) of the Outer Space and High-altitude Activities (Licences, Permits, and Authorisations) Amendment Regulations 2026 (SL 2026/95).
+
+</details>
 
 ### Information requirements
 
@@ -181,6 +209,18 @@ An application for a high-altitude licence under [section 46](../../../act/publi
 
 - (a) that is an aircraft, the information described in [Schedule 2](#DLM7364136) and [Part 1](#DLM7364158) of Schedule 6:
 - (b) that is not an aircraft, the information described in [Schedule 2](#DLM7364136) and [Parts 1](#DLM7364158) and [2](#DLM7364162) of Schedule 6.
+
+<a id="LMS1649918"></a>
+
+#### 10A Information required for GBSI activity authorisation application
+
+An application for a GBSI activity authorisation under [section 49B](../../../act/public/2017/29-outer-space-and-high-altitude-activities-act-2017.md#LMS1461714) of the Act must contain the information described in [Schedules 2](#DLM7364136) and [6A](#LMS1649966).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10A: inserted, on 29 July 2026, by [regulation 8](../2026/95-outer-space-and-high-altitude-activities-licences-permits-and-authorisations.md#LMS1590865) of the Outer Space and High-altitude Activities (Licences, Permits, and Authorisations) Amendment Regulations 2026 (SL 2026/95).
+
+</details>
 
 ### Application process if applicant seeks to have Minister treat licence, permit, or other authorisation granted or likely to be granted outside New Zealand as satisfying criteria
 
@@ -267,11 +307,40 @@ Every infringement notice in respect of an infringement offence against the Act 
 
 There are no transitional, savings, or related provisions relating to these regulations as made.
 
+<a id="LMS1649928"></a>
+
+## Part 2 Provision relating to Outer Space and High-altitude Activities (Licences, Permits, and Authorisations) Amendment Regulations 2026
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 2: inserted, on 29 July 2026, by [regulation 9](../2026/95-outer-space-and-high-altitude-activities-licences-permits-and-authorisations.md#LMS1590866) of the Outer Space and High-altitude Activities (Licences, Permits, and Authorisations) Amendment Regulations 2026 (SL 2026/95).
+
+</details>
+
+<a id="LMS1649927"></a>
+
+#### 1 References to previous Title
+
+Every reference in any legislation and in any document to the Outer Space and High-altitude Activities (Licences and Permits) Regulations 2017 must, unless the context otherwise provides, be read as a reference to the [Outer Space and High-altitude Activities (Licences, Permits, and Authorisations) Regulations 2017](#DLM7364100).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 1: inserted, on 29 July 2026, by [regulation 9](../2026/95-outer-space-and-high-altitude-activities-licences-permits-and-authorisations.md#LMS1590866) of the Outer Space and High-altitude Activities (Licences, Permits, and Authorisations) Amendment Regulations 2026 (SL 2026/95).
+
+</details>
+
 <a id="DLM7364136"></a>
 
-## Schedule 2 Information required for any licence or permit application
+## Schedule 2 Information required for any licence, permit, or authorisation application
 
-[rr 7](#DLM7364123), [8](#DLM7364124), [9](#DLM7364125), [10](#DLM7364126), [11](#DLM7401500)
+[rr 7](#DLM7364123), [8](#DLM7364124), [9](#DLM7364125), [10](#DLM7364126), [10A](#LMS1649918), [11](#DLM7401500)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 heading: amended, on 29 July 2026, by [regulation 10(1)](../2026/95-outer-space-and-high-altitude-activities-licences-permits-and-authorisations.md#LMS1590867) of the Outer Space and High-altitude Activities (Licences, Permits, and Authorisations) Amendment Regulations 2026 (SL 2026/95).
+- Schedule 2 heading: amended, on 29 July 2026, by [regulation 10(2)](../2026/95-outer-space-and-high-altitude-activities-licences-permits-and-authorisations.md#LMS1590867) of the Outer Space and High-altitude Activities (Licences, Permits, and Authorisations) Amendment Regulations 2026 (SL 2026/95).
+
+</details>
 
 ### Applicant’s details
 
@@ -993,6 +1062,150 @@ A safety case that—
   - (iv) is understandable by workers, visitors, and other people who are likely to be affected (to the extent necessary for them to fulfil their roles under the plan); and
   - (v) provides for the testing, review, and updating of emergency procedures, including the frequency of any testing, review, and updating.
 
+<a id="LMS1649966"></a>
+
+## Schedule 6A Information required for GBSI activity authorisation application
+
+[r 10A](#LMS1649918)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6A: inserted, on 29 July 2026, by [regulation 11](../2026/95-outer-space-and-high-altitude-activities-licences-permits-and-authorisations.md#LMS1590868) of the Outer Space and High-altitude Activities (Licences, Permits, and Authorisations) Amendment Regulations 2026 (SL 2026/95).
+
+</details>
+
+### Infrastructure details
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 29 July 2026, by [regulation 11](../2026/95-outer-space-and-high-altitude-activities-licences-permits-and-authorisations.md#LMS1590868) of the Outer Space and High-altitude Activities (Licences, Permits, and Authorisations) Amendment Regulations 2026 (SL 2026/95).
+
+</details>
+
+<a id="LMS1649957"></a>
+
+#### 1
+
+The location of the GBSI.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6A clause 1: inserted, on 29 July 2026, by [regulation 11](../2026/95-outer-space-and-high-altitude-activities-licences-permits-and-authorisations.md#LMS1590868) of the Outer Space and High-altitude Activities (Licences, Permits, and Authorisations) Amendment Regulations 2026 (SL 2026/95).
+
+</details>
+
+<a id="LMS1649958"></a>
+
+#### 2
+
+The nature of the technology that will be used to carry out the regulated activity (for example, optical, radio, or radar).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6A clause 2: inserted, on 29 July 2026, by [regulation 11](../2026/95-outer-space-and-high-altitude-activities-licences-permits-and-authorisations.md#LMS1590868) of the Outer Space and High-altitude Activities (Licences, Permits, and Authorisations) Amendment Regulations 2026 (SL 2026/95).
+
+</details>
+
+<a id="LMS1649959"></a>
+
+#### 3
+
+Details of the equipment that will be used to carry out the regulated activity, including,—
+
+- (a) in the case of radio technology,—
+  - (i) the number and size of the antenna; and
+  - (ii) the frequencies it will transmit or receive on:
+- (b) in the case of optical technology,—
+  - (i) the aperture size of the telescope; and
+  - (ii) the orbital regime it will surveil:
+- (c) in the case of radar technology,—
+  - (i) the number and size of the antenna; and
+  - (ii) the type of radar (for example, phased array or monostatic); and
+  - (iii) how the radar is steered.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6A clause 3: inserted, on 29 July 2026, by [regulation 11](../2026/95-outer-space-and-high-altitude-activities-licences-permits-and-authorisations.md#LMS1590868) of the Outer Space and High-altitude Activities (Licences, Permits, and Authorisations) Amendment Regulations 2026 (SL 2026/95).
+
+</details>
+
+### Details of regulated activity
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 29 July 2026, by [regulation 11](../2026/95-outer-space-and-high-altitude-activities-licences-permits-and-authorisations.md#LMS1590868) of the Outer Space and High-altitude Activities (Licences, Permits, and Authorisations) Amendment Regulations 2026 (SL 2026/95).
+
+</details>
+
+<a id="LMS1649961"></a>
+
+#### 4
+
+If the applicant proposes to operate the GBSI to carry out the regulated activity for their own purposes,—
+
+- (a) a description of the regulated activity; and
+- (b) a description of the relevant space object; and
+- (c) what the space object is being or will be used for.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6A clause 4: inserted, on 29 July 2026, by [regulation 11](../2026/95-outer-space-and-high-altitude-activities-licences-permits-and-authorisations.md#LMS1590868) of the Outer Space and High-altitude Activities (Licences, Permits, and Authorisations) Amendment Regulations 2026 (SL 2026/95).
+
+</details>
+
+<a id="LMS1649962"></a>
+
+#### 5
+
+If the applicant proposes to operate the GBSI to carry out the regulated activity on behalf of or for the benefit of a partner,—
+
+- (a) in the case of a partner who is a research collaborator,—
+  - (i) a description of the regulated activity; and
+  - (ii) partner identity information; and
+  - (iii) a description of the purpose of the research:
+- (b) in the case of a partner who is not a research collaborator,—
+  - (i) a description of the regulated activity; and
+  - (ii) partner identity information.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6A clause 5: inserted, on 29 July 2026, by [regulation 11](../2026/95-outer-space-and-high-altitude-activities-licences-permits-and-authorisations.md#LMS1590868) of the Outer Space and High-altitude Activities (Licences, Permits, and Authorisations) Amendment Regulations 2026 (SL 2026/95).
+
+</details>
+
+### Partner identity information
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 29 July 2026, by [regulation 11](../2026/95-outer-space-and-high-altitude-activities-licences-permits-and-authorisations.md#LMS1590868) of the Outer Space and High-altitude Activities (Licences, Permits, and Authorisations) Amendment Regulations 2026 (SL 2026/95).
+
+</details>
+
+<a id="LMS1649965"></a>
+
+#### 6
+
+In this schedule, **partner identity information** means—
+
+- (a) if the partner is an individual,—
+  - (i) their full name; and
+  - (ii) their nationality; and
+  - (iii) the country they live in:
+- (b) if the partner is a body corporate,—
+  - (i) its name, contact details, and legal form; and
+  - (ii) its registered office address; and
+  - (iii) the unique number assigned to it on incorporation (if any); and
+  - (iv) the country or jurisdiction in which it is incorporated (if not incorporated in New Zealand):
+- (c) if the partner is an entity other than a body corporate,—
+  - (i) its name, contact details, and legal form; and
+  - (ii) its registered office address or principal place of business.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6A clause 6: inserted, on 29 July 2026, by [regulation 11](../2026/95-outer-space-and-high-altitude-activities-licences-permits-and-authorisations.md#LMS1590868) of the Outer Space and High-altitude Activities (Licences, Permits, and Authorisations) Amendment Regulations 2026 (SL 2026/95).
+
+</details>
+
 <a id="DLM7401501"></a>
 
 ## Schedule 7 Information required about licence, permit, or other authorisation granted, or likely to be granted, outside New Zealand
@@ -1160,7 +1373,7 @@ Date of notification in *Gazette*: 24 August 2017.
 
 ### 1 General
 
-This is a consolidation of the Outer Space and High-altitude Activities (Licences and Permits) Regulations 2017 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+This is a consolidation of the Outer Space and High-altitude Activities (Licences, Permits, and Authorisations) Regulations 2017 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
@@ -1173,6 +1386,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Outer Space and High-altitude Activities (Licences, Permits, and Authorisations) Amendment Regulations 2026](../2026/95-outer-space-and-high-altitude-activities-licences-permits-and-authorisations.md#LMS1590853) (SL 2026/95)
 
 Outer Space and High-altitude Activities Amendment Act 2025 (2025 No 38): [Part 2](../../../act/public/2025/38-outer-space-and-high-altitude-activities-amendment-act-2025.md#LMS1438430)
 
