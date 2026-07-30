@@ -10,9 +10,9 @@ gazetted: "2008-08-14"
 
 # Local Government (Auckland Regional Parks) Order 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/254-local-government-auckland-regional-parks-order-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/254-local-government-auckland-regional-parks-order-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/254-local-government-auckland-regional-parks-order-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/254/en/2025-07-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/254-local-government-auckland-regional-parks-order-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/254-local-government-auckland-regional-parks-order-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/254-local-government-auckland-regional-parks-order-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/254/en/2026-07-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 July 2025
+**Version as at:** 30 July 2026
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -26,7 +26,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-This order is administered by the Department of Internal Affairs.
+This order is administered by the Ministry for Cities, Environment, Regions, and Transport.
 
 Pursuant to [section 139](../../../act/public/2002/84-local-government-act-2002.md#DLM172964) of the [Local Government Act 2002](../../../act/public/2002/84-local-government-act-2002.md#DLM170872), Her Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister of Local Government (at the request of the Auckland Regional Council), makes the following order.
 
@@ -65,7 +65,7 @@ The regional parks described in the [Schedule](#DLM1472607) are protected in per
 | **Atiu Creek Farm** |  |  |
 | 284377 | 840.7760 | Lot 2 DP 370114 |
 | All CFR 284376 | 2.3932 | Lot 1 DP 370114 |
-| **Awhitu Regional Park** |  |  |
+| **Āwhitu Regional Park** |  |  |
 | NA1012/4 | 0.2023 | Lots 3 and 4 DP 38497 |
 | NA1012/5 | 3.6869 | Part Lot 2 Deeds Plan O 27 |
 | NA1319/58 | 0.0703 | Lot 1, Block II, Deeds Plan 141 |
@@ -117,6 +117,10 @@ The regional parks described in the [Schedule](#DLM1472607) are protected in per
 | GN C258048.1 (NZ *Gazette* 1991 p 1056) | 2.3522 | Part Allotment 12, Parish of Okura |
 | NA5D/17 | 98.1489 | Lot 1 DP 54616 and Lot 1 DP 54617 |
 | All CFR NA48C/468 | 1.2680 | Lots 1, 2, and 3 DP 46292 |
+| 623240 | 11.6092 | Section 5 SO 460210 |
+| 623240 | 7.2930 | Section 2 SO 460210 |
+| 706005 | 0.3456 | Section 3 SO 460210 |
+| 180350 | 38.4784 | Section 1 SO 70452 |
 | **Mahurangi Regional Park** |  |  |
 | NA106D/214 | 0.6844 | Lot 1 DP 173965 |
 | NA14B/262 | 6.4750 | Lot 1 DP 54981 |
@@ -140,9 +144,20 @@ The regional parks described in the [Schedule](#DLM1472607) are protected in per
 | GN 039735.1 (NZ *Gazette* 1973 p 941) | 71.5282 | Lots 2 and 3 DP 28362 |
 | GN B070522.1 (NZ *Gazette* 1982 p 1630) | 4.2480 | Part Tungutu Block, shown marked “A” on SO 55574 |
 | GN B256732.1 (NZ *Gazette* 1984 p 12) | 10.8890 | Part Tungutu Block |
-| **Omana Regional Park** |  |  |
+| 877233 | 91.9040 | Lot 2 DP 533576 |
+| 788131 | 0.0267 | Section 1 SO Plan 498301 |
+| 765833 | 0.1492 | Section 216, Village of Mahurangi |
+| NA1044/197 (part cancelled) | 0.2765 | Allotments 212 and 213, Village of Mahurangi |
+| NZ *Gazette* 2022-In1557 | 0.6197 | Lot 15 DP 44711 |
+| NA7A/341 | 20.3355 | Lot 1 DP 28362 |
+| **Ōmana Regional Park** |  |  |
 | GN A550846 (NZ *Gazette* 1971 p 711) | 40.3350 | Lots 73, 74, 75, 76, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 243, 244 and Part Lot 242 DP 20293 and Lot 1 DP 25802 |
-| **Pakiri** |  |  |
+| NA1160/42 | 1.2709 | Part Allotment 79, Parish of Maraetai |
+| NZ *Gazette* 1963 p 610 | 0.1292 | Closed Road SO 43591 |
+| **Ōrere Point Regional Park—Ara Tawhitokino** |  |  |
+| NA84B/529 | 1.4802 | Lot 1 DP 142191 |
+| NA820/84 | 2.8113 | Part Lot 1 DP 23701 |
+| **Pākiri Regional Park** |  |  |
 | All CFR 50245 | 11.6416 | Lot 7 DP 175860 and Lot 1 DP 312790 |
 | All CFR 50248 | 4.4515 | Lot 4 DP 312790 |
 | All CFR 50249 | 4.0005 | Lot 5 DP 312790 |
@@ -156,6 +171,12 @@ The regional parks described in the [Schedule](#DLM1472607) are protected in per
 | All CFR NA42B/3 | 34.2100 | Part Allotment NW33, Parish of Pakiri |
 | All CFR NA42B/4 | 0.6900 | Part Allotment SE33, Parish of Pakiri |
 | All CFR NA86/132 | 16.8273 | Allotment 44, Parish of Pakiri (DP 1829) |
+| NA116C/119 | 8.5960 | Lot 3 DP 117489 |
+| NA116C/119 | 0.0609 | Lot 1 DP 185887 |
+| NA116C/119 | 20.8520 | Lot 2 DP 117489 |
+| **Platt Arboretum** |  |  |
+| NA56C/1043 | 2.4579 | Lot 12 DP 102715 |
+| NA56C/1042 | 3.1720 | Lot 11 DP 102715 |
 | **Scandrett Regional Park** |  |  |
 | NA132B/663 | 48.0000 | Lot 1 DP 203800 |
 | **Shakespear Regional Park** |  |  |
@@ -163,7 +184,7 @@ The regional parks described in the [Schedule](#DLM1472607) are protected in per
 | NA80D/628 | 372.4000 | Allotments 246, 247, and 255 and Part Allotments 237, 245, 248, 249, 250, 251, 252, and 339, Parish of Waiwera, and Part Allotment 1, Parish of Waiwera (Part Land on DP 2187) |
 | NA91D/361 | 0.4460 | Section 1 SO 61911 |
 | All CFR NA48C/469 | 3.0883 | Lot 1 DP 48098 |
-| **Tapapakanga Regional Park** |  |  |
+| **Tāpapakanga Regional Park** |  |  |
 | NA1188/55 | 2.5910 | Lot 2 DP 41511 |
 | NA2D/1176 | 6.9302 | Part Tapapakanga 1A and 1C Blocks (Part Land on DP 25380) |
 | NA43B/345 | 36.6432 | Part Tapapakanga 1C and 2 Blocks (Part Land on DP 25380) |
@@ -177,24 +198,50 @@ The regional parks described in the [Schedule](#DLM1472607) are protected in per
 | GN C011841.1 (NZ *Gazette* 1989 p 2234) | 36.3208 | Parts Tapapakanga 2 Block, shown marked “A”, “B”, “C”, and “D” on SO 63362 |
 | GN D591202.1 (NZ *Gazette* 2001 p 676) | 0.2163 | Section 1 SO 70286 |
 | All CFR NA93D/630 | 26.8718 | Parts Wharekawa 4C4A Block and Sections 7 and 8, Block II, Orere Survey District |
-| **Tawharanui Regional Park** |  |  |
+| **Tāwharanui Regional Park** |  |  |
 | NA23C/787 | 5.1377 | Lot 1 DP 68181 |
 | NA23C/788 | 10.1426 | Lot 2 DP 68181 |
 | NA23C/789 | 10.2560 | Lot 3 DP 68181 |
 | NA35A/470 | 562.8733 | Part Tawharanui Block, Part Lot 1 DP 38965, and Lot 1 DP 55879 |
-| **Tawhitikino Regional Park** |  |  |
+| **Tawhitokino Regional Park** |  |  |
 | NA967/157 | 4.0721 | Lot 1 DP 36861 |
-| **Te Arai** |  |  |
+| **Te Ārai Regional Park** |  |  |
 | All CFR 227231 (Limited as to Parcels) | 49.8460 | Lots 30 and 31 DP 355691 |
-| **Te Muri** |  |  |
+| 970636 (part) | 0.4975 | Lot 303 DP 547805 |
+| 970636 (part) | 3.5010 | Lot 2 DP 138522 |
+| 970636 (part) | 143.3600 | Lot 300 DP 547805 |
+| 970636 (part) | 5.2312 | Lot 3 DP 138522 |
+| 970636 (part) | 1.2559 | Lot 4 DP 138522 |
+| NA16B/668 (Limited as to Parcels) | 8.5237 | Lot 1 DP 59556 |
+| NA1121/251 | 2.5268 | Allotment 320, Parish of Mangawhai |
+| NA22D/204 | 15.2288 | Lot 1 DP 66227 |
+| NA12B/277 | 2.0243 | Part Allotment 20, Parish of Mangawhai |
+| 709395 | 0.0327 | Lot 303 DP 483489 |
+| 701935 | 68.4523 | Lot 302 DP 483489 |
+| 701934 | 124.9023 | Lot 301 DP 483489 |
+| 709394 | 23.5809 | Lot 300 DP 483489 |
+| **Te Muri Regional Park** |  |  |
 | All CFR NA18C/770 (Limited as to Parcels) | 381.1617 | Part Puhoi Block |
 | All CFR NA106D/215 | 0.6096 | Lot 2 DP 173965 |
-| **Te Rau Puriri** |  |  |
+| NA26A/816 | 5.6276 | Lot 2 DP 62419 |
+| Proclamation A477601 | 7.7901 | Lot 3 DP 54981 |
+| NA14B/262 | 6.4750 | Lot 1 DP 54981 |
+| NA6B/697 | 7.8914 | Lot 2 DP 54981 |
+| NA26A/815 | 20.0395 | Part Lot 1 DP 62419 |
+| NA35C/500 | 0.2130 | Section 2, Block IV, Waiwera Survey District |
+| NA26A/818 | 15.3780 | Noke Noke Block |
+| NA106D/214 | 0.6844 | Lot 1 DP 173965 |
+| **Te Rau Pūriri Regional Park** |  |  |
 | All CFR NA110D/724 | 58.8329 | Lots 2 and 6 DP 179864 |
 | All CFR NA110D/725 | 16.2923 | Lot 3 DP 179864 |
 | All CFR NA110D/726 | 13.0841 | Lot 5 DP 179864 |
 | All CFR NA110D/727 | 55.3873 | Lot 7 DP 179864 |
 | All CFR NA110D/728 | 82.0481 | Lot 8 DP 179864 |
+| NA110D/729 | 4.9806 | Lot 9 DP 179864 |
+| NA127C/675 | 1.0000 | Lot 4 DP 198815 |
+| NA127C/672 | 1.7210 | Lot 1 DP 198815 |
+| 503014 | 3.8261 | Lot 1 DP 426156 |
+| 503015 | 11.3777 | Lot 2 DP 426156 |
 | **Waharau Regional Park** |  |  |
 | NA16D/1279 | 0.2112 | Wharekawa 4B3C2C Block |
 | NA17D/1065 | 0.0822 | Lot 1 DP 61800 |
@@ -204,7 +251,7 @@ The regional parks described in the [Schedule](#DLM1472607) are protected in per
 | NA20B/790 | 48.3248 | Wharekawa 4B3C2A Block |
 | NA26A/959 | 117.2956 | Part Wharekawa 4B1A Block |
 | GN A536900 (NZ *Gazette* 1971 p 285) | 3.0981 | Lots 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 34, 35, 36, 37, and 38 DP 60035 |
-| **Waitakere Ranges Regional Park** |  |  |
+| **Waitākere Ranges Regional Park** |  |  |
 | NA1025/7 | 0.1454 | Lot 57 DP 21508 |
 | NA1046/194 | 2.0411 | Part Lot 1 DP 36910 |
 | NA1052/242 | 20.7818 | Part Lot 2 DP 17775 |
@@ -474,6 +521,8 @@ The regional parks described in the [Schedule](#DLM1472607) are protected in per
 | All CFR NA35A/956 (Limited as to Parcels) | 51.7997 | Allotment 86, Parish of Waitakere |
 | All CFR 193580 | 20.4154 | Lot 200 DP347095 |
 | GN B116049.1 (NZ *Gazette* 1982 p 3115) | 0.6474 | Part Lot 5 DP 84902, shown marked “A” on SO 56310 |
+| 1152181 (part) | 1.6300 | Section 1 SO 575391 |
+| 1152181 (part) | 0.7964 | Section 3 SO 575391 |
 | **Waitawa Regional Park** |  |  |
 | NA1C/1059 | 182.4712 | Section 4, Block V, Wairoa Survey District, Parts Mataitai 3 and Waitawa Blocks (Part Land on DP 16450), Lot 2 DP 27540, Lots 1, 2, and 3 DP 27722, Lots 1 and 2 DP 31198, Lot 1 DP 45518, and Part Waitawa Block (Part Land on DP 17785) |
 | NA4B/22 | 0.0268 | Section 5, Block V, Wairoa Survey District |
@@ -488,12 +537,32 @@ The regional parks described in the [Schedule](#DLM1472607) are protected in per
 | **Whakanewha Regional Park** |  |  |
 | 85497 | 58.9800 | Lot 1 DP 321424 |
 | NA97C/117 | 188.1300 | Lot 2 DP 161747 |
-| **Whakatiwai Regional Park** |  |  |
+| **Whakatīwai Regional Park** |  |  |
 | NA19C/633 | 123.8338 | Lot 1 DP 61272 |
 | NA19C/634 | 199.9147 | Part Wharekawa 5B North 8 Block |
 
 <details><summary>Amendment history</summary>
 
+- Schedule: amended, on 30 July 2026, by [clause 4(1)](../2026/206-local-government-auckland-regional-parks-amendment-order-2026.md#LMS1624005) of the Local Government (Auckland Regional Parks) Amendment Order 2026 (SL 2026/206).
+- Schedule: amended, on 30 July 2026, by [clause 4(2)](../2026/206-local-government-auckland-regional-parks-amendment-order-2026.md#LMS1624005) of the Local Government (Auckland Regional Parks) Amendment Order 2026 (SL 2026/206).
+- Schedule: amended, on 30 July 2026, by [clause 4(3)](../2026/206-local-government-auckland-regional-parks-amendment-order-2026.md#LMS1624005) of the Local Government (Auckland Regional Parks) Amendment Order 2026 (SL 2026/206).
+- Schedule: amended, on 30 July 2026, by [clause 4(4)](../2026/206-local-government-auckland-regional-parks-amendment-order-2026.md#LMS1624005) of the Local Government (Auckland Regional Parks) Amendment Order 2026 (SL 2026/206).
+- Schedule: amended, on 30 July 2026, by [clause 4(5)(a)](../2026/206-local-government-auckland-regional-parks-amendment-order-2026.md#LMS1624005) of the Local Government (Auckland Regional Parks) Amendment Order 2026 (SL 2026/206).
+- Schedule: amended, on 30 July 2026, by [clause 4(5)(b)](../2026/206-local-government-auckland-regional-parks-amendment-order-2026.md#LMS1624005) of the Local Government (Auckland Regional Parks) Amendment Order 2026 (SL 2026/206).
+- Schedule: amended, on 30 July 2026, by [clause 4(6)(a)](../2026/206-local-government-auckland-regional-parks-amendment-order-2026.md#LMS1624005) of the Local Government (Auckland Regional Parks) Amendment Order 2026 (SL 2026/206).
+- Schedule: amended, on 30 July 2026, by [clause 4(6)(b)](../2026/206-local-government-auckland-regional-parks-amendment-order-2026.md#LMS1624005) of the Local Government (Auckland Regional Parks) Amendment Order 2026 (SL 2026/206).
+- Schedule: amended, on 30 July 2026, by [clause 4(7)](../2026/206-local-government-auckland-regional-parks-amendment-order-2026.md#LMS1624005) of the Local Government (Auckland Regional Parks) Amendment Order 2026 (SL 2026/206).
+- Schedule: amended, on 30 July 2026, by [clause 4(8)](../2026/206-local-government-auckland-regional-parks-amendment-order-2026.md#LMS1624005) of the Local Government (Auckland Regional Parks) Amendment Order 2026 (SL 2026/206).
+- Schedule: amended, on 30 July 2026, by [clause 4(9)](../2026/206-local-government-auckland-regional-parks-amendment-order-2026.md#LMS1624005) of the Local Government (Auckland Regional Parks) Amendment Order 2026 (SL 2026/206).
+- Schedule: amended, on 30 July 2026, by [clause 4(10)(a)](../2026/206-local-government-auckland-regional-parks-amendment-order-2026.md#LMS1624005) of the Local Government (Auckland Regional Parks) Amendment Order 2026 (SL 2026/206).
+- Schedule: amended, on 30 July 2026, by [clause 4(10)(b)](../2026/206-local-government-auckland-regional-parks-amendment-order-2026.md#LMS1624005) of the Local Government (Auckland Regional Parks) Amendment Order 2026 (SL 2026/206).
+- Schedule: amended, on 30 July 2026, by [clause 4(11)(a)](../2026/206-local-government-auckland-regional-parks-amendment-order-2026.md#LMS1624005) of the Local Government (Auckland Regional Parks) Amendment Order 2026 (SL 2026/206).
+- Schedule: amended, on 30 July 2026, by [clause 4(11)(b)](../2026/206-local-government-auckland-regional-parks-amendment-order-2026.md#LMS1624005) of the Local Government (Auckland Regional Parks) Amendment Order 2026 (SL 2026/206).
+- Schedule: amended, on 30 July 2026, by [clause 4(12)(a)](../2026/206-local-government-auckland-regional-parks-amendment-order-2026.md#LMS1624005) of the Local Government (Auckland Regional Parks) Amendment Order 2026 (SL 2026/206).
+- Schedule: amended, on 30 July 2026, by [clause 4(12)(b)](../2026/206-local-government-auckland-regional-parks-amendment-order-2026.md#LMS1624005) of the Local Government (Auckland Regional Parks) Amendment Order 2026 (SL 2026/206).
+- Schedule: amended, on 30 July 2026, by [clause 4(13)(a)](../2026/206-local-government-auckland-regional-parks-amendment-order-2026.md#LMS1624005) of the Local Government (Auckland Regional Parks) Amendment Order 2026 (SL 2026/206).
+- Schedule: amended, on 30 July 2026, by [clause 4(13)(b)](../2026/206-local-government-auckland-regional-parks-amendment-order-2026.md#LMS1624005) of the Local Government (Auckland Regional Parks) Amendment Order 2026 (SL 2026/206).
+- Schedule: amended, on 30 July 2026, by [clause 4(14)](../2026/206-local-government-auckland-regional-parks-amendment-order-2026.md#LMS1624005) of the Local Government (Auckland Regional Parks) Amendment Order 2026 (SL 2026/206).
 - Schedule: amended, on 31 July 2025, by [clause 4](../2025/144-local-government-auckland-regional-parks-amendment-order-2025.md#LMS1448687) of the Local Government (Auckland Regional Parks) Amendment Order 2025 (SL 2025/144).
 - Schedule: amended, on 12 November 2018, by [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Schedule: amended, on 22 May 2014, by [clause 4](../2014/135-local-government-auckland-regional-parks-amendment-order-2014.md#DLM6064407) of the Local Government (Auckland Regional Parks) Amendment Order 2014 (LI 2014/135).
@@ -532,6 +601,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Local Government (Auckland Regional Parks) Amendment Order 2026](../2026/206-local-government-auckland-regional-parks-amendment-order-2026.md#LMS1623991) (SL 2026/206)
 
 [Local Government (Auckland Regional Parks) Amendment Order 2025](../2025/144-local-government-auckland-regional-parks-amendment-order-2025.md#LMS1448680) (SL 2025/144)
 
