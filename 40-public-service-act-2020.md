@@ -9,9 +9,9 @@ assent: "2020-08-06"
 
 # Public Service Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/40-public-service-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/40-public-service-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/40-public-service-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/40/en/2026-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/40-public-service-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/40-public-service-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/40-public-service-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/40/en/2026-07-30B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2026
+**Version as at:** 30 July 2026
 
 **Assent:** 6 August 2020
 
@@ -3305,11 +3305,6 @@ The Treasury
 |  |  | Ministry of Social Development |  |
 |  |  | National Emergency Management Agency |  |
 |  |  | The Treasury |  |
-| Digital Executive Board |  | Department of Internal Affairs | Department of Internal Affairs |
-|  |  | Government Communications Security Bureau |  |
-|  |  | Inland Revenue Department |  |
-|  |  | Public Service Commission |  |
-|  |  | Statistics New Zealand |  |
 | Executive Board for the Elimination of Family Violence and Sexual Violence |  | Department of Corrections | Ministry of Justice |
 |  | Ministry of Education |  |  |
 |  | Ministry of Health |  |  |
@@ -3330,10 +3325,7 @@ The Treasury
 - Schedule 2 Part 3 Climate Change Chief Executives Board: amended, on 1 July 2026, by [clause 5(3)](../../../secondary-legislation/pco-drafted/2026/6-public-service-ministry-for-cities-environment-regions-and-transport-order-2026.md#LMS1571181) of the Public Service (Ministry for Cities, Environment, Regions, and Transport) Order 2026 (SL 2026/6).
 - Schedule 2 Part 3 Climate Change Chief Executives Board: amended, on 1 July 2026, by [clause 5(4)](../../../secondary-legislation/pco-drafted/2026/6-public-service-ministry-for-cities-environment-regions-and-transport-order-2026.md#LMS1571181) of the Public Service (Ministry for Cities, Environment, Regions, and Transport) Order 2026 (SL 2026/6).
 - Schedule 2 Part 3 Climate Change Chief Executives Board: amended, on 12 May 2023, by [clause 4](../../../secondary-legislation/pco-drafted/2023/51-public-service-climate-change-chief-executives-board-order-2023.md#LMS819862) of the Public Service (Climate Change Chief Executives Board) Order 2023 (SL 2023/51).
-- Schedule 2 Part 3 Digital Executive Board: inserted, on 8 September 2022, by [clause 4](../../../secondary-legislation/pco-drafted/2022/227-public-service-digital-executive-board-order-2022.md#LMS726961) of the Public Service (Digital Executive Board) Order 2022 (SL 2022/227).
-- Schedule 2 Part 3 Digital Executive Board: amended, on 28 September 2023, by [clause 4(1)(a)](../../../secondary-legislation/pco-drafted/2023/211-public-service-digital-executive-board-order-2023.md#LMS880684) of the Public Service (Digital Executive Board) Order 2023 (SL 2023/211).
-- Schedule 2 Part 3 Digital Executive Board: amended, on 28 September 2023, by [clause 4(1)(b)](../../../secondary-legislation/pco-drafted/2023/211-public-service-digital-executive-board-order-2023.md#LMS880684) of the Public Service (Digital Executive Board) Order 2023 (SL 2023/211).
-- Schedule 2 Part 3 Digital Executive Board: amended, on 28 September 2023, by [clause 4(2)](../../../secondary-legislation/pco-drafted/2023/211-public-service-digital-executive-board-order-2023.md#LMS880684) of the Public Service (Digital Executive Board) Order 2023 (SL 2023/211).
+- Schedule 2 Part 3 Digital Executive Board: repealed, on 30 July 2026, by [clause 4](../../../secondary-legislation/pco-drafted/2026/201-public-service-digital-executive-board-disestablishment-order-2026.md#LMS1572391) of the Public Service (Digital Executive Board Disestablishment) Order 2026 (SL 2026/201).
 - Schedule 2 Part 3 Executive Board for the Elimination of Family Violence and Sexual Violence: inserted, on 24 March 2022, by [clause 4](../../../secondary-legislation/pco-drafted/2022/25-public-service-executive-board-for-the-elimination-of-family-violence-and.md#LMS635892) of the Public Service (Executive Board for the Elimination of Family Violence and Sexual Violence) Order 2022 (SL 2022/25).
 - Schedule 2 Part 3 Spatial Planning Board: repealed, on 30 June 2024, by [clause 4](../../../secondary-legislation/pco-drafted/2024/62-public-service-spatial-planning-board-disestablishment-order-2024.md#LMS951533) of the Public Service (Spatial Planning Board Disestablishment) Order 2024 (SL 2024/62).
 - Schedule 2 Part 3 Strategic Planning Reform Board: repealed, on 1 July 2023, by [clause 4](../../../secondary-legislation/pco-drafted/2023/72-public-service-spatial-planning-board-order-2023.md#LMS825887) of the Public Service (Spatial Planning Board) Order 2023 (SL 2023/72).
@@ -4112,12 +4104,14 @@ A request to the Commissioner under [clause 17](#LMS231164) must contain suffici
 |  |  |
 | --- | --- |
 | **Functional chief executive** | **Host department** |
+| Chief Executive for Digital Government | Public Service Commission |
 | Chief Executive for the Government’s Response to the Royal Commission’s Report into Historical Abuse in Care | Public Service Commission |
 | Chief Executive for School Property | Ministry of Education |
 
 <details><summary>Amendment history</summary>
 
 - Schedule 5 Chief Executive, Cyclone Recovery: repealed, on 1 July 2025, by [clause 4](../../../secondary-legislation/pco-drafted/2025/80-public-service-disestablishment-of-chief-executive-cyclone-recovery-order-2025.md#LMS1435316) of the Public Service (Disestablishment of Chief Executive, Cyclone Recovery) Order 2025 (SL 2025/80).
+- Schedule 5 Chief Executive for Digital Government: inserted, on 30 July 2026, by [clause 5(1)](../../../secondary-legislation/pco-drafted/2026/200-public-service-chief-executive-for-digital-government-order-2026.md#LMS1572324) of the Public Service (Chief Executive for Digital Government) Order 2026 (SL 2026/200).
 - Schedule 5 Chief Executive for the Government’s Response to the Royal Commission’s Report into Historical Abuse in Care: inserted, on 14 October 2024, by [clause 5](../../../secondary-legislation/pco-drafted/2024/194-public-service-chief-executive-for-the-governments-response-to-the-royal.md#LMS988740) of the Public Service (Chief Executive for the Government’s Response to the Royal Commission’s Report into Historical Abuse in Care) Order 2024 (SL 2024/194).
 - Schedule 5 Chief Executive for School Property: inserted, on 16 December 2024, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/226-public-service-chief-executive-for-school-property-order-2024.md) of the Public Service (Chief Executive for School Property) Order 2024 (SL 2024/226).
 - Schedule 5 No functional chief executive roles have been established as at the date of enactment: repealed, on 16 March 2023, by [clause 5(1)](../../../secondary-legislation/pco-drafted/2023/25-public-service-chief-executive-cyclone-recovery-order-2023.md#LMS821774) of the Public Service (Chief Executive, Cyclone Recovery) Order 2023 (SL 2023/25).
@@ -5037,6 +5031,10 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+[Public Service (Digital Executive Board Disestablishment) Order 2026](../../../secondary-legislation/pco-drafted/2026/201-public-service-digital-executive-board-disestablishment-order-2026.md#LMS1572385) (SL 2026/201)
+
+Public Service (Chief Executive for Digital Government) Order 2026 (SL 2026/200): [clause 5](../../../secondary-legislation/pco-drafted/2026/200-public-service-chief-executive-for-digital-government-order-2026.md#LMS1572324)
+
 Public Service Amendment Act 2026 (2026 No 23): [Part 1](../2026/23-public-service-amendment-act-2026.md#LMS1461346)
 
 Environment (Disestablishment of Ministry for the Environment) Amendment Act 2026 (2026 No 22): [section 18](../2026/22-environment-disestablishment-of-ministry-for-the-environment-amendment-act-2026.md#LMS1573413)
@@ -5071,15 +5069,11 @@ Public Service (Chief Executive for the Government’s Response to the Royal Com
 
 [Public Service (Ministry for Regulation) Order 2024](../../../secondary-legislation/pco-drafted/2024/5-public-service-ministry-for-regulation-order-2024.md#LMS936793) (SL 2024/5)
 
-[Public Service (Digital Executive Board) Order 2023](../../../secondary-legislation/pco-drafted/2023/211-public-service-digital-executive-board-order-2023.md#LMS880677) (SL 2023/211)
-
 [Public Service (Spatial Planning Board) Order 2023](../../../secondary-legislation/pco-drafted/2023/72-public-service-spatial-planning-board-order-2023.md#LMS825880) (SL 2023/72)
 
 [Public Service (Climate Change Chief Executives Board) Order 2023](../../../secondary-legislation/pco-drafted/2023/51-public-service-climate-change-chief-executives-board-order-2023.md#LMS819855) (SL 2023/51)
 
 [Public Service (Chief Executive, Cyclone Recovery) Order 2023](../../../secondary-legislation/pco-drafted/2023/25-public-service-chief-executive-cyclone-recovery-order-2023.md#LMS821766) (SL 2023/25)
-
-[Public Service (Digital Executive Board) Order 2022](../../../secondary-legislation/pco-drafted/2022/227-public-service-digital-executive-board-order-2022.md#LMS726954) (SL 2022/227)
 
 [Public Service (Climate Change Chief Executives Board) Order 2022](../../../secondary-legislation/pco-drafted/2022/197-public-service-climate-change-chief-executives-board-order-2022.md#LMS706224) (SL 2022/197)
 
