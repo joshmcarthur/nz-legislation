@@ -10,9 +10,9 @@ gazetted: "2017-06-29"
 
 # Health and Safety at Work (Hazardous Substances) Regulations 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/131-health-and-safety-at-work-hazardous-substances-regulations-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/131-health-and-safety-at-work-hazardous-substances-regulations-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/131-health-and-safety-at-work-hazardous-substances-regulations-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/131/en/2025-10-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/131-health-and-safety-at-work-hazardous-substances-regulations-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/131-health-and-safety-at-work-hazardous-substances-regulations-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/131-health-and-safety-at-work-hazardous-substances-regulations-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/131/en/2026-07-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 October 2025
+**Version as at:** 30 July 2026
 
 Patsy Reddy, Governor-General
 
@@ -918,11 +918,20 @@ SR 2001/120 [r 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 <a id="DLM7309723"></a>
 
-#### 1.11 Laboratories
+#### 1.11 Laboratories and laboratory storerooms
 
-(1) These regulations apply to laboratories, subject to subclause (2).
+(1) These regulations apply to laboratories and laboratory storerooms.
 
-(2) [Parts 2 to 17](#DLM7309725) and [19](#DLM7311086) do not apply to a laboratory referred to in [regulation 18.2](#DLM7311061), except as provided in [Part 18](#DLM7311051).
+(2) However, except as provided in [Part 18](#DLM7311051), [Parts 2 to 17](#DLM7309725) and [19](#DLM7311086) do not apply to the following:
+
+- (a) a laboratory to which [Part 18](#DLM7311051) applies (*see* [regulation 18.2](#DLM7311061)):
+- (b) a laboratory storeroom to which [Part 18](#DLM7311051) applies (*see* [regulation 18.2](#DLM7311061)).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 1.11: replaced, on 30 July 2026, by [regulation 4](../2026/207-health-and-safety-at-work-hazardous-substances-amendment-regulations-2026.md#LMS1624427) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2026 (SL 2026/207).
+
+</details>
 
 <a id="DLM7309724"></a>
 
@@ -2250,7 +2259,7 @@ After investigating a matter, and before making a finding against a compliance c
   - (ii) a performance standard; or
   - (iii) a condition of the certifier’s authorisation; or
 - (b) an individual employed or engaged by the certifier to perform the functions of a compliance certifier is not qualified to be authorised; or
-- (c) the certifier, an officer of the certifier , or an individual employed or engaged by the certifier to perform the functions of a compliance certifier is not a fit and proper person to be authorised; or
+- (c) the certifier, an officer of the certifier, or an individual employed or engaged by the certifier to perform the functions of a compliance certifier is not a fit and proper person to be authorised; or
 - (d) in applying for the grant or renewal of authorisation, the certifier—
   - (i) gave information that was false or misleading in a material particular; or
   - (ii) gave information that omitted a matter or thing without which the information was misleading; or
@@ -4622,8 +4631,6 @@ In this Part, unless the context otherwise requires,—
 
 **AS/NZS 5149:2016** means the standard on Refrigeration systems and heat pumps — Safety and environmental requirements (Parts 1 to 4)
 
-**AS/NZS 60079.10.1:2009** means the standard on Explosive atmospheres—Part 10.1: Classification of areas—Explosive gas atmospheres (IEC 60079–10–1)
-
 **AS/NZS 60079.14:2009** means the standard on Explosive atmospheres—Part 14: Electrical installations design, selection and erection (IEC 66079–14)
 
 **auto-ignition temperature**, in relation to any class 2.1.1, 2.1.2, or 3.1 substance, means the minimum temperature at which a mixture of flammable vapour and air, or gas and air, is marginally self-igniting when tested in accordance with—
@@ -4657,6 +4664,12 @@ In this Part, unless the context otherwise requires,—
 **UEL** means upper explosive limit, being the concentration of flammable gas, vapour, or mist in standard air, above which an explosive gas atmosphere will not be formed.
 
 SR 2001/116 [r 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/116-hazardous-substances-classes-1-to-5-controls-regulations-2001.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10.1 **AS/NZS 60079.10.1:2009**: revoked, on 30 July 2026, by [regulation 5](../2026/207-health-and-safety-at-work-hazardous-substances-amendment-regulations-2026.md#LMS1624429) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2026 (SL 2026/207).
+
+</details>
 
 <a id="DLM7310022"></a>
 
@@ -4724,7 +4737,7 @@ SR 2001/116 [r 76](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (1) A PCBU with management or control of work using a class 2.1.1A, 2.1.1B, 2.1.2A, 3.1A, 3.1B, or 3.1C substance at a place within a workplace must ensure that a hazardous area is established at the place that complies with—
 
-- (a) AS/NZS 60079.10.1:2009, if the threshold quantity in that standard for a particular substance is met; or
+- (a) the relevant requirements for hazardous areas in AS/NZS 60079.10.1:2022, being the standard on Explosive atmospheres—Part 10.1: Classification of areas—Explosive gas atmospheres (IEC 60079.10.1:2022), including AS/NZS IEC 60079.10.1:2022 Sup 1:2022; or
 - (b) a relevant safe work instrument that specifies hazardous areas and takes into account the risk of the presence of flammable materials.
 
 (2) This regulation does not apply to low flashpoint diesel, HSNO approval number HSR001447.
@@ -4735,6 +4748,12 @@ SR 2001/116 [r 76](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (b) for any other person, to a fine not exceeding $50,000.
 
 SR 2001/116 [r 58](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/116-hazardous-substances-classes-1-to-5-controls-regulations-2001.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10.6(1)(a): replaced, on 30 July 2026, by [regulation 6](../2026/207-health-and-safety-at-work-hazardous-substances-amendment-regulations-2026.md#LMS1624430) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2026 (SL 2026/207).
+
+</details>
 
 <a id="DLM7310028"></a>
 
@@ -10516,7 +10535,7 @@ In this Part, unless the context otherwise requires,—
 
 **DIN** means Deutsches Institut für Normung e.V. (German Institute for Standardization)
 
-**DIN EN ISO 11363-1:2012-06**  means the standard on Gas cylinders—17E and 25E taper threads for connection of valves to gas cylinders—Part 1: Specifications
+**DIN EN ISO 11363-1:2012-06** means the standard on Gas cylinders—17E and 25E taper threads for connection of valves to gas cylinders—Part 1: Specifications
 
 **dry gas** means a gas having a dew point of less than −40°C at a pressure of 101.3 kPa absolute
 
@@ -12422,7 +12441,7 @@ A relevant safe work instrument may modify the list of design standards for gas 
 
 **relevant PCBU** has the same meaning as in [regulation 17.2](#DLM7310762)
 
-**tank** has the same meaning as in paragraph (b) of the definition of that term in regulation 3(1).
+**tank** has the same meaning as in paragraph (b) of the definition of that term in [regulation 3(1)](#DLM7309406).
 
 (2) A reference in this Part to a tank wagon includes a reference to its tank.
 
@@ -14471,7 +14490,7 @@ Despite [regulation 17.18](#DLM7310921), an above ground stationary tank that co
 
 #### 17.40 Fire-fighting equipment and facilities must be available
 
-(1) A relevant PCBU must ensure that equipment and facilities for fighting a fire are, in accordance with this regulation, available for —
+(1) A relevant PCBU must ensure that equipment and facilities for fighting a fire are, in accordance with this regulation, available for—
 
 - (a) an above ground stationary tank that has a water capacity more than 12 000 L and contains a class 2.1.1 low-pressure liquefied gas; or
 - (b) a cluster of 2 or more above ground stationary tanks that contain a class 2.1.1 low-pressure liquefied gas, if the total water capacity of the clustered tanks is more than 12 000 L; or
@@ -15208,7 +15227,7 @@ Anti-siphoning device, non-return valve or other valve.
 (4) An application must—
 
 - (a) be in the form required by WorkSafe (if any); and
-- (b) be accompanied by the fee (if any) prescribed in Schedule 2.
+- (b) be accompanied by the fee (if any) prescribed in [Schedule 2](#DLM7311193).
 
 (5) WorkSafe may approve a type of burner that complies with—
 
@@ -16254,7 +16273,13 @@ If more than 1 compliance certificate must be obtained under this Part in respec
 
 <a id="DLM7311051"></a>
 
-## Part 18 Laboratories
+## Part 18 Laboratories and laboratory storerooms
+
+<details><summary>Amendment history</summary>
+
+- Part 18 heading: amended, on 30 July 2026, by [regulation 7](../2026/207-health-and-safety-at-work-hazardous-substances-amendment-regulations-2026.md#LMS1624431) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2026 (SL 2026/207).
+
+</details>
 
 <a id="DLM7311052"></a>
 
@@ -16267,16 +16292,51 @@ In this Part, unless the context otherwise requires,—
 - (a) means a hazardous substance for which an approval to import or manufacture for release, or to import into containment or to manufacture in containment, has been issued by the EPA under the HSNO Act; and
 - (b) includes a hazardous substance approved under [section 48](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM383598) of the HSNO Act for release or use in an emergency
 
+**authorised person** has the meaning set out in [regulation 18.5(3)](#DLM7311065)
+
 **emergency response plan** means an emergency response plan required under [subpart 2](#DLM7309765) of Part 5
 
-**laboratory manager** means a person designated under [regulation 18.12(1)](#DLM7311081) as a manager of a laboratory or of a part of a laboratory
+**laboratory manager** means a person designated under [regulation 18.12(1)](#DLM7311081) as a manager of—
+
+- (a) a laboratory or laboratory storeroom; or
+- (b) a specified part of a laboratory or laboratory storeroom
+
+**laboratory storeroom**—
+
+- (a) means a storeroom—
+  - (i) that is on the same premises as a laboratory to which this Part applies; and
+  - (ii) to which only authorised persons have access; and
+  - (iii) to which access is only via a secured or locked door; and
+  - (iv) that is used to store hazardous substances for the purpose of authorised persons accessing them so that the substances can be routinely used in a laboratory for the purposes of research and development, analytical testing, or teaching; and
+  - (v) that may be used to store hazardous substances used in 1 or more laboratories if the laboratories are on the same premises as the storeroom; but
+- (b) does not include a storeroom that is used—
+  - (i) to process deliveries of hazardous substances to a laboratory; or
+  - (ii) for the bulk storage of hazardous substances
+
+**laboratory worker** means a person who works in a laboratory to undertake research and development, analytical testing, or teaching
+
+**risk management plan** and **plan** mean a plan that a PCBU has adopted for the purposes of—
+
+- (a) [regulation 18.9(2)(c)](#DLM7311077) to manage risks associated with handling, packaging, and storing approved hazardous substances; or
+- (b) [regulation 18.10(2)(c)](#DLM7311078) to manage risks associated with handling, packaging, and storing unapproved hazardous substances
 
 **small container**—
 
-- (a) means a container in which a hazardous substance is being held before or during use in a laboratory in quantities typically used for that purpose; and
+- (a) means a container in which a hazardous substance is being held before or during use in a laboratory or laboratory storeroom in quantities typically used for that purpose; and
 - (b) includes any laboratory equipment in which any hazardous substance remains after that use.
 
 SR 2001/115 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/115-hazardous-substances-exempt-laboratories-regulations-2001.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 18.1 **authorised person**: inserted, on 30 July 2026, by [regulation 8(2)](../2026/207-health-and-safety-at-work-hazardous-substances-amendment-regulations-2026.md#LMS1624444) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2026 (SL 2026/207).
+- Regulation 18.1 **laboratory manager**: replaced, on 30 July 2026, by [regulation 8(1)](../2026/207-health-and-safety-at-work-hazardous-substances-amendment-regulations-2026.md#LMS1624444) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2026 (SL 2026/207).
+- Regulation 18.1 **laboratory storeroom**: inserted, on 30 July 2026, by [regulation 8(2)](../2026/207-health-and-safety-at-work-hazardous-substances-amendment-regulations-2026.md#LMS1624444) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2026 (SL 2026/207).
+- Regulation 18.1 **laboratory worker**: inserted, on 30 July 2026, by [regulation 8(2)](../2026/207-health-and-safety-at-work-hazardous-substances-amendment-regulations-2026.md#LMS1624444) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2026 (SL 2026/207).
+- Regulation 18.1 **risk management plan** and **plan**: inserted, on 30 July 2026, by [regulation 8(2)](../2026/207-health-and-safety-at-work-hazardous-substances-amendment-regulations-2026.md#LMS1624444) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2026 (SL 2026/207).
+- Regulation 18.1 **small container** paragraph (a): amended, on 30 July 2026, by [regulation 22](../2026/207-health-and-safety-at-work-hazardous-substances-amendment-regulations-2026.md#LMS1624476) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2026 (SL 2026/207).
+
+</details>
 
 <a id="DLM7311061"></a>
 
@@ -16295,15 +16355,38 @@ SR 2001/115 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
   - (ii) the laboratory in New Zealand holds evidence that the hazardous substance or the substance will be used by the laboratory outside of New Zealand in research and development, analytical testing, or teaching; and
   - (iii) the laboratory in New Zealand produces that evidence to WorkSafe on request.
 
+(3) This Part applies to a laboratory storeroom if none of the hazardous substances stored in the laboratory storeroom, nor any substance created from their use, is sold by a laboratory as a substance or in a product containing, or derived from, 1 or more of those substances.
+
+(4) Despite subclause (3), this Part applies to the laboratory storeroom if the laboratory sells a substance referred to in subclause (3) to—
+
+- (a) another laboratory in New Zealand that complies with this Part; or
+- (b) a laboratory outside New Zealand if—
+  - (i) the laboratory in New Zealand complies with this Part; and
+  - (ii) the laboratory in New Zealand holds evidence that the hazardous substance or the substance will be used by the laboratory outside of New Zealand in research and development, analytical testing, or teaching; and
+  - (iii) the laboratory in New Zealand produces that evidence to WorkSafe on request.
+
 SR 2001/115 [r 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/115-hazardous-substances-exempt-laboratories-regulations-2001.md)
 
-### Laboratory design requirements
+<details><summary>Amendment history</summary>
+
+- Regulation 18.2(3): inserted, on 30 July 2026, by [regulation 9](../2026/207-health-and-safety-at-work-hazardous-substances-amendment-regulations-2026.md#LMS1624445) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2026 (SL 2026/207).
+- Regulation 18.2(4): inserted, on 30 July 2026, by [regulation 9](../2026/207-health-and-safety-at-work-hazardous-substances-amendment-regulations-2026.md#LMS1624445) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2026 (SL 2026/207).
+
+</details>
+
+### Design requirements for laboratories and laboratory storerooms
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 30 July 2026, by [regulation 10](../2026/207-health-and-safety-at-work-hazardous-substances-amendment-regulations-2026.md#LMS1624447) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2026 (SL 2026/207).
+
+</details>
 
 <a id="DLM7311063"></a>
 
-#### 18.3 Parts of laboratory to be impervious to hazardous substances
+#### 18.3 Parts of laboratory or laboratory storeroom to be impervious to hazardous substances
 
-(1) A PCBU with management or control of a laboratory must ensure that all parts of the laboratory that could come into contact with a hazardous substance, either in the course of normal use of the substance or as a result of spillage, are—
+(1) A PCBU with management or control of a laboratory or laboratory storeroom must ensure that all parts of the laboratory or laboratory storeroom that could come into contact with a hazardous substance, either in the course of normal use of the substance or as a result of spillage, are—
 
 - (a) made of a material that is not capable of absorbing or retaining the substance or is treated and finished to that level of imperviousness; or
 - (b) while those parts come into contact with the substance, covered by a disposable material that is capable of absorbing or retaining the substance.
@@ -16315,11 +16398,18 @@ SR 2001/115 [r 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 SR 2001/115 [r 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/115-hazardous-substances-exempt-laboratories-regulations-2001.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 18.3 heading: amended, on 30 July 2026, by [regulation 22](../2026/207-health-and-safety-at-work-hazardous-substances-amendment-regulations-2026.md#LMS1624476) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2026 (SL 2026/207).
+- Regulation 18.3(1): amended, on 30 July 2026, by [regulation 22](../2026/207-health-and-safety-at-work-hazardous-substances-amendment-regulations-2026.md#LMS1624476) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2026 (SL 2026/207).
+
+</details>
+
 <a id="DLM7311064"></a>
 
-#### 18.4 Design of laboratory
+#### 18.4 Design of laboratory or laboratory storeroom
 
-(1) If a hazardous substance (whether approved or not approved) is used or is available for use in a laboratory, the PCBU with management or control of the laboratory must ensure that the laboratory is designed and operated so as to prevent the substance from escaping from the laboratory.
+(1) If a hazardous substance (whether approved or not approved) is used or is available for use in a laboratory or laboratory storeroom, the PCBU with management or control of the laboratory or laboratory storeroom must ensure that the laboratory or laboratory storeroom is designed and operated so as to prevent the substance from escaping from the laboratory or laboratory storeroom.
 
 (2) A PCBU who contravenes this regulation commits an offence and is liable on conviction,—
 
@@ -16328,25 +16418,37 @@ SR 2001/115 [r 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 SR 2001/115 [r 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/115-hazardous-substances-exempt-laboratories-regulations-2001.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 18.4 heading: amended, on 30 July 2026, by [regulation 22](../2026/207-health-and-safety-at-work-hazardous-substances-amendment-regulations-2026.md#LMS1624476) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2026 (SL 2026/207).
+- Regulation 18.4(1): amended, on 30 July 2026, by [regulation 22](../2026/207-health-and-safety-at-work-hazardous-substances-amendment-regulations-2026.md#LMS1624476) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2026 (SL 2026/207).
+
+</details>
+
 <a id="DLM7311065"></a>
 
-#### 18.5 Entry to laboratories
+#### 18.5 Entry to laboratories and laboratory storerooms
 
-(1) A PCBU with management or control of a laboratory must ensure that all entrances to the laboratory are clearly marked by signs that—
+(1) A PCBU with management or control of a laboratory or laboratory storeroom must ensure that all entrances to the laboratory or laboratory storeroom are clearly marked by signs that—
 
-- (a) warn that only authorised persons are permitted inside the laboratory; and
+- (a) warn that only authorised persons are permitted inside the laboratory or laboratory storeroom; and
 - (b) comply with the requirements for comprehensibility, clarity, and durability listed in [regulation 2.5(2)(c)](#DLM7309732).
 
-(2) At all times when a laboratory is not supervised by a laboratory manager or by any other person nominated by a laboratory manager to be in charge in their absence, the PCBU must ensure that the laboratory is secured so that a person can only enter the laboratory by using a tool, a key, or any other device used to operate a lock.
+(2) At all times when a laboratory or a laboratory storeroom is not supervised by a laboratory manager or by any other person nominated by a laboratory manager to be in charge in their absence, the PCBU must ensure that the laboratory or laboratory storeroom is secured so that a person can only enter the laboratory or laboratory storeroom by using a tool, a key, or any other device used to operate a lock.
+
+(2A) However, a PCBU is not required to ensure that a laboratory or laboratory storeroom is secured under subclause (2) if—
+
+- (a) neither the laboratory manager nor a person nominated by the laboratory manager is present but the laboratory manager or the nominated person is available to provide oversight (*see* [regulation 18.12(2B)](#DLM7311081)); and
+- (b) 1 or more laboratory workers are present in the laboratory or laboratory storeroom.
 
 (3) In this regulation,—
 
-**authorised person**, in relation to a laboratory,—
+**authorised person**, in relation to a laboratory or laboratory storeroom,—
 
-- (a) means a person (**person A**) who, in the normal course of their work, is required to enter the laboratory; and
-- (b) includes any other person under person A’s direct supervision while person A is present in the laboratory
+- (a) means a person (**person A**) who, in the normal course of their work, is required to enter the laboratory or laboratory storeroom; and
+- (b) includes any other person under person A’s direct supervision while person A is present in the laboratory or laboratory storeroom
 
-**entrance**, in relation to a laboratory, means a door, gate, or passage that is a point of entry into the laboratory.
+**entrance**, in relation to a laboratory or laboratory storeroom, means a door, gate, or passage that is a point of entry into the laboratory or laboratory storeroom.
 
 (4) A PCBU who contravenes subclause (1) commits an offence and is liable on conviction,—
 
@@ -16360,18 +16462,32 @@ SR 2001/115 [r 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 SR 2001/115 [r 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/115-hazardous-substances-exempt-laboratories-regulations-2001.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 18.5 heading: amended, on 30 July 2026, by [regulation 11(1)](../2026/207-health-and-safety-at-work-hazardous-substances-amendment-regulations-2026.md#LMS1624448) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2026 (SL 2026/207).
+- Regulation 18.5(1): amended, on 30 July 2026, by [regulation 22](../2026/207-health-and-safety-at-work-hazardous-substances-amendment-regulations-2026.md#LMS1624476) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2026 (SL 2026/207).
+- Regulation 18.5(1)(a): amended, on 30 July 2026, by [regulation 22](../2026/207-health-and-safety-at-work-hazardous-substances-amendment-regulations-2026.md#LMS1624476) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2026 (SL 2026/207).
+- Regulation 18.5(2): replaced, on 30 July 2026, by [regulation 11(2)](../2026/207-health-and-safety-at-work-hazardous-substances-amendment-regulations-2026.md#LMS1624448) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2026 (SL 2026/207).
+- Regulation 18.5(2A): inserted, on 30 July 2026, by [regulation 11(2)](../2026/207-health-and-safety-at-work-hazardous-substances-amendment-regulations-2026.md#LMS1624448) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2026 (SL 2026/207).
+- Regulation 18.5(3) **authorised person**: amended, on 30 July 2026, by [regulation 22](../2026/207-health-and-safety-at-work-hazardous-substances-amendment-regulations-2026.md#LMS1624476) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2026 (SL 2026/207).
+- Regulation 18.5(3) **authorised person** paragraph (a): amended, on 30 July 2026, by [regulation 22](../2026/207-health-and-safety-at-work-hazardous-substances-amendment-regulations-2026.md#LMS1624476) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2026 (SL 2026/207).
+- Regulation 18.5(3) **authorised person** paragraph (b): amended, on 30 July 2026, by [regulation 22](../2026/207-health-and-safety-at-work-hazardous-substances-amendment-regulations-2026.md#LMS1624476) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2026 (SL 2026/207).
+- Regulation 18.5(3) **entrance**: amended, on 30 July 2026, by [regulation 22](../2026/207-health-and-safety-at-work-hazardous-substances-amendment-regulations-2026.md#LMS1624476) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2026 (SL 2026/207).
+
+</details>
+
 ### Recording of hazardous substances
 
 <a id="DLM7311072"></a>
 
-#### 18.6 Recording of hazardous substances in laboratory
+#### 18.6 Recording of hazardous substances in laboratory or laboratory storeroom
 
-(1) A PCBU with management or control of a laboratory must ensure that a record is kept in accordance with [regulation 3.1](#DLM7309745) of the quantities of the following hazardous substances in the laboratory:
+(1) A PCBU with management or control of a laboratory or laboratory storeroom must ensure that a record is kept in accordance with [regulation 3.1](#DLM7309745) of the quantities of the following hazardous substances in the laboratory or laboratory storeroom:
 
-- (a) all approved hazardous substances that would, if they were outside the laboratory, be subject to tracking under [Part 19](#DLM7311086); and
+- (a) all approved hazardous substances that would, if they were outside the laboratory or laboratory storeroom, be subject to tracking under [Part 19](#DLM7311086); and
 - (b) all substances that are likely to be hazardous substances and that are not approved hazardous substances.
 
-(2) The record must be kept for at least 12 months after the substance is consumed or removed from the laboratory.
+(2) The record must be kept for at least 12 months after the substance is consumed or removed from the laboratory or laboratory storeroom.
 
 (3) A PCBU who contravenes this regulation commits an offence and is liable on conviction,—
 
@@ -16380,16 +16496,25 @@ SR 2001/115 [r 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 SR 2001/115 [r 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/115-hazardous-substances-exempt-laboratories-regulations-2001.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 18.6 heading: amended, on 30 July 2026, by [regulation 22](../2026/207-health-and-safety-at-work-hazardous-substances-amendment-regulations-2026.md#LMS1624476) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2026 (SL 2026/207).
+- Regulation 18.6(1): amended, on 30 July 2026, by [regulation 22](../2026/207-health-and-safety-at-work-hazardous-substances-amendment-regulations-2026.md#LMS1624476) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2026 (SL 2026/207).
+- Regulation 18.6(1)(a): amended, on 30 July 2026, by [regulation 22](../2026/207-health-and-safety-at-work-hazardous-substances-amendment-regulations-2026.md#LMS1624476) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2026 (SL 2026/207).
+- Regulation 18.6(2): amended, on 30 July 2026, by [regulation 22](../2026/207-health-and-safety-at-work-hazardous-substances-amendment-regulations-2026.md#LMS1624476) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2026 (SL 2026/207).
+
+</details>
+
 <a id="DLM7311073"></a>
 
 #### 18.7 Additional recording and notification requirements respecting sodium fluoroacetate
 
-(1) If, at any time in a calendar year, a laboratory holds, obtains, or manufactures sodium fluoroacetate, the PCBU with management or control of the laboratory must provide WorkSafe with the following information in respect of that year:
+(1) If, at any time in a calendar year, a laboratory or a laboratory storeroom holds, obtains, or manufactures sodium fluoroacetate, the PCBU with management or control of the laboratory or the laboratory storeroom must provide WorkSafe with the following information in respect of that year:
 
-- (a) the name and physical address of the laboratory:
+- (a) the name and physical address of the laboratory or laboratory storeroom:
 - (b) the laboratory manager’s name:
 - (c) the quantity or quantities of sodium fluoroacetate held, obtained, and manufactured:
-- (d) for any sodium fluoroacetate not manufactured at the laboratory, the supplier’s name:
+- (d) for any sodium fluoroacetate not manufactured at the laboratory or laboratory storeroom, the supplier’s name:
 - (e) the purpose or purposes for which the sodium fluoroacetate was held, obtained, and manufactured:
 - (f) if any sodium fluoroacetate was transferred to another place,—
   - (i) how much was transferred; and
@@ -16403,7 +16528,7 @@ SR 2001/115 [r 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (2) The information must be provided in writing no later than 31 March of the following calendar year.
 
-(3) To avoid doubt, subclause (1) applies even if the sodium fluoroacetate held by the laboratory was obtained or manufactured in a previous calendar year.
+(3) To avoid doubt, subclause (1) applies even if the sodium fluoroacetate held by the laboratory or laboratory storeroom was obtained or manufactured in a previous calendar year.
 
 (4) A PCBU who contravenes this regulation commits an offence and is liable on conviction,—
 
@@ -16412,13 +16537,23 @@ SR 2001/115 [r 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 SR 2001/115 [r 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/115-hazardous-substances-exempt-laboratories-regulations-2001.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 18.7(1): amended, on 30 July 2026, by [regulation 12(1)](../2026/207-health-and-safety-at-work-hazardous-substances-amendment-regulations-2026.md#LMS1624449) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2026 (SL 2026/207).
+- Regulation 18.7(1): amended, on 30 July 2026, by [regulation 12(2)](../2026/207-health-and-safety-at-work-hazardous-substances-amendment-regulations-2026.md#LMS1624449) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2026 (SL 2026/207).
+- Regulation 18.7(1)(a): amended, on 30 July 2026, by [regulation 22](../2026/207-health-and-safety-at-work-hazardous-substances-amendment-regulations-2026.md#LMS1624476) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2026 (SL 2026/207).
+- Regulation 18.7(1)(d): amended, on 30 July 2026, by [regulation 22](../2026/207-health-and-safety-at-work-hazardous-substances-amendment-regulations-2026.md#LMS1624476) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2026 (SL 2026/207).
+- Regulation 18.7(3): amended, on 30 July 2026, by [regulation 22](../2026/207-health-and-safety-at-work-hazardous-substances-amendment-regulations-2026.md#LMS1624476) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2026 (SL 2026/207).
+
+</details>
+
 ### Importation of sodium fluoroacetate
 
 <a id="DLM7311075"></a>
 
 #### 18.8 Requirements respecting importation of sodium fluoroacetate
 
-(1) A PCBU with management or control of a laboratory who imports sodium fluoroacetate must, before the sodium fluoracetate is collected,—
+(1) A PCBU with management or control of a laboratory or laboratory storeroom who imports sodium fluoroacetate must, before the sodium fluoracetate is collected,—
 
 - (a) provide WorkSafe with a written notice containing the following information:
   - (i) the supplier’s name:
@@ -16434,26 +16569,37 @@ SR 2001/115 [r 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 SR 2001/115 [r 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/115-hazardous-substances-exempt-laboratories-regulations-2001.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 18.8(1): amended, on 30 July 2026, by [regulation 22](../2026/207-health-and-safety-at-work-hazardous-substances-amendment-regulations-2026.md#LMS1624476) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2026 (SL 2026/207).
+
+</details>
+
 ### Handling, packaging, and storage of hazardous substances
 
 <a id="DLM7311077"></a>
 
 #### 18.9 Handling, packaging, and storage of approved hazardous substances
 
-(1) A PCBU with management or control of a laboratory must ensure that any approved hazardous substance is handled, packaged, and stored in the laboratory—
+(1) A PCBU with management or control of a laboratory or laboratory storeroom must ensure that any approved hazardous substance is handled, packaged, and stored in the laboratory or laboratory storeroom—
 
 - (a) in the way in which a substance with the same hazard classification must be managed under the applicable provisions of [Parts 9 to 13](#DLM7309871); or
 - (b) in accordance with a relevant safe work instrument.
 
-(2) Despite subclause (1), the PCBU is not required to comply with any provision of [Parts 9 to 13](#DLM7309871) that requires a substance to be—
+(2) Despite subclause (1), the PCBU is not required to comply with—
 
-- (a) under the control of a certified handler; or
-- (ab) handled or possessed by, or supplied to, an individual who holds a controlled substance licence; or
-- (b) in a hazardous substance location for which a compliance certificate has been issued.
+- (a) any provision of [Parts 9 to 13](#DLM7309871), or any provision of a safe work instrument, that requires a substance to be—
+  - (i) handled or possessed by, or supplied to, an individual who holds a controlled substance licence; or
+  - (ii) in a hazardous substance location for which a compliance certificate has been issued; or
+- (b) any provision of [Parts 9 to 13](#DLM7309871), or any provision of a safe work instrument, that requires a substance to be under the control of a certified handler in—
+  - (i) a laboratory; or
+  - (ii) a laboratory storeroom; or
+  - (iii) any premises on which a laboratory or laboratory storeroom is located if the person handling the hazardous substance is a laboratory worker; or
+- (c) any provision of [Parts 9 to 13](#DLM7309871), or any provision of a safe work instrument, in relation to a substance that is classified as class 3, 4, or 5 if the PCBU has adopted a risk management plan that complies with [regulations 18.11A to 18.11H](#LMS1652483).
 
-(3) The PCBU must ensure that any sodium fluoroacetate held in the laboratory is secured so that a person can access it only by using a tool or key or any other device used to operate a lock.
+(3) The PCBU must ensure that any sodium fluoroacetate held in the laboratory or laboratory storeroom is secured so that a person can access it only by using a tool or key or any other device used to operate a lock.
 
-(4) If an approved hazardous substance that is used or available for use in a laboratory is held in small containers, the PCBU must, so far as is reasonably practicable, ensure that the following information is provided on each container:
+(4) If an approved hazardous substance that is used or available for use in a laboratory or laboratory storeroom is held in small containers, the PCBU must, so far as is reasonably practicable, ensure that the following information is provided on each container:
 
 - (a) the identity of the substance; and
 - (b) if the hazardous substance is diluted with a non-hazardous substance, the concentration of any hazardous substance present; and
@@ -16472,7 +16618,10 @@ SR 2001/115 [r 10(1)–(3)](https://github.com/joshmcarthur/nz-legislation/blob/
 
 <details><summary>Amendment history</summary>
 
-- Regulation 18.9(2)(ab): inserted, on 1 December 2017, by [regulation 51](285-health-and-safety-at-work-hazardous-substances-amendment-regulations-2017.md#DLM7491896) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2017 (LI 2017/285).
+- Regulation 18.9(1): amended, on 30 July 2026, by [regulation 22](../2026/207-health-and-safety-at-work-hazardous-substances-amendment-regulations-2026.md#LMS1624476) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2026 (SL 2026/207).
+- Regulation 18.9(2): replaced, on 30 July 2026, by [regulation 13](../2026/207-health-and-safety-at-work-hazardous-substances-amendment-regulations-2026.md#LMS1624450) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2026 (SL 2026/207).
+- Regulation 18.9(3): amended, on 30 July 2026, by [regulation 22](../2026/207-health-and-safety-at-work-hazardous-substances-amendment-regulations-2026.md#LMS1624476) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2026 (SL 2026/207).
+- Regulation 18.9(4): amended, on 30 July 2026, by [regulation 22](../2026/207-health-and-safety-at-work-hazardous-substances-amendment-regulations-2026.md#LMS1624476) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2026 (SL 2026/207).
 
 </details>
 
@@ -16480,16 +16629,21 @@ SR 2001/115 [r 10(1)–(3)](https://github.com/joshmcarthur/nz-legislation/blob/
 
 #### 18.10 Handling, packaging, and storage of unapproved hazardous substances
 
-(1) A PCBU with management or control of a laboratory must ensure that a substance that is likely to be hazardous but is not an approved hazardous substance is handled, packaged, and stored in the laboratory—
+(1) A PCBU with management or control of a laboratory or laboratory storeroom must ensure that a substance that is likely to be hazardous but is not an approved hazardous substance is handled, packaged, and stored in the laboratory or laboratory storeroom—
 
 - (a) in the way in which a similar quantity of an approved hazardous substance with similar hazardous properties and equivalent degrees of hazard must be handled, packaged, and stored under the applicable provisions of [Parts 9 to 13](#DLM7309871); or
 - (b) in accordance with a relevant safe work instrument.
 
-(2) Despite subclause (1), the PCBU is not required to comply with any provision of [Parts 9 to 13](#DLM7309871) that requires a substance to be—
+(2) Despite subclause (1), the PCBU is not required to comply with—
 
-- (a) under the control of a certified handler; or
-- (ab) handled or possessed by, or supplied to, an individual who holds a controlled substance licence; or
-- (b) in a hazardous substance location for which a compliance certificate has been issued.
+- (a) any provision of [Parts 9 to 13](#DLM7309871), or any provision of a safe work instrument, that requires a substance to be—
+  - (i) handled or possessed by, or supplied to, an individual who holds a controlled substance licence; or
+  - (ii) in a hazardous substance location for which a compliance certificate has been issued; or
+- (b) any provision of [Parts 9 to 13](#DLM7309871), or any provision of a safe work instrument, that requires a substance to be under the control of a certified handler in—
+  - (i) a laboratory; or
+  - (ii) a laboratory storeroom; or
+  - (iii) any premises on which a laboratory or laboratory storeroom is located if the person handling the hazardous substance is a laboratory worker; or
+- (c) any provision of [Parts 9 to 13](#DLM7309871), or any provision of a safe work instrument, in relation to a substance that is classified as class 3, 4, or 5 if the PCBU has adopted a risk management plan that complies with [regulations 18.11A to 18.11H](#LMS1652483).
 
 (3) In managing a hazardous substance that is not an approved hazardous substance, the PCBU must have regard to—
 
@@ -16501,7 +16655,7 @@ SR 2001/115 [r 10(1)–(3)](https://github.com/joshmcarthur/nz-legislation/blob/
 - (d) if the substance is a mixture, any known or likely interactions between the compounds, elements, or chemical functional groups that make up the mixture; and
 - (e) if the substance was imported from another jurisdiction, any information about the substance available from that jurisdiction.
 
-(4) If a hazardous substance that is not an approved hazardous substance is used or available for use in a laboratory and held in small containers, the PCBU must, so far as is reasonably practicable, ensure that the following information is provided on each container:
+(4) If a hazardous substance that is not an approved hazardous substance is used or available for use in a laboratory or laboratory storeroom and held in small containers, the PCBU must, so far as is reasonably practicable, ensure that the following information is provided on each container:
 
 - (a) the identity of the substance; and
 - (b) if available, information about any hazardous property of the substance; and
@@ -16516,8 +16670,9 @@ SR 2001/115 [r 11(1)–(3)](https://github.com/joshmcarthur/nz-legislation/blob/
 
 <details><summary>Amendment history</summary>
 
-- Regulation 18.10(2): amended, on 1 December 2017, by [regulation 52(1)](285-health-and-safety-at-work-hazardous-substances-amendment-regulations-2017.md#DLM7491898) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2017 (LI 2017/285).
-- Regulation 18.10(2)(ab): inserted, on 1 December 2017, by [regulation 52(2)](285-health-and-safety-at-work-hazardous-substances-amendment-regulations-2017.md#DLM7491898) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2017 (LI 2017/285).
+- Regulation 18.10(1): amended, on 30 July 2026, by [regulation 22](../2026/207-health-and-safety-at-work-hazardous-substances-amendment-regulations-2026.md#LMS1624476) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2026 (SL 2026/207).
+- Regulation 18.10(2): replaced, on 30 July 2026, by [regulation 14](../2026/207-health-and-safety-at-work-hazardous-substances-amendment-regulations-2026.md#LMS1624451) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2026 (SL 2026/207).
+- Regulation 18.10(4): amended, on 30 July 2026, by [regulation 22](../2026/207-health-and-safety-at-work-hazardous-substances-amendment-regulations-2026.md#LMS1624476) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2026 (SL 2026/207).
 
 </details>
 
@@ -16525,7 +16680,7 @@ SR 2001/115 [r 11(1)–(3)](https://github.com/joshmcarthur/nz-legislation/blob/
 
 #### 18.11 Specifications of small containers
 
-(1) A PCBU with management or control of a laboratory must ensure that every small container in the laboratory meets the requirements set out in [regulation 2.12(2)](#DLM7309741).
+(1) A PCBU with management or control of a laboratory or laboratory storeroom must ensure that every small container in the laboratory or laboratory storeroom meets the requirements set out in [regulation 2.12(2)](#DLM7309741).
 
 (2) A PCBU who contravenes this regulation commits an offence and is liable on conviction,—
 
@@ -16534,26 +16689,235 @@ SR 2001/115 [r 11(1)–(3)](https://github.com/joshmcarthur/nz-legislation/blob/
 
 SR 2001/115 [r 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/115-hazardous-substances-exempt-laboratories-regulations-2001.md)
 
-### Personnel requirements for laboratories
+<details><summary>Amendment history</summary>
+
+- Regulation 18.11(1): amended, on 30 July 2026, by [regulation 22](../2026/207-health-and-safety-at-work-hazardous-substances-amendment-regulations-2026.md#LMS1624476) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2026 (SL 2026/207).
+
+</details>
+
+<a id="LMS1652483"></a>
+
+#### 18.11A Risk management plan
+
+(1) A PCBU with management or control of a laboratory or laboratory storeroom may adopt and maintain a risk management plan—
+
+- (a) for the purposes of [regulation 18.9](#DLM7311077), that demonstrates how the PCBU handles, packages, and stores a class 3, 4, or 5 approved substance in its laboratory or laboratory storeroom; or
+- (b) for the purposes of [regulation 18.10](#DLM7311078), that demonstrates how the PCBU handles, packages, and stores a class 3, 4, or 5 substance in its laboratory or laboratory storeroom if the substance is likely to be hazardous but is not an approved hazardous substance.
+
+(2) A risk management plan must include records of the following:
+
+- (a) each risk that the PCBU has identified in relation to handling, packaging, and storing each class 3, 4, and 5 substance in its laboratory or laboratory storeroom:
+- (b) the control measures that the PCBU has put in place to manage each risk identified under paragraph (a).
+
+(3) A risk management plan must, at all times, include sufficient information to demonstrate how the PCBU has identified—
+
+- (a) all of the risks under subclause (2)(a); and
+- (b) all of the control measures under subclause (2)(b).
+
+(4) A PCBU that has adopted a risk management plan must keep the plan up-to-date.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 18.11A: inserted, on 30 July 2026, by [regulation 15](../2026/207-health-and-safety-at-work-hazardous-substances-amendment-regulations-2026.md#LMS1624467) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2026 (SL 2026/207).
+
+</details>
+
+<a id="LMS1652486"></a>
+
+#### 18.11B Adoption of risk management plan
+
+(1) A PCBU’s risk management plan, or an amendment to a risk management plan, is **adopted** when each laboratory manager has signed and dated the plan or the amendment.
+
+(2) To avoid doubt, a PCBU must amend a risk management plan that it has previously adopted, and adopt the amendment, if—
+
+- (a) it decides to add a control measure to the risk management plan; or
+- (b) it has identified an additional risk that must be included in the risk management plan.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 18.11B: inserted, on 30 July 2026, by [regulation 15](../2026/207-health-and-safety-at-work-hazardous-substances-amendment-regulations-2026.md#LMS1624467) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2026 (SL 2026/207).
+
+</details>
+
+<a id="LMS1652487"></a>
+
+#### 18.11C Risk identification
+
+(1) To identify the risks that must be included in a risk management plan, the PCBU must consider—
+
+- (a) the quantity of the substance; and
+- (b) the health and physico-chemical hazards associated with the substance; and
+- (c) any potential chemical or physical reaction between the substance and another substance, including a substance that may be generated by the reaction; and
+- (d) any ignition sources (for example, flames, heat, or sparks) that might ignite the substance; and
+- (e) any structure, plant, or system of work that is used in the handling, packaging, or storage of the substance; and
+- (f) the nature of the work to be carried out by workers with the substance; and
+- (g) the extent to which the quantity of the substance, in any part of the laboratory or laboratory storeroom in which the substance is located, exceeds the relevant quantity specified in table 4 in [Schedule 9](#DLM7311227), table 1 or 2 in [Schedule 10](#DLM7311246), or table 1 in [Schedule 11](#DLM7311259); and
+- (h) the size of the laboratory or laboratory storeroom in which the substance will be handled, packaged, or stored; and
+- (i) the number of people who will be present in the laboratory or laboratory storeroom in which the substance will be handled, packaged, or stored; and
+- (j) the skills, knowledge, experience, and competence of the people who will be present in the laboratory or laboratory storeroom; and
+- (k) the distance of the laboratory or laboratory storeroom from the following:
+  - (i) a protected place:
+  - (ii) a public place; and
+- (l) any activity that takes place close to the laboratory or laboratory storeroom that may cause a fire that could spread to the laboratory or laboratory storeroom; and
+- (m) any activity that takes place, or equipment, materials, or hazardous substances that are located, close to the laboratory or laboratory storeroom that could—
+  - (i) exacerbate the effects of a fire that has started in the laboratory or laboratory storeroom; or
+  - (ii) be affected by a fire that has started in the laboratory or laboratory storeroom; and
+- (n) the means by which people who are present in the laboratory or laboratory storeroom would be able to escape from the laboratory or laboratory storeroom; and
+- (o) any relevant approved code of practice.
+
+(2) For the purposes of subclause (1)(g), the PCBU must consider—
+
+- (a) the amount by which the substance exceeds the relevant quantity specified in the relevant table; and
+- (b) the level of the risk associated with the amount by which the substance exceeds the relevant quantity specified in the relevant table.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 18.11C: inserted, on 30 July 2026, by [regulation 15](../2026/207-health-and-safety-at-work-hazardous-substances-amendment-regulations-2026.md#LMS1624467) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2026 (SL 2026/207).
+
+</details>
+
+<a id="LMS1652488"></a>
+
+#### 18.11D Hierarchy of control measures to manage identified risks
+
+(1) To identify the control measures that must be included in a risk management plan, the PCBU must—
+
+- (a) assess whether it is reasonably practicable to eliminate each risk; and
+- (b) if it is not reasonably practicable to eliminate the risk, assess how to minimise the risk so far as is reasonably practicable by implementing control measures.
+
+(2) A control measure that a PCBU includes in a risk management plan must include taking 1 or more of the following actions that are the most appropriate and effective, taking into account the nature of the risk:
+
+- (a) substituting (wholly or partly) the hazard giving rise to the risk with something that gives rise to a lesser risk:
+- (b) isolating the hazard giving rise to the risk to prevent any person coming into contact with it:
+- (c) implementing engineering controls.
+
+(3) However,—
+
+- (a) if a risk remains after the PCBU has taken 1 or more of the actions listed in subclause (2), the risk management plan must specify how the PCBU will minimise the risk by implementing administrative controls; and
+- (b) if a risk remains after the PCBU has implemented administrative controls, the risk management plan must specify how the PCBU will minimise the risk by providing, and ensuring the use of, personal protective equipment.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 18.11D: inserted, on 30 July 2026, by [regulation 15](../2026/207-health-and-safety-at-work-hazardous-substances-amendment-regulations-2026.md#LMS1624467) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2026 (SL 2026/207).
+
+</details>
+
+<a id="LMS1652489"></a>
+
+#### 18.11E Control measures must be effective
+
+(1) A PCBU must ensure that,—
+
+- (a) before it adopts a risk management plan or an amendment to a risk management plan, each control measure in the plan is effective; and
+- (b) it maintains each control measure so that it remains effective.
+
+(2) To ensure that a control measure is effective and remains effective under subclause (1), the PCBU must ensure that the control measure is—
+
+- (a) fit for purpose; and
+- (b) suitable for the nature and duration of the work; and
+- (c) installed, set up, and used correctly.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 18.11E: inserted, on 30 July 2026, by [regulation 15](../2026/207-health-and-safety-at-work-hazardous-substances-amendment-regulations-2026.md#LMS1624467) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2026 (SL 2026/207).
+
+</details>
+
+<a id="LMS1652495"></a>
+
+#### 18.11F Verification of ventilation systems
+
+(1) Subclause (2) applies to a risk management plan, or an amendment to a risk management plan, that includes a control measure that is, or relies upon, a localised ventilation system or a general ventilation system.
+
+(2) Before adopting a risk management plan or an amendment to a risk management plan described in subclause (1), the PCBU must ensure that the ventilation system has been verified in accordance with subclause (3).
+
+(3) A ventilation system—
+
+- (a) must be verified by a person (the **verifier**) who—
+  - (i) is not involved in the regular workflow of the laboratory or laboratory storeroom to which the risk management plan relates; and
+  - (ii) has appropriate qualifications to undertake the verification; and
+- (b) must be verified only if the verifier is satisfied with the mechanical operation of the ventilation system.
+
+(4) In this regulation,—
+
+**general ventilation system** includes a laboratory’s or a laboratory storeroom’s heating, ventilation, and air conditioning system
+
+**localised ventilation system** includes an enclosing hood such as a fume cupboard or a glove box.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 18.11F: inserted, on 30 July 2026, by [regulation 15](../2026/207-health-and-safety-at-work-hazardous-substances-amendment-regulations-2026.md#LMS1624467) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2026 (SL 2026/207).
+
+</details>
+
+<a id="LMS1652497"></a>
+
+#### 18.11G Ongoing review of control measures
+
+(1) A PCBU must review and, as necessary, revise each control measure that is included in a risk management plan so as to maintain, so far as is reasonably practicable, a work environment that is without risks to health and safety.
+
+(2) Without limiting subclause (1), the PCBU must review and, as necessary, revise (by amending the risk management plan) a control measure in the following circumstances:
+
+- (a) if the control measure does not control the risk it was implemented to control so far as is reasonably practicable:
+- (b) before a change at the workplace that is likely to give rise to a new or different risk to health and safety that the measure may not effectively control:
+- (c) if a new relevant hazard or risk is identified:
+- (d) if the results of engagement with workers undertaken by the PCBU under the Act or regulations indicate that a review is necessary.
+
+(3) Without limiting subclause (2)(b), a **change at the workplace**—
+
+- (a) includes—
+  - (i) a change to the workplace itself or any aspect of the work environment; or
+  - (ii) a change to a system of work, a process, or a procedure; but
+- (b) does not include a minor change that has no effect on the control measure.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 18.11G: inserted, on 30 July 2026, by [regulation 15](../2026/207-health-and-safety-at-work-hazardous-substances-amendment-regulations-2026.md#LMS1624467) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2026 (SL 2026/207).
+
+</details>
+
+<a id="LMS1652498"></a>
+
+#### 18.11H Three-yearly review of control measures
+
+In addition to the review required under [regulation 18.11G](#LMS1652497), a PCBU must review and, as necessary, revise all control measures that are included in a risk management plan at least once every 3 years.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 18.11H: inserted, on 30 July 2026, by [regulation 15](../2026/207-health-and-safety-at-work-hazardous-substances-amendment-regulations-2026.md#LMS1624467) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2026 (SL 2026/207).
+
+</details>
+
+### Personnel requirements for laboratories and laboratory storerooms
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 30 July 2026, by [regulation 16](../2026/207-health-and-safety-at-work-hazardous-substances-amendment-regulations-2026.md#LMS1624468) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2026 (SL 2026/207).
+
+</details>
 
 <a id="DLM7311081"></a>
 
 #### 18.12 Laboratory manager
 
-(1) The PCBU with management or control of a laboratory must ensure that at least 1 person is designated as a laboratory manager for the laboratory.
+(1) The PCBU with management or control of a laboratory or a laboratory storeroom must ensure that at least 1 person is designated as a laboratory manager for the laboratory or the laboratory storeroom.
 
 (2) A laboratory manager—
 
-- (a) may be designated as the manager of all or a specified part of the laboratory; and
-- (b) is in charge of —
-  - (i) the laboratory or specified part of the laboratory; and
-  - (ii) all hazardous substances contained within the laboratory or part of the laboratory (as the case may be); and
+- (a) may be designated as the manager of all or a specified part of the laboratory or laboratory storeroom; and
+- (b) is in charge of—
+  - (i) the laboratory, laboratory storeroom, specified part of the laboratory, or specified part of the laboratory storeroom (the **designated area**); and
+  - (ii) all hazardous substances contained within the designated area; and
 - (c) may nominate another person to be in charge in their absence.
 
-(3) If more than 1 person is designated as a laboratory manager, the PCBU with management or control of the laboratory must ensure that—
+(2A) Neither a laboratory manager nor a person nominated by a laboratory manager is required to be present in the designated area at all times.
+
+(2B) If neither the laboratory manager nor a nominated person is present in the designated area, the laboratory manager or the nominated person must, if 1 or more workers are in the designated area, be available to provide oversight of the designated area (for example, by phone).
+
+(3) If more than 1 person is designated as a laboratory manager, the PCBU with management or control of the laboratory or laboratory storeroom must ensure that—
 
 - (a) the terms and conditions of the designation are recorded in writing; and
-- (b) at any given time, only 1 person is in charge of the laboratory or part of the laboratory, and of all hazardous substances contained within the laboratory or part of the laboratory.
+- (b) at any given time, only 1 person is in charge of the designated area, and of hazardous substances contained within the designated area.
 
 (3A) For the purposes of [regulation 9.8(1)](#DLM7309920) and [13.13(2) and (3)](#DLM7366712), a laboratory manager who supplies or acquires a substance must be treated as an individual who holds a controlled substance licence that authorises possession of the substance.
 
@@ -16571,6 +16935,14 @@ SR 2001/115 [r 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 <details><summary>Amendment history</summary>
 
+- Regulation 18.12(1): amended, on 30 July 2026, by [regulation 17(1)](../2026/207-health-and-safety-at-work-hazardous-substances-amendment-regulations-2026.md#LMS1624470) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2026 (SL 2026/207).
+- Regulation 18.12(1): amended, on 30 July 2026, by [regulation 17(2)](../2026/207-health-and-safety-at-work-hazardous-substances-amendment-regulations-2026.md#LMS1624470) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2026 (SL 2026/207).
+- Regulation 18.12(2)(a): amended, on 30 July 2026, by [regulation 22](../2026/207-health-and-safety-at-work-hazardous-substances-amendment-regulations-2026.md#LMS1624476) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2026 (SL 2026/207).
+- Regulation 18.12(2)(b): replaced, on 30 July 2026, by [regulation 17(3)](../2026/207-health-and-safety-at-work-hazardous-substances-amendment-regulations-2026.md#LMS1624470) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2026 (SL 2026/207).
+- Regulation 18.12(2A): inserted, on 30 July 2026, by [regulation 17(4)](../2026/207-health-and-safety-at-work-hazardous-substances-amendment-regulations-2026.md#LMS1624470) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2026 (SL 2026/207).
+- Regulation 18.12(2B): inserted, on 30 July 2026, by [regulation 17(4)](../2026/207-health-and-safety-at-work-hazardous-substances-amendment-regulations-2026.md#LMS1624470) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2026 (SL 2026/207).
+- Regulation 18.12(3): amended, on 30 July 2026, by [regulation 17(5)](../2026/207-health-and-safety-at-work-hazardous-substances-amendment-regulations-2026.md#LMS1624470) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2026 (SL 2026/207).
+- Regulation 18.12(3)(b): replaced, on 30 July 2026, by [regulation 17(6)](../2026/207-health-and-safety-at-work-hazardous-substances-amendment-regulations-2026.md#LMS1624470) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2026 (SL 2026/207).
 - Regulation 18.12(3A): inserted, on 1 December 2017, by [regulation 53](285-health-and-safety-at-work-hazardous-substances-amendment-regulations-2017.md#DLM7491900) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2017 (LI 2017/285).
 
 </details>
@@ -16579,15 +16951,17 @@ SR 2001/115 [r 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 18.13 Skill and knowledge requirements for laboratory managers
 
-(1) A PCBU with management or control of a laboratory must ensure that the laboratory manager has—
+(1) A PCBU with management or control of a laboratory or laboratory storeroom must ensure that the laboratory manager has—
 
-- (a) technical knowledge of the physical and chemical properties of all substances managed or used in the laboratory, including the likely hazardous properties of substances being synthesised, in order to prevent or manage the adverse effects of those substances; and
+- (a) sufficient knowledge of the physical and chemical properties of all substances managed or used in the laboratory or laboratory storeroom, including the likely hazardous properties of substances being synthesised, in order to manage all safety risks involved with those substances; and
 - (b) knowledge of—
-  - (i) precautions for handling the hazardous substances managed or used in the laboratory; and
+  - (i) precautions for handling the hazardous substances managed or used in the laboratory or laboratory storeroom; and
   - (ii) the disposal of those substances in accordance with the Hazardous Substances (Disposal) Notice 2017; and
-  - (iii) any relevant safe work instrument relating to laboratories; and
-- (c) the specific knowledge and skill requirements set out in the laboratory's emergency response plan; and
-- (d) the ability to demonstrate the correct operation and maintenance of equipment, including personal protective clothing and equipment, necessary to manage the substances in the laboratory throughout their life cycle.
+  - (iii) any relevant safe work instrument relating to laboratories or laboratory storerooms; and
+- (c) the specific knowledge and skill requirements set out in the laboratory's or laboratory storeroom’s emergency response plan; and
+- (d) the ability to demonstrate the correct operation and maintenance of equipment, including personal protective clothing and equipment, necessary to manage the substances in the laboratory or laboratory storeroom throughout their life cycle.
+
+(1A) For the purposes of subclause (1)(d), the laboratory manager is not required to be able to demonstrate a specialised knowledge of how to maintain or operate the equipment.
 
 (2) A PCBU who contravenes this regulation commits an offence and is liable on conviction,—
 
@@ -16596,17 +16970,29 @@ SR 2001/115 [r 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 SR 2001/115 [r 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/115-hazardous-substances-exempt-laboratories-regulations-2001.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 18.13(1): amended, on 30 July 2026, by [regulation 18(1)](../2026/207-health-and-safety-at-work-hazardous-substances-amendment-regulations-2026.md#LMS1624471) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2026 (SL 2026/207).
+- Regulation 18.13(1)(a): replaced, on 30 July 2026, by [regulation 18(2)](../2026/207-health-and-safety-at-work-hazardous-substances-amendment-regulations-2026.md#LMS1624471) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2026 (SL 2026/207).
+- Regulation 18.13(1)(b)(i): amended, on 30 July 2026, by [regulation 22](../2026/207-health-and-safety-at-work-hazardous-substances-amendment-regulations-2026.md#LMS1624476) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2026 (SL 2026/207).
+- Regulation 18.13(1)(b)(iii): amended, on 30 July 2026, by [regulation 18(3)](../2026/207-health-and-safety-at-work-hazardous-substances-amendment-regulations-2026.md#LMS1624471) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2026 (SL 2026/207).
+- Regulation 18.13(1)(c): amended, on 30 July 2026, by [regulation 18(4)](../2026/207-health-and-safety-at-work-hazardous-substances-amendment-regulations-2026.md#LMS1624471) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2026 (SL 2026/207).
+- Regulation 18.13(1)(d): amended, on 30 July 2026, by [regulation 22](../2026/207-health-and-safety-at-work-hazardous-substances-amendment-regulations-2026.md#LMS1624476) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2026 (SL 2026/207).
+- Regulation 18.13(1A): inserted, on 30 July 2026, by [regulation 18(5)](../2026/207-health-and-safety-at-work-hazardous-substances-amendment-regulations-2026.md#LMS1624471) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2026 (SL 2026/207).
+
+</details>
+
 <a id="DLM7311083"></a>
 
 #### 18.14 Knowledge requirements for persons handling hazardous substances
 
-(1) A PCBU with management or control of a laboratory must ensure that every person handling a hazardous substance in the laboratory is provided with the following information before handling the substance:
+(1) A PCBU with management or control of a laboratory or laboratory storeroom must ensure that every person handling a hazardous substance in the laboratory or laboratory storeroom is provided with the following information before handling the substance:
 
-- (a) procedures to prevent the contamination of any equipment, clothing, or part of the laboratory:
-- (b) if the substance is an approved hazardous substance, procedures to ensure that persons in the laboratory are not exposed to more than the prescribed exposure standard (if any) for that substance:
+- (a) procedures to prevent the contamination of any equipment, clothing, or part of the laboratory or laboratory storeroom:
+- (b) if the substance is an approved hazardous substance, procedures to ensure that persons in the laboratory or laboratory storeroom are not exposed to more than the prescribed exposure standard (if any) for that substance:
 - (c) if the substance is not an approved hazardous substance, the method of management required under [regulation 18.10(1) and (3)](#DLM7311078):
 - (d) the disposal requirements for the substance set out in the Hazardous Substances (Disposal) Notice 2017:
-- (e) the actions required under the laboratory's emergency response plan in the event of an accident or accidental exposure to the substance.
+- (e) the actions required under the laboratory's or laboratory storeroom’s emergency response plan in the event of an accident or accidental exposure to the substance.
 
 (2) A PCBU who contravenes this regulation commits an offence and is liable on conviction,—
 
@@ -16615,13 +17001,38 @@ SR 2001/115 [r 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 SR 2001/115 [r 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/115-hazardous-substances-exempt-laboratories-regulations-2001.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 18.14(1): amended, on 30 July 2026, by [regulation 22](../2026/207-health-and-safety-at-work-hazardous-substances-amendment-regulations-2026.md#LMS1624476) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2026 (SL 2026/207).
+- Regulation 18.14(1)(a): amended, on 30 July 2026, by [regulation 22](../2026/207-health-and-safety-at-work-hazardous-substances-amendment-regulations-2026.md#LMS1624476) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2026 (SL 2026/207).
+- Regulation 18.14(1)(b): amended, on 30 July 2026, by [regulation 22](../2026/207-health-and-safety-at-work-hazardous-substances-amendment-regulations-2026.md#LMS1624476) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2026 (SL 2026/207).
+- Regulation 18.14(1)(e): amended, on 30 July 2026, by [regulation 19](../2026/207-health-and-safety-at-work-hazardous-substances-amendment-regulations-2026.md#LMS1624472) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2026 (SL 2026/207).
+
+</details>
+
+<a id="LMS1652730"></a>
+
+#### 18.14A Register of laboratory workers
+
+For the purposes of [regulations 18.9(2)(b)(iii)](#DLM7311077) and [18.10(2)(b)(iii)](#DLM7311078), a PCBU with management or control of a laboratory or laboratory storeroom must maintain a register that records the name of each laboratory worker who is working in—
+
+- (a) the laboratory; or
+- (b) the laboratory storeroom; or
+- (c) any premises on which the laboratory or laboratory storeroom is located.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 18.14A: inserted, on 30 July 2026, by [regulation 20](../2026/207-health-and-safety-at-work-hazardous-substances-amendment-regulations-2026.md#LMS1624474) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2026 (SL 2026/207).
+
+</details>
+
 ### Emergency response plans
 
 <a id="DLM7311085"></a>
 
 #### 18.15 Emergency response plan requirements
 
-(1) A PCBU with management or control of a laboratory must ensure that the laboratory, irrespective of the quantities of hazardous substances present, has an emergency response plan that meets the requirements of [subpart 2](#DLM7309765) of Part 5.
+(1) A PCBU with management or control of a laboratory or laboratory storeroom must ensure that the laboratory or laboratory storeroom, irrespective of the quantities of hazardous substances present, has an emergency response plan that meets the requirements of [subpart 2](#DLM7309765) of Part 5.
 
 (2) The emergency response plan may be part of any other planning for an emergency, whether required by these regulations or any other enactment, or be undertaken for any other reason.
 
@@ -16631,6 +17042,12 @@ SR 2001/115 [r 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (b) for any other person, to a fine not exceeding $50,000.
 
 SR 2001/115 [r 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/115-hazardous-substances-exempt-laboratories-regulations-2001.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 18.15(1): amended, on 30 July 2026, by [regulation 22](../2026/207-health-and-safety-at-work-hazardous-substances-amendment-regulations-2026.md#LMS1624476) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2026 (SL 2026/207).
+
+</details>
 
 <a id="DLM7311086"></a>
 
@@ -17143,7 +17560,7 @@ A recall of a fitting, aerosol, cylinder, or non-refillable container, or a with
 
 #### 27 LAB number, TSR number, design registration number, and tank wagon record number
 
-For the purposes of [regulations 16.5(1)(h)](#DLM7310695) and [16.33(b)](#DLM7310738), the following numbers that are in force immediately before the commencement of this clause are to be treated as a tank wagon record number, but only until the expiry of the day on which they are rescinded by WorkSafe, or until they are replaced by a tank wagon record number issued by WorkSafe under regulation 16.33(b) :
+For the purposes of [regulations 16.5(1)(h)](#DLM7310695) and [16.33(b)](#DLM7310738), the following numbers that are in force immediately before the commencement of this clause are to be treated as a tank wagon record number, but only until the expiry of the day on which they are rescinded by WorkSafe, or until they are replaced by a tank wagon record number issued by WorkSafe under regulation 16.33(b):
 
 - (a) a LAB number referred to in [regulation 16.2(2)(a)(i)](#DLM7310690):
 - (b) a TSR number referred to in [regulation 16.2(2)(b)](#DLM7310690):
@@ -17845,6 +18262,54 @@ In this Part, **commencement date** means 5 January 2022.
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 54: inserted, on 5 January 2022, by [regulation 67(1)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576490) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+
+</details>
+
+<a id="LMS1652742"></a>
+
+## Part 3 Transitional provisions relating to Health and Safety at Work (Hazardous Substances) Amendment Regulations 2026
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 3: inserted, on 30 July 2026, by [regulation 21(a)](../2026/207-health-and-safety-at-work-hazardous-substances-amendment-regulations-2026.md#LMS1624475) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2026 (SL 2026/207).
+
+</details>
+
+<a id="LMS1652741"></a>
+
+#### 55 Interpretation
+
+In this Part,—
+
+**2009 standard** means AS/NZS 60079.10.1:2009, being the standard on Explosive atmospheres—Part 10.1: Classification of areas—Explosive gas atmospheres (IEC 60079.10.1:2009)
+
+**2022 standard** means AS/NZS 60079.10.1:2022, being the standard on Explosive atmospheres—Part 10.1: Classification of areas—Explosive gas atmospheres (IEC 60079.10.1:2022), including AS/NZS IEC 60079.10.1:2022 Sup 1:2022
+
+**commencement date** means 30 July 2026.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 55: inserted, on 30 July 2026, by [regulation 21(a)](../2026/207-health-and-safety-at-work-hazardous-substances-amendment-regulations-2026.md#LMS1624475) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2026 (SL 2026/207).
+
+</details>
+
+<a id="LMS1652743"></a>
+
+#### 56 Hazardous area may comply with 2009 standard in certain circumstances
+
+(1) Subclause (2) applies to a PCBU with management or control of work using a class 2.1.1A, 2.1.1B, 2.1.2A, 3.1A, 3.1B, or 3.1C substance at a place within a workplace who—
+
+- (a) had established a hazardous area at the place before the commencement date; or
+- (b) establishes a hazardous area at the place before the date that is 3 years after the commencement date.
+
+(2) Despite [regulation 10.6](#DLM7310027), the PCBU must ensure that the hazardous area complies with—
+
+- (a) the 2009 standard; or
+- (b) the 2022 standard.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 56: inserted, on 30 July 2026, by [regulation 21(a)](../2026/207-health-and-safety-at-work-hazardous-substances-amendment-regulations-2026.md#LMS1624475) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2026 (SL 2026/207).
 
 </details>
 
@@ -18555,7 +19020,7 @@ SR 2001/116 [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/gui
 | **Hazard classification** | **Quantity** |
 | --- | --- |
 | 2.1.1A | 100 kg (for non-permanent gas) |
-|  | 100 m<sup>3 </sup> (for permanent gas) |
+|  | 100 m<sup>3</sup> (for permanent gas) |
 | 2.1.2A | 3 000 L aggregate water capacity |
 | 3.1A | Any amount |
 | 3.1B | 250 L (when in containers of more than 5 L) |
@@ -19137,7 +19602,7 @@ rr 11.6, 11.20
 | 3 | Paste containing 9.5–10 g/kg yellow phosphorus, HSNO approval number HRC000021 |
 | 4 | Paste containing 0.6–0.8 g/kg sodium fluoroacetate, HSNO approval number HSR002420 |
 | 5 | Pellets containing 0.4–0.8 g/kg sodium fluoroacetate, HSNO approval number HSR002422 |
-| 6 | Pellets containing 1.0 g/kg sodium fluoroacetate , HSNO approval number HSR002423 |
+| 6 | Pellets containing 1.0 g/kg sodium fluoroacetate, HSNO approval number HSR002423 |
 | 7 | Paste containing 15 g/kg para-aminopropiophenone (PAPP Paste B), HSNO approval number HSR100495 |
 | 8 | Bait containing 0.55–1.84% w/w encapsulated cyanide, HSNO approval number HSR007628 |
 | 9 | Feratox pellets in Ferafeed paste, HSNO approval number HSR100752 |
@@ -19951,6 +20416,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Health and Safety at Work (Hazardous Substances) Amendment Regulations 2026](../2026/207-health-and-safety-at-work-hazardous-substances-amendment-regulations-2026.md#LMS1624420) (SL 2026/207)
 
 [Health and Safety at Work (Hazardous Substances) Amendment Regulations 2025](../2025/199-health-and-safety-at-work-hazardous-substances-amendment-regulations-2025.md#LMS1468376) (SL 2025/199)
 
