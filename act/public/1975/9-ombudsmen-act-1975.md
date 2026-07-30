@@ -9,9 +9,9 @@ assent: "1975-06-26"
 
 # Ombudsmen Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2026-07-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 July 2026
+**Version as at:** 30 July 2026
 
 **Assent:** 26 June 1975
 
@@ -1323,7 +1323,6 @@ Treasury
 | **Interdepartmental executive board** | **Servicing department** |
 | --- | --- |
 | Climate Change Chief Executives Board | Ministry for Cities, Environment, Regions, and Transport |
-| Digital Executive Board | Department of Internal Affairs |
 | Executive Board for the Elimination of Family Violence and Sexual Violence | Ministry of Justice |
 
 <details><summary>Amendment history</summary>
@@ -1331,7 +1330,7 @@ Treasury
 - Schedule 1 Part 1B Border Executive Board: repealed, on 1 January 2026, by [clause 4](../../../secondary-legislation/pco-drafted/2025/269-ombudsmen-border-executive-board-order-2025.md#LMS1545020) of the Ombudsmen (Border Executive Board) Order 2025 (SL 2025/269).
 - Schedule 1 Part 1B Climate Change Chief Executives Board: inserted, on 29 July 2022, by [clause 4](../../../secondary-legislation/pco-drafted/2022/205-ombudsmen-climate-change-chief-executives-board-order-2022.md#LMS706295) of the Ombudsmen (Climate Change Chief Executives Board) Order 2022 (SL 2022/205).
 - Schedule 1 Part 1B Climate Change Chief Executives Board: amended, on 1 July 2026, by [clause 4(4)](../../../secondary-legislation/pco-drafted/2026/10-ombudsmen-ministry-for-cities-environment-regions-and-transport-order-2026.md#LMS1571496) of the Ombudsmen (Ministry for Cities, Environment, Regions, and Transport) Order 2026 (SL 2026/10).
-- Schedule 1 Part 1B Digital Executive Board: inserted, on 8 September 2022, by [clause 4](../../../secondary-legislation/pco-drafted/2022/229-ombudsmen-digital-executive-board-order-2022.md#LMS726939) of the Ombudsmen (Digital Executive Board) Order 2022 (SL 2022/229).
+- Schedule 1 Part 1B Digital Executive Board: repealed, on 30 July 2026, by [clause 4](../../../secondary-legislation/pco-drafted/2026/199-ombudsmen-digital-executive-board-disestablishment-order-2026.md#LMS1572404) of the Ombudsmen (Digital Executive Board Disestablishment) Order 2026 (SL 2026/199).
 - Schedule 1 Part 1B Executive Board for the Elimination of Family Violence and Sexual Violence: inserted, on 24 March 2022, by [clause 4](../../../secondary-legislation/pco-drafted/2022/43-ombudsmen-executive-board-for-the-elimination-of-family-violence-and-sexual.md#LMS641483) of the Ombudsmen (Executive Board for the Elimination of Family Violence and Sexual Violence) Order 2022 (SL 2022/43).
 - Schedule 1 Part 1B Spatial Planning Board: repealed, on 30 June 2024, by [clause 4](../../../secondary-legislation/pco-drafted/2024/63-ombudsmen-spatial-planning-board-disestablishment-order-2024.md#LMS951551) of the Ombudsmen (Spatial Planning Board Disestablishment) Order 2024 (SL 2024/63).
 - Schedule 1 Part 1B Strategic Planning Reform Board: repealed, on 1 July 2023, by [clause 4](../../../secondary-legislation/pco-drafted/2023/73-ombudsmen-spatial-planning-board-order-2023.md#LMS825955) Ombudsmen (Spatial Planning Board) Order 2023 (SL 2023/73).
@@ -2337,6 +2336,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+[Ombudsmen (Digital Executive Board Disestablishment) Order 2026](../../../secondary-legislation/pco-drafted/2026/199-ombudsmen-digital-executive-board-disestablishment-order-2026.md#LMS1572398) (SL 2026/199)
+
 Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41): [section 362](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS1009328)
 
 Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26): [section 87](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438126)
@@ -2410,8 +2411,6 @@ Natural Hazards Insurance Act 2023 (2023 No 1): [section 163](../2023/1-natural-
 Electricity Industry Amendment Act 2022 (2022 No 46): [section 55](../2022/46-electricity-industry-amendment-act-2022.md#LMS543488)
 
 Oversight of Oranga Tamariki System Act 2022 (2022 No 43): [sections 62](../2022/43-oversight-of-oranga-tamariki-system-act-2022.md#LMS591542), [63](../2022/43-oversight-of-oranga-tamariki-system-act-2022.md#LMS591543)
-
-[Ombudsmen (Digital Executive Board) Order 2022](../../../secondary-legislation/pco-drafted/2022/229-ombudsmen-digital-executive-board-order-2022.md#LMS726932) (SL 2022/229)
 
 Education and Training Amendment Act 2022 (2022 No 38): [section 78](../2022/38-education-and-training-amendment-act-2022.md#LMS608113)
 
