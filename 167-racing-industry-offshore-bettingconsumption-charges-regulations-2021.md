@@ -10,7 +10,9 @@ gazetted: "2021-07-01"
 
 # Racing Industry (Offshore Betting—Consumption Charges) Regulations 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/167-racing-industry-offshore-bettingconsumption-charges-regulations-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/167-racing-industry-offshore-bettingconsumption-charges-regulations-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/167-racing-industry-offshore-bettingconsumption-charges-regulations-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/167/en/2021-06-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/167-racing-industry-offshore-bettingconsumption-charges-regulations-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/167-racing-industry-offshore-bettingconsumption-charges-regulations-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/167-racing-industry-offshore-bettingconsumption-charges-regulations-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/167/en/2026-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 August 2026
 
 Patsy Reddy, Governor-General
 
@@ -19,6 +21,12 @@ Patsy Reddy, Governor-General
 At Wellington this 28th day of June 2021
 
 Present:<br>Her Excellency the Governor-General in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by the Department of Internal Affairs.
 
 These regulations are made under [section 123](../../../act/public/2020/28-racing-industry-act-2020.md#LMS292223) of the [Racing Industry Act 2020](../../../act/public/2020/28-racing-industry-act-2020.md#LMS291909)—
 
@@ -163,9 +171,15 @@ For the purposes of [section 114(1)](../../../act/public/2020/28-racing-industry
 
 - (a) an amount equal to 2.5% of the charges received must be distributed to the department responsible for the integrated problem gambling strategy under [section 317](../../../act/public/2003/51-gambling-act-2003.md#DLM210255) of the Gambling Act 2003 for the purposes of funding measures to prevent and minimise harm from gambling; and
 - (b) an amount equal to 5% of the charges received must be distributed jointly to the Racing Integrity Board and Sport and Recreation New Zealand for the purposes of identifying and addressing risks to the integrity of racing betting and sports betting; and
-- (c) the remainder must be distributed to Racing New Zealand (acting on behalf of the 3 racing codes in accordance with [section 12](../../../act/public/2020/28-racing-industry-act-2020.md#LMS345489) of the Act) and Sport and Recreation New Zealand in amounts that are equal to the percentage that racing betting and sports betting have contributed to the charges received for the purposes of promoting the long-term viability of New Zealand racing and sports.
+- (c) the remainder must be distributed to Racing New Zealand (acting on behalf of the 2 racing codes in accordance with [section 12](../../../act/public/2020/28-racing-industry-act-2020.md#LMS345489) of the Act) and Sport and Recreation New Zealand in amounts that are equal to the percentage that racing betting and sports betting have contributed to the charges received for the purposes of promoting the long-term viability of New Zealand racing and sports.
 
 (2) The distributions must be made on the date or dates agreed in writing between the designated authority and the person or persons to whom the distribution must be made.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11(1)(c): amended, on 1 August 2026, by [section 29](../../../act/public/2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1574268) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+
+</details>
 
 ### Penalties
 
@@ -228,42 +242,26 @@ For the purposes of [section 114(1)](../../../act/public/2020/28-racing-industry
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="LMS510279"></a>
-
-## Explanatory note
-
-**This note is not part of the regulations, but is intended to indicate their general effect.**
-
-These regulations, which come into force on 1 August 2021, prescribe matters relating to consumption charges payable by offshore betting operators to the designated authority under [Part 5](../../../act/public/2020/28-racing-industry-act-2020.md#LMS292233) of the Racing Industry Act 2020 (the **Act**).
-
-An offshore betting operator (as defined in section 105 of the Act) is a person located outside New Zealand who takes bets on racing events and sporting events held in or outside New Zealand from persons resident in New Zealand.
-
-[Part 5](../../../act/public/2020/28-racing-industry-act-2020.md#LMS292233) of the Act sets out a scheme under which offshore betting operators must pay charges in New Zealand to recognise the financial returns they enjoy from the bets they take on racing and sporting events held in New Zealand and from people resident in New Zealand. The Department of Internal Affairs is the designated authority responsible for administering the scheme, including by collecting the charges and enforcing payment through the issue of penalty notices under the Act. The effect of [section 117](../../../act/public/2020/28-racing-industry-act-2020.md#LMS331892) of the Act is that an offshore betting operator is liable to pay consumption charges if their revenue from taking bets on racing and sporting events from persons located in New Zealand, whether the events are held in or outside New Zealand, exceeds $60,000 (being the amount specified in [section 51(1)(a)](../../../act/public/1985/141-goods-and-services-tax-act-1985.md#DLM84824) of the Goods and Services Tax Act 1985 for the operator to become a registered person under that Act).
-
-The general effect of these regulations is as follows:
-
-*[Regulations 6 to 10](#LMS510264)* provide further detail relating to the operation of the scheme and require an offshore betting operator who meets the threshold for paying consumption charges to—
-
-- provide their contact details to the designated authority; and
-- pay consumption charges, for each period of 3 months (the **return period**), at the rate set by the Minister based on 10% of their gross betting revenue in that period; and
-- file a return with the designated authority relating to the amount of consumption charges (converted to New Zealand dollars) that the offshore betting operator is required to pay in each return period; and
-- pay the consumption charges for each return period no later than 28 days after the end of the return period.
-
-*[Regulation 11](#LMS510270)* deals with the distribution of consumption charges collected by the designated authority. After complying with [section 118(1)(a)(i)](../../../act/public/2020/28-racing-industry-act-2020.md#LMS292215) of the Act, which requires the designated authority to apply the money received from consumption charges towards paying the cost of administering the scheme, the designated authority must distribute the remainder of the money in specified percentages to the department responsible for the integrated problem gambling strategy (currently, the Ministry of Health), Sport and Recreation New Zealand, the Racing Integrity Board, and Racing New Zealand (acting on behalf of the 3 racing codes) for the purposes set out in [section 118(1)(a)(ii) to (iv)](../../../act/public/2020/28-racing-industry-act-2020.md#LMS292215) of the Act.
-
-*[Regulation 12](#LMS510272) and [Schedule 2](#LMS510278)* set out further provisions relating to the issue of penalty notices by the designated authority in respect of unpaid consumption charges, including the information that must be contained in a penalty notice and how it may be issued, and specify penalty amounts.
-
-**Regulatory impact statement**
-
-The Department of Internal Affairs produced a regulatory impact statement on 19 May 2021 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-A copy of this regulatory impact statement can be found at—
-
-- https://www.dia.govt.nz/Resource-material-Regulatory-Impact-Statements-Index#zero
-- https://treasury.govt.nz/publications/informationreleases/ris
-
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 1 July 2021.
 
-These regulations are administered by the Department of Internal Affairs.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Racing Industry (Offshore Betting—Consumption Charges) Regulations 2021 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12): [section 29](../../../act/public/2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1574268)
