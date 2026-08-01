@@ -10,7 +10,9 @@ gazetted: "2021-07-01"
 
 # Racing Industry (Distribution from Betting Profits) Regulations 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/168-racing-industry-distribution-from-betting-profits-regulations-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/168-racing-industry-distribution-from-betting-profits-regulations-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/168-racing-industry-distribution-from-betting-profits-regulations-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/168/en/2021-06-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/168-racing-industry-distribution-from-betting-profits-regulations-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/168-racing-industry-distribution-from-betting-profits-regulations-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/168-racing-industry-distribution-from-betting-profits-regulations-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/168/en/2026-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 August 2026
 
 Patsy Reddy, Governor-General
 
@@ -19,6 +21,12 @@ Patsy Reddy, Governor-General
 At Wellington this 28th day of June 2021
 
 Present:<br>Her Excellency the Governor-General in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by the Department of Internal Affairs.
 
 These regulations are made under [section 73](../../../act/public/2020/28-racing-industry-act-2020.md#LMS292127) of the [Racing Industry Act 2020](../../../act/public/2020/28-racing-industry-act-2020.md#LMS291909)—
 
@@ -77,10 +85,16 @@ The transitional, savings, and related provisions (if any) set out in [Schedule 
 
 - (a) retain an amount that is equal to 2.5% of available profits for the purpose of carrying out its duties in relation to harm prevention and minimisation in respect of betting conducted under the Act; and
 - (b) distribute the remainder of the available profits to—
-  - (i) Racing New Zealand (acting on behalf of the 3 racing codes in accordance with [section 12](../../../act/public/2020/28-racing-industry-act-2020.md#LMS345489) of the Act) in an amount that is equal to the percentage that racing betting has contributed to TAB NZ’s gross betting revenue; and
+  - (i) Racing New Zealand (acting on behalf of the 2 racing codes in accordance with [section 12](../../../act/public/2020/28-racing-industry-act-2020.md#LMS345489) of the Act) in an amount that is equal to the percentage that racing betting has contributed to TAB NZ’s gross betting revenue; and
   - (ii) Sport and Recreation New Zealand in an amount that is equal to the percentage that sports betting has contributed to TAB NZ’s gross betting revenue.
 
 (2) Distributions under subclause (1)(b) must be made on the date or dates agreed in writing between TAB NZ and the person to whom the distribution must be made.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5(1)(b)(i): amended, on 1 August 2026, by [section 27](../../../act/public/2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1574266) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+
+</details>
 
 <a id="LMS510035"></a>
 
@@ -96,23 +110,26 @@ There are no transitional, savings, or related provisions in these regulations a
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="LMS510036"></a>
-
-## Explanatory note
-
-**This note is not part of the regulations, but is intended to indicate their general effect.**
-
-These regulations, which come into force on 1 August 2021, prescribe the method for determining the distribution of TAB New Zealand’s (**TAB NZ**) betting profits from the racing betting and sports betting it conducts under the [Racing Industry Act 2020](../../../act/public/2020/28-racing-industry-act-2020.md#LMS291909) (the **Act**).
-
-TAB NZ’s betting profits are calculated under [section 73(3)](../../../act/public/2020/28-racing-industry-act-2020.md#LMS292127) of the Act. For any period on or after 1 July 2021, section 73(2) of the Act provides that the amount that may be distributed must not exceed 4% of the betting profits (the **available profits**).
-
-The effect of these regulations is that TAB NZ must retain an amount equal to 2.5% of the available profits for the purpose of carrying out its duties relating to harm prevention and minimisation under the Act and distribute the remainder to—
-
-- Racing New Zealand in an amount equal to the percentage that racing betting has contributed to TAB NZ’s gross betting revenue in the previous racing year or any longer agreed period; and
-- Sport and Recreation New Zealand in an amount equal to the percentage that sports betting has contributed to TAB NZ’s gross betting revenue in the previous racing year or any longer agreed period.
-
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 1 July 2021.
 
-These regulations are administered by the Department of Internal Affairs.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Racing Industry (Distribution from Betting Profits) Regulations 2021 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12): [section 27](../../../act/public/2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1574266)
