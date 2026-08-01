@@ -9,9 +9,9 @@ assent: "2020-06-30"
 
 # Racing Industry Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/28-racing-industry-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/28-racing-industry-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/28-racing-industry-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/28/en/2026-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/28-racing-industry-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/28-racing-industry-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/28-racing-industry-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/28/en/2026-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 June 2026
+**Version as at:** 1 August 2026
 
 **Assent:** 30 June 2020
 
@@ -75,13 +75,14 @@ The purposes of this Act are to—
 - (a) reform the law relating to New Zealand racing in order to—
   - (i) provide effective governance arrangements for the racing industry; and
   - (ii) promote the long-term viability of New Zealand racing; and
-  - (iii) facilitate betting on galloping, harness, and greyhound races, and other sporting events; and
+  - (iii) facilitate betting on galloping, harness, and overseas greyhound races, and other sporting events; and
   - (iv) ensure that the value of racing property is retained in the industry and is used for maximum industry benefit; and
 - (aa) establish the Greyhound Racing Transition Agency to oversee the closure of the greyhound racing industry, including the dissolution of GRNZ and greyhound racing clubs; and
 - (b) prevent and minimise harm from gambling conducted under this Act, including harm associated with problem gambling.
 
 <details><summary>Amendment history</summary>
 
+- Section 3(a)(iii): amended, on 1 August 2026, by [section 17](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530048) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
 - Section 3(aa): inserted, on 10 April 2026, by [section 4](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1529997) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
 
 </details>
@@ -96,8 +97,8 @@ The purposes of this Act are to—
 
 (3) [Part 2](#LMS292102) relates to the governance, administration, and conduct of New Zealand racing and contains provisions that—
 
-- (a) establish Racing New Zealand as a consultative forum for the 3 racing codes; and
-- (b) state the functions of the 3 racing codes in relation to racing clubs, racing venues, and participants; and
+- (a) establish Racing New Zealand as a consultative forum for the racing codes; and
+- (b) state the functions of the racing codes in relation to racing clubs, racing venues, and participants; and
 - (c) set out accountability requirements that apply to the racing codes; and
 - (d) support the transfer of surplus venues of racing clubs to the racing codes with which they are registered by agreement and enable the vesting of surplus venues in the codes by Order in Council if agreement cannot be reached; and
 - (e) provide for racing clubs that are no longer racing to be removed from the register of incorporated societies or dissolved under the [Charitable Trusts Act 1957](../1957/18-charitable-trusts-act-1957.md#DLM308795); and
@@ -115,6 +116,8 @@ The purposes of this Act are to—
 
 <details><summary>Amendment history</summary>
 
+- Section 4(3)(a): amended, on 1 August 2026, by [section 18](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530049) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+- Section 4(3)(b): amended, on 1 August 2026, by [section 18](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530049) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
 - Section 4(3)(e): replaced, on 5 April 2026, by [section 270(1)](../2022/12-incorporated-societies-act-2022.md#LMS101190) of the Incorporated Societies Act 2022 (2022 No 12).
 - Section 4(3)(i): inserted, on 10 April 2026, by [section 5](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1529998) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
 - Section 4(3)(j): inserted, on 10 April 2026, by [section 5](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1529998) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
@@ -168,7 +171,7 @@ The purposes of this Act are to—
 
 **Department** means the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
-**equalisator betting** means a form of betting in which a number of persons bet on the outcome of a race (or races) and in which the sum of the contributors’ bets, except for the deductions that are required to, or may, be made under this Act, is paid to the persons who, as a result of a ballot held after the close of betting and before the start of each race, draw the horses or greyhounds that subsequently fill dividend-bearing places in that race
+**equalisator betting** means a form of betting in which a number of persons bet on the outcome of a race (or races) and in which the sum of the contributors’ bets, except for the deductions that are required to, or may, be made under this Act, is paid to the persons who, as a result of a ballot held after the close of betting and before the start of each race, draw the horses that subsequently fill dividend-bearing places in that race
 
 **exchange betting** means peer-to-peer betting through a facility or a platform under which offers to bet on a particular selection are matched with offers to lay against the same selection, with the result that bets are made between those offering to bet on the selection and those offering to lay against the same selection
 
@@ -185,8 +188,6 @@ The purposes of this Act are to—
 
 - (a) in relation to the Agency, means the governing body appointed under [section 53E](#LMS1593343):
 - (b) in relation to TAB NZ, means the governing body appointed under [section 55](#LMS292104)
-
-**greyhound race** means a competitive pursuit of a lure by 2 or more greyhounds
 
 **Greyhound Racing Transition Agency** or **Agency** means the Greyhound Racing Transition Agency established by [section 53B](#LMS1593340)
 
@@ -216,14 +217,16 @@ The purposes of this Act are to—
 - (a) means any type of betting on races or sporting events that is not racing betting or sports betting; and
 - (b) includes exchange betting and spread betting
 
+**overseas greyhound race** means a race held outside New Zealand and that involves the competitive pursuit of a lure by 2 or more greyhounds
+
 **participant**—
 
 - (a) means a person registered with a racing code; and
 - (b) includes (without limitation)—
-  - (i) a trainer, jockey, driver, stablehand, or a person working at a greyhounds kennel:
-  - (ii) a breeder of thoroughbreds, standardbred horses, or greyhounds:
-  - (iii) an owner (or part-owner), leasor (or part-leasor) of a thoroughbred, standardbred horse, or greyhound owned or leased with the intention of entering a race:
-  - (iv) a person who otherwise deals with animals used for thoroughbred racing, harness racing, or greyhound racing:
+  - (i) a trainer, jockey, driver, or stablehand:
+  - (ii) a breeder of thoroughbreds, or standardbred horses:
+  - (iii) an owner (or part-owner), leasor (or part-leasor) of a thoroughbred, or standardbred horse owned or leased with the intention of entering a race:
+  - (iv) a person who otherwise deals with animals used for thoroughbred racing, or harness racing:
   - (v) a member of a racing club:
   - (vi) any other person to whom relevant racing rules apply
 
@@ -231,7 +234,10 @@ The purposes of this Act are to—
 
 **problem gambler** has the same meaning as in [section 4(1)](../2003/51-gambling-act-2003.md#DLM207804) of the Gambling Act 2003
 
-**race** means a galloping race, harness race, or greyhound race
+**race** means—
+
+- (a) a galloping race or harness race, whether held in or outside New Zealand:
+- (b) an overseas greyhound race
 
 **race meeting** means a meeting held on a day for the purpose of conducting races and for which a betting licence has been granted
 
@@ -254,8 +260,8 @@ The purposes of this Act are to—
 **racing code** or **code** means each of the following:
 
 - (a) New Zealand Thoroughbred Racing Incorporated:
-- (b) Harness Racing New Zealand Incorporated:
-- (c) New Zealand Greyhound Racing Association Incorporated
+- (b) Harness Racing New Zealand Incorporated
+- (c) *\[Repealed\]*
 
 **racing rules**, in relation to a racing code, means rules made by the code for the purposes of [section 37](#LMS292080) together with any amendments made under [section 38](#LMS292081)
 
@@ -280,10 +286,8 @@ The purposes of this Act are to—
   - (ii) N.Z. Standardbred Breeders’ Association Incorporated; and
   - (iii) New Zealand Trotting Owners Association Incorporated; and
   - (iv) New Zealand Harness Racing Trainers and Drivers Association Incorporated; and
-  - (v) every racing club registered with Harness Racing New Zealand Incorporated:
-- (c) in relation to greyhound races,—
-  - (i) the New Zealand Greyhound Racing Association Incorporated; and
-  - (ii) every racing club registered with the New Zealand Greyhound Racing Association Incorporated
+  - (v) every racing club registered with Harness Racing New Zealand Incorporated
+- (c) *\[Repealed\]*
 
 **Registrar** means the Registrar of Incorporated Societies appointed under [section 240](../2022/12-incorporated-societies-act-2022.md#LMS101134) of the Incorporated Societies Act 2022
 
@@ -329,7 +333,9 @@ The purposes of this Act are to—
 
 **totalisator racing betting** means a form of betting in which—
 
-- (a) bets are made by means of a totalisator on horses or greyhounds competing in 1 or more races; and
+- (a) bets are made by means of a totalisator on—
+  - (i) horses competing in 1 or more races, whether held in or outside New Zealand; or
+  - (ii) greyhounds competing in 1 or more overseas greyhound races; and
 - (b) the dividends payable are determined in the manner prescribed by the relevant racing betting rules
 
 **transition plan** means the plan developed and issued under [section 53F](#LMS1593344).
@@ -359,11 +365,22 @@ The purposes of this Act are to—
 <details><summary>Amendment history</summary>
 
 - Section 5(1) **Agency member**: inserted, on 10 April 2026, by [section 6(2)](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530013) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+- Section 5(1) **equalisator betting**: amended, on 1 August 2026, by [section 19(1)](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530058) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
 - Section 5(1) **governing body**: replaced, on 10 April 2026, by [section 6(1)](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530013) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+- Section 5(1) **greyhound race**: repealed, on 1 August 2026, by [section 19(2)](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530058) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
 - Section 5(1) **Greyhound Racing Transition Agency** or **Agency**: inserted, on 10 April 2026, by [section 6(2)](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530013) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
 - Section 5(1) **GRNZ**: inserted, on 10 April 2026, by [section 6(2)](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530013) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+- Section 5(1) **overseas greyhound race**: inserted, on 1 August 2026, by [section 19(8)](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530058) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+- Section 5(1) **participant** paragraph (b)(i): amended, on 1 August 2026, by [section 19(3)(a)](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530058) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+- Section 5(1) **participant** paragraph (b)(ii): amended, on 1 August 2026, by [section 19(3)(b)](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530058) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+- Section 5(1) **participant** paragraph (b)(iii): amended, on 1 August 2026, by [section 19(3)(c)](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530058) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+- Section 5(1) **participant** paragraph (b)(iv): amended, on 1 August 2026, by [section 19(3)(d)](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530058) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+- Section 5(1) **race**: replaced, on 1 August 2026, by [section 19(4)](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530058) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+- Section 5(1) **racing code** or **code** paragraph (c): repealed, on 1 August 2026, by [section 19(5)](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530058) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+- Section 5(1) **recognised industry organisation** paragraph (c): repealed, on 1 August 2026, by [section 19(6)](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530058) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
 - Section 5(1) **Registrar**: amended, on 5 April 2026, by [section 270(1)](../2022/12-incorporated-societies-act-2022.md#LMS101190) of the Incorporated Societies Act 2022 (2022 No 12).
 - Section 5(1) **specified greyhound**: inserted, on 10 April 2026, by [section 6(2)](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530013) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+- Section 5(1) **totalisator racing betting** paragraph (a): replaced, on 1 August 2026, by [section 19(7)](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530058) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
 - Section 5(1) **transition plan**: inserted, on 10 April 2026, by [section 6(2)](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530013) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
 - Section 5(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
@@ -452,7 +469,7 @@ The functions of Racing New Zealand are—
 
 - (a) 1 member appointed by New Zealand Thoroughbred Racing Incorporated:
 - (b) 1 member appointed by Harness Racing New Zealand Incorporated:
-- (c) 1 member appointed by New Zealand Greyhound Racing Association Incorporated:
+- (c) *\[Repealed\]*
 - (d) 2 members who are independent of the racing codes and who are appointed—
   - (i) by the racing codes (acting jointly); or
   - (ii) if the racing codes are unable to agree on who to appoint, by the Minister.
@@ -470,6 +487,12 @@ The functions of Racing New Zealand are—
 - (b) be removed from office by the racing codes (acting jointly) for misconduct or inability or failure to perform the duties of office.
 
 (5) Except as provided in this section, the board may regulate its own procedures.
+
+<details><summary>Amendment history</summary>
+
+- Section 13(1)(c): repealed, on 1 August 2026, by [section 20](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530059) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+
+</details>
 
 ### Racing codes
 
@@ -489,7 +512,7 @@ The objectives of each racing code are to develop and promote racing conducted b
   - (i) monitoring the performance and finances of those racing clubs and racing venues and their approach to managing risks to health and safety under the [Health and Safety at Work Act 2015](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976602):
   - (ii) making racing rules (and any amendments to those rules) in relation to racing conducted by the code:
   - (iii) approving the constitution of a racing club and any amendments to it before the constitution or amendments take effect:
-  - (iv) registering or licensing racing clubs, participants, horses, and greyhounds (as appropriate) in accordance with racing rules made by the code:
+  - (iv) registering or licensing racing clubs, participants, and horses (as appropriate) in accordance with racing rules made by the code:
   - (v) taking measures to ensure adequate representation and involvement of small racing clubs in the code’s decision making:
 - (b) to develop and implement policies that are conducive to the overall economic development of racing conducted by the code and the economic wellbeing of people who, and organisations which, derive their livelihoods from that racing:
 - (c) to use its resources, including (without limitation) its financial, technical, physical, and human resources for purposes that, in the code’s opinion, will directly or indirectly benefit racing conducted by the code:
@@ -509,6 +532,12 @@ The objectives of each racing code are to develop and promote racing conducted b
 - (b) exhibit a sense of social responsibility by having regard to the interests of the communities in which it operates.
 
 2003 No 3 [s 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 15(1)(a)(iv): amended, on 1 August 2026, by [section 21](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530060) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+
+</details>
 
 <a id="LMS292047"></a>
 
@@ -1035,9 +1064,9 @@ If the Minister considers there is inadequate justification under [section 28(3)
 (5) Without limiting subsection (1), racing rules may provide for—
 
 - (a) the functions, duties, and powers of stipendiary stewards and racing investigators; and
-- (b) matters relating to the breeding, care, and welfare of horses and greyhounds; and
+- (b) matters relating to the breeding, care, and welfare of horses; and
 - (c) the licensing of trainers, jockeys, drivers, and apprentices, and related matters; and
-- (d) the registration of horses, greyhounds, syndicates, and colours; and
+- (d) the registration of horses, syndicates, and colours; and
 - (e) the conduct and control of race meetings, including managing risks to health and safety; and
 - (f) prize money and other stakes, programmes, entries, withdrawals, weights, penalties, handicapping, allowances, weighing, starting, and running; and
 - (g) penalties for breaches of the rules; and
@@ -1048,6 +1077,13 @@ If the Minister considers there is inadequate justification under [section 28(3)
 (6) Each racing club and participant must comply with relevant racing rules.
 
 2003 No 3 [ss 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md), [33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 37(5)(b): amended, on 1 August 2026, by [section 22(1)](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530061) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+- Section 37(5)(d): amended, on 1 August 2026, by [section 22(2)](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530061) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+
+</details>
 
 <a id="LMS292081"></a>
 
@@ -1789,7 +1825,7 @@ On the dissolution of GRNZ or its removal from the register of incorporated soci
 (1) The governing body of TAB NZ consists of up to 7 members appointed by the Minister, as follows:
 
 - (a) 3 persons appointed by the Minister on the recommendation of the selection panel following:
-  - (i) the nomination of New Zealand Thoroughbred Racing Incorporated, Harness Racing New Zealand Incorporated, and New Zealand Greyhound Racing Association Incorporated (or by Racing New Zealand acting on behalf of the racing codes); and
+  - (i) the nomination of New Zealand Thoroughbred Racing Incorporated, and Harness Racing New Zealand Incorporated (or by Racing New Zealand acting on behalf of the racing codes); and
   - (ii) the process described in [section 56](#LMS346853); and
 - (b) the rest of the members appointed by the Minister on the recommendation of the selection panel following the nomination and consultation process described in [section 56](#LMS346853).
 
@@ -1829,6 +1865,7 @@ On the dissolution of GRNZ or its removal from the register of incorporated soci
 
 <details><summary>Amendment history</summary>
 
+- Section 55(1)(a)(i): amended, on 1 August 2026, by [section 23](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530062) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
 - Section 55(5)(h): inserted, on 28 June 2025, by [section 4](../2025/32-racing-industry-amendment-act-2025.md#LMS1012985) of the Racing Industry Amendment Act 2025 (2025 No 32).
 
 </details>
@@ -2115,12 +2152,19 @@ A betting licence must not be issued for races on Easter Sunday, Christmas Day, 
 
 #### 71 Amounts of distribution to codes
 
-(1) This section applies only if there is no provision in any commercial agreement between TAB NZ and each or all of the racing codes providing for the payment to each racing code or all racing codes of the amount to be distributed after each racing year.
+(1) This section applies only if there is no provision in any commercial agreement between TAB NZ and each or both of the racing codes providing for the payment to each racing code or both racing codes of the amount to be distributed after each racing year.
 
 (2) As soon as practicable after the end of a racing year,—
 
-- (a) TAB NZ must give written notice to each racing code of the amount available for distribution among the 3 codes for that racing year, which must not be less than the total of the surpluses referred to in [section 77(2)](#LMS292136) or [82(2)](#LMS292142) in that year, less the total amount credited to reserves for that year from those surpluses; and
+- (a) TAB NZ must give written notice to each racing code of the amount available for distribution among the 2 codes for that racing year, which must not be less than the total of the surpluses referred to in [section 77(2)](#LMS292136) or [82(2)](#LMS292142) in that year, less the total amount credited to reserves for that year from those surpluses; and
 - (b) the racing codes must agree on the amount to be distributed by TAB NZ to each code from the amount available for distribution as determined under paragraph (a).
+
+<details><summary>Amendment history</summary>
+
+- Section 71(1): amended, on 1 August 2026, by [section 25(1)](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530063) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+- Section 71(2)(a): amended, on 1 August 2026, by [section 25(2)](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530063) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+
+</details>
 
 <a id="LMS292124"></a>
 
@@ -2198,9 +2242,19 @@ where—
 
 (2) Subsection (1) applies to a person (other than TAB NZ) regardless of where the person is resident or incorporated.
 
+(3) No offshore betting operator may take a bet from a person in New Zealand on an overseas greyhound race or a domestic greyhound race.
+
+(4) In subsection (3),—
+
+**bet** and **offshore betting operator** have the meanings given in [section 105](#LMS292199)
+
+**domestic greyhound race** means a race held in New Zealand and that involves the competitive pursuit of a lure by 2 or more greyhounds, whether held for commercial or recreational purposes.
+
 <details><summary>Amendment history</summary>
 
 - Section 74AAA: inserted, on 28 June 2025, by [section 6](../2025/32-racing-industry-amendment-act-2025.md#LMS1012989) of the Racing Industry Amendment Act 2025 (2025 No 32).
+- Section 74AAA(3): inserted, on 1 August 2026, by [section 24](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1576004) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
+- Section 74AAA(4): inserted, on 1 August 2026, by [section 24](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1576004) of the Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12).
 
 </details>
 
