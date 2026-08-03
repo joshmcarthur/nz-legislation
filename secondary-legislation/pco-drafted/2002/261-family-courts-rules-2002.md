@@ -10,9 +10,9 @@ gazetted: "2002-09-19"
 
 # Family Court Rules 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/261/en/2026-03-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/261/en/2026-08-03B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 March 2026
+**Version as at:** 3 August 2026
 
 **Former title:** Family Courts Rules 2002
 
@@ -92,9 +92,11 @@ SR 1992/109 [r 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 #### 4 Overview of these rules
 
-(1) These rules are divided into 7 Parts and 10 schedules.
+(1) These rules are divided into 8 Parts and 11 schedules.
 
 (2) [Part 1](#DLM142999) contains preliminary provisions (for example, provisions about the purpose, general scheme and effect, and application of these rules).
+
+(2A) [Part 1A](#LMS1651767) contains provisions about how the e-solution may or must be used to bring or deal with proceedings in the Family Court (*see* [rule 5](#DLM144107)).
 
 (3) [Part 2](#DLM144168) sets out the general procedure in the Family Court.
 
@@ -106,7 +108,9 @@ SR 1992/109 [r 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (6A) [Part 5A](#DLM6024533) sets out rules applying to proceedings under the [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317232) (other than proceedings under [subpart 2](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317473) of Part 2 of that Act (which relates to international child abduction)).
 
-(7) [Part 6](#DLM150122) contains rules about Registry matters, fees, and transitional matters (for example, Family Court offices, Family Court office hours, fees payable in respect of proceedings in the Family Court, records, searches, the transfer of records or information, and proceedings, etc, that originated under previous rules).
+(7) [Part 6](#DLM150122) contains rules about Registry matters and transitional matters (for example, Family Court offices, Family Court office hours,  records, access to documents and court files, the transfer of records or information, and proceedings, etc, that originated under previous rules).
+
+(7A) [Schedule 1AA](#LMS1576034) sets out transitional, savings, and related provisions (for amendments made on or after 26 February 2026).
 
 (8) [Schedules 1 to 10](#DLM150160) set out the forms prescribed by these rules.
 
@@ -114,11 +118,15 @@ SR 1992/109 [r 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 <details><summary>Amendment history</summary>
 
-- Rule 4(1): amended, on 31 March 2014, by [rule 4(1)](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884211) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 4(1): amended, on 3 August 2026, by [rule 4(1)](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1605964) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
+- Rule 4(2A): inserted, on 3 August 2026, by [rule 4(2)](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1605964) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
 - Rule 4(3): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 4(4): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 4(6A): inserted, on 31 March 2014, by [rule 4(2)](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884211) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
-- Rule 4(7): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 4(7): amended, on 3 August 2026, by [rule 4(3)(a)](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1605964) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
+- Rule 4(7): amended, on 3 August 2026, by [rule 4(3)(b)](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1605964) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
+- Rule 4(7): amended, on 3 August 2026, by [rule 4(4)](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1605964) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
+- Rule 4(7A): inserted, on 3 August 2026, by [rule 4(5)](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1605964) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
 - Rule 4(8): amended, on 31 March 2014, by [rule 4(3)](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884211) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 
 </details>
@@ -140,6 +148,8 @@ SR 1992/109 [r 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (4) Rules in [Part 5](#DLM147518) that are referred to in a paragraph of [rule 6(1)](#DLM144109) apply only to proceedings brought under the 1 or more family law Acts referred to in that paragraph of rule 6(1).
 
+(4A) Subclauses (2) to (4) are subject to [Part 1A](#LMS1651767) (e-solution).
+
 (5) In this rule, **proceedings in the Family Court** includes all proceedings in the District Court under—
 
 - (a) [section 15](../../../act/public/1980/161-family-courts-act-1980.md#DLM42292) of the Family Court Act 1980; or
@@ -153,6 +163,7 @@ SR 1992/109 [r 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - Rule 5(2): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 5(3): replaced, on 31 March 2014, by [rule 5(1)](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884212) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 - Rule 5(4): amended, on 31 March 2014, by [rule 5(2)](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884212) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 5(4A): inserted, on 3 August 2026, by [rule 5](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1605965) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
 - Rule 5(5): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 5(5)(a): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 5(5)(b): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
@@ -241,7 +252,14 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS
 
 (1) In these rules, unless the context otherwise requires,—
 
-**address for service**, in relation to any party, means the address of a place in New Zealand at which any document may be left for, or sent or transmitted to, that party in accordance with these rules or, if the party is a defendant as defined in [section 4(1)](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576234) of the Trans-Tasman Proceedings Act 2010 who is served in Australia under [section 13](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576333) of that Act with an initiating document for a proceeding, the address of a place in New Zealand or Australia that, under [section 18](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576339) of that Act, is or is to be treated as the defendant's address for service for the proceeding
+**address for service**, in relation to any party, means—
+
+- (a) the address of a place in New Zealand, or an email address, at which, or through which, a document may be left for, or sent or transmitted to, or otherwise served on, that party in accordance with these rules, and either with or without either or both of the following:
+  - (i) a fax number:
+  - (ii) the e-solution (if the party is recorded in it as having agreed to use it to receive served documents for the relevant proceedings); or
+- (b) if the party is a defendant as defined in [section 4(1)](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576234) of the Trans-Tasman Proceedings Act 2010 who is served in Australia under [section 13](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576333) of that Act with an initiating document for a proceeding, the address of a place in New Zealand or Australia that, under [section 18](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576339) of that Act, is or is to be treated as the defendant’s address for service for the proceeding, and any of the following by means of which the party agrees to accept service of documents for the relevant proceedings:
+  - (i) an email address or a fax number:
+  - (ii) the e-solution (if the party is recorded in it as having agreed to use it to receive served documents for the relevant proceedings)
 
 **application** means an application (other than an interlocutory application) under a family law Act
 
@@ -257,20 +275,39 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS
 - (b) in any case where the District Court is empowered by [section 15](../../../act/public/1980/161-family-courts-act-1980.md#DLM42292) of the Family Court Act 1980 or [section 151](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151058) of the Oranga Tamariki Act 1989 to hear and determine any proceedings, includes the District Court and a District Court Judge; and
 - (c) in relation to proceedings,—
   - (i) means the office of the court in which they were commenced; but
-  - (ii) if they have been transferred, or the hearing of them has been transferred, to another office of the court, means that other office of the court
+  - (ii) if they have been transferred, or the hearing of them has been transferred, to another office of the court, means that other office of the court; and
+  - (d) is defined in [rule 17C](#LMS1651757) for the purposes of [Part 1A](#LMS1651767) (e-solution)
 
 **DCRs** means the [District Court Rules 2014](../2014/179-district-courts-rules-2014.md#DLM6129566)
 
-**electronic address** means any personal identifier on any electronic messaging system to which a document in electronic form may be directed for the attention of a particular user of that system and includes, without limitation,—
+**electronic** includes electrical, digital, magnetic, optical, electromagnetic, and photonic
 
-- (a) an email address:
-- (b) a fax number:
-- (c) a remotely accessible location in a file directory on a computer hard drive or server (including an Internet-based server)
+**electronic address** means any personal identifier on any electronic messaging system (except the e-solution) to which a document in electronic form may be directed for the attention of a particular user of that system
+
+**Example**
+
+**Examples**
+
+*Electronic address*
+
+An email address.
+
+A fax number.
+
+A remotely accessible location that—
+
+- is in a file directory on a computer hard drive or server (including an Internet-based server); and
+- is not the e-solution.
 
 **emergency** means a disruption that arises from—
 
 - (a) a state of emergency declared under [section 66(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) or [68(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002:
 - (b) an epidemic notice given under [section 5(1)](../../../act/public/2006/85-epidemic-preparedness-act-2006.md#DLM404483) of the Epidemic Preparedness Act 2006
+
+**e-solution** means the electronic case-management solution (if any) provided, by or on behalf of the court,—
+
+- (a) for an office of the court; and
+- (b) for use to bring or deal with proceedings in the court (*see* [rule 5](#DLM144107) and [Part 1A](#LMS1651767)) that, if that solution were not provided, would be proceedings permitted or required to be brought or dealt with through that office
 
 **Family Court Associate** means a Family Court Associate appointed under [section 7A](../../../act/public/1980/161-family-courts-act-1980.md#LMS854277) of the Family Court Act 1980
 
@@ -303,6 +340,8 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS
 **jurat** has the meaning given to it in [rule 158(3)](#DLM145691)
 
 **lawyer** has the meaning given to it by [section 6](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the Lawyers and Conveyancers Act 2006
+
+**lawyer user**, of the e-solution, in relation to a requirement to use the e-solution, means a lawyer not exempted from the requirement (*see* [rules 17G to 17K](#LMS1651762))
 
 **litigation guardian**—
 
@@ -351,6 +390,11 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS
 
 **social worker** has the same meaning as in [section 2(1)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Oranga Tamariki Act 1989
 
+**user**, of the e-solution, means—
+
+- (a) the court (as defined in this subclause) or a Registrar; or
+- (b) a person who may or must use the e-solution to bring or deal with proceedings in the court (*see* [rule 5](#DLM144107) and [Part 1A](#LMS1651767))
+
 **without notice**, in relation to an application under a family law Act or the [District Court Rules 2014](../2014/179-district-courts-rules-2014.md#DLM6129566), includes an application that the Act provides, or that those rules provide, may be made *ex parte*
 
 **working day**, in relation to a court, means a day on which the court office is not closed under [DCR 2.1](../2014/179-district-courts-rules-2014.md#DLM4891426) or [2.3](../2014/179-district-courts-rules-2014.md#DLM4891428) (and [DCR 1.22](../2014/179-district-courts-rules-2014.md#DLM4889607) applies accordingly).
@@ -361,16 +405,18 @@ SR 1992/109 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 <details><summary>Amendment history</summary>
 
-- Rule 8(1) **address for service**: amended, on 23 December 2022, by [rule 4](../2022/344-family-court-amendment-rules-2022.md#LMS795633) of the Family Court Amendment Rules 2022 (SL 2022/344).
-- Rule 8(1) **address for service**: amended, on 11 October 2013, by [rule 4](../2013/347-family-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5499138) of the Family Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/347).
+- Rule 8(1) **address for service**: replaced, on 3 August 2026, by [rule 6(1)](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1605981) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
 - Rule 8(1) **approved organisation**: inserted, on 1 July 2019, by [rule 5(1)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS193973) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 8(1) **authorised approved organisation**: inserted, on 1 July 2019, by [rule 5(1)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS193973) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 8(1) **court**: replaced, on 1 July 2019, by [rule 47(1)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194098) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 8(1) **court** paragraph (a): replaced, on 2 May 2024, by [rule 4(1)](../2024/35-family-court-amendment-rules-2024.md#LMS946706) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 8(1) **court** paragraph (d): inserted, on 3 August 2026, by [rule 6(2)](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1605981) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
 - Rule 8(1) **DCRs**: replaced, on 1 July 2014, by [rule 5(1)](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095308) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
 - Rule 8(1) **DCRs**: amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
-- Rule 8(1) **electronic address**: inserted, on 5 June 2020, by [rule 4](../2020/105-family-court-emergency-amendment-rules-2020.md#LMS349050) of the Family Court (Emergency) Amendment Rules 2020 (LI 2020/105).
+- Rule 8(1) **electronic**: inserted, on 3 August 2026, by [rule 6(3)](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1605981) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
+- Rule 8(1) **electronic address**: replaced, on 3 August 2026, by [rule 6(3)](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1605981) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
 - Rule 8(1) **emergency**: inserted, on 5 June 2020, by [rule 4](../2020/105-family-court-emergency-amendment-rules-2020.md#LMS349050) of the Family Court (Emergency) Amendment Rules 2020 (LI 2020/105).
+- Rule 8(1) **e-solution**: inserted, on 3 August 2026, by [rule 6(4)](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1605981) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
 - Rule 8(1) **Family Court Associate**: inserted, on 2 May 2024, by [rule 4(2)](../2024/35-family-court-amendment-rules-2024.md#LMS946706) of the Family Court Amendment Rules 2024 (SL 2024/35).
 - Rule 8(1) **fee**: inserted, on 1 March 2014, by [rule 4(1)](../2014/3-family-courts-amendment-rules-2014.md#DLM5883458) of the Family Courts Amendment Rules 2014 (LI 2014/3).
 - Rule 8(1) **HCRs** or **High Court Rules**: inserted, on 1 November 2009, by [rule 4(1)](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374307) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
@@ -379,6 +425,7 @@ SR 1992/109 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - Rule 8(1) **Judge** paragraph (b): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 8(1) **Judge** paragraph (b): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Rule 8(1) **lawyer**: replaced, on 1 March 2014, by [rule 4(2)](../2014/3-family-courts-amendment-rules-2014.md#DLM5883458) of the Family Courts Amendment Rules 2014 (LI 2014/3).
+- Rule 8(1) **lawyer user**: inserted, on 3 August 2026, by [rule 6(4)](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1605981) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
 - Rule 8(1) **litigation guardian**: inserted, on 7 August 2008, by [rule 4(1)](../2008/207-family-courts-amendment-rules-2008.md#DLM1425807) of the Family Courts Amendment Rules 2008 (SR 2008/207).
 - Rule 8(1) **litigation guardian** paragraph (a): replaced, on 1 March 2014, by [rule 4(3)](../2014/3-family-courts-amendment-rules-2014.md#DLM5883458) of the Family Courts Amendment Rules 2014 (LI 2014/3).
 - Rule 8(1) **Minister**: amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
@@ -392,6 +439,7 @@ SR 1992/109 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - Rule 8(1) **representative** paragraph (c): replaced, on 1 July 2019, by [rule 5(3)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS193973) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 8(1) **representative** paragraph (e): replaced, on 1 July 2019, by [rule 5(4)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS193973) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 8(1) **social worker**: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Rule 8(1) **user**: inserted, on 3 August 2026, by [rule 6(4)](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1605981) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
 - Rule 8(1) **without notice**: amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 8(1) **working day**: replaced, on 1 July 2014, by [rule 5(3)](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095308) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
 - Rule 8(2): inserted, on 1 July 2014, by [rule 5(4)](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095308) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
@@ -422,6 +470,46 @@ SR 1981/261 [r 3(2)](../1981/261-family-proceedings-rules-1981.md#DLM76003)
 - Rule 10(1): amended, on 31 March 2014, by [rule 7(1)](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884214) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 - Rule 10(2): replaced, on 31 March 2014, by [rule 7(2)](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884214) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 - Rule 10(2): amended, on 1 July 2019, by [rule 6](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS193974) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
+
+<a id="LMS1651734"></a>
+
+#### 10AA Legal requirements relating to writing may be met by electronic means
+
+**Requirement to which this rule applies**
+
+(1) This rule applies to a legal requirement—
+
+- (a) in a provision of these rules; and
+- (b) that is a legal requirement relating to writing.
+
+**Requirement may be met by electronic means**
+
+(2) The requirement may be met by electronic means.
+
+**Exceptions**
+
+(3) However, subclause (2) does not apply if—
+
+- (a) these rules provide otherwise; or
+- (b) the context otherwise requires.
+
+**Definitions**
+
+(4) In this rule,—
+
+**legal requirement** includes a provision that provides consequences that depend on whether or not the provision is complied with
+
+**legal requirement relating to writing** means—
+
+- (a) a legal requirement that information be in writing; or
+- (b) a legal requirement that information be recorded in writing; or
+- (c) a legal requirement to give or provide information in writing.
+
+<details><summary>Amendment history</summary>
+
+- Rule 10AA: inserted, on 3 August 2026, by [rule 7](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1605987) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
 
 </details>
 
@@ -614,6 +702,366 @@ SR 1992/109 [r 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 </details>
 
+<a id="LMS1651767"></a>
+
+## Part 1A E-solution
+
+<details><summary>Amendment history</summary>
+
+- Part 1A: inserted, on 3 August 2026, by [rule 8](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606019) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
+
+</details>
+
+### Overview of Part
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 3 August 2026, by [rule 8](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606019) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
+
+</details>
+
+<a id="LMS1651738"></a>
+
+#### 17A Overview of this Part
+
+(1) This Part contains provisions about how the e-solution may or must be used to bring or deal with proceedings in the Family Court (*see* [rule 5](#DLM144107)).
+
+(2) This rule is only a guide to the general scheme and effect of this Part.
+
+<details><summary>Amendment history</summary>
+
+- Rule 17A: inserted, on 3 August 2026, by [rule 8](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606019) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
+
+</details>
+
+### Using e-solution to bring or deal with proceedings
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 3 August 2026, by [rule 8](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606019) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
+
+</details>
+
+<a id="LMS1651740"></a>
+
+#### 17B Principles
+
+(1) A user may provide information to another user by making the information available through the e-solution to the other user.
+
+(2) A user may provide a document to another user by making available through the e-solution to the other user the information that the document is required to contain.
+
+(3) A user may authenticate information by e-authenticating it through the e-solution.
+
+(4) A user may use the e-solution to access e-solution documents—
+
+- (a) under [rules 426 to 430](#DLM150139) (access under entitlement in rule, or under permission order); and
+- (b) under [rules 430A to 430K](#LMS1652381) (access under default arrangement, or under access direction or order).
+
+(5) The principles in this rule are subject to [rules 17C to 17K](#LMS1651757).
+
+<details><summary>Amendment history</summary>
+
+- Rule 17B: inserted, on 3 August 2026, by [rule 8](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606019) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
+
+</details>
+
+<a id="LMS1651757"></a>
+
+#### 17C Definitions
+
+In this Part, unless the context otherwise requires,—
+
+**authenticate**, in relation to information, means to authenticate the information as permitted or required by legislation outside this Part, and in any 1 or more of the following ways:
+
+- (a) establishing the user’s identity (for example, by relying on the user’s identity, and status, as a user of the e-solution):
+- (b) approving, authorising, endorsing, or verifying the information:
+- (c) signing or sealing, or signing and sealing, the information:
+- (d) attesting or certifying the information as a witness to another person’s authentication of it:
+- (e) authenticating or approving, or authenticating and approving, the information in any other way or ways
+
+**court**—
+
+- (a) has the meaning given in [rule 8(1)](#DLM144114) (and therefore includes—
+  - (i) a Family Court Judge; and
+  - (ii) a Family Court Associate (subject to the exclusions in [rule 10A(2)](#LMS957812))); but
+- (b) includes a Registrar
+
+**electronic** has the meaning given in [rule 8(1)](#DLM144114)
+
+**e-solution** has the meaning given in [rule 8(1)](#DLM144114)
+
+**information** includes information in electronic form
+
+**Example**
+
+**Example**
+
+*Information in document*
+
+The information may be information contained in a document (for example, an electronic copy of a paper, or other non-electronic, document), regardless of how legislation outside this Part refers to the document (for example, as any affidavit, application, authority, declaration, direction, document, form, judgment, memorandum, notice, order, pleading, or report).
+
+**lawyer user** has the meaning given in [rule 8(1)](#DLM144114)
+
+**provide**, in relation to information, means to provide it as permitted or required by a rule outside this Part or by a family law Act, for example, by—
+
+- (a) advising the court, or a person, of the information:
+- (b) giving the court, or a person, notice of the information:
+- (c) presenting it, as a document (for example, to make, or in connection with, an application or interlocutory application), for filing in a court office or in the court:
+- (d) informing the court, or a person, of the information:
+- (e) notifying the court, or a person, of the information:
+- (f) sending the information (whether or not as a document) to the court or to a person:
+- (g) serving the information, as a document, on a person
+
+**user** has the meaning given in [rule 8(1)](#DLM144114).
+
+<details><summary>Amendment history</summary>
+
+- Rule 17C: inserted, on 3 August 2026, by [rule 8](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606019) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
+
+</details>
+
+<a id="LMS1651758"></a>
+
+#### 17D Providing information to another user
+
+**Information provided to, or received from, court**
+
+(1) A user may provide information to another user by making the information available through the e-solution to the other user (*see* [rule 17B(1)](#LMS1651740)) if—
+
+- (a) the user providing the information is a user (other than the court), and the other user receiving the information is the court; or
+- (b) the user providing the information is the court, and the other user receiving the information is—
+  - (i) a lawyer user; or
+  - (ii) a user recorded in the e-solution as having agreed to use the e-solution to receive court-provided information for the proceedings.
+
+**Document served party-to-party (not provided to, or received from, court)**
+
+(2) A user may provide information to another user by making the information available through the e-solution to the other user (*see* [rule 17B(1)](#LMS1651740)) if the user providing the information is a user (other than the court), the information is a document that may, or must, be served on the other user, and the other user receiving the information—
+
+- (a) is a lawyer user; or
+- (b) is recorded in the e-solution as having agreed to use the e-solution to receive documents served party-to-party for the proceedings.
+
+**Relationship with other legislation**
+
+(3) A user providing information to another user by making the information available through the e-solution to the other user (*see* [rule 17B(1)](#LMS1651740)), under subclause (1) or (2) of this rule,—
+
+- (a) does not limit requirements in these rules that a document specify a place (for example, a person’s last known, usual, or other place of residence or business), the proper office of the court, or the relevant place of the court (for example, for conferences or hearings, or for complying with a summons); and
+- (b) is subject to any legislation that requires a specified document (or a copy of it) to be—
+  - (i) issued physically to a person; or
+  - (ii) served on a person by personal service on that person; or
+  - (iii) served on a person by delivery or post to an address that is the address of a place; or
+  - (iv) personally delivered, or personally given, to a person; and
+- (c) is subject to [rule 17G](#LMS1651762) (lawyers must use e-solution unless exempted); and
+- (d) is subject to [rule 75(1)(b)](#DLM144765) (to file document, person seeking to file it must pay any applicable fee not waived or postponed by Registrar); and
+- (e) is subject to [rule 75(2)](#DLM144765) (document is filed when it is accepted for filing by Registrar); but
+- (f) otherwise overrides rules outside this Part (except [rule 5(1)](#DLM144107)).
+
+<details><summary>Amendment history</summary>
+
+- Rule 17D: inserted, on 3 August 2026, by [rule 8](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606019) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
+
+</details>
+
+<a id="LMS1651759"></a>
+
+#### 17E E-authenticating information
+
+A user authenticating information by e-authenticating it through the e-solution (*see* [rule 17B(3)](#LMS1651740))—
+
+- (a) does not affect or limit [rule 206A](#DLM7436478) (authentication of electronic documents transmitted by Family Court Associates or Judges); and
+- (b) does not affect or limit [rule 206B](#LMS806284) (electronic transmission of judgment by Registrar); and
+- (c) overrides other rules outside this Part (except [rule 5(1)](#DLM144107)); and
+- (d) does not affect or limit information that is authenticated as permitted or required by legislation outside this Part, and that is not e-authenticated through the e-solution, from being—
+  - (i) provided under [rule 17B(1)](#LMS1651740); or
+  - (ii) used, in or from the e-solution, in proceedings in the court; and
+- (e) does not affect or limit the validity of information that is e-authenticated through the e-solution and provided to a person—
+  - (i) as permitted or required by legislation outside this Part; and
+  - (ii) otherwise than through the e-solution.
+
+<details><summary>Amendment history</summary>
+
+- Rule 17E: inserted, on 3 August 2026, by [rule 8](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606019) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
+
+</details>
+
+<a id="LMS1651760"></a>
+
+#### 17F When information provided treated as served or received
+
+**Information provided by user to another user**
+
+(1) Information provided to a user by making the information available through the e-solution to the user is treated as having been served on or received by the user at the time stated in [rule 76A](#LMS1651839), [114(4)](#DLM145628), or [119(3A)](#DLM145635).
+
+**How rule interacts with rules outside Part**
+
+(2) This rule overrides rules outside this Part (except [rule 5(1)](#DLM144107)).
+
+<details><summary>Amendment history</summary>
+
+- Rule 17F: inserted, on 3 August 2026, by [rule 8](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606019) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
+
+</details>
+
+### Requirements for lawyers to use e-solution
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 3 August 2026, by [rule 8](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606019) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
+
+</details>
+
+<a id="LMS1651762"></a>
+
+#### 17G Lawyers must use e-solution unless exempted
+
+(1) A lawyer must use the e-solution in the following ways to bring or deal with proceedings in the Family Court in which the lawyer is or will be acting:
+
+- (a) to provide information to the court under [rule 17D(1)(a)](#LMS1651758):
+- (b) to receive information provided by the court under [rule 17D(1)(b)](#LMS1651758):
+- (c) to receive information provided by another user (that is a document that may or must be served on the lawyer) under [rule 17D(2)(a)](#LMS1651758).
+
+(2) This rule applies—
+
+- (a) regardless of the person for whom, or role in which, the lawyer is or will be acting in the proceedings concerned:
+- (b) even if an agent or employee is acting for the lawyer:
+- (c) even if the e-solution was not used (by any person) to make the application that commenced the proceedings concerned.
+
+(3) This rule does not prevent a lawyer from communicating with the court, or with a court office, otherwise than through the e-solution—
+
+- (a) to facilitate the lawyer’s compliance with this rule; or
+- (b) for a purpose that is unrelated to compliance with this rule.
+
+(4) This rule overrides rules outside this Part (except [rule 5(1)](#DLM144107)).
+
+(5) However, this rule does not apply—
+
+- (a) if the lawyer is providing the court information that is or relates to an oral application, oral submission, or other information that is provided orally to the court in accordance with these rules; or
+- (b) to the extent that the lawyer is exempted from a requirement to use the e-solution in relation to the proceedings concerned; or
+- (c) if [rule 17K](#LMS1651766) (when e-solution cannot reasonably be used) applies.
+
+<details><summary>Amendment history</summary>
+
+- Rule 17G: inserted, on 3 August 2026, by [rule 8](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606019) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
+
+</details>
+
+<a id="LMS1651763"></a>
+
+#### 17H Court may make order that exempts lawyer from complying
+
+(1) A Judge, Family Court Associate, or Registrar may make an order that exempts a lawyer from complying with all or any requirements in [rule 17G](#LMS1651762).
+
+(2) The order may be made only—
+
+- (a) for good reason consistent with the purpose of these rules; and
+- (b) after having regard to all in-force directions made under [rule 17J](#LMS1651765).
+
+(3) The order may be made—
+
+- (a) on the Judge’s, Family Court Associate’s, or Registrar’s own initiative; or
+- (b) on an interlocutory application that seeks the order and that may be made by the lawyer without using the e-solution.
+
+(4) The order may be made on any terms or conditions the Judge, Family Court Associate, or Registrar thinks appropriate in the circumstances.
+
+<details><summary>Amendment history</summary>
+
+- Rule 17H: inserted, on 3 August 2026, by [rule 8](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606019) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
+
+</details>
+
+<a id="LMS1651764"></a>
+
+#### 17I Review of Registrar’s decision under rule 17H
+
+(1) A Judge or Family Court Associate may review a Registrar’s decision to make, or to decline to make, an order under [rule 17H](#LMS1651763).
+
+(2) The review of the decision may be done—
+
+- (a) on the Judge’s or Family Court Associate’s own initiative; or
+- (b) on an interlocutory application that seeks a review of the decision and that may be made by the lawyer without using the e-solution.
+
+(3) In the review, the Judge or Family Court Associate may confirm, vary, or rescind the Registrar’s decision to make, or to decline to make, an order under [rule 17H](#LMS1651763).
+
+(4) A variation or rescinding under this rule of an order under [rule 17H](#LMS1651763) has effect only from a time that is—
+
+- (a) specified by the Judge or Family Court Associate; and
+- (b) when or after the order is varied or rescinded under this rule.
+
+(5) This rule does not limit—
+
+- (a) [rule 12(2)(b)](#DLM144160) (rule 12(1) does not limit any right of review by a Family Court Associate or Judge of a decision of a Registrar):
+- (b) [rule 236](#DLM147513) (order made by Registrar may be varied or rescinded).
+
+<details><summary>Amendment history</summary>
+
+- Rule 17I: inserted, on 3 August 2026, by [rule 8](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606019) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
+
+</details>
+
+<a id="LMS1651765"></a>
+
+#### 17J Head of bench may make direction that exempts class from complying
+
+(1) The Principal Family Court Judge may make a direction that exempts a class of lawyers from complying with all or any requirements in [rule 17G](#LMS1651762).
+
+(2) The direction may be made only for good reason consistent with—
+
+- (a) the purpose of these rules; and
+- (b) the orderly and expeditious discharge of the business of the court.
+
+(3) The direction may exempt the class from—
+
+- (a) using the e-solution to provide any information to, or receive any information from, the court or another user; or
+- (b) providing specified information (for example, based on file type or file size) through the e-solution to the court or another user.
+
+(4) The direction may be made on any terms or conditions the Principal Family Court Judge thinks appropriate in the circumstances.
+
+(5) The Principal Family Court Judge must ensure that reasonable steps are taken to bring the direction (and any amendment, revocation, or revocation and replacement of it) to the attention of the class of lawyers affected by it.
+
+<details><summary>Amendment history</summary>
+
+- Rule 17J: inserted, on 3 August 2026, by [rule 8](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606019) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
+
+</details>
+
+<a id="LMS1651766"></a>
+
+#### 17K When e-solution cannot reasonably be used
+
+(1) This rule applies if the e-solution—
+
+- (a) is required to be used by a user; and
+- (b) is not operating properly; and
+- (c) for that reason cannot reasonably be used by the user.
+
+**Example**
+
+**Example**
+
+*When e-solution cannot reasonably be used*
+
+The e-solution—
+
+- is not operating properly because it is offline; and
+- for that reason cannot reasonably be used.
+
+(2) The user may do the following under a rule outside this Part and without using the e-solution:
+
+- (a) provide any information to the court (or to another user):
+- (b) receive any information provided by the court (or by another user).
+
+(3) However, if this rule applies,—
+
+- (a) a Judge, Family Court Associate, or Registrar may direct the user how the user must do 1 or both of those things; and
+- (b) the user must, despite the rest of this rule, comply with any direction given under this rule.
+
+(4) This rule overrides any other rule in this Part that requires the user to use the e-solution.
+
+<details><summary>Amendment history</summary>
+
+- Rule 17K: inserted, on 3 August 2026, by [rule 8](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606019) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
+
+</details>
+
 <a id="DLM144168"></a>
 
 ## Part 2 General procedure in Family Court
@@ -788,6 +1236,40 @@ An application must be made on notice unless [rule 24(1) or (2)](#DLM144181) app
 
 - Rule 24(2)(a)(i): amended, on 31 March 2014, by [rule 10](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884218) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 - Rule 24(2)(a)(ii): amended, on 1 July 2019, by [rule 11](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS193980) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
+
+<a id="LMS1651818"></a>
+
+#### 24A If court directs application made under Family Violence Act 2018 without notice proceed and be dealt with as if made on notice
+
+(1) This rule applies if—
+
+- (a) an application is made under the [Family Violence Act 2018](../../../act/public/2018/46-family-violence-act-2018.md#DLM7159300) without notice (*see* [rules 23](#DLM144180), [24(1) or (2)](#DLM144181), [306](#DLM148219), and [308](#DLM148221)); and
+- (b) the court directs that the application must instead proceed and be dealt with as if it were made on notice.
+
+(2) On or promptly after giving that direction, the court must—
+
+- (a) notify the applicant that the court has directed that the application is to proceed and be dealt with as if it were made on notice; and
+- (b) ask the applicant to confirm, within the period stated in subclause (4), whether they wish to pursue the application.
+
+(3) Unless the applicant has confirmed, within the period in subclause (4), that they wish to pursue the application, the application must be treated as having been discontinued, and the court must not—
+
+- (a) proceed to serve the application on any other party:
+- (b) give notice of the application to any other party.
+
+(4) The period (for responding to the court’s request that the applicant confirm whether they wish to pursue the application) is—
+
+- (a) 2 working days after the court’s request; or
+- (b) any longer period the court may allow, during or after that 2-working-day period,—
+  - (i) on its own initiative; or
+  - (ii) on an interlocutory application made for the purpose.
+
+(5) This rule applies despite anything to the contrary in these rules.
+
+<details><summary>Amendment history</summary>
+
+- Rule 24A: inserted, on 3 August 2026, by [rule 9](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606021) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
 
 </details>
 
@@ -1502,7 +1984,7 @@ SR 1996/148 [r 99](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (a) have refused to do so; and
 - (b) have no reasonable reason for that refusal.
 
-(4) A Registrar who fixes a date and time under subclause (2) or (3) must note on the application for fixture that he or she has done so.
+(4) *\[Revoked\]*
 
 (5) A Registrar must give notice of the date and time of the hearing of the application to—
 
@@ -1514,6 +1996,7 @@ SR 1996/148 [r 99](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - Rule 52B: inserted, on 27 May 2010, by [rule 5](../2010/97-family-courts-amendment-rules-2010.md#DLM2912047) of the Family Courts Amendment Rules 2010 (SR 2010/97).
 - Rule 52B(2): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 52B(3): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 52B(4): revoked, on 3 August 2026, by [rule 10](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606022) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
 - Rule 52B(5): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
@@ -2035,29 +2518,81 @@ If a document is the first document filed by, or on behalf of, a party in any pa
 
 #### 76 Ways documents may be presented for filing
 
+**How document may be presented for filing**
+
 (1) Any document may be presented for filing at a court office by—
 
 - (a) delivering it to a Registrar by hand; or
 - (b) sending it to the court office by prepaid post; or
-- (c) sending it to an electronic system used by the court.
+- (c) sending it to an electronic system used by the court; or
+- (d) providing it to the court using the e-solution under [rule 17D](#LMS1651758).
 
-(2) If there is an emergency in the area in which a court office is situated and the Registrar is satisfied that presenting a document for filing in the court office in the way specified in subclause (1)(a) or (b) would cause, or risk causing, disruption to the orderly and safe dispatch of court business, the Registrar may require that the document be presented for filing in the court office in the way specified in subclause (1)(c).
+**Emergency—direction preventing presentation by physical delivery or sending**
+
+(2) The Registrar may direct that a document cannot be presented for filing in either of the ways stated in subclause (1)(a) and (b) if satisfied that—
+
+- (a) there is an emergency in the area in which a court office is situated; and
+- (b) presenting a document for filing in the court office in either of the ways stated in subclause (1)(a) and (b) would cause, or risk causing, disruption to the orderly and safe dispatch of court business.
 
 (2A) *\[Revoked\]*
 
-(3) Subclause (4) applies if any document that is presented for filing under subclause (1)(c) or (2) contains a signature or other mark or writing that the person responsible for the inclusion of that signature or other mark or writing in the document intends to convey their authorisation, certification, endorsement, or authentication of any matter contained within the document copied.
+**Authentication of document presented by sending it to electronic address**
 
-(4) In respect of a document to which this subclause applies, despite any provision in these rules, or in any enactment, regulation, or rule of law to the contrary, that document, and any matter contained within it, is deemed to have been sufficiently authorised, certified, authenticated, signed, or otherwise endorsed for the purposes of these rules as if the original document had been filed.
+(3) Subclause (4) applies if any document that is presented for filing under subclause (1)(c) or (d) contains a signature or other mark or writing that the person responsible for the inclusion of that signature or other mark or writing in the document intends to convey their authorisation, certification, endorsement, or authentication of any matter contained within the document copied.
+
+(4) In respect of a document to which this subclause applies,  that document, and any matter contained within it, is deemed to have been sufficiently authorised, certified, authenticated, signed, or otherwise endorsed for the purposes of these rules as if the original document had been filed.
+
+(5) Subclause (4) applies—
+
+- (a) despite anything to the contrary in these rules or in any rule of law; but
+- (b) subject to [rule 5(1)](#DLM144107).
 
 <details><summary>Amendment history</summary>
 
 - Rule 76: replaced, on 1 March 2014, by [rule 6](../2014/3-family-courts-amendment-rules-2014.md#DLM5883470) of the Family Courts Amendment Rules 2014 (LI 2014/3).
+- Rule 76(1) heading: inserted, on 3 August 2026, by [rule 11(1)](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606023) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
 - Rule 76(1)(a): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 76(1)(c): inserted, on 23 December 2022, by [rule 6(1)](../2022/344-family-court-amendment-rules-2022.md#LMS795635) of the Family Court Amendment Rules 2022 (SL 2022/344).
-- Rule 76(2): replaced, on 23 December 2022, by [rule 6(2)](../2022/344-family-court-amendment-rules-2022.md#LMS795635) of the Family Court Amendment Rules 2022 (SL 2022/344).
+- Rule 76(1)(d): inserted, on 3 August 2026, by [rule 11(2)](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606023) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
+- Rule 76(2) heading: inserted, on 3 August 2026, by [rule 11(3)](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606023) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
+- Rule 76(2): replaced, on 3 August 2026, by [rule 11(3)](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606023) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
 - Rule 76(2A): revoked, on 23 December 2022, by [rule 6(2)](../2022/344-family-court-amendment-rules-2022.md#LMS795635) of the Family Court Amendment Rules 2022 (SL 2022/344).
+- Rule 76(3) heading: inserted, on 3 August 2026, by [rule 11(3)](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606023) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
 - Rule 76(3): replaced, on 23 December 2022, by [rule 6(3)](../2022/344-family-court-amendment-rules-2022.md#LMS795635) of the Family Court Amendment Rules 2022 (SL 2022/344).
+- Rule 76(3): amended, on 3 August 2026, by [rule 11(4)](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606023) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
 - Rule 76(4): replaced, on 23 December 2022, by [rule 6(3)](../2022/344-family-court-amendment-rules-2022.md#LMS795635) of the Family Court Amendment Rules 2022 (SL 2022/344).
+- Rule 76(4): amended, on 3 August 2026, by [rule 11(5)](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606023) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
+- Rule 76(5): inserted, on 3 August 2026, by [rule 11(6)](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606023) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
+
+</details>
+
+<a id="LMS1651839"></a>
+
+#### 76A When information provided or transmitted by using e-solution or electronic address treated as received
+
+(1) This rule applies to any information (for example, information contained in a document) that is provided or transmitted—
+
+- (a) to a user (for example, to the court), by using the e-solution; or
+- (b) to the court, by using an electronic address; or
+- (c) to an address for service that is an email address or a fax number.
+
+(2) The information is treated as having been served on or received by the user, or the court, or at the address for service at the following time:
+
+- (a) the time at which the information was provided or transmitted on a working day, if it was provided or transmitted using the e-solution or an electronic address—
+  - (i) at or after 9 am on that working day; and
+  - (ii) before or at 5 pm on that working day:
+- (b) 9 am on the next working day, if it was provided or transmitted using the e-solution or an electronic address—
+  - (i) after 5 pm on a working day; and
+  - (ii) before 9 am on the next working day.
+
+(3) This rule applies—
+
+- (a) despite anything to the contrary in these rules; but
+- (b) subject to [rules 5(1)](#DLM144107), [114(4)](#DLM145628), and [119(3A)](#DLM145635).
+
+<details><summary>Amendment history</summary>
+
+- Rule 76A: inserted, on 3 August 2026, by [rule 12](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606025) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
 
 </details>
 
@@ -2157,7 +2692,16 @@ SR 1992/109 [r 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (d) an address for service.
 - (e) *\[Revoked\]*
 
-(1A) If a party’s lawyer will, on behalf of the party, accept service of documents in the course of proceedings, the address for service required by subclause (1)(d) must be the post office box address, document exchange box number, or electronic address by which the lawyer will accept service.
+(1A) If a party’s lawyer will, on behalf of the party, accept service of documents in the course of proceedings, the address for service required by subclause (1)(d) must be,—
+
+- (a) if the lawyer is a lawyer user (*see* [rule 17G(1)(b) and (c)](#LMS1651762)), the e-solution, and 1 or more of the following kinds of address for service by which the lawyer will accept service:
+  - (i) a post office box address:
+  - (ii) a document exchange box number:
+  - (iii) an electronic address:
+- (b) if the lawyer is not a lawyer user, 1 or more of the following by which the lawyer will accept service:
+  - (i) a post office box address:
+  - (ii) a document exchange box number:
+  - (iii) an electronic address.
 
 (2) The lawyer whose name is stated in the memorandum must, for the purposes of these rules, be treated as the lawyer on the record for that party.
 
@@ -2169,7 +2713,7 @@ SR 1992/109 [rr 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 - Rule 82(1)(d): amended, on 1 September 2017, by [rule 4(1)](../2017/189-family-court-amendment-rules-2017.md#DLM7377208) of the Family Court Amendment Rules 2017 (LI 2017/189).
 - Rule 82(1)(e): revoked, on 1 September 2017, by [rule 4(2)](../2017/189-family-court-amendment-rules-2017.md#DLM7377208) of the Family Court Amendment Rules 2017 (LI 2017/189).
-- Rule 82(1A): inserted, on 1 September 2017, by [rule 4(3)](../2017/189-family-court-amendment-rules-2017.md#DLM7377208) of the Family Court Amendment Rules 2017 (LI 2017/189).
+- Rule 82(1A): replaced, on 3 August 2026, by [rule 13](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606026) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
 - Rule 82(3): amended, on 11 October 2013, by [rule 6](../2013/347-family-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5499141) of the Family Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/347).
 
 </details>
@@ -2809,10 +3353,20 @@ SR 1981/261 [r 39](../1981/261-family-proceedings-rules-1981.md#DLM76347)
 (2) A document not required by a family law Act or these rules to be served on a person in a particular manner may be served on the person—
 
 - (a) by personal service on the person (*see* [rules 105 to 113](#DLM145608)); or
-- (ab) by transmitting a copy to the person’s electronic address for service (*see* [rule 113A](#LMS805960)); or
+- (ab) *\[Revoked\]*
 - (b) by service on a lawyer on behalf of the person (*see* [rule 114](#DLM145628)); or
-- (c) by service at the person's address for service (*see* [rules 115 to 121](#DLM145630)); or
-- (ca) if a defendant has been served in Australia under [section 13](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576333) of the Trans-Tasman Proceedings Act 2010 with an initiating document for the proceeding, by sending the document to an address for service of the person to be served; or
+- (c) by service at or through the person’s address for service (if the person to be served is not a defendant described in paragraph (ca)) as follows:
+  - (i) by transmitting a copy to the person’s address for service that is an electronic address,—
+    - (A) for certain documents otherwise to be served by personal service (*see* [rule 113A](#LMS805960)); or
+    - (B) for documents not otherwise to be served by personal service or in any other particular manner (*see* [rule 113B](#LMS1652094)); or
+  - (ii) by service through the person’s address for service if that address is the e-solution (*see* [rule 113C](#LMS1652096)); or
+  - (iii) by leaving the document at the person’s address for service that is the address of a place in New Zealand (*see* [rule 115(1)(a) and (2)](#DLM145630)); or
+  - (iv) if the person’s lawyer has, under [rule 82(1A)](#DLM144775), given the address for service required by rule 82(1)(d) at which the lawyer will, on behalf of the party, accept service of documents in the course of proceedings, under [rule 118](#DLM145634) (methods of service if address for service is lawyer’s office); or
+- (ca) if a defendant has been served in Australia under [section 13](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576333) of the Trans-Tasman Proceedings Act 2010 with an initiating document for the proceeding, by sending the document to an address for service of the person to be served—
+  - (i) by transmitting a copy to the person’s address for service that is an electronic address; or
+  - (ii) by service through the person’s address for service that is the e-solution (*see* [rule 113C](#LMS1652096)); or
+  - (iii) by sending the document or a copy of the document in accordance with [rule 115(1)(b) and (2)](#DLM145630) to the person’s address for service that is the address of a place in New Zealand or Australia; or
+  - (iv) if the defendant’s lawyer has, under [rule 82(1A)](#DLM144775), given the address for service required by rule 82(1)(d) at which the lawyer will, on behalf of the party, accept service of documents in the course of proceedings, under [rule 118](#DLM145634) (methods of service if address for service is lawyer’s office); or
 - (d) by service on the person in the manner specified in an agreement (*see* [rule 122](#DLM145639)); or
 - (e) if a representative or manager has been appointed or is acting for the person, by service on the person's representative or manager (*see* [rule 123](#DLM145641)); or
 - (f) if the person to be served is an incapacitated person, by service in the manner directed by the court or a Registrar (*see* [rule 124](#DLM145643)); or
@@ -2824,9 +3378,9 @@ SR 1992/109 [rr 214(1)(a)–(c), (2)](https://github.com/joshmcarthur/nz-legisla
 
 <details><summary>Amendment history</summary>
 
-- Rule 102(2)(ab): inserted, on 23 December 2022, by [rule 7](../2022/344-family-court-amendment-rules-2022.md#LMS795636) of the Family Court Amendment Rules 2022 (SL 2022/344).
-- Rule 102(2)(ca): inserted, on 11 October 2013, by [rule 8](../2013/347-family-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5499144) of the Family Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/347).
-- Rule 102(2)(ca): amended, on 1 September 2017, by [rule 7](../2017/189-family-court-amendment-rules-2017.md#DLM7377212) of the Family Court Amendment Rules 2017 (LI 2017/189).
+- Rule 102(2)(ab): revoked, on 3 August 2026, by [rule 14(1)](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606027) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
+- Rule 102(2)(c): replaced, on 3 August 2026, by [rule 14(2)](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606027) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
+- Rule 102(2)(ca): replaced, on 3 August 2026, by [rule 14(2)](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606027) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
 - Rule 102(2)(f): amended, on 7 August 2008, by [rule 14](../2008/207-family-courts-amendment-rules-2008.md#DLM1425822) of the Family Courts Amendment Rules 2008 (SR 2008/207).
 
 </details>
@@ -2881,7 +3435,9 @@ SR 1992/109 [r 234](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
   - (iii) [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317232):
 - (b) a summons issued under any of these rules or a family law Act referred to in paragraph (a).
 
-(1A) *But see* [rule 113A](#LMS805960) (which allows a document specified in subclause (1) to be served electronically by certain persons if an electronic address for service has been provided for the purpose of receiving service of the document).
+(1A) *But see* [rule 113A](#LMS805960) (which allows a document specified in subclause (1) to be served electronically by certain persons if an address for service that is an electronic address has been provided for the purpose of receiving service of the document).
+
+(1B) *But see* [rule 113C](#LMS1652096) (which allows a document specified in subclause (1) to be served by certain persons by service through a person’s address for service that is the e-solution).
 
 (2) This rule does not limit any requirement in any other of these rules or a family law Act that a document be served by personal service on the person to be served.
 
@@ -2890,6 +3446,8 @@ SR 1992/109 [r 234](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - Rule 105(1)(a)(i): amended, on 1 July 2019, by [rule 30](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194001) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 105(1)(a)(iii): replaced, on 1 July 2005, by [rule 14](../2005/101-family-courts-amendment-rules-2005.md#DLM326620) of the Family Courts Amendment Rules 2005 (SR 2005/101).
 - Rule 105(1A): inserted, on 23 December 2022, by [rule 8](../2022/344-family-court-amendment-rules-2022.md#LMS795637) of the Family Court Amendment Rules 2022 (SL 2022/344).
+- Rule 105(1A): amended, on 3 August 2026, by [rule 15(1)](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606028) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
+- Rule 105(1B): inserted, on 3 August 2026, by [rule 15(2)](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606028) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
 
 </details>
 
@@ -3087,25 +3645,86 @@ The following DCRs apply, so far as applicable and with all necessary modificati
 
 </details>
 
-### Service: By transmission to electronic address for service
+### Service by transmission to address for service that is electronic address (for certain documents otherwise to be served by personal service)
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 23 December 2022, by [rule 10](../2022/344-family-court-amendment-rules-2022.md#LMS795641) of the Family Court Amendment Rules 2022 (SL 2022/344).
+- Heading: replaced, on 3 August 2026, by [rule 16](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606030) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
 
 </details>
 
 <a id="LMS805960"></a>
 
-#### 113A Service by transmission to electronic address for service
+#### 113A Service by transmission to address for service that is electronic address (for certain documents otherwise to be served by personal service)
 
-(1) Despite [rule 105(1)](#DLM145608), a document specified in paragraph (a) or (b) of that provision may be served electronically by transmitting a copy of the document to an electronic address for service that the person to be served has provided for the purpose of receiving the document.
+(1) Despite [rule 105(1)](#DLM145608), a document specified in paragraph (a) or (b) of that provision may be served electronically by transmitting a copy of the document to an address for service that is an electronic address that the person to be served has provided for the purpose of receiving the document.
 
 (2) A document may be served electronically in accordance with subclause (1) only by a person described in [rule 106(1)(a), (aa), (ab), or (c)](#DLM145610).
 
 <details><summary>Amendment history</summary>
 
 - Rule 113A: inserted, on 23 December 2022, by [rule 10](../2022/344-family-court-amendment-rules-2022.md#LMS795641) of the Family Court Amendment Rules 2022 (SL 2022/344).
+- Rule 113A heading: replaced, on 3 August 2026, by [rule 17(1)](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606031) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
+- Rule 113A(1): amended, on 3 August 2026, by [rule 17(2)](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606031) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
+
+</details>
+
+### Service by transmission to address for service that is electronic address (for documents not otherwise to be served in particular manner)
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 3 August 2026, by [rule 18](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606036) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
+
+</details>
+
+<a id="LMS1652094"></a>
+
+#### 113B Service by transmission to address for service that is electronic address (for documents not otherwise to be served in particular manner)
+
+(1) This rule applies to a document not required by a family law Act or these rules to be served on a person—
+
+- (a) by personal service on the person to be served; or
+- (b) in any other particular manner.
+
+(2) The document may be served electronically by transmitting a copy of the document to an address for service that is an electronic address that the person to be served has provided for the purpose of receiving the document.
+
+<details><summary>Amendment history</summary>
+
+- Rule 113B: inserted, on 3 August 2026, by [rule 18](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606036) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
+
+</details>
+
+### Service if person’s address for service is e-solution
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 3 August 2026, by [rule 18](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606036) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
+
+</details>
+
+<a id="LMS1652096"></a>
+
+#### 113C Service if person’s address for service is e-solution
+
+(1) A document filed in, sent from, or provided by the court, and to be served on a person, may be served through the person’s address for service that is the e-solution if the person—
+
+- (a) is a lawyer user who is acting for a party and who will, on behalf of the party, accept service of documents in the course of proceedings; or
+- (b) is recorded in the e-solution as having agreed to use the e-solution to receive served documents for the relevant proceedings.
+
+(2) Despite [rule 105(1)](#DLM145608), a document specified in paragraph (a) or (b) of that provision may be served under this rule, but only by a person described in [rule 106(1)(a), (aa), (ab), or (c)](#DLM145610), namely, any of the following:
+
+- (a) a Registrar, a bailiff, or any other employee appointed under the [Public Service Act 2020](../../../act/public/2020/40-public-service-act-2020.md#LMS106157) for the conduct of the business of the court:
+- (b) an individual who is authorised by the Secretary for Justice to serve documents under a family law Act:
+- (c) an officer or employee of a corporation that is authorised by the Secretary for Justice to serve documents under a family law Act:
+- (d) a party’s lawyer or an agent of a party’s lawyer.
+
+(3) If, under this rule, a defendant as defined in [section 4(1)](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576234) of the Trans-Tasman Proceedings Act 2010 is served in Australia under [section 13](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576333) of that Act with an initiating document for a proceeding, the prescribed information for the defendant, for the purposes of [section 15](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576335) of that Act, must also be provided using the e-solution.
+
+(4) A document served under this rule is treated as having been served on or received by the user at the time stated in [rule 76A](#LMS1651839) or [114(4)](#DLM145628).
+
+<details><summary>Amendment history</summary>
+
+- Rule 113C: inserted, on 3 August 2026, by [rule 18](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606036) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
 
 </details>
 
@@ -3117,18 +3736,22 @@ The following DCRs apply, so far as applicable and with all necessary modificati
 
 (1) Service of a document on a person may be effected by service of it on a lawyer who accepts service of it on behalf of the person.
 
-(2) A lawyer accepts service of a document if the lawyer—
+(2) A lawyer accepts service of a document under this rule if the lawyer—
 
-- (a) notes on a copy of the document that he or she accepts service of it on behalf of the person; and
-- (b) signs and dates the note.
+- (a) makes a record that the lawyer accepts service of the document on behalf of the person; and
+- (b) authenticates the record at a stated time on a stated date (for example, by signing it, or by e-authenticating it using the e-solution).
 
-(3) If a lawyer accepts service of a document on behalf of a person, the document must, unless the contrary is proved, be treated as served on the date the lawyer signed the note.
+(3) The authentication of the record at a stated time on a stated date must be at or after the time at which the lawyer accepts service of a document under this rule.
+
+(4) If a lawyer accepts service of a document under this rule on behalf of a person, the document is, unless the contrary is proved, treated as having been served on the stated date on which, and at the stated time at which, the lawyer authenticates the record that the lawyer accepts service of the document.
 
 SR 1992/109 [r 236](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
 
 <details><summary>Amendment history</summary>
 
-- Rule 114(2)(b): replaced, on 1 September 2017, by [rule 9](../2017/189-family-court-amendment-rules-2017.md#DLM7377214) of the Family Court Amendment Rules 2017 (LI 2017/189).
+- Rule 114(2): replaced, on 3 August 2026, by [rule 19](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606037) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
+- Rule 114(3): replaced, on 3 August 2026, by [rule 19](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606037) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
+- Rule 114(4): inserted, on 3 August 2026, by [rule 19](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606037) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
 
 </details>
 
@@ -3136,11 +3759,30 @@ SR 1992/109 [r 236](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 <a id="DLM145630"></a>
 
-#### 115 Service at address for service
+#### 115 Service at address for service: address of place in New Zealand or Australia
 
-A document may be served at an address for service by leaving the document at that address between 9 am and 5 pm.
+(1) This rule applies to a party’s address for service (as defined in [rule 8(1)](#DLM144114)) only if,—
+
+- (a) in relation to any party, the party’s address for service is the address of a place in New Zealand; or
+- (b) the party is a defendant as defined in [section 4(1)](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576234) of the Trans-Tasman Proceedings Act 2010 who is served in Australia under [section 13](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576333) of that Act with an initiating document for a proceeding, and the party’s address for service for the proceeding, under [section 18](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576339) of that Act, is or is to be treated as the address of a place in New Zealand or Australia.
+
+(2) A document may be served at that address by leaving the document at that address between 9 am and 5 pm local time at that place.
 
 SR 1992/109 [r 232](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 115: replaced, on 3 August 2026, by [rule 20](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606040) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
+
+</details>
+
+### Identifying or changing party’s or other person’s address for service
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 3 August 2026, by [rule 20](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606040) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
+
+</details>
 
 <a id="DLM145631"></a>
 
@@ -3188,17 +3830,25 @@ SR 1992/109 [r 44(5)–(7)](https://github.com/joshmcarthur/nz-legislation/blob/
 
 <a id="DLM145634"></a>
 
-#### 118 Methods of service if address for service is lawyer’s office
+#### 118 Methods of service if address for service is provided by lawyer
 
-If a party’s lawyer has, under [rule 82(1A)](#DLM144775), given a post office box address, a document exchange box number, or an electronic address by which the lawyer will accept service on behalf of the party, a document may be served on the party by—
+(1) This rule applies if a party’s lawyer has, under [rule 82(1A)](#DLM144775), given the address for service required by rule 82(1)(d) at which the lawyer will, on behalf of the party, accept service of documents in the course of proceedings.
 
-- (a) posting the document to the post office box; or
-- (b) leaving the document at a document exchange for direction to the document exchange box number; or
+(2) If the lawyer is a lawyer user, a document may be served on the party by service on the lawyer through the e-solution, or by using any of the following kinds of address for service by which the lawyer will, on behalf of the party, accept service of documents in the course of proceedings:
+
+- (a) posting the document to the post office box:
+- (b) leaving the document at a document exchange for direction to the document exchange box number:
+- (c) transmitting the document to the electronic address.
+
+(3) If the lawyer is not a lawyer user, a document may be served on the party by service on the lawyer using any of the following kinds of address for service by which the lawyer will, on behalf of the party, accept service of documents in the course of proceedings:
+
+- (a) posting the document to the post office box:
+- (b) leaving the document at a document exchange for direction to the document exchange box number:
 - (c) transmitting the document to the electronic address.
 
 <details><summary>Amendment history</summary>
 
-- Rule 118: replaced, on 1 September 2017, by [rule 11](../2017/189-family-court-amendment-rules-2017.md#DLM7377216) of the Family Court Amendment Rules 2017 (LI 2017/189).
+- Rule 118: replaced, on 3 August 2026, by [rule 21](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606042) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
 
 </details>
 
@@ -3206,36 +3856,39 @@ If a party’s lawyer has, under [rule 82(1A)](#DLM144775), given a post office 
 
 #### 119 When and how documents under rule 118 to be treated as served
 
-(1) A document posted under [rule 118(a)](#DLM145634) must, unless the contrary is proved, be treated as having been served on the earlier of—
+(1AAA) A document served under [rule 118(2)](#DLM145634) on the party by service on the lawyer through the e-solution is treated as having been served on or received by the party and the lawyer at the time stated in [rule 76A](#LMS1651839).
+
+(1) A document posted under [rule 118(2)(a) or (3)(a)](#DLM145634) must, unless the contrary is proved, be treated as having been served on the earlier of—
 
 - (a) the day on which it was received; and
 - (b) the fifth working day after the day on which it was posted.
 
-(2) A document left at a document exchange under [rule 118(b)](#DLM145634) must, unless the contrary is proved, be treated as having been served on the earlier of—
+(2) A document left at a document exchange under [rule 118(2)(b) or (3)(b)](#DLM145634) must, unless the contrary is proved, be treated as having been served on the earlier of—
 
 - (a) the day on which it was received; and
 - (b) the second working day after the day on which it was left.
 
-(3) A document transmitted under [rule 118(c)](#DLM145634)—
+(3) A document transmitted under [rule 118(2)(c) or (3)(c)](#DLM145634)—
 
 - (a) before 5 pm on a day must be treated as having been served on that day unless the contrary is proved:
 - (b) on or after 5 pm on a day must be treated as having been served on the first working day after the day on which it was received unless the contrary is proved.
 
-(3A) Despite subclause (3), when a document is, under [rule 118(c)](#DLM145634) transmitted to the electronic address of a lawyer in a State or territory of Australia at a time later than 5 pm in that State or territory, it is to be treated as having been served on the first working day after the day on which it was received.
+(3A) Despite subclause (3), when a document is, under [rule 118(2)(c) or (3)(c)](#DLM145634) transmitted to the electronic address of a lawyer in a State or territory of Australia at a time later than 5 pm in that State or territory, it is to be treated as having been served on the first working day after the day on which it was received.
 
-(4) A document transmitted under [rule 118(c)](#DLM145634) must be treated as having been received in a complete and legible form unless—
-
-- (a) the contrary is proved; or
-- (b) the lawyer receiving the document gave in relation to the document the notice required by [rule 120(1)(b)](#DLM145636).
+(4) A document transmitted under [rule 118(2)(c) or (3)(c)](#DLM145634) is treated as having been received in a complete and legible form unless the contrary is proved.
 
 SR 1992/109 [r 233(1)–(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
 
 <details><summary>Amendment history</summary>
 
+- Rule 119(1AAA): inserted, on 3 August 2026, by [rule 22(1)](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606043) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
+- Rule 119(1): amended, on 3 August 2026, by [rule 22(2)](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606043) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
+- Rule 119(2): amended, on 3 August 2026, by [rule 22(3)](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606043) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
+- Rule 119(3): amended, on 3 August 2026, by [rule 22(4)](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606043) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
 - Rule 119(3): amended, on 1 September 2017, by [rule 12(1)](../2017/189-family-court-amendment-rules-2017.md#DLM7377218) of the Family Court Amendment Rules 2017 (LI 2017/189).
 - Rule 119(3A): replaced, on 1 September 2017, by [rule 12(2)](../2017/189-family-court-amendment-rules-2017.md#DLM7377218) of the Family Court Amendment Rules 2017 (LI 2017/189).
-- Rule 119(4): amended, on 1 September 2017, by [rule 12(1)](../2017/189-family-court-amendment-rules-2017.md#DLM7377218) of the Family Court Amendment Rules 2017 (LI 2017/189).
-- Rule 119(4)(b): amended, on 1 March 2014, by [rule 14](../2014/3-family-courts-amendment-rules-2014.md#DLM5883494) of the Family Courts Amendment Rules 2014 (LI 2014/3).
+- Rule 119(3A): amended, on 3 August 2026, by [rule 22(4)](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606043) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
+- Rule 119(4): replaced, on 3 August 2026, by [rule 22(5)](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606043) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
 
 </details>
 
@@ -3243,24 +3896,13 @@ SR 1992/109 [r 233(1)–(3)](https://github.com/joshmcarthur/nz-legislation/blob
 
 #### 120 Lawyer must acknowledge document transmitted electronically
 
-(1) A lawyer to whom a document is transmitted under [rule 118(c)](#DLM145634) must, promptly after receiving the document, give the person who served the document—
-
-- (a) a notice acknowledging receipt of the document and confirming the date of service of the document; or
-- (b) if the document was incomplete or illegible or both when it was received, a notice stating that the document was incomplete or illegible or both when it was received.
-
-(2) A notice under subclause (1) may be—
-
-- (a) given in writing; or
-- (b) transmitted electronically.
-
 <details><summary>Amendment history</summary>
 
-- Rule 120: replaced, on 17 November 2011, by [rule 7](../2011/349-family-courts-amendment-rules-2011.md#DLM4046857) of the Family Courts Amendment Rules 2011 (SR 2011/349).
-- Rule 120 heading: amended, on 1 September 2017, by [rule 13(1)](../2017/189-family-court-amendment-rules-2017.md#DLM7377219) of the Family Court Amendment Rules 2017 (LI 2017/189).
-- Rule 120(1): amended, on 1 September 2017, by [rule 13(2)](../2017/189-family-court-amendment-rules-2017.md#DLM7377219) of the Family Court Amendment Rules 2017 (LI 2017/189).
-- Rule 120(2)(b): amended, on 1 September 2017, by [rule 13(3)](../2017/189-family-court-amendment-rules-2017.md#DLM7377219) of the Family Court Amendment Rules 2017 (LI 2017/189).
+- Rule 120: revoked, on 3 August 2026, by [rule 23](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606044) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM145637"></a>
 
@@ -3296,7 +3938,7 @@ SR 1992/109 [r 44B](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
   - (i) by a party in New Zealand and on a party in Australia; or
   - (ii) by a party in Australia and on a party in New Zealand.
 
-(2) When a document is served in accordance with [rule 102(2)(ca)](#DLM145602) or [118(a) or (b)](#DLM145634), it is to be treated as served on the earlier of—
+(2) When a document is served in accordance with [rule 102(2)(ca)](#DLM145602) or [118(2)(a) or (b) or (3)(a) or (b)](#DLM145634), it is to be treated as served on the earlier of—
 
 - (a) the sixth working day after the day on which it was posted or left at a document exchange; and
 - (b) the day on which it was received.
@@ -3304,20 +3946,23 @@ SR 1992/109 [r 44B](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 (3) Subclause (4) applies to a document that is—
 
 - (a) a document in response to a requirement of or under these rules; and
-- (b) served in accordance with [rule 102(2)(ca)](#DLM145602) or [118(a) or (b)](#DLM145634).
+- (b) served in accordance with [rule 102(2)(ca)](#DLM145602) or [118(2)(a) or (b) or (3)(a) or (b)](#DLM145634).
 
 (4) The party serving the document is entitled to an extra 5 working days within which to comply with that requirement.
 
 (5) Despite subclause (3), subclause (4) does not apply when a rule requires a document to be served a prescribed number of days before a hearing or other specified event.
 
-(6) This rule does not limit or affect [rule 119(3A)](#DLM145635) (which relates to when a document is transmitted electronically to the electronic address of a solicitor in a State or territory of Australia under [rule 118(c)](#DLM145634)).
+(6) This rule does not limit or affect [rule 119(3A)](#DLM145635) (which relates to when a document is transmitted electronically to the electronic address of a solicitor in a State or territory of Australia under [rule 118(2)(c) or (3)(c)](#DLM145634)).
 
 1908 No 89 Schedule 2 [r 6.6(6)–(11)](../2016/225-high-court-rules-2016.md#DLM6951513); SR 2009/257 [r 3.44.7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
 
 <details><summary>Amendment history</summary>
 
 - Rule 121A: inserted, on 11 October 2013, by [rule 11](../2013/347-family-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5499147) of the Family Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/347).
+- Rule 121A(2): amended, on 3 August 2026, by [rule 24(1)](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606045) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
+- Rule 121A(3)(b): amended, on 3 August 2026, by [rule 24(1)](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606045) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
 - Rule 121A(6): replaced, on 1 September 2017, by [rule 14](../2017/189-family-court-amendment-rules-2017.md#DLM7377220) of the Family Court Amendment Rules 2017 (LI 2017/189).
+- Rule 121A(6): amended, on 3 August 2026, by [rule 24(2)](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606045) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
 
 </details>
 
@@ -3465,17 +4110,40 @@ SR 1981/261 [r 44(2), (3)](../1981/261-family-proceedings-rules-1981.md#DLM76356
 
 <a id="LMS353214"></a>
 
-#### 127A Proof of service by transmission to electronic address for service
+#### 127A Proof of service by transmission to address for service that is electronic address
 
-If service of a document is effected by transmission to an electronic address for service under [rule 113A](#LMS805960), service of the document is treated as being effected on the person to be served (the **recipient**) at the time the document was sent, and in proving service it is sufficient to prove that—
+(1) This rule applies if service of a document is effected under [rule 113A](#LMS805960) or [113B](#LMS1652094) by transmission to an address for service that is an electronic address.
 
-- (a) the document was properly addressed to the recipient’s electronic address for service; and
-- (b) the electronic address for service was provided by the recipient for the purpose of receiving the document; and
+(2) Service of the document is treated as being effected on the person to be served (the **recipient**) at the time stated in [rule 76A](#LMS1651839) or [119(3A)](#DLM145635).
+
+(3) In proving service, it is sufficient to prove that—
+
+- (a) the document was properly addressed to the recipient’s address for service; and
+- (b) the address for service was provided by the recipient for the purpose of receiving the document; and
 - (c) the document was transmitted to that address.
 
 <details><summary>Amendment history</summary>
 
-- Rule 127A: replaced, on 23 December 2022, by [rule 11](../2022/344-family-court-amendment-rules-2022.md#LMS795644) of the Family Court Amendment Rules 2022 (SL 2022/344).
+- Rule 127A: replaced, on 3 August 2026, by [rule 25](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606048) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
+
+</details>
+
+<a id="LMS1652221"></a>
+
+#### 127B Proof of service through e-solution
+
+(1) This rule applies if service of a document is effected through the e-solution under [rule 113C](#LMS1652096).
+
+(2) A document served under [rule 113C](#LMS1652096) is treated as having been served on or received by the user at the time stated in [rule 76A](#LMS1651839) or [114(4)](#DLM145628).
+
+(3) In proving service, it is sufficient to prove that the user—
+
+- (a) provided, for receiving served documents, an address for service that is or includes the e-solution; and
+- (b) was provided the document through the e-solution.
+
+<details><summary>Amendment history</summary>
+
+- Rule 127B: inserted, on 3 August 2026, by [rule 26](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606050) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
 
 </details>
 
@@ -4964,7 +5632,7 @@ The court or a Registrar may order that the hearing of an application filed in o
 
 (3) If an order is made for the transfer of proceedings or a hearing,—
 
-- (a) the order must be endorsed on the application; and
+- (a) the order must be recorded by the court or a Registrar; and
 - (b) a Registrar must cause notice of the transfer to be given to all parties.
 
 SR 1996/148 [r 80](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md)
@@ -4972,6 +5640,7 @@ SR 1996/148 [r 80](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 <details><summary>Amendment history</summary>
 
 - Rule 188(1): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 188(3)(a): amended, on 3 August 2026, by [rule 27](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606051) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
 - Rule 188(3)(b): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
@@ -4980,18 +5649,25 @@ SR 1996/148 [r 80](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 189 Procedure on transfer of proceedings
 
-(1) If an order is made under [rule 186](#DLM146727) for the transfer of proceedings,—
+(1) This rule applies if an order is made under [rule 186](#DLM146727) for the transfer of proceedings.
 
-- (a) a Registrar of the office of the court in which the order was made (**Registrar A**) must—
-  - (i) send to a Registrar of the office of the court to which the proceedings are transferred (**Registrar B**) all the documents in A’s custody relating to the proceedings; and
-  - (ii) note the records accordingly; and
-- (b) Registrar B must enter the proceedings in the records of the office of the court to which the proceedings are transferred.
+(2) Subclause (3) applies to the following people and documents:
 
-(2) On transfer, the proceedings continue as if they were originally filed in the office of the court to which they have been transferred.
+- (a) a Registrar of the office of the court in which the order was made (**Registrar A**); and
+- (b) a Registrar of the office of the court in which the proceedings are to be transferred (**Registrar B**); and
+- (c) all documents in Registrar A’s custody relating to the proceedings.
+
+(3) Registrar A must—
+
+- (a) send Registrar B those documents (other than any that are records in electronic form in the e-solution); and
+- (b) ensure that Registrar B has access to and control of all those documents that are records in electronic form in the e-solution; and
+- (c) record in the court file Registrar A’s compliance with this rule.
+
+(4) On transfer, the proceedings continue as if they were originally filed in the office of the court to which they have been transferred.
 
 <details><summary>Amendment history</summary>
 
-- Rule 189: replaced, on 1 July 2019, by [rule 60](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194121) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 189: replaced, on 3 August 2026, by [rule 28](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606060) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
 
 </details>
 
@@ -4999,25 +5675,49 @@ SR 1996/148 [r 80](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 190 Procedure on transfer for hearing
 
-(1) If an order is made under [rule 187](#DLM146728) for the transfer of a hearing,—
+(1) This rule applies if an order is made under [rule 187](#DLM146728) for the transfer of a hearing.
 
-- (a) a Registrar of the office of the court in which the application is pending (**Registrar A**) must—
-  - (i) send to a Registrar of the office of the court in which the proceedings are to be heard (**Registrar B**) all the documents in Registrar A’s custody relating to the proceedings; and
-  - (ii) note the records accordingly; and
-- (b) Registrar B must make an appropriate entry in the records of the court in which the proceedings are to be heard.
+**Before hearing**
 
-(2) For the purposes of the hearing, the application must be dealt with as if it had been filed in the office of the court in which the proceedings are to be heard.
+(2) Subclause (3) applies to the following people and documents:
 
-(3) When the hearing is concluded,—
+- (a) a Registrar of the office of the court in which the application is pending (**Registrar A**); and
+- (b) a Registrar of the office of the court in which the proceedings are to be heard (**Registrar B**); and
+- (c) all documents in Registrar A’s custody relating to the proceedings.
 
-- (a) the Registrar of the office of the court in which the proceedings were heard must return all documents relating to the proceedings, including every order that has been made in those proceedings, to a Registrar of the office of the court from which the documents were sent; and
-- (b) a Registrar of the office of the court to which the documents are returned must—
-  - (i) record every order made in the proceedings in the records of that office of the court; and
-  - (ii) take the steps required by [rule 206](#DLM146755) to serve a copy of every order on the parties.
+(3) Registrar A must—
+
+- (a) send Registrar B those documents (other than any that are records in electronic form in the e-solution); and
+- (b) provide Registrar B access to and control of all those documents that are records in electronic form in the e-solution; and
+- (c) record in the e-solution Registrar A’s compliance with this rule.
+
+**Hearing: how application dealt with**
+
+(4) For the purposes of the hearing, the application must be dealt with as if it had been filed in the office of the court in which the proceedings are to be heard.
+
+**When hearing concluded**
+
+(5) When the hearing is concluded, subclauses (6) and (7) apply to—
+
+- (a) the Registrar of the office of the court in which the proceedings were heard (**Registrar B**); and
+- (b) a Registrar of the office of the court from which the hearing was transferred (**Registrar A**).
+
+(6) When the hearing is concluded, Registrar B must—
+
+- (a) send Registrar A all documents relating to the proceedings (other than any that are records in electronic form in the e-solution), for example,—
+  - (i) documents Registrar A sent to Registrar B under subclause (3)(a); and
+  - (ii) orders made in those proceedings and that are not records in electronic form in the e-solution; and
+- (b) provide Registrar A with access to and control of all documents relating to the proceedings that are records in electronic form in the e-solution; and
+- (c) record in the court file Registrar B’s compliance with this rule.
+
+(7) After Registrar B has complied with subclause (6), Registrar A must ensure that—
+
+- (a) every order made in the proceedings is recorded in the court file; and
+- (b) the steps required by [rule 206](#DLM146755) to serve a copy of every order on the parties are, or have been, carried out.
 
 <details><summary>Amendment history</summary>
 
-- Rule 190: replaced, on 1 July 2019, by [rule 60](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194121) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 190: replaced, on 3 August 2026, by [rule 28](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606060) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
 
 </details>
 
@@ -5226,7 +5926,7 @@ SR 1992/109 [r 529](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - (a) is—
   - (i) signed by the Family Court Associate or Judge (or by a Registrar, in accordance with [rule 12(4)](#DLM144160)); or
   - (ii) authenticated by the Family Court Associate or Judge in accordance with [rule 206A](#DLM7436478); and
-- (b) is endorsed with the date and time that purport to be the date on which and the time at which—
+- (b) has added to it a record of the date and time that purport to be the date on which and the time at which—
   - (i) the Family Court Associate or Judge (or Registrar) signed the judgment in accordance with paragraph (a)(i); or
   - (ii) the Family Court Associate or Judge authenticated the judgment in accordance with paragraph (a)(ii).
 
@@ -5249,6 +5949,7 @@ SR 1992/109 [r 530](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - Rule 197(4)(a)(i): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 197(4)(a)(ii): amended, on 2 May 2024, by [rule 52](../2024/35-family-court-amendment-rules-2024.md#LMS946765) of the Family Court Amendment Rules 2024 (SL 2024/35).
 - Rule 197(4)(a)(ii): amended, on 29 October 2019, by [rule 4](../2019/230-family-court-amendment-rules-2019.md#LMS255128) of the Family Court Amendment Rules 2019 (LI 2019/230).
+- Rule 197(4)(b): amended, on 3 August 2026, by [rule 29](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606061) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
 - Rule 197(4)(b)(i): amended, on 2 May 2024, by [rule 52](../2024/35-family-court-amendment-rules-2024.md#LMS946765) of the Family Court Amendment Rules 2024 (SL 2024/35).
 - Rule 197(4)(b)(ii): amended, on 2 May 2024, by [rule 52](../2024/35-family-court-amendment-rules-2024.md#LMS946765) of the Family Court Amendment Rules 2024 (SL 2024/35).
 - Rule 197(4A): revoked, on 1 September 2017, by [rule 19](../2017/189-family-court-amendment-rules-2017.md#DLM7377225) of the Family Court Amendment Rules 2017 (LI 2017/189).
@@ -5411,7 +6112,14 @@ SR 1992/109 [r 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (a) addressed to the party at that party’s last known or usual place of residence or business overseas; and
 - (b) sent to that address by airmail.
 
-(4) In proceedings under any other family law Act, the judgment must be served by personal service of the judgment on the parties in the manner specified in [rule 107(1)](#DLM145615), however, if for any reason service of the judgment on a party cannot be effected in that manner, service must instead be effected—
+(3B) Subclause (4) applies only to a judgment that is any of the following:
+
+- (a) a judgment sent to a respondent, or to an associated respondent, under the [Family Violence Act 2018](../../../act/public/2018/46-family-violence-act-2018.md#DLM7159300):
+- (b) a restraining order under the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) sent to a respondent:
+- (c) a judgment made on a without notice basis and sent to a respondent:
+- (d) a judgment, or a direction of the court or of a Registrar, that the court or a Registrar directs must be served as required by subclause (4).
+
+(4) A judgment specified in subclause (3B) must (despite [rules 17D](#LMS1651758), [17G](#LMS1651762), [113C](#LMS1652096), and [118](#DLM145634)) be served by personal service of the judgment on the parties in the manner specified in [rule 107(1)](#DLM145615), however, if for any reason service of the judgment on a party cannot be effected in that manner, service must instead be effected—
 
 - (a) if a lawyer is acting for that party, by service of a copy of the judgment on the lawyer; or
 - (b) if a party does not have a lawyer acting for him or her, service may be effected by sending a copy of the judgment to the party’s—
@@ -5438,6 +6146,8 @@ SR 1981/261 [r 45](../1981/261-family-proceedings-rules-1981.md#DLM76362); SR 19
 - Rule 206(2)(b): replaced, on 1 September 2017, by [rule 20(1)](../2017/189-family-court-amendment-rules-2017.md#DLM7377226) of the Family Court Amendment Rules 2017 (LI 2017/189).
 - Rule 206(3): replaced, on 1 September 2017, by [rule 20(2)](../2017/189-family-court-amendment-rules-2017.md#DLM7377226) of the Family Court Amendment Rules 2017 (LI 2017/189).
 - Rule 206(3A): inserted, on 1 September 2017, by [rule 20(2)](../2017/189-family-court-amendment-rules-2017.md#DLM7377226) of the Family Court Amendment Rules 2017 (LI 2017/189).
+- Rule 206(3B): inserted, on 3 August 2026, by [rule 30(1)](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606062) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
+- Rule 206(4): amended, on 3 August 2026, by [rule 30(2)](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606062) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
 - Rule 206(4)(b): replaced, on 1 September 2017, by [rule 20(3)](../2017/189-family-court-amendment-rules-2017.md#DLM7377226) of the Family Court Amendment Rules 2017 (LI 2017/189).
 - Rule 206(5): amended, on 1 July 2019, by [rule 34(1)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194005) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 206(5)(a): amended, on 1 July 2019, by [rule 34(2)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194005) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
@@ -5459,7 +6169,7 @@ SR 1981/261 [r 45](../1981/261-family-proceedings-rules-1981.md#DLM76362); SR 19
 
 #### 206A Authentication of electronic documents transmitted by Family Court Associates or Judges
 
-A document (including an order or direction) that is to be transmitted electronically by a Family Court Associate or Judge may be authenticated by the Family Court Associate or Judge by any means that adequately identifies—
+A document (including an order or direction) that is to be transmitted to an electronic address, or made available to a user through the e-solution, by a Family Court Associate or Judge may be authenticated by the Family Court Associate or Judge by any means that adequately identifies—
 
 - (a) the Family Court Associate or Judge; and
 - (b) the date of the authentication.
@@ -5467,6 +6177,7 @@ A document (including an order or direction) that is to be transmitted electroni
 <details><summary>Amendment history</summary>
 
 - Rule 206A: replaced, on 2 May 2024, by [rule 56](../2024/35-family-court-amendment-rules-2024.md#LMS946771) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 206A: amended, on 3 August 2026, by [rule 31](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606063) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
 
 </details>
 
@@ -5474,7 +6185,7 @@ A document (including an order or direction) that is to be transmitted electroni
 
 #### 206B Electronic transmission of judgment by Registrar
 
-A judgment that is to be transmitted to an electronic address may be—
+A judgment that is to be transmitted to an electronic address, or made available to a user through the e-solution, may be—
 
 - (a) signed electronically by a Registrar, if the electronic signature—
   - (i) adequately identifies the Registrar; and
@@ -5486,6 +6197,7 @@ A judgment that is to be transmitted to an electronic address may be—
 <details><summary>Amendment history</summary>
 
 - Rule 206B: inserted, on 23 December 2022, by [rule 13](../2022/344-family-court-amendment-rules-2022.md#LMS795647) of the Family Court Amendment Rules 2022 (SL 2022/344).
+- Rule 206B: amended, on 3 August 2026, by [rule 32](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606064) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
 
 </details>
 
@@ -5936,6 +6648,40 @@ An application must be made on notice unless any of the following apply:
 
 </details>
 
+<a id="LMS1652242"></a>
+
+#### 220B If court directs application made without notice in proceedings under Family Violence Act 2018 proceed and be dealt with as if made on notice
+
+(1) This rule applies if—
+
+- (a) an application is made without notice that is an application made in proceedings under the [Family Violence Act 2018](../../../act/public/2018/46-family-violence-act-2018.md#DLM7159300) (*see* [rules 218(a) and (b)](#DLM146786) and [220(1) and (2)](#DLM146788)); and
+- (b) the court directs that the application must instead proceed and be dealt with as if it were made on notice.
+
+(2) On or promptly after giving that direction, the court must—
+
+- (a) notify the applicant that the court has directed that the application is to proceed and be dealt with as if it were made on notice; and
+- (b) ask the applicant to confirm, within the period stated in subclause (4), whether they wish to pursue the application.
+
+(3) Unless the applicant has confirmed, within the period in subclause (4), that they wish to pursue the application, the application must be treated as having been discontinued, and the court must not—
+
+- (a) proceed to serve the application on any other party:
+- (b) give notice of the application to any other party.
+
+(4) The period (for responding to the court’s request that the applicant confirm whether they wish to pursue the application) is—
+
+- (a) 2 working days after the court’s request; or
+- (b) any longer period for that purpose that the court may allow, during or after that 2-working-day period,—
+  - (i) on its own initiative; or
+  - (ii) on an application made for the purpose.
+
+(5) This rule applies despite anything to the contrary in these rules.
+
+<details><summary>Amendment history</summary>
+
+- Rule 220B: inserted, on 3 August 2026, by [rule 33](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606066) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
+
+</details>
+
 ### Who interlocutory applications to be heard and determined by
 
 <a id="DLM146791"></a>
@@ -6009,11 +6755,18 @@ No affidavit need be filed with an application in the first instance, but the co
 
 #### 225 Where to file applications
 
-(1) An application to be made in writing in any proceedings must be filed in the court in which the proceedings were commenced (together with the number of copies of it (if any) that are required for service).
+(1) An application to be made in writing in any proceedings must be filed in the court office in which the proceedings were commenced (together with the number of copies of it (if any) that are required for service).
 
-(2) However, if the proceedings have been transferred to another court (under [rule 186](#DLM146727)) or transferred for hearing to another court (under [rule 187](#DLM146728)), then the application (and the number of copies of it (if any) that are required for service) must be filed in that other court.
+(2) However, if the proceedings have been transferred to another court office (under [rule 186](#DLM146727)) or transferred for hearing to another court office (under [rule 187](#DLM146728)), then the application (and the number of copies of it (if any) that are required for service) must be filed in that other court office.
 
 SR 1996/148 [r 27(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 225(1): amended, on 3 August 2026, by [rule 34](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606067) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
+- Rule 225(2): amended, on 3 August 2026, by [rule 34](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606067) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
+
+</details>
 
 <a id="DLM146799"></a>
 
@@ -6736,7 +7489,7 @@ SR 1992/58 [r 23](../1992/58-child-support-rules-1992.md#DLM153246)
   - (ii) none of those persons has, in the circumstances, a reasonable reason for refusing to sign the application; or
 - (b) even though no application for a fixture for the hearing has been filed, if the Registrar is satisfied that the time for filing the notice of defence has expired.
 
-(4) A Registrar who fixes a date and time under subclause (3)(a) must note on the application that the Registrar has done so.
+(4) *\[Revoked\]*
 
 (5) The Registrar must give notice of the date and time of the hearing to—
 
@@ -6753,6 +7506,7 @@ SR 1992/58 [r 25](../1992/58-child-support-rules-1992.md#DLM153248)
 - Rule 267(1): amended, on 2 May 2024, by [rule 76](../2024/35-family-court-amendment-rules-2024.md#LMS946794) of the Family Court Amendment Rules 2024 (SL 2024/35).
 - Rule 267(2): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 267(3): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 267(4): revoked, on 3 August 2026, by [rule 35](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606068) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
 
 </details>
 
@@ -6793,11 +7547,11 @@ SR 1992/58 [r 44](../1992/58-child-support-rules-1992.md#DLM153273)
 
 #### 270 Order of priority of warrants to seize property
 
-(1) A Registrar must note on a request for the issue of a warrant to seize property the precise time of the request.
+(1) A Registrar must ensure that the precise time of a request for the issue of a warrant to seize property is recorded (for example, in the e-solution).
 
-(2) If a warrant to seize property is issued, a Registrar must endorse the warrant with the precise time of the request.
+(2) If a warrant to seize property is issued, a Registrar must ensure that the warrant states the precise time of the request recorded under subclause (1).
 
-(3) If more than 1 warrant to seize property is issued against the same person, the warrants must be executed in order of the times of the making of the requests noted under subclause (1).
+(3) If more than 1 warrant to seize property is issued against the same person, the warrants must be executed in order of the times of the making of the requests recorded under subclause (1).
 
 (4) A warrant issued under [section 183](../../../act/public/1991/142-child-support-act-1991.md#DLM257031) of the Act must rank in order of priority with a warrant to seize property issued under the [District Court Act 2016](../../../act/public/2016/49-district-court-act-2016.md#DLM6942200).
 
@@ -6806,10 +7560,9 @@ SR 1981/261 [r 83](../1981/261-family-proceedings-rules-1981.md#DLM76539); SR 19
 <details><summary>Amendment history</summary>
 
 - Rule 270 heading: replaced, on 14 April 2014, by [rule 4(1)](../2013/414-family-courts-amendment-rules-no-3-2013.md#DLM5646208) of the Family Courts Amendment Rules (No 3) 2013 (SR 2013/414).
-- Rule 270(1): amended, on 14 April 2014, by [rule 4(2)](../2013/414-family-courts-amendment-rules-no-3-2013.md#DLM5646208) of the Family Courts Amendment Rules (No 3) 2013 (SR 2013/414).
-- Rule 270(2): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
-- Rule 270(2): amended, on 14 April 2014, by [rule 4(2)](../2013/414-family-courts-amendment-rules-no-3-2013.md#DLM5646208) of the Family Courts Amendment Rules (No 3) 2013 (SR 2013/414).
-- Rule 270(3): amended, on 14 April 2014, by [rule 4(2)](../2013/414-family-courts-amendment-rules-no-3-2013.md#DLM5646208) of the Family Courts Amendment Rules (No 3) 2013 (SR 2013/414).
+- Rule 270(1): replaced, on 3 August 2026, by [rule 36](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606069) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
+- Rule 270(2): replaced, on 3 August 2026, by [rule 36](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606069) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
+- Rule 270(3): replaced, on 3 August 2026, by [rule 36](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606069) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
 - Rule 270(4): replaced, on 14 April 2014, by [rule 4(3)](../2013/414-family-courts-amendment-rules-no-3-2013.md#DLM5646208) of the Family Courts Amendment Rules (No 3) 2013 (SR 2013/414).
 - Rule 270(4): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
@@ -7059,10 +7812,17 @@ SR 1989/295 [r 35](../1989/295-children-young-persons-and-their-families-rules-1
 
 If the chief executive is a party to proceedings under the Act, a document required to be served on the chief executive in the proceedings must be served—
 
+- (aaa) by serving the document at or through the chief executive’s address for service for the relevant proceedings; or
 - (a) by delivering the document to the principal manager of the department for the area in which the child or young person who is the subject of the proceedings resides; or
 - (b) by leaving the document with an employee of the department who indicates that he or she is authorised to accept service on behalf of the chief executive.
 
 SR 1989/295 [r 39](../1989/295-children-young-persons-and-their-families-rules-1989.md#DLM132452)
+
+<details><summary>Amendment history</summary>
+
+- Rule 282(aaa): inserted, on 3 August 2026, by [rule 37](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606070) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
+
+</details>
 
 <a id="DLM147587"></a>
 
@@ -7396,7 +8156,7 @@ SR 1989/295 [r 26(1), (2), (4)](../1989/295-children-young-persons-and-their-fam
 - (a) that the persons who have not signed the application have refused to do so; and
 - (b) that none of those persons has, in the circumstances, a reasonable reason for refusing to sign the application.
 
-(5) A Registrar who fixes a date and time under subclause (4) must note on the application that the Registrar has done so.
+(5) *\[Revoked\]*
 
 (6) A Registrar must give notice of the date and time of the hearing to the parties and to the lawyer representing the child or young person in respect of whom the application is made.
 
@@ -7410,6 +8170,7 @@ SR 1989/295 [r 27](../1989/295-children-young-persons-and-their-families-rules-1
 - Rule 296(2): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 296(3): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 296(4): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 296(5): revoked, on 3 August 2026, by [rule 38](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606071) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
 - Rule 296(6): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
@@ -7558,13 +8319,26 @@ SR 1989/295 [r 68](../1989/295-children-young-persons-and-their-families-rules-1
 
 #### 302 Notice of court's decision on application under section 371 or section 377 of Act
 
-A notice that is required under [section 378](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154355) of the Act to be given to a person must be given by posting the notice,—
+(1) A notice that is required under [section 378](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154355) of the Act to be given to a person must be given by posting the notice,—
 
 - (a) if it is to be given to the chief executive, in a letter addressed to the principal manager of the office of the department in the area in which the court is situated:
 - (b) if it is to be given to the manager of a residence, in a letter addressed to that manager at that residence:
 - (c) if it is to be given to another person, in a letter addressed to that person at that person's last known or usual place of residence.
 
+(2) However, if the notice is to be given to a person who is a party to, or other participant in, the proceedings in the court on the relevant application under [section 371](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154339) or [section 377](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154352), the notice may also be given—
+
+- (a) by serving the notice through a person’s address for service that is the e-solution if the person—
+  - (i) is a lawyer user who is acting for the party and who will, on behalf of the party, accept service of documents in the course of proceedings; or
+  - (ii) is recorded in it as having agreed to use it to receive served documents for the relevant proceedings; or
+- (b) by serving the notice electronically by transmitting a copy to an address for service that is an electronic address that the person has provided for the purpose of receiving the notice.
+
 SR 1989/295 [r 74](../1989/295-children-young-persons-and-their-families-rules-1989.md#DLM132821)
+
+<details><summary>Amendment history</summary>
+
+- Rule 302(2): inserted, on 3 August 2026, by [rule 39](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606072) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
+
+</details>
 
 <a id="DLM148209"></a>
 
@@ -8225,14 +8999,19 @@ SR 1996/148 [r 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 If a certified copy of a foreign protection order is registered under [section 219](../../../act/public/2018/46-family-violence-act-2018.md#LMS113332) of the Act, a Registrar must—
 
-- (a) enter the particulars of the order in the records in the same way as if the order had been made by the Family Court; and
-- (b) add to the entry and on all copies of the order the words “Registered in the Family Court at \[*place of registration*\] on \[*date of registration*\] under [section 219](../../../act/public/2018/46-family-violence-act-2018.md#LMS113332) of the Family Violence Act 2018”.
+- (a) enter the particulars of the order in the records of the court in the same way as if the order had been made by the Family Court; and
+- (b) add to the entry in those records the following information:
+  - (i) that the order was registered under [section 219](../../../act/public/2018/46-family-violence-act-2018.md#LMS113332) of the Family Violence Act 2018:
+  - (ii) the court office where the order was registered:
+  - (iii) the date on which the order was registered.
 
 SR 1996/148 [r 91](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md)
 
 <details><summary>Amendment history</summary>
 
 - Rule 327: replaced, on 1 July 2019, by [rule 37](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194052) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 327(a): replaced, on 3 August 2026, by [rule 40](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606073) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
+- Rule 327(b): replaced, on 3 August 2026, by [rule 40](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606073) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
 
 </details>
 
@@ -8770,7 +9549,7 @@ If an application is made under either of the Acts (other than under [section 32
 
 (2) However, a Registrar may fix a date and time for the hearing of the application even though the application for the fixture is signed by one party alone if the Registrar is satisfied that the other party or parties have refused to sign the application and that the refusal is, in the circumstances, unreasonable.
 
-(3) A Registrar who fixes a date and time under subclause (2) must note on the application that the Registrar has done so.
+(3) *\[Revoked\]*
 
 (4) A Registrar must give the parties notice of the date and time fixed for the hearing of the application.
 
@@ -8788,6 +9567,7 @@ SR 1981/261 [r 32A](../1981/261-family-proceedings-rules-1981.md#DLM76324)
 - Rule 352(1A): amended, on 2 May 2024, by [rule 89](../2024/35-family-court-amendment-rules-2024.md#LMS946809) of the Family Court Amendment Rules 2024 (SL 2024/35).
 - Rule 352(1A): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 352(2): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 352(3): revoked, on 3 August 2026, by [rule 41](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606074) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
 - Rule 352(4): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 352(5): revoked, on 31 March 2014, by [rule 34](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884253) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 - Rule 352(6): revoked, on 31 March 2014, by [rule 34](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884253) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
@@ -9077,7 +9857,10 @@ SR 1981/261 [r 58(2)](../1981/261-family-proceedings-rules-1981.md#DLM76386)
 
 (3) The notice required under subclause (2) must be given—
 
-- (a) by letter sent by ordinary post and addressed to the party at the party's address for service (if given); or
+- (a) if the party’s lawyer will, on behalf of the party, accept service of documents in the course of proceedings (*see* [rule 82(1)(d) and (1A)](#DLM144775)), by service on the lawyer under [rule 118](#DLM145634); or
+- (aa) if the party’s address for service (if given) is or includes the e-solution, by making a copy of the notice available to the party through it; or
+- (ab) if the party’s address for service (if given) is an electronic address, by transmitting a copy of the notice to that address; or
+- (ac) if the party’s address for service (if given) is the address of a place in New Zealand, by letter sent by ordinary post and addressed to the party at that address; or
 - (b) if no address for service has been given and the party resides in New Zealand, by letter sent by ordinary post and addressed to the party at the party's last known or usual place of residence or business in New Zealand; or
 - (c) if no address for service has been given and the party resides overseas, by letter sent by airmail addressed to the party at the party's last known or usual place of residence or business overseas.
 
@@ -9095,6 +9878,10 @@ SR 1981/261 [r 58(3)](../1981/261-family-proceedings-rules-1981.md#DLM76386)
 - Rule 362 heading: amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Rule 362(1): replaced, on 17 October 2025, by [rule 20](../2025/205-family-court-amendment-rules-2025.md#LMS1508887) of the Family Court Amendment Rules 2025 (SL 2025/205).
 - Rule 362(2): replaced, on 17 October 2025, by [rule 20](../2025/205-family-court-amendment-rules-2025.md#LMS1508887) of the Family Court Amendment Rules 2025 (SL 2025/205).
+- Rule 362(3)(a): replaced, on 3 August 2026, by [rule 42](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606075) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
+- Rule 362(3)(aa): inserted, on 3 August 2026, by [rule 42](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606075) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
+- Rule 362(3)(ab): inserted, on 3 August 2026, by [rule 42](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606075) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
+- Rule 362(3)(ac): inserted, on 3 August 2026, by [rule 42](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606075) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
 - Rule 362(5): amended, on 17 October 2025, by [rule 23](../2025/205-family-court-amendment-rules-2025.md#LMS1508890) of the Family Court Amendment Rules 2025 (SL 2025/205).
 
 </details>
@@ -9120,7 +9907,10 @@ SR 1981/261 [r 58(3)](../1981/261-family-proceedings-rules-1981.md#DLM76386)
 (2) The Registrar must—
 
 - (a) enter the particulars in the same manner as if the order had been made by the Family Court; and
-- (b) write and sign, under that entry and on the copy of the order, the following minute “Registered in the District Court at \[*place*\] in New Zealand on \[*date of registration*\] under [section 136](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41419) of the Family Proceedings Act 1980”.
+- (b) add to the entry in those records the following information:
+  - (i) that the order was registered under [section 136](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41419) of the Family Proceedings Act 1980:
+  - (ii) the District Court registry where the order was registered:
+  - (iii) the date on which the order was registered.
 
 SR 1981/261 [r 60](../1981/261-family-proceedings-rules-1981.md#DLM76395)
 
@@ -9129,6 +9919,7 @@ SR 1981/261 [r 60](../1981/261-family-proceedings-rules-1981.md#DLM76395)
 - Rule 363(1): amended, on 17 October 2025, by [rule 23](../2025/205-family-court-amendment-rules-2025.md#LMS1508890) of the Family Court Amendment Rules 2025 (SL 2025/205).
 - Rule 363(1): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 363(2)(a): amended, on 1 July 2019, by [rule 66](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194127) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 363(2)(b): replaced, on 3 August 2026, by [rule 43](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606076) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
 
 </details>
 
@@ -9371,28 +10162,13 @@ SR 1981/261 [r 82](../1981/261-family-proceedings-rules-1981.md#DLM76537)
 
 #### 374 Order of priority of warrants to seize property
 
-(1) A Registrar must note on a request for the issue of a warrant to seize property the precise time of the request.
-
-(2) If a warrant to seize property is issued, a Registrar must endorse the warrant with the precise time of the request.
-
-(3) If more than 1 warrant to seize property is issued against the same person, the warrants must be executed in the order of the times of the making of the requests noted under subclause (1).
-
-(4) A warrant issued under [section 103](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41249) of the Family Proceedings Act 1980 must rank in order of priority with a warrant to seize property issued under the [District Court Act 2016](../../../act/public/2016/49-district-court-act-2016.md#DLM6942200).
-
-SR 1981/261 [r 83](../1981/261-family-proceedings-rules-1981.md#DLM76539); SR 1992/58 [r 55](../1992/58-child-support-rules-1992.md#DLM153292)
-
 <details><summary>Amendment history</summary>
 
-- Rule 374 heading: replaced, on 14 April 2014, by [rule 7(1)](../2013/414-family-courts-amendment-rules-no-3-2013.md#DLM5646213) of the Family Courts Amendment Rules (No 3) 2013 (SR 2013/414).
-- Rule 374(1): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
-- Rule 374(1): amended, on 14 April 2014, by [rule 7(2)](../2013/414-family-courts-amendment-rules-no-3-2013.md#DLM5646213) of the Family Courts Amendment Rules (No 3) 2013 (SR 2013/414).
-- Rule 374(2): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
-- Rule 374(2): amended, on 14 April 2014, by [rule 7(2)](../2013/414-family-courts-amendment-rules-no-3-2013.md#DLM5646213) of the Family Courts Amendment Rules (No 3) 2013 (SR 2013/414).
-- Rule 374(3): amended, on 14 April 2014, by [rule 7(2)](../2013/414-family-courts-amendment-rules-no-3-2013.md#DLM5646213) of the Family Courts Amendment Rules (No 3) 2013 (SR 2013/414).
-- Rule 374(4): replaced, on 14 April 2014, by [rule 7(3)](../2013/414-family-courts-amendment-rules-no-3-2013.md#DLM5646213) of the Family Courts Amendment Rules (No 3) 2013 (SR 2013/414).
-- Rule 374(4): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 374: revoked, on 3 August 2026, by [rule 44](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606077) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM149152"></a>
 
@@ -10113,7 +10889,7 @@ SR 1988/213 r 20
 - (a) the persons who have not signed the application have refused to do so; and
 - (b) none of those persons has, in the circumstances, a reasonable reason for refusing to sign the application.
 
-(4) A Registrar who fixes a date and time under subclause (3) must note on the application that the Registrar has done so.
+(4) *\[Revoked\]*
 
 (5) A Registrar must give notice of the date and time of the hearing to the parties and to the lawyer representing the person in respect of whom the application is made.
 
@@ -10126,6 +10902,7 @@ SR 1988/213 r 22
 - Rule 415(1): amended, on 2 May 2024, by [rule 107](../2024/35-family-court-amendment-rules-2024.md#LMS946828) of the Family Court Amendment Rules 2024 (SL 2024/35).
 - Rule 415(2): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 415(3): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 415(4): revoked, on 3 August 2026, by [rule 45](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606078) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
 - Rule 415(5): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
@@ -11207,7 +11984,13 @@ A party to a parenting order (**party A**) who applies under [section 71](../../
 
 <a id="DLM150122"></a>
 
-## Part 6 Registry matters, fees, and transitional matters
+## Part 6 Registry matters and transitional matters
+
+<details><summary>Amendment history</summary>
+
+- Part 6 heading: amended, on 3 August 2026, by [rule 46](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606079) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
+
+</details>
 
 ### Overview of Part
 
@@ -11215,7 +11998,7 @@ A party to a parenting order (**party A**) who applies under [section 71](../../
 
 #### 417 Overview of this Part
 
-(1) This Part contains rules about Registry matters, fees, and transitional matters.
+(1) This Part contains rules about Registry matters and transitional matters.
 
 (2) It should be read with all other Parts of these rules.
 
@@ -11227,13 +12010,24 @@ A party to a parenting order (**party A**) who applies under [section 71](../../
 - (b) sittings on days that are not working days:
 - (c) *\[Revoked\]*
 - (d) records:
+- (da) access to documents and court files (including e-solution documents through the e-solution) under an entitlement in a rule, or under a permission order:
+- (db) access to e-solution documents through the e-solution under a default arrangement, or under an access direction or order:
+- (dc) information requested by, or available to, other courts:
+- (dd) transfer of documents relating to an earlier application:
+- (de) transfer of proceedings to the High Court:
 - (e) proceedings, etc, that originated under previous rules.
 
 (5) This rule is only a guide to the general scheme and effect of this Part.
 
 <details><summary>Amendment history</summary>
 
+- Rule 417(1): amended, on 3 August 2026, by [rule 47(1)](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606080) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
 - Rule 417(4)(c): revoked, on 1 March 2014, by [rule 20](../2014/3-family-courts-amendment-rules-2014.md#DLM5883704) of the Family Courts Amendment Rules 2014 (LI 2014/3).
+- Rule 417(4)(da): inserted, on 3 August 2026, by [rule 47(2)](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606080) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
+- Rule 417(4)(db): inserted, on 3 August 2026, by [rule 47(2)](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606080) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
+- Rule 417(4)(dc): inserted, on 3 August 2026, by [rule 47(2)](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606080) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
+- Rule 417(4)(dd): inserted, on 3 August 2026, by [rule 47(2)](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606080) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
+- Rule 417(4)(de): inserted, on 3 August 2026, by [rule 47(2)](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606080) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
 
 </details>
 
@@ -11249,11 +12043,15 @@ A party to a parenting order (**party A**) who applies under [section 71](../../
 
 (3) The Registrar of an office of the Family Court must keep the office open during the same hours as the office of the District Court.
 
-(4) All business relating to proceedings in the court must be conducted through its offices.
+(4) All business relating to proceedings in the court must be conducted—
+
+- (a) through its offices; or
+- (b) through the e-solution, in accordance with [Part 1A](#LMS1651767).
 
 <details><summary>Amendment history</summary>
 
 - Rule 418: replaced, on 1 July 2019, by [rule 69](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194131) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 418(4): replaced, on 3 August 2026, by [rule 48](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606081) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
 
 </details>
 
@@ -11356,19 +12154,17 @@ SR 1992/109 [r 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (2) Those records must be kept in the form directed by the chief executive of the Ministry of Justice.
 
-(3) A minute of the direction or order made as a result of an application must—
+(3) *\[Revoked\]*
 
-- (a) be noted on the application form; and
-- (b) be signed and dated by the Judge, Family Court Associate, or Registrar making the direction or order.
-
-(4) Nothing in this rule limits other requirements to note court records.
+(4) *\[Revoked\]*
 
 SR 1996/148 [r 94](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md)
 
 <details><summary>Amendment history</summary>
 
 - Rule 424(2): amended, on 1 October 2003, pursuant to [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
-- Rule 424(3)(b): amended, on 2 May 2024, by [rule 129](../2024/35-family-court-amendment-rules-2024.md#LMS946858) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 424(3): revoked, on 3 August 2026, by [rule 49](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606082) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
+- Rule 424(4): revoked, on 3 August 2026, by [rule 49](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606082) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
 
 </details>
 
@@ -11391,30 +12187,52 @@ SR 1959/109 [r 5](../1959/109-adoption-regulations-1959.md#DLM13665)
 
 </details>
 
+### Access to documents and court files (including e-solution documents through e-solution) under entitlement in rule, or under permission order
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 3 August 2026, by [rule 50](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606084) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
+
+</details>
+
 <a id="DLM150139"></a>
 
 #### 426 Interpretation
 
-In [rules 427 to 430](#DLM150144),—
+In this rule and [rules 427 to 430K](#DLM150144),—
 
-**access** means to do any or all of the following under the supervision of an officer of the court:
+**access** means—
 
-- (a) search any court file:
-- (b) inspect any document on a court file:
-- (c) copy any document, or part or parts of a document or court file
+- (a) to do all or any of the following under the supervision of an officer of the court (unless the court waives the requirement that all or any of them be done under that supervision):
+  - (i) search any court file:
+  - (ii) inspect any document on a court file:
+  - (iii) copy any document, or part or parts of a document or court file:
+  - (iv) view any document or court file:
+  - (v) download any document or court file; or
+- (b) to do all or any of the things specified in paragraph (a)(i) to (v) in respect of an e-solution document—
+  - (i) as a registered user of the e-solution; and
+  - (ii) through the e-solution (if, and as, the e-solution allows)
+
+**case-specific access order** means an order made by the court under [rule 430I](#LMS1652390)
+
+**class access direction** means a direction made by the Principal Family Court Judge under [rule 430H](#LMS1652389)
 
 **court file** means a collection of documents in the custody or control of the court that relate to a proceeding
+
+**default arrangement** means a default arrangement in [rule 430B](#LMS1652382), [430C](#LMS1652383), [430D](#LMS1652384), or [430E](#LMS1652385)
 
 **document**—
 
 - (a) means any written material in the custody or control of the court that relates to a proceeding (including any interlocutory application associated with the proceeding), whether or not kept on a court file; and
-- (b) includes documentary exhibits, video recordings, records in electronic form, films, photographs, and images in electronic form; but
+- (b) includes documentary exhibits, video recordings, records in electronic form (for example, e-solution documents), films, photographs, and images in electronic form; but
 - (c) excludes—
   - (i) notes made by or for a Judge, Family Court Associate, or Registrar for his or her personal use; and
   - (ii) any document that discloses the address of an applicant who—
     - (A) is an applicant for a protection order; and
     - (B) has advised the court that he or she wishes his or her address to be kept confidential under [rule 311](#DLM148224); and
   - (iii) any material that relates to the administration of the court
+
+**e-solution document** means a document that is a record in electronic form in the e-solution
 
 **first access period** means the period that—
 
@@ -11423,6 +12241,8 @@ In [rules 427 to 430](#DLM150144),—
 - (c) ends,—
   - (i) if there is a sealed judgment or order, 6 years from the date of that sealed judgment or order; or
   - (ii) if there is no sealed judgment or order, 6 years from the date of the Judge's or Family Court Associate’s reasons or minute making the order
+
+**registered user**, of the e-solution, means a person who is registered to use the e-solution to bring or deal with proceedings in the court
 
 **second access period** means the period that—
 
@@ -11433,8 +12253,16 @@ In [rules 427 to 430](#DLM150144),—
 <details><summary>Amendment history</summary>
 
 - Rule 426: replaced, on 1 March 2014, by [rule 21](../2014/3-family-courts-amendment-rules-2014.md#DLM5883705) of the Family Courts Amendment Rules 2014 (LI 2014/3).
+- Rule 426: amended, on 3 August 2026, by [rule 51(1)](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606099) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
+- Rule 426 **access**: replaced, on 3 August 2026, by [rule 51(2)](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606099) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
+- Rule 426 **case-specific access order**: inserted, on 3 August 2026, by [rule 51(4)](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606099) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
+- Rule 426 **class access direction**: inserted, on 3 August 2026, by [rule 51(4)](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606099) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
+- Rule 426 **default arrangement**: inserted, on 3 August 2026, by [rule 51(4)](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606099) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
+- Rule 426 **document** paragraph (b): amended, on 3 August 2026, by [rule 51(3)](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606099) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
 - Rule 426 **document** paragraph (c)(i): amended, on 2 May 2024, by [rule 130(1)](../2024/35-family-court-amendment-rules-2024.md#LMS946861) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 426 **e-solution document**: inserted, on 3 August 2026, by [rule 51(4)](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606099) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
 - Rule 426 **first access period** paragraph (c)(ii): amended, on 2 May 2024, by [rule 130(2)](../2024/35-family-court-amendment-rules-2024.md#LMS946861) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 426 **registered user**: inserted, on 3 August 2026, by [rule 51(4)](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606099) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
 
 </details>
 
@@ -11575,13 +12403,312 @@ During the second access period—
 [Rules 426 to 429A](#DLM150139) are subject to—
 
 - (a) [section 23](../../../act/public/1955/93-adoption-act-1955.md#DLM293315) of the Adoption Act 1955; and
-- (b) every other provision of any Act, or any other of these rules, relating to access to a document or court file.
+- (b) every other provision of any Act, or any other of these rules (other than [rules 430A to 430K](#LMS1652381)), relating to access to a document or court file.
 
 <details><summary>Amendment history</summary>
 
 - Rule 430: replaced, on 1 March 2014, by [rule 21](../2014/3-family-courts-amendment-rules-2014.md#DLM5883705) of the Family Courts Amendment Rules 2014 (LI 2014/3).
 - Rule 430 heading: amended, on 1 August 2014, by [rule 20(1)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160136) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
 - Rule 430: amended, on 1 August 2014, by [rule 20(2)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160136) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
+- Rule 430(b): replaced, on 3 August 2026, by [rule 52](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606100) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
+
+</details>
+
+### Access to e-solution documents through e-solution under default arrangement, or under access order
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 3 August 2026, by [rule 53](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606114) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
+
+</details>
+
+<a id="LMS1652381"></a>
+
+#### 430A Access under default arrangement, or under access order
+
+(1) A registered user may access an e-solution document through the e-solution if that registered user is entitled to do so under—
+
+- (a) a default arrangement; or
+- (b) a class access direction; or
+- (c) a case-specific access order.
+
+(2) This rule does not limit any access the user has under [rules 426 to 430](#DLM150139).
+
+<details><summary>Amendment history</summary>
+
+- Rule 430A: inserted, on 3 August 2026, by [rule 53](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606114) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
+
+</details>
+
+<a id="LMS1652382"></a>
+
+#### 430B Default arrangement: lawyer for party
+
+(1) This rule applies to a lawyer who is—
+
+- (a) acting for a party to proceedings in the court; and
+- (b) a registered user.
+
+(2) The lawyer may access through the e-solution an e-solution document that is any of the following for the proceedings:
+
+- (a) information filed by or on behalf of the party:
+- (b) information required to be served on the party:
+- (c) information provided by the court to the lawyer or to the party.
+
+(3) The default arrangement in this rule is subject to—
+
+- (a) [rule 430F](#LMS1652386) (personally served information):
+- (b) [rule 430G](#LMS1652387) (when access ends):
+- (c) a class access direction:
+- (d) a case-specific access order:
+- (e) [rule 430K](#LMS1652392) ([rules 430A to 430J](#LMS1652381) are subject to other provisions).
+
+<details><summary>Amendment history</summary>
+
+- Rule 430B: inserted, on 3 August 2026, by [rule 53](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606114) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
+
+</details>
+
+<a id="LMS1652383"></a>
+
+#### 430C Default arrangement: party represented by lawyer
+
+(1) This rule applies to a party to proceedings in the court who is—
+
+- (a) represented by a lawyer acting for the party in the proceedings; and
+- (b) a registered user.
+
+(2) The party may access through the e-solution an e-solution document that is any of the following for the proceedings:
+
+- (a) information filed by or on behalf of the party:
+- (b) information required to be served on the party, if the party is recorded in the e-solution as having agreed to use it to receive served documents for the proceedings:
+- (c) information provided by the court to the party.
+
+(3) The default arrangement in this rule is subject to—
+
+- (a) [rule 430F](#LMS1652386) (personally served information):
+- (b) [rule 430G](#LMS1652387) (when access ends):
+- (c) a class access direction:
+- (d) a case-specific access order:
+- (e) [rule 430K](#LMS1652392) ([rules 430A to 430J](#LMS1652381) are subject to other provisions).
+
+<details><summary>Amendment history</summary>
+
+- Rule 430C: inserted, on 3 August 2026, by [rule 53](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606114) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
+
+</details>
+
+<a id="LMS1652384"></a>
+
+#### 430D Default arrangement: self-represented party
+
+(1) This rule applies to a party to proceedings in the court who is—
+
+- (a) self-represented (that is, not represented by a lawyer acting for the party in the proceedings); and
+- (b) a registered user.
+
+(2) The party may access through the e-solution an e-solution document that is any of the following for the proceedings:
+
+- (a) information filed by or on behalf of the party:
+- (b) information required to be served on the party:
+- (c) information provided by the court to the party.
+
+(3) The default arrangement in this rule is subject to—
+
+- (a) [rule 430F](#LMS1652386) (personally served information):
+- (b) [rule 430G](#LMS1652387) (when access ends):
+- (c) a class access direction:
+- (d) a case-specific access order:
+- (e) [rule 430K](#LMS1652392) ([rules 430A to 430J](#LMS1652381) are subject to other provisions).
+
+<details><summary>Amendment history</summary>
+
+- Rule 430D: inserted, on 3 August 2026, by [rule 53](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606114) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
+
+</details>
+
+<a id="LMS1652385"></a>
+
+#### 430E Default arrangement: lawyer in proceedings
+
+(1) This rule applies to a lawyer who is—
+
+- (a) any of the following in proceedings in the court:
+  - (i) a lawyer appointed to assist the court:
+  - (ii) a lawyer appointed to represent a child or young person in the proceedings:
+  - (iii) a lawyer representing (whether or not appointed by the court to represent) the person in respect of whom an application is made under the [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527):
+  - (iv) a lawyer representing (whether or not appointed by the court to represent) a care recipient, or proposed care recipient, as defined in [section 6](../../../act/public/2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM225172) of the Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003; and
+- (b) a registered user.
+
+(2) The lawyer may access through the e-solution an e-solution document that is any of the following for the proceedings:
+
+- (a) information they have filed:
+- (b) information required to be served on them:
+- (c) information provided by the court to them.
+
+(3) The default arrangement in this rule is subject to—
+
+- (a) [rule 430F](#LMS1652386) (personally served information):
+- (b) [rule 430G](#LMS1652387) (when access ends):
+- (c) a class access direction:
+- (d) a case-specific access order:
+- (e) [rule 430K](#LMS1652392) ([rules 430A to 430J](#LMS1652381) are subject to other provisions).
+
+<details><summary>Amendment history</summary>
+
+- Rule 430E: inserted, on 3 August 2026, by [rule 53](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606114) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
+
+</details>
+
+<a id="LMS1652386"></a>
+
+#### 430F How default arrangements apply to personally served information
+
+(1) This rule applies if a default arrangement relates to information required to be personally served on a person.
+
+(2) The person, and a lawyer representing them, may access the information under the arrangement only after the court has received confirmation that the information has been served personally on the person.
+
+(3) For the purposes of this rule, the confirmation received by the court may, but need not, be proof of personal service under [rule 127](#DLM145648).
+
+<details><summary>Amendment history</summary>
+
+- Rule 430F: inserted, on 3 August 2026, by [rule 53](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606114) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
+
+</details>
+
+<a id="LMS1652387"></a>
+
+#### 430G When access under default arrangements ends
+
+Access under a default arrangement ends 6 months after the proceedings end (for example, because they are finally determined, or they are otherwise finally disposed of), unless that access ends earlier because,—
+
+- (a) if the user is a lawyer for a party to the proceedings,—
+  - (i) the party files a notice of change of representation under [rule 87](#DLM144780) notifying the court that—
+    - (A) the party wishes to change that party’s lawyer; or
+    - (B) the party for whom a lawyer has acted wishes to act in person; or
+  - (ii) an order made under rule 88, and declaring that the lawyer is no longer acting for the party, takes effect; or
+- (b) if the user is a lawyer to whom [rule 430E(1)(a)(i), (ii), (iii), or (iv)](#LMS1652385) applies, their appointment in rule 430E(1)(a)(i) or (ii) ceases to have effect, or they cease to be a lawyer representing the person, care recipient, or proposed care recipient, referred to in rule 430E(1)(a)(iii) or (iv); or
+- (c) of the effect of an order or a direction made under [rule 430H](#LMS1652389) or [430I](#LMS1652390).
+
+<details><summary>Amendment history</summary>
+
+- Rule 430G: inserted, on 3 August 2026, by [rule 53](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606114) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
+
+</details>
+
+<a id="LMS1652389"></a>
+
+#### 430H Class access directions
+
+(1) The Principal Family Court Judge may make a direction doing either or both of the following:
+
+- (a) modifying a default arrangement for a class of specified participants:
+- (b) providing for access to information through the e-solution by a class of specified participants.
+
+(2) In this rule, **specified participant**, in proceedings in the court, means registered users who are all or any of the following:
+
+- (a) a party to the proceedings:
+- (b) a lawyer acting for a party to the proceedings:
+- (c) a lawyer to whom [rule 430E(1)(a)(i), (ii), (iii), or (iv)](#LMS1652385) applies:
+- (d) any of the following persons in relation to proceedings under the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087):
+  - (i) a lay advocate appointed to appear in support of a child or young person who is the subject of the proceedings:
+  - (ii) a care and protection co-ordinator:
+  - (iii) a youth justice co-ordinator:
+- (e) a representative (as defined in [rule 8(1)](#DLM144114)) in the proceedings.
+
+(3) The direction may be made only for good reason consistent with—
+
+- (a) the purpose of these rules; and
+- (b) the orderly and expeditious discharge of the business of the court.
+
+(4) The direction may, without limitation, provide—
+
+- (a) for access through the e-solution (different from, or additional to, access under a default arrangement) for a class of specified participants (for example, for a representative (as defined in [rule 8(1)](#DLM144114))); or
+- (b) that a class of specified participants may not access information through the e-solution, or that specified types of information will not be provided to that class through it, despite a default arrangement.
+
+(5) The direction may be made on any terms or conditions the Principal Family Court Judge thinks appropriate in the circumstances.
+
+(6) The Principal Family Court Judge must ensure that reasonable steps are taken to bring the direction (and any amendment, revocation, or revocation and replacement of it) to the attention of the specified participants affected by it.
+
+<details><summary>Amendment history</summary>
+
+- Rule 430H: inserted, on 3 August 2026, by [rule 53](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606114) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
+
+</details>
+
+<a id="LMS1652390"></a>
+
+#### 430I Case-specific access orders
+
+(1) A Judge, Family Court Associate, or Registrar may make an order modifying a default arrangement, or an applicable class access direction, or both, for—
+
+- (a) a registered user specified in the order; and
+- (b) particular proceedings specified in the order.
+
+(2) The order may be made only for good reason consistent with—
+
+- (a) the purpose of these rules; and
+- (b) the orderly and expeditious discharge of the business of the court.
+
+(3) The order may be made—
+
+- (a) on the Judge’s, Family Court Associate’s, or Registrar’s own initiative; or
+- (b) on an interlocutory application that seeks the order.
+
+(4) The order may, without limitation, provide—
+
+- (a) that the registered user may access through the e-solution information in addition to any information that the user may access under a default arrangement, and under an applicable class access direction, that applies to the registered user; or
+- (b) that the registered user cannot access through the e-solution all or any information under a default arrangement, and under an applicable class access direction, that applies to the registered user.
+
+(5) The order may be made on any terms or conditions the Judge, Family Court Associate, or Registrar thinks appropriate in the circumstances.
+
+<details><summary>Amendment history</summary>
+
+- Rule 430I: inserted, on 3 August 2026, by [rule 53](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606114) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
+
+</details>
+
+<a id="LMS1652391"></a>
+
+#### 430J Review of Registrar’s decision under rule 430I
+
+(1) A Judge or Family Court Associate may review a Registrar’s decision to make, or to decline to make, an order under [rule 430I](#LMS1652390).
+
+(2) The review of the decision may be done—
+
+- (a) on the Judge’s or Family Court Associate’s own initiative; or
+- (b) on an interlocutory application that seeks a review of the decision.
+
+(3) In the review, the Judge or Family Court Associate may confirm, vary, or rescind the Registrar’s decision to make, or to decline to make, an order under [rule 430I](#LMS1652390).
+
+(4) A variation or rescinding under this rule of an order under [rule 430I](#LMS1652390) has effect only from a time that is—
+
+- (a) specified by the Judge or Family Court Associate; and
+- (b) when or after the order is varied or rescinded under this rule.
+
+(5) This rule does not limit—
+
+- (a) [rule 12(2)(b)](#DLM144160) (rule 12(1) does not limit any right of review by a Family Court Associate or Judge of a decision of a Registrar):
+- (b) [rule 236](#DLM147513) (order made by Registrar may be varied or rescinded).
+
+<details><summary>Amendment history</summary>
+
+- Rule 430J: inserted, on 3 August 2026, by [rule 53](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606114) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
+
+</details>
+
+<a id="LMS1652392"></a>
+
+#### 430K Rules 430A to 430J are subject to other provisions
+
+[Rules 430A to 430J](#LMS1652381) are subject to—
+
+- (a) [section 23](../../../act/public/1955/93-adoption-act-1955.md#DLM293315) of the Adoption Act 1955; and
+- (b) every other provision of any Act, or any other of these rules (other than [rules 426 to 430](#DLM150139)), relating to access to a document or court file.
+
+<details><summary>Amendment history</summary>
+
+- Rule 430K: inserted, on 3 August 2026, by [rule 53](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606114) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
 
 </details>
 
@@ -11596,6 +12723,14 @@ During the second access period—
 </details>
 
 *\[Revoked\]*
+
+### Information requested by, or available to, other courts
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 3 August 2026, by [rule 54](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606116) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
+
+</details>
 
 <a id="DLM3076026"></a>
 
@@ -11760,6 +12895,14 @@ During the second access period—
 
 </details>
 
+### Transfer of documents relating to earlier application
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 3 August 2026, by [rule 55](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606118) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
+
+</details>
+
 <a id="DLM150153"></a>
 
 #### 433 Transfer of documents relating to earlier application
@@ -11780,6 +12923,14 @@ SR 1996/148 [r 25(3), (4)](https://github.com/joshmcarthur/nz-legislation/blob/g
 <details><summary>Amendment history</summary>
 
 - Rule 433(3)(b): amended, on 2 May 2024, by [rule 134](../2024/35-family-court-amendment-rules-2024.md#LMS946865) of the Family Court Amendment Rules 2024 (SL 2024/35).
+
+</details>
+
+### Transfer of proceedings to High Court
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 3 August 2026, by [rule 56](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606120) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
 
 </details>
 
@@ -11854,6 +13005,241 @@ SR 1992/109 [r 677](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 <details><summary>Amendment history</summary>
 
 - Schedule 1AA clause 1: inserted, on 26 February 2026, by [section 13](../../../act/public/2025/44-evidence-giving-family-violence-evidence-in-family-court-proceedings-amendment.md#LMS1033239) of the Evidence (Giving Family Violence Evidence in Family Court Proceedings) Amendment Act 2025 (2025 No 44).
+
+</details>
+
+<a id="LMS1652586"></a>
+
+## Part 2 Provisions relating to Family Court (E-solution) Amendment Rules 2026
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 2: inserted, on 3 August 2026, by [rule 57(a)](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606121) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
+
+</details>
+
+### Interpretation
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 3 August 2026, by [rule 57(a)](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606121) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
+
+</details>
+
+<a id="LMS1652577"></a>
+
+#### 2 Definitions
+
+**Meaning of excluded proceedings**
+
+(1) In this Part, unless the context otherwise requires, **excluded proceedings** means proceedings that are—
+
+- (a) commenced (*see* [rule 19](#DLM144172)) by a substantive application—
+  - (i) made before changeover; or
+  - (ii) made at or after changeover and—
+    - (A) involving some or all of the parties to an application specified in subparagraph (i) and no other parties; and
+    - (B) made under the same Act as the application specified in subparagraph (i); or
+- (b) dealing with any interlocutory application made, or other step taken, before, at, or after changeover in proceedings commenced by a substantive application specified in paragraph (a)(i) or (ii); or
+- (c) related to a criminal case protection order, or criminal case temporary protection order, made before, at, or after changeover, whether they are dealing with a substantive application or interlocutory application made, or other step taken, before, at, or after changeover.
+
+**Meaning of included proceedings**
+
+(2) In this Part, unless the context otherwise requires, **included proceedings** means proceedings that are not excluded proceedings.
+
+**Meanings of other terms**
+
+(3) In this Part, unless the context otherwise requires,—
+
+**amendment rules** means the [Family Court (E-solution) Amendment Rules 2026](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1605958)
+
+**changeover**, for proceedings, means the time when—
+
+- (a) the amendment rules have come into force; and
+- (b) the e-solution is provided for the proper office of the court; and
+- (c) the e-solution enables users to provide information to, and receive information from, that office of the court
+
+**commencement** means the commencement of the amendment rules
+
+**criminal case protection order** means an order—
+
+- (a) made under [section 123B](../../../act/public/2002/9-sentencing-act-2002.md#DLM3051172) of the Sentencing Act 2002 by a court exercising jurisdiction in a criminal case; and
+- (b) made before an electronic case-management solution is provided, by or on behalf of the court exercising jurisdiction in a criminal case,—
+  - (i) for the relevant office of the court; and
+  - (ii) for use to commence or deal with proceedings to which the [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3359902) applies in the court that, if that solution were not provided, would be proceedings permitted or required to be commenced or dealt with through that office; and
+- (c) sent to, and entered in the records of, the Family Court, under [section 123F](../../../act/public/2002/9-sentencing-act-2002.md#DLM3051176) of the Sentencing Act 2002
+
+**criminal case temporary protection order** means an order—
+
+- (a) issued under [sections 46(2)(b)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113085) and [47](../../../act/public/2018/46-family-violence-act-2018.md#LMS113086) of the Family Violence Act 2018; and
+- (b) issued before an electronic case-management solution is provided, by or on behalf of the District Court,—
+  - (i) for the relevant office of the court; and
+  - (ii) for use to commence or deal with proceedings to which the [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3359902) applies in the court that, if that solution were not provided, would be proceedings permitted or required to be commenced or dealt with through that office; and
+- (c) sent to, and entered in the records of, the Family Court, under [section 53](../../../act/public/2018/46-family-violence-act-2018.md#LMS113092) of the Family Violence Act 2018
+
+**interlocutory application** has the meaning given in [rule 8(1)](#DLM144114)
+
+**proceedings** means proceedings in the court
+
+**proper office of the court**, for proceedings, means the office of the court in which an application must be filed to commence the proceedings (*see* [rule 28](#DLM144189))
+
+**substantive application** means an application (other than an interlocutory application) made under a family law Act (as defined in [rule 8(1)](#DLM144114)).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 2: inserted, on 3 August 2026, by [rule 57(a)](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606121) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
+
+</details>
+
+### General rule
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 3 August 2026, by [rule 57(a)](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606121) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
+
+</details>
+
+<a id="LMS1652579"></a>
+
+#### 3 General rule: e-solution applies only to included proceedings
+
+(1) [Part 1A](#LMS1651767) (e-solution) applies only to included proceedings.
+
+(2) This clause is subject to the exceptions in [clauses 4 to 7](#LMS1652581).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 3: inserted, on 3 August 2026, by [rule 57(a)](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606121) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
+
+</details>
+
+### Exceptions related to excluded proceedings
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 3 August 2026, by [rule 57(a)](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606121) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
+
+</details>
+
+<a id="LMS1652581"></a>
+
+#### 4 User may use e-solution to prepare, and provide to court, information that relates to excluded proceedings
+
+(1) This clause applies, at any time after commencement, to excluded proceedings if, at that time,—
+
+- (a) no direction has been made under [clause 5](#LMS1652582) that the proceedings be moved to the e-solution; and
+- (b) the e-solution is provided for the proper office of the court, or for an office of the court to which the proceedings are, or a hearing in them is, transferred, by an order made under [rule 186](#DLM146727) or [187](#DLM146728).
+
+(2) A user may present for filing at a court office a document that relates to the proceedings by providing the information that the document is required to contain to the court using the e-solution under [rule 17D](#LMS1651758) (*see also* [rules 17B(2)](#LMS1651740) and [76(1)(d), (3), and (4)](#DLM144766)).
+
+(3) Before, or as part of, providing information to the court using the e-solution under this clause, the user may also do 1 or both of the following:
+
+- (a) use the e-solution to prepare the information:
+- (b) e-authenticate the information under [rules 17B(3)](#LMS1651740) and [17E](#LMS1651759).
+
+(4) A user presenting a document for filing under this clause, whether or not that document is accepted for filing, does not mean that the proceedings have been moved to the e-solution.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 4: inserted, on 3 August 2026, by [rule 57(a)](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606121) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
+
+</details>
+
+<a id="LMS1652582"></a>
+
+#### 5 Direction that excluded proceedings be moved to e-solution
+
+(1) A Judge, Family Court Associate, or Registrar may direct that excluded proceedings be moved to the e-solution.
+
+(2) However, a direction under this clause may be made only—
+
+- (a) after the e-solution allows the proceedings to be moved to it; and
+- (b) if the e-solution is provided for the proper office of the court, or for an office of the court to which the proceedings are, or a hearing in them is, transferred, by an order made under [rule 186](#DLM146727) or [187](#DLM146728); and
+- (c) by the Principal Family Court Judge, if the direction applies to 1 or more classes of excluded proceedings specified in it; and
+- (d) by a Judge, Family Court Associate, or Registrar, if the direction applies to only 1 or more particular excluded proceedings specified in it.
+
+(3) A direction under this clause may be made on—
+
+- (a) the Judge’s, Family Court Associate’s, or Registrar’s own initiative; or
+- (b) an interlocutory application made for the purpose.
+
+(4) Once a direction under this clause applies to excluded proceedings, [Part 1A](#LMS1651767) (e-solution) applies to—
+
+- (a) the proceedings; and
+- (b) all information and documents—
+  - (i) related to the proceedings; and
+  - (ii) filed, or provided, after the direction applies to them.
+
+(5) This clause does not prevent earlier information and documents related to the proceedings from being moved to the e-solution after the e-solution allows the earlier information and documents to be moved to it.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 5: inserted, on 3 August 2026, by [rule 57(a)](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606121) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
+
+</details>
+
+### Exceptions related to included proceedings
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 3 August 2026, by [rule 57(a)](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606121) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
+
+</details>
+
+<a id="LMS1652584"></a>
+
+#### 6 If included proceedings, or hearing in them, transferred to office of court for which e-solution not provided
+
+(1) This clause applies to included proceedings if—
+
+- (a) the e-solution was provided for the proper office of the court when an application was filed to commence the proceedings; and
+- (b) the proceedings are, or a hearing in them is, transferred, by an order made under [rule 186](#DLM146727) or [187](#DLM146728), to an office of the court for which the e-solution was, at the time of the transfer, not provided.
+
+(2) Once this clause applies to the proceedings,—
+
+- (a) [Part 1A](#LMS1651767) (e-solution) does not apply to the proceedings; and
+- (b) Registrar A (as defined in [rule 189](#DLM146730)) must, instead of complying with rule 189, promptly—
+  - (i) provide Registrar B (as so defined) all documents in Registrar A’s custody relating to the transferred proceedings (including by providing copies of any such documents in electronic form); and
+  - (ii) record in the court file Registrar A’s compliance with this paragraph; and
+- (c) Registrar B (as defined in [rule 190](#DLM146731)) must, instead of complying with rule 190, promptly after a transferred hearing is concluded,—
+  - (i) transfer to Registrar A (as so defined) all documents in Registrar B’s custody relating to the proceeding that are documents that Registrar A does not already have (including by providing copies of any such documents in electronic form); and
+  - (ii) record in the court file Registrar B’s compliance with this paragraph.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 6: inserted, on 3 August 2026, by [rule 57(a)](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606121) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
+
+</details>
+
+<a id="LMS1652585"></a>
+
+#### 7 Direction that included proceedings to which clause 6 applies be moved to e-solution
+
+(1) A Judge, Family Court Associate, or Registrar may direct that included proceedings to which [clause 6](#LMS1652584) applies be moved to the e-solution.
+
+(2) However, a direction under this clause may be made only—
+
+- (a) after the e-solution allows the proceedings to be moved to it; and
+- (b) if the e-solution is provided for the office of the court to which the proceedings were or the hearing was transferred; and
+- (c) by the Principal Family Court Judge, if the direction applies to 1 or more classes of included proceedings specified in it; and
+- (d) by a Judge, Family Court Associate, or Registrar, if the direction applies to only 1 or more particular included proceedings specified in it.
+
+(3) A direction under this clause may be made on—
+
+- (a) the Judge’s, Family Court Associate’s, or Registrar’s own initiative; or
+- (b) an interlocutory application made for the purpose.
+
+(4) Once a direction under this clause applies to the proceedings, [Part 1A](#LMS1651767) (e-solution) applies to—
+
+- (a) the proceedings; and
+- (b) all information and documents—
+  - (i) related to the proceedings; and
+  - (ii) filed, or provided, after the direction applies to them.
+
+(5) This clause does not prevent earlier information and documents related to the proceedings from being moved to the e-solution after the e-solution allows the earlier information and documents to be moved to it.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 7: inserted, on 3 August 2026, by [rule 57(a)](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606121) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
 
 </details>
 
@@ -12982,13 +14368,14 @@ This statement sets out your rights and obligations relating to the subpoena.
     - (ii) satisfactory evidence of the contents of the documents or evidence of the things can be given by other means.
 - (12) An application to set the subpoena aside must be filed in the registry of the Family Court at \[*place*\] in New Zealand, together with any affidavit setting out the facts on which you rely.
 - (13) The application and the affidavit may be sent by fax or email. The fax number and email address of the registry of the court are \[*fax number and email address*\].
-- (14) The application must contain an address for service in New Zealand or Australia and may also state a fax number in New Zealand or Australia or email address to which documents relating to the application may be sent.
+- (14) The application must contain an address for service (as defined in [rule 8(1)](#DLM144114)) to which documents relating to the application may be sent, or through which they may be otherwise served.
 - (15) The Registrar of the Family Court at \[*place*\] in New Zealand will arrange for service of the application and any affidavit.
 - (16) The Family Court at \[*place*\] in New Zealand can decide the application without a hearing if neither you (for example, in the application) nor the party who requested the issue of the subpoena (for example, in a document filed in response to the application) states that a hearing is required. If there is to be a hearing, the hearing may, if the court thinks fit, be by audio link or audiovisual link. You may, however, either in your application to set the subpoena aside or within a reasonable time after filing the application, request that the court direct that the hearing be by audio link or audiovisual link. If you make such a request, the court will direct that the hearing be by audio link or audiovisual link.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 form G 27: inserted, on 1 November 2009, by [rule 34](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374383) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
+- Schedule 1 form G 27: amended, on 3 August 2026, by [rule 58](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606122) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
 - Schedule 1 form G 27: amended, on 11 October 2013, by [rule 18(a)](../2013/347-family-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5499159) of the Family Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/347).
 - Schedule 1 form G 27: amended, on 11 October 2013, by [rule 18(b)](../2013/347-family-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5499159) of the Family Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/347).
 - Schedule 1 form G 27: amended, on 11 October 2013, by [rule 18(c)](../2013/347-family-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5499159) of the Family Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/347).
@@ -12996,7 +14383,6 @@ This statement sets out your rights and obligations relating to the subpoena.
 - Schedule 1 form G 27: amended, on 11 October 2013, by [rule 18(e)](../2013/347-family-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5499159) of the Family Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/347).
 - Schedule 1 form G 27: amended, on 11 October 2013, by [rule 18(f)](../2013/347-family-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5499159) of the Family Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/347).
 - Schedule 1 form G 27: amended, on 11 October 2013, by [rule 18(g)](../2013/347-family-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5499159) of the Family Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/347).
-- Schedule 1 form G 27: amended, on 11 October 2013, by [rule 18(h)](../2013/347-family-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5499159) of the Family Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/347).
 - Schedule 1 form G 27: amended, on 11 October 2013, by [rule 18(i)](../2013/347-family-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5499159) of the Family Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/347).
 
 </details>
@@ -14529,7 +15915,7 @@ If you do not file and serve a notice of defence and accompanying affidavit, the
 
 If you do not wish to defend the application but you do wish to know what is happening, you must—
 
-- (a) file in this office of the court a notice giving the address of a place in New Zealand at which documents may be left for you; and
+- (a) file in this office of the court a notice giving your address for service (as defined in [rule 8(1)](#DLM144114)) at which, or through which, documents may be left for, or sent or transmitted to, or otherwise served on, you; and
 - (b) serve a copy of the notice on the other party (*or* parties) to the proceedings. That copy may be delivered to the address for service given by the applicant (*or* by other parties).
 
 ###### Assistance
@@ -14556,6 +15942,7 @@ The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Friday
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3 form CS 25: amended, on 3 August 2026, by [rule 59(1)](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606123) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
 - Schedule 3 form CS 25: amended, on 2 May 2024, by [rule 135(1)](../2024/35-family-court-amendment-rules-2024.md#LMS946866) of the Family Court Amendment Rules 2024 (SL 2024/35).
 - Schedule 3 form CS 25: amended, on 3 August 2009, by [rule 12(1)](../2009/185-family-courts-amendment-rules-2009.md#DLM2167029) of the Family Courts Amendment Rules 2009 (SR 2009/185).
 
@@ -14607,7 +15994,7 @@ If you do not file and serve a notice of defence and accompanying affidavit, the
 
 If you do not wish to defend the application but you do wish to know what is happening, you must—
 
-- (a) file in this office of the court a notice giving the address of a place in New Zealand at which documents may be left for you; and
+- (a) file in this office of the court a notice giving your address for service (as defined in [rule 8(1)](#DLM144114)) at which, or through which, documents may be left for, or sent or transmitted to, or otherwise served on, you; and
 - (b) serve a copy of the notice on the other party (*or* parties) to the proceedings. That copy may be delivered to the address for service given by the applicant (*or* other parties).
 
 ###### Copies of orders
@@ -14624,6 +16011,7 @@ If you intend to employ a lawyer in New Zealand, you should ask about your eligi
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3 form CS 26: amended, on 3 August 2026, by [rule 59(2)](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606123) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
 - Schedule 3 form CS 26: amended, on 2 May 2024, by [rule 135(2)](../2024/35-family-court-amendment-rules-2024.md#LMS946866) of the Family Court Amendment Rules 2024 (SL 2024/35).
 - Schedule 3 form CS 26: amended, on 3 August 2009, by [rule 12(2)](../2009/185-family-courts-amendment-rules-2009.md#DLM2167029) of the Family Courts Amendment Rules 2009 (SR 2009/185).
 
@@ -14816,11 +16204,12 @@ This warrant was received by me on \[*date*\] at \[*time*\].
 
 \_\_\_\_ <br>Bailiff (*or* Constable)
 
-\[*[Form 74](../2014/179-district-courts-rules-2014.md#DLM6124332) in the District Court Rules 2014 must be endorsed on this form if necessary.*\]
+\[*[Form 74](../2014/179-district-courts-rules-2014.md#DLM6124332) in the District Court Rules 2014 must be set out in this form if necessary.*\]
 
 <details><summary>Amendment history</summary>
 
 - Schedule 3 form CS 30 heading: replaced, on 14 April 2014, by [rule 9(1)](../2013/414-family-courts-amendment-rules-no-3-2013.md#DLM5646215) of the Family Courts Amendment Rules (No 3) 2013 (SR 2013/414).
+- Schedule 3 form CS 30: amended, on 3 August 2026, by [rule 59(3)](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606123) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
 - Schedule 3 form CS 30: amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Schedule 3 form CS 30: amended, on 14 April 2014, by [rule 9(2)](../2013/414-family-courts-amendment-rules-no-3-2013.md#DLM5646215) of the Family Courts Amendment Rules (No 3) 2013 (SR 2013/414).
 
@@ -15401,7 +16790,7 @@ The accompanying applications are filed by \[*full name*\], whose address for se
 
 |  |
 | --- |
-| <sup>1</sup>This address must be a place in New Zealand where any document may be left for the applicant. It may not be the address of a Post Office box, document exchange, or rural delivery. |
+| <sup>1</sup>The address must be an address for service (as defined in [rule 8(1)](#DLM144114)) at which documents may be left for, or sent or transmitted to, the applicant. It may not be the address of a Post Office box, document exchange, or rural delivery. |
 
 |  |  |
 | --- | --- |
@@ -15411,6 +16800,7 @@ The accompanying applications are filed by \[*full name*\], whose address for se
 
 - Schedule 4 form OT 4 heading (formerly titled form CYPF 4): amended, on 13 August 2020, by [rule 18](../2020/150-family-court-amendment-rules-no-2-2020.md#LMS362135) of the Family Court Amendment Rules (No 2) 2020 (LI 2020/150).
 - Schedule 4 form OT 4 heading (formerly titled form CYPF 4): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Schedule 4 form OT 4 (formerly titled form CYPF 4): amended, on 3 August 2026, by [rule 60(1)](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606124) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
 - Schedule 4 form OT 4 (formerly titled form CYPF 4): amended, on 13 August 2020, by [rule 18](../2020/150-family-court-amendment-rules-no-2-2020.md#LMS362135) of the Family Court Amendment Rules (No 2) 2020 (LI 2020/150).
 
 </details>
@@ -15458,7 +16848,7 @@ If you do not file and serve a notice of intention to appear, the case may proce
 
 If you do not wish to appear either to support or to oppose the application, but you do wish to be kept informed of what is happening in respect of the application, you must—
 
-- (a) file in this office of the court a notice giving the address of a place in New Zealand at which documents may be left for you; and
+- (a) file in this office of the court a notice giving your address for service (as defined in [rule 8(1)](#DLM144114)) at which, or through which, documents may be left for, or sent or transmitted to, or otherwise served on, you; and
 - (b) serve a copy of the notice on the other party (*or* parties) to the proceedings. That copy may be delivered to the address for service given by the other party (*or* parties).
 
 If you do not appear at the hearing of the application, and the court considers that your presence is necessary to enable the court to hear and determine the application, a summons may be issued requiring you to attend. If you do not obey the summons, you may be arrested and brought before the court.
@@ -15486,6 +16876,7 @@ The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Friday
 <details><summary>Amendment history</summary>
 
 - Schedule 4 form OT 5 heading (formerly titled form CYPF 5): amended, on 13 August 2020, by [rule 18](../2020/150-family-court-amendment-rules-no-2-2020.md#LMS362135) of the Family Court Amendment Rules (No 2) 2020 (LI 2020/150).
+- Schedule 4 form OT 5 (formerly titled form CYPF 5): amended, on 3 August 2026, by [rule 60(2)](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606124) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
 - Schedule 4 form OT 5 (formerly titled form CYPF 5): amended, on 13 August 2020, by [rule 18](../2020/150-family-court-amendment-rules-no-2-2020.md#LMS362135) of the Family Court Amendment Rules (No 2) 2020 (LI 2020/150).
 - Schedule 4 form OT 5 (formerly titled form CYPF 5): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Schedule 4 form OT 5 (formerly titled form CYPF 5): amended, on 3 August 2009, by [rule 13](../2009/185-family-courts-amendment-rules-2009.md#DLM2167030) of the Family Courts Amendment Rules 2009 (SR 2009/185).
@@ -16010,7 +17401,7 @@ The applicant's address for service is: \[*address*\].
 
 If you do not wish to defend the application but you do wish to know what is happening, you should—
 
-- (a) file in this office of the court a notice giving the address of a place in New Zealand at which documents may be left for you; and
+- (a) file in this office of the court a notice giving your address for service (as defined in [rule 8(1)](#DLM144114)) at which, or through which, documents may be left for, or sent or transmitted to, or otherwise served on, you; and
 - (b) serve a copy of the notice on the other party to the proceedings. That copy may be sent to the address for service given by the applicant.
 
 ###### Assistance
@@ -16038,6 +17429,7 @@ Signature:
 <details><summary>Amendment history</summary>
 
 - Schedule 5 form FV 2: inserted, on 1 July 2019, by [rule 46](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194090) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Schedule 5 form FV 2: amended, on 3 August 2026, by [rule 61](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606125) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
 - Schedule 5 form FV 2: amended, on 2 May 2024, by [rule 136(1)](../2024/35-family-court-amendment-rules-2024.md#LMS946867) of the Family Court Amendment Rules 2024 (SL 2024/35).
 
 </details>
@@ -19001,7 +20393,7 @@ A lawyer will prepare a request for an appearance or a request for a hearing for
 
 If you do not wish to defend the application (\*or appear before the Family Court at the hearing of the application) but you do wish to know what is happening, you must—
 
-- (a) file in this office of the court a notice giving the address of a place in New Zealand at which documents may be left for you; and
+- (a) file in this office of the court a notice giving your address for service (as defined in [rule 8(1)](#DLM144114)) at which, or through which, documents may be left for, or sent or transmitted to, or otherwise served on, you; and
 - (b) serve a copy of the notice on the other party to the proceedings. That copy may be delivered to the address for service given by the applicant.
 
 |  |
@@ -19029,6 +20421,7 @@ The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Friday
 <details><summary>Amendment history</summary>
 
 - Schedule 6 form FP 16 heading: amended, on 31 March 2014, by [rule 44(3)](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884348) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Schedule 6 form FP 16: amended, on 3 August 2026, by [rule 62(1)](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606126) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
 - Schedule 6 form FP 16: amended, on 17 October 2025, by [rule 22(6)](../2025/205-family-court-amendment-rules-2025.md#LMS1508889) of the Family Court Amendment Rules 2025 (SL 2025/205).
 - Schedule 6 form FP 16: amended, on 2 May 2024, by [rule 137(1)](../2024/35-family-court-amendment-rules-2024.md#LMS946868) of the Family Court Amendment Rules 2024 (SL 2024/35).
 - Schedule 6 form FP 16: amended, on 3 August 2009, by [rule 15(1)](../2009/185-family-courts-amendment-rules-2009.md#DLM2167032) of the Family Courts Amendment Rules 2009 (SR 2009/185).
@@ -19097,7 +20490,7 @@ If you do not file and serve a notice of defence or a request for an appearance 
 
 If you do not wish to defend the application (\*or appear before the Family Court at the hearing of the application) but you do wish to know what is happening, you must—
 
-- (a) file in this office of the court a notice giving the address of a place in New Zealand at which documents may be left for you; and
+- (a) file in this office of the court a notice giving your address for service (as defined in [rule 8(1)](#DLM144114)) at which, or through which, documents may be left for, or sent or transmitted to, or otherwise served on, you; and
 - (b) serve a copy of the notice on the other party to the proceedings. That copy may be delivered to the address for service given by the applicant.
 
 |  |
@@ -19130,7 +20523,9 @@ If you are served in Australia and under [section 13](../../../act/public/2010/1
 
 - respond to the application by taking steps yourself or by using an Australian lawyer (rather than by instructing a New Zealand lawyer to act for you); and
 - respond within a period that is at least 30 working days after the day on which you were served; and
-- give an address for service that is an address of a place in Australia or New Zealand.
+- give an address for service (as defined in [rule 8(1)](#DLM144114)) that is an address of a place in Australia or New Zealand, and any of the following by means of which you agree to accept service of documents for the relevant proceedings:
+  - an email address or a fax number:
+  - the e-solution (if you are recorded in it as having agreed to use it to receive served documents for the relevant proceedings).
 
 **Note:** An initiating document for a civil proceeding that relates wholly or partly to a matter that, under [sections 4(1)](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576234) and [12(2)(a)](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576332) of the Trans-Tasman Proceedings Act 2010, is an excluded matter (for example, the dissolution of a marriage) cannot be served in Australia and under [section 13](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576333) of that Act.
 
@@ -19139,6 +20534,8 @@ If you are served in Australia and under [section 13](../../../act/public/2010/1
 <details><summary>Amendment history</summary>
 
 - Schedule 6 form FP 17 heading: amended, on 31 March 2014, by [rule 44(4)](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884348) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Schedule 6 form FP 17: amended, on 3 August 2026, by [rule 62(2)](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606126) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
+- Schedule 6 form FP 17: amended, on 3 August 2026, by [rule 62(3)](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606126) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
 - Schedule 6 form FP 17: amended, on 17 October 2025, by [rule 22(7)](../2025/205-family-court-amendment-rules-2025.md#LMS1508889) of the Family Court Amendment Rules 2025 (SL 2025/205).
 - Schedule 6 form FP 17: amended, on 2 May 2024, by [rule 137(2)](../2024/35-family-court-amendment-rules-2024.md#LMS946868) of the Family Court Amendment Rules 2024 (SL 2024/35).
 - Schedule 6 form FP 17: amended, on 31 March 2014, by [rule 44(5)](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884348) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
@@ -19485,7 +20882,7 @@ If you wish to defend the application, you must, within 21 days after the date o
 
 ###### Address for service
 
-If you do not wish to defend the application but you do wish to know what is happening, you must file in this office of the court a notice giving the address of a place in New Zealand at which documents may be left for you.
+If you do not wish to defend the application but you do wish to know what is happening, you must file in this office of the court a notice giving your address for service (as defined in [rule 8(1)](#DLM144114)) at which, or through which, documents may be left for, or sent or transmitted to, or otherwise served on, you.
 
 ###### Assistance
 
@@ -19512,6 +20909,12 @@ If you need help, consult a lawyer or contact a Family Court office immediately.
 The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
 
 \_\_\_\_ <br>Registrar<br> \_\_\_\_ <br>Date
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 form FP 25: amended, on 3 August 2026, by [rule 62(4)](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606126) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
+
+</details>
 
 <a id="DLM2512625"></a>
 
@@ -20112,11 +21515,12 @@ This warrant was received by me on \[*date*\] at \[*time*\].
 
 \_\_\_\_ <br>Bailiff (*or* Constable)
 
-\[*[Form 74](../2014/179-district-courts-rules-2014.md#DLM6124332) in the District Court Rules 2014 must be endorsed on this form if necessary*.\]
+\[*[Form 74](../2014/179-district-courts-rules-2014.md#DLM6124332) in the District Court Rules 2014 must be set out in this form if necessary*.\]
 
 <details><summary>Amendment history</summary>
 
 - Schedule 6 form FP 43 heading: replaced, on 14 April 2014, by [rule 11(1)](../2013/414-family-courts-amendment-rules-no-3-2013.md#DLM5646217) of the Family Courts Amendment Rules (No 3) 2013 (SR 2013/414).
+- Schedule 6 form FP 43: amended, on 3 August 2026, by [rule 62(5)](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606126) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
 - Schedule 6 form FP 43: amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Schedule 6 form FP 43: amended, on 14 April 2014, by [rule 11(2)](../2013/414-family-courts-amendment-rules-no-3-2013.md#DLM5646217) of the Family Courts Amendment Rules (No 3) 2013 (SR 2013/414).
 - Schedule 6 form FP 43: amended, on 14 April 2014, by [rule 11(3)](../2013/414-family-courts-amendment-rules-no-3-2013.md#DLM5646217) of the Family Courts Amendment Rules (No 3) 2013 (SR 2013/414).
@@ -20597,7 +22001,7 @@ Whether or not you file and serve a notice of defence or a notice of intention t
 
 If you do not wish to defend the application but you do wish to know what is happening, you must—
 
-- (a) file in this office of the court a notice giving the address of a place in New Zealand at which documents may be left for you; and
+- (a) file in this office of the court a notice giving your address for service (as defined in [rule 8(1)](#DLM144114)) at which, or through which, documents may be left for, or sent or transmitted to, or otherwise served on, you; and
 - (b) serve a copy of the notice on the applicant (*or* other parties) to the proceedings. That copy may be delivered to the address for service given by the applicant (*or* other parties).
 
 ###### Assistance
@@ -20621,6 +22025,12 @@ If you need help, consult a lawyer or contact a Family Court office immediately.
 The office of the Family Court is open from 8.30 am to 5 pm Mondays to Fridays inclusive.
 
 \_\_\_\_ <br>Registrar<br> \_\_\_\_ <br>Date
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 form FP and TP 1: amended, on 3 August 2026, by [rule 63(1)](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606127) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
+
+</details>
 
 <a id="DLM2512658"></a>
 
@@ -20664,7 +22074,7 @@ Whether or not you file and serve a notice of defence or a notice of intention t
 
 If you do not wish to defend the application or to appear before the Family Court at the hearing of the application but you do wish to know what is happening, you must—
 
-- (a) file in this office of the court a notice giving the address of a place in New Zealand at which documents may be left for you; and
+- (a) file in this office of the court a notice giving your address for service (as defined in [rule 8(1)](#DLM144114)) at which, or through which, documents may be left for, or sent or transmitted to, or otherwise served on, you; and
 - (b) serve a copy of the notice on the applicant (*or* other parties) to the proceedings. That copy may be delivered to the address for service given by the applicant (*or* other parties).
 
 ###### Copies of orders
@@ -20685,12 +22095,16 @@ If you are served in Australia and under [section 13](../../../act/public/2010/1
 
 - respond to the application by taking steps yourself or by using an Australian lawyer (rather than by instructing a New Zealand lawyer to act for you); and
 - respond within a period that is at least 30 working days after the day on which you were served; and
-- give an address for service that is an address of a place in Australia or New Zealand.
+- give an address for service (as defined in [rule 8(1)](#DLM144114)) that is an address of a place in Australia or New Zealand, and any of the following by means of which you agree to accept service of documents for the relevant proceedings:
+  - an email address or a fax number:
+  - the e-solution (if you are recorded in it as having agreed to use it to receive served documents for the relevant proceedings).
 
 \_\_\_\_ <br>Registrar<br> \_\_\_\_ <br>Date
 
 <details><summary>Amendment history</summary>
 
+- Schedule 7 form FP and TP 2: amended, on 3 August 2026, by [rule 63(1)](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606127) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
+- Schedule 7 form FP and TP 2: amended, on 3 August 2026, by [rule 63(2)](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606127) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
 - Schedule 7 form FP and TP 2: amended, on 11 October 2013, by [rule 21](../2013/347-family-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5499163) of the Family Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/347).
 
 </details>
@@ -21316,7 +22730,7 @@ The date set out on the foot of the application is the date when a Registrar wil
 
 ###### Address for service
 
-If you have not already filed in this office of the Family Court an address in New Zealand at which documents may be left for you, you must include an address for service in your affidavit of assets and liabilities.
+If you have not already filed in this office of the Family Court an address for service (as defined in [rule 8(1)](#DLM144114)) at which documents may be left for, sent or transmitted to, or otherwise served on you, you must include an address for service in your affidavit of assets and liabilities.
 
 If you do not file an address for service, the case may proceed without further notice to you.
 
@@ -21336,6 +22750,7 @@ The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Friday
 
 <details><summary>Amendment history</summary>
 
+- Schedule 8 form P(R) 2: amended, on 3 August 2026, by [rule 64](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606128) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
 - Schedule 8 form P(R) 2: amended, on 2 May 2024, by [rule 138(1)](../2024/35-family-court-amendment-rules-2024.md#LMS946869) of the Family Court Amendment Rules 2024 (SL 2024/35).
 - Schedule 8 form P(R) 2: amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Schedule 8 form P(R) 2: amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
@@ -22624,7 +24039,7 @@ The accompanying applications are filed by \[*full name*\], whose address for se
 
 |  |
 | --- |
-| <sup>1</sup>This address must be a place in New Zealand where any document may be left for the applicant. It may not be the address of a Post Office box, document exchange, or rural delivery. |
+| <sup>1</sup>The address must be an address for service (as defined in [rule 8(1)](#DLM144114)) at which, or through which, documents may be left for, or sent or transmitted to, or otherwise served on, the applicant. |
 
 Previous applications: \[*give the file number of any previous applications relating to the person in respect of whom the application is made, and the courts where those applications were filed*\].
 
@@ -22632,6 +24047,7 @@ For court use:  \_\_\_\_  Date stamp:
 
 <details><summary>Amendment history</summary>
 
+- Schedule 9 form PPPR 14: amended, on 3 August 2026, by [rule 65(1)](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606129) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
 - Schedule 9 form PPPR 14: amended, on 26 April 2005, by [section 8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 
 </details>
@@ -22683,7 +24099,7 @@ The copy may, in the case of the applicant, be delivered to the address for serv
 
 If you do not wish to appear either to support or to oppose the application but you do wish to be kept informed of what is happening in respect of the application, you must—
 
-- (a) file in this office of the court a notice giving the address of a place in New Zealand at which documents may be left for you; and
+- (a) file in this office of the court a notice giving your address for service (as defined in [rule 8(1)](#DLM144114)) at which, or through which, documents may be left for, or sent or transmitted to, or otherwise served on, you; and
 - (b) serve a copy of the notice on each of the other parties to the proceedings. That copy may be delivered to the address for service given by the other party.
 
 ###### Assistance
@@ -22707,6 +24123,12 @@ If you need help, consult a lawyer or contact a Family Court office immediately.
 The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
 
 \_\_\_\_ <br>Registrar<br> \_\_\_\_ <br>Date
+
+<details><summary>Amendment history</summary>
+
+- Schedule 9 form PPPR 15: amended, on 3 August 2026, by [rule 65(2)](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606129) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
+
+</details>
 
 <a id="DLM2512680"></a>
 
@@ -23494,7 +24916,7 @@ An application (*see* the attached copy) has been filed in this court by \[*full
 
 If you do not wish to oppose the application but you do wish to know what is happening, you must—
 
-- (a) advise this office of the court in writing of an address in New Zealand (not a Post Office box) to which documents may be sent; and
+- (a) give this office of the court a notice in writing or in electronic form of your address for service (as defined in [rule 8(1)](#DLM144114)) at which, or through which, documents may be left for, or sent or transmitted to, or otherwise served on, you; and
 - (b) provide a copy of the notice to the other party or parties to the proceedings. That copy may be sent to the address for service given by the applicant.
 
 ###### Liability as witness
@@ -23522,6 +24944,7 @@ Signature:
 <details><summary>Amendment history</summary>
 
 - Schedule 10 form COC 1: inserted, on 31 March 2014, by [rule 46](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884349) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Schedule 10 form COC 1: amended, on 3 August 2026, by [rule 66](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606130) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
 - Schedule 10 form COC 1: amended, on 2 May 2024, by [rule 139(1)](../2024/35-family-court-amendment-rules-2024.md#LMS946870) of the Family Court Amendment Rules 2024 (SL 2024/35).
 - Schedule 10 form COC 1: amended, on 2 May 2024, by [rule 139(2)](../2024/35-family-court-amendment-rules-2024.md#LMS946870) of the Family Court Amendment Rules 2024 (SL 2024/35).
 - Schedule 10 form COC 1: amended, on 1 July 2020, by [rule 12(1)](../2020/135-family-court-amendment-rules-2020.md#LMS358600) of the Family Court Amendment Rules 2020 (LI 2020/135).
@@ -23563,7 +24986,7 @@ The court may make an order if \[*set out bases for jurisdiction in respect of e
 
 If you do not wish to oppose the application but you do want to know what is happening, you must—
 
-- (a) advise this office of the court in writing of an address in New Zealand (not a Post Office box) to which documents may be sent; and
+- (a) give this office of the court a notice in writing or in electronic form of your address for service (as defined in [rule 8(1)](#DLM144114)) at which, or through which, documents may be left for, or sent or transmitted to, or otherwise served on, you; and
 - (b) provide a copy of the notice to the other party or parties to the proceedings. That copy may be sent to the address for service given by the applicant.
 
 ###### Copies of orders
@@ -23585,6 +25008,7 @@ Signature:
 <details><summary>Amendment history</summary>
 
 - Schedule 10 form COC 2: inserted, on 31 March 2014, by [rule 46](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884349) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Schedule 10 form COC 2: amended, on 3 August 2026, by [rule 66](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1606130) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
 - Schedule 10 form COC 2: amended, on 2 May 2024, by [rule 139(3)](../2024/35-family-court-amendment-rules-2024.md#LMS946870) of the Family Court Amendment Rules 2024 (SL 2024/35).
 - Schedule 10 form COC 2: amended, on 2 May 2024, by [rule 139(4)](../2024/35-family-court-amendment-rules-2024.md#LMS946870) of the Family Court Amendment Rules 2024 (SL 2024/35).
 - Schedule 10 form COC 2: amended, on 1 July 2020, by [rule 12(2)](../2020/135-family-court-amendment-rules-2020.md#LMS358600) of the Family Court Amendment Rules 2020 (LI 2020/135).
@@ -24119,6 +25543,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Family Court (E-solution) Amendment Rules 2026](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1605958) (SL 2026/134)
 
 [Family Court Amendment Rules 2026](../2026/19-family-court-amendment-rules-2026.md#LMS1575366) (SL 2026/19)
 
