@@ -9,11 +9,19 @@ assent: "2025-08-26"
 
 # Local Government (Water Services) Act 2025
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/42-local-government-water-services-act-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/42-local-government-water-services-act-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/42-local-government-water-services-act-2025.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/42/en/2025-08-26C/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/42-local-government-water-services-act-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/42-local-government-water-services-act-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/42-local-government-water-services-act-2025.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/42/en/2026-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 5 August 2026
 
 **Assent:** 26 August 2025
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Ministry for Cities, Environment, Regions, and Transport.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -83,6 +91,8 @@ In this Act, unless the context otherwise requires,—
 **district plan**, in relation to a territorial authority, has the meaning set out in [section 43AA](../1991/69-resource-management-act-1991.md#DLM2412743) of the Resource Management Act 1991
 
 **drinking water** has the meaning set out in [section 6](../2021/36-water-services-act-2021.md#LMS374659) of the Water Services Act 2021
+
+**eligible infrastructure** has the same meaning as in [section 8](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS235115) of the Infrastructure Funding and Financing Act 2020
 
 **financial year** means a period of 12 months ending on 30 June
 
@@ -165,6 +175,10 @@ In this Act, unless the context otherwise requires,—
 
 - (a) on water service providers; or
 - (b) in relation to providing water services
+
+**responsible infrastructure authority** has the same meaning as in [section 7](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS235113) of the Infrastructure Funding and Financing Act 2020
+
+**responsible levy authority that is a water organisation** or **RLA that is a water organisation** has the same meaning as in [section 7](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS235113) of the Infrastructure Funding and Financing Act 2020
 
 **Secretary** means the Secretary for Local Government
 
@@ -313,7 +327,10 @@ In this Act, unless the context otherwise requires,—
 - (b) stormwater services:
 - (c) wastewater services
 
-**water services activity** means a good or service provided by, or on behalf of, a water service provider as part of providing water services in the provider’s service area
+**water services activity**—
+
+- (a) means a service or goods provided by, or on behalf of, a water service provider as part of providing water services in the provider’s service area; and
+- (b) in [subpart 2](#LMS1004486) of Part 3 (development contributions), also includes the construction of eligible infrastructure that has been, or is intended to be, transferred under [section 90](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS240369) of the Infrastructure Funding and Financing Act 2020 by a responsible SPV to a responsible infrastructure authority that is a water organisation
 
 **water services annual budget** has the meaning set out in [section 220](#LMS1008574)
 
@@ -349,6 +366,15 @@ In this Act, unless the context otherwise requires,—
 
 - (a) along which water flows continuously; and
 - (b) that receives stormwater from, or discharges stormwater to, a stormwater network.
+
+<details><summary>Amendment history</summary>
+
+- Section 4 **eligible infrastructure**: inserted, on 5 August 2026, by [section 67](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531379) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 4 **responsible infrastructure authority**: inserted, on 5 August 2026, by [section 67](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531379) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 4 **responsible levy authority that is a water organisation** or **RLA that is a water organisation**: inserted, on 5 August 2026, by [section 67](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531379) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 4 **water services activity**: replaced, on 5 August 2026, by [section 67](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531379) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
 
 <a id="LMS1004279"></a>
 
@@ -487,7 +513,7 @@ All persons performing and exercising functions, duties, and powers under this A
 
 - (a) the territorial authority’s power to make bylaws under this Act:
 - (b) the territorial authority’s role as a shareholder of a water organisation:
-- (c) the territorial authority’s power to delegate a responsibility, function, duty, or power under the [LGA 2002](../2002/84-local-government-act-2002.md#DLM170872).
+- (c) the territorial authority’s power to delegate a responsibility, function, duty, or power under the LGA 2002.
 
 <a id="LMS1427393"></a>
 
@@ -928,7 +954,7 @@ All persons performing and exercising functions, duties, and powers under this A
 
 (2) [Sections 82A(2)](../2002/84-local-government-act-2002.md#DLM6236814) and [97](../2002/84-local-government-act-2002.md#DLM172350) of the LGA 2002 do not apply to a territorial authority that is considering taking an action specified in [section 28(1)](#LMS1458633).
 
-(3) However, all other relevant requirements in the [LGA 2002](../2002/84-local-government-act-2002.md#DLM170872) apply to a territorial authority that makes a change proposal or that is considering taking an action specified in [section 28(1)](#LMS1458633). For example, the requirements in [sections 81](../2002/84-local-government-act-2002.md#DLM172325) and [82](../2002/84-local-government-act-2002.md#DLM172327) of the LGA 2002 continue to apply.
+(3) However, all other relevant requirements in the LGA 2002 apply to a territorial authority that makes a change proposal or that is considering taking an action specified in [section 28(1)](#LMS1458633). For example, the requirements in [sections 81](../2002/84-local-government-act-2002.md#DLM172325) and [82](../2002/84-local-government-act-2002.md#DLM172327) of the LGA 2002 continue to apply.
 
 **Local Government (Water Services Preliminary Arrangements) Act 2024**
 
@@ -1330,7 +1356,7 @@ A water organisation must not do anything other than—
 
 **LGA 2002 application if organisation is council-controlled organisation**
 
-(6) The following provisions of the [LGA 2002](../2002/84-local-government-act-2002.md#DLM170872) do not apply if the water organisation is a council-controlled organisation:
+(6) The following provisions of the LGA 2002 do not apply if the water organisation is a council-controlled organisation:
 
 - (a) [section 57](../2002/84-local-government-act-2002.md#DLM171879) (appointment of directors):
 - (b) [section 58](../2002/84-local-government-act-2002.md#DLM171880) (role of directors of council-controlled organisations):
@@ -2015,7 +2041,7 @@ In this subpart,—
 - (b) in [section 14(1)(d)(i)](../2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS964458), the reference to a joint WSCCO must be read as referring to a water organisation in which there are 2 or more shareholders:
 - (c) in [section 15(1)(a)](../2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS964459) of the Preliminary Arrangements Act, the period of 10 consecutive financial years covered by the water services delivery plan must be read as starting on the first day of the financial year in which the relevant territorial authority submits the water services delivery plan to the Secretary:
 - (d) [sections 16](../2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS964460), [17](../2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS964461), [18(1)](../2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS964463), [19](../2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS964465), and [23](../2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS972170) of the Preliminary Arrangements Act do not apply:
-- (e) each reference to a water services delivery plan under the [Preliminary Arrangements Act](../2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS964362) must be read as referring to a water services delivery plan under this Act.
+- (e) each reference to a water services delivery plan under the Preliminary Arrangements Act must be read as referring to a water services delivery plan under this Act.
 
 <a id="LMS1459084"></a>
 
@@ -2529,6 +2555,8 @@ In this subpart, unless the context otherwise requires,—
 
 **building consent authority** means a person whose name is entered in the register referred to in [section 273(1)(a)](../2004/72-building-act-2004.md#DLM308255) of the Building Act 2004
 
+**capital expenditure** includes any funding provided by an RLA that is a water organisation to contribute to the construction costs of eligible infrastructure that has been, or is intended to be, transferred under [section 90](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS240369) of the Infrastructure Funding and Financing Act 2020 to the water organisation (as a responsible infrastructure authority)
+
 **consent authority** means—
 
 - (a) a building consent authority; or
@@ -2573,6 +2601,12 @@ In this subpart, unless the context otherwise requires,—
 **resource consent** has the meaning set out in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991, and includes a change to a condition of a resource consent under [section 127](#LMS1004461) of that Act
 
 **water service connection** means a physical connection to a water services network provided by, or on behalf of, a water organisation.
+
+<details><summary>Amendment history</summary>
+
+- Section 109 **capital expenditure**: inserted, on 5 August 2026, by [section 67](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531379) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
 
 <a id="LMS1009265"></a>
 
@@ -2631,9 +2665,18 @@ In this subpart, unless the context otherwise requires,—
   - (i) the grouping is done in a manner that balances practical and administrative efficiencies with considerations of fairness and equity; and
   - (ii) grouping by geographic area avoids grouping across an entire service area wherever practical.
 
-(3) Despite anything to the contrary, in subsection (2), **assets** includes water services infrastructure and related assets transferred to the water organisation by a territorial authority.
+(3) Despite anything to the contrary, in subsection (2), **assets** includes—
+
+- (a) water services infrastructure and related assets transferred to the water organisation by a territorial authority; and
+- (b) eligible infrastructure that has been, or is intended to be, transferred under [section 90](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS240369) of the Infrastructure Funding and Financing Act 2020 by a responsible SPV to a responsible infrastructure authority that is a water organisation.
 
 2002 No 84 [s 197AB](../2002/84-local-government-act-2002.md#DLM6240117)
+
+<details><summary>Amendment history</summary>
+
+- Section 112(3): replaced, on 5 August 2026, by [section 67](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531379) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
 
 <a id="LMS1004446"></a>
 
@@ -2747,7 +2790,7 @@ In this subpart, unless the context otherwise requires,—
 (4) The amendment—
 
 - (a) must be made by resolution of the governing body of the territorial authority; and
-- (b) is not required to be made using the process in the [LGA 2002](../2002/84-local-government-act-2002.md#DLM170872); and
+- (b) is not required to be made using the process in the LGA 2002; and
 - (c) must take effect from the earlier of—
   - (i) the date on which—
     - (A) the water organisation adopts its development contributions policy under [section 119](#LMS1004453) or [120](#LMS1446546); or
@@ -2905,7 +2948,8 @@ In this subpart, unless the context otherwise requires,—
 - (a) each new asset, additional asset, asset of increased capacity, or programme of works for which the development contributions set out in the schedule of development contributions are intended to be used or have already been used; and
 - (b) the estimated capital cost of each asset described in paragraph (a); and
 - (c) the proportion of the capital cost that the water organisation proposes to recover through development contributions; and
-- (d) the proportion of the capital cost that the water organisation proposes to recover from other sources.
+- (d) the proportion of the capital cost that the water organisation proposes to recover from other sources; and
+- (e) if the asset is eligible infrastructure that has been, or is intended to be, transferred under [section 90](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS240369) of the Infrastructure Funding and Financing Act 2020 by a responsible SPV to a responsible infrastructure authority that is a water organisation, that proportion of the capital cost to be funded by a levy under that Act and from other sources.
 
 (2) The schedule must also include assets for which capital expenditure has already been incurred by a territorial authority or a water organisation in anticipation of development.
 
@@ -2927,6 +2971,12 @@ In this subpart, unless the context otherwise requires,—
 - (b) provide and maintain an electronic link from the development contributions policy to the schedule (if the policy is on the internet) or state where a hard copy of the schedule can be found and inspected.
 
 2002 No 84 [s 201A](../2002/84-local-government-act-2002.md#DLM6240701)
+
+<details><summary>Amendment history</summary>
+
+- Section 123(1)(e): inserted, on 5 August 2026, by [section 67](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531379) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
 
 <a id="LMS1004457"></a>
 
@@ -4717,11 +4767,11 @@ A private owner who proposes to carry out an activity that could impair the capa
 (1) The discharge of wastewater or trade waste into a wastewater network in accordance with the bylaws that apply in the relevant water service provider’s service area is not a breach of—
 
 - (a) this Act; or
-- (b) the [LGA 2002](../2002/84-local-government-act-2002.md#DLM170872); or
+- (b) the LGA 2002; or
 - (c) the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) or regulations made under that Act: or
 - (d) the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035) or regulations made under that Act.
 
-(2) However, this section does not absolve a water service provider from liability for the discharge, in contravention of this Act, the [LGA 2002](../2002/84-local-government-act-2002.md#DLM170872), or the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), of a contaminant from a wastewater network that is owned or operated by the water service provider.
+(2) However, this section does not absolve a water service provider from liability for the discharge, in contravention of this Act, the LGA 2002, or the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), of a contaminant from a wastewater network that is owned or operated by the water service provider.
 
 2002 No 84 [s 195](../2002/84-local-government-act-2002.md#DLM173495)
 
@@ -4895,7 +4945,7 @@ In this Part, unless the context otherwise requires,—
 
 #### 221 Part applies in place of provisions in LGA 2002
 
-(1) The following provisions of the [LGA 2002](../2002/84-local-government-act-2002.md#DLM170872) do not apply to a council-controlled organisation that is a water organisation or its shareholders:
+(1) The following provisions of the LGA 2002 do not apply to a council-controlled organisation that is a water organisation or its shareholders:
 
 - (a) [section 64](../2002/84-local-government-act-2002.md#DLM171888) (statements of intent for council-controlled organisations):
 - (b) [section 64A](../2002/84-local-government-act-2002.md#LMS271052) (shareholders may require additional plans):
@@ -5075,7 +5125,7 @@ A water organisation must give effect to a statement of expectations provided by
 
 - (a) the Water Services Authority:
 - (b) the Commerce Commission:
-- (c) a regional council or unitary authority (as that term is defined in the [LGA 2002](../2002/84-local-government-act-2002.md#DLM170872)) in whose region the water organisation provides water services.
+- (c) a regional council or unitary authority (as that term is defined in the LGA 2002) in whose region the water organisation provides water services.
 
 ### Water services strategy
 
@@ -5218,7 +5268,7 @@ A water organisation must give effect to a statement of expectations provided by
 
 - (a) in addition to preparing a draft water services strategy under this subpart, prepare a summary of the major matters in the draft water services strategy; and
 - (b) consult its communities on the summary; and
-- (c) when consulting under paragraph (b), use the special consultative procedure under the [LGA 2002](../2002/84-local-government-act-2002.md#DLM170872) (*see* [sections 83](../2002/84-local-government-act-2002.md#DLM172328), [83AA](../2002/84-local-government-act-2002.md#DLM6236822), and [83A](../2002/84-local-government-act-2002.md#DLM172329) of that Act).
+- (c) when consulting under paragraph (b), use the special consultative procedure under the LGA 2002 (*see* [sections 83](../2002/84-local-government-act-2002.md#DLM172328), [83AA](../2002/84-local-government-act-2002.md#DLM6236822), and [83A](../2002/84-local-government-act-2002.md#DLM172329) of that Act).
 
 (2) The summary under subsection (1)(a) must—
 
@@ -5235,7 +5285,7 @@ A water organisation must give effect to a statement of expectations provided by
 - (a) each reference to a statement of proposal must be read as a reference to a draft water services strategy; and
 - (b) each reference to a summary of the information must be read as a reference to a summary under subsection (1)(a).
 
-(4) If a territorial authority consults on the summary at the same time as consulting on its long-term plan under the [LGA 2002](../2002/84-local-government-act-2002.md#DLM170872), or as part of any other combined or concurrent consultation under [section 83A](../2002/84-local-government-act-2002.md#DLM172329) of the LGA 2002,—
+(4) If a territorial authority consults on the summary at the same time as consulting on its long-term plan under the LGA 2002, or as part of any other combined or concurrent consultation under [section 83A](../2002/84-local-government-act-2002.md#DLM172329) of the LGA 2002,—
 
 - (a) the summary must form a discrete part of the consultation material; and
 - (b) the approach to consultation, and any consultation material used, must be consistent with the purpose of the water services strategy in [section 232](#LMS1004665).
@@ -5266,7 +5316,7 @@ A water organisation must give effect to a statement of expectations provided by
   - (iii) approve the final strategy; or
 - (b) the shareholders will be able to provide comments on the draft water services strategy but will not have the power to require changes or approve the final strategy.
 
-(3) However, if a shareholder that is a territorial authority is able to approve the final strategy, it must comply with the decision-making requirements in the [LGA 2002](../2002/84-local-government-act-2002.md#DLM170872).
+(3) However, if a shareholder that is a territorial authority is able to approve the final strategy, it must comply with the decision-making requirements in the LGA 2002.
 
 (4) The shareholders of the water organisation must ensure that information on the nature of their involvement in preparing and finalising the water services strategy under subsection (2) is included in the water organisation’s foundation documents.
 
@@ -5312,7 +5362,7 @@ A water organisation must give effect to a statement of expectations provided by
 
 (1) A territorial authority that is a water service provider may amend its water services strategy at any time.
 
-(2) If the amendment is significant, the territorial authority must consult on a summary of the proposed amendment using the special consultative procedure under the [LGA 2002](../2002/84-local-government-act-2002.md#DLM170872) (*see* [sections 83](../2002/84-local-government-act-2002.md#DLM172328), [83AA](../2002/84-local-government-act-2002.md#DLM6236822), and [83A](../2002/84-local-government-act-2002.md#DLM172329) of that Act).
+(2) If the amendment is significant, the territorial authority must consult on a summary of the proposed amendment using the special consultative procedure under the LGA 2002 (*see* [sections 83](../2002/84-local-government-act-2002.md#DLM172328), [83AA](../2002/84-local-government-act-2002.md#DLM6236822), and [83A](../2002/84-local-government-act-2002.md#DLM172329) of that Act).
 
 (3) For the purposes of subsection (2), a territorial authority’s significance and engagement policy may assist the territorial authority to determine whether an amendment is significant.
 
@@ -5917,7 +5967,7 @@ A water services bylaw that is not reviewed in accordance with [section 263](#LM
 
 #### 267 Power to make water services bylaws does not limit other powers
 
-The power under this Act for a territorial authority to make a water services bylaw does not limit the territorial authority’s power to make a bylaw under any other Act (including, for example, under the [LGA 2002](../2002/84-local-government-act-2002.md#DLM170872)).
+The power under this Act for a territorial authority to make a water services bylaw does not limit the territorial authority’s power to make a bylaw under any other Act (including, for example, under the LGA 2002).
 
 <a id="LMS1004591"></a>
 
@@ -7251,7 +7301,7 @@ The Minister must prepare the terms of reference for the review within the scope
 
 #### 4 References to previous Title
 
-(1) Every reference in any enactment or in any document to the [Taumata Arowai–the Water Services Regulator Act 2020](../2020/52-taumata-arowaithe-water-services-regulator-act-2020.md#LMS294335) must, unless the context otherwise provides, be read as a reference to the Water Services Authority—Taumata Arowai Act 2020.
+(1) Every reference in any enactment or in any document to the Taumata Arowai–the Water Services Regulator Act 2020 must, unless the context otherwise provides, be read as a reference to the [Water Services Authority—Taumata Arowai Act 2020](../2020/52-taumata-arowaithe-water-services-regulator-act-2020.md#LMS294335).
 
 (2) Every reference in any enactment or in any document to Taumata Arowai–the Water Services Regulator must, unless the context otherwise provides, be read as a reference to the Water Services Authority—Taumata Arowai.
 
@@ -7263,7 +7313,7 @@ The Minister must prepare the terms of reference for the review within the scope
 
 (1) Despite [Part 4](#LMS1004688) coming into force sooner,—
 
-- (a) a water service provider must prepare and adopt its first water services strategy under [section 230](#LMS1004663) or[231](#LMS1004664) no later than 30 June 2027; and
+- (a) a water service provider must prepare and adopt its first water services strategy under [section 230](#LMS1004663) or [231](#LMS1004664) no later than 30 June 2027; and
 - (b) a water service provider’s first water services strategy must come into force on the earlier of—
   - (i) 1 July 2027; and
   - (ii) a date determined by the water service provider when it adopts the strategy.
@@ -7486,7 +7536,7 @@ A transfer agreement must specify all matters referred to in [clause 3](#LMS1005
 
 (3) If a territorial authority collects rates, fees, or other charges other than as an agent of a water organisation, the authority—
 
-- (a) does so under the [LGA 2002](../2002/84-local-government-act-2002.md#DLM170872) and the [Local Government (Rating) Act 2002](../2002/6-local-government-rating-act-2002.md#DLM131393); and
+- (a) does so under the LGA 2002 and the [Local Government (Rating) Act 2002](../2002/6-local-government-rating-act-2002.md#DLM131393); and
 - (b) must include information relating to the rates, fees, or other charges in relevant documents prepared under [Part 6](../2002/84-local-government-act-2002.md#DLM172315) of the LGA 2002.
 
 (4) In this clause, **agent of the water organisation**, in relation to the capacity in which a territorial authority collects rates, fees, or other charges,—
@@ -7879,20 +7929,22 @@ A water services annual report must include information relating to—
 - (a) the results of any feedback sought from the water service provider’s consumers in relation to the water services provided to them, as referred to in the provider’s water services strategy (*see* [clause 4](#LMS1005058) of Schedule 3); and
 - (b) how the provider addressed, or proposes to address, any significant matters raised in the feedback.
 
-**Legislative history**
+**Notes**
 
-2024-12-10 Introduction (Bill 108–1)
+### 1 General
 
-2024-12-17 First reading and referral to Finance and Expenditure Committee
+This is a consolidation of the Local Government (Water Services) Act 2025 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-2025-07-03 Reported from Finance and Expenditure Committee (Bill 108–2)
+### 2 Legal status
 
-2025-07-17 Second reading
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-2025-08-13 Committee of the whole House (Divided from Bill 108–2 as Bill 108–3)
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-2025-08-19 Third reading
+### 3 Editorial and format changes
 
-2025-08-26 Royal assent
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-This Act is administered by the Department of Internal Affairs.
+### 4 Amendments incorporated in this consolidation
+
+Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46): [section 67](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531379)
