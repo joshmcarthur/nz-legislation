@@ -9,9 +9,9 @@ assent: "1975-06-26"
 
 # Ombudsmen Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2026-07-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2026-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 July 2026
+**Version as at:** 5 August 2026
 
 **Assent:** 26 June 1975
 
@@ -1621,7 +1621,7 @@ Sponsor as defined in [section 10(1)](../2020/38-education-and-training-act-2020
 
 Sport and Recreation New Zealand
 
-SPVs (special purpose vehicles) within the meaning of [section 7(1)](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS235113) of the Infrastructure Funding and Financing Act 2020, in their role under that Act and under a levy order made under that Act
+SPVs (special purpose vehicles) within the meaning of [section 7](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS235113) of the Infrastructure Funding and Financing Act 2020, in their role under that Act and under a levy order made under that Act
 
 Takeovers Panel
 
@@ -1973,6 +1973,7 @@ WorkSafe New Zealand
 - Schedule 1 Part 2 Sponsors (within the meaning of section 2(1) of the Education Act 1989) when performing a standing-down, suspension, exclusion, or expulsion function: repealed, on 24 October 2018, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/40-education-amendment-act-2018.md) of the Education Amendment Act 2018 (2018 No 40).
 - Schedule 1 Part 2 Sport and Recreation New Zealand: inserted, on 1 January 2003, by [section 62](../2002/38-sport-and-recreation-new-zealand-act-2002.md#DLM157684) of the Sport and Recreation New Zealand Act 2002 (2002 No 38).
 - Schedule 1 Part 2 SPVs (special purpose vehicles): inserted, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
+- Schedule 1 Part 2 SPVs (special purpose vehicles): amended, on 5 August 2026, by [section 76](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1625762) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
 - Schedule 1 Part 2 Standards Council: repealed, on 1 March 2016, by [section 45(1)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001) of the Standards and Accreditation Act 2015 (2015 No 91).
 - Schedule 1 Part 2 State Insurance Investment Board: repealed, on 28 June 1990, by [section 21(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/36-state-insurance-act-1990.md) of the State Insurance Act 1990 (1990 No 36).
 - Schedule 1 Part 2 State Services Commission: repealed, on 24 October 2019, by [section 102(2)(g)](../2019/56-statutes-amendment-act-2019.md#LMS59036) of the Statutes Amendment Act 2019 (2019 No 56).
@@ -2336,9 +2337,11 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-[Ombudsmen (Digital Executive Board Disestablishment) Order 2026](../../../secondary-legislation/pco-drafted/2026/199-ombudsmen-digital-executive-board-disestablishment-order-2026.md#LMS1572398) (SL 2026/199)
+Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46): Part 2 [subpart 3](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1625760)
 
 Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41): [section 362](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS1009328)
+
+[Ombudsmen (Digital Executive Board Disestablishment) Order 2026](../../../secondary-legislation/pco-drafted/2026/199-ombudsmen-digital-executive-board-disestablishment-order-2026.md#LMS1572398) (SL 2026/199)
 
 Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26): [section 87](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438126)
 
