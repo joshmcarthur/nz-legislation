@@ -9,9 +9,9 @@ assent: "2009-09-22"
 
 # Local Government (Auckland Council) Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/32-local-government-auckland-council-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/32-local-government-auckland-council-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/32-local-government-auckland-council-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/32/en/2026-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/32-local-government-auckland-council-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/32-local-government-auckland-council-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/32-local-government-auckland-council-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/32/en/2026-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 June 2026
+**Version as at:** 5 August 2026
 
 **Assent:** 22 September 2009
 
@@ -21,7 +21,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-This Act is administered by the Department of Internal Affairs.
+This Act is administered by the Ministry for Cities, Environment, Regions, and Transport.
 
 <a id="DLM2044912"></a>
 
@@ -2845,7 +2845,7 @@ The transport CCO must not borrow any funds without the written agreement of the
 
 (3) An Auckland water organisation does not breach its obligation under subsection (1)(a) merely by—
 
-- (a) giving an infrastructure endorsement under [section 20](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS244664) of the Infrastructure Funding and Financing Act 2020; or
+- (a) giving an infrastructure endorsement under [section 20](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS244664) or [20A](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS1653586) of the Infrastructure Funding and Financing Act 2020; or
 - (b) accepting a transfer of eligible infrastructure under [section 90](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS240369) of that Act; or
 - (c) contributing funding to the construction of eligible infrastructure that has been, or is intended to be, transferred to that organisation under that section.
 
@@ -2853,6 +2853,7 @@ The transport CCO must not borrow any funds without the written agreement of the
 
 - Section 57: added, on 1 November 2010, by [section 31](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016073) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
 - Section 57(3): inserted, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
+- Section 57(3)(a): amended, on 5 August 2026, by [section 74](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1625759) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
 
 </details>
 
@@ -5598,6 +5599,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46): Part 2 [subpart 2](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1625757)
 
 Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26): [section 155](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438239)
 
