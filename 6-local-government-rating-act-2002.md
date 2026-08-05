@@ -9,9 +9,9 @@ assent: "2002-03-30"
 
 # Local Government (Rating) Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/6-local-government-rating-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/6-local-government-rating-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/6-local-government-rating-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/6/en/2026-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/6-local-government-rating-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/6-local-government-rating-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/6-local-government-rating-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/6/en/2026-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 June 2026
+**Version as at:** 5 August 2026
 
 **Assent:** 30 March 2002
 
@@ -21,7 +21,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-This Act is administered by the Department of Internal Affairs.
+This Act is administered by the Ministry for Cities, Environment, Regions, and Transport.
 
 <a id="DLM131397"></a>
 
@@ -2045,7 +2045,7 @@ The notice required under [section 68](#DLM132729) must be served in one of the 
 
 #### 75 Application of proceeds of rating sale or lease
 
-The proceeds of a sale or lease under [section 71](#DLM132732) or [section 72](#DLM132733) must be applied in the following order:
+(1) The proceeds of a sale or lease under [section 71](#DLM132732) or [section 72](#DLM132733) must be applied in the following order:
 
 - (a) the Registrar’s fee (unless the fee has already been paid):
 - (b) the judgment, and any interest, costs, and disbursements:
@@ -2055,13 +2055,16 @@ The proceeds of a sale or lease under [section 71](#DLM132732) or [section 72](#
 - (f) any other unsatisfied judgment for rates on other rating units in the district (if the person against whom the judgment is entered is the ratepayer of other rating units), with any interest, costs, and disbursements:
 - (g) any other rates due at the date of the sale or lease for other rating units owned by that person, whether or not the other rates are outside the period of limitation specified in [section 65](#DLM132724).
 
+(2) However, this section is subject to [sections 75B](#LMS391653) and [75C](#LMS1653591) if there is any unpaid levy owing under the [Infrastructure Funding and Financing Act 2020](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS235092).
+
 1988 No 97 s 145(a)–(g)
 
 <details><summary>Amendment history</summary>
 
-- Section 75(a): amended, on 1 March 2017, by [section 5](../2016/65-local-government-rating-amendment-act-2016.md#DLM6944183) of the Local Government (Rating) Amendment Act 2016 (2016 No 65).
-- Section 75(d): amended, on 7 July 2004, by [section 7(1)](../2004/66-local-government-rating-amendment-act-2004.md#DLM304041) of the Local Government (Rating) Amendment Act 2004 (2004 No 66).
-- Section 75(g): amended, on 7 July 2004, by [section 7(2)](../2004/66-local-government-rating-amendment-act-2004.md#DLM304041) of the Local Government (Rating) Amendment Act 2004 (2004 No 66).
+- Section 75(1)(a): amended, on 1 March 2017, by [section 5](../2016/65-local-government-rating-amendment-act-2016.md#DLM6944183) of the Local Government (Rating) Amendment Act 2016 (2016 No 65).
+- Section 75(1)(d): amended, on 7 July 2004, by [section 7(1)](../2004/66-local-government-rating-amendment-act-2004.md#DLM304041) of the Local Government (Rating) Amendment Act 2004 (2004 No 66).
+- Section 75(1)(g): amended, on 7 July 2004, by [section 7(2)](../2004/66-local-government-rating-amendment-act-2004.md#DLM304041) of the Local Government (Rating) Amendment Act 2004 (2004 No 66).
+- Section 75(2): inserted, on 5 August 2026, by [section 69](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1538177) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
 
 </details>
 
@@ -2077,50 +2080,83 @@ The proceeds of a sale or lease under [section 71](#DLM132732) or [section 72](#
 
 #### 75A Unpaid levy under Infrastructure Funding and Financing Act 2020
 
-(1) This section applies if rates and a levy remain unpaid 4 months after the due date for payment.
+(1) This section applies if—
 
-(2) [Sections 62A to 76](#LMS483982) (other than [section 75](#DLM132736)) apply to the recovery of both debts in the same legal proceedings—
+- (a) a levy remains unpaid 4 months after the due date for payment (whether or not any rates remain unpaid); or
+- (b) rates and a levy remain unpaid 4 months after the due date for payment.
+
+(2) [Sections 62A to 76](#LMS483982) (other than [section 75](#DLM132736)) apply to the recovery of the debt or debts—
 
 - (a) as if any reference in those sections to—
-  - (i) the local authority included a reference to the responsible levy authority; and
+  - (i) the local authority included a reference to the responsible levy authority that is a territorial authority; and
   - (ii) rates included a reference to a levy; and
   - (iii) a ratepayer included a reference to a levypayer; and
 - (b) with all other necessary modifications.
 
-(3) [Section 75B](#LMS391653) applies instead of [section 75](#DLM132736).
+(3) [Sections 75B](#LMS391653) and [75C](#LMS1653591) apply instead of [section 75](#DLM132736).
 
-(4) In this section and [section 75B](#LMS391653), **levy**, **levy order**, **levypayer**, and **responsible levy authority** have the same meanings as in [section 7](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS235113) of the Infrastructure Funding and Financing Act 2020.
+(4) In this section and [sections 75B](#LMS391653) and [75C](#LMS1653591), **levy**, **levy order**, **levypayer**, and **responsible levy authority that is a territorial authority** have the same meanings as in [section 7](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS235113) of the Infrastructure Funding and Financing Act 2020.
 
 <details><summary>Amendment history</summary>
 
 - Section 75A: inserted, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
+- Section 75A(1): replaced, on 5 August 2026, by [section 70(1)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531382) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 75A(2): amended, on 5 August 2026, by [section 70(2)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531382) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
 - Section 75A(2): amended, on 13 April 2021, by [section 37](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464703) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 75A(2)(a)(i): amended, on 5 August 2026, by [section 70(3)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531382) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 75A(3): amended, on 5 August 2026, by [section 70(5)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531382) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 75A(4): amended, on 5 August 2026, by [section 70(4)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531382) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 75A(4): amended, on 5 August 2026, by [section 70(6)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531382) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
 
 </details>
 
 <a id="LMS391653"></a>
 
-#### 75B Application of proceeds of rating sale or lease that involves levy
+#### 75B Application of proceeds of sale or lease that involves levy
 
-(1) The proceeds of a sale or lease under [section 70](#DLM132731) or [71](#DLM132732) that relates to a levy as well as rates must be applied in the following order:
+(1) This section applies if—
+
+- (a) a levy is owed; or
+- (b) both rates and a levy are owed, regardless of whether the proceedings relate to both rates and a levy.
+
+(2) The proceeds of a sale or lease under [section 70](#DLM132731) or [71](#DLM132732) must be applied in the following order:
 
 - (a) the Registrar’s fee (unless the fee has already been paid):
-- (b) the judgment, and any interest, costs, and disbursements:
-- (c) any other unsatisfied judgment for rates for the same rating unit, with any interest, costs, and disbursements:
-- (d) any other unsatisfied judgment for a levy for the same rating unit, with any interest, costs, and disbursements:
-- (e) any other rates due at the date of the sale or lease of the same rating unit, whether or not those rates are still recoverable under [section 65](#DLM132724) (including, in the case of a lease, the rates (if any) that are or become due on the unit from the person on whose behalf the unit was leased while the Registrar received rents from it):
-- (f) any other levy due at the date of the sale or lease of the same rating unit, whether or not that levy is still recoverable under [section 65](#DLM132724) (including, in the case of a lease, the levy (if any) that is or becomes due on the unit from the person on whose behalf the unit was leased while the Registrar received rents from it):
-- (g) any encumbrance on the rating unit:
-- (h) any other unsatisfied judgment for rates on other rating units in the district (if the person against whom the judgment is entered is the ratepayer of other rating units), with any interest, costs, and disbursements:
-- (i) any other unsatisfied judgment for a levy on other rating units in the district (if the person against whom the judgment is entered is the levypayer of other rating units), with any interest, costs, and disbursements:
-- (j) any other rates due at the date of the sale or lease for other rating units owned by that person, whether or not the other rates are outside the period of limitation specified in [section 65](#DLM132724):
-- (k) any other levy due at the date of the sale or lease for other rating units owned by that person, whether or not the other levy is outside the period of limitation specified in [section 65](#DLM132724).
+- (b) the judgment, and any interest, costs, and disbursements, and any other unsatisfied judgment for rates or levy for the same rating unit, with any interest, costs, and disbursements:
+- (c) any other rates or levy due at the date of the sale or lease of the same rating unit:
+- (d) any encumbrance on the rating unit:
+- (e) any other unsatisfied judgment for rates or levy on other rating units in the district (if the person against whom the judgment is entered is the ratepayer or levypayer of other rating units), with any interest, costs, and disbursements:
+- (f) any other rates or levy due at the date of the sale or lease for other rating units owned by that person.
 
-(2) For the purposes of subsection (1)(f), if levies are imposed under more than 1 levy order under the [Infrastructure Funding and Financing Act 2020](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS235092), the proceeds of sale that are applied to a levy must be applied in the order in which those orders were made.
+(3) Subsection (2)(c) includes, in the case of a lease, the rates (if any) that are or become due, or the levy (if any) that is or becomes due, on the unit from the person on whose behalf the unit was leased while the Registrar received rents from it.
+
+(4) In the case of rates or a levy that are owed to a territorial authority, subsection (2)(c) and (f) apply whether or not those rates are, or that levy is, still recoverable under [section 65](#DLM132724).
 
 <details><summary>Amendment history</summary>
 
-- Section 75B: inserted, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
+- Section 75B: replaced, on 5 August 2026, by [section 71](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531385) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
+
+<a id="LMS1653591"></a>
+
+#### 75C Application of proceeds of sale or lease when there are insufficient proceeds
+
+**Section 75B(2)(b) or (e)**
+
+(1) Subsection (2) applies if the proceeds of the sale or lease are insufficient to apply to the judgments referred to in [section 75B(2)(b) or (e)](#LMS391653).
+
+(2) The proceeds must be applied in proportion to each judgment (plus interest, costs, and disbursements) referred to in the applicable paragraph.
+
+**Section 75B(2)(c) or (f)**
+
+(3) Subsection (4) applies if the proceeds of the sale or lease are insufficient to apply to the rates or levy referred to in [section 75B(2)(c) or (f)](#LMS391653).
+
+(4) The proceeds must be applied in proportion to the outstanding amounts of rates or levies referred to in the applicable paragraph.
+
+<details><summary>Amendment history</summary>
+
+- Section 75C: inserted, on 5 August 2026, by [section 71](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531385) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
 
 </details>
 
@@ -2300,7 +2336,7 @@ An instrument executed under [section 73](#DLM132734) or [80](#DLM132746) may be
 
 #### 83B Application of proceeds of sale or lease
 
-(1) [Sections 75B](#LMS391653) and [76](#DLM132739) apply, with the necessary modifications, to the application of the proceeds of every sale or lease of abandoned land to which [section 83A](#LMS391664) applies.
+(1) [Sections 75B to 76](#LMS391653) apply, with the necessary modifications, to the application of the proceeds of every sale or lease of abandoned land to which [section 83A](#LMS391664) applies.
 
 (2) For the purposes of this section, **expenses** includes all expenses incurred by the responsible levy authority in connection with the sale or lease.
 
@@ -2309,6 +2345,7 @@ An instrument executed under [section 73](#DLM132734) or [80](#DLM132746) may be
 <details><summary>Amendment history</summary>
 
 - Section 83B: inserted, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
+- Section 83B(1): amended, on 5 August 2026, by [section 72](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531386) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
 
 </details>
 
@@ -5839,6 +5876,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46): Part 2 [subpart 1](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531388)
 
 Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26): [section 218](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1572289)
 
