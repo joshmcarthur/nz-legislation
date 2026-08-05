@@ -10,7 +10,7 @@ gazetted: "2026-08-05"
 
 # Animal Products Amendment Regulations (No 2) 2026
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2026/216-animal-products-amendment-regulations-no-2-2026.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2026/216-animal-products-amendment-regulations-no-2-2026.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2026/216-animal-products-amendment-regulations-no-2-2026.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2026/216/en/2026-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2026/216-animal-products-amendment-regulations-no-2-2026.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2026/216-animal-products-amendment-regulations-no-2-2026.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2026/216-animal-products-amendment-regulations-no-2-2026.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2026/216/en/2026-08-05B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 Cindy Kiro, Governor-General
 
@@ -42,7 +42,13 @@ These regulations are the Animal Products Amendment Regulations (No 2) 2026.
 (2) However,—
 
 - (a) [regulations 38 to 59](#LMS1647178) come into force on 1 July 2027; and
-- (b) [regulation 81](#LMS1647248) comes into force on the day after these regulations are notified in the *Gazette*.
+- (b) [regulation 81](#LMS1647248) comes into force on 6 August 2026.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 2(2)(b): editorial change made by the PCO, on 16 September 2026, under [sections 86(1)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298378) and [87(m)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="LMS1647127"></a>
 
