@@ -10,9 +10,9 @@ gazetted: "2013-05-23"
 
 # High Court Fees Regulations 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/226-high-court-fees-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/226-high-court-fees-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/226-high-court-fees-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/226/en/2026-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/226-high-court-fees-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/226-high-court-fees-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/226-high-court-fees-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/226/en/2026-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2026
+**Version as at:** 5 August 2026
 
 Jerry Mateparae, Governor-General
 
@@ -288,7 +288,7 @@ If the actual hearing time is less than the estimated hearing time, the Registra
 - (a) may give a direction as to what portion of the scheduling fee and actual hearing fee each party is liable to pay; and
 - (b) may, in order to give effect to a direction under paragraph (a), make 1 or both of the following orders:
   - (i) an order that a party other than the plaintiff, applicant, or appellant (as applicable) pay an amount to the plaintiff, applicant, or appellant:
-  - (ii) an order that a portion of the balance of the hearing fee payable under regulation 11 (if applicable) be paid by a party other than the plaintiff, applicant, or appellant (as applicable).
+  - (ii) an order that a portion of the balance of the hearing fee payable under [regulation 11](#DLM5196154) (if applicable) be paid by a party other than the plaintiff, applicant, or appellant (as applicable).
 
 ### Judicial settlement conference fees
 
@@ -512,6 +512,7 @@ The following regulations are revoked:
 | Law practitioners | Items 59 to 64 |
 | Applications under [Trans-Tasman Proceedings Act 2010](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576200) | Items 64A and 64B |
 | Matters under [Local Government (Rating) Act 2002](../../../act/public/2002/6-local-government-rating-act-2002.md#DLM131393) | Items 65 and 66 |
+| Applications under [Infrastructure Funding and Financing Act 2020](../../../act/public/2020/47-infrastructure-funding-and-financing-act-2020.md#LMS235092) | Item 66A |
 | Mortgagee sales under [Property Law Act 2007](../../../act/public/2007/91-property-law-act-2007.md#DLM968961) | Item 67 |
 | Admiralty | Items 68 to 70 |
 
@@ -635,6 +636,8 @@ The following regulations are revoked:
 | *Matters under [Local Government (Rating) Act 2002](../../../act/public/2002/6-local-government-rating-act-2002.md#DLM131393)* |  | 65 | Filing an application to enforce a judgment for rates under [section 67](../../../act/public/2002/6-local-government-rating-act-2002.md#DLM132727) of the Local Government (Rating) Act 2002 |  | 413 |
 |  | 66 |  | Selling or leasing a rating unit under [section 70](../../../act/public/2002/6-local-government-rating-act-2002.md#DLM132731) of the Local Government (Rating) Act 2002 |  | 1,102 |
 |  |  |  |  |  |  |
+| *Applications under [Infrastructure Funding and Financing Act 2020](../../../act/public/2020/47-infrastructure-funding-and-financing-act-2020.md#LMS235092)* |  | 66A | Application to Registrar under [section 98G](../../../act/public/2020/47-infrastructure-funding-and-financing-act-2020.md#LMS1654055) of the Infrastructure Funding and Financing Act 2020 to enforce a judgment through the sale of undeveloped land |  | 1,078 |
+|  |  |  |  |  |  |
 | *Mortgagee sales under [Property Law Act 2007](../../../act/public/2007/91-property-law-act-2007.md#DLM968961)* |  | 67 | Application for Registrar to conduct a sale for a vendor mortgagee under [section 187](../../../act/public/2007/91-property-law-act-2007.md#DLM969371) of the Property Law Act 2007<br>**Note**: For the minimum and maximum commission that is payable, if the land is sold, by the vendor mortgagee to the Registrar under [section 194(1)(c)](../../../act/public/2007/91-property-law-act-2007.md#DLM969379) of that Act, *see* [regulation 8](#DLM5196148) |  | 2,066 |
 |  |  |  |  |  |  |
 | *Admiralty* |  | 68 | Filing an application for the issue of a warrant of arrest (of property) ([HCR 25.34](../2016/225-high-court-rules-2016.md#DLM6952770)) |  | 2,066 |
@@ -643,6 +646,7 @@ The following regulations are revoked:
 
 <details><summary>Amendment history</summary>
 
+- Schedule note: amended, on 5 August 2026, by [section 78](../../../act/public/2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531390) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
 - Schedule note: amended, on 11 October 2013, by [regulation 4](349-high-court-fees-trans-tasman-proceedings-act-2010australian-judgments-amendment.md#DLM5500105) of the High Court Fees (Trans-Tasman Proceedings Act 2010—Australian Judgments) Amendment Regulations 2013 (SR 2013/349).
 - Schedule item 2: amended, on 1 July 2026, by [regulation 4(3)](../2026/104-high-court-fees-amendment-regulations-2026.md#LMS1599782) of the High Court Fees Amendment Regulations 2026 (SL 2026/104).
 - Schedule item 3: amended, on 1 July 2026, by [regulation 4(3)](../2026/104-high-court-fees-amendment-regulations-2026.md#LMS1599782) of the High Court Fees Amendment Regulations 2026 (SL 2026/104).
@@ -724,6 +728,7 @@ The following regulations are revoked:
 - Schedule item 64B: amended, on 1 July 2026, by [regulation 4(3)](../2026/104-high-court-fees-amendment-regulations-2026.md#LMS1599782) of the High Court Fees Amendment Regulations 2026 (SL 2026/104).
 - Schedule item 65: amended, on 1 July 2026, by [regulation 4(3)](../2026/104-high-court-fees-amendment-regulations-2026.md#LMS1599782) of the High Court Fees Amendment Regulations 2026 (SL 2026/104).
 - Schedule item 66: amended, on 1 July 2026, by [regulation 4(3)](../2026/104-high-court-fees-amendment-regulations-2026.md#LMS1599782) of the High Court Fees Amendment Regulations 2026 (SL 2026/104).
+- Schedule item 66A: inserted, on 5 August 2026, by [section 78](../../../act/public/2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531390) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
 - Schedule item 67: amended, on 1 July 2026, by [regulation 4(3)](../2026/104-high-court-fees-amendment-regulations-2026.md#LMS1599782) of the High Court Fees Amendment Regulations 2026 (SL 2026/104).
 - Schedule item 68: amended, on 1 July 2026, by [regulation 4(3)](../2026/104-high-court-fees-amendment-regulations-2026.md#LMS1599782) of the High Court Fees Amendment Regulations 2026 (SL 2026/104).
 - Schedule item 69: amended, on 1 July 2026, by [regulation 4(3)](../2026/104-high-court-fees-amendment-regulations-2026.md#LMS1599782) of the High Court Fees Amendment Regulations 2026 (SL 2026/104).
@@ -755,11 +760,13 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46): Part 2 [subpart 4](../../../act/public/2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531391)
+
 [High Court Fees Amendment Regulations 2026](../2026/104-high-court-fees-amendment-regulations-2026.md#LMS1599776) (SL 2026/104)
 
 [High Court Fees Amendment Regulations 2024](../2024/95-high-court-fees-amendment-regulations-2024.md#LMS961314) (SL 2024/95)
 
-Social Security Act 2018 (LI 2018 No 32): [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038)
+Social Security Act 2018 (2018 No 32): [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038)
 
 [High Court Fees Amendment Regulations 2016](../2016/229-high-court-fees-amendment-regulations-2016.md#DLM6978406) (LI 2016/229)
 
