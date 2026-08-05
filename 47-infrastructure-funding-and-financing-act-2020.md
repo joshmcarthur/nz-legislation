@@ -9,9 +9,9 @@ assent: "2020-08-06"
 
 # Infrastructure Funding and Financing Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/47-infrastructure-funding-and-financing-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/47-infrastructure-funding-and-financing-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/47-infrastructure-funding-and-financing-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/47/en/2026-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/47-infrastructure-funding-and-financing-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/47-infrastructure-funding-and-financing-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/47-infrastructure-funding-and-financing-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/47/en/2026-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 June 2026
+**Version as at:** 5 August 2026
 
 **Assent:** 6 August 2020
 
@@ -21,7 +21,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-This Act is administered by the Ministry of Housing and Urban Development.
+This Act is administered by the Ministry for Cities, Environment, Regions, and Transport.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -47,8 +47,8 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 (1) The purpose of this Act is to provide a funding and financing model for the provision of infrastructure for urban development, that—
 
-- (a) supports the functioning of urban land markets; and
-- (b) reduces the impact of local authority financing and funding constraints; and
+- (a) *\[Repealed\]*
+- (b) *\[Repealed\]*
 - (c) supports community needs; and
 - (d) appropriately allocates the costs of infrastructure.
 
@@ -61,6 +61,8 @@ This Act comes into force on the day after the date on which it receives the Roy
 <details><summary>Amendment history</summary>
 
 - Section 3(1): amended, on 30 November 2022, by [section 62(1)](../2022/75-statutes-amendment-act-2022.md#LMS600150) of the Statutes Amendment Act 2022 (2022 No 75).
+- Section 3(1)(a): repealed, on 5 August 2026, by [section 4](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531175) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 3(1)(b): repealed, on 5 August 2026, by [section 4](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531175) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
 - Section 3(2): inserted, on 30 November 2022, by [section 62(2)](../2022/75-statutes-amendment-act-2022.md#LMS600150) of the Statutes Amendment Act 2022 (2022 No 75).
 
 </details>
@@ -73,11 +75,20 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 (2) [Part 2](#LMS235637) describes how a levy to fund eligible costs relating to eligible infrastructure is authorised.
 
-(3) [Part 3](#LMS242011) describes how and by whom a levy is administered.
+(3) [Part 3](#LMS242011) describes how and by whom a levy is administered when the RLA is a territorial authority.
+
+(3A) [Part 3A](#LMS1653908) describes how and by whom a levy is administered when the RLA is a water organisation.
 
 (4) [Part 4](#LMS246313) provides for operational and financial controls and powers.
 
 (5) [Part 5](#LMS242683) provides for monitoring, enforcement, remedies, and some miscellaneous matters.
+
+<details><summary>Amendment history</summary>
+
+- Section 4(3): amended, on 5 August 2026, by [section 66](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531378) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 4(3A): inserted, on 5 August 2026, by [section 66](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531378) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
 
 <a id="LMS235116"></a>
 
@@ -103,13 +114,18 @@ This Act binds the Crown.
 
 **annual levy resolution** means a resolution that sets an annual levy, made by a responsible SPV under [section 45](#LMS242140) or [50](#LMS264029)
 
+**Auckland water organisation** has the same meaning as in [section 4(1)](../2009/32-local-government-auckland-council-act-2009.md#DLM2044916) of the Local Government (Auckland Council) Act 2009
+
 **construction**, in relation to infrastructure, includes—
 
 - (a) design of the infrastructure; and
-- (b) if the infrastructure is not yet vested,—
-  - (i) commissioning of the infrastructure; and
-  - (ii) operation of the infrastructure between commissioning and vesting; and
+- (b) commissioning of the infrastructure; and
+- (ba) operation of the infrastructure—
+  - (i) during construction; and
+  - (ii) between commissioning and vesting or transfer (if the infrastructure is to be vested or transferred); and
 - (c) all other necessary steps in a construction project, including planning, regulatory processes, tenders, project delivery, and contract management and administration
+
+**costs of the construction of eligible infrastructure** means the costs of the construction of eligible infrastructure that are set out in [section 9(3)](#LMS235114)
 
 **council-controlled organisation** has the same meaning as in [section 6](../2002/84-local-government-act-2002.md#DLM171482) of the Local Government Act 2002
 
@@ -117,9 +133,14 @@ This Act binds the Crown.
 
 **Crown Manager** means a Crown Manager appointed under [section 126](#LMS243297)
 
+**developed land** means a parcel of land that—
+
+- (a) is of a size specified in the levy order; and
+- (b) satisfies the factor or factors that must be used to determine whether land is considered to be developed, as set out in the levy order
+
 **development contribution** has the same meaning as in [section 197(2)](../2002/84-local-government-act-2002.md#DLM173499) of the Local Government Act 2002
 
-**due date**, in relation to a levy or part of a levy, means the last day for payment of the levy, or the part of the levy, that is set out in the responsible levy authority’s levy assessment
+**due date**, in relation to a levy or part of a levy, means the last day for payment of the levy, or the part of the levy, that is set out in the RLA’s levy assessment
 
 **eligible costs** has the meaning set out in [section 9](#LMS235114)
 
@@ -138,34 +159,46 @@ This Act binds the Crown.
 - (b) a Crown entity within the meaning of [section 7](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004; or
 - (c) a Schedule 4A company within the meaning of [section 2(1)](../1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989
 
+**IFF funding** means funding under this Act for eligible costs relating to eligible infrastructure
+
 **levy**—
 
 - (a) means a levy authorised by a levy order; and
-- (b) includes a penalty added to a levy in accordance with [section 75](#LMS252584)
+- (b) includes a penalty added to a levy in accordance with [section 75](#LMS252584) or [86S](#LMS1653897)
 
-**levy area** means the geographic area or areas of land in which a levy is authorised by a levy order
+**levy area** means—
 
-**levy assessment** means the notice of levy liability that is given to a levypayer under [section 70](#LMS251863)
+- (a) the geographic area or areas of land for which a levy is authorised by a levy order; but
+- (b) excludes any geographic area or areas of land that have been excluded by an SPV under [section 98P](#LMS1654064)
+
+**levy assessment** means the notice of levy liability that is given to a levypayer under [section 70](#LMS251863) or [86P](#LMS1653892)
 
 **levy order** means an Order in Council made under [section 29](#LMS238429)
 
-**levy period** means the period over which a levy is to be payable, as specified in a levy order or as later reduced by the responsible SPV under [section 52](#LMS284587)
+**levy period** means the period over which a levy is to be payable, as specified in a levy order or as later reduced by the responsible SPV under [section 52](#LMS284587) or [98P](#LMS1654064)
 
 **levy revenue** means levy that has been collected or is intended to be collected
 
 **levy year**, in a levy period, means a period of 12 months within the levy period, beginning on 1 July
 
-**levypayer** means the person who is liable under [section 37](#LMS246637) to pay any levy that is due on a rating unit or separate rating area
+**levypayer** means the person who is liable—
 
-**maximum levy revenue** means the amount of levy revenue that a levy order specifies as the maximum amount of levy that may be collected over the levy period (or that amount as later reduced under [section 52](#LMS284587))
+- (a) under [section 37](#LMS246637) to pay any levy that is due on a rating unit or separate rating area; or
+- (b) under [section 37A](#LMS1653785) to pay any levy that is due on a property or Māori land
+
+**Māori land**, in relation to a water organisation, has the same meaning as in [section 4](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289897) of Te Ture Whenua Maori Act 1993
+
+**maximum levy revenue** means the amount of levy revenue that a levy order specifies as the maximum amount of levy that may be collected over the levy period (or that amount as later reduced under [section 52](#LMS284587) or [98P](#LMS1654064))
 
 **monitor** means the monitor appointed under [section 118](#LMS242585)
 
 **previous contribution** has the meaning set out in [section 94(2)](#LMS284252)
 
+**property**, in relation to a water organisation, has the same meaning as in [section 94(5)](../2025/42-local-government-water-services-act-2025.md#LMS1004387) of the Local Government (Water Services) Act 2025
+
 **proposer** means the person who proposes the use of a levy to fund eligible costs relating to eligible infrastructure
 
-**publish**, in relation to the monitor or a responsible levy authority (the **publisher**), means to publish on an Internet site that is maintained by or on behalf of the publisher and is publicly available as far as practicable and free of charge
+**publish**, in relation to the monitor or an RLA (the **publisher**), means to publish on an Internet site that is maintained by or on behalf of the publisher and is publicly available as far as practicable and free of charge
 
 **ratepayer** has the same meaning as in [section 10](../2002/6-local-government-rating-act-2002.md#DLM132212) of the Local Government (Rating) Act 2002
 
@@ -185,17 +218,13 @@ This Act binds the Crown.
 - (b) in the case of a limited partnership within the meaning of [section 6](../2008/1-limited-partnerships-act-2008.md#DLM1139138) of the Limited Partnerships Act 2008, a resolution of the limited partnership within the meaning of [section 4](../2008/1-limited-partnerships-act-2008.md#DLM1139110) of that Act; or
 - (c) in the case of a Crown entity within the meaning of [section 7(1)](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004, a resolution of the board made in accordance with [clause 12](../2004/115-crown-entities-act-2004.md#DLM331145) of Schedule 5 of that Act
 
-**responsible infrastructure authority**, in relation to eligible infrastructure, means an agency of 1 of the following kinds in which the eligible infrastructure is, or is proposed to be, vested:
+**responsible infrastructure authority** has the meaning set out in [section 9A](#LMS1653495)
 
-- (a) the responsible levy authority or another territorial authority:
-- (b) a council-controlled organisation of the responsible levy authority:
-- (c) the relevant regional council:
-- (d) a government agency
+**responsible levy authority** or **RLA** has the meaning set out in [section 9B](#LMS1653508), [9C](#LMS1653511), or [9D](#LMS1653514)
 
-**responsible levy authority**, in relation to a levy area, means—
+**responsible levy authority that is a territorial authority** or **RLA that is a territorial authority** means a responsible levy authority described in [section 9D(2)](#LMS1653514)
 
-- (a) the territorial authority for the district in which the levy area is located; or
-- (b) if the levy area is located in more than 1 district, any territorial authority in whose district any part of the levy area is located (*see* subsection (2))
+**responsible levy authority that is a water organisation** or **RLA that is a water organisation** means a responsible levy authority described in [section 9B(2)](#LMS1653508) or [9C(2)](#LMS1653511)
 
 **responsible Minister** means the Minister who, under the authority of any warrant or with the authority of the Prime Minister, is responsible for the administration of this Act
 
@@ -213,22 +242,58 @@ This Act binds the Crown.
 - (a) meets the requirements of [section 10](#LMS267931); and
 - (b) is identified by a levy order as being responsible for the matters set out in the order
 
+**State enterprise** has the same meaning as in [section 2](../1986/124-state-owned-enterprises-act-1986.md#DLM97382) of the State-Owned Enterprises Act 1986
+
 **surplus levy**, in relation to a levy year, means levy payable in relation to that year that exceeds eligible costs incurred during that year
 
 **territorial authority** has the same meaning as in [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002
 
+**undeveloped land** means land within a levy area that is not developed land
+
 **vest**, in relation to eligible infrastructure, means to transfer the infrastructure to a responsible infrastructure authority under a vesting agreement
 
-**vesting agreement** means an agreement under [section 90](#LMS240369).
+**vesting agreement** means an agreement under [section 90](#LMS240369)
 
-(2) For the purposes of paragraph (b) of the definition of responsible levy authority in subsection (1), each responsible levy authority’s responsibility under this Act relates only to that part of the levy area that is in the authority’s district.
+**water organisation** has the same meaning as in [section 4](../2025/42-local-government-water-services-act-2025.md#LMS1004278) of the Local Government (Water Services) Act 2025
+
+**water services** has the same meaning as in [section 4](../2025/42-local-government-water-services-act-2025.md#LMS1004278) of the Local Government (Water Services) Act 2025
+
+**water services infrastructure** means infrastructure relating to water supply, sewerage, treatment and disposal of sewage, or stormwater drainage.
+
+(2) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
+- Section 7(1) **Auckland water organisation**: inserted, on 5 August 2026, by [section 5(1)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531215) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 7(1) **construction** paragraph (b): replaced, on 5 August 2026, by [section 5(2)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531215) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 7(1) **construction** paragraph (ba): inserted, on 5 August 2026, by [section 5(2)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531215) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 7(1) **costs of the construction of eligible infrastructure**: inserted, on 5 August 2026, by [section 5(1)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531215) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 7(1) **developed land**: inserted, on 5 August 2026, by [section 5(1)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531215) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 7(1) **due date**: amended, on 5 August 2026, by [section 5(3)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531215) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
 - Section 7(1) **environmental contribution**: repealed, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 7(1) **financial contribution**: inserted, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
-- Section 7(1) **levypayer**: amended, on 1 July 2021, by [section 54(1)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464712) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 7(1) **IFF funding**: inserted, on 5 August 2026, by [section 5(1)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531215) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 7(1) **levy** paragraph (b): amended, on 5 August 2026, by [section 5(4)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531215) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 7(1) **levy area**: replaced, on 5 August 2026, by [section 5(5)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531215) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 7(1) **levy assessment**: amended, on 5 August 2026, by [section 5(6)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531215) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 7(1) **levy period**: amended, on 5 August 2026, by [section 5(7)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531215) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 7(1) **levypayer**: replaced, on 5 August 2026, by [section 5(8)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531215) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 7(1) **Māori land**: inserted, on 5 August 2026, by [section 5(1)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531215) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 7(1) **maximum levy revenue**: amended, on 5 August 2026, by [section 5(9)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531215) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 7(1) **property**: inserted, on 5 August 2026, by [section 5(1)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531215) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 7(1) **publish**: amended, on 5 August 2026, by [section 5(10)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531215) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 7(1) **responsible infrastructure authority**: replaced, on 5 August 2026, by [section 5(11)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531215) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 7(1) **responsible levy authority**: repealed, on 5 August 2026, by [section 5(12)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531215) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 7(1) **responsible levy authority** or **RLA**: inserted, on 5 August 2026, by [section 5(12)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531215) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 7(1) **responsible levy authority that is a territorial authority** or **RLA that is a territorial authority**: inserted, on 5 August 2026, by [section 5(1)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531215) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 7(1) **responsible levy authority that is a water organisation** or **RLA that is a water organisation**: inserted, on 5 August 2026, by [section 5(1)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531215) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
 - Section 7(1) **separate rating area**: inserted, on 1 July 2021, by [section 54(2)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464712) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 7(1) **State enterprise**: inserted, on 5 August 2026, by [section 5(1)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531215) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 7(1) **undeveloped land**: inserted, on 5 August 2026, by [section 5(1)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531215) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 7(1) **water organisation**: inserted, on 5 August 2026, by [section 5(1)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531215) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 7(1) **water services**: inserted, on 5 August 2026, by [section 5(1)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531215) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 7(1) **water services infrastructure**: inserted, on 5 August 2026, by [section 5(1)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531215) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 7(2): repealed, on 5 August 2026, by [section 5(13)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531215) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
 
 </details>
 
@@ -252,7 +317,10 @@ This Act binds the Crown.
 
 **community facilities** has the same meaning as in [section 197(2)](../2002/84-local-government-act-2002.md#DLM173499) of the Local Government Act 2002
 
-**community infrastructure** has the same meaning as in [section 197(2)](../2002/84-local-government-act-2002.md#DLM173499) of the Local Government Act 2002
+**community infrastructure** has the same meaning as in [section 197(2)](../2002/84-local-government-act-2002.md#DLM173499) of the Local Government Act 2002, except for the following:
+
+- (a) the land is not required to be owned or controlled, or to be acquired, by the territorial authority:
+- (b) the development assets on the land are not required to be owned or controlled by the territorial authority
 
 **environmental resilience infrastructure** means infrastructure for—
 
@@ -264,13 +332,13 @@ This Act binds the Crown.
 **transport infrastructure** means—
 
 - (a) infrastructure that facilitates transport on land by any means; or
-- (b) infrastructure that facilitates coastal shipping (including transport by means of harbour ferries, or ferries or barges on rivers or lakes)
-
-**water services infrastructure** means infrastructure relating to water supply, sewerage, treatment and disposal of sewage, or stormwater drainage.
+- (b) infrastructure that facilitates coastal shipping (including transport by means of harbour ferries, or ferries or barges on rivers or lakes).
 
 <details><summary>Amendment history</summary>
 
+- Section 8(3) **community infrastructure**: replaced, on 5 August 2026, by [section 6(1)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531220) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
 - Section 8(3) **natural hazard**: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 8(3) **water services infrastructure**: repealed, on 5 August 2026, by [section 6(2)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531220) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
 
 </details>
 
@@ -287,6 +355,7 @@ This Act binds the Crown.
 
 - (a) the costs of the construction of eligible infrastructure that are set out in subsection (3); and
 - (b) the costs of financing the construction of eligible infrastructure that are set out in subsection (4); and
+- (ba) the costs incurred in operating and maintaining eligible infrastructure after it is constructed (to the extent that those costs are not referred to in subsection (3)(c)); and
 - (c) the costs of the administration of a levy that are set out in subsection (5); and
 - (d) any further costs incurred by a responsible SPV in complying with this Act and the levy order; and
 - (e) the general operating costs of a responsible SPV.
@@ -295,7 +364,9 @@ This Act binds the Crown.
 
 - (a) establishment costs; and
 - (b) construction costs; and
-- (c) costs incurred in operating, repairing, and maintaining eligible infrastructure after it is constructed and before it is vested.
+- (c) costs incurred in operating, repairing, and maintaining eligible infrastructure after it is constructed and—
+  - (i) before it is vested (to the extent that it will vest in a responsible infrastructure authority); or
+  - (ii) before it is transferred to another person (to the extent that it is transferred).
 
 (4) The financing costs are—
 
@@ -305,8 +376,8 @@ This Act binds the Crown.
 
 (5) The levy administration costs are—
 
-- (a) costs incurred by a responsible levy authority in assessing and collecting a levy; and
-- (b) costs incurred by a responsible levy authority or a responsible SPV in recovering unpaid levy; and
+- (a) costs incurred by an RLA in assessing and collecting a levy; and
+- (b) costs incurred by an RLA or a responsible SPV in recovering unpaid levy; and
 - (c) costs incurred by the recommender, the monitor, or a Crown Manager in performing their functions or duties or exercising their powers under this Act, if a responsible SPV is liable to fund or reimburse those costs.
 
 (6) In this section,—
@@ -334,7 +405,116 @@ This Act binds the Crown.
 
 <details><summary>Amendment history</summary>
 
+- Section 9(2)(ba): inserted, on 5 August 2026, by [section 7(1)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1620132) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 9(3)(c): replaced, on 5 August 2026, by [section 7(2)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1620132) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 9(5)(a): amended, on 5 August 2026, by [section 66](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531378) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 9(5)(b): amended, on 5 August 2026, by [section 66](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531378) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
 - Section 9(6) **establishment costs** paragraph (b): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+
+</details>
+
+<a id="LMS1653495"></a>
+
+#### 9A Meaning of responsible infrastructure authority
+
+(1) A **responsible infrastructure authority**, in relation to eligible infrastructure, means an agency—
+
+- (a) in which the eligible infrastructure is, or is proposed to be, vested (to the extent of the vesting); or
+- (b) that owns, or is proposed to own, the eligible infrastructure (if the eligible infrastructure is to be both constructed and owned by the agency without any vesting agreement).
+
+(2) In subsection (1), an **agency** means—
+
+- (a) the RLA:
+- (b) if the RLA is a territorial authority, a council-controlled organisation of the RLA:
+- (c) a territorial authority:
+- (d) a water organisation:
+- (e) the relevant regional council:
+- (f) a government agency:
+- (g) a State enterprise.
+
+<details><summary>Amendment history</summary>
+
+- Section 9A: inserted, on 5 August 2026, by [section 8](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1622916) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
+
+<a id="LMS1653508"></a>
+
+#### 9B Responsible levy authority that is water organisation
+
+(1) This section applies if a levy is authorised only for water services infrastructure that is, or will be, used to provide water services for which a water organisation is responsible through a transfer agreement as set out in [section 12](../2025/42-local-government-water-services-act-2025.md#LMS1004292) or [15](../2025/42-local-government-water-services-act-2025.md#LMS1004295) of the Local Government (Water Services) Act 2025.
+
+(2) The **responsible levy authority** or **RLA**, in relation to the levy area, is—
+
+- (a) the water organisation for the service area in which the levy area is located; or
+- (b) if the levy area is located in more than 1 service area, each water organisation in whose service area any part of the levy area is located.
+
+(3) For the purposes of subsection (2)(b), each RLA’s responsibility under this Act relates only to the part of the levy area that is in the water organisation’s service area.
+
+(4) This section does not apply to an Auckland water organisation.
+
+(5) In this section, **service area**, in relation to a water organisation, means the area specified in the transfer agreement between that organisation and a territorial authority.
+
+<details><summary>Amendment history</summary>
+
+- Section 9B: inserted, on 5 August 2026, by [section 8](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1622916) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
+
+<a id="LMS1653511"></a>
+
+#### 9C Responsible levy authority that is water organisation: Auckland water organisation
+
+(1) This section applies if a levy is authorised only for—
+
+- (a) infrastructure that is, or will be, used to provide water supply or wastewater services (as defined in [section 4(1)](../2009/32-local-government-auckland-council-act-2009.md#DLM2044916) of the Local Government (Auckland Council) Act 2009) for which an Auckland water organisation is responsible; or
+- (b) water services infrastructure that is, or will be, used to provide water services for which an Auckland water organisation is responsible through a transfer agreement as set out in [section 12](../2025/42-local-government-water-services-act-2025.md#LMS1004292) or [15](../2025/42-local-government-water-services-act-2025.md#LMS1004295) of the Local Government (Water Services) Act 2025.
+
+(2) The **responsible levy authority** or **RLA**, in relation to the levy area, is the Auckland water organisation.
+
+<details><summary>Amendment history</summary>
+
+- Section 9C: inserted, on 5 August 2026, by [section 8](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1622916) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
+
+<a id="LMS1653514"></a>
+
+#### 9D Responsible levy authority that is territorial authority
+
+(1) This section applies if,—
+
+- (a) despite [section 9B](#LMS1653508) or [9C](#LMS1653511), a levy is authorised only for infrastructure described in either of those sections but the territorial authority and the water organisation have agreed that the territorial authority will be the responsible levy authority; or
+- (b) a levy is authorised in a circumstance other than that described in [section 9B](#LMS1653508) or [9C](#LMS1653511).
+
+  **Example**
+
+  **Example 1**
+
+  A levy is authorised for both water services infrastructure and another type of infrastructure.
+
+  **Example**
+
+  **Example 2**
+
+  A levy is authorised only for infrastructure that is not water services infrastructure.
+
+  **Example**
+
+  **Example 3**
+
+  A levy is authorised only for water services infrastructure, but a territorial authority is responsible for the water services provided by that infrastructure.
+
+(2) The **responsible levy authority** or **RLA**, in relation to the levy area, is—
+
+- (a) the territorial authority for the district in which the levy area is located; or
+- (b) if the levy area is located in more than 1 district, each territorial authority in whose district any part of the levy area is located.
+
+(3) For the purposes of subsection (2)(b), each RLA’s responsibility under this Act relates only to the part of the levy area that is in the territorial authority’s district.
+
+<details><summary>Amendment history</summary>
+
+- Section 9D: inserted, on 5 August 2026, by [section 8](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1622916) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
 
 </details>
 
@@ -366,9 +546,13 @@ This Act binds the Crown.
 - (e) land that forms part of a natural feature that has been declared under an Act to be a legal entity or person (including Te Urewera land within the meaning of [section 7](../2014/51-te-urewera-act-2014.md#DLM6183614) of the Te Urewera Act 2014):
 - (f) the maunga listed in [section 10](../2014/52-nga-mana-whenua-o-tamaki-makaurau-collective-redress-act-2014.md#DLM5322476) of the Ngā Mana Whenua o Tāmaki Makaurau Collective Redress Act 2014:
 - (g) Maori freehold land:
-- (h) General land owned by Maori that was previously Maori freehold land, but ceased to have that status in accordance with—
-  - (i) an order of the Māori Land Court made on or after 1 July 1993; or
-  - (ii) Part 1 of the Maori Affairs Amendment Act 1967:
+- (h) General land that—
+  - (i) ceased to have the status of Maori freehold land under—
+    - (A) an order of the Māori Land Court made on or after 1 July 1993; or
+    - (B) Part 1 of the Maori Affairs Amendment Act 1967; and
+  - (ii) is owned beneficially by—
+    - (A) the person or persons who beneficially owned the land immediately before the land ceased to be Maori freehold land (**class A**); or
+    - (B) the successors of class A who are members of the preferred classes of alienees:
 - (i) land held by a post-settlement governance entity if the land was acquired—
   - (i) as redress for the settlement of Treaty of Waitangi claims; or
   - (ii) by the exercise of rights under a Treaty settlement Act or Treaty settlement deed:
@@ -383,7 +567,7 @@ This Act binds the Crown.
 **Crown body** means—
 
 - (a) a Crown entity, as defined in [section 7(1)](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004; and
-- (b) a State enterprise, as defined in [section 2](../1986/124-state-owned-enterprises-act-1986.md#DLM97382) of the State-Owned Enterprises Act 1986; and
+- (b) a State enterprise; and
 - (c) the New Zealand Railways Corporation; and
 - (d) a company or body that is wholly owned or controlled by 1 or more of the following:
   - (i) the Crown:
@@ -394,7 +578,7 @@ This Act binds the Crown.
 
 **deed of recognition** means the redress of that name included in certain Treaty settlement Acts
 
-**General land owned by Maori** has the same meaning as in [section 4](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289897) of Te Ture Whenua Maori Act 1993
+**General land** has the same meaning as in [section 4](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289897) of Te Ture Whenua Maori Act 1993
 
 **land held by a post-settlement governance entity** includes land that is, in accordance with a Treaty settlement Act, held in the name of a person such as a tipuna of the claimant group (rather than the entity itself)
 
@@ -419,6 +603,8 @@ This Act binds the Crown.
   - (i) an entity established to represent a collective or combination of claimant groups; and
   - (ii) an entity controlled by an entity referred to in paragraph (a); and
   - (iii) an entity controlled by a hapū to which redress has been transferred by an entity referred to in paragraph (a)
+
+**preferred classes of alienees** has the same meaning as in [section 4](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289897) of Te Ture Whenua Maori Act 1993
 
 **protected customary right** has the same meaning as in [section 9(1)](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213146) of the Marine and Coastal Area (Takutai Moana) Act 2011
 
@@ -445,7 +631,12 @@ This Act binds the Crown.
 
 <details><summary>Amendment history</summary>
 
+- Section 11(1)(h): replaced, on 5 August 2026, by [section 9(1)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531241) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 11(2) **Crown body** paragraph (b): amended, on 5 August 2026, by [section 9(2)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531241) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 11(2) **General land**: inserted, on 5 August 2026, by [section 9(3)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531241) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 11(2) **General land owned by Maori**: repealed, on 5 August 2026, by [section 9(4)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531241) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
 - Section 11(2) **mana whenua**: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 11(2) **preferred classes of alienees**: inserted, on 5 August 2026, by [section 9(3)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531241) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
 
 </details>
 
@@ -483,7 +674,7 @@ Nothing in this Act limits or otherwise affects the [Marine and Coastal Area (Ta
 (2) If this Act applies a provision of the [Local Government (Rating) Act 2002](../2002/6-local-government-rating-act-2002.md#DLM131393), that provision applies—
 
 - (a) as if any reference to—
-  - (i) a local authority were a reference to a responsible levy authority; and
+  - (i) a local authority were a reference to an RLA that is a territorial authority; and
   - (ii) rates included a reference to a levy; and
   - (iii) a ratepayer included a reference to a levypayer; and
   - (iv) a rates assessment included a reference to a levy assessment; and
@@ -494,6 +685,12 @@ Nothing in this Act limits or otherwise affects the [Marine and Coastal Area (Ta
 - (d) with all other necessary modifications.
 
 (3) Despite subsection (2)(a)(i), a provision of the [Local Government (Rating) Act 2002](../2002/6-local-government-rating-act-2002.md#DLM131393) that is applied under [subpart 3](#LMS247994) of Part 3 applies as if a reference to a local authority were a reference to a responsible SPV.
+
+<details><summary>Amendment history</summary>
+
+- Section 15(2)(a)(i): amended, on 5 August 2026, by [section 10](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531242) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
 
 <a id="LMS235637"></a>
 
@@ -529,25 +726,51 @@ Nothing in this Act limits or otherwise affects the [Marine and Coastal Area (Ta
 
 #### 18 Content of levy proposal
 
-A levy proposal for the authorisation of a levy must include the following information:
+(1) A levy proposal for the authorisation of a levy must include the following information:
 
-- (a) the proposed levy area:
-- (b) details of any protected Māori land in the proposed levy area:
-- (c) the proposed eligible infrastructure:
-- (d) the expected eligible costs and the expected timing of the construction:
-- (e) the proposed financing of eligible costs, including details of the commercial relationships between financing entities:
-- (f) the proposed levy period:
-- (g) the proposed SPV or SPVs:
-- (h) if 2 or more SPVs are proposed,—
-  - (i) the proposed responsibilities of those SPVs under this Act; and
-  - (ii) the proposed commercial relationships between those SPVs:
-- (i) for each proposed SPV, forecast financial statements for each levy year, including—
-  - (i) all expected eligible costs, described by category; and
-  - (ii) any expected funding (sources and amounts) in addition to the proposed levy; and
-  - (iii) the projected levy revenue:
-- (j) the proposed responsible levy authority or authorities and proposed responsible infrastructure authority or authorities:
-- (k) the proposed method of assessing levy liability for rating units in the levy area (including examples of expected assessments for a representative range of rating units):
-- (l) all other information necessary to enable the recommender to assess the levy proposal.
+- (a) how the proposed levy supports community needs and appropriately allocates the costs of eligible infrastructure, including consideration of—
+  - (i) the extent of expected benefits outside the levy area compared with expected benefits within the levy area; and
+  - (ii) the distribution of expected benefits in the levy area as a whole or any identifiable part of the levy area, and to persons in the levy area; and
+  - (iii) the extent to which the actions or inaction of particular persons or a group contribute to the need to undertake the construction work (or for the construction work to have been undertaken):
+- (b) if consent is required under [section 24](#LMS268617) to include protected Māori land in the proposed levy area, details of any protected Māori land in the proposed levy area:
+- (c) if consent is not required under [section 24](#LMS268617) to include protected Māori land in the proposed levy area,—
+  - (i) the estimated proportion of the proposed levy area that is protected Māori land; and
+  - (ii) the estimated proportion of protected Māori land that is not leviable land under [section 36](#LMS246636):
+- (d) details of any consultation undertaken, including with affected landowners, iwi, or hapū:
+- (e) the proposed responsible infrastructure authority or authorities (if any):
+- (f) to the extent that the eligible infrastructure is not proposed to be vested in, or owned by, a responsible infrastructure authority, the person who owns, or will own, the eligible infrastructure:
+- (g) the proposed RLA or RLAs:
+- (h) if the proposed RLA is a territorial authority, examples of expected assessments for a representative range of rating units:
+- (i) if the proposed RLA is a water organisation, examples of expected assessments for a representative range of properties and Māori land:
+- (j) to the extent that it is proposed to include the costs described in [section 9(2)(ba)](#LMS235114) as eligible costs, the methodology used to estimate those costs:
+- (k) all of the matters set out in [sections 31 to 33A](#LMS238430) (as applicable):
+- (l) any of the matters set out in section 34 that are relevant to the levy proposal:
+- (m) all other information necessary to enable the recommender to assess the levy proposal.
+
+(2) For the purposes of subsection (1)(c), estimates of the proportion of protected Māori land in the proposed levy area may be based solely on information readily available in the rating information database.
+
+<details><summary>Amendment history</summary>
+
+- Section 18: replaced, on 5 August 2026, by [section 11](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531245) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
+
+<a id="LMS1653580"></a>
+
+#### 18A Eligible infrastructure to which levy proposal relates
+
+(1) The levy proposal must include the proposed eligible infrastructure.
+
+(2) The new or upgraded infrastructure described in [section 8(2)](#LMS235115) may—
+
+- (a) be not yet constructed or fully constructed when the levy proposal is submitted; or
+- (b) have been completed up to 2 years before the levy proposal is submitted.
+
+<details><summary>Amendment history</summary>
+
+- Section 18A: inserted, on 5 August 2026, by [section 11](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531245) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
 
 ### Levy proposal assessed by recommender
 
@@ -568,7 +791,7 @@ A levy proposal for the authorisation of a levy must include the following infor
 
 #### 20 Infrastructure endorsement
 
-(1) A proposed responsible infrastructure authority may endorse the technical specifications of proposed eligible infrastructure if satisfied that—
+(1) A proposed responsible infrastructure authority must endorse the technical specifications of proposed eligible infrastructure if satisfied that—
 
 - (a) those specifications are compatible with any wider infrastructure network of which it is to be a part, or will be made compatible with the network if specified conditions included in the vesting agreement for the infrastructure under [section 90](#LMS240369) are met; and
 - (b) the proposed responsible infrastructure authority will be able to plan for and meet the necessary operational and maintenance costs of the infrastructure after it is vested in the authority.
@@ -579,13 +802,64 @@ A levy proposal for the authorisation of a levy must include the following infor
 
 (4) For the purpose of subsection (1)(a), the proposed responsible infrastructure authority may require that specified conditions that the authority considers appropriate be included in the vesting agreement relating to the proposed eligible infrastructure.
 
+(5) Subsection (1)(b) does not apply in relation to any operational or maintenance costs that are proposed to be included as eligible costs under [section 9(2)(ba)](#LMS235114).
+
+(6) An infrastructure endorsement under this section is not required—
+
+- (a) to the extent that the eligible infrastructure is not proposed to be vested in a responsible infrastructure authority; or
+- (b) if the proposed responsible infrastructure authority is the proposer.
+
+<details><summary>Amendment history</summary>
+
+- Section 20(1): amended, on 5 August 2026, by [section 12(1)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531246) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 20(5): inserted, on 5 August 2026, by [section 12(2)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531246) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 20(6): inserted, on 5 August 2026, by [section 12(2)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531246) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
+
+<a id="LMS1653586"></a>
+
+#### 20A Infrastructure endorsement by territorial authority or water organisation
+
+(1) This section applies if—
+
+- (a) proposed eligible infrastructure will connect to the wider infrastructure network of a territorial authority or water organisation; but
+- (b) the territorial authority or the water organisation is neither the proposer nor a proposed responsible infrastructure authority.
+
+(2) The territorial authority or water organisation must endorse the technical specifications of the proposed eligible infrastructure if satisfied that those specifications are compatible with any wider infrastructure network of which it is to be part.
+
+(3) The proposer, a person acting on behalf of the proposer, or the recommender may request an infrastructure endorsement from the territorial authority or water organisation.
+
+(4) The person who requests an infrastructure endorsement must give to the territorial authority or the water organisation all additional information required by the authority or organisation for the purpose of giving the endorsement.
+
+<details><summary>Amendment history</summary>
+
+- Section 20A: inserted, on 5 August 2026, by [section 13](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1620278) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
+
 <a id="LMS244665"></a>
 
 #### 21 Levy endorsement
 
-(1) A proposed responsible levy authority may endorse the proposed levy unless the authority can demonstrate that the proposed levy will compromise its ability to collect rates during the proposed levy period.
+(1) A proposed RLA that is a territorial authority must endorse the proposed levy unless the RLA can demonstrate that the proposed levy will compromise its ability to collect rates during the proposed levy period.
 
-(2) The proposed responsible levy authority may give a levy endorsement on request by the proposer, a person acting on behalf of the proposer, or the recommender.
+(2) A proposed RLA that is a water organisation must endorse the proposed levy unless—
+
+- (a) it can demonstrate that the proposed levy will compromise its ability to collect charges under [section 86](../2025/42-local-government-water-services-act-2025.md#LMS1004371) or [89](../2025/42-local-government-water-services-act-2025.md#LMS1012811) of the Local Government (Water Services) Act 2025 during the proposed levy period; or
+- (b) if the proposed RLA is an Auckland water organisation, it can demonstrate that the proposed levy will compromise its ability to collect charges from its customers during the proposed levy period.
+
+(3) The proposed RLA may give a levy endorsement on request by the proposer, a person acting on behalf of the proposer, or the recommender.
+
+(4) The proposed RLA may specify as a condition of the levy endorsement that levy collection costs be included in the levy order as an eligible cost.
+
+(5) This section does not apply if the proposed RLA is the proposer.
+
+<details><summary>Amendment history</summary>
+
+- Section 21: replaced, on 5 August 2026, by [section 14](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531247) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
 
 <a id="LMS244666"></a>
 
@@ -593,14 +867,46 @@ A levy proposal for the authorisation of a levy must include the following infor
 
 Giving an infrastructure endorsement or a levy endorsement does not—
 
-- (a) require a proposed responsible infrastructure authority or proposed responsible levy authority to agree with or approve of any other aspect of the levy proposal or the construction work to which it relates; or
-- (b) limit or affect the authority in its performance of any function or duty, or its exercise of any power, under this Act or any other Act.
+- (a) require a proposed responsible infrastructure authority or proposed RLA to agree with or approve of any other aspect of the levy proposal or the construction work to which it relates; or
+- (b) limit or affect the responsible infrastructure authority or the RLA in its performance of any function or duty, or its exercise of any power, under this Act or any other Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 22(a): amended, on 5 August 2026, by [section 66](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531378) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 22(b): amended, on 5 August 2026, by [section 66](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531378) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
+
+<a id="LMS1653595"></a>
+
+#### 22A Territorial authority or water organisation not restricted by endorsement
+
+Giving an infrastructure endorsement under [section 20A](#LMS1653586) does not—
+
+- (a) require the territorial authority or water organisation to agree with or approve of any other aspect of the levy proposal or the construction work to which it relates; or
+- (b) limit or affect the authority or organisation in its performance of any function or duty, or its exercise of any power, under this Act or any other Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 22A: inserted, on 5 August 2026, by [section 15](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1620578) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
 
 <a id="LMS245337"></a>
 
 #### 23 Endorsements notified
 
-A proposed responsible infrastructure authority or proposed responsible levy authority must give the recommender and the person who requested an infrastructure endorsement or a levy endorsement written notification of its decision about the endorsement (including a decision not to give the endorsement) and the reasons for that decision.
+(1) A proposed responsible infrastructure authority or proposed RLA must, as soon as practicable, give the recommender and the person who requested an infrastructure endorsement or a levy endorsement written notification of its decision about the endorsement (including a decision not to give the endorsement) and the reasons for that decision.
+
+(2) A territorial authority or water organisation must, as soon as practicable, give the recommender and the person who requested an infrastructure endorsement under [section 20A](#LMS1653586) written notification of its decision about the endorsement (including a decision not to give the endorsement) and the reasons for that decision.
+
+<details><summary>Amendment history</summary>
+
+- Section 23(1): amended, on 5 August 2026, by [section 16(1)(a)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1620585) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 23(1): amended, on 5 August 2026, by [section 16(1)(b)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1620585) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 23(2): inserted, on 5 August 2026, by [section 16(2)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1620585) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
 
 <a id="LMS268617"></a>
 
@@ -610,19 +916,40 @@ A proposed responsible infrastructure authority or proposed responsible levy aut
 
 (2) The owners must give any consent in writing to the proposer and the recommender.
 
+(3) However, the consent of the owners of protected Māori land is not required under this section if the proposed levy area is expected to encompass 5,000 or more leviable properties over the levy period.
+
+(4) In this section, **leviable property**, in relation to an RLA that is a water organisation, means any property or Māori land that is leviable.
+
+<details><summary>Amendment history</summary>
+
+- Section 24(3): inserted, on 5 August 2026, by [section 17](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531248) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 24(4): inserted, on 5 August 2026, by [section 17](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531248) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
+
 <a id="LMS243292"></a>
 
 #### 25 Recommendation
 
 (1) The recommender must not recommend a levy proposal to the responsible Minister unless the recommender has received—
 
-- (a) all endorsements under [sections 20](#LMS244664) and [21](#LMS244665); and
-- (b) the consent under [section 24](#LMS268617).
+- (a) endorsements under [sections 20 to 21](#LMS244664) (if applicable); and
+- (b) consent under [section 24](#LMS268617) (if required).
 
 (2) In deciding whether to recommend a levy proposal, the recommender must take into account only—
 
-- (a) the matters set out in [section 27(4)(a) to (g)](#LMS243293); and
+- (a) the matters set out in [section 27(5)(a)](#LMS243293); and
+- (aa) the matters set out in [section 27(5)(b) and (c)](#LMS243293), unless [section 27A](#LMS1653671) applies; and
 - (b) all other matters of practicality, efficiency, and equity that the recommender believes may assist the responsible Minister’s consideration of the levy proposal.
+
+<details><summary>Amendment history</summary>
+
+- Section 25(1)(a): replaced, on 5 August 2026, by [section 18(1)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531249) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 25(1)(b): replaced, on 5 August 2026, by [section 18(1)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531249) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 25(2)(a): amended, on 5 August 2026, by [section 18(2)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531249) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 25(2)(aa): inserted, on 5 August 2026, by [section 18(3)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531249) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
 
 <a id="LMS244661"></a>
 
@@ -635,20 +962,25 @@ A proposed responsible infrastructure authority or proposed responsible levy aut
 
 (2) A report under this section must contain—
 
-- (a) the recommender’s assessment of the proposal against the purpose of this Act; and
-- (b) the recommender’s assessment of the proposal against—
-  - (i) the matters set out in [section 27(4)(a) to (g), (5), and (6)](#LMS243293); and
-  - (ii) all other matters of practicality, efficiency, and equity that the recommender believes may assist the responsible Minister’s consideration of the levy proposal; and
-- (c) the recommender’s recommendation about whether the proposed levy should be authorised; and
-- (d) all information that the responsible Minister needs to consider the levy proposal, including the information about—
-  - (i) all of the matters set out in [sections 31](#LMS238430) to [33](#LMS263964); and
-  - (ii) any of the matters set out in [section 34](#LMS238431) that the recommender considers relevant to the report.
+- (a) the recommender’s assessment of the proposal against—
+  - (i) the matters set out in [section 27(5)(a), (7), and (8)](#LMS243293); and
+  - (ii) the matters set out in [section 27(5)(b) and (c)](#LMS243293), unless [section 27A](#LMS1653671) applies; and
+  - (iii) all other matters of practicality, efficiency, and equity that the recommender believes may assist the responsible Minister’s consideration of the levy proposal; and
+- (b) the recommender’s recommendation about whether the proposed levy should be authorised.
 
 (3) The recommender must give to the responsible Minister—
 
 - (a) the recommendation report; and
-- (b) the notifications received by the recommender under [section 23](#LMS245337); and
-- (c) the consent received by the recommender under [section 24(2)](#LMS268617).
+- (b) any notifications received by the recommender under [section 23](#LMS245337); and
+- (c) the consent received by the recommender under [section 24(2)](#LMS268617) (if required).
+
+<details><summary>Amendment history</summary>
+
+- Section 26(2): replaced, on 5 August 2026, by [section 19(1)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531250) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 26(3)(b): amended, on 5 August 2026, by [section 19(2)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531250) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 26(3)(c): amended, on 5 August 2026, by [section 19(3)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531250) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
 
 ### Responsible Minister’s consideration of levy proposal
 
@@ -656,43 +988,82 @@ A proposed responsible infrastructure authority or proposed responsible levy aut
 
 #### 27 Responsible Minister may recommend levy order to Governor-General in Council
 
-(1) The responsible Minister may recommend to the Governor-General in Council that a levy order be made only if the responsible Minister is satisfied that authorising the proposed levy is appropriate having regard to the matters set out in subsection (4) and in accordance with subsections (5) and (6).
+(1) The responsible Minister may recommend to the Governor-General in Council that a levy order be made only if the responsible Minister is satisfied that authorising the proposed levy is appropriate—
 
-(2) The responsible Minister may recommend that a levy order be made only after receiving a recommendation report that includes all endorsements and consents under [sections 20](#LMS244664), [21](#LMS244665), and [24](#LMS268617).
+- (a) after taking into account the matters set out in subsection (5) as required; and
+- (b) in accordance with subsections (7) and (8).
 
-(3) The responsible Minister—
+(2) The responsible Minister—
 
-- (a) is not required to accept the recommendation in the recommendation report; but
-- (b) if recommending that a levy be authorised, may only recommend the levy on the terms set out in the recommendation report.
+- (a) may recommend that a levy order be made only after receiving a recommendation report that includes—
+  - (i) endorsements under [sections 20 to 21](#LMS244664) (if applicable); and
+  - (ii) consent under [section 24](#LMS268617) (if required); but
+- (b) is not required to accept the recommendation in the recommendation report.
 
-(4) The responsible Minister must take only the following matters into account:
+(3) The responsible Minister may only recommend the levy on terms that—
+
+- (a) implement the effect of the levy proposal; and
+- (b) do not differ from the effect of the levy proposal in any material way (for example, other than in matters of drafting style or minor or technical detail).
+
+(4) Despite subsection (3), if, when the responsible Minister recommends to the Governor-General that a levy order be made, the financing conditions related to the levy are better than anticipated in the levy proposal, the Minister may recommend a levy that specifies a lesser amount of maximum levy revenue and intended annual levy than set out in the levy proposal.
+
+(5) The responsible Minister must take only the following matters into account:
 
 - (a) whether the levy proposal is consistent with the purpose of this Act:
-- (b) the extent of expected benefits outside the levy area compared with expected benefits within the levy area:
-- (c) the distribution of expected benefits in the levy area as a whole or any identifiable part of the levy area, and to persons in the levy area:
-- (d) the extent to which the actions or inaction of particular persons or a group contribute to the need to undertake the construction work:
-- (e) the period over which benefits are expected to occur:
-- (f) the long-term interests of levypayers over the levy period:
-- (g) the affordability of the levy for levypayers and the sustainability of its payment by them over the levy period:
-- (h) all other matters of practicality, efficiency, and equity that the responsible Minister considers relevant, including whether the expected returns on the capital provided by holders of debt or equity are consistent with outcomes produced in workably competitive markets.
+- (b) the long-term interests of levypayers over the levy period:
+- (c) the affordability of the levy for levypayers and the sustainability of its payment by them over the levy period, including the cumulative effect of—
+  - (i) rates; and
+  - (ii) any existing levies; and
+  - (iii) any water services charges (as set under the [Local Government (Water Services) Act 2025](../2025/42-local-government-water-services-act-2025.md#LMS1004207) or by an Auckland water organisation):
+- (d) all other matters of practicality, efficiency, and equity that the responsible Minister considers relevant.
 
-(5) The responsible Minister may recommend that a levy order apply [section 99](#LMS284415) only if satisfied that the exercise by a responsible SPV of the powers referred to in [section 99(2)](#LMS284415) is reasonably necessary to complete the construction of the relevant eligible infrastructure.
+(6) However, the Minister is not required to take the matters in subsection (5)(b) and (c) into account if [section 27A](#LMS1653671) applies.
 
-(6) The responsible Minister may recommend that a levy order apply either or both of the limits in [section 142](#LMS284776) only if satisfied that the recommendation is not likely to unfairly prejudice any creditor of the responsible SPV in the relevant circumstances.
+(7) The responsible Minister may recommend that a levy order apply [section 99](#LMS284415) only if satisfied that the exercise by a responsible SPV of the powers referred to in section 99(2) is reasonably necessary to complete the construction of the relevant eligible infrastructure.
+
+(8) The responsible Minister may recommend that a levy order apply either or both of the limits in [section 142](#LMS284776) only if satisfied that the recommendation is not likely to unfairly prejudice any creditor of the responsible SPV in the relevant circumstances.
+
+<details><summary>Amendment history</summary>
+
+- Section 27: replaced, on 5 August 2026, by [section 20](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531253) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
+
+<a id="LMS1653671"></a>
+
+#### 27A When analysis is not required of long-term interests, affordability, and sustainability of payment
+
+(1) In this section, **matters** means matters under [section 27(5)(b) and (c)](#LMS243293).
+
+(2) The recommender and the Minister are not required to take the matters into account in relation to land in the levy area that is owned by the proposer on the date of the levy proposal.
+
+(3) Subsection (4) applies to land in the levy area that is, on the date of the levy proposal,—
+
+- (a) owned by persons other than the proposer; or
+- (b) subject to an agreement for a third party to purchase the land, but whose ownership has not yet been transferred to the third party.
+
+(4) The recommender and the Minister are not required to take the matters into account if—
+
+- (a) all of the owners of the land have provided written support for the levy; and
+- (b) all of the purchasers who have entered into agreements to purchase the land, but have not yet had ownership transferred to them, have provided written support for the levy.
+
+<details><summary>Amendment history</summary>
+
+- Section 27A: inserted, on 5 August 2026, by [section 20](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531253) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
 
 <a id="LMS259785"></a>
 
 #### 28 Consultation
 
-(1) Before recommending a levy order, the responsible Minister must consult the Ministers responsible for the following Acts:
+<details><summary>Amendment history</summary>
 
-- (a) the [Commerce Act 1986](../1986/5-commerce-act-1986.md#DLM87622):
-- (b) the [Credit Contracts and Consumer Finance Act 2003](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211511):
-- (c) the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872):
-- (d) the [Local Government (Rating) Act 2002](../2002/6-local-government-rating-act-2002.md#DLM131393):
-- (e) the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808).
+- Section 28: repealed, on 5 August 2026, by [section 21](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531254) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
 
-(2) Before making a recommendation under [section 27(6)](#LMS243293), the responsible Minister must consult the Minister responsible for the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) and the Minister responsible for the [Property Law Act 2007](../2007/91-property-law-act-2007.md#DLM968961).
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS238428"></a>
 
@@ -726,7 +1097,29 @@ A proposed responsible infrastructure authority or proposed responsible levy aut
 
 #### 30 Monitor publishes recommender’s report
 
-If a levy order is made, the monitor must publish the recommender’s report received by the responsible Minister under [section 26](#LMS244661).
+(1) If a levy order is made, the monitor must publish the recommender’s report received by the responsible Minister under [section 26](#LMS244661).
+
+(2) However, the monitor is not required to publish information in the recommender’s report that could properly be withheld under the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) if a request were made for the information under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 30(2): inserted, on 5 August 2026, by [section 22](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531255) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
+
+<a id="LMS1653677"></a>
+
+#### 30A Monitor publishes levy proposal
+
+(1) If a levy order is made, the monitor must publish the levy proposal.
+
+(2) However, the monitor is not required to publish information in the levy proposal that could properly be withheld under the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) if a request were made for the information under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 30A: inserted, on 5 August 2026, by [section 23](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531257) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
 
 <a id="LMS238430"></a>
 
@@ -735,7 +1128,7 @@ If a levy order is made, the monitor must publish the recommender’s report rec
 (1) A levy order must—
 
 - (a) identify the levy area; and
-- (b) describe the eligible infrastructure that is to be constructed; and
+- (b) describe the eligible infrastructure; and
 - (c) specify the eligible costs that are to be met by the levy; and
 - (d) specify the levy period and its earliest commencement date (which must be 1 July of the first levy year); and
 - (e) describe the levy; and
@@ -761,21 +1154,71 @@ If a levy order is made, the monitor must publish the recommender’s report rec
 
 (4) For the purposes of subsection (1)(e),—
 
-- (a) the levy must be in accordance with [sections 32](#LMS263929) and [33](#LMS263964); and
+- (a) the levy must be in accordance with [sections 31A to 33A](#LMS1653683) (as applicable); and
 - (b) the description of the levy must—
   - (i) specify the maximum amount of levy revenue that may be collected under the levy order; and
   - (ii) include the intended annual levy for each levy year.
 
+<details><summary>Amendment history</summary>
+
+- Section 31(1)(b): amended, on 5 August 2026, by [section 24(1)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531258) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 31(4)(a): amended, on 5 August 2026, by [section 24(2)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531258) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
+
+<a id="LMS1653683"></a>
+
+#### 31A Content of levy order: one-off charges
+
+(1) This section applies if a levy order provides for one-off charges by—
+
+- (a) authorising levy liability for 1 or more parcels of leviable land to be deferred under [section 38A](#LMS1653790); or
+- (b) authorising liability for a portion of a levy to be assessed at the time of 1 or more specified events under [section 38B](#LMS1653800).
+
+(2) The description of the levy must specify the portion of the maximum amount of levy revenue that may be collected under the levy order that will be allocated to each of the following:
+
+- (a) one-off charges:
+- (b) all other leviable land in the levy area.
+
+(3) The description of the levy must include the intended annual levy for each levy year that will be allocated to each of the following:
+
+- (a) one-off charges (where the amount of intended annual levy for a levy year that is subject to one-off charges is the amount that is expected to be payable in the levy year); and
+- (b) all other leviable land in the levy area.
+
+(4) The description of the levy must—
+
+- (a) specify the event or events that apply under [section 38A](#LMS1653790) or [38B](#LMS1653800); and
+- (b) identify the parcel or parcels of leviable land in the levy area for which levy liability is deferred (if subsection (1)(a) applies).
+
+(5) The description of the levy must provide for how the responsible SPV must take into account one-off charges when setting the amount of levy for each levy year under [section 40](#LMS247219).
+
+(6) In this section, **one-off charges** means the levy, or portion of the levy, that is payable in accordance with [section 38A](#LMS1653790) or [38B](#LMS1653800) and the levy order.
+
+<details><summary>Amendment history</summary>
+
+- Section 31A: inserted, on 5 August 2026, by [section 25](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1623768) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
+
 <a id="LMS263929"></a>
 
-#### 32 Setting levy: leviable land
+#### 32 Setting levy: leviable land if RLA is territorial authority
+
+(1AAA) This section applies if the RLA is a territorial authority.
 
 (1) The levy order may authorise a levy to be set for all leviable land in the levy area—
 
 - (a) on a uniform basis; or
 - (b) differentially for 2 or more different categories of leviable land.
 
-(2) If subsection (1)(b) applies, the levy order must identify the categories of leviable land that are defined in terms of 1 or more of the matters listed in [Schedule 2](../2002/6-local-government-rating-act-2002.md#DLM133536) of the Local Government (Rating) Act 2002, as modified by subsection (3) and with all other necessary modifications.
+(2) If subsection (1)(b) applies, the levy order must identify the categories of leviable land in terms of 1 or more of the following:
+
+- (a) any 1 or more of the matters listed in [Schedule 2](../2002/6-local-government-rating-act-2002.md#DLM133536) of the Local Government (Rating) Act 2002, as modified by subsection (3) and with all other necessary modifications:
+- (b) whether the land is developed or undeveloped:
+- (c) the floor area of buildings within a rating unit:
+- (d) the average floor area of buildings per separately used or inhabited parts of a rating unit.
+
+(2A) A category of leviable land may be identified under subsection (2) at a fixed point in time.
 
 (3) [Clause 5](../2002/6-local-government-rating-act-2002.md#DLM1758649) of Schedule 2 of the Local Government (Rating) Act 2002 applies as if—
 
@@ -786,15 +1229,68 @@ If a levy order is made, the monitor must publish the recommender’s report rec
   - (i) a council-controlled organisation of the local authority; and
   - (ii) any government agency.
 
+<details><summary>Amendment history</summary>
+
+- Section 32 heading: amended, on 5 August 2026, by [section 26(1)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531259) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 32(1AAA): inserted, on 5 August 2026, by [section 26(2)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531259) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 32(2): replaced, on 5 August 2026, by [section 26(3)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531259) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 32(2A): inserted, on 5 August 2026, by [section 26(3)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531259) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
+
+<a id="LMS1653699"></a>
+
+#### 32A Setting levy: leviable land if RLA is water organisation
+
+(1) This section applies if the RLA is a water organisation.
+
+(2) The levy order may authorise a levy to be set for all leviable land in the levy area—
+
+- (a) on a uniform basis; or
+- (b) differentially for 2 or more different categories of leviable land.
+
+(3) If subsection (2)(b) applies, the levy order must identify the categories of leviable land in terms of 1 or more of the following:
+
+- (a) any 1 or more of the matters listed in [Schedule 2](../2002/6-local-government-rating-act-2002.md#DLM133536) of the Local Government (Rating) Act 2002, as modified by subsection (5) and with all other necessary modifications:
+- (b) whether the land is developed or undeveloped.
+
+(4) A category of leviable land may be identified under subsection (3) at a fixed point in time.
+
+(5) Item 5 of [Schedule 2](../2002/6-local-government-rating-act-2002.md#DLM133536) of the Local Government (Rating) Act 2002 applies as if it referred to the provision or availability to the land of 1 or more of the following services provided, or to be provided, by the RLA using eligible infrastructure:
+
+- (a) water supply services:
+- (b) stormwater services:
+- (c) wastewater services, including trade waste services.
+
+(6) In this section,—
+
+**stormwater services** has the same meaning as in [section 4](../2025/42-local-government-water-services-act-2025.md#LMS1004278) of the Local Government (Water Services) Act 2025
+
+**trade waste services** has the same meaning as in [section 86(7)](../2025/42-local-government-water-services-act-2025.md#LMS1004371) of the Local Government (Water Services) Act 2025
+
+**wastewater services** has the same meaning as in [section 4](../2025/42-local-government-water-services-act-2025.md#LMS1004278) of the Local Government (Water Services) Act 2025
+
+**water supply service** has the same meaning as in [section 4](../2025/42-local-government-water-services-act-2025.md#LMS1004278) of the Local Government (Water Services) Act 2025.
+
+<details><summary>Amendment history</summary>
+
+- Section 32A: inserted, on 5 August 2026, by [section 27](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531269) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
+
 <a id="LMS263964"></a>
 
-#### 33 Setting levy: factors to be used in assessing liability
+#### 33 Setting levy: assessing liability if RLA is territorial authority
+
+(1AAA) This section applies if the RLA is a territorial authority.
 
 (1) The levy order must set out how liability for the levy is to be assessed for rating units.
 
 (2) The levy order must identify a factor or factors listed in [Schedule 3](../2002/6-local-government-rating-act-2002.md#DLM133537) of the Local Government (Rating) Act 2002, as modified by subsection (5) and with all other necessary modifications, to be used to assess liability for the levy.
 
-(3) Despite subsection (2), the levy order may provide for the calculation of the liability for the levy as a fixed amount for each rating unit in the levy area.
+(2A) Despite subsection (2), to the extent that the levy order relates to water services infrastructure, the levy order may provide that liability for the levy is to be assessed by using 1 or more of the methods specified in [section 19(2)](../2002/6-local-government-rating-act-2002.md#DLM132231) or [19AA](../2002/6-local-government-rating-act-2002.md#LMS1511200) of the Local Government (Rating) Act 2002.
+
+(3) Despite subsections (2) and (2A), the levy order may provide for the calculation of the liability for the levy as a fixed amount per rating unit.
 
 (4) If the levy is set differentially under [section 32(1)(b)](#LMS263929), the levy order does not have to require a levy to be assessed using the same factors for each category of land.
 
@@ -807,11 +1303,40 @@ If a levy order is made, the monitor must publish the recommender’s report rec
   - (i) a council-controlled organisation of the local authority; and
   - (ii) any government agency.
 
+<details><summary>Amendment history</summary>
+
+- Section 33 heading: amended, on 5 August 2026, by [section 28(1)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531270) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 33(1AAA): inserted, on 5 August 2026, by [section 28(2)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531270) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 33(2A): inserted, on 5 August 2026, by [section 28(3)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531270) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 33(3): replaced, on 5 August 2026, by [section 28(4)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531270) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
+
+<a id="LMS1653714"></a>
+
+#### 33A Setting levy: assessing liability if RLA is water organisation
+
+(1) This section applies if the RLA is a water organisation.
+
+(2) The levy order must set out how liability for the levy is to be assessed for a property or Māori land.
+
+(3) The levy order must identify 1 or more of the methods for calculating a charge under [section 86(4)](../2025/42-local-government-water-services-act-2025.md#LMS1004371) of the Local Government (Water Services) Act 2025 that is, or are, to be used to assess liability for the levy.
+
+(4) If the levy is set differentially under [section 32A(2)(b)](#LMS1653699), the levy order does not have to require a levy to be assessed using the same methods for each category of land.
+
+(5) Subsection (3) applies to an Auckland water organisation despite [section 84](../2025/42-local-government-water-services-act-2025.md#LMS1012424) of the Local Government (Water Services) Act 2025.
+
+<details><summary>Amendment history</summary>
+
+- Section 33A: inserted, on 5 August 2026, by [section 29](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531272) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
+
 <a id="LMS238431"></a>
 
 #### 34 Additional content of levy order
 
-A levy order may—
+(1) A levy order may—
 
 - (a) specify a cap, or impose a control, on the application of levy revenue to specified types or categories of eligible costs; and
 - (b) require the responsible SPV, in the event that a specified amount of forecast excess levy is exceeded, to reduce the maximum levy revenue by reducing either or both of the following:
@@ -825,7 +1350,28 @@ A levy order may—
   - (i) [section 99](#LMS284415) (powers relating to private land) in relation to all eligible infrastructure (or classes of it):
   - (ii) [sections 100 to 105](#LMS274957) (powers relating to roads and public land):
   - (iii) either or both of the limits in [section 142](#LMS284776) (limit on usual rules for creditors) to transactions and dispositions of eligible infrastructure (or any class of them); and
-- (h) impose further conditions and requirements on any SPV relating to the matters authorised to be contained in a levy order by this Act or to further support duties imposed on the SPV by this Act.
+- (h) set out any parameters or conditions of a levy remission policy; and
+- (i) set out any parameters or conditions of a levy postponement policy; and
+- (j) specify the size of a parcel of land in order for it to be considered developed land for the purposes of this Act; and
+- (k) specify 1 or more factors that must be used to determine whether land is considered to be developed land for the purposes of this Act; and
+- (l) specify 1 or more factors that must be used to determine when a development (towards which IFF funding has been applied) has failed, for example,—
+  - (i) the developer consistently failing to meet deadlines; or
+  - (ii) the developer abandoning plans to progress the land development; and
+- (m) impose further conditions and requirements on any SPV relating to the matters authorised to be contained in a levy order by this Act or to further support duties imposed on the SPV by this Act.
+
+(2) If a levy order specifies 1 or more factors under subsection (1)(l), the levy order must specify how proceeds from the sale of undeveloped land are to be applied.
+
+<details><summary>Amendment history</summary>
+
+- Section 34(1)(h): replaced, on 5 August 2026, by [section 30(1)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531273) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 34(1)(i): inserted, on 5 August 2026, by [section 30(1)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531273) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 34(1)(j): inserted, on 5 August 2026, by [section 30(1)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531273) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 34(1)(k): inserted, on 5 August 2026, by [section 30(1)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531273) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 34(1)(l): inserted, on 5 August 2026, by [section 30(1)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531273) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 34(1)(m): inserted, on 5 August 2026, by [section 30(1)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531273) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 34(2): inserted, on 5 August 2026, by [section 30(2)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531273) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
 
 <a id="LMS242025"></a>
 
@@ -861,11 +1407,33 @@ Land within a levy area is leviable under this Act to the extent that it is rate
 
 (3) In any calculation of the levy liability of trustees under [section 93](../2002/6-local-government-rating-act-2002.md#DLM132777) of the Local Government (Rating) Act 2002, any rates assessed under that Act must first be deducted from the income referred to in that section.
 
+(4) This section does not apply if the RLA is a water organisation.
+
 <details><summary>Amendment history</summary>
 
 - Section 37(1A): inserted, on 1 July 2021, by [section 55(1)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464713) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
 - Section 37(2)(a): amended, on 1 July 2021, by [section 55(2)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464713) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
 - Section 37(2)(c): inserted, on 1 July 2021, by [section 55(3)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464713) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 37(4): inserted, on 5 August 2026, by [section 31](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531274) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
+
+<a id="LMS1653785"></a>
+
+#### 37A Who must pay levy if RLA is water organisation
+
+(1) If the RLA is a water organisation, the persons specified in [sections 94](../2025/42-local-government-water-services-act-2025.md#LMS1004387) and [96](../2025/42-local-government-water-services-act-2025.md#LMS1004392) of the Local Government (Water Services) Act 2025 (the **2025 Act**) are liable to pay all of the levy that is due on a property or Māori land.
+
+(2) However, the liability of trustees is limited in accordance with [section 98](../2025/42-local-government-water-services-act-2025.md#LMS1004393) of the 2025 Act.
+
+(3) [Sections 94](../2025/42-local-government-water-services-act-2025.md#LMS1004387), [96](../2025/42-local-government-water-services-act-2025.md#LMS1004392), and [98](../2025/42-local-government-water-services-act-2025.md#LMS1004393) of the 2025 Act apply for the purposes of this section—
+
+- (a) as if a reference to water services charges included a reference to a levy; and
+- (b) with all other necessary modifications.
+
+<details><summary>Amendment history</summary>
+
+- Section 37A: inserted, on 5 August 2026, by [section 32](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531276) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
 
 </details>
 
@@ -873,15 +1441,80 @@ Land within a levy area is leviable under this Act to the extent that it is rate
 
 #### 38 When levy payment must be made
 
-Levy must be paid, and instalments of levy must be paid, on the dates set under [section 24](../2002/6-local-government-rating-act-2002.md#DLM132242) of the Local Government (Rating) Act 2002 for the payment of rates and rates instalments.
+(1) Levy must be paid, and instalments of levy must be paid, on the dates set under [section 24](../2002/6-local-government-rating-act-2002.md#DLM132242) of the Local Government (Rating) Act 2002 for the payment of rates and rates instalments.
+
+(2) However, if the RLA is a water organisation, the levy, and instalments of the levy, must be paid on the dates determined by the RLA after having regard to—
+
+- (a) the dates determined under [section 86](../2025/42-local-government-water-services-act-2025.md#LMS1004371) of the Local Government (Water Services) Act 2025 for the payment of water services charges; or
+- (b) if the RLA is an Auckland water organisation, the dates determined by the Auckland water organisation for the payment of water services charges.
+
+(3) This section does not apply to a levy that is payable under [section 38A](#LMS1653790) or [38B](#LMS1653800).
+
+<details><summary>Amendment history</summary>
+
+- Section 38(2): inserted, on 5 August 2026, by [section 33](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531277) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 38(3): inserted, on 5 August 2026, by [section 33](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531277) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
+
+<a id="LMS1653790"></a>
+
+#### 38A One-off charge on development
+
+(1) The levy order may defer levy liability for 1 or more parcels of leviable land within the levy area until an event or events specified in the levy order have occurred.
+
+(2) When the event or events have occurred for, or in relation to, the parcel or parcels of leviable land, the responsible SPV must notify the RLA of—
+
+- (a) the date by which the levy must be paid; and
+- (b) the amount of the levy that must be paid.
+
+(3) The levy must be paid in 1 payment.
+
+(4) If the levy is paid, no further liability for the levy will apply to the parcel or parcels of leviable land for which the levy was paid.
+
+<details><summary>Amendment history</summary>
+
+- Section 38A: inserted, on 5 August 2026, by [section 34](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531280) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
+
+<a id="LMS1653800"></a>
+
+#### 38B One-off charge on portion of levy liability
+
+(1) The levy order may assess liability for a portion of a levy at the time of an event or events specified in the levy order.
+
+(2) When the event or events have occurred, the responsible SPV must notify the RLA of—
+
+- (a) the date by which the portion of the levy must be paid; and
+- (b) the amount of the levy that must be paid.
+
+(3) The portion of the levy must be paid in 1 payment.
+
+(4) If the portion of the levy is paid, no further liability for that portion of the levy may be assessed.
+
+<details><summary>Amendment history</summary>
+
+- Section 38B: inserted, on 5 August 2026, by [section 34](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531280) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
 
 <a id="LMS278535"></a>
 
 #### 39 Levy period
 
-(1) The levy period specified in a levy order must not exceed 50 years.
+(1) The levy period specified in a levy order must—
+
+- (a) be at least 1 year; and
+- (b) not exceed 50 years.
 
 (2) The levy period begins at the start of the first year of the levy period.
+
+<details><summary>Amendment history</summary>
+
+- Section 39(1): replaced, on 5 August 2026, by [section 35](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531281) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
 
 ### Responsible SPV sets annual levy
 
@@ -898,13 +1531,27 @@ Levy must be paid, and instalments of levy must be paid, on the dates set under 
 
 (3) In setting the levy, the responsible SPV must calculate it in accordance with the levy order.
 
-(4) The responsible SPV must ensure that the process of confirmation of an annual levy set out in [sections 42](#LMS260140) to [50](#LMS264029) is completed in time for a resolution under [section 45](#LMS242140) or, if applicable, [section 50](#LMS264029) to be given to the monitor and the responsible levy authority by 10 May before the start of the levy year for which the annual levy is being set.
+(4) The responsible SPV must ensure that the process of confirmation of an annual levy set out in [sections 42](#LMS260140) to [50](#LMS264029) is completed in time for a resolution under [section 45](#LMS242140) or, if applicable, [section 50](#LMS264029) to be given to the monitor and the RLA by 30 June before the start of the levy year for which the annual levy is being set.
+
+<details><summary>Amendment history</summary>
+
+- Section 40(4): amended, on 5 August 2026, by [section 36](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531282) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
 
 <a id="LMS246777"></a>
 
-#### 41 Rating information needed by SPV
+#### 41 Information needed by SPV
 
-A responsible levy authority must give to a responsible SPV all rating information from the authority’s rating information database that the responsible SPV reasonably requests in order to set annual levy.
+(1) An RLA that is a territorial authority must give to a responsible SPV all rating information from the RLA’s rating information database that the responsible SPV reasonably requests in order to set the annual levy.
+
+(2) An RLA that is a water organisation must give to a responsible SPV all relevant information from the RLA’s records that the responsible SPV reasonably requests in order to set the annual levy.
+
+<details><summary>Amendment history</summary>
+
+- Section 41: replaced, on 5 August 2026, by [section 37](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531283) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
 
 ### Confirmation of annual levy
 
@@ -914,11 +1561,30 @@ A responsible levy authority must give to a responsible SPV all rating informati
 
 (1) The responsible SPV must prepare a proposed annual levy resolution for each levy year.
 
-(2) A proposed annual levy resolution must contain information that is sufficient to enable the responsible levy authority to correctly assess the levy on all rating units in the levy area that are subject to the levy.
+(2) A proposed annual levy resolution must contain information that is sufficient to enable—
 
-(3) If a levy order authorises a levy to be applied to more than 1 category of land, a proposed annual levy resolution must specify, for each category of land, the amount of levy to be assessed and the factor or factors to be used in the assessment.
+- (a) an RLA that is a territorial authority to correctly assess the levy on all rating units in the levy area that are subject to the levy; or
+- (b) an RLA that is a water organisation to correctly assess the levy on all properties and Māori land in the levy area that are subject to the levy.
+
+(3) If a levy order authorises a levy to be applied to more than 1 category of land, a proposed annual levy resolution must specify, for each category of land, the amount of levy to be assessed and how the levy liability will be assessed.
 
 (4) The proposed annual levy resolution must also include the total amount of levy revenue that the SPV intends to collect in the levy year to which the resolution relates, including the levy revenue expected from each category of land.
+
+(5) If a levy order provides for one-off charges, the proposed annual levy resolution must also include the total amount of levy revenue that the SPV intends to collect in the levy year—
+
+- (a) from one-off charges; and
+- (b) from all other leviable land in the levy area.
+
+(6) In this section, **one-off charges** has the meaning set out in [section 31A](#LMS1653683).
+
+<details><summary>Amendment history</summary>
+
+- Section 42(2): replaced, on 5 August 2026, by [section 38(1)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531284) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 42(3): amended, on 5 August 2026, by [section 38(2)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531284) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 42(5): inserted, on 5 August 2026, by [section 38(3)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531284) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 42(6): inserted, on 5 August 2026, by [section 38(3)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531284) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
 
 <a id="LMS260143"></a>
 
@@ -947,12 +1613,13 @@ If the monitor is satisfied that the proposed annual levy resolution is in accor
 
 (1) On being notified of the monitor’s confirmation of a proposed annual levy resolution, the responsible SPV must, by written resolution, set the annual levy for the coming levy year in accordance with that confirmation.
 
-(2) The responsible SPV must, no later than 10 working days after the day on which the resolution is made, send a copy of the resolution to the monitor and the responsible levy authority.
+(2) The responsible SPV must, no later than 10 working days after the day on which the resolution is made, send a copy of the resolution to the monitor and the RLA.
 
 (3) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
+- Section 45(2): amended, on 5 August 2026, by [section 66](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531378) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
 - Section 45(3): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -993,7 +1660,13 @@ If the monitor is not satisfied that the proposed annual levy resolution complie
 (2) The monitor—
 
 - (a) may allow the process of preparation and consideration of revised proposed annual levy resolutions to be repeated; but
-- (b) must give a direction under subsection (1)(b) in time to enable the responsible SPV to set the annual levy under [section 50](#LMS264029) on or before 10 May before the start of the levy year for which the annual levy is being set.
+- (b) must give a direction under subsection (1)(b) in time to enable the responsible SPV to set the annual levy under [section 50](#LMS264029) on or before 30 June before the start of the levy year for which the annual levy is being set.
+
+<details><summary>Amendment history</summary>
+
+- Section 49(2)(b): amended, on 5 August 2026, by [section 39](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531285) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
 
 <a id="LMS264029"></a>
 
@@ -1024,7 +1697,9 @@ If the monitor is not satisfied that the proposed annual levy resolution complie
   - (i) an irregularity in setting the levy:
   - (ii) a mistake in calculating the levy:
   - (iii) a relevant change in circumstances; and
-- (b) correcting the levy will not increase the amount of levy assessed for any rating unit or separate rating area.
+- (b) correcting the levy will not increase the amount of the levy assessed—
+  - (i) for any rating unit or separate rating area, if the RLA is a territorial authority:
+  - (ii) for any property or Māori land, if the RLA is a water organisation.
 
 (2) The responsible SPV may correct the annual levy only if—
 
@@ -1035,8 +1710,10 @@ If the monitor is not satisfied that the proposed annual levy resolution complie
 
 (4) If correcting the annual levy results in a change to the amount of levy to be assessed for any rating unit or separate rating area,—
 
-- (a) the responsible levy authority must correct the levy-related information in the rates record for the rating unit or separate rating area as soon as practicable; and
+- (a) the RLA that is a territorial authority must correct the levy-related information in the rates record for the rating unit or separate rating area as soon as practicable; and
 - (b) [section 41](../2002/6-local-government-rating-act-2002.md#DLM132283) of the Local Government (Rating) Act 2002 applies.
+
+(4A) If correcting the annual levy results in a change to the amount of levy to be assessed for any property or Māori land, the RLA that is a water organisation must correct the levy-related information in the account for the property or Māori land as soon as practicable.
 
 (5) *\[Repealed\]*
 
@@ -1044,9 +1721,11 @@ If the monitor is not satisfied that the proposed annual levy resolution complie
 
 <details><summary>Amendment history</summary>
 
-- Section 51(1)(b): amended, on 1 July 2021, by [section 56(1)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464714) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 51(1)(b): replaced, on 5 August 2026, by [section 40(1)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531286) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
 - Section 51(4): amended, on 1 July 2021, by [section 56(2)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464714) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 51(4)(a): amended, on 5 August 2026, by [section 40(2)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531286) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
 - Section 51(4)(a): amended, on 1 July 2021, by [section 56(2)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464714) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 51(4A): inserted, on 5 August 2026, by [section 40(3)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531286) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
 - Section 51(5): repealed, on 6 June 2026, by [section 220](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1572292) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 
 </details>
@@ -1057,7 +1736,7 @@ If the monitor is not satisfied that the proposed annual levy resolution complie
 
 #### 52 Maximum levy revenue can be reduced
 
-(1) This section applies if a levy order includes a requirement under [section 34(b)](#LMS238431).
+(1) This section applies if a levy order includes a requirement under [section 34(1)(b)](#LMS238431).
 
 (2) If the amount of the responsible SPV’s forecast excess levy exceeds the amount specified by the levy order, the SPV must reduce the maximum levy revenue by reducing either or both of the following:
 
@@ -1068,21 +1747,53 @@ If the monitor is not satisfied that the proposed annual levy resolution complie
 
 (4) The monitor must publish a notice of the reduced maximum levy revenue no later than the day that is 5 working days after being notified of it.
 
+<details><summary>Amendment history</summary>
+
+- Section 52(1): amended, on 5 August 2026, by [section 66](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531378) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
+
 <a id="LMS242011"></a>
 
-## Part 3 Administration of levy
+## Part 3 Administration of levy when RLA is territorial authority
+
+<details><summary>Amendment history</summary>
+
+- Part 3 heading: amended, on 5 August 2026, by [section 41](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531287) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
 
 <a id="LMS242019"></a>
 
 #### 53 Outline of this Part
 
-(1) This Part describes how a levy that is authorised under a levy order is administered.
+(1) This Part describes how a levy that is authorised under a levy order is administered when the RLA is a territorial authority.
 
-(2) [Subpart 1](#LMS247603) provides for who is responsible for administering a levy and sets out modifications to the [Local Government (Rating) Act 2002](../2002/6-local-government-rating-act-2002.md#DLM131393) that apply throughout this Part.
+(2) [Subpart 1](#LMS247603) provides for who is responsible for administering the levy.
 
-(3) [Subpart 2](#LMS242040) describes how the responsible levy authority administers a levy on behalf of the responsible SPV, including by recovering unpaid levy.
+(3) [Subpart 2](#LMS242040) describes how the RLA administers the levy on behalf of the responsible SPV, including by recovering unpaid levy.
 
 (4) [Subpart 3](#LMS247994) describes how the responsible SPV recovers unpaid levy in specified circumstances.
+
+<details><summary>Amendment history</summary>
+
+- Section 53(1): amended, on 5 August 2026, by [section 42(1)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531288) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 53(2): amended, on 5 August 2026, by [section 42(2)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531288) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 53(3): amended, on 5 August 2026, by [section 42(3)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531288) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
+
+<a id="LMS1653840"></a>
+
+#### 53A Application of this Part
+
+This Part applies if a levy order specifies that a levy is to be administered by an RLA that is a territorial authority.
+
+<details><summary>Amendment history</summary>
+
+- Section 53A: inserted, on 5 August 2026, by [section 43](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531290) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
 
 <a id="LMS247603"></a>
 
@@ -1090,29 +1801,42 @@ If the monitor is not satisfied that the proposed annual levy resolution complie
 
 <a id="LMS242028"></a>
 
-#### 54 Who administers levy
+#### 54 Who administers levy under this Part
 
 (1) The responsible SPV is authorised to administer a levy that is authorised by a levy order.
 
-(2) However, the responsible levy authority must administer the levy on behalf of the responsible SPV in accordance with—
+(2) However, the RLA that is a territorial authority must administer the levy on behalf of the responsible SPV in accordance with—
 
 - (a) the levy order; and
 - (b) [subpart 2](#LMS242040); and
 - (c) a levy administration agreement entered into with the responsible SPV.
 
+<details><summary>Amendment history</summary>
+
+- Section 54 heading: amended, on 5 August 2026, by [section 66](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531378) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 54(2): amended, on 5 August 2026, by [section 66](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531378) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
+
 <a id="LMS272950"></a>
 
 #### 55 Levy administration agreement
 
-(1) The responsible levy authority and the responsible SPV must take all reasonable steps to enter into a levy administration agreement under which the responsible levy authority will administer a levy on behalf of the responsible SPV, including by assessing and collecting the levy and recovering unpaid levy.
+(1) The RLA that is a territorial authority and the responsible SPV must take all reasonable steps to enter into a levy administration agreement under which the RLA will administer a levy on behalf of the responsible SPV, including by assessing and collecting the levy and recovering unpaid levy.
 
 (2) The agreement must be consistent with this Part.
+
+<details><summary>Amendment history</summary>
+
+- Section 55(1): amended, on 5 August 2026, by [section 66](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531378) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
 
 <a id="LMS242032"></a>
 
 #### 56 When agreement not reached
 
-(1) If the responsible SPV and the responsible levy authority cannot agree on all terms of a levy administration agreement, they must refer the issue to the monitor.
+(1) If the responsible SPV and the RLA that is a territorial authority cannot agree on all terms of a levy administration agreement, they must refer the issue to the monitor.
 
 (2) The monitor must determine all outstanding terms of the agreement within 20 working days.
 
@@ -1120,6 +1844,12 @@ If the monitor is not satisfied that the proposed annual levy resolution complie
 
 - (a) as agreed between the parties, to the extent that they are agreed; and
 - (b) otherwise, as determined by the monitor.
+
+<details><summary>Amendment history</summary>
+
+- Section 56(1): amended, on 5 August 2026, by [section 66](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531378) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
 
 <a id="LMS272951"></a>
 
@@ -1130,15 +1860,17 @@ If the monitor is not satisfied that the proposed annual levy resolution complie
 - (a) there is an amount of levy unpaid for a rating unit or separate rating area; and
 - (b) rates for that rating unit or separate rating area have been paid.
 
-(2) The responsible levy authority—
+(2) The RLA that is a territorial authority—
 
-- (a) may notify the responsible SPV that the authority will not recover the unpaid levy; and
+- (a) may notify the responsible SPV that the RLA will not recover the unpaid levy; and
 - (b) on notifying the responsible SPV under paragraph (a), is not required to recover that unpaid levy on behalf of the SPV.
 
 <details><summary>Amendment history</summary>
 
 - Section 57(1)(a): amended, on 1 July 2021, by [section 57](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464715) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
 - Section 57(1)(b): amended, on 1 July 2021, by [section 57](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464715) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 57(2): amended, on 5 August 2026, by [section 66](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531378) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 57(2)(a): amended, on 5 August 2026, by [section 66](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531378) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
 
 </details>
 
@@ -1162,19 +1894,26 @@ If the monitor is not satisfied that the proposed annual levy resolution complie
 
 #### 59 Invalidity of levy not ground for refusal to pay levy
 
-A person must not refuse to pay a levy on the ground that the levy is invalid unless the person brings proceedings to challenge the validity of the levy on the ground that the responsible levy authority or the responsible SPV is not empowered to set or assess the levy on the particular rating unit or separate rating area.
+A person must not refuse to pay a levy on the ground that the levy is invalid unless the person brings proceedings to challenge the validity of the levy on the ground that the RLA that is a territorial authority or the responsible SPV is not empowered to set or assess the levy on the particular rating unit or separate rating area.
 
 2002 No 6 [s 60](../2002/6-local-government-rating-act-2002.md#DLM132717)
 
 <details><summary>Amendment history</summary>
 
+- Section 59: amended, on 5 August 2026, by [section 44](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531292) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
 - Section 59: amended, on 1 July 2021, by [section 59](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464717) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
 
 </details>
 
 <a id="LMS242040"></a>
 
-### Subpart 2 Responsible levy authority administers levy
+### Subpart 2 RLA that is territorial authority administers levy
+
+<details><summary>Amendment history</summary>
+
+- Subpart 2 heading: amended, on 5 August 2026, by [section 66](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531378) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
 
 ### Levy proceeds paid to responsible SPV
 
@@ -1182,9 +1921,36 @@ A person must not refuse to pay a levy on the ground that the levy is invalid un
 
 #### 60 Collected levy paid to responsible SPV
 
-(1) The responsible levy authority must pay to the responsible SPV all levy revenue that the authority collects, and all unpaid levy that the authority recovers, on behalf of the SPV under this subpart.
+(1) The RLA that is a territorial authority must pay to the responsible SPV all levy revenue that the RLA collects, and all unpaid levy that the RLA recovers, on behalf of the SPV under this subpart.
 
-(2) However, this obligation is subject to the terms of the levy administration agreement between the authority and the SPV.
+(2) However, this obligation is subject to the terms of the levy administration agreement between the RLA and the SPV.
+
+<details><summary>Amendment history</summary>
+
+- Section 60(1): amended, on 5 August 2026, by [section 66](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531378) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 60(2): amended, on 5 August 2026, by [section 66](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531378) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
+
+### Information sharing between water organisations and RLAs
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 5 August 2026, by [section 45](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531295) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
+
+<a id="LMS1653911"></a>
+
+#### 60A Water organisation to give information to RLA
+
+A water organisation must give to an RLA that is a territorial authority (**B**) all necessary information that B reasonably requests to enable B to administer a levy relating to water services infrastructure within B’s district.
+
+<details><summary>Amendment history</summary>
+
+- Section 60A: inserted, on 5 August 2026, by [section 45](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531295) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
 
 ### Rating information database and rating records
 
@@ -1192,7 +1958,7 @@ A person must not refuse to pay a levy on the ground that the levy is invalid un
 
 #### 61 Rating information database
 
-(1) The responsible levy authority must include in its rating information database levy-related information about rating units and separate rating areas in the levy area, including all information that relates to any rating unit or separate rating area that is required to—
+(1) The RLA that is a territorial authority must include in its rating information database levy-related information about rating units and separate rating areas in the levy area, including all information that relates to any rating unit or separate rating area that is required to—
 
 - (a) determine the category (if any) to which any rating unit or separate rating area belongs for setting a levy; and
 - (b) calculate the liability for a levy.
@@ -1213,6 +1979,7 @@ A person must not refuse to pay a levy on the ground that the levy is invalid un
 
 <details><summary>Amendment history</summary>
 
+- Section 61(1): amended, on 5 August 2026, by [section 66](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531378) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
 - Section 61(1): amended, on 1 July 2021, by [section 60(a)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464718) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
 - Section 61(1): amended, on 1 July 2021, by [section 60(b)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464718) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
 - Section 61(1)(a): amended, on 1 July 2021, by [section 60(b)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464718) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
@@ -1232,24 +1999,41 @@ A person must not refuse to pay a levy on the ground that the levy is invalid un
 (4) After considering the objection, the monitor must—
 
 - (a) determine whether the assessment was made in accordance with the levy order and the relevant annual levy resolution; and
-- (b) inform the objector and the responsible levy authority in writing of its decision; and
-- (c) if the assessment was not made in accordance with the levy order and the relevant annual levy resolution, direct the responsible levy authority to ensure that the assessment is corrected.
+- (b) inform the objector and the RLA that is a territorial authority in writing of its decision; and
+- (c) if the assessment was not made in accordance with the levy order and the relevant annual levy resolution, direct the RLA to ensure that the assessment is corrected.
 
 (5) The monitor must comply with subsection (4) no later than 30 working days after the day on which the objection is lodged with the monitor.
 
-(6) If directed by the monitor, the responsible levy authority must—
+(6) If directed by the monitor, the RLA must—
 
 - (a) correct the entry in the rating information database; and
 - (b) inform the levypayer that the correction has been made.
 
+<details><summary>Amendment history</summary>
+
+- Section 62(4)(b): amended, on 5 August 2026, by [section 66](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531378) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 62(4)(c): amended, on 5 August 2026, by [section 66](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531378) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 62(6): amended, on 5 August 2026, by [section 66](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531378) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
+
 <a id="LMS251706"></a>
 
-#### 63 Responsible SPV to give levy-related information to responsible levy authority
+#### 63 Responsible SPV to give levy-related information to RLA
 
-The responsible SPV must give to the responsible levy authority all levy-related information that—
+The responsible SPV must give to the RLA that is a territorial authority all levy-related information that—
 
-- (a) is necessary to enable the authority to keep and maintain its rating information database in accordance with [section 27](../2002/6-local-government-rating-act-2002.md#DLM132252) of the Local Government (Rating) Act 2002, as applied by this Act; and
-- (b) is not in the authority’s rating information database for rating purposes.
+- (a) is necessary to enable the RLA to keep and maintain its rating information database in accordance with [section 27](../2002/6-local-government-rating-act-2002.md#DLM132252) of the Local Government (Rating) Act 2002, as applied by this Act; and
+- (b) is not in the RLA’s rating information database for rating purposes.
+
+<details><summary>Amendment history</summary>
+
+- Section 63 heading: amended, on 5 August 2026, by [section 66](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531378) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 63: amended, on 5 August 2026, by [section 66](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531378) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 63(a): amended, on 5 August 2026, by [section 66](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531378) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 63(b): amended, on 5 August 2026, by [section 66](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531378) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
 
 <a id="LMS251860"></a>
 
@@ -1269,24 +2053,24 @@ The following sections of the [Local Government (Rating) Act 2002](../2002/6-loc
 
 #### 65 Rates records and objections, etc, to rates records
 
-(1) The responsible levy authority must include information relating to levy liability in the rates record for each rating unit and separate rating area in the levy area.
+(1) The RLA that is a territorial authority must include information relating to levy liability in the rates record for each rating unit and separate rating area in the levy area.
 
 (2) The sections of the [Local Government (Rating) Act 2002](../2002/6-local-government-rating-act-2002.md#DLM131393) that are set out in subsection (7) apply to that levy-related information (except that, in [section 37(3)](../2002/6-local-government-rating-act-2002.md#DLM132276) of that Act, the reference to [section 27(4)](../2002/6-local-government-rating-act-2002.md#DLM132252) must be read as a reference to that provision as applied by [section 61(2)(a)](#LMS250474) of this Act).
 
 (3) A levypayer may object to the levy-related information in a rates record on the ground that it is incorrectly recorded.
 
-(4) Objections must be lodged with the responsible levy authority.
+(4) Objections must be lodged with the RLA.
 
 (5) If an objection is lodged,—
 
-- (a) the responsible levy authority must notify the levypayer in writing of its decision on an objection; and
+- (a) the RLA must notify the levypayer in writing of its decision on an objection; and
 - (b) if the objection is upheld, correct the entry in the rates record accordingly.
 
-(6) If the responsible levy authority notifies the levypayer that the objection is not upheld,—
+(6) If the RLA notifies the levypayer that the objection is not upheld,—
 
 - (a) the levypayer may lodge the objection in writing with the monitor for reconsideration; and
-- (b) the monitor must reconsider the objection and notify the levypayer and the responsible levy authority in writing of its decision on the objection; and
-- (c) if the objection is upheld, the responsible levy authority must correct the entry in the rates record accordingly.
+- (b) the monitor must reconsider the objection and notify the levypayer and the RLA in writing of its decision on the objection; and
+- (c) if the objection is upheld, the RLA must correct the entry in the rates record accordingly.
 
 (7) For the purposes of subsection (2), the sections are—
 
@@ -1296,6 +2080,12 @@ The following sections of the [Local Government (Rating) Act 2002](../2002/6-loc
 
 <details><summary>Amendment history</summary>
 
+- Section 65(1): amended, on 5 August 2026, by [section 66](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531378) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 65(4): amended, on 5 August 2026, by [section 66](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531378) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 65(5)(a): amended, on 5 August 2026, by [section 66](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531378) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 65(6): amended, on 5 August 2026, by [section 66](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531378) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 65(6)(b): amended, on 5 August 2026, by [section 66](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531378) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 65(6)(c): amended, on 5 August 2026, by [section 66](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531378) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
 - Section 65(1): amended, on 1 July 2021, by [section 61](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464719) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
 
 </details>
@@ -1304,16 +2094,22 @@ The following sections of the [Local Government (Rating) Act 2002](../2002/6-loc
 
 #### 66 Correction of errors
 
-The responsible levy authority, whether or not an objection has been made, may correct an error in levy-related information in—
+The RLA that is a territorial authority, whether or not an objection has been made, may correct an error in levy-related information in—
 
 - (a) the rating information database; or
 - (b) a rates record.
+
+<details><summary>Amendment history</summary>
+
+- Section 66: amended, on 5 August 2026, by [section 66](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531378) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
 
 <a id="LMS272957"></a>
 
 #### 67 Amended levy assessment and recovery of additional levy
 
-(1) The sections of the [Local Government (Rating) Act 2002](../2002/6-local-government-rating-act-2002.md#DLM131393) that are set out in subsection (3) apply to the issue of an amended levy assessment by the responsible levy authority.
+(1) The sections of the [Local Government (Rating) Act 2002](../2002/6-local-government-rating-act-2002.md#DLM131393) that are set out in subsection (3) apply to the issue of an amended levy assessment by the RLA that is a territorial authority.
 
 (2) In applying those sections, a reference—
 
@@ -1327,23 +2123,31 @@ The responsible levy authority, whether or not an objection has been made, may c
 - (b) [section 41A](../2002/6-local-government-rating-act-2002.md#DLM132284) (amended assessment to give effect to objection to valuation under [Rating Valuations Act 1998](../1998/69-rating-valuations-act-1998.md#DLM427296)):
 - (c) [section 42](../2002/6-local-government-rating-act-2002.md#DLM132286) (recovery of additional rates in certain cases).
 
+<details><summary>Amendment history</summary>
+
+- Section 67(1): amended, on 5 August 2026, by [section 66](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531378) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
+
 ### Levy assessment and invoicing
 
 <a id="LMS251861"></a>
 
 #### 68 Assessment of levy liability
 
-(1) A responsible levy authority must assess the levy to be paid by a levypayer—
+(1) An RLA that is a territorial authority must assess the levy to be paid by a levypayer—
 
 - (a) in accordance with the levy order; and
 - (b) on the basis of the following information:
   - (i) the annual levy resolution for the levy year:
-  - (ii) levy-related information in the authority’s rating information database, corrected as at the end of the levy year immediately before the levy year for which the levy is assessed.
+  - (ii) levy-related information in the RLA’s rating information database, corrected as at the end of the levy year immediately before the levy year for which the levy is assessed.
 
 (2) The levy liability of a rating unit or separate rating area is not affected by a change to any factor (listed in [Schedule 3](../2002/6-local-government-rating-act-2002.md#DLM133537) of the Local Government (Rating) Act 2002, as applied by [section 33(5)](#LMS263964) of this Act) in relation to the rating unit or separate rating area during the levy year for which the levy is assessed.
 
 <details><summary>Amendment history</summary>
 
+- Section 68(1): amended, on 5 August 2026, by [section 66](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531378) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 68(1)(b)(ii): amended, on 5 August 2026, by [section 66](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531378) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
 - Section 68(2): amended, on 1 July 2021, by [section 62(a)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464720) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
 - Section 68(2): amended, on 1 July 2021, by [section 62(b)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464720) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
 
@@ -1351,13 +2155,15 @@ The responsible levy authority, whether or not an objection has been made, may c
 
 <a id="LMS341009"></a>
 
-#### 69 When responsible levy authority must treat 2 or more rating units as 1 unit for assessing levy
+#### 69 When RLA must treat 2 or more rating units as 1 unit for assessing levy
 
-The responsible levy authority must treat 2 or more rating units as 1 unit for assessing levy if the rating units are treated as 1 unit under [section 20](../2002/6-local-government-rating-act-2002.md#DLM132233) or [20A](../2002/6-local-government-rating-act-2002.md#LMS515228) of the Local Government (Rating) Act 2002.
+The RLA that is a territorial authority must treat 2 or more rating units as 1 unit for assessing levy if the rating units are treated as 1 unit under [section 20](../2002/6-local-government-rating-act-2002.md#DLM132233) or [20A](../2002/6-local-government-rating-act-2002.md#LMS515228) of the Local Government (Rating) Act 2002.
 
 <details><summary>Amendment history</summary>
 
 - Section 69: replaced, on 1 July 2021, by [section 63](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464722) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 69 heading: amended, on 5 August 2026, by [section 66](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531378) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 69: amended, on 5 August 2026, by [section 66](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531378) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
 
 </details>
 
@@ -1365,16 +2171,18 @@ The responsible levy authority must treat 2 or more rating units as 1 unit for a
 
 #### 70 Levy assessment notified to levypayer
 
-(1) A responsible levy authority must give to a levypayer in the levy area notice of the levypayer’s liability for a levy on a rating unit or separate rating area—
+(1) An RLA that is a territorial authority must give to a levypayer in the levy area notice of the levypayer’s liability for a levy on a rating unit or separate rating area—
 
 - (a) by including it in a rates assessment delivered under [section 44](../2002/6-local-government-rating-act-2002.md#DLM132293) of the Local Government (Rating) Act 2002; or
 - (b) by agreement with the responsible SPV, as a separate notice of assessment.
 
-(2) A levypayer is liable for the levy on a rating unit or separate rating area when the responsible levy authority delivers the notice of levy liability to the levypayer.
+(2) A levypayer is liable for the levy on a rating unit or separate rating area when the RLA delivers the notice of levy liability to the levypayer.
 
 <details><summary>Amendment history</summary>
 
+- Section 70(1): amended, on 5 August 2026, by [section 66](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531378) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
 - Section 70(1): amended, on 1 July 2021, by [section 64](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464723) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 70(2): amended, on 5 August 2026, by [section 66](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531378) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
 - Section 70(2): amended, on 1 July 2021, by [section 64](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464723) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
 
 </details>
@@ -1383,7 +2191,7 @@ The responsible levy authority must treat 2 or more rating units as 1 unit for a
 
 #### 71 Information in levy assessment
 
-(1) This section sets out the levy liability information that the responsible levy authority must include in a levy assessment.
+(1) This section sets out the levy liability information that the RLA that is a territorial authority must include in a levy assessment.
 
 (2) The following sections of the [Local Government (Rating) Act 2002](../2002/6-local-government-rating-act-2002.md#DLM131393) apply to a rates assessment that includes levy liability:
 
@@ -1392,6 +2200,7 @@ The responsible levy authority must treat 2 or more rating units as 1 unit for a
 
 <details><summary>Amendment history</summary>
 
+- Section 71(1): amended, on 5 August 2026, by [section 66](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531378) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
 - Section 71(2): replaced, on 1 July 2021, by [section 65](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464724) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
 
 </details>
@@ -1400,16 +2209,24 @@ The responsible levy authority must treat 2 or more rating units as 1 unit for a
 
 #### 72 Levy invoice
 
-(1) The responsible levy authority must deliver to a levypayer a levy invoice for a period for which levy payment is due, and [section 46](../2002/6-local-government-rating-act-2002.md#DLM132297) (rates invoice) of the Local Government (Rating) Act 2002 applies to the levy invoice.
+(1) The RLA that is a territorial authority must deliver to a levypayer a levy invoice for a period for which levy payment is due, and [section 46](../2002/6-local-government-rating-act-2002.md#DLM132297) (rates invoice) of the Local Government (Rating) Act 2002 applies to the levy invoice.
 
-(2) The authority may deliver the levy invoice—
+(2) The RLA may deliver the levy invoice—
 
 - (a) by including it in a rates invoice delivered under [section 46](../2002/6-local-government-rating-act-2002.md#DLM132297) of the Local Government (Rating) Act 2002; or
 - (b) by agreement with the responsible SPV, as a separate invoice delivered under [section 46(4) and (5)](../2002/6-local-government-rating-act-2002.md#DLM132297) of the Local Government (Rating) Act 2002.
 
 (3) A levy invoice must include the name and address of the responsible SPV.
 
-(4) The authority must ensure that a rates invoice clearly distinguishes a levy from rates.
+(4) The RLA must ensure that a rates invoice clearly distinguishes a levy from rates.
+
+<details><summary>Amendment history</summary>
+
+- Section 72(1): amended, on 5 August 2026, by [section 66](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531378) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 72(2): amended, on 5 August 2026, by [section 66](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531378) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 72(4): amended, on 5 August 2026, by [section 66](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531378) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
 
 <a id="LMS251866"></a>
 
@@ -1444,7 +2261,13 @@ The following sections of the [Local Government (Rating) Act 2002](../2002/6-loc
 - (a) [section 52](../2002/6-local-government-rating-act-2002.md#DLM132704) (payment of rates):
 - (b) [section 54](../2002/6-local-government-rating-act-2002.md#DLM132706) (power not to collect small amounts).
 
-(2) [Section 54](../2002/6-local-government-rating-act-2002.md#DLM132706) of the Local Government (Rating) Act 2002 applies in relation to the combined amount of rates and levy to be collected, and the responsible levy authority must inform the responsible SPV of any amounts of levy not collected under that section.
+(2) [Section 54](../2002/6-local-government-rating-act-2002.md#DLM132706) of the Local Government (Rating) Act 2002 applies in relation to the combined amount of rates and levy to be collected, and the RLA that is a territorial authority must inform the responsible SPV of any amounts of levy not collected under that section.
+
+<details><summary>Amendment history</summary>
+
+- Section 74(2): amended, on 5 August 2026, by [section 66](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531378) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
 
 ### Penalties
 
@@ -1452,11 +2275,18 @@ The following sections of the [Local Government (Rating) Act 2002](../2002/6-loc
 
 #### 75 Penalties for unpaid levy
 
-(1) The responsible levy authority may impose penalties in addition to a levy that is not paid by the due date.
+(1) The RLA that is a territorial authority may impose penalties in addition to a levy that is not paid by the due date.
 
-(2) The amount of the penalty is the amount of penalty authorised by the authority in relation to unpaid rates under [section 57](../2002/6-local-government-rating-act-2002.md#DLM132713) of the Local Government (Rating) Act 2002.
+(2) The amount of the penalty is the amount of penalty authorised by the RLA in relation to unpaid rates under [section 57](../2002/6-local-government-rating-act-2002.md#DLM132713) of the Local Government (Rating) Act 2002.
 
 (3) [Section 58](../2002/6-local-government-rating-act-2002.md#DLM132714) (imposition of penalty) of the Local Government (Rating) Act 2002 applies to those penalties.
+
+<details><summary>Amendment history</summary>
+
+- Section 75(1): amended, on 5 August 2026, by [section 66](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531378) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 75(2): amended, on 5 August 2026, by [section 66](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531378) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
 
 ### Remission and postponement of levy
 
@@ -1464,24 +2294,29 @@ The following sections of the [Local Government (Rating) Act 2002](../2002/6-loc
 
 #### 76 Levy remission and levy postponement policies
 
-(1) The responsible SPV and the responsible levy authority must take all reasonable steps to agree on the terms of a levy remission policy and a levy postponement policy for the purposes of this Act.
+(1) The responsible SPV and the RLA that is a territorial authority must take all reasonable steps to agree on the terms of a levy remission policy and a levy postponement policy for the purposes of this Act.
 
-(2) A levy remission policy may provide that there is to be no remission of levy, and a levy postponement policy may provide that there is to be no postponement of the requirement to pay a levy.
+(2) A levy remission policy and a levy postponement policy must be consistent with any parameters or conditions, or both, specified in the levy order.
 
-(3) A levy remission policy must not contain any provision in relation to development contributions or financial contributions previously received by the responsible levy authority (*see* [sections 94 to 98](#LMS284252)).
+(3) If it is not inconsistent with any parameters or conditions specified in the levy order,—
 
-(4) The responsible SPV must give a copy of its levy remission policy and levy postponement policy to—
+- (a) a levy remission policy may provide that there is to be no remission of levy:
+- (b) a levy postponement policy may provide that there is to be no postponement of the requirement to pay a levy.
+
+(4) A levy remission policy must not contain any provision in relation to previous contributions if [section 94](#LMS284252) applies.
+
+(5) The responsible SPV must give a copy of its levy remission policy and levy postponement policy to—
 
 - (a) the monitor; and
-- (b) the responsible levy authority.
+- (b) the RLA.
 
-(5) The monitor must publish the policies.
+(6) The monitor must publish the policies.
 
-(6) The responsible levy authority must also publish the policies.
+(7) The RLA must also publish the policies.
 
 <details><summary>Amendment history</summary>
 
-- Section 76(3): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 76: replaced, on 5 August 2026, by [section 46](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531296) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
 
 </details>
 
@@ -1489,19 +2324,21 @@ The following sections of the [Local Government (Rating) Act 2002](../2002/6-loc
 
 #### 77 Levy remission and levy postponement policies relating to Maori freehold land
 
-(1) For the purpose of agreeing on the terms of a levy remission policy or a levy postponement policy (or agreeing not to have 1 or either of those policies) in relation to rating units or separate rating areas located on Maori freehold land, the responsible SPV and the responsible levy authority must have regard to the matters and objectives set out in [Schedule 11](../2002/84-local-government-act-2002.md#DLM176082) of the Local Government Act 2002, which applies with all necessary modifications.
+(1) For the purpose of agreeing on the terms of a levy remission policy or a levy postponement policy (or agreeing not to have 1 or either of those policies) in relation to rating units or separate rating areas located on Maori freehold land, the responsible SPV and the RLA that is a territorial authority must have regard to the matters and objectives set out in [Schedule 11](../2002/84-local-government-act-2002.md#DLM176082) of the Local Government Act 2002, which applies with all necessary modifications.
 
 (1A) [Section 114A](../2002/6-local-government-rating-act-2002.md#LMS485513) of the Local Government (Rating) Act 2002 (remission of rates for Maori freehold land under development) applies to a levy under this Act.
 
-(1B) However, the responsible levy authority may remit a levy under [section 114A](../2002/6-local-government-rating-act-2002.md#LMS485513) of the Local Government (Rating) Act 2002 only with the consent of the responsible SPV.
+(1B) However, the RLA may remit a levy under [section 114A](../2002/6-local-government-rating-act-2002.md#LMS485513) of the Local Government (Rating) Act 2002 only with the consent of the responsible SPV.
 
 (2) In this section, **Maori freehold land** has the same meaning as in [section 11(2)](#LMS284320).
 
 <details><summary>Amendment history</summary>
 
+- Section 77(1): amended, on 5 August 2026, by [section 66](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531378) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
 - Section 77(1): amended, on 1 July 2021, by [section 67(1)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464726) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
 - Section 77(1A): inserted, on 13 April 2021, by [section 67(2)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464726) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
 - Section 77(1B): inserted, on 13 April 2021, by [section 67(2)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464726) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 77(1B): amended, on 5 August 2026, by [section 66](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531378) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
 
 </details>
 
@@ -1509,18 +2346,21 @@ The following sections of the [Local Government (Rating) Act 2002](../2002/6-loc
 
 #### 78 Remission of levy
 
-(1) The responsible levy authority must remit all or part of the levy on a rating unit or separate rating area in accordance with the levy remission policy agreed under [section 76](#LMS271619).
+(1) The RLA that is a territorial authority must remit all or part of the levy on a rating unit or separate rating area in accordance with the levy remission policy agreed under [section 76](#LMS271619) (unless the policy does not allow remission).
 
-(2) The authority must give notice to the levypayer identifying the remitted levy.
+(2) The RLA must give notice to the levypayer identifying the remitted levy.
 
-(3) The authority must record the remitted levy—
+(3) The RLA must record the remitted levy—
 
 - (a) on the rates record for the rating unit or separate rating area as paid on the due date; and
 - (b) in accounting documents as paid by the responsible SPV on behalf of the levypayer in accordance with the relevant objective in the remission policy.
 
 <details><summary>Amendment history</summary>
 
+- Section 78(1): amended, on 5 August 2026, by [section 66](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531378) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
 - Section 78(1): amended, on 1 July 2021, by [section 68](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464727) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 78(2): amended, on 5 August 2026, by [section 66](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531378) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 78(3): amended, on 5 August 2026, by [section 66](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531378) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
 - Section 78(3)(a): amended, on 1 July 2021, by [section 68](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464727) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
 
 </details>
@@ -1529,9 +2369,9 @@ The following sections of the [Local Government (Rating) Act 2002](../2002/6-loc
 
 #### 79 Postponement of requirement to pay levy
 
-(1) The responsible levy authority must postpone the requirement to pay all or part of the levy on a rating unit in accordance with the levy postponement policy agreed under [section 76](#LMS271619).
+(1) The RLA that is a territorial authority must postpone the requirement to pay all or part of the levy on a rating unit in accordance with the levy postponement policy agreed under [section 76](#LMS271619) (unless the policy does not allow postponement).
 
-(2) The authority must give notice to the levypayer—
+(2) The RLA must give notice to the levypayer—
 
 - (a) identifying the postponed levy; and
 - (b) stating when, or in which circumstances, the levy will become payable.
@@ -1543,6 +2383,13 @@ The following sections of the [Local Government (Rating) Act 2002](../2002/6-loc
 - (a) [section 88](../2002/6-local-government-rating-act-2002.md#DLM132762) (postponement fee may be added to postponed rates):
 - (b) [section 89](../2002/6-local-government-rating-act-2002.md#DLM132763) (recording postponed rates):
 - (c) [section 90](../2002/6-local-government-rating-act-2002.md#DLM132765) (postponed rates may be registered as charge on rating unit), except that section 90(3)(a) applies as if it referred to the chief executive or other authorised officer of the responsible SPV.
+
+<details><summary>Amendment history</summary>
+
+- Section 79(1): amended, on 5 August 2026, by [section 66](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531378) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 79(2): amended, on 5 August 2026, by [section 66](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531378) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
 
 ### Write-off of levy
 
@@ -1559,9 +2406,9 @@ The following sections of the [Local Government (Rating) Act 2002](../2002/6-loc
 (1) This section applies if—
 
 - (a) there is an unpaid levy under this Act in respect of a rating unit or separate rating area; and
-- (b) the chief executive of the responsible levy authority intends to write off rates in respect of that unit or separate rating area under [section 90A](../2002/6-local-government-rating-act-2002.md#LMS485650) or [90B](../2002/6-local-government-rating-act-2002.md#LMS485651) of the Local Government (Rating) Act 2002.
+- (b) the chief executive of the RLA that is a territorial authority intends to write off rates in respect of that unit or separate rating area under [section 90A](../2002/6-local-government-rating-act-2002.md#LMS485650) or [90B](../2002/6-local-government-rating-act-2002.md#LMS485651) of the Local Government (Rating) Act 2002.
 
-(2) The responsible levy authority must notify the responsible SPV—
+(2) The RLA must notify the responsible SPV—
 
 - (a) that the chief executive will write off the rates; and
 - (b) whether the chief executive is doing so on an application under [section 90A(2)(b)](../2002/6-local-government-rating-act-2002.md#LMS485650) of the Local Government (Rating) Act 2002.
@@ -1579,6 +2426,8 @@ The following sections of the [Local Government (Rating) Act 2002](../2002/6-loc
 <details><summary>Amendment history</summary>
 
 - Section 79A: inserted, on 1 July 2021, by [section 69](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464730) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 79A(1)(b): amended, on 5 August 2026, by [section 66](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531378) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 79A(2): amended, on 5 August 2026, by [section 66](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531378) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
 
 </details>
 
@@ -1588,13 +2437,27 @@ The following sections of the [Local Government (Rating) Act 2002](../2002/6-loc
 
 #### 80 Recovery under Local Government (Rating) Act 2002
 
-The responsible levy authority may recover unpaid levy under [sections 61](../2002/6-local-government-rating-act-2002.md#DLM132719), [62](../2002/6-local-government-rating-act-2002.md#DLM132720), [75A](../2002/6-local-government-rating-act-2002.md#LMS391652), [75B](../2002/6-local-government-rating-act-2002.md#LMS391653), [83A](../2002/6-local-government-rating-act-2002.md#LMS391664), [83B](../2002/6-local-government-rating-act-2002.md#LMS391669), and [84](../2002/6-local-government-rating-act-2002.md#DLM132752) of the Local Government (Rating) Act 2002.
+(1) The RLA that is a territorial authority may recover unpaid levy under [sections 61](../2002/6-local-government-rating-act-2002.md#DLM132719), [62](../2002/6-local-government-rating-act-2002.md#DLM132720), [75A](../2002/6-local-government-rating-act-2002.md#LMS391652), [75B](../2002/6-local-government-rating-act-2002.md#LMS391653), [75C](../2002/6-local-government-rating-act-2002.md#LMS1653591), [83A](../2002/6-local-government-rating-act-2002.md#LMS391664), [83B](../2002/6-local-government-rating-act-2002.md#LMS391669), and [84](../2002/6-local-government-rating-act-2002.md#DLM132752) of the Local Government (Rating) Act 2002 (and those provisions apply for that purpose with all necessary modifications).
+
+(2) Despite [section 75A(2)](../2002/6-local-government-rating-act-2002.md#LMS391652) of the Local Government (Rating) Act 2002, the RLA may not take recovery action under [sections 67 to 71](../2002/6-local-government-rating-act-2002.md#DLM132727) of that Act for an unpaid levy on protected Māori land.
+
+<details><summary>Amendment history</summary>
+
+- Section 80: replaced, on 5 August 2026, by [section 47](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531297) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
 
 <a id="LMS258094"></a>
 
 #### 81 Recovery action in relation to Maori freehold land
 
-The responsible levy authority may take recovery action in relation to unpaid levy and unpaid rates payable on Maori freehold land and the provisions of [Part 4](../2002/6-local-government-rating-act-2002.md#DLM132768) of the Local Government (Rating) Act 2002 apply to that recovery.
+The RLA that is a territorial authority may take recovery action in relation to unpaid levy and unpaid rates payable on Maori freehold land and the provisions of [Part 4](../2002/6-local-government-rating-act-2002.md#DLM132768) of the Local Government (Rating) Act 2002 apply to that recovery.
+
+<details><summary>Amendment history</summary>
+
+- Section 81: amended, on 5 August 2026, by [section 66](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531378) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
 
 <a id="LMS247994"></a>
 
@@ -1602,34 +2465,36 @@ The responsible levy authority may take recovery action in relation to unpaid le
 
 <a id="LMS242037"></a>
 
-#### 82 Recovery action generally
+#### 82 Responsible SPV may take recovery action in relation to unpaid levy
 
-(1) The responsible SPV may take recovery action under [Part 3](../2002/6-local-government-rating-act-2002.md#DLM132288) of the Local Government (Rating) Act 2002 in relation to unpaid levy if the responsible levy authority informs the SPV under [section 57(2)(a)](#LMS272951) that the authority will not recover that unpaid levy.
+(1) The responsible SPV may take recovery action under [Part 3](../2002/6-local-government-rating-act-2002.md#DLM132288) of the Local Government (Rating) Act 2002 (the **2002 Act**) in relation to an unpaid levy if—
 
-(2) The following sections of the [Local Government (Rating) Act 2002](../2002/6-local-government-rating-act-2002.md#DLM131393), as further modified in accordance with [sections 83 to 85](#LMS273021) of this Act, apply to that recovery:
+- (a) the RLA that is a territorial authority informs the SPV under [section 57(2)(a)](#LMS272951) that the RLA will not recover that unpaid levy; or
+- (b) the unpaid levy remains unpaid for 4 months after the due date for payment.
 
-- (a) [section 61](../2002/6-local-government-rating-act-2002.md#DLM132719) (default by person other than owner):
-- (b) [section 62](../2002/6-local-government-rating-act-2002.md#DLM132720) (recovery of rates if owner in default):
-- (ba) [section 62A](../2002/6-local-government-rating-act-2002.md#LMS483982) (person actually using certain abandoned general land liable for rates):
-- (c) [section 63](../2002/6-local-government-rating-act-2002.md#DLM132722) (legal proceedings to recover rates):
-- (d) [section 64](../2002/6-local-government-rating-act-2002.md#DLM132723) (service of summons):
-- (e) [section 65](../2002/6-local-government-rating-act-2002.md#DLM132724) (limitation of time for recovery of rates):
-- (f) [section 66](../2002/6-local-government-rating-act-2002.md#DLM132725) (registration of charging order for judgment for rates):
-- (g) [section 67](../2002/6-local-government-rating-act-2002.md#DLM132727) (enforcement of judgment):
-- (h) [section 68](../2002/6-local-government-rating-act-2002.md#DLM132729) (rating sale or lease):
-- (i) [section 69](../2002/6-local-government-rating-act-2002.md#DLM132730) (service of notice):
-- (j) [section 70](../2002/6-local-government-rating-act-2002.md#DLM132731) (rating unit may be sold or leased):
-- (k) [section 71](../2002/6-local-government-rating-act-2002.md#DLM132732) (how rating sale or lease must be conducted):
-- (l) [section 72](../2002/6-local-government-rating-act-2002.md#DLM132733) (further powers and duties of Registrar):
-- (m) [section 73](../2002/6-local-government-rating-act-2002.md#DLM132734) (execution of documents for rating sale or lease):
-- (n) [section 74](../2002/6-local-government-rating-act-2002.md#DLM132735) (presumption of valid rating sale or lease):
-- (o) [section 75](../2002/6-local-government-rating-act-2002.md#DLM132736) (application of proceeds of rating sale or lease):
-- (p) [section 76](../2002/6-local-government-rating-act-2002.md#DLM132739) (application of balance of proceeds):
-- (q) [section 84](../2002/6-local-government-rating-act-2002.md#DLM132752) (Crown land held on lease or licence).
+(2) [Sections 61 to 74](../2002/6-local-government-rating-act-2002.md#DLM132719), [75B to 76](../2002/6-local-government-rating-act-2002.md#LMS391653), [84](../2002/6-local-government-rating-act-2002.md#DLM132752), and [96](../2002/6-local-government-rating-act-2002.md#DLM132782) of the 2002 Act apply, with all necessary modifications, to the responsible SPV, except—
+
+- (a) [section 63(1)](../2002/6-local-government-rating-act-2002.md#DLM132722) of the 2002 Act is to be read as if it authorised proceedings to be commenced under [section 82(1)(a) or (b)](#LMS242037) of this Act; and
+- (b) the SPV may not take recovery action under [sections 67 to 71](../2002/6-local-government-rating-act-2002.md#DLM132727) of the 2002 Act for an unpaid levy on protected Māori land.
 
 <details><summary>Amendment history</summary>
 
-- Section 82(2)(ba): inserted, on 13 April 2021, by [section 70](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464731) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 82: replaced, on 5 August 2026, by [section 48](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531301) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
+
+<a id="LMS1653866"></a>
+
+#### 82A Responsible SPV to notify recovery action taken
+
+If the responsible SPV takes recovery action under [section 82(1)(a) or (b)](#LMS242037), it must notify the following within 10 working days after making the decision to commence the action:
+
+- (a) the RLA that is a territorial authority:
+- (b) the monitor.
+
+<details><summary>Amendment history</summary>
+
+- Section 82A: inserted, on 5 August 2026, by [section 48](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531301) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
 
 </details>
 
@@ -1637,35 +2502,25 @@ The responsible levy authority may take recovery action in relation to unpaid le
 
 #### 83 Legal proceedings to recover levy
 
-(1) A responsible SPV may commence proceedings to recover as a debt due a levy that remains unpaid for 4 months after the due date for payment.
-
-(2) [Sections 62A to 76](../2002/6-local-government-rating-act-2002.md#LMS483982) (other than [sections 75 to 75B](../2002/6-local-government-rating-act-2002.md#DLM132736)) of the Local Government (Rating) Act 2002 apply to those proceedings.
-
-(3) [Section 84](#LMS273022) of this Act applies instead of [sections 75 to 75B](../2002/6-local-government-rating-act-2002.md#DLM132736) of the Local Government (Rating) Act 2002.
-
 <details><summary>Amendment history</summary>
 
-- Section 83(2): amended, on 13 April 2021, by [section 71](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464732) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 83: repealed, on 5 August 2026, by [section 49](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531302) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS273022"></a>
 
 #### 84 Application of proceeds of rating sale or lease that involves levy
 
-(1) This section applies to the proceeds of a sale or lease under [section 71 or 72](../2002/6-local-government-rating-act-2002.md#DLM132732) of the Local Government (Rating) Act 2002.
+<details><summary>Amendment history</summary>
 
-(2) Those proceeds must be applied in the following order:
+- Section 84: repealed, on 5 August 2026, by [section 50](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531303) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
 
-- (a) the Registrar’s fee (unless the fee has already been paid):
-- (b) the judgment, and any interest, costs, and disbursements:
-- (c) any other unsatisfied judgment for a levy for the same rating unit, with any interest, costs, and disbursements:
-- (d) any other levy due at the date of the sale or lease of the same rating unit, whether or not that levy is still recoverable under [section 65](../2002/6-local-government-rating-act-2002.md#DLM132724) of the Local Government (Rating) Act 2002 (including, in the case of a lease, the levy (if any) that is or becomes due on the unit from the person on whose behalf the unit was leased while the Registrar received rents from it):
-- (e) any encumbrance on the rating unit:
-- (f) any other unsatisfied judgment for a levy on other rating units in the district (if the person against whom the judgment is entered is the levypayer of other rating units), with any interest, costs, and disbursements:
-- (g) any other levy due at the date of the sale or lease for other rating units owned by that person, whether or not the other levy is outside the period of limitation specified in [section 65](../2002/6-local-government-rating-act-2002.md#DLM132724) of the Local Government (Rating) Act 2002.
+</details>
 
-(3) For the purposes of subsection (2)(d), if levies are imposed under more than 1 levy order, the proceeds of sale that are applied to the levies must be applied in the order in which those orders were made.
+*\[Repealed\]*
 
 <a id="LMS258066"></a>
 
@@ -1675,9 +2530,558 @@ The responsible SPV may take recovery action in relation to unpaid levy payable 
 
 <a id="LMS251224"></a>
 
-#### 86 Responsible levy authority must give information to responsible SPV
+#### 86 RLA must give information to responsible SPV
 
-The responsible levy authority must make available to the responsible SPV all information necessary to enable the SPV to recover unpaid levy under this subpart.
+The RLA that is a territorial authority must make available to the responsible SPV all information necessary to enable the SPV to recover unpaid levy under this subpart.
+
+<details><summary>Amendment history</summary>
+
+- Section 86 heading: amended, on 5 August 2026, by [section 66](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531378) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 86: amended, on 5 August 2026, by [section 66](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531378) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
+
+<a id="LMS1653908"></a>
+
+## Part 3A Administration of levy when RLA is water organisation
+
+<details><summary>Amendment history</summary>
+
+- Part 3A: inserted, on 5 August 2026, by [section 51](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531339) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
+
+<a id="LMS1653870"></a>
+
+#### 86A Outline of this Part
+
+(1) This Part describes how a levy that is authorised under a levy order is administered when the RLA is a water organisation.
+
+(2) [Subpart 1](#LMS1653877) provides for who is responsible for administering the levy.
+
+(3) [Subpart 2](#LMS1653904) describes how the RLA administers the levy on behalf of the responsible SPV, including by recovering an unpaid levy.
+
+(4) [Subpart 3](#LMS1653907) describes how the responsible SPV recovers an unpaid levy in specified circumstances.
+
+<details><summary>Amendment history</summary>
+
+- Section 86A: inserted, on 5 August 2026, by [section 51](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531339) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
+
+<a id="LMS1653871"></a>
+
+#### 86B Application of this Part
+
+This Part applies if a levy order specifies that a levy is to be administered by an RLA that is a water organisation.
+
+<details><summary>Amendment history</summary>
+
+- Section 86B: inserted, on 5 August 2026, by [section 51](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531339) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
+
+<a id="LMS1653877"></a>
+
+### Subpart 1 Who administers levy
+
+<details><summary>Amendment history</summary>
+
+- Subpart 1: inserted, on 5 August 2026, by [section 51](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531339) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
+
+<a id="LMS1653872"></a>
+
+#### 86C Who administers levy under this Part
+
+(1) The responsible SPV is authorised to administer a levy that is authorised by a levy order.
+
+(2) However, the RLA that is a water organisation must administer the levy on behalf of the responsible SPV in accordance with—
+
+- (a) the levy order; and
+- (b) [subpart 2](#LMS1653904); and
+- (c) a levy administration agreement entered into with the responsible SPV.
+
+<details><summary>Amendment history</summary>
+
+- Section 86C: inserted, on 5 August 2026, by [section 51](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531339) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
+
+<a id="LMS1653873"></a>
+
+#### 86D Levy administration agreement between RLA that is water organisation and SPV
+
+(1) The RLA that is a water organisation and the responsible SPV must take all reasonable steps to enter into a levy administration agreement under which the RLA will administer a levy on behalf of the responsible SPV, including by assessing and collecting the levy and recovering unpaid levy.
+
+(2) The agreement must be consistent with this Part.
+
+<details><summary>Amendment history</summary>
+
+- Section 86D: inserted, on 5 August 2026, by [section 51](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531339) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
+
+<a id="LMS1653874"></a>
+
+#### 86E When agreement not reached between RLA that is water organisation and SPV
+
+(1) If the RLA that is a water organisation and the responsible SPV cannot agree on all terms of a levy administration agreement, they must refer the issue to the monitor.
+
+(2) The monitor must determine all outstanding terms of the agreement within 20 working days.
+
+(3) The terms of the agreement are—
+
+- (a) as agreed between the parties, to the extent that they are agreed; and
+- (b) otherwise, as determined by the monitor.
+
+<details><summary>Amendment history</summary>
+
+- Section 86E: inserted, on 5 August 2026, by [section 51](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531339) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
+
+<a id="LMS1653875"></a>
+
+#### 86F When RLA that is water organisation is not required to recover unpaid levy
+
+(1) This section applies if—
+
+- (a) there is an amount of levy unpaid for a property or Māori land; and
+- (b) water services charges set under [section 86](../2025/42-local-government-water-services-act-2025.md#LMS1004371) of the Local Government (Water Services) Act 2025, or charges set by an Auckland water organisation, for that property or Māori land have been paid.
+
+(2) The RLA that is a water organisation—
+
+- (a) may notify the responsible SPV that the authority will not recover the unpaid levy; and
+- (b) on notifying the responsible SPV under paragraph (a), is not required to recover that unpaid levy on behalf of the SPV.
+
+<details><summary>Amendment history</summary>
+
+- Section 86F: inserted, on 5 August 2026, by [section 51](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531339) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
+
+<a id="LMS1653876"></a>
+
+#### 86G Invalidity of levy not ground for refusal to pay levy to RLA that is water organisation or SPV
+
+A person must not refuse to pay a levy on the ground that the levy is invalid unless the person brings proceedings to challenge the validity of the levy on the ground that the RLA that is a water organisation or the responsible SPV is not empowered to set or assess the levy on the particular property or Māori land.
+
+<details><summary>Amendment history</summary>
+
+- Section 86G: inserted, on 5 August 2026, by [section 51](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531339) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
+
+<a id="LMS1653904"></a>
+
+### Subpart 2 RLA that is water organisation administers levy
+
+<details><summary>Amendment history</summary>
+
+- Subpart 2: inserted, on 5 August 2026, by [section 51](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531339) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
+
+### Levy proceeds paid to responsible SPV
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 5 August 2026, by [section 51](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531339) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
+
+<a id="LMS1653879"></a>
+
+#### 86H Levy collected by RLA that is water organisation to be paid to responsible SPV
+
+(1) The RLA that is a water organisation must pay to the responsible SPV all levy revenue that the RLA collects, and all unpaid levies that the RLA recovers, on behalf of the SPV under this subpart.
+
+(2) However, that obligation is subject to the terms of the levy administration agreement between the RLA and the SPV.
+
+<details><summary>Amendment history</summary>
+
+- Section 86H: inserted, on 5 August 2026, by [section 51](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531339) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
+
+### Sharing of information
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 5 August 2026, by [section 51](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531339) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
+
+<a id="LMS1653883"></a>
+
+#### 86I Territorial authority to give rating information to RLA that is water organisation
+
+(1) A territorial authority (**A**) must give to an RLA that is a water organisation (**B**) all rating information from A’s rating information database that B reasonably requests to enable B to administer a levy relating to water services infrastructure within A’s district.
+
+(2) A must notify B of any corrections that A makes in the rating information database to the information provided to B.
+
+<details><summary>Amendment history</summary>
+
+- Section 86I: inserted, on 5 August 2026, by [section 51](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531339) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
+
+<a id="LMS1653884"></a>
+
+#### 86J Rating information that may not be withheld
+
+(1) This section applies to a territorial authority that—
+
+- (a) has removed particulars from its rating information database under [section 28C(3)](../2002/6-local-government-rating-act-2002.md#DLM132260) of the Local Government (Rating) Act 2002; and
+- (b) has not restored the particulars under [section 28C(4)](../2002/6-local-government-rating-act-2002.md#DLM132260) of that Act.
+
+(2) The territorial authority—
+
+- (a) must provide, if requested by an RLA that is a water organisation, information that the territorial authority holds but has been removed from the database; and
+- (b) may not withhold any particulars that remain removed from its rating information database under [section 28C(3)](../2002/6-local-government-rating-act-2002.md#DLM132260) of the Local Government (Rating) Act 2002.
+
+(3) The RLA may make the request to enable it to administer a levy relating to water services infrastructure within the territorial authority’s district.
+
+<details><summary>Amendment history</summary>
+
+- Section 86J: inserted, on 5 August 2026, by [section 51](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531339) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
+
+<a id="LMS1653885"></a>
+
+#### 86K Responsible SPV to give levy-related information to RLA that is water organisation
+
+The responsible SPV must give to the RLA that is a water organisation all levy-related information that is necessary to enable the RLA to administer the levy.
+
+<details><summary>Amendment history</summary>
+
+- Section 86K: inserted, on 5 August 2026, by [section 51](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531339) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
+
+<a id="LMS1653886"></a>
+
+#### 86L RLA that is water organisation to give territorial authority information for purposes of land information memoranda
+
+(1) This section is for the purposes of a territorial authority issuing a land information memorandum under the [Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241).
+
+(2) The RLA that is a water organisation must give to the territorial authority information about—
+
+- (a) the levy period; and
+- (b) how liability for the levy is assessed; and
+- (c) amounts of any unpaid levy.
+
+<details><summary>Amendment history</summary>
+
+- Section 86L: inserted, on 5 August 2026, by [section 51](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531339) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
+
+### Correction of errors and recovery of additional levy
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 5 August 2026, by [section 51](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531339) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
+
+<a id="LMS1653888"></a>
+
+#### 86M Correction of errors by RLA that is water organisation
+
+The RLA that is a water organisation may correct an error in levy-related information in its records.
+
+<details><summary>Amendment history</summary>
+
+- Section 86M: inserted, on 5 August 2026, by [section 51](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531339) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
+
+<a id="LMS1653889"></a>
+
+#### 86N Amended levy assessment if error is corrected
+
+(1) The RLA that is a water organisation may issue an amended levy assessment if an error in its records is corrected under [section 86M](#LMS1653888).
+
+(2) If the amended levy assessment is for an amount that is less than the amount originally assessed and the amended levy assessment is issued within 5 years of the original levy assessment, the RLA must refund the excess amount to the levypayer.
+
+(3) If the amended levy assessment is for an amount that is more than the amount originally assessed and the amended levy assessment is issued in the same financial year as the original levy assessment, the levypayer is liable to pay the additional amount.
+
+<details><summary>Amendment history</summary>
+
+- Section 86N: inserted, on 5 August 2026, by [section 51](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531339) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
+
+### Levy assessment and invoicing
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 5 August 2026, by [section 51](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531339) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
+
+<a id="LMS1653891"></a>
+
+#### 86O Assessment of levy liability by RLA that is water organisation
+
+(1) An RLA that is a water organisation must assess the levy to be paid by a levypayer—
+
+- (a) in accordance with the levy order; and
+- (b) on the basis of the following information:
+  - (i) the annual levy resolution for the levy year:
+  - (ii) levy-related information in its records.
+
+(2) The levy liability of a property or Māori land is not affected by a change to any of the methods used to assess liability for the levy (as identified under [section 33A(3)](#LMS1653714)) in relation to the property or Māori land during the levy year for which the levy is assessed.
+
+<details><summary>Amendment history</summary>
+
+- Section 86O: inserted, on 5 August 2026, by [section 51](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531339) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
+
+<a id="LMS1653892"></a>
+
+#### 86P Levy assessment notified to levypayer by RLA that is water organisation
+
+(1) An RLA that is a water organisation must notify a levypayer in the levy area of the levypayer’s liability for a levy on a property or Māori land.
+
+(2) The RLA must notify the levypayer—
+
+- (a) in the same manner—
+  - (i) as it has determined to provide an assessment of charges set under [section 86](../2025/42-local-government-water-services-act-2025.md#LMS1004371) of the Local Government (Water Services) Act 2025; or
+  - (ii) if the RLA is an Auckland water organisation, as it provides an assessment of charges to its customers; or
+- (b) in a different manner, by agreement with the responsible SPV.
+
+(3) A levypayer is liable for the levy on the property or Māori land when notified by the RLA under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 86P: inserted, on 5 August 2026, by [section 51](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531339) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
+
+<a id="LMS1653893"></a>
+
+#### 86Q Information to be included in levy assessment by RLA that is water organisation
+
+(1) This section sets out the levy liability information that the RLA that is a water organisation must include in a levy assessment.
+
+(2) The RLA must include sufficient information in the levy assessment to enable the levypayer to reasonably understand the basis for the amount of the assessed levy.
+
+<details><summary>Amendment history</summary>
+
+- Section 86Q: inserted, on 5 August 2026, by [section 51](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531339) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
+
+<a id="LMS1653894"></a>
+
+#### 86R Levy invoice delivered by RLA that is water organisation
+
+(1) The RLA that is a water organisation must deliver to a levypayer a levy invoice for a period for which levy payment is due.
+
+(2) The RLA may deliver the levy invoice—
+
+- (a) by including it with—
+  - (i) an invoice for other charges set under [section 86](../2025/42-local-government-water-services-act-2025.md#LMS1004371) of the Local Government (Water Services) Act 2025; or
+  - (ii) if the RLA is an Auckland water organisation, an invoice for water charges issued by the organisation; or
+- (b) as a separate invoice, by agreement with the responsible SPV.
+
+(3) A levy invoice must include the name and address of the responsible SPV.
+
+(4) The RLA must ensure that an invoice for other charges under the [Local Government (Water Services) Act 2025](../2025/42-local-government-water-services-act-2025.md#LMS1004207), or for other charges issued by an Auckland water organisation, clearly distinguishes a levy from other charges.
+
+<details><summary>Amendment history</summary>
+
+- Section 86R: inserted, on 5 August 2026, by [section 51](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531339) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
+
+### Penalties
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 5 August 2026, by [section 51](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531339) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
+
+<a id="LMS1653897"></a>
+
+#### 86S Penalties imposed for unpaid levy by RLA that is water organisation
+
+(1) The RLA that is a water organisation may, by resolution of its board, add penalties to levies that are not paid by the due date.
+
+(2) The resolution must state—
+
+- (a) how the penalty is calculated; and
+- (b) how frequently the penalty may be imposed (for example, monthly or quarterly); and
+- (c) the date on which the penalty is to be added to the amount of the unpaid levy by reference to the due date (for example, each month after the due date or each quarter after the due date).
+
+(3) The resolution must be made not later than the date on which the RLA sets charges under [section 86](../2025/42-local-government-water-services-act-2025.md#LMS1004371) of the Local Government (Water Services) Act 2025 for the financial year.
+
+(4) However, if the RLA is an Auckland water organisation,—
+
+- (a) it may add penalties to levies that are not paid by the due date by following the same process as it would use to impose penalties on its customers for unpaid water charges; and
+- (b) it must provide levypayers with the information set out in subsection (2)(a) to (c); and
+- (c) subsection (3) does not apply to the organisation.
+
+(5) A penalty must not exceed,—
+
+- (a) in the year after the due date, 21% of the amount of the unpaid levy; and
+- (b) in the first 6 months after the due date, 10% of the amount of the unpaid levy.
+
+(6) For the purposes of subsection (5), the **amount of the unpaid levy** includes—
+
+- (a) the amount of the levy that is unpaid; and
+- (b) the amount of any penalties that have previously been added to the levy and remain unpaid.
+
+<details><summary>Amendment history</summary>
+
+- Section 86S: inserted, on 5 August 2026, by [section 51](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531339) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
+
+### Remission and postponement of levy
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 5 August 2026, by [section 51](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531339) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
+
+<a id="LMS1653899"></a>
+
+#### 86T Levy remission and levy postponement policies agreed between RLA that is water organisation and SPV
+
+(1) The responsible SPV and the RLA that is a water organisation must take all reasonable steps to agree on the terms of a levy remission policy and a levy postponement policy for the purposes of this Act.
+
+(2) A levy remission policy and a levy postponement policy must be consistent with any parameters or conditions, or both, specified in the levy order.
+
+(3) If it is not inconsistent with any parameters or conditions specified in the levy order,—
+
+- (a) a levy remission policy may provide that there is to be no remission of levy:
+- (b) a levy postponement policy may provide that there is to be no postponement of the requirement to pay a levy.
+
+(4) A levy remission policy must not contain any provision in relation to previous contributions if [section 94](#LMS284252) applies.
+
+(5) The responsible SPV must give a copy of its levy remission policy and levy postponement policy to—
+
+- (a) the monitor; and
+- (b) the RLA.
+
+(6) The monitor must publish the policies.
+
+(7) The RLA must also publish the policies.
+
+<details><summary>Amendment history</summary>
+
+- Section 86T: inserted, on 5 August 2026, by [section 51](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531339) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
+
+<a id="LMS1653900"></a>
+
+#### 86U Remission of levy by RLA that is water organisation
+
+(1) The RLA that is a water organisation must remit all or part of the levy on a property or Māori land in accordance with the levy remission policy agreed under this subpart (unless the policy does not allow remission).
+
+(2) The RLA must give notice to the levypayer identifying the remitted levy.
+
+(3) The RLA must record the remitted levy—
+
+- (a) in its records for the property or Māori land as paid on the due date; and
+- (b) in accounting documents as paid by the responsible SPV on behalf of the levypayer in accordance with the relevant objective in the remission policy.
+
+<details><summary>Amendment history</summary>
+
+- Section 86U: inserted, on 5 August 2026, by [section 51](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531339) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
+
+<a id="LMS1653901"></a>
+
+#### 86V RLA that is water organisation must postpone requirement to pay levy
+
+(1) The RLA that is a water organisation must postpone the requirement to pay all or part of the levy on a property or Māori land in accordance with the levy postponement policy agreed under this subpart (unless the policy does not allow postponement).
+
+(2) The RLA must give notice to the levypayer—
+
+- (a) identifying the postponed levy; and
+- (b) stating when, or in which circumstances, the levy will become payable.
+
+<details><summary>Amendment history</summary>
+
+- Section 86V: inserted, on 5 August 2026, by [section 51](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531339) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
+
+### Recovery of unpaid levy by RLA
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 5 August 2026, by [section 51](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531339) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
+
+<a id="LMS1653903"></a>
+
+#### 86W RLA that is water organisation may recover levy
+
+An RLA that is a water organisation may commence proceedings in any court of competent jurisdiction to recover as a debt due a levy that remains unpaid.
+
+<details><summary>Amendment history</summary>
+
+- Section 86W: inserted, on 5 August 2026, by [section 51](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531339) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
+
+<a id="LMS1653907"></a>
+
+### Subpart 3 Responsible SPV may recover unpaid levy
+
+<details><summary>Amendment history</summary>
+
+- Subpart 3: inserted, on 5 August 2026, by [section 51](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531339) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
+
+<a id="LMS1653905"></a>
+
+#### 86X SPV may commence legal proceedings to recover levy administered under this Part
+
+(1) This section applies—
+
+- (a) to a levy that is administered by an RLA that is a water organisation; and
+- (b) whether or not the RLA informs the responsible SPV under [section 86F](#LMS1653875) that the RLA will not recover that unpaid levy.
+
+(2) A responsible SPV may commence proceedings in any court of competent jurisdiction to recover as a debt due the levy that remains unpaid for 4 months after the due date for payment.
+
+(3) If the responsible SPV commences proceedings, it must notify—
+
+- (a) the RLA referred to in subsection (1); and
+- (b) the monitor.
+
+<details><summary>Amendment history</summary>
+
+- Section 86X: inserted, on 5 August 2026, by [section 51](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531339) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
+
+<a id="LMS1653906"></a>
+
+#### 86Y SPV to be given information for purpose of legal proceedings
+
+The RLA that is a water organisation must make available to the responsible SPV all information necessary to enable the SPV to recover an unpaid levy under [section 86X](#LMS1653905).
+
+<details><summary>Amendment history</summary>
+
+- Section 86Y: inserted, on 5 August 2026, by [section 51](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531339) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
 
 <a id="LMS246313"></a>
 
@@ -1693,6 +3097,8 @@ The responsible levy authority must make available to the responsible SPV all in
 
 (3) [Subpart 2](#LMS276445) provides for the disposal of excess levy at the end of a levy period and the use of previous development contributions and financial contributions.
 
+(3A) [Subpart 2A](#LMS1654065) provides for accelerated recovery of IFF funding, and associated costs, when a land development has failed.
+
 (4) [Subpart 3](#LMS246369) gives statutory powers to an SPV that is responsible for the construction of eligible infrastructure.
 
 (5) [Subpart 4](#LMS254048) provides for account-keeping and reporting by an SPV and other financial matters.
@@ -1700,6 +3106,7 @@ The responsible levy authority must make available to the responsible SPV all in
 <details><summary>Amendment history</summary>
 
 - Section 87(3): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 87(3A): inserted, on 5 August 2026, by [section 66](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531378) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
 
 </details>
 
@@ -1725,9 +3132,27 @@ A responsible SPV may apply levy revenue only to pay eligible costs authorised b
 
 (1) A responsible SPV and the responsible infrastructure authority must enter into a vesting agreement that specifies the circumstances and conditions for the transfer of eligible infrastructure to the responsible infrastructure authority.
 
-(2) A vesting agreement must include all specified conditions required by the responsible infrastructure authority under [section 20(4)](#LMS244664), other than any condition the responsible infrastructure authority modifies or waives.
+(2) If the responsible infrastructure authority gave an endorsement under [section 20](#LMS244664), the agreement must include all specified conditions required by the authority under section 20(4), other than any condition that the authority modifies or waives.
 
 (3) The responsible SPV must transfer eligible infrastructure to the responsible infrastructure authority, and the authority must accept the transfer, in accordance with that agreement.
+
+**Exclusion to vesting requirement**
+
+(4) A vesting agreement is not required under subsection (1)—
+
+- (a) if the levy order specifies that a person other than a responsible infrastructure authority will own the eligible infrastructure on its completion; or
+- (b) if the levy order specifies that the responsible infrastructure authority is responsible for constructing the eligible infrastructure and will own the eligible infrastructure on its completion; or
+- (c) if—
+  - (i) the levy order specifies that the responsible SPV is not responsible for constructing the eligible infrastructure; and
+  - (ii) the responsible SPV does not own the eligible infrastructure at any point before or on its completion.
+
+<details><summary>Amendment history</summary>
+
+- Section 90(2): replaced, on 5 August 2026, by [section 52(1)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531340) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 90(4) heading: inserted, on 5 August 2026, by [section 52(2)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531340) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 90(4): inserted, on 5 August 2026, by [section 52(2)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531340) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
 
 <a id="LMS276445"></a>
 
@@ -1739,18 +3164,27 @@ A responsible SPV may apply levy revenue only to pay eligible costs authorised b
 
 #### 91 Excess levy at end of levy period
 
-(1) A responsible SPV must pay any excess levy to the responsible levy authority.
+(1) A responsible SPV must pay any excess levy to the RLA.
 
-(2) If the total amount of excess levy is equal to or greater than the excess levy threshold under [section 92](#LMS284199) at the end of the levy period, the responsible levy authority must—
+(2) If the total amount of excess levy is equal to or greater than the excess levy threshold under [section 92](#LMS284199) at the end of the levy period, the RLA that is a territorial authority must—
 
 - (a) credit the rates record of each affected rating unit or separate rating area with the amount that reflects the amount of excess levy; and
 - (b) in apportioning the amount to be credited to rates records, apply the same method as was most recently used to assess levypayers’ levy liability under the levy order.
 
-(3) If the total amount of excess levy is less than the excess levy threshold under [section 92](#LMS284199), the responsible levy authority may retain the excess levy.
+(2A) If the total amount of excess levy is equal to or greater than the excess levy threshold under [section 92](#LMS284199) at the end of the levy period, the RLA that is a water organisation must—
+
+- (a) credit the record of each affected property or Māori land with the amount that reflects the amount of excess levy; and
+- (b) in apportioning the amount to be credited to each record, apply the same method that was most recently used to assess levypayers’ levy liability under the levy order.
+
+(3) If the total amount of excess levy is less than the excess levy threshold under [section 92](#LMS284199), the RLA may retain the excess levy.
 
 <details><summary>Amendment history</summary>
 
+- Section 91(1): amended, on 5 August 2026, by [section 53(1)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531341) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 91(2): amended, on 5 August 2026, by [section 53(2)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531341) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
 - Section 91(2)(a): amended, on 1 July 2021, by [section 72](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464733) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 91(2A): inserted, on 5 August 2026, by [section 53(3)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531341) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 91(3): amended, on 5 August 2026, by [section 53(1)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531341) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
 
 </details>
 
@@ -1766,11 +3200,11 @@ where—
 
 *r* is the number of levypayers
 
-*$e* is $50 or the increased amount most recently published by the monitor under this section (if any)
+*$e* is $63 or the increased amount most recently published by the monitor under this section (if any)
 
 *$t* is the excess levy threshold.
 
-(2) The monitor must, before the start of each levy year after the commencement of this Act (unless $e would not be increased as a result of paragraph (a)),—
+(2) The monitor must, before 1 July in each year (unless $e would not be increased as a result of paragraph (a)),—
 
 - (a) increase the amount of $e by a percentage that reflects the upward movement (if any) in the index number of the Consumers Price Index for the year ending on the previous 31 March; and
 - (b) publish the increased $e.
@@ -1779,6 +3213,8 @@ where—
 
 <details><summary>Amendment history</summary>
 
+- Section 92(1) formula item $e: amended, on 5 August 2026, by [section 54(1)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531342) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 92(2): amended, on 5 August 2026, by [section 54(2)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531342) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
 - Section 92(2)(a): amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 - Section 92(3): inserted, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 
@@ -1788,22 +3224,36 @@ where—
 
 <a id="LMS341036"></a>
 
-#### 93 Responsible SPV may assign uncollected levy to responsible levy authority
+#### 93 Responsible SPV may assign uncollected levy to RLA
 
-(1) The responsible SPV may enter an agreement with the responsible levy authority under which the SPV assigns to the authority the SPV’s right to any amount of levy that is uncollected at the end of the levy period.
+(1) The responsible SPV may enter an agreement with the RLA under which the SPV assigns to the RLA the SPV’s right to any amount of levy that is uncollected at the end of the levy period.
 
-(2) If an agreement is entered, the relevant provisions of the [Local Government (Rating) Act 2002](../2002/6-local-government-rating-act-2002.md#DLM131393) apply to the collection and recovery of the uncollected levy in the same way that they apply in relation to rates under that Act.
+(2) If an agreement is entered with the RLA that is a territorial authority, the relevant provisions of the [Local Government (Rating) Act 2002](../2002/6-local-government-rating-act-2002.md#DLM131393) apply to the collection and recovery of the uncollected levy in the same way that they apply in relation to rates under that Act.
+
+(2A) If an agreement is entered with the RLA that is a water organisation, the relevant provisions of the [Local Government (Water Services) Act 2025](../2025/42-local-government-water-services-act-2025.md#LMS1004207) apply to the collection and recovery of the uncollected levy in the same way that they apply in relation to charges under that Act.
+
+(2B) However, if the agreement is entered with the RLA that is an Auckland water organisation, the RLA may collect and recover the uncollected levy in the same manner as it collects and recovers water services charges from its customers.
 
 (3) In this section, levy is **uncollected** if—
 
 - (a) payment of the levy is due but the levy is unpaid; or
 - (b) the requirement to pay the levy has been postponed in accordance with a levy postponement policy.
 
-### Previous development contributions and financial contributions
+<details><summary>Amendment history</summary>
+
+- Section 93 heading: amended, on 5 August 2026, by [section 55(1)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531343) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 93(1): amended, on 5 August 2026, by [section 55(2)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531343) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 93(2): amended, on 5 August 2026, by [section 55(3)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531343) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 93(2A): inserted, on 5 August 2026, by [section 55(4)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531343) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 93(2B): inserted, on 5 August 2026, by [section 55(4)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531343) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
+
+### Previous contributions
 
 <details><summary>Amendment history</summary>
 
-- Heading: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Heading: replaced, on 5 August 2026, by [section 56](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1620676) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
 
 </details>
 
@@ -1811,81 +3261,94 @@ where—
 
 #### 94 Application and interpretation
 
-(1) This section and [sections 95 to 98](#LMS280220) apply if the responsible levy authority has, before the levy order comes into force, received (or required but not yet received) previous contributions in relation to any eligible infrastructure.
+(1) This section and [sections 95](#LMS280220) and [96](#LMS354426) apply if, before the levy order comes into force, the RLA—
 
-(2) In this section and [sections 95 to 98](#LMS280220), **previous contribution** means either or both of the following:
+- (a) has received (or required but not yet received) previous contributions in relation to any eligible infrastructure; or
+- (b) is entitled to receive any previous contributions in relation to any eligible infrastructure under [section 129(3)](../2025/42-local-government-water-services-act-2025.md#LMS1446556) of the Local Government (Water Services) Act 2025.
+
+(2) In this section and [sections 95](#LMS280220) and [96](#LMS354426), **previous contribution** means 1 or more of the following:
 
 - (a) a development contribution under [subpart 5](../2002/84-local-government-act-2002.md#DLM173498) of Part 8 of the Local Government Act 2002 in relation to any eligible infrastructure (or any infrastructure that includes eligible infrastructure):
-- (b) a financial contribution that was a condition under [section 108(2)(a)](../1991/69-resource-management-act-1991.md#DLM234810) of the Resource Management Act 1991 on the grant of resource consent in relation to any eligible infrastructure (or any infrastructure that includes eligible infrastructure).
+- (b) a financial contribution that was a condition under [section 108(2)(a)](../1991/69-resource-management-act-1991.md#DLM234810) of the Resource Management Act 1991 on the grant of a resource consent in relation to any eligible infrastructure (or any infrastructure that includes eligible infrastructure):
+- (c) in relation to any eligible infrastructure that is water services infrastructure (or any infrastructure that includes that type of eligible infrastructure),—
+  - (i) a development contribution under [subpart 2](../2025/42-local-government-water-services-act-2025.md#LMS1004486) of Part 3 of the Local Government (Water Services) Act 2025; or
+  - (ii) a development contribution collected by a territorial authority that has been transferred to a water organisation; or
+  - (iii) financial contributions collected under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) that a territorial authority has transferred to a water organisation; or
+  - (iv) an infrastructure growth charge collected by an Auckland water organisation from its customers.
 
 <details><summary>Amendment history</summary>
 
-- Section 94(2)(b): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 94: replaced, on 5 August 2026, by [section 56](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1620676) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
 
 </details>
 
 <a id="LMS280220"></a>
 
-#### 95 Responsible levy authority to inform responsible SPV about previous contributions
+#### 95 RLA to inform responsible SPV about previous contributions
 
-(1) As soon as practicable after the relevant levy order comes into force, the responsible levy authority must give the responsible SPV a list of previous contributions.
+(1) As soon as practicable after the relevant levy order comes into force, the RLA must give the responsible SPV a list of previous contributions.
 
-(2) The list of previous contributions must, so far as information available to the responsible levy authority allows,—
+(2) The list of previous contributions must, so far as information available to the RLA allows,—
 
 - (a) identify the eligible infrastructure to which contributions relate; and
 - (b) identify amounts or proportions of each contribution that relate to eligible infrastructure and other infrastructure; and
-- (c) identify amounts or proportions of each contribution that relate to specific rating units or separate rating areas.
+- (c) identify amounts or proportions of each contribution that relate to specific rating units or separate rating areas; and
+- (d) identify the amounts or proportions of each contribution that relate to the costs of the construction of eligible infrastructure; and
+- (e) identify the specific type of costs of the construction of eligible infrastructure to which contributions relate.
 
 <details><summary>Amendment history</summary>
 
+- Section 95 heading: amended, on 5 August 2026, by [section 57(1)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531346) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 95(1): amended, on 5 August 2026, by [section 57(2)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531346) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 95(2): amended, on 5 August 2026, by [section 57(2)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531346) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
 - Section 95(2)(c): amended, on 1 July 2021, by [section 73](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464734) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 95(2)(d): inserted, on 5 August 2026, by [section 57(3)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531346) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 95(2)(e): inserted, on 5 August 2026, by [section 57(3)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531346) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
 
 </details>
 
 <a id="LMS354426"></a>
 
-#### 96 Responsible SPV may direct responsible levy authority to transfer previous contributions and remit levies
+#### 96 Levy and previous contribution not to fund same portion of costs of construction
 
-(1) The responsible SPV may, by written notice sent within 60 days after receiving a list of previous contributions, direct the responsible levy authority—
+(1) The purpose of this section is to avoid the same portion of the costs of the construction of eligible infrastructure from being funded from both IFF funding and a previous contribution.
 
-- (a) to transfer the total amount of previous contributions to the responsible SPV as a contribution to the construction costs of eligible infrastructure; and
-- (b) to remit some or all of the levies on a rating unit or separate rating area so that the levy payable (if any) is the proportion of levy, calculated in accordance with the formula in subsection (3), that remains payable after taking account of those previous contributions.
+(2) If an amount of a previous contribution (an **amount**) relates to a portion of the costs of the construction of eligible infrastructure that would, but for this section, be funded by a levy,—
 
-(2) The responsible levy authority must comply with those directions, and [sections 85(2)](../2002/6-local-government-rating-act-2002.md#DLM132755) and [86](../2002/6-local-government-rating-act-2002.md#DLM132757) of the Local Government (Rating) Act 2002 apply to the remission of the levy.
+- (a) the RLA must confirm—
+  - (i) the amount; and
+  - (ii) that the amount is allocated towards that portion of the costs; and
+- (b) the responsible SPV must ensure that the IFF funding that is allocated towards the costs of the construction of the eligible infrastructure is reduced by that amount.
 
-(3) The proportion of levy for the purposes of subsection (1)(b) is calculated in accordance with the following formula:
+(3) The responsible SPV must notify the monitor that the IFF funding has been reduced.
 
-p = (a – b)/(c – d)
-
-where—
-
-*p* is the proportion of the levy that is payable
-
-*a* is the expected costs of construction of eligible infrastructure to which previous contributions do not relate
-
-*b* is the amount of all capital contributions to factor ‘a’ from sources other than the responsible SPV
-
-*c* is the expected costs of construction of the eligible infrastructure
-
-*d* is the amount of all capital contributions to factor ‘c’ from sources other than the responsible SPV, including previous contributions transferred to the responsible SPV in accordance with a direction under subsection (1)(a).
-
-(4) In this section, **costs of construction**, in relation to eligible infrastructure, means the costs of the construction of that infrastructure that are set out in [section 9(3)](#LMS235114).
+(4) This section does not prevent eligible costs from including the costs of the construction of eligible infrastructure that are also being funded from a previous contribution if the levy and the previous contribution fund different portions of the costs of the construction of the eligible infrastructure.
 
 <details><summary>Amendment history</summary>
 
-- Section 96(1)(b): amended, on 1 July 2021, by [section 74](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464735) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 96: replaced, on 5 August 2026, by [section 58](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1620698) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
+
+### Operating and maintenance costs
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 5 August 2026, by [section 58](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1620698) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
 
 </details>
 
 <a id="LMS280224"></a>
 
-#### 97 Responsible levy authority must refund or return previous contributions if no direction
+#### 97 Authority or third party must ensure that levypayer is not charged for same operating and maintenance costs by other means
 
-If the responsible SPV does not make a direction under [section 96](#LMS354426), the responsible levy authority must refund or return the amount of the previous contribution identified in respect of each rating unit or separate rating area in the list of previous contributions to the current ratepayer for that rating unit or separate rating area.
+(1) This section applies if eligible costs include operating and maintenance costs set out in [section 9(2)(ba)](#LMS235114).
+
+(2) The responsible infrastructure authority or the third party must ensure that levypayers are not charged for the same operating and maintenance costs by any other means.
 
 <details><summary>Amendment history</summary>
 
-- Section 97: amended, on 1 July 2021, by [section 75](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464736) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 97: replaced, on 5 August 2026, by [section 58](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1620698) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
 
 </details>
 
@@ -1893,10 +3356,315 @@ If the responsible SPV does not make a direction under [section 96](#LMS354426),
 
 #### 98 Sections 209 and 210 of Local Government Act 2002 do not apply to those previous contributions
 
-[Sections 209](../2002/84-local-government-act-2002.md#DLM173853) and [210](../2002/84-local-government-act-2002.md#DLM173855) of the Local Government Act 2002 do not apply to previous contributions—
+<details><summary>Amendment history</summary>
 
-- (a) transferred to an SPV under [section 96](#LMS354426); or
-- (b) refunded or returned to ratepayers under [section 97](#LMS280224).
+- Section 98: repealed, on 5 August 2026, by [section 58](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1620698) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="LMS1654065"></a>
+
+### Subpart 2A Accelerated recovery of IFF funding when development has failed
+
+<details><summary>Amendment history</summary>
+
+- Subpart 2A: inserted, on 5 August 2026, by [section 59](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531373) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
+
+<a id="LMS1654045"></a>
+
+#### 98A Interpretation
+
+In this subpart, unless the context otherwise requires,—
+
+**development** means a development for which IFF funding has been provided by a responsible SPV towards the costs of eligible infrastructure
+
+**landowner** means the person that owns the land in relation to which the development has failed.
+
+<details><summary>Amendment history</summary>
+
+- Section 98A: inserted, on 5 August 2026, by [section 59](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531373) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
+
+<a id="LMS1654048"></a>
+
+#### 98B Application
+
+(1) This subpart applies—
+
+- (a) to land other than protected Māori land; and
+- (b) to the extent that a levy order identifies the categories of leviable land in terms of whether the land is developed or undeveloped land under [section 32(2)(b)](#LMS263929) or [32A(3)(b)](#LMS1653699); and
+- (c) to the extent that the leviable land has not been transferred by way of sale, after the levy order is made, to a third party buyer; and
+- (d) if a levy order specifies 1 or more factors that must be used to determine when a land development has failed (*see* [section 34(1)(l)](#LMS238431)).
+
+(2) In subsection (1)(c), **third party buyer** means a buyer that is not associated with the landowner or the proposer (where **associated** has the same meaning as in [section 12(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090933) of the Financial Markets Conduct Act 2013).
+
+<details><summary>Amendment history</summary>
+
+- Section 98B: inserted, on 5 August 2026, by [section 59](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531373) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
+
+<a id="LMS1654050"></a>
+
+#### 98C SPV may issue notice of repayment when development has failed
+
+(1) This section applies if a responsible SPV is satisfied that a land development has failed according to 1 or more of the factors for failure set out in the levy order.
+
+(2) The responsible SPV may issue a written notice to the landowner to demand—
+
+- (a) repayment of the IFF funding that relates to the undeveloped land in the levy area, as calculated in accordance with [section 98D](#LMS1654052); and
+- (b) payment of the costs (the **associated costs**) that will be incurred by the responsible SPV in connection with—
+  - (i) the repayment of the IFF funding:
+  - (ii) the cancellation of the levy in relation to the undeveloped land:
+  - (iii) financing associated with the repayment or cancellation.
+
+(3) The notice must state that the responsible SPV will commence proceedings in the court to recover the amounts set out in subsection (2) unless, not later than 20 working days after the landowner receives the notice, the landowner pays to the responsible SPV the amounts specified in the notice.
+
+(4) The notice must be served in one of the ways specified in [section 69](../2002/6-local-government-rating-act-2002.md#DLM132730) of the Local Government (Rating) Act 2002.
+
+(5) The responsible SPV must provide a copy of the notice to the monitor.
+
+<details><summary>Amendment history</summary>
+
+- Section 98C: inserted, on 5 August 2026, by [section 59](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531373) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
+
+<a id="LMS1654052"></a>
+
+#### 98D Formula for repayment of IFF funding that relates to undeveloped land
+
+A demand under [section 98C(2)(a)](#LMS1654050) for repayment of the IFF funding must be made in accordance with the following formula:
+
+r = (a × b) ÷ c
+
+where—
+
+*r* is the amount to be repaid
+
+*a* is the amount of IFF funding that the responsible SPV has provided towards eligible costs, less the amount of the levy paid to the responsible SPV
+
+*b* is the number of square metres of undeveloped land owned by the relevant landowner in the levy area in which the development has failed
+
+*c* is the total number of square metres of land in the levy area.
+
+<details><summary>Amendment history</summary>
+
+- Section 98D: inserted, on 5 August 2026, by [section 59](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531373) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
+
+<a id="LMS1654053"></a>
+
+#### 98E Legal proceedings to recover IFF funding and associated costs
+
+(1) This section applies if the landowner does not pay, in full, the amounts set out in the notice under [section 98C](#LMS1654050) within 20 working days after receiving the notice.
+
+(2) The responsible SPV may commence proceedings in the court to recover as a debt due the amounts set out in the notice.
+
+<details><summary>Amendment history</summary>
+
+- Section 98E: inserted, on 5 August 2026, by [section 59](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531373) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
+
+<a id="LMS1654054"></a>
+
+#### 98F Registration of charging order for judgment for IFF funding and associated costs
+
+(1) Despite [rule 17.52](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6952324) of the High Court Rules 2016, a charging order issued under [rule 17.41](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6952312) or [17.42](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6952313) for a judgment for IFF funding and associated costs, and registered against the undeveloped land under [rule 17.48](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6952320), continues in force until a memorandum of satisfaction is registered under [rule 17.51](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6952323).
+
+(2) The [Limitation Act 2010](../2010/110-limitation-act-2010.md#DLM2033100) applies to subsection (1).
+
+(3) If a charging order for a judgment is registered against undeveloped land, the landowner must not register a dealing against the land without the consent of the responsible SPV.
+
+<details><summary>Amendment history</summary>
+
+- Section 98F: inserted, on 5 August 2026, by [section 59](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531373) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
+
+<a id="LMS1654055"></a>
+
+#### 98G SPV may apply to Registrar for sale of undeveloped land
+
+(1) This section applies if the landowner does not satisfy a judgment for IFF funding and associated costs (including interest) within 20 working days after the date of the judgment.
+
+(2) The responsible SPV may apply, in accordance with subsection (3), to a Registrar of the High Court to have the judgment enforced through the sale of the undeveloped land.
+
+(3) The responsible SPV must forward to the Registrar—
+
+- (a) a certificate, signed and dated by a director of the responsible SPV, stating the following:
+  - (i) the date of the judgment:
+  - (ii) the amount of the judgment given against the landowner:
+  - (iii) the name and contact details of the landowner:
+  - (iv) the address of the undeveloped land that is subject to the application and the legal description and location of the land; and
+- (b) the application fee as fixed by regulations made under [section 156](../2016/48-senior-courts-act-2016.md#DLM5759513) of the Senior Courts Act 2016.
+
+<details><summary>Amendment history</summary>
+
+- Section 98G: inserted, on 5 August 2026, by [section 59](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531373) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
+
+<a id="LMS1654056"></a>
+
+#### 98H Sale of undeveloped land
+
+(1) After receiving the certificate and application fee required under [section 98G](#LMS1654055), the Registrar must give notice to all persons who the Registrar believes have an interest in the undeveloped land.
+
+(2) The Registrar’s notice must state that—
+
+- (a) the Registrar has received an application for the sale of undeveloped land; and
+- (b) the undeveloped land is subject to a judgment for IFF funding and associated costs; and
+- (c) the undeveloped land will be sold unless, within 10 working days after the date of the Registrar’s notice, payments are made to the High Court of—
+  - (i) the amount of the judgment (including interest); and
+  - (ii) any disbursements incurred related to the sale process.
+
+(3) The Registrar’s notice must be served in one of the ways set out in [section 69](../2002/6-local-government-rating-act-2002.md#DLM132730) of the Local Government (Rating) Act 2002.
+
+(4) If all of the amounts set out in subsection (2)(c) have not been paid within 10 working days after the date of the Registrar’s notice, the Registrar may proceed to sell the undeveloped land in accordance with [sections 98I to 98P](#LMS1654057).
+
+<details><summary>Amendment history</summary>
+
+- Section 98H: inserted, on 5 August 2026, by [section 59](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531373) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
+
+<a id="LMS1654057"></a>
+
+#### 98I How sale must be conducted
+
+(1) A sale to which [section 98H](#LMS1654056) applies must be by public auction or public tender.
+
+(2) Without limiting the powers of a Registrar, the Registrar may—
+
+- (a) place a reserve on the undeveloped land; or
+- (b) refuse any tender; or
+- (c) bid for and buy the undeveloped land at the auction; or
+- (d) put the undeveloped land up for sale as often as may be required until it is sold.
+
+(3) The purchaser of the undeveloped land is the highest bidder at the auction or the highest tenderer, as the case may be, if the highest bidder or tenderer has complied with all conditions precedent (if any) that are set by the Registrar.
+
+(4) Subsection (3) is subject to any rights reserved by the Registrar under subsection (2).
+
+<details><summary>Amendment history</summary>
+
+- Section 98I: inserted, on 5 August 2026, by [section 59](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531373) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
+
+<a id="LMS1654058"></a>
+
+#### 98J Further powers and duties of Registrar
+
+(1) Despite [section 98I](#LMS1654057), if the Registrar has placed a reserve on the undeveloped land and the land is not sold by public auction or public tender, the Registrar may, with the consent of the responsible SPV, sell the land by private treaty for any consideration that the Registrar thinks reasonable.
+
+(2) The Registrar may include covenants and conditions that the Registrar considers fair and equitable.
+
+<details><summary>Amendment history</summary>
+
+- Section 98J: inserted, on 5 August 2026, by [section 59](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531373) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
+
+<a id="LMS1654059"></a>
+
+#### 98K Execution of documents for sale
+
+(1) In the case of a sale made under [section 98I](#LMS1654057) or [98J](#LMS1654058), when the purchase price has been fully paid, the Registrar must—
+
+- (a) execute, under the seal of the High Court, a memorandum of transfer on behalf of the landowner whose interest has been sold; and
+- (b) note on the transfer that the undeveloped land has been sold under this Act.
+
+(2) When the transfer has been executed, the purchaser is entitled to obtain possession of the purchased undeveloped land.
+
+<details><summary>Amendment history</summary>
+
+- Section 98K: inserted, on 5 August 2026, by [section 59](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531373) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
+
+<a id="LMS1654060"></a>
+
+#### 98L Registration of instruments
+
+An instrument executed under [section 98K](#LMS1654059) may be registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002).
+
+<details><summary>Amendment history</summary>
+
+- Section 98L: inserted, on 5 August 2026, by [section 59](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531373) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
+
+<a id="LMS1654061"></a>
+
+#### 98M Presumption of valid sale
+
+(1) A sale made under [section 98I](#LMS1654057) or [98J](#LMS1654058) is valid for all purposes, even if there has been an irregularity in the conduct of the sale.
+
+(2) No purchaser is obliged to inquire whether the sale was properly conducted.
+
+<details><summary>Amendment history</summary>
+
+- Section 98M: inserted, on 5 August 2026, by [section 59](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531373) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
+
+<a id="LMS1654062"></a>
+
+#### 98N Application of balance of proceeds
+
+(1) After the proceeds of a sale of undeveloped land have been applied as specified in the levy order, the Registrar must pay the balance (if any) to Public Trust.
+
+(2) Public Trust, on the order of the High Court (which may be made by motion in Chambers), must pay the balance to those persons who are entitled to it, together with interest.
+
+<details><summary>Amendment history</summary>
+
+- Section 98N: inserted, on 5 August 2026, by [section 59](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531373) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
+
+<a id="LMS1654063"></a>
+
+#### 98O No further levies may be charged
+
+If a responsible SPV has recovered the IFF funding from the landowner under this subpart, no further levies may be charged under the levy order referred to in [section 98C(1)](#LMS1654050) in relation to the undeveloped land to which the recovery relates.
+
+<details><summary>Amendment history</summary>
+
+- Section 98O: inserted, on 5 August 2026, by [section 59](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531373) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
+
+<a id="LMS1654064"></a>
+
+#### 98P Reduction of maximum levy revenue when funding recovered for undeveloped land
+
+(1) If the responsible SPV has recovered the IFF funding for the undeveloped land under this subpart, the responsible SPV must—
+
+- (a) exclude the area of undeveloped land from the levy area; and
+- (b) reduce the maximum levy revenue by the amount of IFF funding recovered for the undeveloped land.
+
+(2) The maximum levy revenue must be reduced under subsection (1)(b) by reducing either or both of the following:
+
+- (a) the levy period:
+- (b) the amount of the levy set in later levy years.
+
+(3) The responsible SPV must notify the monitor of the changes to the levy area and maximum levy revenue.
+
+(4) The monitor must publish a notice of the changes to the levy area and the maximum levy revenue no later than 5 working days after being notified of the changes by the responsible SPV.
+
+<details><summary>Amendment history</summary>
+
+- Section 98P: inserted, on 5 August 2026, by [section 59](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531373) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
 
 <a id="LMS246369"></a>
 
@@ -1908,9 +3676,21 @@ If the responsible SPV does not make a direction under [section 96](#LMS354426),
 
 #### 99 Power to construct eligible infrastructure on private land
 
-(1) This section applies to eligible infrastructure only if a levy order applies this section (*see* [section 34(g)(i)](#LMS238431)).
+(1) This section applies to eligible infrastructure only if a levy order applies this section (*see* [section 34(1)(g)(i)](#LMS238431)).
 
 (2) A responsible SPV may exercise the powers of a local authority or a territorial authority under [section 181](../2002/84-local-government-act-2002.md#DLM173463) of the Local Government Act 2002 for the construction of eligible infrastructure in a levy area (and, for that purpose, section 181 and [Schedule 12](../2002/84-local-government-act-2002.md#DLM176085) of that Act apply with all necessary modifications).
+
+(3) If a responsible SPV exercises the powers of a local authority or territorial authority under [section 181](../2002/84-local-government-act-2002.md#DLM173463) of the Local Government Act 2002 in relation to protected Māori land in the levy area,—
+
+- (a) it must in all cases obtain the prior written consent of the owner of that land to the construction of the work; and
+- (b) [section 181(3)(b)](../2002/84-local-government-act-2002.md#DLM173463) of that Act does not apply.
+
+<details><summary>Amendment history</summary>
+
+- Section 99(1): amended, on 5 August 2026, by [section 66](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531378) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 99(3): inserted, on 5 August 2026, by [section 60](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1539699) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
 
 ### Powers relating to roads and public land
 
@@ -1918,7 +3698,7 @@ If the responsible SPV does not make a direction under [section 96](#LMS354426),
 
 #### 100 Powers to construct water services infrastructure on roads and public land
 
-(1) This section and [sections 101 to 105](#LMS274975) apply only if applied by a levy order (*see* [section 34(g)(ii)](#LMS238431)).
+(1) This section and [sections 101 to 105](#LMS274975) apply only if applied by a levy order (*see* [section 34(1)(g)(ii)](#LMS238431)).
 
 (2) For the purposes of providing water services infrastructure in the levy area, the responsible SPV may—
 
@@ -1929,6 +3709,12 @@ If the responsible SPV does not make a direction under [section 96](#LMS354426),
 (3) However, the responsible SPV must exercise the powers under subsection (2) in accordance with any conditions that the person who has jurisdiction over the road or land imposes.
 
 2009 No 32 [s 65](../2009/32-local-government-auckland-council-act-2009.md#DLM3338641)
+
+<details><summary>Amendment history</summary>
+
+- Section 100(1): amended, on 5 August 2026, by [section 66](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531378) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
 
 <a id="LMS274975"></a>
 
@@ -2104,11 +3890,11 @@ An SPV must ensure that, within 4 months after the end of each levy year, financ
 
 <a id="LMS242687"></a>
 
-#### 114 Support from responsible levy authority or responsible infrastructure authority
+#### 114 Support from RLA or responsible infrastructure authority
 
-(1) A responsible levy authority or a responsible infrastructure authority must not give to any person any guarantee, indemnity, or security in relation to the performance of any obligation by an SPV.
+(1) An RLA or a responsible infrastructure authority must not give to any person any guarantee, indemnity, or security in relation to the performance of any obligation by an SPV.
 
-(2) A responsible levy authority must not lend money or provide credit to an SPV.
+(2) An RLA must not lend money or provide credit to an SPV.
 
 (3) In this section, **lend money or provide credit**—
 
@@ -2117,9 +3903,18 @@ An SPV must ensure that, within 4 months after the end of each levy year, financ
   - (ii) to enter into hire purchase agreements or agreements that are of the same or a substantially similar nature; and
   - (iii) to enter into finance lease arrangements or arrangements that are of the same or a substantially similar nature; and
   - (iv) to subscribe for any debt securities or uncalled capital; but
-- (b) does not include to sell or supply goods or services on credit in the ordinary course of the authority’s performance of its lawful responsibilities and on terms and conditions generally available to other parties of equivalent creditworthiness.
+- (b) does not include to sell or supply goods or services on credit in the ordinary course of the RLA’s performance of its lawful responsibilities and on terms and conditions generally available to other parties of equivalent creditworthiness.
 
 1989 No 44 [s 65K](../1989/44-public-finance-act-1989.md#DLM162926); 2002 No 84 [ss 62](../2002/84-local-government-act-2002.md#DLM171885), [112](../2002/84-local-government-act-2002.md#DLM172378)
+
+<details><summary>Amendment history</summary>
+
+- Section 114 heading: amended, on 5 August 2026, by [section 66](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531378) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 114(1): amended, on 5 August 2026, by [section 66](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531378) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 114(2): amended, on 5 August 2026, by [section 66](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531378) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 114(3)(b): amended, on 5 August 2026, by [section 66](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531378) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
 
 <a id="LMS242688"></a>
 
@@ -2224,7 +4019,12 @@ An SPV must ensure that, within 4 months after the end of each levy year, financ
 
 #### 120 Monitor must publish information
 
-(1) The monitor must publish general information about the levy scheme established by this Act, to enhance public understanding of how a levy order applies to a levy area and how levy liability applies to rating units.
+(1) The monitor must publish general information about the levy scheme established by this Act to enhance public understanding of—
+
+- (a) how a levy order applies to a levy area; and
+- (b) how levy liability applies—
+  - (i) to rating units; or
+  - (ii) if the RLA is a water organisation, to a property or Māori land.
 
 (2) In addition, the monitor must publish information about a specific levy area, levy order, and responsible SPV, including—
 
@@ -2232,13 +4032,29 @@ An SPV must ensure that, within 4 months after the end of each levy year, financ
 - (b) the SPV’s annual reports:
 - (c) information to assist levypayers to understand their levy liability and potential levypayers to understand how levy liability is assessed under this Act.
 
+<details><summary>Amendment history</summary>
+
+- Section 120(1): replaced, on 5 August 2026, by [section 61](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531374) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
+
 <a id="LMS275913"></a>
 
 #### 121 Information and assistance
 
-(1) The monitor may direct a responsible SPV or a responsible levy authority to give the monitor any information or other assistance that the monitor considers to be reasonably necessary for the performance of the monitor’s functions and duties and the exercise of the monitor’s powers (including all information requested by the monitor from the authority’s rating information database and rates records).
+(1) The monitor may direct a responsible SPV or an RLA to give the monitor any information or other assistance that the monitor considers to be reasonably necessary for the performance of the monitor’s functions and duties and the exercise of the monitor’s powers under this Act.
 
-(2) The SPV or authority must comply with the direction.
+(1A) In relation to an RLA that is a territorial authority, information under subsection (1) includes all information requested by the monitor from the RLA’s rating information database and rates records.
+
+(2) The SPV or RLA must comply with the direction.
+
+<details><summary>Amendment history</summary>
+
+- Section 121(1): replaced, on 5 August 2026, by [section 62(1)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531375) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 121(1A): inserted, on 5 August 2026, by [section 62(1)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531375) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 121(2): amended, on 5 August 2026, by [section 62(2)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531375) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
 
 <a id="LMS275931"></a>
 
@@ -2254,7 +4070,13 @@ An SPV must ensure that, within 4 months after the end of each levy year, financ
 
 **prohibited person** means a person who, as a result of a restricted change of control occurring, becomes a shareholder, partner, or other person with an interest or a right to participate in any capital, assets, earnings, or other property of the SPV
 
-**restricted change of control** means a change of control as defined by the levy order for the purposes of this section (*see* [section 34(e)](#LMS238431)).
+**restricted change of control** means a change of control as defined by the levy order for the purposes of this section (*see* [section 34(1)(e)](#LMS238431)).
+
+<details><summary>Amendment history</summary>
+
+- Section 122(3) **restricted change of control**: amended, on 5 August 2026, by [section 66](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531378) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
 
 <a id="LMS275916"></a>
 
@@ -2541,7 +4363,7 @@ If a Crown Manager is appointed under this Act in relation to a responsible SPV 
 
 #### 142 Limit on usual rules for transactions and dispositions at under value
 
-(1) This section applies only if applied by a levy order (*see* [section 34(g)(iii)](#LMS238431)).
+(1) This section applies only if applied by a levy order (*see* [section 34(1)(g)(iii)](#LMS238431)).
 
 (2) [Section 297](../1993/105-companies-act-1993.md#DLM322306) of the Companies Act 1993 does not apply to the relevant transactions (or any class of relevant transactions set out in a levy order) if a levy order applies this limit.
 
@@ -2551,6 +4373,12 @@ If a Crown Manager is appointed under this Act in relation to a responsible SPV 
 
 - (a) the transfer of eligible infrastructure by the responsible SPV to a responsible infrastructure authority under a vesting agreement; or
 - (b) the transfer by the responsible SPV (that is responsible for financing and funding the construction of eligible infrastructure) of money to finance the construction of eligible infrastructure to another SPV that is responsible for the construction of that infrastructure.
+
+<details><summary>Amendment history</summary>
+
+- Section 142(1): amended, on 5 August 2026, by [section 66](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531378) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
 
 <a id="LMS260211"></a>
 
@@ -2762,9 +4590,19 @@ The recommender’s function is to perform the role and duties and exercise the 
 
 <a id="LMS279344"></a>
 
-#### 157 Responsible levy authority may delegate
+#### 157 RLA may delegate
 
-A responsible levy authority may delegate the performance of its functions or duties or the exercise of its powers under this Act in accordance with [section 132](../2002/6-local-government-rating-act-2002.md#DLM133192) of the Local Government (Rating) Act 2002.
+(1) An RLA may delegate the performance of its functions or duties or the exercise of its powers under this Act in accordance with [section 132](../2002/6-local-government-rating-act-2002.md#DLM133192) of the Local Government (Rating) Act 2002.
+
+(2) This section applies to an RLA that is a territorial authority.
+
+<details><summary>Amendment history</summary>
+
+- Section 157 heading: amended, on 5 August 2026, by [section 63(1)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531376) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 157(1): amended, on 5 August 2026, by [section 63(2)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531376) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 157(2): inserted, on 5 August 2026, by [section 63(3)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531376) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
 
 <a id="LMS279345"></a>
 
@@ -2808,10 +4646,18 @@ The following provisions of the [Local Government (Rating) Act 2002](../2002/6-l
 
 The High Court has exclusive jurisdiction to hear and determine proceedings in New Zealand under this Act, other than—
 
-- (a) appeals under [section 105](#LMS274979); and
+- (a) proceedings to recover unpaid levy under [section 86W](#LMS1653903) or [86X](#LMS1653905); and
+- (aa) appeals under [section 105](#LMS274979); and
 - (b) proceedings for offences.
 
 2013 No 69 [s 538](../2013/69-financial-markets-conduct-act-2013.md#DLM4091793)
+
+<details><summary>Amendment history</summary>
+
+- Section 160(a): replaced, on 5 August 2026, by [section 64](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1623857) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 160(aa): inserted, on 5 August 2026, by [section 64](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1623857) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
 
 <a id="LMS276470"></a>
 
@@ -2838,6 +4684,70 @@ Amend the enactments specified in [Schedule 2](#LMS276436) as set out in that sc
 ## Part 1 Provisions relating to this Act as enacted
 
 There are no transitional, savings, or related provisions relating to this Act as enacted.
+
+<a id="LMS1654204"></a>
+
+## Part 2 Provisions relating to Infrastructure Funding and Financing Amendment Act 2026
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 2: inserted, on 5 August 2026, by [section 65(a)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531377) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
+
+<a id="LMS1654200"></a>
+
+#### 1 Interpretation
+
+In this Part,—
+
+**amendment Act** means the [Infrastructure Funding and Financing Amendment Act 2026](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531158)
+
+**commencement** means the commencement of the amendment Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 1: inserted, on 5 August 2026, by [section 65](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531377) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
+
+<a id="LMS1654201"></a>
+
+#### 2 Application of amendment Act to existing levy orders
+
+(1) This clause applies to the following levy orders:
+
+- (a) [Infrastructure Funding and Financing (Te Awa Lakes Project Levy) Order 2026](../../../secondary-legislation/pco-drafted/2026/52-infrastructure-funding-and-financing-te-awa-lakes-project-levy-order-2026.md#LMS1572953):
+- (b) [Infrastructure Funding and Financing (Wellington Sludge Minimisation Facility Levy) Order 2023](../../../secondary-legislation/pco-drafted/2023/190-infrastructure-funding-and-financing-wellington-sludge-minimisation-facility.md#LMS842257):
+- (c) [Infrastructure Funding and Financing (Western Bay of Plenty Transport System Plan Levy) Order 2022](../../../secondary-legislation/pco-drafted/2022/308-infrastructure-funding-and-financing-western-bay-of-plenty-transport-system.md#LMS782418).
+
+(2) This Act, as amended by the amendment Act, applies to the levy orders on and after commencement.
+
+(3) For the purposes of the levy orders, the RLA is a territorial authority.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 2: inserted, on 5 August 2026, by [section 65](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531377) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
+
+<a id="LMS1654203"></a>
+
+#### 3 Amendment Act does not apply to existing levy proposals
+
+(1) In this clause, **existing levy proposal** means a levy proposal submitted before commencement that—
+
+- (a) has not been assessed before commencement by the recommender; or
+- (b) has been assessed by the recommender but no decision has been taken by the Minister before commencement on whether to recommend a levy order under [section 27](#LMS243293) to the Governor-General in Council; or
+- (c) has been recommended by the Minister to the Governor-General in Council and no decision has been taken before commencement whether to make a levy order under [section 29](#LMS238429).
+
+(2) The amendment Act does not apply to the existing levy proposal.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 3: inserted, on 5 August 2026, by [section 65](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531377) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+
+</details>
 
 <a id="LMS276436"></a>
 
@@ -3201,6 +5111,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46): [Part 1](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531380)
 
 Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26): [section 220](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1572292)
 
