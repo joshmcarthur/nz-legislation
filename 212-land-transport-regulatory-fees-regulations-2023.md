@@ -10,9 +10,9 @@ gazetted: "2023-08-31"
 
 # Land Transport (Regulatory Fees) Regulations 2023
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/212-land-transport-regulatory-fees-regulations-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2023/212-land-transport-regulatory-fees-regulations-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2023/212-land-transport-regulatory-fees-regulations-2023.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/212/en/2026-05-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/212-land-transport-regulatory-fees-regulations-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2023/212-land-transport-regulatory-fees-regulations-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2023/212-land-transport-regulatory-fees-regulations-2023.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/212/en/2026-08-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 May 2026
+**Version as at:** 6 August 2026
 
 Cindy Kiro, Governor-General
 
@@ -1024,13 +1024,20 @@ The following regulations are revoked:
 | --- | --- | --- | --- |
 | 1 | [25](#LMS882485) | Application for high-productivity motor vehicle permit under clause 5.9(1)(a) of Land Transport Rule: Vehicle Dimensions and Mass 2016 if permitted route requires assessment as part of high-productivity motor vehicle network | 10.30 |
 | 2 | [25](#LMS882485) | Application for high-productivity motor vehicle permit under clause 5.9(1)(b) of Land Transport Rule: Vehicle Dimensions and Mass 2016 for high-productivity motor vehicle to operate with variation from dimension requirement specified in Schedule 2 of Land Transport Rule: Vehicle Dimensions and Mass 2016 | 28.10 |
-| 3 | [25](#LMS882485) | Application for high-productivity motor vehicle permit under clause 5.9(1)(c) of Land Transport Rule: Vehicle Dimensions and Mass 2016 if permitted route does not require assessment as part of high-productivity motor vehicle network | 27.94 |
-| 4 | [25](#LMS882485) | Application for renewal of high-productivity motor vehicle permit under clause 5.9(1)(c) of Land Transport Rule: Vehicle Dimensions and Mass 2016 if permitted route does not require assessment as part of high-productivity motor vehicle network | 14.18 |
+| 3 | *\[Revoked\]* |  |  |
+| 4 | *\[Revoked\]* |  |  |
 | 5 | [25](#LMS882485) | Application for specialist vehicle permit under clause 5.11 of Land Transport Rule: Vehicle Dimensions and Mass 2016 | 63.64 |
 | 6 | [25](#LMS882485) | Application for permit under section 5 of Land Transport Rule: Vehicle Dimensions and Mass 2016 (except if items 1 to 5 of this Part apply) | 8.55 |
 | 7 | [25](#LMS882485) | Application for permit to exceed dimension limit under clause 6.49 of Land Transport Rule: Vehicle Dimensions and Mass 2016 | 19.08 |
 | 8 | [25](#LMS882485) | Application for permit to enable motor vehicle to carry logs beyond standard length limit under Schedule 2 of Land Transport Rule: Vehicle Dimensions and Mass 2016 | 22.02 |
 | 9 | [25](#LMS882485) | Application for approval to travel under Schedule 8 of Land Transport Rule: Vehicle Dimensions and Mass 2016 | 12.80 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 Part 2 item 3: revoked, on 6 August 2026, by [regulation 4](../2026/187-land-transport-regulatory-fees-fuel-response-amendment-regulations-2026.md#LMS1615559) of the Land Transport (Regulatory Fees) (Fuel Response) Amendment Regulations 2026 (SL 2026/187).
+- Schedule 4 Part 2 item 4: revoked, on 6 August 2026, by [regulation 4](../2026/187-land-transport-regulatory-fees-fuel-response-amendment-regulations-2026.md#LMS1615559) of the Land Transport (Regulatory Fees) (Fuel Response) Amendment Regulations 2026 (SL 2026/187).
+
+</details>
 
 Rachel Hayward,<br>Clerk of the Executive Council.
 
@@ -1055,6 +1062,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Land Transport (Regulatory Fees) (Fuel Response) Amendment Regulations 2026](../2026/187-land-transport-regulatory-fees-fuel-response-amendment-regulations-2026.md#LMS1615553) (SL 2026/187)
 
 Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21): [section 178](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1457467)
 
