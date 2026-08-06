@@ -10,9 +10,9 @@ gazetted: "2003-05-29"
 
 # Land Information New Zealand (Fees and Charges) Regulations 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/124-land-information-new-zealand-fees-and-charges-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/124-land-information-new-zealand-fees-and-charges-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/124-land-information-new-zealand-fees-and-charges-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/124/en/2025-02-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/124-land-information-new-zealand-fees-and-charges-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/124-land-information-new-zealand-fees-and-charges-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/124-land-information-new-zealand-fees-and-charges-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/124/en/2026-08-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 February 2025
+**Version as at:** 6 August 2026
 
 Silvia Cartwright, Governor-General
 
@@ -225,27 +225,11 @@ The Land Information New Zealand (Fees and Charges) Regulations 2002 (SR 2002/21
 
 <details><summary>Amendment history</summary>
 
-- Schedule Part 4: substituted, on 11 September 2009, by [regulation 7](../2009/218-land-information-new-zealand-fees-and-charges-amendment-regulations-2009.md#DLM2259112) of the Land Information New Zealand (Fees and Charges) Amendment Regulations 2009 (SR 2009/218).
+- Schedule Part 4: revoked, on 6 August 2026, by [regulation 4](../2026/210-land-information-new-zealand-fees-and-charges-amendment-regulations-2026.md#LMS1626495) of the Land Information New Zealand (Fees and Charges) Amendment Regulations 2026 (SL 2026/210).
 
 </details>
 
-| **Map supplied** |  | **Charge (per map wholesale, excluding packing and postage)**<br>**($)** |  |
-| --- | --- | --- | --- |
-| 1 | New Zealand topographic map series— |  |  |
-|  | - (a) 1:50,000, Topo 50, (including Chatham Islands, but excluding Auckland Islands) |  | 3.50 |
-|  | - (b) 1:250,000, Topo 250 |  | 3.50 |
-|  | - (c) 1:500,000, No 242 |  | 5.80 |
-|  | - (d) 1:1,000,000, No 265 |  | 5.80 |
-| 2 | New Zealand topographic maps— |  |  |
-|  | - (a) 1:2,000,000, No 266 |  | 5.80 |
-|  | - (b) 1:3,000,000, No 267 |  | 5.80 |
-|  | - (c) 1:4,000,000, No 268 |  | 5.80 |
-| 3 | Auckland Islands topographic map— |  |  |
-|  | 1:50,000, from series No 260 |  | 5.80 |
-| 4 | Pacific and offshore islands topographic map series— |  |  |
-|  | 1:25,000, No 272 |  | 4.50 |
-| 5 | Niue topographic map— |  |  |
-|  | 1:50,000, No 250 |  | 4.50 |
+*\[Revoked\]*
 
 <a id="DLM191894"></a>
 
@@ -253,20 +237,11 @@ The Land Information New Zealand (Fees and Charges) Regulations 2002 (SR 2002/21
 
 <details><summary>Amendment history</summary>
 
-- Schedule Part 5: substituted, on 11 September 2009, by [regulation 7](../2009/218-land-information-new-zealand-fees-and-charges-amendment-regulations-2009.md#DLM2259112) of the Land Information New Zealand (Fees and Charges) Amendment Regulations 2009 (SR 2009/218).
+- Schedule Part 5: revoked, on 6 August 2026, by [regulation 4](../2026/210-land-information-new-zealand-fees-and-charges-amendment-regulations-2026.md#LMS1626495) of the Land Information New Zealand (Fees and Charges) Amendment Regulations 2026 (SL 2026/210).
 
 </details>
 
-| **Item supplied** |  | **Charge (wholesale, excluding packing and postage)**<br>**($)** |
-| --- | --- | --- |
-| 1 | Hydrographic paper charts for navigation purposes, including the exclusive economic zone (price per chart) | 12.90 |
-| 2 | Supporting hydrographic navigation data (printed) per sheet— |  |
-|  | - (a) paper print—A0 size | 8.00 |
-|  | - (b) paper print—A1 size | 5.60 |
-|  | - (c) paper print—A2 size | 3.10 |
-|  | - (d) paper print—A3 size | 1.20 |
-|  | - (e) paper print—A4 size | 0.20 |
-| 3 | New Zealand Nautical Almanac | 9.30 |
+*\[Revoked\]*
 
 <a id="DLM191896"></a>
 
@@ -396,6 +371,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Land Information New Zealand (Fees and Charges) Amendment Regulations 2026](../2026/210-land-information-new-zealand-fees-and-charges-amendment-regulations-2026.md#LMS1626489) (SL 2026/210)
 
 [Land Information New Zealand (Fees and Charges) Amendment Regulations 2024](../2024/274-land-information-new-zealand-fees-and-charges-amendment-regulations-2024.md#LMS1013531) (SL 2024/274)
 
