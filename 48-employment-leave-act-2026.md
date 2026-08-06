@@ -9,7 +9,7 @@ assent: "2026-08-06"
 
 # Employment Leave Act 2026
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2026/48-employment-leave-act-2026.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2026/48-employment-leave-act-2026.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2026/48-employment-leave-act-2026.md) · [Official version](https://www.legislation.govt.nz/act/public/2026/48/en/2026-08-06B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2026/48-employment-leave-act-2026.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2026/48-employment-leave-act-2026.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2026/48-employment-leave-act-2026.md) · [Official version](https://www.legislation.govt.nz/act/public/2026/48/en/2026-08-06C/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 6 August 2026
 
@@ -27,12 +27,19 @@ This Act is the Employment Leave Act 2026.
 
 #### 2 Commencement
 
-(1) This Act comes into force on the second anniversary of Royal assent.
+(1) This Act comes into force on 6 August 2028.
 
 (2) However,—
 
-- (a) [section 153](#LMS1548035) and [clause 27](#LMS1572222) of Schedule 1 come into force on the day after Royal assent; and
+- (a) [section 153](#LMS1548035) and [clause 27](#LMS1572222) of Schedule 1 come into force on 7 August 2026; and
 - (b) [section 179](#LMS1528275) (in so far as it relates to [sections 181](#LMS1523488), [183](#LMS1523486), and [185 to 187](#LMS1575794)) and [sections 181](#LMS1523488), [183](#LMS1523486), and [185 to 187](#LMS1575794) come into force on 1 July 2027.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(1): editorial change made by the PCO, on 18 September 2026, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(m)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Section 2(2)(a): editorial change made by the PCO, on 18 September 2026, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(m)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="LMS738080"></a>
 
