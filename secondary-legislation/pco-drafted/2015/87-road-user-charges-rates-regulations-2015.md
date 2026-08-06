@@ -10,9 +10,9 @@ gazetted: "2015-05-14"
 
 # Road User Charges (Rates) Regulations 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/87-road-user-charges-rates-regulations-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/87-road-user-charges-rates-regulations-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/87-road-user-charges-rates-regulations-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/87/en/2024-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/87-road-user-charges-rates-regulations-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/87-road-user-charges-rates-regulations-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/87-road-user-charges-rates-regulations-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/87/en/2026-08-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2024
+**Version as at:** 6 August 2026
 
 Jerry Mateparae, Governor-General
 
@@ -26,7 +26,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-These regulations are administered by the Ministry of Transport.
+These regulations are administered by the Ministry for Cities, Environment, Regions, and Transport.
 
 Pursuant to [section 85](../../../act/public/2012/1-road-user-charges-act-2012.md#DLM3395071) of the [Road User Charges Act 2012](../../../act/public/2012/1-road-user-charges-act-2012.md#DLM3394800), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -192,12 +192,17 @@ The [Road User Charges (Rates) Regulations 2014](https://github.com/joshmcarthur
 |  | *Towing vehicle part of 8-axle or 9-axle combination* |  |  |  |  |
 | 308 | Towing vehicle with 3 axles that is part of a combination vehicle with a total of at least 8 axles |  | Any RUC weight |  | 431 |
 | 309 | Towing vehicle with 3 axles that is part of a combination vehicle with a total of at least 9 axles |  | Any RUC weight |  | 346 |
-| 408 | Towing vehicle with 4 axles that is part of a combination vehicle with a total of at least 8 axles |  | Any RUC weight |  | 401 |
+| 408 | Towing vehicle with 4 axles that is part of a combination vehicle with a total of 8 axles |  | Any RUC weight |  | 401 |
+| 430 | Towing vehicle that is part of a combination vehicle consisting of a type 14 RUC vehicle towing a type 929 RUC vehicle and a type 33 RUC vehicle |  | Any RUC weight |  | 287 |
+| 433 | Towing vehicle that is part of a combination vehicle consisting of a type 14 RUC vehicle towing a type 939 RUC vehicle and a type 29 RUC vehicle |  | Any RUC weight |  | 359 |
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 item 1: amended, on 1 April 2024, by [section 15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/12-road-user-charges-light-electric-ruc-vehicles-amendment-act-2024.md) of the Road User Charges (Light Electric RUC Vehicles) Amendment Act 2024 (2024 No 12).
 - Schedule 1 item 12: inserted, on 1 April 2024, by [section 15(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/12-road-user-charges-light-electric-ruc-vehicles-amendment-act-2024.md) of the Road User Charges (Light Electric RUC Vehicles) Amendment Act 2024 (2024 No 12).
+- Schedule 1 item 408: amended, on 6 August 2026, by [regulation 4(1)](../2026/185-road-user-charges-rates-fuel-response-amendment-regulations-2026.md#LMS1615375) of the Road User Charges (Rates) (Fuel Response) Amendment Regulations 2026 (SL 2026/185).
+- Schedule 1 item 430: inserted, on 6 August 2026, by [regulation 4(2)](../2026/185-road-user-charges-rates-fuel-response-amendment-regulations-2026.md#LMS1615375) of the Road User Charges (Rates) (Fuel Response) Amendment Regulations 2026 (SL 2026/185).
+- Schedule 1 item 433: inserted, on 6 August 2026, by [regulation 4(2)](../2026/185-road-user-charges-rates-fuel-response-amendment-regulations-2026.md#LMS1615375) of the Road User Charges (Rates) (Fuel Response) Amendment Regulations 2026 (SL 2026/185).
 
 </details>
 
@@ -280,23 +285,18 @@ The [Road User Charges (Rates) Regulations 2014](https://github.com/joshmcarthur
 | H75 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 6 RUC vehicle towing a type 951 RUC vehicle with a permit weight of not more than 48,000 kg | 500 |
 | H76 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 6 RUC vehicle towing a type 951 RUC vehicle with a permit weight of more than 48,000 kg but not more than 53,000 kg | 691 |
 | H80 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 6 RUC vehicle towing a type 951 RUC vehicle with a permit weight of more than 53,000 kg but not more than 55,000 kg | 841 |
-| H91 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 19 RUC vehicle towing a type 43 RUC vehicle with a permit weight of not more than 50,000 kg | 389 |
 | H92 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 19 RUC vehicle towing a type 43 RUC vehicle with a permit weight of more than 50,000 kg but not more than 54,000 kg | 470 |
 | H93 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 19 RUC vehicle towing a type 43 RUC vehicle with a permit weight of more than 54,000 kg but not more than 58,000 kg | 632 |
-| H94 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 14 RUC vehicle towing a type 951 RUC vehicle with a permit weight of not more than 50,000 kg | 435 |
 | H95 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 14 RUC vehicle towing a type 951 RUC vehicle with a permit weight of more than 50,000 kg but not more than 54,000 kg | 525 |
 | H96 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 14 RUC vehicle towing a type 951 RUC vehicle with a permit weight of more than 54,000 kg but not more than 58,000 kg | 688 |
 | H63 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 14 RUC vehicle towing a type 951 RUC vehicle with a permit weight of more than 58,000 kg but not more than 62,000 kg | 842 |
-| H97 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 6 RUC vehicle towing a type 33 RUC vehicle and a type 939 RUC vehicle with a permit weight of not more than 50,000 kg | 346 |
 | H98 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 6 RUC vehicle towing a type 33 RUC vehicle and a type 939 RUC vehicle with a permit weight of more than 50,000 kg but not more than 54,000 kg | 453 |
 | H99 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 6 RUC vehicle towing a type 33 RUC vehicle and a type 939 RUC vehicle with a permit weight of more than 54,000 kg but not more than 58,000 kg | 614 |
 | H72 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 6 RUC vehicle towing a type 929 RUC vehicle and a type 29 RUC vehicle with a permit weight of not more than 48,000 kg | 659 |
 | H78 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 6 RUC vehicle towing a type 929 RUC vehicle and a type 29 RUC vehicle with a permit weight of more than 48,000 kg but not more than 50,000 kg | 712 |
 | H79 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 6 RUC vehicle towing a type 929 RUC vehicle and a type 29 RUC vehicle with a permit weight of more than 50,000 kg but not more than 52,000 kg | 938 |
-| H30 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 14 RUC vehicle towing a type 929 RUC vehicle and a type 33 RUC vehicle with a permit weight of not more than 50,000 kg | 287 |
 | H31 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 14 RUC vehicle towing a type 929 RUC vehicle and a type 33 RUC vehicle with a permit weight of more than 50,000 kg but not more than 54,000 kg | 424 |
 | H32 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 14 RUC vehicle towing a type 929 RUC vehicle and a type 33 RUC vehicle with a permit weight of more than 54,000 kg but not more than 58,000 kg | 587 |
-| H33 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 14 RUC vehicle towing a type 939 RUC vehicle and a type 29 RUC vehicle with a permit weight of not more than 50,000 kg | 359 |
 | H34 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 14 RUC vehicle towing a type 939 RUC vehicle and a type 29 RUC vehicle with a permit weight of more than 50,000 kg but not more than 54,000 kg | 497 |
 | H35 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 14 RUC vehicle towing a type 939 RUC vehicle and a type 29 RUC vehicle with a permit weight of more than 54,000 kg but not more than 58,000 kg | 658 |
 | H11 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 14 RUC vehicle towing a type 939 RUC vehicle and a type 33 RUC vehicle with a permit weight of not more than 55,000 kg | 356 |
@@ -315,6 +315,11 @@ The [Road User Charges (Rates) Regulations 2014](https://github.com/joshmcarthur
 
 - Schedule 4 item H73: amended, on 14 August 2020, by [regulation 4](../2020/143-road-user-charges-rates-amendment-regulations-no-2-2020.md#LMS357017) of the Road User Charges (Rates) Amendment Regulations (No 2) 2020 (LI 2020/143).
 - Schedule 4 item H80: inserted, on 10 December 2021, by [regulation 4](../2021/306-road-user-charges-rates-amendment-regulations-2021.md#LMS552631) of the Road User Charges (Rates) Amendment Regulations 2021 (LI 2021/306).
+- Schedule 4 item H91: revoked, on 6 August 2026, by [regulation 5(a)](../2026/185-road-user-charges-rates-fuel-response-amendment-regulations-2026.md#LMS1615376) of the Road User Charges (Rates) (Fuel Response) Amendment Regulations 2026 (SL 2026/185).
+- Schedule 4 item H94: revoked, on 6 August 2026, by [regulation 5(b)](../2026/185-road-user-charges-rates-fuel-response-amendment-regulations-2026.md#LMS1615376) of the Road User Charges (Rates) (Fuel Response) Amendment Regulations 2026 (SL 2026/185).
+- Schedule 4 item H97: revoked, on 6 August 2026, by [regulation 5(c)](../2026/185-road-user-charges-rates-fuel-response-amendment-regulations-2026.md#LMS1615376) of the Road User Charges (Rates) (Fuel Response) Amendment Regulations 2026 (SL 2026/185).
+- Schedule 4 item H30: revoked, on 6 August 2026, by [regulation 5(d)](../2026/185-road-user-charges-rates-fuel-response-amendment-regulations-2026.md#LMS1615376) of the Road User Charges (Rates) (Fuel Response) Amendment Regulations 2026 (SL 2026/185).
+- Schedule 4 item H33: revoked, on 6 August 2026, by [regulation 5(e)](../2026/185-road-user-charges-rates-fuel-response-amendment-regulations-2026.md#LMS1615376) of the Road User Charges (Rates) (Fuel Response) Amendment Regulations 2026 (SL 2026/185).
 
 </details>
 
@@ -471,6 +476,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Road User Charges (Rates) (Fuel Response) Amendment Regulations 2026](../2026/185-road-user-charges-rates-fuel-response-amendment-regulations-2026.md#LMS1615368) (SL 2026/185)
 
 Road User Charges (Light Electric RUC Vehicles) Amendment Act 2024 (2024 No 12): [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/12-road-user-charges-light-electric-ruc-vehicles-amendment-act-2024.md)
 
