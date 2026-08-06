@@ -10,9 +10,9 @@ gazetted: "1999-04-01"
 
 # Land Transport (Offences and Penalties) Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/99/en/2026-05-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/99/en/2026-08-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 May 2026
+**Version as at:** 6 August 2026
 
 Michael Hardie Boys, Governor-General
 
@@ -26,7 +26,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-These regulations are administered by the Ministry of Transport.
+These regulations are administered by the Ministry for Cities, Environment, Regions, and Transport.
 
 Pursuant to [section 167](../../../act/public/1998/110-land-transport-act-1998.md#DLM435407) of the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612), His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, makes the following regulations.
 
@@ -186,18 +186,16 @@ Despite anything in these regulations, a person may not be subject to proceeding
 
 <a id="DLM6533048"></a>
 
-#### 4B Penalties in respect of overloading offences that are also breaches of permit conditions
+#### 4B Penalties in respect of overloading offences that are also breaches of permit or 50MAX proforma conditions
 
-If a condition of a permit issued under section 5 of Land Transport Rule: Vehicle Dimensions and Mass 2016 is breached because of overloading, the applicable penalties are—
+If a condition of a permit or a 50MAX proforma issued under section 4 or 5 of Land Transport Rule: Vehicle Dimensions and Mass 2016 is breached because of overloading, the applicable penalties are—
 
-- (a) the penalty in [Schedule 1](#DLM280158) for breach of the applicable provision of section 2 of Land Transport Rule: Vehicle Dimensions and Mass 2016; and
-- (b) the penalty for overloading specified in the scale in the applicable table in [Schedule 1A](#DLM280187) or [Part 3 of Schedule 1B](#DLM2093802), as applicable.
+- (a) the penalty in [Schedule 1](#DLM280158) for breach of the applicable provision of section 2 or 4 of Land Transport Rule: Vehicle Dimensions and Mass 2016; and
+- (b) the penalty for overloading specified in the scale in the applicable table in [Schedule 1A](#DLM280187) or [Part 3](#DLM2093802) of Schedule 1B, as applicable.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 4B: inserted, on 8 July 2015, by [regulation 6](../2015/110-land-transport-offences-and-penalties-amendment-regulations-2015.md#DLM6481652) of the Land Transport (Offences and Penalties) Amendment Regulations 2015 (LI 2015/110).
-- Regulation 4B: amended, on 1 February 2017, by [regulation 5(1)](../2016/277-land-transport-offences-and-penalties-amendment-regulations-no-2-2016.md#DLM7037324) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2016 (LI 2016/277).
-- Regulation 4B(a): amended, on 1 February 2017, by [regulation 5(2)](../2016/277-land-transport-offences-and-penalties-amendment-regulations-no-2-2016.md#DLM7037324) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2016 (LI 2016/277).
+- Regulation 4B: replaced, on 6 August 2026, by [regulation 4](../2026/184-land-transport-offences-and-penalties-amendment-regulations-2026.md#LMS1621456) of the Land Transport (Offences and Penalties) Amendment Regulations 2026 (SL 2026/184).
 
 </details>
 
@@ -869,6 +867,8 @@ For the purpose of [section 167(1)(i)](../../../act/public/1998/110-land-transpo
 | 2.2 | Responsibilities of modifiers | 1,000 | 1,000 | 370 | 370 |
 | 2.3 | Responsibilities of vehicle inspectors and inspecting organisations | 1,000 | 1,000 | 370 | 370 |
 | 2.4 | Responsibilities of manufacturers | 1,000 | 1,000 | 370 | 370 |
+| 4.3(12)(a) and (b) | Operator of 50MAX vehicle exceeds gross mass limits | 5,000 | 5,000 | 2,000 | 2,000 |
+| 4.3(13) | Breach of conditions | 5,000 | 5,000 | 2,000 | 2,000 |
 | *Vehicle Equipment 2004 (32017):* |  |  |  |  |  |
 | 2.7(1) | Failure to fit motor vehicle with an exhaust system that is in good working order | 500 | 500 | 150 | 150 |
 | 2.7(8) | Failure to comply with relevant noise output standards | 500 | 500 | 50 | 50 |
@@ -925,6 +925,7 @@ For the purpose of [section 167(1)(i)](../../../act/public/1998/110-land-transpo
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 6 August 2026, by [regulation 5(2)](../2026/184-land-transport-offences-and-penalties-amendment-regulations-2026.md#LMS1621460) of the Land Transport (Offences and Penalties) Amendment Regulations 2026 (SL 2026/184).
 - Schedule 1: amended, on 19 May 2026, by [section 172(1)](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1456922) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Schedule 1: amended, on 19 May 2026, by [section 172(2)](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1456922) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Schedule 1: amended, on 19 May 2026, by [section 172(3)](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1456922) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
@@ -1637,7 +1638,7 @@ An outline of your rights of appeal under [sections 101](../../../act/public/199
 
 - (10) You can obtain further information by contacting the New Zealand Transport Agency either by calling the help desk free-phone \[*here insert the applicable phone number*\], or at one of their regional offices listed below.
 
-  Land Transport Authority Regional Offices:
+  New Zealand Transport Agency Regional Offices:
 
   Auckland \[*here insert the postal address of the Regional Office*\]
 
@@ -1655,6 +1656,7 @@ An outline of your rights of appeal under [sections 101](../../../act/public/199
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3 form: amended, on 6 August 2026, by [regulation 6](../2026/184-land-transport-offences-and-penalties-amendment-regulations-2026.md#LMS1621461) of the Land Transport (Offences and Penalties) Amendment Regulations 2026 (SL 2026/184).
 - Schedule 3 form: amended, on 19 May 2026, by [section 174(1)](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1456923) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Schedule 3 form: amended, on 19 May 2026, by [section 174(2)](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1456923) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Schedule 3 form: amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
@@ -2610,6 +2612,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Land Transport (Offences and Penalties) Amendment Regulations 2026](../2026/184-land-transport-offences-and-penalties-amendment-regulations-2026.md#LMS1621449) (SL 2026/184)
 
 Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21): [sections 171–176](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1457465)
 
