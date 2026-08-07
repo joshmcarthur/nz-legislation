@@ -10,9 +10,9 @@ gazetted: "2011-05-26"
 
 # Legal Services Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/144-legal-services-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/144-legal-services-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/144-legal-services-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/144/en/2023-08-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/144-legal-services-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/144-legal-services-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/144-legal-services-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/144/en/2026-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 August 2023
+**Version as at:** 7 August 2026
 
 Anand Satyanand, Governor-General
 
@@ -380,7 +380,7 @@ An application for legal aid in respect of a civil matter for a person who, by r
 (2) For the purposes of [section 98](../../../act/public/2011/4-legal-services-act-2011.md#DLM3142941) of the Act, the time frame within which a claim for payment for legal aid services must be made to the Secretary for Justice is the period—
 
 - (a) beginning immediately after the day on which the services are provided or, in the case of a fixed fee arrangement, immediately after the day on which services under the arrangement are completed; and
-- (b) ending 6 months after that date.
+- (b) ending 9 months after that date.
 
 (2A) Despite subclause (2), if the Secretary requires in writing that a claim for payment for legal aid services be made, that claim must be made within 90 days of the date of that requirement.
 
@@ -389,6 +389,7 @@ An application for legal aid in respect of a civil matter for a person who, by r
 <details><summary>Amendment history</summary>
 
 - Regulation 19(2): replaced, on 2 July 2012, by [regulation 5](../2012/95-legal-services-amendment-regulations-2012.md#DLM4462409) of the Legal Services Amendment Regulations 2012 (SR 2012/95).
+- Regulation 19(2)(b): amended, on 7 August 2026, by [regulation 4](../2026/197-legal-services-amendment-regulations-2026.md#LMS1625772) of the Legal Services Amendment Regulations 2026 (SL 2026/197).
 - Regulation 19(2A): inserted, on 2 July 2012, by [regulation 5](../2012/95-legal-services-amendment-regulations-2012.md#DLM4462409) of the Legal Services Amendment Regulations 2012 (SR 2012/95).
 
 </details>
@@ -635,6 +636,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Legal Services Amendment Regulations 2026](../2026/197-legal-services-amendment-regulations-2026.md#LMS1625766) (SL 2026/197)
 
 Legal Services Amendment Act 2023 (2023 No 61): [Part 2](../../../act/public/2023/61-legal-services-amendment-act-2023.md#LMS784895)
 
