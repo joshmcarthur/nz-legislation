@@ -10,9 +10,9 @@ gazetted: "2011-05-26"
 
 # Legal Services (Quality Assurance) Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/145-legal-services-quality-assurance-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/145-legal-services-quality-assurance-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/145-legal-services-quality-assurance-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/145/en/2022-08-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/145-legal-services-quality-assurance-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/145-legal-services-quality-assurance-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/145-legal-services-quality-assurance-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/145/en/2026-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 August 2022
+**Version as at:** 7 August 2026
 
 Anand Satyanand, Governor-General
 
@@ -106,11 +106,12 @@ These regulations come into force on 1 July 2011.
 - (a) is an existing provider; and
 - (b) has received written notice from the Secretary that compliance with that provision is not required.
 
-(2) If the applicant is applying for approval to provide legal aid services as an employment advocate, the applicant must provide documentary evidence of his or her membership of the Employment Law Institute of New Zealand Inc.
+(2) If the applicant is applying for approval to provide legal aid services as an employment advocate, the applicant must provide documentary evidence of the applicant’s membership of the Employment Law Institute of New Zealand Inc.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 5(1A): inserted, on 1 July 2013, by [regulation 5](../2013/187-legal-services-quality-assurance-amendment-regulations-2013.md#DLM5201823) of the Legal Services (Quality Assurance) Amendment Regulations 2013 (SR 2013/187).
+- Regulation 5(2): amended, on 7 August 2026, by [regulation 5](../2026/198-legal-services-quality-assurance-amendment-regulations-2026.md#LMS1625788) of the Legal Services (Quality Assurance) Amendment Regulations 2026 (SL 2026/198).
 
 </details>
 
@@ -118,7 +119,7 @@ These regulations come into force on 1 July 2011.
 
 #### 6 Experience and competence requirements
 
-(1) If the applicant is a lawyer and is applying to be a lead provider or to provide specified legal services, he or she must be experienced and competent in each area of law in which he or she intends to provide legal aid services or specified legal services.
+(1) If the applicant is a lawyer and is applying to be a lead provider or to provide specified legal services, the applicant must be experienced and competent in each area of law in which the applicant intends to provide legal aid services or specified legal services.
 
 (2) In deciding whether the applicant meets the criteria in subclause (1), the Secretary must—
 
@@ -133,6 +134,7 @@ These regulations come into force on 1 July 2011.
 <details><summary>Amendment history</summary>
 
 - Regulation 6: replaced, on 1 November 2015, by [regulation 4](../2015/225-legal-services-quality-assurance-amendment-regulations-2015.md#DLM6590647) of the Legal Services (Quality Assurance) Amendment Regulations 2015 (LI 2015/225).
+- Regulation 6(1): amended, on 7 August 2026, by [regulation 5](../2026/198-legal-services-quality-assurance-amendment-regulations-2026.md#LMS1625788) of the Legal Services (Quality Assurance) Amendment Regulations 2026 (SL 2026/198).
 
 </details>
 
@@ -143,7 +145,7 @@ These regulations come into force on 1 July 2011.
 (1) This regulation applies to an applicant who—
 
 - (a) is a lawyer and is applying to be a lead provider or to provide specified legal services; but
-- (b) in relation to the experience and competence requirements referred to in [regulation 6(2)(a)](#DLM3744326) and set out in the [Schedule](#DLM3744314), does not satisfy the requirement that his or her relevant experience must be recent experience.
+- (b) in relation to the experience and competence requirements referred to in [regulation 6(2)(a)](#DLM3744326) and set out in the [Schedule](#DLM3744314), does not satisfy the requirement that the applicant’s relevant experience must be recent experience.
 
 (2) The Secretary may waive the requirement for the applicant’s relevant experience to be recent experience if the Secretary is satisfied that the applicant meets the relevant experience and competence requirements in all other respects.
 
@@ -152,6 +154,7 @@ These regulations come into force on 1 July 2011.
 <details><summary>Amendment history</summary>
 
 - Regulation 6A: inserted, on 1 November 2015, by [regulation 4](../2015/225-legal-services-quality-assurance-amendment-regulations-2015.md#DLM6590647) of the Legal Services (Quality Assurance) Amendment Regulations 2015 (LI 2015/225).
+- Regulation 6A(1)(b): amended, on 7 August 2026, by [regulation 5](../2026/198-legal-services-quality-assurance-amendment-regulations-2026.md#LMS1625788) of the Legal Services (Quality Assurance) Amendment Regulations 2026 (SL 2026/198).
 
 </details>
 
@@ -162,7 +165,7 @@ These regulations come into force on 1 July 2011.
 (1) This regulation applies to an applicant who—
 
 - (a) is a lawyer and is applying to be a lead provider or to provide specified legal services; but
-- (b) does not satisfy 1 or more of the relevant experience and competence requirements referred to in [regulation 6(2)(a)](#DLM3744326) and set out in the [Schedule](#DLM3744314) (including the requirement that his or her relevant experience be recent experience).
+- (b) does not satisfy 1 or more of the relevant experience and competence requirements referred to in [regulation 6(2)(a)](#DLM3744326) and set out in the [Schedule](#DLM3744314) (including the requirement that the applicant’s relevant experience be recent experience).
 
 (2) The Secretary may waive 1 or more relevant experience and competence requirements to allow the applicant to act—
 
@@ -187,6 +190,34 @@ These regulations come into force on 1 July 2011.
 <details><summary>Amendment history</summary>
 
 - Regulation 6B: inserted, on 1 November 2015, by [regulation 4](../2015/225-legal-services-quality-assurance-amendment-regulations-2015.md#DLM6590647) of the Legal Services (Quality Assurance) Amendment Regulations 2015 (LI 2015/225).
+- Regulation 6B(1)(b): amended, on 7 August 2026, by [regulation 5](../2026/198-legal-services-quality-assurance-amendment-regulations-2026.md#LMS1625788) of the Legal Services (Quality Assurance) Amendment Regulations 2026 (SL 2026/198).
+
+</details>
+
+<a id="LMS1652220"></a>
+
+#### 6C Waiver of experience and competence requirements for equivalent experience
+
+(1) This regulation applies to an applicant who—
+
+- (a) is a lawyer and is applying to be a lead provider or to provide specified legal services; but
+- (b) does not satisfy 1 or more of the relevant experience and competence requirements referred to in [regulation 6(2)(a)](#DLM3744326) and set out in the Schedule (including the requirement that the applicant’s relevant experience be recent experience).
+
+(2) The Secretary may waive 1 or more relevant experience and competence requirements if the Secretary is satisfied that the applicant—
+
+- (a) has equivalent experience; and
+- (b) meets the relevant experience and competence requirements in all other respects.
+
+(3) In this regulation, **equivalent experience**—
+
+- (a) means experience (that may or may not be recent experience) that the Secretary considers involves skills that are the same or similar to the 1 or more relevant experience and competence requirements that the applicant does not satisfy:
+- (b) does not need to be in the same area of law as the area of law for which the applicant is applying for approval.
+
+(4) The Secretary may require the applicant to provide proof (in addition to that required by any other provision of these regulations) of the applicant’s current legal knowledge and experience.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6C: inserted, on 7 August 2026, by [regulation 4](../2026/198-legal-services-quality-assurance-amendment-regulations-2026.md#LMS1625787) of the Legal Services (Quality Assurance) Amendment Regulations 2026 (SL 2026/198).
 
 </details>
 
@@ -289,7 +320,7 @@ These regulations come into force on 1 July 2011.
 
 #### 9C Applicant must be fit and proper person
 
-(1) Every applicant must satisfy the Secretary that he or she is a fit and proper person to provide legal aid services or specified legal services.
+(1) Every applicant must satisfy the Secretary that the applicant is a fit and proper person to provide legal aid services or specified legal services.
 
 (2) For the purposes of subclause (1), an applicant must provide to the Secretary—
 
@@ -315,6 +346,7 @@ These regulations come into force on 1 July 2011.
 <details><summary>Amendment history</summary>
 
 - Regulation 9C: inserted, on 1 July 2013, by [regulation 6](../2013/187-legal-services-quality-assurance-amendment-regulations-2013.md#DLM5201824) of the Legal Services (Quality Assurance) Amendment Regulations 2013 (SR 2013/187).
+- Regulation 9C(1): amended, on 7 August 2026, by [regulation 5](../2026/198-legal-services-quality-assurance-amendment-regulations-2026.md#LMS1625788) of the Legal Services (Quality Assurance) Amendment Regulations 2026 (SL 2026/198).
 
 </details>
 
@@ -386,7 +418,13 @@ A selection committee must keep confidential all information provided or disclos
 - (a) make such arrangements as are practicable to ensure the orderly and expeditious discharge of the functions of the selection committee; and
 - (b) ensure to the extent practicable, that each application is assessed by members of the committee with the appropriate expertise.
 
-(2) For the purpose of carrying out his or her function specified in subclause (1)(b), the chairperson must determine which members are to attend meetings of the committee in relation to a particular application and notify the members accordingly.
+(2) For the purpose of carrying out the chairperson’s function specified in subclause (1)(b), the chairperson must determine which members are to attend meetings of the committee in relation to a particular application and notify the members accordingly.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14(2): amended, on 7 August 2026, by [regulation 5](../2026/198-legal-services-quality-assurance-amendment-regulations-2026.md#LMS1625788) of the Legal Services (Quality Assurance) Amendment Regulations 2026 (SL 2026/198).
+
+</details>
 
 <a id="DLM3744365"></a>
 
@@ -403,9 +441,15 @@ A selection committee must keep confidential all information provided or disclos
 
 #### 16 Acting chairperson
 
-(1) For the purpose of ensuring that the functions and powers of the chairperson are performed or exercised during any period when the chairperson is absent or incapacitated or has a conflict of interest, the chairperson of a selection committee must ensure that at all times he or she has nominated a member of the committee to serve as acting chairperson if the need arises.
+(1) For the purpose of ensuring that the functions and powers of the chairperson are performed or exercised during any period when the chairperson is absent or incapacitated or has a conflict of interest, the chairperson of a selection committee must ensure that at all times they have nominated a member of the committee to serve as acting chairperson if the need arises.
 
 (2) The fact that a person purports to perform or exercise, or to have performed or exercised, any function or power of the chairperson under a delegation or nomination is, in the absence of proof to the contrary, sufficient evidence of the person's authority to do so.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 16(1): amended, on 7 August 2026, by [regulation 5](../2026/198-legal-services-quality-assurance-amendment-regulations-2026.md#LMS1625788) of the Legal Services (Quality Assurance) Amendment Regulations 2026 (SL 2026/198).
+
+</details>
 
 <a id="DLM3744367"></a>
 
@@ -474,9 +518,15 @@ The functions of the chairperson are to—
 
 #### 23 Acting chairperson
 
-(1) For the purpose of ensuring that the functions and powers of the chairperson are performed or exercised during any period when the chairperson is absent, incapacitated, or has a conflict of interest, the chairperson must ensure that at all times he or she has nominated a member of the performance review committee to serve as acting chairperson if the need arises.
+(1) For the purpose of ensuring that the functions and powers of the chairperson are performed or exercised during any period when the chairperson is absent, incapacitated, or has a conflict of interest, the chairperson must ensure that at all times they have nominated a member of the performance review committee to serve as acting chairperson if the need arises.
 
 (2) The fact that a person purports to perform or exercise, or to have performed or exercised, any function or power of the chairperson under a delegation or nomination is, in the absence of proof to the contrary, sufficient evidence of the person's authority to do so.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 23(1): amended, on 7 August 2026, by [regulation 5](../2026/198-legal-services-quality-assurance-amendment-regulations-2026.md#LMS1625788) of the Legal Services (Quality Assurance) Amendment Regulations 2026 (SL 2026/198).
+
+</details>
 
 <a id="DLM3744374"></a>
 
@@ -774,6 +824,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Legal Services (Quality Assurance) Amendment Regulations 2026](../2026/198-legal-services-quality-assurance-amendment-regulations-2026.md#LMS1625779) (SL 2026/198)
 
 Three Strikes Legislation Repeal Act 2022 (2022 No 40): [section 31](../../../act/public/2022/40-three-strikes-legislation-repeal-act-2022.md#LMS560041)
 
