@@ -9,7 +9,7 @@ assent: "2026-08-07"
 
 # Crimes Amendment Act 2026
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2026/50-crimes-amendment-act-2026.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2026/50-crimes-amendment-act-2026.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2026/50-crimes-amendment-act-2026.md) · [Official version](https://www.legislation.govt.nz/act/public/2026/50/en/2026-08-07B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2026/50-crimes-amendment-act-2026.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2026/50-crimes-amendment-act-2026.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2026/50-crimes-amendment-act-2026.md) · [Official version](https://www.legislation.govt.nz/act/public/2026/50/en/2026-08-07C/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 7 August 2026
 
@@ -27,11 +27,11 @@ This Act is the Crimes Amendment Act 2026.
 
 #### 2 Commencement
 
-(1) This Act comes into force on the day after Royal assent.
+(1) This Act comes into force on 8 August 2026.
 
 (2) However, [sections 35 to 39](#LMS1597190) come into force on a date set by Order in Council.
 
-(3) Any part of the Act that has not come into force 6 months after Royal assent comes into force then.
+(3) Any part of the Act that has not come into force before 7 February 2027 comes into force then.
 
 (4) An Order in Council made under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
@@ -45,6 +45,13 @@ This Act is the Crimes Amendment Act 2026.
 | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 2(1): editorial change made by the PCO, on 16 September 2026, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(m)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Section 2(3): editorial change made by the PCO, on 16 September 2026, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(m) and (q)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="LMS1455569"></a>
 
