@@ -9,9 +9,9 @@ assent: "1980-12-02"
 
 # Crimes (Internationally Protected Persons, United Nations and Associated Personnel, and Hostages) Act 1980
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/44-crimes-internationally-protected-persons-and-hostages-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/44-crimes-internationally-protected-persons-and-hostages-act-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1980/44-crimes-internationally-protected-persons-and-hostages-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/44/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/44-crimes-internationally-protected-persons-and-hostages-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/44-crimes-internationally-protected-persons-and-hostages-act-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1980/44-crimes-internationally-protected-persons-and-hostages-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/44/en/2026-08-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 8 August 2026
 
 **Former title:** Crimes (Internationally Protected Persons and Hostages) Act 1980
 
@@ -519,10 +519,12 @@ Nothing in this Act shall limit or affect the [Immigration Act 2009](../2009/51-
 | [142A](../1961/43-crimes-act-1961.md#DLM329256) | Compelling indecent act with animal |
 | [167](../1961/43-crimes-act-1961.md#DLM329311), [168](../1961/43-crimes-act-1961.md#DLM329312) | Murder |
 | [171](../1961/43-crimes-act-1961.md#DLM329319) | Manslaughter |
+| 171A | Manslaughter by strike to head or neck |
 | [173](../1961/43-crimes-act-1961.md#DLM329322) | Attempt to murder |
 | [174](../1961/43-crimes-act-1961.md#DLM329325) | Counselling or attempting to procure murder |
 | [176](../1961/43-crimes-act-1961.md#DLM329328) | Accessory after the fact to murder |
 | [188](../1961/43-crimes-act-1961.md#DLM329371) | Wounding with intent |
+| 188A | Wounding with intent by strike to head or neck |
 | [189](../1961/43-crimes-act-1961.md#DLM329374) | Injuring with intent |
 | [191](../1961/43-crimes-act-1961.md#DLM329378) | Aggravated wounding or injury |
 | [192](../1961/43-crimes-act-1961.md#DLM329381) | Aggravated assault |
@@ -537,6 +539,7 @@ Nothing in this Act shall limit or affect the [Immigration Act 2009](../2009/51-
 
 - Schedule 1 heading: amended, on 1 March 1999, by [section 13(1)(a)](../1998/36-crimes-internationally-protected-persons-and-hostages-amendment-act-1998.md#DLM426438) of the Crimes (Internationally Protected Persons and Hostages) Amendment Act 1998 (1998 No 36).
 - Schedule 1 heading: amended, on 1 March 1999, by [section 13(1)(b)](../1998/36-crimes-internationally-protected-persons-and-hostages-amendment-act-1998.md#DLM426438) of the Crimes (Internationally Protected Persons and Hostages) Amendment Act 1998 (1998 No 36).
+- Schedule 1: amended, on 8 August 2026, by [section 40](../2026/50-crimes-amendment-act-2026.md#LMS1510994) of the Crimes Amendment Act 2026 (2026 No 50).
 - Schedule 1: amended, on 1 February 1986, by [section 7(3)](../1985/160-crimes-amendment-act-no-3-1985.md#DLM87395) of the Crimes Amendment Act (No 3) 1985 (1985 No 160).
 
 </details>
@@ -579,6 +582,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Crimes Amendment Act 2026 (2026 No 50): [section 40](../2026/50-crimes-amendment-act-2026.md#LMS1510994)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
