@@ -9,9 +9,9 @@ assent: "2002-05-05"
 
 # Sentencing Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/9-sentencing-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/9-sentencing-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/9-sentencing-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/9/en/2026-05-26B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/9-sentencing-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/9-sentencing-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/9-sentencing-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/9/en/2026-08-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 May 2026
+**Version as at:** 8 August 2026
 
 **Assent:** 5 May 2002
 
@@ -6131,10 +6131,11 @@ For the purposes of [Part 6](../2011/81-criminal-procedure-act-2011.md#DLM336036
 (5) In this section and in [sections 88](#DLM136457) and [90](#DLM136462), **qualifying sexual or violent offence** means—
 
 - (a) a sexual crime under [Part 7](../1961/43-crimes-act-1961.md#DLM329034) of the Crimes Act 1961 punishable by 7 or more years' imprisonment; and includes a crime under [section 144A](../1961/43-crimes-act-1961.md#DLM329264) or [section 144C](../1961/43-crimes-act-1961.md#DLM329270) of that Act; or
-- (b) an offence against any of [sections 171](../1961/43-crimes-act-1961.md#DLM329319), [173 to 176](../1961/43-crimes-act-1961.md#DLM329322), [188](../1961/43-crimes-act-1961.md#DLM329371), [189(1)](../1961/43-crimes-act-1961.md#DLM329374), [191](../1961/43-crimes-act-1961.md#DLM329378), [198 to 199](../1961/43-crimes-act-1961.md#DLM329389), [208 to 210](../1961/43-crimes-act-1961.md#DLM329771), [234](../1961/43-crimes-act-1961.md#DLM330250), [235](../1961/43-crimes-act-1961.md#DLM330254), or [236](../1961/43-crimes-act-1961.md#DLM330259) of the Crimes Act 1961.
+- (b) an offence against any of [sections 171](../1961/43-crimes-act-1961.md#DLM329319), [171A](../1961/43-crimes-act-1961.md#LMS1655157), [173 to 176](../1961/43-crimes-act-1961.md#DLM329322), [188](../1961/43-crimes-act-1961.md#DLM329371), [188A](../1961/43-crimes-act-1961.md#LMS1655163), [189(1)](../1961/43-crimes-act-1961.md#DLM329374), [191](../1961/43-crimes-act-1961.md#DLM329378), [198 to 199](../1961/43-crimes-act-1961.md#DLM329389), [208 to 210](../1961/43-crimes-act-1961.md#DLM329771), [234](../1961/43-crimes-act-1961.md#DLM330250), [235](../1961/43-crimes-act-1961.md#DLM330254), or [236](../1961/43-crimes-act-1961.md#DLM330259) of the Crimes Act 1961.
 
 <details><summary>Amendment history</summary>
 
+- Section 87(5)(b): amended, on 8 August 2026, by [section 40](../2026/50-crimes-amendment-act-2026.md#LMS1510994) of the Crimes Amendment Act 2026 (2026 No 50).
 - Section 87(5)(b): amended, on 7 July 2004, by [section 8](../2004/68-sentencing-amendment-act-2004.md#DLM304584) of the Sentencing Amendment Act 2004 (2004 No 68).
 
 </details>
@@ -10271,6 +10272,7 @@ In this Part, unless the context otherwise requires,—
 | [s 138(2)](../1961/43-crimes-act-1961.md#DLM329227) | Attempted exploitative sexual connection with person with significant impairment |
 | [s 142A](../1961/43-crimes-act-1961.md#DLM329256) | Compelling indecent act with animal |
 | [s 144A](../1961/43-crimes-act-1961.md#DLM329264) | Sexual conduct with children and young people outside New Zealand |
+| [s 171A](../1961/43-crimes-act-1961.md#LMS1655157) | Manslaughter by strike to head or neck |
 | [s 172](../1961/43-crimes-act-1961.md#DLM329320) | Murder |
 | [s 173](../1961/43-crimes-act-1961.md#DLM329322) | Attempted murder |
 | [s 174](../1961/43-crimes-act-1961.md#DLM329325) | Counselling or attempting to procure murder |
@@ -10278,7 +10280,10 @@ In this Part, unless the context otherwise requires,—
 | [s 177](../1961/43-crimes-act-1961.md#DLM329329) | Manslaughter |
 | [s 188(1)](../1961/43-crimes-act-1961.md#DLM329371) | Wounding with intent to cause grievous bodily harm |
 | [s 188(2)](../1961/43-crimes-act-1961.md#DLM329371) | Wounding with intent to injure |
+| [s 188A(1)](../1961/43-crimes-act-1961.md#LMS1655163) | Wounding with intent to cause grievous bodily harm by strike to head or neck |
+| [s 188A(3)](../1961/43-crimes-act-1961.md#LMS1655163) | Wounding with intent to injure by strike to head or neck |
 | [s 189(1)](../1961/43-crimes-act-1961.md#DLM329374) | Injuring with intent to cause grievous bodily harm |
+| [s 189(3)](../1961/43-crimes-act-1961.md#DLM329374) | Injuring with intent to injure any first responder or front-line corrections worker |
 | [s 189A](../1961/43-crimes-act-1961.md#LMS138999) | Strangulation or suffocation |
 | [s 191(1)](../1961/43-crimes-act-1961.md#DLM329378) | Aggravated wounding |
 | [s 191(2)](../1961/43-crimes-act-1961.md#DLM329378) | Aggravated injury |
@@ -10296,6 +10301,12 @@ In this Part, unless the context otherwise requires,—
 | [s 235](../1961/43-crimes-act-1961.md#DLM330254) | Aggravated robbery |
 | [s 236(1)](../1961/43-crimes-act-1961.md#DLM330259) | Causing grievous bodily harm with intent to rob, or assault with intent to rob in specified circumstances |
 | [s 236(2)](../1961/43-crimes-act-1961.md#DLM330259) | Assault with intent to rob |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AB: amended, on 8 August 2026, by [section 40](../2026/50-crimes-amendment-act-2026.md#LMS1510994) of the Crimes Amendment Act 2026 (2026 No 50).
+
+</details>
 
 <a id="DLM137269"></a>
 
@@ -10815,6 +10826,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Crimes Amendment Act 2026 (2026 No 50): [section 40](../2026/50-crimes-amendment-act-2026.md#LMS1510994)
 
 Crimes Legislation (Stalking and Harassment) Amendment Act 2025 (2025 No 72): Part 2 [subpart 6](../2025/72-crimes-legislation-stalking-and-harassment-amendment-act-2025.md#LMS1015395)
 
