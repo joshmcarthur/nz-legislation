@@ -9,9 +9,9 @@ assent: "1961-11-01"
 
 # Crimes Act 1961
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2026-05-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2026-08-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 May 2026
+**Version as at:** 8 August 2026
 
 **Assent:** 1 November 1961
 
@@ -112,12 +112,34 @@ An Act to consolidate and amend the Crimes Act 1908 and certain other enactments
 
 **firearm** has the same meaning as in the [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md)
 
+**first responder** means any of the following:
+
+- (a) a constable:
+- (b) an authorised officer (as defined in [section 4](../2008/72-policing-act-2008.md#DLM1102132) of the Policing Act 2008):
+- (c) a person who has a legal duty (under any enactment, employment agreement, other binding agreement or arrangement, or other source) to, at the scene of an emergency, provide services that are—
+  - (i) ambulance services, first aid, or medical or paramedical care; or
+  - (ii) designated services (as defined in [section 6](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678613) of the Fire and Emergency New Zealand Act 2017)
+
 **for a material benefit**, in relation to doing a thing, means—
 
 - (a) after having obtained a material benefit for doing the thing; or
 - (b) intending to obtain a material benefit for doing the thing
 
 **foreign ship** means a ship that is not a Commonwealth ship
+
+**front-line corrections worker** means a person—
+
+- (a) who has a statutory role or responsibility under [subpart 1](../2004/50-corrections-act-2004.md#DLM295401) of Part 2 of the Corrections Act 2004 (apart from the Minister of Corrections, the chief executive of the Department of Corrections (**Corrections**), or the Commissioner of Police):
+- (b) who—
+  - (i) is party to one of the following types of contracts:
+    - (A) an employment agreement between the person and the chief executive of Corrections:
+    - (B) an employment agreement between the person and an entity that has entered into a prison management contract under [section 198](../2004/50-corrections-act-2004.md#DLM297118) of the Corrections Act 2004 (a **prison management contractor**):
+    - (C) a contract between the person and the chief executive of Corrections:
+    - (D) a contract between the person and a prison management contractor; and
+  - (ii) has a duty under that employment agreement or contract that requires direct, in-person interaction with any person under the control or supervision of Corrections:
+- (c) who—
+  - (i) holds a practising certificate under the [Health Practitioners Competence Assurance Act 2003](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203311); and
+  - (ii) provides healthcare services to any person under the control or supervision of Corrections in circumstances where Corrections or a prison management contractor has facilitated the provision of those services
 
 **genitalia** includes a surgically constructed or reconstructed organ analogous to naturally occurring male or female genitalia (whether the person concerned is male, female, or of indeterminate sex)
 
@@ -146,6 +168,14 @@ An Act to consolidate and amend the Crimes Act 1908 and certain other enactments
 **penis** includes a surgically constructed or reconstructed organ analogous to a naturally occurring penis (whether the person concerned is male, female, or of indeterminate sex)
 
 **person**, **owner**, and other words and expressions of the like kind, include the Crown and any public body or local authority, and any board, society, or company, and any other body of persons, whether incorporated or not, and the inhabitants of the district of any local authority, in relation to such acts and things as it or they are capable of doing or owning
+
+**person under the control or supervision of Corrections** means—
+
+- (a) an offender as defined in [section 3(1)](../2004/50-corrections-act-2004.md#DLM294857) of the Corrections Act 2004:
+- (b) a person detained or monitored under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300):
+- (c) a person subject to an order or granted Police bail under the [Bail Act 2000](../2000/38-bail-act-2000.md#DLM68379):
+- (d) a person subject to electronic monitoring under any legislation:
+- (e) a person subject to an order under the [Public Safety (Public Protection Orders) Act 2014](../2014/68-public-safety-public-protection-orders-act-2014.md#DLM4751001) or the [Terrorism Suppression (Control Orders) Act 2019](../2019/79-terrorism-suppression-control-orders-act-2019.md#LMS258599)
 
 **prison manager** means the manager of a prison
 
@@ -217,7 +247,9 @@ An Act to consolidate and amend the Crimes Act 1908 and certain other enactments
 - Section 2(1) **crime involving dishonesty** paragraph (b): amended, on 14 March 2025, by [section 4](../2025/8-crimes-theft-by-employer-amendment-act-2025.md#LMS969146) of the Crimes (Theft by Employer) Amendment Act 2025 (2025 No 8).
 - Section 2(1) **depositions**: repealed, on 1 July 2013, by [section 6](../2011/85-crimes-amendment-act-no-4-2011.md#DLM4057909) of the Crimes Amendment Act (No 4) 2011 (2011 No 85).
 - Section 2(1) **firearm**: inserted, on 28 October 1986, by section 2 of the Crimes Amendment Act (No 2) 1986 (1986 No 71).
+- Section 2(1) **first responder**: inserted, on 8 August 2026, by [section 23](../2026/50-crimes-amendment-act-2026.md#LMS1455563) of the Crimes Amendment Act 2026 (2026 No 50).
 - Section 2(1) **for a material benefit**: inserted, on 20 May 2005, by [section 3(1)](../2005/41-crimes-amendment-act-2005.md#DLM346161) of the Crimes Amendment Act 2005 (2005 No 41).
+- Section 2(1) **front-line corrections worker**: inserted, on 8 August 2026, by [section 23](../2026/50-crimes-amendment-act-2026.md#LMS1455563) of the Crimes Amendment Act 2026 (2026 No 50).
 - Section 2(1) **genitalia**: inserted, on 20 May 2005, by [section 3(1)](../2005/41-crimes-amendment-act-2005.md#DLM346161) of the Crimes Amendment Act 2005 (2005 No 41).
 - Section 2(1) **Judge**: replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 2(1) **is liable**: amended, on 1 July 2013, by [section 6](../2011/85-crimes-amendment-act-no-4-2011.md#DLM4057909) of the Crimes Amendment Act (No 4) 2011 (2011 No 85).
@@ -229,6 +261,7 @@ An Act to consolidate and amend the Crimes Act 1908 and certain other enactments
 - Section 2(1) **obtain a material benefit**: inserted, on 18 June 2002, by [section 3](../2002/20-crimes-amendment-act-2002.md#DLM145425) of the Crimes Amendment Act 2002 (2002 No 20).
 - Section 2(1) **offence**: repealed, on 1 July 2013, by [section 6](../2011/85-crimes-amendment-act-no-4-2011.md#DLM4057909) of the Crimes Amendment Act (No 4) 2011 (2011 No 85).
 - Section 2(1) **penis**: inserted, on 20 May 2005, by [section 3(1)](../2005/41-crimes-amendment-act-2005.md#DLM346161) of the Crimes Amendment Act 2005 (2005 No 41).
+- Section 2(1) **person under the control or supervision of Corrections**: inserted, on 8 August 2026, by [section 23](../2026/50-crimes-amendment-act-2026.md#LMS1455563) of the Crimes Amendment Act 2026 (2026 No 50).
 - Section 2(1) **prison manager**: inserted, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 2(1) **property**: amended, on 1 October 2003, by [section 4(3)](../2003/39-crimes-amendment-act-2003.md#DLM199774) of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 2(1) **prosecutor**: inserted, on 1 March 1996, by [section 2(1)](../1995/68-crimes-amendment-act-no-2-1995.md#DLM371232) of the Crimes Amendment Act (No 2) 1995 (1995 No 68).
@@ -435,9 +468,9 @@ For the purpose of jurisdiction, where any act or omission forming part of any o
 
 #### 7B Attorney-General's consent required where jurisdiction claimed under section 7A
 
-(1) Proceedings for an offence against [section 98AA](#DLM328588), [section 98A](#DLM328596), [section 116](#DLM329005), [section 117](#DLM329007), [section 207A](#LMS139014), [section 243](#DLM330289), [section 298A](#DLM330766), or [section 298B](#DLM330768) cannot be brought in a New Zealand court against a person without the Attorney-General's consent, if jurisdiction over the person is claimed by virtue of [section 7A](#DLM328025).
+(1) Proceedings for an offence against [section 98AA](#DLM328588), [section 98A](#DLM328596), [section 98D](#DLM328722), [section 116](#DLM329005), [section 117](#DLM329007), [section 207A](#LMS139014), [section 243](#DLM330289), [section 298A](#DLM330766), or [section 298B](#DLM330768) cannot be brought in a New Zealand court against a person without the Attorney-General's consent, if jurisdiction over the person is claimed by virtue of [section 7A](#DLM328025).
 
-(2) A person over whom jurisdiction is claimed by virtue of [section 7A](#DLM328025) may be arrested for an offence against [section 98AA](#DLM328588), [section 98A](#DLM328596), [section 116](#DLM329005), [section 117](#DLM329007), or [section 243](#DLM330289), or a warrant for the person's arrest for the offence may be issued and executed, and the person may be remanded in custody or on bail, even though the Attorney-General's consent to the bringing of proceedings against the person has not been obtained.
+(2) A person over whom jurisdiction is claimed by virtue of [section 7A](#DLM328025) may be arrested for an offence against [section 98AA](#DLM328588), [section 98A](#DLM328596), [section 98D](#DLM328722), [section 116](#DLM329005), [section 117](#DLM329007), or [section 243](#DLM330289), or a warrant for the person's arrest for the offence may be issued and executed, and the person may be remanded in custody or on bail, even though the Attorney-General's consent to the bringing of proceedings against the person has not been obtained.
 
 (3) Proceedings for an offence against this Act committed in the course of carrying out a terrorist act (within the meanings of those terms or expressions in [sections 5](../2002/34-terrorism-suppression-act-2002.md#DLM152702) and [5A](../2002/34-terrorism-suppression-act-2002.md#LMS564264) of the Terrorism Suppression Act 2002) cannot be brought in a New Zealand court against a person without the Attorney-General's consent, if jurisdiction over the person is claimed solely by virtue of [section 7A](#DLM328025).
 
@@ -446,10 +479,12 @@ For the purpose of jurisdiction, where any act or omission forming part of any o
 <details><summary>Amendment history</summary>
 
 - Section 7B: inserted, on 18 June 2002, by [section 4](../2002/20-crimes-amendment-act-2002.md#DLM145428) of the Crimes Amendment Act 2002 (2002 No 20).
+- Section 7B(1): amended, on 8 August 2026, by [section 13](../2026/50-crimes-amendment-act-2026.md#LMS1644119) of the Crimes Amendment Act 2026 (2026 No 50).
 - Section 7B(1): amended, on 3 December 2018, by [section 23](../2018/47-family-violence-amendments-act-2018.md#LMS113478) of the Family Violence (Amendments) Act 2018 (2018 No 47).
 - Section 7B(1): amended, on 20 May 2005, by [section 5(a)](../2005/41-crimes-amendment-act-2005.md#DLM346171) of the Crimes Amendment Act 2005 (2005 No 41).
 - Section 7B(1): amended, on 20 May 2005, by [section 5(b)](../2005/41-crimes-amendment-act-2005.md#DLM346171) of the Crimes Amendment Act 2005 (2005 No 41).
 - Section 7B(1): amended, on 17 November 2003, by [section 4(1)](../2003/105-crimes-amendment-act-no-2-2003.md#DLM219417) of the Crimes Amendment Act (No 2) 2003 (2003 No 105).
+- Section 7B(2): amended, on 8 August 2026, by [section 13](../2026/50-crimes-amendment-act-2026.md#LMS1644119) of the Crimes Amendment Act 2026 (2026 No 50).
 - Section 7B(2): amended, on 20 May 2005, by [section 5(a)](../2005/41-crimes-amendment-act-2005.md#DLM346171) of the Crimes Amendment Act 2005 (2005 No 41).
 - Section 7B(2): amended, on 20 May 2005, by [section 5(b)](../2005/41-crimes-amendment-act-2005.md#DLM346171) of the Crimes Amendment Act 2005 (2005 No 41).
 - Section 7B(3): inserted, on 17 November 2003, by [section 4(2)](../2003/105-crimes-amendment-act-no-2-2003.md#DLM219417) of the Crimes Amendment Act (No 2) 2003 (2003 No 105).
@@ -1029,18 +1064,30 @@ Every officer or other person, not being a constable, who is authorised by any e
 
 <a id="DLM328250"></a>
 
-#### 35 Arrest of persons found committing certain crimes
+#### 35 Arrest of persons found committing offences against this Act
 
-Every one is justified in arresting without warrant—
+(1) Every one is justified in arresting without warrant—
 
-- (a) any person whom he or she finds committing any offence against this Act for which the maximum punishment is not less than 3 years' imprisonment:
-- (b) any person whom he or she finds by night committing any offence against this Act.
+- (a) any person whom he or she finds committing any offence against this Act.
+- (b) *\[Repealed\]*
+
+(2) A person, other than a constable, who arrests a person as contemplated in subsection (1) must, as soon as practicable, make contact with the Police and follow all directions given by the Police in relation to the arrested person, including any direction to—
+
+- (a) release the arrested person:
+- (b) hand over the arrested person into a constable’s custody.
+
+(3) A person who, without reasonable excuse, breaches subsection (2) in relation to an arrested person ceases to be justified under subsection (1) in holding that person under arrest.
 
 1908 No 32 ss 53, 57(1)
 
 <details><summary>Amendment history</summary>
 
-- Section 35(a): amended, on 27 March 2008, by [section 4](../2008/8-crimes-amendment-act-2008.md#DLM1209107) of the Crimes Amendment Act 2008 (2008 No 8).
+- Section 35 heading: amended, on 8 August 2026, by [section 4(1)](../2026/50-crimes-amendment-act-2026.md#LMS1455574) of the Crimes Amendment Act 2026 (2026 No 50).
+- Section 35(1)(a): amended, on 8 August 2026, by [section 4(2)](../2026/50-crimes-amendment-act-2026.md#LMS1455574) of the Crimes Amendment Act 2026 (2026 No 50).
+- Section 35(1)(a): amended, on 27 March 2008, by [section 4](../2008/8-crimes-amendment-act-2008.md#DLM1209107) of the Crimes Amendment Act 2008 (2008 No 8).
+- Section 35(1)(b): repealed, on 8 August 2026, by [section 4(3)](../2026/50-crimes-amendment-act-2026.md#LMS1455574) of the Crimes Amendment Act 2026 (2026 No 50).
+- Section 35(2): inserted, on 8 August 2026, by [section 4(4)](../2026/50-crimes-amendment-act-2026.md#LMS1455574) of the Crimes Amendment Act 2026 (2026 No 50).
+- Section 35(3): inserted, on 8 August 2026, by [section 4(4)](../2026/50-crimes-amendment-act-2026.md#LMS1455574) of the Crimes Amendment Act 2026 (2026 No 50).
 
 </details>
 
@@ -1048,17 +1095,45 @@ Every one is justified in arresting without warrant—
 
 #### 36 Arrest of person believed to be committing crime by night
 
-Every one is protected from criminal responsibility for arresting without warrant any person whom he or she finds by night in circumstances affording reasonable and probable grounds for believing that that person is committing an offence against this Act.
+(1) Every one is protected from criminal responsibility for arresting without warrant any person whom he or she finds by night in circumstances affording reasonable and probable grounds for believing that that person is committing an offence against this Act.
+
+(2) A person, other than a constable, who arrests a person as contemplated in subsection (1) must, as soon as practicable, make contact with the Police and follow all directions given by the Police in relation to the arrested person, including any direction to—
+
+- (a) release the arrested person:
+- (b) hand over the arrested person into a constable’s custody.
+
+(3) A person who, without reasonable excuse, breaches subsection (2) in relation to an arrested person ceases to be protected from criminal responsibility under subsection (1) for holding that person under arrest.
 
 1908 No 32 s 55
+
+<details><summary>Amendment history</summary>
+
+- Section 36(2): inserted, on 8 August 2026, by [section 5](../2026/50-crimes-amendment-act-2026.md#LMS1465051) of the Crimes Amendment Act 2026 (2026 No 50).
+- Section 36(3): inserted, on 8 August 2026, by [section 5](../2026/50-crimes-amendment-act-2026.md#LMS1465051) of the Crimes Amendment Act 2026 (2026 No 50).
+
+</details>
 
 <a id="DLM328252"></a>
 
 #### 37 Arrest after commission of certain crimes
 
-Where any offence against this Act has been committed, every one who believes, on reasonable and probable grounds, that any person has committed that offence is protected from criminal responsibility for arresting that person without warrant, whether or not that person committed the offence.
+(1) Where any offence against this Act has been committed, every one who believes, on reasonable and probable grounds, that any person has committed that offence is protected from criminal responsibility for arresting that person without warrant, whether or not that person committed the offence.
+
+(2) A person, other than a constable, who arrests a person as contemplated in subsection (1) must, as soon as practicable, make contact with the Police and follow all directions given by the Police in relation to the arrested person, including any direction to—
+
+- (a) release the arrested person:
+- (b) hand over the arrested person into a constable’s custody.
+
+(3) A person who, without reasonable excuse, breaches subsection (2) in relation to an arrested person ceases to be protected from criminal responsibility under subsection (1) for holding that person under arrest.
 
 1908 No 32 s 54
+
+<details><summary>Amendment history</summary>
+
+- Section 37(2): inserted, on 8 August 2026, by [section 6](../2026/50-crimes-amendment-act-2026.md#LMS1465052) of the Crimes Amendment Act 2026 (2026 No 50).
+- Section 37(3): inserted, on 8 August 2026, by [section 6](../2026/50-crimes-amendment-act-2026.md#LMS1465052) of the Crimes Amendment Act 2026 (2026 No 50).
+
+</details>
 
 <a id="DLM328253"></a>
 
@@ -1068,7 +1143,21 @@ Where any offence against this Act has been committed, every one who believes, o
 
 (2) This section shall apply whether or not the offence has in fact been committed, and whether or not the arrested person committed it.
 
+(3) A person, other than a constable, who arrests a person as contemplated in subsection (1) must, as soon as practicable, make contact with the Police and follow all directions given by the Police in relation to the arrested person, including any direction to—
+
+- (a) release the arrested person:
+- (b) hand over the arrested person into a constable’s custody.
+
+(4) A person who, without reasonable excuse, breaches subsection (3) in relation to an arrested person ceases to be protected from criminal responsibility under subsection (1) for holding that person under arrest.
+
 1908 No 32 s 58
+
+<details><summary>Amendment history</summary>
+
+- Section 38(3): inserted, on 8 August 2026, by [section 7](../2026/50-crimes-amendment-act-2026.md#LMS1465053) of the Crimes Amendment Act 2026 (2026 No 50).
+- Section 38(4): inserted, on 8 August 2026, by [section 7](../2026/50-crimes-amendment-act-2026.md#LMS1465053) of the Crimes Amendment Act 2026 (2026 No 50).
+
+</details>
 
 ### Use of force
 
@@ -1076,17 +1165,23 @@ Where any offence against this Act has been committed, every one who believes, o
 
 #### 39 Force used in executing process or in arrest
 
-Where any person is justified, or protected from criminal responsibility, in executing or assisting to execute any sentence, warrant, or process, or in making or assisting to make any arrest, that justification or protection shall extend and apply to the use by him or her of such force as may be necessary to overcome any force used in resisting such execution or arrest, unless the sentence, warrant, or process can be executed or the arrest made by reasonable means in a less violent manner:
+Where any person is justified, or protected from criminal responsibility, in executing or assisting to execute any sentence, warrant, or process, or in making or assisting to make any arrest, that justification or protection shall extend and apply to the use by him or her of such force (for example, the use of physical or mechanical restraints) as may be necessary to overcome any force used in resisting such execution or arrest, unless the sentence, warrant, or process can be executed or the arrest made by reasonable means in a less violent manner:
 
 provided that, except in the case of a constable or a person called upon by a constable to assist him or her, this section shall not apply where the force used is intended or likely to cause death or grievous bodily harm.
 
 1908 No 32 s 60
 
+<details><summary>Amendment history</summary>
+
+- Section 39: amended, on 8 August 2026, by [section 8](../2026/50-crimes-amendment-act-2026.md#LMS1455576) of the Crimes Amendment Act 2026 (2026 No 50).
+
+</details>
+
 <a id="DLM328256"></a>
 
 #### 40 Preventing escape or rescue
 
-(1) Where any person is lawfully authorised to arrest or to assist in arresting any other person, or is justified in or protected from criminal responsibility for arresting or assisting to arrest any other person, that authority, justification, or protection, as the case may be, shall extend and apply to the use of such force as may be necessary—
+(1) Where any person is lawfully authorised to arrest or to assist in arresting any other person, or is justified in or protected from criminal responsibility for arresting or assisting to arrest any other person, that authority, justification, or protection, as the case may be, shall extend and apply to the use of such force (for example, the use of physical or mechanical restraints) as may be necessary—
 
 - (a) to prevent the escape of that other person if he or she takes to flight in order to avoid arrest; or
 - (b) to prevent the escape or rescue of that other person after his or her arrest—
@@ -1095,12 +1190,14 @@ unless in any such case the escape or rescue can be prevented by reasonable mean
 
 provided that, except in the case of a constable or a person called upon by a constable to assist him or her, this subsection shall not apply where the force used is intended or likely to cause death or grievous bodily harm.
 
-(2) Where any prisoner of a prison is attempting to escape from lawful custody, or is fleeing after having escaped therefrom, every constable, and every person called upon by a constable to assist him or her, is justified in using such force as may be necessary to prevent the escape of or to recapture the prisoner, unless in any such case the escape can be prevented or the recapture effected by reasonable means in a less violent manner.
+(2) Where any prisoner of a prison is attempting to escape from lawful custody, or is fleeing after having escaped therefrom, every constable, and every person called upon by a constable to assist him or her, is justified in using such force (for example, the use of physical or mechanical restraints) as may be necessary to prevent the escape of or to recapture the prisoner, unless in any such case the escape can be prevented or the recapture effected by reasonable means in a less violent manner.
 
 1908 No 32 ss 62, 63, 64, 65
 
 <details><summary>Amendment history</summary>
 
+- Section 40(1): amended, on 8 August 2026, by [section 9](../2026/50-crimes-amendment-act-2026.md#LMS1461649) of the Crimes Amendment Act 2026 (2026 No 50).
+- Section 40(2): amended, on 8 August 2026, by [section 9](../2026/50-crimes-amendment-act-2026.md#LMS1461649) of the Crimes Amendment Act 2026 (2026 No 50).
 - Section 40(2): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 
 </details>
@@ -1252,7 +1349,7 @@ Every one, whether a member of the New Zealand forces or not, who believes, in g
 
 #### 52 Defence of movable property against trespasser
 
-(1) Every one in peaceable possession of any movable thing, and every one lawfully assisting him or her, is justified in using reasonable force to resist the taking of the thing by any trespasser or to retake it from any trespasser, if in either case he or she does not strike or do bodily harm to the trespasser.
+(1) Every one in peaceable possession of any movable thing, and every one lawfully assisting him or her, is justified in using reasonable force to resist the taking of the thing by any trespasser or to retake it from any trespasser.
 
 (2) *\[Repealed\]*
 
@@ -1260,6 +1357,7 @@ Every one, whether a member of the New Zealand forces or not, who believes, in g
 
 <details><summary>Amendment history</summary>
 
+- Section 52(1): amended, on 8 August 2026, by [section 10](../2026/50-crimes-amendment-act-2026.md#LMS1461650) of the Crimes Amendment Act 2026 (2026 No 50).
 - Section 52(2): repealed, on 1 January 1981, by section 2(2) of the Crimes Amendment Act 1980 (1980 No 63).
 
 </details>
@@ -1268,7 +1366,7 @@ Every one, whether a member of the New Zealand forces or not, who believes, in g
 
 #### 53 Defence of movable property with claim of right
 
-(1) Every one in peaceable possession of any movable thing under a claim of right, and every one acting under his or her authority, is protected from criminal responsibility for defending his or her possession by the use of reasonable force, even against a person entitled by law to possession, if he or she does not strike or do bodily harm to the other person.
+(1) Every one in peaceable possession of any movable thing under a claim of right, and every one acting under his or her authority, is protected from criminal responsibility for defending his or her possession by the use of reasonable force, even against a person entitled by law to possession.
 
 (2) *\[Repealed\]*
 
@@ -1276,6 +1374,7 @@ Every one, whether a member of the New Zealand forces or not, who believes, in g
 
 <details><summary>Amendment history</summary>
 
+- Section 53(1): amended, on 8 August 2026, by [section 11](../2026/50-crimes-amendment-act-2026.md#LMS1462341) of the Crimes Amendment Act 2026 (2026 No 50).
 - Section 53(2): repealed, on 1 January 1981, by section 2(2) of the Crimes Amendment Act 1980 (1980 No 63).
 
 </details>
@@ -1308,7 +1407,7 @@ Every one in peaceable possession of a dwellinghouse, and every one lawfully ass
 
 #### 56 Defence of land or building
 
-(1) Every one in peaceable possession of any land or building, and every one lawfully assisting him or her or acting by his or her authority, is justified in using reasonable force to prevent any person from trespassing on the land or building or to remove him or her therefrom, if he or she does not strike or do bodily harm to that person.
+(1) Every one in peaceable possession of any land or building, and every one lawfully assisting him or her or acting by his or her authority, is justified in using reasonable force to prevent any person from trespassing on the land or building or to remove him or her therefrom.
 
 (2) *\[Repealed\]*
 
@@ -1316,6 +1415,7 @@ Every one in peaceable possession of a dwellinghouse, and every one lawfully ass
 
 <details><summary>Amendment history</summary>
 
+- Section 56(1): amended, on 8 August 2026, by [section 12](../2026/50-crimes-amendment-act-2026.md#LMS1462343) of the Crimes Amendment Act 2026 (2026 No 50).
 - Section 56(2): repealed, on 1 January 1981, by section 2(2) of the Crimes Amendment Act 1980 (1980 No 63).
 
 </details>
@@ -2337,7 +2437,7 @@ Every one is liable to imprisonment for a term not exceeding 7 years who, within
 
 #### 98 Dealing in slaves
 
-(1) Every one is liable to imprisonment for a term not exceeding 14 years who, within or outside New Zealand,—
+(1) Every one is liable to imprisonment for a term not exceeding 20 years or a fine not exceeding $500,000 (or both) who, within or outside New Zealand,—
 
 - (a) sells, purchases, transfers, barters, lets, hires, or in any way whatsoever deals with any person as a slave; or
 - (b) employs or uses any person as a slave, or permits any person to be so employed or used; or
@@ -2362,6 +2462,7 @@ Slave Trade Act 1824 ss 2, 3, 10 (UK); Slave Trade Act 1843 s 1 (UK)
 
 <details><summary>Amendment history</summary>
 
+- Section 98(1): amended, on 8 August 2026, by [section 14](../2026/50-crimes-amendment-act-2026.md#LMS1494582) of the Crimes Amendment Act 2026 (2026 No 50).
 - Section 98(1)(e): replaced, on 4 April 2001, by [section 3(1)](../2001/9-crimes-amendment-act-2001.md#DLM88528) of the Crimes Amendment Act 2001 (2001 No 9).
 - Section 98(1)(f): replaced, on 4 April 2001, by [section 3(1)](../2001/9-crimes-amendment-act-2001.md#DLM88528) of the Crimes Amendment Act 2001 (2001 No 9).
 - Section 98(2) **slave**: inserted, on 4 April 2001, by [section 3(2)](../2001/9-crimes-amendment-act-2001.md#DLM88528) of the Crimes Amendment Act 2001 (2001 No 9).
@@ -2372,7 +2473,7 @@ Slave Trade Act 1824 ss 2, 3, 10 (UK); Slave Trade Act 1843 s 1 (UK)
 
 #### 98AA Dealing in people under 18 for sexual exploitation, removal of body parts, or engagement in forced labour
 
-(1) Every one is liable to imprisonment for a term not exceeding 14 years who—
+(1) Every one is liable to imprisonment for a term not exceeding 20 years or a fine not exceeding $500,000 (or both) who—
 
 - (a) sells, buys, transfers, barters, rents, hires, or in any other way enters into a dealing involving a person under the age of 18 years for the purpose of—
   - (i) the sexual exploitation of the person; or
@@ -2424,11 +2525,24 @@ Slave Trade Act 1824 ss 2, 3, 10 (UK); Slave Trade Act 1843 s 1 (UK)
 
 (7) The person under the age of 18 years in respect of whom an offence against this section was committed cannot be charged as a party to the offence.
 
+(7A) Proceedings under this section must not be brought or continued against any constable in respect of any act committed by them at a time or during a period when they are acting as an undercover officer, except with the leave of the Attorney-General.
+
+(7B) In subsection (7A), **undercover officer**—
+
+- (a) means a constable whose identity is for the time being concealed for the purposes of a particular investigation or operation in connection with this section; and
+- (b) includes any other constable who is for the time being directing or assisting that constable in the course of that investigation or operation.
+
+(7C) A certificate signed by the Commissioner of Police to the effect that, at any specified time or during any specified period, the constable named in the certificate was acting as an undercover officer is, for the purposes of subsection (7A), conclusive evidence of that fact.
+
 (8) This section does not limit or affect the generality of [section 98](#DLM328579).
 
 <details><summary>Amendment history</summary>
 
 - Section 98AA: inserted, on 14 June 2006, by [section 6](../2005/41-crimes-amendment-act-2005.md#DLM346172) of the Crimes Amendment Act 2005 (2005 No 41).
+- Section 98AA(1): amended, on 8 August 2026, by [section 15](../2026/50-crimes-amendment-act-2026.md#LMS1494583) of the Crimes Amendment Act 2026 (2026 No 50).
+- Section 98AA(7A): inserted, on 8 August 2026, by [section 20](../2026/50-crimes-amendment-act-2026.md#LMS1455581) of the Crimes Amendment Act 2026 (2026 No 50).
+- Section 98AA(7B): inserted, on 8 August 2026, by [section 20](../2026/50-crimes-amendment-act-2026.md#LMS1455581) of the Crimes Amendment Act 2026 (2026 No 50).
+- Section 98AA(7C): inserted, on 8 August 2026, by [section 20](../2026/50-crimes-amendment-act-2026.md#LMS1455581) of the Crimes Amendment Act 2026 (2026 No 50).
 
 </details>
 
@@ -2489,7 +2603,7 @@ Slave Trade Act 1824 ss 2, 3, 10 (UK); Slave Trade Act 1843 s 1 (UK)
 
 In [sections 98C to 98F](#DLM328720), unless the context otherwise requires,—
 
-**act of coercion against the person** includes—
+**act of coercion**, in relation to a person, includes—
 
 - (a) abducting the person:
 - (b) using force in respect of the person:
@@ -2515,18 +2629,43 @@ In [sections 98C to 98F](#DLM328720), unless the context otherwise requires,—
 - (a) attached to a document; or
 - (b) stamped or otherwise signified on a document
 
+**exploitation** includes—
+
+- (a) sexual exploitation (including exploitative prostitution):
+- (b) exploitative removal of body parts:
+- (c) slavery or similar practices, servitude, and forced or exploitative labour or services:
+- (d) forced criminality or forced unlawful acts or omissions:
+- (e) forced or coerced marriage or civil union
+
+**forced or exploitative labour or services** includes work or a service provided by a person that—
+
+- (a) is exacted from the person under the threat of, or by causing, harm (including harm to another person); or
+- (b) is provided in circumstances that could reasonably be expected to cause the person to believe that they or another person would be likely to suffer harm if the person failed to provide or offer to provide the work or service; or
+- (c) involves a serious violation of—
+  - (i) the person’s minimum employment rights, including the right to minimum wage, rest breaks, or annual leave or other leave entitlements:
+  - (ii) health and safety obligations in respect of the person
+
 **harming of a person** means causing harm of any kind to the person; and (in particular) includes—
 
 - (a) causing physical, psychological, or financial harm to the person:
 - (b) sexually mistreating the person:
 - (c) causing harm to the person's reputation, status, or prospects
 
-**unauthorised migrant**, in relation to a State, means a person who is neither a citizen of the State nor in possession of all the documents required by or under the law of the State for the person's lawful entry into the State.
+**unauthorised migrant**, in relation to a State, means a person who is not a citizen of the State and who is—
+
+- (a) not in possession of all the documents required by the law of the State for the person’s lawful entry into the State; or
+- (b) in possession of all the documents required by the law of the State for the person’s lawful entry into the State, but 1 or more of those documents was obtained by deception, fraud, forgery, or other unlawful means.
 
 <details><summary>Amendment history</summary>
 
 - Section 98B: inserted, on 18 June 2002, by [section 5](../2002/20-crimes-amendment-act-2002.md#DLM145431) of the Crimes Amendment Act 2002 (2002 No 20).
+- Section 98B **act of coercion**: inserted, on 8 August 2026, by [section 16(2)(a)](../2026/50-crimes-amendment-act-2026.md#LMS1455578) of the Crimes Amendment Act 2026 (2026 No 50).
+- Section 98B **act of coercion**: amended, on 8 August 2026, by [section 16(2)(b)](../2026/50-crimes-amendment-act-2026.md#LMS1455578) of the Crimes Amendment Act 2026 (2026 No 50).
+- Section 98B **act of coercion against the person**: repealed, on 8 August 2026, by [section 16(2)(a)](../2026/50-crimes-amendment-act-2026.md#LMS1455578) of the Crimes Amendment Act 2026 (2026 No 50).
+- Section 98B **exploitation**: inserted, on 8 August 2026, by [section 16(1)](../2026/50-crimes-amendment-act-2026.md#LMS1455578) of the Crimes Amendment Act 2026 (2026 No 50).
+- Section 98B **forced or exploitative labour or services**: inserted, on 8 August 2026, by [section 16(1)](../2026/50-crimes-amendment-act-2026.md#LMS1455578) of the Crimes Amendment Act 2026 (2026 No 50).
 - Section 98B **for a material benefit**: repealed, on 20 May 2005, by [section 3(3)](../2005/41-crimes-amendment-act-2005.md#DLM346161) of the Crimes Amendment Act 2005 (2005 No 41).
+- Section 98B **unauthorised migrant**: replaced, on 8 August 2026, by [section 16(3)](../2026/50-crimes-amendment-act-2026.md#LMS1455578) of the Crimes Amendment Act 2026 (2026 No 50).
 
 </details>
 
@@ -2563,33 +2702,47 @@ In [sections 98C to 98F](#DLM328720), unless the context otherwise requires,—
 
 #### 98D Trafficking in persons
 
-(1) Every person is liable to the penalty stated in subsection (2) who arranges, organises, or procures—
+(1) A person commits an offence if—
 
-- (a) the entry of a person into, or the exit of a person out of, New Zealand or any other State—
-  - (i) for the purpose of exploiting or facilitating the exploitation of the person; or
-  - (ii) knowing that the entry or exit of the person involves 1 or more acts of coercion against the person, 1 or more acts of deception of the person, or both; or
-- (b) the reception, recruitment, transport, transfer, concealment, or harbouring of a person in New Zealand or any other State—
-  - (i) for the purpose of exploiting or facilitating the exploitation of the person; or
-  - (ii) knowing that the reception, recruitment, transport, transfer, concealment, or harbouring of the person involves 1 or more acts of coercion against the person, 1 or more acts of deception of the person, or both.
+- (a) the person does, arranges, organises, or procures 1 or more of the following acts in relation to another person who is in or outside New Zealand (the **trafficked person**):
+  - (i) the recruitment of the trafficked person:
+  - (ii) the transportation of the trafficked person:
+  - (iii) the transfer of the trafficked person:
+  - (iv) the harbouring of the trafficked person:
+  - (v) the reception of the trafficked person; and
+- (b) the person carries out that conduct knowing that it involves, or will involve, 1 or more of the following:
+  - (i) an act of coercion against the trafficked person:
+  - (ii) an act of deception against the trafficked person:
+  - (iii) the abuse of power over the trafficked person:
+  - (iv) the abuse of the trafficked person’s position of vulnerability:
+  - (v) the giving or receiving of a payment or benefit for the purposes of enabling any person to exercise control over the trafficked person; and
+- (c) the person carries out that conduct for the purposes of the exploitation of, or facilitating the exploitation of, the trafficked person (whether or not the conduct is also carried out for any other purpose).
 
-(2) The penalty is imprisonment for a term not exceeding 20 years, a fine not exceeding $500,000, or both.
+(2) For the purposes of subsection (1), the conduct described in subsection (1)(a) and (b)(i) to (v) does not need to occur at the same time or place.
 
-(3) Proceedings may be brought under this section even if—
+(3) A person commits an offence if—
 
-- (a) parts of the process by which the person was exploited, coerced, or deceived were accomplished without an act of exploitation, coercion, or deception:
-- (b) the person exploited, coerced, or deceived—
-  - (i) did not in fact enter or exit the State concerned; or
-  - (ii) was not in fact received, recruited, transported, transferred, concealed, or harboured in the State concerned.
+- (a) the person does, arranges, organises, or procures 1 or more of the following acts in relation to a person under the age of 18 years who is in or outside New Zealand (the **trafficked child**):
+  - (i) the recruitment of the trafficked child:
+  - (ii) the transportation of the trafficked child:
+  - (iii) the transfer of the trafficked child:
+  - (iv) the harbouring of the trafficked child:
+  - (v) the reception of the trafficked child; and
+- (b) the person carries out that conduct for the purposes of the exploitation of, or facilitating the exploitation of, the trafficked child (whether or not the conduct is also carried out for any other purpose).
 
-(4) For the purposes of this section, **exploit**, in relation to a person, means to cause, or to have caused, that person, by an act of deception or coercion, to be involved in—
+(4) It is a defence to a charge under subsection (3) if the person charged proves that, at the time they carried out the conduct concerned, they believed on reasonable grounds that the trafficked child was aged 18 years or over.
 
-- (a) prostitution or other sexual services:
-- (b) slavery, practices similar to slavery, servitude, forced labour, or other forced services:
-- (c) the removal of organs.
+(5) A person who commits an offence against this section is liable on conviction to imprisonment for a term not exceeding 20 years or a fine not exceeding $500,000 (or both).
+
+(6) It is not a defence to a charge under this section that—
+
+- (a) the trafficked person or child consented to any conduct constituting any element of the offence; or
+- (b) the trafficked person or child was not in fact exploited; or
+- (c) any act described in subsection (1)(a) or (3)(a) that is alleged to have been arranged, organised, or procured by a person was not in fact done.
 
 <details><summary>Amendment history</summary>
 
-- Section 98D: replaced, on 7 November 2015, by [section 5](../2015/95-crimes-amendment-act-2015.md#DLM6602008) of the Crimes Amendment Act 2015 (2015 No 95).
+- Section 98D: replaced, on 8 August 2026, by [section 17](../2026/50-crimes-amendment-act-2026.md#LMS1455579) of the Crimes Amendment Act 2026 (2026 No 50).
 
 </details>
 
@@ -2606,17 +2759,19 @@ In [sections 98C to 98F](#DLM328720), unless the context otherwise requires,—
 
 (2) When determining the sentence to be imposed on, or other way of dealing with, a person convicted of an offence against [section 98D](#DLM328722), a court must also take into account—
 
-- (a) whether a person in respect of whom the offence was committed was subjected to exploitation (for example, sexual exploitation, a requirement to undertake forced labour, or the removal of organs) as a result of the commission of the offence:
+- (a) whether a person in respect of whom the offence was committed was subjected to exploitation as a result of the commission of the offence:
 - (b) the age of the person in respect of whom the offence was committed and, in particular, whether the person was under the age of 18 years:
 - (c) whether the person convicted committed the offence, or took actions that were part of it, for a material benefit.
 
-(3) The examples in paragraph (a) of subsection (2) do not limit the generality of that paragraph.
+(3) *\[Repealed\]*
 
 (4) This section does not limit the matters that a court may take into account when determining the sentence to be imposed on, or other way of dealing with, a person convicted of an offence against [section 98C](#DLM328720) or [section 98D](#DLM328722).
 
 <details><summary>Amendment history</summary>
 
 - Section 98E: inserted, on 18 June 2002, by [section 5](../2002/20-crimes-amendment-act-2002.md#DLM145431) of the Crimes Amendment Act 2002 (2002 No 20).
+- Section 98E(2)(a): amended, on 8 August 2026, by [section 18(1)](../2026/50-crimes-amendment-act-2026.md#LMS1530535) of the Crimes Amendment Act 2026 (2026 No 50).
+- Section 98E(3): repealed, on 8 August 2026, by [section 18(2)](../2026/50-crimes-amendment-act-2026.md#LMS1530535) of the Crimes Amendment Act 2026 (2026 No 50).
 
 </details>
 
@@ -2624,13 +2779,15 @@ In [sections 98C to 98F](#DLM328720), unless the context otherwise requires,—
 
 #### 98F Attorney-General's consent to prosecutions required
 
-(1) Proceedings for an offence against [section 98C](#DLM328720) or [section 98D](#DLM328722) cannot be brought in a New Zealand court without the Attorney-General's consent.
+(1) Proceedings for an offence against [section 98C](#DLM328720) cannot be brought in a New Zealand court without the Attorney-General's consent.
 
-(2) A person alleged to have committed an offence against [section 98C](#DLM328720) or [section 98D](#DLM328722) may be arrested, or a warrant for the person's arrest may be issued and executed, and the person be remanded in custody or on bail, even though the Attorney-General's consent to the bringing of proceedings against the person has not been obtained.
+(2) A person alleged to have committed an offence against [section 98C](#DLM328720) may be arrested, or a warrant for the person's arrest may be issued and executed, and the person be remanded in custody or on bail, even though the Attorney-General's consent to the bringing of proceedings against the person has not been obtained.
 
 <details><summary>Amendment history</summary>
 
 - Section 98F: inserted, on 18 June 2002, by [section 5](../2002/20-crimes-amendment-act-2002.md#DLM145431) of the Crimes Amendment Act 2002 (2002 No 20).
+- Section 98F(1): amended, on 8 August 2026, by [section 19](../2026/50-crimes-amendment-act-2026.md#LMS1644120) of the Crimes Amendment Act 2026 (2026 No 50).
+- Section 98F(2): amended, on 8 August 2026, by [section 19](../2026/50-crimes-amendment-act-2026.md#LMS1644120) of the Crimes Amendment Act 2026 (2026 No 50).
 
 </details>
 
@@ -4387,6 +4544,25 @@ Except as provided in [section 178](#DLM329332), culpable homicide not amounting
 
 1908 No 32 s 186
 
+<a id="LMS1655157"></a>
+
+#### 171A Manslaughter by strike to head or neck
+
+(1) Except as provided in [section 178](#DLM329332), culpable homicide not amounting to murder is manslaughter if it consists in the killing of a person by a strike to their head or neck in circumstances where they had limited or no opportunity to defend themselves.
+
+(2) Manslaughter is punishable by imprisonment for life in accordance with [section 177](#DLM329329).
+
+(3) This section does not affect or limit the application of [section 171](#DLM329319) in relation to—
+
+- (a) culpable homicide to which this section applies:
+- (b) any other culpable homicide.
+
+<details><summary>Amendment history</summary>
+
+- Section 171A: inserted, on 8 August 2026, by [section 21](../2026/50-crimes-amendment-act-2026.md#LMS1495964) of the Crimes Amendment Act 2026 (2026 No 50).
+
+</details>
+
 <a id="DLM329320"></a>
 
 #### 172 Punishment of murder
@@ -4705,6 +4881,40 @@ Every one is liable to imprisonment for a term not exceeding 2 years who dispose
 
 </details>
 
+<a id="LMS1655163"></a>
+
+#### 188A Wounding with intent by strike to head or neck
+
+**Striking with intent to cause grievous bodily harm**
+
+(1) A person commits an offence if they strike any other person—
+
+- (a) in the head or neck; and
+- (b) in circumstances where the other person has no or limited opportunity to defend themselves; and
+- (c) in a manner that wounds, maims, disfigures, or causes grievous bodily harm to the other person; and
+- (d) with intent to cause grievous bodily harm to any person.
+
+(2) A person who commits an offence against subsection (1) is liable on conviction to imprisonment for a term not exceeding 15 years.
+
+**Striking with intent to injure or with reckless disregard**
+
+(3) A person commits an offence if they strike any other person—
+
+- (a) in the head or neck; and
+- (b) in circumstances where the other person has no or limited opportunity to defend themselves; and
+- (c) in a manner that wounds, maims, disfigures, or causes grievous bodily harm to the other person; and
+- (d) either—
+  - (i) with intent to injure any person; or
+  - (ii) with reckless disregard for the safety of others.
+
+(4) A person who commits an offence against subsection (3) is liable on conviction to imprisonment for a term not exceeding 8 years.
+
+<details><summary>Amendment history</summary>
+
+- Section 188A: inserted, on 8 August 2026, by [section 22](../2026/50-crimes-amendment-act-2026.md#LMS1466230) of the Crimes Amendment Act 2026 (2026 No 50).
+
+</details>
+
 <a id="DLM329374"></a>
 
 #### 189 Injuring with intent
@@ -4713,13 +4923,23 @@ Every one is liable to imprisonment for a term not exceeding 2 years who dispose
 
 (2) Every one is liable to imprisonment for a term not exceeding 5 years who, with intent to injure any one, or with reckless disregard for the safety of others, injures any person.
 
-(3) *\[Repealed\]*
+(3) A person commits an offence if—
+
+- (a) the person injures—
+  - (i) any first responder acting in the course of their duty; or
+  - (ii) any front-line corrections worker acting in the course of their duty; and
+- (b) the person does so—
+  - (i) with intent to injure any first responder or front-line corrections worker; or
+  - (ii) with reckless disregard for the safety of any first responder or front-line corrections worker.
+
+(4) A person who commits an offence against subsection (3) is liable on conviction to imprisonment for a term not exceeding 7 years.
 
 1908 No 32 s 204
 
 <details><summary>Amendment history</summary>
 
-- Section 189(3): repealed, on 30 June 2002, by [section 164(b)](../2002/9-sentencing-act-2002.md#DLM137219) of the Sentencing Act 2002 (2002 No 9).
+- Section 189(3): inserted, on 8 August 2026, by [section 24](../2026/50-crimes-amendment-act-2026.md#LMS1455602) of the Crimes Amendment Act 2026 (2026 No 50).
+- Section 189(4): inserted, on 8 August 2026, by [section 24](../2026/50-crimes-amendment-act-2026.md#LMS1455602) of the Crimes Amendment Act 2026 (2026 No 50).
 
 </details>
 
@@ -4783,7 +5003,17 @@ wounds, maims, disfigures, or causes grievous bodily harm to any person, or stup
 - (b) to avoid the detection of himself or herself or of any other person in the commission of any imprisonable offence; or
 - (c) to avoid the arrest or facilitate the flight of himself or herself or of any other person upon the commission or attempted commission of any imprisonable offence.
 
-(2) Every one is liable to imprisonment for a term not exceeding 3 years who assaults any constable or any person acting in aid of any constable, or any person in the lawful execution of any process, with intent to obstruct the person so assaulted in the execution of his or her duty.
+(2) A person commits an offence if the person assaults—
+
+- (a) any first responder acting in the course of their duty; or
+- (b) any front-line corrections worker acting in the course of their duty.
+
+(3) A person commits an offence if the person assaults—
+
+- (a) any person acting in aid of any constable while the constable is acting in the course of their duty; or
+- (b) any person in the lawful execution of any process, with intent to obstruct that person in the execution of their duty.
+
+(4) A person who commits an offence against subsection (2) or (3) is liable on conviction to imprisonment for a term not exceeding 3 years.
 
 1908 No 32 s 209
 
@@ -4792,6 +5022,9 @@ wounds, maims, disfigures, or causes grievous bodily harm to any person, or stup
 - Section 192(1)(a): amended, on 1 July 2013, by [section 6](../2011/85-crimes-amendment-act-no-4-2011.md#DLM4057909) of the Crimes Amendment Act (No 4) 2011 (2011 No 85).
 - Section 192(1)(b): amended, on 1 July 2013, by [section 6](../2011/85-crimes-amendment-act-no-4-2011.md#DLM4057909) of the Crimes Amendment Act (No 4) 2011 (2011 No 85).
 - Section 192(1)(c): amended, on 1 July 2013, by [section 6](../2011/85-crimes-amendment-act-no-4-2011.md#DLM4057909) of the Crimes Amendment Act (No 4) 2011 (2011 No 85).
+- 192(2): replaced, on 8 August 2026, by [section 25](../2026/50-crimes-amendment-act-2026.md#LMS1455565) of the Crimes Amendment Act 2026 (2026 No 50).
+- 192(3): inserted, on 8 August 2026, by [section 25](../2026/50-crimes-amendment-act-2026.md#LMS1455565) of the Crimes Amendment Act 2026 (2026 No 50).
+- 192(4): inserted, on 8 August 2026, by [section 25](../2026/50-crimes-amendment-act-2026.md#LMS1455565) of the Crimes Amendment Act 2026 (2026 No 50).
 
 </details>
 
@@ -4799,7 +5032,23 @@ wounds, maims, disfigures, or causes grievous bodily harm to any person, or stup
 
 #### 193 Assault with intent to injure
 
-Every one is liable to imprisonment for a term not exceeding 3 years who, with intent to injure any one, assaults any person.
+(1) Every one is liable to imprisonment for a term not exceeding 3 years who, with intent to injure any one, assaults any person.
+
+(2) A person commits an offence if—
+
+- (a) the person assaults—
+  - (i) any first responder acting in the course of their duty; or
+  - (ii) any front-line corrections worker acting in the course of their duty; and
+- (b) the person does so with intent to injure any first responder or front-line corrections worker.
+
+(3) A person who commits an offence against subsection (2) is liable on conviction to imprisonment for a term not exceeding 5 years.
+
+<details><summary>Amendment history</summary>
+
+- Section 193(2): inserted, on 8 August 2026, by [section 26](../2026/50-crimes-amendment-act-2026.md#LMS1455564) of the Crimes Amendment Act 2026 (2026 No 50).
+- Section 193(3): inserted, on 8 August 2026, by [section 26](../2026/50-crimes-amendment-act-2026.md#LMS1455564) of the Crimes Amendment Act 2026 (2026 No 50).
+
+</details>
 
 <a id="DLM329383"></a>
 
@@ -6153,6 +6402,23 @@ In this Part, unless the context otherwise requires,—
 
 </details>
 
+<a id="LMS1655220"></a>
+
+#### 219A Theft in offensive, insulting, or disorderly manner
+
+(1) A person commits an offence if—
+
+- (a) the person commits theft in an offensive, insulting, or disorderly manner; and
+- (b) the value of the property stolen does not exceed $2,000.
+
+(2) A person who commits an offence against subsection (1) is liable on conviction to imprisonment for a term not exceeding 2 years.
+
+<details><summary>Amendment history</summary>
+
+- Section 219A: inserted, on 8 August 2026, by [section 27](../2026/50-crimes-amendment-act-2026.md#LMS1513965) of the Crimes Amendment Act 2026 (2026 No 50).
+
+</details>
+
 <a id="DLM330201"></a>
 
 #### 220 Theft by person in special relationship
@@ -6250,19 +6516,24 @@ A person may be convicted of theft of another person's property even though thos
 
 #### 223 Punishment of theft
 
-Every one who commits theft (except under [section 220A](#LMS170466)) is liable as follows:
+Every one who commits theft (except under [section 219A](#LMS1655220) or [220A](#LMS170466)) is liable as follows:
 
 - (a) in the case of any offence against [section 220](#DLM330201), to imprisonment for a term not exceeding 7 years; or
-- (b) if the value of the property stolen exceeds $1,000, to imprisonment for a term not exceeding 7 years; or
-- (c) if the value of the property stolen exceeds $500 but does not exceed $1,000, to imprisonment for a term not exceeding 1 year; or
-- (d) if the value of the property stolen does not exceed $500, to imprisonment for a term not exceeding 3 months.
+- (b) if the value of the property stolen exceeds $2,000, to imprisonment for a term not exceeding 7 years; or
+- (c) *\[Repealed\]*
+- (d) if the value of the property stolen does not exceed $2,000, to imprisonment for a term not exceeding 1 year.
 
 1961 No 43 [s 227](#DLM330218)
 
 <details><summary>Amendment history</summary>
 
 - Section 223: replaced, on 1 October 2003, by [section 15](../2003/39-crimes-amendment-act-2003.md#DLM200200) of the Crimes Amendment Act 2003 (2003 No 39).
+- Section 223: amended, on 8 August 2026, by [section 28(1)](../2026/50-crimes-amendment-act-2026.md#LMS1510809) of the Crimes Amendment Act 2026 (2026 No 50).
 - Section 223: amended, on 12 March 2019, by [section 11](../2019/4-crimes-amendment-act-2019.md#LMS155096) of the Crimes Amendment Act 2019 (2019 No 4).
+- Section 223(b): amended, on 8 August 2026, by [section 28(2)](../2026/50-crimes-amendment-act-2026.md#LMS1510809) of the Crimes Amendment Act 2026 (2026 No 50).
+- Section 223(c): repealed, on 8 August 2026, by [section 28(3)](../2026/50-crimes-amendment-act-2026.md#LMS1510809) of the Crimes Amendment Act 2026 (2026 No 50).
+- Section 223(d): amended, on 8 August 2026, by [section 28(4)(a)](../2026/50-crimes-amendment-act-2026.md#LMS1510809) of the Crimes Amendment Act 2026 (2026 No 50).
+- Section 223(d): amended, on 8 August 2026, by [section 28(4)(b)](../2026/50-crimes-amendment-act-2026.md#LMS1510809) of the Crimes Amendment Act 2026 (2026 No 50).
 
 </details>
 
@@ -6711,15 +6982,19 @@ Every person is liable to imprisonment for a term not exceeding 3 years who, wit
 
 Every one who is guilty of obtaining by deception or causing loss by deception is liable as follows:
 
-- (a) if the loss caused or the value of what is obtained or sought to be obtained exceeds $1,000, to imprisonment for a term not exceeding 7 years:
-- (b) if the loss caused or the value of what is obtained or sought to be obtained exceeds $500 but does not exceed $1,000, to imprisonment for a term not exceeding 1 year:
-- (c) if the loss caused or the value of what is obtained or sought to be obtained does not exceed $500, to imprisonment for a term not exceeding 3 months.
+- (a) if the loss caused or the value of what is obtained or sought to be obtained exceeds $2,000, to imprisonment for a term not exceeding 7 years:
+- (b) *\[Repealed\]*
+- (c) if the loss caused or the value of what is obtained or sought to be obtained does not exceed $2,000, to imprisonment for a term not exceeding 1 year.
 
 1961 No 43 [s 246(2)](#DLM330408)
 
 <details><summary>Amendment history</summary>
 
 - Section 241: replaced, on 1 October 2003, by [section 15](../2003/39-crimes-amendment-act-2003.md#DLM200200) of the Crimes Amendment Act 2003 (2003 No 39).
+- Section 241(a): amended, on 8 August 2026, by [section 29(1)](../2026/50-crimes-amendment-act-2026.md#LMS1495650) of the Crimes Amendment Act 2026 (2026 No 50).
+- Section 241(b): repealed, on 8 August 2026, by [section 29(2)](../2026/50-crimes-amendment-act-2026.md#LMS1495650) of the Crimes Amendment Act 2026 (2026 No 50).
+- Section 241(c): amended, on 8 August 2026, by [section 29(3)(a)](../2026/50-crimes-amendment-act-2026.md#LMS1495650) of the Crimes Amendment Act 2026 (2026 No 50).
+- Section 241(c): amended, on 8 August 2026, by [section 29(3)(b)](../2026/50-crimes-amendment-act-2026.md#LMS1495650) of the Crimes Amendment Act 2026 (2026 No 50).
 
 </details>
 
@@ -6937,15 +7212,19 @@ a subsequent receiving of it is not an offence, even though the receiver may kno
 
 Every person who is guilty of receiving is liable as follows:
 
-- (a) if the value of the property received exceeds $1,000, to imprisonment for a term not exceeding 7 years:
-- (b) if the value of the property received exceeds $500 but does not exceed the sum of $1,000, to imprisonment for a term not exceeding 1 year:
-- (c) if the value of the property received does not exceed $500, to imprisonment for a term not exceeding 3 months.
+- (a) if the value of the property received exceeds $2,000, to imprisonment for a term not exceeding 7 years:
+- (b) *\[Repealed\]*
+- (c) if the value of the property received does not exceed $2,000, to imprisonment for a term not exceeding 1 year.
 
 1961 No 43 [s 258(1)](#DLM330458)
 
 <details><summary>Amendment history</summary>
 
 - Section 247: replaced, on 1 October 2003, by [section 15](../2003/39-crimes-amendment-act-2003.md#DLM200200) of the Crimes Amendment Act 2003 (2003 No 39).
+- Section 247(a): amended, on 8 August 2026, by [section 30(1)](../2026/50-crimes-amendment-act-2026.md#LMS1495652) of the Crimes Amendment Act 2026 (2026 No 50).
+- Section 247(b): repealed, on 8 August 2026, by [section 30(2)](../2026/50-crimes-amendment-act-2026.md#LMS1495652) of the Crimes Amendment Act 2026 (2026 No 50).
+- Section 247(c): amended, on 8 August 2026, by [section 30(3)(a)](../2026/50-crimes-amendment-act-2026.md#LMS1495652) of the Crimes Amendment Act 2026 (2026 No 50).
+- Section 247(c): amended, on 8 August 2026, by [section 30(3)(b)](../2026/50-crimes-amendment-act-2026.md#LMS1495652) of the Crimes Amendment Act 2026 (2026 No 50).
 
 </details>
 
@@ -11166,6 +11445,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Crimes Amendment Act 2026 (2026 No 50): [Part 1](../2026/50-crimes-amendment-act-2026.md#LMS1455569)
 
 Crimes Legislation (Stalking and Harassment) Amendment Act 2025 (2025 No 72): [Part 1](../2025/72-crimes-legislation-stalking-and-harassment-amendment-act-2025.md#LMS1015362)
 
