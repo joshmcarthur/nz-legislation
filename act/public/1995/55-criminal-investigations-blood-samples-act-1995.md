@@ -9,9 +9,9 @@ assent: "1995-10-24"
 
 # Criminal Investigations (Bodily Samples) Act 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/55/en/2025-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/55/en/2026-08-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 November 2025
+**Version as at:** 8 August 2026
 
 **Former title:** Criminal Investigations (Blood Samples) Act 1995
 
@@ -4537,11 +4537,14 @@ For the purpose of this clause, a **related offence** in [section 61](#DLM369802
 | Exploitative indecent act with person with significant impairment | [138(4)](../1961/43-crimes-act-1961.md#DLM329227) |
 | Murder | [sections 167](../1961/43-crimes-act-1961.md#DLM329311) and [168](../1961/43-crimes-act-1961.md#DLM329312) |
 | Manslaughter | [section 171](../1961/43-crimes-act-1961.md#DLM329319) |
+| Manslaughter by strike to head or neck | [section 171A](../1961/43-crimes-act-1961.md#LMS1655157) |
 | Attempt to murder | [section 173](../1961/43-crimes-act-1961.md#DLM329322) |
 | Wounding with intent to cause grievous bodily harm | [section 188(1)](../1961/43-crimes-act-1961.md#DLM329371) |
 | Wounding with intent to injure | [section 188(2)](../1961/43-crimes-act-1961.md#DLM329371) |
+| Wounding with intent by strike to head or neck | [section 188A](../1961/43-crimes-act-1961.md#LMS1655163) |
 | Injuring with intent to cause grievous bodily harm | [section 189(1)](../1961/43-crimes-act-1961.md#DLM329374) |
 | Injuring with intent to injure, or with reckless disregard for the safety of others | [section 189(2)](../1961/43-crimes-act-1961.md#DLM329374) |
+| Injuring with intent to injure any first responder or front-line corrections worker | [section 189(3)](../1961/43-crimes-act-1961.md#DLM329374) |
 | Aggravated wounding | [section 191(1)](../1961/43-crimes-act-1961.md#DLM329378) |
 | Aggravated injury | [section 191(2)](../1961/43-crimes-act-1961.md#DLM329378) |
 | Infecting with disease | [section 201](../1961/43-crimes-act-1961.md#DLM329704) |
@@ -4577,6 +4580,7 @@ For the purpose of this clause, a **related offence** in [section 61](#DLM369802
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 Part 1: amended, on 8 August 2026, by [section 40](../2026/50-crimes-amendment-act-2026.md#LMS1510994) of the Crimes Amendment Act 2026 (2026 No 50).
 - Schedule 1 Part 1: amended, on 27 November 2025, by [section 38](../2025/74-statutes-amendment-act-2025.md#LMS990642) of the Statutes Amendment Act 2025 (2025 No 74).
 - Schedule 1 Part 1: amended, on 20 May 2005, by [section 10](../2005/41-crimes-amendment-act-2005.md#DLM346419) of the Crimes Amendment Act 2005 (2005 No 41).
 
@@ -4762,6 +4766,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Crimes Amendment Act 2026 (2026 No 50): [section 40](../2026/50-crimes-amendment-act-2026.md#LMS1510994)
 
 Statutes Amendment Act 2025 (2025 No 74): [Part 11](../2025/74-statutes-amendment-act-2025.md#LMS990643)
 
