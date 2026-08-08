@@ -9,9 +9,9 @@ assent: "1989-05-27"
 
 # Oranga Tamariki Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/24/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/24/en/2026-08-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 July 2026
+**Version as at:** 8 August 2026
 
 **Other title:** Children’s and Young People’s Well-being Act 1989
 
@@ -15671,6 +15671,7 @@ The [Criminal Disclosure Act 2008](../2008/38-criminal-disclosure-act-2008.md#DL
 | Attempted murder | Crimes Act 1961, [section 173](../1961/43-crimes-act-1961.md#DLM329322) |
 | Aiding and abetting suicide | Crimes Act 1961, [section 179(1)](../1961/43-crimes-act-1961.md#DLM329347) |
 | Wounding with intent to cause grievous bodily harm | Crimes Act 1961, [section 188(1)](../1961/43-crimes-act-1961.md#DLM329371) |
+| Wounding with intent to cause grievous bodily harm by strike to head or neck | Crimes Act 1961, [section 188A(1)](../1961/43-crimes-act-1961.md#LMS1655163) |
 | Aggravated wounding | Crimes Act 1961, [section 191(1)](../1961/43-crimes-act-1961.md#DLM329378) |
 | Discharging firearm or doing dangerous act with intent to cause grievous bodily harm | Crimes Act 1961, [section 198(1)](../1961/43-crimes-act-1961.md#DLM329389) |
 | Using firearm against law enforcement officer, etc | Crimes Act 1961, [section 198A(1)](../1961/43-crimes-act-1961.md#DLM329392) |
@@ -15714,6 +15715,7 @@ The [Criminal Disclosure Act 2008](../2008/38-criminal-disclosure-act-2008.md#DL
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1A: amended, on 8 August 2026, by [section 40](../2026/50-crimes-amendment-act-2026.md#LMS1510994) of the Crimes Amendment Act 2026 (2026 No 50).
 - Schedule 1A: amended, on 27 November 2025, by [section 17](../2025/71-crimes-countering-foreign-interference-amendment-act-2025.md#LMS1003105) of the Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71).
 - Schedule 1A: amended, on 5 October 2021, by [section 57](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479456) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 
@@ -15936,6 +15938,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Crimes Amendment Act 2026 (2026 No 50): [section 40](../2026/50-crimes-amendment-act-2026.md#LMS1510994)
 
 Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40): [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628)
 
