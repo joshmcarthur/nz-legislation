@@ -9,9 +9,9 @@ assent: "1981-10-22"
 
 # Summary Offences Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/113-summary-offences-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/113-summary-offences-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/113-summary-offences-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/113/en/2025-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/113-summary-offences-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/113-summary-offences-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/113-summary-offences-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/113/en/2026-08-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 November 2025
+**Version as at:** 8 August 2026
 
 **Assent:** 23 October 1981
 
@@ -368,15 +368,13 @@ Every person is liable to imprisonment for a term not exceeding 6 months or a fi
 
 #### 10 Assault on Police, prison, or traffic officer
 
-Every person is liable to imprisonment for a term not exceeding 6 months or a fine not exceeding $4,000 who assaults any constable, or any prison officer, or any traffic officer, acting in the execution of his duty.
-
-1927 No 35 s 77A(1); 1974 No 134 s 2(1)
-
 <details><summary>Amendment history</summary>
 
-- Section 10: amended, on 1 January 1998, by [section 7](../1997/97-summary-offences-amendment-act-1997.md#DLM418080) of the Summary Offences Amendment Act 1997 (1997 No 97).
+- Section 10: repealed, on 8 August 2026, by [section 34](../2026/50-crimes-amendment-act-2026.md#LMS1455568) of the Crimes Amendment Act 2026 (2026 No 50).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM53532"></a>
 
@@ -1629,34 +1627,38 @@ An employer who defaults in complying with an attachment order made in the High 
 
 | **Provision of Crimes Act 1961** | **Subject matter** |
 | --- | --- |
-| 87 | Riot |
-| 90 | Riotous damage |
-| 128 | Sexual violation |
-| 129 | Attempt to commit sexual violation |
-| 167, 168 | Murder |
-| 171 | Manslaughter |
-| 173 | Attempt to murder |
-| 188(1) | Wounding with intent to cause grievous bodily harm |
-| 188(2) | Wounding with intent to injure |
-| 189(1) | Injuring with intent to cause grievous bodily harm |
-| 189(2) | Injuring with intent to injure, or with reckless disregard for the safety of others |
-| 191(1) | Aggravated wounding |
-| 191(2) | Aggravated injury |
-| 192 | Aggravated assault |
-| 193 | Assault with intent to injure |
-| 198A | Using any firearm against law enforcement officer, etc |
-| 198B | Commission of crime with firearm |
-| 199 | Acid throwing |
-| 202C | Assault with weapon |
-| 209 | Kidnapping |
-| 234 | Robbery |
-| 235 | Aggravated robbery |
-| 236 | Assault with intent to rob |
-| 267 | Arson |
-| 269 | Intentional damage |
+| [87](../1961/43-crimes-act-1961.md#DLM328561) | Riot |
+| [90](../1961/43-crimes-act-1961.md#DLM328567) | Riotous damage |
+| [128](../1961/43-crimes-act-1961.md#DLM329051) | Sexual violation |
+| [129](../1961/43-crimes-act-1961.md#DLM329070) | Attempt to commit sexual violation |
+| [167](../1961/43-crimes-act-1961.md#DLM329311), [168](../1961/43-crimes-act-1961.md#DLM329312) | Murder |
+| [171](../1961/43-crimes-act-1961.md#DLM329319) | Manslaughter |
+| [171A](../1961/43-crimes-act-1961.md#LMS1655157) | Manslaughter by strike to head or neck |
+| [173](../1961/43-crimes-act-1961.md#DLM329322) | Attempt to murder |
+| [188(1)](../1961/43-crimes-act-1961.md#DLM329371) | Wounding with intent to cause grievous bodily harm |
+| [188(2)](../1961/43-crimes-act-1961.md#DLM329371) | Wounding with intent to injure |
+| [188A](../1961/43-crimes-act-1961.md#LMS1655163) | Wounding with intent by strike to head or neck |
+| [189(1)](../1961/43-crimes-act-1961.md#DLM329374) | Injuring with intent to cause grievous bodily harm |
+| [189(2)](../1961/43-crimes-act-1961.md#DLM329374) | Injuring with intent to injure, or with reckless disregard for the safety of others |
+| [189(3)](../1961/43-crimes-act-1961.md#DLM329374) | Injuring with intent to injure any first responder or front-line corrections worker |
+| [191(1)](../1961/43-crimes-act-1961.md#DLM329378) | Aggravated wounding |
+| [191(2)](../1961/43-crimes-act-1961.md#DLM329378) | Aggravated injury |
+| [192](../1961/43-crimes-act-1961.md#DLM329381) | Aggravated assault |
+| [193](../1961/43-crimes-act-1961.md#DLM329382) | Assault with intent to injure |
+| [198A](../1961/43-crimes-act-1961.md#DLM329392) | Using any firearm against law enforcement officer, etc |
+| [198B](../1961/43-crimes-act-1961.md#DLM329394) | Commission of crime with firearm |
+| [199](../1961/43-crimes-act-1961.md#DLM329398) | Acid throwing |
+| [202C](../1961/43-crimes-act-1961.md#DLM329725) | Assault with weapon |
+| [209](../1961/43-crimes-act-1961.md#DLM329775) | Kidnapping |
+| [234](../1961/43-crimes-act-1961.md#DLM330250) | Robbery |
+| [235](../1961/43-crimes-act-1961.md#DLM330254) | Aggravated robbery |
+| [236](../1961/43-crimes-act-1961.md#DLM330259) | Assault with intent to rob |
+| [267](../1961/43-crimes-act-1961.md#DLM330497) | Arson |
+| [269](../1961/43-crimes-act-1961.md#DLM330702) | Intentional damage |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3 Part 1: amended, on 8 August 2026, by [section 40](../2026/50-crimes-amendment-act-2026.md#LMS1510994) of the Crimes Amendment Act 2026 (2026 No 50).
 - Schedule 3 Part 1: amended, on 1 October 2003, by [section 34](../2003/39-crimes-amendment-act-2003.md#DLM200436) of the Crimes Amendment Act 2003 (2003 No 39).
 
 </details>
@@ -1667,8 +1669,8 @@ An employer who defaults in complying with an attachment order made in the High 
 
 | **Provision of Arms Act 1983** | **Subject matter** |
 | --- | --- |
-| 54 | Use or attempted use of firearm, airgun, pistol, imitation firearm, restricted weapon, ammunition, or explosive to resist or prevent arrest or commit offence |
-| 55 | Carrying firearm, airgun, pistol, imitation firearm, restricted weapon, ammunition, or explosive with criminal intent |
+| [54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) | Use or attempted use of firearm, airgun, pistol, imitation firearm, restricted weapon, ammunition, or explosive to resist or prevent arrest or commit offence |
+| [55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) | Carrying firearm, airgun, pistol, imitation firearm, restricted weapon, ammunition, or explosive with criminal intent |
 
 <a id="DLM53770"></a>
 
@@ -1684,12 +1686,12 @@ An employer who defaults in complying with an attachment order made in the High 
 
 | **Provision of Misuse of Drugs Act 1975** | **Subject matter** |
 | --- | --- |
-| 6(1) | Dealing with controlled drugs |
-| 6(2A) | Conspiracy to deal with controlled drugs |
-| 9 | Cultivation of prohibited plants |
-| 10 | Aiding offences against corresponding law of another country |
-| 11 | Theft, etc, of controlled drugs |
-| 12 | Use of premises or vehicle |
+| [6(1)](../1975/116-misuse-of-drugs-act-1975.md#DLM436222) | Dealing with controlled drugs |
+| [6(2A)](../1975/116-misuse-of-drugs-act-1975.md#DLM436222) | Conspiracy to deal with controlled drugs |
+| [9](../1975/116-misuse-of-drugs-act-1975.md#DLM436264) | Cultivation of prohibited plants |
+| [10](../1975/116-misuse-of-drugs-act-1975.md#DLM436266) | Aiding offences against corresponding law of another country |
+| [11](../1975/116-misuse-of-drugs-act-1975.md#DLM436271) | Theft, etc, of controlled drugs |
+| [12](../1975/116-misuse-of-drugs-act-1975.md#DLM436276) | Use of premises or vehicle |
 
 **Crimes Amendment Act (No 3) 2011**
 
@@ -1744,6 +1746,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Crimes Amendment Act 2026 (2026 No 50): Part 2 [subpart 2](../2026/50-crimes-amendment-act-2026.md#LMS1510963), [section 40](../2026/50-crimes-amendment-act-2026.md#LMS1510994)
 
 Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71): [section 17](../2025/71-crimes-countering-foreign-interference-amendment-act-2025.md#LMS1003105)
 
