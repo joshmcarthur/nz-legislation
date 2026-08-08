@@ -9,9 +9,9 @@ assent: "2000-10-10"
 
 # Bail Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/38-bail-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/38-bail-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/38-bail-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/38/en/2025-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/38-bail-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/38-bail-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/38-bail-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/38/en/2026-08-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 November 2025
+**Version as at:** 8 August 2026
 
 **Assent:** 10 October 2000
 
@@ -352,8 +352,10 @@ No defendant who is charged with a crime against [section 73](../1961/43-crimes-
 - (d) [section 167](../1961/43-crimes-act-1961.md#DLM329311) (murder):
 - (e) [section 168](../1961/43-crimes-act-1961.md#DLM329312) (murder):
 - (f) [section 171](../1961/43-crimes-act-1961.md#DLM329319) (manslaughter):
+- (fa) [section 171A](../1961/43-crimes-act-1961.md#LMS1655157) (manslaughter by strike to head or neck):
 - (g) [section 173](../1961/43-crimes-act-1961.md#DLM329322) (attempt to murder):
 - (h) [section 188](../1961/43-crimes-act-1961.md#DLM329371) (wounding with intent):
+- (ha) [section 188A](../1961/43-crimes-act-1961.md#LMS1655163) (wounding with intent by strike to head or neck):
 - (i) [section 189](../1961/43-crimes-act-1961.md#DLM329374) (injuring with intent):
 - (j) [section 191](../1961/43-crimes-act-1961.md#DLM329378) (aggravated wounding or injury):
 - (k) [section 198A](../1961/43-crimes-act-1961.md#DLM329392) (using any firearm against law enforcement officer, etc):
@@ -380,6 +382,8 @@ No defendant who is charged with a crime against [section 73](../1961/43-crimes-
 - Section 10(1): amended, on 1 July 2019, by [section 19(1)](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158687) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 - Section 10(1A): inserted, on 1 July 2019, by [section 19(2)](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158687) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 - Section 10(2): replaced, on 4 September 2013, by [section 8](../2013/66-bail-amendment-act-2013.md#DLM4454142) of the Bail Amendment Act 2013 (2013 No 66).
+- Section 10(2)(fa): inserted, on 8 August 2026, by [section 40](../2026/50-crimes-amendment-act-2026.md#LMS1510994) of the Crimes Amendment Act 2026 (2026 No 50).
+- Section 10(2)(ha): inserted, on 8 August 2026, by [section 40](../2026/50-crimes-amendment-act-2026.md#LMS1510994) of the Crimes Amendment Act 2026 (2026 No 50).
 
 </details>
 
@@ -3237,6 +3241,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Crimes Amendment Act 2026 (2026 No 50): [section 40](../2026/50-crimes-amendment-act-2026.md#LMS1510994)
 
 Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71): [section 17](../2025/71-crimes-countering-foreign-interference-amendment-act-2025.md#LMS1003105)
 
