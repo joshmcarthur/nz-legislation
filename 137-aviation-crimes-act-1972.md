@@ -9,9 +9,9 @@ assent: "1972-10-19"
 
 # Aviation Crimes Act 1972
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/137-aviation-crimes-act-1972.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1972/137-aviation-crimes-act-1972.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1972/137-aviation-crimes-act-1972.md) · [Official version](https://www.legislation.govt.nz/act/public/1972/137/en/2026-07-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/137-aviation-crimes-act-1972.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1972/137-aviation-crimes-act-1972.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1972/137-aviation-crimes-act-1972.md) · [Official version](https://www.legislation.govt.nz/act/public/1972/137/en/2026-08-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 July 2026
+**Version as at:** 8 August 2026
 
 **Assent:** 20 October 1972
 
@@ -69,7 +69,7 @@ An Act to give effect to the provisions of the Hague Convention for the Suppress
 **act of violence** means an act which, if committed in New Zealand, would constitute—
 
 - (a) an assault as defined in any of [sections 192](../1961/43-crimes-act-1961.md#DLM329381), [193](../1961/43-crimes-act-1961.md#DLM329382), [194](../1961/43-crimes-act-1961.md#DLM329383), [194A](../1961/43-crimes-act-1961.md#LMS139002), [196](../1961/43-crimes-act-1961.md#DLM329385), or [202C](../1961/43-crimes-act-1961.md#DLM329725) of the Crimes Act 1961; or
-- (b) any of the crimes specified in [sections 188](../1961/43-crimes-act-1961.md#DLM329371), [189](../1961/43-crimes-act-1961.md#DLM329374), [189A](../1961/43-crimes-act-1961.md#LMS138999), [190](../1961/43-crimes-act-1961.md#DLM329377), [191](../1961/43-crimes-act-1961.md#DLM329378), [197](../1961/43-crimes-act-1961.md#DLM329386), [198](../1961/43-crimes-act-1961.md#DLM329389), [198A](../1961/43-crimes-act-1961.md#DLM329392), [198B](../1961/43-crimes-act-1961.md#DLM329394), [199](../1961/43-crimes-act-1961.md#DLM329398), [200](../1961/43-crimes-act-1961.md#DLM329701), [202](../1961/43-crimes-act-1961.md#DLM329707), [203](../1961/43-crimes-act-1961.md#DLM329729), or [209](../1961/43-crimes-act-1961.md#DLM329775) of the Crimes Act 1961
+- (b) any of the crimes specified in [sections 188](../1961/43-crimes-act-1961.md#DLM329371), [188A](../1961/43-crimes-act-1961.md#LMS1655163), [189](../1961/43-crimes-act-1961.md#DLM329374), [189A](../1961/43-crimes-act-1961.md#LMS138999), [190](../1961/43-crimes-act-1961.md#DLM329377), [191](../1961/43-crimes-act-1961.md#DLM329378), [197](../1961/43-crimes-act-1961.md#DLM329386), [198](../1961/43-crimes-act-1961.md#DLM329389), [198A](../1961/43-crimes-act-1961.md#DLM329392), [198B](../1961/43-crimes-act-1961.md#DLM329394), [199](../1961/43-crimes-act-1961.md#DLM329398), [200](../1961/43-crimes-act-1961.md#DLM329701), [202](../1961/43-crimes-act-1961.md#DLM329707), [203](../1961/43-crimes-act-1961.md#DLM329729), or [209](../1961/43-crimes-act-1961.md#DLM329775) of the Crimes Act 1961
 
 **aircraft** has the same meaning as in the [Civil Aviation Act 2023](../2023/10-civil-aviation-act-2023.md#LMS49344)
 
@@ -129,6 +129,7 @@ whichever is the latest.
 
 - Section 2(1) **act of violence**: inserted, on 1 September 1999, by [section 3](../1999/57-aviation-crimes-amendment-act-1999.md#DLM28264) of the Aviation Crimes Amendment Act 1999 (1999 No 57).
 - Section 2(1) **act of violence** paragraph (a): amended, on 3 December 2018, by [section 31(1)](../2018/47-family-violence-amendments-act-2018.md#LMS113495) of the Family Violence (Amendments) Act 2018 (2018 No 47).
+- Section 2(1) **act of violence** paragraph (b): amended, on 8 August 2026, by [section 40](../2026/50-crimes-amendment-act-2026.md#LMS1510994) of the Crimes Amendment Act 2026 (2026 No 50).
 - Section 2(1) **act of violence** paragraph (b): amended, on 3 December 2018, by [section 31(2)](../2018/47-family-violence-amendments-act-2018.md#LMS113495) of the Family Violence (Amendments) Act 2018 (2018 No 47).
 - Section 2(1) **aircraft**: amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 2(1) **aviation security officer**: inserted, on 14 December 1976, by section 6(1) of the Civil Aviation Amendment Act 1976 (1976 No 153).
@@ -227,14 +228,16 @@ Everyone commits a crime, and is liable on conviction to imprisonment for a term
 (3) A person who commits a crime against subsection (1)(a),—
 
 - (a) in circumstances where the conduct concerned is the same as conduct described as murder under [sections 158](../1961/43-crimes-act-1961.md#DLM329300), [160](../1961/43-crimes-act-1961.md#DLM329302), [167](../1961/43-crimes-act-1961.md#DLM329311), and [168](../1961/43-crimes-act-1961.md#DLM329312) of the Crimes Act 1961, must on conviction be sentenced to imprisonment for life; and
-- (b) in circumstances where the conduct concerned is the same as conduct described as manslaughter under [sections 158](../1961/43-crimes-act-1961.md#DLM329300), [160](../1961/43-crimes-act-1961.md#DLM329302), and [171](../1961/43-crimes-act-1961.md#DLM329319) of the Crimes Act 1961, is liable on conviction to imprisonment for life.
+- (b) in circumstances where the conduct concerned is the same as conduct described as—
+  - (i) manslaughter under [sections 158](../1961/43-crimes-act-1961.md#DLM329300), [160](../1961/43-crimes-act-1961.md#DLM329302), and [171](../1961/43-crimes-act-1961.md#DLM329319) of the Crimes Act 1961, is liable on conviction to imprisonment for life; or
+  - (ii) manslaughter by strike to head or neck under [sections 158](../1961/43-crimes-act-1961.md#DLM329300), [160](../1961/43-crimes-act-1961.md#DLM329302), and [171A](../1961/43-crimes-act-1961.md#LMS1655157) of the Crimes Act 1961, is liable on conviction to imprisonment for life.
 
 <details><summary>Amendment history</summary>
 
 - Section 5A: inserted, on 1 September 1999, by [section 6](../1999/57-aviation-crimes-amendment-act-1999.md#DLM28267) of the Aviation Crimes Amendment Act 1999 (1999 No 57).
 - Section 5A(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 5A(3)(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 5A(3)(b): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 5A(3)(b): replaced, on 8 August 2026, by [section 40](../2026/50-crimes-amendment-act-2026.md#LMS1510994) of the Crimes Amendment Act 2026 (2026 No 50).
 
 </details>
 
@@ -782,6 +785,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Crimes Amendment Act 2026 (2026 No 50): [section 40](../2026/50-crimes-amendment-act-2026.md#LMS1510994)
 
 Civil Aviation Act 2023 (2023 No 10): [sections 475](../2023/10-civil-aviation-act-2023.md#LMS528586), [476](../2023/10-civil-aviation-act-2023.md#LMS526347), [486](../2023/10-civil-aviation-act-2023.md#LMS50163)
 
