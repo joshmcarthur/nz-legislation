@@ -9,9 +9,9 @@ assent: "1999-05-20"
 
 # Maritime Crimes Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/56-maritime-crimes-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/56-maritime-crimes-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/56-maritime-crimes-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/56/en/2022-05-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/56-maritime-crimes-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/56-maritime-crimes-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/56-maritime-crimes-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/56/en/2026-08-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 May 2022
+**Version as at:** 8 August 2026
 
 **Assent:** 20 May 1999
 
@@ -65,7 +65,7 @@ In this Act, unless the context otherwise requires,—
 **act of violence** means an act which, if committed in New Zealand, would constitute—
 
 - (a) an assault as defined in any of [sections 192](../1961/43-crimes-act-1961.md#DLM329381), [193](../1961/43-crimes-act-1961.md#DLM329382), [194](../1961/43-crimes-act-1961.md#DLM329383), [194A](../1961/43-crimes-act-1961.md#LMS139002), [196](../1961/43-crimes-act-1961.md#DLM329385), or [202C](../1961/43-crimes-act-1961.md#DLM329725) of the Crimes Act 1961; or
-- (b) any of the offences specified in [sections 188](../1961/43-crimes-act-1961.md#DLM329371), [189](../1961/43-crimes-act-1961.md#DLM329374), [189A](../1961/43-crimes-act-1961.md#LMS138999), [190](../1961/43-crimes-act-1961.md#DLM329377), [191](../1961/43-crimes-act-1961.md#DLM329378), [197](../1961/43-crimes-act-1961.md#DLM329386), [198](../1961/43-crimes-act-1961.md#DLM329389), [198A](../1961/43-crimes-act-1961.md#DLM329392), [198B](../1961/43-crimes-act-1961.md#DLM329394), [199](../1961/43-crimes-act-1961.md#DLM329398), [200](../1961/43-crimes-act-1961.md#DLM329701), [202](../1961/43-crimes-act-1961.md#DLM329707), [203](../1961/43-crimes-act-1961.md#DLM329729), or [209](../1961/43-crimes-act-1961.md#DLM329775) of the Crimes Act 1961
+- (b) any of the offences specified in [sections 188](../1961/43-crimes-act-1961.md#DLM329371), [188A](../1961/43-crimes-act-1961.md#LMS1655163), [189](../1961/43-crimes-act-1961.md#DLM329374), [189A](../1961/43-crimes-act-1961.md#LMS138999), [190](../1961/43-crimes-act-1961.md#DLM329377), [191](../1961/43-crimes-act-1961.md#DLM329378), [197](../1961/43-crimes-act-1961.md#DLM329386), [198](../1961/43-crimes-act-1961.md#DLM329389), [198A](../1961/43-crimes-act-1961.md#DLM329392), [198B](../1961/43-crimes-act-1961.md#DLM329394), [199](../1961/43-crimes-act-1961.md#DLM329398), [200](../1961/43-crimes-act-1961.md#DLM329701), [202](../1961/43-crimes-act-1961.md#DLM329707), [203](../1961/43-crimes-act-1961.md#DLM329729), or [209](../1961/43-crimes-act-1961.md#DLM329775) of the Crimes Act 1961
 
 **BCN weapon** means a biological weapon, a chemical weapon, or a nuclear weapon
 
@@ -160,6 +160,7 @@ In this Act, unless the context otherwise requires,—
 
 - Section 2 **act against a specified terrorism convention**: inserted, on 27 May 2018, by [section 6(1)](../2017/49-maritime-crimes-amendment-act-2017.md#DLM6831122) of the Maritime Crimes Amendment Act 2017 (2017 No 49).
 - Section 2 **act of violence** paragraph (a): amended, on 3 December 2018, by [section 41(1)](../2018/47-family-violence-amendments-act-2018.md#LMS113519) of the Family Violence (Amendments) Act 2018 (2018 No 47).
+- Section 2 **act of violence** paragraph (b): amended, on 8 August 2026, by [section 40](../2026/50-crimes-amendment-act-2026.md#LMS1510994) of the Crimes Amendment Act 2026 (2026 No 50).
 - Section 2 **act of violence** paragraph (b): amended, on 3 December 2018, by [section 41(2)](../2018/47-family-violence-amendments-act-2018.md#LMS113519) of the Family Violence (Amendments) Act 2018 (2018 No 47).
 - Section 2 **act of violence** paragraph (b): amended, on 27 May 2018, by [section 6(2)(a)](../2017/49-maritime-crimes-amendment-act-2017.md#DLM6831122) of the Maritime Crimes Amendment Act 2017 (2017 No 49).
 - Section 2 **BCN weapon**: inserted, on 27 May 2018, by [section 6(1)](../2017/49-maritime-crimes-amendment-act-2017.md#DLM6831122) of the Maritime Crimes Amendment Act 2017 (2017 No 49).
@@ -411,6 +412,7 @@ Rome Protocol, Art 2*bis*
 - (a) causes the death of any person in connection with the commission or attempted commission of an offence against [section 4(1)](#DLM28233), [4A(1)](#LMS46549), [4B(1)](#LMS46550), [4C](#LMS46551), [5(1)](#DLM28234), or [5A(1)](#LMS46645) and the conduct concerned would, if it occurred in New Zealand, amount to—
   - (i) murder under [section 167](../1961/43-crimes-act-1961.md#DLM329311) or [168](../1961/43-crimes-act-1961.md#DLM329312) of the Crimes Act 1961; or
   - (ii) manslaughter under [section 171](../1961/43-crimes-act-1961.md#DLM329319) of the Crimes Act 1961; or
+  - (iii) manslaughter by strike to head or neck under [section 171A](../1961/43-crimes-act-1961.md#LMS1655157) of the Crimes Act 1961; or
 - (b) injures any person in connection with the commission or attempted commission of an offence against [section 4(1)](#DLM28233), [4A(1)](#LMS46549), [4B(1)](#LMS46550), [4C](#LMS46551), [5(1)](#DLM28234), or [5A(1)](#LMS46645).
 
 (2) For the purposes of subsection (1), an act or omission by any person occurs **in connection with the commission or attempted commission of an offence** if it was done or omitted with the intent—
@@ -426,6 +428,7 @@ Rome Convention, Art 3*quater*, Rome Protocol, Art 2*ter*
 <details><summary>Amendment history</summary>
 
 - Section 6: replaced, on 27 May 2018, by [section 13](../2017/49-maritime-crimes-amendment-act-2017.md#DLM6831183) of the Maritime Crimes Amendment Act 2017 (2017 No 49).
+- Section 6(1)(a)(iii): inserted, on 8 August 2026, by [section 40](../2026/50-crimes-amendment-act-2026.md#LMS1510994) of the Crimes Amendment Act 2026 (2026 No 50).
 
 </details>
 
@@ -436,7 +439,8 @@ Rome Convention, Art 3*quater*, Rome Protocol, Art 2*ter*
 (1) A person convicted of an offence—
 
 - (a) against [section 6(1)(a)(i)](#DLM28235) must be sentenced as if the person had been convicted of murder under the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381):
-- (b) against [section 6(1)(a)(ii)](#DLM28235) must be sentenced as if the person had been convicted of manslaughter under the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381).
+- (b) against [section 6(1)(a)(ii)](#DLM28235) must be sentenced as if the person had been convicted of manslaughter under the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381):
+- (c) against [section 6(1)(a)(iii)](#DLM28235) must be sentenced as if the person had been convicted of manslaughter by strike to head or neck under the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381).
 
 (2) A person who commits an offence against [section 4](#DLM28233), [4A](#LMS46549), [4B](#LMS46550), [5](#DLM28234), [5A](#LMS46645), or [6(1)(b)](#DLM28235) is liable on conviction to a term of imprisonment not exceeding 14 years.
 
@@ -445,6 +449,7 @@ Rome Convention, Art 3*quater*, Rome Protocol, Art 2*ter*
 <details><summary>Amendment history</summary>
 
 - Section 7: replaced, on 27 May 2018, by [section 13](../2017/49-maritime-crimes-amendment-act-2017.md#DLM6831183) of the Maritime Crimes Amendment Act 2017 (2017 No 49).
+- Section 7(1)(c): inserted, on 8 August 2026, by [section 40](../2026/50-crimes-amendment-act-2026.md#LMS1510994) of the Crimes Amendment Act 2026 (2026 No 50).
 
 </details>
 
@@ -1456,6 +1461,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Crimes Amendment Act 2026 (2026 No 50): [section 40](../2026/50-crimes-amendment-act-2026.md#LMS1510994)
 
 Maritime Powers Act 2022 (2022 No 23): [sections 56–57](../2022/23-maritime-powers-act-2022.md#LMS424645)
 
