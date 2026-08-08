@@ -9,9 +9,9 @@ assent: "1992-09-25"
 
 # Mutual Assistance in Criminal Matters Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/86/en/2025-10-01B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/86/en/2026-08-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2025
+**Version as at:** 8 August 2026
 
 **Assent:** 25 September 1992
 
@@ -2865,13 +2865,16 @@ References in new [sections 50B(2)](#LMS1524475) and [50C(2) and (4)](#LMS152447
 |  |  | [142A](../1961/43-crimes-act-1961.md#DLM329256) |  | compelling indecent act with animal |
 |  |  | [167](../1961/43-crimes-act-1961.md#DLM329311), [168](../1961/43-crimes-act-1961.md#DLM329312) |  | murder |
 |  |  | [171](../1961/43-crimes-act-1961.md#DLM329319) |  | manslaughter |
+|  | [171A](../1961/43-crimes-act-1961.md#LMS1655157) |  | Manslaughter by strike to head or neck |  |
 |  |  | [173](../1961/43-crimes-act-1961.md#DLM329322) |  | attempt to murder |
 |  |  | [174](../1961/43-crimes-act-1961.md#DLM329325) |  | counselling or attempting to procure murder |
 |  |  | [176](../1961/43-crimes-act-1961.md#DLM329328) |  | accessory after the fact to murder |
 |  |  | [188(1)](../1961/43-crimes-act-1961.md#DLM329371) |  | wounding with intent to cause grievous bodily harm |
 |  |  | [188(2)](../1961/43-crimes-act-1961.md#DLM329371) |  | wounding with intent to injure |
+|  | [188A](../1961/43-crimes-act-1961.md#LMS1655163) |  | Wounding with intent by strike to head or neck |  |
 |  |  | [189(1)](../1961/43-crimes-act-1961.md#DLM329374) |  | injuring with intent to cause grievous bodily harm |
 |  |  | [189(2)](../1961/43-crimes-act-1961.md#DLM329374) |  | injuring with intent to injure, or with reckless disregard for the safety of others |
+|  | [189(3)](../1961/43-crimes-act-1961.md#DLM329374) |  | Injuring with intent to injure any first responder or front-line corrections worker |  |
 |  |  | [191(1)](../1961/43-crimes-act-1961.md#DLM329378) |  | aggravated wounding |
 |  |  | [191(2)](../1961/43-crimes-act-1961.md#DLM329378) |  | aggravated injury |
 |  |  | [192](../1961/43-crimes-act-1961.md#DLM329381) |  | aggravated assault |
@@ -3047,6 +3050,7 @@ References in new [sections 50B(2)](#LMS1524475) and [50C(2) and (4)](#LMS152447
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 item 2: amended, on 8 August 2026, by [section 40](../2026/50-crimes-amendment-act-2026.md#LMS1510994) of the Crimes Amendment Act 2026 (2026 No 50).
 - Schedule 1 item 4: amended, on 22 June 2005, by [section 23](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356263) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
 - Schedule 1 item 12: replaced, on 27 May 2018, by [section 24](../2017/49-maritime-crimes-amendment-act-2017.md#DLM6831210) of the Maritime Crimes Amendment Act 2017 (2017 No 49).
 - Schedule 1 item 12A: inserted, on 27 May 2018, by [section 24](../2017/49-maritime-crimes-amendment-act-2017.md#DLM6831210) of the Maritime Crimes Amendment Act 2017 (2017 No 49).
@@ -3136,6 +3140,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Crimes Amendment Act 2026 (2026 No 50): [section 40](../2026/50-crimes-amendment-act-2026.md#LMS1510994)
 
 Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39): Part 1 [subpart 2](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991378)
 
