@@ -9,9 +9,9 @@ assent: "2014-06-30"
 
 # Victims' Orders Against Violent Offenders Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/45-victims-orders-against-violent-offenders-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/45-victims-orders-against-violent-offenders-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/45-victims-orders-against-violent-offenders-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/45/en/2022-08-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/45-victims-orders-against-violent-offenders-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/45-victims-orders-against-violent-offenders-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/45-victims-orders-against-violent-offenders-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/45/en/2026-08-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 August 2022
+**Version as at:** 8 August 2026
 
 **Assent:** 30 June 2014
 
@@ -106,6 +106,7 @@ In this Act, unless the context otherwise requires,—
 - (14) [section 138(2)](../1961/43-crimes-act-1961.md#DLM329227) (attempted exploitative sexual connection with person with significant impairment):
 - (15) [section 142A](../1961/43-crimes-act-1961.md#DLM329256) (compelling indecent act with animal):
 - (16) [section 144A](../1961/43-crimes-act-1961.md#DLM329264) (sexual conduct with children and young people outside New Zealand):
+- (16A) [section 171A](../1961/43-crimes-act-1961.md#LMS1655157) (manslaughter by strike to head or neck):
 - (17) [section 172](../1961/43-crimes-act-1961.md#DLM329320) (murder):
 - (18) [section 173](../1961/43-crimes-act-1961.md#DLM329322) (attempted murder):
 - (19) [section 174](../1961/43-crimes-act-1961.md#DLM329325) (counselling or attempting to procure murder):
@@ -113,6 +114,7 @@ In this Act, unless the context otherwise requires,—
 - (21) [section 177](../1961/43-crimes-act-1961.md#DLM329329) (manslaughter):
 - (22) [section 188(1)](../1961/43-crimes-act-1961.md#DLM329371) (wounding with intent to cause grievous bodily harm):
 - (23) [section 188(2)](../1961/43-crimes-act-1961.md#DLM329371) (wounding with intent to injure):
+- (23A) [section 188A](../1961/43-crimes-act-1961.md#LMS1655163) (wounding with intent by strike to head or neck):
 - (24) [section 189(1)](../1961/43-crimes-act-1961.md#DLM329374) (injuring with intent to cause grievous bodily harm):
 - (25) [section 191(1)](../1961/43-crimes-act-1961.md#DLM329378) (aggravated wounding):
 - (26) [section 191(2)](../1961/43-crimes-act-1961.md#DLM329378) (aggravated injury):
@@ -154,6 +156,8 @@ In this Act, unless the context otherwise requires,—
 - Section 4 **court**: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 4 **immediate family** paragraph (a): amended, on 16 August 2022, by [section 23(1)](../2022/40-three-strikes-legislation-repeal-act-2022.md#LMS560026) of the Three Strikes Legislation Repeal Act 2022 (2022 No 40).
 - Section 4 **specified violent offence**: inserted, on 16 August 2022, by [section 23(4)](../2022/40-three-strikes-legislation-repeal-act-2022.md#LMS560026) of the Three Strikes Legislation Repeal Act 2022 (2022 No 40).
+- Section 4 **specified violent offence** paragraph (16A): inserted, on 8 August 2026, by [section 40](../2026/50-crimes-amendment-act-2026.md#LMS1510994) of the Crimes Amendment Act 2026 (2026 No 50).
+- Section 4 **specified violent offence** paragraph (23A): inserted, on 8 August 2026, by [section 40](../2026/50-crimes-amendment-act-2026.md#LMS1510994) of the Crimes Amendment Act 2026 (2026 No 50).
 - Section 4 **victim** paragraph (a)(i): amended, on 16 August 2022, by [section 23(2)](../2022/40-three-strikes-legislation-repeal-act-2022.md#LMS560026) of the Three Strikes Legislation Repeal Act 2022 (2022 No 40).
 - Section 4 **victim** paragraph (a)(ii): amended, on 16 August 2022, by [section 23(2)](../2022/40-three-strikes-legislation-repeal-act-2022.md#LMS560026) of the Three Strikes Legislation Repeal Act 2022 (2022 No 40).
 - Section 4 **victim** paragraph (a)(iii): amended, on 16 August 2022, by [section 23(2)](../2022/40-three-strikes-legislation-repeal-act-2022.md#LMS560026) of the Three Strikes Legislation Repeal Act 2022 (2022 No 40).
@@ -718,6 +722,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Crimes Amendment Act 2026 (2026 No 50): [section 40](../2026/50-crimes-amendment-act-2026.md#LMS1510994)
 
 Three Strikes Legislation Repeal Act 2022 (2022 No 40): [sections 23–26](../2022/40-three-strikes-legislation-repeal-act-2022.md#LMS560026)
 
