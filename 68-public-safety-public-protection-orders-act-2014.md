@@ -9,9 +9,9 @@ assent: "2014-12-11"
 
 # Public Safety (Public Protection Orders) Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/68-public-safety-public-protection-orders-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/68-public-safety-public-protection-orders-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/68-public-safety-public-protection-orders-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/68/en/2025-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/68-public-safety-public-protection-orders-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/68-public-safety-public-protection-orders-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/68-public-safety-public-protection-orders-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/68/en/2026-08-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2025
+**Version as at:** 8 August 2026
 
 **Assent:** 11 December 2014
 
@@ -164,7 +164,7 @@ In this Act, unless the context otherwise requires,—
 
 - (a) is committed in New Zealand and is—
   - (i) a sexual crime under [Part 7](../1961/43-crimes-act-1961.md#DLM329034) of the Crimes Act 1961 punishable by 7 or more years' imprisonment, including a crime under [section 144A](../1961/43-crimes-act-1961.md#DLM329264) or [144C](../1961/43-crimes-act-1961.md#DLM329270) of that Act; or
-  - (ii) an offence against any of [sections 172 to 177](../1961/43-crimes-act-1961.md#DLM329320), [188](../1961/43-crimes-act-1961.md#DLM329371), [189(1)](../1961/43-crimes-act-1961.md#DLM329374), [191](../1961/43-crimes-act-1961.md#DLM329378), [198 to 199](../1961/43-crimes-act-1961.md#DLM329389), [208 to 210](../1961/43-crimes-act-1961.md#DLM329771), [234](../1961/43-crimes-act-1961.md#DLM330250), [235](../1961/43-crimes-act-1961.md#DLM330254), and [236](../1961/43-crimes-act-1961.md#DLM330259) of the Crimes Act 1961; or
+  - (ii) an offence against any of [sections 172 to 177](../1961/43-crimes-act-1961.md#DLM329320), [188](../1961/43-crimes-act-1961.md#DLM329371), [188A](../1961/43-crimes-act-1961.md#LMS1655163), [189(1)](../1961/43-crimes-act-1961.md#DLM329374), [191](../1961/43-crimes-act-1961.md#DLM329378), [198 to 199](../1961/43-crimes-act-1961.md#DLM329389), [208 to 210](../1961/43-crimes-act-1961.md#DLM329771), [234](../1961/43-crimes-act-1961.md#DLM330250), [235](../1961/43-crimes-act-1961.md#DLM330254), and [236](../1961/43-crimes-act-1961.md#DLM330259) of the Crimes Act 1961; or
 - (b) is committed overseas and would come within the description of paragraph (a) if it had been committed in New Zealand
 
 **serious sexual or violent offending** means the commission of 1 or more serious sexual or violent offences
@@ -192,6 +192,7 @@ In this Act, unless the context otherwise requires,—
 - Section 3 **prohibited item** paragraph (c): replaced, on 15 May 2017, by [section 4(2)](../2016/86-public-safety-public-protection-orders-drug-and-alcohol-testing-amendment-act.md#DLM7017309) of the Public Safety (Public Protection Orders) (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 86).
 - Section 3 **prohibited item** paragraph (d): replaced, on 15 May 2017, by [section 4(2)](../2016/86-public-safety-public-protection-orders-drug-and-alcohol-testing-amendment-act.md#DLM7017309) of the Public Safety (Public Protection Orders) (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 86).
 - Section 3 **psychoactive substance**: inserted, on 15 May 2017, by [section 4(1)](../2016/86-public-safety-public-protection-orders-drug-and-alcohol-testing-amendment-act.md#DLM7017309) of the Public Safety (Public Protection Orders) (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 86).
+- Section 3 **serious sexual or violent offence** paragraph (a)(ii): amended, on 8 August 2026, by [section 40](../2026/50-crimes-amendment-act-2026.md#LMS1510994) of the Crimes Amendment Act 2026 (2026 No 50).
 
 </details>
 
@@ -2843,6 +2844,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Crimes Amendment Act 2026 (2026 No 50): [section 40](../2026/50-crimes-amendment-act-2026.md#LMS1510994)
 
 Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34): [section 25](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002891)
 
