@@ -9,9 +9,9 @@ assent: "2002-05-05"
 
 # Parole Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/10-parole-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/10-parole-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/10-parole-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/10/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/10-parole-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/10-parole-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/10-parole-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/10/en/2026-08-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 July 2026
+**Version as at:** 8 August 2026
 
 **Assent:** 5 May 2002
 
@@ -3157,7 +3157,7 @@ Pre-cd sentences do not have non-parole periods under this Act and, except for t
 
 (5) Detention that would, under subsection (2) or subsection (3), be pre-sentence detention, is not pre-sentence detention for the purposes of subsection (1) if the offender was, during that detention,—
 
-- (a) under legal custody in accordance with the Corrections Act 2004 and serving a sentence of imprisonment; or
+- (a) under legal custody in accordance with the [Corrections Act 2004](../2004/50-corrections-act-2004.md#DLM294848) and serving a sentence of imprisonment; or
 - (b) in the case of an extradition offender, detained in custody under a sentence for an offence imposed under the law of the country from where the offender was extradited under the request for extradition.
 
 (6) In subsection (5)(a), **serving a sentence of imprisonment** includes time spent in a prison following an application for a recall order, but only if—
@@ -3549,11 +3549,11 @@ This Part—
 - (a) [section 128B(1)](../1961/43-crimes-act-1961.md#DLM329064) (sexual violation):
 - (b) [section 129(1)](../1961/43-crimes-act-1961.md#DLM329070) (attempted sexual violation):
 - (c) [section 129(2)](../1961/43-crimes-act-1961.md#DLM329070) (assault with intent to commit sexual violation):
-- (d) [section 129A(1](../1961/43-crimes-act-1961.md#DLM329075)) (sexual connection with consent induced by certain threats):
-- (e) [section 129A(2](../1961/43-crimes-act-1961.md#DLM329075)) (indecent act with consent induced by certain threats), but only if the victim of the offence was under the age of 16 at the time of the offence:
+- (d) [section 129A(1)](../1961/43-crimes-act-1961.md#DLM329075) (sexual connection with consent induced by certain threats):
+- (e) [section 129A(2)](../1961/43-crimes-act-1961.md#DLM329075) (indecent act with consent induced by certain threats), but only if the victim of the offence was under the age of 16 at the time of the offence:
 - (f) [section 130(2)](../1961/43-crimes-act-1961.md#DLM329081) (incest):
 - (g) [section 131(1) and (2)](../1961/43-crimes-act-1961.md#DLM329085) (sexual connection with dependent family member):
-- (h) [section 131(3](../1961/43-crimes-act-1961.md#DLM329085)) (indecent act on dependent family member), but only if the victim of the offence was under the age of 16 at the time of the offence:
+- (h) [section 131(3)](../1961/43-crimes-act-1961.md#DLM329085) (indecent act on dependent family member), but only if the victim of the offence was under the age of 16 at the time of the offence:
 - (i) [section 131B](../1961/43-crimes-act-1961.md#DLM329200) (meeting young person following sexual grooming):
 - (j) [section 132(1), (2), and (3)](../1961/43-crimes-act-1961.md#DLM329203) (sexual conduct with child under 12):
 - (k) [section 134(1), (2), and (3)](../1961/43-crimes-act-1961.md#DLM329212) (sexual conduct with young person under 16):
@@ -3561,20 +3561,22 @@ This Part—
 - (m) [section 138(1), (2), and (4)](../1961/43-crimes-act-1961.md#DLM329227) (sexual exploitation of person with significant impairment):
 - (n) [section 142A](../1961/43-crimes-act-1961.md#DLM329256) (compelling another person to do indecent act with animal):
 - (o) [section 143](../1961/43-crimes-act-1961.md#DLM329260) (bestiality):
-- (p) [section 144A(1](../1961/43-crimes-act-1961.md#DLM329264)) (sexual conduct with children and young people outside New Zealand):
+- (p) [section 144A(1)](../1961/43-crimes-act-1961.md#DLM329264) (sexual conduct with children and young people outside New Zealand):
 - (q) [section 144C(1)](../1961/43-crimes-act-1961.md#DLM329270) (organising or promoting child sex tours):
 - (r) [section 208](../1961/43-crimes-act-1961.md#DLM329771) (abduction for purposes of marriage or sexual connection).
 
 (2A) In this Part, an offence against any of the following sections of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) is a **relevant violent offence**:
 
+- (aaa) [section 171A](../1961/43-crimes-act-1961.md#LMS1655157) (manslaughter by strike to head or neck):
 - (a) [section 172(1)](../1961/43-crimes-act-1961.md#DLM329320) (murder):
 - (b) [section 173](../1961/43-crimes-act-1961.md#DLM329322)(attempt to murder):
 - (c) [section 174](../1961/43-crimes-act-1961.md#DLM329325) (counselling or attempting to procure murder):
 - (d) [section 176](../1961/43-crimes-act-1961.md#DLM329328) (accessory after the fact to murder):
 - (e) [section 177](../1961/43-crimes-act-1961.md#DLM329329) (manslaughter):
-- (f) [section 188(1) and (2](../1961/43-crimes-act-1961.md#DLM329371)) (wounding with intent):
+- (f) [section 188(1) and (2)](../1961/43-crimes-act-1961.md#DLM329371) (wounding with intent):
+- (fa) [section 188A](../1961/43-crimes-act-1961.md#LMS1655163) (wounding with intent by strike to head or neck):
 - (g) [section 189(1)](../1961/43-crimes-act-1961.md#DLM329374) (injuring with intent to cause grievous bodily harm):
-- (h) [section 191(1) and (2](../1961/43-crimes-act-1961.md#DLM329378)) (aggravated wounding or injury):
+- (h) [section 191(1) and (2)](../1961/43-crimes-act-1961.md#DLM329378) (aggravated wounding or injury):
 - (i) [section 198(1) and (2)](../1961/43-crimes-act-1961.md#DLM329389) (discharging firearm or doing dangerous act with intent):
 - (j) [section 198A(1) and (2)](../1961/43-crimes-act-1961.md#DLM329392) (using firearm against law enforcement officer, etc):
 - (k) [section 198B](../1961/43-crimes-act-1961.md#DLM329394) (commission of crime with firearm):
@@ -3607,6 +3609,8 @@ This Part—
 - Section 107B(1): replaced, on 12 December 2014, by [section 7(2)](../2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6010218) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
 - Section 107B(2): replaced, on 12 December 2014, by [section 7(2)](../2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6010218) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
 - Section 107B(2A): replaced, on 12 December 2014, by [section 7(2)](../2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6010218) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
+- Section 107B(2A)(aaa): inserted, on 8 August 2026, by [section 40](../2026/50-crimes-amendment-act-2026.md#LMS1510994) of the Crimes Amendment Act 2026 (2026 No 50).
+- Section 107B(2A)(fa): inserted, on 8 August 2026, by [section 40](../2026/50-crimes-amendment-act-2026.md#LMS1510994) of the Crimes Amendment Act 2026 (2026 No 50).
 - Section 107B(2B): inserted, on 20 May 2005, by [section 10](../2005/41-crimes-amendment-act-2005.md#DLM346419) of the Crimes Amendment Act 2005 (2005 No 41).
 - Section 107B(2B): amended, on 12 December 2014, by [section 7(3)](../2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6010218) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
 
@@ -5517,6 +5521,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Crimes Amendment Act 2026 (2026 No 50): [section 40](../2026/50-crimes-amendment-act-2026.md#LMS1510994)
 
 Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42): [sections 13–15](../2026/42-regulatory-systems-tribunals-amendment-act-2026.md#LMS1017409)
 
