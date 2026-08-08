@@ -9,9 +9,9 @@ assent: "2014-06-30"
 
 # Children’s Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/40-vulnerable-children-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/40-vulnerable-children-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/40-vulnerable-children-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/40/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/40-vulnerable-children-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/40-vulnerable-children-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/40-vulnerable-children-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/40/en/2026-08-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 July 2026
+**Version as at:** 8 August 2026
 
 **Former title:** Vulnerable Children Act 2014
 
@@ -1466,12 +1466,14 @@ The following are regulated services for the purposes of [Part 3](#DLM6157401):
   - (20) [section 144A](../1961/43-crimes-act-1961.md#DLM329264) (sexual conduct with children and young people outside New Zealand):
   - (21) [section 144C](../1961/43-crimes-act-1961.md#DLM329270) (organising or promoting child sex tours):
   - (22) [section 154](../1961/43-crimes-act-1961.md#DLM329295) (abandoning child under 6):
+  - (22A) [section 171A](../1961/43-crimes-act-1961.md#LMS1655157) (manslaughter by strike to head or neck):
   - (23) [section 172](../1961/43-crimes-act-1961.md#DLM329320) (punishment of murder):
   - (24) [section 173](../1961/43-crimes-act-1961.md#DLM329322) (attempt to murder):
   - (25) [section 177](../1961/43-crimes-act-1961.md#DLM329329) (punishment of manslaughter):
   - (26) [section 178](../1961/43-crimes-act-1961.md#DLM329332) (infanticide):
   - (27) [section 182](../1961/43-crimes-act-1961.md#DLM329352) (killing of unborn child):
   - (28) [section 188](../1961/43-crimes-act-1961.md#DLM329371) (wounding with intent):
+  - (28A) [section 188A](../1961/43-crimes-act-1961.md#LMS1655163) (wounding with intent by strike to head or neck):
   - (29) [section 189(1)](../1961/43-crimes-act-1961.md#DLM329374) (injuring with intent to cause grievous bodily harm):
   - (30) [section 191](../1961/43-crimes-act-1961.md#DLM329378) (aggravated wounding or injury):
   - (31) [section 194(a)](../1961/43-crimes-act-1961.md#DLM329383) (assault on child):
@@ -1487,6 +1489,8 @@ The following are regulated services for the purposes of [Part 3](#DLM6157401):
 <details><summary>Amendment history</summary>
 
 - Schedule 2 clause 1(2A): inserted, on 7 May 2015, by [section 4](../2015/46-vulnerable-children-childrens-worker-safety-checkingindecency-offence-amendment.md#DLM6433603) of the Vulnerable Children (Children’s Worker Safety Checking—Indecency Offence) Amendment Act 2015 (2015 No 46).
+- Schedule 2 clause 1(22A): inserted, on 8 August 2026, by [section 40](../2026/50-crimes-amendment-act-2026.md#LMS1510994) of the Crimes Amendment Act 2026 (2026 No 50).
+- Schedule 2 clause 1(28A): inserted, on 8 August 2026, by [section 40](../2026/50-crimes-amendment-act-2026.md#LMS1510994) of the Crimes Amendment Act 2026 (2026 No 50).
 - Schedule 2 clause 1(31): replaced, on 17 December 2016, by [section 110](../2016/104-statutes-amendment-act-2016.md#DLM6623919) of the Statutes Amendment Act 2016 (2016 No 104).
 
 </details>
@@ -1531,6 +1535,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Crimes Amendment Act 2026 (2026 No 50): [section 40](../2026/50-crimes-amendment-act-2026.md#LMS1510994)
 
 Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40): [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628)
 
