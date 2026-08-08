@@ -9,9 +9,9 @@ assent: "2011-10-17"
 
 # Criminal Procedure Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/81-criminal-procedure-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/81/en/2026-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/81-criminal-procedure-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/81/en/2026-08-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 February 2026
+**Version as at:** 8 August 2026
 
 **Assent:** 17 October 2011
 
@@ -2408,6 +2408,29 @@ On a charge of murder, the jury—
 - (b) must not on that charge, except in accordance with [section 178(2)](../1961/43-crimes-act-1961.md#DLM329332) of the Crimes Act 1961 (which relates to infanticide), find the defendant guilty of any other offence.
 
 1961 No 43 [s 339(2)](../1961/43-crimes-act-1961.md#DLM331425)
+
+### Part of manslaughter by strike to head or neck charge proved
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 8 August 2026, by [section 32](../2026/50-crimes-amendment-act-2026.md#LMS1644128) of the Crimes Amendment Act 2026 (2026 No 50).
+
+</details>
+
+<a id="LMS1652953"></a>
+
+#### 110A Part of manslaughter by strike to head or neck charge proved
+
+On a charge of manslaughter by strike to head or neck under [section 171A](../1961/43-crimes-act-1961.md#LMS1655157) of the Crimes Act 1961, the jury—
+
+- (a) may, if the evidence proves manslaughter but does not prove manslaughter by strike to head or neck, find the defendant guilty of manslaughter; but
+- (b) may not on that charge, except in accordance with [section 178(2)](../1961/43-crimes-act-1961.md#DLM329332) of the Crimes Act 1961 (which relates to infanticide), find the defendant guilty of any other offence.
+
+<details><summary>Amendment history</summary>
+
+- Section 110A: inserted, on 8 August 2026, by [section 32](../2026/50-crimes-amendment-act-2026.md#LMS1644128) of the Crimes Amendment Act 2026 (2026 No 50).
+
+</details>
 
 <a id="DLM3360190"></a>
 
@@ -8853,6 +8876,7 @@ In this Part, unless the context otherwise requires,—
 | [Section 101](../1961/43-crimes-act-1961.md#DLM328744) | Bribery of judicial officer, etc |
 | [Section 102](../1961/43-crimes-act-1961.md#DLM328746) | Corruption and bribery of Minister of the Crown |
 | [Section 103](../1961/43-crimes-act-1961.md#DLM328748) | Corruption and bribery of member of Parliament |
+| [Section 171A](../1961/43-crimes-act-1961.md#LMS1655157) | Manslaughter by strike to head or neck |
 | [Section 172](../1961/43-crimes-act-1961.md#DLM329320) | Murder |
 | [Section 173](../1961/43-crimes-act-1961.md#DLM329322) | Attempted murder |
 | [Section 174](../1961/43-crimes-act-1961.md#DLM329325) | Attempting to procure murder (not committed) |
@@ -8862,6 +8886,7 @@ In this Part, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 Part 1: amended, on 8 August 2026, by [section 40](../2026/50-crimes-amendment-act-2026.md#LMS1510994) of the Crimes Amendment Act 2026 (2026 No 50).
 - Schedule 1 Part 1: amended, on 27 November 2025, by [section 17](../2025/71-crimes-countering-foreign-interference-amendment-act-2025.md#LMS1003105) of the Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71).
 
 </details>
@@ -18242,6 +18267,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Crimes Amendment Act 2026 (2026 No 50): Part 2 [subpart 1](../2026/50-crimes-amendment-act-2026.md#LMS1644129), [section 40](../2026/50-crimes-amendment-act-2026.md#LMS1510994)
 
 Judicature (Timeliness) Legislation Amendment Act 2025 (2025 No 85): Part 2 [subpart 1](../2025/85-judicature-timeliness-legislation-amendment-act-2025.md#LMS1441736)
 
