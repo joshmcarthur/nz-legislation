@@ -9,9 +9,9 @@ assent: "1998-12-08"
 
 # Land Transport Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2026-05-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2026-08-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 May 2026
+**Version as at:** 8 August 2026
 
 **Assent:** 8 December 1998
 
@@ -21,7 +21,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-This Act is administered by the Ministry of Transport.
+This Act is administered by the Ministry for Cities, Environment, Regions, and Transport.
 
 An Act—
 
@@ -2373,6 +2373,7 @@ Despite [section 28(1)(g) and (4)](#DLM434559), the date of issue of a driver li
   - (iii) [section 175](../1961/43-crimes-act-1961.md#DLM329326) (conspiracy to murder):
   - (iv) [section 176](../1961/43-crimes-act-1961.md#DLM329328) (accessory after the fact to murder):
   - (v) [section 188](../1961/43-crimes-act-1961.md#DLM329371) (wounding with intent):
+  - (va) [section 188A](../1961/43-crimes-act-1961.md#LMS1655163) (wounding with intent by strike to head or neck):
   - (vi) [section 189(1)](../1961/43-crimes-act-1961.md#DLM329374) (intent to cause bodily harm by injury):
   - (vii) [section 191](../1961/43-crimes-act-1961.md#DLM329378) (aggravated wounding or injury):
   - (viii) [section 198](../1961/43-crimes-act-1961.md#DLM329389) (discharging firearm or doing dangerous act with intent):
@@ -2396,6 +2397,7 @@ Despite [section 28(1)(g) and (4)](#DLM434559), the date of issue of a driver li
 - Section 29A(3)(b): amended, on 1 April 2021, by [section 36](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286706) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 29A(3)(b): amended, on 20 September 2007, by [section 4](../2007/66-land-transport-amendment-act-2007.md#DLM968375) of the Land Transport Amendment Act 2007 (2007 No 66).
 - Section 29A(4): added, on 21 March 2006, by [section 4(3)](../2006/2-land-transport-amendment-act-2006.md#DLM368290) of the Land Transport Amendment Act 2006 (2006 No 2).
+- Section 29A(4) **specified serious offence** paragraph (c)(va): inserted, on 8 August 2026, by [section 40](../2026/50-crimes-amendment-act-2026.md#LMS1510994) of the Crimes Amendment Act 2026 (2026 No 50).
 
 </details>
 
@@ -18676,6 +18678,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Crimes Amendment Act 2026 (2026 No 50): [section 40](../2026/50-crimes-amendment-act-2026.md#LMS1510994)
 
 Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21): [Part 2](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443558)
 
