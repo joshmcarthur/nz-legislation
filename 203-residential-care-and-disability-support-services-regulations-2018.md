@@ -10,9 +10,9 @@ gazetted: "2018-10-18"
 
 # Residential Care and Disability Support Services Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/203/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/203/en/2026-08-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 July 2026
+**Version as at:** 8 August 2026
 
 Patsy Reddy, Governor-General
 
@@ -465,6 +465,7 @@ The [Social Security (Long-term Residential Care) Regulations 2005](https://gith
 | 157 | Duty to avoid omissions dangerous to life |
 | 173 | Attempt to murder |
 | 188 | Wounding with intent |
+| 188A | Wounding with intent by strike to head or neck |
 | 189 | Injuring with intent |
 | 190 | Injuring by unlawful act |
 | 191 | Aggravated wounding or injury |
@@ -486,6 +487,12 @@ The [Social Security (Long-term Residential Care) Regulations 2005](https://gith
 | 236 | Assault with intent to rob |
 | 267 | Arson |
 | 269 | Intentional damage |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2: amended, on 8 August 2026, by [section 40](../../../act/public/2026/50-crimes-amendment-act-2026.md#LMS1510994) of the Crimes Amendment Act 2026 (2026 No 50).
+
+</details>
 
 <a id="LMS96048"></a>
 
@@ -1497,6 +1504,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Crimes Amendment Act 2026 (2026 No 50): [section 40](../../../act/public/2026/50-crimes-amendment-act-2026.md#LMS1510994)
 
 Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40): [section 41(2)](../../../act/public/2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628)
 
