@@ -10,7 +10,7 @@ gazetted: "2026-08-13"
 
 # Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2026/228-water-services-wastewater-environmental-performance-standards-amendment.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2026/228-water-services-wastewater-environmental-performance-standards-amendment.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2026/228-water-services-wastewater-environmental-performance-standards-amendment.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2026/228/en/2026-08-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2026/228-water-services-wastewater-environmental-performance-standards-amendment.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2026/228-water-services-wastewater-environmental-performance-standards-amendment.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2026/228-water-services-wastewater-environmental-performance-standards-amendment.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2026/228/en/2026-08-10B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 Cindy Kiro, Governor-General
 
@@ -38,7 +38,13 @@ These regulations are the Water Services (Wastewater Environmental Performance S
 
 #### 2 Commencement
 
-These regulations come into force on the day after they are notified in the *Gazette*.
+These regulations come into force on 14 August 2026.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 2: editorial change made by the PCO, on 18 September 2026, under [sections 86(1)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298378) and [87(m)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="LMS1644452"></a>
 
