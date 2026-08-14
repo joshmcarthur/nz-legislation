@@ -10,7 +10,9 @@ gazetted: "2025-11-20"
 
 # Water Services (Wastewater Environmental Performance Standards) Regulations 2025
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/258-water-services-wastewater-environmental-performance-standards-regulations-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2025/258-water-services-wastewater-environmental-performance-standards-regulations-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2025/258-water-services-wastewater-environmental-performance-standards-regulations-2025.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2025/258/en/2025-11-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/258-water-services-wastewater-environmental-performance-standards-regulations-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2025/258-water-services-wastewater-environmental-performance-standards-regulations-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2025/258-water-services-wastewater-environmental-performance-standards-regulations-2025.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2025/258/en/2026-08-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 14 August 2026
 
 Rt Hon Dame Helen Winkelmann, Administrator of the Government
 
@@ -20,11 +22,17 @@ At Wellington this 17th day of November 2025
 
 Present:<br>Her Excellency the Administrator of the Government in Council
 
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by the Department of Internal Affairs.
+
 These regulations are made under [section 138](../../../act/public/2021/36-water-services-act-2021.md#LMS556268) of the [Water Services Act 2021](../../../act/public/2021/36-water-services-act-2021.md#LMS374529)—
 
 - (a) on the advice and with the consent of the Executive Council; and
 - (b) on the recommendation of the Minister of Local Government; and
-- (c) following consultation undertaken by the Water Services Authority in accordance with section 138(1) of that Act.
+- (c) following consultation undertaken by the Water Services Authority in accordance with [section 138(1)](../../../act/public/2021/36-water-services-act-2021.md#LMS556268) of that Act.
 
 **Regulations**
 
@@ -40,7 +48,16 @@ These regulations are the Water Services (Wastewater Environmental Performance S
 
 (1) These regulations come into force on 19 December 2025.
 
-(2) However, [regulation 8](#LMS1540902) and [Part 2](#LMS1540973) come into force on 19 December 2028.
+(2) However,—
+
+- (a) [subpart 1](#LMS1540966) of Part 2 comes into force on 1 September 2026; and
+- (b) [regulation 8](#LMS1540902) comes into force on 19 December 2028.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 2(2): replaced, on 14 August 2026, by [regulation 4](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644453) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+
+</details>
 
 <a id="LMS1540804"></a>
 
@@ -59,14 +76,16 @@ These regulations specify wastewater environmental performance standards that re
 
 In these regulations, unless the context otherwise requires,—
 
+**95th percentile** means that 95% of the daily discharge flow of wastewater during the previous 365-day period did not exceed the specified daily volume
+
 **biosolid** means a residual semi-solid or solid material that—
 
 - (a) results from treating wastewater; and
 - (b) has been treated to produce a nutrient-rich product to be applied to land
 
-**bypass** means a discharge resulting from a diversion of untreated or partially treated wastewater from a wastewater treatment plant if the discharge is—
+**bypass** means infrastructure and processes that divert untreated or partially treated wastewater from a wastewater treatment plant if the diversion is—
 
-- (a) temporary; and
+- (a) intermittent; and
 - (b) intentional; and
 - (c) necessary or desirable as a result of a wastewater treatment plant’s inability to receive the wastewater for any reason (for example, due to the plant having insufficient capacity, repairs being made to the plant, or the plant undergoing maintenance)
 
@@ -94,22 +113,23 @@ In these regulations, unless the context otherwise requires,—
 
 **environment** has the meaning set out in [section 2(1)](../../../act/public/1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
 
+**flow data**, in relation to a river, means—
+
+- (a) data showing the flow of the river; or
+- (b) if the flow is not monitored, the estimated flow of the river
+
 **industrial and trade waste** means liquid waste, with or without suspended matter, from the receipt, manufacture, or processing of materials as part of a commercial, industrial, or trade process
 
 **iwi authority** has the meaning set out in [section 2(1)](../../../act/public/1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
 
-**iwi management plan** means a planning document under the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264) that is recognised by an iwi authority
+**iwi management plan** means a planning document that is recognised by an iwi authority and lodged with a local authority
+
+**on-site wastewater treatment system** means a wastewater treatment system that—
+
+- (a) discharges less than 20 cubic metres of wastewater per day to land, based on the 95th percentile daily discharge flow; and
+- (b) connects to no more than 5 domestic dwellings
 
 **primary treatment**, in relation to wastewater, means the initial removal of solids from the wastewater through a physical or gravitational process
-
-**publicly owned wastewater treatment plant**—
-
-- (a) means a wastewater treatment plant that is owned or operated by—
-  - (i) a local authority; or
-  - (ii) a water organisation; or
-  - (iii) a consumer trust; or
-  - (iv) a combination of any or all of the entities listed in paragraphs (i) to (iii); but
-- (b) excludes a wastewater treatment plant to which Australian/New Zealand Standard AS/NZS 1547:2012 On-site domestic wastewater management applies
 
 **regional council** has the meaning set out in [section 5(1)](../../../act/public/2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002
 
@@ -119,7 +139,21 @@ In these regulations, unless the context otherwise requires,—
 
 **registered drinking water abstraction point** means an abstraction point for a drinking water supply that is registered under [section 23](../../../act/public/2021/36-water-services-act-2021.md#LMS374694) of the Water Services Act 2021
 
-**resource consent** has the meaning set out in [section 2(1)](../../../act/public/1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
+**resource consent**—
+
+- (a) has the meaning set out in [section 2(1)](../../../act/public/1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991; and
+- (b) to avoid doubt, includes a resource consent that applies in relation to—
+  - (i) the whole or a specified part of a reticulated wastewater network; and
+  - (ii) new uncontrolled overflow points in that network
+
+**reticulated wastewater network**—
+
+- (a) means the infrastructure and processes of a wastewater network that—
+  - (i) are used to collect, store, transmit through reticulation, or discharge wastewater; and
+  - (ii) connect to a wastewater treatment plant; and
+- (b) does not include—
+  - (i) a wastewater treatment plant; or
+  - (ii) an on-site wastewater treatment system
 
 **site of cultural significance** means a site that is—
 
@@ -150,13 +184,32 @@ In these regulations, unless the context otherwise requires,—
 - (b) liquid waste from domestic sources, including sinks, basins, baths, showers, and similar fixtures; and
 - (c) industrial and trade waste
 
-**wastewater treatment plant** includes a small wastewater treatment plant
+**wastewater treatment plant**—
+
+- (a) means a wastewater treatment plant that is part of a wastewater network; and
+- (b) does not include an on-site wastewater treatment system
 
 **water body** has the meaning set out in [section 2(1)](../../../act/public/1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
 
 **water organisation** has the meaning set out in [section 4](../../../act/public/2025/42-local-government-water-services-act-2025.md#LMS1004278) of the Local Government (Water Services) Act 2025
 
 **wetland** has the meaning set out in [section 2(1)](../../../act/public/1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4 **95th percentile**: inserted, on 14 August 2026, by [regulation 5(6)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644473) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 4 **bypass**: amended, on 14 August 2026, by [regulation 5(1)(a)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644473) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 4 **bypass**: amended, on 14 August 2026, by [regulation 5(1)(b)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644473) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 4 **bypass** paragraph (a): amended, on 14 August 2026, by [regulation 5(1)(c)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644473) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 4 **flow data**: inserted, on 14 August 2026, by [regulation 5(6)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644473) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 4 **iwi management plan**: replaced, on 14 August 2026, by [regulation 5(2)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644473) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 4 **on-site wastewater treatment system**: inserted, on 14 August 2026, by [regulation 5(6)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644473) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 4 **publicly owned wastewater treatment plant**: revoked, on 14 August 2026, by [regulation 5(3)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644473) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 4 **resource consent**: replaced, on 14 August 2026, by [regulation 5(4)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644473) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 4 **reticulated wastewater network**: inserted, on 14 August 2026, by [regulation 5(6)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644473) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 4 **wastewater treatment plant**: replaced, on 14 August 2026, by [regulation 5(5)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644473) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+
+</details>
 
 <a id="LMS1540875"></a>
 
@@ -230,8 +283,15 @@ If these regulations require the slope of land to be measured, the slope must be
 
 The holder of a resource consent for an activity that is covered by the standards in these regulations may, if they make an application under [section 124(1) or (2)](../../../act/public/1991/69-resource-management-act-1991.md#DLM235206) of the Resource Management Act 1991, continue to operate under an expired consent,—
 
-- (a) if they are operating under the expired consent on the date on which this Part comes into force, for 2 years after that date; or
-- (b) if the consent expires on or after the date on which this Part comes into force, for 2 years after the expiry date.
+- (a) if they are operating under the expired consent on the date on which this regulation comes into force, for 2 years after that date; or
+- (b) if the consent expires on or after the date on which this regulation comes into force, for 2 years after the expiry date.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 8(a): amended, on 14 August 2026, by [regulation 6](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644474) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 8(b): amended, on 14 August 2026, by [regulation 6](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644474) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+
+</details>
 
 <a id="LMS1540903"></a>
 
@@ -245,15 +305,22 @@ The transitional, savings, and related provisions (if any) set out in [Schedule 
 
 <a id="LMS1540904"></a>
 
-#### 10 Application
+#### 10 Application of this Part
 
 This Part prescribes activity classifications and standards that apply only to—
 
 - (a) the discharge of biosolids to land if—
   - (i) the biosolids result from treating wastewater in a wastewater treatment plant; and
-  - (ii) the discharge is for the purposes of fertilising the soil or improving the condition of the soil:
+  - (ii) the discharge is for the purpose of the beneficial reuse of the biosolids:
 - (b) any odour resulting from that discharge:
 - (c) the effects of the contaminants in that discharge on the environment and public health.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10 heading: amended, on 14 August 2026, by [regulation 7(1)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644475) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 10(a)(ii): amended, on 14 August 2026, by [regulation 7(2)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644475) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+
+</details>
 
 <a id="LMS1540919"></a>
 
@@ -269,11 +336,17 @@ In this Part, unless the context otherwise requires,—
 
 **permitted activity** has the meaning set out in [section 2(1)](../../../act/public/1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
 
-**soil bulk density** means the weight of soil for a given unit of volume
+**soil bulk density** means the weight of soil with no more than 1% moisture content for a given unit of volume
 
 **stabilisation grade A biosolid** means a biosolid that is described in [clause 4](#LMS1541188) of Schedule 2
 
 **stabilisation grade B biosolid** means a biosolid that is described in [clause 5](#LMS1541190) of Schedule 2.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11 **soil bulk density**: amended, on 14 August 2026, by [regulation 8](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644477) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+
+</details>
 
 <a id="LMS1540920"></a>
 
@@ -285,16 +358,42 @@ The discharge of a biosolid to land is a permitted activity only if—
 - (b) the biosolid is a stabilisation grade A biosolid; and
 - (c) the discharge complies with the permitted activity conditions specified in [regulation 13](#LMS1540924).
 
+<a id="LMS1661432"></a>
+
+#### 12A Wastewater treatment plant operator to explain permitted activity
+
+The operator of a wastewater treatment plant must take all reasonably practicable steps to ensure that the end user of a biosolid produced by the plant is informed about—
+
+- (a) the conditions under which the discharge of the biosolid to land is a permitted activity; and
+- (b) how to obtain further information about those conditions.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 12A: inserted, on 14 August 2026, by [regulation 9](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644479) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+
+</details>
+
 <a id="LMS1540924"></a>
 
 #### 13 Permitted activity conditions
 
-(1) The discharge of a biosolid **complies with the permitted activity conditions** if—
+(1AAA) This regulation specifies permitted activity conditions for the purposes of [regulation 12(c)](#LMS1540920).
+
+(1AAB) The discharge of a biosolid to land **complies with the permitted activity conditions** if the quantity of the discharge is no more than 300 kilograms of the biosolid per hectare per year.
+
+(1AAC) The discharge of a biosolid to land **complies with the permitted activity conditions** if—
+
+- (a) the quantity of the discharge is more than 300 kilograms but no more than 1,000 kilograms of the biosolid per hectare per year; and
+- (b) the conditions set out in subclause (1)(d), (e), and (h) are met.
+
+(1) The discharge of a biosolid to land **complies with the permitted activity conditions** if—
 
 **Attributes of land**
 
 - (a) the land to which the biosolid is discharged has a soil pH level, before the discharge, of 5.5 or more; and
-- (b) the land to which the biosolid is discharged contains contaminants, before the discharge, at a concentration level at or below the level specified in [regulation 19](#LMS1540933); and
+- (b) the land to which the biosolid is discharged contains contaminants, before the discharge, at a concentration level at or below the higher of the following:
+  - (i) the relevant level specified in [regulation 19](#LMS1540933):
+  - (ii) if there are naturally occurring contaminants in the region where the land is located, the relevant level specified in the applicable regional plan or in a proposed applicable regional plan that has immediate legal effect under [section 86B(3)](../../../act/public/1991/69-resource-management-act-1991.md#DLM2414465) of the Resource Management Act 1991; and
 - (c) the land to which the biosolid is discharged has a soil bulk density, before the discharge, that is no greater than 970 kilograms per cubic metre; and
 - (d) the land to which the biosolid is discharged has a slope of 15 degrees or less; and
 - (e) the soil in the land to which the biosolid is discharged is not—
@@ -306,21 +405,24 @@ The discharge of a biosolid to land is a permitted activity only if—
 **Attributes of discharge**
 
 - (f) the total biosolids discharged to the land in any 12-month period is no more than whichever is the least of—
-  - (i) an amount of biosolids that results in no more than 400 kilograms of total nitrogen per hectare being applied to the land from those biosolids over any 24-month period; and
+  - (i) an amount of biosolids that results in no more than 200 kilograms of total nitrogen per hectare being applied to the land from those biosolids over the 12-month period; and
   - (ii) an amount of biosolids that equates to any limit specified in the applicable regional plan or in a proposed applicable regional plan that has immediate legal effect under [section 86B(3)](../../../act/public/1991/69-resource-management-act-1991.md#DLM2414465) of the Resource Management Act 1991; and
-  - (iii) 50 tonnes of biosolids; and
+  - (iii) *\[Revoked\]*
 - (g) the biosolid is not discharged closer than—
   - (i) 30 metres from any water body (other than an aquifer or any other underground water body) or coastal marine area; or
   - (ii) 85 metres from any abstraction point that is a groundwater bore; or
   - (iii) 50 metres from any property boundary or public road; or
   - (iv) 90 metres from any domestic dwelling (other than a domestic dwelling that is in a residential zone) without the agreement of the owner, occupier, or person in charge of that dwelling; or
   - (v) 300 metres from any school, marae, community hall, residential zone, or site of cultural significance; or
-  - (vi) 1 kilometre from a registered drinking water abstraction point or a drinking water supply protection area; and
+  - (vi) 1 kilometre from a drinking water supply protection area; and
+  - (vii) 1 kilometre upstream from, and within the catchment of, a registered drinking water abstraction point that abstracts water from surface water; or
+  - (viii) 100 metres downstream from, and within the catchment of, a registered drinking water abstraction point that abstracts water from surface water; or
+  - (ix) 1 kilometre from, and within the groundwater catchment of, a registered drinking water abstraction point that abstracts water from groundwater; and
 
 **Other conditions**
 
 - (h) before being discharged, the biosolid is stored in a way that—
-  - (i) prevents run-off from the biosolid to a water body; and
+  - (i) prevents run-off from the biosolid to a water body or coastal marine area; and
   - (ii) prevents the biosolid from leaching into the ground on which it is stored; and
   - (iii) prevents or minimises any risk to public health; and
 - (i) before the biosolid is discharged, the person responsible for discharging it has prepared and submitted a biosolids application management plan (*see* [regulation 14](#LMS1540925)) to the relevant consent authority; and
@@ -332,33 +434,70 @@ The discharge of a biosolid to land is a permitted activity only if—
 
 (3) For the purposes of subclause (1), **residential zone** has the meaning set out in [section 2(1)](../../../act/public/1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 13(1AAA): inserted, on 14 August 2026, by [regulation 10(1)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644482) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 13(1AAB): inserted, on 14 August 2026, by [regulation 10(1)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644482) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 13(1AAC): inserted, on 14 August 2026, by [regulation 10(1)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644482) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 13(1): amended, on 14 August 2026, by [regulation 10(2)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644482) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 13(1)(b): replaced, on 14 August 2026, by [regulation 10(3)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644482) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 13(1)(f)(i): amended, on 14 August 2026, by [regulation 10(4)(a)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644482) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 13(1)(f)(i): amended, on 14 August 2026, by [regulation 10(4)(b)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644482) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 13(1)(f)(iii): revoked, on 14 August 2026, by [regulation 10(5)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644482) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 13(1)(g)(vi): amended, on 14 August 2026, by [regulation 10(6)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644482) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 13(1)(g)(vii): inserted, on 14 August 2026, by [regulation 10(7)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644482) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 13(1)(g)(viii): inserted, on 14 August 2026, by [regulation 10(7)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644482) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 13(1)(g)(ix): inserted, on 14 August 2026, by [regulation 10(7)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644482) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 13(1)(h)(i): amended, on 14 August 2026, by [regulation 10(8)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644482) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+
+</details>
+
 <a id="LMS1540925"></a>
 
 #### 14 Biosolids application management plans
 
-A biosolids application management plan must contain the following information:
+(1) For the purposes of regulation 13(1)(i) to (k), a biosolids application management plan must contain the following information:
 
 - (a) information showing whether the biosolids are—
   - (i) contaminant grade 1 biosolids or contaminant grade 2 biosolids; and
   - (ii) stabilisation grade A biosolids or stabilisation grade B biosolids:
 - (b) information showing that the discharge of the biosolids will comply with the permitted activity conditions specified in [regulation 13(1)](#LMS1540924).
 
+(2) The consent authority may require the information under subclause (1)(b) to include the results of soil samples obtained in the manner specified by the authority (including the number of samples and the locations, or the types of location, from which they are obtained).
+
+(3) If the consent authority requires soil samples, the information in a biosolids application management plan must include the results of soil samples obtained as specified.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14(1): amended, on 14 August 2026, by [regulation 11(1)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644483) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 14(2): inserted, on 14 August 2026, by [regulation 11(2)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644483) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 14(3): inserted, on 14 August 2026, by [regulation 11(2)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644483) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+
+</details>
+
 <a id="LMS1540926"></a>
 
 #### 15 Reporting and record-keeping requirements
 
-(1) A person who discharges a biosolid to land under these regulations must keep records of—
+(1) A person who discharges a biosolid to land in a manner that complies with the permitted activity conditions under [regulation 13(1)](#LMS1540924) must keep records of—
 
 - (a) the date of each discharge; and
 - (b) the location of each discharge; and
 - (c) the type and grade of the biosolid that is discharged; and
 - (d) the quantity of the biosolid that is discharged.
 
-(2) A person who discharges a biosolid to land under these regulations must provide a copy of the records kept under subclause (1) to the relevant consent authority in December of each relevant year.
+(2) A person who discharges a biosolid to land in a manner that complies with the permitted activity conditions under [regulation 13(1)](#LMS1540924) must provide a copy of the records kept under subclause (1) to the relevant consent authority in December of each relevant year.
 
 (3) The records provided under subclause (2) must relate to the 12-month period ending on the last day of November in the year in which the records are provided to the relevant consent authority.
 
 (4) A person who discharges a biosolid to land must retain a copy of the records kept under subclause (1) until the fifth anniversary of the date on which the person ceases to discharge a biosolid to the land.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15(1): amended, on 14 August 2026, by [regulation 12](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644484) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 15(2): amended, on 14 August 2026, by [regulation 12](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644484) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+
+</details>
 
 <a id="LMS1540928"></a>
 
@@ -369,11 +508,18 @@ The discharge of a biosolid to land is a **controlled activity** if—
 - (a) the biosolid—
   - (i) is a contaminant grade 1 biosolid; and
   - (ii) is a stabilisation grade A biosolid; and
-  - (iii) is discharged in a manner that does not comply with 1 or more of the permitted activity conditions specified in [regulation 13(1)](#LMS1540924); or
+  - (iii) is discharged in a manner that does not comply with 1 or more of the permitted activity conditions specified in [regulation 13](#LMS1540924); or
 - (b) the biosolid—
   - (i) is a contaminant grade 1 biosolid; and
   - (ii) is a stabilisation grade B biosolid; and
-  - (iii) is discharged in a manner that complies with all the permitted activity conditions specified in [regulation 13(1)](#LMS1540924).
+  - (iii) is discharged in a manner that complies with all the permitted activity conditions specified in [regulation 13](#LMS1540924).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 16(a)(iii): amended, on 14 August 2026, by [regulation 13](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644485) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 16(b)(iii): amended, on 14 August 2026, by [regulation 13](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644485) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+
+</details>
 
 <a id="LMS1540929"></a>
 
@@ -398,12 +544,18 @@ The discharge of a biosolid to land is a **controlled activity** if—
 - (a) the biosolid is—
   - (i) a contaminant grade 1 biosolid; and
   - (ii) a stabilisation grade B biosolid; and
-  - (iii) discharged in a manner that does not comply with 1 or more of the permitted activity conditions specified in [regulation 13(1)](#LMS1540924); or
+  - (iii) discharged in a manner that does not comply with 1 or more of the permitted activity conditions specified in [regulation 13](#LMS1540924); or
 - (b) the biosolid is—
   - (i) a contaminant grade 2 biosolid; and
   - (ii) a stabilisation grade A biosolid or a stabilisation grade B biosolid.
 
 (2) In this regulation, **discretionary activity** has the meaning set out in [section 2(1)](../../../act/public/1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 18(1)(a)(iii): amended, on 14 August 2026, by [regulation 14](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644486) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+
+</details>
 
 <a id="LMS1540933"></a>
 
@@ -411,48 +563,91 @@ The discharge of a biosolid to land is a **controlled activity** if—
 
 (1) For the purposes of [regulation 13(1)(b)](#LMS1540924), this regulation specifies the maximum level of contaminants in soil to which a biosolid may be discharged.
 
-(2) For each contaminant listed in the first column of the following table, the maximum level of contaminant in the soil is the median concentration level specified in the second column in the corresponding row (shown as milligrams of the contaminant for each kilogram of soil):
+(2) For each contaminant listed in the first column of the following table, the maximum level of contaminant in the soil is the concentration level specified in the second column in the corresponding row (shown as milligrams of the contaminant for each kilogram of soil):
 
-| **Contaminant** | **Median level of contaminant (mg/kg)** |
+|  |  |
 | --- | --- |
-| Arsenic (As) | 4.10 |
-| Cadmium (Cd) | 0.08 |
-| Chromium (Cr) | 16.00 |
-| Copper (Cu) | 16.00 |
-| Lead (Pb) | 11.00 |
-| Mercury (Hg) | 0.10 |
-| Nickel (Ni) | 9.00 |
-| Zinc (Zn) | 48.00 |
+| **Contaminant** | **Soil limit (mg/kg)** |
+| Arsenic (As) | 17.0 |
+| Cadmium (Cd) | 0.8 |
+| Chromium (Cr) | 200.0 |
+| Copper (Cu) | 95.0 |
+| Lead (Pb) | 160.0 |
+| Mercury (Hg) | 1.0 |
+| Nickel (Ni) | 60.0 |
+| Zinc (Zn) | 180.0 |
 
-(3) For the purposes of subclause (2), the median must be calculated from at least 30 samples taken from various locations throughout the area of land to which the biosolid is discharged.
+(3) *\[Revoked\]*
+
+<details><summary>Amendment history</summary>
+
+- Regulation 19(2): replaced, on 14 August 2026, by [regulation 15(1)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644488) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 19(3): revoked, on 14 August 2026, by [regulation 15(2)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644488) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+
+</details>
 
 <a id="LMS1540973"></a>
 
 ## Part 2 Overflows and bypasses
 
+<a id="LMS1661467"></a>
+
+#### 19A Application of this Part
+
+This Part prescribes standards in relation to—
+
+- (a) the discharge of wastewater to land or into water from—
+  - (i) overflows from a reticulated wastewater network; and
+  - (ii) bypasses of a wastewater treatment plant; and
+- (b) any odour resulting from that discharge; and
+- (c) the effects of the contaminants in that discharge on the environment and public health.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 19A: inserted, on 14 August 2026, by [regulation 16](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644490) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+
+</details>
+
 <a id="LMS1540943"></a>
 
-#### 20 Interpretation
+#### 20 Interpretation for this Part
 
 In this Part, unless the context otherwise requires,—
 
-**engineered overflow point** means a point in a wastewater network that is constructed to allow wastewater to discharge during an overflow
+**engineered overflow point** means a point in a reticulated wastewater network that is constructed to allow wastewater to discharge during an overflow
 
 **existing engineered overflow point** means an engineered overflow point that exists on the date on which this Part comes into force
 
-**overflow** means a discharge of untreated or partially treated wastewater (including stormwater that is contaminated with wastewater) from a wastewater network that occurs because of—
+**overflow** means a discharge of untreated or partially treated wastewater (including stormwater that is contaminated with wastewater) from a reticulated wastewater network that occurs because of—
 
-- (a) a breakage or blockage in the wastewater network; or
-- (b) the volume of wastewater exceeding the capacity of all or part of the wastewater network
+- (a) a breakage or blockage in the reticulated wastewater network; or
+- (b) the volume of wastewater exceeding the capacity of all or part of the reticulated wastewater network
 
-**uncontrolled overflow point** means a point in a wastewater network—
+**uncontrolled overflow point** means a point in a reticulated wastewater network—
 
 - (a) from which wastewater discharges during an overflow; and
 - (b) that is not an engineered overflow point.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 20 heading: amended, on 14 August 2026, by [regulation 17(1)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644494) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 20 **engineered overflow point**: amended, on 14 August 2026, by [regulation 17(2)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644494) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 20 **overflow**: amended, on 14 August 2026, by [regulation 17(3)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644494) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 20 **overflow** paragraph (a): amended, on 14 August 2026, by [regulation 17(3)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644494) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 20 **overflow** paragraph (b): amended, on 14 August 2026, by [regulation 17(3)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644494) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 20 **uncontrolled overflow point**: amended, on 14 August 2026, by [regulation 17(4)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644494) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+
+</details>
+
 <a id="LMS1540966"></a>
 
-### Subpart 1 Overflows from wastewater networks
+### Subpart 1 Overflows from reticulated wastewater networks
+
+<details><summary>Amendment history</summary>
+
+- Subpart 1 heading: amended, on 14 August 2026, by [regulation 18](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644495) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+
+</details>
 
 ### Discharge of wastewater from existing engineered overflow point
 
@@ -462,9 +657,16 @@ In this Part, unless the context otherwise requires,—
 
 [Regulations 22 to 25](#LMS1540946) apply only to—
 
-- (a) the discharge of wastewater from an existing engineered overflow point to land or into water:
-- (b) any odour resulting from that discharge:
-- (c) the effects of that discharge on the environment and public health.
+- (a) the discharge of wastewater from an existing engineered overflow point to land or into water.
+- (b) *\[Revoked\]*
+- (c) *\[Revoked\]*
+
+<details><summary>Amendment history</summary>
+
+- Regulation 21(b): revoked, on 14 August 2026, by [regulation 19](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644496) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 21(c): revoked, on 14 August 2026, by [regulation 19](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644496) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+
+</details>
 
 <a id="LMS1540946"></a>
 
@@ -493,10 +695,16 @@ The discharge of wastewater from an existing engineered overflow point to land o
 
 (1) An application for a resource consent for a controlled activity described in [regulation 22](#LMS1540946) must include—
 
-- (a) a map of all engineered overflow points in the wastewater network that is the subject of the application; and
+- (a) a map of all engineered overflow points in the reticulated wastewater network that is the subject of the application; and
 - (b) a risk assessment for each engineered overflow point on the map.
 
 (2) A risk assessment under subclause (1)(b) must be undertaken in accordance with [regulation 32](#LMS1540959).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 24(1)(a): amended, on 14 August 2026, by [regulation 20](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644497) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+
+</details>
 
 <a id="LMS1540949"></a>
 
@@ -506,10 +714,18 @@ The discharge of wastewater from an existing engineered overflow point to land o
 
 - (a) review each risk assessment included in the application against the requirements set out in [regulation 32](#LMS1540959); and
 - (b) decide whether to—
-  - (i) confirm the risk assessment; or
-  - (ii) if the consent authority does not agree with the risk assessment, undertake an alternative risk assessment itself for the relevant engineered overflow point in accordance with [regulation 32](#LMS1540959).
+  - (i) certify the risk assessment; or
+  - (ii) require the applicant to resubmit all or any part of the risk assessment if the consent authority does not certify the risk assessment or considers that the risk assessment is incomplete.
 
-(2) If a consent authority undertakes an alternative risk assessment under subclause (1)(b)(ii), that assessment prevails over the assessment provided by the applicant.
+(2) *\[Revoked\]*
+
+<details><summary>Amendment history</summary>
+
+- Regulation 25(1)(b)(i): amended, on 14 August 2026, by [regulation 21(1)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644498) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 25(1)(b)(ii): replaced, on 14 August 2026, by [regulation 21(2)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644498) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 25(2): revoked, on 14 August 2026, by [regulation 21(3)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644498) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+
+</details>
 
 ### Discharge of wastewater from uncontrolled overflow point
 
@@ -519,9 +735,16 @@ The discharge of wastewater from an existing engineered overflow point to land o
 
 [Regulations 27 to 32](#LMS1540952) apply only to—
 
-- (a) the discharge of wastewater from an uncontrolled overflow point to land or into water:
-- (b) any odour resulting from that discharge:
-- (c) the effects of that discharge on the environment and public health.
+- (a) the discharge of wastewater from an uncontrolled overflow point to land or into water.
+- (b) *\[Revoked\]*
+- (c) *\[Revoked\]*
+
+<details><summary>Amendment history</summary>
+
+- Regulation 26(b): revoked, on 14 August 2026, by [regulation 22](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644499) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 26(c): revoked, on 14 August 2026, by [regulation 22](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644499) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+
+</details>
 
 <a id="LMS1540952"></a>
 
@@ -550,21 +773,41 @@ The discharge of wastewater from an uncontrolled overflow point to land or into 
 
 An application for a resource consent for a controlled activity described in [regulation 27](#LMS1540952) must include—
 
-- (a) a map of all known uncontrolled overflow points in the wastewater network that is the subject of the application; and
+- (a) a map of all known uncontrolled overflow points in the reticulated wastewater network that is the subject of the application; and
 - (b) a risk assessment undertaken in accordance with [regulation 32](#LMS1540959) for each known uncontrolled overflow point on the map.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 29(a): amended, on 14 August 2026, by [regulation 23](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644500) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+
+</details>
 
 <a id="LMS1540955"></a>
 
 #### 30 Consent authority must review risk assessments
 
+**Risk assessments included in application for resource consent**
+
 (1) A consent authority that receives an application for a resource consent for a controlled activity described in [regulation 27](#LMS1540952) must—
 
 - (a) review each risk assessment included in the application against the requirements set out in [regulation 32](#LMS1540959); and
 - (b) decide whether to—
-  - (i) confirm the risk assessment; or
-  - (ii) if the consent authority does not agree with the risk assessment, undertake an alternative risk assessment itself for the relevant uncontrolled overflow point in accordance with [regulation 32](#LMS1540959).
+  - (i) certify the risk assessment; or
+  - (ii) require the applicant to resubmit all or any part of the risk assessment if the consent authority does not certify the risk assessment or considers that the risk assessment is incomplete.
 
-(2) If a consent authority undertakes an alternative risk assessment under subclause (1)(b)(ii), that assessment prevails over the assessment provided by the applicant.
+**Risk assessments for new uncontrolled overflow points**
+
+(2) A consent authority that receives a risk assessment under [regulation 35A(2)(b)(ii)](#LMS1661731) must comply with subclause (1) in relation to that risk assessment.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 30(1) heading: inserted, on 14 August 2026, by [regulation 24(1)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644501) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 30(1)(b)(i): amended, on 14 August 2026, by [regulation 24(2)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644501) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 30(1)(b)(ii): replaced, on 14 August 2026, by [regulation 24(3)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644501) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 30(2) heading: inserted, on 14 August 2026, by [regulation 24(4)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644501) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 30(2): replaced, on 14 August 2026, by [regulation 24(4)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644501) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+
+</details>
 
 ### Mandatory conditions
 
@@ -575,11 +818,11 @@ An application for a resource consent for a controlled activity described in [re
 (1) A consent authority that grants a resource consent for a controlled activity described in [regulation 22](#LMS1540946) or [27](#LMS1540952) must impose the following conditions on the resource consent:
 
 - (a) the consent holder must install and maintain telemetric monitoring for each engineered overflow point or uncontrolled overflow point (as applicable) that is assessed under [regulation 32](#LMS1540959) as being high risk:
-- (b) if there is an overflow from the wastewater network to which the resource consent relates, the consent holder must—
+- (b) if there is an overflow from the reticulated wastewater network to which the resource consent relates, the consent holder must—
   - (i) provide the required information to the consent authority; and
   - (ii) provide the required information to any person who is affected, or who may be affected, by the overflow; and
   - (iii) publish the required information on an internet site that is publicly available free of charge:
-- (c) if there is an overflow from the wastewater network to which the resource consent relates, and the overflow continues for more than 7 days, the consent holder must,—
+- (c) if there is an overflow from the reticulated wastewater network to which the resource consent relates, and the overflow continues for more than 7 days, the consent holder must,—
   - (i) as soon as practicable, provide the consent authority and any person who is affected, or who may be affected, by the overflow with information relating to the action that the consent holder is taking, or intends to take, to remedy or mitigate the overflow or its effects; and
   - (ii) as soon as practicable, publish the information described in subparagraph (i) on an internet site that is publicly available free of charge; and
   - (iii) after complying with subparagraphs (i) and (ii), provide updated information under those subparagraphs at intervals of 7 days for as long as the overflow continues.
@@ -602,6 +845,13 @@ An application for a resource consent for a controlled activity described in [re
 - (d) information relating to the action that the consent holder has taken, or intends to take, to remedy or mitigate the overflow and its effects on the environment and any person who is affected, or who may be affected, by the overflow; and
 - (e) any public health warning given as a result of the overflow.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 31(1)(b): amended, on 14 August 2026, by [regulation 25](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644502) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 31(1)(c): amended, on 14 August 2026, by [regulation 25](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644502) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+
+</details>
+
 <a id="LMS1540959"></a>
 
 #### 32 Risk assessment requirements
@@ -619,9 +869,15 @@ An application for a resource consent for a controlled activity described in [re
 - (c) the effects on communities that are likely to be affected by any overflow from the overflow point; and
 - (d) the anticipated frequency and volume of any overflow from the overflow point.
 
-(3) For the purposes of subclause (2)(c), the effects on a community must be determined by consulting the community.
+(3) Steps taken by the applicant in considering effects on a community under subclause (2)(c) must include engaging with the community to ascertain its views in relation to those effects.
 
 (4) For the purposes of determining criteria under subclause (2), the applicant must consider the best evidence, including modelling, available at the time.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 32(3): replaced, on 14 August 2026, by [regulation 26](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644503) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+
+</details>
 
 ### Discharge of wastewater from new engineered overflow point
 
@@ -629,13 +885,20 @@ An application for a resource consent for a controlled activity described in [re
 
 #### 33 Application of regulations 34 and 35
 
-(1) The standards set out in [regulations 34](#LMS1540963) and [35](#LMS1540965) apply only to—
+(1) [Regulations 34](#LMS1540963) and [35](#LMS1540965) apply only to—
 
 - (a) the discharge of wastewater to land or into water from a new engineered overflow point:
 - (b) any odour resulting from that discharge:
 - (c) the effects of that discharge on the environment and public health.
 
-(2) In this regulation and [regulations 34](#LMS1540963) and [35](#LMS1540965), **new engineered overflow point** means an engineered overflow point that is constructed after 19 December 2025.
+(2) In this regulation and [regulations 34](#LMS1540963) and [35](#LMS1540965), **new engineered overflow point** means an engineered overflow point that is constructed after 19 December 2028.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 33(1): amended, on 14 August 2026, by [regulation 27(1)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644504) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 33(2): amended, on 14 August 2026, by [regulation 27(2)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644504) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+
+</details>
 
 <a id="LMS1540963"></a>
 
@@ -650,11 +913,11 @@ A person must not discharge wastewater to land or into water from a new engineer
 (1) A consent authority that grants a resource consent for a discharge described in [regulation 33(1)(a)](#LMS1540962), or any odour resulting from that discharge, must impose the following conditions on the resource consent:
 
 - (a) the consent holder must install and maintain telemetric monitoring of the new engineered overflow point:
-- (b) if there is a discharge from the new engineered overflow point in the wastewater network to which the resource consent relates, the consent holder must—
+- (b) if there is a discharge from the new engineered overflow point in the reticulated wastewater network to which the resource consent relates, the consent holder must—
   - (i) provide the required information to the consent authority; and
   - (ii) provide the required information to any person who is affected, or who may be affected, by the discharge; and
   - (iii) publish the required information on an internet site that is publicly available free of charge:
-- (c) if there is a discharge from the new engineered overflow point in the wastewater network to which the resource consent relates, and the discharge continues for more than 7 days, the consent holder must,—
+- (c) if there is a discharge from the new engineered overflow point in the reticulated wastewater network to which the resource consent relates, and the discharge continues for more than 7 days, the consent holder must,—
   - (i) as soon as practicable, provide the consent authority and any person who is affected, or who may be affected, by the discharge with information relating to the action that the consent holder is taking, or intends to take, to remedy or mitigate the discharge or its effects; and
   - (ii) as soon as practicable, publish the information described in subparagraph (i) on an internet site that is publicly available free of charge; and
   - (iii) after complying with subparagraphs (i) and (ii), provide updated information under those subparagraphs at intervals of 7 days for as long as the overflow continues.
@@ -673,6 +936,59 @@ A person must not discharge wastewater to land or into water from a new engineer
 - (d) information relating to the action that the consent holder has taken, or intends to take, to remedy or mitigate the discharge or its effects on the environment and any person who is affected, or who may be affected, by the discharge; and
 - (e) any public health warning given as a result of the discharge.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 35(1)(b): amended, on 14 August 2026, by [regulation 28](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644505) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 35(1)(c): amended, on 14 August 2026, by [regulation 28](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644505) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+
+</details>
+
+### Additional mandatory condition for all consents under subpart
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 14 August 2026, by [regulation 29](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644514) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+
+</details>
+
+<a id="LMS1661731"></a>
+
+#### 35A Additional mandatory condition: map of overflow points
+
+(1) This regulation applies to a resource consent for—
+
+- (a) a controlled activity described in [regulation 22](#LMS1540946) or [27](#LMS1540952); or
+- (b) a discharge described in [regulation 34](#LMS1540963).
+
+(2) A consent authority that grants the resource consent must impose the following additional conditions on the consent:
+
+- (a) the consent holder must keep an up-to-date map of the reticulated wastewater network that shows all overflow points, including all new overflow points, to which the consent applies:
+- (b) the consent holder must, in relation to each new uncontrolled overflow point,—
+  - (i) undertake a risk assessment in accordance with [regulation 32](#LMS1540959); and
+  - (ii) give the assessment to the consent authority.
+
+(3) *See* [regulation 30(2)](#LMS1540955) for the consent authority’s obligations on receiving a risk assessment under subclause (2)(b)(ii).
+
+(4) In this regulation,—
+
+**new engineered overflow point** means an engineered overflow point that is constructed after the commencement of the resource consent
+
+**new overflow point** means—
+
+- (a) a new engineered overflow point; or
+- (b) a new uncontrolled overflow point
+
+**new uncontrolled overflow point** means an uncontrolled overflow point that, after the commencement of the resource consent,—
+
+- (a) becomes known to the consent holder; and
+- (b) has a resource consent granted for it.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 35A: inserted, on 14 August 2026, by [regulation 29](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644514) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+
+</details>
+
 <a id="LMS1540972"></a>
 
 ### Subpart 2 Bypasses of wastewater treatment plants
@@ -681,17 +997,32 @@ A person must not discharge wastewater to land or into water from a new engineer
 
 #### 36 Application of this subpart
 
-The standards set out in [regulations 38](#LMS1540969) and [39](#LMS1540971) apply only to—
+Regulations [38](#LMS1540969) and [39](#LMS1540971) apply only to—
 
-- (a) the discharge of wastewater to land or into water from a bypass of a publicly owned wastewater treatment plant:
-- (b) any odour resulting from that discharge:
-- (c) the effects of that discharge on the environment and public health.
+- (a) the discharge of wastewater to land or into water from a bypass of a  wastewater treatment plant.
+- (b) *\[Revoked\]*
+- (c) *\[Revoked\]*
+
+<details><summary>Amendment history</summary>
+
+- Regulation 36: amended, on 14 August 2026, by [regulation 30(1)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644515) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 36(a): amended, on 14 August 2026, by [regulation 30(2)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644515) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 36(b): revoked, on 14 August 2026, by [regulation 30(3)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644515) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 36(c): revoked, on 14 August 2026, by [regulation 30(3)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644515) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+
+</details>
 
 <a id="LMS1540968"></a>
 
 #### 37 Discharge of wastewater from bypass is controlled activity
 
-The discharge of wastewater to land or into water from a bypass of a publicly owned wastewater treatment plant, and any odour resulting from that discharge, is a controlled activity.
+The discharge of wastewater to land or into water from a bypass of a  wastewater treatment plant, and any odour resulting from that discharge, is a controlled activity.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 37: amended, on 14 August 2026, by [regulation 31](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644516) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+
+</details>
 
 <a id="LMS1540969"></a>
 
@@ -714,12 +1045,12 @@ The discharge of wastewater to land or into water from a bypass of a publicly ow
 (1) A consent authority that grants a resource consent for a controlled activity under this subpart must impose the following conditions on the resource consent:
 
 - (a) the consent holder must install and maintain telemetric monitoring for each bypass:
-- (b) if there is any discharge from a bypass from the wastewater network to which the resource consent relates, the consent holder must—
+- (b) if there is any discharge from a bypass of a wastewater treatment plant to which the resource consent relates, the consent holder must—
   - (i) provide the required information to the consent authority; and
   - (ii) provide the required information to any person who is affected, or who may be affected, by the discharge; and
   - (iii) publish the required information on an internet site that is publicly available free of charge.
 
-(2) For the purposes of subclause (1)(b), the consent holder must provide or publish the required information within 2 hours after the consent holder becomes aware of the discharge.
+(2) For the purposes of subclause (1)(b), the consent holder must provide or publish the required information within 2 hours after the consent holder initiates, or becomes aware of, the discharge.
 
 (3) In this regulation, **required information** means—
 
@@ -729,9 +1060,18 @@ The discharge of wastewater to land or into water from a bypass of a publicly ow
   - (ii) the approximate volume of wastewater discharged until the required information is provided or published; and
 - (c) if the discharge has ceased,—
   - (i) the approximate duration of the discharge; and
-  - (ii) the approximate volume of wastewater discharged in the overflow; and
-- (d) information relating to the action that the consent holder has taken, or intends to take, to remedy or mitigate the discharge and its effects to the environment and any person who is affected, or who may be affected, by the discharge; and
+  - (ii) the approximate volume of wastewater discharged from the bypass; and
+- (d) information relating to the action that the consent holder has taken, or intends to take, to remedy or mitigate the discharge and its effects on the environment and any person who is affected, or who may be affected, by the discharge; and
 - (e) any public health warning given as a result of the discharge.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 39(1)(b): amended, on 14 August 2026, by [regulation 32(1)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644517) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 39(2): amended, on 14 August 2026, by [regulation 32(2)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644517) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 39(3)(c)(ii): amended, on 14 August 2026, by [regulation 32(3)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644517) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 39(3)(d): amended, on 14 August 2026, by [regulation 32(4)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644517) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+
+</details>
 
 <a id="LMS1541099"></a>
 
@@ -743,26 +1083,40 @@ The discharge of wastewater to land or into water from a bypass of a publicly ow
 
 (1) This Part prescribes standards that apply only to—
 
-- (a) the discharge of treated wastewater into water from a publicly owned wastewater treatment plant that is part of a publicly owned wastewater network:
+- (a) the discharge of treated wastewater into water from a wastewater treatment plant:
 - (b) the effects of the contaminants in that discharge on the environment and public health.
 
-(2) However, the standards set out in this Part do not apply—
+(2) However, the standards set out in this Part—
 
-- (a) to the discharge of treated wastewater if the wastewater is sourced only from producers of industrial and trade waste; or
-- (b) if 1 or more of the exceptions set out in [regulations 43](#LMS1541010) and [44](#LMS1541011) apply.
+- (a) relate only to—
+  - (i) managing the levels of contaminants referred to in [regulations 49(2)](#LMS1541029) and [52(h)](#LMS1541034); and
+  - (ii) in relation to a wastewater treatment plant to which the shellfish gathering standards specified in [regulations 63 to 65](#LMS1541059) apply, managing the effects of a pathogen in the wastewater; and
+- (b) do not apply—
+  - (i) to the discharge of treated wastewater if the wastewater is sourced only from producers of industrial and trade waste; or
+  - (ii) if 1 or more of the exceptions set out in [regulations 43](#LMS1541010) and [44](#LMS1541011) apply.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 40(1)(a): replaced, on 14 August 2026, by [regulation 33(1)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644518) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 40(2): replaced, on 14 August 2026, by [regulation 33(2)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644518) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+
+</details>
 
 <a id="LMS1540975"></a>
 
 #### 41 Purposes of this Part
 
-The purposes of this Part are to manage—
+<details><summary>Amendment history</summary>
 
-- (a) the effects of contaminants specified in [regulation 49(2)](#LMS1541029); and
-- (b) in relation to a wastewater treatment plant to which the shellfish gathering standards specified in [regulations 63 to 65](#LMS1541059) apply, the effects of a pathogen in the wastewater.
+- Regulation 41: revoked, on 14 August 2026, by [regulation 34](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644519) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="LMS1541004"></a>
 
-#### 42 Interpretation
+#### 42 Interpretation for this Part
 
 (1) In this Part,—
 
@@ -777,6 +1131,8 @@ The purposes of this Part are to manage—
 
 **freshwater** has the meaning set out in [section 2(1)](../../../act/public/1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
 
+**high dilution**, in relation to the discharge of wastewater into a river, means that the dilution ratio of freshwater to wastewater at the point of discharge is 250:1 or greater
+
 **high-energy coastal water** means water in the coastal marine area into which treated wastewater is discharged at a point of discharge that—
 
 - (a) is not in an estuary or the open ocean; and
@@ -785,11 +1141,15 @@ The purposes of this Part are to manage—
 
 **lake** has the meaning set out in [section 2(1)](../../../act/public/1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991, but excludes an estuary under these regulations
 
+**low dilution**, in relation to the discharge of wastewater into a river, means that the dilution ratio of freshwater to wastewater at the point of discharge is less than 50:1 but greater than or equal to 10:1
+
 **low-energy coastal water** means water in the coastal marine area into which treated wastewater is discharged at a point of discharge that is not an estuary, the open ocean, or high-energy coastal water
 
 **measured as a 75th percentile** means 75% of the samples taken during the previous 365-day period do not exceed the specified requirement
 
 **measured as a 90th percentile** means, if a wastewater treatment plant is required to perform daily or fortnightly sampling under [regulation 77(a) or (b)](#LMS1541088), 90% of the samples taken during the previous 365-day period do not exceed the specified requirement
+
+**moderate dilution**, in relation to the discharge of wastewater into a river, means that the dilution ratio of freshwater to wastewater at the point of discharge is less than 250:1 but greater than or equal to 50:1
 
 **naturally occurring process** means a process that occurs, or that would occur, in the absence of any human activity
 
@@ -811,14 +1171,27 @@ The purposes of this Part are to manage—
   - (i) a part of a river that is in the coastal marine area; and
   - (ii) any part of a river that is an estuary
 
-**shellfish gathering area** means an area from which the public gathers shellfish for human consumption
+**shellfish gathering area** means an area from which any person gathers shellfish for any purpose
 
-**TSS**, in relation to wastewater, means the total suspended solids.
+**TSS**, in relation to wastewater, means the total suspended solids
+
+**very low dilution**, in relation to the discharge of wastewater into a river, means that the dilution ratio of freshwater to wastewater at the point of discharge is less than 10:1.
 
 (2) For the purposes of the definition of open ocean, if the outfall pipe includes a diffuser (as defined in [regulation 57(6)](#LMS1541047)), the point of discharge is the point—
 
 - (a) at which the diffuser is attached to the outfall pipe; or
 - (b) if the diffuser is attached at more than 1 point, the point that is closest to the mean high-water springs.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 42 heading: amended, on 14 August 2026, by [regulation 35(1)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644531) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 42(1) **high dilution**: inserted, on 14 August 2026, by [regulation 35(3)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644531) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 42(1) **low dilution**: inserted, on 14 August 2026, by [regulation 35(3)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644531) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 42(1) **moderate dilution**: inserted, on 14 August 2026, by [regulation 35(3)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644531) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 42(1) **shellfish gathering area**: replaced, on 14 August 2026, by [regulation 35(2)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644531) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 42(1) **very low dilution**: inserted, on 14 August 2026, by [regulation 35(3)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644531) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+
+</details>
 
 ### Exceptions
 
@@ -853,8 +1226,15 @@ The purposes of this Part are to manage—
 
 Despite anything in these regulations,—
 
-- (a) the discharge concentration limits for total nitrogen (*see* [regulations 49 to 55](#LMS1541029) and [71](#LMS1541076)) do not apply to discharging treated wastewater into a water body that, due to naturally occurring processes, contains sufficient nitrogen for the discharge not to cause any adverse effects; and
-- (b) the discharge concentration limits for total phosphorus (*see* [regulations 49 to 55](#LMS1541029) and [71](#LMS1541076)) do not apply to discharging treated wastewater into a water body that, due to naturally occurring processes, contains sufficient phosphorus for the discharge not to cause any adverse effects.
+- (a) the discharge concentration limits for total nitrogen (*see* [regulations 49 to 55](#LMS1541029) and [71](#LMS1541076)) do not apply to discharging treated wastewater into a water body or coastal marine area that, due to naturally occurring processes, contains sufficient nitrogen for the discharge not to cause any adverse effects; and
+- (b) the discharge concentration limits for total phosphorus (*see* [regulations 49 to 55](#LMS1541029) and [71](#LMS1541076)) do not apply to discharging treated wastewater into a water body or coastal marine area that, due to naturally occurring processes, contains sufficient phosphorus for the discharge not to cause any adverse effects.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 44(a): amended, on 14 August 2026, by [regulation 36](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644532) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 44(b): amended, on 14 August 2026, by [regulation 36](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644532) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+
+</details>
 
 <a id="LMS1541012"></a>
 
@@ -891,15 +1271,13 @@ A person must not discharge wastewater from a wastewater treatment plant into wa
 
 (4) The dilution ratio class must be determined at the point at which the wastewater treatment plant discharges the wastewater into the river.
 
-(5) For the purposes of subclause (2),—
+(5) *\[Revoked\]*
 
-**high dilution** means that the dilution ratio of freshwater to wastewater at the point of discharge is 250:1 or greater
+<details><summary>Amendment history</summary>
 
-**low dilution** means that the dilution ratio of freshwater to wastewater at the point of discharge is less than 50:1 but greater than or equal to 10:1
+- Regulation 47(5): revoked, on 14 August 2026, by [regulation 37](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644533) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
 
-**moderate dilution** means that the dilution ratio of freshwater to wastewater at the point of discharge is less than 250:1 but greater than or equal to 50:1
-
-**very low dilution** means that the dilution ratio of freshwater to wastewater at the point of discharge is less than 10:1.
+</details>
 
 <a id="LMS1541028"></a>
 
@@ -907,26 +1285,35 @@ A person must not discharge wastewater from a wastewater treatment plant into wa
 
 (1) For the purposes of [regulation 47](#LMS1541024), the applicant must calculate the dilution ratio class for a river using the following formula:
 
-(Qeffluent + Qmean annual low flow) ÷ Qeffluent
+(Qeffluent + Qmean annual 7-day low flow) ÷ Qeffluent
 
 |  |  |
 | --- | --- |
 | where— |  |
 | Qeffluent | is the figure determined in accordance with the process specified in subclause (2) |
-| Qmean annual low flow | is the figure determined in accordance with the process specified in subclause (3). |
+| Qmean annual 7-day low flow | is the figure determined in accordance with the process specified in subclause (3). |
 
 (2) To calculate Qeffluent, the applicant must,—
 
 - (a) first, for each year covered by the requested resource consent, determine the median daily discharge volume of treated wastewater in cubic metres:
 - (b) second, identify the highest annual median from all the annual medians determined under paragraph (a).
 
-(3) To calculate Qmean annual low flow, the applicant must,—
+(3) To calculate the Qmean annual 7-day low flow, the applicant must,—
 
-- (a) first, identify the actual or estimated low flow data for the river for each day in the previous 5 or more years:
-- (b) second, from that low flow data, calculate the rolling average low flow in the river for each period of 7 consecutive days in the year or years to which the flow data relates:
-- (c) third, add together the rolling averages calculated under paragraph (b) and calculate the mean rolling average.
+- (a) first, identify the flow data for the river at or near the proposed discharge location for each day in the previous 5 or more years:
+- (b) second, from that flow data, calculate the rolling average flow in the river for each period of 7 consecutive days (the **mean 7-day flow**) in each year to which the flow data relates:
+- (c) third, identify the lowest mean 7-day flow for each year to which the flow data relates:
+- (d) fourth, add together the lowest mean 7-day flow figures for each year identified under paragraph (c) and calculate the annual mean 7-day low flow for the overall period to which the flow data relates.
 
-(4) In subclause (3), **low flow data** means data showing the lowest flow of the river.
+(4) *\[Revoked\]*
+
+<details><summary>Amendment history</summary>
+
+- Regulation 48(1) formula: amended, on 14 August 2026, by [regulation 38(1)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644535) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 48(3): replaced, on 14 August 2026, by [regulation 38(2)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644535) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 48(4): revoked, on 14 August 2026, by [regulation 38(3)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644535) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+
+</details>
 
 <a id="LMS1541029"></a>
 
@@ -945,7 +1332,7 @@ A person must not discharge wastewater from a wastewater treatment plant into wa
 - (e) the concentration of ammoniacal nitrogen must not exceed 1 milligram per litre of wastewater, measured as a 90th percentile:
 - (f) the annual median concentration of total nitrogen must not exceed 4 milligrams per litre of wastewater:
 - (g) the annual median concentration of total phosphorus must not exceed 0.5 milligram per litre of wastewater:
-- (h) the concentration of *E coli* must not exceed 130 cfu per 100 millilitres of wastewater, measured as a 90th percentile.
+- (h) the concentration of *E. coli* must not exceed 130 cfu per 100 millilitres of wastewater, measured as a 90th percentile.
 
 **Low dilution**
 
@@ -958,7 +1345,7 @@ A person must not discharge wastewater from a wastewater treatment plant into wa
 - (e) the concentration of ammoniacal nitrogen must not exceed 1 milligram per litre of wastewater, measured as a 90th percentile:
 - (f) the annual median concentration of total nitrogen must not exceed 5 milligrams per litre of wastewater:
 - (g) the annual median concentration of total phosphorus must not exceed 1 milligram per litre of wastewater:
-- (h) the concentration of *E coli* must not exceed 650 cfu per 100 millilitres of wastewater, measured as a 90th percentile.
+- (h) the concentration of *E. coli* must not exceed 650 cfu per 100 millilitres of wastewater, measured as a 90th percentile.
 
 **Moderate dilution**
 
@@ -971,7 +1358,7 @@ A person must not discharge wastewater from a wastewater treatment plant into wa
 - (e) the concentration of ammoniacal nitrogen must not exceed 3 milligrams per litre of wastewater, measured as a 90th percentile:
 - (f) the annual median concentration of total nitrogen must not exceed 10 milligrams per litre of wastewater:
 - (g) the annual median concentration of total phosphorus must not exceed 5 milligrams per litre of wastewater:
-- (h) the concentration of *E coli* must not exceed 3,250 cfu per 100 millilitres of wastewater, measured as a 90th percentile.
+- (h) the concentration of *E. coli* must not exceed 3,250 cfu per 100 millilitres of wastewater, measured as a 90th percentile.
 
 **High dilution**
 
@@ -984,7 +1371,16 @@ A person must not discharge wastewater from a wastewater treatment plant into wa
 - (e) the concentration of ammoniacal nitrogen must not exceed 25 milligrams per litre of wastewater, measured as a 90th percentile:
 - (f) the annual median concentration of total nitrogen must not exceed 35 milligrams per litre of wastewater:
 - (g) the annual median concentration of total phosphorus must not exceed 10 milligrams per litre of wastewater:
-- (h) the concentration of *E coli* must not exceed 16,250 cfu per 100 millilitres of wastewater, measured as a 90th percentile.
+- (h) the concentration of *E. coli* must not exceed 16,250 cfu per 100 millilitres of wastewater, measured as a 90th percentile.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 49(2)(h): amended, on 14 August 2026, by [regulation 71](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644574) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 49(3)(h): amended, on 14 August 2026, by [regulation 71](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644574) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 49(4)(h): amended, on 14 August 2026, by [regulation 71](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644574) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 49(5)(h): amended, on 14 August 2026, by [regulation 71](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644574) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+
+</details>
 
 ### Discharge concentration limits for lakes
 
@@ -1001,7 +1397,13 @@ The discharge concentration limits for wastewater that is discharged into a lake
 - (e) the concentration of ammoniacal nitrogen must not exceed 3 milligrams per litre of wastewater, measured as a 90th percentile:
 - (f) the annual median concentration of total nitrogen must not exceed 10 milligrams per litre of wastewater:
 - (g) the annual median concentration of total phosphorus must not exceed 3 milligrams per litre of wastewater:
-- (h) the concentration of *E coli* must not exceed 3,250 cfu per 100 millilitres of wastewater, measured as a 90th percentile.
+- (h) the concentration of *E. coli* must not exceed 3,250 cfu per 100 millilitres of wastewater, measured as a 90th percentile.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 50(h): amended, on 14 August 2026, by [regulation 71](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644574) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+
+</details>
 
 ### Discharge concentration limits for coastal marine areas
 
@@ -1103,28 +1505,28 @@ To determine whether wastewater is within a discharge concentration limit under 
 
 - (a) the point of discharge must be fitted with a diffuser:
 - (b) the point of discharge must be in a part of the estuary where the water is affected by tidal conditions:
-- (c) the discharge must achieve a minimum centreline dilution of the plume of 1 part wastewater to 20 parts freshwater at 100 metres from the diffuser in slack water conditions.
+- (c) the discharge must achieve a minimum centreline dilution of the plume of 1 part wastewater to 20 parts coastal water at 100 metres from the diffuser in slack water conditions.
 
 **Discharge into low-energy coastal water**
 
 (3) The following standards apply in relation to discharging treated wastewater into low-energy coastal water:
 
 - (a) the point of discharge must be fitted with a diffuser:
-- (b) the discharge must achieve a minimum centreline dilution of the plume of 1 part wastewater to 20 parts freshwater at 100 metres from the diffuser in slack water conditions.
+- (b) the discharge must achieve a minimum centreline dilution of the plume of 1 part wastewater to 20 parts coastal water at 100 metres from the diffuser in slack water conditions.
 
 **Discharge into high-energy coastal water**
 
 (4) The following standards apply in relation to discharging treated wastewater into high-energy coastal water:
 
 - (a) the point of discharge must be fitted with a diffuser:
-- (b) the discharge must achieve a minimum centreline dilution of the plume of 1 part wastewater to 20 parts freshwater at 100 metres from the diffuser in slack water conditions.
+- (b) the discharge must achieve a minimum centreline dilution of the plume of 1 part wastewater to 20 parts coastal water at 100 metres from the diffuser in slack water conditions.
 
 **Discharge into open ocean**
 
 (5) The following standards apply in relation to discharging treated wastewater into the open ocean:
 
 - (a) the point of discharge must be fitted with a diffuser:
-- (b) the discharge must achieve a minimum centreline dilution of the plume of 1 part wastewater to 100 parts freshwater at 100 metres from the diffuser in slack water conditions.
+- (b) the discharge must achieve a minimum centreline dilution of the plume of 1 part wastewater to 100 parts coastal water at 100 metres from the diffuser in slack water conditions.
 
 (6) In this regulation,—
 
@@ -1132,7 +1534,7 @@ To determine whether wastewater is within a discharge concentration limit under 
 
 **diffuser** means a device that—
 
-- (a) comprises multiple ports or nozzles; and
+- (a) *\[Revoked\]*
 - (b) is part of, or affixed to, a wastewater outfall pipe; and
 - (c) is used to disperse, dilute, or mix wastewater into the receiving environment at the point of discharge
 
@@ -1144,6 +1546,16 @@ To determine whether wastewater is within a discharge concentration limit under 
 - (b) in relation to an estuary, low-energy coastal water, high-energy coastal water, or the open ocean, means that the water in the estuary, low-energy coastal water, high-energy coastal water, or the open ocean is moving at the greater of—
   - (i) a depth-averaged water velocity of 0.02 metres per second; and
   - (ii) a depth-averaged water velocity that is exceeded 90% of the time.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 57(2)(c): amended, on 14 August 2026, by [regulation 39(1)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644537) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 57(3)(b): amended, on 14 August 2026, by [regulation 39(1)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644537) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 57(4)(b): amended, on 14 August 2026, by [regulation 39(1)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644537) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 57(5)(b): amended, on 14 August 2026, by [regulation 39(1)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644537) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 57(6) **diffuser** paragraph (a): revoked, on 14 August 2026, by [regulation 39(2)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644537) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+
+</details>
 
 ### Small wastewater treatment plants
 
@@ -1228,14 +1640,21 @@ The discharge concentration limits specified in [regulations 49 to 55](#LMS15410
 
 <a id="LMS1541058"></a>
 
-#### 62 Application
+#### 62 Application of regulations 63 to 65
 
-(1) The standards in [regulations 63 to 65](#LMS1541059) apply to a wastewater treatment plant that has a point of discharge that is close to a shellfish gathering area.
+(1) Regulations [63 to 65](#LMS1541059) apply to a wastewater treatment plant that has a point of discharge that is close to a shellfish gathering area.
 
 (2) For the purposes of subclause (1), **close** means that the point of discharge—
 
 - (a) is no more than 4 kilometres from a shellfish gathering area in a lake or the coastal marine area; or
 - (b) is no more than 4 kilometres upstream from a shellfish gathering area in a river.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 62 heading: amended, on 14 August 2026, by [regulation 40(1)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644538) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 62(1): amended, on 14 August 2026, by [regulation 40(2)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644538) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+
+</details>
 
 <a id="LMS1541059"></a>
 
@@ -1286,25 +1705,41 @@ The discharge concentration limits specified in [regulations 49 to 55](#LMS15410
 (1) If a consent authority decides to grant a resource consent to a wastewater treatment plant described in [regulation 62](#LMS1541058), the consent,—
 
 - (a) if the point of discharge is into—
-  - (i) a lake or river, must include a discharge concentration limit for *E coli*; or
+  - (i) a lake or river, must include a discharge concentration limit for *E. coli*; or
   - (ii) the coastal marine area, must include a discharge concentration limit for enterococci; and
 - (b) may include a condition requiring the consent holder to avoid, remedy, or mitigate the effect of any pathogen identified in the quantitative microbial risk assessment.
 
 (2) To avoid doubt, a discharge concentration limit included under subclause (1)(a) need not be the same as a discharge concentration limit specified in [regulations 49 to 55](#LMS1541029).
 
+<details><summary>Amendment history</summary>
+
+- Regulation 65(1)(a)(i): amended, on 14 August 2026, by [regulation 71](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644574) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+
+</details>
+
 ### Standards relating to discharge into hard-bottomed river
 
 <a id="LMS1541069"></a>
 
-#### 66 Application
+#### 66 Application of regulations 67 to 71
 
-(1) The standards set out in [regulations 67 to 71](#LMS1541070) apply only to a wastewater treatment plant, other than a small wastewater treatment plant, that discharges wastewater into a hard-bottomed river.
+(1) Regulations [67 to 71](#LMS1541070) apply only to a wastewater treatment plant, other than a small wastewater treatment plant, that discharges wastewater into a hard-bottomed river.
 
 (2) For the purposes of [regulations 67 to 71](#LMS1541070),—
 
 **hard-bottomed river** means a river in which, within 100 metres from a point of discharge, more than half of the substrate is made up of particles that are the same size as, or larger than, gravel
 
+**periphyton risk assessment**, in relation to a proposed discharge of wastewater into a hard-bottomed river, means an assessment of the risk of the proposed discharge causing, or contributing to, excess periphyton establishment or growth in the river
+
 **substrate** means the material that makes up the bed of the river (for example, sand, silt, gravel, cobbles, boulders, or bedrock).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 66 heading: amended, on 14 August 2026, by [regulation 41(1)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644541) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 66(1): amended, on 14 August 2026, by [regulation 41(2)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644541) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 66(2) **periphyton risk assessment**: inserted, on 14 August 2026, by [regulation 41(3)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644541) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+
+</details>
 
 <a id="LMS1541070"></a>
 
@@ -1360,8 +1795,14 @@ For a wastewater treatment plant described in [regulation 66(1)](#LMS1541069),�
 
 (3) The person or consent authority must ensure that they take the considerations into account before—
 
-- (a) first, determining the overall risk of excess periphyton establishment and growth; and
+- (a) first, determining the overall risk of the proposed discharge causing, or contributing to, of excess periphyton establishment and growth; and
 - (b) second, based on that overall risk, determining the overall periphyton risk category under [regulation 70](#LMS1541075).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 69(3)(a): amended, on 14 August 2026, by [regulation 42](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644542) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+
+</details>
 
 <a id="LMS1541075"></a>
 
@@ -1411,7 +1852,7 @@ The person or consent authority preparing the periphyton risk assessment must de
 
 - (a) if the discharge is classified as low risk,—
   - (i) the annual median concentration of total nitrogen must not exceed 10 milligrams per litre of wastewater; and
-  - (ii) the annual median concentration of total phosphorus must not exceed 3 milligrams per litre of wastewater:
+  - (ii) the annual median concentration of total phosphorus must not exceed 5 milligrams per litre of wastewater:
 - (b) if the discharge is classified as medium risk,—
   - (i) the annual median concentration of total nitrogen must not exceed 7 milligrams per litre of wastewater; and
   - (ii) the annual median concentration of total phosphorus must not exceed 1 milligram per litre of wastewater:
@@ -1437,30 +1878,53 @@ The person or consent authority preparing the periphyton risk assessment must de
   - (i) the annual median concentration of total nitrogen must not exceed 4 milligrams per litre of wastewater; and
   - (ii) the annual median concentration of total phosphorus must not exceed 0.25 milligram per litre of wastewater.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 71(4)(a)(ii): amended, on 14 August 2026, by [regulation 43](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644543) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+
+</details>
+
 ### Mixed discharge schemes
 
 <a id="LMS1541078"></a>
 
 #### 72 Application of regulations 73 to 76
 
-The standards set out in [regulations 73 to 76](#LMS1541079) apply to the discharge of treated wastewater from a wastewater treatment plant that is part of a wastewater network if—
+Regulations [73 to 76](#LMS1541079) apply to the discharge of treated wastewater from a wastewater treatment plant  if—
 
-- (a) the wastewater is discharged into a river (including a hard-bottomed river) in certain circumstances; but
-- (b) when those circumstances do not apply, the wastewater is discharged to land, stored, or managed in another way.
+- (a) the wastewater is discharged into a specific river (including a hard-bottomed river) in certain circumstances; but
+- (b) when those circumstances do not apply, the wastewater is discharged to another receiving environment (for example, land or a different river), stored, or managed in another way.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 72: amended, on 14 August 2026, by [regulation 44(1)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644544) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 72: amended, on 14 August 2026, by [regulation 44(2)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644544) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 72(a): amended, on 14 August 2026, by [regulation 44(3)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644544) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 72(b): amended, on 14 August 2026, by [regulation 44(4)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644544) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+
+</details>
 
 <a id="LMS1541079"></a>
 
 #### 73 Requirement for resource consent
 
-A person must not discharge wastewater in the circumstances set out in [regulation 72](#LMS1541078) except in accordance with a resource consent.
+A person must not discharge wastewater  except in accordance with a resource consent.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 73: amended, on 14 August 2026, by [regulation 45](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644545) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+
+</details>
 
 <a id="LMS1541081"></a>
 
 #### 74 Application for resource consent
 
-(1) An application for a resource consent to discharge wastewater in the circumstances set out in [regulation 72](#LMS1541078) must—
+(1) An application for a resource consent to discharge wastewater  must—
 
-- (a) be for a consent under which the consent holder would be permitted to discharge wastewater into a river only during a time period specified in the consent, but at all other times would be required to discharge the wastewater to land, store the wastewater, or manage it in another way (a **time-based consent**); and
+- (a) be for a consent under which the consent holder would be authorised to discharge wastewater into a river that is specified in the consent—
+  - (i) only during a time period specified in the consent, but at all other times would be required to discharge the wastewater to another receiving environment (for example, land or a different river), store the wastewater, or manage it in another way; or
+  - (ii) only during particular river flow conditions specified in the consent, but under all other river flow conditions would be required to discharge the wastewater to another receiving environment (for example, land or a different river), store the wastewater, or manage it in another way; and
 - (b) specify the river’s dilution ratio.
 
 (2) For the purposes of subclause (1)(b), the applicant—
@@ -1470,36 +1934,57 @@ A person must not discharge wastewater in the circumstances set out in [regulati
 
 (3) Except as specified in subclause (2), all other relevant standards in these regulations apply to the discharge of wastewater in the circumstances set out in [regulation 72](#LMS1541078).
 
+<details><summary>Amendment history</summary>
+
+- Regulation 74(1): amended, on 14 August 2026, by [regulation 46(1)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644546) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 74(1)(a): replaced, on 14 August 2026, by [regulation 46(2)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644546) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+
+</details>
+
 <a id="LMS1541085"></a>
 
 #### 75 Calculation of dilution ratio class
 
 (1) An application under [regulation 74](#LMS1541081) must use the following formula to calculate the dilution ratio class:
 
-(Qeffluent + Qmean low flow) ÷ Qeffluent
+(Qeffluent + Qmean annual 7-day low flow) ÷ Qeffluent
 
 |  |  |
 | --- | --- |
 | where— |  |
 | Qeffluent | is the figure determined in accordance with the process specified in subclause (2) |
-| Qmean low flow | is the figure determined in accordance with the process specified in subclause (3). |
+| Qmean annual 7-day low flow | is the figure determined in accordance with the process specified in subclause (3). |
 
 (2) To calculate Qeffluent, the applicant must, for the period during which wastewater will be discharged into a river (the **relevant period**),—
 
 - (a) first, for the relevant period of each year covered by the application, determine the median daily discharge volume of treated wastewater in cubic metres:
 - (b) second, from all of the years’ medians determined under paragraph (a), identify the highest median daily discharge volume.
 
-(3) To calculate Qmean low flow, the applicant must, for the relevant period,—
+(3) To calculate the Qmean annual 7-day low flow, the applicant must, for the relevant period,—
 
-- (a) first, identify the actual or estimated low flow data for the river for each day in the relevant period of the previous 5 or more years:
-- (b) second, from that low flow data, calculate the rolling average low flow in the river for each period of 7 consecutive days in the relevant period in the year or years to which the flow data relates:
-- (c) third, add together the rolling averages calculated under paragraph (b) and calculate the mean rolling average.
+- (a) first, identify the flow data for the river at or near the location of the proposed discharge for each day in the relevant period of the previous 5 or more years:
+- (b) second, from that flow data, calculate the rolling average flow in the river for each period of 7 consecutive days (the **mean 7-day flow**) in each year to which the flow data relates:
+- (c) third, identify the lowest mean 7-day flow for each year to which the flow data relates:
+- (d) fourth, add together the lowest mean 7-day flow figures identified under paragraph (c) and calculate the annual mean 7-day low flow for the overall period to which the flow data relates.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 75(1) formula: amended, on 14 August 2026, by [regulation 47(1)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644548) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 75(3): replaced, on 14 August 2026, by [regulation 47(2)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644548) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+
+</details>
 
 <a id="LMS1541086"></a>
 
 #### 76 Condition specified in resource consent
 
-A resource consent that is granted to discharge wastewater in the circumstances set out in [regulation 72](#LMS1541078) must include a condition that wastewater be discharged into a river only during the period used to calculate the dilution ratio class under [regulation 75(1)](#LMS1541085).
+A resource consent that is granted to discharge wastewater  must include a condition that wastewater be discharged into a river only during the period used to calculate the dilution ratio class under [regulation 75(1)](#LMS1541085).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 76: amended, on 14 August 2026, by [regulation 48](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644549) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+
+</details>
 
 ### Sampling, testing, and record-keeping
 
@@ -1507,7 +1992,7 @@ A resource consent that is granted to discharge wastewater in the circumstances 
 
 #### 77 Sampling, testing, and record-keeping for wastewater treatment plants
 
-A wastewater treatment plant must comply with the following sampling, testing, and record-keeping requirements:
+A resource consent for a wastewater treatment plant must include conditions requiring the operator to comply with the following sampling, testing, and record-keeping requirements:
 
 - (a) if the plant is not a small wastewater treatment plant and it services a community of 10,000 or more people, it must implement a system to ensure that,—
   - (i) at least once each day, it samples the treated wastewater; and
@@ -1522,6 +2007,12 @@ A wastewater treatment plant must comply with the following sampling, testing, a
   - (ii) it tests the sample to determine whether it complies with the discharge concentration limits under [regulation 59](#LMS1541051); and
   - (iii) it keeps a record of each sample and each test.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 77: amended, on 14 August 2026, by [regulation 49](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644550) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+
+</details>
+
 <a id="LMS1541089"></a>
 
 #### 78 Consent authority may impose conditions relating to sampling and testing
@@ -1535,19 +2026,32 @@ A consent authority that grants a resource consent may impose a condition on the
 
 #### 79 Testing of samples
 
-All testing of samples carried out under [regulation 77](#LMS1541088) must be undertaken—
+A resource consent for a wastewater treatment plant must include conditions requiring that all testing of samples under [regulation 77](#LMS1541088) must be undertaken—
 
 - (a) by a laboratory that is certified by International Accreditation New Zealand; or
 - (b) by any other method specified by the consent authority in the resource consent.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 79: amended, on 14 August 2026, by [regulation 50](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644551) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+
+</details>
+
 <a id="LMS1541091"></a>
 
-#### 80 Retention of sampling records
+#### 80 Retention of sampling records and testing records
 
-A wastewater treatment plant must retain the sampling records required under [regulation 77](#LMS1541088)—
+A resource consent for a wastewater treatment plant must include conditions requiring the operator to retain the sampling records and the testing records required under [regulation 77](#LMS1541088)—
 
 - (a) for a minimum period of 10 years; and
 - (b) in a form that is easily retrievable.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 80 heading: amended, on 14 August 2026, by [regulation 51(1)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644552) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 80: amended, on 14 August 2026, by [regulation 51(2)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644552) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+
+</details>
 
 ### Requirements if discharge concentration limit exceeded
 
@@ -1626,14 +2130,21 @@ A wastewater treatment plant must retain the sampling records required under [re
 - (a) applies if any infrastructure in the wastewater treatment plant is required to be upgraded or built for the plant to meet a discharge concentration limit; but
 - (b) does not apply in the circumstances specified in [regulation 83](#LMS1541097).
 
-(2) The condition is that the consent holder must upgrade or build the infrastructure by the date specified by the consent authority, which must be no later than 5 years after the date on which the consent is issued.
+(2) The condition is that the consent holder must upgrade or build the infrastructure by the date specified by the consent authority, which must be no later than 5 years after the date on which the consent commences.
 
 (3) Subclause (4) applies during the period between—
 
-- (a) the date on which the consent holder issues the consent; and
+- (a) the date on which the consent commences; and
 - (b) the date that the consent authority specifies under subclause (2).
 
 (4) A consent authority may specify alternative discharge concentration limits that replace the discharge concentration limits set out in [regulations 49 to 55](#LMS1541029) and [71](#LMS1541076).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 84(2): amended, on 14 August 2026, by [regulation 52(1)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644553) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 84(3)(a): amended, on 14 August 2026, by [regulation 52(2)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644553) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+
+</details>
 
 <a id="LMS1541172"></a>
 
@@ -1641,11 +2152,11 @@ A wastewater treatment plant must retain the sampling records required under [re
 
 <a id="LMS1541122"></a>
 
-#### 85 Interpretation
+#### 85 Interpretation for this Part
 
 In this Part, unless the context otherwise requires,—
 
-**annual hydraulic load** means the total amount of treated wastewater applied to the discharge site in a 12-month period
+**annual hydraulic load** means the total depth of treated wastewater applied to the discharge site in a 12-month period
 
 **discharge site** or **site** means the area of land to which the treated wastewater is discharged
 
@@ -1668,13 +2179,20 @@ In this Part, unless the context otherwise requires,—
 
 **unsaturated zone** means the part of a discharge site that is between the ground level and the water table.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 85 heading: amended, on 14 August 2026, by [regulation 53(1)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644555) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 85 **annual hydraulic load**: amended, on 14 August 2026, by [regulation 53(2)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644555) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+
+</details>
+
 <a id="LMS1541123"></a>
 
 #### 86 Application of this Part
 
 (1) This Part prescribes standards that apply only to—
 
-- (a) the discharge of treated wastewater to land from a publicly owned wastewater treatment plant that is part of a publicly owned wastewater network:
+- (a) the discharge of treated wastewater to land from a wastewater treatment plant:
 - (b) the effects of the contaminants in that discharge on the environment and public health.
 
 (2) However, the standards set out in this Part—
@@ -1684,6 +2202,12 @@ In this Part, unless the context otherwise requires,—
   - (i) to the discharge of treated wastewater if the wastewater is sourced only from producers of industrial and trade waste; or
   - (ii) if 1 or more of the exceptions set out in [regulation 87](#LMS1541124) apply.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 86(1)(a): replaced, on 14 August 2026, by [regulation 54](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644556) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+
+</details>
+
 <a id="LMS1541124"></a>
 
 #### 87 Exceptions
@@ -1692,10 +2216,17 @@ Despite anything in these regulations, the standards specified in this Part do n
 
 - (a) discharge to land that is assigned to land class 4 under [regulation 90](#LMS1541129):
 - (b) discharge from a bypass:
-- (c) discharge into a wetland that is not used as part of the wastewater treatment process:
+- (c) discharge into a wetland or to land if the discharge is not part of a wastewater treatment process (for example, the discharge occurs for cultural reasons):
 - (d) discharge that has an adverse effect on a site of cultural significance:
 - (e) discharge to land for the purpose of irrigating pastoral, horticultural, or arable crops that are grown for human consumption:
-- (f) discharge to land from an oxidation pond.
+- (f) discharge to land in the form of seepage from a pond or other structure that is part of wastewater treatment or storage infrastructure.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 87(c): replaced, on 14 August 2026, by [regulation 55(1)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644557) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 87(f): replaced, on 14 August 2026, by [regulation 55(2)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644557) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+
+</details>
 
 <a id="LMS1541151"></a>
 
@@ -1705,9 +2236,15 @@ Despite anything in these regulations, the standards specified in this Part do n
 
 <a id="LMS1541126"></a>
 
-#### 88 Requirement to hold resource consent
+#### 88 Requirement for resource consent
 
 A person must not discharge wastewater from a wastewater treatment plant to land except in accordance with a resource consent.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 88 heading: amended, on 14 August 2026, by [regulation 56](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644558) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+
+</details>
 
 <a id="LMS1541127"></a>
 
@@ -1720,7 +2257,18 @@ A person must not discharge wastewater from a wastewater treatment plant to land
 
 (2) The discharge concentration limits must be determined in accordance with [regulations 96](#LMS1541140), [97](#LMS1541141), and [108](#LMS1541159).
 
-(3) The application may propose that the resource consent be granted subject to conditions that will alter the risk assessment or site classification undertaken for the purposes of the site assessment carried out under regulation 90.
+(3) The application may propose that the resource consent be granted subject to conditions that will alter the risk assessment or site classification undertaken for the purposes of the site assessment carried out under [regulation 90](#LMS1541129).
+
+(4) If the application is for a resource consent under which the consent holder would be authorised to discharge treated wastewater to land only during a time period specified in the consent, the site assessment and discharge concentration limits need only relate to that specified time period.
+
+(5) If the application is for a resource consent under which the consent holder would be authorised to discharge treated wastewater to land only when soil saturation conditions specified in the consent exist, the site assessment and discharge concentration limits need only relate to those specified soil saturation conditions.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 89(4): inserted, on 14 August 2026, by [regulation 57](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644559) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 89(5): inserted, on 14 August 2026, by [regulation 57](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644559) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+
+</details>
 
 ### Site assessments
 
@@ -1851,43 +2399,76 @@ A person must not discharge wastewater from a wastewater treatment plant to land
 
 (4) After assessing the site soil type and suitability under subclause (2)(b), the person must categorise the site as follows:
 
-- (a) if the soil is fine sand, loamy sand, sandy loam, loam, or silt loam, the site is in classification category 1:
-- (b) if the soil is fine-grained clay loam or silty clay loam, the site is in classification category 3:
-- (c) if the soil is coarse granular soil, the site is in classification category 4:
-- (d) if the soil is light or heavy clay or peat soil, the site is in classification category 5.
+- (a) if the soil is fine sand, loamy sand, sandy loam, loam, or silt loam, the site is in site classification category 1:
+- (b) if the soil is  clay loam or silty clay loam, the site is in site classification category 3:
+- (c) if the soil is moderate to strong structured clay soil, the site is in site classification category 4:
+- (d) if the soil is  clay or peat soil, the site is in site classification category 5.
 
 (5) After assessing the site climate and soil moisture attributes under subclause (2)(c), the person must categorise the site as follows:
 
-- (a) if the soil remains below field capacity year-round with irrigation, the site is in classification category 1:
-- (b) if irrigation brings the soil above field capacity but the soil never reaches field saturation, the site is in classification category 2:
-- (c) if irrigation occasionally brings the soil to field saturation in winter, the site is in classification category 3:
-- (d) if the soil occasionally reaches field saturation in winter without irrigation, the site is in classification category 4:
-- (e) if the soil reaches soil saturation for prolonged periods in winter without irrigation, the site is in classification category 5.
+- (a) if the soil remains below field capacity year-round with irrigation, the site is in site classification category 1:
+- (b) if irrigation brings the soil above field capacity but the soil never reaches field saturation, the site is in site classification category 2:
+- (c) if irrigation occasionally brings the soil to field saturation, the site is in site classification category 3:
+- (d) if the soil occasionally reaches field saturation  without irrigation, the site is in site classification category 4:
+- (e) if the soil reaches soil saturation for prolonged periods  without irrigation, the site is in site classification category 5.
 
 (6) After assessing the nutrient uptake from land use on the site under subclause (2)(d), the person must categorise the site as follows:
 
-- (a) if nutrient uptake from pasture or crops on the site is 400 kilograms or more per hectare per year, the site is in classification category 1:
-- (b) if nutrient uptake from pasture or crops on the site is more than 100 kilograms per hectare per year but less than 400 kilograms per hectare per year, the site is in classification category 3:
-- (c) if nutrient uptake from pasture or crops on the site is 100 kilograms or less per hectare per year but more than negligible, the site is in classification category 4:
-- (d) if nutrient uptake from pasture or crops on the site is negligible or 0 kilograms per hectare per year, the site is in classification category 5.
+- (a) if nutrient uptake from pasture or crops on the site is 400 kilograms or more per hectare per year, the site is in site classification category 1:
+- (b) if nutrient uptake from pasture or crops on the site is more than 100 kilograms per hectare per year but less than 400 kilograms per hectare per year, the site is in site classification category 3:
+- (c) if nutrient uptake from pasture or crops on the site is 100 kilograms or less per hectare per year but more than negligible, the site is in site classification category 4:
+- (d) if nutrient uptake from pasture or crops on the site is negligible or 0 kilograms per hectare per year, the site is in site classification category 5.
 
 (7) After assessing the slope of the site under subclause (2)(e), the person must categorise the site as follows:
 
-- (a) if the slope is less than 10 degrees, the site is in classification category 1:
-- (b) if the slope is 10 degrees or more but less than 17 degrees, the site is in classification category 3:
-- (c) if the slope is 17 degrees or more, the site is in classification category 5.
+- (a) if the slope is less than 10 degrees, the site is in site classification category 1:
+- (b) if the slope is 10 degrees or more but less than 17 degrees, the site is in site classification category 3:
+- (c) if the slope is 17 degrees or more, the site is in site classification category 5.
 
 (8) After assessing the depth to groundwater level under subclause (2)(f), the person must categorise the site as follows:
 
-- (a) if the shallowest depth to groundwater level (including groundwater mounding) is 5 metres or more, the site is in classification category 1:
-- (b) if the shallowest depth to groundwater level (including groundwater mounding) is 3 metres or more but less than 5 metres, the site is in classification category 2:
-- (c) if the shallowest depth to groundwater level (including groundwater mounding) is 1.5 metres or more but less than 3 metres, the site is in classification category 3:
-- (d) if the shallowest depth to groundwater level (including groundwater mounding) is 1 metre or more but less than 1.5 metres, the site is in classification category 4:
-- (e) if the shallowest depth to groundwater level (including groundwater mounding) is less than 1 metre, the site is in classification category 5.
+- (a) if the shallowest depth to groundwater level (including groundwater mounding) is 5 metres or more, the site is in site classification category 1:
+- (b) if the shallowest depth to groundwater level (including groundwater mounding) is 3 metres or more but less than 5 metres, the site is in site classification category 2:
+- (c) if the shallowest depth to groundwater level (including groundwater mounding) is 1.5 metres or more but less than 3 metres, the site is in site classification category 3:
+- (d) if the shallowest depth to groundwater level (including groundwater mounding) is 1 metre or more but less than 1.5 metres, the site is in site classification category 4:
+- (e) if the shallowest depth to groundwater level (including groundwater mounding) is less than 1 metre, the site is in site classification category 5.
 
-(9) For the purpose of assigning a land class to a site under [regulation 90](#LMS1541129), the site classification category for the site is the highest classification category determined under subclauses (2) to (8).
+(9) For the purpose of assigning a land class to a site under [regulation 90](#LMS1541129), the site classification category for the site is the highest site classification category determined under subclauses (2) to (8).
 
 (10) In this regulation, **field capacity** means the maximum amount of water that soil can retain after any excess water has drained away.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 93(4)(a): amended, on 14 August 2026, by [regulation 58(4)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644560) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 93(4)(b): amended, on 14 August 2026, by [regulation 58(1)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644560) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 93(4)(b): amended, on 14 August 2026, by [regulation 58(4)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644560) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 93(4)(c): amended, on 14 August 2026, by [regulation 58(2)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644560) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 93(4)(c): amended, on 14 August 2026, by [regulation 58(4)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644560) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 93(4)(d): amended, on 14 August 2026, by [regulation 58(3)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644560) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 93(4)(d): amended, on 14 August 2026, by [regulation 58(4)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644560) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 93(5)(a): amended, on 14 August 2026, by [regulation 58(4)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644560) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 93(5)(b): amended, on 14 August 2026, by [regulation 58(4)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644560) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 93(5)(c): amended, on 14 August 2026, by [regulation 58(4)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644560) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 93(5)(c): amended, on 14 August 2026, by [regulation 58(5)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644560) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 93(5)(d): amended, on 14 August 2026, by [regulation 58(4)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644560) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 93(5)(d): amended, on 14 August 2026, by [regulation 58(5)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644560) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 93(5)(e): amended, on 14 August 2026, by [regulation 58(4)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644560) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 93(5)(e): amended, on 14 August 2026, by [regulation 58(5)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644560) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 93(6)(a): amended, on 14 August 2026, by [regulation 58(4)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644560) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 93(6)(b): amended, on 14 August 2026, by [regulation 58(4)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644560) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 93(6)(c): amended, on 14 August 2026, by [regulation 58(4)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644560) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 93(6)(d): amended, on 14 August 2026, by [regulation 58(4)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644560) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 93(7)(a): amended, on 14 August 2026, by [regulation 58(4)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644560) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 93(7)(b): amended, on 14 August 2026, by [regulation 58(4)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644560) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 93(7)(c): amended, on 14 August 2026, by [regulation 58(4)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644560) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 93(8)(a): amended, on 14 August 2026, by [regulation 58(4)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644560) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 93(8)(b): amended, on 14 August 2026, by [regulation 58(4)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644560) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 93(8)(c): amended, on 14 August 2026, by [regulation 58(4)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644560) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 93(8)(d): amended, on 14 August 2026, by [regulation 58(4)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644560) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 93(8)(e): amended, on 14 August 2026, by [regulation 58(4)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644560) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 93(9): amended, on 14 August 2026, by [regulation 58(6)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644560) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+
+</details>
 
 <a id="LMS1541136"></a>
 
@@ -1912,29 +2493,53 @@ A person must not discharge wastewater from a wastewater treatment plant to land
 
 (4) After assessing the site soil type and suitability under subclause (2)(b), the person must categorise the site as follows:
 
-- (a) if the site soil is well-graded sand, sandy gravel, or gravel cobbles (with limited silt, clay, or pumice), the site is in classification category 1:
-- (b) if the site soil is fine sand, loamy sand, or sandy loam, the site is in classification category 2:
-- (c) if the site soil is clay loam or silty clay loam with adequate structural development, the site is in classification category 3:
-- (d) if the site soil is heavy textured clay or silty clay with limited structural development, the site is in classification category 4:
-- (e) if the site soil is heavy clay, peat, or water-repellent soil, the site is in classification category 5.
+- (a) if the site soil is well-graded sand, sandy gravel, or gravel cobbles (with limited silt, clay, or pumice), the site is in site classification category 1:
+- (b) if the site soil is fine sand, loamy sand, or sandy loam, the site is in site classification category 2:
+- (c) if the site soil is clay loam or silty clay loam with moderate to strong structure, the site is in site classification category 3:
+- (d) if the site soil is silty clay or loamy clay with no structure or weak structure, the site is in site classification category 4:
+- (e) if the site soil is  clay, peat, or water-repellent soil, the site is in site classification category 5.
 
 (5) After assessing the slope of the site under subclause (2)(c), the person must categorise the site as follows:
 
-- (a) if the site is flat, the site is in classification category 1:
-- (b) if the slope of the site is less than 5 degrees, the site is in classification category 2:
-- (c) if the slope of the site is 5 degrees or more but less than 10 degrees, the site is in classification category 3:
-- (d) if the slope of the site is 10 degrees or more but less than 15 degrees, the site is in classification category 4:
-- (e) if the slope of the site is 15 degrees or more, the site is in classification category 5.
+- (a) if the site is flat, the site is in site classification category 1:
+- (b) if the slope of the site is less than 5 degrees, the site is in site classification category 2:
+- (c) if the slope of the site is 5 degrees or more but less than 10 degrees, the site is in site classification category 3:
+- (d) if the slope of the site is 10 degrees or more but less than 15 degrees, the site is in site classification category 4:
+- (e) if the slope of the site is 15 degrees or more, the site is in site classification category 5.
 
 (6) After assessing the depth to groundwater level under subclause (2)(d), the person must categorise the site as follows:
 
-- (a) if the shallowest depth to groundwater level (including groundwater mounding) is 5 metres or more, the site is in classification category 1:
-- (b) if the shallowest depth to groundwater level (including groundwater mounding) is 3 metres or more but less than 5 metres, the site is in classification category 2:
-- (c) if the shallowest depth to groundwater level (including groundwater mounding) is 1.5 metres or more but less than 3 metres, the site is in classification category 3:
-- (d) if the shallowest depth to groundwater level (including groundwater mounding) is 1 metre or more but less than 1.5 metres, the site is in classification category 4:
-- (e) if the shallowest depth to groundwater level (including groundwater mounding) is less than 1 metre, the site is in classification category 5.
+- (a) if the shallowest depth to groundwater level (including groundwater mounding) is 5 metres or more, the site is in site classification category 1:
+- (b) if the shallowest depth to groundwater level (including groundwater mounding) is 3 metres or more but less than 5 metres, the site is in site classification category 2:
+- (c) if the shallowest depth to groundwater level (including groundwater mounding) is 1.5 metres or more but less than 3 metres, the site is in site classification category 3:
+- (d) if the shallowest depth to groundwater level (including groundwater mounding) is 1 metre or more but less than 1.5 metres, the site is in site classification category 4:
+- (e) if the shallowest depth to groundwater level (including groundwater mounding) is less than 1 metre, the site is in site classification category 5.
 
-(7) For the purpose of assigning a land class to a site under [regulation 90](#LMS1541129), the site classification category for the site is the highest classification category determined under subclauses (3) to (6).
+(7) For the purpose of assigning a land class to a site under [regulation 90](#LMS1541129), the site classification category for the site is the highest site classification category determined under subclauses (3) to (6).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 94(4)(a): amended, on 14 August 2026, by [regulation 59(4)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644561) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 94(4)(b): amended, on 14 August 2026, by [regulation 59(4)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644561) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 94(4)(c): amended, on 14 August 2026, by [regulation 59(1)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644561) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 94(4)(c): amended, on 14 August 2026, by [regulation 59(4)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644561) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 94(4)(d): amended, on 14 August 2026, by [regulation 59(2)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644561) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 94(4)(d): amended, on 14 August 2026, by [regulation 59(4)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644561) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 94(4)(e): amended, on 14 August 2026, by [regulation 59(3)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644561) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 94(4)(e): amended, on 14 August 2026, by [regulation 59(4)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644561) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 94(5)(a): amended, on 14 August 2026, by [regulation 59(4)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644561) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 94(5)(b): amended, on 14 August 2026, by [regulation 59(4)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644561) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 94(5)(c): amended, on 14 August 2026, by [regulation 59(4)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644561) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 94(5)(d): amended, on 14 August 2026, by [regulation 59(4)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644561) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 94(5)(e): amended, on 14 August 2026, by [regulation 59(4)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644561) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 94(6)(a): amended, on 14 August 2026, by [regulation 59(4)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644561) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 94(6)(b): amended, on 14 August 2026, by [regulation 59(4)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644561) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 94(6)(c): amended, on 14 August 2026, by [regulation 59(4)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644561) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 94(6)(d): amended, on 14 August 2026, by [regulation 59(4)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644561) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 94(6)(e): amended, on 14 August 2026, by [regulation 59(4)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644561) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 94(7): amended, on 14 August 2026, by [regulation 59(5)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644561) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+
+</details>
 
 <a id="LMS1541137"></a>
 
@@ -1959,23 +2564,36 @@ A person must not discharge wastewater from a wastewater treatment plant to land
 
 - (a) for a land class 1 site,—
   - (i) the total nitrogen applied to the site must not exceed 550 kilograms per hectare per year; and
-  - (ii) the total phosphorus applied to the site must not exceed 110 kilograms per hectare each year; and
-  - (iii) if there is public access to the site and the discharge is above ground, the concentration of *E coli* must not exceed 1 cfu per 100 millilitres of wastewater, measured as a 90th percentile:
+  - (ii) the total phosphorus applied to the site must not exceed 110 kilograms per hectare per year; and
+  - (iii) if there is public access to the site and the discharge is above ground, the concentration of *E. coli* must not exceed 1 cfu per 100 millilitres of wastewater, measured as a 90th percentile:
 - (b) for a land class 2 site,—
   - (i) the total nitrogen applied to the site must not exceed 250 kilograms per hectare per year; and
   - (ii) the total phosphorus applied to the site must not exceed 50 kilograms per hectare per year; and
-  - (iii) if there is no public access to the site or the discharge is underground, the concentration of *E coli* must not exceed 10,000 cfu per 100 millilitres of wastewater, measured as a 90th percentile; and
-  - (iv) if there is public access to the site and the discharge is above ground, the concentration of *E coli* must not exceed 1 cfu per 100 millilitres of wastewater, measured as a 90th percentile:
+  - (iii) if there is no public access to the site or the discharge is underground, the concentration of *E. coli* must not exceed 10,000 cfu per 100 millilitres of wastewater, measured as a 90th percentile; and
+  - (iv) if there is public access to the site and the discharge is above ground, the concentration of *E. coli* must not exceed 1 cfu per 100 millilitres of wastewater, measured as a 90th percentile:
 - (c) for a land class 3 site,—
   - (i) the total nitrogen applied to the site must not exceed 150 kilograms per hectare per year; and
   - (ii) the total phosphorus applied to the site must not exceed 30 kilograms per hectare per year; and
-  - (iii) if there is no public access to the site or the discharge is underground, the concentration of *E coli* must not exceed 1,000 cfu per 100 millilitres of wastewater, measured as a 90th percentile; and
-  - (iv) if there is public access to the site and the discharge is above ground, the concentration of *E coli* must not exceed 1 cfu per 100 millilitres of wastewater, measured as a 90th percentile:
+  - (iii) if there is no public access to the site or the discharge is underground, the concentration of *E. coli* must not exceed 1,000 cfu per 100 millilitres of wastewater, measured as a 90th percentile; and
+  - (iv) if there is public access to the site and the discharge is above ground, the concentration of *E. coli* must not exceed 1 cfu per 100 millilitres of wastewater, measured as a 90th percentile:
 - (d) for a land class 4 site, [regulation 87](#LMS1541124) applies.
 
-(2) Despite subclause (1)(a) not including a limit for *E coli*, a resource consent for a slow-infiltration discharge under this Part must not include a discharge concentration limit for *E coli* for a land class 1 site to which there is no public access.
+(2) A resource consent for a slow-infiltration discharge under this Part must not include a discharge concentration limit for *E. coli* for a land class 1 site to which there is no public access.
 
 (3) In this regulation and [regulation 97](#LMS1541141), **measured as a 90th percentile** means that 90% of the samples taken during the previous 365-day period do not exceed the specified concentration.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 96(1)(a)(ii): amended, on 14 August 2026, by [regulation 60(1)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644562) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 96(1)(a)(iii): amended, on 14 August 2026, by [regulation 71](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644574) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 96(1)(b)(iii): amended, on 14 August 2026, by [regulation 71](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644574) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 96(1)(b)(iv): amended, on 14 August 2026, by [regulation 71](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644574) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 96(1)(c)(iii): amended, on 14 August 2026, by [regulation 71](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644574) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 96(1)(c)(iv): amended, on 14 August 2026, by [regulation 71](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644574) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 96(2): amended, on 14 August 2026, by [regulation 60(2)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644562) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 96(2): amended, on 14 August 2026, by [regulation 71](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644574) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+
+</details>
 
 <a id="LMS1541141"></a>
 
@@ -1986,16 +2604,24 @@ The discharge concentration limits for a rapid-infiltration discharge are as fol
 - (a) for a land class 1 site,—
   - (i) the total nitrogen applied to the site must not exceed 20,000 kilograms per hectare per year; and
   - (ii) the total phosphorus applied to the site must not exceed 7,000 kilograms per hectare per year; and
-  - (iii) the concentration of *E coli* must not exceed 100,000 cfu per 100 millilitres of wastewater, measured as a 90th percentile:
+  - (iii) the concentration of *E. coli* must not exceed 100,000 cfu per 100 millilitres of wastewater, measured as a 90th percentile:
 - (b) for a land class 2 site,—
   - (i) the total nitrogen applied to the site must not exceed 10,000 kilograms per hectare per year; and
   - (ii) the total phosphorus applied to the site must not exceed 3,000 kilograms per hectare per year; and
-  - (iii) the concentration of *E coli* must not exceed 10,000 cfu per 100 millilitres of wastewater, measured as a 90th percentile:
+  - (iii) the concentration of *E. coli* must not exceed 10,000 cfu per 100 millilitres of wastewater, measured as a 90th percentile:
 - (c) for a land class 3 site,—
   - (i) the total nitrogen applied to the site must not exceed 4,000 kilograms per hectare per year; and
   - (ii) the total phosphorus applied to the site must not exceed 1,000 kilograms per hectare per year; and
-  - (iii) the concentration of *E coli* must not exceed 1,000 cfu per 100 millilitres of wastewater, measured as a 90th percentile:
+  - (iii) the concentration of *E. coli* must not exceed 1,000 cfu per 100 millilitres of wastewater, measured as a 90th percentile:
 - (d) for a land class 4 site, [regulation 87](#LMS1541124) applies.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 97(a)(iii): amended, on 14 August 2026, by [regulation 71](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644574) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 97(b)(iii): amended, on 14 August 2026, by [regulation 71](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644574) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 97(c)(iii): amended, on 14 August 2026, by [regulation 71](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644574) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+
+</details>
 
 ### Operations and maintenance manual
 
@@ -2015,9 +2641,15 @@ The purposes of an operations and maintenance manual prepared under this subpart
 
 #### 99 Resource consent must require operations and maintenance manual
 
-(1) A resource consent for the discharge of treated wastewater that is covered by the standards set out in this Part must include a condition requiring the consent holder to prepare and maintain an operations and maintenance manual.
+(1) A resource consent for the discharge of treated wastewater that is covered by the standards set out in this Part must include a condition requiring the consent holder to maintain and keep up to date the operations and maintenance manual that the consent authority certified under [regulation 100](#LMS1541145).
 
 (2) The consent holder must comply with any requirements specified in the operations and maintenance manual.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 99(1): amended, on 14 August 2026, by [regulation 61](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644563) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+
+</details>
 
 <a id="LMS1541145"></a>
 
@@ -2027,10 +2659,16 @@ The purposes of an operations and maintenance manual prepared under this subpart
 
 (2) The draft operations and maintenance manual must include the proposed content for each category of information required under [regulation 101](#LMS1541146).
 
-(3) When considering the application, the consent authority—
+(3) When considering the application, the consent authority must, taking into account the purposes of the operations and maintenance manual, decide whether to—
 
-- (a) must, taking into account the purposes of the operations and maintenance manual, confirm all or any part of the draft operations and maintenance manual; and
-- (b) to the extent that it does not confirm any part of the draft manual, or considers that the draft manual is incomplete, may itself determine the content for any category of information required under [regulation 101](#LMS1541146).
+- (a) certify the draft manual; or
+- (b) require the applicant to resubmit the whole or any part of the draft manual if the consent authority does not certify the draft manual or considers that the draft manual is incomplete.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 100(3): replaced, on 14 August 2026, by [regulation 62](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644564) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+
+</details>
 
 <a id="LMS1541146"></a>
 
@@ -2061,16 +2699,24 @@ The purposes of an operations and maintenance manual prepared under this subpart
 
 (1) A resource consent for a wastewater treatment plant to discharge wastewater to land must include a condition that applies if any infrastructure in the wastewater treatment plant is required to be upgraded or built for the plant to meet a discharge concentration limit.
 
-(2) The condition is that the consent holder must upgrade or build the infrastructure by the date specified by the consent authority, which must be no later than 5 years after the date on which the consent is issued.
+(2) The condition is that the consent holder must upgrade or build the infrastructure by the date specified by the consent authority, which must be no later than 5 years after the date on which the consent commences.
 
 (3) Subclause (4) applies during the period between—
 
-- (a) the date on which the consent holder issues the consent; and
+- (a) the date on which the consent commences; and
 - (b) the date that the consent authority specifies under subclause (2).
 
-(4) A consent authority may specify alternative discharge concentration limits for total nitrogen, total phosphorus, or *E coli* that replace the discharge concentration limits set out in [regulations 96 and 97](#LMS1541140).
+(4) A consent authority may specify alternative discharge concentration limits for total nitrogen, total phosphorus, or *E. coli* that replace the discharge concentration limits set out in [regulations 96 and 97](#LMS1541140).
 
 (5) To avoid doubt, an alternative discharge concentration limit may be more or less stringent than the corresponding limit set out in [regulation 96](#LMS1541140) or [97](#LMS1541141).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 102(2): amended, on 14 August 2026, by [regulation 63(1)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644565) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 102(3)(a): amended, on 14 August 2026, by [regulation 63(2)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644565) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 102(4): amended, on 14 August 2026, by [regulation 71](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644574) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+
+</details>
 
 ### Exceeding discharge concentration limits
 
@@ -2087,6 +2733,20 @@ The purposes of an operations and maintenance manual prepared under this subpart
 (2) A resource consent for the discharge of treated wastewater that is covered by the standards set out in this Part may specify, as a condition of the consent, any actions that the consent holder must take to avoid, remedy, or mitigate the effects of exceeding a relevant discharge concentration limit specified in [regulation 96](#LMS1541140) or [97](#LMS1541141) (as applicable) on the environment and public health.
 
 (3) However, a consent authority may comply with subclause (1) or (2) by including the conditions in the management plan that the consent holder must prepare and maintain under [regulation 114](#LMS1541168).
+
+<a id="LMS1661705"></a>
+
+#### 103A Conditions for limited discharge consents
+
+(1) A resource consent that is granted to discharge treated wastewater in the circumstances set out in [regulation 89(4)](#LMS1541127) must include a condition that wastewater be discharged to land only during the time period used for a site assessment under [regulation 90](#LMS1541129).
+
+(2) A resource consent that is granted to discharge treated wastewater in the circumstances set out in [regulation 89(5)](#LMS1541127) must include a condition that wastewater be discharged to land only in the soil saturation conditions used for a site assessment under [regulation 90](#LMS1541129).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 103A: inserted, on 14 August 2026, by [regulation 64](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644567) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+
+</details>
 
 <a id="LMS1541171"></a>
 
@@ -2127,10 +2787,16 @@ A consent holder must ensure that samples taken for the purposes of this Part ar
 - (b) test the treated wastewater, at intervals determined by the consent authority, to determine—
   - (i) the concentration of total nitrogen in the treated wastewater (in milligrams per litre); and
   - (ii) the concentration of total phosphorus in the treated wastewater (in milligrams per litre); and
-  - (iii) the total concentration of *E coli* in the treated wastewater (in cfu per 100 millilitre); and
+  - (iii) the total concentration of *E. coli* in the treated wastewater (in cfu per 100 millilitre); and
 - (c) record the exact area of land on which the treated wastewater has been discharged each day.
 
 (2) A test of treated wastewater under subclause (1)(b) must be performed after the treatment of the wastewater is completed, but before the wastewater is discharged to land.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 106(1)(b)(iii): amended, on 14 August 2026, by [regulation 71](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644574) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+
+</details>
 
 <a id="LMS1541156"></a>
 
@@ -2148,7 +2814,13 @@ A consent holder must ensure that samples taken for the purposes of this Part ar
 - (d) test the groundwater, at intervals determined by the consent authority, to determine—
   - (i) the total nitrogen (in milligrams per litre); and
   - (ii) the total phosphorus (in milligrams per litre); and
-  - (iii) the total concentration of *E coli* (in cfu per 100 millilitre).
+  - (iii) the total concentration of *E. coli* (in cfu per 100 millilitre).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 107(2)(d)(iii): amended, on 14 August 2026, by [regulation 71](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644574) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+
+</details>
 
 <a id="LMS1541159"></a>
 
@@ -2160,7 +2832,7 @@ A consent holder must ensure that samples taken for the purposes of this Part ar
 - (b) the concentrations of total nitrogen and total phosphorus in the treated wastewater; and
 - (c) the area of the land to which the wastewater is regularly discharged, measured in hectares.
 
-(2) However, for the purposes of a determination under subclause (1), if the area of the land under subclause (1)(c) is less than 1 hectare, the area of the land must be treated as being 1 hectare.
+(2) For the purposes of a determination under subclause (1), if the area of the land considered under subclause (1)(c) is less than 1 hectare, the concentration limits of nitrogen and phosphorus that must be considered under subclause (1)(b) are reduced by the same proportion as the area of land is less than 1 hectare.
 
 (3) When determining whether the discharge complies with the discharge concentration limit—
 
@@ -2171,6 +2843,12 @@ A consent holder must ensure that samples taken for the purposes of this Part ar
 
 - (a) **sources of nitrogen or phosphorus** include, for example, fertiliser or livestock; and
 - (b) **processes for removing nitrogen or phosphorus** include, for example, the growth of plants on, and subsequent removal from, the site.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 108(2): replaced, on 14 August 2026, by [regulation 65](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644568) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+
+</details>
 
 ### Record-keeping
 
@@ -2212,7 +2890,7 @@ A consent holder must retain the result of a test performed under [regulation 10
 - (d) the total amount of nitrogen applied to the site from all sources:
 - (e) the total amount of phosphorus applied to the site from discharging treated wastewater:
 - (f) the total amount of phosphorus applied to the site from all sources:
-- (g) the total concentrations of *E coli* in the treated wastewater that was discharged to the site:
+- (g) the total concentrations of *E. coli* in the treated wastewater that was discharged to the site:
 - (h) a summary of the information provided under paragraphs (a) to (g).
 
 (3) The consent holder must publish each quarterly report no later than 30 working days after the end of the quarter to which the report relates.
@@ -2223,7 +2901,14 @@ A consent holder must retain the result of a test performed under [regulation 10
 - (b) if the consent authority is not the regional council, the regional council; and
 - (c) the Water Services Authority.
 
-(5) The first quarterly report required by this clause is for the quarter ending on a date specified by the consent authority.
+(5) The first quarterly report required by this regulation is for the quarter ending on a date specified by the consent authority.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 111(2)(g): amended, on 14 August 2026, by [regulation 71](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644574) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 111(5): amended, on 14 August 2026, by [regulation 66](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644569) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+
+</details>
 
 <a id="LMS1541165"></a>
 
@@ -2239,9 +2924,9 @@ A consent holder must retain the result of a test performed under [regulation 10
 - (d) the total nitrogen applied to the site from all sources:
 - (e) the total phosphorus applied to the site from discharging treated wastewater:
 - (f) the total phosphorus applied to the site from all sources:
-- (g) the total concentrations of *E coli* in the treated wastewater that was discharged to the site:
+- (g) the total concentrations of *E. coli* in the treated wastewater that was discharged to the site:
 - (h) a summary of the information provided under paragraphs (a) to (g):
-- (i) a description of any compliance or enforcement action taken by the regional council in whose district the discharge takes place in relation to the discharge.
+- (i) a description of any compliance or enforcement action taken by the regional council in whose region the discharge takes place in relation to the discharge.
 
 (3) The consent holder must—
 
@@ -2255,6 +2940,13 @@ A consent holder must retain the result of a test performed under [regulation 10
 - (a) the consent authority that granted the resource consent; and
 - (b) if the consent authority is not the regional council, the regional council; and
 - (c) the Water Services Authority.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 112(2)(g): amended, on 14 August 2026, by [regulation 71](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644574) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 112(2)(i): amended, on 14 August 2026, by [regulation 67](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644570) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+
+</details>
 
 ### Management plans
 
@@ -2286,10 +2978,16 @@ The purposes of a management plan prepared under this subpart are—
 
 (2) The draft management plan must include the proposed content for each category of information required under [regulation 116](#LMS1541170).
 
-(3) When considering the application, the consent authority—
+(3) When considering the application, the consent authority must, taking into account the purposes of the management plan, decide whether to—
 
-- (a) must, taking into account the purposes of the management plan, confirm all of any part of the draft management plan; and
-- (b) to the extent that it does not confirm any part of the draft plan or considers that the draft plan is incomplete, may itself determine the content for any category of information required under [regulation 116](#LMS1541170).
+- (a) certify the draft management plan; or
+- (b) require the applicant to resubmit the whole or any part of the draft management plan if the consent authority does not certify the draft plan or considers that the draft plan is incomplete.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 115(3): replaced, on 14 August 2026, by [regulation 68](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644571) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+
+</details>
 
 <a id="LMS1541170"></a>
 
@@ -2320,6 +3018,81 @@ A management plan must include all of the following information:
 
 There are no transitional, savings, or related provisions in these regulations as made.
 
+<a id="LMS1661719"></a>
+
+## Part 2 Provisions relating to Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 2: inserted, on 14 August 2026, by [regulation 69(a)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644572) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+
+</details>
+
+<a id="LMS1661714"></a>
+
+#### 1 Application of Part 1 delayed in Taranaki region
+
+(1) This clause applies to the discharge by a person of biosolids to land in the Taranaki region if,—
+
+- (a) immediately before the commencement of [Part 1](#LMS1540934) of these regulations, the discharge of biosolids to land in the region was subject to requirements under the relevant regional plan (the **previous requirements**); and
+- (b) the person has complied with the previous requirements on and from that commencement.
+
+(2) Despite [regulation 2(1)](#LMS1540803), [Part 1](#LMS1540934) does not apply to the discharge of biosolids to land in the Taranaki region by a person described in subclause (1).
+
+(3) Subclause (2) applies regardless of whether the previous requirements have been amended or replaced by other requirements under the relevant regional plan.
+
+(4) This clause ceases to have effect on 1 June 2027.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 1: inserted, on 14 August 2026, by [regulation 69(a)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644572) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+
+</details>
+
+<a id="LMS1661716"></a>
+
+#### 2 Application of subpart 1 of Part 2 during transition period
+
+(1) Despite [regulation 2(2)(a)](#LMS1540803), [subpart 1](#LMS1540966) of Part 2 applies during the transition period only as set out in [clause 3](#LMS1661718).
+
+(2) In this clause and [clause 3](#LMS1661718), **transition period** means the period that—
+
+- (a) begins on 1 September 2026; and
+- (b) ends on 19 December 2028.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 2: inserted, on 14 August 2026, by [regulation 69(a)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644572) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+
+</details>
+
+<a id="LMS1661718"></a>
+
+#### 3 Application of subpart 1 of Part 2 to resource consent in transition period
+
+(1) This clause applies if an application for a specified resource consent—
+
+- (a) is made during the transition period; and
+- (b) specifies that the applicant intends [subpart 1](#LMS1540966) of Part 2 to apply to the resource consent.
+
+(2) On and from the date on which the resource consent application is made, [subpart 1](#LMS1540966) of Part 2 applies to—
+
+- (a) the application; and
+- (b) the resource consent applied for.
+
+(3) For the purposes of this clause, any reference in [subpart 1](#LMS1540966) of Part 2 to a new engineered overflow point is taken to refer to an engineered overflow point that is constructed on or after the date on which the consent application is made.
+
+(4) In this clause, **specified resource consent** means a resource consent for—
+
+- (a) a controlled activity described in [regulation 22](#LMS1540946) or [27](#LMS1540952); or
+- (b) a discharge referred to in [regulation 34](#LMS1540963).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 3: inserted, on 14 August 2026, by [regulation 69(a)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644572) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+
+</details>
+
 <a id="LMS1541194"></a>
 
 ## Schedule 2 Biosolids
@@ -2336,8 +3109,8 @@ There are no transitional, savings, or related provisions in these regulations a
 
 (1) A biosolid is a **contaminant grade 1 biosolid** if it—
 
-- (a) contains less than 2% nitrogen, calculated by volume; and
-- (b) contains contaminants at a concentration level at or below the level specified in the table in subclause (2).
+- (a) contains more than 2% total nitrogen, calculated on a dry-weight basis; and
+- (b) contains contaminants at a concentration level at or below the level specified in the table in subclause (2) calculated on a dry-weight basis.
 
 (2) For each contaminant listed in the first column of the following table, the maximum contaminant level is specified in the second column in the corresponding row (shown as milligrams of contaminant for each kilogram of dry biosolid):
 
@@ -2353,6 +3126,13 @@ There are no transitional, savings, or related provisions in these regulations a
 | Perfluorooctane sulfonate (PFOS) and Perfluorohexane sulfonic acid (PFHxS) (combined) | 0.031 |
 | Perfluorooctanoic acid (PFOA) | 0.081 |
 | Zinc (Zn) | 1,250 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 1(1)(a): replaced, on 14 August 2026, by [regulation 70(1)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644573) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Schedule 2 clause 1(1)(b): amended, on 14 August 2026, by [regulation 70(2)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644573) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+
+</details>
 
 <a id="LMS1541180"></a>
 
@@ -2406,11 +3186,17 @@ A biosolid is a **stabilisation grade B biosolid** if,—
 
 | **Pathogen** | **Standard** |
 | --- | --- |
-| *E coli* | 100 most probable number per gram of biosolid |
+| *E. coli* | 100 most probable number per gram of biosolid |
 | Campylobacter | 1 most probable number per 25 grams of biosolid |
 | Salmonella | 2 most probable number per gram of biosolid |
 | Human adenovirus | 1 plaque-forming unit per 0.25 grams of biosolid |
 | Helminth ova | 1 egg per 4 grams of biosolid |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 6(2) table: amended, on 14 August 2026, by [regulation 71](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644574) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+
+</details>
 
 <a id="LMS1541196"></a>
 
@@ -2800,33 +3586,26 @@ A biosolid is a **stabilisation grade B biosolid** if,—
 
 Rachel Hayward,<br>Clerk of the Executive Council.
 
-<a id="LMS1541197"></a>
-
-## Explanatory note
-
-**This note is not part of the regulations but is intended to indicate their general effect.**
-
-These regulations come into force on 19 December 2025, except for [regulation 8](#LMS1540902) and [Part 2](#LMS1540973), which come into force on 19 December 2028. The regulations set the standards that apply to discharging wastewater in New Zealand.
-
-*Part 1* of the regulations relates to discharging biosolids to land. It specifies conditions that must be met (including attributes of the land and attributes of the discharge), requires a biosolids application management plan and other reporting and record-keeping requirements, and sets out maximum contaminant levels for soil to which a biosolid may be discharged.
-
-*Part 2* of the regulations relates to overflows and bypasses of untreated or partially treated wastewater. It specifies conditions that must be met and sets out risk assessment requirements.
-
-*Part 3* of the regulations relates to discharging treated wastewater into water. It requires that this must be done only under a resource consent. It sets out the requirements for resource consents, including specifying discharge concentration limits for different types of water bodies. It also specifies standards to manage the effects of pathogens in shellfish gathering areas and specifies standards specifically for small wastewater treatment plants, mixed discharge schemes, and for discharging wastewater into hard-bottomed rivers (including a requirement for a periphyton risk assessment).
-
-*Part 4* of the regulations relates to discharging treated wastewater to land. This also requires a resource consent. An application for a resource consent under this Part must include a site assessment. *Part 4* also sets out discharge concentration limits, requires an operations and maintenance manual, and sets out various monitoring, record-keeping, and planning requirements.
-
-**Regulatory impact statement**
-
-The Department of Internal Affairs produced regulatory impact statements on 10 February 2025 and 13 October 2025 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-Copies of these regulatory impact statements can be found at—
-
-- https://www.taumataarowai.govt.nz/assets/Uploads/Wastewater-consultation/Wastewater-standards-interim-regulatory-impact-statement.pdf
-- https://www.regulation.govt.nz/our-work/regulatory-impact-statements/
-
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 20 November 2025.
 
-These regulations are administered by the Department of Internal Affairs.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Water Services (Wastewater Environmental Performance Standards) Regulations 2025 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+[Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644447) (SL 2026/228)
