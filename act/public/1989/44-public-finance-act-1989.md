@@ -9,9 +9,9 @@ assent: "1989-07-26"
 
 # Public Finance Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2026-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2026-08-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2026
+**Version as at:** 14 August 2026
 
 **Assent:** 26 July 1989
 
@@ -7220,7 +7220,6 @@ In this Part,—
 | National Infrastructure Funding and Financing Limited | ✓ | ✓ | ✓ | ✓ |  |
 | New Zealand Green Investment Finance Limited | ✓ | ✓ | ✓ | ✓ |  |
 | Ngāpuhi Investment Fund Limited |  | ✓ | ✓ | ✓ |  |
-| Predator Free 2050 Limited | ✓ | ✓ | ✓ | ✓ |  |
 | Research and Education Advanced Network New Zealand Limited | ✓ | ✓ | ✓ | ✓ |  |
 | SafetyNet Critical Communications Limited | ✓ |  | ✓ | ✓ |  |
 | Southern Response Earthquake Services Limited | ✓ | ✓ |  | ✓ |  |
@@ -7243,7 +7242,7 @@ In this Part,—
 - Schedule 4A New Zealand Green Investment Finance Limited: inserted, on 31 May 2019, by [clause 3](../../../secondary-legislation/pco-drafted/2019/106-public-finance-new-zealand-green-investment-finance-limited-order-2019.md#LMS200644) of the Public Finance (New Zealand Green Investment Finance Limited) Order 2019 (LI 2019/106).
 - Schedule 4A Ngāpuhi Investment Fund Limited: inserted, on 18 December 2020, by [clause 3](../../../secondary-legislation/pco-drafted/2020/304-public-finance-ngapuhi-investment-fund-limited-order-2020.md#LMS433776) of the Public Finance (Ngāpuhi Investment Fund Limited) Order 2020 (LI 2020/304).
 - Schedule 4A Ōtākaro Limited: repealed, on 27 July 2023, by [clause 4(2)](../../../secondary-legislation/pco-drafted/2023/153-public-finance-schedule-4a-amendment-order-2023.md#LMS848962) of the Public Finance (Schedule 4A) Amendment Order 2023 (SL 2023/153).
-- Schedule 4A Predator Free 2050 Limited: inserted, on 9 December 2016, by [clause 3](../../../secondary-legislation/pco-drafted/2016/291-public-finance-predator-free-2050-limited-order-2016.md#DLM7042217) of the Public Finance (Predator Free 2050 Limited) Order 2016 (LI 2016/291).
+- Schedule 4A Predator Free 2050 Limited: repealed, on 14 August 2026, by [clause 4](../../../secondary-legislation/pco-drafted/2026/223-public-finance-predator-free-2050-limited-order-2026.md#LMS1643713) of the Public Finance (Predator Free 2050 Limited) Order 2026 (SL 2026/223).
 - Schedule 4A Provincial Growth Fund Limited: repealed, on 5 August 2021, by [clause 3(1)](../../../secondary-legislation/pco-drafted/2021/177-public-finance-crown-regional-holdings-limited-order-2021.md#LMS511928) of the Public Finance (Crown Regional Holdings Limited) Order 2021 (LI 2021/177).
 - Schedule 4A Rau Paenga Limited: repealed, on 21 February 2025, by [clause 4(2)](../../../secondary-legislation/pco-drafted/2025/7-public-finance-schedule-4a-amendment-order-2025.md#LMS1025066) of the Public Finance (Schedule 4A) Amendment Order 2025 (SL 2025/7).
 - Schedule 4A SafetyNet Critical Communications Limited: inserted, on 1 July 2026, by [clause 4](../../../secondary-legislation/pco-drafted/2026/137-public-finance-safetynet-critical-communications-limited-order-2026.md#LMS1604895) of the Public Finance (SafetyNet Critical Communications Limited) Order 2026 (SL 2026/137).
@@ -7431,6 +7430,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+[Public Finance (Predator Free 2050 Limited) Order 2026](../../../secondary-legislation/pco-drafted/2026/223-public-finance-predator-free-2050-limited-order-2026.md#LMS1643707) (SL 2026/223)
+
 [Public Finance (SafetyNet Critical Communications Limited) Order 2026](../../../secondary-legislation/pco-drafted/2026/137-public-finance-safetynet-critical-communications-limited-order-2026.md#LMS1604889) (SL 2026/137)
 
 [Public Finance Amendment Act 2026](../2026/9-public-finance-amendment-act-2026.md#LMS1442012) (2026 No 9)
@@ -7496,8 +7497,6 @@ Statutes Repeal Act 2017 (2017 No 23): [section 4(2)](https://github.com/joshmca
 Intelligence and Security Act 2017 (2017 No 10): [sections 322–324](../2017/10-intelligence-and-security-act-2017.md#DLM6921459), [335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475)
 
 Statutes Amendment Act 2016 (2016 No 104): [Part 24](../2016/104-statutes-amendment-act-2016.md#DLM6623871)
-
-[Public Finance (Predator Free 2050 Limited) Order 2016](../../../secondary-legislation/pco-drafted/2016/291-public-finance-predator-free-2050-limited-order-2016.md#DLM7042222) (LI 2016/291)
 
 Civil Defence Emergency Management Amendment Act 2016 (2016 No 88): [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md)
 
