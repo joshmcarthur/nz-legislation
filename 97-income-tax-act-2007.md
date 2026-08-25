@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2026-08-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 July 2026
+**Version as at:** 25 August 2026
 
 **Assent:** 1 November 2007
 
@@ -74851,9 +74851,20 @@ Maori authority, Maori authority rules
 
 (8) Aotearoa Fisheries Limited, established under [section 60](../2004/78-maori-fisheries-act-2004.md#DLM312325) of the Maori Fisheries Act 2004, is eligible to make an election.
 
+**Te Here ā Nuku Trust**
+
+(9) Te Here ā Nuku Trust, a discretionary trust held by the High Court in *Stafford v Attorney-General* \[2024\] NZHC 3110 to have been in existence since 1845 and continued by the trust deed dated 16 December 2025, is eligible to make an election.
+
 agent, company, Maori authority, trustee
 
-2004 No 35 s [HI 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+2004 No 35 [s HI 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section HF 2(9) heading: inserted, on 25 August 2026, by [section 20(2)](../2026/51-te-here-a-nuku-nelson-tenths-act-2026.md#LMS1625281) (and see [section 20(3)](../2026/51-te-here-a-nuku-nelson-tenths-act-2026.md#LMS1625281) for application) of the Te Here ā Nuku (Nelson Tenths) Act 2026 (2026 No 51).
+- Section HF 2(9): inserted, on 25 August 2026, by [section 20(2)](../2026/51-te-here-a-nuku-nelson-tenths-act-2026.md#LMS1625281) (and see [section 20(3)](../2026/51-te-here-a-nuku-nelson-tenths-act-2026.md#LMS1625281) for application) of the Te Here ā Nuku (Nelson Tenths) Act 2026 (2026 No 51).
+
+</details>
 
 <a id="DLM1517477"></a>
 
@@ -147164,6 +147175,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Te Here ā Nuku (Nelson Tenths) Act 2026 (2026 No 51): [section 20](../2026/51-te-here-a-nuku-nelson-tenths-act-2026.md#LMS1625281)
 
 Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40): [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628)
 
