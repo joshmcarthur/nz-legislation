@@ -9,9 +9,9 @@ assent: "2002-11-18"
 
 # Climate Change Response Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/40-climate-change-response-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/40-climate-change-response-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/40-climate-change-response-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/40/en/2026-01-01B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/40-climate-change-response-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/40-climate-change-response-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/40-climate-change-response-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/40/en/2026-08-25B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2026
+**Version as at:** 25 August 2026
 
 **Assent:** 18 November 2002
 
@@ -21,7 +21,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-This Act is administered by the Ministry for the Environment.
+This Act is administered by the Ministry for Cities, Environment, Regions, and Transport.
 
 <a id="DLM158587"></a>
 
@@ -19322,6 +19322,120 @@ Despite [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of th
 
 </details>
 
+<a id="LMS1661538"></a>
+
+## Part 8 No tort liability for emissions-related climate change effects
+
+<details><summary>Amendment history</summary>
+
+- Part 8: inserted, on 25 August 2026, by [section 4](../2026/52-climate-change-response-tort-liability-amendment-act-2026.md#LMS1626222) of the Climate Change Response (Tort Liability) Amendment Act 2026 (2026 No 52).
+
+</details>
+
+<a id="LMS1661540"></a>
+
+#### 271 Statutory bar on tort liability
+
+**When this section applies**
+
+(1) This section applies to a person who carries out an activity if—
+
+- (a) the activity causes or contributes to emissions (whether emissions from the activity, emissions from a related activity, or both); and
+- (b) the emissions cause or contribute to emissions-related climate change effects.
+
+**No tort liability for emissions-related climate change effects**
+
+(2) The person has no tort liability for the emissions-related climate change effects.
+
+**Activities, related activities, emissions, and effects covered**
+
+(3) For the purposes of this section, it does not matter—
+
+- (a) whether all or any of the activity, the related activity, the emissions, and the effects occur in or outside New Zealand:
+- (b) how the activity and the related activity are related, whether they are carried out by the same person or by different people, and if they are carried out, in whole or in part, at the same time or at different times:
+- (c) whether all or any of the activity, the related activity, the emissions, and the effects occurred (in whole or in part) before, at, or after the commencement of this Part (*see* [clause 52](#LMS1663009) of Schedule 1AA):
+- (d) whether a cause or contribution (of the emissions, or to the effects) is actual or potential, is in whole or in part, or is direct or indirect.
+
+<details><summary>Amendment history</summary>
+
+- Section 271: inserted, on 25 August 2026, by [section 4](../2026/52-climate-change-response-tort-liability-amendment-act-2026.md#LMS1626222) of the Climate Change Response (Tort Liability) Amendment Act 2026 (2026 No 52).
+
+</details>
+
+<a id="LMS1661541"></a>
+
+#### 272 Meaning of emissions-related climate change effects
+
+(1) In this Part, **emissions-related climate change effects** means either or both of the following to the extent that emissions specified in [section 271](#LMS1661540) do or may cause or contribute to either or both of them:
+
+- (a) climate change:
+- (b) any damage, harm, interference, loss, obstruction, or wrong, in or outside New Zealand, to the extent that it was, or may have been, in whole or in part and directly or indirectly, caused or contributed to by climate change.
+
+(2) Examples of the damage, harm, interference, loss, obstruction, or wrong referred to in subsection (1)(b) include, without limiting the generality of those terms,—
+
+- (a) climate change-related risks or threats to the continuation of a safe and habitable climate system:
+- (b) endangering or impairing the life, safety, health, property, or comfort of the public:
+- (c) interfering with, or obstructing, the public in the exercise or enjoyment of public rights:
+- (d) harm, impairment, or loss, or a conception (including, without limitation, a tikanga Māori conception) of harm, impairment, or loss, that is neither physical nor economic:
+- (e) interference with use or enjoyment of, damage to, or loss of, property:
+- (f) any related detriment to the comfort or health of any owner, occupier, or possessor of the property.
+
+<details><summary>Amendment history</summary>
+
+- Section 272: inserted, on 25 August 2026, by [section 4](../2026/52-climate-change-response-tort-liability-amendment-act-2026.md#LMS1626222) of the Climate Change Response (Tort Liability) Amendment Act 2026 (2026 No 52).
+
+</details>
+
+<a id="LMS1661543"></a>
+
+#### 273 Other definitions for purposes of Part
+
+In this Part, unless the context otherwise requires,—
+
+**climate change** has the meaning given to it in article 1, paragraph 2, of the Convention (as defined in [section 4(1)](#DLM158592))
+
+**emissions** (despite the definition of that term in [section 4(1)](#DLM158592)) means emissions of greenhouse gases
+
+**greenhouse gas** has the meaning given to it in [section 4(1)](#DLM158592)
+
+**person** includes, without limiting the generality of that term,—
+
+- (a) a corporation sole, a body corporate, and an unincorporated body; and
+- (b) an overseas person as defined in [section 7](../2005/82-overseas-investment-act-2005.md#DLM357794) of the Overseas Investment Act 2005; and
+- (c) a public entity as defined in [section 5](../2001/10-public-audit-act-2001.md#DLM88578) of the Public Audit Act 2001, for example, the Crown as defined in [section 4](../2001/10-public-audit-act-2001.md#DLM88548) of that Act, which—
+  - (i) means the Sovereign in right of New Zealand; and
+  - (ii) includes all Ministers of the Crown and all departments (as defined in [section 2(1)](../1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989)
+
+**tort liability** means any liability in tort—
+
+- (a) whether it is, or is similar to, a form of liability in tort recognised at common law immediately before the commencement of this Part, or it is a form of liability in tort that, but for this Part, may have been recognised at common law at or after that commencement; and
+- (b) whether it is direct liability or vicarious liability; and
+- (c) that does or may, at common law, in equity, or under any other law, result in either or both of the following:
+  - (i) any interim or interlocutory remedy (whether a declaration, an injunction (mandatory, prohibitory, or restrictive), or any other available kind of interim or interlocutory remedy):
+  - (ii) any final remedy (whether a declaration, an injunction (mandatory, prohibitory, or restrictive), any form of monetary relief, or any other available kind of final remedy).
+
+<details><summary>Amendment history</summary>
+
+- Section 273: inserted, on 25 August 2026, by [section 4](../2026/52-climate-change-response-tort-liability-amendment-act-2026.md#LMS1626222) of the Climate Change Response (Tort Liability) Amendment Act 2026 (2026 No 52).
+
+</details>
+
+<a id="LMS1661547"></a>
+
+#### 274 Statutory bar unaffected by other applicable legislation
+
+This Part applies to activities, related activities, emissions, or effects specified in [section 271](#LMS1661540) regardless of the extent to which—
+
+- (a) other legislation (for example, this Act (other than this Part)) applied, or could have been applied, to those activities, related activities, emissions, or effects:
+- (b) a person complied with other legislation that applied to those activities, related activities, emissions, or effects:
+- (c) a person was subject to enforcement action for not complying with other legislation that applied to those activities, related activities, emissions, or effects.
+
+<details><summary>Amendment history</summary>
+
+- Section 274: inserted, on 25 August 2026, by [section 4](../2026/52-climate-change-response-tort-liability-amendment-act-2026.md#LMS1626222) of the Climate Change Response (Tort Liability) Amendment Act 2026 (2026 No 52).
+
+</details>
+
 <a id="LMS282075"></a>
 
 ## Schedule 1AA Transitional, savings, and related provisions
@@ -20634,6 +20748,92 @@ In this Part, **amendment Act** means the [Climate Change Response (2050 Target 
 <details><summary>Amendment history</summary>
 
 - Schedule 1AA clause 50: inserted, on 17 December 2025, by [section 10(a)](../2025/80-climate-change-response-2050-target-and-other-matters-amendment-act-2025.md#LMS1547653) of the Climate Change Response (2050 Target and Other Matters) Amendment Act 2025 (2025 No 80).
+
+</details>
+
+<a id="LMS1663012"></a>
+
+## Part 7 Provisions relating to Climate Change Response (Tort Liability) Amendment Act 2026
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 7: inserted, on 25 August 2026, by [section 5(a)](../2026/52-climate-change-response-tort-liability-amendment-act-2026.md#LMS1626223) of the Climate Change Response (Tort Liability) Amendment Act 2026 (2026 No 52).
+
+</details>
+
+<a id="LMS1663008"></a>
+
+#### 51 Interpretation
+
+In this Part,—
+
+**amendment Act** means the [Climate Change Response (Tort Liability) Amendment Act 2026](../2026/52-climate-change-response-tort-liability-amendment-act-2026.md#LMS1626192)
+
+**commencement** means the amendment Act’s commencement
+
+**proceedings** means proceedings—
+
+- (a) before, in, or of a court or tribunal; and
+- (b) relating to either or both of the following:
+  - (i) an interlocutory matter:
+  - (ii) a substantive matter.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 51: inserted, on 25 August 2026, by [section 5(a)](../2026/52-climate-change-response-tort-liability-amendment-act-2026.md#LMS1626223) of the Climate Change Response (Tort Liability) Amendment Act 2026 (2026 No 52).
+
+</details>
+
+<a id="LMS1663009"></a>
+
+#### 52 Activities, related activities, emissions, and effects affected by statutory bar
+
+[Part 8](#LMS1661538) (no tort liability for emissions-related climate change effects) applies to the following, whether all or any of them occurred (in whole or in part) before, at, or after the commencement:
+
+- (a) a person’s carrying out of an activity:
+- (b) a person’s carrying out of a related activity:
+- (c) emissions that were, or may have been, caused or contributed to by the activity:
+- (d) emissions-related climate change effects that were, or may have been, caused or contributed to by the emissions.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 52: inserted, on 25 August 2026, by [section 5(a)](../2026/52-climate-change-response-tort-liability-amendment-act-2026.md#LMS1626223) of the Climate Change Response (Tort Liability) Amendment Act 2026 (2026 No 52).
+
+</details>
+
+<a id="LMS1663010"></a>
+
+#### 53 Proceedings affected by statutory bar
+
+[Part 8](#LMS1661538) (no tort liability for emissions-related climate change effects) applies to the following proceedings:
+
+**Proceedings not finally determined pre-commencement**
+
+- (a) the proceeding *Smith v Fonterra Co-operative Group Ltd* CIV-2019-404-001730, considered in the following strike-out decisions:
+  - (i) *Smith v Fonterra Co-operative Group Ltd* \[2020\] NZHC 419, \[2020\] 2 NZLR 394:
+  - (ii) *Smith v Fonterra Co-operative Group Ltd* \[2021\] NZCA 552, \[2022\] NZLR 284:
+  - (iii) *Smith v Fonterra Co-operative Group Ltd* \[2024\] NZSC 5, \[2024\] 1 NZLR 134:
+- (b) any other proceedings commenced, and not finally determined (including any appeal or rehearing), before the commencement:
+
+**Post-commencement proceedings**
+
+- (c) proceedings commenced at or after the commencement.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 53: inserted, on 25 August 2026, by [section 5(a)](../2026/52-climate-change-response-tort-liability-amendment-act-2026.md#LMS1626223) of the Climate Change Response (Tort Liability) Amendment Act 2026 (2026 No 52).
+
+</details>
+
+<a id="LMS1663011"></a>
+
+#### 54 No entitlement to compensation
+
+A person is not entitled to compensation of any kind on account of the operation of the amendments made by the amendment Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 54: inserted, on 25 August 2026, by [section 5(a)](../2026/52-climate-change-response-tort-liability-amendment-act-2026.md#LMS1626223) of the Climate Change Response (Tort Liability) Amendment Act 2026 (2026 No 52).
 
 </details>
 
@@ -22511,6 +22711,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Climate Change Response (Tort Liability) Amendment Act 2026 (2026 No 52): [Part 1](../2026/52-climate-change-response-tort-liability-amendment-act-2026.md#LMS1626224)
 
 [Climate Change Response (2050 Target and Other Matters) Amendment Act 2025](../2025/80-climate-change-response-2050-target-and-other-matters-amendment-act-2025.md#LMS1547636) (2025 No 80)
 
