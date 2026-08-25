@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Resource Management Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2026-08-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 July 2026
+**Version as at:** 25 August 2026
 
 **Assent:** 22 July 1991
 
@@ -2097,9 +2097,12 @@ Every person who exercises or carries out functions, powers, or duties, or is re
 
 (3) Nothing in subsection (2) limits or affects any right of action which any person may have independently of the provisions of this Act.
 
+(4) This section does not limit [Part 8](../2002/40-climate-change-response-act-2002.md#LMS1661538) (no tort liability for emissions-related climate change effects) of the Climate Change Response Act 2002.
+
 <details><summary>Amendment history</summary>
 
 - Section 23(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 23(4): inserted, on 25 August 2026, by [section 7](../2026/52-climate-change-response-tort-liability-amendment-act-2026.md#LMS1626226) of the Climate Change Response (Tort Liability) Amendment Act 2026 (2026 No 52).
 
 </details>
 
@@ -38245,6 +38248,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Climate Change Response (Tort Liability) Amendment Act 2026 (2026 No 52): [section 7](../2026/52-climate-change-response-tort-liability-amendment-act-2026.md#LMS1626226)
 
 Offshore Renewable Energy Act 2026 (2026 No 39):[sections 199](../2026/39-offshore-renewable-energy-act-2026.md#LMS992388), [200](../2026/39-offshore-renewable-energy-act-2026.md#LMS992392)
 
