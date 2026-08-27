@@ -10,7 +10,13 @@ gazetted: "2026-06-25"
 
 # Local Government Elected Members (2026/27) Determination 2026
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2026/196-local-government-elected-members-2026-27-determination-2026.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2026/196-local-government-elected-members-2026-27-determination-2026.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2026/196-local-government-elected-members-2026-27-determination-2026.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2026/196/en/2026-06-23B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2026/196-local-government-elected-members-2026-27-determination-2026.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2026/196-local-government-elected-members-2026-27-determination-2026.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2026/196-local-government-elected-members-2026-27-determination-2026.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2026/196/en/2026-08-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 27 August 2026
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This determination is made by the Remuneration Authority under the [Remuneration Authority Act 1977](../../../act/public/1977/110-higher-salaries-commission-act-1977.md#DLM15636) and [clauses 6](../../../act/public/2002/84-local-government-act-2002.md#DLM175653) and [7A](../../../act/public/2002/84-local-government-act-2002.md#DLM4929927) of [Schedule 7](../../../act/public/2002/84-local-government-act-2002.md#DLM175643) of the [Local Government Act 2002](../../../act/public/2002/84-local-government-act-2002.md#DLM170872), after having regard to the matters specified in [clause 7](../../../act/public/2002/84-local-government-act-2002.md#DLM175654) of that schedule.
 
@@ -641,12 +647,12 @@ The governance remuneration pool for the Ashburton District Council is $492,860.
 | Mayor | 318,616 |
 | Deputy Mayor | 181,320 |
 | Chair, Committee of the Whole (3) | 158,819 |
-| Deputy Chair, Committee of the Whole with responsibility as Auckland Transport Director or Chair of Smaller Committee (3) | 148,120 |
+| Deputy Chair, Committee of the Whole with responsibility as Chair of smaller committee or subcommittee or other responsibilities (3) | 148,120 |
 | Chair, Decision-making Committee (3) | 143,509 |
-| Deputy Chair, Decision-making Committee (3) | 128,939 |
-| Deputy Chair, Decision-making Committee and Audit & Risk Committee | 128,939 |
-| Chief Liaison Councillor | 128,319 |
-| Portfolio Leader | 128,319 |
+| Deputy Chair, Decision-making Committee (2) | 129,139 |
+| Deputy Chair, Decision-making Committee and Portfolio Leader | 129,139 |
+| Deputy Chair, Audit and Risk Committee | 134,519 |
+| Deputy Chair, Decision-making Committee and Chief Liaison Councillor | 129,139 |
 | Councillor with no additional responsibilities | 121,319 |
 | Councillor (minimum allowable remuneration) | 121,319 |
 
@@ -3096,6 +3102,12 @@ The governance remuneration pool for the Whanganui District Council is $744,666.
 
 The governance remuneration pool for the Whangarei District Council is $1,030,361. *See* the explanatory note to this determination for further information about the Remuneration Authority’s methodology when fixing members’ remuneration.
 
+<details><summary>Amendment history</summary>
+
+- Schedule Part 2 Auckland Council: amended (with effect on 5 August 2026), on 27 August 2026, by [clause 4](243-local-government-elected-members-2026-27-amendment-determination-2026.md#LMS1660662) of the Local Government Elected Members (2026/27) Amendment Determination 2026 (SL 2026/243).
+
+</details>
+
 At Wellington this 23rd day of June 2026.
 
 Dallas Welch,<br>Chairperson.
@@ -3107,6 +3119,10 @@ Wynand du Plessis,<br>Member.
 <a id="LMS1609653"></a>
 
 ## Explanatory memorandum
+
+**The following explanatory memorandum should be read in conjunction with the explanatory memorandum(s) appended to the:**
+
+- Local Government Elected Members (2026/27) Amendment Determination 2026
 
 **This memorandum is not part of the determination but is intended to indicate its general effect.**
 
@@ -3135,6 +3151,30 @@ After considering those matters, and applying the mandatory criteria that the Au
 
 The governance remuneration pools for the majority of local authorities are maintained at their post-2025 local election levels. The exceptions are the 19 territorial authorities whose pools have been adjusted by up to 1.7% to reflect the increases made to their elected members’ remuneration. The governance remuneration pools for each local authority are included in the guidance notes in the Schedule.
 
+**The preceding explanatory memorandum should be read in conjunction with the explanatory memorandum(s) appended to the:**
+
+- Local Government Elected Members (2026/27) Amendment Determination 2026
+
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 25 June 2026.
+
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Local Government Elected Members (2026/27) Determination 2026 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+[Local Government Elected Members (2026/27) Amendment Determination 2026](243-local-government-elected-members-2026-27-amendment-determination-2026.md#LMS1660655) (SL 2026/243)
