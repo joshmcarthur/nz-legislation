@@ -10,9 +10,9 @@ gazetted: "2021-12-02"
 
 # Animal Products Regulations 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/400-animal-products-regulations-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/400-animal-products-regulations-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/400-animal-products-regulations-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/400/en/2026-07-10B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/400-animal-products-regulations-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/400-animal-products-regulations-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/400-animal-products-regulations-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/400/en/2026-08-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 July 2026
+**Version as at:** 27 August 2026
 
 Cindy Kiro, Governor-General
 
@@ -440,16 +440,33 @@ A risk management programme must identify by position, or by name and position, 
 
 #### 21 Notices about competency
 
-(1) Supplementary notices may do any or all of the following in relation to the key tasks and competency of persons referred to in [regulation 20(1)](#LMS542034):
+(1) Supplementary notices may do any or all of the following in relation to the key tasks and competency of persons referred to in regulation [19](#LMS542003):
 
 - (a) specify any training, experience, knowledge, or qualification that is required:
 - (b) require the matters referred to in paragraph (a) to be maintained:
 - (c) specify who may provide training or a qualification:
 - (d) require operators of risk management programmes to document and implement a training programme.
 
+(1A) Supplementary notices may set requirements for assessing the competency of persons undertaking key tasks, including requirements about—
+
+- (a) who must undergo assessments; and
+- (b) the content of assessments, including requirements that the person must meet—
+  - (i) before they are engaged or employed by an operator to carry out a key task; and
+  - (ii) while carrying out a key task; and
+- (c) the timing and frequency of assessments; and
+- (d) how assessments must be carried out; and
+- (e) who may carry out assessments.
+
 (2) The Director-General may approve for 1 or more named persons an alternative training or qualification if it is at least equivalent to the one specified in the supplementary notice.
 
 (3) The Director-General may approve, in regard to 1 or more named persons, the persons’ knowledge and experience as being at least equivalent to the training or qualification set out in the supplementary notice.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 21(1): amended, on 27 August 2026, by [regulation 4(1)](../2026/216-animal-products-amendment-regulations-no-2-2026.md#LMS1647129) of the Animal Products Amendment Regulations (No 2) 2026 (SL 2026/216).
+- Regulation 21(1A): inserted, on 27 August 2026, by [regulation 4(2)](../2026/216-animal-products-amendment-regulations-no-2-2026.md#LMS1647129) of the Animal Products Amendment Regulations (No 2) 2026 (SL 2026/216).
+
+</details>
 
 <a id="LMS521089"></a>
 
@@ -709,6 +726,17 @@ Supplementary notices may set further requirements for validation, which may inc
 
 (2) The operator must notify the Director-General in writing, without unnecessary delay, of any change to the position, or name and position, of the person responsible for the day-to-day management of the programme.
 
+(3) For the purposes of [section 26](../../../act/public/1999/93-animal-products-act-1999.md#DLM34362) of the Act, the operator must notify the Director-General at least once every 3 months of amendments made to the risk management programme that—
+
+- (a) are of such a nature as not to require registration under [section 25](../../../act/public/1999/93-animal-products-act-1999.md#DLM34359) of the Act; and
+- (b) have not been previously notified to the Director-General.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 37(3): inserted, on 27 August 2026, by [regulation 5](../2026/216-animal-products-amendment-regulations-no-2-2026.md#LMS1647130) of the Animal Products Amendment Regulations (No 2) 2026 (SL 2026/216).
+
+</details>
+
 <a id="LMS521112"></a>
 
 #### 38 Operator of risk management programme must report certain information to Director-General
@@ -882,12 +910,19 @@ For the purposes of [regulations 45](#LMS521125) to [48](#LMS521128), supplement
 
 #### 50 Operator must ensure appropriate cleaning and sanitising procedures
 
-(1) The operator of a risk management programme must ensure that cleaning and sanitising procedures are carried out using materials (including maintenance compounds) and equipment in a manner that ensures—
+(1) The operator of a risk management programme must ensure that cleaning and sanitising procedures are carried out in a manner that ensures—
 
 - (a) the suitability of animal material for processing; and
 - (b) the fitness for intended purpose of animal product.
 
-(2) Supplementary notices may, for the purposes of this regulation, specify further requirements relating to cleaning and sanitising procedures, including the materials and equipment used.
+(2) Supplementary notices may, for the purposes of this regulation, specify detailed requirements relating to cleaning and sanitising procedures, including the materials and equipment used.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 50(1): amended, on 27 August 2026, by [regulation 6(1)](../2026/216-animal-products-amendment-regulations-no-2-2026.md#LMS1647132) of the Animal Products Amendment Regulations (No 2) 2026 (SL 2026/216).
+- Regulation 50(2): amended, on 27 August 2026, by [regulation 6(2)](../2026/216-animal-products-amendment-regulations-no-2-2026.md#LMS1647132) of the Animal Products Amendment Regulations (No 2) 2026 (SL 2026/216).
+
+</details>
 
 <a id="LMS521131"></a>
 
@@ -903,7 +938,13 @@ For the purposes of [regulations 45](#LMS521125) to [48](#LMS521128), supplement
 - (a) subclause (1) is not complied with; and
 - (b) the suitability of animal material for processing or the fitness for intended purpose of animal product is adversely affected and it is necessary to cease processing to address those effects.
 
-(3) Supplementary notices may, for the purposes of this regulation, specify further requirements relating to maintaining premises, places, facilities, equipment, and essential services.
+(3) Supplementary notices may, for the purposes of this regulation, specify detailed requirements relating to maintaining premises, places, facilities, equipment, and essential services.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 51(3): amended, on 27 August 2026, by [regulation 7](../2026/216-animal-products-amendment-regulations-no-2-2026.md#LMS1647133) of the Animal Products Amendment Regulations (No 2) 2026 (SL 2026/216).
+
+</details>
 
 <a id="LMS521132"></a>
 
@@ -913,7 +954,13 @@ For the purposes of [regulations 45](#LMS521125) to [48](#LMS521128), supplement
 
 (2) The operator of a risk management programme must cease processing in a situation where maintenance is adversely affecting animal material or animal product, if it is necessary to cease processing to address those effects.
 
-(3) Supplementary notices may, for the purposes of this regulation, specify further requirements relating to maintenance during processing.
+(3) Supplementary notices may, for the purposes of this regulation, specify detailed requirements relating to maintenance during processing.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 52(3): amended, on 27 August 2026, by [regulation 8](../2026/216-animal-products-amendment-regulations-no-2-2026.md#LMS1647134) of the Animal Products Amendment Regulations (No 2) 2026 (SL 2026/216).
+
+</details>
 
 <a id="LMS521133"></a>
 
@@ -938,7 +985,13 @@ For the purposes of [regulations 45](#LMS521125) to [48](#LMS521128), supplement
   - (ii) in particular premises, or a particular place or area; and
   - (iii) for a particular purpose or type of use; and
   - (iv) in relation to particular equipment; and
-- (b) further requirements relating to using, storing, transporting, and handling maintenance compounds.
+- (b) detailed requirements relating to using, storing, transporting, and handling maintenance compounds.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 53(3)(b): amended, on 27 August 2026, by [regulation 9](../2026/216-animal-products-amendment-regulations-no-2-2026.md#LMS1647135) of the Animal Products Amendment Regulations (No 2) 2026 (SL 2026/216).
+
+</details>
 
 <a id="LMS521134"></a>
 
@@ -999,12 +1052,18 @@ For the purposes of [regulations 45](#LMS521125) to [48](#LMS521128), supplement
 
 #### 56 Operator must ensure suitability of animal material, animal product, and other inputs
 
-(1) The operator of a risk management programme must ensure that animal material, animal product, and other inputs that the operator produces or receives from a supplier are suitable for processing.
+(1) The operator of a risk management programme must ensure that animal material, animal product, and other inputs that the operator produces or receives (from a supplier or other person) are suitable for processing.
 
 (2) The operator of a risk management programme must—
 
 - (a) manage risk factors in relation to inputs; and
 - (b) take actions (including application of processing steps) to control those risk factors.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 56(1): amended, on 27 August 2026, by [regulation 10](../2026/216-animal-products-amendment-regulations-no-2-2026.md#LMS1647136) of the Animal Products Amendment Regulations (No 2) 2026 (SL 2026/216).
+
+</details>
 
 <a id="LMS521140"></a>
 
@@ -1042,11 +1101,21 @@ For the purposes of [regulation 58](#LMS521141), supplementary notices may speci
 
 <a id="LMS521142"></a>
 
-#### 60 Exemption from processing requirements
+#### 60 Exemption from supplementary notice requirements
 
-(1) The Director-General may exempt an operator from 1 or more of the requirements of [regulation 56](#LMS521139) or [58](#LMS521141) if satisfied that the resulting risk to human or animal health would be negligible.
+(1) The Director-General may exempt an operator from 1 or more of the requirements specified in a relevant supplementary notice if satisfied that the resulting risk to human or animal health would be negligible.
 
 (2) The exemption may be subject to conditions.
+
+(3) In this regulation, **relevant supplementary notice** means a notice that a provision of this subpart permits to be made.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 60 heading: amended, on 27 August 2026, by [regulation 11(1)](../2026/216-animal-products-amendment-regulations-no-2-2026.md#LMS1647138) of the Animal Products Amendment Regulations (No 2) 2026 (SL 2026/216).
+- Regulation 60(1): amended, on 27 August 2026, by [regulation 11(2)](../2026/216-animal-products-amendment-regulations-no-2-2026.md#LMS1647138) of the Animal Products Amendment Regulations (No 2) 2026 (SL 2026/216).
+- Regulation 60(3): inserted, on 27 August 2026, by [regulation 11(3)](../2026/216-animal-products-amendment-regulations-no-2-2026.md#LMS1647138) of the Animal Products Amendment Regulations (No 2) 2026 (SL 2026/216).
+
+</details>
 
 <a id="LMS551014"></a>
 
@@ -1066,13 +1135,14 @@ The operator of a risk management programme must not process animal material or 
 
 (1A) The operator of a risk management programme who is a chicken producer must also ensure that anything in the environment at the operator’s premises or place is examined, sampled, and tested where necessary to ensure the suitability of the animal material for production.
 
-(2) The Director-General may exempt an operator from 1 or more of the requirements of subclause (1) if the Director-General considers that the risks to animal or human health of doing so are negligible.
+(2) The Director-General may exempt an operator from 1 or more of the requirements set by a relevant supplementary notice (as defined in [regulation 60(3)](#LMS521142)) if the Director-General considers that the risks to animal or human health of doing so are negligible.
 
 (3) The exemption may be subject to conditions.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 62(1A): inserted, on 6 October 2022, by [regulation 8](../2022/252-animal-products-amendment-regulations-2022.md#LMS744530) of the Animal Products Amendment Regulations 2022 (SL 2022/252).
+- Regulation 62(2): replaced, on 27 August 2026, by [regulation 12](../2026/216-animal-products-amendment-regulations-no-2-2026.md#LMS1647139) of the Animal Products Amendment Regulations (No 2) 2026 (SL 2026/216).
 
 </details>
 
@@ -1087,7 +1157,7 @@ The operator of a risk management programme must take corrective action if exami
 
 <a id="LMS541970"></a>
 
-#### 64 Persons examining, etc, must be skilled
+#### 64 Obligations relating to persons examining, sampling, or testing
 
 The operator of a risk management programme must ensure that any person (other than a recognised agency or person) carrying out examination, sampling, or testing—
 
@@ -1097,6 +1167,12 @@ The operator of a risk management programme must ensure that any person (other t
   - (i) the fitness for intended purpose of animal products; or
   - (ii) the suitability of animal material for processing; or
   - (iii) the integrity of samples.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 64 heading: replaced, on 27 August 2026, by [regulation 13](../2026/216-animal-products-amendment-regulations-no-2-2026.md#LMS1647140) of the Animal Products Amendment Regulations (No 2) 2026 (SL 2026/216).
+
+</details>
 
 <a id="LMS521148"></a>
 
@@ -1170,21 +1246,46 @@ Supplementary notices may, for the purposes of [regulation 68](#LMS521154), spec
 - (a) used or traded for that purpose; or
 - (b) a source of contamination of other animal material or animal product.
 
-(2) However, the operator may do the following things if in accordance with their risk management programme and any relevant supplementary notice referred to in [regulation 71](#LMS521159):
+(2) However, an operator may process non-conforming animal material or animal product so that it is fit for its original intended purpose or a different purpose and then use or trade that material or product if—
 
-- (a) process the animal material or animal product so that it is fit for its original intended purpose or a different purpose; and
-- (b) then use or trade it.
+- (a) the operator—
+  - (i) is permitted by a supplementary notice to dispose of or deal with non-conforming animal material or animal product in a way specified in the notice; and
+  - (ii) complies with the procedures specified in their risk management programme for disposing of or dealing with that non-conforming animal material or animal product; or
+- (b) the operator is given consent to do so by—
+  - (i) the Director-General; or
+  - (ii) a recognised agency or recognised person who is authorised by a supplementary notice to give consent in relation to a specified matter.
+
+(3) The Director-General, recognised agency, or recognised person may—
+
+- (a) give consent for a specified period or indefinitely; or
+- (b) impose conditions on the consent.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 70(2): replaced, on 27 August 2026, by [regulation 14](../2026/216-animal-products-amendment-regulations-no-2-2026.md#LMS1647141) of the Animal Products Amendment Regulations (No 2) 2026 (SL 2026/216).
+- Regulation 70(3): inserted, on 27 August 2026, by [regulation 14](../2026/216-animal-products-amendment-regulations-no-2-2026.md#LMS1647141) of the Animal Products Amendment Regulations (No 2) 2026 (SL 2026/216).
+
+</details>
 
 <a id="LMS521159"></a>
 
-#### 71 Notices about non-conforming product
+#### 71 Notices about non-conforming animal material or animal product
 
-Supplementary notices may, for the purposes of [regulation 70](#LMS521158), specify requirements relating to disposing of or dealing with non-conforming animal material or animal product, or animal material or product suspected to be non-conforming, including—
+Supplementary notices may, for the purposes of [regulation 70](#LMS521158), specify—
 
-- (a) corrective actions relating to non-conforming animal material or animal product; and
-- (b) requiring the written consent of the Director-General (which may be subject to conditions) or a recognised agency or recognised person before disposal of or dealing with non-conforming animal material or animal product; and
-- (c) identification requirements for non-conforming animal material or animal product; and
-- (d) requirements or procedures for processing, such as when, where, and how reprocessing may be carried out.
+- (a) requirements relating to disposing of or dealing with animal material or animal product that is, or is suspected to be, non-conforming; and
+- (b) permitted ways of disposing of or dealing with non-conforming animal material or animal product; and
+- (c) corrective actions relating to non-conforming animal material or animal product; and
+- (d) the process for obtaining consent; and
+- (e) matters for which a recognised agency or recognised person may give consent; and
+- (f) identification requirements for non-conforming animal material or animal product; and
+- (g) requirements or procedures for processing, such as when, where, and how reprocessing may be carried out.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 71: replaced, on 27 August 2026, by [regulation 15](../2026/216-animal-products-amendment-regulations-no-2-2026.md#LMS1647143) of the Animal Products Amendment Regulations (No 2) 2026 (SL 2026/216).
+
+</details>
 
 <a id="LMS768416"></a>
 
@@ -1316,10 +1417,16 @@ An evaluation of a risk management programme or a significant amendment to a ris
 
 (2) The report must—
 
-- (a) state whether the evaluator has determined that the programme is valid in terms of [sections 12](../../../act/public/1999/93-animal-products-act-1999.md#DLM34310) and [17](../../../act/public/1999/93-animal-products-act-1999.md#DLM34328) of the Act; and
+- (a) state whether the evaluator has assessed the validity of the programme in terms of [sections 12](../../../act/public/1999/93-animal-products-act-1999.md#DLM34310) and [17](../../../act/public/1999/93-animal-products-act-1999.md#DLM34328) of the Act; and
 - (b) specify any conditions that the evaluator recommends should be imposed on, amended, or removed from the registration of the programme or any significant amendment; and
 - (c) state whether the operator has validation information under [regulation 34(1)](#LMS521107) or a validation protocol under [regulation 34(2)](#LMS521107); and
 - (d) contain any information specified by supplementary notice.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 75(2)(a): replaced, on 27 August 2026, by [regulation 16](../2026/216-animal-products-amendment-regulations-no-2-2026.md#LMS1647145) of the Animal Products Amendment Regulations (No 2) 2026 (SL 2026/216).
+
+</details>
 
 <a id="LMS551016"></a>
 
@@ -1335,11 +1442,17 @@ This subpart applies to the evaluation of a risk management programme for the pu
 
 #### 77 Evaluation for registration of risk management programme
 
-(1) An evaluator must assess a risk management programme to determine whether the programme is valid in terms of [sections 12](../../../act/public/1999/93-animal-products-act-1999.md#DLM34310) and [17](../../../act/public/1999/93-animal-products-act-1999.md#DLM34328) of the Act.
+(1) An evaluator must assess a risk management programme to assess whether the programme is valid in terms of [sections 12](../../../act/public/1999/93-animal-products-act-1999.md#DLM34310) and [17](../../../act/public/1999/93-animal-products-act-1999.md#DLM34328) of the Act.
 
 (2) The evaluator may request that the operator provide any information about the animal product business that the evaluator reasonably requires to carry out the evaluation.
 
 (3) An evaluator must obtain supporting reports and assistance from a technical expert or other evaluator for any aspect of the risk management programme evaluation that is outside their area of expertise.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 77(1): amended, on 27 August 2026, by [regulation 17](../2026/216-animal-products-amendment-regulations-no-2-2026.md#LMS1647146) of the Animal Products Amendment Regulations (No 2) 2026 (SL 2026/216).
+
+</details>
 
 <a id="LMS551032"></a>
 
@@ -1393,13 +1506,19 @@ This subpart applies to the evaluation of a significant amendment to a risk mana
 
 #### 81 Evaluation of significant amendment to risk management programme
 
-(1) An evaluator must assess the significant amendment to the risk management programme to determine whether it is valid in terms of [sections 12](../../../act/public/1999/93-animal-products-act-1999.md#DLM34310) and [17](../../../act/public/1999/93-animal-products-act-1999.md#DLM34328) of the Act.
+(1) An evaluator must assess the significant amendment to the risk management programme to assess whether it is valid in terms of [sections 12](../../../act/public/1999/93-animal-products-act-1999.md#DLM34310) and [17](../../../act/public/1999/93-animal-products-act-1999.md#DLM34328) of the Act.
 
 (2) The evaluator may request that the operator provide any information about the animal product business that the evaluator reasonably requires to carry out the evaluation.
 
 (3) The evaluator must obtain supporting reports and assistance from a technical expert or other evaluator for any aspect of the risk management programme evaluation that is outside their area of expertise.
 
 (4) Supplementary notices may, for the purposes of this regulation, specify details of how an evaluation must be carried out for a significant amendment to a risk management programme.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 81(1): amended, on 27 August 2026, by [regulation 18](../2026/216-animal-products-amendment-regulations-no-2-2026.md#LMS1647147) of the Animal Products Amendment Regulations (No 2) 2026 (SL 2026/216).
+
+</details>
 
 <a id="LMS521204"></a>
 
@@ -1454,6 +1573,14 @@ A verifier must not verify a risk management programme that they previously eval
 
 (5) The timing for the beginning of verification after the initial verification of a business must be calculated from the date on which the initial verification begins.
 
+(6) Supplementary notices may specify detailed requirements for the purposes of this regulation, including requirements regulating movement between verification frequencies.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 85(6): inserted, on 27 August 2026, by [regulation 19](../2026/216-animal-products-amendment-regulations-no-2-2026.md#LMS1647149) of the Animal Products Amendment Regulations (No 2) 2026 (SL 2026/216).
+
+</details>
+
 <a id="LMS521177"></a>
 
 #### 86 Setting verification frequency
@@ -1484,9 +1611,17 @@ The Director-General may, in respect of a particular animal product business tha
 
 <a id="LMS521179"></a>
 
-#### 88 Varying verification dates
+#### 88 Verification time frame may be varied
 
-The Director-General may, in respect of a particular animal product business that is subject to verification, vary the time frame for verification calculated by reference to the verification frequencies specified in the supplementary notice referred to in [regulation 85(2)](#LMS521176) if matters outside the business’s control mean that the verifier or verifying agency has not been able to carry out verification within the calculated time frame.
+(1) The Director-General may vary the time frame for verification of a particular animal product business if matters outside the business’s control mean that verification has not been or will not be carried out within the time frame.
+
+(2) In subclause (1), the **time frame for verification** means the time frame calculated by reference to the applicable verification frequencies specified in a supplementary notice.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 88: replaced, on 27 August 2026, by [regulation 20](../2026/216-animal-products-amendment-regulations-no-2-2026.md#LMS1647152) of the Animal Products Amendment Regulations (No 2) 2026 (SL 2026/216).
+
+</details>
 
 ### Unscheduled verifications
 
@@ -1494,9 +1629,9 @@ The Director-General may, in respect of a particular animal product business tha
 
 #### 89 Unscheduled verification
 
-(1) The Director-General may require a verifier or verifying agency to carry out an unscheduled verification of an animal product business that is subject to verification if the Director-General considers there are issues with the fitness for intended purpose of animal material or animal product or there are risks to facilitating access to overseas markets.
+(1) The Director-General may require a verifier or verifying agency to carry out an unscheduled verification of an animal product business that is subject to verification if the Director-General reasonably suspects there are issues with the fitness for intended purpose of animal material or animal product or there are risks to facilitating access to overseas markets.
 
-(2) The Director-General may require an unscheduled verification referred to in subclause (1) because of 1 or more of the following:
+(2) The Director-General may take account of any of the following matters when making a decision under subclause (1):
 
 - (a) any recall of animal material or animal product carried out by the animal product business:
 - (b) any contamination, or suspected contamination, of animal material or animal product by any hazard:
@@ -1513,11 +1648,19 @@ The Director-General may, in respect of a particular animal product business tha
 
 (4) The verifier or verifying agency must—
 
-- (a) give notice to the business as specified in subclause (3)(c) and any supplementary notice; and
+- (a) give notice of any unscheduled verification to the animal products business in accordance with subclause (3)(c) and any supplementary notice; and
 - (b) carry out a verification of the animal product business—
   - (i) as soon as practicable after receiving the Director-General’s advice; or
   - (ii) within the time frame (if any) specified by the Director-General; and
 - (c) comply with any detailed requirements in the supplementary notice in relation to unscheduled verification.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 89(1): amended, on 27 August 2026, by [regulation 21(1)](../2026/216-animal-products-amendment-regulations-no-2-2026.md#LMS1647153) of the Animal Products Amendment Regulations (No 2) 2026 (SL 2026/216).
+- Regulation 89(2): amended, on 27 August 2026, by [regulation 21(2)](../2026/216-animal-products-amendment-regulations-no-2-2026.md#LMS1647153) of the Animal Products Amendment Regulations (No 2) 2026 (SL 2026/216).
+- Regulation 89(4)(a): replaced, on 27 August 2026, by [regulation 21(3)](../2026/216-animal-products-amendment-regulations-no-2-2026.md#LMS1647153) of the Animal Products Amendment Regulations (No 2) 2026 (SL 2026/216).
+
+</details>
 
 ### Multi-business verification
 
@@ -1525,7 +1668,7 @@ The Director-General may, in respect of a particular animal product business tha
 
 #### 90 Verification of multi-business risk management programme
 
-(1) Verification of a multi-business risk management programme must be carried out in relation to the proportion of businesses subject to the programme that are required to be verified on each occasion and any other matters as specified in the supplementary notice referred to in [regulation 85(2)](#LMS521176).
+(1) Verification of a multi-business risk management programme must be carried out in relation to the proportion of businesses subject to the programme that are required to be verified on each occasion and any other matters as specified in the supplementary notice referred to in [regulation 85](#LMS521176).
 
 (2) For the purposes of any subsequent verification of a multi-business risk management programme,—
 
@@ -1534,18 +1677,33 @@ The Director-General may, in respect of a particular animal product business tha
 
 (3) The Director-General may, in respect of a particular multi-business risk management programme, decide which businesses must be verified generally or on any particular occasion and may vary the proportion of businesses that must be verified generally or on any particular occasion from that specified in the supplementary notice.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 90(1): amended, on 27 August 2026, by [regulation 22](../2026/216-animal-products-amendment-regulations-no-2-2026.md#LMS1647154) of the Animal Products Amendment Regulations (No 2) 2026 (SL 2026/216).
+
+</details>
+
 <a id="LMS551039"></a>
 
 #### 91 Verification of multi-site risk management programme
 
-(1) Verification of a multi-site business risk management programme must be carried out in relation to the proportion of sites required to be verified on each occasion and any other matters specified in a supplementary notice.
+(1) Verification of a multi-site risk management programme must be carried out in relation to the proportion of sites required to be verified on each occasion and any other matters specified in a supplementary notice referred to in [regulation 85](#LMS521176).
 
-(2) For the purposes of any subsequent verification of a multi-site business risk management programme,—
+(2) For the purposes of any subsequent verification of a multi-site risk management programme,—
 
 - (a) the verifier or verifying agency may treat the verification outcome of 1 or more sites as applying to all sites that are subject to the programme; and
 - (b) the verifier or verifying agency may have a different verification scope for each site.
 
-(3) The Director-General may, in respect of a particular multi-site business risk management programme, decide which sites must be verified generally or on any particular occasion and may vary the proportion of sites that must be verified generally or on any particular occasion from that specified in the supplementary notice.
+(3) The Director-General may, in respect of a particular multi-site risk management programme, decide which sites must be verified generally or on any particular occasion and may vary the proportion of sites that must be verified generally or on any particular occasion from that specified in the supplementary notice.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 91(1): amended, on 27 August 2026, by [regulation 23(1)](../2026/216-animal-products-amendment-regulations-no-2-2026.md#LMS1647155) of the Animal Products Amendment Regulations (No 2) 2026 (SL 2026/216).
+- Regulation 91(1): amended, on 27 August 2026, by [regulation 23(2)](../2026/216-animal-products-amendment-regulations-no-2-2026.md#LMS1647155) of the Animal Products Amendment Regulations (No 2) 2026 (SL 2026/216).
+- Regulation 91(2): amended, on 27 August 2026, by [regulation 23(1)](../2026/216-animal-products-amendment-regulations-no-2-2026.md#LMS1647155) of the Animal Products Amendment Regulations (No 2) 2026 (SL 2026/216).
+- Regulation 91(3): amended, on 27 August 2026, by [regulation 23(1)](../2026/216-animal-products-amendment-regulations-no-2-2026.md#LMS1647155) of the Animal Products Amendment Regulations (No 2) 2026 (SL 2026/216).
+
+</details>
 
 <a id="LMS521196"></a>
 
@@ -1725,7 +1883,13 @@ This Part applies to—
 
 (3) The operator must ensure that the information required under subclause (1) is also sufficient to allow an effective recall to be carried out.
 
-(4) Supplementary notices may specify details of further matters required in traceability procedures.
+(4) Supplementary notices may specify detailed requirements relating to traceability procedures.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 103(4): replaced, on 27 August 2026, by [regulation 24](../2026/216-animal-products-amendment-regulations-no-2-2026.md#LMS1647157) of the Animal Products Amendment Regulations (No 2) 2026 (SL 2026/216).
+
+</details>
 
 ### Providing traceability information
 
@@ -1756,7 +1920,13 @@ When requested to do so by the Director-General or an animal product officer, an
   - (iii) comply with any requirements in supplementary notices; and
 - (b) recall animal material and animal product in accordance with those procedures.
 
-(2) Supplementary notices may specify further matters required in recall procedures.
+(2) Supplementary notices may specify detailed requirements relating to recall procedures.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 105(2): replaced, on 27 August 2026, by [regulation 25](../2026/216-animal-products-amendment-regulations-no-2-2026.md#LMS1647158) of the Animal Products Amendment Regulations (No 2) 2026 (SL 2026/216).
+
+</details>
 
 ### Details of recall to be provided to Director-General
 
@@ -1766,13 +1936,19 @@ When requested to do so by the Director-General or an animal product officer, an
 
 (1) If an operator that this Part applies to decides to recall animal material or animal product, the operator must notify the Director-General or an animal product officer as soon as practicable, but no later than 24 hours after making the decision.
 
-(2) The operator must also provide the Director-General or animal product officer with the following details within 24 hours after the recall:
+(2) The operator must also provide the Director-General or animal product officer with the following details within 24 hours after making the recall decision:
 
 - (a) the animal material or animal product affected by the recall:
 - (b) the reason for the recall:
 - (c) any information required by a supplementary notice.
 
 (3) The operator must provide the information required under subclause (2) in a readily accessible format.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 106(2): replaced, on 27 August 2026, by [regulation 26](../2026/216-animal-products-amendment-regulations-no-2-2026.md#LMS1647159) of the Animal Products Amendment Regulations (No 2) 2026 (SL 2026/216).
+
+</details>
 
 ### Simulated recall
 
@@ -1796,10 +1972,19 @@ When requested to do so by the Director-General or an animal product officer, an
 
 #### 108 Frequency of simulated recall
 
-An operator that this Part applies to must carry out a simulated recall referred to in [regulation 107](#LMS552273) at least every 12 months—
+(1) An operator that this Part applies to must, unless a supplementary notice specifies a more frequent interval, carry out a simulated recall referred to in [regulation 107](#LMS552273) at least every 12 months—
 
 - (a) after a simulated recall; or
 - (b) after a genuine recall, if the recall demonstrated the traceability and recall procedures to be effective.
+
+(2) Supplementary notices may specify the frequency of a simulated recall that must be carried out by the operator.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 108(1): amended, on 27 August 2026, by [regulation 27(1)](../2026/216-animal-products-amendment-regulations-no-2-2026.md#LMS1647160) of the Animal Products Amendment Regulations (No 2) 2026 (SL 2026/216).
+- Regulation 108(2): inserted, on 27 August 2026, by [regulation 27(2)](../2026/216-animal-products-amendment-regulations-no-2-2026.md#LMS1647160) of the Animal Products Amendment Regulations (No 2) 2026 (SL 2026/216).
+
+</details>
 
 <a id="LMS521239"></a>
 
@@ -1866,9 +2051,15 @@ A hunter, supplier, or other person in charge of game estate animal material—
 
 - (a) comply with any procedures specified in a supplementary notice to ensure that farmed animals are in a generally healthy condition for presentation for processing; and
 - (b) present the animals in a generally healthy condition; and
-- (c) comply with any further detailed requirements related to supply of farmed animals for primary processing specified in a supplementary notice.
+- (c) comply with any detailed requirements in a supplementary notice relating to the supply of farmed animals for primary processing.
 
 (2) In this regulation, **generally healthy** means that an animal appears outwardly healthy and the supplier or other person in charge has no reason to suspect that the animal is or was moribund or infected with disease that would make the animal unsuitable for processing.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 113(1)(c): replaced, on 27 August 2026, by [regulation 28](../2026/216-animal-products-amendment-regulations-no-2-2026.md#LMS1647162) of the Animal Products Amendment Regulations (No 2) 2026 (SL 2026/216).
+
+</details>
 
 <a id="LMS521224"></a>
 
@@ -1877,7 +2068,13 @@ A hunter, supplier, or other person in charge of game estate animal material—
 A supplier or other person in charge of farmed mammals or farmed birds for primary processing for human or animal consumption must—
 
 - (a) present the mammals or birds live; and
-- (b) comply with any further detailed requirements related to supply of farmed mammals and farmed birds specified in a supplementary notice.
+- (b) comply with any detailed requirements in a supplementary notice relating to the supply of farmed mammals and farmed birds.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 114(b): replaced, on 27 August 2026, by [regulation 29](../2026/216-animal-products-amendment-regulations-no-2-2026.md#LMS1647163) of the Animal Products Amendment Regulations (No 2) 2026 (SL 2026/216).
+
+</details>
 
 <a id="LMS551072"></a>
 
@@ -1885,7 +2082,13 @@ A supplier or other person in charge of farmed mammals or farmed birds for prima
 
 (1) A supplier or other person in charge of animals or animal material must not supply animal material derived from an animal imported live into New Zealand for slaughter unless the Director-General gives approval under [regulation 120](#LMS521228).
 
-(2) A supplier or other person in charge must comply with any further detailed requirements, related to supply of animal material from animals imported live, specified in a supplementary notice.
+(2) A supplier or other person in charge must comply with any detailed requirements specified in a supplementary notice about the supply of animal material from animals imported live.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 115(2): replaced, on 27 August 2026, by [regulation 30](../2026/216-animal-products-amendment-regulations-no-2-2026.md#LMS1647164) of the Animal Products Amendment Regulations (No 2) 2026 (SL 2026/216).
+
+</details>
 
 <a id="LMS521225"></a>
 
@@ -1908,9 +2111,20 @@ A hunter must ensure that any animal material they supply to a primary processor
 
 #### 118 Supply of animal material used in experiments, trials, or research
 
-(1) A supplier or other person in charge of animal material must not present it for primary processing if the animal material has been used in experiments, trials, or research, unless approval is given under [regulation 120](#LMS521228).
+(1) A supplier or other person in charge of animal material must not present the animal material for primary processing if—
 
-(2) A supplier or other person in charge must also comply with any further detailed requirements, related to supply of animal material used in experiments, trials, or research, specified in a supplementary notice.
+- (a) it has been used in experiments, trials, or research; and
+- (b) that use is likely to adversely affect the suitability of the animal material for processing.
+
+(2) However, subclause (1) is subject to [regulation 120](#LMS521228).
+
+(3) A supplier or other person in charge must also comply with any detailed requirements in a supplementary notice relating to the supply of animal material used in experiments, trials, or research.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 118: replaced, on 27 August 2026, by [regulation 31](../2026/216-animal-products-amendment-regulations-no-2-2026.md#LMS1647166) of the Animal Products Amendment Regulations (No 2) 2026 (SL 2026/216).
+
+</details>
 
 <a id="LMS521227"></a>
 
@@ -2149,7 +2363,13 @@ The operator of an animal material depot must ensure that any packaging used for
 The operator of an animal material depot that stores animal material from mammals that are wild, are from a game estate, or were farmed but have gone feral must—
 
 - (a) provide a calibrated measuring device to monitor the operating temperature of the animal material depot at the warmest point within the depot; and
-- (b) comply with any further detailed requirements, related to calibrated temperature measuring devices and monitoring of temperatures, specified in a supplementary notice.
+- (b) comply with any detailed requirements specified in a supplementary notice relating to calibrated temperature measuring devices and monitoring of temperatures.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 135(b): replaced, on 27 August 2026, by [regulation 32](../2026/216-animal-products-amendment-regulations-no-2-2026.md#LMS1647168) of the Animal Products Amendment Regulations (No 2) 2026 (SL 2026/216).
+
+</details>
 
 <a id="LMS521249"></a>
 
@@ -2278,13 +2498,20 @@ This subpart applies to any dairy processor except to the extent that the dairy 
 
 (1) A dairy processor must ensure that dairy product is wholesome and free from hazard.
 
-(2) Supplementary notices may specify requirements for dairy material or dairy product, including—
+(2) Supplementary notices may specify detailed requirements for dairy material or dairy product, including—
 
 - (a) their risk factors; and
 - (b) how hazards and risk factors must be controlled; and
 - (c) acceptable or unacceptable levels of hazards, contaminants, or substances.
 
-(3) The dairy processor must meet any further requirements specified in a supplementary notice for the purpose of this regulation.
+(3) The dairy processor must meet any requirements specified in a supplementary notice for the purpose of this regulation.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 147(2): amended, on 27 August 2026, by [regulation 33(1)](../2026/216-animal-products-amendment-regulations-no-2-2026.md#LMS1647169) of the Animal Products Amendment Regulations (No 2) 2026 (SL 2026/216).
+- Regulation 147(3): amended, on 27 August 2026, by [regulation 33(2)](../2026/216-animal-products-amendment-regulations-no-2-2026.md#LMS1647169) of the Animal Products Amendment Regulations (No 2) 2026 (SL 2026/216).
+
+</details>
 
 <a id="LMS521269"></a>
 
@@ -2295,15 +2522,97 @@ This subpart applies to any dairy processor except to the extent that the dairy 
 - (a) dairy material is suitable for processing; and
 - (b) dairy products are fit for their intended purpose.
 
-(2) The dairy processor must meet any further requirements relating to premises, places, facilities, equipment, or essential services that are specified in a supplementary notice for the purposes of this regulation.
+(2) The dairy processor must meet any requirements relating to premises, places, facilities, equipment, or essential services that are specified in a supplementary notice for the purposes of this regulation.
 
-(3) Supplementary notices may specify further requirements relating to premises, places, facilities, equipment, or essential services for the purposes of this regulation.
+(3) Supplementary notices may specify detailed requirements relating to premises, places, facilities, equipment, or essential services for the purposes of this regulation.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 148(2): amended, on 27 August 2026, by [regulation 34(1)](../2026/216-animal-products-amendment-regulations-no-2-2026.md#LMS1647170) of the Animal Products Amendment Regulations (No 2) 2026 (SL 2026/216).
+- Regulation 148(3): amended, on 27 August 2026, by [regulation 34(2)](../2026/216-animal-products-amendment-regulations-no-2-2026.md#LMS1647170) of the Animal Products Amendment Regulations (No 2) 2026 (SL 2026/216).
+
+</details>
+
+<a id="LMS1662756"></a>
+
+#### 148A Obligations relating to measuring equipment and monitoring equipment
+
+A dairy processor must ensure that measuring equipment or monitoring equipment used for critical measurements—
+
+- (a) is appropriate for the activity to be carried out; and
+- (b) is accurate; and
+- (c) where appropriate, is uniquely identifiable; and
+- (d) where necessary, is managed to prevent unauthorised adjustments; and
+- (e) is calibrated; and
+- (f) functions as intended.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 148A: inserted, on 27 August 2026, by [regulation 35](../2026/216-animal-products-amendment-regulations-no-2-2026.md#LMS1647174) of the Animal Products Amendment Regulations (No 2) 2026 (SL 2026/216).
+
+</details>
+
+<a id="LMS1662836"></a>
+
+#### 148B Cleaning and sanitising must be carried out to suitable standard
+
+(1) A dairy processor must ensure that cleaning and sanitising are carried out in a manner that ensures—
+
+- (a) the suitability of animal material for processing; and
+- (b) the fitness for intended purpose of animal product.
+
+(2) Supplementary notices may specify detailed requirements relating to cleaning and sanitising procedures, including the materials and equipment to be used.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 148B: inserted, on 27 August 2026, by [regulation 35](../2026/216-animal-products-amendment-regulations-no-2-2026.md#LMS1647174) of the Animal Products Amendment Regulations (No 2) 2026 (SL 2026/216).
+
+</details>
+
+<a id="LMS1662837"></a>
+
+#### 148C Use of maintenance compounds
+
+(1) A dairy processor must use, store, transport, and handle maintenance compounds in a manner that ensures—
+
+- (a) the suitability of animal material for processing; or
+- (b) the fitness for intended purpose of animal product.
+
+(2) A dairy processor who uses maintenance compounds must ensure that the maintenance compounds—
+
+- (a) are appropriate to the task; and
+- (b) will not cause contamination of animal material or animal product, including contamination—
+  - (i) by a maintenance compound itself; or
+  - (ii) by a substance that may result from the breakdown of materials (for example, equipment components) that a maintenance compound may come into contact with.
+
+(3) Supplementary notices may—
+
+- (a) specify when a maintenance compound approved by the Director-General under [regulation 247](#LMS521387) must be used—
+  - (i) by a particular type of animal product business; and
+  - (ii) in particular premises, or a particular place or area; and
+  - (iii) for a particular purpose or type of use; and
+  - (iv) in relation to particular equipment; and
+- (b) set out detailed requirements relating to using, storing, transporting, and handling maintenance compounds.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 148C: inserted, on 27 August 2026, by [regulation 35](../2026/216-animal-products-amendment-regulations-no-2-2026.md#LMS1647174) of the Animal Products Amendment Regulations (No 2) 2026 (SL 2026/216).
+
+</details>
 
 <a id="LMS581045"></a>
 
 #### 149 Dairy processor requirements for maintaining and operating premises, places, facilities, equipment, and essential services
 
-A dairy processor must ensure that premises, places, facilities, equipment, and essential services are maintained and operated in a manner that minimises and manages the exposure of dairy material, dairy product, or inputs to risk factors.
+(1) A dairy processor must ensure that premises, places, facilities, equipment, and essential services are maintained and operated in a manner that minimises and manages the exposure of dairy material, dairy product, or inputs to risk factors.
+
+(2) Supplementary notices may specify detailed requirements relating to maintaining and operating premises, places, facilities, equipment, and essential services for the purpose of subclause (1).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 149(2): inserted, on 27 August 2026, by [regulation 36](../2026/216-animal-products-amendment-regulations-no-2-2026.md#LMS1647175) of the Animal Products Amendment Regulations (No 2) 2026 (SL 2026/216).
+
+</details>
 
 <a id="LMS521270"></a>
 
@@ -2319,15 +2628,23 @@ A dairy processor must ensure that premises, places, facilities, equipment, and 
 
 #### 151 Dairy material and product transport requirements
 
-(1) A dairy processor must ensure that dairy material and dairy product are transported in a manner that ensures that—
+(1) A dairy processor must ensure that dairy material and dairy product are transported and delivered in a manner that ensures that—
 
 - (a) it remains fit for its intended purpose; and
 - (b) risk factors associated with transport and delivery are managed; and
 - (c) contamination or deterioration of dairy material or dairy product is minimised.
 
-(2) A dairy processor must meet any further requirements relating to the transport and delivery of dairy material and dairy product specified in a supplementary notice.
+(2) A dairy processor must meet any requirements relating to the transport and delivery of dairy material and dairy product specified in a supplementary notice.
 
-(3) Supplementary notices may specify further transport and delivery requirements relating to the transport and delivery of dairy material and dairy product for the purposes of this regulation.
+(3) Supplementary notices may specify detailed requirements relating to the transport and delivery of dairy material and dairy product for the purposes of this regulation.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 151(1): amended, on 27 August 2026, by [regulation 37(1)](../2026/216-animal-products-amendment-regulations-no-2-2026.md#LMS1647176) of the Animal Products Amendment Regulations (No 2) 2026 (SL 2026/216).
+- Regulation 151(2): amended, on 27 August 2026, by [regulation 37(2)](../2026/216-animal-products-amendment-regulations-no-2-2026.md#LMS1647176) of the Animal Products Amendment Regulations (No 2) 2026 (SL 2026/216).
+- Regulation 151(3): amended, on 27 August 2026, by [regulation 37(3)](../2026/216-animal-products-amendment-regulations-no-2-2026.md#LMS1647176) of the Animal Products Amendment Regulations (No 2) 2026 (SL 2026/216).
+
+</details>
 
 <a id="LMS521279"></a>
 
@@ -3028,13 +3345,24 @@ SR 2004/396 [r 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 (1) This Part applies to the following:
 
 - (a) the recognition of agencies under [section 101](../../../act/public/1999/93-animal-products-act-1999.md#DLM4715467) of the Act:
-- (b) the recognition of natural persons under [section 103](../../../act/public/1999/93-animal-products-act-1999.md#DLM4715469) of the Act.
+- (b) the recognition of natural persons under [section 103](../../../act/public/1999/93-animal-products-act-1999.md#DLM4715469) of the Act:
+- (c) the recognition of agencies under [section 102](../../../act/public/1999/93-animal-products-act-1999.md#DLM4715468) of the Act:
+- (d) the recognition of natural persons under [section 104](../../../act/public/1999/93-animal-products-act-1999.md#DLM4715470) of the Act, but only if they are also engaged or employed by agencies recognised under [section 102](../../../act/public/1999/93-animal-products-act-1999.md#DLM4715468) of the Act.
 
 (2) This Part does not apply to the following:
 
-- (a) the recognition of agencies under [section 102](../../../act/public/1999/93-animal-products-act-1999.md#DLM4715468) of the Act:
-- (b) the recognition of natural persons under [section 104](../../../act/public/1999/93-animal-products-act-1999.md#DLM4715470) of the Act:
+- (a) the recognition of laboratories under [section 102](../../../act/public/1999/93-animal-products-act-1999.md#DLM4715468) of the Act:
+- (b) the recognition of natural persons under [section 104](../../../act/public/1999/93-animal-products-act-1999.md#DLM4715470) of the Act, except as provided by subclause (1)(d):
 - (c) the recognition of classes of natural persons under [section 105](../../../act/public/1999/93-animal-products-act-1999.md#DLM4715471) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 188(1)(c): inserted, on 27 August 2026, by [regulation 60(1)](../2026/216-animal-products-amendment-regulations-no-2-2026.md#LMS1647217) of the Animal Products Amendment Regulations (No 2) 2026 (SL 2026/216).
+- Regulation 188(1)(d): inserted, on 27 August 2026, by [regulation 60(1)](../2026/216-animal-products-amendment-regulations-no-2-2026.md#LMS1647217) of the Animal Products Amendment Regulations (No 2) 2026 (SL 2026/216).
+- Regulation 188(2)(a): replaced, on 27 August 2026, by [regulation 60(2)](../2026/216-animal-products-amendment-regulations-no-2-2026.md#LMS1647217) of the Animal Products Amendment Regulations (No 2) 2026 (SL 2026/216).
+- Regulation 188(2)(b): amended, on 27 August 2026, by [regulation 60(3)](../2026/216-animal-products-amendment-regulations-no-2-2026.md#LMS1647217) of the Animal Products Amendment Regulations (No 2) 2026 (SL 2026/216).
+
+</details>
 
 <a id="LMS521338"></a>
 
@@ -3192,20 +3520,37 @@ For the purpose of maintaining recognition, a recognised agency must—
 
 (4) The Director-General may require an assessment under subclause (2) to be carried out by a date and with any frequency and in any manner specified by the Director-General.
 
+(5) If an assessment under subclause (1) or (2) is to be carried out by a body or person specified by the Director-General, the Director-General may—
+
+- (a) require them to provide a report of the assessment to the Director-General; and
+- (b) specify details of what the report must cover.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 198(5): inserted, on 27 August 2026, by [regulation 61](../2026/216-animal-products-amendment-regulations-no-2-2026.md#LMS1647218) of the Animal Products Amendment Regulations (No 2) 2026 (SL 2026/216).
+
+</details>
+
 <a id="LMS521352"></a>
 
-#### 199 Assessment reports for recognised agency
+#### 199 Accreditation assessment reports
 
-(1) A recognised agency must provide assessment reports to the Director-General—
+(1) A recognised agency that is required by these regulations to hold accreditation with an accreditation body must provide the Director-General with accreditation assessment reports produced by that body—
 
-- (a) when requested by the Director-General; or
-- (b) in accordance with, and with the frequency specified in, a supplementary notice.
+- (a) when requested by the Director-General; and
+- (b) in accordance with any requirements specified in a supplementary notice.
 
-(2) Supplementary notices may, for the purposes of this regulation, specify—
+(2) Supplementary notices may specify—
 
-- (a) the types of reports to be provided; and
-- (b) the frequency of providing the reports; and
-- (c) the circumstances in which reports are required.
+- (a) the types of accreditation assessment reports to be provided; and
+- (b) the circumstances in which the reports are required; and
+- (c) the frequency at which the reports are to be provided.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 199: replaced, on 27 August 2026, by [regulation 62](../2026/216-animal-products-amendment-regulations-no-2-2026.md#LMS1647220) of the Animal Products Amendment Regulations (No 2) 2026 (SL 2026/216).
+
+</details>
 
 ### Recognised laboratories
 
@@ -3240,10 +3585,18 @@ The Director-General may recognise a person as a recognised laboratory even if t
 - (a) is satisfied that the application for recognition relates to the function and activity of carrying out a specific test; and
 - (b) has confidence in the integrity of the laboratory’s processes; and
 - (c) is satisfied that the laboratory can demonstrate the competence of its systems and staff, and the reliability of test results; and
-- (d) is satisfied that no laboratory is recognised in relation to carrying out the test and at least 1 of the following circumstances exists:
-  - (i) there is an urgent need for the particular test to be carried out:
-  - (ii) given the nature of the test, there is limited commercial value in providing the test:
-  - (iii) the laboratory holds accreditation with a scope that includes another test of a similar discipline to the discipline required for carrying out the test.
+- (d) is satisfied that—
+  - (i) there is an urgent need for a large number of the tests to be carried out within a limited time frame; or
+  - (ii) no laboratory is recognised in relation to carrying out the test and one of the following circumstances applies:
+    - (A) there is an urgent need for that test to be carried out; or
+    - (B) given the nature of the test, there is limited commercial value in providing the test; or
+    - (C) the laboratory holds accreditation with a scope that includes another test of a discipline similar to the discipline required for carrying out the test.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 201(d): replaced, on 27 August 2026, by [regulation 63](../2026/216-animal-products-amendment-regulations-no-2-2026.md#LMS1647221) of the Animal Products Amendment Regulations (No 2) 2026 (SL 2026/216).
+
+</details>
 
 <a id="LMS521332"></a>
 
@@ -3285,8 +3638,8 @@ The Director-General may approve a particular recognised laboratory to contract 
 
 (2) A recognised laboratory must report to the Director-General—
 
-- (a) at least 5 working days before the event,—
-  - (i) any planned temporary closure; or
+- (a) at least 5 working days before—
+  - (i) any planned closure of the laboratory (for whatever reason) that is for a period of 3 months or less; or
   - (ii) any change to its legal ownership; and
 - (b) within 30 days after a proposed change in its directorship, management, or control; and
 - (c) within 1 working day from the time non-compliance is identified,—
@@ -3294,6 +3647,12 @@ The Director-General may approve a particular recognised laboratory to contract 
   - (ii) any information in relation to the non-compliance.
 
 (3) A recognised laboratory must comply with any reporting requirements for recognised laboratories as specified in a supplementary notice.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 206(2)(a): replaced, on 27 August 2026, by [regulation 64](../2026/216-animal-products-amendment-regulations-no-2-2026.md#LMS1647222) of the Animal Products Amendment Regulations (No 2) 2026 (SL 2026/216).
+
+</details>
 
 <a id="LMS521350"></a>
 
@@ -3328,9 +3687,25 @@ This subpart sets out requirements for the recognition and maintenance of recogn
 - (c) assessments for different circumstances and types of functions and activities:
 - (d) any other matters relating to the form and content of the assessment.
 
-(4) A natural person must meet any qualification or competency requirements relevant to the person’s functions and activities, and any specific requirements, including qualifications and competencies as specified in a supplementary notice.
+(4) A natural person must meet any qualification or competency requirements or undergo any training programme relevant to the person’s functions and activities, including—
+
+- (a) qualifications or competencies specified in a supplementary notice; and
+- (b) training programmes specified in a supplementary notice and determined in accordance with criteria specified in the notice.
 
 (5) The Director-General may approve, for 1 or more named persons, an alternative qualification or competency if it is at least equivalent to the one specified in the notice.
+
+(6) Supplementary notices may specify—
+
+- (a) the training programmes that must be undertaken by a natural person applying for recognition; and
+- (b) who must provide the training programme; and
+- (c) for the purpose of subclause (4)(b), criteria for determining which training programmes are specified in a supplementary notice.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 208(4): replaced, on 27 August 2026, by [regulation 65(1)](../2026/216-animal-products-amendment-regulations-no-2-2026.md#LMS1647223) of the Animal Products Amendment Regulations (No 2) 2026 (SL 2026/216).
+- Regulation 208(6): inserted, on 27 August 2026, by [regulation 65(2)](../2026/216-animal-products-amendment-regulations-no-2-2026.md#LMS1647223) of the Animal Products Amendment Regulations (No 2) 2026 (SL 2026/216).
+
+</details>
 
 <a id="LMS521341"></a>
 
@@ -3384,10 +3759,16 @@ A natural person who is employed, engaged, or managed by a recognised agency mus
 - (b) continue to have in place the systems, processes, and procedures required for granting recognition; and
 - (c) continue to comply with those systems, processes, and procedures; and
 - (d) continue to meet regulatory requirements; and
-- (e) continue to meet any competency and assessment requirements relevant to their specified functions and activities; and
+- (e) continue to meet any qualification, competency, assessment, and training requirements relevant to their specified functions and activities; and
 - (f) continue to hold accreditation with an accreditation body, to the required standard, if the person holds accreditation.
 
 (2) Supplementary notices may set detailed requirements for the purposes of maintaining recognition, including a continuing professional development programme.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 213(1)(e): replaced, on 27 August 2026, by [regulation 66](../2026/216-animal-products-amendment-regulations-no-2-2026.md#LMS1647224) of the Animal Products Amendment Regulations (No 2) 2026 (SL 2026/216).
+
+</details>
 
 ### Assessments for recognised person
 
@@ -3397,32 +3778,65 @@ A natural person who is employed, engaged, or managed by a recognised agency mus
 
 (1) Before recognising a natural person under the Act, the Director-General may require the person to undergo an assessment of—
 
-- (a) their procedures; or
+- (a) their procedures, if required for granting recognition; or
 - (b) their ability to perform the functions and activities for which recognition is sought.
 
 (2) The Director-General may require a recognised person to undergo assessment of—
 
-- (a) their procedures; or
+- (a) their procedures, if required for granting recognition; or
 - (b) their performance of the specified functions and activities.
 
 (3) The Director-General may require an assessment under subclause (1) or (2) to be carried out by the Director-General or any other body or person as specified by the Director-General.
 
 (4) The Director-General may require an assessment under subclause (2) to be carried out by a date and with any frequency and in any manner specified by the Director-General.
 
+(5) If an assessment under subclause (1) or (2) is to be carried out by a body or person specified by the Director-General, the Director-General may—
+
+- (a) require them to provide a report of the assessment to the Director-General; and
+- (b) specify details of what the report must cover.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 214(1)(a): amended, on 27 August 2026, by [regulation 67(1)](../2026/216-animal-products-amendment-regulations-no-2-2026.md#LMS1647225) of the Animal Products Amendment Regulations (No 2) 2026 (SL 2026/216).
+- Regulation 214(2)(a): amended, on 27 August 2026, by [regulation 67(1)](../2026/216-animal-products-amendment-regulations-no-2-2026.md#LMS1647225) of the Animal Products Amendment Regulations (No 2) 2026 (SL 2026/216).
+- Regulation 214(5): inserted, on 27 August 2026, by [regulation 67(2)](../2026/216-animal-products-amendment-regulations-no-2-2026.md#LMS1647225) of the Animal Products Amendment Regulations (No 2) 2026 (SL 2026/216).
+
+</details>
+
+<a id="LMS1662785"></a>
+
+#### 214A Assessment requirements for recognised persons
+
+(1) If required by a supplementary notice, a recognised person must undergo an assessment of—
+
+- (a) their procedures, if required for granting recognition; or
+- (b) their ability to perform their specified functions and activities.
+
+(2) Supplementary notices may specify detailed requirements relating to the assessment, including requirements about—
+
+- (a) who must undergo assessments; and
+- (b) the content of assessments; and
+- (c) the timing and frequency of assessments; and
+- (d) how assessments must be carried out; and
+- (e) who may carry out assessments.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 214A: inserted, on 27 August 2026, by [regulation 68](../2026/216-animal-products-amendment-regulations-no-2-2026.md#LMS1647227) of the Animal Products Amendment Regulations (No 2) 2026 (SL 2026/216).
+
+</details>
+
 <a id="LMS539613"></a>
 
 #### 215 Assessment reports for recognised person
 
-(1) A recognised person must provide assessment reports to the Director-General—
+<details><summary>Amendment history</summary>
 
-- (a) when requested by the Director-General; or
-- (b) in accordance with and with the frequency specified in a supplementary notice.
+- Regulation 215: revoked, on 27 August 2026, by [regulation 69](../2026/216-animal-products-amendment-regulations-no-2-2026.md#LMS1647228) of the Animal Products Amendment Regulations (No 2) 2026 (SL 2026/216).
 
-(2) Supplementary notices may, for the purposes of this regulation, specify—
+</details>
 
-- (a) the types of reports to be provided; and
-- (b) the frequency of providing the reports; and
-- (c) the circumstances in which reports are required.
+*\[Revoked\]*
 
 ### Additional recognition requirements for person independent of recognised agency
 
@@ -3443,6 +3857,27 @@ A natural person who is employed, engaged, or managed by a recognised agency mus
 
 - (a) the person carries out specified functions and activities; and
 - (b) a supplementary notice specifies that accreditation with an accreditation body is required for carrying out those activities.
+
+<a id="LMS1662789"></a>
+
+#### 216A Accreditation assessment reports for recognised person
+
+(1) A recognised person who is required by these regulations to hold accreditation with an accreditation body must provide the Director-General with accreditation assessment reports produced by that body—
+
+- (a) when requested by the Director-General; and
+- (b) in accordance with a supplementary notice.
+
+(2) A supplementary notice may specify—
+
+- (a) the types of accreditation assessment reports to be provided; and
+- (b) the circumstances in which the reports are required; and
+- (c) the frequency at which the reports are to be provided.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 216A: inserted, on 27 August 2026, by [regulation 70](../2026/216-animal-products-amendment-regulations-no-2-2026.md#LMS1647230) of the Animal Products Amendment Regulations (No 2) 2026 (SL 2026/216).
+
+</details>
 
 <a id="LMS539642"></a>
 
@@ -3533,10 +3968,18 @@ For the purposes of [regulations 190(1)(b)(ii)](#LMS539505) and [216(1)(b)(ii)](
 
 This Part—
 
-- (a) applies to any person, thing, or premises required to be listed under these regulations; but
-- (b) does not apply to—
-  - (i) any person, thing, or premises required, by notices made under [section 167(1)](../../../act/public/1999/93-animal-products-act-1999.md#DLM36133) of the Act, to be listed for the purposes of [section 60](../../../act/public/1999/93-animal-products-act-1999.md#DLM34835) of the Act; or
-  - (ii) persons required to have their operations listed under [section 65H](../../../act/public/1999/93-animal-products-act-1999.md#DLM34867) of the Act as a game estate or to be listed under [section 75](../../../act/public/1999/93-animal-products-act-1999.md#DLM34897) of the Act as a homekill or recreational catch service provider.
+- (a) applies to any person, thing, or premises required to be listed under these regulations; and
+- (b) applies to the person, thing, or premises in any of the following secondary legislation if the legislation states that this Part applies:
+  - (i) a notice imposing a regulated control scheme (for export purposes) under [section 38(2)(b)](../../../act/public/1999/93-animal-products-act-1999.md#DLM34391) of the Act:
+  - (ii) regulations imposing a regulated control scheme under [section 40](../../../act/public/1999/93-animal-products-act-1999.md#DLM34394) of the Act:
+  - (iii) a notice setting out export requirements for the purposes of [section 60](../../../act/public/1999/93-animal-products-act-1999.md#DLM34835) of the Act; and
+- (c) does not apply to persons required to have their operations listed under [section 65H](../../../act/public/1999/93-animal-products-act-1999.md#DLM34867) of the Act as a game estate or to be listed under [section 75](../../../act/public/1999/93-animal-products-act-1999.md#DLM34897) of the Act as a homekill or recreational catch service provider.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 222: replaced, on 27 August 2026, by [regulation 71](../2026/216-animal-products-amendment-regulations-no-2-2026.md#LMS1647233) of the Animal Products Amendment Regulations (No 2) 2026 (SL 2026/216).
+
+</details>
 
 ### List of persons, premises, or things
 
@@ -3657,7 +4100,7 @@ Listing continues in force until the earliest of the following:
 
 <a id="LMS521366"></a>
 
-#### 229 Duty to notify change of circumstances
+#### 229 Duty to notify change of circumstances in relation to listing
 
 (1) A listed person, or a person recorded in the list as responsible for listed premises or a listed thing, must give the Director-General written notice in a form provided by the Director-General of any significant change in circumstances that occurs—
 
@@ -3680,6 +4123,12 @@ Listing continues in force until the earliest of the following:
 
 (5) If the significant change in circumstances is a change of the person recorded in the list as responsible for the premises or thing, the person in charge or control of the listed person’s operations or business must give the written notice required by subclause (1).
 
+<details><summary>Amendment history</summary>
+
+- Regulation 229 heading: amended, on 27 August 2026, by [regulation 72](../2026/216-animal-products-amendment-regulations-no-2-2026.md#LMS1647234) of the Animal Products Amendment Regulations (No 2) 2026 (SL 2026/216).
+
+</details>
+
 <a id="LMS521367"></a>
 
 #### 230 Renewal of listing
@@ -3698,10 +4147,16 @@ Listing continues in force until the earliest of the following:
 
 #### 231 Voluntarily suspending listing
 
-(1) A listed person, or person recorded in the list as responsible for listed premises or a listed thing, may suspend listing voluntarily for a period of between 3 and 12 months, and must—
+(1) A listed person, or person recorded in the list as responsible for listed premises or a listed thing, may suspend listing voluntarily for a period of between 3 and 12 months.
 
-- (a) give written notice to the Director-General of the period of suspension; and
-- (b) cease operations related to the listing for the period stated in the notice.
+- (a) *\[Revoked\]*
+- (b) *\[Revoked\]*
+
+(1A) A person who wishes to suspend listing voluntarily—
+
+- (a) must give written notice to the Director-General of the period of suspension; and
+- (b) must cease operations related to the listing for the period stated in the notice; and
+- (c) may extend their period of suspension as long as the total period of suspension does not exceed 12 months after they first ceased operations.
 
 (2) The Director-General may impose conditions relating to the suspension and resumption of listing.
 
@@ -3709,6 +4164,15 @@ Listing continues in force until the earliest of the following:
 
 - (a) must notify any relevant recognised agency or person of any suspension or extension under this regulation; and
 - (b) must ensure that any suspension or any extension under this regulation is recorded in the list.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 231(1): amended, on 27 August 2026, by [regulation 73(1)](../2026/216-animal-products-amendment-regulations-no-2-2026.md#LMS1647235) of the Animal Products Amendment Regulations (No 2) 2026 (SL 2026/216).
+- Regulation 231(1)(a): revoked, on 27 August 2026, by [regulation 73(2)](../2026/216-animal-products-amendment-regulations-no-2-2026.md#LMS1647235) of the Animal Products Amendment Regulations (No 2) 2026 (SL 2026/216).
+- Regulation 231(1)(b): revoked, on 27 August 2026, by [regulation 73(2)](../2026/216-animal-products-amendment-regulations-no-2-2026.md#LMS1647235) of the Animal Products Amendment Regulations (No 2) 2026 (SL 2026/216).
+- Regulation 231(1A): inserted, on 27 August 2026, by [regulation 73(3)](../2026/216-animal-products-amendment-regulations-no-2-2026.md#LMS1647235) of the Animal Products Amendment Regulations (No 2) 2026 (SL 2026/216).
+
+</details>
 
 <a id="LMS521371"></a>
 
@@ -3795,10 +4259,17 @@ Listing continues in force until the earliest of the following:
 (1) A person applying to be appointed as an official assessor to carry out ante-mortem and post-mortem examinations for export purposes must have 1 or more of the following qualifications:
 
 - (a) the qualifications specified in a supplementary notice:
-- (b) qualifications that the Director-General decides are equivalent to 1 or more of the qualifications in a supplementary notice referred to in paragraph (a):
+- (b) qualifications that the Minister or Director-General decides are equivalent to 1 or more of the qualifications in a supplementary notice referred to in paragraph (a):
 - (c) registration as a veterinarian under the [Veterinarians Act 2005](../../../act/public/2005/126-veterinarians-act-2005.md#DLM363858).
 
-(2) A person relying on a qualification referred to in subclause (1)(a) or (b) that was acquired 3 years or more before the date of the application must demonstrate to the Director-General that the applicant has had meaningful involvement in performing ante-mortem and post-mortem examinations since obtaining the qualification.
+(2) A person relying on a qualification referred to in subclause (1)(a) or (b) that was acquired 3 years or more before the date of the application must demonstrate to the Minister or Director-General (as the case may require) that the applicant has had meaningful involvement in performing ante-mortem and post-mortem examinations since obtaining the qualification.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 235(1)(b): amended, on 27 August 2026, by [regulation 74(1)](../2026/216-animal-products-amendment-regulations-no-2-2026.md#LMS1647237) of the Animal Products Amendment Regulations (No 2) 2026 (SL 2026/216).
+- Regulation 235(2): amended, on 27 August 2026, by [regulation 74(2)](../2026/216-animal-products-amendment-regulations-no-2-2026.md#LMS1647237) of the Animal Products Amendment Regulations (No 2) 2026 (SL 2026/216).
+
+</details>
 
 <a id="LMS521378"></a>
 
@@ -3809,17 +4280,63 @@ A person applying to be appointed as an official assessor to carry out ante-mort
 - (a) the applicable regulatory requirements; and
 - (b) the particular sectors, industries, or processes that are relevant to the role of an official assessor.
 
+<a id="LMS1662803"></a>
+
+#### 236A Training programmes and assessments for official assessors
+
+(1) A person applying to be appointed as an official assessor to carry out ante-mortem and post-mortem examinations for export purposes must—
+
+- (a) undergo any assessment specified in a supplementary notice; and
+- (b) undergo a training programme specified in a supplementary notice that has been determined in accordance with criteria specified in the notice.
+
+(2) A person appointed as an official assessor to carry out ante-mortem and post-mortem examinations for export purposes must undergo any assessment specified in a supplementary notice of their ability to perform that role.
+
+(3) Supplementary notices may specify detailed requirements relating to assessments, including requirements about—
+
+- (a) who must undergo assessments; and
+- (b) the content of assessments; and
+- (c) the timing and frequency of assessments; and
+- (d) how assessments must be carried out; and
+- (e) who may carry out assessments.
+
+(4) Supplementary notices may specify—
+
+- (a) the training programmes that must be undertaken by a person applying to be appointed as an official assessor to carry out ante-mortem and post-mortem examinations for export purposes; and
+- (b) who must provide the training programme; and
+- (c) criteria for determining that a training programme be specified in a supplementary notice.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 236A: inserted, on 27 August 2026, by [regulation 75](../2026/216-animal-products-amendment-regulations-no-2-2026.md#LMS1647239) of the Animal Products Amendment Regulations (No 2) 2026 (SL 2026/216).
+
+</details>
+
 <a id="LMS529662"></a>
 
 #### 237 Other requirements for appointment
 
-A person applying to be appointed as an official assessor to carry out ante-mortem and post-mortem examinations for export purposes must meet any further requirements specified in a supplementary notice.
+(1) A person applying to be appointed as an official assessor to carry out ante-mortem and post-mortem examinations for export purposes must meet any requirements specified in a supplementary notice.
+
+(2) A supplementary notice may specify detailed requirements for the purpose of subclause (1).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 237(1): amended, on 27 August 2026, by [regulation 76(1)](../2026/216-animal-products-amendment-regulations-no-2-2026.md#LMS1647240) of the Animal Products Amendment Regulations (No 2) 2026 (SL 2026/216).
+- Regulation 237(2): inserted, on 27 August 2026, by [regulation 76(2)](../2026/216-animal-products-amendment-regulations-no-2-2026.md#LMS1647240) of the Animal Products Amendment Regulations (No 2) 2026 (SL 2026/216).
+
+</details>
 
 <a id="LMS521379"></a>
 
 #### 238 Conflict of interest
 
-The Director-General must not appoint a person as an official assessor to carry out ante-mortem and post-mortem examinations for export purposes unless the Director-General is satisfied that the person does not have a conflict of interest that would affect their ability to carry out their functions and activities as an official assessor.
+The Minister or the Director-General must not appoint a person as an official assessor to carry out ante-mortem and post-mortem examinations for export purposes unless the Minister or the Director-General is satisfied that the person does not have a conflict of interest that would affect their ability to carry out their functions and activities as an official assessor.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 238: amended, on 27 August 2026, by [regulation 77](../2026/216-animal-products-amendment-regulations-no-2-2026.md#LMS1647241) of the Animal Products Amendment Regulations (No 2) 2026 (SL 2026/216).
+
+</details>
 
 ### Assessment before and after appointment
 
@@ -3827,18 +4344,25 @@ The Director-General must not appoint a person as an official assessor to carry 
 
 #### 239 Assessment before and after appointment
 
-(1) The Director-General may require the following persons to undergo assessment of their ability to carry out ante-mortem and post-mortem examinations for export purposes:
+(1) The Minister or the Director-General may require the following persons to undergo assessment of their ability to carry out ante-mortem and post-mortem examinations for export purposes:
 
 - (a) a person applying to be appointed as an official assessor to carry out ante-mortem and post-mortem examinations for export purposes:
 - (b) an official assessor appointed to carry out ante-mortem and post-mortem examinations for export purposes.
 
-(2) The Director-General may require the assessment to be carried out by the Director-General or any other body or person specified by the Director-General.
+(2) The Minister or the Director-General may require the assessment to be carried out by them or any other body or person that they specify.
 
 (3) The assessment must be carried out in relation to the following matters as specified in a supplementary notice:
 
 - (a) the form of assessment:
 - (b) the assessment process:
 - (c) other matters relating to the form and content of the assessment.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 239(1): amended, on 27 August 2026, by [regulation 78(1)](../2026/216-animal-products-amendment-regulations-no-2-2026.md#LMS1647242) of the Animal Products Amendment Regulations (No 2) 2026 (SL 2026/216).
+- Regulation 239(2): replaced, on 27 August 2026, by [regulation 78(2)](../2026/216-animal-products-amendment-regulations-no-2-2026.md#LMS1647242) of the Animal Products Amendment Regulations (No 2) 2026 (SL 2026/216).
+
+</details>
 
 ### Reporting after appointment
 
@@ -4128,9 +4652,13 @@ SR 2000/209 [cl 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
   - (i) is eggs, honey, or other animal material that does not result from the death of the source animal; or
   - (ii) results from the death of the source animal and will not be used for petfood; or
   - (iii) is acquired as rendered material; or
-  - (iv) is acquired from the operator of a risk management programme or a person operating under a risk-based measure by a business that—
-    - (A) sells unpackaged or packaged petfood; and
-    - (B) does not carry out further processing of the petfood, other than its transport or storage.
+  - (iv) is acquired from the operator of a risk management programme or a person operating under a risk-based measure by a business that does not carry out further processing of the petfood, other than its transport or storage.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 257(c)(iv): replaced, on 27 August 2026, by [regulation 79](../2026/216-animal-products-amendment-regulations-no-2-2026.md#LMS1647244) of the Animal Products Amendment Regulations (No 2) 2026 (SL 2026/216).
+
+</details>
 
 <a id="LMS521402"></a>
 
@@ -4903,11 +5431,20 @@ A risk management programme is not required for the primary processing of fish, 
 
 #### 9 Muttonbirds
 
-(1) A risk management programme is not required for the primary processing of muttonbirds for human or animal consumption.
+(1) A risk management programme is not required for—
+
+- (a) the primary processing of muttonbirds for human or animal consumption; and
+- (b) the secondary process of preserving muttonbirds for human or animal consumption.
 
 (2) In this clause, **muttonbird** means a member of the species *Puffinus griseus* (sooty shearwater), *Puffinus tenuirostris* (short-tailed shearwater), or *Pterodroma macroptera* (grey-faced petrel).
 
 SR 2000/209 [cl 11E](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/209-animal-products-exemptions-and-inclusions-order-2000.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 9(1): replaced, on 27 August 2026, by [regulation 80(1)](../2026/216-animal-products-amendment-regulations-no-2-2026.md#LMS1647246) of the Animal Products Amendment Regulations (No 2) 2026 (SL 2026/216).
+
+</details>
 
 ### Deer velvet
 
@@ -4952,12 +5489,18 @@ SR 2000/209 [cl 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - (a) a risk-based measure under the [Food Act 2014](../../../act/public/2014/32-food-act-2014.md#DLM2995802); or
 - (b) a regulated control scheme under the [Animal Products Act 1999](../../../act/public/1999/93-animal-products-act-1999.md#DLM33501).
 
-(5) In subclause (3) and in [clause 13(3)](#LMS521434), **transporting**—
+(5) In this clause and [clause 13(3)](#LMS521434), **transporting**—
 
 - (a) means transporting by vehicle or any other mode of transport; and
 - (b) includes transferring dairy material or dairy product between vehicles or any other mode of transport used.
 
 SR 2000/209 [cl 8A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/209-animal-products-exemptions-and-inclusions-order-2000.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 12(5): amended, on 27 August 2026, by [regulation 80(2)](../2026/216-animal-products-amendment-regulations-no-2-2026.md#LMS1647246) of the Animal Products Amendment Regulations (No 2) 2026 (SL 2026/216).
+
+</details>
 
 <a id="LMS521434"></a>
 
@@ -5029,12 +5572,19 @@ SR 2000/209 [cl 7B](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 #### 17 Further petfood processing
 
-A risk management programme is not required for the secondary processing of animal material or animal product intended for cats or dogs if—
+A risk management programme is not required for the secondary processing of animal material or animal product intended for petfood if—
 
 - (a) the animal material or animal product results from the death of the source animal; and
 - (b) the processing does not require a risk management programme under [regulation 39](#LMS521115); and
 - (c) an official assurance is not required; and
-- (d) the acquired animal material or animal product has been rendered or it has been subject to primary processing by an earlier processor in accordance with a registered risk management programme or a risk-based measure.
+- (d) the acquired animal material or animal product has been subject to primary processing by an earlier processor in accordance with a registered risk management programme or a risk-based measure.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 17: amended, on 27 August 2026, by [regulation 80(3)](../2026/216-animal-products-amendment-regulations-no-2-2026.md#LMS1647246) of the Animal Products Amendment Regulations (No 2) 2026 (SL 2026/216).
+- Schedule 2 clause 17(d): amended, on 27 August 2026, by [regulation 80(4)](../2026/216-animal-products-amendment-regulations-no-2-2026.md#LMS1647246) of the Animal Products Amendment Regulations (No 2) 2026 (SL 2026/216).
+
+</details>
 
 <a id="LMS521459"></a>
 
@@ -5337,6 +5887,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Animal Products Amendment Regulations (No 2) 2026](../2026/216-animal-products-amendment-regulations-no-2-2026.md#LMS1647122) (SL 2026/216)
 
 Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41): [sections 51–53](../../../act/public/2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850156)
 
