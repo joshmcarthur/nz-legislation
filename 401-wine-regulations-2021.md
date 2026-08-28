@@ -10,9 +10,9 @@ gazetted: "2021-12-02"
 
 # Wine Regulations 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/401-wine-regulations-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/401-wine-regulations-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/401-wine-regulations-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/401/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/401-wine-regulations-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/401-wine-regulations-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/401-wine-regulations-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/401/en/2026-08-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 July 2026
+**Version as at:** 28 August 2026
 
 Cindy Kiro, Governor-General
 
@@ -270,6 +270,28 @@ The kinds of amendments to a wine standards management plan that require registr
 - (e) changes or additions of premises or place to which the wine standards management plan applies that affect the physical boundaries of the plan and could introduce new hazards:
 - (f) making minor amendments that together have a cumulative effect on the fitness for intended purpose of wine or on the validity of the wine standards management plan.
 
+### Minor amendment to wine standards management plan
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 28 August 2026, by [regulation 4](../2026/215-wine-amendment-regulations-no-2-2026.md#LMS1638904) of the Wine Amendment Regulations (No 2) 2026 (SL 2026/215).
+
+</details>
+
+<a id="LMS1663847"></a>
+
+#### 12A Operator to notify minor amendments at 3-month intervals
+
+(1) This regulation applies to amendments to a wine standards management plan that are required to be notified to the Director-General under [section 23](../../../act/public/2003/114-wine-act-2003.md#DLM222960) of the Act.
+
+(2) At the end of each 3-month period, an operator must notify all amendments made during that period except amendments already notified to the Director-General.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 12A: inserted, on 28 August 2026, by [regulation 4](../2026/215-wine-amendment-regulations-no-2-2026.md#LMS1638904) of the Wine Amendment Regulations (No 2) 2026 (SL 2026/215).
+
+</details>
+
 <a id="LMS585387"></a>
 
 ### Subpart 2 Obligations of operator of wine standards management plan
@@ -454,10 +476,17 @@ This Part applies to all operators of a wine business that makes wine.
 
 (1) An operator must ensure that all water that comes into contact with the operator’s wine or any surfaces at its premises or place (including surfaces of equipment or packages)—
 
-- (a) is supplied by a drinking-water supplier or temporary drinking-water supplier (as those terms are defined in section 69G of the Health Act 1956); or
-- (b) in any other case, does not introduce hazards to the wine.
+- (a) is supplied by a drinking water supplier (as defined in [section 8](../../../act/public/2021/36-water-services-act-2021.md#LMS374663) of the Water Services Act 2021); or
+- (b) is sourced from a temporary drinking water supply (as provided for under [sections 33](../../../act/public/2021/36-water-services-act-2021.md#LMS374708) and [34](../../../act/public/2021/36-water-services-act-2021.md#LMS374710) of the Water Services Act 2021); or
+- (c) in any other case, does not introduce hazards to the wine.
 
 (2) Supplementary notices may specify detailed requirements for the purposes of subclause (1)(b).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 27(1): replaced, on 28 August 2026, by [regulation 5](../2026/215-wine-amendment-regulations-no-2-2026.md#LMS1638905) of the Wine Amendment Regulations (No 2) 2026 (SL 2026/215).
+
+</details>
 
 <a id="LMS585402"></a>
 
@@ -508,11 +537,13 @@ An operator must minimise the presence of pests that could be a source of hazard
 
 (2) The operator must ensure that any staff member or visitor (including a contractor) at the winemaking premises or place who is known to be, or suspected of being, sick does not contaminate or introduce hazards to wine.
 
-(3) For the purposes of subclause (2), **sick** means—
+(3) For the purposes of subclause (2), **sick** means infected with, or a carrier of, an infectious disease in a communicable form as described in section A of [Part 1](../../../act/public/1956/65-health-act-1956.md#LMS630098) of Schedule 1 of the Health Act 1956 and that is likely to be transmitted through wine.
 
-- (a) being infected with, or a carrier of, an infectious disease in a communicable form, as described in Section A, [Part 1](../../../act/public/1956/65-health-act-1956.md#DLM308730), of Schedule 1 of the Health Act 1956 and that is likely to be transmitted through wine; or
-- (b) suffering from acute respiratory infection; or
-- (c) suffering from boils, sores, infected wounds, or any other condition that is not, or cannot be, adequately prevented from becoming a source of contamination to wine.
+<details><summary>Amendment history</summary>
+
+- Regulation 33(3): replaced, on 28 August 2026, by [regulation 6](../2026/215-wine-amendment-regulations-no-2-2026.md#LMS1638907) of the Wine Amendment Regulations (No 2) 2026 (SL 2026/215).
+
+</details>
 
 <a id="LMS585409"></a>
 
@@ -1112,7 +1143,13 @@ A wine business, the operations of which are required to be verified under these
 
 (4) The operator must ensure that the information required under subclause (2) is also sufficient to allow an effective recall to be carried out.
 
-(5) Supplementary notices may specify details of further matters required in traceability procedures.
+(5) Supplementary notices may specify details of matters required in traceability procedures.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 77(5): amended, on 28 August 2026, by [regulation 7](../2026/215-wine-amendment-regulations-no-2-2026.md#LMS1638908) of the Wine Amendment Regulations (No 2) 2026 (SL 2026/215).
+
+</details>
 
 <a id="LMS585478"></a>
 
@@ -1129,7 +1166,13 @@ A wine business, the operations of which are required to be verified under these
 
 (4) The operator must ensure that the information required under subclause (2) is also sufficient to allow an effective recall of wine to be carried out.
 
-(5) Supplementary notices may specify details of further matters required in traceability procedures.
+(5) Supplementary notices may specify details of matters required in traceability procedures.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 78(5): amended, on 28 August 2026, by [regulation 8](../2026/215-wine-amendment-regulations-no-2-2026.md#LMS1638909) of the Wine Amendment Regulations (No 2) 2026 (SL 2026/215).
+
+</details>
 
 <a id="LMS585479"></a>
 
@@ -1184,7 +1227,13 @@ This subpart applies to an operator of a wine business that makes or exports win
   - (ii) set out how retrieval and reprocessing or disposal of the wine will be managed; and
 - (b) recall wine in accordance with those procedures.
 
-(2) Supplementary notices may specify details of further matters required in recall procedures.
+(2) Supplementary notices may specify details of matters required in recall procedures.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 82(2): amended, on 28 August 2026, by [regulation 9](../2026/215-wine-amendment-regulations-no-2-2026.md#LMS1638910) of the Wine Amendment Regulations (No 2) 2026 (SL 2026/215).
+
+</details>
 
 ### Details of recall to be provided to Director-General
 
@@ -1505,22 +1554,39 @@ For the purpose of maintaining recognition, a recognised agency must—
 
 (3) The Director-General may require an assessment under subclause (1) or (2) to be carried out by the Director-General or any other body or person as specified by the Director-General.
 
+(3A) If the Director-General requires any other body or person to carry out an assessment, the Director-General may—
+
+- (a) require the body or person to produce a report in relation to the assessment and provide the report to the Director-General; and
+- (b) specify the details to be included in the report.
+
 (4) The Director-General may require an assessment under subclause (2) to be carried out by a date and with any frequency and in any manner specified by the Director-General.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 102(3A): inserted, on 28 August 2026, by [regulation 10](../2026/215-wine-amendment-regulations-no-2-2026.md#LMS1638911) of the Wine Amendment Regulations (No 2) 2026 (SL 2026/215).
+
+</details>
 
 <a id="LMS585519"></a>
 
-#### 103 Assessment reports
+#### 103 Accreditation assessment reports for recognised agency
 
-(1) A recognised agency must provide assessment reports to the Director-General—
+(1) A recognised agency required under [regulation 94(1)(c)](#LMS585507) to hold accreditation with an accreditation body must provide to the Director-General accreditation assessment reports produced by the accreditation body—
 
 - (a) when requested by the Director-General; or
-- (b) in accordance with, and with the frequency specified in, a supplementary notice.
+- (b) as set out in a supplementary notice.
 
 (2) Supplementary notices may, for the purposes of this regulation, specify—
 
-- (a) the types of reports to be provided; and
-- (b) the frequency of providing the reports; and
-- (c) the circumstances in which reports are required.
+- (a) the types of accreditation assessment reports to be provided; and
+- (b) the frequency of providing the accreditation assessment reports; and
+- (c) the circumstances in which accreditation assessment reports are required.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 103: replaced, on 28 August 2026, by [regulation 11](../2026/215-wine-amendment-regulations-no-2-2026.md#LMS1638913) of the Wine Amendment Regulations (No 2) 2026 (SL 2026/215).
+
+</details>
 
 ### Laboratories
 
@@ -1729,22 +1795,30 @@ A natural person who is employed, engaged, or managed by a recognised agency mus
 
 (3) The Director-General may require an assessment under subclause (1) or (2) to be carried out by the Director-General or any other body or person as specified by the Director-General.
 
+(3A) If the Director-General requires any other body or person to carry out an assessment, the Director-General may—
+
+- (a) require the body or person to produce a report in relation to the assessment and provide the report to the Director-General; and
+- (b) specify the details to be included in the report.
+
 (4) The Director-General may require an assessment under subclause (2) to be carried out by a date and with any frequency and in any manner specified by the Director-General.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 118(3A): inserted, on 28 August 2026, by [regulation 12](../2026/215-wine-amendment-regulations-no-2-2026.md#LMS1638914) of the Wine Amendment Regulations (No 2) 2026 (SL 2026/215).
+
+</details>
 
 <a id="LMS585538"></a>
 
 #### 119 Assessment reports for recognised person
 
-(1) A recognised person must provide assessment reports to the Director-General—
+<details><summary>Amendment history</summary>
 
-- (a) when requested by the Director-General; or
-- (b) in accordance with, and with the frequency specified in, a supplementary notice.
+- Regulation 119: revoked, on 28 August 2026, by [regulation 13](../2026/215-wine-amendment-regulations-no-2-2026.md#LMS1638915) of the Wine Amendment Regulations (No 2) 2026 (SL 2026/215).
 
-(2) Supplementary notices may, for the purposes of this regulation, specify—
+</details>
 
-- (a) the types of reports to be provided; and
-- (b) the frequency of providing the reports; and
-- (c) the circumstances in which reports are required.
+*\[Revoked\]*
 
 <a id="LMS588539"></a>
 
@@ -1765,6 +1839,27 @@ A natural person who is employed, engaged, or managed by a recognised agency mus
 
 - (a) the relevant standard for the purposes of subclause (1)(b)(ii); and
 - (b) the functions and activities for which a person must hold accreditation under subclause (2).
+
+<a id="LMS1663842"></a>
+
+#### 120A Accreditation assessment reports for recognised person
+
+(1) A recognised person required under [regulation 120(1)(c)](#LMS588539) to hold accreditation with an accreditation body must provide to the Director-General accreditation assessment reports produced by the accreditation body—
+
+- (a) when requested by the Director-General; or
+- (b) as set out in a supplementary notice.
+
+(2) Supplementary notices may, for the purposes of this regulation, specify—
+
+- (a) the types of accreditation assessment reports to be provided; and
+- (b) the frequency of providing the accreditation assessment reports; and
+- (c) the circumstances in which accreditation assessment reports are required.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 120A: inserted, on 28 August 2026, by [regulation 14](../2026/215-wine-amendment-regulations-no-2-2026.md#LMS1638917) of the Wine Amendment Regulations (No 2) 2026 (SL 2026/215).
+
+</details>
 
 <a id="LMS585540"></a>
 
@@ -1872,7 +1967,13 @@ A recognised person who is not employed, engaged, or managed by a recognised age
 
 (4) A quality management system that an agency or a person may be required to have under this Part must also meet the contents and requirements of any supplementary notice.
 
-(5) The Director-General may issue supplementary notices for the purposes of this regulation specifying further contents and requirements of a quality management system that an agency or a person may be required to have under this Part.
+(5) The Director-General may issue supplementary notices for the purposes of this regulation specifying contents and requirements of a quality management system that an agency or a person may be required to have under this Part.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 124(5): amended, on 28 August 2026, by [regulation 15](../2026/215-wine-amendment-regulations-no-2-2026.md#LMS1638918) of the Wine Amendment Regulations (No 2) 2026 (SL 2026/215).
+
+</details>
 
 <a id="LMS585560"></a>
 
@@ -2347,6 +2448,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Wine Amendment Regulations (No 2) 2026](../2026/215-wine-amendment-regulations-no-2-2026.md#LMS1638896) (SL 2026/215)
 
 Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41): [section 390](../../../act/public/2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850531)
 
