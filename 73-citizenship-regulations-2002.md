@@ -10,9 +10,9 @@ gazetted: "2002-03-21"
 
 # Citizenship Regulations 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/73-citizenship-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/73-citizenship-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/73-citizenship-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/73/en/2025-11-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/73-citizenship-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/73-citizenship-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/73-citizenship-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/73/en/2026-08-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 November 2025
+**Version as at:** 28 August 2026
 
 Silvia Cartwright, Governor-General
 
@@ -379,7 +379,7 @@ A notice by the Minister under [section 19](../../../act/public/1977/61-citizens
 
 #### 17A Fee for application under section 7A of Citizenship (Western Samoa) Act 1982
 
-(1) The fee for an application for grant of citizenship under [section 7A](../../../act/public/1982/11-citizenship-western-samoa-act-1982.md#LMS1011477) of the Citizenship (Western Samoa) Act 1982 is $211.30.
+(1) The fee for an application for grant of citizenship under [section 7A](../../../act/public/1982/11-citizenship-western-samoa-act-1982.md#LMS1011477) of the Citizenship (Western Samoa) Act 1982 is $241.74.
 
 (2) The fee is exclusive of goods and services tax.
 
@@ -388,7 +388,7 @@ A notice by the Minister under [section 19](../../../act/public/1977/61-citizens
 <details><summary>Amendment history</summary>
 
 - Regulation 17A: inserted, on 26 November 2024, by [section 11](../../../act/public/2024/48-citizenship-western-samoa-restoration-amendment-act-2024.md#LMS983299) of the Citizenship (Western Samoa) (Restoration) Amendment Act 2024 (2024 No 48).
-- Regulation 17A(1): amended, on 21 November 2025, by [regulation 6](../2025/261-citizenship-amendment-regulations-2025.md#LMS1541676) of the Citizenship Amendment Regulations 2025 (SL 2025/261).
+- Regulation 17A(1): amended, on 28 August 2026, by [regulation 4](../2026/238-citizenship-fees-amendment-regulations-2026.md#LMS1656247) of the Citizenship (Fees) Amendment Regulations 2026 (SL 2026/238).
 
 </details>
 
@@ -532,39 +532,39 @@ In this Part,—
 
 | **No** | **Matter** | **Fee**<br>**($)** |
 | --- | --- | --- |
-| 1 | Application for grant of citizenship under [Citizenship Act 1977](../../../act/public/1977/61-citizenship-act-1977.md#DLM443683) (other than to child under the age of 16 years) | 486.96 |
-| 2 | Application for grant of citizenship under [Citizenship Act 1977](../../../act/public/1977/61-citizenship-act-1977.md#DLM443683) for child under the age of 16 years | 243.48 |
-| 3 | Application for grant of citizenship under [section 7(1)](../../../act/public/1982/11-citizenship-western-samoa-act-1982.md#DLM59027) of Citizenship (Western Samoa) Act 1982 (other than to child under the age of 16 years) | 486.96 |
-| 4 | Application for grant of citizenship under [section 7(1)](../../../act/public/1982/11-citizenship-western-samoa-act-1982.md#DLM59027) of Citizenship (Western Samoa) Act 1982 for child under the age of 16 years | 243.48 |
+| 1 | Application for grant of citizenship under [Citizenship Act 1977](../../../act/public/1977/61-citizenship-act-1977.md#DLM443683) (other than to child under the age of 16 years) | 557.39 |
+| 2 | Application for grant of citizenship under [Citizenship Act 1977](../../../act/public/1977/61-citizenship-act-1977.md#DLM443683) for child under the age of 16 years | 278.26 |
+| 3 | Application for grant of citizenship under [section 7(1)](../../../act/public/1982/11-citizenship-western-samoa-act-1982.md#DLM59027) of Citizenship (Western Samoa) Act 1982 (other than to child under the age of 16 years) | 557.39 |
+| 4 | Application for grant of citizenship under [section 7(1)](../../../act/public/1982/11-citizenship-western-samoa-act-1982.md#DLM59027) of Citizenship (Western Samoa) Act 1982 for child under the age of 16 years | 278.26 |
 | 5 | Application under [section 21(1)](../../../act/public/1977/61-citizenship-act-1977.md#DLM444003) of Citizenship Act 1977 for a certificate confirming that an applicant is a New Zealand citizen— |  |
-|  | - (a) if the applicant's New Zealand citizenship has previously been granted, registered, or confirmed | 116.52 |
-|  | - (b) if the applicant's New Zealand citizenship has not previously been granted, registered, or confirmed | 211.30 |
-| 6 | Application under [section 21(1)](../../../act/public/1977/61-citizenship-act-1977.md#DLM444003) of Citizenship Act 1977 for certificate confirming that an applicant is not a New Zealand citizen | 116.52 |
-| 6A | Application for written confirmation of citizenship status of another person (if authorised by [regulation 15](#DLM116671)) | 116.52 |
-| 7 | Application for registration of persons born outside New Zealand (if application made in New Zealand) (citizenship by descent) | 211.30 |
-| 8 | Application for registration of persons born outside New Zealand (if application made outside New Zealand) (citizenship by descent) | 211.30 |
-| 9 | Application for replacement certificate of citizenship | 116.52 |
-| 10 | Application for registration of declaration of renunciation of citizenship (overseas or in New Zealand) | 412.17 |
-| 11 | Provision of printout or copy of entry in register in respect of a named person (if authorised by [regulation 15](#DLM116671)) | 27.83 |
+|  | - (a) if the applicant's New Zealand citizenship has previously been granted, registered, or confirmed | 133.04 |
+|  | - (b) if the applicant's New Zealand citizenship has not previously been granted, registered, or confirmed | 241.74 |
+| 6 | Application under [section 21(1)](../../../act/public/1977/61-citizenship-act-1977.md#DLM444003) of Citizenship Act 1977 for certificate confirming that an applicant is not a New Zealand citizen | 133.04 |
+| 6A | Application for written confirmation of citizenship status of another person (if authorised by [regulation 15](#DLM116671)) | 133.04 |
+| 7 | Application for registration of persons born outside New Zealand (if application made in New Zealand) (citizenship by descent) | 241.74 |
+| 8 | Application for registration of persons born outside New Zealand (if application made outside New Zealand) (citizenship by descent) | 241.74 |
+| 9 | Application for replacement certificate of citizenship | 133.04 |
+| 10 | Application for registration of declaration of renunciation of citizenship (overseas or in New Zealand) | 471.30 |
+| 11 | Provision of printout or copy of entry in register in respect of a named person (if authorised by [regulation 15](#DLM116671)) | 32.17 |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 item 1: amended, on 21 November 2025, by [regulation 8(2)](../2025/261-citizenship-amendment-regulations-2025.md#LMS1541678) of the Citizenship Amendment Regulations 2025 (SL 2025/261).
-- Schedule 2 item 2: amended, on 21 November 2025, by [regulation 8(3)](../2025/261-citizenship-amendment-regulations-2025.md#LMS1541678) of the Citizenship Amendment Regulations 2025 (SL 2025/261).
-- Schedule 2 item 3: amended, on 21 November 2025, by [regulation 8(4)](../2025/261-citizenship-amendment-regulations-2025.md#LMS1541678) of the Citizenship Amendment Regulations 2025 (SL 2025/261).
-- Schedule 2 item 4: amended, on 21 November 2025, by [regulation 8(5)](../2025/261-citizenship-amendment-regulations-2025.md#LMS1541678) of the Citizenship Amendment Regulations 2025 (SL 2025/261).
+- Schedule 2 item 1: amended, on 28 August 2026, by [regulation 5](../2026/238-citizenship-fees-amendment-regulations-2026.md#LMS1656248) of the Citizenship (Fees) Amendment Regulations 2026 (SL 2026/238).
+- Schedule 2 item 2: amended, on 28 August 2026, by [regulation 5](../2026/238-citizenship-fees-amendment-regulations-2026.md#LMS1656248) of the Citizenship (Fees) Amendment Regulations 2026 (SL 2026/238).
+- Schedule 2 item 3: amended, on 28 August 2026, by [regulation 5](../2026/238-citizenship-fees-amendment-regulations-2026.md#LMS1656248) of the Citizenship (Fees) Amendment Regulations 2026 (SL 2026/238).
+- Schedule 2 item 4: amended, on 28 August 2026, by [regulation 5](../2026/238-citizenship-fees-amendment-regulations-2026.md#LMS1656248) of the Citizenship (Fees) Amendment Regulations 2026 (SL 2026/238).
 - Schedule 2 item 5: substituted, on 16 November 2006, by [regulation 10(1)](../2006/324-citizenship-amendment-regulations-2006.md#DLM413823) of the Citizenship Amendment Regulations 2006 (SR 2006/324).
-- Schedule 2 item 5(a): amended, on 21 November 2025, by [regulation 8(6)](../2025/261-citizenship-amendment-regulations-2025.md#LMS1541678) of the Citizenship Amendment Regulations 2025 (SL 2025/261).
-- Schedule 2 item 5(b): amended, on 21 November 2025, by [regulation 8(7)](../2025/261-citizenship-amendment-regulations-2025.md#LMS1541678) of the Citizenship Amendment Regulations 2025 (SL 2025/261).
-- Schedule 2 item 6: amended, on 21 November 2025, by [regulation 8(8)](../2025/261-citizenship-amendment-regulations-2025.md#LMS1541678) of the Citizenship Amendment Regulations 2025 (SL 2025/261).
+- Schedule 2 item 5(a): amended, on 28 August 2026, by [regulation 5](../2026/238-citizenship-fees-amendment-regulations-2026.md#LMS1656248) of the Citizenship (Fees) Amendment Regulations 2026 (SL 2026/238).
+- Schedule 2 item 5(b): amended, on 28 August 2026, by [regulation 5](../2026/238-citizenship-fees-amendment-regulations-2026.md#LMS1656248) of the Citizenship (Fees) Amendment Regulations 2026 (SL 2026/238).
+- Schedule 2 item 6: amended, on 28 August 2026, by [regulation 5](../2026/238-citizenship-fees-amendment-regulations-2026.md#LMS1656248) of the Citizenship (Fees) Amendment Regulations 2026 (SL 2026/238).
 - Schedule 2 item 6A: inserted, on 16 November 2006, by [regulation 10(2)](../2006/324-citizenship-amendment-regulations-2006.md#DLM413823) of the Citizenship Amendment Regulations 2006 (SR 2006/324).
-- Schedule 2 item 6A: amended, on 21 November 2025, by [regulation 8(8)](../2025/261-citizenship-amendment-regulations-2025.md#LMS1541678) of the Citizenship Amendment Regulations 2025 (SL 2025/261).
-- Schedule 2 item 7: amended, on 21 November 2025, by [regulation 8(9)](../2025/261-citizenship-amendment-regulations-2025.md#LMS1541678) of the Citizenship Amendment Regulations 2025 (SL 2025/261).
-- Schedule 2 item 8: amended, on 21 November 2025, by [regulation 8(9)](../2025/261-citizenship-amendment-regulations-2025.md#LMS1541678) of the Citizenship Amendment Regulations 2025 (SL 2025/261).
-- Schedule 2 item 9: amended, on 21 November 2025, by [regulation 8(10)](../2025/261-citizenship-amendment-regulations-2025.md#LMS1541678) of the Citizenship Amendment Regulations 2025 (SL 2025/261).
-- Schedule 2 item 10: amended, on 21 November 2025, by [regulation 8(11)](../2025/261-citizenship-amendment-regulations-2025.md#LMS1541678) of the Citizenship Amendment Regulations 2025 (SL 2025/261).
+- Schedule 2 item 6A: amended, on 28 August 2026, by [regulation 5](../2026/238-citizenship-fees-amendment-regulations-2026.md#LMS1656248) of the Citizenship (Fees) Amendment Regulations 2026 (SL 2026/238).
+- Schedule 2 item 7: amended, on 28 August 2026, by [regulation 5](../2026/238-citizenship-fees-amendment-regulations-2026.md#LMS1656248) of the Citizenship (Fees) Amendment Regulations 2026 (SL 2026/238).
+- Schedule 2 item 8: amended, on 28 August 2026, by [regulation 5](../2026/238-citizenship-fees-amendment-regulations-2026.md#LMS1656248) of the Citizenship (Fees) Amendment Regulations 2026 (SL 2026/238).
+- Schedule 2 item 9: amended, on 28 August 2026, by [regulation 5](../2026/238-citizenship-fees-amendment-regulations-2026.md#LMS1656248) of the Citizenship (Fees) Amendment Regulations 2026 (SL 2026/238).
+- Schedule 2 item 10: amended, on 28 August 2026, by [regulation 5](../2026/238-citizenship-fees-amendment-regulations-2026.md#LMS1656248) of the Citizenship (Fees) Amendment Regulations 2026 (SL 2026/238).
 - Schedule 2 item 11: added, on 16 November 2006, by [regulation 10(3)](../2006/324-citizenship-amendment-regulations-2006.md#DLM413823) of the Citizenship Amendment Regulations 2006 (SR 2006/324).
-- Schedule 2 item 11: amended, on 21 November 2025, by [regulation 8(12)](../2025/261-citizenship-amendment-regulations-2025.md#LMS1541678) of the Citizenship Amendment Regulations 2025 (SL 2025/261).
+- Schedule 2 item 11: amended, on 28 August 2026, by [regulation 5](../2026/238-citizenship-fees-amendment-regulations-2026.md#LMS1656248) of the Citizenship (Fees) Amendment Regulations 2026 (SL 2026/238).
 
 </details>
 
@@ -591,6 +591,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Citizenship (Fees) Amendment Regulations 2026](../2026/238-citizenship-fees-amendment-regulations-2026.md#LMS1656241) (SL 2026/238)
 
 [Citizenship Amendment Regulations 2025](../2025/261-citizenship-amendment-regulations-2025.md#LMS1541667) (SL 2025/261)
 
