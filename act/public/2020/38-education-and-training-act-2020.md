@@ -9,9 +9,9 @@ assent: "2020-07-31"
 
 # Education and Training Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/38-education-and-training-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/38-education-and-training-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/38-education-and-training-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/38/en/2026-07-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/38-education-and-training-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/38-education-and-training-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/38-education-and-training-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/38/en/2026-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 July 2026
+**Version as at:** 1 September 2026
 
 **Assent:** 31 July 2020
 
@@ -389,7 +389,7 @@ The purpose of this Act is to establish and regulate an education system that—
 
 **designated character school** means a school designated in accordance with [sections 204](#LMS278599) and [205](#LMS278600)
 
-**Director of Regulation** or **Director** means the person appointed under section 621A
+**Director of Regulation** or **Director** means the person appointed under [section 621A](#LMS1666823)
 
 **Directory of Assessment and Skill Standards** means the Directory of Assessment and Skill Standards described in [section 437](#LMS172277)
 
@@ -775,7 +775,7 @@ The purpose of this Act is to establish and regulate an education system that—
 - (b) a proprietor occupying education property; and
 - (c) a sponsor occupying education property
 
-**regulatory officer** means a person designated under section 621C
+**regulatory officer** means a person designated under [section 621C](#LMS1666825)
 
 **related entity**, in relation to an institution, means a person or body that is a related party for the purpose of any financial reporting standard that applies to the institution under generally accepted accounting practice
 
@@ -1653,26 +1653,17 @@ The parent of a child has a right to enter the premises of a licensed early chil
 
 #### 27A Director of Regulation
 
-(1) The Secretary must appoint a person to be the Director of Regulation.
-
-(2) The Secretary must be satisfied that the person has the appropriate experience and expertise to perform and exercise the functions, duties, and powers of the Director of Regulation.
-
-(3) The person must be employed by the Ministry but need not be a current employee of the Ministry at the time of appointment.
-
-(4) When performing or exercising a function, duty, or power under this Act, the Director—
-
-- (a) does so as an employee of the Ministry; but
-- (b) must exercise independent judgement if this Act requires the Director to do so (for example, if there is a requirement to act independently of the Minister or any other person).
-
 <details><summary>Amendment history</summary>
 
-- Section 27A: inserted, on 23 February 2026, by [section 7](../2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461572) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
+- Section 27A: repealed, on 1 September 2026, by [section 6](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1569472) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
 
 </details>
 
+*\[Repealed\]*
+
 <a id="LMS1575067"></a>
 
-#### 27B Functions of Director of Regulation
+#### 27B Early childhood education functions of Director of Regulation
 
 The functions of the Director of Regulation are to—
 
@@ -1693,41 +1684,46 @@ The functions of the Director of Regulation are to—
   - (iii) incidents at licensed early childhood services and certified playgroups:
 - (h) collect and provide information to the Secretary that is necessary for the Secretary to perform and exercise their functions, duties, and powers under this Act and other legislation, including in relation to system stewardship, monitoring, funding, and child protection:
 - (i) publish and regularly update information about the Director’s general regulatory approach, including a regulatory strategy:
-- (j) collaborate with other agencies involved in regulating early childhood services and playgroups, including by sharing information with those agencies if permitted or authorised by or under law:
-- (k) carry out any other functions conferred or imposed on the Director under this Act or any other legislation.
+- (j) collaborate with other agencies involved in regulating early childhood services and playgroups, including by sharing information with those agencies if permitted or authorised by or under law.
+- (k) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 27B: inserted, on 23 February 2026, by [section 7](../2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461572) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
+- Section 27B heading: amended, on 1 September 2026, by [section 7(1)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1578478) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Section 27B(k): repealed, on 1 September 2026, by [section 7(2)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1578478) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
 
 </details>
 
 <a id="LMS1575068"></a>
 
-#### 27C Performance and exercise of Director’s functions, duties, and powers
+#### 27C Performance and exercise of Director’s early childhood education functions, duties, and powers
 
-(1) In performing and exercising their functions, duties, and powers, the Director of Regulation must give effect to—
+(1) In performing and exercising their functions, duties, and powers in relation to this Part, the Director of Regulation must give effect to—
 
 - (a) the purpose set out in [section 14](#LMS278474); and
 - (b) the objectives set out in [section 14A](#LMS1575049).
 
 (2) In performing the functions set out in [section 27B(a) and (b)](#LMS1575067), the Director of Regulation must act independently of the Minister and the Minister must not give directions to the Director in relation to performing those functions.
 
-(3) The Director of Regulation is accountable to the Secretary for the performance of their functions and duties, and for the exercise of their powers.
+(3) The Director of Regulation is accountable to the chief executive of the Education Review Office for the performance of their functions and duties, and for the exercise of their powers.
 
 (4) The Director of Regulation must have arrangements in place to avoid or manage conflicts of interest relating to the performance of their functions and duties, and the exercise of their powers.
 
 <details><summary>Amendment history</summary>
 
 - Section 27C: inserted, on 23 February 2026, by [section 7](../2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461572) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
+- Section 27C heading: amended, on 1 September 2026, by [section 8(1)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1569480) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Section 27C(1): amended, on 1 September 2026, by [section 8(2)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1569480) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Section 27C(3): amended, on 1 September 2026, by [section 8(3)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1569480) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
 
 </details>
 
 <a id="LMS1575069"></a>
 
-#### 27D Principles guiding performance and exercise of Director’s functions, duties, and powers
+#### 27D Principles guiding performance and exercise of Director’s early childhood education functions, duties, and powers
 
-The Director of Regulation must have regard to the following principles when performing or exercising a function, duty, or power under this Act:
+The Director of Regulation must have regard to the following principles when performing or exercising a function, duty, or power in relation to this Part under this Act:
 
 - (a) the health, safety, and well-being of children receiving early childhood education is paramount:
 - (b) the learning and development of those children is essential and supports their readiness to transition to school:
@@ -1739,6 +1735,8 @@ The Director of Regulation must have regard to the following principles when per
 <details><summary>Amendment history</summary>
 
 - Section 27D: inserted, on 23 February 2026, by [section 7](../2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461572) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
+- Section 27D heading: amended, on 1 September 2026, by [section 9(1)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1569481) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Section 27D: amended, on 1 September 2026, by [section 9(2)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1569481) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
 
 </details>
 
@@ -1746,52 +1744,13 @@ The Director of Regulation must have regard to the following principles when per
 
 #### 27E Delegation of Director’s functions, duties, and powers
 
-(1) The Director of Regulation may, either generally or specifically, delegate to a person any of their functions, duties, or powers.
-
-(2) A delegation—
-
-- (a) must be in writing; and
-- (b) may be revoked at will in writing; and
-- (c) may be subject to instructions or conditions.
-
-(3) Despite subsection (1), the Director of Regulation—
-
-**Delegation to person within public service who is not Ministry employee**
-
-- (a) may delegate their functions, duties, or powers to a person described in subsection (4) only if—
-  - (i) the Secretary consents in writing to that delegation; and
-  - (ii) the delegation is for a specified period; and
-
-**Delegation to person outside public service**
-
-- (b) may delegate a clearly identified function, duty, or power to a person outside the public service only if—
-  - (i) the Secretary consents in writing to that delegation; and
-  - (ii) the delegation is for a specified period; and
-  - (iii) the Director is satisfied that any conflicts of interest will be avoided or managed; but
-- (c) must not delegate the general power of delegation.
-
-(4) For the purposes of subsection (3)(a), the person is a person who—
-
-- (a) is not an employee of the Ministry; but
-- (b) is a public service employee, or an individual working in the public service as a contractor or as a secondee from elsewhere in the State services in relation to a function of the public service.
-
-(5) The person to whom any functions, duties, or powers are delegated may perform or exercise those functions, duties, or powers in the same manner, subject to the same restrictions, and with the same effect as if they had been conferred on that person directly by this Act (subject to any instructions given or conditions imposed by the Director of Regulation).
-
-(6) A person purporting to act under a delegation is, in the absence of proof to the contrary, presumed to be acting in accordance with the terms of the delegation.
-
-(7) In this section,—
-
-**public service** has the meaning given in [section 10](40-public-service-act-2020.md#LMS223340) of the Public Service Act 2020
-
-**public service employee** has the meaning given in [section 65](40-public-service-act-2020.md#LMS261330) of the Public Service Act 2020
-
-**State services** has the meaning given in [section 5](40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020.
-
 <details><summary>Amendment history</summary>
 
-- Section 27E: inserted, on 23 February 2026, by [section 7](../2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461572) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
+- Section 27E: repealed, on 1 September 2026, by [section 10](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1569474) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS255906"></a>
 
@@ -17471,7 +17430,7 @@ A person who intentionally contravenes [section 455(1)](#LMS260409) commits an o
 
 (6) [Subpart 5](#LMS258106) concerns information and reporting.
 
-(6A) Subpart 5A sets out provisions concerning the Director of Regulation.
+(6A) [Subpart 5A](#LMS1666821) sets out provisions concerning the Director of Regulation.
 
 (7) [Subpart 6](#LMS258046) concerns entry and inspection.
 
@@ -19283,6 +19242,150 @@ The Minister may, by notice in the *Gazette*, specify—
 
 The Secretary must ensure that national student numbers are assigned and used in accordance with [Schedule 24](#LMS258110) and any regulations made under this Act.
 
+<a id="LMS1666821"></a>
+
+### Subpart 5A Provisions relating to Director of Regulation
+
+<details><summary>Amendment history</summary>
+
+- Subpart 5A: inserted, on 1 September 2026, by [section 62](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546736) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
+
+<a id="LMS1666823"></a>
+
+#### 621A Director of Regulation
+
+(1) The chief executive of the Education Review Office (the **chief executive**) must appoint a person to be the Director of Regulation.
+
+(2) The chief executive must be satisfied that the person has the appropriate experience and expertise to perform and exercise the functions, duties, and powers of the Director of Regulation.
+
+(3) The person must be employed by the Education Review Office but, at the time of appointment,—
+
+- (a) need not be a current employee of the Education Review Office; and
+- (b) must not also be the Chief Review Officer.
+
+(4) When performing or exercising a function, duty, or power under this Act, the Director—
+
+- (a) does so as an employee of the Education Review Office; but
+- (b) must exercise independent judgement if this Act requires the Director to do so (for example, if there is a requirement to act independently of the Minister or any other person).
+
+<details><summary>Amendment history</summary>
+
+- Section 621A: inserted, on 1 September 2026, by [section 62](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546736) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
+
+<a id="LMS1666824"></a>
+
+#### 621B Functions of Director of Regulation
+
+(1) The functions of the Director of Regulation are to—
+
+**Early childhood education**
+
+- (a) carry out the functions referred to in [section 27B](#LMS1575067):
+
+**Private schools**
+
+- (b) require the managers of a private entity that is not registered under [section 214](#LMS202073) to apply for registration as a private school if the Director considers that the entity is operating as a school (*see* [section 213](#LMS276044)):
+- (c) approve forms for the purposes of applications for provisional registration under [section 214](#LMS202073):
+- (d) make decisions on the provisional and full registration of entities as private schools in accordance with [Schedule 7](#LMS182508):
+- (e) take actions against private schools in accordance with [Schedule 7](#LMS182508):
+- (f) receive notifications under [clause 8](#LMS189485) of Schedule 7 that a private school is to cease to operate:
+- (g) prosecute, as the Director considers appropriate, offences under [section 249](#LMS189500):
+- (h) authorise regulatory officers to exercise powers under [section 628](#LMS172503):
+
+**Hostels**
+
+- (i) help to ensure the safety of students who board at hostels, including by—
+  - (i) making decisions on the issue, suspension, cancellation, and replacement of licences for hostels; and
+  - (ii) authorising persons under [section 632](#LMS177709) to exercise the powers set out in [section 631](#LMS177708); and
+  - (iii) prosecuting, as the Director considers appropriate, offences under regulations relating to hostels made under [section 643](#LMS177707) of this Act:
+
+**General**
+
+- (j) carry out any other functions conferred or imposed on the Director under this Act or any other legislation:
+- (k) publish the methods by which the Director will manage any conflicts or potential conflicts between the Director’s regulatory functions under paragraphs (a) to (j) and the Chief Review Officer’s monitoring, evaluation, and review functions under this Act.
+
+(2) However, the Ministry is the Minister’s principal policy adviser on matters relating to early childhood education, private schools, and hostels.
+
+<details><summary>Amendment history</summary>
+
+- Section 621B: inserted, on 1 September 2026, by [section 62](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546736) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
+
+<a id="LMS1666825"></a>
+
+#### 621C Regulatory officers
+
+The Director of Regulation—
+
+- (a) may designate a suitably qualified person (whether or not an employee of the Education Review Office) as a regulatory officer for the purpose of performing functions and exercising powers in relation to private schools; and
+- (b) must ensure that the person has a certificate to that effect, in a form approved by the Director.
+
+<details><summary>Amendment history</summary>
+
+- Section 621C: inserted, on 1 September 2026, by [section 62](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546736) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
+
+<a id="LMS1666832"></a>
+
+#### 621D Delegation of Director’s functions, duties, and powers
+
+(1) The Director of Regulation may, either generally or specifically, delegate to a person any of their functions, duties, or powers.
+
+(2) A delegation—
+
+- (a) must be in writing; and
+- (b) may be revoked at will in writing; and
+- (c) may be subject to instructions or conditions.
+
+(3) Despite subsection (1), the Director of Regulation—
+
+**Delegation to person within public service who is not Education Review Office employee**
+
+- (a) may delegate their functions, duties, or powers to a person described in subsection (4) only if—
+  - (i) the chief executive of the Education Review Office consents in writing to that delegation; and
+  - (ii) the delegation is for a specified period; and
+
+**Delegation outside public service**
+
+- (b) may delegate a clearly identified function, duty, or power to a person outside the public service only if—
+  - (i) the chief executive of the Education Review Office consents in writing to that delegation; and
+  - (ii) the delegation is for a specified period; and
+  - (iii) the Director is satisfied that any conflicts of interest will be avoided or managed; but
+- (c) must not delegate—
+  - (i) a function, duty, or power to a person who is required to be provided with or may receive grants under [section 548](#LMS267825); and
+  - (ii) the general power of delegation.
+
+(4) For the purposes of subsection (3)(a), the person is a person who—
+
+- (a) is not an employee of the Education Review Office; but
+- (b) is a public service employee or an individual working in the public service as a contractor or as a secondee from elsewhere in the State services in relation to a function of the public service.
+
+(5) A person to whom any functions, duties, or powers are delegated may perform or exercise those functions, duties, or powers in the same manner, subject to the same restrictions, and with the same effect as if they had been conferred on them directly and not by delegation (subject to any general or special directions given or conditions imposed by the Director).
+
+(6) A person who purports to act under any delegation is, in the absence of proof to the contrary, presumed to be acting in accordance with the terms of the delegation.
+
+(7) The Director of Regulation must report on the effectiveness of the performance or exercise of each function, duty, or power delegated under subsection (3)(b) in the annual report of the Education Review Office (prepared in accordance with [section 43](../1989/44-public-finance-act-1989.md#DLM162464) of the Public Finance Act 1989) that relates to the financial year in which the function, duty, or power is performed or exercised.
+
+(8) In this section,—
+
+**public service** has the meaning given in [section 10](40-public-service-act-2020.md#LMS223340) of the Public Service Act 2020
+
+**public service employee** has the meaning given in [section 65](40-public-service-act-2020.md#LMS261330) of the Public Service Act 2020
+
+**State services** has the meaning given in [section 5](40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020.
+
+<details><summary>Amendment history</summary>
+
+- Section 621D: inserted, on 1 September 2026, by [section 62](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546736) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
+
 <a id="LMS258046"></a>
 
 ### Subpart 6 Entry and inspection
@@ -19431,42 +19534,60 @@ A review officer who enters any place under the authority of [section 624](#LMS1
 
 #### 628 Powers of entry and inspection
 
-(1) A person holding an authorisation under subsection (3) may, at any reasonable time,—
+**Entry in respect of registered schools**
 
-- (a) enter and inspect any registered school:
-- (b) inspect, photocopy, print, or copy onto a storage device any documents (whether held in electronic or paper form) that the person believes on reasonable grounds to be those of the board or manager of the school:
-- (c) remove any document described in paragraph (b), whether in its original form or as an electronic or a paper copy.
+(1) The Secretary may authorise a person in writing to exercise the powers in subsection (2).
 
-(2) If any documents are removed from a school under subsection (1)(c), the person who removes the documents must—
+(2) A person holding an authorisation under subsection (1) may, at any reasonable time,—
 
-- (a) leave at the school a list of the documents removed; and
-- (b) return the documents, or a copy of them, to the school as soon as practicable unless to do so would prejudice any investigation being or to be carried out by the Ministry.
+- (a) enter and inspect a registered school:
+- (b) inspect, photocopy, print, or copy onto a storage device a document (whether held in electronic or paper form) that the person believes on reasonable grounds to belong to the board, sponsor, or manager of the school:
+- (c) remove a document described in paragraph (b), whether in its original form or as an electronic or a paper copy.
 
-(3) The Secretary may authorise in writing any person to exercise the powers in subsection (1).
+**Entry in respect of private schools**
 
-(4) An authorisation under subsection (3) must contain—
+(3) The Director of Regulation may authorise a regulatory officer in writing to exercise the powers in subsection (4).
+
+(4) A regulatory officer holding an authorisation under subsection (3) may, at any reasonable time,—
+
+- (a) enter and inspect a private school:
+- (b) inspect, photocopy, print, or copy onto a storage device a document (whether held in electronic or paper form) that the regulatory officer believes on reasonable grounds to belong to the manager of the school:
+- (c) remove a document described in paragraph (b), whether in its original form or as an electronic or a paper copy.
+
+**Requirements for exercise of powers of entry and inspection**
+
+(5) An authorisation under subsection (1) or (3) must contain—
 
 - (a) a reference to this section; and
 - (b) the full name of the person authorised; and
 - (c) a statement of the powers conferred on that person by this section.
 
-(5) A person exercising any power under subsection (1) must have the appropriate written authorisation and evidence of identity, and must produce them to the person in charge of the premises concerned (or the person having possession or control of the books, records, or accounts concerned)—
+(6) A person exercising a power under subsection (2) or (4) must have the appropriate written authorisation and evidence of identity, and must produce them to the person in charge of the premises concerned (or the person having possession or control of the documents concerned)—
 
 - (a) on first entering the premises; and
 - (b) whenever subsequently reasonably required to do so by the person in charge.
 
-(6) In this section, **inspection**, in relation to a school, includes—
+(7) If any documents are removed from a school under subsection (2)(c) or (4)(c), the person who removes the documents must—
 
-- (a) access to the written and recorded work of students enrolled there; and
+- (a) leave at the school a list of the documents removed; and
+- (b) return the documents, or a copy of them, to the school as soon as practicable unless to do so would prejudice any investigation being or to be carried out by the Ministry or the Education Review Office.
+
+(8) In this section, **inspect**, in relation to a school, includes—
+
+- (a) accessing the written and recorded work of students enrolled there; and
 - (b) meeting and talking with students enrolled there.
 
-1989 No 80 [s 78A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+<details><summary>Amendment history</summary>
+
+- Section 628: replaced, on 1 September 2026, by [section 63](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546739) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
 
 <a id="LMS189502"></a>
 
 #### 629 Entry where private school suspected of being unregistered
 
-(1) A person who holds an authorisation under [section 628(3)](#LMS172503), and who has reasonable cause to believe that any premises are being used as a private school in contravention of [section 249](#LMS189500), may apply for a warrant to enter the premises.
+(1) A person who holds an authorisation under [section 628(1) or (3)](#LMS172503), and who has reasonable cause to believe that any premises are being used as a private school in contravention of [section 249](#LMS189500), may apply for a warrant to enter the premises.
 
 (2) An application for a warrant must be in writing, on oath, and be made to a District Court Judge, Justice of the Peace, or Registrar or Deputy Registrar of any court.
 
@@ -19487,6 +19608,12 @@ A review officer who enters any place under the authority of [section 624](#LMS1
 - (b) whenever subsequently reasonably required to do so by that occupier.
 
 1989 No 80 [s 35S](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 629(1): amended, on 1 September 2026, by [section 64](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546740) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
 
 ### School hostels
 
@@ -19524,7 +19651,7 @@ The purpose of [sections 631](#LMS177708), [632](#LMS177709), and [643](#LMS1777
 
 #### 632 Authorised persons
 
-(1) The Minister may, by notice in writing, appoint any person as an authorised person for the purpose of exercising the powers in [section 631](#LMS177708).
+(1) The Director of Regulation may, by notice in writing, appoint any person as an authorised person for the purpose of exercising the powers in [section 631](#LMS177708).
 
 (2) An authorisation under subsection (1) must state—
 
@@ -19538,6 +19665,12 @@ The purpose of [sections 631](#LMS177708), [632](#LMS177709), and [643](#LMS1777
 - (b) if the authorised person wishes to speak to any person in connection with the inspection, to that person.
 
 1989 No 80 [s 144E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 632(1): amended, on 1 September 2026, by [section 65](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546741) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
 
 ### Student accommodation
 
@@ -25866,6 +25999,100 @@ In this subpart, **commencement date** means the date on which this subpart come
 
 </details>
 
+<a id="LMS1666852"></a>
+
+### Subpart 4 Transitional provisions relating to transfer of private school and hostel functions of Secretary and Minister
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 10 subpart 4: inserted, on 1 September 2026, by [section 67(1)(a)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546749) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
+
+<a id="LMS1666850"></a>
+
+#### 211 Interpretation
+
+In this subpart,—
+
+**commencement date** means the date on which this subpart comes into force
+
+**transferred functions** means the following functions of the Secretary and the Minister that are transferred to the Director of Regulation on and after the commencement date:
+
+- (a) the functions of the Secretary under [sections 213](#LMS276044), [214](#LMS202073), and [249](#LMS189500), and [Schedule 7](#LMS182508):
+- (b) the functions of the Secretary under regulations relating to hostels made under [section 643](#LMS177707):
+- (c) the function of the Minister under [section 632](#LMS177709).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 211: inserted, on 1 September 2026, by [section 67(1)(a)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546749) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
+
+<a id="LMS1666851"></a>
+
+#### 212 Consequences of transfer of private school and hostel functions of Secretary and Minister to Director of Regulation
+
+On and after the commencement date,—
+
+- (a) information (including personal information) held by the Minister or the Secretary in relation to their transferred functions before the commencement date is to be treated as having been held by the Director of Regulation; and
+- (b) anything done or omitted to be done or that is to be done by, or in relation to, the Minister or the Secretary in relation to their transferred functions must be treated as having been done or omitted or to be done by, or in relation to, the Director of Regulation; and
+- (c) the Director of Regulation may complete any matter or thing that would, but for the amendment Act, have been completed by the Minister or the Secretary; and
+- (d) a reference to the Minister or Secretary (whether express or implied) in legislation (other than this Act), proceedings, or other documents must, in relation to their transferred functions, be read as a reference to the Director of Regulation unless the context otherwise requires.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 212: inserted, on 1 September 2026, by [section 67(1)(a)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546749) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
+
+<a id="LMS1666863"></a>
+
+### Subpart 5 Transitional provisions relating to Director of Regulation
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 10 subpart 5: inserted, on 1 September 2026, by [section 67(1)(a)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546749) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
+
+<a id="LMS1666861"></a>
+
+#### 213 Interpretation
+
+In this subpart,—
+
+**commencement date** means the date on which this subpart comes into force
+
+**ECE functions** means the functions referred to in [section 27B](#LMS1575067) (as it read immediately before the commencement date) that are transferred to the new Director of Regulation
+
+**new Director of Regulation** means the first Director appointed under [section 621A](#LMS1666823)
+
+**previous Director of Regulation** means the Director appointed under [section 27A](#LMS1575066) (as it read immediately before it was repealed by [section 6](#LMS274511) of the amendment Act).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 213: inserted, on 1 September 2026, by [section 67(1)(a)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546749) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
+
+<a id="LMS1666862"></a>
+
+#### 214 Consequences of transfer of ECE functions
+
+On and after the commencement date,—
+
+- (a) information (including personal information) held by the previous Director of Regulation in relation to their ECE functions before the commencement date is to be treated as having been held by the new Director of Regulation; and
+- (b) anything done or omitted to be done or that is to be done by, or in relation to, the previous Director of Regulation in relation to their ECE functions must be treated as having been done or omitted or to be done by, or in relation to, the new Director of Regulation; and
+- (c) the new Director of Regulation may complete any matter or thing that would, but for the amendment Act, have been completed by the previous Director of Regulation; and
+- (d) a reference to the previous Director of Regulation (whether express or implied) in legislation (other than this Act), proceedings, or other documents must, in relation to their transferred functions, be read as a reference to the new Director of Regulation unless the context otherwise requires.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 214: inserted, on 1 September 2026, by [section 67(1)(a)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546749) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
+
 <a id="LMS172610"></a>
 
 ## Schedule 2 Special institutions
@@ -27925,23 +28152,34 @@ The Authorisation Board may determine its own procedures.
 
 #### 1 Provisional and full registration of private schools
 
-(1) If the Secretary is satisfied that a school meets or is likely to meet the criteria for registration as a private school, the Secretary must provisionally register the school as a private school of the description or descriptions concerned.
+(1) If the Director of Regulation is satisfied that a school meets or is likely to meet the criteria for registration as a private school, the Director of Regulation must provisionally register the school as a private school of the description or descriptions concerned.
 
 (2) Provisional registration of the school continues—
 
 - (a) for 12 months (unless it is revoked earlier); or
-- (b) until the expiry of any period specified by the Secretary under subclause (3).
+- (b) until the expiry of any period specified by the Director of Regulation under subclause (3).
 
-(3) The Secretary may renew the provisional registration of the school only once, for a period specified by the Secretary, if satisfied that—
+(3) The Director of Regulation may renew the provisional registration of the school only once, for a period specified by the Director of Regulation, if satisfied that—
 
 - (a) exceptional circumstances exist in relation to the school; and
 - (b) the school is likely to meet the criteria for registration as a private school in that period.
 
-(4) The Secretary may request a further review, in addition to the review under [clause 9(2)](#LMS189487), of a school that has its provisional registration renewed under subclause (3).
+(4) The Director of Regulation may require a further assessment, in addition to the assessment under [clause 9(2)](#LMS189487), of a school that has its provisional registration renewed under subclause (3).
 
-(5) The Secretary must fully register a school as a private school of the description or descriptions concerned if the Secretary is satisfied, having considered any report under [clause 9(4)](#LMS189487) in relation to a review under clause 9(2) or (3), that a provisionally registered school meets the criteria for registration as a private school.
+(5) The Director of Regulation must fully register a school as a private school of the description or descriptions concerned if the Director of Regulation is satisfied, having considered any report under [clause 9(4)](#LMS189487) in relation to an assessment under clause 9(2) or (3), that a provisionally registered school meets the criteria for registration as a private school.
 
 1989 No 80 [s 35A(2)–(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 1(1): amended, on 1 September 2026, by [section 70(1)(a)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546752) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Schedule 7 clause 1(2)(b): amended, on 1 September 2026, by [section 70(1)(a)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546752) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Schedule 7 clause 1(3): amended, on 1 September 2026, by [section 70(1)(a)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546752) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Schedule 7 clause 1(4): replaced, on 1 September 2026, by [section 70(2)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546752) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Schedule 7 clause 1(5): amended, on 1 September 2026, by [section 70(1)(a)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546752) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Schedule 7 clause 1(5): amended, on 1 September 2026, by [section 70(3)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546752) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
 
 <a id="LMS171794"></a>
 
@@ -27974,16 +28212,24 @@ The criteria for registration as a private school are that the school—
 
 #### 4 Additional and substituted premises to be approved
 
-(1) The managers of a private school must, in the circumstances set out in subclause (2), notify the Secretary and obtain the Secretary’s approval before using new premises for the regular delivery of courses.
+(1) The managers of a private school must, in the circumstances set out in subclause (2), notify the Director of Regulation and obtain the approval of the Director of Regulation before using new premises for the regular delivery of courses.
 
 (2) The circumstances are that the managers of the private school propose that the school is to occupy—
 
 - (a) premises that are in addition to its current premises; or
 - (b) different premises that are to replace the premises currently occupied by the school.
 
-(3) When considering whether to grant approval of premises under subclause (1), the Secretary must consider whether the premises are suitable, as described in [clause 3](#LMS171795).
+(3) When considering whether to grant approval of premises under subclause (1), the Director of Regulation must consider whether the premises are suitable, as described in [clause 3](#LMS171795).
 
 1989 No 80 [s 35E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 4(1): amended, on 1 September 2026, by [section 70(1)(b)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546752) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Schedule 7 clause 4(1): amended, on 1 September 2026, by [section 70(4)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546752) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Schedule 7 clause 4(3): amended, on 1 September 2026, by [section 70(1)(b)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546752) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
 
 <a id="LMS171797"></a>
 
@@ -27999,7 +28245,7 @@ The criteria for registration as a private school are that the school—
 
 #### 6 Managers to be fit and proper persons
 
-(1) In assessing whether a person who is a manager of a private school is a fit and proper person to be a manager of the school, the Secretary must take the following matters into account:
+(1) In assessing whether a person who is a manager of a private school is a fit and proper person to be a manager of the school, the Director of Regulation must take the following matters into account:
 
 - (a) whether the person has been convicted of serious criminal activity:
 - (b) whether the person has any health problems that may affect their ability to comply with their obligations towards the school and its students:
@@ -28018,9 +28264,16 @@ The criteria for registration as a private school are that the school—
 - (a) a company, the assessment under subclause (1) applies to its directors:
 - (b) an incorporated society or an incorporated trust board, the assessment under subclause (1) applies to its members.
 
-(3) If the management of a private school changes in its entirety or is transferred to a new entity, the new managers must give notice to the Secretary and an assessment under subclause (1) must be made of the new managers of the school.
+(3) If the management of a private school changes in its entirety or is transferred to a new entity, the new managers must give notice to the Director of Regulation and an assessment under subclause (1) must be made of the new managers of the school.
 
 1989 No 80 [s 35G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 6(1): amended, on 1 September 2026, by [section 70(1)(c)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546752) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Schedule 7 clause 6(3): amended, on 1 September 2026, by [section 70(1)(c)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546752) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
 
 <a id="LMS171800"></a>
 
@@ -28034,64 +28287,106 @@ The criteria for registration as a private school are that the school—
 
 *\[Repealed\]*
 
-### Managers to advise Secretary of private school ceasing operation
+### Managers to advise Director of private school ceasing operation
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 1 September 2026, by [section 70(5)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546752) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
 
 <a id="LMS189485"></a>
 
-#### 8 Managers must advise Secretary of school ceasing operation
+#### 8 Managers must advise Director of school ceasing operation
 
-The managers of a private school that is about to cease to operate as a school must inform the Secretary of—
+The managers of a private school that is about to cease to operate as a school must inform the Director of Regulation of—
 
 - (a) the fact that the school is to cease to operate as a school; and
 - (b) the date on which the school is to cease to operate.
 
 1989 No 80 [s 35H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
-### Review of private schools
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 8 heading: amended, on 1 September 2026, by [section 70(6)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546752) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Schedule 7 clause 8: amended, on 1 September 2026, by [section 70(1)(d)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546752) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
+
+### Assessment and review of private schools
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 1 September 2026, by [section 70(7)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546752) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
 
 <a id="LMS189487"></a>
 
-#### 9 Review of private schools
+#### 9 Assessment and review of private schools
 
-(1) As soon as practicable after provisionally registering an existing school or a proposed school under [clause 1(2)](#LMS276043), the Secretary must inform the Chief Review Officer of the provisional registration.
+(1) As soon as practicable after provisionally registering an existing school or a proposed school under [clause 1(1)](#LMS276043), the Director of Regulation must inform the Chief Review Officer and the Secretary of the provisional registration.
 
-(2) The Chief Review Officer must ensure that a review officer reviews a school that is provisionally registered under [clause 1(2)](#LMS276043)—
+(2) The Director of Regulation must ensure that a regulatory officer assesses a school that is provisionally registered under [clause 1(1)](#LMS276043)—
 
 - (a) between 6 and 12 months after the provisional registration of the school; or
 - (b) earlier, by agreement with its managers.
 
-(3) The Chief Review Officer must ensure that a review officer conducts a further review of a school that has had its provisional registration renewed under [clause 1(3)](#LMS276043), if the further review is requested by the Secretary under clause 1(4).
+(3) The Director of Regulation must ensure that a regulatory officer conducts a further assessment of a school that has had its provisional registration renewed under [clause 1(3)](#LMS276043).
 
-(4) The Chief Review Officer must ensure that a review officer who conducts a review under subclause (2) or (3) prepares a written report in relation to the review and gives copies of it to the Secretary and the school's manager.
+(3A) The Director of Regulation must ensure that a regulatory officer periodically conducts an assessment of a fully registered private school.
+
+(4) The Director of Regulation must ensure that a regulatory officer who conducts an assessment under subclause (2), (3), or (3A)—
+
+- (a) prepares a written report on the assessment that includes information about—
+  - (i) whether the school meets the criteria for registration as a private school; and
+  - (ii) the areas in which improvement is required, if the school does not meet the criteria; and
+- (b) gives a copy of the report to the school’s manager.
 
 (5) The Chief Review Officer must ensure that a school, while registered under [clause 1(5)](#LMS276043), is reviewed in accordance with [subpart 3](#LMS263911) of Part 5.
 
 (6) The Chief Review Officer must also ensure that the review officer who conducts a review under subclause (5)—
 
 - (a) prepares a written report on the review; and
-- (b) gives copies of it to the Secretary and the school's principal (or other chief executive) and managers.
+- (b) gives copies of it to the Director of Regulation and the school's principal (or other chief executive) and managers.
 
-(7) A review officer's written report on a review under this clause must also include—
-
-- (a) information about whether the school meets the criteria for registration as a private school; and
-- (b) information about the areas in which improvement is required, if the school does not meet the criteria.
+(7) *\[Repealed\]*
 
 1989 No 80 [s 35I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
-### Actions by Secretary in relation to private schools
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 9 heading: amended, on 1 September 2026, by [section 70(8)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546752) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Schedule 7 clause 9(1): replaced, on 1 September 2026, by [section 70(9)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546752) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Schedule 7 clause 9(2): replaced, on 1 September 2026, by [section 70(9)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546752) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Schedule 7 clause 9(3): replaced, on 1 September 2026, by [section 70(9)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546752) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Schedule 7 clause 9(3A): inserted, on 1 September 2026, by [section 70(9)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546752) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Schedule 7 clause 9(4): replaced, on 1 September 2026, by [section 70(9)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546752) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Schedule 7 clause 9(6)(b): amended, on 1 September 2026, by [section 70(1)(e)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546752) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Schedule 7 clause 9(7): repealed, on 1 September 2026, by [section 70(10)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546752) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
+
+### Actions by Director in relation to private schools
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 1 September 2026, by [section 70(11)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546752) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
 
 <a id="LMS189489"></a>
 
-#### 10 Secretary's actions in relation to private schools
+#### 10 Director’s actions in relation to private schools
 
-(1) The Secretary may take action in relation to a private school if—
+(1) The Director of Regulation may take action in relation to a private school if—
 
-- (a) the Secretary considers that the school is not meeting any or all of the criteria for registration as a private school; or
-- (b) a review conducted under [clause 9](#LMS189487) indicates that the school does not, or is not likely to, meet any or all of the criteria for registration as a private school; or
+- (a) the Director of Regulation considers that the school is not meeting any or all of the criteria for registration as a private school; or
+- (b) an assessment conducted under [clause 9](#LMS189487) indicates that the school does not, or is not likely to, meet any or all of the criteria for registration as a private school; or
 - (c) the managers of the school have breached or are breaching their statutory duties in relation to the school under this or any other enactment; or
-- (d) the Secretary has reasonable grounds to believe that serious criminal activity is occurring in the school.
+- (d) the Director of Regulation has reasonable grounds to believe that serious criminal activity is occurring in the school.
 
-(2) If the Secretary is satisfied that any 1 or more of the grounds set out in subclause (1) exist in relation to a private school, the Secretary may do any 1 or more of the following:
+(2) If the Director of Regulation is satisfied that any 1 or more of the grounds set out in subclause (1) exist in relation to a private school, the Director of Regulation may do any 1 or more of the following:
 
 - (a) issue the school's managers with a notice to comply:
 - (b) require the managers of the school to inform parents of the students at the school that the school is not meeting the criteria for registration as a private school:
@@ -28099,29 +28394,48 @@ The managers of a private school that is about to cease to operate as a school m
 - (d) impose a requirement or requirements under any 1 or more of paragraphs (a) to (c) and suspend the school's registration:
 - (e) cancel the school's registration under [clause 12](#LMS189492).
 
-(3) Any action taken by the Secretary under subclause (2)—
+(3) Any action taken by the Director of Regulation under subclause (2)—
 
 - (a) must be proportionate to the seriousness of the private school's situation; and
 - (b) is in addition to any fine incurred or other penalty imposed under [section 249](#LMS189500) or under any other enactment.
 
 1989 No 80 [s 35J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 10 heading: amended, on 1 September 2026, by [section 70(12)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546752) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Schedule 7 clause 10(1): amended, on 1 September 2026, by [section 70(1)(f)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546752) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Schedule 7 clause 10(1)(a): amended, on 1 September 2026, by [section 70(1)(f)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546752) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Schedule 7 clause 10(1)(b): amended, on 1 September 2026, by [section 70(13)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546752) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Schedule 7 clause 10(1)(d): amended, on 1 September 2026, by [section 70(1)(f)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546752) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Schedule 7 clause 10(2): amended, on 1 September 2026, by [section 70(1)(f)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546752) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Schedule 7 clause 10(3): amended, on 1 September 2026, by [section 70(1)(f)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546752) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
+
 <a id="LMS189491"></a>
 
 #### 11 Duration of suspension
 
-Suspension under [clause 10(2)(d)](#LMS189489) continues until the Secretary—
+Suspension under [clause 10(2)(d)](#LMS189489) continues until the Director of Regulation—
 
-- (a) is satisfied that the managers of the private school have complied with all requirements imposed by the Secretary under any of [clause 10(2)(a) to (c)](#LMS189489); or
+- (a) is satisfied that the managers of the private school have complied with all requirements imposed by the Director of Regulation under any of [clause 10(2)(a) to (c)](#LMS189489); or
 - (b) cancels the private school's registration under [clause 12](#LMS189492).
 
 1989 No 80 [s 35L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 11: amended, on 1 September 2026, by [section 70(1)(g)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546752) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Schedule 7 clause 11(a): amended, on 1 September 2026, by [section 70(1)(g)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546752) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
 
 <a id="LMS189492"></a>
 
 #### 12 Process for cancellation of registration
 
-(1) The Secretary may cancel the registration of a private school if, following an action by the Secretary taken under [clause 10(2)(a) to (d)](#LMS189489),—
+(1) The Director of Regulation may cancel the registration of a private school if, following an action by the Director of Regulation taken under [clause 10(2)(a) to (d)](#LMS189489),—
 
 - (a) the school—
   - (i) does not improve sufficiently to meet the criteria for registration as a private school; and
@@ -28129,13 +28443,24 @@ Suspension under [clause 10(2)(d)](#LMS189489) continues until the Secretary—
 - (b) the managers of the school are continuing in breach of their statutory duties in relation to the school; or
 - (c) serious criminal activity continues to occur in the school.
 
-(2) Before cancelling a school's registration under subclause (1), the Secretary must—
+(2) Before cancelling a school's registration under subclause (1), the Director of Regulation must—
 
 - (a) take reasonable steps to obtain and consider any relevant information, including any report by a review officer; and
-- (b) give written notice to the managers of the school that the Secretary is considering cancelling the school's registration, and give reasons; and
+- (b) give written notice to the managers of the school that the Director of Regulation is considering cancelling the school's registration, and give reasons; and
 - (c) give the managers of the school a reasonable opportunity to respond to the notice.
 
+(3) As soon as practicable after cancelling the registration of a private school, the Director of Regulation must notify the Secretary of the cancellation.
+
 1989 No 80 [s 35M](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 12(1): amended, on 1 September 2026, by [section 70(1)(h)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546752) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Schedule 7 clause 12(2): amended, on 1 September 2026, by [section 70(1)(h)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546752) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Schedule 7 clause 12(2)(b): amended, on 1 September 2026, by [section 70(1)(h)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546752) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Schedule 7 clause 12(3): inserted, on 1 September 2026, by [section 70(14)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546752) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
 
 ### Grants for private schools
 
