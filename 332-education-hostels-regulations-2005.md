@@ -10,9 +10,9 @@ gazetted: "2005-12-15"
 
 # Education (Hostels) Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/332-education-hostels-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/332-education-hostels-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/332-education-hostels-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/332/en/2025-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/332-education-hostels-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/332-education-hostels-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/332-education-hostels-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/332/en/2026-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2025
+**Version as at:** 1 September 2026
 
 Silvia Cartwright, Governor-General
 
@@ -70,8 +70,6 @@ In these regulations, unless the context otherwise requires,—
 
 **adult** means a person who is at least 18 years old
 
-**authority** means the licensing authority, who is the chief executive of the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of the Act
-
 **Board** has the meaning given to it by [section 10(1)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171311) of the Act
 
 **boarder**, in relation to a hostel, means a student accommodated in the hostel
@@ -122,7 +120,7 @@ In these regulations, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Regulation 4 **Act**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
-- Regulation 4 **authority**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Regulation 4 **authority**: revoked, on 1 September 2026, by [section 77](../../../act/public/2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546762) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
 - Regulation 4 **Board**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Regulation 4 **Chief Review Officer**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Regulation 4 **drinking water standards**: inserted, on 15 November 2021, by [section 206(2)](../../../act/public/2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
@@ -141,13 +139,19 @@ In these regulations, unless the context otherwise requires,—
 - (a) the hostel is used for the accommodation of 5 or more students of whom none is in any way a family member of, or related to, the owner; and
 - (b) each student’s accommodation is provided for valuable consideration and for 1 or more periods each of which is longer than 3 consecutive nights.
 
-(2) However, these regulations do not relate to a hostel being used, for a period of up to 3 months, or for a longer period approved by the authority, mainly or solely for the accommodation of students (whether under a plan required by [regulation 48(b)](#DLM362424) or not) because of an emergency.
+(2) However, these regulations do not relate to a hostel being used, for a period of up to 3 months, or for a longer period approved by the Director of Regulation, mainly or solely for the accommodation of students (whether under a plan required by [regulation 48(b)](#DLM362424) or not) because of an emergency.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5(2): amended, on 1 September 2026, by [section 77](../../../act/public/2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546762) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
 
 <a id="DLM362070"></a>
 
 #### 6 Giving of notices
 
-(1) A notice required by these regulations to be given to a person (for example, the authority) is sufficiently given if it is—
+(1) A notice required by these regulations to be given to a person (for example, the Director of Regulation) is sufficiently given if it is—
 
 - (a) delivered personally to the person; or
 - (b) delivered to the person at the person’s usual or last known place of residence or business; or
@@ -160,6 +164,12 @@ In these regulations, unless the context otherwise requires,—
 
 - (a) the fifth working day after the day on which it is sent by mail; and
 - (b) the day on which it is received.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6(1): amended, on 1 September 2026, by [section 77](../../../act/public/2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546762) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
 
 <a id="DLM362071"></a>
 
@@ -188,9 +198,16 @@ No boarding bursary, and no government subsidy relating to the cost of boarding 
 (1) An application for a licence for a hostel must be made—
 
 - (a) by or on behalf of the hostel’s owner; and
-- (b) on a form provided for the purpose by the authority.
+- (b) on a form provided for the purpose by the Director of Regulation.
 
-(2) The application must be lodged with the authority.
+(2) The application must be lodged with the Director of Regulation.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9(1)(b): amended, on 1 September 2026, by [section 77](../../../act/public/2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546762) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Regulation 9(2): amended, on 1 September 2026, by [section 77](../../../act/public/2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546762) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
 
 <a id="DLM362077"></a>
 
@@ -225,12 +242,19 @@ An application for a licence for a hostel must include or be accompanied by—
 
 <a id="DLM362079"></a>
 
-#### 12 Authority may rely on review by Chief Review Officer
+#### 12 Director of Regulation may rely on review by Chief Review Officer
 
-In determining under [regulation 15](#DLM362083) whether to grant or renew a licence, the authority—
+In determining under [regulation 15](#DLM362083) whether to grant or renew a licence, the Director of Regulation—
 
 - (a) may receive a relevant review completed by the Chief Review Officer within 3 years before the date of the application for the licence or renewal; and
 - (b) may regard that review (together with any or all other information received) as helping it to be satisfied of the matters in [regulation 11(2)(a) or (b)](#DLM362078) or both.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 12 heading: amended, on 1 September 2026, by [section 77](../../../act/public/2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546762) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Regulation 12: amended, on 1 September 2026, by [section 77](../../../act/public/2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546762) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
 
 <a id="DLM362080"></a>
 
@@ -270,9 +294,9 @@ An application for a licence, or for renewal of a licence, for a hostel, and eve
 
 <a id="DLM362083"></a>
 
-#### 15 Authority may grant or renew licences
+#### 15 Director of Regulation may grant or renew licences
 
-(1) The authority may, on an application for the purpose, grant or renew a licence for a hostel if satisfied by information it has received (which may include a review referred to in [regulation 12](#DLM362079)) that—
+(1) The Director of Regulation may, on an application for the purpose, grant or renew a licence for a hostel if satisfied by information it has received (which may include a review referred to in [regulation 12](#DLM362079)) that—
 
 - (a) the hostel’s premises and facilities—
   - (i) are suitable for use as those of a hostel; and
@@ -281,7 +305,7 @@ An application for a licence, or for renewal of a licence, for a hostel, and eve
 - (c) the owner is a fit and proper person to hold a licence, taking into account all relevant matters (for example, those in [regulation 13](#DLM362080)) in relation to the individual concerned or, if the owner is a body corporate, every director, and every person concerned in the management, of the body corporate; and
 - (d) any relevant fee under [regulation 42](#DLM362417) has been paid.
 
-(1A) Despite subclause (1)(c), if the applicant is a board, the authority is not required to be satisfied that the board is a fit and proper person to hold a licence.
+(1A) Despite subclause (1)(c), if the applicant is a board, the Director of Regulation is not required to be satisfied that the board is a fit and proper person to hold a licence.
 
 (2) Renewal of a licence may be with or without amendments (for example, an amendment to the maximum permitted number of boarders in the standard condition in [regulation 22](#DLM362092)).
 
@@ -295,14 +319,20 @@ An application for a licence, or for renewal of a licence, for a hostel, and eve
 - (a) if it is renewed under [regulation 19](#DLM362088) or [regulation 20](#DLM362089), when it would have expired if it had not been so renewed; and
 - (b) in every other case, with the close of the date that is 3 years after the date on which it is granted or renewed.
 
-(5) After determining an application for a licence or for renewal of a licence, the authority must ensure that the owner or, as the case requires, the licensee, is given prompt written notice of—
+(5) After determining an application for a licence or for renewal of a licence, the Director of Regulation must ensure that the owner or, as the case requires, the licensee, is given prompt written notice of—
 
-- (a) the authority’s decision to grant or to decline the application; and
-- (b) the authority’s reasons for that decision.
+- (a) the Director of Regulation’s decision to grant or to decline the application; and
+- (b) the Director of Regulation’s reasons for that decision.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 15 heading: amended, on 1 September 2026, by [section 77](../../../act/public/2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546762) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Regulation 15(1): amended, on 1 September 2026, by [section 77](../../../act/public/2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546762) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
 - Regulation 15(1A): inserted, on 1 November 2009, by [regulation 6](../2009/262-education-hostels-amendment-regulations-2009.md#DLM2338512) of the Education (Hostels) Amendment Regulations 2009 (SR 2009/262).
+- Regulation 15(1A): amended, on 1 September 2026, by [section 77](../../../act/public/2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546762) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Regulation 15(5): amended, on 1 September 2026, by [section 77](../../../act/public/2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546762) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Regulation 15(5)(a): amended, on 1 September 2026, by [section 77](../../../act/public/2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546762) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Regulation 15(5)(b): amended, on 1 September 2026, by [section 77](../../../act/public/2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546762) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
 
 </details>
 
@@ -310,9 +340,16 @@ An application for a licence, or for renewal of a licence, for a hostel, and eve
 
 #### 16 Applications in respect of different premises
 
-(1) If the application referred to in [regulation 15(1)](#DLM362083) is made in respect of different premises, the authority must determine whether they are premises of the hostel for which a licence or renewed licence is sought, or whether any or all of them are premises of another hostel.
+(1) If the application referred to in [regulation 15(1)](#DLM362083) is made in respect of different premises, the Director of Regulation must determine whether they are premises of the hostel for which a licence or renewed licence is sought, or whether any or all of them are premises of another hostel.
 
-(2) In making the determination required by subclause (1), the authority must take into account the proximity of the land and buildings concerned, and any relevant sharing of facilities, management, operational funding, and staff.
+(2) In making the determination required by subclause (1), the Director of Regulation must take into account the proximity of the land and buildings concerned, and any relevant sharing of facilities, management, operational funding, and staff.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 16(1): amended, on 1 September 2026, by [section 77](../../../act/public/2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546762) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Regulation 16(2): amended, on 1 September 2026, by [section 77](../../../act/public/2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546762) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
 
 ### Applications for renewal of licences
 
@@ -323,33 +360,59 @@ An application for a licence, or for renewal of a licence, for a hostel, and eve
 An application for renewal of a licence must—
 
 - (a) be made by or on behalf of the licensee; and
-- (b) be made on a form provided for the purpose by the authority; and
+- (b) be made on a form provided for the purpose by the Director of Regulation; and
 - (c) include or be accompanied by all other supporting information required by that form; and
-- (d) be lodged with the authority no later than 20 working days before the time at which the licence will expire under [regulation 15(4)](#DLM362083) unless earlier cancelled or renewed and, if the application is one required by [regulation 20](#DLM362089), no later than 20 working days before the change of ownership.
+- (d) be lodged with the Director of Regulation no later than 20 working days before the time at which the licence will expire under [regulation 15(4)](#DLM362083) unless earlier cancelled or renewed and, if the application is one required by [regulation 20](#DLM362089), no later than 20 working days before the change of ownership.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 17(b): amended, on 1 September 2026, by [section 77](../../../act/public/2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546762) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Regulation 17(d): amended, on 1 September 2026, by [section 77](../../../act/public/2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546762) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
 
 <a id="DLM362087"></a>
 
-#### 18 Authority may permit applications to be lodged late
+#### 18 Director of Regulation may permit applications to be lodged late
 
-On an application for the purpose before the deadline in [regulation 17(d)](#DLM362086), the authority may, if it thinks fit, permit an application for renewal of a licence to be lodged with it—
+On an application for the purpose before the deadline in [regulation 17(d)](#DLM362086), the Director of Regulation may, if it thinks fit, permit an application for renewal of a licence to be lodged with it—
 
 - (a) after the deadline in [regulation 17(d)](#DLM362086); but
 - (b) before the time at which the licence will expire under [regulation 15(4)](#DLM362083) unless earlier cancelled or renewed and, if the application is one required by [regulation 20](#DLM362089), before the change of ownership.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 18 heading: amended, on 1 September 2026, by [section 77](../../../act/public/2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546762) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Regulation 18: amended, on 1 September 2026, by [section 77](../../../act/public/2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546762) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
 
 <a id="DLM362088"></a>
 
 #### 19 Renewal required if premises or operations to change
 
-The licensee of a licensed hostel must apply under [regulation 17](#DLM362086) to the authority for renewal of the hostel’s licence under [regulation 15](#DLM362083) (with amendments, if appropriate) if the licensee wants to make a change to the hostel’s premises or operations (for example, a substantial alteration to the hostel’s buildings, or a change from being a boys’ hostel to being a girls’ hostel or a co-educational hostel) that would—
+The licensee of a licensed hostel must apply under [regulation 17](#DLM362086) to the Director of Regulation for renewal of the hostel’s licence under [regulation 15](#DLM362083) (with amendments, if appropriate) if the licensee wants to make a change to the hostel’s premises or operations (for example, a substantial alteration to the hostel’s buildings, or a change from being a boys’ hostel to being a girls’ hostel or a co-educational hostel) that would—
 
 - (a) affect, or make inaccurate in any way, the conditions of, or any other matter stated in, the licence; or
 - (b) result in the hostel’s premises or operations being, in some particular respect, significantly different from the hostel’s premises or operations when the licence was granted or renewed.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 19: amended, on 1 September 2026, by [section 77](../../../act/public/2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546762) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
 
 <a id="DLM362089"></a>
 
 #### 20 Renewal required if owner of hostel to change
 
-If the owner of a licensed hostel is to change, the licensee must apply under [regulation 17](#DLM362086) to the authority for renewal (with amendments) of the hostel’s licence under [regulation 15](#DLM362083) in order to transfer the licence, from the time of the change, to the hostel’s new owner.
+If the owner of a licensed hostel is to change, the licensee must apply under [regulation 17](#DLM362086) to the Director of Regulation for renewal (with amendments) of the hostel’s licence under [regulation 15](#DLM362083) in order to transfer the licence, from the time of the change, to the hostel’s new owner.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 20: amended, on 1 September 2026, by [section 77](../../../act/public/2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546762) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
 
 ### Extent, content, form, and conditions of licences
 
@@ -368,7 +431,13 @@ If the owner of a licensed hostel is to change, the licensee must apply under [r
 - (e) the standard condition in [regulation 22](#DLM362092); and
 - (f) any special conditions imposed under [regulation 23](#DLM362093).
 
-(3) Licences may state or include any other information, and may be in any form, the authority determines.
+(3) Licences may state or include any other information, and may be in any form, the Director of Regulation determines.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 21(3): amended, on 1 September 2026, by [section 77](../../../act/public/2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546762) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
 
 <a id="DLM362092"></a>
 
@@ -376,22 +445,40 @@ If the owner of a licensed hostel is to change, the licensee must apply under [r
 
 (1) The standard condition (referred to in [regulations 15(3)(a)](#DLM362083) and [21(2)(e)](#DLM362091)) of a licence is that the hostel must at no time accommodate more than a specified maximum permitted number of boarders.
 
-(2) The authority must determine and specify that maximum number of boarders when granting or renewing the licence.
+(2) The Director of Regulation must determine and specify that maximum number of boarders when granting or renewing the licence.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 22(2): amended, on 1 September 2026, by [section 77](../../../act/public/2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546762) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
 
 <a id="DLM362093"></a>
 
 #### 23 Special conditions
 
-The special conditions (referred to in [regulations 15(3)(b)](#DLM362083) and [21(2)(f)](#DLM362091)) of a licence are any special conditions, not inconsistent with the standard condition in [regulation 22](#DLM362092), that the authority thinks fit to impose on granting or renewing the licence.
+The special conditions (referred to in [regulations 15(3)(b)](#DLM362083) and [21(2)(f)](#DLM362091)) of a licence are any special conditions, not inconsistent with the standard condition in [regulation 22](#DLM362092), that the Director of Regulation thinks fit to impose on granting or renewing the licence.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 23: amended, on 1 September 2026, by [section 77](../../../act/public/2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546762) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
 
 <a id="DLM362094"></a>
 
 #### 24 Examples of special conditions
 
-Examples of special conditions that the authority may impose under [regulation 23](#DLM362093) are special conditions—
+Examples of special conditions that the Director of Regulation may impose under [regulation 23](#DLM362093) are special conditions—
 
 - (a) restricting a hostel’s operation to specified days of every school week; or
 - (b) specifying maximum numbers of boarders of specified classes or descriptions who may be accommodated in the hostel (being maximum numbers not inconsistent with the maximum number, in the standard condition in [regulation 22](#DLM362092), of boarders of all classes and descriptions who may be accommodated in the hostel).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 24: amended, on 1 September 2026, by [section 77](../../../act/public/2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546762) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
 
 ### Licensee’s duties in relation to licence, etc
 
@@ -423,7 +510,7 @@ The licensee must, on a request for the purpose and at times reasonable and conv
 
 #### 27 Notice of new directors, etc, of body corporate licensee
 
-(1) A licensee that is a body corporate must give the authority prompt written notice of every change, after the granting or the latest renewal of the licence, in the directors, or in the persons concerned in the management, of the body corporate.
+(1) A licensee that is a body corporate must give the Director of Regulation prompt written notice of every change, after the granting or the latest renewal of the licence, in the directors, or in the persons concerned in the management, of the body corporate.
 
 (2) The licensee must explain in the notice how and why the owner considers that the owner remains a fit and proper person to hold a licence, taking into account all relevant matters (for example, those in [regulation 13](#DLM362080)) in relation to every new director, and every new person concerned in the management, of the body corporate.
 
@@ -433,6 +520,7 @@ The licensee must, on a request for the purpose and at times reasonable and conv
 
 <details><summary>Amendment history</summary>
 
+- Regulation 27(1): amended, on 1 September 2026, by [section 77](../../../act/public/2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546762) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
 - Regulation 27(4): added, on 1 November 2009, by [regulation 7](../2009/262-education-hostels-amendment-regulations-2009.md#DLM2338514) of the Education (Hostels) Amendment Regulations 2009 (SR 2009/262).
 
 </details>
@@ -443,12 +531,18 @@ The licensee must, on a request for the purpose and at times reasonable and conv
 
 #### 28 Formal direction
 
-The authority may, by written notice specifying the relevant non-compliance, give a licensee of a licensed hostel a formal direction to eliminate that specified non-compliance if satisfied that any or all of the following apply:
+The Director of Regulation may, by written notice specifying the relevant non-compliance, give a licensee of a licensed hostel a formal direction to eliminate that specified non-compliance if satisfied that any or all of the following apply:
 
 - (a) the hostel does not comply with the minimum standards for hostel premises and facilities in [Part 3](#DLM362419):
 - (b) the hostel does not comply with a condition subject to which the licence was granted:
 - (c) the management of the hostel does not comply with [Part 4](#DLM362429):
 - (d) the licensee or hostel does not comply with any other provision or provisions of these regulations.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28: amended, on 1 September 2026, by [section 77](../../../act/public/2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546762) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
 
 <a id="DLM362401"></a>
 
@@ -459,10 +553,16 @@ The authority may, by written notice specifying the relevant non-compliance, giv
 - (a) the deadline by which the specified non-compliance must be eliminated; and
 - (b) that a failure to eliminate the specified non-compliance before that deadline may result in suspension, or in suspension and then cancellation, of the licence.
 
-(2) The deadline must be one that the authority considers reasonable in the circumstances, but must be no later than—
+(2) The deadline must be one that the Director of Regulation considers reasonable in the circumstances, but must be no later than—
 
 - (a) 12 months after the day on which the licensee was given the direction; and
 - (b) the time at which the licence will expire under [regulation 15(4)](#DLM362083) unless earlier cancelled or renewed.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 29(2): amended, on 1 September 2026, by [section 77](../../../act/public/2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546762) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
 
 <a id="DLM362402"></a>
 
@@ -474,7 +574,13 @@ As soon as practicable after being given a formal direction under [regulation 28
 
 #### 31 Revocation of formal direction
 
-If satisfied that non-compliance specified in a formal direction given to a licensee of a licensed hostel under [regulation 28](#DLM362400) has been eliminated, the authority must, by written notice to the licensee, revoke the formal direction.
+If satisfied that non-compliance specified in a formal direction given to a licensee of a licensed hostel under [regulation 28](#DLM362400) has been eliminated, the Director of Regulation must, by written notice to the licensee, revoke the formal direction.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 31: amended, on 1 September 2026, by [section 77](../../../act/public/2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546762) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
 
 ### Suspension and cancellation of licences
 
@@ -482,20 +588,27 @@ If satisfied that non-compliance specified in a formal direction given to a lice
 
 #### 32 Suspension effected by written notice to licensee
 
-(1) The authority must, by written notice to the licensee, suspend the licence of a licensed hostel if satisfied that—
+(1) The Director of Regulation must, by written notice to the licensee, suspend the licence of a licensed hostel if satisfied that—
 
 - (a) the licensee has failed to comply with [regulation 64(1)](#DLM362441) (isolation of boarders or members of hostel staff suffering from, or suspected to be suffering from, or exposed to, certain infectious diseases); or
 - (b) it is, for some other reason, contrary to the boarders’ interests for the hostel to remain open.
 
 (2) A suspension under subclause (1) takes effect at the time the notice effecting the suspension is given to the licensee or at any later time specified for the purpose in that notice.
 
-(3) The authority may, by written notice to the licensee, suspend the licence of a licensed hostel if satisfied that—
+(3) The Director of Regulation may, by written notice to the licensee, suspend the licence of a licensed hostel if satisfied that—
 
 - (a) information in, or accompanying, the application for the granting or renewal of the licence was false or misleading in a material particular and the licensee has not, despite having been given a reasonable opportunity to do so, corrected that information; or
 - (b) the licensee has been given a formal direction under [regulation 28](#DLM362400), but has failed to eliminate the non-compliance specified in the direction by the deadline specified in the direction; or
 - (c) the hostel is no longer under the licensee’s control.
 
 (4) A suspension under subclause (3) takes effect on the day (which must be at least 21 days after the day on which that notice is given) stated in the notice effecting the suspension.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 32(1): amended, on 1 September 2026, by [section 77](../../../act/public/2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546762) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Regulation 32(3): amended, on 1 September 2026, by [section 77](../../../act/public/2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546762) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
 
 <a id="DLM362406"></a>
 
@@ -504,7 +617,13 @@ If satisfied that non-compliance specified in a formal direction given to a lice
 A notice suspending a licence, under [regulation 32](#DLM362405), must specify—
 
 - (a) the conditions the licensee must comply with to have the suspension revoked; and
-- (b) the deadline for complying with those conditions (which must be one that the authority considers reasonable in the circumstances).
+- (b) the deadline for complying with those conditions (which must be one that the Director of Regulation considers reasonable in the circumstances).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 33(b): amended, on 1 September 2026, by [section 77](../../../act/public/2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546762) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
 
 <a id="DLM362407"></a>
 
@@ -518,25 +637,38 @@ When a suspension under [regulation 32](#DLM362405) takes effect, the licensee m
 
 <a id="DLM362408"></a>
 
-#### 35 Suspended licence must be returned to authority
+#### 35 Suspended licence must be returned to Director of Regulation
 
-A person must return a licence to the authority if the person has custody of the licence and is aware that it has been suspended under [regulation 32](#DLM362405).
+A person must return a licence to the Director of Regulation if the person has custody of the licence and is aware that it has been suspended under [regulation 32](#DLM362405).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 35 heading: amended, on 1 September 2026, by [section 77](../../../act/public/2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546762) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Regulation 35: amended, on 1 September 2026, by [section 77](../../../act/public/2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546762) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
 
 <a id="DLM362409"></a>
 
 #### 36 Revocation of suspension
 
-The authority must revoke the suspension of a licence, and must return it to the licensee (if the authority has custody of it), if—
+The Director of Regulation must revoke the suspension of a licence, and must return it to the licensee (if the Director of Regulation has custody of it), if—
 
 - (a) the licence is suspended under [regulation 32](#DLM362405); and
 - (b) the conditions specified under [regulation 33(a)](#DLM362406) have been complied with before the deadline specified under regulation 33(b); and
 - (c) the licence has not expired, and was not cancelled, before that deadline.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 36: amended, on 1 September 2026, by [section 77](../../../act/public/2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546762) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
+
 <a id="DLM362410"></a>
 
 #### 37 Cancellation
 
-(1) The authority may, by written notice to the licensee, cancel the licence of a licensed hostel if satisfied that—
+(1) The Director of Regulation may, by written notice to the licensee, cancel the licence of a licensed hostel if satisfied that—
 
 - (a) information in, or accompanying, the application for the granting or renewal of the licence was false or misleading in a material particular; or
 - (b) the licensee or the hostel’s owner—
@@ -547,14 +679,24 @@ The authority must revoke the suspension of a licence, and must return it to the
 - (d) the licence is suspended under [regulation 32](#DLM362405) and the conditions specified under [regulation 33(a)](#DLM362406) were not complied with before the deadline specified under regulation 33(b); or
 - (e) the licensee has ceased to be a fit and proper person to hold a licence, taking into account all relevant matters (for example, those in [regulation 38](#DLM362411)) in relation to the individual concerned or, if the owner is a body corporate, every director, and every person concerned in the management, of the body corporate.
 
-(2) A licence cannot be cancelled under subclause (1) unless the authority has—
+(2) A licence cannot be cancelled under subclause (1) unless the Director of Regulation has—
 
-- (a) taken all reasonably practicable steps to advise the licensee that the authority intends to cancel the licence; and
-- (b) taken into account all representations (if any) received from the licensee within a reasonable time after the licensee was advised under paragraph (a) that the authority intends to cancel the licence.
+- (a) taken all reasonably practicable steps to advise the licensee that the Director of Regulation intends to cancel the licence; and
+- (b) taken into account all representations (if any) received from the licensee within a reasonable time after the licensee was advised under paragraph (a) that the Director of Regulation intends to cancel the licence.
 
-(3) The authority must, by written notice to the licensee, cancel the licence of a licensed hostel if requested to do so by the licensee or if satisfied that the hostel has ceased operations and appears unlikely to operate again under the licensee.
+(3) The Director of Regulation must, by written notice to the licensee, cancel the licence of a licensed hostel if requested to do so by the licensee or if satisfied that the hostel has ceased operations and appears unlikely to operate again under the licensee.
 
 (4) A cancellation under this regulation takes effect when the notice effecting the cancellation is given to the licensee or at any later time specified for the purpose in that notice.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 37(1): amended, on 1 September 2026, by [section 77](../../../act/public/2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546762) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Regulation 37(2): amended, on 1 September 2026, by [section 77](../../../act/public/2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546762) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Regulation 37(2)(a): amended, on 1 September 2026, by [section 77](../../../act/public/2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546762) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Regulation 37(2)(b): amended, on 1 September 2026, by [section 77](../../../act/public/2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546762) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Regulation 37(3): amended, on 1 September 2026, by [section 77](../../../act/public/2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546762) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
 
 <a id="DLM362411"></a>
 
@@ -585,22 +727,37 @@ When a cancellation under [regulation 37](#DLM362410) takes effect, the licensee
 
 <a id="DLM362413"></a>
 
-#### 40 Cancelled licence must be returned to authority
+#### 40 Cancelled licence must be returned to Director of Regulation
 
-A person must return a licence to the authority if the person has custody of the licence and is aware that it has been cancelled under [regulation 37](#DLM362410).
+A person must return a licence to the Director of Regulation if the person has custody of the licence and is aware that it has been cancelled under [regulation 37](#DLM362410).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 40 heading: amended, on 1 September 2026, by [section 77](../../../act/public/2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546762) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Regulation 40: amended, on 1 September 2026, by [section 77](../../../act/public/2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546762) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
 
 ### Replacement licences
 
 <a id="DLM362415"></a>
 
-#### 41 Authority may grant replacement licence
+#### 41 Director of Regulation may grant replacement licence
 
-(1) The licensee must apply for a replacement licence, and the authority may, after receiving the licensee’s application, grant a replacement licence if satisfied that a licence contains an error or is lost, stolen, defaced, or destroyed.
+(1) The licensee must apply for a replacement licence, and the Director of Regulation may, after receiving the licensee’s application, grant a replacement licence if satisfied that a licence contains an error or is lost, stolen, defaced, or destroyed.
 
 (2) A replacement licence under this regulation—
 
-- (a) is the same as the licence that it replaces except in so far as the authority corrects errors in that licence; and
+- (a) is the same as the licence that it replaces except in so far as the Director of Regulation corrects errors in that licence; and
 - (b) is deemed to have been granted under [regulation 15](#DLM362083) at the same time as the licence it replaces.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 41 heading: amended, on 1 September 2026, by [section 77](../../../act/public/2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546762) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Regulation 41(1): amended, on 1 September 2026, by [section 77](../../../act/public/2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546762) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Regulation 41(2)(a): amended, on 1 September 2026, by [section 77](../../../act/public/2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546762) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
 
 ### Fees and refunds
 
@@ -608,9 +765,15 @@ A person must return a licence to the authority if the person has custody of the
 
 #### 42 Fees
 
-(1) The fees specified in the second column of the [Schedule](#DLM362459) are payable to the authority for the applications for, or renewals of, licences specified opposite those fees in the first column of the Schedule.
+(1) The fees specified in the second column of the [Schedule](#DLM362459) are payable to the Director of Regulation for the applications for, or renewals of, licences specified opposite those fees in the first column of the Schedule.
 
 (2) Those fees are inclusive of goods and services tax.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 42(1): amended, on 1 September 2026, by [section 77](../../../act/public/2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546762) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
 
 <a id="DLM362418"></a>
 
@@ -618,16 +781,23 @@ A person must return a licence to the authority if the person has custody of the
 
 (1) This subclause applies to a licensee’s licence if—
 
-- (a) a fee prescribed by [regulation 42](#DLM362417) for the granting or renewal of the licence was paid to the authority; and
+- (a) a fee prescribed by [regulation 42](#DLM362417) for the granting or renewal of the licence was paid to the Director of Regulation; and
 - (b) the licence was granted or renewed; and
 - (c) the licence was then cancelled under [regulation 37](#DLM362410).
 
-(2) If subclause (1) applies to a licensee’s licence, the authority must pay the licensee promptly the following refund:
+(2) If subclause (1) applies to a licensee’s licence, the Director of Regulation must pay the licensee promptly the following refund:
 
 - (a) two-thirds of the fee if the expiry date of the licence is at least 2 years after the date of cancellation; or
 - (b) one-third of the fee if the expiry date of the licence is at least 1 year, but not more than 2 years, after the date of cancellation.
 
 (3) No other refunds are payable under these regulations.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 43(1)(a): amended, on 1 September 2026, by [section 77](../../../act/public/2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546762) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Regulation 43(2): amended, on 1 September 2026, by [section 77](../../../act/public/2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546762) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
 
 <a id="DLM362419"></a>
 
@@ -805,16 +975,19 @@ The owner of a hostel must ensure that boarders are not accommodated in the host
 (3) The owner must, within 24 hours of forming the belief in subclause (1),—
 
 - (a) give written notice of the matter to at least 1 of the persons or bodies in subclause (4), as well as to any other of them the owner considers appropriate; and
-- (b) advise the authority when, and to whom, the notice required by paragraph (a) was given; and
-- (c) give the authority a copy of that notice.
+- (b) advise the Director of Regulation when, and to whom, the notice required by paragraph (a) was given; and
+- (c) give the Director of Regulation a copy of that notice.
 
 (4) The persons or bodies referred to in subclause (3)(a) are the parents of the boarder concerned, the department responsible for administering the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087), and the New Zealand Police.
 
-(5) The authority may cancel the licence of a licensed hostel under [regulation 37(1)(b)](#DLM362410) if satisfied that the hostel’s owner has abused, harassed, or seriously neglected a boarder.
+(5) The Director of Regulation may cancel the licence of a licensed hostel under [regulation 37(1)(b)](#DLM362410) if satisfied that the hostel’s owner has abused, harassed, or seriously neglected a boarder.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 58(3)(b): amended, on 1 September 2026, by [section 77](../../../act/public/2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546762) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Regulation 58(3)(c): amended, on 1 September 2026, by [section 77](../../../act/public/2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546762) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
 - Regulation 58(4): amended, on 14 July 2017, by [section 150(2)](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287402) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Regulation 58(5): amended, on 1 September 2026, by [section 77](../../../act/public/2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546762) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
 
 </details>
 
@@ -872,7 +1045,7 @@ The owner of a hostel must ensure that the records required by [regulation 59](#
 - (e) staff and boarders are encouraged to maintain positive relationships with each other; and
 - (f) security measures are used to prevent unauthorised access to the hostel’s premises.
 
-(2A) Any of the following persons who has regular access to the hostel or has unsupervised contact with boarders must request a Police vet of himself or herself and provide it to the authority:
+(2A) Any of the following persons who has regular access to the hostel or has unsupervised contact with boarders must request a Police vet of himself or herself and provide it to the Director of Regulation:
 
 - (a) if the owner is an individual, the owner:
 - (b) if the owner is a body corporate, any director or person concerned in the management of the owner.
@@ -894,6 +1067,7 @@ The owner of a hostel must ensure that the records required by [regulation 59](#
 - Regulation 61(2)(d): replaced, on 1 July 2019, by [regulation 4(2)](../2018/46-education-hostels-amendment-regulations-2018.md#LMS11301) of the Education (Hostels) Amendment Regulations 2018 (LI 2018/46).
 - Regulation 61(2)(da): inserted, on 1 July 2019, by [regulation 4(2)](../2018/46-education-hostels-amendment-regulations-2018.md#LMS11301) of the Education (Hostels) Amendment Regulations 2018 (LI 2018/46).
 - Regulation 61(2A): inserted, on 1 November 2009, by [regulation 8](../2009/262-education-hostels-amendment-regulations-2009.md#DLM2338516) of the Education (Hostels) Amendment Regulations 2009 (SR 2009/262).
+- Regulation 61(2A): amended, on 1 September 2026, by [section 77](../../../act/public/2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546762) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
 
 </details>
 
@@ -1032,11 +1206,12 @@ The owner of a hostel must ensure that—
 - (c) any procedure the owner has in place to enable consideration of an appeal by the complainant against the owner’s decision on the complaint; and
 - (d) the role of any relevant external agency that may (depending on the nature of the complaint and resources available at the time) be available to assist the complainant or to investigate the complaint if it is not resolved to the complainant’s satisfaction.
 
-(2) Relevant external agencies referred to in subclause (1)(d) may include the authority, the Chief Review Officer (if the complaint relates to the provision of a safe physical and emotional environment that supports learning for students accommodated in the hostel), the Children’s Commissioner, the department responsible for administering the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087), and the New Zealand Police.
+(2) Relevant external agencies referred to in subclause (1)(d) may include the Director of Regulation, the Chief Review Officer (if the complaint relates to the provision of a safe physical and emotional environment that supports learning for students accommodated in the hostel), the Children’s Commissioner, the department responsible for administering the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087), and the New Zealand Police.
 
 <details><summary>Amendment history</summary>
 
-- Section 70(2): amended, on 1 August 2025, by [section 25](../../../act/public/2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002891) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+- Regulation 70(2): amended, on 1 September 2026, by [section 77](../../../act/public/2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546762) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Regulation 70(2): amended, on 1 August 2025, by [section 25](../../../act/public/2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002891) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
 - Regulation 70(2): amended, on 1 July 2023, by [section 41](../../../act/public/2022/44-children-and-young-peoples-commission-act-2022.md#LMS733241) of the Children and Young People's Commission Act 2022 (2022 No 44).
 - Regulation 70(2): amended, on 14 July 2017, by [section 150(2)](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287402) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
@@ -1050,9 +1225,9 @@ The owner of a hostel must ensure that—
 
 <a id="DLM362451"></a>
 
-#### 71 Appeals against authority’s decisions or directions
+#### 71 Appeals against Director of Regulation’s decisions or directions
 
-(1) A person affected by a decision or direction of the authority under these regulations may, within 14 days after getting notice of the decision or direction, or within any further time the court allows, appeal against the decision or direction to a District Court with civil jurisdiction.
+(1) A person affected by a decision or direction of the Director of Regulation under these regulations may, within 14 days after getting notice of the decision or direction, or within any further time the court allows, appeal against the decision or direction to a District Court with civil jurisdiction.
 
 (2) An appeal under this regulation must be—
 
@@ -1063,23 +1238,39 @@ The owner of a hostel must ensure that—
 
 (4) A decision or direction appealed against cannot be enforced within the appeal period or before the court has reached a decision confirming or amending the decision or direction.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 71 heading: amended, on 1 September 2026, by [section 77](../../../act/public/2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546762) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Regulation 71(1): amended, on 1 September 2026, by [section 77](../../../act/public/2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546762) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
+
 ### Transitional regulation
 
 <a id="DLM362453"></a>
 
 #### 72 Existing hostels deemed licensed for transitional period
 
-(1) A hostel is deemed to be a licensed hostel that complies with these regulations, and its owner is deemed to be the hostel’s licensee, until its owner is given written notice of the authority’s decision to grant or decline the application for a licence for the hostel, if—
+(1) A hostel is deemed to be a licensed hostel that complies with these regulations, and its owner is deemed to be the hostel’s licensee, until its owner is given written notice of the Director of Regulation’s decision to grant or decline the application for a licence for the hostel, if—
 
 - (a) the hostel was operating immediately before the commencement of these regulations; and
 - (b) an application for a licence for the hostel is made before the date that is 1 year after the date on which these regulations come into force.
 
-(2) However, subclause (1) does not apply to a hostel if its owner has been required by the authority, by written notice given to the owner, to apply for a licence within a 3-month period specified in the notice, but—
+(2) However, subclause (1) does not apply to a hostel if its owner has been required by the Director of Regulation, by written notice given to the owner, to apply for a licence within a 3-month period specified in the notice, but—
 
 - (a) has failed to do so; or
-- (b) has submitted within that period an application for a licence that the authority considers does not comply with the requirements of these regulations.
+- (b) has submitted within that period an application for a licence that the Director of Regulation considers does not comply with the requirements of these regulations.
 
-(3) Despite subclause (1), [regulations 32 to 40](#DLM362405) (suspension and cancellation of licences) apply to the owner of a hostel deemed by subclause (1) to be the hostel’s licensee as if the owner was the holder of a licence for the hostel and as if those regulations did not require that licence to be returned to the authority or to the licensee.
+(3) Despite subclause (1), [regulations 32 to 40](#DLM362405) (suspension and cancellation of licences) apply to the owner of a hostel deemed by subclause (1) to be the hostel’s licensee as if the owner was the holder of a licence for the hostel and as if those regulations did not require that licence to be returned to the Director of Regulation or to the licensee.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 72(1): amended, on 1 September 2026, by [section 77](../../../act/public/2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546762) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Regulation 72(2): amended, on 1 September 2026, by [section 77](../../../act/public/2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546762) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Regulation 72(2)(b): amended, on 1 September 2026, by [section 77](../../../act/public/2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546762) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Regulation 72(3): amended, on 1 September 2026, by [section 77](../../../act/public/2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546762) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
 
 ### Relationship with other enactments
 
@@ -1145,7 +1336,13 @@ These regulations do not limit or affect requirements—
 | Renewal of licence: if application required by [regulation 19](#DLM362088) (with or without amendments) | 250.00 |
 | Renewal of licence: if application required by [regulation 20](#DLM362089) (with or without amendments) | 125.00 |
 | Other renewal of licence (with or without amendments) | 630.00 |
-| Replacement licence: application under [regulation 41](#DLM362415) (unless the licence is to correct an error or errors made by the authority) | 60.00 |
+| Replacement licence: application under [regulation 41](#DLM362415) (unless the licence is to correct an error or errors made by the Director of Regulation) | 60.00 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule: amended, on 1 September 2026, by [section 77](../../../act/public/2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546762) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
 
 Diane Morcom,<br>Clerk of the Executive Council.
 
@@ -1170,6 +1367,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Education and Training (System Reform) Amendment Act 2026 (2026 No 32): [section 77](../../../act/public/2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546762)
 
 Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34): [section 25](../../../act/public/2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002891)
 
