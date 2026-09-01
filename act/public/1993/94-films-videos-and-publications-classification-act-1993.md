@@ -9,9 +9,9 @@ assent: "1993-08-26"
 
 # Films, Videos, and Publications Classification Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/94/en/2026-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/94/en/2026-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 June 2026
+**Version as at:** 1 September 2026
 
 **Assent:** 26 August 1993
 
@@ -5884,6 +5884,14 @@ Sony Corporation, a company registered and based in Japan
 
 The Walt Disney Company, a company registered and based in the United States of America
 
+Warner Bros. Discovery, Inc., a company registered and based in the United States of America
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4: amended, on 1 September 2026, by [clause 4](../../../secondary-legislation/pco-drafted/2026/127-films-videos-and-publications-classification-specified-cvod-providerwarner-bros.md#LMS1603228) of the Films, Videos, and Publications Classification (Specified CVoD Provider—Warner Bros. Discovery, Inc.) Order 2026 (SL 2026/127).
+
+</details>
+
 **Films, Videos, and Publications Classification Amendment Act 2005**
 
 2005-02-21
@@ -5983,6 +5991,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26): [sections 48–67](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438064)
+
+[Films, Videos, and Publications Classification (Specified CVoD Provider—Warner Bros. Discovery, Inc.) Order 2026](../../../secondary-legislation/pco-drafted/2026/127-films-videos-and-publications-classification-specified-cvod-providerwarner-bros.md#LMS1603222) (SL 2026/127)
 
 Parliament (Repeals and Amendments) Act 2025 (2025 No 63): [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868)
 
