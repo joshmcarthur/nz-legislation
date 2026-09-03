@@ -10,9 +10,9 @@ gazetted: "2022-03-17"
 
 # Russia Sanctions Regulations 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/74/en/2026-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/74/en/2026-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2026
+**Version as at:** 3 September 2026
 
 Cindy Kiro, Governor-General
 
@@ -67,8 +67,8 @@ The purpose of these regulations is to give effect to the [Russia Sanctions Act 
 (1) These regulations apply to—
 
 - (a) the persons described in [regulations 7(1)](#LMS659631), [10(1)](#LMS659640), [10A(1)](#LMS681154), and [11(1)](#LMS659645) (who, accordingly, are **designated persons** for the purposes of the Act):
-- (b) the assets described in [regulations 8(1)](#LMS659634), [9(1)](#LMS659636), [10(2) and (3)](#LMS659640), [10A(1)(b)](#LMS681154), [13(1) to (2A)](#LMS682729), and [14A(1) to (3)](#LMS726147) (which, accordingly, are **designated assets** for the purposes of the Act):
-- (c) the services described in [regulation 11(2)(b) and (c)](#LMS659645) (which, accordingly, are **designated services** for the purposes of the Act).
+- (b) the assets described in [regulations 8(1)](#LMS659634), [9(1)](#LMS659636), [10(2), (3), and (3A),](#LMS659640), [10A(1)(b)](#LMS681154), [13(1) to (2A)](#LMS682729), and [14A(1) to (3)](#LMS726147) (which, accordingly, are **designated assets** for the purposes of the Act):
+- (c) the services described in [regulation 11(2)](#LMS659645) (which, accordingly, are **designated services** for the purposes of the Act).
 
 (2) To the extent that these regulations provide that a dealing with a designated asset or designated service is permitted in a particular circumstance (for example, in accordance with [regulation 12](#LMS659648)), the asset or service is not a designated asset or designated service if that circumstance applies.
 
@@ -76,11 +76,12 @@ The purpose of these regulations is to give effect to the [Russia Sanctions Act 
 
 - Regulation 4 heading: replaced, on 8 July 2022, by [regulation 4(1)](210-russia-sanctions-amendment-regulations-no-7-2022.md#LMS714324) of the Russia Sanctions Amendment Regulations (No 7) 2022 (SL 2022/210).
 - Regulation 4(1)(a): amended, on 20 April 2022, by [regulation 4(1)](114-russia-sanctions-amendment-regulations-no-2-2022.md#LMS675399) of the Russia Sanctions Amendment Regulations (No 2) 2022 (SL 2022/114).
+- Regulation 4(1)(b): amended, on 3 September 2026, by [regulation 6(1)](../2026/222-russia-sanctions-amendment-regulations-no-3-2026.md#LMS1641395) of the Russia Sanctions Amendment Regulations (No 3) 2026 (SL 2026/222).
 - Regulation 4(1)(b): amended, on 4 November 2022, by [regulation 9](273-russia-sanctions-amendment-regulations-no-11-2022.md#LMS763837) of the Russia Sanctions Amendment Regulations (No 11) 2022 (SL 2022/273).
 - Regulation 4(1)(b): amended, on 8 July 2022, by [regulation 4(2)](210-russia-sanctions-amendment-regulations-no-7-2022.md#LMS714324) of the Russia Sanctions Amendment Regulations (No 7) 2022 (SL 2022/210).
 - Regulation 4(1)(b): amended, on 20 April 2022, by [regulation 4(2)](114-russia-sanctions-amendment-regulations-no-2-2022.md#LMS675399) of the Russia Sanctions Amendment Regulations (No 2) 2022 (SL 2022/114).
 - Regulation 4(1)(c): inserted, on 20 April 2022, by [regulation 4(3)](114-russia-sanctions-amendment-regulations-no-2-2022.md#LMS675399) of the Russia Sanctions Amendment Regulations (No 2) 2022 (SL 2022/114).
-- Regulation 4(1)(c): amended, on 14 April 2024, by [regulation 6](../2024/9-russia-sanctions-amendment-regulations-2024.md#LMS938901) of the Russia Sanctions Amendment Regulations 2024 (SL 2024/9).
+- Regulation 4(1)(c): amended, on 3 September 2026, by [regulation 6(2)](../2026/222-russia-sanctions-amendment-regulations-no-3-2026.md#LMS1641395) of the Russia Sanctions Amendment Regulations (No 3) 2026 (SL 2026/222).
 - Regulation 4(2): inserted, on 8 July 2022, by [regulation 4(3)](210-russia-sanctions-amendment-regulations-no-7-2022.md#LMS714324) of the Russia Sanctions Amendment Regulations (No 7) 2022 (SL 2022/210).
 
 </details>
@@ -93,7 +94,7 @@ The purpose of these regulations is to give effect to the [Russia Sanctions Act 
 
 **Act** means the [Russia Sanctions Act 2022](../../../act/public/2022/6-russia-sanctions-act-2022.md#LMS652882)
 
-**associate**, in relation to a person, has the meaning set out in subclause (2)
+**associated entity**, in relation to a person, has the meaning set out in subclause (2)
 
 **Harmonised System code**, for a class of assets, means the code by which that class of assets is identified in the Working Tariff Document (as defined in [section 2(1)](../../../act/public/1988/155-tariff-act-1988.md#DLM136773) of the Tariff Act 1988)
 
@@ -119,13 +120,6 @@ The purpose of these regulations is to give effect to the [Russia Sanctions Act 
 
 **owns or controls** has the meaning set out in subclause (3)
 
-**relative**, in relation to a sanctioned person, means—
-
-- (a) the sanctioned person’s spouse, civil union partner, or de facto partner; or
-- (b) any child, stepchild, sibling, step-sibling, parent, or step-parent of the sanctioned person
-
-**senior manager**, in relation to an entity, has the meaning set out in subclause (4)
-
 **specified country** means—
 
 - (a) Belarus:
@@ -133,29 +127,17 @@ The purpose of these regulations is to give effect to the [Russia Sanctions Act 
 
 **subsidiary** has the meaning given in [sections 5 to 8](../../../act/public/1993/105-companies-act-1993.md#DLM319999) of the Companies Act 1993.
 
-(2) In these regulations, a person (**person A**) is an **associate** of another person (**person B**) if any of the following applies:
+(2) In these regulations, a person (**person A**) is an **associated entity** of another person (**person B**) if person A is an entity owned or controlled by person B.
 
-- (a) person A, directly or indirectly, acts on behalf of, or at the direction of,—
-  - (i) person B; or
-  - (ii) another person (**person C**) who, directly or indirectly, acts on behalf of, or at the direction of, person B:
-- (b) person A is an entity owned or controlled by person B:
-- (c) person A is a senior manager of—
-  - (i) person B, if person B is an entity; or
-  - (ii) an entity owned or controlled by person B.
+(3) In these regulations, a person (**person C**) **owns or controls**—
 
-(3) In these regulations, a person (**person D**) **owns or controls**—
-
-- (a) an asset if person D owns or controls the asset, directly or indirectly; or
-- (b) an entity if person D has—
+- (a) an asset if person C owns or controls the asset, directly or indirectly; or
+- (b) an entity if person C has—
   - (i) a beneficial entitlement to, or a beneficial interest in, 50% or more of the interests, or rights to participate, in any capital, earnings, royalties, or other asset of the entity; or
   - (ii) the power to control the composition of 50% or more of the governing body of the entity; or
   - (iii) the right to exercise or control the exercise of 50% or more of the voting power at a meeting of the entity.
 
-(4) In these regulations, a person (**person E**) is a **senior manager** of an entity if any of the following applies:
-
-- (a) person E occupies the position of a director of the entity (regardless of the name of the position):
-- (b) person E occupies a position in relation to the entity that allows person E to exercise significant influence over the management or administration of the entity (for example, a chief executive of a company or a partner in a partnership):
-- (c) person E is otherwise able, whether directly or through 1 or more interposed persons, to exercise significant influence over the management or administration of the entity.
+(4) *\[Revoked\]*
 
 (5) In [regulations 14](#LMS682730) and [14B](#LMS796931), **personal effect**—
 
@@ -166,15 +148,23 @@ The purpose of these regulations is to give effect to the [Russia Sanctions Act 
 
 <details><summary>Amendment history</summary>
 
+- Regulation 5(1) **associate**: revoked, on 3 September 2026, by [regulation 7(1)](../2026/222-russia-sanctions-amendment-regulations-no-3-2026.md#LMS1641402) of the Russia Sanctions Amendment Regulations (No 3) 2026 (SL 2026/222).
+- Regulation 5(1) **associated entity**: inserted, on 3 September 2026, by [regulation 7(2)](../2026/222-russia-sanctions-amendment-regulations-no-3-2026.md#LMS1641402) of the Russia Sanctions Amendment Regulations (No 3) 2026 (SL 2026/222).
 - Regulation 5(1) **Harmonised System code**: inserted, on 4 November 2022, by [regulation 10](273-russia-sanctions-amendment-regulations-no-11-2022.md#LMS763842) of the Russia Sanctions Amendment Regulations (No 11) 2022 (SL 2022/273).
 - Regulation 5(1) **Harmonised System code** guidance note: inserted, on 4 November 2022, by [regulation 10](273-russia-sanctions-amendment-regulations-no-11-2022.md#LMS763842) of the Russia Sanctions Amendment Regulations (No 11) 2022 (SL 2022/273).
 - Regulation 5(1) **luxury good**: inserted, on 4 November 2022, by [regulation 10](273-russia-sanctions-amendment-regulations-no-11-2022.md#LMS763842) of the Russia Sanctions Amendment Regulations (No 11) 2022 (SL 2022/273).
 - Regulation 5(1) **luxury good**: amended, on 14 April 2023, by [regulation 4](../2023/54-russia-sanctions-amendment-regulations-no-4-2023.md#LMS829177) of the Russia Sanctions Amendment Regulations (No 4) 2023 (SL 2023/54).
-- Regulation 5(1) **relative**: inserted, on 11 May 2022, by [regulation 4](128-russia-sanctions-amendment-regulations-no-4-2022.md#LMS689658) of the Russia Sanctions Amendment Regulations (No 4) 2022 (SL 2022/128).
+- Regulation 5(1) **relative**: revoked, on 3 September 2026, by [regulation 7(1)](../2026/222-russia-sanctions-amendment-regulations-no-3-2026.md#LMS1641402) of the Russia Sanctions Amendment Regulations (No 3) 2026 (SL 2026/222).
+- Regulation 5(1) **senior manager**: revoked, on 3 September 2026, by [regulation 7(1)](../2026/222-russia-sanctions-amendment-regulations-no-3-2026.md#LMS1641402) of the Russia Sanctions Amendment Regulations (No 3) 2026 (SL 2026/222).
 - Regulation 5(1) **subsidiary**: inserted, on 12 October 2022, by [regulation 4](273-russia-sanctions-amendment-regulations-no-11-2022.md#LMS765673) of the Russia Sanctions Amendment Regulations (No 11) 2022 (SL 2022/273).
+- Regulation 5(2): replaced, on 3 September 2026, by [regulation 7(3)](../2026/222-russia-sanctions-amendment-regulations-no-3-2026.md#LMS1641402) of the Russia Sanctions Amendment Regulations (No 3) 2026 (SL 2026/222).
+- Regulation 5(3): amended, on 3 September 2026, by [regulation 7(4)](../2026/222-russia-sanctions-amendment-regulations-no-3-2026.md#LMS1641402) of the Russia Sanctions Amendment Regulations (No 3) 2026 (SL 2026/222).
+- Regulation 5(3)(a): amended, on 3 September 2026, by [regulation 7(5)](../2026/222-russia-sanctions-amendment-regulations-no-3-2026.md#LMS1641402) of the Russia Sanctions Amendment Regulations (No 3) 2026 (SL 2026/222).
+- Regulation 5(3)(b): amended, on 3 September 2026, by [regulation 7(5)](../2026/222-russia-sanctions-amendment-regulations-no-3-2026.md#LMS1641402) of the Russia Sanctions Amendment Regulations (No 3) 2026 (SL 2026/222).
 - Regulation 5(3)(b)(i): amended, on 20 April 2022, by [regulation 5](114-russia-sanctions-amendment-regulations-no-2-2022.md#LMS676245) of the Russia Sanctions Amendment Regulations (No 2) 2022 (SL 2022/114).
 - Regulation 5(3)(b)(ii): amended, on 20 April 2022, by [regulation 5](114-russia-sanctions-amendment-regulations-no-2-2022.md#LMS676245) of the Russia Sanctions Amendment Regulations (No 2) 2022 (SL 2022/114).
 - Regulation 5(3)(b)(iii): amended, on 20 April 2022, by [regulation 5](114-russia-sanctions-amendment-regulations-no-2-2022.md#LMS676245) of the Russia Sanctions Amendment Regulations (No 2) 2022 (SL 2022/114).
+- Regulation 5(4): revoked, on 3 September 2026, by [regulation 7(6)](../2026/222-russia-sanctions-amendment-regulations-no-3-2026.md#LMS1641402) of the Russia Sanctions Amendment Regulations (No 3) 2026 (SL 2026/222).
 - Regulation 5(5): inserted, on 13 December 2022, by [regulation 4](326-russia-sanctions-amendment-regulations-no-14-2022.md#LMS795891) of the Russia Sanctions Amendment Regulations (No 14) 2022 (SL 2022/326).
 
 </details>
@@ -326,25 +316,32 @@ These regulations are revoked at the close of 17 March 2028.
 
 <a id="LMS659640"></a>
 
-#### 10 Prohibition on dealing with assets of, or for benefit of, sanctioned persons
+#### 10 Prohibition on dealing with assets
 
 (1) This regulation applies to—
 
 - (a) a person who is, or is in a class of persons that is, listed in [Schedule 2](#LMS659655) as a person or class sanctioned by this regulation (a **sanctioned person**); and
-- (b) an asset referred to in subclause (2) or (3), whether it is in or outside New Zealand.
+- (b) an asset referred to in subclause (2), (3), or (3A), whether it is in or outside New Zealand.
 
 (2) A New Zealand person must not deal with an asset that is owned or controlled by a sanctioned person.
 
 (3) A New Zealand person must not deal with any asset if dealing with the asset—
 
 - (a) would result in a sanctioned person owning or controlling the asset; or
-- (b) would otherwise be for the benefit of a sanctioned person.
+- (b) would otherwise be for the benefit of a sanctioned person; or
+- (c) would be for the purpose of evading or circumventing a sanction.
+
+(3A) A New Zealand person must not deal with a ship that is listed in [Schedule 6](#LMS1449907), unless the circumstances set out in [regulation 8(4)(a) or (b)](#LMS659634) apply.
 
 (4) However, this regulation does not apply to an asset to which [regulation 10A](#LMS681154) applies.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 10: replaced, on 20 April 2022, by [regulation 10](114-russia-sanctions-amendment-regulations-no-2-2022.md#LMS673328) of the Russia Sanctions Amendment Regulations (No 2) 2022 (SL 2022/114).
+- Regulation 10 heading: amended, on 3 September 2026, by [regulation 8(1)](../2026/222-russia-sanctions-amendment-regulations-no-3-2026.md#LMS1641403) of the Russia Sanctions Amendment Regulations (No 3) 2026 (SL 2026/222).
+- Regulation 10(1)(b): amended, on 3 September 2026, by [regulation 8(2)](../2026/222-russia-sanctions-amendment-regulations-no-3-2026.md#LMS1641403) of the Russia Sanctions Amendment Regulations (No 3) 2026 (SL 2026/222).
+- Regulation 10(3)(c): inserted, on 3 September 2026, by [regulation 8(3)](../2026/222-russia-sanctions-amendment-regulations-no-3-2026.md#LMS1641403) of the Russia Sanctions Amendment Regulations (No 3) 2026 (SL 2026/222).
+- Regulation 10(3A): inserted, on 3 September 2026, by [regulation 8(4)](../2026/222-russia-sanctions-amendment-regulations-no-3-2026.md#LMS1641403) of the Russia Sanctions Amendment Regulations (No 3) 2026 (SL 2026/222).
 
 </details>
 
@@ -364,7 +361,8 @@ These regulations are revoked at the close of 17 March 2028.
   - (ii) possession of the security; or
   - (iii) rights in relation to the security; or
 - (b) would result in a sanctioned person owning or controlling the security; or
-- (c) would otherwise be for the benefit of a sanctioned person.
+- (c) would otherwise be for the benefit of a sanctioned person; or
+- (d) would be for the purpose of evading or circumventing a sanction.
 
 (3) In this regulation, **security of a sanctioned person** means—
 
@@ -377,6 +375,7 @@ These regulations are revoked at the close of 17 March 2028.
 <details><summary>Amendment history</summary>
 
 - Regulation 10A: inserted, on 20 April 2022, by [regulation 10](114-russia-sanctions-amendment-regulations-no-2-2022.md#LMS673328) of the Russia Sanctions Amendment Regulations (No 2) 2022 (SL 2022/114).
+- Regulation 10A(2)(d): inserted, on 3 September 2026, by [regulation 9](../2026/222-russia-sanctions-amendment-regulations-no-3-2026.md#LMS1641404) of the Russia Sanctions Amendment Regulations (No 3) 2026 (SL 2026/222).
 
 </details>
 
@@ -393,12 +392,13 @@ These regulations are revoked at the close of 17 March 2028.
 
 - (a) a service that is provided by a sanctioned person; or
 - (b) a service that is provided to, or for the benefit of, a sanctioned person; or
-- (c) a specified service that is provided, directly or indirectly, in relation to the maritime transport of oil of Russian origin.
+- (c) a specified service that is provided, directly or indirectly, in relation to the maritime transport of oil of Russian origin; or
+- (d) a service if that dealing is for the purpose of evading or circumventing a sanction.
 
 (3) However,—
 
-- (a) subclause (2)(b) does not apply to an online service that is available, free of charge, to the public:
-- (b) despite subclause (2)(b), a New Zealand person who is not a sanctioned person may use or receive a service that is also provided to, or for the benefit of, a sanctioned person:
+- (a) subclause (2)(b) and (d) do not apply to an online service that is available, free of charge, to the public:
+- (b) despite subclause (2)(b) and (d), a New Zealand person who is not a sanctioned person may use or receive a service that is also provided to, or for the benefit of, a sanctioned person:
 - (c) despite subclause (2)(c), a New Zealand person may deal with a specified service that is provided, directly or indirectly, in relation to the maritime transport of oil of Russian origin if—
   - (i) both of the following apply:
     - (A) the price of the oil in the most recent transaction before the oil passes through customs control of a country (other than Russia) does not exceed the specified unit price:
@@ -420,7 +420,10 @@ These regulations are revoked at the close of 17 March 2028.
 
 - Regulation 11(1): replaced, on 12 September 2025, by [regulation 4](../2025/195-russia-sanctions-amendment-regulations-no-4-2025.md#LMS1497996) of the Russia Sanctions Amendment Regulations (No 4) 2025 (SL 2025/195).
 - Regulation 11(2): replaced, on 14 April 2024, by [regulation 7(1)](../2024/9-russia-sanctions-amendment-regulations-2024.md#LMS938908) of the Russia Sanctions Amendment Regulations 2024 (SL 2024/9).
+- Regulation 11(2)(d): inserted, on 3 September 2026, by [regulation 10(1)](../2026/222-russia-sanctions-amendment-regulations-no-3-2026.md#LMS1641405) of the Russia Sanctions Amendment Regulations (No 3) 2026 (SL 2026/222).
 - Regulation 11(3): inserted, on 11 May 2022, by [regulation 5(2)](128-russia-sanctions-amendment-regulations-no-4-2022.md#LMS689659) of the Russia Sanctions Amendment Regulations (No 4) 2022 (SL 2022/128).
+- Regulation 11(3)(a): amended, on 3 September 2026, by [regulation 10(2)](../2026/222-russia-sanctions-amendment-regulations-no-3-2026.md#LMS1641405) of the Russia Sanctions Amendment Regulations (No 3) 2026 (SL 2026/222).
+- Regulation 11(3)(b): amended, on 3 September 2026, by [regulation 10(3)](../2026/222-russia-sanctions-amendment-regulations-no-3-2026.md#LMS1641405) of the Russia Sanctions Amendment Regulations (No 3) 2026 (SL 2026/222).
 - Regulation 11(3)(c): inserted, on 14 April 2024, by [regulation 7(2)](../2024/9-russia-sanctions-amendment-regulations-2024.md#LMS938908) of the Russia Sanctions Amendment Regulations 2024 (SL 2024/9).
 - Regulation 11(3)(c)(i): replaced, on 19 June 2025, by [regulation 5](../2025/135-russia-sanctions-amendment-regulations-no-3-2025.md#LMS1445251) of the Russia Sanctions Amendment Regulations (No 3) 2025 (SL 2025/135).
 - Regulation 11(4): inserted, on 14 April 2024, by [regulation 7(3)](../2024/9-russia-sanctions-amendment-regulations-2024.md#LMS938908) of the Russia Sanctions Amendment Regulations 2024 (SL 2024/9).
@@ -445,6 +448,8 @@ These regulations are revoked at the close of 17 March 2028.
 (5) A New Zealand person may use premises that are a restricted asset as the person’s principal place of residence (including making payments in relation to that use) if the premises were the person’s principal place of residence immediately before the relevant date.
 
 (6) A New Zealand person may deal with an estate or interest in land that is a restricted asset (including paying or receiving money in relation to it) if, immediately before the relevant date, the New Zealand person had a legal obligation to do so.
+
+(6A) A New Zealand person that is a bank may charge, and receive money, for the payment of normal service charges, including arrears and administrative fees, in relation to a restricted asset if the sanctioned person to whom the asset relates held the asset immediately before the relevant date.
 
 (7) A New Zealand person may deal with a restricted asset or a restricted service,—
 
@@ -472,7 +477,7 @@ These regulations are revoked at the close of 17 March 2028.
 - (a) in relation to a restricted asset, the date on which it became a restricted asset; and
 - (b) in relation to a sanctioned person, the date on which they were, or the class of which they are a member was, listed in [Schedule 2](#LMS659655)
 
-**restricted asset** means an asset referred to in [regulation 10(2) or (3)](#LMS659640) or [10A(1)(b)](#LMS681154)
+**restricted asset** means an asset referred to in [regulation 10(2), (3), or (3A)](#LMS659640) or [10A(1)(b)](#LMS681154)
 
 **restricted service** means a service referred to in [regulation 11(2)](#LMS659645)
 
@@ -487,6 +492,7 @@ For humanitarian organisations, *see* [regulation 18](#LMS681196).
 <details><summary>Amendment history</summary>
 
 - Regulation 12(1): amended, on 20 April 2022, by [regulation 12(1)](114-russia-sanctions-amendment-regulations-no-2-2022.md#LMS673330) of the Russia Sanctions Amendment Regulations (No 2) 2022 (SL 2022/114).
+- Regulation 12(6A): inserted, on 3 September 2026, by [regulation 11(1)](../2026/222-russia-sanctions-amendment-regulations-no-3-2026.md#LMS1641406) of the Russia Sanctions Amendment Regulations (No 3) 2026 (SL 2026/222).
 - Regulation 12(7): amended, on 20 April 2022, by [regulation 12(2)](114-russia-sanctions-amendment-regulations-no-2-2022.md#LMS673330) of the Russia Sanctions Amendment Regulations (No 2) 2022 (SL 2022/114).
 - Regulation 12(7)(a): amended, on 8 July 2022, by [regulation 5(1)](210-russia-sanctions-amendment-regulations-no-7-2022.md#LMS714325) of the Russia Sanctions Amendment Regulations (No 7) 2022 (SL 2022/210).
 - Regulation 12(7)(b): replaced, on 17 July 2025, by [regulation 6](../2025/135-russia-sanctions-amendment-regulations-no-3-2025.md#LMS1445252) of the Russia Sanctions Amendment Regulations (No 3) 2025 (SL 2025/135).
@@ -497,6 +503,7 @@ For humanitarian organisations, *see* [regulation 18](#LMS681196).
 - Regulation 12(7)(g): inserted, on 21 July 2023, by [regulation 4](../2023/174-russia-sanctions-amendment-regulations-no-6-2023.md#LMS870013) of the Russia Sanctions Amendment Regulations (No 6) 2023 (SL 2023/174).
 - Regulation 12(8) **relevant date** paragraph (b): amended, on 20 April 2022, by [regulation 12(3)](114-russia-sanctions-amendment-regulations-no-2-2022.md#LMS673330) of the Russia Sanctions Amendment Regulations (No 2) 2022 (SL 2022/114).
 - Regulation 12(8) **restricted asset**: replaced, on 20 April 2022, by [regulation 12(4)](114-russia-sanctions-amendment-regulations-no-2-2022.md#LMS673330) of the Russia Sanctions Amendment Regulations (No 2) 2022 (SL 2022/114).
+- Regulation 12(8) **restricted asset**: amended, on 3 September 2026, by [regulation 11(2)](../2026/222-russia-sanctions-amendment-regulations-no-3-2026.md#LMS1641406) of the Russia Sanctions Amendment Regulations (No 3) 2026 (SL 2026/222).
 - Regulation 12(8) **restricted service**: inserted, on 20 April 2022, by [regulation 12(5)](114-russia-sanctions-amendment-regulations-no-2-2022.md#LMS673330) of the Russia Sanctions Amendment Regulations (No 2) 2022 (SL 2022/114).
 - Regulation 12(8) **sanctioned person**: amended, on 20 April 2022, by [regulation 12(6)](114-russia-sanctions-amendment-regulations-no-2-2022.md#LMS673330) of the Russia Sanctions Amendment Regulations (No 2) 2022 (SL 2022/114).
 - Regulation 12 guidance note: inserted, on 20 April 2022, by [regulation 12(7)](114-russia-sanctions-amendment-regulations-no-2-2022.md#LMS673330) of the Russia Sanctions Amendment Regulations (No 2) 2022 (SL 2022/114).
@@ -2126,19 +2133,20 @@ A formal warning issued under [section 20(2)(a)](../../../act/public/2022/6-russ
 | A person who is a member of the Federation Council of the Federal Assembly of the Russian Federation in 1 or both of the following circumstances:<br>- (a) the person is member on 4 October 2022:<br>- (b) the person is a member who voted in favour of the recognition of the independence of Donetsk and Luhansk on 22 February 2022 | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | A person who is a member of the State Duma of the Russian Federation in 1 or both of the following circumstances:<br>- (a) the person is a member on 3 October 2022:<br>- (b) the person is a member who voted in favour of the recognition of the independence of Donetsk and Luhansk on 15 February 2022 | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | A branch or an independent arm of service of the Armed Forces of the Russian Federation, including Logistical Support of the Russian Armed Forces | [rr 10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
-| An associate of a person listed in Part 1 or Part 2 of this schedule as a person sanctioned by [regulation 8](#LMS659634) | [r 8](#LMS659634) |
-| A relative of a person listed in Part 2 of this schedule as a person sanctioned by [regulation 8](#LMS659634) | [r 8](#LMS659634) |
-| An associate of a person listed in Part 1 or Part 2 of this schedule as a person sanctioned by [regulation 9](#LMS659636) | [r 9](#LMS659636) |
-| A relative of a person listed in Part 2 of this schedule as a person sanctioned by [regulation 9](#LMS659636) | [r 9](#LMS659636) |
-| An associate of a person listed in Part 1 or Part 2 of this schedule as a person sanctioned by [regulation 10](#LMS659640) | [r 10](#LMS659640) |
-| A relative of a person listed in Part 2 of this schedule as a person sanctioned by [regulation 10](#LMS659640) | [r 10](#LMS659640) |
-| An associate of a person listed in Part 1 or Part 2 of this schedule as a person sanctioned by [regulation 10A](#LMS681154) | [r 10A](#LMS681154) |
-| A relative of a person listed in Part 2 of this schedule as a person sanctioned by [regulation 10A](#LMS681154) | [r 10A](#LMS681154) |
-| An associate of a person listed in Part 1 or Part 2 of this schedule as a person sanctioned by [regulation 11](#LMS659645) | [r 11](#LMS659645) |
+| An associated entity of a person listed in Part 1 or Part 2 of this schedule as a person sanctioned by [regulation 8](#LMS659634) | [r 8](#LMS659634) |
+| An associated entity of a person listed in Part 1 or Part 2 of this schedule as a person sanctioned by [regulation 9](#LMS659636) | [r 9](#LMS659636) |
+| An associated entity of a person listed in Part 1 or Part 2 of this schedule as a person sanctioned by [regulation 10](#LMS659640) | [r 10](#LMS659640) |
+| An associated entity of a person listed in Part 1 or Part 2 of this schedule as a person sanctioned by [regulation 10A](#LMS681154) | [r 10A](#LMS681154) |
+| An associated entity of a person listed in Part 1 or Part 2 of this schedule as a person sanctioned by [regulation 11](#LMS659645) | [r 11](#LMS659645) |
 | Evraz plc and any of its subsidiaries that are incorporated or registered in Russia | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2: amended, on 3 September 2026, by [regulation 12(1)](../2026/222-russia-sanctions-amendment-regulations-no-3-2026.md#LMS1641407) of the Russia Sanctions Amendment Regulations (No 3) 2026 (SL 2026/222).
+- Schedule 2: amended, on 3 September 2026, by [regulation 12(2)(a)](../2026/222-russia-sanctions-amendment-regulations-no-3-2026.md#LMS1641407) of the Russia Sanctions Amendment Regulations (No 3) 2026 (SL 2026/222).
+- Schedule 2: amended, on 3 September 2026, by [regulation 12(2)(b)](../2026/222-russia-sanctions-amendment-regulations-no-3-2026.md#LMS1641407) of the Russia Sanctions Amendment Regulations (No 3) 2026 (SL 2026/222).
+- Schedule 2: amended, on 3 September 2026, by [regulation 12(2)(c)](../2026/222-russia-sanctions-amendment-regulations-no-3-2026.md#LMS1641407) of the Russia Sanctions Amendment Regulations (No 3) 2026 (SL 2026/222).
+- Schedule 2: amended, on 3 September 2026, by [regulation 12(2)(d)](../2026/222-russia-sanctions-amendment-regulations-no-3-2026.md#LMS1641407) of the Russia Sanctions Amendment Regulations (No 3) 2026 (SL 2026/222).
 - Schedule 2: amended, on 7 August 2026, by [regulation 4](../2026/222-russia-sanctions-amendment-regulations-no-3-2026.md#LMS1641392) of the Russia Sanctions Amendment Regulations (No 3) 2026 (SL 2026/222).
 - Schedule 2: amended, on 7 August 2026, by [regulation 5(1)](../2026/222-russia-sanctions-amendment-regulations-no-3-2026.md#LMS1641393) of the Russia Sanctions Amendment Regulations (No 3) 2026 (SL 2026/222).
 - Schedule 2: amended, on 7 August 2026, by [regulation 5(2)](../2026/222-russia-sanctions-amendment-regulations-no-3-2026.md#LMS1641393) of the Russia Sanctions Amendment Regulations (No 3) 2026 (SL 2026/222).
@@ -2216,10 +2224,6 @@ A formal warning issued under [section 20(2)(a)](../../../act/public/2022/6-russ
 - Schedule 2: amended, on 17 May 2022, by [regulation 5(2)](137-russia-sanctions-amendment-regulations-no-5-2022.md#LMS693172) of the Russia Sanctions Amendment Regulations (No 5) 2022 (SL 2022/137).
 - Schedule 2: amended, on 11 May 2022, by [regulation 6](128-russia-sanctions-amendment-regulations-no-4-2022.md#LMS689660) of the Russia Sanctions Amendment Regulations (No 4) 2022 (SL 2022/128).
 - Schedule 2: amended, on 11 May 2022, by [regulation 7](128-russia-sanctions-amendment-regulations-no-4-2022.md#LMS689661) of the Russia Sanctions Amendment Regulations (No 4) 2022 (SL 2022/128).
-- Schedule 2: amended, on 11 May 2022, by [regulation 8(1)](128-russia-sanctions-amendment-regulations-no-4-2022.md#LMS689666) of the Russia Sanctions Amendment Regulations (No 4) 2022 (SL 2022/128).
-- Schedule 2: amended, on 11 May 2022, by [regulation 8(2)](128-russia-sanctions-amendment-regulations-no-4-2022.md#LMS689666) of the Russia Sanctions Amendment Regulations (No 4) 2022 (SL 2022/128).
-- Schedule 2: amended, on 11 May 2022, by [regulation 8(3)](128-russia-sanctions-amendment-regulations-no-4-2022.md#LMS689666) of the Russia Sanctions Amendment Regulations (No 4) 2022 (SL 2022/128).
-- Schedule 2: amended, on 11 May 2022, by [regulation 8(4)](128-russia-sanctions-amendment-regulations-no-4-2022.md#LMS689666) of the Russia Sanctions Amendment Regulations (No 4) 2022 (SL 2022/128).
 - Schedule 2: amended, on 3 May 2022, by [regulation 4(1)](126-russia-sanctions-amendment-regulations-no-3-2022.md#LMS686220) of the Russia Sanctions Amendment Regulations (No 3) 2022 (SL 2022/126).
 - Schedule 2: amended, on 3 May 2022, by [regulation 4(2)](126-russia-sanctions-amendment-regulations-no-3-2022.md#LMS686220) of the Russia Sanctions Amendment Regulations (No 3) 2022 (SL 2022/126).
 - Schedule 2: amended, on 3 May 2022, by [regulation 4(3)](126-russia-sanctions-amendment-regulations-no-3-2022.md#LMS686220) of the Russia Sanctions Amendment Regulations (No 3) 2022 (SL 2022/126).
@@ -2426,7 +2430,6 @@ A formal warning issued under [section 20(2)(a)](../../../act/public/2022/6-russ
 | 2930.40.00 |
 | 2933.54.00 |
 | 2933.71.00 |
-| 30.05 |
 | 3201.90.00 |
 | 3202.10.00 |
 | 3202.90 |
@@ -2553,7 +2556,6 @@ A formal warning issued under [section 20(2)(a)](../../../act/public/2022/6-russ
 | 4012.13.00 |
 | 4012.19 |
 | 4012.20 |
-| 4016.93.00 |
 | 4407.19 |
 | 4407.92 |
 | 4407.94 |
@@ -2755,7 +2757,6 @@ A formal warning issued under [section 20(2)(a)](../../../act/public/2022/6-russ
 | 7309.00.00 |
 | 7314.12.00 |
 | 7318.24.00 |
-| 7320.20 |
 | 7322.90.00 |
 | 7324.29.00 |
 | 7407.10 |
@@ -3085,9 +3086,6 @@ A formal warning issued under [section 20(2)(a)](../../../act/public/2022/6-russ
 | 9015.10.00 |
 | 9015.40.00 |
 | 9015.80.90–9015.90.00 |
-| 90.18 |
-| 9019.20.00 |
-| 90.22 |
 | 9024.10.00 |
 | 9024.80.90–9024.90.00 |
 | 90.26 |
@@ -3108,7 +3106,6 @@ A formal warning issued under [section 20(2)(a)](../../../act/public/2022/6-russ
 | 9032.10 |
 | 9401.10.00 |
 | 9401.20.00 |
-| 94.02 |
 | 9403.30.00 |
 | 9405.42 |
 | 9405.49 |
@@ -3120,6 +3117,13 @@ A formal warning issued under [section 20(2)(a)](../../../act/public/2022/6-russ
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3: amended, on 3 September 2026, by [regulation 13(a)](../2026/222-russia-sanctions-amendment-regulations-no-3-2026.md#LMS1641408) of the Russia Sanctions Amendment Regulations (No 3) 2026 (SL 2026/222).
+- Schedule 3: amended, on 3 September 2026, by [regulation 13(b)](../2026/222-russia-sanctions-amendment-regulations-no-3-2026.md#LMS1641408) of the Russia Sanctions Amendment Regulations (No 3) 2026 (SL 2026/222).
+- Schedule 3: amended, on 3 September 2026, by [regulation 13(c)](../2026/222-russia-sanctions-amendment-regulations-no-3-2026.md#LMS1641408) of the Russia Sanctions Amendment Regulations (No 3) 2026 (SL 2026/222).
+- Schedule 3: amended, on 3 September 2026, by [regulation 13(d)](../2026/222-russia-sanctions-amendment-regulations-no-3-2026.md#LMS1641408) of the Russia Sanctions Amendment Regulations (No 3) 2026 (SL 2026/222).
+- Schedule 3: amended, on 3 September 2026, by [regulation 13(e)](../2026/222-russia-sanctions-amendment-regulations-no-3-2026.md#LMS1641408) of the Russia Sanctions Amendment Regulations (No 3) 2026 (SL 2026/222).
+- Schedule 3: amended, on 3 September 2026, by [regulation 13(f)](../2026/222-russia-sanctions-amendment-regulations-no-3-2026.md#LMS1641408) of the Russia Sanctions Amendment Regulations (No 3) 2026 (SL 2026/222).
+- Schedule 3: amended, on 3 September 2026, by [regulation 13(g)](../2026/222-russia-sanctions-amendment-regulations-no-3-2026.md#LMS1641408) of the Russia Sanctions Amendment Regulations (No 3) 2026 (SL 2026/222).
 - Schedule 3: amended, on 12 September 2025, by [regulation 8(a)](../2025/195-russia-sanctions-amendment-regulations-no-4-2025.md#LMS1498000) of the Russia Sanctions Amendment Regulations (No 4) 2025 (SL 2025/195).
 - Schedule 3: amended, on 12 September 2025, by [regulation 8(b)](../2025/195-russia-sanctions-amendment-regulations-no-4-2025.md#LMS1498000) of the Russia Sanctions Amendment Regulations (No 4) 2025 (SL 2025/195).
 - Schedule 3: amended, on 12 September 2025, by [regulation 8(c)](../2025/195-russia-sanctions-amendment-regulations-no-4-2025.md#LMS1498000) of the Russia Sanctions Amendment Regulations (No 4) 2025 (SL 2025/195).
@@ -3214,11 +3218,12 @@ A formal warning issued under [section 20(2)(a)](../../../act/public/2022/6-russ
 
 ## Schedule 6 Prohibited ships
 
-[rr 8(1)(c)](#LMS659634), [11(3)(c)(i)(B)](#LMS659645)
+[rr 8(1)(c)](#LMS659634), [10(3A)](#LMS659640), [11(3)(c)(i)(B)](#LMS659645)
 
 <details><summary>Amendment history</summary>
 
 - Schedule 6: inserted, on 19 June 2025, by [regulation 9](../2025/135-russia-sanctions-amendment-regulations-no-3-2025.md#LMS1445255) of the Russia Sanctions Amendment Regulations (No 3) 2025 (SL 2025/135).
+- Schedule 6 heading: amended, on 3 September 2026, by [regulation 14](../2026/222-russia-sanctions-amendment-regulations-no-3-2026.md#LMS1641409) of the Russia Sanctions Amendment Regulations (No 3) 2026 (SL 2026/222).
 
 </details>
 
