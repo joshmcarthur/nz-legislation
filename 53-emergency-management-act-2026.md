@@ -9,7 +9,7 @@ assent: "2026-09-03"
 
 # Emergency Management Act 2026
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2026/53-emergency-management-act-2026.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2026/53-emergency-management-act-2026.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2026/53-emergency-management-act-2026.md) · [Official version](https://www.legislation.govt.nz/act/public/2026/53/en/2026-09-03C/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2026/53-emergency-management-act-2026.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2026/53-emergency-management-act-2026.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2026/53-emergency-management-act-2026.md) · [Official version](https://www.legislation.govt.nz/act/public/2026/53/en/2026-09-03D/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 3 September 2026
 
@@ -27,11 +27,11 @@ This Act is the Emergency Management Act 2026.
 
 #### 2 Commencement
 
-(1) This Act comes into force on the day after Royal assent, with some exceptions.
+(1) This Act comes into force on 4 September 2026, with some exceptions.
 
-(2) [Sections 183 to 187](#LMS1511641) (which relate to compliance orders) come into force 6 months after Royal assent.
+(2) [Sections 183 to 187](#LMS1511641) (which relate to compliance orders) come into force on 3 March 2027.
 
-(3) The following provisions come into force 12 months after Royal assent:
+(3) The following provisions come into force on 3 September 2027:
 
 - (a) [section 48](#LMS1531645) (which relates to the power of chief executives of territorial authorities regarding the use and provision of resources):
 - (b) [sections 57](#LMS1530478), [59](#LMS1022468), [62](#LMS1531691), [63](#LMS1531714), and [64(1)(c) to (f)](#LMS1538418) (which relate to District Controllers and Local Controllers):
@@ -41,7 +41,7 @@ This Act is the Emergency Management Act 2026.
 (4) [Sections 74](#LMS1469478) and [75](#LMS1469479) (which relate to lead agencies) come into force—
 
 - (a) on a single date set by Order in Council; but
-- (b) if they have not come into force by the second anniversary of Royal assent, they come into force then.
+- (b) if they have not come into force by 3 September 2028, they come into force then.
 
 (5) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
@@ -54,6 +54,15 @@ This Act is the Emergency Management Act 2026.
 | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 2(1): editorial change made by the PCO, on 18 September 2026, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(m)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Section 2(2): editorial change made by the PCO, on 18 September 2026, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(m) and (q)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Section 2(3): editorial change made by the PCO, on 18 September 2026, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(m) and (q)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Section 2(4)(b): editorial change made by the PCO, on 18 September 2026, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(m)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="LMS1022444"></a>
 
