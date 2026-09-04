@@ -9,9 +9,9 @@ assent: "2019-05-29"
 
 # Ngā Rohe Moana o Ngā Hapū o Ngāti Porou Act 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/19-nga-rohe-moana-o-nga-hapu-o-ngati-porou-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/19-nga-rohe-moana-o-nga-hapu-o-ngati-porou-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/19-nga-rohe-moana-o-nga-hapu-o-ngati-porou-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/19/en/2025-10-25B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/19-nga-rohe-moana-o-nga-hapu-o-ngati-porou-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/19-nga-rohe-moana-o-nga-hapu-o-ngati-porou-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/19-nga-rohe-moana-o-nga-hapu-o-ngati-porou-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/19/en/2026-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 October 2025
+**Version as at:** 4 September 2026
 
 **Assent:** 29 May 2019
 
@@ -360,7 +360,7 @@ In this Act, **ngā hapū o Ngāti Porou**—
   - (i) an actual or imminent danger to human health or safety; or
   - (ii) a danger to the environment or property so significant that immediate action is required to remove the danger; and
 - (b) includes any activity within ngā rohe moana authorised by legislation for the purpose of preventing any of the matters referred to in paragraph (a), including an activity in relation to—
-  - (i) a state of emergency declared under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md); or
+  - (i) a state of emergency declared under the [Emergency Management Act 2026](../2026/53-emergency-management-act-2026.md#LMS1022326); or
   - (ii) a biosecurity emergency declared under [section 144](../1993/95-biosecurity-act-1993.md#DLM316395) of the Biosecurity Act 1993; or
   - (iii) a special emergency or an emergency declared under [section 49B](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384019) or [136](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384998) of the Hazardous Substances and New Organisms Act 1996; or
   - (iv) a marine oil spill response under the [Maritime Transport Act 1994](../1994/104-maritime-transport-act-1994.md#DLM334659); or
@@ -371,6 +371,12 @@ In this Act, **ngā hapū o Ngāti Porou**—
 
 - (a) the research concerned will have a public benefit; and
 - (b) the results of the research, or a summary of the results, will be available publicly.
+
+<details><summary>Amendment history</summary>
+
+- Section 12(3)(b)(i): amended, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
+
+</details>
 
 <a id="LMS16778"></a>
 
@@ -2977,6 +2983,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Emergency Management Act 2026 (2026 No 53): [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668)
 
 Marine and Coastal Area (Takutai Moana) (Customary Marine Title) Amendment Act 2025 (2025 No 58): [section 14](../2025/58-marine-and-coastal-area-takutai-moana-customary-marine-title-amendment-act-2025.md#LMS1461644)
 
