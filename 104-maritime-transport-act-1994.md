@@ -9,9 +9,9 @@ assent: "1994-11-17"
 
 # Maritime Transport Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/104-maritime-transport-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/104-maritime-transport-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/104-maritime-transport-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/104/en/2026-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/104-maritime-transport-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/104-maritime-transport-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/104-maritime-transport-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/104/en/2026-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2026
+**Version as at:** 4 September 2026
 
 **Assent:** 17 November 1994
 
@@ -5050,8 +5050,8 @@ In this Part, unless the context otherwise requires,—
 
 - (a) a harbourmaster (as defined in [section 222(1)](#DLM336955)); or
 - (b) an on-scene commander (as defined in [section 281](#DLM337618)); or
-- (c) a person under [Part 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002; or
-- (d) the person who is serving as the National Recovery Manager under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md); or
+- (c) a person under [subpart 2](../2026/53-emergency-management-act-2026.md#LMS1529580) of Part 4 of the Emergency Management Act 2026; or
+- (d) the person who is serving as the National Recovery Manager under the [Emergency Management Act 2026](../2026/53-emergency-management-act-2026.md#LMS1022326); or
 - (e) *\[Repealed\]*
 - (f) any constable under [section 10](../1987/179-international-terrorism-emergency-powers-act-1987.md#DLM124852) of the International Terrorism (Emergency Powers) Act 1987; or
 - (g) a person under the [Transport Accident Investigation Commission Act 1990](../1990/99-transport-accident-investigation-commission-act-1990.md#DLM219710); or
@@ -5072,7 +5072,9 @@ In this Part, unless the context otherwise requires,—
 - Section 100(4)(a): amended, on 23 October 2013, by [section 32](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698844) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 100(4)(b): amended, on 23 October 2013, by [section 32](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698844) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 100(5)(c): substituted, on 1 December 2002, by [section 117](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002 (2002 No 33).
+- Section 100(5)(c): amended, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 - Section 100(5)(d): replaced, at 9.59 pm on 29 November 2016, by [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Section 100(5)(d): amended, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 - Section 100(5)(e): repealed, on 1 December 2002, by [section 117](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002 (2002 No 33).
 - Section 100(5)(f): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 100(5)(h): substituted, on 9 June 1999, by [section 14(3)](../1999/68-maritime-transport-amendment-act-1999.md#DLM30565) of the Maritime Transport Amendment Act 1999 (1999 No 68).
@@ -8489,8 +8491,8 @@ Every person shall comply with the instructions given by the Director under [sec
 
 (3) The Director must not issue Director’s instructions that conflict with the exercise of a power by—
 
-- (a) a person under [Part 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002; or
-- (b) the person who is serving as the National Recovery Manager under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md); or
+- (a) a person under [subpart 2](../2026/53-emergency-management-act-2026.md#LMS1529580) of Part 4 of the Emergency Management Act 2026; or
+- (b) the person who is serving as the National Recovery Manager under the [Emergency Management Act 2026](../2026/53-emergency-management-act-2026.md#LMS1022326); or
 - (c) any constable under [section 10](../1987/179-international-terrorism-emergency-powers-act-1987.md#DLM124852) of the International Terrorism (Emergency Powers) Act 1987.
 
 <details><summary>Amendment history</summary>
@@ -8499,7 +8501,9 @@ Every person shall comply with the instructions given by the Director under [sec
 - Section 254(1): amended, on 23 October 2013, by [section 50](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698878) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 254(2): amended, on 9 June 1999, by [section 26(2)](../1999/68-maritime-transport-amendment-act-1999.md#DLM30579) of the Maritime Transport Amendment Act 1999 (1999 No 68).
 - Section 254(3): substituted, on 1 December 2002, by [section 117](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002 (2002 No 33).
+- Section 254(3)(a): amended, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 - Section 254(3)(b): replaced, at 9.59 pm on 29 November 2016, by [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Section 254(3)(b): amended, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 - Section 254(3)(c): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
@@ -9771,8 +9775,8 @@ If a regional on-scene commander or the National On-Scene Commander decides that
 
 (1) No power conferred by [section 305](#DLM337689) or [section 311](#DLM337696) may be exercised so as to conflict with the exercise of a power by—
 
-- (a) a person under [Part 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002; or
-- (b) the person who is serving as the National Recovery Manager under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md); or
+- (a) a person under [subpart 2](../2026/53-emergency-management-act-2026.md#LMS1529580) of Part 4 of the Emergency Management Act 2026; or
+- (b) the person who is serving as the National Recovery Manager under the [Emergency Management Act 2026](../2026/53-emergency-management-act-2026.md#LMS1022326); or
 - (c) any constable under [section 10](../1987/179-international-terrorism-emergency-powers-act-1987.md#DLM124852) of the International Terrorism (Emergency Powers) Act 1987.
 
 (2) No power conferred by [section 305](#DLM337689) or [section 311](#DLM337696) shall be exercised so as to be inconsistent with any power exercised by the Director or the Minister under [Part 20](#DLM337315).
@@ -9780,7 +9784,9 @@ If a regional on-scene commander or the National On-Scene Commander decides that
 <details><summary>Amendment history</summary>
 
 - Section 312(1): substituted, on 1 December 2002, by [section 117](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002 (2002 No 33).
+- Section 312(1)(a): amended, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 - Section 312(1)(b): replaced, at 9.59 pm on 29 November 2016, by [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Section 312(1)(b): amended, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 - Section 312(1)(c): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
@@ -17130,6 +17136,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Emergency Management Act 2026 (2026 No 53): [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668)
 
 Environment (Disestablishment of Ministry for the Environment) Amendment Act 2026 (2026 No 22): [section 18](../2026/22-environment-disestablishment-of-ministry-for-the-environment-amendment-act-2026.md#LMS1573413)
 
