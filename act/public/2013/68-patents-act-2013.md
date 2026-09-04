@@ -9,9 +9,9 @@ assent: "2013-09-13"
 
 # Patents Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/68-patents-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/68-patents-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/68-patents-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/68/en/2026-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/68-patents-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/68-patents-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/68-patents-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/68/en/2026-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 June 2026
+**Version as at:** 4 September 2026
 
 **Assent:** 13 September 2013
 
@@ -3275,11 +3275,17 @@ The buyer of any products sold in the exercise of powers conferred by [section 1
 (1) The powers exercisable in relation to an invention by a government department or a person authorised by a government department under [section 179](#DLM2193531) include the power to exploit the invention for any purpose that appears to the government department necessary or desirable—
 
 - (a) to avoid prejudice to the security or defence of New Zealand; or
-- (b) to assist in the exercise of powers and the implementation of civil defence emergency management during a state of emergency declared under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md).
+- (b) to assist in the exercise of powers and the implementation of emergency management during a state of emergency declared under the [Emergency Management Act 2026](../2026/53-emergency-management-act-2026.md#LMS1022326).
 
 (2) This section is subject to [sections 186 to 188](#DLM2193538).
 
 1953 No 64 [s 58](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 185(1)(b): replaced, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
+
+</details>
 
 <a id="DLM2193538"></a>
 
@@ -5686,9 +5692,9 @@ Definition of **intellectual property** in [section 2](../1981/35-public-works-a
 
 #### Summary Proceedings Act 1957 (1957 No 87)
 
-Item relating to the [Patents Act 1953](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) in Part 2 of [Schedule 1](../1957/87-summary-proceedings-act-1957.md#DLM314307): omit the items relating to sections 25(6) and 26(8).
+Item relating to the [Patents Act 1953](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) in Part 2 of [Schedule 1](../1957/87-summary-proceedings-act-1957.md#LMS135258): omit the items relating to sections 25(6) and 26(8).
 
-Part 2 of [Schedule 1](../1957/87-summary-proceedings-act-1957.md#DLM314307): insert the following item after the item relating to the Patents Act 1953:
+Part 2 of [Schedule 1](../1957/87-summary-proceedings-act-1957.md#LMS135258): insert the following item after the item relating to the Patents Act 1953:
 
 |  |  |  |
 | --- | --- | --- |
@@ -5834,6 +5840,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Emergency Management Act 2026 (2026 No 53): [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668)
 
 [Patents Amendment Act 2026](../2026/31-patents-amendment-act-2026.md#LMS1439277) (2026 No 31)
 
