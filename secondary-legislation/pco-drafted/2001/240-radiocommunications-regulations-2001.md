@@ -10,9 +10,9 @@ gazetted: "2001-09-13"
 
 # Radiocommunications Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/240-radiocommunications-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/240-radiocommunications-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/240-radiocommunications-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/240/en/2026-07-01B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/240-radiocommunications-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/240-radiocommunications-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/240-radiocommunications-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/240/en/2026-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2026
+**Version as at:** 4 September 2026
 
 Silvia Cartwright, Governor-General
 
@@ -925,11 +925,12 @@ The fees prescribed by these regulations are inclusive of goods and services tax
 
 (2) The chief executive may waive, in whole or in part, the payment of any fee payable for a radio licence if, in order to make available for a different use any frequency or frequencies or frequency band or frequency bands specified in a licence, the chief executive grants a new radio licence that specifies a different frequency or different frequencies or a different frequency band or different frequency bands.
 
-(3) The chief executive may waive, in whole or in part, the payment of any fee for a radio licence or spectrum licence if the service to which the fee relates is in response to a state of emergency declared under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md).
+(3) The chief executive may waive, in whole or in part, the payment of any fee for a radio licence or spectrum licence if the service to which the fee relates is in response to a state of emergency declared under the [Emergency Management Act 2026](../../../act/public/2026/53-emergency-management-act-2026.md#LMS1022326).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 44(3): inserted, on 1 February 2015, by [regulation 18](../2014/374-radiocommunications-amendment-regulations-2014.md#DLM6315306) of the Radiocommunications Amendment Regulations 2014 (LI 2014/374).
+- Regulation 44(3): amended, on 4 September 2026, by [section 235](../../../act/public/2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 
 </details>
 
@@ -3196,6 +3197,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this reprint
+
+Emergency Management Act 2026 (2026 No 53): [section 235](../../../act/public/2026/53-emergency-management-act-2026.md#LMS1591668)
 
 [Radiocommunications (Fees) Amendment Regulations 2026](../2026/45-radiocommunications-fees-amendment-regulations-2026.md#LMS1576519) (SL 2026/45)
 
