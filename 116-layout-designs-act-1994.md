@@ -9,9 +9,9 @@ assent: "1994-11-25"
 
 # Layout Designs Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/116-layout-designs-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/116-layout-designs-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/116-layout-designs-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/116/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/116-layout-designs-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/116-layout-designs-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/116-layout-designs-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/116/en/2026-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 4 September 2026
 
 **Assent:** 25 November 1994
 
@@ -347,7 +347,7 @@ Circuit Layouts Act 1989 s 24 (Aust)
 (1) An act done by or on behalf of the Crown, or a person authorised in writing by the chief executive of a department, in relation to an eligible layout design is not an infringement of the rights in the layout if the act is done—
 
 - (a) for the defence or national security of New Zealand; or
-- (b) for the purpose of assisting in a state of national emergency declared under [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002,—
+- (b) for the purpose of assisting in a state of national emergency declared under [section 115](../2026/53-emergency-management-act-2026.md#LMS1022525) of the Emergency Management Act 2026,—
 
 and, before doing the act, the Crown, or the authorised person, as the case may be, having taken all reasonable steps to do so, has been unable to obtain the licence of the owner of the layout design rights, on reasonable terms, to do the act.
 
@@ -357,6 +357,7 @@ Circuit Layouts Act 1989 s 25(1), (2) (Aust); Law and Justice Legislation Amendm
 
 <details><summary>Amendment history</summary>
 
+- Section 20(1)(b): amended, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 - Section 20(1)(b): amended, on 1 December 2002, by [section 117](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002 (2002 No 33).
 
 </details>
@@ -583,7 +584,7 @@ it shall be presumed in any proceedings under [section 25](#DLM342163) or [secti
 
 - (a) New Zealand and the entity are both parties to an international agreement or arrangement relating to the protection of layout designs; or
 - (b) provision is or will be made under the law of or applicable to the entity giving reciprocal protection to layout designs—
-  - (i) made by persons referred to in paragraph (a) or paragraph (b) of the definition in [section 2](#DLM341487)  of the term eligible person; or
+  - (i) made by persons referred to in paragraph (a) or paragraph (b) of the definition in [section 2](#DLM341487) of the term eligible person; or
   - (ii) first commercially exploited in New Zealand.
 
 (3) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
@@ -709,6 +710,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Emergency Management Act 2026 (2026 No 53): [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
