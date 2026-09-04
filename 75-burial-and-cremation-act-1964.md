@@ -9,9 +9,9 @@ assent: "1964-11-18"
 
 # Burial and Cremation Act 1964
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/75-burial-and-cremation-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/75-burial-and-cremation-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/75-burial-and-cremation-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/75/en/2025-11-27B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/75-burial-and-cremation-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/75-burial-and-cremation-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/75-burial-and-cremation-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/75/en/2026-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 November 2025
+**Version as at:** 4 September 2026
 
 **Assent:** 18 November 1964
 
@@ -1056,7 +1056,7 @@ The Minister may, by any reopening order or by any later notice in the *Gazette*
 
 #### 46 Unlawful burials
 
-(1) Subject to the provisions of [sections 47](#DLM355850) and [48](#DLM355855) of this Act and of [section 85(1)(g)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002, it shall not be lawful to bury any body in any land not being a cemetery or a denominational burial ground or a private burial ground or a Maori burial ground if there is a cemetery or any such burial ground within 32 kilometres of the place where the death has occurred, or of the place whence the body is taken for the purpose of burial:
+(1) Subject to the provisions of [sections 47](#DLM355850) and [48](#DLM355855) of this Act and of [section 132(1)(d)](../2026/53-emergency-management-act-2026.md#LMS1022536) of the Emergency Management Act 2026, it shall not be lawful to bury any body in any land not being a cemetery or a denominational burial ground or a private burial ground or a Maori burial ground if there is a cemetery or any such burial ground within 32 kilometres of the place where the death has occurred, or of the place whence the body is taken for the purpose of burial:
 
 provided that nothing in this subsection shall compel the burial in a denominational burial ground of the body of a person who was not at the time of his death a practising member of the denomination concerned or the burial in a Maori burial ground of any body which would not otherwise be permitted to be buried therein or permit the burial in a private burial ground of a body the burial of which in such burial ground is prohibited by subsection (3) of [section 36](#DLM355496).
 
@@ -1066,7 +1066,7 @@ provided that nothing in this subsection shall compel the burial in a denominati
 
 <details><summary>Amendment history</summary>
 
-- Section 46(1): amended, on 1 December 2002, by [section 117](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002 (2002 No 33).
+- Section 46(1): amended, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 - Section 46(1): amended, on 9 October 1975, by section 2(2) of the Burial and Cremation Amendment Act 1975 (1975 No 63).
 - Section 46(2): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 
@@ -1710,6 +1710,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Emergency Management Act 2026 (2026 No 53): [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668)
+
 Statutes Amendment Act 2025 (2025 No 74): [Part 6](../2025/74-statutes-amendment-act-2025.md#LMS990611)
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
@@ -1753,8 +1755,6 @@ Corrections Act 2004 (2004 No 50): [section 206](../2004/50-corrections-act-2004
 Health Practitioners Competence Assurance Act 2003 (2003 No 48): [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009)
 
 Local Government Act 2002 (2002 No 84): [section 262](../2002/84-local-government-act-2002.md#DLM174088)
-
-Civil Defence Emergency Management Act 2002 (2002 No 33): [section 117](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md)
 
 [Burial and Cremation Amendment Act 2000](../2000/55-burial-and-cremation-amendment-act-2000.md#DLM75759) (2000 No 55)
 
