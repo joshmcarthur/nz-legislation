@@ -9,9 +9,9 @@ assent: "2016-05-09"
 
 # Wellington Town Belt Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/2016/1-wellington-town-belt-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/2016/1-wellington-town-belt-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/2016/1-wellington-town-belt-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/local/2016/1/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/2016/1-wellington-town-belt-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/2016/1-wellington-town-belt-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/2016/1-wellington-town-belt-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/local/2016/1/en/2026-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 December 2023
+**Version as at:** 4 September 2026
 
 **Assent:** 9 May 2016
 
@@ -327,7 +327,7 @@ Despite [section 13](#DLM6482881), the Council has no power to—
 
 - (a) grant licences or consent to the disposal of a licensee's interest under [section 17](#DLM6809900); and
 - (b) grant licences under [section 19](#DLM6482890); and
-- (c) grant easements, leases, and licences under [section 20](#DLM6482892) other than in response to an emergency (as defined in the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md)).
+- (c) grant easements, leases, and licences under [section 20](#DLM6482892) other than in response to an emergency (as defined in the [section 6(1)](../../public/2026/53-emergency-management-act-2026.md#LMS1526712) of the Emergency Management Act 2026).
 
 (4) Before exercising a power in subsection (3), the Council must consider the views of the public and persons likely to be affected by, or to have an interest in, the proposed exercise of the power, including by—
 
@@ -339,6 +339,12 @@ Despite [section 13](#DLM6482881), the Council has no power to—
 - (a) role includes acting as a liaison officer between the public and the Council with respect to the Wellington Town Belt; and
 - (b) role includes oversight of the management plan under [section 11](#DLM6482878); and
 - (c) name and contact details are made publicly available.
+
+<details><summary>Amendment history</summary>
+
+- Section 16(3)(c): amended, on 4 September 2026, by [section 235](../../public/2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
+
+</details>
 
 ### Uses
 
@@ -925,6 +931,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Emergency Management Act 2026 (2026 No 53): [section 235](../../public/2026/53-emergency-management-act-2026.md#LMS1591668)
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../../public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
