@@ -9,9 +9,9 @@ assent: "2017-05-11"
 
 # Fire and Emergency New Zealand Act 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/17/en/2026-07-10B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/17/en/2026-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 July 2026
+**Version as at:** 4 September 2026
 
 **Assent:** 11 May 2017
 
@@ -188,7 +188,7 @@ In this Act, unless the context otherwise requires,—
 
 - (a) a fire (including an alarm of fire); and
 - (b) a hazardous substance emergency; and
-- (c) a state of emergency declared under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md); and
+- (c) a state of emergency declared under the [Emergency Management Act 2026](../2026/53-emergency-management-act-2026.md#LMS1022326); and
 - (d) any other substance emergency; and
 - (e) an incident attended by emergency services (including the New Zealand Police, FENZ, and hospital and health services)
 
@@ -372,6 +372,7 @@ In this Act, unless the context otherwise requires,—
 
 - Section 6 **contract of fire insurance**: replaced, on 6 April 2023, by [section 5](../2023/15-fire-and-emergency-new-zealand-levy-amendment-act-2023.md#LMS756117) of the Fire and Emergency New Zealand (Levy) Amendment Act 2023 (2023 No 15).
 - Section 6 **Crown** paragraph (c)(ia): inserted, on 13 November 2025, by [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
+- Section 6 **emergency** paragraph (c): replaced, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 - Section 6 **fire in open air** paragraph (a): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 6 **relevant fire safety legislation** paragraph (a) replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 6 **relevant fire safety legislation** paragraph (b) amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
@@ -666,7 +667,7 @@ For the purposes of appointing the chairperson, deputy chairperson, and members 
   - (i) the national strategy; and
   - (ii) the designated services required within the local area; and
   - (iii) the fire plan for the local area; and
-  - (iv) the advice from engagement with civil defence emergency management groups; and
+  - (iv) the advice from engagement with Emergency Management Committees (within the meaning of [section 5](../2026/53-emergency-management-act-2026.md#LMS1022439) of the Emergency Management Act 2026; and
   - (v) the advice from the relevant local advisory committee; and
   - (vi) any current operational service agreement and memorandum of understanding that FENZ has, including—
     - (A) the operational service agreement with the Department of Conservation under [section 147](#DLM6853200); and
@@ -682,6 +683,12 @@ For the purposes of appointing the chairperson, deputy chairperson, and members 
 **local activities** means activities carried out by FENZ at a local area level in relation to the performance of FENZ’s main or additional functions
 
 **national activities** means activities carried out by FENZ at a national level in relation to the performance of FENZ’s main or additional functions.
+
+<details><summary>Amendment history</summary>
+
+- Section 21(1)(a)(iv): amended, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
+
+</details>
 
 <a id="DLM7072938"></a>
 
@@ -1166,9 +1173,15 @@ The performance or exercise by any person of any function, duty, or power under 
 
 (2) The provisions of this section apply in relation to defence fire brigades and industry brigades with all necessary modifications.
 
-(3) The exercise of powers under this section is subject to the overall requirements of the National Controller under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) if a state of emergency exists under that Act.
+(3) The exercise of powers under this section is subject to the overall requirements of the National Controller under the [Emergency Management Act 2026](../2026/53-emergency-management-act-2026.md#LMS1022326) if a state of emergency exists under that Act.
 
 1975 No 42 [s 30(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 48(3): amended, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
+
+</details>
 
 <a id="DLM6888222"></a>
 
@@ -5733,6 +5746,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Emergency Management Act 2026 (2026 No 53): [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668)
 
 Offshore Renewable Energy Act 2026 (2026 No 39): [section 197](../2026/39-offshore-renewable-energy-act-2026.md#LMS1366303)
 
