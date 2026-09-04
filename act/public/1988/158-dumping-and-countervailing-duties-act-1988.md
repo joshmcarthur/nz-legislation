@@ -9,9 +9,9 @@ assent: "1988-11-29"
 
 # Trade (Anti-dumping and Countervailing Duties) Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/158-dumping-and-countervailing-duties-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/158-dumping-and-countervailing-duties-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/158-dumping-and-countervailing-duties-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/158/en/2019-07-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/158-dumping-and-countervailing-duties-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/158-dumping-and-countervailing-duties-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/158-dumping-and-countervailing-duties-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/158/en/2026-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 July 2019
+**Version as at:** 4 September 2026
 
 **Former title:** Dumping and Countervailing Duties Act 1988
 
@@ -19,9 +19,9 @@ assent: "1988-11-29"
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Business, Innovation, and Employment.
 
@@ -141,7 +141,7 @@ The purpose of this Act is to enable New Zealand to apply anti-dumping and count
 
 **dumping**, in relation to goods, means the situation where the export price of goods imported into New Zealand or intended to be imported into New Zealand is less than the normal value of the goods as determined in accordance with the provisions of this Act, and **dumped** has a corresponding meaning
 
-**emergency** has the meaning given to it in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002
+**emergency** has the meaning given to it in [section 6(1)](../2026/53-emergency-management-act-2026.md#LMS1526712) of the Emergency Management Act 2026
 
 **exporter** has the meaning given to it in [section 5(1)](../2018/4-customs-and-excise-act-2018.md#DLM7038971) of the Customs and Excise Act 2018
 
@@ -241,6 +241,7 @@ that the importer, whether directly or through a related person, sells those goo
 - Section 3(1) **day**: inserted, on 22 November 2006 (not applying to investigations initiated before this date), by [section 4(1)](../2006/63-dumping-and-countervailing-duties-amendment-act-2006.md#DLM392191) of the Dumping and Countervailing Duties Amendment Act 2006 (2006 No 63).
 - Section 3(1) **day**: amended, on 29 November 2017, by [section 8(2)](../2017/21-trade-anti-dumping-and-countervailing-duties-amendment-act-2017.md#DLM6863022) of the Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017 (2017 No 21).
 - Section 3(1) **emergency**: inserted, on 29 November 2017, by [section 8(1)](../2017/21-trade-anti-dumping-and-countervailing-duties-amendment-act-2017.md#DLM6863022) of the Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017 (2017 No 21).
+- Section 3(1) **emergency**: amended, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 - Section 3(1) **exporter**: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 3(1) **full review stage 1**: inserted, on 29 November 2017, by [section 8(1)](../2017/21-trade-anti-dumping-and-countervailing-duties-amendment-act-2017.md#DLM6863022) of the Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017 (2017 No 21).
 - Section 3(1) **full review stage 2**: inserted, on 29 November 2017, by [section 8(1)](../2017/21-trade-anti-dumping-and-countervailing-duties-amendment-act-2017.md#DLM6863022) of the Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017 (2017 No 21).
@@ -2020,7 +2021,7 @@ In this Part, **commencement** means the date immediately after the expiry of th
 - (a) the Minister must continue to impose the duty; and
 - (b) the period that the duty remains payable for is not affected.
 
-(6) If the Minister determines that continuing to impose the duty is not in the public interest, the Minister must terminate the imposition of the duty under section 17Y(1).
+(6) If the Minister determines that continuing to impose the duty is not in the public interest, the Minister must terminate the imposition of the duty under [section 17Y(1)](#DLM7497546).
 
 (7) The Minister must give notice of the continued imposition of a duty under subclause (5) as soon as practicable after the determination is made.
 
@@ -2043,21 +2044,25 @@ In this Part, **commencement** means the date immediately after the expiry of th
 - (a) before, on, or after commencement; or
 - (b) following an investigation, reassessment, or review referred to in [clause 2(1)](#DLM7500034).
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Trade (Anti-dumping and Countervailing Duties) Act 1988 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Trade (Anti-dumping and Countervailing Duties) Act 1988 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Emergency Management Act 2026 (2026 No 53): [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668)
 
 Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
