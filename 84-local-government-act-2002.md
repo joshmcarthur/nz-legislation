@@ -9,9 +9,9 @@ assent: "2002-12-24"
 
 # Local Government Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2026-05-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2026-09-04B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 May 2026
+**Version as at:** 4 September 2026
 
 **Assent:** 24 December 2002
 
@@ -21,7 +21,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-This Act is administered by the Department of Internal Affairs.
+This Act is administered by the Ministry for Cities, Environment, Regions, and Transport.
 
 <a id="DLM170876"></a>
 
@@ -2174,7 +2174,7 @@ The membership of a local board consists of—
 
 (1) The governing body is responsible and democratically accountable for—
 
-- (a) the decision making of the unitary authority in relation to any regulatory responsibility, duty, or power conferred on, or applying to, the unitary authority under this Act or any other enactment (for example, the responsibilities, duties, or powers conferred on, or applying to, a local authority under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), the [Health Act 1956](../1956/65-health-act-1956.md#DLM305839), the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035), and the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md)); and
+- (a) the decision making of the unitary authority in relation to any regulatory responsibility, duty, or power conferred on, or applying to, the unitary authority under this Act or any other enactment (for example, the responsibilities, duties, or powers conferred on, or applying to, a local authority under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), the [Health Act 1956](../1956/65-health-act-1956.md#DLM305839), the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035), and the [Emergency Management Act 2026](../2026/53-emergency-management-act-2026.md#LMS1022326)); and
 - (b) the decision making of the unitary authority in relation to—
   - (i) transport networks and infrastructure; and
   - (ii) any non-regulatory activities of the unitary authority that are allocated to the governing body in accordance with [section 48L](#DLM6236195); and
@@ -2192,6 +2192,7 @@ The membership of a local board consists of—
 <details><summary>Amendment history</summary>
 
 - Section 48J: inserted, on 8 August 2014, by [section 17](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706856) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 48J(1)(a): amended, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 - Section 48J(1)(a): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
@@ -3338,6 +3339,10 @@ This Part—
 
 (8) This section applies subject to [sections 34](../2025/42-local-government-water-services-act-2025.md#LMS1430823) and [37(4)](../2025/42-local-government-water-services-act-2025.md#LMS1443242) of that Act.
 
+**Emergency management**
+
+(9) Despite what may be set out in a policy adopted under this section, public engagement on requirements imposed on the local authority in a regional emergency management plan under the [Emergency Management Act 2026](../2026/53-emergency-management-act-2026.md#LMS1022326) must be limited to options for dealing with those matters in a way that is consistent with the regional emergency management plan.
+
 <details><summary>Amendment history</summary>
 
 - Section 76AA: inserted, on 8 August 2014, by [section 20](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706889) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
@@ -3345,6 +3350,8 @@ This Part—
 - Section 76AA(7) heading: inserted, on 27 August 2025, by [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 76AA(7): inserted, on 27 August 2025, by [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 76AA(8): inserted, on 27 August 2025, by [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 76AA(9) heading: inserted, on 4 September 2026, by [section 233](../2026/53-emergency-management-act-2026.md#LMS1592350) of the Emergency Management Act 2026 (2026 No 53).
+- Section 76AA(9): inserted, on 4 September 2026, by [section 233](../2026/53-emergency-management-act-2026.md#LMS1592350) of the Emergency Management Act 2026 (2026 No 53).
 
 </details>
 
@@ -9199,7 +9206,7 @@ In this Part,—
 - (a) means—
   - (i) a matter or circumstance relating to the management or governance of the local authority that detracts from, or is likely to detract from, its ability to give effect to the purpose of local government within its district or region; or
   - (ii) a significant or persistent failure by the local authority or the water organisation to perform 1 or more of its functions or duties under any enactment; or
-  - (iii) the consequences of a state of emergency (within the meaning of [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002) affecting, or recently affecting, the local authority's district or region or (as applicable) the water organisation’s service area; and
+  - (iii) the consequences of a state of emergency (within the meaning of [section 5](../2026/53-emergency-management-act-2026.md#LMS1022439) of the Emergency Management Act 2026) affecting, or recently affecting, the local authority's district or region or (as applicable) the water organisation’s service area; and
 - (b) includes—
   - (i) a failure by the local authority or the water organisation to demonstrate prudent management of its revenues, expenses, assets, liabilities, investments, or general financial dealings; and
   - (ii) a potential problem within the meaning of paragraph (a)(i) or (ii); and
@@ -9243,6 +9250,7 @@ In this Part,—
 - Section 256 **Ministerial body**: replaced, on 27 August 2025, by [section 44(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463434) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 256 **problem**: amended, on 27 August 2025, by [section 44(3)(a)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463434) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 256 **problem** paragraph (a)(ii): amended, on 27 August 2025, by [section 44(3)(b)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463434) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 256 **problem** paragraph (a)(iii): amended, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 - Section 256 **problem** paragraph (a)(iii): amended, on 27 August 2025, by [section 44(3)(c)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463434) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 256 **problem** paragraph (b)(i): amended, on 27 August 2025, by [section 44(3)(d)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463434) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 256 **problem** paragraph (c): inserted, on 27 August 2025, by [section 44(3)(e)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463434) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
@@ -14445,8 +14453,8 @@ Without limiting [clause 42](#DLM4927150), a reorganisation implementation schem
 - (e) provisions dealing with—
   - (i) the administration of an existing, proposed, or operative district plan or regional plan under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264):
   - (ii) the administration of any designations, resource consents, and notices of requirement under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), but subject to [sections 81 to 180](../1991/69-resource-management-act-1991.md#DLM233822) of that Act:
-- (f) if an area is included in the district of another territorial authority, provisions that the civil defence emergency management group plan for the district in which the area is included applies to the area so included and is the only operative local civil defence plan to apply in that area:
-- (g) if a new district or region is constituted, provisions that every civil defence emergency management group plan that is in force in respect of any area included in that district or region continues in force until a new plan is prepared and approved for the district under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md):
+- (f) if an area is included in the district of another territorial authority, provisions that the regional emergency management plan for the district in which the area is included applies to the area so included and is the only operative local emergency management plan to apply in that area:
+- (g) if a new district or region is constituted, provisions that every regional emergency management plan that is in force in respect of any area included in that district or region continues in force until a new plan is prepared and approved for the district under the [Emergency Management Act 2026](../2026/53-emergency-management-act-2026.md#LMS1022326):
 - (h) provisions requiring the establishment, by 1 or more affected local authorities, of a council-controlled organisation, which may specify—
   - (i) the initial constitution of the council-controlled organisation; and
   - (ii) the objectives and responsibilities of the council-controlled organisation; and
@@ -14480,6 +14488,8 @@ Without limiting [clause 42](#DLM4927150), a reorganisation implementation schem
 - Schedule 3 clause 43(1): amended, on 22 October 2019, by [section 31](../2019/54-local-government-act-2002-amendment-act-2019.md#DLM6868343) of the Local Government Act 2002 Amendment Act 2019 (2019 No 54).
 - Schedule 3 clause 43(1)(b): replaced, on 22 October 2019, by [section 31](../2019/54-local-government-act-2002-amendment-act-2019.md#DLM6868343) of the Local Government Act 2002 Amendment Act 2019 (2019 No 54).
 - Schedule 3 clause 43(1)(e): replaced, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Schedule 3 clause 43(1)(f): replaced, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
+- Schedule 3 clause 43(1)(g): replaced, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 - Schedule 3 clause 43(1)(h): replaced, on 8 August 2014, by [section 69](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707306) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Schedule 3 clause 43(1)(ha): inserted, on 8 August 2014, by [section 69](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707306) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Schedule 3 clause 43(1)(hb): inserted, on 8 August 2014, by [section 69](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707306) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
@@ -18174,6 +18184,34 @@ In the case of a unitary authority for a district that includes 1 or more local 
 
 - Schedule 10 clause 17A: inserted, on 8 August 2014, by [section 72](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707309) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Schedule 10 clause 17A(e): inserted, on 7 May 2026, by [section 23](../2026/15-local-government-auckland-council-transport-governance-amendment-act-2026.md#LMS1444726) of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).
+
+</details>
+
+<a id="LMS1667751"></a>
+
+#### 17B Implementation of regional emergency management plan
+
+(1) A long-term plan must set out steps to implement or progress the requirements imposed on the local authority in the relevant regional emergency management plan.
+
+(2) The steps must provide for the local authority to implement or progress the requirements in a way that the local authority considers appropriate, having regard to competing demands and any other relevant circumstances.
+
+(3) The steps must provide for the local authority to implement or progress the requirements only to the extent that the local authority is reasonably able to do so—
+
+- (a) in the period covered by the long-term plan; and
+- (b) consistently with the local authority’s role, functions, duties, and powers under this Act and any other legislation.
+
+(4) In this clause,—
+
+**Emergency Management Committee** has the meaning set out in [section 5](../2026/53-emergency-management-act-2026.md#LMS1022439) of the Emergency Management Act 2026
+
+**relevant regional emergency management plan** means the regional emergency management plan prepared and approved under [section 97](../2026/53-emergency-management-act-2026.md#LMS1022498) of the Emergency Management Act 2026 by the Emergency Management Committee—
+
+- (a) of which the local authority is a member under that Act; or
+- (b) that is the local authority if the local authority is a unitary authority Emergency Management Committee under that Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 10 clause 17B: inserted, on 4 September 2026, by [section 234](../2026/53-emergency-management-act-2026.md#LMS1592341) of the Emergency Management Act 2026 (2026 No 53).
 
 </details>
 
@@ -23893,6 +23931,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Emergency Management Act 2026 (2026 No 53): Part 6 [subpart 2](../2026/53-emergency-management-act-2026.md#LMS1591665) and [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668)
 
 Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15): [section 23](../2026/15-local-government-auckland-council-transport-governance-amendment-act-2026.md#LMS1444726)
 
