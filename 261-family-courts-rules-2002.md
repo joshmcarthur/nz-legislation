@@ -10,9 +10,9 @@ gazetted: "2002-09-19"
 
 # Family Court Rules 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/261/en/2026-08-03B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/261/en/2026-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 August 2026
+**Version as at:** 4 September 2026
 
 **Former title:** Family Courts Rules 2002
 
@@ -108,7 +108,7 @@ SR 1992/109 [r 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (6A) [Part 5A](#DLM6024533) sets out rules applying to proceedings under the [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317232) (other than proceedings under [subpart 2](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317473) of Part 2 of that Act (which relates to international child abduction)).
 
-(7) [Part 6](#DLM150122) contains rules about Registry matters and transitional matters (for example, Family Court offices, Family Court office hours,  records, access to documents and court files, the transfer of records or information, and proceedings, etc, that originated under previous rules).
+(7) [Part 6](#DLM150122) contains rules about Registry matters and transitional matters (for example, Family Court offices, Family Court office hours, records, access to documents and court files, the transfer of records or information, and proceedings, etc, that originated under previous rules).
 
 (7A) [Schedule 1AA](#LMS1576034) sets out transitional, savings, and related provisions (for amendments made on or after 26 February 2026).
 
@@ -301,7 +301,7 @@ A remotely accessible location that—
 
 **emergency** means a disruption that arises from—
 
-- (a) a state of emergency declared under [section 66(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) or [68(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002:
+- (a) a state of emergency as defined in [section 5](../../../act/public/2026/53-emergency-management-act-2026.md#LMS1022439) of the Emergency Management Act 2026:
 - (b) an epidemic notice given under [section 5(1)](../../../act/public/2006/85-epidemic-preparedness-act-2006.md#DLM404483) of the Epidemic Preparedness Act 2006
 
 **e-solution** means the electronic case-management solution (if any) provided, by or on behalf of the court,—
@@ -416,6 +416,7 @@ SR 1992/109 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - Rule 8(1) **electronic**: inserted, on 3 August 2026, by [rule 6(3)](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1605981) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
 - Rule 8(1) **electronic address**: replaced, on 3 August 2026, by [rule 6(3)](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1605981) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
 - Rule 8(1) **emergency**: inserted, on 5 June 2020, by [rule 4](../2020/105-family-court-emergency-amendment-rules-2020.md#LMS349050) of the Family Court (Emergency) Amendment Rules 2020 (LI 2020/105).
+- Rule 8(1) **emergency** paragraph (a): amended, on 4 September 2026, by [section 235](../../../act/public/2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 - Rule 8(1) **e-solution**: inserted, on 3 August 2026, by [rule 6(4)](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1605981) of the Family Court (E-solution) Amendment Rules 2026 (SL 2026/134).
 - Rule 8(1) **Family Court Associate**: inserted, on 2 May 2024, by [rule 4(2)](../2024/35-family-court-amendment-rules-2024.md#LMS946706) of the Family Court Amendment Rules 2024 (SL 2024/35).
 - Rule 8(1) **fee**: inserted, on 1 March 2014, by [rule 4(1)](../2014/3-family-courts-amendment-rules-2014.md#DLM5883458) of the Family Courts Amendment Rules 2014 (LI 2014/3).
@@ -2540,7 +2541,7 @@ If a document is the first document filed by, or on behalf of, a party in any pa
 
 (3) Subclause (4) applies if any document that is presented for filing under subclause (1)(c) or (d) contains a signature or other mark or writing that the person responsible for the inclusion of that signature or other mark or writing in the document intends to convey their authorisation, certification, endorsement, or authentication of any matter contained within the document copied.
 
-(4) In respect of a document to which this subclause applies,  that document, and any matter contained within it, is deemed to have been sufficiently authorised, certified, authenticated, signed, or otherwise endorsed for the purposes of these rules as if the original document had been filed.
+(4) In respect of a document to which this subclause applies, that document, and any matter contained within it, is deemed to have been sufficiently authorised, certified, authenticated, signed, or otherwise endorsed for the purposes of these rules as if the original document had been filed.
 
 (5) Subclause (4) applies—
 
@@ -25544,13 +25545,15 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Emergency Management Act 2026 (2026 No 53): [section 235](../../../act/public/2026/53-emergency-management-act-2026.md#LMS1591668)
+
 [Family Court (E-solution) Amendment Rules 2026](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1605958) (SL 2026/134)
 
 [Family Court Amendment Rules 2026](../2026/19-family-court-amendment-rules-2026.md#LMS1575366) (SL 2026/19)
 
 [Family Court Amendment Rules 2025](../2025/205-family-court-amendment-rules-2025.md#LMS1508856) (SL 2025/205)
 
-Adoption Amendment Act 2025 (2025 No 49): [sections 19–20](../../../act/public/2025/49-adoption-amendment-act-2025.md#LMS1513896)
+Adoption Amendment Act 2025 (2025 No 49): [sections 19](../../../act/public/2025/49-adoption-amendment-act-2025.md#LMS1513896), [20](../../../act/public/2025/49-adoption-amendment-act-2025.md#LMS1513899)
 
 Evidence (Giving Family Violence Evidence in Family Court Proceedings) Amendment Act 2025 (2025 No 44): [Part 2](../../../act/public/2025/44-evidence-giving-family-violence-evidence-in-family-court-proceedings-amendment.md#LMS1033213)
 
@@ -25590,7 +25593,7 @@ Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22): [sect
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
-District Court Act 2016 (2016 No 49): [sections 254–255](../../../act/public/2016/49-district-court-act-2016.md#DLM6942669)
+District Court Act 2016 (2016 No 49): [sections 254](../../../act/public/2016/49-district-court-act-2016.md#DLM6942669), [255](../../../act/public/2016/49-district-court-act-2016.md#DLM6942670)
 
 Senior Courts Act 2016 (2016 No 48): [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564)
 
