@@ -9,11 +9,25 @@ assent: "2012-02-24"
 
 # Civil Defence Emergency Management Amendment Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/6-civil-defence-emergency-management-amendment-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/6-civil-defence-emergency-management-amendment-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/6-civil-defence-emergency-management-amendment-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/6/en/2012-02-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/6-civil-defence-emergency-management-amendment-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/6-civil-defence-emergency-management-amendment-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/6-civil-defence-emergency-management-amendment-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/6/en/2026-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 4 September 2026
 
 **Assent:** 24 February 2012
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the National Emergency Management Agency.
+
+<details><summary>Amendment history</summary>
+
+- Civil Defence Emergency Management Amendment Act 2012: repealed, on 4 September 2026, pursuant to [section 236](../2026/53-emergency-management-act-2026.md#LMS1591670) of the Emergency Management Act 2026 (2026 No 53).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -309,10 +323,22 @@ This Act amends the [Civil Defence Emergency Management Act 2002](https://github
 
 [Civil Defence Emergency Management Regulations 2003](../../../secondary-legislation/pco-drafted/2003/89-civil-defence-emergency-management-regulations-2003.md#DLM189383)
 
-**Legislative history**
+**Notes**
 
-2012-02-16 Divided from Statutes Amendment Bill (No 2) (Bill 271–2) and third reading
+### 1 General
 
-2012-02-24 Royal assent
+This is a consolidation of the Civil Defence Emergency Management Amendment Act 2012 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-This Act is administered by the National Emergency Management Agency.
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Emergency Management Act 2026 (2026 No 53): [section 236](../2026/53-emergency-management-act-2026.md#LMS1591670)
