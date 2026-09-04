@@ -9,9 +9,9 @@ assent: "1998-12-08"
 
 # Land Transport Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2026-08-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2026-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 August 2026
+**Version as at:** 4 September 2026
 
 **Assent:** 8 December 1998
 
@@ -7368,7 +7368,7 @@ Every person commits an offence who fails to comply with any work time restricti
 
 (2) For the purposes of subsection (1), **emergency** means—
 
-- (a) a state of emergency declared under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md); or
+- (a) a state of emergency declared under the [Emergency Management Act 2026](../2026/53-emergency-management-act-2026.md#LMS1022326); or
 - (b) an incident attended by an emergency service; or
 - (c) an event requiring immediate action to save life or prevent serious injury.
 
@@ -7381,6 +7381,7 @@ Every person commits an offence who fails to comply with any work time restricti
 <details><summary>Amendment history</summary>
 
 - Section 79P: inserted, on 1 October 2007, by [section 39](../2005/77-land-transport-amendment-act-2005.md#DLM352589) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 79P(2)(a): amended, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 - Section 79P(3): added, on 7 August 2011, by [section 42](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231207) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 79P(4): added, on 7 August 2011, by [section 42](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231207) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 
@@ -18678,6 +18679,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Emergency Management Act 2026 (2026 No 53): [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668)
 
 Crimes Amendment Act 2026 (2026 No 50): [section 40](../2026/50-crimes-amendment-act-2026.md#LMS1510994)
 
