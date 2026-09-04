@@ -10,9 +10,9 @@ gazetted: "1998-09-24"
 
 # Student Allowances Regulations 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/277/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/277/en/2026-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 July 2026
+**Version as at:** 4 September 2026
 
 Michael Hardie Boys, Governor-General
 
@@ -109,7 +109,7 @@ Pursuant to [sections 303](https://github.com/joshmcarthur/nz-legislation/blob/g
 - (e) in respect of whom an unsupported child's benefit is not paid; and
 - (f) who receives financial support from that parent
 
-**DHB** and **disability support services** have the same meanings as in [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000
+**disability support services** means disability support services within the meaning of either [section 4](../../../act/public/2026/55-disability-support-services-act-2026.md#LMS1608001) of the Disability Support Services Act 2026 or [section 4](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of the Healthy Futures (Pae Ora) Act 2022
 
 **family scheme income** has the meaning given to it by the definition of that term in [section MA 8](../../../act/public/2007/97-income-tax-act-2007.md#DLM1518423) of the Income Tax Act 2007 except that the calculation of the amount referred to in that definition must not include—
 
@@ -379,7 +379,8 @@ SR 1991/295 r 2
 - Regulation 2(1) **Crown** paragraph (d): amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Regulation 2(1) **dependent student** paragraph (a): amended, on 1 July 2015, by [regulation 4(2)](../2015/135-student-allowances-amendment-regulations-no-2-2015.md#DLM6486033) of the Student Allowances Amendment Regulations (No 2) 2015 (LI 2015/135).
 - Regulation 2(1) **dependent student** paragraph (b): amended, on 1 January 2009, by [regulation 4(1)](../2008/282-student-allowances-amendment-regulations-no-2-2008.md#DLM1486407) of the Student Allowances Amendment Regulations (No 2) 2008 (SR 2008/282).
-- Regulation 2(1) **DHB** and **disability support services**: inserted, on 1 January 2019, by [regulation 4(1)](../2018/178-student-allowances-amendment-regulations-no-2-2018.md#LMS83859) of the Student Allowances Amendment Regulations (No 2) 2018 (LI 2018/178).
+- Regulation 2(1) **DHB** and **disability support services**: revoked, on 4 September 2026, by [section 17](../../../act/public/2026/55-disability-support-services-act-2026.md#LMS1643578) of the Disability Support Services Act 2026 (2026 No 55).
+- Regulation 2(1) **disability support services**: inserted, on 4 September 2026, by [section 17](../../../act/public/2026/55-disability-support-services-act-2026.md#LMS1643578) of the Disability Support Services Act 2026 (2026 No 55).
 - Regulation 2(1) **family scheme income**: inserted, on 1 October 2011 (applying to allowances for courses of study that commence on or after 1 January 2012 (whether the allowance was first payable to students before, on, or after that date)), by [regulation 5(6)](../2011/288-student-allowances-amendment-regulations-no-2-2011.md#DLM3946724) of the Student Allowances Amendment Regulations (No 2) 2011 (SR 2011/288).
 - Regulation 2(1) **FamilyBoost payment**: inserted, on 1 October 2024, by [regulation 4(1)](../2024/165-student-allowances-income-exemptionsfamilyboost-amendment-regulations-2024.md#LMS981053) of the Student Allowances (Income Exemptions—FamilyBoost) Amendment Regulations 2024 (SL 2024/165).
 - Regulation 2(1) **foreign-sourced amount**: amended, on 1 April 2008 (effective only for 2008–09 income year and later), by [section ZA 2(1)](../../../act/public/2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -2464,6 +2465,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Disability Support Services Act 2026 (2026 No 55): [section 17](../../../act/public/2026/55-disability-support-services-act-2026.md#LMS1643578)
 
 Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40): [section 41(2)](../../../act/public/2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628)
 
