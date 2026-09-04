@@ -10,9 +10,9 @@ gazetted: "2008-11-06"
 
 # Gas Governance (Critical Contingency Management) Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/426-gas-governance-critical-contingency-management-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/426-gas-governance-critical-contingency-management-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/426-gas-governance-critical-contingency-management-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/426/en/2024-03-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/426-gas-governance-critical-contingency-management-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/426-gas-governance-critical-contingency-management-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/426-gas-governance-critical-contingency-management-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/426/en/2026-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 March 2024
+**Version as at:** 4 September 2026
 
 Anand Satyanand, Governor-General
 
@@ -88,8 +88,6 @@ In these regulations, unless the context otherwise requires,—
 - (b) any day that Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, Labour Day, Christmas Day, Boxing Day, New Year's Day, the day after New Year's Day, and Waitangi Day are observed for statutory holiday purposes; and
 - (c) any other day that the industry body has determined not to be a business day as published by the industry body
 
-**civil defence emergency** means an emergency that results in a declaration of a state of national emergency or a declaration of a state of local emergency under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) or any equivalent declaration under any subsequent replacement legislation
-
 **commencement date** means the date referred to in [regulation 2(2)](#DLM1681811)
 
 **Commission** means the Energy Commission to be established under section 43ZZH of the Act
@@ -134,7 +132,7 @@ In these regulations, unless the context otherwise requires,—
 - (c) a critical processing designation:
 - (d) an electricity supply designation
 
-**director of civil defence emergency management** means the director appointed under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) or any person appointed to an equivalent or replacement role under any subsequent replacement legislation
+**Director-General of Emergency Management** has the same meaning as in [section 5](../../../act/public/2026/53-emergency-management-act-2026.md#LMS1022439) of the Emergency Management Act 2026, and includes any person appointed to an equivalent or a replacement role under any subsequent replacement legislation
 
 **electricity generating unit** means a generating unit within the meaning of the Electricity Industry Participation Code as made and amended from time to time under [subpart 3](../../../act/public/2010/116-electricity-industry-act-2010.md#DLM2634362) of Part 2 of the Electricity Industry Act 2010
 
@@ -218,6 +216,8 @@ In these regulations, unless the context otherwise requires,—
 
 **shipper** means a person who is a party to an agreement with a transmission system owner to have gas transported through all or part of the transmission system
 
+**state of emergency** means a state of national emergency or a state of local emergency declared under the [Emergency Management Act 2026](../../../act/public/2026/53-emergency-management-act-2026.md#LMS1022326), or any equivalent state declared under any subsequent replacement legislation
+
 **switch** means a switch as defined in the Gas (Switching Arrangements) Rules 2008
 
 **system operator** means a person who controls the physical operation of all or any part of the transmission system
@@ -238,6 +238,7 @@ In these regulations, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Regulation 5 **allocation agent**: inserted, on 1 March 2014, by [regulation 4(1)](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800243) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
+- Regulation 5 **civil defence emergency**: revoked, on 4 September 2026, by [section 235](../../../act/public/2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 - Regulation 5 **consumer**: replaced, on 1 March 2014, by [regulation 4(2)](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800243) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
 - Regulation 5 **critical care designation**: inserted, on 1 March 2014, by [regulation 4(3)](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800243) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
 - Regulation 5 **critical processing**: inserted, on 1 March 2014, by [regulation 4(3)](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800243) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
@@ -245,6 +246,8 @@ In these regulations, unless the context otherwise requires,—
 - Regulation 5 **curtailment band**: replaced, on 1 March 2014, by [regulation 4(4)](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800243) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
 - Regulation 5 **designated consumer installation**: inserted, on 1 March 2014, by [regulation 4(5)](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800243) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
 - Regulation 5 **designation**: inserted, on 1 March 2014, by [regulation 4(5)](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800243) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
+- Regulation 5 **Director-General of Emergency Management**: inserted, on 4 September 2026, by [section 235](../../../act/public/2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
+- Regulation 5 **director of civil defence emergency management**: revoked, on 4 September 2026, by [section 235](../../../act/public/2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 - Regulation 5 **electricity generating unit**: inserted, on 1 March 2014, by [regulation 4(5)](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800243) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
 - Regulation 5 **electricity supply designation**: inserted, on 1 March 2014, by [regulation 4(5)](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800243) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
 - Regulation 5 **emergency designation**: inserted, on 1 March 2014, by [regulation 4(5)](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800243) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
@@ -263,6 +266,7 @@ In these regulations, unless the context otherwise requires,—
 - Regulation 5 **responsible distributor**: inserted, on 1 March 2014, by [regulation 4(15)](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800243) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
 - Regulation 5 **responsible retailer**: inserted, on 1 March 2014, by [regulation 4(15)](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800243) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
 - Regulation 5 **SCADA**: inserted, on 1 March 2014, by [regulation 4(15)](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800243) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
+- Regulation 5 **state of emergency**: inserted, on 4 September 2026, by [section 235](../../../act/public/2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 - Regulation 5 **technical expert**: inserted, on 1 March 2014, by [regulation 4(15)](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800243) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
 - Regulation 5 **Vector Transmission Code** or **VTC**: amended, on 1 March 2014, by [regulation 4(16)](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800243) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
 
@@ -413,9 +417,15 @@ The industry body must publish the critical contingency operator service provide
 
 <a id="DLM1683799"></a>
 
-#### 14 Civil Defence Emergency Management Act 2002
+#### 14 Emergency Management Act 2026
 
-A person is not required to comply with these regulations where that compliance prevents that person from complying with the requirements of the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md).
+A person is not required to comply with these regulations if that compliance prevents that person from complying with the requirements of the [Emergency Management Act 2026](../../../act/public/2026/53-emergency-management-act-2026.md#LMS1022326).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14: replaced, on 4 September 2026, by [section 235](../../../act/public/2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
+
+</details>
 
 ### Funding
 
@@ -829,7 +839,7 @@ to determine whether or not to recommend approval of the proposed critical conti
 
 (2) Transmission system owners, and any interconnected parties, shippers, retailers, gas distributors, and large consumers reasonably requested by the critical contingency operator, must participate in tests instigated under subclause (1).
 
-(3) To avoid doubt, participation in a civil defence emergency management training exercise that tests the matters set out in subclause (1) is considered to be an exercise for the purposes of this regulation.
+(3) To avoid doubt, participation in an emergency management training exercise that tests the matters set out in subclause (1) is considered to be an exercise for the purposes of this regulation.
 
 (4) An exercise must be instigated by the critical contingency operator at least once every 12 months, except if there has been a critical contingency within that 12-month period and the report produced in accordance with [regulation 65](#DLM1683335) confirms that the critical contingency management plans meet the test criteria in subclause (1).
 
@@ -855,6 +865,7 @@ to determine whether or not to recommend approval of the proposed critical conti
 <details><summary>Amendment history</summary>
 
 - Regulation 34(2): amended, on 1 March 2014, by [regulation 19(1)](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800517) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
+- Regulation 34(3): amended, on 4 September 2026, by [section 235](../../../act/public/2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 - Regulation 34(7): inserted, on 1 March 2014, by [regulation 19(2)](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800517) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
 
 </details>
@@ -892,7 +903,7 @@ to determine whether or not to recommend approval of the proposed critical conti
 The critical contingency operator must maintain a published information guide that explains the communication flows between the critical contingency operator and the following parties during a critical contingency:
 
 - (a) the electricity system operator; and
-- (b) the director of civil defence emergency management; and
+- (b) the Director-General of Emergency Management; and
 - (c) operators of gas storage facilities; and
 - (d) operators of upstream gas production facilities; and
 - (e) the industry body; and
@@ -902,6 +913,7 @@ The critical contingency operator must maintain a published information guide th
 <details><summary>Amendment history</summary>
 
 - Regulation 36: amended, on 1 March 2014, by [regulation 21(1)](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800519) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
+- Regulation 36(b): amended, on 4 September 2026, by [section 235](../../../act/public/2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 - Regulation 36(g): amended, on 1 March 2014, by [regulation 21(2)](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800519) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
 
 </details>
@@ -1694,7 +1706,7 @@ The industry body must use information provided in an application for a designat
 (1) As soon as possible after declaring a critical contingency, the critical contingency operator must give urgent notice to the following persons that a critical contingency has been declared:
 
 - (a) the electricity system operator; and
-- (b) the director of civil defence emergency management; and
+- (b) the Director-General of Emergency Management; and
 - (c) operators of gas storage facilities; and
 - (d) operators of upstream gas production facilities; and
 - (e) the industry body; and
@@ -1710,9 +1722,10 @@ The industry body must use information provided in an application for a designat
 <details><summary>Amendment history</summary>
 
 - Regulation 51(1): amended, on 1 March 2014, by [regulation 29(1)](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800558) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
-- Regulation 51(f): amended, on 1 March 2014, by [regulation 29(2)](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800558) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
-- Regulation 51(g): inserted, on 1 March 2014, by [regulation 29(3)](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800558) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
-- Regulation 51(h): inserted, on 1 March 2014, by [regulation 29(3)](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800558) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
+- Regulation 51(1)(b): amended, on 4 September 2026, by [section 235](../../../act/public/2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
+- Regulation 51(1)(f): amended, on 1 March 2014, by [regulation 29(2)](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800558) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
+- Regulation 51(1)(g): inserted, on 1 March 2014, by [regulation 29(3)](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800558) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
+- Regulation 51(1)(h): inserted, on 1 March 2014, by [regulation 29(3)](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800558) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
 - Regulation 51(2): inserted, on 1 March 2014, by [regulation 29(4)](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800558) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
 
 </details>
@@ -1782,7 +1795,7 @@ The critical contingency operator must, as soon as is reasonably practicable aft
   - (ii) the industry body, which may seek an interim injunction under [regulation 39A](253-gas-governance-compliance-regulations-2008.md#DLM1762035) of the Gas Governance (Compliance) Regulations 2008; and
 - (e) once pressure (including linepack levels) in affected parts of the transmission system has stabilised to a level where the critical contingency operator is satisfied that it is appropriate to restore gas supply, give urgent notice to transmission system owners in accordance with the communications plan directing either—
   - (i) the restoration of gas supply to consumers in accordance with the curtailment arrangements set out in clause 3 of [Schedule 2](#DLM1681830); or
-  - (ii) if there is a civil defence emergency, the restoration of gas supply to consumers in accordance with The Guide to the National Civil Defence Emergency Management Plan issued by the Director of Civil Defence Emergency Management under [section 9(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002, or any equivalent or replacement document under any subsequent replacement legislation; and
+  - (ii) if there is a state of emergency, the restoration of gas supply to consumers in accordance with guidelines issued by the Director-General of Emergency Management under [section 15(5)](../../../act/public/2026/53-emergency-management-act-2026.md#LMS1022447) of the Emergency Management Act 2026 relating to the national emergency management plan, or any equivalent or replacement document under any subsequent replacement legislation; and
 - (f) to the extent that is reasonably practicable in the circumstances, ensure the following persons are kept informed of the status of the critical contingency:
   - (i) the persons listed in [regulation 51](#DLM1683408); and
   - (ii) transmission system owners, interconnected parties, retailers, and shippers; and
@@ -1812,6 +1825,7 @@ The critical contingency operator must, as soon as is reasonably practicable aft
 - Regulation 53(1)(dc): inserted, on 1 March 2014, by [regulation 31(4)](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800562) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
 - Regulation 53(1)(dd): inserted, on 1 March 2014, by [regulation 31(4)](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800562) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
 - Regulation 53(1)(e): amended, on 1 March 2014, by [regulation 31(5)](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800562) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
+- Regulation 53(1)(e)(ii): replaced, on 4 September 2026, by [section 235](../../../act/public/2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 - Regulation 53(1)(f)(ii): amended, on 1 March 2014, by [regulation 31(6)](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800562) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
 - Regulation 53(1)(g): replaced, on 1 March 2014, by [regulation 31(7)](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800562) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
 - Regulation 53(1)(h): inserted, on 1 March 2014, by [regulation 31(7)](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800562) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
@@ -1966,9 +1980,16 @@ Gas distributors must not act in a manner that is inconsistent with, or would fr
 
 #### 59 Continuing critical contingency
 
-(1) If a critical contingency has not been terminated under [regulation 60](#DLM1683417) within 3 days from the date the critical contingency was declared under [regulation 49](#DLM1683419), the critical contingency operator must give urgent notice of that situation to the industry body, the director of civil defence emergency management, the Secretary, and the Minister of Energy.
+(1) If a critical contingency has not been terminated under [regulation 60](#DLM1683417) within 3 days from the date the critical contingency was declared under [regulation 49](#DLM1683419), the critical contingency operator must give urgent notice of that situation to the industry body, the Director-General of Emergency Management, the Secretary, and the Minister of Energy.
 
-(2) On receiving urgent notice under subclause (1), the industry body, the director of civil defence emergency management, or the Minister of Energy may require the critical contingency operator to provide any information it holds concerning the critical contingency.
+(2) On receiving urgent notice under subclause (1), the industry body, the Director-General of Emergency Management, or the Minister of Energy may require the critical contingency operator to provide any information it holds concerning the critical contingency.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 59(1): amended, on 4 September 2026, by [section 235](../../../act/public/2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
+- Regulation 59(2): amended, on 4 September 2026, by [section 235](../../../act/public/2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
+
+</details>
 
 ### Termination of critical contingency
 
@@ -2015,7 +2036,7 @@ As soon as possible after making a determination to terminate a critical conting
 (1) As soon as possible after making a determination to terminate a critical contingency under [regulation 60](#DLM1683417), the critical contingency operator must give urgent notice to the following persons that the critical contingency has been terminated:
 
 - (a) the electricity system operator; and
-- (b) the director of civil defence emergency management; and
+- (b) the Director-General of Emergency Management; and
 - (c) operators of gas storage facilities; and
 - (d) operators of upstream gas production facilities; and
 - (e) the industry body; and
@@ -2031,6 +2052,7 @@ As soon as possible after making a determination to terminate a critical conting
 <details><summary>Amendment history</summary>
 
 - Regulation 62(1): amended, on 1 March 2014, by [regulation 40(1)](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800573) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
+- Regulation 62(1)(b): amended, on 4 September 2026, by [section 235](../../../act/public/2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 - Regulation 62(1)(f): amended, on 1 March 2014, by [regulation 40(2)](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800573) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
 - Regulation 62(1)(g): inserted, on 1 March 2014, by [regulation 40(3)](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800573) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
 - Regulation 62(1)(h): inserted, on 1 March 2014, by [regulation 40(3)](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800573) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
@@ -2943,6 +2965,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Emergency Management Act 2026 (2026 No 53): [section 235](../../../act/public/2026/53-emergency-management-act-2026.md#LMS1591668)
 
 [Gas Governance (Critical Contingency Management) Amendment Regulations 2024](../2024/7-gas-governance-critical-contingency-management-amendment-regulations-2024.md#LMS936771) (SL 2024/7)
 
