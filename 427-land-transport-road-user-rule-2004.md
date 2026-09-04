@@ -10,15 +10,15 @@ gazetted: "2004-12-16"
 
 # Land Transport (Road User) Rule 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/427/en/2025-10-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/427/en/2026-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 October 2025
+**Version as at:** 4 September 2026
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-This rule is administered by the Ministry of Transport.
+This rule is administered by the Ministry for Cities, Environment, Regions, and Transport.
 
 Pursuant to [sections 152](../../../act/public/1998/110-land-transport-act-1998.md#DLM435179), [153](../../../act/public/1998/110-land-transport-act-1998.md#DLM435182), and [157](../../../act/public/1998/110-land-transport-act-1998.md#DLM435187) of the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612), the Minister for Transport Safety makes the following ordinary rule.
 
@@ -150,8 +150,6 @@ In this rule, unless the context otherwise requires,—
 - (a) is installed in a vehicle during the vehicle's manufacture; and
 - (b) prevents a door in the vehicle being opened from inside the vehicle
 
-**civil defence emergency vehicle** means a vehicle operated under the instructions of a controller appointed under [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) or [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002 in an emergency as defined in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of that Act
-
 **clearway** has the same meaning as in Part 2 of Land Transport Rule: Traffic Control Devices 2004
 
 **controlled intersection** means any intersection where the traffic is for the time being controlled by an enforcement officer, a stop sign, a give-way sign, a manually controlled stop sign, a roundabout, or traffic signals
@@ -193,12 +191,14 @@ In this rule, unless the context otherwise requires,—
 
 **electric vehicle** means a motor vehicle with motive power wholly or partly derived from an external source of electricity
 
+**emergency management vehicle** means a vehicle operated under the instructions of a National Controller or Regional Controller within the meaning of those terms in [section 5](../../../act/public/2026/53-emergency-management-act-2026.md#LMS1022439) of the Emergency Management Act 2026 in an emergency as defined in [section 6(1)](../../../act/public/2026/53-emergency-management-act-2026.md#LMS1526712) of that Act
+
 **emergency vehicle** means a vehicle used for attendance at emergencies and operated—
 
 - (a) by an enforcement officer:
 - (b) by an ambulance service:
 - (c) as a fire service vehicle:
-- (d) as a civil defence emergency vehicle:
+- (d) as an emergency management vehicle:
 - (e) as a defence force emergency vehicle
 
 **enforcement officer** means—
@@ -598,6 +598,7 @@ In this rule, unless the context otherwise requires,—
 - Clause 1.6 **bus lane** paragraph (c): inserted, on 1 September 2017, by [clause 6(3)](../2017/171-land-transport-road-user-amendment-rule-2017.md#DLM7359818) of the Land Transport (Road User) Amendment Rule 2017 (LI 2017/171).
 - Clause 1.6 **child restraint**: inserted, on 1 November 2013, by [clause 6(2)](../2013/278-land-transport-road-user-amendment-rule-no-2-2013.md#DLM5272438) of the Land Transport (Road User) Amendment Rule (No 2) 2013 (SR 2013/278).
 - Clause 1.6 **child safety lock**: inserted, on 1 November 2009, by [clause 6(1)](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255745) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
+- Clause 1.6 **civil defence emergency vehicle**: revoked, on 4 September 2026, by [section 235](../../../act/public/2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 - Clause 1.6 **clearway**: inserted, on 1 October 2023, by [clause 6](../2023/268-land-transport-road-user-amendment-rule-2023.md#LMS881944) of the Land Transport (Road User) Amendment Rule 2023 (SL 2023/268).
 - Clause 1.6 **controlled intersection**: amended, on 1 June 2019, by [clause 6(2)](../2019/83-land-transport-road-user-amendment-rule-2019.md#LMS136241) of the Land Transport (Road User) Amendment Rule 2019 (LI 2019/83).
 - Clause 1.6 **daytime running lamp**: inserted, on 1 November 2009, by [clause 6(1)](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255745) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
@@ -608,6 +609,8 @@ In this rule, unless the context otherwise requires,—
 - Clause 1.6 **defence force emergency vehicle** paragraph (d): inserted, on 1 December 2016, by [clause 6(c)](../2016/251-land-transport-road-user-amendment-rule-2016.md#DLM6986988) of the Land Transport (Road User) Amendment Rule 2016 (LI 2016/251).
 - Clause 1.6 **Director**: revoked, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Clause 1.6 **electric vehicle**: inserted, on 1 September 2017, by [clause 6(1)](../2017/171-land-transport-road-user-amendment-rule-2017.md#DLM7359818) of the Land Transport (Road User) Amendment Rule 2017 (LI 2017/171).
+- Clause 1.6 **emergency management vehicle**: inserted, on 4 September 2026, by [section 235](../../../act/public/2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
+- Clause 1.6 **emergency vehicle** paragraph (d): amended, on 4 September 2026, by [section 235](../../../act/public/2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 - Clause 1.6 **enforcement officer** paragraph (a): amended, on 1 October 2008, pursuant to [section 116(a)(vii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Clause 1.6 **enforcement officer** paragraph (b): amended, on 1 October 2008, pursuant to [section 116(d)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Clause 1.6 **Fire Authority**: revoked, on 1 July 2017, by [section 197](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
@@ -3263,6 +3266,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Emergency Management Act 2026 (2026 No 53): [section 235](../../../act/public/2026/53-emergency-management-act-2026.md#LMS1591668)
 
 Hauraki Gulf / Tīkapa Moana Marine Protection Act 2025 (2025 No 54): [section 78](../../../act/public/2025/54-hauraki-gulf-tikapa-moana-marine-protection-act-2025.md#LMS882886)
 
