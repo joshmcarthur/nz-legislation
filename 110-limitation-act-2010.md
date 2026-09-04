@@ -9,9 +9,9 @@ assent: "2010-09-07"
 
 # Limitation Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/110-limitation-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/110-limitation-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/110-limitation-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/110/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/110-limitation-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/110-limitation-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/110-limitation-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/110/en/2026-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2022
+**Version as at:** 4 September 2026
 
 **Assent:** 7 September 2010
 
@@ -320,7 +320,7 @@ Nothing in [section 11](#DLM2033200) applies to damages under [section 13](../20
 
 (3) The fact that a claimant did not know (or had not gained knowledge), nor ought reasonably to have known (or to have gained knowledge), of a particular fact may be attributable to causes that are or include fraud or a mistake of fact or law (other than a mistake of law as to the effect of this Act).
 
-1950 No 65 s 4(6B), (7)
+1950 No 65 [s 4(6B), (7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/65-limitation-act-1950.md)
 
 <a id="DLM2033209"></a>
 
@@ -875,7 +875,7 @@ In [section 45](#DLM2033261) and this section,—
 
 - (a) temporary or permanent physical, intellectual, or mental impairment:
 - (b) lawful or unlawful detention:
-- (c) a situation that is, or circumstances that arise from, war, another similar emergency, or a state of emergency declared under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md)
+- (c) a situation that is, or circumstances that arise from, war, another similar emergency, or a state of emergency declared under the [Emergency Management Act 2026](../2026/53-emergency-management-act-2026.md#LMS1022326)
 
 **intellectual or mental impairment** means a clinically recognisable intellectual or mental impairment, whether or not it is or includes—
 
@@ -883,6 +883,12 @@ In [section 45](#DLM2033261) and this section,—
 - (b) a mental disorder as defined in [section 2(1)](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262181) of the Mental Health (Compulsory Assessment and Treatment) Act 1992
 
 **personal representative** means an executor, administrator, or trustee of the estate of an individual who has died.
+
+<details><summary>Amendment history</summary>
+
+- Section 46 **incapacitated** paragraph (c): amended, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
+
+</details>
 
 <a id="DLM2033269"></a>
 
@@ -1498,6 +1504,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Emergency Management Act 2026 (2026 No 53): [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668)
 
 Reserve Bank of New Zealand Act 2021 (2021 No 31): [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594)
 
