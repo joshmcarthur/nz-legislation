@@ -10,9 +10,9 @@ gazetted: "2014-05-29"
 
 # District Court Rules 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/179/en/2026-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/179/en/2026-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2026
+**Version as at:** 4 September 2026
 
 **Former title:** District Courts Rules 2014
 
@@ -671,7 +671,7 @@ SR 2009/257 [r 1.21](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 (1) For the purposes of these rules, an **emergency** exists in relation to a place if,—
 
 - (a) in relation to that place,—
-  - (i) a state of emergency is declared, or a transition period is notified, under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md); or
+  - (i) a state of emergency or transition period is declared under the [Emergency Management Act 2026](../../../act/public/2026/53-emergency-management-act-2026.md#LMS1022326); or
   - (ii) an emergency is declared under other legislation; or
   - (iii) an epidemic notice is in force under [section 5](../../../act/public/2006/85-epidemic-preparedness-act-2006.md#DLM404483) of the Epidemic Preparedness Act 2006; or
 - (b) the Chief District Court Judge, being satisfied of the following, gives notice that an emergency exists in relation to that place for the purposes of these rules:
@@ -698,6 +698,7 @@ SR 2009/257 [r 1.21](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 <details><summary>Amendment history</summary>
 
 - Rule 2.4A: inserted, on 23 March 2023, by [rule 5](../2023/14-district-court-electronic-filing-amendment-rules-2023.md#LMS814622) of the District Court (Electronic Filing) Amendment Rules 2023 (SL 2023/14).
+- Rule 2.4A(1)(a)(i): replaced, on 4 September 2026, by [section 235](../../../act/public/2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 
 </details>
 
@@ -19804,6 +19805,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Emergency Management Act 2026 (2026 No 53): [section 235](../../../act/public/2026/53-emergency-management-act-2026.md#LMS1591668)
 
 [District Court Amendment Rules 2026](../2026/20-district-court-amendment-rules-2026.md#LMS1570970) (SL 2026/20)
 
