@@ -9,9 +9,9 @@ assent: "1993-08-26"
 
 # Biosecurity Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/95-biosecurity-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/95-biosecurity-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/95-biosecurity-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/95/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/95-biosecurity-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/95-biosecurity-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/95-biosecurity-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/95/en/2026-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 July 2026
+**Version as at:** 4 September 2026
 
 **Assent:** 26 August 1993
 
@@ -4951,7 +4951,7 @@ If the Minister is satisfied that [section 84](#DLM315780) has been complied wit
 (1) The following are exempt from the requirements in rules for acts or omissions in the course of an emergency as described in subsection (2):
 
 - (a) the New Zealand Defence Force:
-- (b) a Civil Defence Emergency Management Group established under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md):
+- (b) an Emergency Management Committee established under the [Emergency Management Act 2026](../2026/53-emergency-management-act-2026.md#LMS1022326):
 - (c) the New Zealand Police:
 - (d) Fire and Emergency New Zealand:
 - (e) *\[Repealed\]*
@@ -4966,7 +4966,7 @@ If the Minister is satisfied that [section 84](#DLM315780) has been complied wit
   - (iii) the safety of ships or aircraft:
   - (iv) the protection of the environment:
   - (v) equipment or facilities of high value:
-- (b) for the purposes of subsection (1)(b) to (g), a situation as described in paragraphs (a) and (b) of the definition of **emergency** in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002.
+- (b) for the purposes of subsection (1)(b) to (g), a situation described in [section 6(1)(a) and (b)](../2026/53-emergency-management-act-2026.md#LMS1526712) of the Emergency Management Act 2026.
 
 (3) The Minister may exempt a person from a requirement in a rule, without conditions or on conditions that the Minister considers appropriate.
 
@@ -5017,11 +5017,13 @@ If the Minister is satisfied that [section 84](#DLM315780) has been complied wit
 <details><summary>Amendment history</summary>
 
 - Section 87: replaced, on 18 September 2012, by [section 39](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388250) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 87(1)(b): replaced, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 - Section 87(1)(d): replaced, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Section 87(1)(e): repealed, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Section 87(1)(f): repealed, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Section 87(1)(g): amended, on 10 July 2026, by [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 - Section 87(1)(g): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 87(2)(b): replaced, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 - Section 87(6A): inserted, on 10 July 2026, by [section 97](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850219) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 87(9): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 87(10)(e): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
@@ -5403,7 +5405,7 @@ If the council is satisfied that [section 93](#DLM316003) has been complied with
 (1) The following are exempt from the requirements in rules for acts or omissions in the course of an emergency as described in subsection (2):
 
 - (a) the New Zealand Defence Force:
-- (b) a Civil Defence Emergency Management Group established under the Civil Defence Emergency Management Act 2002:
+- (b) an Emergency Management Committee established under the [Emergency Management Act 2026](../2026/53-emergency-management-act-2026.md#LMS1022326):
 - (c) the New Zealand Police:
 - (d) Fire and Emergency New Zealand:
 - (e) *\[Repealed\]*
@@ -5418,7 +5420,7 @@ If the council is satisfied that [section 93](#DLM316003) has been complied with
   - (iii) the safety of ships or aircraft:
   - (iv) the protection of the environment:
   - (v) equipment or facilities of high value:
-- (b) for the purposes of subsection (1)(b) to (g), a situation as described in paragraphs (a) and (b) of the definition of **emergency** in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002.
+- (b) for the purposes of subsection (1)(b) to (g), a situation described in [section 6(1)(a) and (b)](../2026/53-emergency-management-act-2026.md#LMS1526712) of the Emergency Management Act 2026.
 
 (3) The council may exempt a person from a requirement in a rule, without conditions or on conditions that the council considers appropriate.
 
@@ -5459,11 +5461,13 @@ If the council is satisfied that [section 93](#DLM316003) has been complied with
 <details><summary>Amendment history</summary>
 
 - Section 98: replaced, on 18 September 2012, by [section 39](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388250) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 98(1)(b): replaced, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 - Section 98(1)(d): replaced, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Section 98(1)(e): repealed, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Section 98(1)(f): repealed, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Section 98(1)(g): amended, on 10 July 2026, by [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 - Section 98(1)(g): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 98(2)(b): replaced, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 
 </details>
 
@@ -8203,12 +8207,6 @@ A declaration of a restricted place or a controlled area shall remain in force u
 - (b) it is imposed on a sector that is not specified in a *Gazette* notice under [section 100ZA](#DLM4758147).
 
 1967 No 50 s 107
-
-2027-07-01
-
-[Biosecurity (Import Levies and Commercial Vessel Levy) Order 2026](../../../secondary-legislation/pco-drafted/2026/32-biosecurity-import-levies-and-commercial-vessel-levy-order-2026.md#LMS1549011)
-
-This order must be confirmed by an Act before the close of 30 June 2027.
 
 **Example**
 
@@ -12471,9 +12469,12 @@ This Act is the [Biosecurity Law Reform Act 2012](../2012/73-biosecurity-law-ref
 
 (2) The rest of this Act comes into force on the day after the date on which it receives the Royal assent.
 
+(3) An order under subsection (1) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 <details><summary>Amendment history</summary>
 
 - Section 2(1): section 19 and Part 2 brought into force, on 8 September 2017, by [clause 2](../../../secondary-legislation/pco-drafted/2017/173-biosecurity-law-reform-act-2012-commencement-order-2017.md#DLM7359614) of the Biosecurity Law Reform Act 2012 Commencement Order 2017 (LI 2017/173).
+- Section 2(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -12641,6 +12642,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Emergency Management Act 2026 (2026 No 53): [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668)
 
 Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41): [Part 5](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850258)
 
