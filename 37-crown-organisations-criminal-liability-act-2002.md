@@ -9,9 +9,9 @@ assent: "2002-10-17"
 
 # Crown Organisations (Criminal Liability) Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/37-crown-organisations-criminal-liability-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/37-crown-organisations-criminal-liability-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/37-crown-organisations-criminal-liability-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/37/en/2025-11-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/37-crown-organisations-criminal-liability-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/37-crown-organisations-criminal-liability-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/37-crown-organisations-criminal-liability-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/37/en/2026-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 November 2025
+**Version as at:** 4 September 2026
 
 **Assent:** 17 October 2002
 
@@ -122,7 +122,8 @@ This Act binds the Crown.
 - (c) an offence against the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264):
 - (d) an offence against the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410):
 - (e) an offence against [Part 3](../2014/40-vulnerable-children-act-2014.md#DLM6157401) of the Children’s Act 2014:
-- (f) an offence against the [Water Services Act 2021](../2021/36-water-services-act-2021.md#LMS374529).
+- (f) an offence against the [Water Services Act 2021](../2021/36-water-services-act-2021.md#LMS374529):
+- (g) an offence against [section 196](../2026/53-emergency-management-act-2026.md#LMS1511647) of the Emergency Management Act 2026.
 
 (2) This section does not affect any liability of a Crown organisation that arises independently of this section to prosecution for an offence.
 
@@ -137,6 +138,7 @@ This Act binds the Crown.
 - Section 6(1)(e): inserted, on 1 July 2015, by [section 42(2)](../2014/40-vulnerable-children-act-2014.md#DLM5501730) of the Vulnerable Children Act 2014 (2014 No 40).
 - Section 6(1)(e): amended, on 21 December 2018, by [section 10(1)](../2018/58-childrens-amendment-act-2018.md#LMS131640) of the Children's Amendment Act 2018 (2018 No 58).
 - Section 6(1)(f): inserted, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
+- Section 6(1)(g): inserted, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 
 </details>
 
@@ -146,7 +148,7 @@ This Act binds the Crown.
 
 A Crown organisation that is not a body corporate has a separate legal personality for the purposes of—
 
-- (a) compliance with the obligations imposed by the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035), the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410), the [Health and Safety at Work Act 2015](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976602), the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), the [Water Services Act 2021](../2021/36-water-services-act-2021.md#LMS374529), or [Part 3](../2014/40-vulnerable-children-act-2014.md#DLM6157401) of the Children’s Act 2014; and
+- (a) compliance with the obligations imposed by the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035), the [Emergency Management Act 2026](../2026/53-emergency-management-act-2026.md#LMS1022326), the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410), the [Health and Safety at Work Act 2015](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976602), the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), the [Water Services Act 2021](../2021/36-water-services-act-2021.md#LMS374529), or [Part 3](../2014/40-vulnerable-children-act-2014.md#DLM6157401) of the Children’s Act 2014; and
 - (b) the bringing, hearing, and determination of proceedings against it for an offence referred to in [section 6](#DLM156462); and
 - (c) the imposition of sentence if that organisation is convicted; and
 - (d) the enforcement of any sentence imposed on that organisation.
@@ -154,6 +156,7 @@ A Crown organisation that is not a body corporate has a separate legal personali
 <details><summary>Amendment history</summary>
 
 - Section 7(a): substituted, on 1 October 2009, by [section 163(4)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218817) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 7(a): amended, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 - Section 7(a): amended, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
 - Section 7(a): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 7(a): amended, on 21 December 2018, by [section 10(1)](../2018/58-childrens-amendment-act-2018.md#LMS131640) of the Children's Amendment Act 2018 (2018 No 58).
@@ -403,6 +406,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Emergency Management Act 2026 (2026 No 53): [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668)
 
 Parliament (Repeals and Amendments) Act 2025 (2025 No 63): [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868)
 
