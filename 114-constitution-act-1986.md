@@ -9,9 +9,9 @@ assent: "1986-12-13"
 
 # Constitution Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/114-constitution-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/114-constitution-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/114-constitution-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/114/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/114-constitution-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/114-constitution-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/114-constitution-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/114/en/2026-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 July 2026
+**Version as at:** 4 September 2026
 
 **Assent:** 13 December 1986
 
@@ -344,7 +344,7 @@ New Zealand Constitution Act 1852 s 56 (UK)
 
 (1) The Governor-General may by Proclamation summon Parliament to meet at such place and time as may be appointed therein, notwithstanding that when the Proclamation is signed or when it takes effect Parliament stands prorogued to a particular date.
 
-(1A) The Governor-General may, by Proclamation, change the place of meeting of Parliament set out in the Proclamation summoning Parliament if that place is unsafe or uninhabitable.
+(1A) *\[Repealed\]*
 
 (2) The Governor-General may by Proclamation prorogue or dissolve Parliament.
 
@@ -361,7 +361,45 @@ New Zealand Constitution Act 1852 ss 44, 82 (UK)
 
 <details><summary>Amendment history</summary>
 
-- Section 18(1A): inserted, on 1 December 2002, by [section 117](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002 (2002 No 33).
+- Section 18(1A): repealed, on 4 September 2026, by [section 230](../2026/53-emergency-management-act-2026.md#LMS1591686) of the Emergency Management Act 2026 (2026 No 53).
+
+</details>
+
+<a id="LMS1667014"></a>
+
+#### 18A Changing place of meeting of Parliament if appointed place is unsafe or uninhabitable
+
+**Governor-General may change place of meeting of Parliament**
+
+(1) The Governor-General may, by Proclamation, change the place of meeting of Parliament appointed in the Proclamation summoning Parliament if that place is unsafe or uninhabitable.
+
+**Speaker may change place of meeting of Parliament**
+
+(2) The Speaker may, by notice in writing, change the place of meeting of Parliament set out in the Proclamation summoning Parliament.
+
+(3) The Speaker may do so only if—
+
+- (a) the place of meeting of Parliament appointed in the Proclamation is unsafe or uninhabitable; and
+- (b) a state of national emergency has been declared under [section 115(2)](../2026/53-emergency-management-act-2026.md#LMS1022525) of the Emergency Management Act 2026; and
+- (c) the Prime Minister has agreed to the proposed change to the place of meeting of Parliament.
+
+(4) The notice—
+
+- (a) takes effect at the time at which it is signed by the Speaker; and
+- (b) ceases to have effect 14 days after the date on which the state of national emergency is declared; and
+- (c) may be amended or withdrawn by the Governor-General by Proclamation.
+
+(5) The Clerk of the House of Representatives must, as soon as practicable,—
+
+- (a) notify all members of Parliament of the notice; and
+- (b) communicate the notice to the public; and
+- (c) publish the notice in the *Gazette*.
+
+(6) The powers of the Speaker under this section may be exercised by the Speaker within the meaning of that term under [section 5](../2025/62-parliament-act-2025.md#LMS803880) of the Parliament Act 2025.
+
+<details><summary>Amendment history</summary>
+
+- Section 18A: inserted, on 4 September 2026, by [section 231](../2026/53-emergency-management-act-2026.md#LMS1591685) of the Emergency Management Act 2026 (2026 No 53).
 
 </details>
 
@@ -674,6 +712,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Emergency Management Act 2026 (2026 No 53): Part 6 [subpart 1](../2026/53-emergency-management-act-2026.md#LMS1591664)
+
 [Constitution Amendment Act 2026](../2026/45-constitution-amendment-act-2026.md#LMS1460269) (2026 No 45)
 
 Parliament (Repeals and Amendments) Act 2025 (2025 No 63): [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868)
@@ -681,8 +721,6 @@ Parliament (Repeals and Amendments) Act 2025 (2025 No 63): [section 51](../2025/
 [Constitution Amendment Act 2005](../2005/48-constitution-amendment-act-2005.md#DLM347639) (2005 No 48)
 
 Public Finance Amendment Act 2004 (2004 No 113): [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867)
-
-Civil Defence Emergency Management Act 2002 (2002 No 33): [section 117](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md)
 
 [Constitution Amendment Act 1999](../1999/86-constitution-amendment-act-1999.md#DLM31891) (1999 No 86)
 
