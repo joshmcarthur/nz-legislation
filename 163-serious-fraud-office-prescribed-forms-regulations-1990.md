@@ -10,9 +10,9 @@ gazetted: "1990-07-12"
 
 # Serious Fraud Office (Prescribed Forms) Regulations 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/163-serious-fraud-office-prescribed-forms-regulations-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1990/163-serious-fraud-office-prescribed-forms-regulations-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1990/163-serious-fraud-office-prescribed-forms-regulations-1990.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1990/163/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/163-serious-fraud-office-prescribed-forms-regulations-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1990/163-serious-fraud-office-prescribed-forms-regulations-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1990/163-serious-fraud-office-prescribed-forms-regulations-1990.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1990/163/en/2026-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 4 September 2026
 
 Paul Reeves, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 9th day of July 1990
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry of Justice.
 
@@ -275,7 +275,7 @@ You will commit an offence, and be liable on conviction to imprisonment for a te
 
 [r 6](#DLM138968)
 
-(Issued pursuant to [section 10](../../../act/public/1990/51-serious-fraud-office-act-1990.md#DLM211435) of the Serious Fraud Office Act 1990)
+(Issued under [section 10](../../../act/public/1990/51-serious-fraud-office-act-1990.md#DLM211435) of the Serious Fraud Office Act 1990)
 
 Investigation into the affairs of \[*specify the person whose affairs are being investigated*\]
 
@@ -283,36 +283,46 @@ Investigation into the affairs of \[*specify the person whose affairs are being 
 
 **To** \[*name of constable*\] *or* every constable *or* \[*name of designated member of Serious Fraud Office*\] *or* every designated member of the Serious Fraud Office.
 
-- (1) This warrant is issued following an application in writing made on oath by \[*name of applicant*\] in respect of \[*place*\].
-- (2) I, \[*name of Judge*\], am satisfied—
+- (1) This warrant is issued following an application in writing by \[*name of applicant*\] in respect of \[*place or other thing*\].
+- (2) I, \[*name of issuing officer*\], am satisfied—
   - (a) that there are reasonable grounds for believing—
-    - (\*(i) that information supplied pursuant to section 9 of the Act is false or misleading in a material particular; or
-    - (\*(ii) that \[*name*\] has failed to comply with an obligation imposed pursuant to section 9 of the Act; or
-    - (\*(iii) that it is not practicable to serve a notice under section 9 of the Act by reason of the fact that \[*name*\] cannot be located or is absent from New Zealand or other good cause; or
-    - (\*(iv) that the service of a notice under section 9 of the Act might seriously prejudice the investigation; and
-  - (b) that there are reasonable grounds for believing that there may be, at \[*place*\], any documents or other thing that may be relevant to an investigation or may be evidence of any offence involving serious or complex fraud.
-- (3) This warrant authorises you—
-  - (a) to enter and search \[*place*\] on one occasion within 14 days of the date of issue of this warrant at any time which is reasonable in the circumstances:
-  - (b) to use such assistance as is reasonable in the circumstances:
-  - (c) to use such force both for gaining entry and for breaking open anything in or on the place searched as is reasonable in the circumstances:
-  - (d) to search for and remove any documents or other thing that you believe on reasonable grounds may be relevant to the investigation or may be evidence of any offence involving serious or complex fraud:
-  - (e) where necessary, to take copies of any documents, or extracts from documents, that you believe on reasonable grounds may be relevant to the investigation:
-  - (f) where necessary, to require any person to reproduce, or to assist you to reproduce, in usable form, any information recorded or stored in any such documents.
-- (4) This warrant is subject to the following conditions \[*specify any conditions imposed*\].
+    - (\*(i) that information supplied pursuant to [section 9](../../../act/public/1990/51-serious-fraud-office-act-1990.md#DLM211434) of the Act is false or misleading in a material particular; or
+    - (\*(ii) that \[*name*\] has failed to comply with an obligation imposed pursuant to [section 9](../../../act/public/1990/51-serious-fraud-office-act-1990.md#DLM211434) of the Act; or
+    - (\*(iii) that it is not practicable to serve a notice under [section 9](../../../act/public/1990/51-serious-fraud-office-act-1990.md#DLM211434) of the Act by reason of the fact that \[*name*\] cannot be located or is absent from New Zealand or other good cause; or
+    - (\*(iv) that the service of a notice under [section 9](../../../act/public/1990/51-serious-fraud-office-act-1990.md#DLM211434) of the Act might seriously prejudice the investigation; and
+  - (b) that there are reasonable grounds for believing that there may be, at \[*place or other thing*\], any documents or other thing that may be relevant to an investigation or may be evidence of any offence involving serious or complex fraud.
+- (3) This warrant authorises you (unless you are a constable)—
+  - (a) to enter and search \[*place or other thing*\] specified in the warrant on \[*number of occasions*\] within \[*number*\] days of the issue of the warrant at any time that is reasonable in the circumstances:
+  - (b) to request any person to assist with the entry and search (including, without limitation, a member of a hapū or an iwi if the place to be entered is of cultural or spiritual significance to that hapū or iwi):
+  - (c) to use any force in respect of any property that is reasonable for the purposes of carrying out the entry and search and any lawful seizure:
+  - (d) to search for and remove any documents or other thing that the person executing the warrant believes on reasonable grounds may be relevant to the investigation or may be evidence of any offence involving serious or complex fraud:
+  - (e) to bring and use in or on the place or other thing searched any equipment, to use any equipment found in or on the place or other thing, and to extract any electricity from the place or other thing to operate the equipment that it is reasonable to use in the circumstances, for the purpose of carrying out the entry and search:
+  - (f) to use any reasonable measures to access a computer system or other data storage device located (in whole or in part) at the place or other thing if any intangible material that is the subject of the search may be in that computer system or other device:
+  - (g) if any intangible material accessed under paragraph (f) is the subject of the search or may otherwise be lawfully seized, to copy that material (including by means of previewing, cloning, or other forensic methods either before or after removal for examination):
+  - (h) where necessary, to take copies of any documents, or extracts from documents, that the person executing the warrant believes on reasonable grounds may be relevant to the investigation:
+  - (i) where necessary, to require any person to reproduce, or to assist any person executing the warrant to reproduce, in usable form, any information recorded or stored in any such documents.
+- (4) If you are a constable executing this warrant or assisting in the execution of this warrant, the provisions of [Part 4](../../../act/public/2012/24-search-and-surveillance-act-2012.md#DLM2136770) of the Search and Surveillance Act 2012 apply with any references to the exercise of a search power deemed to refer to the execution of this warrant.
+- (5) This warrant is subject to the following conditions \[*specify any conditions imposed*\].
 
 Dated at: \[*place, date*\]
 
 \[*Signature*\]
 
-Judge
+Issuing officer
 
 |  |
 | --- |
-| \*Delete if inapplicable. |
+| \*Omit this paragraph if not applicable. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule form 4: replaced, on 4 September 2026, by [section 15](../../../act/public/2026/56-serious-fraud-office-amendment-act-2026.md#LMS1575251) of the Serious Fraud Office Amendment Act 2026 (2026 No 56).
+
+</details>
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 12 July 1990.
 
@@ -320,45 +330,20 @@ Date of notification in *Gazette*: 12 July 1990.
 
 ### 1 General
 
-This is a reprint of the Serious Fraud Office (Prescribed Forms) Regulations 1990. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a consolidation of the Serious Fraud Office (Prescribed Forms) Regulations 1990 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+### 3 Editorial and format changes
 
-### 3 How reprints are prepared
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+### 4 Amendments incorporated in this consolidation
 
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Serious Fraud Office Amendment Act 2026 (2026 No 56): [section 15](../../../act/public/2026/56-serious-fraud-office-amendment-act-2026.md#LMS1575251)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
