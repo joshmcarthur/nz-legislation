@@ -10,9 +10,9 @@ gazetted: "2008-07-10"
 
 # Education (Early Childhood Services) Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/204/en/2026-06-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/204/en/2026-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 June 2026
+**Version as at:** 4 September 2026
 
 Anand Satyanand, Governor-General
 
@@ -1481,7 +1481,7 @@ Every person commits an offence and is liable on conviction to a fine not exceed
 
 **epidemic notice** means an epidemic notice under [section 5(1)](../../../act/public/2006/85-epidemic-preparedness-act-2006.md#DLM404483) of the Epidemic Preparedness Act 2006
 
-**state of emergency** means a state of national emergency or a state of local emergency under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md).
+**state of emergency** means a state of national emergency or a state of local emergency under the [Emergency Management Act 2026](../../../act/public/2026/53-emergency-management-act-2026.md#LMS1022326).
 
 <details><summary>Amendment history</summary>
 
@@ -1493,6 +1493,7 @@ Every person commits an offence and is liable on conviction to a fine not exceed
 - Regulation 39A(3)(h): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
 - Regulation 39A(4): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
 - Regulation 39A(6): amended, on 23 February 2026, by [section 14](../../../act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md#LMS1461581) of the Education and Training (Early Childhood Education Reform) Amendment Act 2025 (2025 No 70).
+- Regulation 39A(7) **state of emergency**: amended, on 4 September 2026, by [section 235](../../../act/public/2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 
 </details>
 
@@ -2326,6 +2327,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Emergency Management Act 2026 (2026 No 53): [section 235](../../../act/public/2026/53-emergency-management-act-2026.md#LMS1591668)
 
 [Education (Early Childhood Services) Amendment Regulations 2026](../2026/64-education-early-childhood-services-amendment-regulations-2026.md#LMS1574283) (SL 2026/64)
 
