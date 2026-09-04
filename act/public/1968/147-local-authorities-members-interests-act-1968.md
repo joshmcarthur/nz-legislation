@@ -9,9 +9,9 @@ assent: "1968-12-18"
 
 # Local Authorities (Members' Interests) Act 1968
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1968/147-local-authorities-members-interests-act-1968.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1968/147-local-authorities-members-interests-act-1968.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1968/147-local-authorities-members-interests-act-1968.md) · [Official version](https://www.legislation.govt.nz/act/public/1968/147/en/2026-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1968/147-local-authorities-members-interests-act-1968.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1968/147-local-authorities-members-interests-act-1968.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1968/147-local-authorities-members-interests-act-1968.md) · [Official version](https://www.legislation.govt.nz/act/public/1968/147/en/2026-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 June 2026
+**Version as at:** 4 September 2026
 
 **Assent:** 18 December 1968
 
@@ -118,7 +118,7 @@ provided that nothing in this subsection shall apply with respect to the spouse 
   - (iv) any payment received by way of compensation under the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426) for any loss, damage, or injury suffered by reason of the exercise of any power under that Act; or
   - (v) any advance made by the local authority under the Rural Housing Act 1939; or
   - (vi) any advance made or guarantee given by the local authority under [Part 32](../1974/66-local-government-act-1974.md#DLM421958) of the Local Government Act 1974; or
-  - (vii) any contract for the supply of goods or services made during a state of emergency declared, or a transition period for which notice is given, under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md), if that contract does not continue for more than 1 month after the end of that state of emergency or transition period, and if the goods or services are supplied at charges not in excess of those normally applying in the district of the local authority or in the area under its jurisdiction at the time immediately preceding the state of emergency or transition period,—
+  - (vii) any contract for the supply of goods or services made during a state of emergency or transition period declared under the [Emergency Management Act 2026](../2026/53-emergency-management-act-2026.md#LMS1022326), if that contract does not continue for more than 1 month after the end of that state of emergency or transition period, and if the goods or services are supplied at charges not in excess of those normally applying in the district of the local authority or in the area under its jurisdiction at the time immediately preceding the state of emergency or transition period,—
 
   shall not constitute a disqualification under this section:
 
@@ -174,6 +174,7 @@ provided that nothing in this subsection shall apply with respect to the spouse 
 - Section 3(3)(d)(iv): amended, on 1 February 1982, pursuant to [section 248(1)](../1981/35-public-works-act-1981.md#DLM48604) of the Public Works Act 1981 (1981 No 35).
 - Section 3(3)(d)(vi): amended, on 1 April 1980, by [section 8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) of the Local Government Amendment Act 1979 (1979 No 59).
 - Section 3(3)(d)(vii): replaced, at 9.59 pm on 29 November 2016, by [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Section 3(3)(d)(vii): amended, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 - Section 3(3)(e): repealed, on 5 November 1982, by section 4(1) of the Local Authorities (Members' Interests) Amendment Act 1982 (1982 No 37).
 - Section 3(3)(h): amended, on 1 October 1988, pursuant to [section 117(3)](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM128108) of the Protection of Personal and Property Rights Act 1988 (1988 No 4).
 - Section 3(3)(i): amended, on 1 April 1979, pursuant to section 119(1) of the Noxious Plants Act 1978 (1978 No 15).
@@ -894,6 +895,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Emergency Management Act 2026 (2026 No 53): [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668)
 
 Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26): [section 151](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438236)
 
