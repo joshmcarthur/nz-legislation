@@ -10,9 +10,9 @@ gazetted: "1996-12-05"
 
 # Oranga Tamariki (Residential Care) Regulations 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/354-children-young-persons-and-their-families-residential-care-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/354-children-young-persons-and-their-families-residential-care-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/354-children-young-persons-and-their-families-residential-care-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/354/en/2026-04-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/354-children-young-persons-and-their-families-residential-care-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/354-children-young-persons-and-their-families-residential-care-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/354-children-young-persons-and-their-families-residential-care-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/354/en/2026-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 April 2026
+**Version as at:** 4 September 2026
 
 **Former title:** Children, Young Persons, and Their Families (Residential Care) Regulations 1996
 
@@ -1019,13 +1019,19 @@ It shall be the duty of the chief executive to provide—
 - (a) a prioritised identification of hazards that could affect the residence:
 - (b) written procedures to deal with any such hazards, including procedures relating to the evacuation of children and young persons and staff from the residence:
 - (c) an emergency command structure:
-- (d) liaison and aid arrangements with civil defence personnel, Police, ambulance and fire services, and local authorities:
+- (d) liaison and aid arrangements with emergency management personnel, Police, ambulance and fire services, and local authorities:
 - (e) such other matters relating to management of the residence in an emergency as the manager thinks fit.
 
 (3) The manager of every residence shall ensure that—
 
 - (a) the emergency management plan is periodically reviewed at intervals of not more than 6 months; and
 - (b) evacuation and assembly exercises involving members of staff and children and young persons in the residence are carried out at least once every 3 months.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 33(2)(d): amended, on 4 September 2026, by [section 235](../../../act/public/2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
+
+</details>
 
 ### Community liaison committee
 
@@ -1723,6 +1729,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Emergency Management Act 2026 (2026 No 53): [section 235](../../../act/public/2026/53-emergency-management-act-2026.md#LMS1591668)
 
 [Oranga Tamariki (Residential Care) Amendment Regulations 2026](../2026/63-oranga-tamariki-residential-care-amendment-regulations-2026.md#LMS1582115) (SL 2026/63)
 
