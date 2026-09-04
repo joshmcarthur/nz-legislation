@@ -9,9 +9,9 @@ assent: "2008-09-25"
 
 # Waste Minimisation Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/89-waste-minimisation-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/89-waste-minimisation-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/89-waste-minimisation-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/89/en/2026-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/89-waste-minimisation-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/89-waste-minimisation-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/89-waste-minimisation-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/89/en/2026-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2026
+**Version as at:** 4 September 2026
 
 **Assent:** 25 September 2008
 
@@ -102,7 +102,7 @@ This Act binds the Crown.
 
 **diverted material** means any thing that is no longer required for its original purpose and, but for commercial or other waste minimisation activities, would be disposed of or discarded
 
-**emergency** has the same meaning as in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002
+**emergency** has the same meaning as in [section 6(1)](../2026/53-emergency-management-act-2026.md#LMS1526712) of the Emergency Management Act 2026
 
 **emergency waste** means—
 
@@ -219,6 +219,7 @@ This Act binds the Crown.
 - Section 5(1) **contaminant**: inserted, on 1 July 2024, by [section 5](../2024/21-waste-minimisation-waste-disposal-levy-amendment-act-2024.md#LMS964864) of the Waste Minimisation (Waste Disposal Levy) Amendment Act 2024 (2024 No 21).
 - Section 5(1) **contaminated site**: inserted, on 1 July 2024, by [section 5](../2024/21-waste-minimisation-waste-disposal-levy-amendment-act-2024.md#LMS964864) of the Waste Minimisation (Waste Disposal Levy) Amendment Act 2024 (2024 No 21).
 - Section 5(1) **emergency**: inserted, on 1 July 2024, by [section 5](../2024/21-waste-minimisation-waste-disposal-levy-amendment-act-2024.md#LMS964864) of the Waste Minimisation (Waste Disposal Levy) Amendment Act 2024 (2024 No 21).
+- Section 5(1) **emergency**: amended, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 - Section 5(1) **emergency waste**: inserted, on 1 July 2024, by [section 5](../2024/21-waste-minimisation-waste-disposal-levy-amendment-act-2024.md#LMS964864) of the Waste Minimisation (Waste Disposal Levy) Amendment Act 2024 (2024 No 21).
 - Section 5(1) **environment**: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 5(1) **judicial officer**: editorial change made by the PCO, on 29 April 2026, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(o)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
@@ -455,7 +456,7 @@ To qualify for accreditation, a product stewardship scheme must—
 
 #### 19 Accredited scheme subject to other laws
 
-An accredited scheme applies subject to any other enactment, the general law, and any bylaws (within the meaning of the Local Government Act 2002).
+An accredited scheme applies subject to any other enactment, the general law, and any bylaws (within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872)).
 
 ### Monitoring of accredited schemes
 
@@ -885,7 +886,7 @@ The Minister may direct the Secretary to retain 1 or more payments of levy money
 - (a) must consider—
   - (i) whether managing emergency waste is reasonably necessary to address a risk to public health or the environment; and
   - (ii) whether managing emergency waste, or repair or replacement of waste management and minimisation infrastructure, or both activities, is likely to be beyond the resources of a local authority; and
-  - (iii) the national civil defence emergency management plan made under [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002; and
+  - (iii) the national emergency management plan made under [section 89](../2026/53-emergency-management-act-2026.md#LMS1022489) of the Emergency Management Act 2026; and
 - (b) may consider any other matters that they think relevant.
 
 (4) A notice made under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
@@ -903,6 +904,7 @@ The Minister may direct the Secretary to retain 1 or more payments of levy money
 <details><summary>Amendment history</summary>
 
 - Section 38A: inserted, on 1 July 2024, by [section 11](../2024/21-waste-minimisation-waste-disposal-levy-amendment-act-2024.md#LMS964873) of the Waste Minimisation (Waste Disposal Levy) Amendment Act 2024 (2024 No 21).
+- Section 38A(3)(a)(iii): amended, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 
 </details>
 
@@ -1059,7 +1061,7 @@ A territorial authority must promote effective and efficient waste management an
 
 (3) A territorial authority may amend its waste management and minimisation plan or revoke it and substitute a new plan.
 
-(4) A waste management plan adopted under Part 31 of the Local Government Act 1974 as at the commencement of this section must be treated as if it were a waste management and minimisation plan adopted under this section, and this Part applies to the plan accordingly.
+(4) A waste management plan adopted under [Part 31](../1974/66-local-government-act-1974.md#DLM421899) of the Local Government Act 1974 as at the commencement of this section must be treated as if it were a waste management and minimisation plan adopted under this section, and this Part applies to the plan accordingly.
 
 <a id="DLM1235823"></a>
 
@@ -1077,7 +1079,7 @@ In preparing, amending, or revoking a waste management and minimisation plan, a 
 - (b) ensure that the collection, transport, and disposal of waste does not, or is not likely to, cause a nuisance; and
 - (c) have regard to the New Zealand Waste Strategy, or any government policy on waste management and minimisation that replaces the strategy; and
 - (d) have regard to the most recent assessment undertaken by the territorial authority under [section 51](#DLM1235826); and
-- (e) use the special consultative procedure set out in section 83 of the Local Government Act 2002 and, in doing so, the most recent assessment undertaken by the territorial authority under section 51 must be notified with the statement of proposal.
+- (e) use the special consultative procedure set out in [section 83](../2002/84-local-government-act-2002.md#DLM172328) of the Local Government Act 2002 and, in doing so, the most recent assessment undertaken by the territorial authority under [section 51](#DLM1235826) must be notified with the statement of proposal.
 
 <a id="DLM1154623"></a>
 
@@ -1283,13 +1285,13 @@ A territorial authority that provides a service that collects waste, or any pers
 - (a) includes commercial and non-commercial collectors and transporters of waste (for example, community groups and not-for-profit organisations); but
 - (b) does not include individuals who collect and transport waste for personal reasons (for example, a person taking household garden waste to a landfill).
 
-(5) Despite anything to the contrary in the Local Government Act 2002, [sections 151](../2002/84-local-government-act-2002.md#DLM172992), [155](../2002/84-local-government-act-2002.md#DLM173401), and [156](../2002/84-local-government-act-2002.md#DLM173404) of that Act apply, with all necessary modifications, to any bylaw made under this section.
+(5) Despite anything to the contrary in the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872), [sections 151](../2002/84-local-government-act-2002.md#DLM172992), [155](../2002/84-local-government-act-2002.md#DLM173401), and [156](../2002/84-local-government-act-2002.md#DLM173404) of that Act apply, with all necessary modifications, to any bylaw made under this section.
 
 (6) To avoid doubt,—
 
 - (a) [section 46](#DLM1154624) of this Act applies, but [section 150(4)](../2002/84-local-government-act-2002.md#DLM172990) of the Local Government Act 2002 does not apply, to a territorial authority when making a bylaw under this section in relation to waste management and minimisation facilities provided, owned, or operated by the territorial authority:
-- (b) the power of a territorial authority to make bylaws under this section is in addition to its power to make bylaws under the Local Government Act 2002:
-- (c) subject to paragraph (a), this section does not limit any provisions of the Local Government Act 2002 that apply to a bylaw made under this section.
+- (b) the power of a territorial authority to make bylaws under this section is in addition to its power to make bylaws under the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872):
+- (c) subject to paragraph (a), this section does not limit any provisions of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872) that apply to a bylaw made under this section.
 
 1974 No 66 [s 542](../1974/66-local-government-act-1974.md#DLM421936)
 
@@ -1388,9 +1390,9 @@ Section 58A is repealed on 1 July 2021.
 
 #### 60 Relationship of this Part with Local Government Act 2002
 
-(1) In exercising its powers and performing its duties under this Part, a territorial authority must comply with the Local Government Act 2002.
+(1) In exercising its powers and performing its duties under this Part, a territorial authority must comply with the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872).
 
-(2) However, if a conflict arises between this Part and the Local Government Act 2002, this Part prevails.
+(2) However, if a conflict arises between this Part and the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872), this Part prevails.
 
 ### Consequential and transitional provisions
 
@@ -1434,7 +1436,7 @@ Section 58A is repealed on 1 July 2021.
 
 #### 64 Bylaws made under Local Government Act 1974
 
-(1) Bylaws made under Part 31 of the Local Government Act 1974 that were in force immediately before the commencement of this section are deemed to be validly made under [section 56](#DLM1154633) of this Act, and continue in force accordingly, if validly made under the Local Government Act 1974.
+(1) Bylaws made under [Part 31](../1974/66-local-government-act-1974.md#DLM421899) of the Local Government Act 1974 that were in force immediately before the commencement of this section are deemed to be validly made under [section 56](#DLM1154633) of this Act, and continue in force accordingly, if validly made under the [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531).
 
 (2) Legal proceedings in relation to bylaws continued by subsection (1) that are pending by or against a territorial authority on the commencement of this section may be carried on, completed, enforced, or defended by or against the territorial authority as if this Act had not been passed.
 
@@ -2227,6 +2229,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Emergency Management Act 2026 (2026 No 53): [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668)
 
 Environment (Disestablishment of Ministry for the Environment) Amendment Act 2026 (2026 No 22): [section 18](../2026/22-environment-disestablishment-of-ministry-for-the-environment-amendment-act-2026.md#LMS1573413)
 
