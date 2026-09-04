@@ -9,9 +9,9 @@ assent: "2014-12-11"
 
 # Public Safety (Public Protection Orders) Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/68-public-safety-public-protection-orders-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/68-public-safety-public-protection-orders-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/68-public-safety-public-protection-orders-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/68/en/2026-08-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/68-public-safety-public-protection-orders-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/68-public-safety-public-protection-orders-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/68-public-safety-public-protection-orders-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/68/en/2026-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 August 2026
+**Version as at:** 4 September 2026
 
 **Assent:** 11 December 2014
 
@@ -1370,9 +1370,9 @@ If, under [section 68](#DLM4751190), a resident submits to a test, the manager m
 
 <a id="DLM6050225"></a>
 
-#### 75 Assumption of control by manager of prison during civil defence emergency
+#### 75 Assumption of control by manager of prison during emergency
 
-(1) If a civil defence emergency affects the area in which a prison and a residence are physically located, the manager of the prison may, by written notice to the manager of the residence, assume control over the residence and the residents in the residence.
+(1) If an emergency affects the area in which a prison and a residence are physically located, the manager of the prison may, by written notice to the manager of the residence, assume control over the residence and the residents in the residence.
 
 (2) Despite subsection (1), a notice under that subsection may be given orally if the manager of the prison considers that the notice is required as a matter of urgency and, in that case, the manager of the prison must provide the manager of the residence with a written record of the notice as soon as practicable.
 
@@ -1380,10 +1380,19 @@ If, under [section 68](#DLM4751190), a resident submits to a test, the manager m
 
 (4) A notice under subsection (1) ceases to have effect as soon as the manager of the prison informs the manager of the residence in writing that the notice is no longer required.
 
-(5) In this section, **civil defence emergency** means a situation that—
+(5) In this section, **emergency** means a situation that—
 
-- (a) is the result of any happening, whether natural or otherwise, including, without limitation, any explosion, earthquake, eruption, tsunami, land movement, flood, storm, tornado, cyclone, serious fire, leakage or spillage of any dangerous gas or substance, technological failure, infestation, plague, epidemic, failure of or disruption to an emergency service or a lifeline utility, or actual or imminent attack or warlike act; and
+- (a) is the result of any happening, whether natural or otherwise, including, without limitation, any explosion, earthquake, eruption, tsunami, land movement, flood, storm, tornado, cyclone, serious fire, leakage or spillage of any dangerous gas or substance, technological failure, infestation, plague, epidemic, failure of or disruption to an emergency service or essential infrastructure provider (as defined in [section 5](../2026/53-emergency-management-act-2026.md#LMS1022439) of the Emergency Management Act 2026)., or actual or imminent attack or warlike act; and
 - (b) causes or may cause loss of life or injury or illness or distress or in any way endangers the safety of persons or property.
+
+<details><summary>Amendment history</summary>
+
+- Section 75 heading: amended, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
+- Section 75(1): amended, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
+- Section 75(5): amended, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
+- Section 75(5)(a): amended, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
+
+</details>
 
 <a id="DLM6050226"></a>
 
@@ -2844,6 +2853,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Emergency Management Act 2026 (2026 No 53): [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668)
 
 Crimes Amendment Act 2026 (2026 No 50): [section 40](../2026/50-crimes-amendment-act-2026.md#LMS1510994)
 
