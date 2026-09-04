@@ -9,9 +9,9 @@ assent: "2018-09-28"
 
 # Social Security Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/32-social-security-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/32-social-security-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/32-social-security-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/32/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/32-social-security-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/32-social-security-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/32-social-security-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/32/en/2026-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 July 2026
+**Version as at:** 4 September 2026
 
 **Assent:** 28 September 2018
 
@@ -1385,8 +1385,12 @@ A person (**P**) is ineligible for an accommodation supplement (on the ground of
   - (iii) would be eligible to receive one of those grants were it not for the level of income of P or of P’s parent or parents or spouse or partner; or
 - (c) P is a resident assessed as requiring care in respect of whom a funder is paying some or all of the cost of contracted care services under [section 54](33-residential-care-and-disability-support-services-act-2018.md#LMS41641), [55](33-residential-care-and-disability-support-services-act-2018.md#LMS41642), [56](33-residential-care-and-disability-support-services-act-2018.md#LMS41647), [57](33-residential-care-and-disability-support-services-act-2018.md#LMS41648), or [58](33-residential-care-and-disability-support-services-act-2018.md#LMS41649) of the Residential Care and Disability Support Services Act 2018; or
 - (d) P has a psychiatric, intellectual, physical, or sensory disability, and—
-  - (i) P’s accommodation costs are wholly or partly funded under the [Healthy Futures (Pae Ora) Act 2022](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399); or
-  - (ii) P’s care (other than care in P’s own home) is funded wholly or partly under that Act; or
+  - (i) P’s accommodation costs are wholly or partly funded—
+    - (A) under the [Healthy Futures (Pae Ora) Act 2022](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399); or
+    - (B) from funding allocated in accordance with the [Disability Support Services Act 2026](../2026/55-disability-support-services-act-2026.md#LMS1607971) and DSS funding legislation or policy; or
+  - (ii) P’s care (other than care in P’s own home) is wholly or partly funded—
+    - (A) under the [Healthy Futures (Pae Ora) Act 2022](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399); or
+    - (B) from funding allocated in accordance with the [Disability Support Services Act 2026](../2026/55-disability-support-services-act-2026.md#LMS1607971) and DSS funding legislation or policy; or
 - (e) P is receiving New Zealand superannuation or a veteran’s pension and—
   - (i) if P is not a community spouse or partner (as defined in Schedule 2), the total income of P and P’s spouse or partner (if any) is more than the applicable amount specified in [Part 2](#DLM6784893) of Schedule 5; or
   - (ii) if P is a community spouse or partner (as so defined), the total income of P alone (disregarding any income of P’s spouse or partner who is receiving long-term residential care in a hospital or rest home) is more than the applicable amount specified in [Part 2](#DLM6784893) of Schedule 5.
@@ -1397,7 +1401,8 @@ A person (**P**) is ineligible for an accommodation supplement (on the ground of
 
 - Section 67 heading: replaced, on 2 March 2026, by [section 7](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1442958) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
 - Section 67(b)(i): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
-- Section 67(d)(i): amended, on 10 July 2026, by [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
+- Section 67(d)(i): replaced, on 4 September 2026, by [section 17](../2026/55-disability-support-services-act-2026.md#LMS1643578) of the Disability Support Services Act 2026 (2026 No 55).
+- Section 67(d)(ii): replaced, on 4 September 2026, by [section 17](../2026/55-disability-support-services-act-2026.md#LMS1643578) of the Disability Support Services Act 2026 (2026 No 55).
 - Section 67(e): replaced, on 26 November 2022, by [section 5](../2022/65-social-security-accommodation-supplement-amendment-act-2022.md#LMS787964) of the Social Security (Accommodation Supplement) Amendment Act 2022 (2022 No 65).
 
 </details>
@@ -1529,7 +1534,9 @@ In this subpart, [section 220](#LMS4643), and [Part 8](#LMS4728) of Schedule 4, 
 - (c) the person is aged 65 years or over, is a qualifying person as defined in [section 12](33-residential-care-and-disability-support-services-act-2018.md#LMS41555) of the Residential Care and Disability Support Services Act 2018, and must under [section 17](33-residential-care-and-disability-support-services-act-2018.md#LMS41563) of that Act pay a contribution based on income towards the cost of that person’s LTR contracted care that is less than the maximum contribution (as defined in [section 15(2)](33-residential-care-and-disability-support-services-act-2018.md#LMS41561) of that Act); or
 - (ca) the person is aged 50 to 64 years, is a 50+ single person as defined in [section 21](33-residential-care-and-disability-support-services-act-2018.md#LMS41571) of the Residential Care and Disability Support Services Act 2018, and is under [section 22](33-residential-care-and-disability-support-services-act-2018.md#LMS41574) of that Act liable to make a contribution based on income towards the cost of the person’s LTR contracted care that is less than the maximum contribution (as defined in [section 15(2)](33-residential-care-and-disability-support-services-act-2018.md#LMS41561) of that Act); or
 - (d) neither paragraph (c) nor paragraph (ca) applies to the person, and the person is—
-  - (i) receiving, in relation to the person’s disability or long-term chronic health condition, residential care services that are partly funded under the [Healthy Futures (Pae Ora) Act 2022](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399); and
+  - (i) receiving, in relation to the person’s disability or long-term chronic health condition, residential care services that are partly funded—
+    - (A) under the [Healthy Futures (Pae Ora) Act 2022](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399); or
+    - (B) from funding allocated in accordance with the [Disability Support Services Act 2026](../2026/55-disability-support-services-act-2026.md#LMS1607971) and DSS funding legislation or policy; and
   - (ii) contributing to the cost of those services by a payment redirected under [section 339(1)(a) or (c)(i)](#DLM6783824), or [sections 341](#DLM6783826) and [344](#DLM6783831), of this Act; or
 - (e) the person has made, and not revoked, an election not to receive the payment (*see* [section 73](#LMS4445)).
 
@@ -1542,7 +1549,7 @@ In this subpart, [section 220](#LMS4643), and [Part 8](#LMS4728) of Schedule 4, 
 - Section 72(2)(c): replaced, on 1 May 2019, by [section 4](../2019/13-social-security-winter-energy-payment-amendment-act-2019.md#LMS165796) of the Social Security (Winter Energy Payment) Amendment Act 2019 (2019 No 13).
 - Section 72(2)(ca): inserted, on 1 May 2019, by [section 4](../2019/13-social-security-winter-energy-payment-amendment-act-2019.md#LMS165796) of the Social Security (Winter Energy Payment) Amendment Act 2019 (2019 No 13).
 - Section 72(2)(d): replaced, on 1 May 2019, by [section 4](../2019/13-social-security-winter-energy-payment-amendment-act-2019.md#LMS165796) of the Social Security (Winter Energy Payment) Amendment Act 2019 (2019 No 13).
-- Section 72(2)(d)(i): amended, on 10 July 2026, by [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
+- Section 72(2)(d)(i): replaced, on 4 September 2026, by [section 17](../2026/55-disability-support-services-act-2026.md#LMS1643578) of the Disability Support Services Act 2026 (2026 No 55).
 
 </details>
 
@@ -1766,7 +1773,9 @@ In this subpart, **disability** has the same meaning as in [section 21(1)(h)](..
 - (a) expenses arising from the disability of a person who is a resident assessed as requiring care in respect of whom a funder is paying some or all of the cost of contracted care services under [section 54](33-residential-care-and-disability-support-services-act-2018.md#LMS41641), [55](33-residential-care-and-disability-support-services-act-2018.md#LMS41642), [56](33-residential-care-and-disability-support-services-act-2018.md#LMS41647), [57](33-residential-care-and-disability-support-services-act-2018.md#LMS41648), or [58](33-residential-care-and-disability-support-services-act-2018.md#LMS41649) of the Residential Care and Disability Support Services Act 2018; or
 - (b) expenses arising from the disability of a person that are costs of residential care services provided to the person if—
   - (i) the person has a psychiatric, intellectual, physical, or sensory disability; and
-  - (ii) the person’s accommodation costs or care (other than care in the person’s own home) is wholly or partly funded under the [Healthy Futures (Pae Ora) Act 2022](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399).
+  - (ii) the person’s accommodation costs or care (other than care in the person’s own home) is wholly or partly funded—
+    - (A) under the [Healthy Futures (Pae Ora) Act 2022](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399); or
+    - (B) from funding allocated in accordance with the [Disability Support Services Act 2026](../2026/55-disability-support-services-act-2026.md#LMS1607971) and DSS funding legislation or policy.
 
 (2) Regulations made under [section 426](#DLM6783996) (use of disability allowance to fund specified expenses) must not be inconsistent with this section.
 
@@ -1774,7 +1783,7 @@ In this subpart, **disability** has the same meaning as in [section 21(1)(h)](..
 
 <details><summary>Amendment history</summary>
 
-- Section 86(1)(b)(ii): amended, on 10 July 2026, by [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
+- Section 86(1)(b)(ii): replaced, on 4 September 2026, by [section 17](../2026/55-disability-support-services-act-2026.md#LMS1643578) of the Disability Support Services Act 2026 (2026 No 55).
 
 </details>
 
@@ -1949,8 +1958,12 @@ The purpose of temporary additional support is to provide temporary financial as
 
 (2) However, temporary additional support must not be granted in respect of the cost of residential care services supplied to a person who has a psychiatric, intellectual, physical, or sensory disability if—
 
-- (a) the person’s accommodation costs are wholly or partly funded under the [Healthy Futures (Pae Ora) Act 2022](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399); or
-- (b) the person’s care (other than care in the person’s own home) is wholly or partly funded under the [Healthy Futures (Pae Ora) Act 2022](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399).
+- (a) the person’s accommodation costs are wholly or partly funded—
+  - (i) under the [Healthy Futures (Pae Ora) Act 2022](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399); or
+  - (ii) from funding allocated in accordance with the [Disability Support Services Act 2026](../2026/55-disability-support-services-act-2026.md#LMS1607971) and DSS funding legislation or policy; or
+- (b) the person’s care (other than care in the person’s own home) is wholly or partly funded—
+  - (i) under the [Healthy Futures (Pae Ora) Act 2022](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399); or
+  - (ii) from funding allocated in accordance with the [Disability Support Services Act 2026](../2026/55-disability-support-services-act-2026.md#LMS1607971) and DSS funding legislation or policy.
 
 (3) Temporary additional support granted under subsection (1) must be granted in the prescribed amount and for the prescribed period.
 
@@ -1960,8 +1973,8 @@ The purpose of temporary additional support is to provide temporary financial as
 
 <details><summary>Amendment history</summary>
 
-- Section 96(2)(a): amended, on 10 July 2026, by [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
-- Section 96(2)(b): amended, on 10 July 2026, by [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
+- Section 96(2)(a): replaced, on 4 September 2026, by [section 17](../2026/55-disability-support-services-act-2026.md#LMS1643578) of the Disability Support Services Act 2026 (2026 No 55).
+- Section 96(2)(b): replaced, on 4 September 2026, by [section 17](../2026/55-disability-support-services-act-2026.md#LMS1643578) of the Disability Support Services Act 2026 (2026 No 55).
 
 </details>
 
@@ -2146,23 +2159,506 @@ In this subpart and in [section 428](#DLM6783998),—
 
 <a id="DLM6783313"></a>
 
-### Subpart 18 Extended payment of benefits for children aged 18 years or over who continue education
+### Subpart 18 Effect of child turning 18 years old
+
+<details><summary>Amendment history</summary>
+
+- Subpart 18: replaced, on 4 September 2026, by [section 18](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612520) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
+
+### Guide to subpart
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 4 September 2026, by [section 18](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612520) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
 
 <a id="DLM6783314"></a>
 
-#### 103 Provisions relating to children aged 18 years or over who continue education
+#### 103 What this subpart does
 
-(1) This section applies where a child (**C**) aged 18 years—
+**Effect on different kinds of benefits**
 
-- (a) is not financially independent; and
-- (b) is attending school or a tertiary educational establishment.
+(1) This subpart sets out how a dependent child (**C**) turning 18 years old may affect eligibility for, and the appropriate rate of benefit for, the following kinds of benefits (as defined in [section 103A](#LMS1667127)):
 
-(2) Despite C being 18, MSD may for such period as MSD determines (expiring not later than the pay day immediately after 31 December in the year in which C turns 18)—
+- (a) a non-discretionary dependent child rate benefit:
+- (b) a discretionary dependent child rate benefit:
+- (c) a specified children’s benefit.
 
-- (a) grant or continue to pay an orphan’s benefit or unsupported child’s benefit in respect of C:
-- (b) pay any other benefit at the appropriate rate that includes C as a dependent child of the beneficiary.
+**Notice about effect of general rules, and providing information on exceptions**
+
+(2) This subpart also requires MSD, at least 20 working days (or, if that period is not possible, as early as practicable) before C’s 18th birthday, to give the beneficiary a notice that—
+
+- (a) explains the effect of the general rules in [sections 103B to 103E](#LMS1667166) and of the exceptions to those general rules (which include the exception in [section 103F](#LMS1667173) (if C is not financially independent and is continuing education)); and
+- (b) asks the beneficiary to provide to MSD, before C’s 18th birthday, any information relevant to whether an exception applies.
+
+<details><summary>Amendment history</summary>
+
+- Section 103: replaced, on 4 September 2026, by [section 18](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612520) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
+
+### Definitions
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 4 September 2026, by [section 18](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612520) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
+
+<a id="LMS1667127"></a>
+
+#### 103A Definitions for this subpart
+
+In this subpart, unless the context otherwise requires,—
+
+**C’s 18th birthday** means the date on which C turns 18 years old (and, if C was born on 29 February in a leap year, C’s birthday in a non-leap year is, for this definition’s purposes, taken to occur on 1 March of that non-leap year)
+
+**Community Costs Programme** means the programme—
+
+- (a) approved and established under [section 124(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 on 16 October 2006; and
+- (b) saved by [clause 21](#DLM6784321) of Schedule 1 of this Act as if it were a special assistance programme approved and established under [section 101](#DLM6783311) of this Act
+
+**dependent child rate benefit** means a benefit,—
+
+- (a) eligibility for which may, but need not, depend on whether C is a dependent child of the beneficiary (for example, because eligibility depends on the beneficiary having 1 or more dependent children); and
+- (b) that is payable at an appropriate rate of benefit that depends on whether C is a dependent child of the beneficiary; and
+- (c) that is not a specified children’s benefit; and
+- (d) that is either—
+  - (i) a discretionary dependent child rate benefit; or
+  - (ii) a non-discretionary dependent child rate benefit
+
+**discretionary dependent child rate benefit** means a dependent child rate benefit that is any of the following:
+
+- (a) jobseeker support on the ground of hardship (*see* [section 25](#DLM6783157)):
+- (b) an emergency benefit:
+- (c) a special benefit continued under [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (as that section is saved by [clause 19](#DLM6784319) of Schedule 1 of this Act):
+- (d) any community costs—
+  - (i) payable as special assistance under the Community Costs Programme; and
+  - (ii) under that programme subject to this subpart as if that special assistance were a benefit
+
+**entitlement period** means a period for all of which, or for any part or parts of which, a beneficiary may have entitlement to a benefit, and that,—
+
+- (a) if the benefit is paid in instalments (*see* [section 338](#DLM6783823)) of 1 week’s benefit,—
+  - (i) starts on a Monday; and
+  - (ii) ends at the close of the first Sunday after that Monday; and
+- (b) if the benefit is paid in instalments (*see* [section 338](#DLM6783823)) of 2 weeks’ benefit,—
+  - (i) starts on a Wednesday; and
+  - (ii) ends at the close of the second Tuesday after that Wednesday
+
+**exception**, to a general rule in [section 103B to 103E](#LMS1667166), means any of the following:
+
+- (a) the exception in [section 103F](#LMS1667173):
+- (b) [section 326](#DLM6783803) (after death of beneficiary):
+- (c) [section 327](#DLM6783804) (benefits payable to sole parent who stops caring for dependent child due to sudden and uncontrollable circumstances):
+- (d) [section 328](#DLM6783805) (supported living payment payable to beneficiary who stops caring for another person):
+- (e) [section 329](#DLM6783806) (if child ceases to be entitled to orphan’s benefit or unsupported child’s benefit)
+
+**non-discretionary dependent child rate benefit** means a dependent child rate benefit that is not a discretionary dependent child rate benefit
+
+**specified children’s benefit** means any of the following:
+
+- (a) an orphan’s benefit (which, for the purposes of this subpart,—
+  - (i) includes a clothing allowance in respect of the child under clause 3(a) of [Part 4](#DLM6784865) of Schedule 4; but
+  - (ii) excludes annual holiday and birthday allowances in respect of the child under clause 3(b) and (c) of [Part 4](#DLM6784865) of Schedule 4):
+- (b) an unsupported child’s benefit (which, for the purposes of this subpart,—
+  - (i) includes a clothing allowance in respect of the child under clause 3(a) of [Part 5](#LMS6013) of Schedule 4; but
+  - (ii) excludes annual holiday and birthday allowances in respect of the child under clause 3(b) and (c) of [Part 5](#LMS6013) of Schedule 4):
+- (c) a disability allowance payable to a person for a dependent child:
+- (d) a child disability allowance.
+
+<details><summary>Amendment history</summary>
+
+- Section 103A: inserted, on 4 September 2026, by [section 18](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612520) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
+
+### General rules
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 4 September 2026, by [section 18](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612520) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
+
+<a id="LMS1667166"></a>
+
+#### 103B Non-discretionary dependent child rate benefit: dependent child excluded for eligibility and for rate of benefit unless exception applies
+
+**When this section applies**
+
+(1) This section applies to a child (**C**) who, immediately before the start of C’s 18th birthday, is—
+
+- (a) a dependent child of a beneficiary receiving a non-discretionary dependent child rate benefit; and
+- (b) included as a dependent child of the beneficiary in determining the appropriate rate of benefit for that benefit.
+
+**General rule**
+
+(2) MSD must exclude C as a dependent child of the beneficiary in determining—
+
+- (a) whether the beneficiary remains eligible for that benefit; and
+- (b) if so, the appropriate rate of benefit for that benefit.
+
+**When exclusion of C as dependent child takes effect**
+
+(3) The exclusion of C as a dependent child of the beneficiary takes effect from the start of the first entitlement period wholly after C’s 18th birthday.
+
+**Variation of that benefit**
+
+(4) If the exclusion of C as a dependent child of the beneficiary results in the beneficiary being eligible for that benefit at another appropriate rate of benefit (other than one abated to zero or that is nil), MSD must vary that benefit—
+
+- (a) so that it is payable at the other appropriate rate of benefit; and
+- (b) with effect when that exclusion takes effect.
+
+**Suspension of payment of that benefit if beneficiary ceases to be eligible**
+
+(5) If the exclusion of C as a dependent child of the beneficiary results in the beneficiary ceasing to be eligible for that benefit, or being eligible for that benefit at another appropriate rate of benefit abated to zero or that is nil, MSD must suspend payment of that benefit with effect—
+
+- (a) when the exclusion of C as a dependent child of the beneficiary takes effect; and
+- (b) until the earlier of the following:
+  - (i) MSD determines that an exception applies; or
+  - (ii) MSD cancels that benefit under subsection (9) or (10).
+
+(6) On suspending under subsection (5) a main benefit, MSD must also suspend, with effect from when the exclusion of C as a dependent child of the beneficiary takes effect, every other benefit, or special assistance granted under [section 100](#DLM6783310) or [101](#DLM6783311), if any, that—
+
+- (a) the beneficiary is receiving; and
+- (b) is not of a kind excluded from suspension under subsection (7).
+
+(7) The following are excluded from suspension under subsection (6):
+
+- (a) orphan’s benefit:
+- (b) unsupported child’s benefit:
+- (c) childcare assistance:
+- (d) child disability allowance:
+- (e) special assistance paid under the Guaranteed Childcare Assistance Payment Programme.
+
+(8) On suspending under subsection (5) an accommodation supplement or a disability allowance, MSD must also suspend any temporary additional support that the beneficiary is receiving until whichever of the following occurs first:
+
+- (a) within the 8 weeks after the suspension, the beneficiary notifies MSD under [section 113](#DLM6783340) of a change in the beneficiary’s chargeable income, or allowable costs, or both, the beneficiary has a deficiency of income of $1 or more, and MSD recalculates the amount of that support granted to the beneficiary during the period for which the beneficiary has been granted that support:
+- (b) MSD cancels that support with effect at the end of that 8-week period, and as required by this paragraph, because that support has not within that period been recalculated under paragraph (a).
+
+**Cancellation of that benefit**
+
+(9) MSD must cancel that benefit, and must also cancel the other benefits and special assistance suspended under subsections (6) and (8), with effect when that exclusion takes effect if—
+
+- (a) that benefit has been suspended under subsection (5); and
+- (b) MSD has determined that no exception applies.
+
+(10) MSD must cancel that benefit, and must also cancel the other benefits and special assistance suspended under subsections (6) and (8), with effect when that exclusion takes effect if, 8 weeks after that benefit has been suspended under subsection (5), MSD has been unable to determine if an exception applies.
+
+<details><summary>Amendment history</summary>
+
+- Section 103B: inserted, on 4 September 2026, by [section 18](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612520) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
+
+<a id="LMS1667168"></a>
+
+#### 103C Discretionary dependent child rate benefit: suspension until MSD determines eligibility, rate of benefit, and if exception applies
+
+**When this section applies**
+
+(1) This section applies to a child (**C**) who, immediately before the start of C’s 18th birthday, is—
+
+- (a) a dependent child of a beneficiary receiving a discretionary dependent child rate benefit; and
+- (b) included as a dependent child of the beneficiary in determining the appropriate rate of benefit for that benefit.
+
+**General rule**
+
+(2) MSD must suspend that benefit with effect—
+
+- (a) from the start of the first entitlement period wholly after C’s 18th birthday; and
+- (b) until the earlier of the following:
+  - (i) a determination under subsection (5) takes effect:
+  - (ii) the benefit is cancelled under subsection (6).
+
+(3) On suspending under subsection (2) a main benefit, MSD must also suspend, with effect from when the exclusion of C as a dependent child of the beneficiary takes effect, every other benefit, or special assistance granted under [section 100](#DLM6783310) or [101](#DLM6783311), if any, that—
+
+- (a) the beneficiary is receiving; and
+- (b) is not of a kind excluded from suspension under subsection (4).
+
+(4) The following are excluded from suspension under subsection (3):
+
+- (a) orphan’s benefit:
+- (b) unsupported child’s benefit:
+- (c) childcare assistance:
+- (d) child disability allowance:
+- (e) special assistance paid under the Guaranteed Childcare Assistance Payment Programme.
+
+**Review of eligibility, rate of benefit, and whether exception applies**
+
+(5) Before, on, or after C’s 18th birthday, MSD must promptly review that benefit to determine—
+
+- (a) whether the beneficiary remains eligible for that benefit; and
+- (b) if so, the appropriate rate of benefit for that benefit; and
+- (c) whether MSD is satisfied that an exception applies.
+
+**Cancellation**
+
+(6) MSD must cancel that benefit if, 8 weeks after that benefit is suspended under subsection (2), MSD is unable to determine—
+
+- (a) whether the beneficiary remains eligible for that benefit; and
+- (b) if so, the appropriate rate of benefit for that benefit; and
+- (c) whether MSD is satisfied that an exception applies.
+
+(7) If MSD cancels that benefit under subsection (5) or (6), the beneficiary’s entitlement to that benefit ceases with effect from when the suspension of that benefit takes effect under subsection (2)(a).
+
+<details><summary>Amendment history</summary>
+
+- Section 103C: inserted, on 4 September 2026, by [section 18](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612520) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
+
+<a id="LMS1667176"></a>
+
+#### 103D Specified children’s benefit applied for but not granted before 18th birthday: no grant for specified weeks unless exception applies
+
+**When this section applies**
+
+(1) This section applies to a child (**C**) who, immediately before the start of C’s 18th birthday, is one in respect of whom a specified children’s benefit is applied for but not granted.
+
+**Exceptions**
+
+(2) However, the general rule in subsection (3) does not apply if MSD is satisfied that an exception applies.
+
+**General rule**
+
+(3) MSD must not grant that benefit for a period wholly or in part after the start of the first entitlement period wholly after C’s 18th birthday.
+
+**Earlier periods unaffected**
+
+(4) However, MSD may grant that benefit for a period wholly before the start of the first entitlement period wholly after C’s 18th birthday.
+
+**Commencement of benefit granted**
+
+(5) A specified children’s benefit granted under subsection (4), or under [section 103F(5)](#LMS1667173) or any other exception, commences in accordance with—
+
+- (a) [section 311](#DLM6783783) (commencement of benefits: general); and
+- (b) other legislation in or under this Act on commencement of benefits.
+
+<details><summary>Amendment history</summary>
+
+- Section 103D: inserted, on 4 September 2026, by [section 18](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612520) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
+
+<a id="LMS1667178"></a>
+
+#### 103E Specified children’s benefit applied for and granted before 18th birthday: child excluded for eligibility and for rate of benefit unless exception applies
+
+**When this section applies**
+
+(1) This section applies to a child (**C**) who, immediately before the start of C’s 18th birthday, is one in respect of whom a specified children’s benefit is applied for and granted.
+
+**General rule**
+
+(2) MSD must exclude C as a child in respect of whom the specified children’s benefit is granted in determining—
+
+- (a) whether the beneficiary remains eligible for that benefit; and
+- (b) if so, the appropriate rate of benefit for that benefit.
+
+**When exclusion of C as child in respect of whom benefit is granted takes effect**
+
+(3) The exclusion of C as a child in respect of whom the specified children’s benefit is granted takes effect from the start of the first entitlement period wholly after C’s 18th birthday.
+
+**Variation of that benefit**
+
+(4) If the exclusion of C as a child in respect of whom the specified children’s benefit is granted results in the beneficiary being eligible for that benefit at another appropriate rate of benefit, MSD must vary that benefit—
+
+- (a) so that it is payable at the other appropriate rate of benefit; and
+- (b) with effect when that exclusion takes effect.
+
+**Example**
+
+**Example**
+
+*Change in appropriate rate of benefit*
+
+The eligible caregiver has 3 children in their care in respect of whom an unsupported child’s benefit is granted. The eldest child (**C**) is excluded on and after C’s 18th birthday. That exclusion affects the appropriate rate of benefit under [Part 5](#LMS6013) of Schedule 4.
+
+**Suspension of payment of that benefit if beneficiary ceases to be eligible**
+
+(5) If the exclusion of C as a child in respect of whom the specified children’s benefit is granted results in the beneficiary ceasing to be eligible for that benefit, MSD must suspend payment of that benefit with effect—
+
+- (a) when the exclusion of C as a child in respect of whom the specified children’s benefit is granted takes effect; and
+- (b) until the earlier of the following:
+  - (i) MSD has determined that an exception applies; or
+  - (ii) MSD cancels that benefit under subsection (9) or (10).
+
+(6) On suspending under subsection (5) a disability allowance payable to a person for a dependent child, or a child disability allowance, MSD must also suspend any temporary additional support that the beneficiary is receiving.
+
+(7) Despite subsection (5), the specified children’s benefit is cancelled, with effect from the start of the first entitlement period wholly after C’s 18th birthday, if—
+
+- (a) that benefit is a disability allowance payable in respect of C; and
+- (b) the person to whom the disability allowance in respect of C is payable is not a person to whom, or on whose account, any other disability allowance is payable; and
+- (c) no orphan’s benefit or unsupported child’s benefit is payable for C; and
+- (d) MSD is not satisfied that an exception applies.
+
+(8) On cancelling under subsection (7) a disability allowance, MSD must also suspend any temporary additional support that the beneficiary is receiving until whichever of the following occurs first:
+
+- (a) within the 8 weeks after the suspension, the beneficiary notifies MSD under [section 113](#DLM6783340) of a change in the beneficiary’s chargeable income, or allowable costs, or both, the beneficiary has a deficiency of income of $1 or more, and MSD recalculates the amount of that support granted to the beneficiary during the period for which the beneficiary has been granted that support:
+- (b) MSD cancels that support with effect at the end of that 8-week period, and as required by this paragraph, because that support has not within that period been recalculated under paragraph (a).
+
+**Cancellation of that benefit**
+
+(9) MSD must cancel that benefit, and must also cancel any temporary additional support suspended under subsection (6) or (8), with effect when that exclusion takes effect if—
+
+- (a) that benefit has been suspended under subsection (5); and
+- (b) MSD has determined that no exception applies.
+
+(10) MSD must cancel that benefit, and must also cancel any temporary additional support suspended under subsection (6) or (8), with effect when that exclusion takes effect if, 8 weeks after that benefit has been suspended under subsection (5), MSD has been unable to determine if an exception applies.
+
+<details><summary>Amendment history</summary>
+
+- Section 103E: inserted, on 4 September 2026, by [section 18](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612520) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
+
+### Exception if C not financially independent and continuing education
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 4 September 2026, by [section 18](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612520) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
+
+<a id="LMS1667173"></a>
+
+#### 103F MSD may include C as dependent child for eligibility or rate of benefit for determined period
+
+**When this section applies**
+
+(1) This section applies to a child (**C**) to whom [section 103B](#LMS1667166), [103C](#LMS1667168), [103D](#LMS1667176), or [103E](#LMS1667178) applies, or to whom subsection (7) applies, if MSD is satisfied, based on all relevant information available to MSD (including any relevant information provided in response to a notice under [section 103G](#LMS1667179)) that, on or after C’s 18th birthday, C is—
+
+- (a) not financially independent; and
+- (b) enrolled in a programme with a school or tertiary educational establishment; and
+- (c) attending that programme to at least the minimum extent required by that school or tertiary educational establishment.
+
+**Meaning of determined period**
+
+(2) In this section, **determined period**, for a benefit, means a period that MSD determines that—
+
+- (a) starts on or after C’s 18th birthday; and
+- (b) ends no later than the start of the first entitlement period wholly after the end of 31 December in the year of C’s 18th birthday.
+
+**Non-discretionary dependent child rate benefit granted before 18th birthday**
+
+(3) If C is a child to whom [section 103B](#LMS1667166) applies, MSD may, for a determined period, for the benefit to which section 103B applies,—
+
+- (a) include C as a dependent child of the beneficiary in determining—
+  - (i) whether the beneficiary remains eligible for that benefit; and
+  - (ii) if so, the appropriate rate of benefit for that benefit; and
+- (b) in accordance with paragraph (a), continue that benefit (and every other benefit or special assistance suspended) as if it was not, and had never been, suspended under [section 103B](#LMS1667166).
+
+**Discretionary dependent child rate benefit granted before 18th birthday**
+
+(4) If C is a child to whom [section 103C](#LMS1667168) applies, MSD may, for a determined period, for the benefit to which section 103C applies,—
+
+- (a) include C as a dependent child of the beneficiary in determining—
+  - (i) whether the beneficiary remains eligible for that benefit; and
+  - (ii) if so, the appropriate rate of benefit for that benefit; and
+- (b) in accordance with paragraph (a), continue that benefit (and every other benefit or special assistance suspended) as if it was not, and had never been, suspended under [section 103C](#LMS1667168).
+
+**Specified children’s benefit applied for but not granted before 18th birthday**
+
+(5) If C is a child to whom [section 103D](#LMS1667176) applies,—
+
+- (a) MSD may, for a determined period, grant the benefit to which [section 103D](#LMS1667176) applies for a period wholly or in part after the start of the first entitlement period wholly after C’s 18th birthday; and
+- (b) the benefit that MSD may grant for that period under paragraph (a) commences as provided in [section 103D(5)](#LMS1667176).
+
+**Specified children’s benefit applied for and granted before 18th birthday**
+
+(6) If C is a child to whom [section 103E](#LMS1667178) applies, MSD may, for a determined period, for the benefit to which section 103E applies,—
+
+- (a) include C as a dependent child of the beneficiary in determining—
+  - (i) whether the beneficiary remains eligible for that benefit; and
+  - (ii) if so, the appropriate rate of benefit for that benefit; and
+- (b) in accordance with paragraph (a), continue that benefit (and any temporary additional support) as if it was not, and had never been, suspended under [section 103E](#LMS1667178).
+
+**Dependent child rate benefit, or specified children’s benefit, applied for at or after 18th birthday**
+
+(7) This subsection applies to a child (**C**) in respect of whom any of the following is applied for at or after the start of C’s 18th birthday:
+
+- (a) a non-discretionary dependent child rate benefit:
+- (b) a discretionary dependent child rate benefit:
+- (c) a specified children’s benefit.
+
+(8) If C is a child to whom subsection (7) applies, MSD may, for a determined period,—
+
+- (a) if subsection (7)(a) or (b) applies, include C as a dependent child of the beneficiary in determining—
+  - (i) whether the beneficiary is eligible for—
+    - (A) the non-discretionary dependent child rate benefit; or
+    - (B) the discretionary dependent child rate benefit; and
+  - (ii) if so, the appropriate rate of benefit for that benefit; or
+- (b) if subsection (7)(c) applies, grant the specified children’s benefit.
+
+**What happens at end of determined period**
+
+(9) At the end of the determined period, [section 103B](#LMS1667166), [103C](#LMS1667168), [103D](#LMS1667176), or [103E](#LMS1667178), and any provision relevant to how turning 18 years old may affect eligibility for, and the appropriate rate of benefit for, a child to whom subsection (7) applies, applies to C—
+
+- (a) in the same way as it does before the determined period; but
+- (b) with effect only from the start of the first entitlement period wholly after the determined period.
 
 1964 No 136 [s 63A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 103F: inserted, on 4 September 2026, by [section 18](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612520) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
+
+### Notice about effect of general rules, and providing information on exceptions
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 4 September 2026, by [section 18](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612520) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
+
+<a id="LMS1667179"></a>
+
+#### 103G Notifying beneficiary of general rules and exceptions, and asking beneficiary to provide MSD with information relevant to exceptions
+
+MSD must, at least 20 working days (or, if that period is not possible, as early as practicable) before C’s 18th birthday, give the beneficiary a notice that—
+
+- (a) explains the effect of the general rules in [sections 103B to 103E](#LMS1667166) and the exceptions; and
+- (b) asks the beneficiary to provide to MSD, before C’s 18th birthday, any information relevant to whether an exception applies.
+
+<details><summary>Amendment history</summary>
+
+- Section 103G: inserted, on 4 September 2026, by [section 18](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612520) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
+
+### Relationship with other related provisions
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 4 September 2026, by [section 18](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612520) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
+
+<a id="LMS1667181"></a>
+
+#### 103H Relationship with other related provisions
+
+[Sections 103 to 103G](#DLM6783314) override any provisions to the contrary in or under this Act, but do not limit—
+
+- (a) [section 113](#DLM6783340) (beneficiary must notify change of circumstances); or
+- (b) sections 205A to 205I (failure to provide updated medical evidence for medical evidence benefit); or
+- (c) [section 290](#DLM6783747) (offences: false statements, misleading, or attempting to mislead, to receive or continue to receive benefits); or
+- (d) [section 300](#DLM6783768) (information gathering, disclosure, and matching); or
+- (e) [subpart 3](#DLM6783773) of Part 6 (discretionary review of entitlement to, or rate of, benefit granted); or
+- (f) [subpart 3A](#LMS1577256) of Part 6 (mandatory review of entitlement to, or rate of, specified benefit granted); or
+- (g) [Schedule 6](#DLM6784897) (information gathering, disclosure, and matching) and, in particular, [clause 2](#DLM6784901) (power to obtain information) of that schedule.
+
+<details><summary>Amendment history</summary>
+
+- Section 103H: inserted, on 4 September 2026, by [section 18](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612520) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
 
 <a id="DLM6783316"></a>
 
@@ -12114,12 +12610,6 @@ A power in this Part to make any Orders in Council is not limited by any power o
 
 1964 No 136 [s 61H(1), (1A), (2), (7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), Schedule 32, [cl 3(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
-2027-07-01
-
-[Social Security (Rates of Benefits and Allowances) Order 2026](../../../secondary-legislation/pco-drafted/2026/36-social-security-rates-of-benefits-and-allowances-order-2026.md#LMS1573990)
-
-Revoked by s452(8) on the close of 30 June 2027, unless confirmed prior.
-
 **Example**
 
 |  |  |  |
@@ -14554,6 +15044,69 @@ MSD is not required by the provisions specified in [clause 118(1)(a) to (c)](#LM
 
 </details>
 
+<a id="LMS1667481"></a>
+
+## Part 15 Provisions relating to Social Security (Modernisation) Amendment Act 2026 amendments commencing on 4 September 2026
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 15: inserted, on 4 September 2026, by [section 62(a)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612762) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
+
+<a id="LMS1667478"></a>
+
+#### 121 Definitions for this Part
+
+In this Part, unless the context otherwise requires,—
+
+**C** means a child who, immediately before C’s 18th birthday, was—
+
+- (a) a child in respect of whom an orphan’s benefit, unsupported child’s benefit, or child disability allowance has been applied for or granted (whether that benefit was applied for or granted before, on, or after 4 September 2026); or
+- (b) included as a dependent child of the beneficiary in determining and paying the appropriate rate of any other benefit (whether that other benefit was applied for or granted before, on, or after 4 September 2026)
+
+**C’s 18th birthday** has the same meaning as in [section 103A](#LMS1667127) (as inserted on 4 September 2026).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 121: inserted, on 4 September 2026, by [section 62(a)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612762) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
+
+<a id="LMS1667479"></a>
+
+#### 122 New provisions apply only if C’s 18th birthday occurs on or after 4 September 2026
+
+(1) This clause applies only if C’s 18th birthday occurs on or after 4 September 2026.
+
+(2) The following provisions, as inserted on 4 September 2026 (*see* [section 2(2)(a) and (3)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612406) of the Social Security (Modernisation) Amendment Act 2026), apply to C on and after 4 September 2026:
+
+- (a) [subpart 18](#DLM6783313) of Part 2:
+- (b) related provisions of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 122: inserted, on 4 September 2026, by [section 62(a)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612762) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
+
+<a id="LMS1667480"></a>
+
+#### 123 Old provisions apply if C’s 18th birthday before 4 September 2026
+
+(1) This clause applies if C’s 18th birthday occurs before 4 September 2026.
+
+(2) The following provisions, as in force immediately before 4 September 2026, continue to apply to C on and after 4 September 2026:
+
+- (a) [subpart 18](#DLM6783313) of Part 2:
+- (b) related provisions of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 123: inserted, on 4 September 2026, by [section 62(a)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612762) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
+
 <a id="DLM6784375"></a>
 
 ## Schedule 2 Dictionary
@@ -14703,6 +15256,8 @@ In this Act, unless the context otherwise requires,—
 
 **boarding house** is defined in [section 65AAA](#LMS1576889) for the purposes of [subpart 10](#DLM6783241) of Part 2 and [Part 7](#DLM6784877) of Schedule 4 (accommodation supplement)
 
+**C’s 18th birthday** is defined in [section 103A](#LMS1667127) for the purposes of [subpart 18](#DLM6783313) of Part 2
+
 **capacity for work** means, in relation to a person, the person’s capacity to engage in employment, as determined having regard to any health condition, injury, or disability the person may have
 
 **cash assets**—
@@ -14751,6 +15306,8 @@ In this Act, unless the context otherwise requires,—
 **child with a serious disability** is defined in [section 79](#DLM6783270) for the purposes of [subpart 13](#DLM6783266) of Part 2
 
 **Commissioner of Inland Revenue** means the Commissioner of Inland Revenue as defined in [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994
+
+**Community Costs Programme** is defined in [section 103A](#LMS1667127) for the purposes of [subpart 18](#DLM6783313) of Part 2
 
 **community spouse or partner**,—
 
@@ -14837,7 +15394,13 @@ In this Act, unless the context otherwise requires,—
   - (iv) is not a child in respect of whom an orphan’s benefit or an unsupported child’s benefit is being paid (but the exclusion in this paragraph applies only for the purposes of [Parts 1](#DLM6784850), [2](#DLM6784854), [3](#DLM6784861), [6](#DLM6784867), [7](#DLM6784877), [11](#DLM6784885), and [12](#DLM6784888) of Schedule 4); and
 - (b) for the purposes of clause 1(a) and (b) of [Part 8](#LMS4728) of Schedule 4 (rates of winter energy payment), has the meaning given to it by clause 2 of Part 8 of Schedule 4
 
+**dependent child rate benefit** is defined in [section 103A](#LMS1667127) for the purposes of [subpart 18](#DLM6783313) of Part 2
+
+**determined period** is defined in [section 103F(2)](#LMS1667173) for the purposes of section 103F
+
 **disability** is defined in [section 84](#DLM6783278) for the purposes of [subpart 14](#DLM6783277) of Part 2
+
+**discretionary dependent child rate benefit** is defined in [section 103A](#LMS1667127) for the purposes of [subpart 18](#DLM6783313) of Part 2
 
 **disruption**,—
 
@@ -14864,6 +15427,8 @@ In this Act, unless the context otherwise requires,—
 
 **drug-testing obligation**, in sections [236B](#LMS1444299), [236E](#LMS1551667), [236H](#LMS1551799), [250](#DLM6783653), [261](#DLM6783679), [261A](#LMS1444485), [263](#DLM6783683), and [418(1)(j)](#DLM6783988), means an obligation under [section 146(1)(e)](#DLM6783387) (*see also* [sections 265](#DLM6783689) and [411](#DLM6783974))
 
+**DSS funding legislation or policy** has the same meaning as in [section 4](../2026/55-disability-support-services-act-2026.md#LMS1608001) of the Disability Support Services Act 2026
+
 **employee** is defined in [clause 20(5)](#DLM6784936) of Schedule 6 for the purposes of clause 20 of Schedule 6
 
 **employment**,—
@@ -14876,11 +15441,15 @@ In this Act, unless the context otherwise requires,—
 - (a) for a part-time work-tested beneficiary, part-time work:
 - (b) for any other work-tested beneficiary, full-time employment
 
+**entitlement period** is defined in [section 103A](#LMS1667127) for the purposes of [subpart 18](#DLM6783313) of Part 2
+
 **equivalent benefit** is defined in [section 63(4)](#DLM6783236) for the purposes of section 63
 
 **essential costs** is defined in [section 98](#DLM6783293) for the purposes of [subpart 16](#DLM6783288) of Part 2 and [section 428](#DLM6783998)
 
 **evidential drug test** is defined in [section 152](#DLM6783394) for the purposes of [sections 147 to 152](#DLM6783388)
+
+**exception**, to a general rule in [section 103B to 103E](#LMS1667166), is defined in [section 103A](#LMS1667127) for the purposes of [subpart 18](#DLM6783313) of Part 2
 
 **expiry date**, in relation to a specified benefit, is defined in [section 331](#DLM6783809) for the purposes of [sections 331 to 336](#DLM6783809)
 
@@ -15158,6 +15727,8 @@ In this Act, unless the context otherwise requires,—
 
 **non-assessable estate** is defined in [section 90(2)](#DLM6783287) for the purposes of [subpart 15](#DLM6783286) of Part 2 (funeral grants)
 
+**non-discretionary dependent child rate benefit** is defined in [section 103A](#LMS1667127) for the purposes of [subpart 18](#DLM6783313) of Part 2
+
 **non-entitlement period**, in relation to a person, means a period during which the person is not entitled to a benefit because the person—
 
 - (a) became voluntarily unemployed; or
@@ -15427,6 +15998,8 @@ In this Act, unless the context otherwise requires,—
 - (ab) is defined in [section 310D](#LMS1577265) for the purposes of [subpart 3A](#LMS1577256) of Part 6; and
 - (b) is defined in [section 331](#DLM6783809) for the purposes of [sections 331 to 336](#DLM6783809)
 
+**specified children’s benefit** is defined in [section 103A](#LMS1667127) for the purposes of [subpart 18](#DLM6783313) of Part 2
+
 **specified lump sum payment** is defined in [section 69(5)](#DLM6783260) for the purposes of section 69
 
 **specified main benefit** is defined in [section 326(5)](#DLM6783803) for the purposes of section 326
@@ -15629,12 +16202,14 @@ The person’s obligation under [section 147(1)](#DLM6783388) to undertake and p
 - Schedule 2 **average ordinary time weekly earnings**: repealed, on 22 February 2024, by [section 7(1)](../2024/3-social-security-benefits-adjustment-and-income-tax-minimum-family-tax-credit.md#LMS937104) of the Social Security (Benefits Adjustment) and Income Tax (Minimum Family Tax Credit) Amendment Act 2024 (2024 No 3).
 - Schedule 2 **boarder**: inserted, on 2 March 2026, by [section 13(2)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443018) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
 - Schedule 2 **boarding house**: inserted, on 2 March 2026, by [section 13(2)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443018) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
+- Schedule 2 **C’s 18th birthday**: inserted, on 4 September 2026, by [section 41(6)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612709) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
 - Schedule 2 **child support**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Schedule 2 **child support debt recovery by reduced further payments of child support**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Schedule 2 **child support deduction**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Schedule 2 **child support excess payment**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Schedule 2 **child support year**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Schedule 2 **Commissioner of Inland Revenue**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Schedule 2 **Community Costs Programme**: inserted, on 4 September 2026, by [section 41(6)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612709) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
 - Schedule 2 **community spouse or partner**: inserted, on 26 November 2022, by [section 8](../2022/65-social-security-accommodation-supplement-amendment-act-2022.md#LMS787972) of the Social Security (Accommodation Supplement) Amendment Act 2022 (2022 No 65).
 - Schedule 2 **community work experience**: inserted, on 26 May 2025, by [section 63(1)](../2025/25-social-security-amendment-act-2025.md#LMS1014414) of the Social Security Amendment Act 2025 (2025 No 25).
 - Schedule 2 **contributions**: inserted, on 2 March 2026, by [section 13(2)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443018) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
@@ -15644,11 +16219,17 @@ The person’s obligation under [section 147(1)](#DLM6783388) to undertake and p
 - Schedule 2 **debtor’s payer** paragraph (c): replaced, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Schedule 2 **deemed receipt**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Schedule 2 **default amount of main benefit payable**: inserted, on 26 May 2025, by [section 63(1)](../2025/25-social-security-amendment-act-2025.md#LMS1014414) of the Social Security Amendment Act 2025 (2025 No 25).
+- Schedule 2 **dependent child rate benefit**: inserted, on 4 September 2026, by [section 41(6)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612709) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+- Schedule 2 **determined period**: inserted, on 4 September 2026, by [section 41(6)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612709) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+- Schedule 2 **discretionary dependent child rate benefit**: inserted, on 4 September 2026, by [section 41(6)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612709) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
 - Schedule 2 **disruption**: replaced, on 1 July 2026, by [section 41(7)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612709) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
 - Schedule 2 **drug-testing obligation**: amended, on 20 October 2025, by [section 63(3)](../2025/25-social-security-amendment-act-2025.md#LMS1014414) of the Social Security Amendment Act 2025 (2025 No 25).
 - Schedule 2 **drug-testing obligation**: amended, on 26 May 2025, by [section 63(2)(a)](../2025/25-social-security-amendment-act-2025.md#LMS1014414) of the Social Security Amendment Act 2025 (2025 No 25).
 - Schedule 2 **drug-testing obligation**: amended, on 26 May 2025, by [section 63(2)(b)](../2025/25-social-security-amendment-act-2025.md#LMS1014414) of the Social Security Amendment Act 2025 (2025 No 25).
+- Schedule 2 **DSS funding legislation or policy**: inserted, on 4 September 2026, by [section 17](../2026/55-disability-support-services-act-2026.md#LMS1643578) of the Disability Support Services Act 2026 (2026 No 55).
 - Schedule 2 **earner levies**: repealed, on 22 February 2024, by [section 7(1)](../2024/3-social-security-benefits-adjustment-and-income-tax-minimum-family-tax-credit.md#LMS937104) of the Social Security (Benefits Adjustment) and Income Tax (Minimum Family Tax Credit) Amendment Act 2024 (2024 No 3).
+- Schedule 2 **entitlement period**: inserted, on 4 September 2026, by [section 41(6)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612709) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+- Schedule 2 **exception**: inserted, on 4 September 2026, by [section 41(6)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612709) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
 - Schedule 2 **financially independent** paragraph (b)(ii): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Schedule 2 **foreign child support payment**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Schedule 2 **full-time student** paragraph (a)(ii): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
@@ -15687,6 +16268,7 @@ The person’s obligation under [section 147(1)](#DLM6783388) to undertake and p
 - Schedule 2 **money management manner of payment**: repealed, on 26 May 2025, by [section 63(7)](../2025/25-social-security-amendment-act-2025.md#LMS1014414) of the Social Security Amendment Act 2025 (2025 No 25).
 - Schedule 2 **MSD** paragraph (b)(ii): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Schedule 2 **NCEA level 2**: amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Schedule 2 **non-discretionary dependent child rate benefit**: inserted, on 4 September 2026, by [section 41(6)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612709) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
 - Schedule 2 **non-financial sanction**: replaced, on 20 October 2025, by [section 63(5)](../2025/25-social-security-amendment-act-2025.md#LMS1014414) of the Social Security Amendment Act 2025 (2025 No 25).
 - Schedule 2 **offset child support payment**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Schedule 2 **premises**: repealed, on 2 March 2026, by [section 13(3)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443018) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
@@ -15710,6 +16292,7 @@ The person’s obligation under [section 147(1)](#DLM6783388) to undertake and p
 - Schedule 2 **specified benefit** paragraph (aa): inserted, on 9 November 2020, by [section 42(2)](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242839) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
 - Schedule 2 **specified benefit** paragraph (ab): inserted, on 2 March 2026, by [section 8(5)](../2025/30-social-security-mandatory-reviews-amendment-act-2025.md#LMS1441615) of the Social Security (Mandatory Reviews) Amendment Act 2025 (2025 No 30).
 - Schedule 2 **specified benefit** paragraph (ab): amended, on 1 July 2026, by [section 41(12)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612709) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+- Schedule 2 **specified children’s benefit**: inserted, on 4 September 2026, by [section 41(6)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612709) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
 - Schedule 2 **specified main benefit**: inserted, on 1 July 2026, by [section 41(13)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612709) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
 - Schedule 2 **specified person**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Schedule 2 **specified provision** paragraph (b): replaced, on 1 July 2023, by [section 37(2)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
@@ -20971,6 +21554,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Disability Support Services Act 2026 (2026 No 55): [section 17](../2026/55-disability-support-services-act-2026.md#LMS1643578)
 
 Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40): [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628)
 
