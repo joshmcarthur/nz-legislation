@@ -9,9 +9,9 @@ assent: "2016-03-07"
 
 # Radiation Safety Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/6-radiation-safety-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/6-radiation-safety-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/6-radiation-safety-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/6/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/6-radiation-safety-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/6-radiation-safety-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/6-radiation-safety-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/6/en/2026-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 4 September 2026
 
 **Assent:** 7 March 2016
 
@@ -1141,7 +1141,7 @@ In this subpart, unless the context otherwise requires,—
 (1) The Director may declare a radiation emergency if—
 
 - (a) the Director has reasonable grounds to believe there is a radiation danger; and
-- (b) a state of emergency is not in force under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md); and
+- (b) a state of emergency is not in force under the [Emergency Management Act 2026](../2026/53-emergency-management-act-2026.md#LMS1022326); and
 - (c) the radiation danger is not being dealt with under the [Fire and Emergency New Zealand Act 2017](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6712700); and
 - (d) the Police are not exercising any emergency management powers in response to the radiation danger.
 
@@ -1165,12 +1165,14 @@ In this subpart, unless the context otherwise requires,—
 
 (7) A declaration of a radiation emergency under this section has effect over the area specified under subsection (3).
 
-(8) Despite subsections (4) and (5), a declaration of a radiation emergency under this section ceases when a state of emergency is declared under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md).
+(8) Despite subsections (4) and (5), a declaration of a radiation emergency under this section ceases when a state of emergency is declared under the [Emergency Management Act 2026](../2026/53-emergency-management-act-2026.md#LMS1022326).
 
 <details><summary>Amendment history</summary>
 
+- Section 54(1)(b): amended, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 - Section 54(1)(c): amended, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Section 54(2)(a): amended, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+- Section 54(8): amended, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 
 </details>
 
@@ -1181,7 +1183,7 @@ In this subpart, unless the context otherwise requires,—
 (1) An enforcement officer may declare a radiation emergency on site if—
 
 - (a) the officer has reasonable grounds to believe there is a radiation danger; and
-- (b) a state of emergency is not in force under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md); and
+- (b) a state of emergency related to the radiation danger is not in force under the [Emergency Management Act 2026](../2026/53-emergency-management-act-2026.md#LMS1022326); and
 - (c) the radiation danger is not being dealt with under the [Fire and Emergency New Zealand Act 2017](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6712700); and
 - (d) the Police are not exercising any emergency management powers in response to the radiation danger.
 
@@ -1201,7 +1203,7 @@ In this subpart, unless the context otherwise requires,—
 (5) The declaration of a radiation emergency under this section ceases on the earliest of the following times:
 
 - (a) 48 hours after the time of declaration:
-- (b) when a state of emergency is declared under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md):
+- (b) when a state of emergency related to the radiation danger is declared under the [Emergency Management Act 2026](../2026/53-emergency-management-act-2026.md#LMS1022326):
 - (c) when the radiation emergency is managed under the [Fire and Emergency New Zealand Act 2017](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6712700):
 - (d) when the Police exercise their emergency management powers in response to the emergency.
 
@@ -1213,8 +1215,10 @@ In this subpart, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Section 55(1)(b): amended, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 - Section 55(1)(c): amended, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Section 55(2)(a): amended, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+- Section 55(5)(b): amended, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 - Section 55(5)(c): amended, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 
 </details>
@@ -1251,8 +1255,8 @@ In this subpart, unless the context otherwise requires,—
 
 (2) This subsection applies if—
 
-- (a) a state of emergency is in force under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md); and
-- (b) the Director of Civil Defence Emergency Management or a Controller (within the meaning of the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md))—
+- (a) a state of emergency is in force under the [Emergency Management Act 2026](../2026/53-emergency-management-act-2026.md#LMS1022326); and
+- (b) the Director-General of Emergency Management or a Controller (within the meaning of the [Emergency Management Act 2026](../2026/53-emergency-management-act-2026.md#LMS1022326))—
   - (i) has reasonable grounds to believe that a radiation danger has arisen as part of the emergency; and
   - (ii) has requested that an enforcement officer respond to or assist in responding to the radiation danger.
 
@@ -1271,6 +1275,8 @@ In this subpart, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Section 57(2)(a): amended, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
+- Section 57(2)(b): amended, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 - Section 57(6): amended, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 
 </details>
@@ -3185,6 +3191,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Emergency Management Act 2026 (2026 No 53): [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668)
 
 Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): [regulation 81](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS504297)
 
