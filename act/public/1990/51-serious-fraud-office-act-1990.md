@@ -9,9 +9,9 @@ assent: "1990-07-03"
 
 # Serious Fraud Office Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/51-serious-fraud-office-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/51-serious-fraud-office-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/51-serious-fraud-office-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/51/en/2025-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/51-serious-fraud-office-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/51-serious-fraud-office-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/51-serious-fraud-office-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/51/en/2026-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 November 2025
+**Version as at:** 4 September 2026
 
 **Assent:** 3 July 1990
 
@@ -39,7 +39,20 @@ This Act may be cited as the Serious Fraud Office Act 1990.
 
 #### 2 Interpretation
 
-In this Act, unless the context otherwise requires,—
+(1) In this Act, unless the context otherwise requires,—
+
+**access**, in relation to a computer system, means to instruct, communicate with, store data in, receive data from, or otherwise make use of any of the resources of the computer system
+
+**access information** includes codes, passwords, encryption keys, and any related information that enables access to a computer system or any other data storage device
+
+**computer system**—
+
+- (a) means—
+  - (i) a computer; or
+  - (ii) 2 or more interconnected computers; or
+  - (iii) any communication links between computers or to remote terminals or another device; or
+  - (iv) 2 or more interconnected computers combined with any communication links between computers or to remote terminals or any other device; and
+- (b) includes any part of the items described in paragraph (a) and all related input, output, processing, storage, software, or communication facilities, and stored data
 
 **corporation** means a body of persons, whether incorporated or not, and whether incorporated or established in New Zealand or elsewhere
 
@@ -61,12 +74,16 @@ In this Act, unless the context otherwise requires,—
 - (b) includes, for the period of his or her secondment, any person seconded to the Serious Fraud Office from any other department or other employer:
 - (c) does not include a person appointed under [section 34](#DLM211469)
 
+**evidential material** has the same meaning as in [section 3(1)](../2012/24-search-and-surveillance-act-2012.md#DLM2136542) of the Search and Surveillance Act 2012
+
 **information** includes data, documents, and forecasts
 
 **inland revenue offence** means—
 
 - (a) any offence against any Act specified in [Schedule 1](../1994/166-tax-administration-act-1994.md#DLM359333) of the Tax Administration Act 1994; and
 - (b) any offence against any Act in relation to any tax imposed or payable, or any refund made or claimed, under any of the Acts specified in [Schedule 1](../1994/166-tax-administration-act-1994.md#DLM359333) of the Tax Administration Act 1994
+
+**issuing officer** has the same meaning as in [section 3(1)](../2012/24-search-and-surveillance-act-2012.md#DLM2136542) of the Search and Surveillance Act 2012
 
 **Judge** means any Judge of the High Court or the District Court
 
@@ -92,15 +109,33 @@ but does not include—
 - (d) information that has been lawfully released under any other Act in circumstances where the person to whom it has been released is under no obligation to maintain secrecy in respect of the information; or
 - (e) information that has ceased to be protected information in accordance with [section 43](#DLM211484)
 
-**serious or complex fraud** includes a series of connected incidents of fraud which, if taken together, amount to serious or complex fraud.
+**remote access search** means a search of a thing such as an internet data storage facility that does not have a physical address that a person can enter and search
+
+**serious or complex fraud** includes a series of connected incidents of fraud which, if taken together, amount to serious or complex fraud
+
+**thing** includes an intangible thing (for example, an email address or access information to an internet data storage facility).
+
+(2) For the purposes of the definition of computer system in subsection (1), a computer is interconnected with another computer if it can be lawfully used to provide access to that other computer—
+
+- (a) with or without access information; and
+- (b) whether or not either or both computers are currently turned on; and
+- (c) whether or not access is currently occurring.
 
 <details><summary>Amendment history</summary>
 
-- Section 2 **inland revenue offence** paragraph (a): amended, on 23 March 2020, by [section 277](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS296231) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
-- Section 2 **inland revenue offence** paragraph (a): amended, on 1 April 1995 (applying with respect to the tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
-- Section 2 **inland revenue offence** paragraph (b): amended, on 23 March 2020, by [section 277](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS296231) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
-- Section 2 **inland revenue offence** paragraph (b): amended, on 1 April 1995 (applying with respect to the tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
-- Section 2 **protected information** paragraph (b): amended, on 1 April 1995 (applying with respect to the tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 2(1) **access**: inserted, on 4 September 2026, by [section 4(1)](../2026/56-serious-fraud-office-amendment-act-2026.md#LMS1575228) of the Serious Fraud Office Amendment Act 2026 (2026 No 56).
+- Section 2(1) **access information**: inserted, on 4 September 2026, by [section 4(1)](../2026/56-serious-fraud-office-amendment-act-2026.md#LMS1575228) of the Serious Fraud Office Amendment Act 2026 (2026 No 56).
+- Section 2(1) **computer system**: inserted, on 4 September 2026, by [section 4(1)](../2026/56-serious-fraud-office-amendment-act-2026.md#LMS1575228) of the Serious Fraud Office Amendment Act 2026 (2026 No 56).
+- Section 2(1) **evidential material**: inserted, on 4 September 2026, by [section 4(1)](../2026/56-serious-fraud-office-amendment-act-2026.md#LMS1575228) of the Serious Fraud Office Amendment Act 2026 (2026 No 56).
+- Section 2(1) **inland revenue offence** paragraph (a): amended, on 23 March 2020, by [section 277](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS296231) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 2(1) **inland revenue offence** paragraph (a): amended, on 1 April 1995 (applying with respect to the tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 2(1) **inland revenue offence** paragraph (b): amended, on 23 March 2020, by [section 277](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS296231) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 2(1) **inland revenue offence** paragraph (b): amended, on 1 April 1995 (applying with respect to the tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 2(1) **issuing officer**: inserted, on 4 September 2026, by [section 4(1)](../2026/56-serious-fraud-office-amendment-act-2026.md#LMS1575228) of the Serious Fraud Office Amendment Act 2026 (2026 No 56).
+- Section 2(1) **protected information** paragraph (b): amended, on 1 April 1995 (applying with respect to the tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 2(1) **remote access search**: inserted, on 4 September 2026, by [section 4(1)](../2026/56-serious-fraud-office-amendment-act-2026.md#LMS1575228) of the Serious Fraud Office Amendment Act 2026 (2026 No 56).
+- Section 2(1) **thing**: inserted, on 4 September 2026, by [section 4(1)](../2026/56-serious-fraud-office-amendment-act-2026.md#LMS1575228) of the Serious Fraud Office Amendment Act 2026 (2026 No 56).
+- Section 2(2): inserted, on 4 September 2026, by [section 4(2)](../2026/56-serious-fraud-office-amendment-act-2026.md#LMS1575228) of the Serious Fraud Office Amendment Act 2026 (2026 No 56).
 
 </details>
 
@@ -109,6 +144,18 @@ but does not include—
 #### 3 Act to bind the Crown
 
 This Act shall bind the Crown.
+
+<a id="LMS1665549"></a>
+
+#### 3A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1](#LMS1665647) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 3A: inserted, on 4 September 2026, by [section 5](../2026/56-serious-fraud-office-amendment-act-2026.md#LMS1575230) of the Serious Fraud Office Amendment Act 2026 (2026 No 56).
+
+</details>
 
 <a id="DLM211427"></a>
 
@@ -210,22 +257,90 @@ at the time and place specified in the notice, to do any 1 or more of the follow
 
 <a id="DLM211435"></a>
 
-#### 10 Power to obtain search warrant
+#### 10 Application for search warrant
 
-(1) The Director may, on application in writing made on oath, apply for a warrant to search any place specified in the application.
+(1) The Director may, by application in writing, apply for a warrant to search any place or other thing specified in the application.
 
-(2) Any Judge who, on such an application, is satisfied—
+(2) An application for a warrant must contain, in reasonable detail, the following particulars:
 
-- (a) that there are reasonable grounds for believing—
+- (a) the grounds on which the application is made (including the reasons why the Director believes that the legal requirements for issuing the warrant have been satisfied):
+- (b) the address or another description of the place or other thing proposed to be entered, entered and searched, inspected, or examined:
+- (c) a description of the item or items or other evidential material believed to be in or on the place or other thing that are sought by the Director:
+- (d) the period for which the warrant is sought.
+
+(3) The issuing officer—
+
+- (a) may require the Director to supply further information concerning the grounds on which the search warrant is sought; but
+- (b) must not, in any circumstances, require the Director to disclose the name, address, or any other identifying detail of an informant unless, and only to the extent that, such information is necessary for the issuing officer to assess either or both of the following:
+  - (i) the credibility of the informant:
+  - (ii) whether there is a proper basis for issuing the warrant.
+
+(4) The Director must disclose in the application—
+
+- (a) details of any other application for a search warrant that the Director knows to have been made within the previous 3 months in respect of the place or other thing proposed to be searched; and
+- (b) the result of that application or those applications.
+
+(5) However, an issuing officer may allow an application for a search warrant to be made orally (for example, by telephone call) or by personal appearance and excuse the applicant from putting all or any part of the application (including any required material) in writing if—
+
+- (a) the issuing officer is satisfied that the delay that would be caused by requiring an applicant to put all or any part of the application (including any required material) in writing would compromise the effectiveness of the search; and
+- (b) the issuing officer is satisfied that the question of whether the warrant should be issued can properly be determined on the basis of an oral communication or a personal appearance; and
+- (c) the information required by subsections (2) to (4) is supplied (whether orally, or partly orally and partly in writing) to the issuing officer.
+
+(6) An issuing officer who allows an application for a search warrant to be made under subsection (5) must record the grounds for the application as soon as practicable.
+
+<details><summary>Amendment history</summary>
+
+- Section 10: replaced, on 4 September 2026, by [section 6](../2026/56-serious-fraud-office-amendment-act-2026.md#LMS1631311) of the Serious Fraud Office Amendment Act 2026 (2026 No 56).
+
+</details>
+
+<a id="LMS1665554"></a>
+
+#### 10A Issuing of search warrant
+
+(1) An issuing officer may issue a warrant in the prescribed form if satisfied that—
+
+- (a) there are reasonable grounds for believing—
   - (i) that any information supplied pursuant to [section 9](#DLM211434) is false or misleading in a material particular; or
   - (ii) that a person has failed to comply with any obligation imposed pursuant to [section 9](#DLM211434); or
-  - (iii) that it is not practicable to serve a notice under [section 9](#DLM211434) by reason of the fact that the person cannot be located or is absent from New Zealand or other good cause; or
+  - (iii) that it is not practicable to serve a notice under [section 9](#DLM211434) by reason of the fact that the person cannot be located, is absent from New Zealand, or any other good cause; or
   - (iv) that the service of a notice under [section 9](#DLM211434) might seriously prejudice the investigation; and
-- (b) that there are reasonable grounds for believing that there may be, at the place specified in the application, any documents or other thing that may be relevant to an investigation or may be evidence of any offence involving serious or complex fraud,—
+- (b) there are reasonable grounds for believing that there may be, at the place or in or on the other thing specified in the application, any documents or other thing that may be relevant to an investigation or may be evidence of any offence involving serious or complex fraud.
 
-may issue a warrant in the prescribed form.
+(2) The issuing officer may authorise the search warrant to be executed on more than 1 occasion during the period in which the warrant is in force if satisfied that this is required for the purposes for which the warrant is being issued.
 
-(3) [Part 3](#DLM211437) shall apply to any such warrant.
+(3) Every warrant must contain, in reasonable detail, the following particulars:
+
+- (a) the period during which the warrant may be executed, being—
+  - (i) a period specified by the issuing officer not exceeding 14 days from the date of issue; or
+  - (ii) if the issuing officer is satisfied that a period of longer than 14 days is necessary for execution, a period specified by the issuing officer not exceeding 30 days from the date of issue:
+- (b) if the warrant may be executed on more than 1 occasion, the number of times that the warrant may be executed:
+- (c) if the warrant is intended to authorise a remote access search, any access information that identifies the thing to be searched remotely.
+
+(4) However, the issuing officer may not issue a search warrant authorising the remote access search of a thing unless the issuing officer is satisfied that the thing is not located at a physical address that a person can enter and search.
+
+(5) [Sections 12B to 28](#LMS1665588) apply to any warrant issued under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 10A: inserted, on 4 September 2026, by [section 6](../2026/56-serious-fraud-office-amendment-act-2026.md#LMS1631311) of the Serious Fraud Office Amendment Act 2026 (2026 No 56).
+
+</details>
+
+<a id="LMS1665555"></a>
+
+#### 10B Retention of documents
+
+A copy (whether in electronic form or otherwise) of every written application for a search warrant made under [section 10(1)](#DLM211435), or (in the case of an oral application) the record of the application made by the issuing officer under section 10(6), must be retained under the control of the Registrar of the office of the District Court at which, or under the control of the Registrar of the office of the District Court that is closest to the place at which, the application was made until,—
+
+- (a) in a case where a search warrant is issued, the completion of any proceedings in respect of which the validity of the warrant may be in issue; or
+- (b) in any other case, the expiry of 2 years after the records were first retained under the control of the Registrar of the District Court.
+
+<details><summary>Amendment history</summary>
+
+- Section 10B: inserted, on 4 September 2026, by [section 6](../2026/56-serious-fraud-office-amendment-act-2026.md#LMS1631311) of the Serious Fraud Office Amendment Act 2026 (2026 No 56).
+
+</details>
 
 <a id="DLM211436"></a>
 
@@ -246,39 +361,237 @@ may issue a warrant in the prescribed form.
 
 ## Part 3 General provisions relating to warrants and exercise of powers under Parts 1 and 2
 
-### General provisions relating to warrants
+### Provision relating to warrants issued under Part 1
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 4 September 2026, by [section 7](../2026/56-serious-fraud-office-amendment-act-2026.md#LMS1575242) of the Serious Fraud Office Amendment Act 2026 (2026 No 56).
+
+</details>
 
 <a id="DLM211439"></a>
 
-#### 12 Effect of warrant
+#### 12 Effect of warrant issued under Part 1
 
-(1) Every warrant issued under this Act shall authorise the person executing the warrant—
+(1) Every warrant issued under [Part 1](#DLM211427) authorises the person exercising the warrant—
 
-- (a) to enter and search the place specified in the warrant on 1 occasion within 14 days of the date of issue of the warrant at any time which is reasonable in the circumstances:
-- (b) to use such assistance as is reasonable in the circumstances:
-- (c) to use such force both for gaining entry and for breaking open anything in or on the place searched as is reasonable in the circumstances:
+- (a) to enter and search the place specified in the warrant on 1 occasion within 14 days of the issue of the warrant at any time that is reasonable in the circumstances:
+- (b) to use any assistance that is reasonable in the circumstances:
+- (c) to use any force both for gaining entry and for breaking open anything in or on the place searched that is reasonable in the circumstances:
 - (d) to search for and remove any documents or other thing that the person executing the warrant believes on reasonable grounds may be relevant to the investigation or may be evidence of any offence involving serious or complex fraud:
 - (e) where necessary, to take copies of any documents, or extracts from documents, that the person executing the warrant believes on reasonable grounds may be relevant to the investigation:
 - (f) where necessary, to require any person to reproduce, or to assist any person executing the warrant to reproduce, in usable form, any information recorded or stored in any such documents.
 
-(2) Every person called upon to assist the person or persons executing the warrant shall have the powers contained in paragraphs (c) and (d) of subsection (1).
+(2) Every person called upon to assist the person or persons executing the warrant has the powers contained in subsection (1)(c) and (d).
 
-(3) Any warrant shall be subject to such reasonable conditions as the issuer may specify in the warrant.
+(3) Any warrant issued under [Part 1](#DLM211427) is subject to any reasonable conditions that the issuer specifies in the warrant.
+
+<details><summary>Amendment history</summary>
+
+- Section 12: replaced, on 4 September 2026, by [section 7](../2026/56-serious-fraud-office-amendment-act-2026.md#LMS1575242) of the Serious Fraud Office Amendment Act 2026 (2026 No 56).
+
+</details>
+
+<a id="LMS1665584"></a>
+
+#### 12A Disclosure of previous applications
+
+Any person applying for a warrant under [Part 1](#DLM211427) must, having made reasonable enquiries, disclose on the application—
+
+- (a) details of any other applications for a warrant that that person knows to have been made within the previous 28 days by a member of the Serious Fraud Office in respect of the place specified; and
+- (b) the result of that application or those applications.
+
+<details><summary>Amendment history</summary>
+
+- Section 12A: inserted, on 4 September 2026, by [section 7](../2026/56-serious-fraud-office-amendment-act-2026.md#LMS1575242) of the Serious Fraud Office Amendment Act 2026 (2026 No 56).
+
+</details>
+
+### Provisions relating to warrants issued under Part 2
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 4 September 2026, by [section 7](../2026/56-serious-fraud-office-amendment-act-2026.md#LMS1575242) of the Serious Fraud Office Amendment Act 2026 (2026 No 56).
+
+</details>
+
+<a id="LMS1665588"></a>
+
+#### 12B Effect of warrant issued under Part 2
+
+(1) Every warrant issued under [Part 2](#DLM211431) authorises the person (other than a constable) exercising the warrant—
+
+- (a) to enter and search the place or other thing specified in the warrant on the number of occasions and within the period set out in the warrant:
+- (b) to request any person to assist with the entry and search (including, without limitation, a member of a hapū or an iwi if the place to be entered is of cultural or spiritual significance to that hapū or iwi):
+- (c) to use any force in respect of any property that is reasonable for the purposes of carrying out the entry and search and any lawful seizure:
+- (d) to search for and remove any documents or other thing that the person executing the warrant believes on reasonable grounds may be relevant to the investigation or may be evidence of any offence involving serious or complex fraud:
+- (e) to bring and use in or on the place or other thing searched any equipment, to use any equipment found in or on the place or other thing, and to extract any electricity from the place or other thing to operate the equipment that it is reasonable to use in the circumstances, for the purpose of carrying out the entry and search:
+- (f) to use any reasonable measures to access a computer system or other data storage device located (in whole or in part) at the place or other thing if any intangible material that is the subject of the search may be in that computer system or other device:
+- (g) if any intangible material accessed under paragraph (f) is the subject of the search or may otherwise be lawfully seized, to copy that material (including by means of previewing, cloning, or other forensic methods either before or after removal for examination):
+- (h) where necessary, to take copies of any documents, or extracts from documents, that the person executing the warrant believes on reasonable grounds may be relevant to the investigation:
+- (i) where necessary, to require any person to reproduce, or to assist any person executing the warrant to reproduce, in usable form, any information recorded or stored in any such documents.
+
+(2) Any warrant issued under [Part 2](#DLM211431) is subject to any reasonable conditions that the issuer specifies in the warrant.
+
+<details><summary>Amendment history</summary>
+
+- Section 12B: inserted, on 4 September 2026, by [section 7](../2026/56-serious-fraud-office-amendment-act-2026.md#LMS1575242) of the Serious Fraud Office Amendment Act 2026 (2026 No 56).
+
+</details>
+
+<a id="LMS1665591"></a>
+
+#### 12C Remote access search of thing authorised by warrant issued under Part 2
+
+Every person (other than a constable) executing a warrant issued under [Part 2](#DLM211431) authorising a remote access search may—
+
+- (a) use reasonable measures to gain access to the thing to be searched; and
+- (b) if any intangible material in the thing is the subject of the search or may otherwise be lawfully seized, copy that material (including by means of previewing, cloning, or other forensic methods).
+
+<details><summary>Amendment history</summary>
+
+- Section 12C: inserted, on 4 September 2026, by [section 7](../2026/56-serious-fraud-office-amendment-act-2026.md#LMS1575242) of the Serious Fraud Office Amendment Act 2026 (2026 No 56).
+
+</details>
+
+<a id="LMS1665593"></a>
+
+#### 12D Identifications and notice requirements for remote access search
+
+(1) Every person (other than a constable) who executes a warrant issued under [Part 2](#DLM211431) authorising a remote access search must, on completion of the search, send an electronic message to the email address of the thing searched—
+
+- (a) attaching a copy of the search warrant; and
+- (b) setting out the following particulars:
+  - (i) the date and time of the commencement and completion of the search:
+  - (ii) the name and unique identifier of the person who had overall responsibility for that search:
+  - (iii) the address of the office to which inquiries should be made.
+
+(2) If the person conducting the search is unable to deliver the electronic message required by subsection (1) (or it is returned undelivered), the person must take all reasonable steps to identify the user of the thing searched and to send the information referred to in subsection (1)(a) and (b) to that person.
+
+<details><summary>Amendment history</summary>
+
+- Section 12D: inserted, on 4 September 2026, by [section 7](../2026/56-serious-fraud-office-amendment-act-2026.md#LMS1575242) of the Serious Fraud Office Amendment Act 2026 (2026 No 56).
+
+</details>
+
+<a id="LMS1665595"></a>
+
+#### 12E Powers of person called to assist
+
+(1) Every person (other than a constable) called on to assist a person (other than a constable) exercising a warrant issued under [Part 2](#DLM211431) is subject to the control of the person with overall responsibility for exercising that warrant.
+
+(2) Every person (other than a constable) called on to assist a person exercising a warrant issued under [Part 2](#DLM211431) may—
+
+- (a) enter and search the place or other thing specified in the warrant:
+- (b) while under the direction of the person exercising the warrant, use reasonable force in respect of any property for the purpose of carrying out the entry and search and any lawful seizure:
+- (c) search for and remove any documents or other things that the person executing the warrant believes on reasonable grounds may be relevant to the investigation or may be evidence of any offence involving serious or complex fraud:
+- (d) use any reasonable measures to access a computer system or other data storage device located (in whole or in part) at the place or other thing if any intangible material that is the subject of the search may be in that computer system or other device:
+- (e) if any intangible material accessed under paragraph (d) is the subject of the search or may otherwise be lawfully seized, copy that material (including by means of previewing, cloning, or other forensic methods either before or after removal for examination).
+
+(3) Every person (other than a constable) called on to assist a person (other than a constable) executing a warrant issued under [Part 2](#DLM211431) authorising a remote access search may—
+
+- (a) use reasonable measures to gain access to the thing to be searched; and
+- (b) if any intangible material in the thing is the subject of the search or may otherwise be lawfully seized, copy that material (including by means of previewing, cloning, or other forensic methods).
+
+<details><summary>Amendment history</summary>
+
+- Section 12E: inserted, on 4 September 2026, by [section 7](../2026/56-serious-fraud-office-amendment-act-2026.md#LMS1575242) of the Serious Fraud Office Amendment Act 2026 (2026 No 56).
+
+</details>
+
+<a id="LMS1665597"></a>
+
+#### 12F Securing place or other thing to be searched
+
+(1) Every person (other than a constable) executing a warrant issued under [Part 2](#DLM211431) may, in a manner and for a duration that is reasonable for the purpose of executing the warrant,—
+
+- (a) secure the place or other thing searched, any area in or on that place or other thing, or any thing found in or on that place or other thing:
+- (b) exclude any person from the place or other thing searched, or from any area within the place or other thing, or give any other reasonable direction to such a person, if the person executing the warrant has reasonable grounds to believe that the person will obstruct or hinder the exercise of any power under this subsection.
+
+(2) A person (other than a constable) who exercises any power under subsection (1) must, on the request of any person affected by the exercise of the power,—
+
+- (a) identify themselves either by name or by unique identifier; and
+- (b) identify this Act and state the reason for the search unless it is impracticable to do so in the circumstances; and
+- (c) produce evidence of their identity.
+
+<details><summary>Amendment history</summary>
+
+- Section 12F: inserted, on 4 September 2026, by [section 7](../2026/56-serious-fraud-office-amendment-act-2026.md#LMS1575242) of the Serious Fraud Office Amendment Act 2026 (2026 No 56).
+
+</details>
+
+<a id="LMS1665599"></a>
+
+#### 12G Powers of constable executing, or assisting in execution of, warrant issued under Part 2
+
+The provisions of [Part 4](../2012/24-search-and-surveillance-act-2012.md#DLM2136770) of the Search and Surveillance Act 2012 apply to a constable who is executing a warrant issued under [Part 2](#DLM211431), or assisting in the execution of a warrant issued under Part 2, with any references to the exercise of a search power deemed to refer to the execution of a warrant issued under Part 2.
+
+<details><summary>Amendment history</summary>
+
+- Section 12G: inserted, on 4 September 2026, by [section 7](../2026/56-serious-fraud-office-amendment-act-2026.md#LMS1575242) of the Serious Fraud Office Amendment Act 2026 (2026 No 56).
+
+</details>
+
+<a id="LMS1665601"></a>
+
+#### 12H Limitation on exercise of powers
+
+To avoid doubt, the powers conferred by [sections 12B(1)(c)](#LMS1665588) and [12E(2)(b)](#LMS1665595) do not authorise the application of force to any person.
+
+<details><summary>Amendment history</summary>
+
+- Section 12H: inserted, on 4 September 2026, by [section 7](../2026/56-serious-fraud-office-amendment-act-2026.md#LMS1575242) of the Serious Fraud Office Amendment Act 2026 (2026 No 56).
+
+</details>
+
+### General provisions relating to warrants
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 4 September 2026, by [section 7](../2026/56-serious-fraud-office-amendment-act-2026.md#LMS1575242) of the Serious Fraud Office Amendment Act 2026 (2026 No 56).
+
+</details>
 
 <a id="DLM211440"></a>
 
-#### 13 Return of documents
+#### 13 Return of documents and things
 
-Any person who, in executing any warrant issued under this Act, removes any document from the place specified in the warrant, shall return the document or a copy of that document as soon as practicable to the person who previously had the document in his or her possession or under his or her control.
+A person who, in executing any warrant issued under this Act, removes any document or thing pursuant to the warrant must return the document, a copy of that document, or the thing as soon as practicable to the person who previously had the document or thing in their possession or under their control.
+
+<details><summary>Amendment history</summary>
+
+- Section 13: replaced, on 4 September 2026, by [section 8](../2026/56-serious-fraud-office-amendment-act-2026.md#LMS1631483) of the Serious Fraud Office Amendment Act 2026 (2026 No 56).
+
+</details>
+
+<a id="LMS1665632"></a>
+
+#### 13A Disposal of forensic copies
+
+(1) A person who makes a forensic copy of any data held in a computer system or other data storage device must, if the person determines that the data does not contain any evidential material, ensure that the forensic copy and any copies made from that copy are deleted, erased, or otherwise destroyed in a way that prevents retrieval of the copy or copies by any method.
+
+(2) However, if an examination of the data shows that it contains a mixture of data that is evidential material and data that is not evidential material,—
+
+- (a) the forensic copy of the data and any copies made of that copy may be retained in their entirety; and
+- (b) the forensic copy and any copies made of that copy may continue to be searched, if such a search was authorised by the search power under which the data was seized and copied.
+
+<details><summary>Amendment history</summary>
+
+- Section 13A: inserted, on 4 September 2026, by [section 8](../2026/56-serious-fraud-office-amendment-act-2026.md#LMS1631483) of the Serious Fraud Office Amendment Act 2026 (2026 No 56).
+
+</details>
 
 <a id="DLM211441"></a>
 
 #### 14 Disclosure of previous applications
 
-Any person applying for a warrant under this Act shall, having made reasonable enquiries, disclose on the application—
+<details><summary>Amendment history</summary>
 
-- (a) details of any other applications for a warrant which that person knows to have been made within the previous 28 days by a member of the Serious Fraud Office in respect of the place specified; and
-- (b) the result of that application or those applications.
+- Section 14: repealed, on 4 September 2026, by [section 9](../2026/56-serious-fraud-office-amendment-act-2026.md#LMS1631359) of the Serious Fraud Office Amendment Act 2026 (2026 No 56).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM211442"></a>
 
@@ -414,12 +727,18 @@ until a final decision in relation to those proceedings is given, the power or d
 - (a) be returned to the person from whom it was obtained; or
 - (b) be retained by the Serious Fraud Office subject to such terms and conditions as the court may impose.
 
-(3) No information obtained, and no documents or extracts from documents or other things removed, pursuant to the exercise of any powers declared to be unlawful, and no record of any such information or documents, shall be—
+(3) No information, and no documents or extracts from documents, or other things, obtained as a consequence of the exercise of any powers conferred by this Act that have been declared to be unlawful, and no record of any such information or document,—
 
-- (a) admissible as evidence in any proceedings unless the court hearing the proceedings in which the evidence is sought to be adduced is satisfied that there was no unfairness in obtaining the evidence:
-- (b) used in connection with the exercise of any power conferred by this Act unless the court that declared the exercise of the powers to be unlawful is satisfied that there was no unfairness in obtaining the evidence.
+- (a) are admissible as evidence in any criminal proceedings if the evidence is excluded under [section 30](../2006/69-evidence-act-2006.md#DLM393610) of the Evidence Act 2006:
+- (b) may otherwise be used in connection with the exercise of any power conferred by this Act unless the court that declared the exercise of the powers to be unlawful is satisfied that there was no unfairness in obtaining the evidence.
 
 1989 No 11 [ss 27](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144929), [28](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144930)
+
+<details><summary>Amendment history</summary>
+
+- Section 22(3): replaced, on 4 September 2026, by [section 10](../2026/56-serious-fraud-office-amendment-act-2026.md#LMS1575243) of the Serious Fraud Office Amendment Act 2026 (2026 No 56).
+
+</details>
 
 ### Effect of powers on duty of confidentiality
 
@@ -1006,6 +1325,60 @@ The Director may exercise any power conferred by this Act notwithstanding—
 
 *\[Repealed\]*
 
+<a id="LMS1665647"></a>
+
+## Schedule 1 Transitional, savings, and related provisions
+
+[s 3A](#LMS1665549)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1: inserted, on 4 September 2026, by [section 11](../2026/56-serious-fraud-office-amendment-act-2026.md#LMS1575244) of the Serious Fraud Office Amendment Act 2026 (2026 No 56).
+
+</details>
+
+<a id="LMS1665646"></a>
+
+## Part 1 Provisions relating to Serious Fraud Office Amendment Act 2026
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1: inserted, on 4 September 2026, by [section 11](../2026/56-serious-fraud-office-amendment-act-2026.md#LMS1575244) of the Serious Fraud Office Amendment Act 2026 (2026 No 56).
+
+</details>
+
+<a id="LMS1665644"></a>
+
+#### 1 Interpretation
+
+In this Part,—
+
+**Act** means the [Serious Fraud Office Act 1990](#DLM210989)
+
+**amendment Act** means the [Serious Fraud Office Amendment Act 2026](../2026/56-serious-fraud-office-amendment-act-2026.md#LMS1575202)
+
+**commencement** means the commencement of the amendment Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 1: inserted, on 4 September 2026, by [section 11](../2026/56-serious-fraud-office-amendment-act-2026.md#LMS1575244) of the Serious Fraud Office Amendment Act 2026 (2026 No 56).
+
+</details>
+
+<a id="LMS1665645"></a>
+
+#### 2 Effect of commencement on existing criminal proceedings
+
+(1) This clause applies to any criminal proceedings that have commenced (within the meaning of [section 14](../2011/81-criminal-procedure-act-2011.md#DLM3360057) of the Criminal Procedure Act 2011) before commencement.
+
+(2) [Section 22(3)](#DLM211452) of this Act as it was immediately before commencement applies to those criminal proceedings.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 2: inserted, on 4 September 2026, by [section 11](../2026/56-serious-fraud-office-amendment-act-2026.md#LMS1575244) of the Serious Fraud Office Amendment Act 2026 (2026 No 56).
+
+</details>
+
 <a id="DLM211803"></a>
 
 ## Schedule Amendments to Wanganui Computer Centre Act 1976
@@ -1035,6 +1408,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Serious Fraud Office Amendment Act 2026 (2026 No 56): [Part 1](../2026/56-serious-fraud-office-amendment-act-2026.md#LMS1575245)
 
 Statutes Amendment Act 2025 (2025 No 74): [Part 37](../2025/74-statutes-amendment-act-2025.md#LMS990830)
 
