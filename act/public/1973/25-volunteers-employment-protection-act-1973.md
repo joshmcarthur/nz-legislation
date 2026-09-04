@@ -9,9 +9,9 @@ assent: "1973-10-02"
 
 # Volunteers Employment Protection Act 1973
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1973/25-volunteers-employment-protection-act-1973.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1973/25-volunteers-employment-protection-act-1973.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1973/25-volunteers-employment-protection-act-1973.md) · [Official version](https://www.legislation.govt.nz/act/public/1973/25/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1973/25-volunteers-employment-protection-act-1973.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1973/25-volunteers-employment-protection-act-1973.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1973/25-volunteers-employment-protection-act-1973.md) · [Official version](https://www.legislation.govt.nz/act/public/1973/25/en/2026-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 4 September 2026
 
 **Assent:** 2 October 1973
 
@@ -394,7 +394,7 @@ This Part applies to the following employees:
 
 - (a) every employee—
   - (i) who is a member of the territorial forces or the reserve forces; and
-  - (ii) who, in time of war or other like emergency or during any state of emergency declared under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md), is, as a consequence of a Proclamation made under [section 39(2)](../1990/28-defence-act-1990.md#DLM206060) or [section 40(2)](../1990/28-defence-act-1990.md#DLM206062) of the Defence Act 1990, called out for continuous service, either in New Zealand or elsewhere; and
+  - (ii) who, in time of war or other like emergency or during any state of emergency declared under the [Emergency Management Act 2026](../2026/53-emergency-management-act-2026.md#LMS1022326), is, as a consequence of a Proclamation made under [section 39(2)](../1990/28-defence-act-1990.md#DLM206060) or [section 40(2)](../1990/28-defence-act-1990.md#DLM206062) of the Defence Act 1990, called out for continuous service, either in New Zealand or elsewhere; and
   - (iii) who was, at the time of the making of the Proclamation, employed by an employer:
 - (b) every employee—
   - (i) who is a member of the territorial forces or the reserve forces; and
@@ -404,6 +404,7 @@ This Part applies to the following employees:
 <details><summary>Amendment history</summary>
 
 - Section 14A: inserted, on 1 April 2004, by [section 12](../2004/12-volunteers-employment-protection-amendment-act-2004.md#DLM240731) of the Volunteers Employment Protection Amendment Act 2004 (2004 No 12).
+- Section 14A(a)(ii): amended, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 
 </details>
 
@@ -1602,6 +1603,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Emergency Management Act 2026 (2026 No 53): [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
