@@ -9,9 +9,9 @@ assent: "1989-07-26"
 
 # Public Finance Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2026-08-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2026-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 August 2026
+**Version as at:** 4 September 2026
 
 **Assent:** 26 July 1989
 
@@ -1704,7 +1704,7 @@ Section 19BA is repealed at the close of 30 June 2021
 
 (1) This section applies if—
 
-- (a) a state of emergency is declared under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md); or
+- (a) a state of emergency is declared under the [Emergency Management Act 2026](../2026/53-emergency-management-act-2026.md#LMS1022326); or
 - (b) a situation occurs that affects the public health or safety of New Zealand or any part of New Zealand that the Government declares to be an emergency.
 
 (2) The Minister may approve expenses or capital expenditure to be incurred to meet the emergency or disaster and, whether or not there is an appropriation by Parliament available for the purpose and despite [sections 4](#DLM161256), [8](#DLM161271), and [9](#DLM161275), the expenses or capital expenditure may be incurred accordingly.
@@ -1724,6 +1724,7 @@ Section 19BA is repealed at the close of 30 June 2021
 
 - Section 25: substituted, on 25 January 2005, by [section 7](../2004/113-public-finance-amendment-act-2004.md#DLM328140) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 25(1)(a): replaced, at 9.59 pm on 29 November 2016, by [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Section 25(1)(a): amended, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 - Section 25(3): repealed, on 18 July 2013, by [section 14](../2013/50-public-finance-amendment-act-2013.md#DLM5326063) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
@@ -7429,6 +7430,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Emergency Management Act 2026 (2026 No 53): [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668)
 
 [Public Finance (Predator Free 2050 Limited) Order 2026](../../../secondary-legislation/pco-drafted/2026/223-public-finance-predator-free-2050-limited-order-2026.md#LMS1643707) (SL 2026/223)
 
