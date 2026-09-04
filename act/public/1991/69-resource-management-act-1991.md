@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Resource Management Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2026-08-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2026-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 August 2026
+**Version as at:** 4 September 2026
 
 **Assent:** 22 July 1991
 
@@ -1389,7 +1389,7 @@ In achieving the purpose of this Act, all persons exercising functions and power
 
 #### 8 Treaty of Waitangi
 
-In achieving the purpose of this Act, all persons exercising functions and powers under it, in relation to managing the use, development, and protection of natural and physical resources, shall take into account the principles of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) (Te Tiriti o Waitangi).
+In achieving the purpose of this Act, all persons exercising functions and powers under it, in relation to managing the use, development, and protection of natural and physical resources, shall take into account the principles of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) ([Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)).
 
 <a id="DLM231916"></a>
 
@@ -25302,15 +25302,15 @@ see section 329A(2): This section is repealed on the close of 1 October 2024.
 - (a) any public work for which any person has financial responsibility; or
 - (b) any natural and physical resource or area for which a local authority or consent authority has jurisdiction under this Act; or
 - (c) any project or work or network utility operation for which any network utility operator is approved as a requiring authority under [section 167](#DLM236219); or
-- (ca) any service or system that any lifeline utility operates or provides—
+- (ca) any service or system that any essential infrastructure provider operates or provides—
 
-is, in the opinion of the person, authority, network utility operator, or lifeline utility, affected by or likely to be affected by—
+is, in the opinion of the person, authority, network utility operator, or essential infrastructure provider, affected by or likely to be affected by—
 
 - (d) an adverse effect on the environment which requires immediate preventive measures; or
 - (e) an adverse effect on the environment which requires immediate remedial measures; or
 - (f) any sudden event causing or likely to cause loss of life, injury, or serious damage to property—
 
-the provisions of [sections 9](#DLM231918), [12](#DLM231949), [13](#DLM231970), [14](#DLM231974), and [15](#DLM231978) shall not apply to any activity undertaken by or on behalf of that person, authority, network utility operator, or lifeline utility to remove the cause of, or mitigate any actual or likely adverse effect of, the emergency.
+the provisions of [sections 9](#DLM231918), [12](#DLM231949), [13](#DLM231970), [14](#DLM231974), and [15](#DLM231978) shall not apply to any activity undertaken by or on behalf of that person, authority, network utility operator, or essential infrastructure provider to remove the cause of, or mitigate any actual or likely adverse effect of, the emergency.
 
 (1A) Subsection (1) applies whether or not the adverse effect or sudden event was foreseeable.
 
@@ -25332,22 +25332,24 @@ which is, in the reasonable opinion of that local authority or consent authority
 
 (4) Nothing in this section shall authorise any person to do anything in relation to an emergency involving a marine oil spill or suspected marine oil spill within the meaning of [section 281](../1994/104-maritime-transport-act-1994.md#DLM337618) of the Maritime Transport Act 1994.
 
-(5) In this section and [section 330A](#DLM239008), **lifeline utility** means a lifeline utility within the meaning of [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002 other than a lifeline utility that is a network utility operator to which subsection (1)(c) applies.
+(5) In this section and [section 330A](#DLM239008), **essential infrastructure provider** means an essential infrastructure provider within the meaning of [section 7(1)](../2026/53-emergency-management-act-2026.md#LMS1527641) of the Emergency Management Act 2026 other than an essential infrastructure provider that is a network utility operator to which subsection (1)(c) applies.
 
 <details><summary>Amendment history</summary>
 
 - Section 330 heading: amended, on 20 August 1998, by [section 18](../1994/105-resource-management-amendment-act-1994.md#DLM341419) of the Resource Management Amendment Act 1994 (1994 No 105).
+- Section 330(1): amended, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 - Section 330(1): amended, on 4 September 2013, by [section 56(3)](../2013/63-resource-management-amendment-act-2013.md#DLM5463565) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 330(1): amended, on 4 September 2013, by [section 56(4)](../2013/63-resource-management-amendment-act-2013.md#DLM5463565) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 330(1)(c): amended, on 4 September 2013, by [section 56(1)](../2013/63-resource-management-amendment-act-2013.md#DLM5463565) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 330(1)(c): amended, on 7 July 1993, by [section 150(1)](../1993/65-resource-management-amendment-act-1993.md#DLM303578) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 330(1)(ca): inserted, on 4 September 2013, by [section 56(2)](../2013/63-resource-management-amendment-act-2013.md#DLM5463565) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 330(1)(ca): amended, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 - Section 330(1)(f): amended, on 7 July 1993, by [section 150(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303578) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 330(1A): inserted, on 10 August 2005, by [section 120(1)](../2005/87-resource-management-amendment-act-2005.md#DLM360614) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 330(2A): inserted, on 10 August 2005, by [section 120(2)](../2005/87-resource-management-amendment-act-2005.md#DLM360614) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 330(3A): inserted, on 21 August 2025, by [section 78](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015110) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
 - Section 330(4): inserted, on 20 August 1998, by [section 18](../1994/105-resource-management-amendment-act-1994.md#DLM341419) of the Resource Management Amendment Act 1994 (1994 No 105).
-- Section 330(5): inserted, on 4 September 2013, by [section 56(5)](../2013/63-resource-management-amendment-act-2013.md#DLM5463565) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 330(5): replaced, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 
 </details>
 
@@ -25373,18 +25375,20 @@ see section 330AAA(3): This section is repealed on the close of 1 October 2024.
 
 #### 330A Resource consents for emergency works
 
-(1) Where an activity is undertaken under [section 330](#DLM239003), the person (other than the occupier), authority, network utility operator, or lifeline utility who or which undertook the activity shall advise the appropriate consent authority, within 7 days, that the activity has been undertaken.
+(1) Where an activity is undertaken under [section 330](#DLM239003), the person (other than the occupier), authority, network utility operator, or essential infrastructure provider who or which undertook the activity shall advise the appropriate consent authority, within 7 days, that the activity has been undertaken.
 
-(2) Where such an activity, but for [section 330](#DLM239003), contravenes any of [sections 9](#DLM231918), [12](#DLM231949), [13](#DLM231970), [14](#DLM231974), and [15](#DLM231978) and the adverse effects of the activity continue, then the person (other than the occupier), authority, network utility operator, or lifeline utility who or which undertook the activity shall apply in writing to the appropriate consent authority for any necessary resource consents required in respect of the activity within 30 working days of the notification under subsection (1).
+(2) Where such an activity, but for [section 330](#DLM239003), contravenes any of [sections 9](#DLM231918), [12](#DLM231949), [13](#DLM231970), [14](#DLM231974), and [15](#DLM231978) and the adverse effects of the activity continue, then the person (other than the occupier), authority, network utility operator, or essential infrastructure provider who or which undertook the activity shall apply in writing to the appropriate consent authority for any necessary resource consents required in respect of the activity within 30 working days of the notification under subsection (1).
 
 (3) If the application is made within the time stated in subsection (2), the activity may continue until the application for a resource consent and any appeals have been finally determined.
 
 <details><summary>Amendment history</summary>
 
 - Section 330A: inserted, on 7 July 1993, by [section 151](../1993/65-resource-management-amendment-act-1993.md#DLM303579) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 330A(1): amended, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 - Section 330A(1): amended, on 4 September 2013, by [section 57](../2013/63-resource-management-amendment-act-2013.md#DLM5463567) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 330A(1): amended, on 10 August 2005, by [section 121(1)(a)](../2005/87-resource-management-amendment-act-2005.md#DLM360615) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 330A(1): amended, on 10 August 2005, by [section 121(1)(b)](../2005/87-resource-management-amendment-act-2005.md#DLM360615) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Section 330A(2): amended, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 - Section 330A(2): amended, on 21 August 2025, by [section 79](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015111) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
 - Section 330A(2): amended, on 4 September 2013, by [section 57](../2013/63-resource-management-amendment-act-2013.md#DLM5463567) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 330A(2): amended, on 10 August 2005, by [section 121(2)(a)](../2005/87-resource-management-amendment-act-2005.md#DLM360615) of the Resource Management Amendment Act 2005 (2005 No 87).
@@ -25412,9 +25416,9 @@ see section 330AA(6). This section is repealed on the close of 1 October 2024.
 
 <a id="DLM239014"></a>
 
-#### 330B Emergency works under Civil Defence Emergency Management Act 2002
+#### 330B Emergency works under Emergency Management Act 2026
 
-(1) If any activity is undertaken by any person exercising emergency powers during a state of emergency declared, or transition period notified, under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md), the provisions of [sections 9](#DLM231918), [12](#DLM231949), [13](#DLM231970), [14](#DLM231974), and [15](#DLM231978) do not apply to any activity undertaken by or on behalf of that person to remove the cause of, or mitigate any actual or adverse effect of, the emergency.
+(1) If any activity is undertaken by any person exercising powers under [Part 4](../2026/53-emergency-management-act-2026.md#LMS1022571) of the Emergency Management Act 2026, the provisions of [sections 9](#DLM231918), [12](#DLM231949), [13](#DLM231970), [14](#DLM231974), and [15](#DLM231978) do not apply to any activity undertaken by or on behalf of that person to remove the cause of, or mitigate any actual or adverse effect of, the emergency.
 
 (2) If an activity is undertaken to which subsection (1) applies, the person who authorised the activity must advise the appropriate consent authority, within 7 days, that the activity has been undertaken.
 
@@ -25427,7 +25431,8 @@ see section 330AA(6). This section is repealed on the close of 1 October 2024.
 <details><summary>Amendment history</summary>
 
 - Section 330B: inserted, on 1 December 2002, by [section 117](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002 (2002 No 33).
-- Section 330B(1): amended, at 9.59 pm on 29 November 2016, by [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Section 330B heading: amended, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
+- Section 330B(1): amended, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 - Section 330B(3): amended, on 1 July 2020, by [section 89](../2020/30-resource-management-amendment-act-2020.md#LMS259171) of the Resource Management Amendment Act 2020 (2020 No 30).
 
 </details>
@@ -25511,9 +25516,9 @@ shall be entitled to compensation from the authority in respect of any damage wh
 
 (6) Emergency response regulations—
 
-- (a) may apply only to an area where, under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md), a state of national or local emergency has been declared or notice given of a local or national transition period; and
-- (b) may be made, or continue to apply to that area, after the declaration ceases to have effect or the transition period ends; and
-- (c) expire on the date that is 3 years after the first declaration is made or notice is given, or any earlier date specified in the regulations.
+- (a) may apply only to a location where, under the [Emergency Management Act 2026](../2026/53-emergency-management-act-2026.md#LMS1022326), a state of emergency or transition period has been declared; and
+- (b) may be made, or continue to apply to that location, after the state of emergency or transition period ends; and
+- (c) are revoked on the date that is 3 years after the first state of emergency or transition period is declared, or any earlier date specified in the regulations.
 
 (7) Emergency response regulations may—
 
@@ -25541,6 +25546,9 @@ shall be entitled to compensation from the authority in respect of any damage wh
 <details><summary>Amendment history</summary>
 
 - Section 331AA: inserted, on 21 August 2025, by [section 80](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015114) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
+- Section 331AA(6)(a): replaced, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
+- Section 331AA(6)(b): replaced, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
+- Section 331AA(6)(c): replaced, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 
 </details>
 
@@ -38249,9 +38257,11 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Climate Change Response (Tort Liability) Amendment Act 2026 (2026 No 52): [section 7](../2026/52-climate-change-response-tort-liability-amendment-act-2026.md#LMS1626226)
+Emergency Management Act 2026 (2026 No 53): [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668)
 
-Offshore Renewable Energy Act 2026 (2026 No 39):[sections 199](../2026/39-offshore-renewable-energy-act-2026.md#LMS992388), [200](../2026/39-offshore-renewable-energy-act-2026.md#LMS992392)
+Climate Change Response (Tort Liability) Amendment Act 2026 (2026 No 52): [Part 2](../2026/52-climate-change-response-tort-liability-amendment-act-2026.md#LMS1626227)
+
+Offshore Renewable Energy Act 2026 (2026 No 39): Part 5 [subpart 5](../2026/39-offshore-renewable-energy-act-2026.md#LMS992393)
 
 Environment (Disestablishment of Ministry for the Environment) Amendment Act 2026 (2026 No 22): [section 18](../2026/22-environment-disestablishment-of-ministry-for-the-environment-amendment-act-2026.md#LMS1573413)
 
@@ -38364,8 +38374,6 @@ Taranaki Iwi Claims Settlement Act 2016 (2016 No 95): [section 42](../2016/95-ta
 Te Atiawa Claims Settlement Act 2016 (2016 No 94): [section 42](../2016/94-te-atiawa-claims-settlement-act-2016.md#DLM6460190)
 
 Ngāruahine Claims Settlement Act 2016 (2016 No 93): [section 42](../2016/93-ngaruahine-claims-settlement-act-2016.md#DLM6536907)
-
-Civil Defence Emergency Management Amendment Act 2016 (2016 No 88): [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md)
 
 [Resource Management Amendment Act 2016](../2016/68-resource-management-amendment-act-2016.md#DLM6944900) (2016 No 68)
 
