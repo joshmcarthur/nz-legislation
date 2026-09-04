@@ -10,9 +10,9 @@ gazetted: "2005-08-04"
 
 # Overseas Investment Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/220/en/2026-03-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/220/en/2026-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 March 2026
+**Version as at:** 4 September 2026
 
 Silvia Cartwright, Governor-General
 
@@ -173,7 +173,7 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 
 **Ports and airports**
 
-(2) A business that is involved in ports or airports is a SIB if it is a lifeline utility listed in clauses 2 to 6 of Part A of [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002.
+(2) A business that is involved in ports or airports is a SIB if it is a essential infrastructure provider named or described in [Schedule 3](../../../act/public/2026/53-emergency-management-act-2026.md#LMS1022624) of the Emergency Management Act 2026.
 
 **Electricity**
 
@@ -223,6 +223,7 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 <details><summary>Amendment history</summary>
 
 - Regulation 3C: inserted, on 16 June 2020, by [regulation 4](../2020/110-overseas-investment-amendment-regulations-2020.md#LMS345429) of the Overseas Investment Amendment Regulations 2020 (LI 2020/110).
+- Regulation 3C(2): amended, on 4 September 2026, by [section 235](../../../act/public/2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 - Regulation 3C(5A) heading: inserted, on 29 July 2021, by [regulation 5](../2021/170-overseas-investment-amendment-regulations-2021.md#LMS500825) of the Overseas Investment Amendment Regulations 2021 (LI 2021/170).
 - Regulation 3C(5A): inserted, on 29 July 2021, by [regulation 5](../2021/170-overseas-investment-amendment-regulations-2021.md#LMS500825) of the Overseas Investment Amendment Regulations 2021 (LI 2021/170).
 - Regulation 3C(6)(b): amended, on 23 December 2023, by [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
@@ -5935,6 +5936,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Emergency Management Act 2026 (2026 No 53): [section 235](../../../act/public/2026/53-emergency-management-act-2026.md#LMS1591668)
 
 [Overseas Investment Amendment Regulations 2026](../2026/3-overseas-investment-amendment-regulations-2026.md#LMS1568839) (SL 2026/3)
 
