@@ -9,9 +9,9 @@ assent: "2019-10-28"
 
 # Legislation Act 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/58-legislation-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/58-legislation-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/58-legislation-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/58/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/58-legislation-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/58-legislation-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/58-legislation-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/58/en/2026-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 July 2026
+**Version as at:** 4 September 2026
 
 **Assent:** 28 October 2019
 
@@ -3587,8 +3587,6 @@ A failure to comply with this schedule does not invalidate secondary legislation
 | [Section 322(1)(b)](../2023/10-civil-aviation-act-2023.md#LMS334951) | **Exemption ground**<br>Compliance would prejudice the national security interests of New Zealand. | Exemption applies if exemption ground is met |  |
 | [Section 430](../2023/10-civil-aviation-act-2023.md#LMS402873) (where transport instrument provided for by rule made under [s 52](../2023/10-civil-aviation-act-2023.md#LMS50073), [63](../2023/10-civil-aviation-act-2023.md#LMS50092), [67](../2023/10-civil-aviation-act-2023.md#LMS50086), or [70](../2023/10-civil-aviation-act-2023.md#LMS448137)) | **Exemption ground**<br>Compliance would prejudice the national security interests of New Zealand. | Exemption applies if exemption ground is met |  |
 | [Section 436](../2023/10-civil-aviation-act-2023.md#LMS49995) |  |  | Exemption applies |
-| **Civil Defence Emergency Management Act 2002** |  |  |  |
-| [Section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) |  |  | Exemption applies |
 | **Commerce Act 1986** |  |  |  |
 | [Section 52P](../1986/5-commerce-act-1986.md#DLM1685455) |  |  | Exemption applies |
 | [Section 52W](../1986/5-commerce-act-1986.md#DLM1685463) |  |  | Exemption applies |
@@ -3672,6 +3670,7 @@ A failure to comply with this schedule does not invalidate secondary legislation
 
 - Schedule 3 Civil Aviation Act 1990: repealed, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Schedule 3 Civil Aviation Act 2023: inserted, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
+- Schedule 3 Civil Defence Emergency Management Act 2002: repealed, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 - Schedule 3 Local Government (Water Services Preliminary Arrangements) Act 2024: inserted, on 1 July 2025, by [section 117](../2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS975443) of the Local Government (Water Services Preliminary Arrangements) Act 2024 (2024 No 31).
 - Schedule 3 Members of Parliament (Remuneration and Services) Act 2013: repealed, on 13 November 2025, by [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
 - Schedule 3 Natural and Built Environment Act 2023: repealed, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
@@ -3788,6 +3787,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Emergency Management Act 2026 (2026 No 53): [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668)
 
 Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41): [sections 20](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850106), [56](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850163), [127](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850257), [135](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850266), [202](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850334), [278](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850411), [290](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850452), [310](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850482), [335](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850494), and [388](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850528)
 
