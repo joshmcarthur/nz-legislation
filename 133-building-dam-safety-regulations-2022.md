@@ -10,9 +10,9 @@ gazetted: "2022-05-12"
 
 # Building (Dam Safety) Regulations 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/133-building-dam-safety-regulations-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/133-building-dam-safety-regulations-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/133-building-dam-safety-regulations-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/133/en/2024-05-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/133-building-dam-safety-regulations-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/133-building-dam-safety-regulations-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/133-building-dam-safety-regulations-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/133/en/2026-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 May 2024
+**Version as at:** 4 September 2026
 
 Cindy Kiro, Governor-General
 
@@ -72,7 +72,7 @@ These regulations come into force on 13 May 2024.
 
 **critical or major infrastructure** means any of the following:
 
-- (a) a building or other infrastructure operated or used by a lifeline utility within the meaning of [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002:
+- (a) a building or other infrastructure operated or used by a essential infrastructure provider within the meaning of [section 7(1)](../../../act/public/2026/53-emergency-management-act-2026.md#LMS1527641) of the Emergency Management Act 2026:
 
   **Example**
 
@@ -80,7 +80,7 @@ These regulations come into force on 13 May 2024.
 
   Electricity, water, sewage, gas, telecommunications, and rail infrastructure.
 
-- (b) a hospital building that is likely to be needed in an emergency (within the meaning of [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002) to provide—
+- (b) a hospital building that is likely to be needed in an emergency (within the meaning of [section 5](../../../act/public/2026/53-emergency-management-act-2026.md#LMS1022439) of the Emergency Management Act 2026) to provide—
   - (i) emergency medical services; or
   - (ii) ancillary services that are essential for the provision of emergency medical services:
 - (c) a building that is used to provide emergency response services (for example, policing, fire, ambulance, or rescue services):
@@ -120,6 +120,13 @@ These regulations come into force on 13 May 2024.
 - (b) an issue where the owner or a person acting on their behalf knows, or ought reasonably to know, that the performance requirements of the dam under design loading conditions may not be met (a **potential dam safety deficiency**):
 - (c) an issue where the owner or a person acting on their behalf has already observed adverse performance of the dam or where the owner or that person knows, or ought reasonably to know, that adverse performance of the dam is reasonably likely to occur under design loading conditions (a **confirmed dam safety deficiency**):
 - (d) a procedure or requirement of the dam safety assurance programme has not been complied with.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3(1) **critical or major infrastructure** paragraph (a): amended, on 4 September 2026, by [section 235](../../../act/public/2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
+- Regulation 3(1) **critical or major infrastructure** paragraph (b): amended, on 4 September 2026, by [section 235](../../../act/public/2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
+
+</details>
 
 <a id="LMS489211"></a>
 
@@ -350,8 +357,8 @@ A dam safety assurance programme must contain effective procedures for—
 - (a) maintaining and reviewing an emergency action plan; and
 - (b) consulting the following persons or bodies on the content of the plan (to the extent that those persons or bodies may be affected by a failure of the dam):
   - (i) local authorities (within the meaning of [section 5](../../../act/public/2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002):
-  - (ii) a Civil Defence Emergency Management Group (within the meaning of [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002):
-  - (iii) emergency services (within the meaning of [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002); and
+  - (ii) an Emergency Management Committee (within the meaning of [section 5](../../../act/public/2026/53-emergency-management-act-2026.md#LMS1022439) of the Emergency Management Act 2026):
+  - (iii) emergency services (within the meaning of [section 5](../../../act/public/2026/53-emergency-management-act-2026.md#LMS1022439) of the Emergency Management Act 2026); and
 - (c) providing the persons or bodies referred to in paragraph (b) with a copy of the plan.
 
 (2) The emergency action plan must contain the following:
@@ -366,6 +373,13 @@ A dam safety assurance programme must contain effective procedures for—
 - (h) procedures for maintaining the plan:
 - (i) procedures for training and exercises for those with roles and responsibilities under the plan:
 - (j) dam break inundation maps and tables.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 17(1)(b)(ii): replaced, on 4 September 2026, by [section 235](../../../act/public/2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
+- Regulation 17(1)(b)(iii): replaced, on 4 September 2026, by [section 235](../../../act/public/2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
+
+</details>
 
 <a id="LMS496009"></a>
 
@@ -866,6 +880,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Emergency Management Act 2026 (2026 No 53): [section 235](../../../act/public/2026/53-emergency-management-act-2026.md#LMS1591668)
 
 [Building (Dam Safety) Amendment Regulations 2024](../2024/58-building-dam-safety-amendment-regulations-2024.md#LMS955362) (SL 2024/58)
 
