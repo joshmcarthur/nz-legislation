@@ -9,9 +9,9 @@ assent: "2001-12-19"
 
 # Telecommunications Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/103-telecommunications-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/103-telecommunications-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/103-telecommunications-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/103/en/2025-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/103-telecommunications-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/103-telecommunications-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/103-telecommunications-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/103/en/2026-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2025
+**Version as at:** 4 September 2026
 
 **Assent:** 19 December 2001
 
@@ -12112,7 +12112,7 @@ The Commission may issue guidelines to the telecommunications industry on any ma
 
 - (a) the New Zealand Police:
 - (b) Fire and Emergency New Zealand:
-- (c) the Director of Civil Defence Emergency Management:
+- (c) the Director-General of Emergency Management:
 - (d) every provider of an initial call answering point for the 111 emergency service.
 
 (3) A person is entitled to make submissions to the Commission not later than 30 working days after the date on which public notice of the draft code is given.
@@ -12128,6 +12128,7 @@ The Commission may issue guidelines to the telecommunications industry on any ma
 <details><summary>Amendment history</summary>
 
 - Section 239: inserted, on 13 November 2018, by [section 36](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111648) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+- Section 239(2)(c): amended, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 - Section 239(7): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -15322,6 +15323,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Emergency Management Act 2026 (2026 No 53): [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668)
 
 Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39): [section 57](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991397)
 
