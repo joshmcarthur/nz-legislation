@@ -9,19 +9,25 @@ assent: "2016-11-15"
 
 # Civil Defence Emergency Management Amendment Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/88/en/2016-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/88/en/2026-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 November 2016
+**Version as at:** 4 September 2026
 
 **Assent:** 15 November 2016
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
-This Act is administered by the Ministry of Civil Defence and Emergency Management.
+This Act is administered by the National Emergency Management Agency.
+
+<details><summary>Amendment history</summary>
+
+- Civil Defence Emergency Management Amendment Act 2016: repealed, on 4 September 2026, pursuant to [section 236](../2026/53-emergency-management-act-2026.md#LMS1591670) of the Emergency Management Act 2026 (2026 No 53).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -1044,7 +1050,7 @@ Amend the [Schedule](../../../secondary-legislation/pco-drafted/2015/140-nationa
 
 <a id="DLM6648934"></a>
 
-#### [Heritage New Zealand Pouhere Taonga Act 2014](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005402) (2014 No 26)
+#### Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26)
 
 In [section 5(2)(f)](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005422), after “declared”, insert “, or notice of a national or local transition period being given, under the Civil Defence Emergency Management Act 2002”.
 
@@ -1058,7 +1064,7 @@ In [section 61(1)](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DL
 
 <a id="DLM6648935"></a>
 
-#### [Local Authorities (Members’ Interests) Act 1968](../1968/147-local-authorities-members-interests-act-1968.md#DLM390002) (1968 No 147)
+#### Local Authorities (Members’ Interests) Act 1968 (1968 No 147)
 
 Replace [section 3(3)(d)(vii)](../1968/147-local-authorities-members-interests-act-1968.md#DLM390021) with:
 
@@ -1066,7 +1072,7 @@ Replace [section 3(3)(d)(vii)](../1968/147-local-authorities-members-interests-a
 
 <a id="DLM6648936"></a>
 
-#### [Maritime Security Act 2004](../2004/16-maritime-security-act-2004.md#DLM241098) (2004 No 16)
+#### Maritime Security Act 2004 (2004 No 16)
 
 Replace [section 80(3)(b)](../2004/16-maritime-security-act-2004.md#DLM241887) with:
 
@@ -1074,7 +1080,7 @@ Replace [section 80(3)(b)](../2004/16-maritime-security-act-2004.md#DLM241887) w
 
 <a id="DLM6648937"></a>
 
-#### [Maritime Transport Act 1994](../1994/104-maritime-transport-act-1994.md#DLM334659)(1994 No 104)
+#### Maritime Transport Act 1994 (1994 No 104)
 
 Replace [section 100(5)(d)](../1994/104-maritime-transport-act-1994.md#DLM336258) with:
 
@@ -1090,7 +1096,7 @@ Replace [section 312(1)(b)](../1994/104-maritime-transport-act-1994.md#DLM337697
 
 <a id="DLM6648938"></a>
 
-#### [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808) (1989 No 44)
+#### Public Finance Act 1989 (1989 No 44)
 
 Replace [section 25(1)(a)](../1989/44-public-finance-act-1989.md#DLM161646) with:
 
@@ -1098,7 +1104,7 @@ Replace [section 25(1)(a)](../1989/44-public-finance-act-1989.md#DLM161646) with
 
 <a id="DLM6648939"></a>
 
-#### [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) (1991 No 69)
+#### Resource Management Act 1991 (1991 No 69)
 
 In [section 330B(1)](../1991/69-resource-management-act-1991.md#DLM239014), after “state of emergency declared”, insert “, or transition period notified,”.
 
@@ -1289,20 +1295,24 @@ Revoke [clause 156(5)](../../../secondary-legislation/pco-drafted/2015/140-natio
 
 In [clause 157(2)](../../../secondary-legislation/pco-drafted/2015/140-national-civil-defence-emergency-management-plan-order-2015.md#DLM6486833), after “Group Recovery Manager”, insert “, in addition to performing functions and exercising powers conferred by the Act,”.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Civil Defence Emergency Management Amendment Act 2016 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Civil Defence Emergency Management Amendment Act 2016 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Emergency Management Act 2026 (2026 No 53): [section 236](../2026/53-emergency-management-act-2026.md#LMS1591670)
 
 [Civil Defence Emergency Management Amendment Act 2016 Amendment Act 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/92-civil-defence-emergency-management-amendment-act-2016-amendment-act-2016.md) (2016 No 92)
