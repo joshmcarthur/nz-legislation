@@ -9,9 +9,9 @@ assent: "1990-04-01"
 
 # Defence Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/28-defence-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/28-defence-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/28-defence-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/28/en/2025-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/28-defence-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/28-defence-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/28-defence-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/28/en/2026-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 November 2025
+**Version as at:** 4 September 2026
 
 **Assent:** 1 April 1990
 
@@ -1192,7 +1192,7 @@ No person serving in the Armed Forces who is under 18 years is liable for active
 
 (1) Subject to subsection (2), the terms and conditions of service in the territorial forces shall be such as may be prescribed from time to time.
 
-(2) In time of war or other like emergency or during any state of emergency declared under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md), the Governor-General may, by Proclamation, declare the territorial forces, or any specified part of those forces, to be liable for continuous service, either in New Zealand or elsewhere, during the continuance of the state of war or emergency.
+(2) In time of war or other like emergency or during any state of emergency declared under the [Emergency Management Act 2026](../2026/53-emergency-management-act-2026.md#LMS1022326), the Governor-General may, by Proclamation, declare the territorial forces, or any specified part of those forces, to be liable for continuous service, either in New Zealand or elsewhere, during the continuance of the state of war or emergency.
 
 (3) In the event of an actual or imminent emergency involving the deployment of members of the Armed Forces outside New Zealand, the Governor-General may, by Proclamation, declare the territorial forces, or any specified part of those forces, to be liable for continuous service, either in New Zealand or elsewhere, for such period not exceeding 3 months as may be specified in the Proclamation or until the emergency has sooner passed.
 
@@ -1200,6 +1200,7 @@ No person serving in the Armed Forces who is under 18 years is liable for active
 
 <details><summary>Amendment history</summary>
 
+- Section 39(2): amended, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 - Section 39(2): amended, on 1 December 2002, by [section 117](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002 (2002 No 33).
 
 </details>
@@ -1210,12 +1211,13 @@ No person serving in the Armed Forces who is under 18 years is liable for active
 
 (1) Subject to subsection (2), the terms and conditions of service and training in the reserve forces shall be such as may be prescribed from time to time.
 
-(2) In time of war or other like emergency or during any state of emergency declared under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md), the Governor-General may, by Proclamation, transfer the reserve forces, or any specified part of those forces, to the regular forces or the territorial forces; and on the making of any such Proclamation, the forces so transferred shall be liable for continuous service, either in New Zealand or elsewhere, during the continuance of the state of war or emergency for such period as the Minister may determine.
+(2) In time of war or other like emergency or during any state of emergency declared under the [Emergency Management Act 2026](../2026/53-emergency-management-act-2026.md#LMS1022326), the Governor-General may, by Proclamation, transfer the reserve forces, or any specified part of those forces, to the regular forces or the territorial forces; and on the making of any such Proclamation, the forces so transferred shall be liable for continuous service, either in New Zealand or elsewhere, during the continuance of the state of war or emergency for such period as the Minister may determine.
 
 (3) In the event of an actual or imminent emergency involving the deployment of members of the Armed Forces outside New Zealand, the Governor-General may, by Proclamation, transfer the reserve forces, or any specified part of those forces, to the regular forces or the territorial forces for such period not exceeding 3 months as may be specified in the Proclamation; and on the making of any such Proclamation, the forces so transferred shall be liable for continuous service, either in New Zealand or elsewhere, until the emergency has passed or the period specified in the Proclamation has expired, whichever is the sooner.
 
 <details><summary>Amendment history</summary>
 
+- Section 40(2): amended, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 - Section 40(2): amended, on 1 December 2002, by [section 117](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002 (2002 No 33).
 
 </details>
@@ -1245,7 +1247,7 @@ No person serving in the Armed Forces who is under 18 years is liable for active
 
 - (a) every employee—
   - (i) who is a member of the territorial forces or the reserve forces; and
-  - (ii) who, in time of war or other like emergency or during any state of emergency declared under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md), is, as a consequence of a Proclamation made under [section 39(2)](#DLM206060) or [section 40(2)](#DLM206062) of this Act, called out for continuous service, either in New Zealand or elsewhere; and
+  - (ii) who, in time of war or other like emergency or during any state of emergency declared under the [Emergency Management Act 2026](../2026/53-emergency-management-act-2026.md#LMS1022326), is, as a consequence of a Proclamation made under [section 39(2)](#DLM206060) or [section 40(2)](#DLM206062) of this Act, called out for continuous service, either in New Zealand or elsewhere; and
   - (iii) who was, at the time of the making of the Proclamation, employed by an employer:
 - (b) every employee—
   - (i) who is a member of the territorial forces or the reserve forces; and
@@ -1255,6 +1257,7 @@ No person serving in the Armed Forces who is under 18 years is liable for active
 <details><summary>Amendment history</summary>
 
 - Section 42: substituted, on 1 April 2004, by [section 4(1)](../2004/13-defence-amendment-act-2004.md#DLM241025) of the Defence Amendment Act 2004 (2004 No 13).
+- Section 42(a)(ii): amended, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 
 </details>
 
@@ -2608,7 +2611,7 @@ Except as may be prescribed from time to time, any order, direction, instruction
   - (iii) the payment of any amount by way of bonus or grant appropriate in the circumstances to a member of the Defence Force who devises or develops or creates any intellectual property that is vested in the Crown pursuant to any regulations made under subparagraph (i).
 - (c) providing for the payment of grants to Defence Force bands, organisations, and affiliated bodies:
 - (d) authorising civilian persons or organisations to conduct prescribed activities in defence areas:
-- (e) controlling the packing, marking, handling, carriage, storage, and use in defence areas of hazardous substances as defined in section 2 of the Hazardous Substances and New Organisms Act 1996:
+- (e) controlling the packing, marking, handling, carriage, storage, and use in defence areas of hazardous substances as defined in [section 2](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381228) of the Hazardous Substances and New Organisms Act 1996:
 - (f) providing for the enlistment of forces under [section 11(3)(e), (4)(d), or (5)(d)](#DLM205891), and providing for the terms and conditions of service of those forces:
 - (g) providing for such matters as are specified in [section 46](#DLM206078) or [section 93](#DLM206915):
 - (ga) authorising the officer in charge of any defence area to regulate traffic of all classes, whether vehicular, pedestrian, animal, or otherwise, and prohibit traffic or any class of traffic, either absolutely or conditionally, on any specified road or any specified class of road in the area:
@@ -2842,6 +2845,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Emergency Management Act 2026 (2026 No 53): [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668)
 
 Statutes Amendment Act 2025 (2025 No 74) [Part 14](../2025/74-statutes-amendment-act-2025.md#LMS990676)
 
