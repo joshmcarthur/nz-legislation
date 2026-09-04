@@ -9,9 +9,9 @@ assent: "2004-06-03"
 
 # Corrections Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/50-corrections-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/50-corrections-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/50-corrections-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/50/en/2025-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/50-corrections-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/50-corrections-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/50-corrections-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/50/en/2026-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 September 2025
+**Version as at:** 4 September 2026
 
 **Assent:** 3 June 2004
 
@@ -6260,12 +6260,13 @@ In this section and [sections 179D](#DLM1955940) and [179E](#DLM1955941), unless
 
 **state of emergency affecting a prison or prisoners** means a state of emergency—
 
-- (a) within the meaning of [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002; and
+- (a) within the meaning of [section 5](../2026/53-emergency-management-act-2026.md#LMS1022439) of the Emergency Management Act 2026; and
 - (b) in respect of which the chief executive reasonably believes that the corrections system is no longer able to fulfil its purpose in [section 5(1)(a)](#DLM295298) in relation to the prison or prisoners affected.
 
 <details><summary>Amendment history</summary>
 
 - Section 179C: inserted, on 3 April 2009, by [section 30](../2009/3-corrections-amendment-act-2009.md#DLM1098351) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 179C **state of emergency affecting a prison or prisoners** paragraph (a): amended, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 
 </details>
 
@@ -7153,7 +7154,7 @@ If a prison manager believes on reasonable grounds that an unauthorised electron
 
 (1) This section applies if—
 
-- (a) a state of emergency is in force under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) or there is an emergency (within the meaning of [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of that Act); and
+- (a) a state of emergency is in force under the [Emergency Management Act 2026](../2026/53-emergency-management-act-2026.md#LMS1022326) or there is an emergency (within the meaning of [section 5](../2026/53-emergency-management-act-2026.md#LMS1022439) of that Act); and
 - (b) in the opinion of the Minister the action authorised by this section is necessary for the safe custody and welfare of prisoners because 1 or more prisons are unable to operate as a prison as a result of the state of emergency or emergency as the case may be.
 
 (2) The Minister may direct the owner or person for the time being in control of any land or building, to immediately place that property (**requisitioned property**) under the control and direction of the Minister or a person authorised by the Minister.
@@ -7170,11 +7171,23 @@ If a prison manager believes on reasonable grounds that an unauthorised electron
 
 2002 No 33 [s 90](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 191(1)(a): replaced, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
+
+</details>
+
 <a id="DLM297109"></a>
 
-#### 192 Direction not to be inconsistent with applicable civil defence emergency management plan
+#### 192 Direction not to be inconsistent with applicable emergency management plan
 
-No direction may be given under [section 191](#DLM297107) that is inconsistent with the provisions of any applicable civil defence emergency management plan (within the meaning of [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002) that is in force at the time the direction is given.
+No direction may be given under [section 191](#DLM297107) that is inconsistent with the provisions of any applicable emergency management plan (within the meaning of [section 5](../2026/53-emergency-management-act-2026.md#LMS1022439) of the Emergency Management Act 2026) that is in force at the time the direction is given.
+
+<details><summary>Amendment history</summary>
+
+- Section 192: replaced, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
+
+</details>
 
 <a id="DLM297110"></a>
 
@@ -8930,6 +8943,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Emergency Management Act 2026 (2026 No 53): [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668)
 
 Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34): [section 25](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002891)
 
