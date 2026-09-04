@@ -9,9 +9,9 @@ assent: "2012-02-20"
 
 # National Animal Identification and Tracing Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/2-national-animal-identification-and-tracing-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/2-national-animal-identification-and-tracing-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/2-national-animal-identification-and-tracing-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/2/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/2-national-animal-identification-and-tracing-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/2-national-animal-identification-and-tracing-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/2-national-animal-identification-and-tracing-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/2/en/2026-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 July 2026
+**Version as at:** 4 September 2026
 
 **Assent:** 20 February 2012
 
@@ -1197,12 +1197,12 @@ Every PICA must ensure that information that must be provided to the NAIT organi
 
 #### 34 When reporting time frames may be extended
 
-(1) Despite [section 33(c)](#DLM3430355), the NAIT organisation may, after consulting the Ministry and, if applicable, the relevant agency, give notice of alternative time limits to those prescribed by regulations made under this Act for the provision of information by any PICA.
+(1) Despite [section 33(c)](#DLM3430355), the NAIT organisation may, after consulting the Ministry and, if applicable, the relevant decision-maker, give notice of alternative time limits to those prescribed by regulations made under this Act for the provision of information by any PICA.
 
 (2) Notice under subsection (1)—
 
 - (a) may only be given in the following circumstances:
-  - (i) if a state of national or local emergency is declared under [Part 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002; or
+  - (i) if a state of national or local emergency is declared under [Part 4](../2026/53-emergency-management-act-2026.md#LMS1022571) of the Emergency Management Act 2026; or
   - (ii) if the NAIT organisation is satisfied on reasonable grounds that non-compliance with the time limits prescribed by regulations made under this Act is justified; and
 - (b) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
 - (c) may be given anywhere else that the NAIT organisation considers appropriate, including on (but not limited to) an Internet site maintained by or on behalf of the NAIT organisation.
@@ -1213,7 +1213,7 @@ Every PICA must ensure that information that must be provided to the NAIT organi
 
 (5) The alternative time limits notified by the NAIT organisation under subsection (1) are enforceable by the NAIT organisation as if the time limits were prescribed by regulations made under this Act.
 
-(6) In subsection (1), **relevant agency** means the agency that makes the declaration under [Part 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002.
+(6) In subsection (1), **relevant decision-maker** means the decision-maker that makes the declaration under [Part 4](../2026/53-emergency-management-act-2026.md#LMS1022571) of the Emergency Management Act 2026.
 
 **Example**
 
@@ -1227,8 +1227,11 @@ Every PICA must ensure that information that must be provided to the NAIT organi
 
 <details><summary>Amendment history</summary>
 
+- Section 34(1): amended, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
+- Section 34(2)(a)(i): amended, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 - Section 34(2)(b): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 34(2)(c): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 34(6): amended, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 
 </details>
 
@@ -1333,7 +1336,7 @@ In this Part,—
 
 **emergency services** means—
 
-- (a) the services described in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002; and
+- (a) emergency services within the meaning of [section 5](../2026/53-emergency-management-act-2026.md#LMS1022439) of the Emergency Management Act 2026; and
 - (b) animal control services of local authorities or other similar services relating to animal control
 
 **location history** means information about the locations in which the animal was registered and the dates during which the animal resided in each location.
@@ -1345,6 +1348,7 @@ In this Part,—
 - Section 40(1)(i): amended, on 14 December 2019, by [section 16(3)](../2019/74-national-animal-identification-and-tracing-amendment-act-2019.md#LMS231003) of the National Animal Identification and Tracing Amendment Act 2019 (2019 No 74).
 - Section 40(1)(j): inserted, on 14 December 2019, by [section 16(4)](../2019/74-national-animal-identification-and-tracing-amendment-act-2019.md#LMS231003) of the National Animal Identification and Tracing Amendment Act 2019 (2019 No 74).
 - Section 40(2): inserted, on 14 December 2019, by [section 16(5)](../2019/74-national-animal-identification-and-tracing-amendment-act-2019.md#LMS231003) of the National Animal Identification and Tracing Amendment Act 2019 (2019 No 74).
+- Section 40(2) **emergency services** paragraph (a): replaced, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 
 </details>
 
@@ -3474,6 +3478,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Emergency Management Act 2026 (2026 No 53): [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668)
 
 Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41): [Part 16](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850489)
 
