@@ -9,9 +9,9 @@ assent: "2014-05-19"
 
 # Heritage New Zealand Pouhere Taonga Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/26/en/2024-12-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/26/en/2026-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 December 2024
+**Version as at:** 4 September 2026
 
 **Assent:** 19 May 2014
 
@@ -75,7 +75,7 @@ All persons performing functions and exercising powers under this Act must recog
 - (c) continues the Māori Heritage Council; and
 - (d) continues to provide for heritage covenants; and
 - (e) continues to prohibit the modification or destruction of an archaeological site unless an authority for the modification or destruction is obtained from Heritage New Zealand Pouhere Taonga under this Act; and
-- (f) provides for an appropriate response about heritage matters in the event of a national or local emergency being declared, or notice of a national or local transition period being given, under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md); and
+- (f) provides for an appropriate response about heritage matters in the event of a state of national or local emergency or a national or local transition period being declared, under the [Emergency Management Act 2026](../2026/53-emergency-management-act-2026.md#LMS1022326); and
 - (g) continues the system for a list (formerly the Register), to be known as the New Zealand Heritage List/Rārangi Kōrero, comprising historic places, historic areas, wāhi tapu, and wāhi tapu areas, and also to include wāhi tūpuna, as a means for recognising heritage values; and
 - (h) provides for the establishment and maintenance of a list to be known as the National Historic Landmarks/Ngā Manawhenua o Aotearoa me ōna Kōrero Tūturu; and
 - (i) includes sanctions for breaches of this Act; and
@@ -83,7 +83,7 @@ All persons performing functions and exercising powers under this Act must recog
 
 <details><summary>Amendment history</summary>
 
-- Section 5(2)(f): amended, at 9.59 pm on 29 November 2016, by [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Section 5(2)(f): amended, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 
 </details>
 
@@ -353,7 +353,7 @@ This Act binds the Crown.
 - (d) to foster public interest and involvement in historic places and historic areas and in identifying, recording, investigating, assessing, protecting, and conserving them, maintaining the New Zealand Heritage List/Rārangi Kōrero, and entering such places on that list:
 - (e) to issue authorities in accordance with this Act:
 - (f) to manage, administer, and control historic places, buildings, and other property owned or controlled by Heritage New Zealand Pouhere Taonga or vested in it to ensure their protection, preservation, and conservation:
-- (g) in the event of a national or local emergency or a national or local transition period (under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md)), to provide advice on heritage matters:
+- (g) in the event of a state of national or local emergency or a national or local transition period (under the [Emergency Management Act 2026](../2026/53-emergency-management-act-2026.md#LMS1022326)), to provide advice on heritage matters:
 - (h) to establish and maintain a list of places of outstanding national heritage value, to be called the National Historic Landmarks/Ngā Manawhenua o Aotearoa me ōna Kōrero Tūturu:
 - (i) to act as a heritage protection authority under [Part 8](../1991/69-resource-management-act-1991.md#DLM236204) of the Resource Management Act 1991 for the purposes of protecting—
   - (i) the whole or part of a historic place, historic area, wāhi tūpuna, wāhi tapu, or wāhi tapu area; and
@@ -367,7 +367,7 @@ This Act binds the Crown.
 
 <details><summary>Amendment history</summary>
 
-- Section 13(1)(g): amended, at 9.59 pm on 29 November 2016, by [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Section 13(1)(g): amended, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 - Section 13(1)(i): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
@@ -1035,7 +1035,7 @@ The following applications may be made by any person to Heritage New Zealand Pou
 (1) Before determining an application under [section 48](#DLM4005568), Heritage New Zealand Pouhere Taonga must take the following steps, to the extent that they are relevant to the application being considered:
 
 - (a) unless the Board has delegated to the Council under [section 22](#DLM4005523) the power to make determinations in relation to sites of interest to Māori, it must refer to the Council any application that relates to a site of interest to Māori for recommendations that the Council thinks appropriate; and
-- (b) in the case of an application that relates to a customary marine title area in respect of which a planning document has been lodged with Heritage New Zealand Pouhere Taonga under [section 86(1)(b)](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213414) of the Marine and Coastal Area (Takutai Moana) Act 2011, it must comply with section 89(a) of that Act.
+- (b) in the case of an application that relates to a customary marine title area in respect of which a planning document has been lodged with Heritage New Zealand Pouhere Taonga under [section 86(1)(b)](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213414) of the Marine and Coastal Area (Takutai Moana) Act 2011, it must comply with [section 89(a)](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213418) of that Act.
 
 (2) In making a determination, Heritage New Zealand Pouhere Taonga must have regard to the matters set out in [section 59(1)(a)](#DLM4005584) (the matters to which the Environment Court must have regard when determining an appeal).
 
@@ -1316,14 +1316,15 @@ The following applications may be made by any person to Heritage New Zealand Pou
 
 #### 60 Purpose and application of subpart
 
-(1) This subpart provides a process for obtaining an emergency authority to undertake an activity that will or may modify or destroy an archaeological site or sites located in an area or a district over which a state of emergency is declared, or a transition period is notified, under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md).
+(1) This subpart provides a process for obtaining an emergency authority to undertake an activity that will or may modify or destroy an archaeological site or sites located in an area or a district over which a state of emergency is declared, or a transition period is notified, under the [Emergency Management Act 2026](../2026/53-emergency-management-act-2026.md#LMS1022326).
 
-(2) Unless otherwise expressly provided for, this subpart applies instead of [subpart 2](#DLM4005557) if an emergency authority is sought and granted within 12 months after the state of emergency is terminated under [section 72](#DLM5034923), or the transition period is terminated under [section 94E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md), of the Civil Defence Emergency Management Act 2002, or such further time as is reasonably necessary in the circumstances.
+(2) Unless otherwise expressly provided for, this subpart applies instead of [subpart 2](#DLM4005557) if an emergency authority is sought and granted within 12 months, or any further time as is reasonably necessary, after the state of emergency or transition period ends or is terminated under [Part 4](../2026/53-emergency-management-act-2026.md#LMS1022571) of the Emergency Management Act 2026.
 
 <details><summary>Amendment history</summary>
 
+- Section 60(1): amended, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 - Section 60(1): amended, at 9.59 pm on 29 November 2016, by [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
-- Section 60(2): amended, at 9.59 pm on 29 November 2016, by [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Section 60(2): replaced, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 
 </details>
 
@@ -1331,7 +1332,7 @@ The following applications may be made by any person to Heritage New Zealand Pou
 
 #### 61 Application for emergency authority
 
-(1) Any person may apply to Heritage New Zealand Pouhere Taonga for an emergency authority to undertake an activity that will or may modify or destroy an archaeological site or sites if, after a state of emergency has been declared or a transition period has been notified, it appears that it may be necessary to undertake an activity that will or may modify or destroy a site or sites.
+(1) Any person may apply to Heritage New Zealand Pouhere Taonga for an emergency authority to undertake an activity that will or may modify or destroy an archaeological site or sites if, after a state of emergency or a transition period has been declared, it appears that it may be necessary to undertake an activity that will or may modify or destroy a site or sites.
 
 (2) An application for an emergency authority must—
 
@@ -1346,6 +1347,7 @@ The following applications may be made by any person to Heritage New Zealand Pou
 
 <details><summary>Amendment history</summary>
 
+- Section 61(1): amended, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 - Section 61(1): amended, at 9.59 pm on 29 November 2016, by [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
 
 </details>
@@ -3804,6 +3806,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Emergency Management Act 2026 (2026 No 53): [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668)
 
 Fast-track Approvals Act 2024 (2024 No 56): [section 121](../2024/56-fast-track-approvals-act-2024.md#LMS943311)
 
