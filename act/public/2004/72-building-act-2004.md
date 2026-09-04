@@ -9,9 +9,9 @@ assent: "2004-08-24"
 
 # Building Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/72-building-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/72-building-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/72-building-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/72/en/2026-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/72-building-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/72-building-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/72-building-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/72/en/2026-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 June 2026
+**Version as at:** 4 September 2026
 
 **Assent:** 24 August 2004
 
@@ -1409,7 +1409,7 @@ A building consent authority is responsible for—
 - (l) for requirements that must be met when the use or intended life of a building changes:
 - (m) for access and facilities for persons with disabilities to and within buildings:
 - (n) for territorial authorities to perform functions relating to dangerous, earthquake-prone, or insanitary buildings:
-- (na) for territorial authorities and for persons performing functions under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) to perform functions relating to managing buildings located in areas designated under [subpart 6B](#LMS297730):
+- (na) for territorial authorities and for persons performing functions under the [Emergency Management Act 2026](../2026/53-emergency-management-act-2026.md#LMS1022326) to perform functions relating to managing buildings located in areas designated under [subpart 6B](#LMS297730):
 - (o) for regional authorities to perform functions relating to dams:
 - (p) for matters relating to residential pool safety.
 
@@ -1421,6 +1421,7 @@ A building consent authority is responsible for—
 - Section 15(1)(ba): inserted, on 1 February 2010, by [section 7(1)](../2009/25-building-amendment-act-2009.md#DLM1524725) of the Building Amendment Act 2009 (2009 No 25).
 - Section 15(1)(c): replaced, on 1 February 2010, by [section 7(2)](../2009/25-building-amendment-act-2009.md#DLM1524725) of the Building Amendment Act 2009 (2009 No 25).
 - Section 15(1)(na): inserted, on 17 December 2019, by [section 8](../2019/27-building-amendment-act-2019.md#LMS73643) of the Building Amendment Act 2019 (2019 No 27).
+- Section 15(1)(na): amended, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 - Section 15(1)(p): inserted, on 7 September 2022, by [section 12(2)](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS307757) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
 
 </details>
@@ -5397,7 +5398,7 @@ If a territorial authority determines that a building meets between 0% and 10% o
 
 (1) In this subpart, **priority building** means any of the following that are located in an area of medium or high seismic risk:
 
-- (a) a hospital building that is likely to be needed in an emergency (within the meaning of the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md)) to provide—
+- (a) a hospital building that is likely to be needed in an emergency (within the meaning of [section 6(1)(a) and (b)](../2026/53-emergency-management-act-2026.md#LMS1526712) of the Emergency Management Act 2026) to provide—
   - (i) emergency medical services; or
   - (ii) ancillary services that are essential for the provision of emergency medical services:
 - (b) a building that is likely to be needed in an emergency for use as an emergency shelter or emergency centre:
@@ -5414,8 +5415,8 @@ If a territorial authority determines that a building meets between 0% and 10% o
 
 (2) For the purposes of subsection (1)(a) and (b), the likelihood of a building being needed in an emergency for a particular purpose must be assessed having regard to—
 
-- (a) any national civil defence emergency management plan made under [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002; and
-- (b) the civil defence emergency management group plan approved under [section 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002 that covers the district in which the building is situated.
+- (a) any national emergency management plan made under [section 89](../2026/53-emergency-management-act-2026.md#LMS1022489) of the Emergency Management Act 2026; and
+- (b) the regional emergency management plan prepared and approved under [section 97](../2026/53-emergency-management-act-2026.md#LMS1022498) of the Emergency Management Act 2026 that covers the district in which the building is situated.
 
 (3) If only part of a building meets the criteria set out in subsection (1), only that part of the building is a priority building.
 
@@ -5427,7 +5428,10 @@ If a territorial authority determines that a building meets between 0% and 10% o
 <details><summary>Amendment history</summary>
 
 - Section 133AE: inserted, on 1 July 2017, by [section 24](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616125) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
+- Section 133AE(1)(a): amended, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 - Section 133AE(1)(d): replaced, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Section 133AE(2)(a): replaced, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
+- Section 133AE(2)(b): replaced, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 - Section 133AE(4)(b): amended, on 26 November 2024, by [section 14](../2024/49-building-earthquake-prone-building-deadlines-and-other-matters-amendment-act.md#LMS982096) of the Building (Earthquake-prone Building Deadlines and Other Matters) Amendment Act 2024 (2024 No 49).
 
 </details>
@@ -6193,22 +6197,22 @@ Repealed by subsection (3)
 
 (1) In this subpart, unless the context otherwise requires,—
 
-**CDEM Act** means the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md)
-
 **critical infrastructure** means—
 
 - (a) a priority building; or
-- (b) a building or other infrastructure operated or used by a lifeline utility
+- (b) a building or other infrastructure operated or used by an essential infrastructure provider
 
 **defence area** has the same meaning as in [section 2(1)](../1990/28-defence-act-1990.md#DLM204978) of the Defence Act 1990
 
 **designated area** means an area designated under [section 133BC](#LMS297695)
 
-**emergency** means a situation of a kind described in paragraphs (a) and (b) of the definition of emergency in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the CDEM Act
+**EM Act** means the [Emergency Management Act 2026](../2026/53-emergency-management-act-2026.md#LMS1022326)
+
+**emergency** means a situation of a kind described in paragraphs (a) and (b) of the definition of emergency in [section 6(1)](../2026/53-emergency-management-act-2026.md#LMS1526712) of the EM Act
+
+**essential infrastructure provider** has the same meaning as in [section 5](../2026/53-emergency-management-act-2026.md#LMS1022439) of the EM Act
 
 **intelligence and security agency** has the same meaning as in [section 4](../2017/10-intelligence-and-security-act-2017.md#DLM6920830) of the Intelligence and Security Act 2017
-
-**lifeline utility** has the same meaning as in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002
 
 **multi-unit residential building** means a residential building that—
 
@@ -6226,11 +6230,11 @@ Repealed by subsection (3)
 
 **priority building** means a building of a kind described in paragraph (a), (b), (c), or (f) of the definition of priority building in [section 133AE(1)](#DLM7340930) that is located in a designated area
 
-**relevant CDEM decision-maker**, in relation to an area that is a designated area or is proposed to be a designated area,—
+**relevant EM decision-maker**, in relation to an area that is a designated area or is proposed to be a designated area,—
 
 - (a) means—
-  - (i) the Minister responsible for administration of the CDEM Act; or
-  - (ii) a person who is appointed or otherwise authorised under [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of that Act to declare a state of local emergency or give notice of a local transition period (as the case may be) for the area; and
+  - (i) the Minister responsible for administration of the EM Act; or
+  - (ii) a person who is appointed or otherwise authorised under [section 53](../2026/53-emergency-management-act-2026.md#LMS1022466) or [54](../2026/53-emergency-management-act-2026.md#LMS1033370) of that Act to declare a state of local emergency or local transition period (as the case may be) for the area; and
 - (b) in [sections 133BG](#LMS297700) and [133BH](#LMS297701), also includes a person who, at the relevant time, is the successor in office of a person referred to in paragraph (a)(ii)
 
 **residential building** means a building that is used only or mainly for residential purposes
@@ -6259,9 +6263,9 @@ Repealed by subsection (3)
 
 **simple-unit residential building** means a residential building other than a multi-unit residential building
 
-**state of emergency** has the same meaning as in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the CDEM Act
+**state of emergency** has the same meaning as in [section 5](../2026/53-emergency-management-act-2026.md#LMS1022439) of the EM Act 2026
 
-**transition period** has the same meaning as in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the CDEM Act
+**transition period** has the same meaning as in [section 5](../2026/53-emergency-management-act-2026.md#LMS1022439) of the EM Act 2026
 
 **works**, in relation to a building, includes—
 
@@ -6282,6 +6286,16 @@ Repealed by subsection (3)
 <details><summary>Amendment history</summary>
 
 - Section 133BB: inserted, on 17 December 2019, by [section 12](../2019/27-building-amendment-act-2019.md#LMS73728) of the Building Amendment Act 2019 (2019 No 27).
+- Section 133BB(1) **CDEM Act**: repealed, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
+- Section 133BB(1) **critical infrastructure** paragraph (b): amended, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
+- Section 133BB(1) **EM Act**: inserted, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
+- Section 133BB(1) **emergency**: amended, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
+- Section 133BB(1) **essential infrastructure provider**: inserted, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
+- Section 133BB(1) **lifeline utility**: repealed, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
+- Section 133BB(1) **relevant CDEM decision-maker**: repealed, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
+- Section 133BB(1) **relevant EM decision-maker**: inserted, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
+- Section 133BB(1) **state of emergency**: amended, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
+- Section 133BB(1) **transition period**: amended, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 
 </details>
 
@@ -6297,7 +6311,7 @@ Repealed by subsection (3)
 
 #### 133BC Designation of areas to which this subpart applies
 
-(1) If a state of emergency or a transition period is in force for an area under the CDEM Act, a relevant CDEM decision-maker may designate the whole or a part of that area for the purposes of this subpart.
+(1) If a state of emergency or a transition period is in force for an area under the EM Act, a relevant EM decision-maker may designate the whole or a part of that area for the purposes of this subpart.
 
 (2) If an emergency arises and there is no state of emergency or transition period in force,—
 
@@ -6309,6 +6323,7 @@ Repealed by subsection (3)
 <details><summary>Amendment history</summary>
 
 - Section 133BC: inserted, on 17 December 2019, by [section 12](../2019/27-building-amendment-act-2019.md#LMS73728) of the Building Amendment Act 2019 (2019 No 27).
+- Section 133BC(1): amended, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 
 </details>
 
@@ -6401,18 +6416,20 @@ Repealed by subsection (3)
 
 (2) The persons are,—
 
-- (a) for a designation made under [section 133BC(1)](#LMS297695), while the state of emergency or transition period is in force, the relevant CDEM decision-maker who made the designation:
+- (a) for a designation made under [section 133BC(1)](#LMS297695), while the state of emergency or transition period is in force, the relevant EM decision-maker who made the designation:
 - (b) for a designation made under [section 133BC(1)](#LMS297695), after the state of emergency or transition period ends, the territorial authority that is performing functions or duties or exercising powers under this subpart in relation to the designated area:
 - (c) for a designation made under [section 133BC(2)(a)](#LMS297695), the territorial authority that is performing functions and duties and exercising powers under this subpart in relation to the designated area:
 - (d) for a designation made under [section 133BC(2)(b)](#LMS297695), the Minister.
 
 (3) A person who reviews a designation must notify the outcome of the review in accordance with [section 133BE](#LMS297698) (and that section applies to the notification as if a reference in that section to a designation were a reference to the outcome of the review).
 
-(4) Notification under subsection (3) must include details of any exercise of a power under the CDEM Act in accordance with [section 133BL(2)](#LMS297710).
+(4) Notification under subsection (3) must include details of any exercise of a power under the EM Act in accordance with [section 133BL(2)](#LMS297710).
 
 <details><summary>Amendment history</summary>
 
 - Section 133BG: inserted, on 17 December 2019, by [section 12](../2019/27-building-amendment-act-2019.md#LMS73728) of the Building Amendment Act 2019 (2019 No 27).
+- Section 133BG(2)(a): amended, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
+- Section 133BG(4): amended, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 
 </details>
 
@@ -6423,8 +6440,8 @@ Repealed by subsection (3)
 (1) Before a designation ends under this subpart, its duration may be extended as follows:
 
 - (a) a designation made under [section 133BC(1)](#LMS297695) while the state of emergency or transition period is in force may be extended by—
-  - (i) the relevant CDEM decision-maker who made the designation; or
-  - (ii) another relevant CDEM decision-maker; or
+  - (i) the relevant EM decision-maker who made the designation; or
+  - (ii) another relevant EM decision-maker; or
   - (iii) the Minister, on the Minister’s own initiative:
 - (b) a designation made under [section 133BC(1)](#LMS297695) after the state of emergency or transition period ends may, with the Minister’s approval, be extended by the territorial authority that is performing functions or duties or exercising powers under this subpart in relation to the designated area:
 - (c) a designation made under [section 133BC(2)(a)](#LMS297695) may, if no state of emergency was declared and no transition period was notified after the designation was made, be extended by—
@@ -6432,13 +6449,13 @@ Repealed by subsection (3)
   - (ii) with the Minister’s approval, the territorial authority that is performing functions or duties or exercising powers under this subpart in relation to the designated area:
 - (d) a designation made under [section 133BC(2)(a)](#LMS297695) may, if a state of emergency was declared or a transition period was notified after the designation was made, be extended by—
   - (i) the Minister; or
-  - (ii) the relevant CDEM decision-maker who declared the state of emergency or notified the transition period (as the case may be); or
-  - (iii) another relevant CDEM decision-maker:
+  - (ii) the relevant EM decision-maker who declared the state of emergency or notified the transition period (as the case may be); or
+  - (iii) another relevant EM decision-maker:
 - (e) a designation made under [section 133BC(2)(b)](#LMS297695) may, if no state of emergency was declared and no transition period was notified after the designation was made, be extended by the Minister:
 - (f) a designation made under [section 133BC(2)(b)](#LMS297695) may, if a state of emergency was declared or a transition period was notified after the designation was made, be extended by—
   - (i) the Minister; or
-  - (ii) the relevant CDEM decision-maker who declared the state of emergency or notified the transition period (as the case may be); or
-  - (iii) another relevant CDEM decision-maker.
+  - (ii) the relevant EM decision-maker who declared the state of emergency or notified the transition period (as the case may be); or
+  - (iii) another relevant EM decision-maker.
 
 (2) An extension of a designation—
 
@@ -6454,6 +6471,12 @@ Repealed by subsection (3)
 <details><summary>Amendment history</summary>
 
 - Section 133BH: inserted, on 17 December 2019, by [section 12](../2019/27-building-amendment-act-2019.md#LMS73728) of the Building Amendment Act 2019 (2019 No 27).
+- Section 133BH(1)(a)(i): amended, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
+- Section 133BH(1)(a)(ii): amended, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
+- Section 133BH(1)(d)(ii): amended, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
+- Section 133BH(1)(d)(iii): amended, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
+- Section 133BH(1)(f)(ii): amended, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
+- Section 133BH(1)(f)(iii): amended, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 
 </details>
 
@@ -6519,81 +6542,86 @@ Repealed by subsection (3)
 
 <a id="LMS297709"></a>
 
-#### 133BK CDEM Act officers as responsible persons
+#### 133BK EM Act officers as responsible persons
 
 (1) This section sets out who may exercise powers under [sections 133BQ to 133BX](#LMS297716) and [133BZA](#LMS297729) for the purposes of [section 133BJ(3)](#LMS297704).
 
 (2) The powers may be exercised as follows:
 
 - (a) the power under [section 133BQ](#LMS297716) (post-event assessments) may be exercised,—
-  - (i) during a state of emergency, by a Controller (or a person acting under the Controller’s authority):
-  - (ii) during a transition period, by a Recovery Manager (or a person acting under the Recovery Manager’s authority):
+  - (i) during a state of emergency, by the National Controller, a Regional Controller, or a District Controller (or a person acting under the Controller’s authority):
+  - (ii) during a transition period, by the National Recovery Manager, a Regional Recovery Manager, or a District Recovery Manager (or a person acting under the Recovery Manager’s authority):
 - (b) the power under [section 133BR](#LMS297717) (evacuation) may be exercised,—
-  - (i) during a state of emergency, by a Controller or a constable (or a person acting under that person’s authority):
-  - (ii) during a transition period, by a Recovery Manager or a constable (or a person acting under that person’s authority):
-- (c) the power under [section 133BS](#LMS297718) (measures to keep people at safe distance and protect building) or [section 133BT](#LMS297719) (notices and signs on buildings) may be exercised,—
-  - (i) during a state of emergency, by a Controller (or a person acting under the Controller’s authority):
-  - (ii) during a transition period, by a Recovery Manager (or a person acting under the Recovery Manager’s authority):
-- (d) the power under [section 133BU](#LMS297720) (owner directed to give information) or [section 133BZA(3)(a)](#LMS297729) (bring forward due date for provision of assessment or information) may be exercised,—
-  - (i) during a state of emergency, by the Director or CDEM Group (or a person acting under the authority of the Director or Group):
-  - (ii) during a transition period, by the Director or CDEM Group (or a person acting under the authority of the Director or Group):
-- (e) the power under [section 133BV](#LMS297722) (urgent works to remove or reduce risks), [section 133BW](#LMS297723) (works to remove or reduce other risks), [section 133BX](#LMS297724) (works for long-term use or occupation of building), or [section 133BZA(3)(b)](#LMS297729) (bring forward deadline for completing seismic work) may be exercised,—
-  - (i) during a state of emergency, by the CDEM Group (or a person acting under the Group’s authority):
-  - (ii) during a transition period, by a Recovery Manager (or a person acting under the Recovery Manager’s authority).
+  - (i) during a state of emergency, by the National Controller, a Regional Controller, a District Controller, or a constable (or a person acting under that person’s authority):
+  - (ii) during a transition period, by the National Recovery Manager, a Regional Recovery Manager, a District Recovery Manager, or a constable (or a person acting under that person’s authority):
+- (c) the power under [section 133BS](#LMS297718) (measures to keep people at safe distance and protect building) or [133BT](#LMS297719) (notices and signs on buildings) may be exercised,—
+  - (i) during a state of emergency, by the National Controller, a Regional Controller, or a District Controller (or a person acting under the Controller’s authority):
+  - (ii) during a transition period, by the National Recovery Manager, a Regional Recovery Manager, or a District Recovery Manager (or a person acting under the Recovery Manager’s authority):
+- (d) the power under [section 133BU](#LMS297720) (owner directed to give information) or [133BZA(3)(a)](#LMS297729) (bring forward due date for provision of assessment or information) may be exercised,—
+  - (i) during a state of emergency, by the Director-General or an Emergency Management Committee (or a person acting under the authority of the Director-General or Committee):
+  - (ii) during a transition period, by the Director-General or an Emergency Management Committee (or a person acting under the authority of the Director-General or Committee):
+- (e) the power under [section 133BV](#LMS297722) (urgent works to remove or reduce risks), [133BW](#LMS297723) (works to remove or reduce other risks), [133BX](#LMS297724) (works for long-term use or occupation of building), or [133BZA(3)(b)](#LMS297729) (bring forward deadline for completing seismic work) may be exercised,—
+  - (i) during a state of emergency, by a Regional Controller or District Controller (or a person acting under the authority of a Regional Controller or District Controller):
+  - (ii) during a transition period, by the National Recovery Manager, a Regional Recovery Manager, or a District Recovery Manager (or a person acting under the Recovery Manager’s authority).
 
 (3) For the purposes of subsection (2),—
 
-- (a) a responsible person who is a Group Controller must comply with [section 28(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the CDEM Act:
-- (b) a responsible person who is a Local Controller must comply with [section 27(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the CDEM Act:
-- (c) a responsible person who is a Group Recovery Manager must comply with [section 30A(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the CDEM Act:
-- (d) a responsible person who is a Local Recovery Manager must comply with [section 30(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the CDEM Act.
+- (a) a responsible person who is a Regional Controller must comply with [section 64](../2026/53-emergency-management-act-2026.md#LMS1538418) of the EM Act:
+- (b) a responsible person who is a District Controller must comply with [sections 62(5)](../2026/53-emergency-management-act-2026.md#LMS1531691) and [64](../2026/53-emergency-management-act-2026.md#LMS1538418) of that Act:
+- (c) a responsible person who is a Regional Recovery Manager must comply with [section 73](../2026/53-emergency-management-act-2026.md#LMS1538544) of the EM Act:
+- (d) a responsible person who is a District Recovery Manager must comply with [sections 71(5)](../2026/53-emergency-management-act-2026.md#LMS1531734) and [73](../2026/53-emergency-management-act-2026.md#LMS1538544) of that Act.
 
-(4) In this section,—
-
-**CDEM Group** means a Civil Defence and Emergency Management Group within the meaning of the CDEM Act
-
-**Controller, Director, Group Controller, Group Recovery Manager, Local Controller, Local Recovery Manager, and Recovery Manager** have the same meanings as in the CDEM Act.
+(4) In this section, **Director-General**, **District Controller**, **District Recovery Manager**, **Emergency Management Committee**, **National Controller**, **National Recovery Manager**, **Regional Controller**, and **Regional Recovery Manager** have the meanings given to them in [section 5](../2026/53-emergency-management-act-2026.md#LMS1022439) of the EM Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 133BK: inserted, on 17 December 2019, by [section 12](../2019/27-building-amendment-act-2019.md#LMS73728) of the Building Amendment Act 2019 (2019 No 27).
+- Section 133BK: replaced, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 
 </details>
 
 <a id="LMS297710"></a>
 
-#### 133BL Powers under this subpart take precedence over CDEM Act powers
+#### 133BL Powers under this subpart take precedence over EM Act powers
 
-(1) A responsible person who is described in [section 133BK(2)](#LMS297709) must not exercise powers under the CDEM Act for the purpose of managing buildings in the designated area.
+(1) A responsible person who is described in [section 133BK(2)](#LMS297709) must not exercise powers under the EM Act for the purpose of managing buildings in the designated area.
 
-(2) Subsection (1) does not apply if the responsible person believes that it is necessary or desirable to exercise a power under the CDEM Act to remove or reduce risks posed by the building that cannot be removed or reduced by exercising a power under any of [sections 133BQ to 133BX](#LMS297716) and [133BZA](#LMS297729).
+(2) Subsection (1) does not apply if the responsible person believes that it is necessary or desirable to exercise a power under the EM Act to remove or reduce risks posed by the building that cannot be removed or reduced by exercising a power under any of [sections 133BQ to 133BX](#LMS297716) and [133BZA](#LMS297729).
 
 <details><summary>Amendment history</summary>
 
 - Section 133BL: inserted, on 17 December 2019, by [section 12](../2019/27-building-amendment-act-2019.md#LMS73728) of the Building Amendment Act 2019 (2019 No 27).
+- Section 133BL heading: amended, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
+- Section 133BL(1): amended, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
+- Section 133BL(2): amended, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 
 </details>
 
 <a id="LMS297712"></a>
 
-#### 133BM Effect of previously issued CDEM Act notices
+#### 133BM Effect of previously issued EM Act notices
 
 (1) This section applies if—
 
 - (a) a state of emergency or transition period is in force for a part of the period during which a designation of an area under [section 133BC](#LMS297695) is in force; and
 - (b) the responsible person—
-  - (i) has exercised a power under the CDEM Act in the area before the area was designated; or
-  - (ii) exercises a power under the CDEM Act in the area in accordance with [section 133BL(2)](#LMS297710).
+  - (i) has exercised a power under the EM Act in the area before the area was designated; or
+  - (ii) exercises a power under the EM Act in the area in accordance with [section 133BL(2)](#LMS297710).
 
-(2) Before the state of emergency or transition period ends, the responsible person may determine that any equivalent CDEM Act notice that is issued or given in relation to a building in the area (whether or not a notice, direction, or other requirement is issued or given under this subpart in relation to the same building) should continue in force under this subpart.
+(2) Before the state of emergency or transition period ends, the responsible person may determine that any equivalent EM Act notice that is issued or given in relation to a building in the area (whether or not a notice, direction, or other requirement is issued or given under this subpart in relation to the same building) should continue in force under this subpart.
 
-(3) If a determination is made under subsection (2), the equivalent CDEM Act notice must be treated as continuing in force under the corresponding provision of this subpart, subject to any conditions that the relevant responsible person considers necessary or desirable to remove or reduce risks posed by the relevant building.
+(3) If a determination is made under subsection (2), the equivalent EM Act notice must be treated as continuing in force under the corresponding provision of this subpart, subject to any conditions that the relevant responsible person considers necessary or desirable to remove or reduce risks posed by the relevant building.
 
-(4) In this section, **equivalent CDEM Act notice** means a notice, direction, or other requirement under the CDEM Act of a class that is substantially similar in effect to a class of notice, direction, or other requirement under this subpart.
+(4) In this section, **equivalent EM Act notice** means a notice, direction, or other requirement under the EM Act of a class that is substantially similar in effect to a class of notice, direction, or other requirement under this subpart.
 
 <details><summary>Amendment history</summary>
 
 - Section 133BM: inserted, on 17 December 2019, by [section 12](../2019/27-building-amendment-act-2019.md#LMS73728) of the Building Amendment Act 2019 (2019 No 27).
+- Section 133BM heading: amended, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
+- Section 133BM(1)(b)(i): amended, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
+- Section 133BM(1)(b)(ii): amended, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
+- Section 133BM(2): amended, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
+- Section 133BM(3): amended, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
+- Section 133BM(4): amended, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 
 </details>
 
@@ -7115,7 +7143,7 @@ Resource consent under the [Resource Management Act 1991](../1991/69-resource-ma
 
 #### 133BZ Sharing of information
 
-(1) The Minister or a territorial authority may disclose relevant information to any person who is exercising powers under [Part 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md), [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md), [5A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md), or [5B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the CDEM Act in the same area, whether or not the designation is still in force.
+(1) The Minister or a territorial authority may disclose relevant information to any person who is exercising powers under [Part 4](../2026/53-emergency-management-act-2026.md#LMS1022571) of the EM Act in the same area, whether or not the designation is still in force.
 
 (2) In this section, **relevant information** means information that the Minister or territorial authority—
 
@@ -7125,6 +7153,7 @@ Resource consent under the [Resource Management Act 1991](../1991/69-resource-ma
 <details><summary>Amendment history</summary>
 
 - Section 133BZ: inserted, on 17 December 2019, by [section 12](../2019/27-building-amendment-act-2019.md#LMS73728) of the Building Amendment Act 2019 (2019 No 27).
+- Section 133BZ(1): amended, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 
 </details>
 
@@ -19850,6 +19879,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Emergency Management Act 2026 (2026 No 53): [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668)
 
 Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026 (2026 No 24): [Part 1](../2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md#LMS1543162)
 
