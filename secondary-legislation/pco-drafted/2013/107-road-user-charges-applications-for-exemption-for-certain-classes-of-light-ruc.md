@@ -10,7 +10,9 @@ gazetted: "2013-04-26"
 
 # Road User Charges (Applications for Exemption for Certain Classes of Light RUC Vehicles) Regulations 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/107-road-user-charges-applications-for-exemption-for-certain-classes-of-light-ruc.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/107-road-user-charges-applications-for-exemption-for-certain-classes-of-light-ruc.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/107-road-user-charges-applications-for-exemption-for-certain-classes-of-light-ruc.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/107/en/2013-04-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/107-road-user-charges-applications-for-exemption-for-certain-classes-of-light-ruc.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/107-road-user-charges-applications-for-exemption-for-certain-classes-of-light-ruc.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/107-road-user-charges-applications-for-exemption-for-certain-classes-of-light-ruc.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/107/en/2026-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 4 September 2026
 
 Jerry Mateparae, Governor-General
 
@@ -20,7 +22,13 @@ At Wellington this 22nd day of April 2013
 
 Present:<br>The Right Hon John Key presiding in Council
 
-Pursuant to [section 89](../../../act/public/2012/1-road-user-charges-act-2012.md#DLM3758337) of the Road User Charges Act 2012, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by the Ministry for Cities, Environment, Regions, and Transport.
+
+Pursuant to [section 89](../../../act/public/2012/1-road-user-charges-act-2012.md#DLM3758337) of the [Road User Charges Act 2012](../../../act/public/2012/1-road-user-charges-act-2012.md#DLM3394800), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -105,7 +113,7 @@ An application by the owner or an operator of a light RUC vehicle for an exempti
     - (A) vehicle inspection or certification under the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612); or
     - (B) vehicle repair:
   - (ii) travel to comply with the directions of a constable:
-  - (iii) travel to comply with any directions given under [section 91](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002:
+  - (iii) travel to comply with any direction or request given under [section 141](../../../act/public/2026/53-emergency-management-act-2026.md#LMS1530615) of the Emergency Management Act 2026:
   - (iv) if the vehicle is sold, travel to the address of the new owner:
 - (d) the vehicle must display an exemption label issued by the RUC collector showing—
   - (i) that the vehicle is exempt from the requirement to pay road user charges:
@@ -118,22 +126,34 @@ An application by the owner or an operator of a light RUC vehicle for an exempti
 
 (2) Subclause (1)(c)(iv) is subject to [section 42(2)](../../../act/public/2012/1-road-user-charges-act-2012.md#DLM4075217) of the Act.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 6(1)(c)(iii): replaced, on 4 September 2026, by [section 235](../../../act/public/2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
+
+</details>
+
 Michael Webster,<br>for Clerk of the Executive Council.
 
-<a id="DLM5150234"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 6 June 2013, specify—
-
-- the classes of light RUC vehicles in respect of which the RUC collector can grant an exemption under [section 40](../../../act/public/2012/1-road-user-charges-act-2012.md#DLM4075215) of the Road User Charges Act 2012 from the requirement to pay road user charges:
-- the information to be provided in an application for exemption:
-- the terms and conditions on which an exemption is granted.
-
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 26 April 2013.
 
-These regulations are administered by the Ministry of Transport.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Road User Charges (Applications for Exemption for Certain Classes of Light RUC Vehicles) Regulations 2013 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Emergency Management Act 2026 (2026 No 53): [section 235](../../../act/public/2026/53-emergency-management-act-2026.md#LMS1591668)
