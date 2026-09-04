@@ -9,9 +9,9 @@ assent: "2021-10-04"
 
 # Water Services Act 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/36-water-services-act-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2021/36-water-services-act-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2021/36-water-services-act-2021.md) · [Official version](https://www.legislation.govt.nz/act/public/2021/36/en/2026-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/36-water-services-act-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2021/36-water-services-act-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2021/36-water-services-act-2021.md) · [Official version](https://www.legislation.govt.nz/act/public/2021/36/en/2026-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2026
+**Version as at:** 4 September 2026
 
 **Assent:** 4 October 2021
 
@@ -860,7 +860,7 @@ A drinking water supplier may need to restrict or interrupt supply of drinking w
 - (a) may restrict supply to a point of supply if the relevant customer has unpaid accounts for any previous supply of drinking water or has failed to remedy water leaks that the customer is obliged to remedy; but
 - (b) must, despite any non-payment or failure referred to in paragraph (a), continue to provide a sufficient quantity of drinking water in accordance with subsection (1).
 
-(8) This section is subject to [section 26](#LMS374698) and to any contrary provisions in the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md).
+(8) This section is subject to [section 26](#LMS374698) and to any contrary provisions in the [Emergency Management Act 2026](../2026/53-emergency-management-act-2026.md#LMS1022326).
 
 (9) *\[Repealed\]*
 
@@ -873,6 +873,7 @@ A drinking water supplier may need to restrict or interrupt supply of drinking w
 - Section 25(3) example: amended, on 27 November 2025, by [section 159(2)](../2025/74-statutes-amendment-act-2025.md#LMS990838) of the Statutes Amendment Act 2025 (2025 No 74).
 - Section 25(4)(a)(i): amended, on 27 August 2025, by [section 111(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463582) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 25(5)(a): amended, on 27 August 2025, by [section 111(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463582) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 25(8): amended, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 - Section 25(9): repealed, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
 
 </details>
@@ -1129,12 +1130,13 @@ A drinking water supplier may need to restrict or interrupt supply of drinking w
 - (a) comply with [sections 21](#LMS374692) and [22](#LMS374693), as far as is reasonably practicable; and
 - (b) notify the Water Services Authority immediately of the temporary drinking water supply arrangement and comply with any directions issued by a compliance officer under [section 104](#LMS374802).
 
-(4) If a person supplies drinking water from an unregistered drinking water supply on an unplanned basis for more than 60 days in any 12-month period, they must register the supply and comply with legislative requirements (except if a state of emergency declaration or transition period under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) is in effect).
+(4) If a person supplies drinking water from an unregistered drinking water supply on an unplanned basis for more than 60 days in any 12-month period, they must register the supply and comply with legislative requirements (except if a declaration of state of emergency or transition period under the [Emergency Management Act 2026](../2026/53-emergency-management-act-2026.md#LMS1022326) is in force).
 
 <details><summary>Amendment history</summary>
 
 - Section 34(3)(b): amended, on 27 August 2025, by [section 111(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463582) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 34(3)(b): amended, on 31 August 2023, by [section 240](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/52-water-services-legislation-act-2023.md) of the Water Services Legislation Act 2023 (2023 No 52).
+- Section 34(4): amended, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 
 </details>
 
@@ -1990,7 +1992,7 @@ The purpose of exemptions under [sections 57](#LMS374739) and [58](#LMS492755) i
 (3) Before declaring a drinking water emergency or amending a drinking water emergency declaration, the Water Services Authority must—
 
 - (a) consult the Minister; and
-- (b) to the extent practicable, consider the impact of the declaration or amendment on the operation of lifeline utilities.
+- (b) to the extent practicable, consider the impact of the declaration or amendment on the operation of essential infrastructure providers.
 
 (4) A drinking water emergency declaration must specify—
 
@@ -2009,7 +2011,7 @@ The purpose of exemptions under [sections 57](#LMS374739) and [58](#LMS492755) i
 
 (7) After receiving a drinking water emergency declaration, a drinking water supplier and a territorial authority must advise, to the satisfaction of the Water Services Authority, affected consumers about the drinking water emergency.
 
-(8) In this section, **lifeline utility** has the meaning set out in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002.
+(8) In this section, **essential infrastructure provider** has the meaning set out in [section 7(1)](../2026/53-emergency-management-act-2026.md#LMS1527641) of the Emergency Management Act 2026.
 
 1956 No 65 [s 69ZZA](../1956/65-health-act-1956.md#DLM1410318)
 
@@ -2019,10 +2021,11 @@ The purpose of exemptions under [sections 57](#LMS374739) and [58](#LMS492755) i
 - Section 59(1): amended, on 27 August 2025, by [section 111(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463582) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 59(2)(b): amended, on 27 August 2025, by [section 142(1)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463670) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 59(3): replaced, on 27 August 2025, by [section 142(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463670) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 59(3)(b): amended, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 - Section 59(5): amended, on 27 August 2025, by [section 111(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463582) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 59(6): amended, on 27 August 2025, by [section 111(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463582) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 59(7): amended, on 27 August 2025, by [section 111(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463582) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
-- Section 59(8): inserted, on 27 August 2025, by [section 142(3)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463670) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 59(8): replaced, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 
 </details>
 
@@ -2043,9 +2046,11 @@ No drinking water emergency declaration may remain in force for longer than 28 d
 - (a) may be declared even if an emergency has been declared under another enactment:
 - (b) remains in force in accordance with [section 60](#LMS374744), even if an emergency has been declared under another enactment.
 
-(2) Despite subsection (1), if an emergency is declared under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) or the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221), or a biosecurity emergency is declared under the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622), any compliance officer or employee of the Water Services Authority is, when exercising any powers conferred by [section 62](#LMS374746), subject to the direction of,—
+(2) Despite subsection (1), if a state of emergency is declared under the [Emergency Management Act 2026](../2026/53-emergency-management-act-2026.md#LMS1022326) or the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221), or a biosecurity emergency is declared under the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622), any compliance officer or employee of the Water Services Authority is, when exercising any powers conferred by [section 62](#LMS374746), subject to the direction of,—
 
-- (a) in the case of an emergency declared under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md), the Controller (within the meaning of [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of that Act); or
+- (a) in the case of a—
+  - (i) state of national emergency declared under the [Emergency Management Act 2026](../2026/53-emergency-management-act-2026.md#LMS1022326), the National Controller (within the meaning of [section 5](../2026/53-emergency-management-act-2026.md#LMS1022439) of that Act); and
+  - (ii) state of local emergency declared under that Act, the Regional Controller or District Controller (within the meaning of those terms in [section 5](../2026/53-emergency-management-act-2026.md#LMS1022439) of that Act); or
 - (b) in the case of an emergency declared under [section 136](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384998) of the Hazardous Substances and New Organisms Act 1996, the relevant office holder who appointed the enforcement officer who declared the emergency under that Act, unless the Water Services Authority directs otherwise; or
 - (c) in the case of a biosecurity emergency declared under [section 144](../1993/95-biosecurity-act-1993.md#DLM316395) of the Biosecurity Act 1993, the Minister (within the meaning of [section 145](../1993/95-biosecurity-act-1993.md#DLM316397) of that Act), unless the Water Services Authority directs otherwise.
 
@@ -2053,7 +2058,9 @@ No drinking water emergency declaration may remain in force for longer than 28 d
 
 <details><summary>Amendment history</summary>
 
+- Section 61(2): amended, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 - Section 61(2): amended, on 27 August 2025, by [section 111(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463582) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 61(2)(a): replaced, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 - Section 61(2)(b): amended, on 27 August 2025, by [section 111(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463582) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 61(2)(c): amended, on 27 August 2025, by [section 111(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463582) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 
@@ -6882,6 +6889,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Emergency Management Act 2026 (2026 No 53): [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668)
 
 Environment (Disestablishment of Ministry for the Environment) Amendment Act 2026 (2026 No 22): [section 18](../2026/22-environment-disestablishment-of-ministry-for-the-environment-amendment-act-2026.md#LMS1573413)
 
