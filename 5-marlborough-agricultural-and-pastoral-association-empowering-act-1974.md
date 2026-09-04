@@ -9,17 +9,17 @@ assent: "1974-11-01"
 
 # Marlborough Agricultural and Pastoral Association Empowering Act 1974
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/1974/5-marlborough-agricultural-and-pastoral-association-empowering-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1974/5-marlborough-agricultural-and-pastoral-association-empowering-act-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/1974/5-marlborough-agricultural-and-pastoral-association-empowering-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/private/1974/5/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/1974/5-marlborough-agricultural-and-pastoral-association-empowering-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1974/5-marlborough-agricultural-and-pastoral-association-empowering-act-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/1974/5-marlborough-agricultural-and-pastoral-association-empowering-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/private/1974/5/en/2026-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 January 2021
+**Version as at:** 4 September 2026
 
 **Assent:** 2 November 1974
 
 **Commencement:** 2 November 1974
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 An Act to enable the Marlborough Agricultural and Pastoral Association to dispose of certain land in the Borough of Blenheim and to enter into arrangements with the Blenheim Borough Council for the use of the land
 
@@ -59,7 +59,7 @@ In this Act, unless the context otherwise requires,—
 
 **fund** means the A & P Centennial Trust Fund established under [section 9](#DLM108344)
 
-**showground** means the land described in [Schedule 1](#DLM108352)  together with all buildings, fences, structures, appointments, and facilities thereon
+**showground** means the land described in [Schedule 1](#DLM108352) together with all buildings, fences, structures, appointments, and facilities thereon
 
 **trustees** means the trustees for the time being of the A & P Centennial Trust Fund.
 
@@ -103,9 +103,15 @@ On and after the date of the transfer of the showground to the Council, the Asso
 
 (1) If the Association either notifies the Council that it has terminated its activities, or fails to hold an annual show at the showground for a period of 4 consecutive years, the Council may, after giving 1 year's notice in writing to the last known secretary of the Association, by resolution terminate the rights of the Association in respect of the showground; and on the making of the resolution the rights of the Association shall absolutely cease and determine and no claim for compensation shall lie against the Council in respect of such termination:
 
-provided that if the failure of the Association to hold its annual show arises by reason of a state of national civil defence emergency under the Civil Defence Act 1962, the Association shall be deemed not to have failed to hold its annual show during such time or times as the state of such emergency continues.
+provided that if the failure of the Association to hold its annual show arises by reason of a state of national emergency being declared under the [Emergency Management Act 2026](../../public/2026/53-emergency-management-act-2026.md#LMS1022326), the Association shall be deemed not to have failed to hold its annual show during such time or times as the state of such emergency continues.
 
 (2) Subject to the provisions of subsection (1), if the Association notifies the Council that it proposes to cease holding annual shows and to adopt a different means of fostering the improvement of the flocks and herds or the agricultural and pastoral industries of the district, the Council may in its discretion approve or disapprove such different means to the extent that such different means relate to the use of the showground, and any approval granted by the Council shall be subject to such conditions as the Council may impose relating to the extent of the use of the showground and the facilities then existing thereon.
+
+<details><summary>Amendment history</summary>
+
+- Section 7(1): amended, on 4 September 2026, by [section 235](../../public/2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
+
+</details>
 
 <a id="DLM108343"></a>
 
@@ -169,7 +175,7 @@ In addition to the powers contained in the [Trusts Act 2019](../../public/2019/3
 - (c) if the trustees do not exercise the powers of appointment specified in this section and if the last survivor of the trustees refuses to act or being incapable of so acting whether by death, infirmity, or otherwise, then the following persons shall, subject to their written acceptance in each case, become the trustees of the trust in the same manner as if they had been so appointed:
   - (i) 3 persons to be nominated by the president for the time being of the New Zealand Institute of Chartered Accountants (Marlborough Branch), by the president for the time being of the Marlborough District Law Society, and by the Mayor of Blenheim, each of whom shall nominate 1 person:
   - (ii) 2 persons to be nominated by the president for the time being of the Federated Farmers (Marlborough Branch):
-- (d) in the event of 3 or more of the abovenamed refusing to so act as trustees then the trustees thereof shall be such persons as the High  Court shall appoint.
+- (d) in the event of 3 or more of the abovenamed refusing to so act as trustees then the trustees thereof shall be such persons as the High Court shall appoint.
 
 <details><summary>Amendment history</summary>
 
@@ -209,21 +215,25 @@ All that parcel of land situated in the Borough of Blenheim containing 9.4503 he
 
 All those parcels of land situated in the Borough of Blenheim containing together 2 616.3 square metres, more or less, being part of Section 4, Omaka Registration District, and being also part of Lots 1 and 2 on Deposited Plan No 1145 and being part of the land comprised in certificate of title, Volume 2A, folio 16 (Marlborough Registry), bounded to the east by Howick Road, to the west by the prolongation of the western boundary of the Lots shown on Deposited Plan No 3511 and situated between Lots 5 and 6, Lots 8 and 9 and Lot 12 and Alabama Road on the said Deposited Plan No 3511.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Marlborough Agricultural and Pastoral Association Empowering Act 1974 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Marlborough Agricultural and Pastoral Association Empowering Act 1974 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Emergency Management Act 2026 (2026 No 53): [section 235](../../public/2026/53-emergency-management-act-2026.md#LMS1591668)
 
 Trusts Act 2019 (2019 No 38): [section 161](../../public/2019/38-trusts-act-2019.md#DLM7383110)
 
