@@ -9,9 +9,9 @@ assent: "2012-04-05"
 
 # Search and Surveillance Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/24-search-and-surveillance-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/24/en/2026-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/24-search-and-surveillance-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/24/en/2026-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2026
+**Version as at:** 4 September 2026
 
 **Assent:** 5 April 2012
 
@@ -9720,6 +9720,7 @@ A reference in new [section 79E](#LMS1528019) to an offence that it is suspected
 | [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) |  | [334(1)](../1991/69-resource-management-act-1991.md#DLM239029) |  | Constable or enforcement officer may obtain and execute search warrant if issuing officer is satisfied that there are reasonable grounds for believing that at, in, on, over, or under any place or vehicle there is any thing in respect of which an imprisonable offence under [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) or any regulations made under that Act has been committed or any thing that is evidence of such offence or that is intended to be used to commit such offence |  | All (except that [sections 118](#DLM2136813) and [119](#DLM2136815) apply to constables only) |
 | [Road User Charges Act 2012](1-road-user-charges-act-2012.md#DLM3394800) |  | [79](1-road-user-charges-act-2012.md#DLM3395054) |  | Constable may obtain and execute a search warrant for evidence of offences against [Road User Charges Act 2012](1-road-user-charges-act-2012.md#DLM3394800) |  | All (except [sections 118](#DLM2136813) and [119](#DLM2136815) apply to constables only) |
 | [Sale and Supply of Alcohol Act 2012](120-sale-and-supply-of-alcohol-act-2012.md#DLM3339302) |  | [270](120-sale-and-supply-of-alcohol-act-2012.md#DLM3339787) |  | Constable may obtain and execute search warrant if issuing officer is satisfied that there are reasonable grounds for believing that certain contraventions of [Sale and Supply of Alcohol Act 2012](120-sale-and-supply-of-alcohol-act-2012.md#DLM3339302) are occurring |  | All |
+| [Serious Fraud Office Act 1990](../1990/51-serious-fraud-office-act-1990.md#DLM210989) |  | [10](../1990/51-serious-fraud-office-act-1990.md#DLM211435) |  | Constable may execute warrant to search for and seize any evidential material in respect of offence involving serious or complex fraud |  | All |
 | [Smokefree Environments and Regulated Products Act 1990](../1990/108-smoke-free-environments-act-1990.md#DLM223190) |  | [s 95](../1990/108-smoke-free-environments-act-1990.md#LMS428816) |  | Enforcement officer may obtain and execute search warrant to search for evidential material in relation to suspected offence against [Smokefree Environments and Regulated Products Act 1990](../1990/108-smoke-free-environments-act-1990.md#DLM223190) |  | All (except [sections 118](#DLM2136813) and [119](#DLM2136815)) |
 | [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) |  | [17](../1994/166-tax-administration-act-1994.md#DLM350197) |  | Commissioner of Inland Revenue may have access to things described in [section 17](../1994/166-tax-administration-act-1994.md#DLM350197) of Tax Administration Act 1994 for purpose of inspection as described in that section |  | [Subparts 1](#DLM2136771), [3](#DLM2136781), [4](#DLM2136801), [7](#DLM2136877), [9](#DLM2136888), and [10](#DLM2136896) (except [sections 102](#DLM2136794), [103(3)(b)(ii)](#DLM2136795), 103(4)(g), 103(7), [115(1)(b)](#DLM2136807), [118](#DLM2136813), [119](#DLM2136815), and [130(4)](#DLM4355803)) |
 |  |  | [17D(2) and (3)](../1994/166-tax-administration-act-1994.md#LMS181072) |  | Commissioner of Inland Revenue may obtain and execute warrant to (i) enter private dwelling and (ii) remove books and documents from place and retain them for full and complete inspection if issuing officer is satisfied that this may be required to enable application to exercise functions under [sections 17](../1994/166-tax-administration-act-1994.md#DLM350197) and [17D](../1994/166-tax-administration-act-1994.md#LMS181072) of Tax Administration Act 1994 |  | [Subparts 1](#DLM2136771), [3](#DLM2136781), [4](#DLM2136801), [7](#DLM2136877), [9](#DLM2136888), and [10](#DLM2136896) (except [sections 102](#DLM2136794), [103(3)(b)(ii)](#DLM2136795), 103(4)(g), 103(7), [115(1)(b)](#DLM2136807), [118](#DLM2136813), [119](#DLM2136815), and [130(4)](#DLM4355803)) |
@@ -9750,6 +9751,7 @@ A reference in new [section 79E](#LMS1528019) to an offence that it is suspected
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2: amended, on 4 September 2026, by [section 13](../2026/56-serious-fraud-office-amendment-act-2026.md#LMS1575248) of the Serious Fraud Office Amendment Act 2026 (2026 No 56).
 - Schedule 2: amended, on 1 July 2026, by [section 78(1)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994259) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 - Schedule 2: amended, on 19 May 2026, by [section 134](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1552442) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Schedule 2: amended, on 28 November 2025, by [section 69](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425896) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
@@ -9823,6 +9825,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Serious Fraud Office Amendment Act 2026: Part 2 [subpart 1](../2026/56-serious-fraud-office-amendment-act-2026.md#LMS1575249)
 
 Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29): [section 78(1)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994259)
 
