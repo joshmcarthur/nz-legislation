@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2026-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2026-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2026
+**Version as at:** 4 September 2026
 
 **Assent:** 20 December 1994
 
@@ -412,7 +412,7 @@ before being liable to pay a penalty or (in the case of paragraph (a)) interest 
 
 **emergency event**—
 
-- (a) means an emergency as defined in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002 that is—
+- (a) means an emergency as defined in [section 6(1)](../2026/53-emergency-management-act-2026.md#LMS1526712) of the Emergency Management Act 2026 that is—
   - (i) declared as a state of emergency under that Act:
   - (ii) subject to a power exercised under [section 121](../1993/95-biosecurity-act-1993.md#DLM316321) of the Biosecurity Act 1993:
   - (iii) subject to a direction given under [section 122](../1993/95-biosecurity-act-1993.md#DLM316331) of the Biosecurity Act 1993:
@@ -1269,6 +1269,7 @@ under the tax law
 - Section 3(1) **earnings-related compensation**: replaced, on 18 March 2019, by [section 5(18)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) **electronic sales suppression tool**: inserted, on 30 March 2022, by [section 180(3)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544210) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 3(1) **emergency event**: inserted, on 1 April 2025, by [section 150(13)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS965530) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section 3(1) **emergency event** paragraph (a): amended, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 - Section 3(1) **emergency event period**: inserted, on 1 April 2025, by [section 150(14)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS965530) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 3(1) **employee**: replaced, on 18 March 2019, by [section 5(19)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) **employee**: amended, on 1 April 2019, by [section 261(4)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175611) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
@@ -2296,7 +2297,7 @@ For the purposes of this subpart, **obvious error** means an error of a type tha
 
 - (a) that 1 or both of the following apply:
   - (i) any 1 or more of [sections FP 5 to FP 27](../2007/97-income-tax-act-2007.md#LMS1432174) of the Income Tax Act 2007:
-  - (ii) schedule 7, part C, subpart 1, [clause 23C](#LMS1430729), if the emergency event has been declared a state of national emergency under [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002:
+  - (ii) schedule 7, part C, subpart 1, [clause 23C](#LMS1430729), if the emergency event has been declared a state of national emergency under [section 115](../2026/53-emergency-management-act-2026.md#LMS1022525) of the Emergency Management Act 2026:
 - (b) the period for which a section or clause referred to in paragraph (a) applies:
 - (c) the start date of the emergency event:
 - (d) the end date of the emergency event period.
@@ -2325,6 +2326,7 @@ For the purposes of this subpart, **obvious error** means an error of a type tha
 <details><summary>Amendment history</summary>
 
 - Section 6J: inserted, on 1 April 2025, by [section 151](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS965526) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section 6J(1)(a)(ii): amended, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 
 </details>
 
@@ -14639,7 +14641,7 @@ This subsection is overridden by subsection (4).
 
 #### 91AAS Declaration of emergency event for purposes of family scheme income
 
-(1) The Commissioner may determine that an event is an emergency event, for the purposes of [section MB 13(2)(r)](../2007/97-income-tax-act-2007.md#DLM3661999) of the Income Tax Act 2007, if the event meets the requirements of paragraphs (a) and (b) of the definition of emergency in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002.
+(1) The Commissioner may determine that an event is an emergency event, for the purposes of [section MB 13(2)(r)](../2007/97-income-tax-act-2007.md#DLM3661999) of the Income Tax Act 2007, if the event meets the requirements of paragraphs (a) and (b) of the definition of emergency in [section 6(1)](../2026/53-emergency-management-act-2026.md#LMS1526712) of the Emergency Management Act 2026.
 
 (2) The determination must set a period relating to the event that begins on the day of the event.
 
@@ -14650,6 +14652,7 @@ This subsection is overridden by subsection (4).
 <details><summary>Amendment history</summary>
 
 - Section 91AAS: inserted (with effect on 1 April 2011), on 24 May 2011, by [section 12](../2011/24-taxation-canterbury-earthquake-measures-act-2011.md#DLM3691731) of the Taxation (Canterbury Earthquake Measures) Act 2011 (2011 No 24).
+- Section 91AAS(1): amended, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 - Section 91AAS(1): amended (with effect on 1 September 2023), on 28 March 2024, by [section 144(1)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS926788) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section 91AAS(2): amended (with effect on 1 September 2023), on 28 March 2024, by [section 144(2)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS926788) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section 91AAS(3): amended (with effect on 1 September 2023), on 28 March 2024, by [section 144(3)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS926788) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
@@ -25956,7 +25959,7 @@ An amount that is interest under [section 120D](#DLM355139), or a late payment p
 
 (4) Despite the definition of emergency event, the Governor-General may from time to time by Order in Council—
 
-- (a) declare an event that meets the requirements of paragraphs (a) and (b) of the definition of emergency in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002 to be an emergency event:
+- (a) declare an event that meets the requirements of paragraphs (a) and (b) of the definition of emergency in [section 6(1)](../2026/53-emergency-management-act-2026.md#LMS1526712) of the Emergency Management Act 2026 to be an emergency event:
 - (b) describe a class or classes of persons to whom a remission under this section is available in relation to the emergency event:
 - (c) declare a start date for the emergency event.
 
@@ -25982,6 +25985,7 @@ An amount that is interest under [section 120D](#DLM355139), or a late payment p
 <details><summary>Amendment history</summary>
 
 - Section 183ABA: replaced, on 1 April 2025, by [section 192](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS966632) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section 183ABA(4)(a): amended, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 
 </details>
 
@@ -31705,6 +31709,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Emergency Management Act 2026 (2026 No 53): [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668)
 
 Online Casino Gambling Act 2026 (2026 No 14): [section 88](../2026/14-online-casino-gambling-act-2026.md#LMS1449338)
 
