@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2026-08-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2026-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 August 2026
+**Version as at:** 4 September 2026
 
 **Assent:** 1 November 2007
 
@@ -12841,25 +12841,40 @@ amount, community trust, exempt income, income, trustee
 
 #### CW 52B Disability support services
 
-**Exempt income**
+**Exempt income: amounts paid by Health New Zealand, Ministry of Disabled People, or Ministry of Health**
 
 (1) An amount of income derived by or on behalf of a person or their carer is exempt income of the relevant person if the amount is paid by Health New Zealand, the Ministry of Disabled People, or the Ministry of Health for the purpose of the purchase of disability support services in relation to the person.
 
-**Meaning**
+**Meaning of disability support services in subsection (1)**
 
-(2) In this section, **disability support services** has the meaning given in [section 4](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of the Healthy Futures (Pae Ora) Act 2022.
+(2) In subsection (1), **disability support services** has the meaning given in [section 4](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of the Healthy Futures (Pae Ora) Act 2022.
+
+**Exempt income: amounts paid by Ministry of Social Development**
+
+(3) An amount of income derived by or on behalf of a person or their carer is exempt income of the relevant person if the amount is paid by the Ministry of Social Development for the purpose of the purchase of disability support services in relation to the person.
+
+**Meaning of disability support services in subsection (3)**
+
+(4) In subsection (3), **disability support services** has the meaning given in [section 4](../2026/55-disability-support-services-act-2026.md#LMS1608001) of the Disability Support Services Act 2026.
 
 exempt income, income, pay, person
 
 <details><summary>Amendment history</summary>
 
 - Section CW 52B: inserted (with effect on 1 April 2015), on 18 March 2019, by [section 142(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS158997) (and see [section 142(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS158997) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section CW 52B(1) heading: replaced, on 4 September 2026, by [section 17](../2026/55-disability-support-services-act-2026.md#LMS1643578) of the Disability Support Services Act 2026 (2026 No 55).
 - Section CW 52B(1): amended (with effect on 1 December 2024), on 29 March 2025, by [section 29](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1014273) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section CW 52B(1): amended, on 30 June 2024, by [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Section CW 52B(1): amended (with effect on 1 July 2022), on 28 March 2024, by [section 23](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS933546) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section CW 52B(1): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section CW 52B(2) heading: replaced, on 4 September 2026, by [section 17](../2026/55-disability-support-services-act-2026.md#LMS1643578) of the Disability Support Services Act 2026 (2026 No 55).
+- Section CW 52B(2): amended, on 4 September 2026, by [section 17](../2026/55-disability-support-services-act-2026.md#LMS1643578) of the Disability Support Services Act 2026 (2026 No 55).
 - Section CW 52B(2) **disability support services**: amended, on 10 July 2026, by [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 - Section CW 52B(2) **disability support services**: amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section CW 52B(3) heading: inserted, on 4 September 2026, by [section 17](../2026/55-disability-support-services-act-2026.md#LMS1643578) of the Disability Support Services Act 2026 (2026 No 55).
+- Section CW 52B(3): inserted, on 4 September 2026, by [section 17](../2026/55-disability-support-services-act-2026.md#LMS1643578) of the Disability Support Services Act 2026 (2026 No 55).
+- Section CW 52B(4) heading: inserted, on 4 September 2026, by [section 17](../2026/55-disability-support-services-act-2026.md#LMS1643578) of the Disability Support Services Act 2026 (2026 No 55).
+- Section CW 52B(4): inserted, on 4 September 2026, by [section 17](../2026/55-disability-support-services-act-2026.md#LMS1643578) of the Disability Support Services Act 2026 (2026 No 55).
 
 </details>
 
@@ -147175,6 +147190,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Disability Support Services Act 2026 (2026 No 55): [section 17](../2026/55-disability-support-services-act-2026.md#LMS1643578)
 
 Te Here ā Nuku (Nelson Tenths) Act 2026 (2026 No 51): [section 20](../2026/51-te-here-a-nuku-nelson-tenths-act-2026.md#LMS1625281)
 
