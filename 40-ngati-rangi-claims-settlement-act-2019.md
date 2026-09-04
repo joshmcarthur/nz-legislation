@@ -9,9 +9,9 @@ assent: "2019-07-31"
 
 # Ngāti Rangi Claims Settlement Act 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/40-ngati-rangi-claims-settlement-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/40-ngati-rangi-claims-settlement-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/40-ngati-rangi-claims-settlement-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/40/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/40-ngati-rangi-claims-settlement-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/40-ngati-rangi-claims-settlement-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/40-ngati-rangi-claims-settlement-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/40/en/2026-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 July 2026
+**Version as at:** 4 September 2026
 
 **Assent:** 31 July 2019
 
@@ -2403,7 +2403,7 @@ Ngā Toka Tupua are the intrinsic values that represent the essence of Te Waiū-
 
 (3) Decision makers under the Acts listed in [clause 2](#LMS48554) of Schedule 5 must have particular regard to Te Mana Tupua and Ngā Toka Tupua.
 
-(4) The decision maker under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) (*see* [clause 3](#LMS48555) of Schedule 5) must have regard to Te Mana Tupua and Ngā Toka Tupua.
+(4) The decision maker under the [Emergency Management Act 2026](../2026/53-emergency-management-act-2026.md#LMS1022326) (*see* [clause 3](#LMS48555) of Schedule 5) must have regard to Te Mana Tupua and Ngā Toka Tupua.
 
 (5) The obligations under subsections (2) to (4) must be fulfilled in a manner consistent with the purpose of the Act under which the function, power, or duty is exercised or performed.
 
@@ -2413,6 +2413,12 @@ Ngā Toka Tupua are the intrinsic values that represent the essence of Te Waiū-
 - (b) do not remove, or prevent the exercise of, any discretion that a decision maker has in exercising or performing a function, power, or duty under an Act referred to in those subsections.
 
 (7) If the exercise or performance of a function, power, or duty under subsection (2), (3), or (4) requires a decision, document, or report, that decision, document, or report must state how the requirements of subsection (2), (3), or (4), as applicable, have been complied with.
+
+<details><summary>Amendment history</summary>
+
+- Section 109(4): amended, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
+
+</details>
 
 ### Statement of general relevance
 
@@ -3949,7 +3955,13 @@ The members of Te Pae Ao jointly must appoint 1 of their members to be the chair
 
 #### 3 Act to which section 109(4) refers
 
-[Section 109(4)](#LMS48354) applies to the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) in relation to the function of the Manawatu-Wanganui Civil Defence Emergency Management Group to develop, approve, or review a civil defence emergency management group plan.
+[Section 109(4)](#LMS48354) applies to the [Emergency Management Act 2026](../2026/53-emergency-management-act-2026.md#LMS1022326) in relation to the function of the Manawatu-Wanganui Emergency Management Committee to develop, approve, or review a regional emergency management plan.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 3: replaced, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
+
+</details>
 
 <a id="LMS48564"></a>
 
@@ -4302,6 +4314,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Emergency Management Act 2026 (2026 No 53): [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668)
 
 Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41): [section 360](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS1009326)
 
