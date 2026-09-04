@@ -9,9 +9,9 @@ assent: "1981-07-23"
 
 # Petroleum Demand Restraint Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/12-petroleum-demand-restraint-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/12-petroleum-demand-restraint-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/12-petroleum-demand-restraint-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/12/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/12-petroleum-demand-restraint-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/12-petroleum-demand-restraint-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/12-petroleum-demand-restraint-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/12/en/2026-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 4 September 2026
 
 **Assent:** 23 July 1981
 
@@ -608,7 +608,7 @@ whether or not (in the case of a person referred to in paragraph (b) or paragrap
 (9) Where any petroleum demand restraint regulations specify that an offence against those regulations is an infringement offence, those regulations must specify the infringement fee (which fee must not exceed $100) that is payable in respect of that offence and that infringement fee is,—
 
 - (a) *\[Repealed\]*
-- (b) for the purposes of [sections 138](../1998/110-land-transport-act-1998.md#DLM435154) to [141](../1998/110-land-transport-act-1998.md#DLM435158) of the Land Transport Act 1998, deemed to be specified in respect of that offence by regulations made under that Act.
+- (b) for the purposes of [sections 138 to 141](../1998/110-land-transport-act-1998.md#DLM435154) of the Land Transport Act 1998, deemed to be specified in respect of that offence by regulations made under that Act.
 
 (10) In this section,—
 
@@ -676,7 +676,7 @@ Nothing in this Act shall derogate from the provisions of—
 
 - (a) *\[Repealed\]*
 - (b) *\[Repealed\]*
-- (c) the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md); or
+- (c) the [Emergency Management Act 2026](../2026/53-emergency-management-act-2026.md#LMS1022326); or
 - (d) the [International Energy Agreement Act 1976](../1976/155-international-energy-agreement-act-1976.md#DLM440509).
 
 <details><summary>Amendment history</summary>
@@ -684,7 +684,7 @@ Nothing in this Act shall derogate from the provisions of—
 - Section 26: amended, on 23 October 1981, by [section 5(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/116-petroleum-demand-restraint-regulations-validation-and-revocation-act-1981.md) of the Petroleum Demand Restraint (Regulations Validation and Revocation) Act 1981 (1981 No 116).
 - Section 26(a): repealed, on 1 September 1987, by [section 2(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/181-public-safety-conservation-act-repeal-act-1987.md) of the Public Safety Conservation Act Repeal Act 1987 (1987 No 181).
 - Section 26(b): repealed, on 1 July 1987, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/126-economic-stabilisation-act-repeal-act-1987.md) of the Economic Stabilisation Act Repeal Act 1987 (1987 No 126).
-- Section 26(c): substituted, on 1 December 2002, by [section 117](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002 (2002 No 33).
+- Section 26(c): replaced, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 
 </details>
 
@@ -718,6 +718,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Emergency Management Act 2026 (2026 No 53): [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668)
+
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md)
@@ -741,8 +743,6 @@ Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60): [section
 Relationships (Statutory References) Act 2005 (2005 No 3): [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795)
 
 Local Government Act 2002 (2002 No 84): [section 262](../2002/84-local-government-act-2002.md#DLM174088)
-
-Civil Defence Emergency Management Act 2002 (2002 No 33): [section 117](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md)
 
 Land Transport Act 1998 (1998 No 110): [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656)
 
