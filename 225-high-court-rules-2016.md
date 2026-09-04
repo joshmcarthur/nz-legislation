@@ -9,9 +9,9 @@ made: "2016-10-18"
 
 # High Court Rules 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/225/en/2026-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/225/en/2026-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2026
+**Version as at:** 4 September 2026
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -918,7 +918,7 @@ The court’s registries must be open from 9 am to 5 pm on every day that is not
 (1) For the purposes of these rules, an **emergency** exists in relation to a place if,—
 
 - (a) in relation to that place,—
-  - (i) a state of emergency is declared, or a transition period is notified, under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md); or
+  - (i) a state of emergency or transition period is declared under the [Emergency Management Act 2026](../../../act/public/2026/53-emergency-management-act-2026.md#LMS1022326); or
   - (ii) an emergency is declared under other legislation; or
   - (iii) an epidemic notice is in force under [section 5](../../../act/public/2006/85-epidemic-preparedness-act-2006.md#DLM404483) of the Epidemic Preparedness Act 2006; or
 - (b) the Chief High Court Judge, being satisfied of the following, gives notice that an emergency exists in relation to that place for the purposes of these rules:
@@ -943,6 +943,7 @@ The court’s registries must be open from 9 am to 5 pm on every day that is not
 <details><summary>Amendment history</summary>
 
 - Rule 3.3B: inserted, on 7 April 2022, by [rule 6](../2022/59-high-court-amendment-rules-2022.md#LMS649884) of the High Court Amendment Rules 2022 (SL 2022/59).
+- Rule 3.3B(1)(a)(i): amended, on 4 September 2026, by [section 235](../../../act/public/2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 
 </details>
 
@@ -27769,6 +27770,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Emergency Management Act 2026 (2026 No 53): [section 235](../../../act/public/2026/53-emergency-management-act-2026.md#LMS1591668)
 
 [High Court Amendment Rules 2026](../2026/21-high-court-amendment-rules-2026.md#LMS1570951) (SL 2026/21)
 
