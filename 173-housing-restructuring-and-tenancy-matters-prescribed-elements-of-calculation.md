@@ -10,9 +10,9 @@ gazetted: "2018-09-27"
 
 # Public and Community Housing Management (Prescribed Elements of Calculation Mechanism) Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/173-housing-restructuring-and-tenancy-matters-prescribed-elements-of-calculation.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/173-housing-restructuring-and-tenancy-matters-prescribed-elements-of-calculation.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/173-housing-restructuring-and-tenancy-matters-prescribed-elements-of-calculation.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/173/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/173-housing-restructuring-and-tenancy-matters-prescribed-elements-of-calculation.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/173-housing-restructuring-and-tenancy-matters-prescribed-elements-of-calculation.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/173-housing-restructuring-and-tenancy-matters-prescribed-elements-of-calculation.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/173/en/2026-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 July 2026
+**Version as at:** 4 September 2026
 
 **Former title:** Housing Restructuring and Tenancy Matters (Prescribed Elements of Calculation Mechanism) Regulations 2018
 
@@ -85,7 +85,7 @@ These regulations come into force on 1 October 2018.
 - (a) in [regulation 9](#LMS84476), has the same meaning as in [section YA 1](../../../act/public/2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007; and
 - (b) in any other provision of these regulations, has the same meaning as in [Schedule 2](../../../act/public/2018/32-social-security-act-2018.md#DLM6784375) of the Social Security Act 2018
 
-**disability support services** has the same meaning as in [section 4](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of the Healthy Futures (Pae Ora) Act 2022
+**disability support services** means disability support services within the meaning of either [section 4](../../../act/public/2026/55-disability-support-services-act-2026.md#LMS1608001) of the Disability Support Services Act 2026 or [section 4](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of the Healthy Futures (Pae Ora) Act 2022
 
 **Health New Zealand** has the meaning in [section 4](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of the Healthy Futures (Pae Ora) Act 2022
 
@@ -104,17 +104,16 @@ These regulations come into force on 1 October 2018.
 - Regulation 3(1) **COVID-19 income relief payment**: revoked, on 11 February 2021, by [clause 2(2)](#LMS353424) of the Schedule.
 - Regulation 3(1) **COVID-19 Income Relief Payment Programme**: revoked, on 11 February 2021, by [clause 2(2)](#LMS353424) of the Schedule.
 - Regulation 3(1) **Crown** paragraph (b): amended, on 7 August 2020, by [section 135](../../../act/public/2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
-- Section 3(1) **Crown** paragraph (c): amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
-- Section 3(1) **Crown** paragraph (d): amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Regulation 3(1) **Crown** paragraph (c): amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Regulation 3(1) **Crown** paragraph (d): amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Regulation 3(1) **dependent child** paragraph (b): amended, on 30 November 2018, by [regulation 4(2)](237-housing-restructuring-and-tenancy-matters-prescribed-elements-of-calculation.md#LMS130123) of the Housing Restructuring and Tenancy Matters (Prescribed Elements of Calculation Mechanism) Amendment Regulations 2018 (LI 2018/237).
-- Section 3(1) **DHB**: revoked, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
-- Clause 3(1) **disability support services**: amended, on 10 July 2026, by [section 41(2)](../../../act/public/2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
-- Section 3(1) **disability support services**: amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
-- Section 3(1) **Health New Zealand**: inserted, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
-- Clause 3(1) **Health New Zealand**: amended, on 10 July 2026, by [section 41(2)](../../../act/public/2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
+- Regulation 3(1) **DHB**: revoked, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Regulation 3(1) **disability support services**: replaced, on 4 September 2026, by [section 17](../../../act/public/2026/55-disability-support-services-act-2026.md#LMS1643578) of the Disability Support Services Act 2026 (2026 No 55).
+- Regulation 3(1) **Health New Zealand**: inserted, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Regulation 3(1) **Health New Zealand**: amended, on 10 July 2026, by [section 41(2)](../../../act/public/2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 - Regulation 3(1) **income-tested benefit**: revoked, on 30 March 2021, by [section 142](../../../act/public/2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352696) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Regulation 3(1) **main benefit**: inserted, on 30 March 2021, by [section 142](../../../act/public/2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352696) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
-- Section 3(1) **predecessor in title**: amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Regulation 3(1) **predecessor in title**: amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 
 </details>
 
@@ -476,6 +475,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Disability Support Services Act 2026 (2026 No 55): [section 17](../../../act/public/2026/55-disability-support-services-act-2026.md#LMS1643578)
 
 Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40): [section 41(2)](../../../act/public/2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628)
 
