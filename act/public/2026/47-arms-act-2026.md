@@ -9,11 +9,19 @@ assent: "2026-08-05"
 
 # Arms Act 2026
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2026/47-arms-act-2026.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2026/47-arms-act-2026.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2026/47-arms-act-2026.md) · [Official version](https://www.legislation.govt.nz/act/public/2026/47/en/2026-08-05B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2026/47-arms-act-2026.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2026/47-arms-act-2026.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2026/47-arms-act-2026.md) · [Official version](https://www.legislation.govt.nz/act/public/2026/47/en/2026-09-04B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 4 September 2026
 
 **Assent:** 5 August 2026
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Ministry of Justice.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -6973,7 +6981,7 @@ A direct access agreement must specify—
 - (2) providing for applicants for firearms licences to pass theoretical and practical tests as to their ability to handle firearms safely or to undergo courses of training designed to teach them to handle firearms safely:
 - (3) exempting applicants or classes of applicants for firearms licences from passing tests prescribed under paragraph (2):
 - (4) prescribing the requirements to be an approved ammunition seller:
-- (5) extending the expiry date of licences, approvals, and endorsements in the event of a pandemic, an epidemic, or an emergency being declared under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md):
+- (5) extending the expiry date of licences, approvals, and endorsements in the event of a pandemic, an epidemic, or a state of emergency being declared under the [Emergency Management Act 2026](53-emergency-management-act-2026.md#LMS1022326):
 - (6) providing for the issue of licences in any form:
 - (7) providing for the replacement of licences and approvals:
 
@@ -7086,6 +7094,12 @@ A direct access agreement must specify—
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
 
+<details><summary>Amendment history</summary>
+
+- Section 374(1)(5): amended, on 4 September 2026, by [section 235](53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
+
+</details>
+
 <a id="LMS1534136"></a>
 
 #### 375 Order in Council relating to definitions of restricted firearm, restricted magazine, and restricted ammunition
@@ -7102,6 +7116,12 @@ A direct access agreement must specify—
 - (b) must be confirmed by an Act (*see* [subpart 3](../2019/58-legislation-act-2019.md#DLM7298438) of Part 5 of the Legislation Act 2019).
 
 1983 No 44 [s 74A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md)
+
+2028-01-01
+
+[Arms (Restricted Ammunition) Order 2026](../../../secondary-legislation/pco-drafted/2026/278-arms-restricted-ammunition-order-2026.md#LMS1664559)
+
+This order must be confirmed by an Act before the close of 31 December 2027. If it is not confirmed, it will be revoked on the close of that date.
 
 **Example**
 
@@ -8502,20 +8522,22 @@ In [Schedule 1](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM
 > |  |  | 340 |  | Offences relating to falsifying identification markings on items |
 > |  |  | 341 |  | Offences relating to removing or altering identification markings on items |
 
-**Legislative history**
+**Notes**
 
-2025-12-08 Introduction (Bill 233–1)
+### 1 General
 
-2025-12-09 First reading and referral to Justice Committee
+This is a consolidation of the Arms Act 2026 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-2026-06-29 Reported from Justice Committee (Bill 233–2)
+### 2 Legal status
 
-2026-07-21 Second reading
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-2026-07-23 Committee of the whole House (Bill 233–3)
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-2026-07-29 Third reading
+### 3 Editorial and format changes
 
-2026-08-05 Royal assent
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-This Act is administered by the Ministry of Justice.
+### 4 Amendments incorporated in this consolidation
+
+Emergency Management Act 2026 (2026 No 53): [section 235](53-emergency-management-act-2026.md#LMS1591668)
