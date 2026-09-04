@@ -9,9 +9,9 @@ assent: "2020-07-31"
 
 # Education and Training Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/38-education-and-training-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/38-education-and-training-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/38-education-and-training-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/38/en/2026-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/38-education-and-training-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/38-education-and-training-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/38-education-and-training-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/38/en/2026-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2026
+**Version as at:** 4 September 2026
 
 **Assent:** 31 July 2020
 
@@ -4917,7 +4917,7 @@ Except as provided in [section 159](#LMS289491), a board may not acquire an inte
 
 The board of a school must ensure that the school’s principal and staff develop and implement teaching and learning programmes that—
 
-- (a) give effect to any  national curriculum statements made under [section 90](#LMS171470); and
+- (a) give effect to any national curriculum statements made under [section 90](#LMS171470); and
 - (b) give the school’s students access to a nationally and internationally recognised qualifications system.
 
 2017 No 20 [s 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md)
@@ -4937,7 +4937,7 @@ The board of a school must ensure that the school’s principal and staff develo
 
 (2) Monitoring and evaluating must include, but is not limited to, monitoring and evaluating the performance of the students in relation to—
 
-- (a) any  national curriculum statements made under [section 90](#LMS171470); and
+- (a) any national curriculum statements made under [section 90](#LMS171470); and
 - (b) any qualifications system referred to in [section 164(b)](#LMS262183) that is offered at the school.
 
 (3) The board must ensure that information about a student’s performance is given to a parent of the student in a timely manner and in a form that is readily understandable.
@@ -20656,8 +20656,8 @@ The right of parents who have children in early childhood centres to enter the p
 
 (1) [Sections 654 to 658](#LMS357076) apply if—
 
-- (a) a state of emergency is declared under [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) or [68](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002:
-- (b) a transition period is notified under [section 94A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002:
+- (a) a state of emergency is declared under [section 115](../2026/53-emergency-management-act-2026.md#LMS1022525) or [120](../2026/53-emergency-management-act-2026.md#LMS1022527) of the Emergency Management Act 2026:
+- (b) a transition period is declared under [section 150](../2026/53-emergency-management-act-2026.md#LMS1022549), [153](../2026/53-emergency-management-act-2026.md#LMS1022551), or [154](../2026/53-emergency-management-act-2026.md#LMS1542909) of the Emergency Management Act 2026:
 - (c) an epidemic notice is in force under [section 5](../2006/85-epidemic-preparedness-act-2006.md#DLM404483) of the Epidemic Preparedness Act 2006.
 
 (2) The purpose of [sections 654 to 658](#LMS357076) is to support the response to, and recovery from, an emergency or an epidemic in a manner that—
@@ -20666,6 +20666,13 @@ The right of parents who have children in early childhood centres to enter the p
 - (b) facilitates co-ordinated processes among education entities and government agencies.
 
 1989 No 80 [s 476A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 653(1)(a): amended, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
+- Section 653(1)(b): amended, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
+
+</details>
 
 <a id="LMS357076"></a>
 
@@ -20717,9 +20724,15 @@ The right of parents who have children in early childhood centres to enter the p
 
 (2) A direction overrides every other provision of this Act (apart from the provisions set out in [sections 653 to 658](#LMS357075)).
 
-(3) However, a direction does not override the provisions of any other Act, including (without limitation) the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md), the [Epidemic Preparedness Act 2006](../2006/85-epidemic-preparedness-act-2006.md#DLM404458), the [Health Act 1956](../1956/65-health-act-1956.md#DLM305839), and the [Health and Safety at Work Act 2015](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976602).
+(3) However, a direction does not override the provisions of any other Act, including (without limitation) the [Emergency Management Act 2026](../2026/53-emergency-management-act-2026.md#LMS1022326), the [Epidemic Preparedness Act 2006](../2006/85-epidemic-preparedness-act-2006.md#DLM404458), the [Health Act 1956](../1956/65-health-act-1956.md#DLM305839), and the [Health and Safety at Work Act 2015](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976602).
 
 1989 No 80 [s 476D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 655(3): amended, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
+
+</details>
 
 <a id="LMS357078"></a>
 
@@ -36357,6 +36370,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Emergency Management Act 2026 (2026 No 53): [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668)
 
 [Education and Training (System Reform) Amendment Act 2026](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546568) (2026 No 32)
 
