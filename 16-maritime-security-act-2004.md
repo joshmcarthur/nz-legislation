@@ -9,9 +9,9 @@ assent: "2004-04-05"
 
 # Maritime Security Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/16-maritime-security-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/16-maritime-security-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/16-maritime-security-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/16/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/16-maritime-security-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/16-maritime-security-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/16-maritime-security-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/16/en/2026-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 April 2025
+**Version as at:** 4 September 2026
 
 **Assent:** 5 April 2004
 
@@ -21,7 +21,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-This Act is administered by the Ministry of Transport.
+This Act is administered by the Ministry for Cities, Environment, Regions, and Transport.
 
 <a id="DLM241602"></a>
 
@@ -2048,8 +2048,8 @@ For the purposes of any inspection or audit carried out in respect of any person
 
 (3) The chief executive must not issue chief executive's instructions that conflict with the exercise of a power by—
 
-- (a) a person under [Part 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002; or
-- (b) the person who is serving as the National Recovery Manager under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md); or
+- (a) a person under [subpart 2](../2026/53-emergency-management-act-2026.md#LMS1529580) of Part 4 of the Emergency Management Act 2026; or
+- (b) the person who is serving as the National Recovery Manager under the [Emergency Management Act 2026](../2026/53-emergency-management-act-2026.md#LMS1022326); or
 - (c) any constable under [section 10](../1987/179-international-terrorism-emergency-powers-act-1987.md#DLM124852) of the International Terrorism (Emergency Powers) Act 1987; or
 - (d) a person under [Part 4](../1956/65-health-act-1956.md#DLM307455) of the Health Act 1956.
 
@@ -2058,7 +2058,9 @@ For the purposes of any inspection or audit carried out in respect of any person
 <details><summary>Amendment history</summary>
 
 - Section 80(1): amended, on 23 October 2013, by [section 90](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698973) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 80(3)(a): amended, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 - Section 80(3)(b): replaced, at 9.59 pm on 29 November 2016, by [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Section 80(3)(b): amended, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 - Section 80(3)(c): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
@@ -2069,9 +2071,9 @@ For the purposes of any inspection or audit carried out in respect of any person
 
 (1)–(8) *Amendment(s) incorporated in the [Act(s)](../1994/104-maritime-transport-act-1994.md#DLM338804).*
 
-(9) The [Maritime (Offences) Regulations 1998](../../../secondary-legislation/pco-drafted/1998/444-maritime-offences-regulations-1998.md#DLM269594) (SR 1998/444) are amended in the manner set out in [Part 1](#DLM241892) of Schedule 1.
+(9) The [Maritime (Offences) Regulations 1998](../../../secondary-legislation/pco-drafted/1998/444-maritime-offences-regulations-1998.md#DLM269594) (SR 1998/444) are amended in the manner set out in Part 1 of [Schedule 1](#DLM241891).
 
-(10) The Maritime Rules are amended in the manner set out in [Part 2](#DLM241895) of Schedule 1.
+(10) The Maritime Rules are amended in the manner set out in Part 2 of [Schedule 1](#DLM241891).
 
 <details><summary>Amendment history</summary>
 
@@ -2195,6 +2197,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Emergency Management Act 2026 (2026 No 53): [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668)
 
 Civil Aviation Act 2023 (2023 No 10): [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163)
 
