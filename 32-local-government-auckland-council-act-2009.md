@@ -9,9 +9,9 @@ assent: "2009-09-22"
 
 # Local Government (Auckland Council) Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/32-local-government-auckland-council-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/32-local-government-auckland-council-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/32-local-government-auckland-council-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/32/en/2026-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/32-local-government-auckland-council-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/32-local-government-auckland-council-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/32-local-government-auckland-council-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/32/en/2026-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2026
+**Version as at:** 4 September 2026
 
 **Assent:** 22 September 2009
 
@@ -561,7 +561,7 @@ No person may be a member of more than 1 local board at the same time.
 
 (1) The governing body is responsible and democratically accountable for—
 
-- (a) the decision making of the Auckland Council in relation to any regulatory responsibility, duty, or power conferred on, or applying to, the Council under this Act or any other enactment (for example, the responsibilities, duties, or powers conferred on, or applying to, a local authority under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), the [Health Act 1956](../1956/65-health-act-1956.md#DLM305839), the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035), and the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md)), subject to [sections 47A to 47D](#LMS1604555); and
+- (a) the decision making of the Auckland Council in relation to any regulatory responsibility, duty, or power conferred on, or applying to, the Council under this Act or any other enactment (for example, the responsibilities, duties, or powers conferred on, or applying to, a local authority under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), the [Health Act 1956](../1956/65-health-act-1956.md#DLM305839), the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035), and the [Emergency Management Act 2026](../2026/53-emergency-management-act-2026.md#LMS1022326)), subject to [sections 47A to 47D](#LMS1604555); and
 - (b) the decision making of the Auckland Council in relation to—
   - (i) transport networks and infrastructure (subject to [sections 47A to 47D](#LMS1604555)); and
   - (ii) any non-regulatory activities of the Auckland Council that are allocated to the governing body in accordance with [section 17](#DLM2322323); and
@@ -579,6 +579,7 @@ No person may be a member of more than 1 local board at the same time.
 
 <details><summary>Amendment history</summary>
 
+- Section 15(1)(a): amended, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 - Section 15(1)(a): amended, on 7 May 2026, by [section 10(1)](../2026/15-local-government-auckland-council-transport-governance-amendment-act-2026.md#LMS1448401) of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).
 - Section 15(1)(a): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 15(1)(b): replaced, on 8 August 2014, by [section 77](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707314) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
@@ -5599,6 +5600,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Emergency Management Act 2026 (2026 No 53): [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668)
 
 Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46): Part 2 [subpart 2](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1625757)
 
