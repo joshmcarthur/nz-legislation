@@ -10,9 +10,9 @@ gazetted: "2018-10-18"
 
 # Social Security Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2026-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 July 2026
+**Version as at:** 4 September 2026
 
 Patsy Reddy, Governor-General
 
@@ -1740,7 +1740,7 @@ SR 2005/334 [r 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (1C) In this regulation, **exceptional circumstances** includes, without limitation, any of the following:
 
-- (a) a state of local emergency or state of national emergency in force under [Part 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002:
+- (a) a state of local emergency or state of national emergency in force under [Part 4](../../../act/public/2026/53-emergency-management-act-2026.md#LMS1022571) of the Emergency Management Act 2026:
 - (b) effects of an outbreak of a quarantinable disease in respect of which an epidemic notice has been given, and is in force, under [section 5(1)](../../../act/public/2006/85-epidemic-preparedness-act-2006.md#DLM404483) of the Epidemic Preparedness Act 2006.
 
 **Shorter fixed period**
@@ -1766,6 +1766,7 @@ SR 2005/334 [r 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - Regulation 67(1A): inserted, on 30 March 2020, by [regulation 4(3)](../2020/53-social-security-covid-19temporary-additional-support-and-expiry-and-regrant-of.md#LMS328720) of the Social Security (COVID-19—Temporary Additional Support and Expiry and Regrant of Benefits) Amendment Regulations 2020 (LI 2020/53).
 - Regulation 67(1B): inserted, on 30 March 2020, by [regulation 4(3)](../2020/53-social-security-covid-19temporary-additional-support-and-expiry-and-regrant-of.md#LMS328720) of the Social Security (COVID-19—Temporary Additional Support and Expiry and Regrant of Benefits) Amendment Regulations 2020 (LI 2020/53).
 - Regulation 67(1C): inserted, on 30 March 2020, by [regulation 4(3)](../2020/53-social-security-covid-19temporary-additional-support-and-expiry-and-regrant-of.md#LMS328720) of the Social Security (COVID-19—Temporary Additional Support and Expiry and Regrant of Benefits) Amendment Regulations 2020 (LI 2020/53).
+- Regulation 67(1C)(a): amended, on 4 September 2026, by [section 235](../../../act/public/2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 - Regulation 67(2) heading: inserted, on 30 March 2020, by [regulation 4(3)](../2020/53-social-security-covid-19temporary-additional-support-and-expiry-and-regrant-of.md#LMS328720) of the Social Security (COVID-19—Temporary Additional Support and Expiry and Regrant of Benefits) Amendment Regulations 2020 (LI 2020/53).
 
 </details>
@@ -3780,9 +3781,17 @@ This regulation applies to every beneficiary—
 - (c) who is receiving care—
   - (i) because the beneficiary has a psychiatric, intellectual, physical, or sensory disability; and
   - (ii) that is residential disability care or rest home care (within the meaning of the [Health and Disability Services (Safety) Act 2001](../../../act/public/2001/93-health-and-disability-services-safety-act-2001.md#DLM119974)); and
-  - (iii) that is wholly or partly funded under the [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md).
+  - (iii) that is wholly or partly funded—
+    - (A) under the [Healthy Futures (Pae Ora) Act 2022](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399); or
+    - (B) from funding allocated to the beneficiary in accordance with the [Disability Support Services Act 2026](../../../act/public/2026/55-disability-support-services-act-2026.md#LMS1607971) and DSS funding legislation or policy.
 
 SR 2013/249 [r 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/249-social-security-effect-on-benefit-of-warrant-to-arrestexcluded-beneficiaries.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 162(c)(iii): replaced, on 4 September 2026, by [section 17](../../../act/public/2026/55-disability-support-services-act-2026.md#LMS1643578) of the Disability Support Services Act 2026 (2026 No 55).
+
+</details>
 
 <a id="LMS96670"></a>
 
@@ -4946,13 +4955,14 @@ Each of the following paragraphs prescribes circumstances in which under [sectio
 
 - (a) the beneficiary is a patient in hospital care within the meaning of [section 4(1)](../../../act/public/2001/93-health-and-disability-services-safety-act-2001.md#DLM119982) of the Health and Disability Services (Safety) Act 2001:
 - (b) the beneficiary is in residential disability care or rest home care within the meaning of [section 4(1)](../../../act/public/2001/93-health-and-disability-services-safety-act-2001.md#DLM119982) of the Health and Disability Services (Safety) Act 2001:
-- (c) the beneficiary resides in, or is present in and cannot reasonably leave, an area in respect of which a state of local emergency or state of national emergency is in force under [Part 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002:
+- (c) the beneficiary resides in, or is present in and cannot reasonably leave, an area in respect of which a state of local emergency or state of national emergency is in force under [Part 4](../../../act/public/2026/53-emergency-management-act-2026.md#LMS1022571) of the Emergency Management Act 2026:
 - (d) the beneficiary resides in, or is present in and cannot reasonably leave, an area that is or may be affected by an outbreak of a quarantinable disease in respect of which an epidemic notice has been given, and is in force, under [section 5(1)](../../../act/public/2006/85-epidemic-preparedness-act-2006.md#DLM404483) of the Epidemic Preparedness Act 2006:
 - (e) the beneficiary resides in, or is present in and cannot reasonably leave, an area that is or may be affected by any exceptional circumstances other than those prescribed by paragraphs (c) and (d).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 189: replaced, on 1 July 2025, by [section 71](../../../act/public/2025/25-social-security-amendment-act-2025.md#LMS1014425) of the Social Security Amendment Act 2025 (2025 No 25).
+- Regulation 189(c): amended, on 4 September 2026, by [section 235](../../../act/public/2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 
 </details>
 
@@ -9149,7 +9159,7 @@ In this schedule, unless the context otherwise requires,—
 - (c) Crown entities as defined in [section 7(1)](../../../act/public/2004/115-crown-entities-act-2004.md#DLM331140) of the Crown Entities Act 2004 (for example, Health New Zealand):
 - (d) every other instrument of the Crown in respect of the Government of New Zealand, whether the instrument is or was an agency, corporation, department, division, enterprise, service, or otherwise (for example, every predecessor in title of Health New Zealand)
 
-**disability support services** has the same meaning as in [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000
+**disability support services** means disability support services within the meaning of either [section 4](../../../act/public/2026/55-disability-support-services-act-2026.md#LMS1608001) of the Disability Support Services Act 2026 or [section 4](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of the Healthy Futures (Pae Ora) Act 2022
 
 **ex gratia payment** means a payment made without an acknowledgement of legal liability
 
@@ -9167,6 +9177,7 @@ SR 2011/287 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - Schedule 8 clause 5 **Crown** paragraph (c): amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Schedule 8 clause 5 **Crown** paragraph (d): amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Schedule 8 clause 5 **DHB**: revoked, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Schedule 8 clause 5 **disability support services**: replaced, on 4 September 2026, by [section 17](../../../act/public/2026/55-disability-support-services-act-2026.md#LMS1643578) of the Disability Support Services Act 2026 (2026 No 55).
 - Schedule 8 clause 5 **Health New Zealand**: inserted, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Schedule 8 clause 5 **Health New Zealand**: amended, on 10 July 2026, by [section 41(2)](../../../act/public/2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 - Schedule 8 clause 5 **predecessor in title**: amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
@@ -10269,7 +10280,7 @@ This clause applies to a Kāinga Ora energy subsidy.
 
 **Area affected by emergency, disease, or other exceptional adverse event**
 
-- (e) the person resides in, or is present in and cannot reasonably leave, an area in respect of which a state of local emergency or state of national emergency is in force under [Part 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002:
+- (e) the person resides in, or is present in and cannot reasonably leave, an area in respect of which a state of local emergency or state of national emergency is in force under [Part 4](../../../act/public/2026/53-emergency-management-act-2026.md#LMS1022571) of the Emergency Management Act 2026:
 - (f) the person resides in, or is present in and cannot reasonably leave, an area that is or may be affected by an outbreak of a quarantinable disease in respect of which an epidemic notice has been given, and is in force, under [section 5(1)](../../../act/public/2006/85-epidemic-preparedness-act-2006.md#DLM404483) of the Epidemic Preparedness Act 2006:
 - (g) the beneficiary resides in, or is present in and cannot reasonably leave, an area that is or may be affected by any exceptional adverse event other than those prescribed by paragraphs (e) and (f).
 
@@ -10302,6 +10313,7 @@ This clause applies to a Kāinga Ora energy subsidy.
 <details><summary>Amendment history</summary>
 
 - Schedule 8 clause 61: inserted, on 1 July 2023, by [section 61](../../../act/public/2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825481) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Schedule 8 clause 61(2)(e): amended, on 4 September 2026, by [section 235](../../../act/public/2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 
 </details>
 
@@ -10510,6 +10522,10 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Disability Support Services Act 2026 (2026 No 55): [section 17](../../../act/public/2026/55-disability-support-services-act-2026.md#LMS1643578)
+
+Emergency Management Act 2026 (2026 No 53): [section 235](../../../act/public/2026/53-emergency-management-act-2026.md#LMS1591668)
 
 Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40): [section 41(2)](../../../act/public/2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628)
 
