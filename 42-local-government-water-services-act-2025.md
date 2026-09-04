@@ -9,9 +9,9 @@ assent: "2025-08-26"
 
 # Local Government (Water Services) Act 2025
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/42-local-government-water-services-act-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/42-local-government-water-services-act-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/42-local-government-water-services-act-2025.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/42/en/2026-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/42-local-government-water-services-act-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/42-local-government-water-services-act-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/42-local-government-water-services-act-2025.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/42/en/2026-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2026
+**Version as at:** 4 September 2026
 
 **Assent:** 26 August 2025
 
@@ -4102,7 +4102,7 @@ If the person or body fails to notify the water service provider of conditions i
 
 (1) This section applies if—
 
-- (a) an emergency has been declared under the [Water Services Act 2021](../2021/36-water-services-act-2021.md#LMS374529), the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md), the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221), or the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622) and immediate action is necessary to respond to the emergency; or
+- (a) an emergency has been declared under the [Water Services Act 2021](../2021/36-water-services-act-2021.md#LMS374529), the [Emergency Management Act 2026](../2026/53-emergency-management-act-2026.md#LMS1022326), the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221), or the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622) and immediate action is necessary to respond to the emergency; or
 - (b) any officer, employee, or agent of a water service provider believes, on reasonable grounds, that a specified serious risk exists.
 
 (2) An officer, employee, or agent of a water service provider—
@@ -4118,6 +4118,12 @@ If the person or body fails to notify the water service provider of conditions i
 (4) In this section, **specified serious risk** has the meaning set out in [section 256](#LMS1004839).
 
 2001 No 103 [s 139](../2001/103-telecommunications-act-2001.md#DLM127447)
+
+<details><summary>Amendment history</summary>
+
+- Section 177(1)(a): amended, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
+
+</details>
 
 ### Appeal about conditions by water service provider
 
@@ -4863,11 +4869,11 @@ A private owner who proposes to carry out an activity that could impair the capa
 
 - (a) in the case of an unusual drought, an accident, or a shortage of the water supply from any cause; or
 - (b) during necessary repairs, connections, or inspections; or
-- (c) during a state of emergency declared under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md).
+- (c) during a state of emergency declared under the [Emergency Management Act 2026](../2026/53-emergency-management-act-2026.md#LMS1022326).
 
 (3) A water service provider must allow any person to take and use water, free of charge, from any waterworks or water race for the purpose of extinguishing a fire.
 
-(4) However, subsection (3) is subject to the overall requirements of a Controller while a state of emergency exists under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md).
+(4) However, subsection (3) is subject to the overall requirements of a Controller while a state of emergency exists under the [Emergency Management Act 2026](../2026/53-emergency-management-act-2026.md#LMS1022326).
 
 (5) In this section,—
 
@@ -4882,6 +4888,13 @@ A private owner who proposes to carry out an activity that could impair the capa
   - (ii) buildings, machinery, and appliances.
 
 1974 No 66 [s 648](../1974/66-local-government-act-1974.md#DLM423514)
+
+<details><summary>Amendment history</summary>
+
+- Section 217(2)(c): amended, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
+- Section 217(4): amended, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
+
+</details>
 
 <a id="LMS1004688"></a>
 
@@ -7946,5 +7959,7 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Emergency Management Act 2026 (2026 No 53): [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668)
 
 Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46): [section 67](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531379)
