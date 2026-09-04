@@ -9,9 +9,9 @@ assent: "1956-10-24"
 
 # Health Act 1956
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/65-health-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/65-health-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/65-health-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/65/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/65-health-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/65-health-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/65-health-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/65/en/2026-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 July 2026
+**Version as at:** 4 September 2026
 
 **Assent:** 25 October 1956
 
@@ -3235,7 +3235,7 @@ The local authority shall cause printed copies of all its bylaws under this Act 
 
 #### 70 Special powers of medical officer of health
 
-(1) For the purpose of preventing the outbreak or spread of any infectious disease, the medical officer of health may from time to time, if authorised to do so by the Minister or if a state of emergency has been declared under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) or while an epidemic notice is in force, by notice,—
+(1) For the purpose of preventing the outbreak or spread of any infectious disease, the medical officer of health may from time to time, if authorised to do so by the Minister or if a state of emergency has been declared under the [Emergency Management Act 2026](../2026/53-emergency-management-act-2026.md#LMS1022326) or while an epidemic notice is in force, by notice,—
 
 - (a) declare any land, building, or thing to be insanitary, and prohibit its use for any specified purpose:
 - (b) cause any insanitary building to be pulled down, and the timber and other materials thereof to be destroyed or otherwise disposed of as he thinks fit:
@@ -3301,6 +3301,7 @@ The local authority shall cause printed copies of all its bylaws under this Act 
 
 <details><summary>Amendment history</summary>
 
+- Section 70(1): amended, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 - Section 70(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 70(1): amended, on 19 December 2006, by [section 5(1)](../2006/86-health-amendment-act-2006.md#DLM404629) of the Health Amendment Act 2006 (2006 No 86).
 - Section 70(1): amended, on 1 December 2002, by [section 117](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002 (2002 No 33).
@@ -3338,7 +3339,7 @@ The local authority shall cause printed copies of all its bylaws under this Act 
 
 #### 71 Powers of medical officer of health on outbreak of infectious disease
 
-(1) In the event of the outbreak of any infectious disease the medical officer of health, with the authority in writing of the Minister or during a state of emergency declared under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) or while an epidemic notice is in force, may—
+(1) In the event of the outbreak of any infectious disease the medical officer of health, with the authority in writing of the Minister or during a state of emergency declared under the [Emergency Management Act 2026](../2026/53-emergency-management-act-2026.md#LMS1022326) or while an epidemic notice is in force, may—
 
 - (a) by requisition in writing served on its owner or occupier, take possession of, occupy, and use any land or building (whether public or private) that in his or her opinion is required for the accommodation and treatment of patients:
 - (ab) by requisition in writing served on the owner, occupier, or other person for the time being in charge of it, take possession of, occupy, and use any land, building, vehicle, or craft (other than an aircraft), whether public or private, that in his or her opinion is required for the storage or disposal of bodies:
@@ -3356,6 +3357,7 @@ The local authority shall cause printed copies of all its bylaws under this Act 
 
 <details><summary>Amendment history</summary>
 
+- Section 71(1): amended, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 - Section 71(1): amended, on 19 December 2006, by [section 6(1)](../2006/86-health-amendment-act-2006.md#DLM404630) of the Health Amendment Act 2006 (2006 No 86).
 - Section 71(1): amended, on 1 December 2002, by [section 117](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002 (2002 No 33).
 - Section 71(1): amended, on 3 November 1964, by [section 4](../1964/34-health-amendment-act-1964.md#DLM352242) of the Health Amendment Act 1964 (1964 No 34).
@@ -9151,6 +9153,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Emergency Management Act 2026 (2026 No 53): [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668)
 
 Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40): [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628)
 
