@@ -9,9 +9,9 @@ assent: "1975-06-26"
 
 # Ombudsmen Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2026-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2026-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2026
+**Version as at:** 4 September 2026
 
 **Assent:** 26 June 1975
 
@@ -2055,8 +2055,6 @@ Christchurch Transport Board
 
 City councils
 
-Civil Defence Emergency Management Groups established under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md)
-
 Community boards
 
 Conservation boards
@@ -2072,6 +2070,8 @@ District executive committees established under section 7K of the Social Securit
 Domain Boards
 
 Dunedin Drainage and Sewerage Board
+
+Emergency Management Committees maintained or established under the [Emergency Management Act 2026](../2026/53-emergency-management-act-2026.md#LMS1022326)
 
 Fish and Game Councils
 
@@ -2155,7 +2155,7 @@ Wellington Regional Water Board
 - Schedule 1 Part 3 Chatham Islands Council: inserted, on 1 November 1995, by [section 32(1)](../1995/41-chatham-islands-council-act-1995.md#DLM368047) of the Chatham Islands Council Act 1995 (1995 No 41).
 - Schedule 1 Part 3 Chatham Islands County Council: repealed, on 1 November 1995, by [section 32(1)](../1995/41-chatham-islands-council-act-1995.md#DLM368047) of the Chatham Islands Council Act 1995 (1995 No 41).
 - Schedule 1 Part 3 Christchurch-Lyttelton Road Tunnel Authority: repealed, on 1 April 1984, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/153-auckland-harbour-bridge-authority-dissolution-act-1983.md) of the Auckland Harbour Bridge Authority Dissolution Act 1983 (1983 No 153).
-- Schedule 1 Part 3 Civil Defence Emergency Management Groups established under the Civil Defence Emergency Management Act 2002: inserted, on 1 December 2002, by [section 117](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002 (2002 No 33).
+- Schedule 1 Part 3 Civil Defence Emergency Management Groups established under the Civil Defence Emergency Management Act 2002: repealed, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 - Schedule 1 Part 3 Committees of management of secondary schools: repealed, on 18 May 1989, by [section 24(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/3-school-trustees-act-1989.md) of the School Trustees Act 1989 (1989 No 3).
 - Schedule 1 Part 3 Community boards: inserted, on 1 July 1991, by [section 25(2)](../1991/49-local-government-amendment-act-1991.md#DLM229888) of the Local Government Amendment Act 1991 (1991 No 49).
 - Schedule 1 Part 3 Conservation boards: inserted, on 10 April 1990, by [section 37](../1990/31-conservation-law-reform-act-1990.md#DLM208750) of the Conservation Law Reform Act 1990 (1990 No 31).
@@ -2167,6 +2167,7 @@ Wellington Regional Water Board
 - Schedule 1 Part 3 Drainage boards: repealed, on 1 July 1991, by [section 25(1)](../1991/49-local-government-amendment-act-1991.md#DLM229888) of the Local Government Amendment Act 1991 (1991 No 49).
 - Schedule 1 Part 3 Education boards: repealed, on 1 October 1989, pursuant to [section 143(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 - Schedule 1 Part 3 Electric power boards: repealed, on 7 October 1994, by [section 96(1)](../1992/56-energy-companies-act-1992.md#DLM268395) of the Energy Companies Act 1992 (1992 No 56).
+- Schedule 1 Part 3 Emergency Management Committees maintained or established under the Emergency Management Act 2026: inserted, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 - Schedule 1 Part 3 Fire boards: repealed, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Schedule 1 Part 3 Fish and Game Councils: inserted, on 10 April 1990, by [section 37](../1990/31-conservation-law-reform-act-1990.md#DLM208750) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Schedule 1 Part 3 Governing bodies of community colleges: repealed, on 1 January 1991, by [section 50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
@@ -2336,6 +2337,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Emergency Management Act 2026 (2026 No 53): [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668)
 
 Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46): Part 2 [subpart 3](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1625760)
 
