@@ -9,9 +9,9 @@ assent: "2018-03-29"
 
 # Customs and Excise Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/4-customs-and-excise-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/4-customs-and-excise-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/4-customs-and-excise-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/4/en/2025-09-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/4-customs-and-excise-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/4-customs-and-excise-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/4-customs-and-excise-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/4/en/2026-09-04B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 September 2025
+**Version as at:** 4 September 2026
 
 **Assent:** 29 March 2018
 
@@ -155,7 +155,7 @@ The purposes of this Act are as follows:
 
 **Part 4**
 
-(5) [Part 4](#DLM7039446)  sets out powers that are given to Customs, including the following:
+(5) [Part 4](#DLM7039446) sets out powers that are given to Customs, including the following:
 
 - (a) powers in relation to craft:
 - (b) powers in relation to persons:
@@ -2562,12 +2562,6 @@ No person may interfere with a Customs-approved export seal that has been applie
 
 1996 No 27 [ss 54(2)–(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [54A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [56(2)(a), (b), (2A), (2G)–(4), (8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [56A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
 
-2027-07-01
-
-[Customs Import Prohibition (Nitrous Oxide) Order 2026](../../../secondary-legislation/pco-drafted/2026/170-customs-import-prohibition-nitrous-oxide-order-2026.md#LMS1612869)
-
-This order deemed revoked on close of 30 June 2027 unless confirmed prior to that date.
-
 **Example**
 
 |  |  |  |
@@ -4174,7 +4168,7 @@ where—
 
 (4) Regulations—
 
-- (a) may declare an event that meets the requirements of paragraphs (a) and (b) of the definition of emergency in section 4 of the Civil Defence Emergency Management Act 2002 to be an emergency event for the purposes of this section:
+- (a) may declare an event that meets the requirements of paragraphs (a) and (b) of the definition of emergency in [section 6(1)](../2026/53-emergency-management-act-2026.md#LMS1526712) of the Emergency Management Act 2026 to be an emergency event for the purposes of this section:
 - (b) may, but need not, prescribe a class or classes of persons who may apply for the remission or refunding of interest under this section in relation to the emergency event.
 
 (5) Regulations made for the purposes of subsection (4)—
@@ -4186,6 +4180,12 @@ where—
 (6) In this section, **payment date** has the meaning given to that term in [section 155(2) or (4)](#DLM7245108) or [158(2)](#DLM7245119) (as applicable).
 
 1994 No 166 [s 183ABA](../1994/166-tax-administration-act-1994.md#DLM358737)
+
+<details><summary>Amendment history</summary>
+
+- Section 165(4)(a): amended, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
+
+</details>
 
 <a id="DLM7245155"></a>
 
@@ -6121,7 +6121,7 @@ A Customs officer may require the licensee of a Customs-controlled area to produ
 (2) Despite subsection (1), Customs may continue to detain goods until the relevant proceedings are completed, or the relevant request is determined, if, on or before the expiry of the investigation period,—
 
 - (a) a charging document is filed in respect of the relevant qualifying instrument forfeiture offence (as that term is defined in [section 5(1)](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451012) of the Criminal Proceeds (Recovery) Act 2009); or
-- (b) a foreign country makes a request to the Attorney-General under [section 54](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM274473) or [60](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM274483) of the Mutual Assistance in Criminal Matters Act 1992 (relating to foreign restraining orders).
+- (b) a foreign country makes a request to the Attorney-General under [section 54](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#LMS1524233) or [60](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#LMS1524249) of the Mutual Assistance in Criminal Matters Act 1992 (relating to foreign restraining orders).
 
 (3) In this section and [sections 248](#DLM7039542) and [249](#DLM7039543), **investigation period**, in relation to goods seized and detained under section 244, means—
 
@@ -9308,7 +9308,7 @@ The function of a Customs Appeal Authority is to sit as a judicial authority for
 - (a) in the case of an individual, to a fine not exceeding $5,000:
 - (b) in the case of a body corporate, to a fine not exceeding $25,000.
 
-1996 No 27 s 185
+1996 No 27 [s 185](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
 
 <a id="DLM7039851"></a>
 
@@ -15147,7 +15147,7 @@ Replace [section 2(3)](../1988/157-import-control-act-1988.md#DLM137596) with:
 
 In [section CW 21(1)(b)](../2007/97-income-tax-act-2007.md#DLM1513194), replace “section 116 of the Customs and Excise Act 1996” with “section 136 of the Customs and Excise Act 2018”.
 
-In section YA 1, definition of **input tax**, paragraph (b), replace “Customs and Excise Act 1996” with “Customs and Excise Act 2018”.
+In [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575), definition of **input tax**, paragraph (b), replace “Customs and Excise Act 1996” with “Customs and Excise Act 2018”.
 
 <a id="DLM7040334"></a>
 
@@ -16620,6 +16620,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Emergency Management Act 2026 (2026 No 53): [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668)
 
 Customs (Levies and Other Matters) Amendment Act 2025 (2025 No 51): [Part 1](../2025/51-customs-levies-and-other-matters-amendment-act-2025.md#LMS1016151)
 
