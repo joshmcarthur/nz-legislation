@@ -10,7 +10,7 @@ gazetted: "2026-09-10"
 
 # Customer and Product Data (General Requirements) Amendment Regulations (No 2) 2026
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2026/267-customer-and-product-data-general-requirements-amendment-regulations-no-2-2026.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2026/267-customer-and-product-data-general-requirements-amendment-regulations-no-2-2026.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2026/267-customer-and-product-data-general-requirements-amendment-regulations-no-2-2026.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2026/267/en/2026-09-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2026/267-customer-and-product-data-general-requirements-amendment-regulations-no-2-2026.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2026/267-customer-and-product-data-general-requirements-amendment-regulations-no-2-2026.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2026/267-customer-and-product-data-general-requirements-amendment-regulations-no-2-2026.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2026/267/en/2026-09-07B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 Cindy Kiro, Governor-General
 
@@ -37,7 +37,13 @@ These regulations are the Customer and Product Data (General Requirements) Amend
 
 #### 2 Commencement
 
-These regulations come into force on the 28th day after they are notified in the *Gazette*.
+These regulations come into force on 8 October 2026.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 2: editorial change made by the PCO, on 21 September 2026, under [sections 86(1)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298378) and [87(m)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="LMS1662594"></a>
 
