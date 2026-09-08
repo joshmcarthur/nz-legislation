@@ -10,9 +10,9 @@ gazetted: "2025-11-20"
 
 # Water Services (Wastewater Environmental Performance Standards) Regulations 2025
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/258-water-services-wastewater-environmental-performance-standards-regulations-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2025/258-water-services-wastewater-environmental-performance-standards-regulations-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2025/258-water-services-wastewater-environmental-performance-standards-regulations-2025.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2025/258/en/2026-08-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/258-water-services-wastewater-environmental-performance-standards-regulations-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2025/258-water-services-wastewater-environmental-performance-standards-regulations-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2025/258-water-services-wastewater-environmental-performance-standards-regulations-2025.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2025/258/en/2026-09-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 August 2026
+**Version as at:** 8 September 2026
 
 Rt Hon Dame Helen Winkelmann, Administrator of the Government
 
@@ -51,11 +51,14 @@ These regulations are the Water Services (Wastewater Environmental Performance S
 (2) However,—
 
 - (a) [subpart 1](#LMS1540966) of Part 2 comes into force on 1 September 2026; and
-- (b) [regulation 8](#LMS1540902) comes into force on 19 December 2028.
+- (aa) [regulations 19A](#LMS1661467) and [20](#LMS1540943) come into force on 8 September 2026; and
+- (b) [regulation 8](#LMS1540902) and [subpart 2](#LMS1540972) of Part 2 come into force on 19 December 2028.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 2(2): replaced, on 14 August 2026, by [regulation 4](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644453) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 2(2)(aa): inserted, on 8 September 2026, by [regulation 4(1)](../2026/258-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1662524) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations (No 2) 2026 (SL 2026/258).
+- Regulation 2(2)(b): amended, on 8 September 2026, by [regulation 4(2)](../2026/258-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1662524) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations (No 2) 2026 (SL 2026/258).
 
 </details>
 
@@ -3607,5 +3610,7 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Water Services (Wastewater Environmental Performance Standards) Amendment Regulations (No 2) 2026](../2026/258-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1662518) (SL 2026/258)
 
 [Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644447) (SL 2026/228)
