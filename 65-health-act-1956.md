@@ -9,9 +9,9 @@ assent: "1956-10-24"
 
 # Health Act 1956
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/65-health-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/65-health-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/65-health-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/65/en/2026-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/65-health-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/65-health-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/65-health-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/65/en/2026-09-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 September 2026
+**Version as at:** 10 September 2026
 
 **Assent:** 25 October 1956
 
@@ -75,7 +75,7 @@ An Act to consolidate and amend the law relating to public health
 
 **epidemic notice** means a notice under [section 5(1)](../2006/85-epidemic-preparedness-act-2006.md#DLM404483) of the Epidemic Preparedness Act 2006
 
-**Health New Zealand** has the meaning in section 4 of the Healthy Futures (Pae Ora) Act 2022
+**Health New Zealand** has the meaning in [section 4](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of the Healthy Futures (Pae Ora) Act 2022
 
 **health practitioner** has the same meaning as in [section 5(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203321) of the Health Practitioners Competence Assurance Act 2003
 
@@ -8690,49 +8690,9 @@ Trichinosis
 
 [s 2](#DLM305845)
 
-Blood or offal treating
-
-Bone boiling or crushing
-
-Collection and storage of used bottles for sale
-
-Dag crushing
-
-Fellmongering
-
-Fish cleaning
-
-Fish curing
-
-Flax pulping
-
-Flock manufacturing, or teasing of textile materials for any purpose
-
-Gut scraping and treating
-
-Nightsoil collection and disposal
-
-Refuse collection and disposal
-
-Septic tank desludging and disposal of sludge
-
-Slaughtering of animals for any purpose other than human consumption
-
-Storage, drying, or preserving of bones, hides, hoofs, or skins
-
-Tallow melting
-
-Tanning
-
-Wood pulping
-
-Wool scouring
-
 <details><summary>Amendment history</summary>
 
-- Schedule 3: amended, on 1 April 1974, by section 56(1) of the Clean Air Act 1972 (1972 No 31).
-- Schedule 3: amended, on 25 October 1960, by section 5(1) of the Health Amendment Act 1960 (1960 No 96).
-- Schedule 3: amended, on 1 June 1959, by [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1959/79-offensive-trades-order-1959.md) of the Offensive Trades Order 1959 (SR 1959/79).
+- Schedule 3: amended, on 10 September 2026, by [clause 4](../../../secondary-legislation/pco-drafted/2026/224-health-offensive-trades-removal-order-2026.md#LMS1644078) of the Health (Offensive Trades Removal) Order 2026 (SL 2026/224).
 
 </details>
 
@@ -9156,6 +9116,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 Emergency Management Act 2026 (2026 No 53): [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668)
 
+[Health (Offensive Trades Removal) Order 2026](../../../secondary-legislation/pco-drafted/2026/224-health-offensive-trades-removal-order-2026.md#LMS1644072) (SL 2026/224)
+
 Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40): [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628)
 
 Parliament (Repeals and Amendments) Act 2025 (2025 No 63): [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868)
@@ -9371,9 +9333,5 @@ Health Amendment Act 1967 (1967 No 78)
 Health Amendment Act 1964 (1964 No 34)
 
 Health Amendment Act 1962 (1962 No 76)
-
-Health Amendment Act 1960 (1960 No 96)
-
-Offensive Trades Order 1959 (SR 1959/79): [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1959/79-offensive-trades-order-1959.md)
 
 Health Act 1956 (1956 No 65): [section 22J](#DLM306676)
