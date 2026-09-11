@@ -10,7 +10,9 @@ gazetted: "2025-12-18"
 
 # Resource Management (National Environmental Standards for Detached Minor Residential Units) Regulations 2025
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/315-resource-management-national-environmental-standards-for-detached-minor.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2025/315-resource-management-national-environmental-standards-for-detached-minor.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2025/315-resource-management-national-environmental-standards-for-detached-minor.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2025/315/en/2025-12-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/315-resource-management-national-environmental-standards-for-detached-minor.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2025/315-resource-management-national-environmental-standards-for-detached-minor.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2025/315-resource-management-national-environmental-standards-for-detached-minor.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2025/315/en/2026-09-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 11 September 2026
 
 Cindy Kiro, Governor-General
 
@@ -19,6 +21,12 @@ Cindy Kiro, Governor-General
 At Wellington this 15th day of December 2025
 
 Present:<br>Her Excellency the Governor-General in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by the Ministry for Cities, Environment, Regions, and Transport.
 
 These regulations are made under [section 43](../../../act/public/1991/69-resource-management-act-1991.md#DLM233303) of the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264)—
 
@@ -126,7 +134,7 @@ The transitional, savings, and related provisions (if any) set out in [Schedule 
 
 #### 6 Permitted activity: standards
 
-The standards are as follows:
+(1) The standards are as follows:
 
 **Floor area**
 
@@ -152,6 +160,17 @@ The standards are as follows:
   - (iii) comply with the site setback requirements in the district plan in a Māori purpose zone:
   - (iv) comply with the site setback requirements in the district plan in a mixed use zone.
 
+(2) To avoid doubt,—
+
+- (a) a setback referred to in subclause (1)(c) is measured from the exterior face of the external wall of the principal residential unit to the exterior face of the external wall of the DMRU:
+- (b) a setback referred to in subclause (1)(d)(i) or (ii) is measured from the relevant boundary to the exterior face of the external wall of the DMRU.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6(2): inserted, on 11 September 2026, by [regulation 4](../2026/262-resource-management-national-environmental-standards-for-detached-minor.md#LMS1662176) of the Resource Management (National Environmental Standards for Detached Minor Residential Units) Amendment Regulations 2026 (SL 2026/262).
+
+</details>
+
 <a id="LMS1556235"></a>
 
 #### 7 District plan rules and standards
@@ -161,7 +180,7 @@ The standards are as follows:
 (2) The matters are—
 
 - (a) subdivision of land:
-- (b) matters of national importance under section 6 of the Act:
+- (b) matters of national importance under [section 6](../../../act/public/1991/69-resource-management-act-1991.md#DLM231907) of the Act:
 - (c) the use of the DMRU other than for residential activities:
 - (d) papakāinga:
 - (e) earthworks.
@@ -230,37 +249,26 @@ There are no transitional, savings, or related provisions in these regulations a
 
 Nicola Purvis,<br>Acting Clerk of the Executive Council.
 
-<a id="LMS1556247"></a>
-
-## Explanatory note
-
-**This note is not part of the regulations but is intended to indicate their general effect.**
-
-These regulations, which come into force on 15 January 2026, set out national environmental standards for minor residential units that are completely detached from their principal residential units (**DMRUs**).
-
-The regulations are intended to complement the amendments made to the [Building Act 2004](../../../act/public/2004/72-building-act-2004.md#DLM306035) by the [Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025](../../../act/public/2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1442165).
-
-The regulations provide that 1 DMRU per site is a permitted activity in Māori purpose, mixed use, residential, and rural zones in a district plan if the DMRU complies with—
-
-- the standards set out in *[regulation 6](#LMS1556234)*; and
-- the district plan rules and standards specified in *[regulation 7](#LMS1556235)*; and
-- any applicable regional plan rule.
-
-*[Regulation 9](#LMS1556238)* provides that a district plan rule or standard may be more lenient than the requirements set out in these regulations.
-
-*[Regulation 10](#LMS1556240)* provides that these regulations do not limit or affect any other legislative requirement that may apply to a DMRU, for example, any requirement under the [Building Act 2004](../../../act/public/2004/72-building-act-2004.md#DLM306035) for a building consent.
-
-**Regulatory impact statement**
-
-The Ministry for the Environment produced a regulatory impact statement on 18 November 2025 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-A copy of this regulatory impact statement can be found at—
-
-- https://environment.govt.nz/what-government-is-doing/cabinet-papers-and-regulatory-impact-statements/nes-dmru
-- https://www.regulation.govt.nz/our-work/regulatory-impact-statements/
-
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 18 December 2025.
 
-These regulations are administered by the Ministry for the Environment.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Resource Management (National Environmental Standards for Detached Minor Residential Units) Amendment Regulations 2026 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+[Resource Management (National Environmental Standards for Detached Minor Residential Units) Amendment Regulations 2026](../2026/262-resource-management-national-environmental-standards-for-detached-minor.md#LMS1662170) (SL 2026/262)
