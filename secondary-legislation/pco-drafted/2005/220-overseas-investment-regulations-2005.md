@@ -10,9 +10,9 @@ gazetted: "2005-08-04"
 
 # Overseas Investment Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/220/en/2026-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/220/en/2026-09-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 September 2026
+**Version as at:** 11 September 2026
 
 Silvia Cartwright, Governor-General
 
@@ -1087,6 +1087,21 @@ The following persons are specified for the purposes of [clause 4(2)(d)](../../.
 <details><summary>Amendment history</summary>
 
 - Regulation 34A: inserted, on 13 September 2021, by [regulation 5](../2021/206-overseas-investment-fees-amendment-regulations-2021.md#LMS528051) of the Overseas Investment (Fees) Amendment Regulations 2021 (LI 2021/206).
+
+</details>
+
+<a id="LMS1677499"></a>
+
+#### 34B Regulator may waive or refund fees and charges
+
+The regulator may grant a waiver or refund of any fee or charge specified in [Schedule 2](#DLM341960), in whole or in part, in any particular case to which either of the following circumstances applies:
+
+- (a) the regulator has made an administrative error:
+- (b) the regulator is satisfied that it would be, or was, unreasonable or unfair to require payment of the fee or charge.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 34B: inserted, on 11 September 2026, by [regulation 4](../2026/259-overseas-investment-amendment-regulations-no-2-2026.md#LMS1660885) of the Overseas Investment Amendment Regulations (No 2) 2026 (SL 2026/259).
 
 </details>
 
@@ -5223,10 +5238,6 @@ In this Part, a matter is on the basis of the **modified benefit test for farm l
 |  | - (c) on making application | 13,300 |
 |  | - (d) after acceptance of application | 27,900 |
 |  | - (e) for monitoring compliance | 4,400 |
-| 18 | For consent for a transaction involving a business decision only— |  |
-|  | - (a) on making application | 13,300 |
-|  | - (b) after acceptance of application | 22,100 |
-|  | - (c) for monitoring compliance | 3,400 |
 
 <details><summary>Amendment history</summary>
 
@@ -5234,6 +5245,7 @@ In this Part, a matter is on the basis of the **modified benefit test for farm l
 - Schedule 2 Part 3 item 13: amended, on 27 July 2023, by [regulation 10(4)](../2023/154-overseas-investment-amendment-regulations-2023.md#LMS857161) of the Overseas Investment Amendment Regulations 2023 (SL 2023/154).
 - Schedule 2 Part 3 item 16: amended, on 6 March 2026, by [regulation 8(9)](../2026/3-overseas-investment-amendment-regulations-2026.md#LMS1568859) of the Overseas Investment Amendment Regulations 2026 (SL 2026/3).
 - Schedule 2 Part 3 item 17: amended, on 6 March 2026, by [regulation 8(10)](../2026/3-overseas-investment-amendment-regulations-2026.md#LMS1568859) of the Overseas Investment Amendment Regulations 2026 (SL 2026/3).
+- Schedule 2 Part 3 item 18: revoked, on 11 September 2026, by [regulation 5(1)](../2026/259-overseas-investment-amendment-regulations-no-2-2026.md#LMS1660887) of the Overseas Investment Amendment Regulations (No 2) 2026 (SL 2026/259).
 
 </details>
 
@@ -5268,8 +5280,14 @@ The fees and charges in this Part apply to applications relating to transactions
 
 |  | **Matter for which fee payable and when and how payable** | **($)** |
 | --- | --- | --- |
-| 19A | For an initial national interest risk assessment in the case of an application that is being considered under the national interest test under [sections 16(1)(i)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358027) and [19A](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS1579095) of the Act | 22,800 |
+| 19A | For an initial national interest risk assessment in the case of an application that is being considered under the national interest test under [sections 16(1)(i)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358027) and [19A](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS1579095) of the Act | 16,960 |
 | 19B | For a national interest assessment under [section 19B](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS1579096) of the Act, *see* Part 5 of the Act |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 4A item 19A: amended, on 11 September 2026, by [regulation 5(2)](../2026/259-overseas-investment-amendment-regulations-no-2-2026.md#LMS1660887) of the Overseas Investment Amendment Regulations (No 2) 2026 (SL 2026/259).
+
+</details>
 
 <a id="LMS547124"></a>
 
@@ -5285,11 +5303,14 @@ The fee in this Part is payable in addition to any fee for consent for a transac
 
 |  | **Matter for which fee payable and when and how payable** | **($)** |
 | --- | --- | --- |
-| 20 | For consent for a transaction of national interest, payable—<br>- (a) if the transaction is identified as a transaction of national interest by the applicant in the application, after acceptance of application; or<br>- (b) if the Minister notifies the applicant under [section 20A(2)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS357515) or [20B(1)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS357519) of the Act,—<br>- (i) on the issue of an invoice by or on behalf of the regulator; and<br>- (ii) within the time frame specified in the invoice | 83,700 |
+| 20 | For consent for a transaction of national interest (unless item 20AA applies), payable—<br>- (a) if the transaction is identified as a transaction of national interest by the applicant in the application, after acceptance of application; or<br>- (b) if the Minister notifies the applicant under [section 20A(2)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS357515) or [20B(1)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS357519) of the Act,—<br>- (i) on the issue of an invoice by or on behalf of the regulator; and<br>- (ii) within the time frame specified in the invoice | 83,700 |
+| 20AA | For consent for a transaction of national interest, if the only reason the transaction is a transaction of national interest is because it is a transaction described in [section 20A(1)(a) or (b)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS357515) of the Act, payable,—<br>- (a) if the transaction is identified as a transaction of national interest by the applicant in the application, after acceptance of application; or<br>- (b) if the Minister notifies the applicant under [section 20A(2)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS357515) or [20B(1)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS357519) of the Act,—<br>- (i) on the issue of an invoice by or on behalf of the regulator; and<br>- (ii) within the time frame specified in the invoice | 61,800 |
 | 20A | Discount to be deducted from the fee payable under Part 5 if—<br>- (a) the person has been assessed as a repeat investor under [section 29B(2)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS1579222) of the Act; and<br>- (b) the regulator relies on that assessment of risk under [section 29B(3)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS1579222) of the Act when making a subsequent decision under [section 19B(1)(c)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS1579096) about investor risk factors; and<br>- (c) the regulator is satisfied that there has been no substantive change to the individual or individuals with ownership or control of the relevant overseas person since that assessment of risk was made | 12,500 |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 Part 5 item 20: amended, on 11 September 2026, by [regulation 5(3)](../2026/259-overseas-investment-amendment-regulations-no-2-2026.md#LMS1660887) of the Overseas Investment Amendment Regulations (No 2) 2026 (SL 2026/259).
+- Schedule 2 Part 5 item 20AA: inserted, on 11 September 2026, by [regulation 5(4)](../2026/259-overseas-investment-amendment-regulations-no-2-2026.md#LMS1660887) of the Overseas Investment Amendment Regulations (No 2) 2026 (SL 2026/259).
 - Schedule 2 Part 5 item 20A: inserted, on 6 March 2026, by [regulation 8(12)](../2026/3-overseas-investment-amendment-regulations-2026.md#LMS1568859) of the Overseas Investment Amendment Regulations 2026 (SL 2026/3).
 
 </details>
@@ -5310,7 +5331,7 @@ The fee in this Part is payable in addition to any fee for consent for a transac
 | 22 | For an exemption by way of addition to [Schedule 3](#DLM341972) (which relates to portfolio investors) or [Schedule 4](#DLM341980) (which relates to New Zealand controlled persons), payable on the issue of an invoice by or on behalf of the regulator and within the time frame specified in the invoice | $560 per hour spent considering the application or monitoring compliance |
 | 22A | For an exemption under [section 61D](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS112019) of the Act (Minister may grant individual exemptions), payable on making application,—<br>- (a) if all of the relevant land is residential land that is used, or to be used, for residential purposes; and<br>- (b) if the overseas person already has an estate or interest in some or all of the relevant land (the **existing interest**) and either—<br>- (i) no consent was required to acquire the existing interest; or<br>- (ii) the existing interest was acquired under a transaction for which consent was granted and to which [Part 1](#LMS547115), [2](#LMS547117), or [4](#LMS547122) of this Schedule applied; or<br>- (iii) the existing interest was acquired under a transaction that was exempt from the requirement for consent | 11,800 |
 | 23 | For any other exemption under [section 61D](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS112019) of the Act (Minister may grant individual exemptions), payable on making application | 37,100 |
-| 24 | For a variation of consent or a condition of consent (including addition to and revocation of a condition of consent), where the consent was granted on the basis of [section 16(1)(b)(i)(A)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358027) or section 16(1)(d)(i) of the Act (the commitment to reside in New Zealand test) or [sections 16(1)(b)(iii)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358027) and [19E](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS1579113) of the Act (qualifying investor visa), or [clause 1](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS111254) of Schedule 4 of the Act (residential land: commitment to reside in New Zealand standing consents), payable on making application | 2,040 |
+| 24 | For a variation of consent or a condition of consent (including addition to and revocation of a condition of consent), where the consent was granted on the basis of section 16(1)(b)(i)(A) or section 16(1)(d)(i) of the Act (the commitment to reside in New Zealand test) or [sections 16(1)(b)(iii)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358027) and [19E](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS1579113) of the Act (qualifying investor visa), or [clause 1](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS111254) of Schedule 4 of the Act (residential land: commitment to reside in New Zealand standing consents), payable on making application | 2,040 |
 | 25 | For a variation of consent or a condition of consent, where the only variation is to extend the specified period within which a matter must occur or to extend the use-by-date of the consent and where item 24 does not apply, payable on making application | 10,400 |
 | 26 | For any other variation of consent or condition of consent (including addition to and revocation of condition of consent), payable on making application | 23,000 |
 
@@ -5936,6 +5957,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Overseas Investment Amendment Regulations (No 2) 2026](../2026/259-overseas-investment-amendment-regulations-no-2-2026.md#LMS1660878) (SL 2026/259)
 
 Emergency Management Act 2026 (2026 No 53): [section 235](../../../act/public/2026/53-emergency-management-act-2026.md#LMS1591668)
 
