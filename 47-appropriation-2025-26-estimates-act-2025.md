@@ -9,11 +9,25 @@ assent: "2025-09-17"
 
 # Appropriation (2025/26 Estimates) Act 2025
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/47-appropriation-2025-26-estimates-act-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/47-appropriation-2025-26-estimates-act-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/47-appropriation-2025-26-estimates-act-2025.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/47/en/2025-09-17B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/47-appropriation-2025-26-estimates-act-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/47-appropriation-2025-26-estimates-act-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/47-appropriation-2025-26-estimates-act-2025.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/47/en/2026-09-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 12 September 2026
 
 **Assent:** 17 September 2025
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Treasury.
+
+<details><summary>Amendment history</summary>
+
+- Appropriation (2025/26 Estimates) Act 2025: repealed, on 12 September 2026, by [section 10](../2026/60-appropriation-2026-27-estimates-act-2026.md#LMS1615441) of the Appropriation (2026/27 Estimates) Act 2026 (2026 No 60).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -1077,16 +1091,22 @@ The Acts specified in [Schedule 5](#LMS1441980) are repealed.
 
 #### Appropriation (2024/25 Supplementary Estimates) Act 2025
 
-**Legislative history**
+**Notes**
 
-2025-05-22 Introduction (Bill 164–1), first reading
+### 1 General
 
-2025-06-04 Second reading
+This is a consolidation of the Appropriation (2025/26 Estimates) Act 2025 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-2025-09-10 Committee of the whole House
+### 2 Legal status
 
-2025-09-11 Third reading
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-2025-09-17 Royal assent
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-This Act is administered by the Treasury.
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Appropriation (2026/27 Estimates) Act 2026 (2026 No 60): [section 10](../2026/60-appropriation-2026-27-estimates-act-2026.md#LMS1615441)
