@@ -9,11 +9,25 @@ assent: "2026-06-25"
 
 # Appropriation (2025/26 Supplementary Estimates) Act 2026
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2026/33-appropriation-2025-26-supplementary-estimates-act-2026.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2026/33-appropriation-2025-26-supplementary-estimates-act-2026.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2026/33-appropriation-2025-26-supplementary-estimates-act-2026.md) · [Official version](https://www.legislation.govt.nz/act/public/2026/33/en/2026-06-25B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2026/33-appropriation-2025-26-supplementary-estimates-act-2026.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2026/33-appropriation-2025-26-supplementary-estimates-act-2026.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2026/33-appropriation-2025-26-supplementary-estimates-act-2026.md) · [Official version](https://www.legislation.govt.nz/act/public/2026/33/en/2026-09-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 12 September 2026
 
 **Assent:** 25 June 2026
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Treasury.
+
+<details><summary>Amendment history</summary>
+
+- Appropriation (2025/26 Supplementary Estimates) Act 2026: repealed, on 12 September 2026, by [section 10](60-appropriation-2026-27-estimates-act-2026.md#LMS1615441) of the Appropriation (2026/27 Estimates) Act 2026 (2026 No 60).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -998,12 +1012,22 @@ This Act meets the requirements of the [Public Finance Act 1989](../1989/44-publ
 | Prime Minister and Cabinet, Department of the | 727 | (2,270) |
 | Public Service Commission | 741 | 9,960 |
 
-**Legislative history**
+**Notes**
 
-2026-05-28 Introduction (Bill 324–1), first reading
+### 1 General
 
-2026-06-23 Second reading, third reading
+This is a consolidation of the Appropriation (2025/26 Supplementary Estimates) Act 2026 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-2026-06-25 Royal assent
+### 2 Legal status
 
-This Act is administered by the Treasury.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Appropriation (2026/27 Estimates) Act 2026 (2026 No 60): [section 10](60-appropriation-2026-27-estimates-act-2026.md#LMS1615441)
