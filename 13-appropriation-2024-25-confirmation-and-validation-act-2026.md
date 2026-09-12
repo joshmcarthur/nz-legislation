@@ -9,11 +9,25 @@ assent: "2026-04-28"
 
 # Appropriation (2024/25 Confirmation and Validation) Act 2026
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2026/13-appropriation-2024-25-confirmation-and-validation-act-2026.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2026/13-appropriation-2024-25-confirmation-and-validation-act-2026.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2026/13-appropriation-2024-25-confirmation-and-validation-act-2026.md) · [Official version](https://www.legislation.govt.nz/act/public/2026/13/en/2026-04-28B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2026/13-appropriation-2024-25-confirmation-and-validation-act-2026.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2026/13-appropriation-2024-25-confirmation-and-validation-act-2026.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2026/13-appropriation-2024-25-confirmation-and-validation-act-2026.md) · [Official version](https://www.legislation.govt.nz/act/public/2026/13/en/2026-09-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 12 September 2026
 
 **Assent:** 28 April 2026
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Treasury.
+
+<details><summary>Amendment history</summary>
+
+- Appropriation (2024/25 Confirmation and Validation) Act 2026: repealed, on 12 September 2026, by [section 10](60-appropriation-2026-27-estimates-act-2026.md#LMS1615441) of the Appropriation (2026/27 Estimates) Act 2026 (2026 No 60).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -162,16 +176,22 @@ The [Public Finance (Transfers Between Outputs) Order 2025](../../../secondary-l
 | **Public Service Commission** | Public Service | **Non-Departmental Output Expenses** |  |
 |  |  | Lake Alice Unit Torture Redress Payments | 19,560 |
 
-**Legislative history**
+**Notes**
 
-2026-03-05 Introduction (Bill 254–1)
+### 1 General
 
-2026-03-24 First reading
+This is a consolidation of the Appropriation (2024/25 Confirmation and Validation) Act 2026 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-2026-03-25 Second reading
+### 2 Legal status
 
-2026-04-22 Committee of the whole House, third reading
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-2026-04-28 Royal assent
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-This Act is administered by the Treasury.
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Appropriation (2026/27 Estimates) Act 2026 (2026 No 60): [section 10](60-appropriation-2026-27-estimates-act-2026.md#LMS1615441)
