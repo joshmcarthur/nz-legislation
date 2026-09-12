@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Resource Management Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2026-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2026-09-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 September 2026
+**Version as at:** 12 September 2026
 
 **Assent:** 22 July 1991
 
@@ -36126,6 +36126,8 @@ Where an esplanade strip is created for public recreational use, the instrument 
 
 [Moriori Claims Settlement Act 2021](../2021/49-moriori-claims-settlement-act-2021.md#LMS238049)
 
+[Ngā Hapū o Te Iwi o Whanganui Claims Settlement Act 2026](../2026/58-nga-hapu-o-te-iwi-o-whanganui-claims-settlement-act-2026.md#LMS1598790)
+
 [Ngaa Rauru Kiitahi Claims Settlement Act 2005](../2005/84-ngaa-rauru-kiitahi-claims-settlement-act-2005.md#DLM359210)
 
 [Ngāi Tahu Claims Settlement Act 1998](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM429089)
@@ -36257,6 +36259,7 @@ Where an esplanade strip is created for public recreational use, the instrument 
 - Schedule 11 Maraeroa A and B Blocks Claims Settlement Act 2012: inserted, on 31 July 2012, by [section 36](../2012/52-maraeroa-a-and-b-blocks-claims-settlement-act-2012.md#DLM4329092) of the Maraeroa A and B Blocks Claims Settlement Act 2012 (2012 No 52).
 - Schedule 11 Maungaharuru-Tangitū Hapū Claims Settlement Act 2014: inserted, on 17 April 2014, by [section 50](../2014/12-maungaharuru-tangitu-hapu-claims-settlement-act-2014.md#DLM5323134) of the Maungaharuru-Tangitū Hapū Claims Settlement Act 2014 (2014 No 12).
 - Schedule 11 Moriori Claims Settlement Act 2021: inserted, on 26 November 2021, by [section 40(2)](../2021/49-moriori-claims-settlement-act-2021.md#LMS238218) of the Moriori Claims Settlement Act 2021 (2021 No 49).
+- Schedule 11 Ngā Hapū o Te Iwi o Whanganui Claims Settlement Act 2026: inserted, on 12 September 2026, by [section 45(2)](../2026/58-nga-hapu-o-te-iwi-o-whanganui-claims-settlement-act-2026.md#LMS1599021) of the Ngā Hapū o Te Iwi o Whanganui Claims Settlement Act 2026 (2026 No 58).
 - Schedule 11 Ngaa Rauru Kiitahi Claims Settlement Act 2005: inserted, on 28 June 2005, by [section 57](../2005/84-ngaa-rauru-kiitahi-claims-settlement-act-2005.md#DLM359653) of the Ngaa Rauru Kiitahi Claims Settlement Act 2005 (2005 No 84).
 - Schedule 11 Ngāi Tai ki Tāmaki Claims Settlement Act 2018: inserted, on 5 July 2018, by [section 86(2)](../2018/18-ngai-tai-ki-tamaki-claims-settlement-act-2018.md#DLM7396269) of the Ngāi Tai ki Tāmaki Claims Settlement Act 2018 (2018 No 18).
 - Schedule 11 Ngai Tāmanuhiri Claims Settlement Act 2012: inserted, on 1 August 2012, by [section 40](../2012/55-ngai-tamanuhiri-claims-settlement-act-2012.md#DLM3947234) of the Ngai Tāmanuhiri Claims Settlement Act 2012 (2012 No 55).
@@ -38256,6 +38259,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Ngā Hapū o Te Iwi o Whanganui Claims Settlement Act 2026 (2026 No 58): [section 45](../2026/58-nga-hapu-o-te-iwi-o-whanganui-claims-settlement-act-2026.md#LMS1599021)
 
 Emergency Management Act 2026 (2026 No 53): [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668)
 
