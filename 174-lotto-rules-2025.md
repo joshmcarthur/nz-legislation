@@ -10,7 +10,15 @@ gazetted: "2025-08-26"
 
 # Lotto Rules 2025
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/174-lotto-rules-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2025/174-lotto-rules-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2025/174-lotto-rules-2025.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2025/174/en/2025-08-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/174-lotto-rules-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2025/174-lotto-rules-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2025/174-lotto-rules-2025.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2025/174/en/2026-09-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 13 September 2026
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These rules are administered by the New Zealand Lotteries Commission.
 
 These rules are made by the New Zealand Lotteries Commission (Lotto New Zealand) under [section 243](../../../act/public/2003/51-gambling-act-2003.md#DLM209744) of the [Gambling Act 2003](../../../act/public/2003/51-gambling-act-2003.md#DLM207496) after approval by the Minister of Internal Affairs.
 
@@ -100,9 +108,9 @@ In these rules, unless the context otherwise requires,—
   - (i) the lotto powerball selection with the lotto powerball winning number; and
   - (ii) the standard lotto selection with the standard lotto winning numbers
 
-**lotto powerball selection** means the selection of 1 number from a group of numbers between 1 and 10 (inclusive) made in conjunction with a standard lotto selection in accordance with these rules, and includes the number selected
+**lotto powerball selection** means the selection of 1 number from a group of numbers between 1 and 14 (inclusive) made in conjunction with a standard lotto selection in accordance with these rules, and includes the number selected
 
-**lotto powerball winning number** means the number drawn from a group of numbers between 1 and 10 (inclusive) after the standard lotto winning numbers and the bonus number have been drawn
+**lotto powerball winning number** means the number drawn from a group of numbers between 1 and 14 (inclusive) after the standard lotto winning numbers and the bonus number have been drawn
 
 **lotto prize claim form** means the form supplied by the Commission to enable a player to claim prizes from the Commission
 
@@ -115,7 +123,7 @@ In these rules, unless the context otherwise requires,—
 **lucky dip selection** means,—
 
 - (a) in relation to standard lotto, 6 different numbers that are chosen from the numbers between 1 and 40 (inclusive) on a random basis by the Commission's computer system:
-- (b) in relation to lotto powerball, a number chosen from the numbers between 1 and 10 (inclusive) on a random basis by the Commission's computer system:
+- (b) in relation to lotto powerball, a number chosen from the numbers between 1 and 14 (inclusive) on a random basis by the Commission's computer system:
 - (c) in relation to lotto strike, 4 different numbers that are chosen from the numbers between 1 and 40 (inclusive) on a random basis by the Commission's computer system
 
 **multi-draw selection** means a selection for 2 or more games of standard lotto, lotto powerball, or lotto strike
@@ -134,7 +142,7 @@ In these rules, unless the context otherwise requires,—
 - (a) in relation to standard lotto,—
   - (i) 6 different numbers chosen by a player on a board for standard lotto; or
   - (ii) 5, 7, 8, 9, 10, 11, 12, 13, 14, or 15 different numbers, being a combo selection, chosen by a player on a board for standard lotto:
-- (b) in relation to lotto powerball, a number between 1 and 10 (inclusive) chosen by a player on a board for lotto powerball:
+- (b) in relation to lotto powerball, a number between 1 and 14 (inclusive) chosen by a player on a board for lotto powerball:
 - (c) in relation to lotto strike, 4 different numbers chosen by a player on a board for lotto strike
 
 **players' agent** means an agent approved by the Commission to undertake, on behalf of players, the services described in [rule 22](#LMS1466968)
@@ -185,6 +193,15 @@ In these rules, unless the context otherwise requires,—
   - (i) the lotto powerball selection correctly matches the lotto powerball winning number in that game; and
   - (ii) the standard lotto selection (that the lotto powerball selection has been issued in conjunction with) correctly matches the standard lotto winning numbers in that game:
 - (c) a lotto strike selection recorded on a ticket that correctly matches the lotto strike winning numbers in that game.
+
+<details><summary>Amendment history</summary>
+
+- Rule 4 **lotto powerball selection**: amended, on 13 September 2026, by [rule 4(1)](../2026/51-lotto-amendment-rules-2026.md#LMS1575887) of the Lotto Amendment Rules 2026 (SL 2026/51).
+- Rule 4 **lotto powerball winning number**: amended, on 13 September 2026, by [rule 4(2)](../2026/51-lotto-amendment-rules-2026.md#LMS1575887) of the Lotto Amendment Rules 2026 (SL 2026/51).
+- Rule 4 **lucky dip selection** paragraph (b): amended, on 13 September 2026, by [rule 4(3)](../2026/51-lotto-amendment-rules-2026.md#LMS1575887) of the Lotto Amendment Rules 2026 (SL 2026/51).
+- Rule 4 **player selection** paragraph (b): amended, on 13 September 2026, by [rule 4(4)](../2026/51-lotto-amendment-rules-2026.md#LMS1575887) of the Lotto Amendment Rules 2026 (SL 2026/51).
+
+</details>
 
 <a id="LMS1466951"></a>
 
@@ -505,7 +522,7 @@ If, as a result of any drawing, there is no division one winning selection in a 
 
 #### 29 Amount of prize pool for game of lotto powerball
 
-(1) The prize pool for a game of lotto powerball must be determined by the Commission, but must be an amount of not less than 60% of the turnover for the game.
+(1) The prize pool for a game of lotto powerball must be determined by the Commission, but must be an amount of not less than 55% of the turnover for the game.
 
 (2) The Commission may, if it thinks fit, set aside from out of the prize pool for each game of lotto powerball an amount, up to a maximum amount of 10% of the ticket sales for the game, to be paid into the prize reserve fund under [rule 41(1)(a)](#LMS1467000).
 
@@ -513,6 +530,12 @@ If, as a result of any drawing, there is no division one winning selection in a 
 
 - (a) the prize pool for that game as determined by the Commission under subclause (1), less any amount set aside for the prize reserve fund; and
 - (b) any additional amounts included in the prize pool under [rule 30(3)](#LMS1466980).
+
+<details><summary>Amendment history</summary>
+
+- Rule 29(1): amended, on 13 September 2026, by [rule 5](../2026/51-lotto-amendment-rules-2026.md#LMS1575888) of the Lotto Amendment Rules 2026 (SL 2026/51).
+
+</details>
 
 <a id="LMS1466980"></a>
 
@@ -540,17 +563,21 @@ If, as a result of any drawing, there is no division one winning selection in a 
   - (ii) a standard lotto selection that it has been issued in conjunction with and that correctly matches, in any order, 3 of the 6 standard lotto winning numbers drawn in that game plus the bonus number drawn in that game:
 - (g) division seven, being—
   - (i) a lotto powerball selection that correctly matches the lotto powerball winning number drawn in that game; and
-  - (ii) a standard lotto selection that it has been issued in conjunction with and that correctly matches, in any order, 3 of the 6 standard lotto winning numbers drawn in that game.
+  - (ii) a standard lotto selection that it has been issued in conjunction with and that correctly matches, in any order, 3 of the 6 standard lotto winning numbers drawn in that game:
+- (h) division eight, being—
+  - (i) a lotto powerball selection that correctly matches the lotto powerball winning number drawn in that game; and
+  - (ii) a standard lotto selection that it has been issued in conjunction with and that correctly matches, in any order, 2 of the 6 standard lotto winning numbers drawn in that game plus the bonus number drawn in that game.
 
 (2) The prize pool for a game of lotto powerball determined in accordance with [rule 29(1)](#LMS1466979), less any amount set aside for the prize reserve fund under rule 29(2), must be allocated between the prize divisions as follows:
 
-- (a) division one, 94.720% of the prize pool for the game after division seven prizes have been allocated:
-- (b) division two, 0.850% of the prize pool for the game after division seven prizes have been allocated:
-- (c) division three, 0.900% of the prize pool for the game after division seven prizes have been allocated:
-- (d) division four, 0.210% of the prize pool for the game after division seven prizes have been allocated:
-- (e) division five, 1.760% of the prize pool for the game after division seven prizes have been allocated:
-- (f) division six, 1.560% of the prize pool for the game after division seven prizes have been allocated:
-- (g) division seven, $15 for each winning lotto powerball selection in this division.
+- (a) division one, 94.620% of the prize pool for the game after division seven and division eight prizes have been allocated:
+- (b) division two, 0.840% of the prize pool for the game after division seven and division eight prizes have been allocated:
+- (c) division three, 0.890% of the prize pool for the game after division seven and division eight prizes have been allocated:
+- (d) division four, 0.210% of the prize pool for the game after division seven and division eight prizes have been allocated:
+- (e) division five, 1.790% of the prize pool for the game after division seven and division eight prizes have been allocated:
+- (f) division six, 1.650% of the prize pool for the game after division seven and division eight prizes have been allocated:
+- (g) division seven, $20 for each winning lotto powerball selection in this division:
+- (h) division eight, $12 for each winning lotto powerball selection in this division.
 
 (3) There must also be included in the available prize pool or, as applicable, in a particular division or divisions of the available prize pool,—
 
@@ -558,7 +585,22 @@ If, as a result of any drawing, there is no division one winning selection in a 
 - (b) any allocations made by the Commission from the prize reserve fund; and
 - (c) any reallocation of the prize pool in accordance with [rule 42](#LMS1467001) or [43](#LMS1467002).
 
-(4) In all prize divisions except division seven, the allocation of the available prize pool between prize divisions is not subject to rounding off.
+(4) In all prize divisions except divisions seven and eight, the allocation of the available prize pool between prize divisions is not subject to rounding off.
+
+<details><summary>Amendment history</summary>
+
+- Rule 30(1)(h): inserted, on 13 September 2026, by [rule 6(1)](../2026/51-lotto-amendment-rules-2026.md#LMS1575889) of the Lotto Amendment Rules 2026 (SL 2026/51).
+- Rule 30(2)(a): amended, on 13 September 2026, by [rule 6(2)](../2026/51-lotto-amendment-rules-2026.md#LMS1575889) of the Lotto Amendment Rules 2026 (SL 2026/51).
+- Rule 30(2)(b): amended, on 13 September 2026, by [rule 6(3)](../2026/51-lotto-amendment-rules-2026.md#LMS1575889) of the Lotto Amendment Rules 2026 (SL 2026/51).
+- Rule 30(2)(c): amended, on 13 September 2026, by [rule 6(4)](../2026/51-lotto-amendment-rules-2026.md#LMS1575889) of the Lotto Amendment Rules 2026 (SL 2026/51).
+- Rule 30(2)(d): amended, on 13 September 2026, by [rule 6(5)](../2026/51-lotto-amendment-rules-2026.md#LMS1575889) of the Lotto Amendment Rules 2026 (SL 2026/51).
+- Rule 30(2)(e): amended, on 13 September 2026, by [rule 6(6)](../2026/51-lotto-amendment-rules-2026.md#LMS1575889) of the Lotto Amendment Rules 2026 (SL 2026/51).
+- Rule 30(2)(f): amended, on 13 September 2026, by [rule 6(7)](../2026/51-lotto-amendment-rules-2026.md#LMS1575889) of the Lotto Amendment Rules 2026 (SL 2026/51).
+- Rule 30(2)(g): amended, on 13 September 2026, by [rule 6(8)](../2026/51-lotto-amendment-rules-2026.md#LMS1575889) of the Lotto Amendment Rules 2026 (SL 2026/51).
+- Rule 30(2)(h): inserted, on 13 September 2026, by [rule 6(9)](../2026/51-lotto-amendment-rules-2026.md#LMS1575889) of the Lotto Amendment Rules 2026 (SL 2026/51).
+- Rule 30(4): amended, on 13 September 2026, by [rule 6(10)](../2026/51-lotto-amendment-rules-2026.md#LMS1575889) of the Lotto Amendment Rules 2026 (SL 2026/51).
+
+</details>
 
 <a id="LMS1466981"></a>
 
@@ -575,13 +617,19 @@ If, as a result of any drawing, there is no division one winning selection in a 
 (1) For the purposes of [rules 33](#LMS1466987) and [34](#LMS1466988), the Commission—
 
 - (a) must determine for division one—
-  - (i) the maximum amount of the allocation of the prize pool (the **lotto powerball threshold amount**); and
+  - (i) the maximum amount of the allocation of the prize pool after which no further jackpots under [rule 33](#LMS1466987) may take place (the **lotto powerball threshold amount**); and
   - (ii) the maximum number of games of lotto powerball for which a jackpot may occur (the **maximum number of lotto powerball games**):
 - (b) may nominate a specified date on which, if there is no division one winning selection in the drawing of the lotto powerball game on that date, the total division one prize pool that may be won in that game must be added to the prize pool allocation for the next-lowest prize division of that game with 1 or more winning selections (the **specified lotto powerball date**).
 
 (2) The Commission may, from time to time, revoke a determination made under subclause (1)(a) and make another determination under that subclause that takes effect after the division one prize pool has been won or allocated under the determination being revoked.
 
 (3) The Commission must, as soon as is reasonably practicable after making a determination or a nomination under subclause (1), give public notice of the determination or nomination in the manner that the Commission thinks fit.
+
+<details><summary>Amendment history</summary>
+
+- Rule 32(1)(a)(i): amended, on 13 September 2026, by [rule 7](../2026/51-lotto-amendment-rules-2026.md#LMS1575890) of the Lotto Amendment Rules 2026 (SL 2026/51).
+
+</details>
 
 <a id="LMS1466987"></a>
 
@@ -639,7 +687,7 @@ If there is no division one winning selection in a game of lotto powerball on a 
 - (a) division one, 36.910% of the prize pool for the game after division four prizes have been allocated:
 - (b) division two, 9.590% of the prize pool for the game after division four prizes have been allocated:
 - (c) division three, 53.500% of the prize pool for the game after division four prizes have been allocated:
-- (d) division four, $1 for each winning lotto strike selection in this division to be paid and satisfied as a bonus lotto strike selection in accordance with rule 60.
+- (d) division four, $1 for each winning lotto strike selection in this division to be paid and satisfied as a bonus lotto strike selection in accordance with [rule 60](#LMS1467023).
 
 (3) There must also be included in the available prize pool or, as applicable, in a particular division or divisions of the available prize pool,—
 
@@ -711,10 +759,16 @@ If there is no division one winning selection in a game of lotto strike on a spe
 (2) The Commission may, either before or after a drawing, allocate from the prize reserve fund any sum of money that it sees fit—
 
 - (a) to the total available prize pool for any game; or
-- (b) to a particular prize allocation for a prize division or divisions of any game (other than a prize division that has a fixed prize); or
+- (b) to a particular prize allocation for a prize division or divisions of any game; or
 - (c) to any extraordinary prize determined in accordance with [rule 46](#LMS1467006).
 
 (3) Any sum of money may be allocated from the prize reserve fund, in accordance with rules made under [section 243](../../../act/public/2003/51-gambling-act-2003.md#DLM209744) of the Act, for the purposes of any New Zealand lottery, New Zealand instant game, or New Zealand prize competition.
+
+<details><summary>Amendment history</summary>
+
+- Rule 41(2)(b): amended, on 13 September 2026, by [rule 8](../2026/51-lotto-amendment-rules-2026.md#LMS1575891) of the Lotto Amendment Rules 2026 (SL 2026/51).
+
+</details>
 
 <a id="LMS1467001"></a>
 
@@ -724,7 +778,17 @@ If there is no division one winning selection in a game of lotto strike on a spe
 
 (2) If there is no lower prize division with a winning selection, the portion of the prize pool concerned must be added to the total available prize pool for the next game of standard lotto, lotto powerball, or lotto strike, as the case may be.
 
-(3) This rule does not apply to a prize division that has a fixed prize (division seven of standard lotto, division seven of lotto powerball, and division four of lotto strike).
+(3) This rule does not apply to the following prize divisions that have a fixed prize:
+
+- (a) division seven of standard lotto:
+- (b) division seven and division eight of lotto powerball:
+- (c) division four of lotto strike.
+
+<details><summary>Amendment history</summary>
+
+- Rule 42(3): replaced, on 13 September 2026, by [rule 9](../2026/51-lotto-amendment-rules-2026.md#LMS1575892) of the Lotto Amendment Rules 2026 (SL 2026/51).
+
+</details>
 
 <a id="LMS1467002"></a>
 
@@ -739,7 +803,17 @@ If there is no division one winning selection in a game of lotto strike on a spe
 
 (3) Any money left over after the rounding process required by subclause (2) has been carried out must be paid into the prize reserve fund.
 
-(4) This rule does not apply to a prize division that has a fixed prize (division seven of standard lotto, division seven of lotto powerball, and division four of lotto strike).
+(4) This rule does not apply to the following prize divisions that have a fixed prize:
+
+- (a) division seven of standard lotto:
+- (b) division seven and division eight of lotto powerball:
+- (c) division four of lotto strike.
+
+<details><summary>Amendment history</summary>
+
+- Rule 43(4): replaced, on 13 September 2026, by [rule 10](../2026/51-lotto-amendment-rules-2026.md#LMS1575893) of the Lotto Amendment Rules 2026 (SL 2026/51).
+
+</details>
 
 <a id="LMS1467003"></a>
 
@@ -751,9 +825,9 @@ Each winning selection is eligible for 1 prize only.
 
 #### 45 Results
 
-(1) The results of each drawing must be displayed by retailers in their lotto sales premises as soon as practicable after each drawing and may also be published in any other manner that the Commission may determine.
+(1) The results of each drawing must be made available by retailers in their lotto sales premises as soon as practicable after each drawing and may also be published in any other manner that the Commission may determine.
 
-(2) The information displayed and published must include—
+(2) The information made available and published must include—
 
 - (a) the number of the game; and
 - (b) the winning numbers and the bonus number; and
@@ -764,6 +838,13 @@ Each winning selection is eligible for 1 prize only.
 (3) The Commission must maintain a record of the results of a drawing for at least 12 months after the drawing.
 
 (4) The Commission may publish the name of any division one or division two prize winner who, on the lotto prize claim form, authorises the publication of their name as a prize winner.
+
+<details><summary>Amendment history</summary>
+
+- Rule 45(1): amended, on 13 September 2026, by [rule 11](../2026/51-lotto-amendment-rules-2026.md#LMS1575894) of the Lotto Amendment Rules 2026 (SL 2026/51).
+- Rule 45(2): amended, on 13 September 2026, by [rule 11](../2026/51-lotto-amendment-rules-2026.md#LMS1575894) of the Lotto Amendment Rules 2026 (SL 2026/51).
+
+</details>
 
 <a id="LMS1467006"></a>
 
@@ -1123,6 +1204,33 @@ The [Lotto Rules 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide
 
 (2) The ticket may be cancelled under [rule 18](#LMS1466964) as if it had been issued electronically on or after 29 September 2025.
 
+<a id="LMS1673016"></a>
+
+## Part 2 Provision relating to Lotto Amendment Rules 2026
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 2: inserted, on 13 September 2026, by [rule 12(a)](../2026/51-lotto-amendment-rules-2026.md#LMS1575895) of the Lotto Amendment Rules 2026 (SL 2026/51).
+
+</details>
+
+<a id="LMS1673015"></a>
+
+#### 2 Prizes won before 13 September 2026 but distributed on or after that date
+
+(1) This clause applies if—
+
+- (a) a person has won a prize in a drawing held before 13 September 2026; and
+- (b) the prize is to be distributed to the person on or after that date.
+
+(2) The rules that apply to the prize and the distribution of the prize are the rules that were in force at the date of the drawing as a result of which the prize was won.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 2: inserted, on 13 September 2026, by [rule 12(a)](../2026/51-lotto-amendment-rules-2026.md#LMS1575895) of the Lotto Amendment Rules 2026 (SL 2026/51).
+
+</details>
+
 Dated at Auckland this 20th day of August 2025.
 
 The Common Seal of the New Zealand Lotteries Commission was affixed in the presence of:
@@ -1137,24 +1245,26 @@ Dated at Wellington this 15th day of August 2025.
 
 Hon Brooke van Velden,<br>Minister of Internal Affairs.
 
-<a id="LMS1467039"></a>
-
-## Explanatory note
-
-**This note is not part of the rules but is intended to indicate their general effect.**
-
-These rules, which come into force on 29 September 2025, revoke and replace the [Lotto Rules 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md).
-
-The rules provide for the conduct and operation of a New Zealand lottery known as lotto by the New Zealand Lotteries Commission, in accordance with [subpart 2](../../../act/public/2003/51-gambling-act-2003.md#DLM209728) of Part 3 of the Gambling Act 2003. The rules largely reflect the [Lotto Rules 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md) as they were immediately before the commencement of these rules, with some amendments to—
-
-- set out the circumstances in which a ticket issued electronically may be cancelled; and
-- clarify which rules relating to entry into a game, cancellation of tickets, player responsibility, selections, and players’ agents apply to tickets issued in printed form by a terminal and which apply to tickets issued electronically; and
-- remove a provision that relates to cancellation of tickets that record lotto strike selections, because those tickets will no longer be separately issued; and
-- insert a transitional provision, which provides that tickets issued electronically before 29 September 2025 may be cancelled under *rule 18* as if they had been issued electronically on or after that date; and
-- modernise the language used in the rules.
-
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 26 August 2025.
 
-These rules are administered by the New Zealand Lotteries Commission.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Lotto Rules 2025 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+[Lotto Amendment Rules 2026](../2026/51-lotto-amendment-rules-2026.md#LMS1575877) (SL 2026/51)
