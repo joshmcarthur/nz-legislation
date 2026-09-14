@@ -10,9 +10,9 @@ gazetted: "2004-06-30"
 
 # Supreme Court Rules 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/199-supreme-court-rules-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/199-supreme-court-rules-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/199-supreme-court-rules-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/199/en/2024-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/199-supreme-court-rules-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/199-supreme-court-rules-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/199-supreme-court-rules-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/199/en/2026-09-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2024
+**Version as at:** 14 September 2026
 
 Dame Sian Elias, Administrator of the Government
 
@@ -129,7 +129,7 @@ Unless these rules provide otherwise, these rules apply to every application or 
 
 (3) The Court may give directions to determine the form of documents to be filed in proceedings.
 
-1908 No 89 Schedule 2 [r 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md); SR 1997/180 r 25
+1908 No 89 Schedule 2 r 9; SR 1997/180 r 25
 
 <details><summary>Amendment history</summary>
 
@@ -186,7 +186,7 @@ Unless these rules provide otherwise, these rules apply to every application or 
 
 (5) This rule is subject to [section 338](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360540) of the Criminal Procedure Act 2011.
 
-1908 No 89 Schedule 2 [r 23(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md); SR 1997/180 r 27; SR 2001/371 [r 44(2)](../2001/371-court-of-appeal-criminal-rules-2001.md#DLM96253)
+1908 No 89 Schedule 2 r 23(1); SR 1997/180 r 27; SR 2001/371 [r 44(2)](../2001/371-court-of-appeal-criminal-rules-2001.md#DLM96253)
 
 <details><summary>Amendment history</summary>
 
@@ -225,7 +225,7 @@ A power conferred on the Court by these rules to give directions or to decide a 
 - (a) at least one quarter of the width of the paper; and
 - (b) on the left-hand side of the page unless the page is on the reverse side of the paper, in which case the margin must be on the right-hand side of the page.
 
-1908 No 89 Schedule 2 [r 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md); SR 1997/180 r 15
+1908 No 89 Schedule 2 r 26; SR 1997/180 r 15
 
 <details><summary>Amendment history</summary>
 
@@ -1174,7 +1174,7 @@ SR 1997/180 r 23
 
 (1) The Court may, in its discretion, make any orders that seem just concerning the whole or any part of the costs and disbursements of a civil appeal or an application for leave to bring such an appeal, or any application relating to such an appeal or application for leave.
 
-(2) The Court may order that the costs and disbursements awarded to any party be taxed as between party and party or as between solicitor and client.
+(2) Subject to any order of the Court under subclause (1), costs and disbursements in relation to a civil appeal or an application for leave to bring a civil appeal must be calculated in accordance with [Schedule 2](#LMS1675666).
 
 (3) The Court may order that the costs and disbursements be charged upon or paid out of any fund, estate, or assets before the Court.
 
@@ -1189,6 +1189,7 @@ SR 1997/180 r 21
 <details><summary>Amendment history</summary>
 
 - Rule 44(1): amended, on 14 June 2018, by [rule 31(1)](../2018/71-supreme-court-amendment-rules-2018.md#LMS41287) of the Supreme Court Amendment Rules 2018 (LI 2018/71).
+- Rule 44(2): replaced, on 14 September 2026, by [rule 4](../2026/227-supreme-court-costs-and-disbursements-in-civil-appeals-amendment-rules-2026.md#LMS1643064) of the Supreme Court (Costs and Disbursements in Civil Appeals) Amendment Rules 2026 (SL 2026/227).
 - Rule 44(4): replaced, on 14 June 2018, by [rule 31(2)](../2018/71-supreme-court-amendment-rules-2018.md#LMS41287) of the Supreme Court Amendment Rules 2018 (LI 2018/71).
 - Rule 44(5): inserted, on 14 June 2018, by [rule 31(2)](../2018/71-supreme-court-amendment-rules-2018.md#LMS41287) of the Supreme Court Amendment Rules 2018 (LI 2018/71).
 - Rule 44(6): inserted, on 14 June 2018, by [rule 31(2)](../2018/71-supreme-court-amendment-rules-2018.md#LMS41287) of the Supreme Court Amendment Rules 2018 (LI 2018/71).
@@ -1517,6 +1518,109 @@ Signature of Solicitor-General:
 
 </details>
 
+<a id="LMS1675666"></a>
+
+## Schedule 2 Costs and disbursements in civil appeals
+
+[r 44(2)](#DLM270885)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2: inserted, on 14 September 2026, by [rule 5](../2026/227-supreme-court-costs-and-disbursements-in-civil-appeals-amendment-rules-2026.md#LMS1643065) of the Supreme Court (Costs and Disbursements in Civil Appeals) Amendment Rules 2026 (SL 2026/227).
+
+</details>
+
+<a id="LMS1675661"></a>
+
+#### 1 Interpretation
+
+In this schedule, **daily rate** means,—
+
+- (a) for a party appearing by counsel, the appropriate daily recovery rate for category 3 proceedings in the High Court as set out in [Part 1](../2016/225-high-court-rules-2016.md#LMS986240) of Schedule 2 of the High Court Rules 2016; or
+- (b) for an unrepresented party, the appropriate daily recovery rate for category 3 proceedings in the High Court as set out in [Part 2](../2016/225-high-court-rules-2016.md#LMS986243) of Schedule 2 of the High Court Rules 2016.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 1: inserted, on 14 September 2026, by [rule 5](../2026/227-supreme-court-costs-and-disbursements-in-civil-appeals-amendment-rules-2026.md#LMS1643065) of the Supreme Court (Costs and Disbursements in Civil Appeals) Amendment Rules 2026 (SL 2026/227).
+
+</details>
+
+<a id="LMS1675662"></a>
+
+#### 2 Costs for civil appeal
+
+(1) Costs for a civil appeal must be calculated as follows:
+
+- (a) half-day hearing,—
+  - (i) 1 counsel or an unrepresented party: daily rate multiplied by 4.5:
+  - (ii) 2 or more counsel: daily rate multiplied by 5.5:
+- (b) one-day hearing,—
+  - (i) 1 counsel or an unrepresented party: daily rate multiplied by 6.5:
+  - (ii) 2 or more counsel: daily rate multiplied by 8:
+- (c) one-and-a-half-day hearing,—
+  - (i) 1 counsel or an unrepresented party: daily rate multiplied by 8.5:
+  - (ii) 2 or more counsel: daily rate multiplied by 10.5:
+- (d) two-day hearing,—
+  - (i) 1 counsel or an unrepresented party: daily rate multiplied by 10.5:
+  - (ii) 2 or more counsel: daily rate multiplied by 13:
+- (e) three-day hearing,—
+  - (i) 1 counsel or an unrepresented party: daily rate multiplied by 12:
+  - (ii) 2 or more counsel: daily rate multiplied by 16:
+- (f) four-day hearing,—
+  - (i) 1 counsel or an unrepresented party: daily rate multiplied by 13:
+  - (ii) 2 or more counsel: daily rate multiplied by 18.
+
+(2) A costs award under this clause covers all steps taken in—
+
+- (a) the application for leave to appeal; and
+- (b) preparation for the appeal hearing; and
+- (c) the appeal hearing.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 2: inserted, on 14 September 2026, by [rule 5](../2026/227-supreme-court-costs-and-disbursements-in-civil-appeals-amendment-rules-2026.md#LMS1643065) of the Supreme Court (Costs and Disbursements in Civil Appeals) Amendment Rules 2026 (SL 2026/227).
+
+</details>
+
+<a id="LMS1675663"></a>
+
+#### 3 Costs where leave to bring civil appeal is declined
+
+If leave to bring a civil appeal is declined and the respondent has been required to take substantial steps in responding to the application, costs must be calculated as follows:
+
+- (a) if leave is declined on the papers: daily rate multiplied by 1:
+- (b) if leave is declined after a hearing: daily rate multiplied by 2.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 3: inserted, on 14 September 2026, by [rule 5](../2026/227-supreme-court-costs-and-disbursements-in-civil-appeals-amendment-rules-2026.md#LMS1643065) of the Supreme Court (Costs and Disbursements in Civil Appeals) Amendment Rules 2026 (SL 2026/227).
+
+</details>
+
+<a id="LMS1675664"></a>
+
+#### 4 Costs on interlocutory application in civil appeal or application for leave to bring civil appeal
+
+Costs in relation to an interlocutory application in a civil appeal or an application for leave to bring a civil appeal must be calculated in accordance with any order of the Court made under [rule 44(1)](#DLM270885).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 4: inserted, on 14 September 2026, by [rule 5](../2026/227-supreme-court-costs-and-disbursements-in-civil-appeals-amendment-rules-2026.md#LMS1643065) of the Supreme Court (Costs and Disbursements in Civil Appeals) Amendment Rules 2026 (SL 2026/227).
+
+</details>
+
+<a id="LMS1675665"></a>
+
+#### 5 Disbursements for civil appeal or application for leave to bring civil appeal
+
+A party who is awarded costs in relation to a civil appeal or an application for leave to bring a civil appeal is entitled to disbursements for up to 2 counsel.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 5: inserted, on 14 September 2026, by [rule 5](../2026/227-supreme-court-costs-and-disbursements-in-civil-appeals-amendment-rules-2026.md#LMS1643065) of the Supreme Court (Costs and Disbursements in Civil Appeals) Amendment Rules 2026 (SL 2026/227).
+
+</details>
+
 Diane Morcom,<br>Clerk of the Executive Council.
 
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
@@ -1540,6 +1644,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Supreme Court (Costs and Disbursements in Civil Appeals) Amendment Rules 2026](../2026/227-supreme-court-costs-and-disbursements-in-civil-appeals-amendment-rules-2026.md#LMS1643058) (SL 2026/227)
 
 [Supreme Court Amendment Rules 2024](../2024/142-supreme-court-amendment-rules-2024.md#LMS976430) (SL 2024/142)
 
