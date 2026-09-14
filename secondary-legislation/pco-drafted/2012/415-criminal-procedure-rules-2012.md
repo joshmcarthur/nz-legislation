@@ -10,9 +10,9 @@ gazetted: "2012-12-20"
 
 # Criminal Procedure Rules 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/415-criminal-procedure-rules-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/415-criminal-procedure-rules-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/415-criminal-procedure-rules-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/415/en/2026-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/415-criminal-procedure-rules-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/415-criminal-procedure-rules-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/415-criminal-procedure-rules-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/415/en/2026-09-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2026
+**Version as at:** 14 September 2026
 
 Jerry Mateparae, Governor-General
 
@@ -1322,13 +1322,15 @@ This subpart applies to sentencing hearings—
 
 #### 5A.4 Filing of sentencing memoranda
 
-(1) The prosecutor must file a sentencing memorandum in accordance with [rule 5A.5(1)](#DLM6921813) no later than 5 working days before the date of the sentencing hearing.
+(1) The prosecutor must file a sentencing memorandum in accordance with [rule 5A.5(1)](#DLM6921813) no later than 12 working days before the date of the sentencing hearing.
 
-(2) The defendant must file a sentencing memorandum in accordance with [rule 5A.5(2)](#DLM6921813) no later than 3 working days before the date of the sentencing hearing.
+(2) The defendant must file a sentencing memorandum in accordance with [rule 5A.5(2)](#DLM6921813) no later than 6 working days before the date of the sentencing hearing.
 
 <details><summary>Amendment history</summary>
 
 - Rule 5A.4: inserted, on 15 August 2016, by [rule 9](../2016/162-criminal-procedure-amendment-rules-2016.md#DLM6880315) of the Criminal Procedure Amendment Rules 2016 (LI 2016/162).
+- Rule 5A.4(1): amended, on 14 September 2026, by [rule 4(1)](../2026/226-criminal-procedure-amendment-rules-no-2-2026.md#LMS1643034) of the Criminal Procedure Amendment Rules (No 2) 2026 (SL 2026/226).
+- Rule 5A.4(2): amended, on 14 September 2026, by [rule 4(2)](../2026/226-criminal-procedure-amendment-rules-no-2-2026.md#LMS1643034) of the Criminal Procedure Amendment Rules (No 2) 2026 (SL 2026/226).
 
 </details>
 
@@ -1388,7 +1390,7 @@ This subpart applies to sentencing hearings—
 - (a) a victim impact statement has been prepared under the [Victims’ Rights Act 2002](../../../act/public/2002/39-victims-rights-act-2002.md#DLM157812) (the **VRA**) in relation to offending that is subject to a sentencing hearing; and
 - (b) the victim impact statement is to be submitted to the judicial officer in accordance with [section 21](../../../act/public/2002/39-victims-rights-act-2002.md#DLM157879) of the VRA.
 
-(2) The prosecutor must use best endeavours to ensure that, at least 5 working days before the date of the sentencing hearing,—
+(2) The prosecutor must use best endeavours to ensure that, no later than the time specified in [rule 5A.4(1)](#DLM6921812) for the prosecutor to file a sentencing memorandum,—
 
 - (a) the victim impact statement is filed in court; and
 - (b) the court is advised whether—
@@ -1413,6 +1415,7 @@ This subpart applies to sentencing hearings—
 <details><summary>Amendment history</summary>
 
 - Rule 5A.5A: inserted, on 17 June 2025, by [rule 11](../2025/78-criminal-procedure-amendment-rules-2025.md#LMS1433375) of the Criminal Procedure Amendment Rules 2025 (SL 2025/78).
+- Rule 5A.5A(2): amended, on 14 September 2026, by [rule 5](../2026/226-criminal-procedure-amendment-rules-no-2-2026.md#LMS1643035) of the Criminal Procedure Amendment Rules (No 2) 2026 (SL 2026/226).
 
 </details>
 
@@ -2107,6 +2110,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Criminal Procedure Amendment Rules (No 2) 2026](../2026/226-criminal-procedure-amendment-rules-no-2-2026.md#LMS1643028) (SL 2026/226)
 
 [Criminal Procedure Amendment Rules 2026](../2026/22-criminal-procedure-amendment-rules-2026.md#LMS1570805) (SL 2026/22)
 
