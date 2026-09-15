@@ -9,9 +9,9 @@ assent: "1955-10-20"
 
 # Housing Act 1955
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/51-housing-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/51-housing-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1955/51-housing-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/51/en/2025-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/51-housing-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/51-housing-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1955/51-housing-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/51/en/2026-09-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 November 2025
+**Version as at:** 15 September 2026
 
 **Assent:** 21 October 1955
 
@@ -21,7 +21,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-This Act is administered by the Ministry of Housing and Urban Development.
+This Act is administered by the Ministry for Cities, Environment, Regions, and Transport.
 
 <details><summary>Amendment history</summary>
 
@@ -286,18 +286,11 @@ Kāinga Ora–Homes and Communities may from time to time, upon such terms as it
 
 (1) Subject as hereafter provided in this Act, any State housing land and any buildings or chattels held for State housing purposes may be disposed of by way of sale, lease, or tenancy by Kāinga Ora–Homes and Communities.
 
-(2) To avoid doubt, [sections 40 to 42](../1981/35-public-works-act-1981.md#DLM46055) of the Public Works Act 1981 do not apply (and have never applied) to the disposal of State housing land if the land is disposed of as 1 or more of the following:
+(2) *\[Repealed\]*
 
-- (a) land with dwellings and ancillary commercial buildings erected on it:
-- (b) land as sites for dwellings and ancillary commercial buildings:
-- (c) land for schemes of development and subdivision into sites for dwellings and ancillary commercial buildings:
-- (d) land for motorways, roads, streets, access ways, service lanes, reserves, pumping stations, drainage and water works, river and flood protection works, and other works that are either or both of the following:
-  - (i) for the benefit of State housing land or occupiers of that land:
-  - (ii) on, or for the benefit of, land referred to in paragraphs (a) to (c) or occupiers of that land.
+(3) *\[Repealed\]*
 
-(3) Subsection (2) does not affect any right of first refusal that a person or group of persons has in relation to the land under any Treaty of Waitangi claims settlement or collective redress Act or deed.
-
-(4) Subsections (2) and (3) and this subsection are repealed on 15 September 2026.
+(4) *\[Repealed\]*
 
 1919 No 32 ss 12, 25; 1937 No 20 s 6
 
@@ -310,9 +303,9 @@ Subsections (2)–(4) of this section are repealed on 15 September 2026.
 <details><summary>Amendment history</summary>
 
 - Section 15(1): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
-- Section 15(2): inserted, on 15 September 2016, by [section 10](../2016/41-housing-legislation-amendment-act-2016.md#DLM6949246) of the Housing Legislation Amendment Act 2016 (2016 No 41).
-- Section 15(3): inserted, on 15 September 2016, by [section 10](../2016/41-housing-legislation-amendment-act-2016.md#DLM6949246) of the Housing Legislation Amendment Act 2016 (2016 No 41).
-- Section 15(4): inserted, on 15 September 2016, by [section 10](../2016/41-housing-legislation-amendment-act-2016.md#DLM6949246) of the Housing Legislation Amendment Act 2016 (2016 No 41).
+- Section 15(2): repealed, on 15 September 2026, by section 15(4).
+- Section 15(3): repealed, on 15 September 2026, by section 15(4).
+- Section 15(4): repealed, on 15 September 2026, by section 15(4).
 
 </details>
 
@@ -1141,8 +1134,6 @@ Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): [section 33](../2019/
 
 Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
-Housing Legislation Amendment Act 2016 (2016 No 41): [Part 2](../2016/41-housing-legislation-amendment-act-2016.md#DLM6949243)
-
 [Housing Amendment Act 2016](../2016/3-housing-amendment-act-2016.md#DLM6516702) (2016 No 3)
 
 Relationships (Statutory References) Act 2005 (2005 No 3): [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795)
@@ -1184,3 +1175,5 @@ Stamp and Cheque Duties Act 1971 (1971 No 51): [section 101(1)](../1971/51-stamp
 Agricultural Pests Destruction Act 1967 (1967 No 147): section 126(1), (6)
 
 State Advances Corporation Act (1965 No 47): [section 45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md)
+
+Housing Act 1955 (1955 No 51): [section 15(4)](#DLM291098)
