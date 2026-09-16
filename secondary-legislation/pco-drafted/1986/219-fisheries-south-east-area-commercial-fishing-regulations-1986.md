@@ -10,9 +10,9 @@ gazetted: "1986-09-04"
 
 # Fisheries (South-East Area Commercial Fishing) Regulations 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/219/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/219/en/2026-09-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 July 2026
+**Version as at:** 16 September 2026
 
 Paul Reeves, Governor-General
 
@@ -720,7 +720,7 @@ No commercial fisher shall use any New Zealand fishing vessel over 46 m in overa
 
 (1) No commercial fisher shall use a trawl net during the period commencing with 1 January in any year and ending with 30 April (both days inclusive) in the same year in the waters lying within 1 nautical mile seawards in any direction from the mouth or mouths of the following rivers:
 
-- (a) the Waiau, the northernmost limit of the closure being a point on the coast at 42°44.8′S and 173°23.694′E and the southern limit at a point on the coast at 42°48.0′S and 173°22.064′E:
+- (a) the Waiau Uwha, the northernmost limit of the closure being a point on the coast at 42°44.8′S and 173°23.694′E and the southern limit at a point on the coast at 42°48.0′S and 173°22.064′E:
 - (b) the Hurunui, the northernmost limit of the closure being a point on the coast at 42°54.0′S and 173°17.837′E and the southern limit at a point on the coast at 42°55.7′S and 173°16.007′E:
 - (c) the Waimakariri, the northernmost limit of the closure being a point on the coast at 43°22.5′S and 172°42.637′E and the southern limit at a point on the coast at 43°24.8′S and 172°42.794′E:
 - (d) the Rakaia, the northernmost limit of the closure being a point on the coast at 43°53.6′S and 172°14.040′E and the southern limit at a point on the coast at 43°54.2′S and 172°11.4935′E:
@@ -748,6 +748,7 @@ No commercial fisher shall use any New Zealand fishing vessel over 46 m in overa
 - Regulation 5 heading: amended, on 1 October 2008, by [regulation 9(1)](../2008/277-fisheries-south-east-area-commercial-fishing-amendment-regulations-no-2-2008.md#DLM1563916) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/277).
 - Regulation 5(1): amended, on 1 October 2008, by [regulation 9(2)](../2008/277-fisheries-south-east-area-commercial-fishing-amendment-regulations-no-2-2008.md#DLM1563916) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/277).
 - Regulation 5(1): amended, on 1 October 2001, by [regulation 4](../2001/273-fisheries-south-east-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM84032) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/273).
+- Regulation 5(1)(a): amended, immediately after 4.59 pm on 16 September 2026, by [regulation 4](../2026/230-fisheries-south-east-area-commercial-fishing-amendment-regulations-2026.md#LMS1643806) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2026 (SL 2026/230).
 - Regulation 5(1)(a): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 5(1)(b): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 5(1)(c): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
@@ -777,18 +778,18 @@ No commercial fisher shall use any New Zealand fishing vessel over 46 m in overa
 (1) A commercial fisher must not use a trawl net for fishing in the waters lying within an area bounded by a line that—
 
 - (1) commences from Clarence Point (at 42°10.00′S and 173°56.00′E); and
-- (2) then follows a line in a generally southerly direction by the mean high-water mark to the north bank of the Waiau River mouth (at 42°45.81′S and 173°23.03′E); and
-- (3) then proceeds in a straight line to the south bank of the Waiau River mouth (at 42°47.08′S and 173°22.33′E); and
+- (2) then follows a line in a generally southerly direction by the mean high-water mark to the north bank of the Waiau Uwha River mouth (at 42°45.81′S and 173°23.03′E); and
+- (3) then proceeds in a straight line to the south bank of the Waiau Uwha River mouth (at 42°47.08′S and 173°22.33′E); and
 - (4) then follows a line in a generally southerly direction by the mean high-water mark to the north bank of the Hurunui River mouth (at 42°54.07′S and 173°17.67′E); and
 - (5) then proceeds in a straight line to the south bank of the Hurunui River mouth (at 42°54.75′S and 173°16.82′E); and
 - (6) then follows a line in a generally southerly direction by the mean high-water mark to the north bank of the Waimakariri River mouth (at 43°23.29′S and 172°42.54′E); and
 - (7) then proceeds in a straight line to the south bank of the Waimakariri River mouth (at 43°23.50′S and 172°42.54′E); and
-- (7A) then follows a line in a generally southerly direction by the mean high-water mark to the northern side of the estuary of the Heathcote and Avon Rivers Ihutai (at 43°33.69′S and 172°44.97′E); and
-- (7B) then proceeds in a straight line to the southern side of the estuary of the Heathcote and Avon Rivers Ihutai (at 43°33.84′S and 172°44.97′E); and
+- (7A) then follows a line in a generally southerly direction by the mean high-water mark to the northern side of the Estuary of the Heathcote and Avon Rivers / Ihutai (at 43°33.69′S and 172°44.97′E); and
+- (7B) then proceeds in a straight line to the southern side of the Estuary of the Heathcote and Avon Rivers / Ihutai (at 43°33.84′S and 172°44.97′E); and
 - (8) then follows a line in a generally southerly direction by the mean high-water mark to the north bank of the Waitaki River mouth (at 44°55.50′S and 171°09.00′E); and
 - (9) then proceeds in a straight line to the south bank of the Waitaki River mouth (at 44°57.60′S and 171°07.70′E); and
-- (10) then follows a line in a generally southerly direction by the mean high-water mark to the north bank of the Shag River north head (at 45°28.677′S and 170°49.102′E); and
-- (11) then proceeds in a straight line to the Shag River south head (at 45°28.83′S and 170°49.03′E); and
+- (10) then follows a line in a generally southerly direction by the mean high-water mark to the north bank of the Waihemo / Shag River north head (at 45°28.677′S and 170°49.102′E); and
+- (11) then proceeds in a straight line to the Waihemo / Shag River south head (at 45°28.83′S and 170°49.03′E); and
 - (12) then follows a line in a generally southerly direction by the mean high-water mark to the Pleasant River north head (at 45°34.00′S and 170°43.67′E); and
 - (13) then proceeds in a straight line to the Pleasant River south head (at 45°34.20′S and 170°43.67′E); and
 - (14) then follows a line in a generally southerly direction by the mean high-water mark to the north head of the Waikouaiti River (at 45°38.362′S and 170°39.694′E); and
@@ -805,8 +806,8 @@ No commercial fisher shall use any New Zealand fishing vessel over 46 m in overa
 - (25) then proceeds in a straight line to the Taieri River south bank (at 46°03.37′S and 170°11.92′E); and
 - (26) then follows a line in a generally southerly direction by the mean high-water mark to the north bank of the Catlins Lake (at 46°28.67′S and 169°43.13′E); and
 - (27) then proceeds in a straight line to the south bank of Catlins Lake (at 46°29.18′S and 169°43.13′E); and
-- (28) then follows a line in a generally southerly direction by the mean high-water mark to the north bank of the Fleming River (at 46°35.88′S and 169°25.57′E); and
-- (29) then proceeds in a straight line to the southern bank of the Fleming River (at 46°36.03′S and 169°25.82′E); and
+- (28) then follows a line in a generally southerly direction by the mean high-water mark to the north bank of the Tautuku River (at 46°35.88′S and 169°25.57′E); and
+- (29) then proceeds in a straight line to the southern bank of the Tautuku River (at 46°36.03′S and 169°25.82′E); and
 - (30) then follows a line in a generally southerly direction by the mean high-water mark to the north bank of the Waipati River mouth (at 46°37.13′S and 169°21.23′E); and
 - (31) then proceeds in a straight line to the southern bank of the Waipati River mouth (at 46°37.29′S and 169°21.23′E); and
 - (32) then follows a line in a generally southerly direction by the mean high-water mark to the east head of Waikawa Harbour (at 46°38.09′S and 169°09.05′E); and
@@ -818,7 +819,7 @@ No commercial fisher shall use any New Zealand fishing vessel over 46 m in overa
 - (38) then proceeds in a generally northerly direction at a distance of 2 nautical miles from the mean high-water mark to a point on the fishery management area 3 boundary, 2 nautical miles east of Clarence Point (at 42°10.00′S and 173°59.068′E); and
 - (39) then proceeds west to the point of commencement at Clarence Point (at 42°10.00′S and 173°56.00′E).
 
-(1A) A commercial fisher must not use a trawl net for fishing in the waters of the estuary of the Heathcote and Avon Rivers Ihutai, which are all the waters lying within an area extending landward of a straight line joining the northern side of the estuary of the Heathcote and Avon Rivers Ihutai (at 43°33.69′S and 172°44.97′E) and the southern side of the estuary of the Heathcote and Avon Rivers Ihutai (at 43°33.84′S and 172°44.97′E).
+(1A) A commercial fisher must not use a trawl net for fishing in the waters of the estuary of the Heathcote and Avon Rivers Ihutai, which are all the waters lying within an area extending landward of a straight line joining the northern side of the Estuary of the Heathcote and Avon Rivers / Ihutai (at 43°33.69′S and 172°44.97′E) and the southern side of the estuary of the Heathcote and Avon Rivers Ihutai (at 43°33.84′S and 172°44.97′E).
 
 (2) For the purposes of the area defined in subclause (1), a straight line joining the mean high-water marks at each side of the natural entrance points of a river mouth, must be treated as the inner boundary of that area if it extends seawards or as the outer boundary of that area if it extends landwards, except in the case of any rivers where specific co-ordinates are provided.
 
@@ -827,19 +828,28 @@ No commercial fisher shall use any New Zealand fishing vessel over 46 m in overa
 <details><summary>Amendment history</summary>
 
 - Regulation 5AAA: substituted, on 20 November 2008, by [regulation 4](../2008/407-fisheries-south-east-area-commercial-fishing-amendment-regulations-no-3-2008.md#DLM1689207) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations (No 3) 2008 (SR 2008/407).
+- Regulation 5AAA(1)(2): amended, immediately after 4.59 pm on 16 September 2026, by [regulation 5(1)](../2026/230-fisheries-south-east-area-commercial-fishing-amendment-regulations-2026.md#LMS1643807) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2026 (SL 2026/230).
+- Regulation 5AAA(1)(3): amended, immediately after 4.59 pm on 16 September 2026, by [regulation 5(1)](../2026/230-fisheries-south-east-area-commercial-fishing-amendment-regulations-2026.md#LMS1643807) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2026 (SL 2026/230).
 - Regulation 5AAA(1)(7A): inserted, on 1 June 2009, by [regulation 5(1)](../2009/103-fisheries-south-east-area-commercial-fishing-amendment-regulations-2009.md#DLM1947208) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2009 (SR 2009/103).
+- Regulation 5AAA(1)(7A): amended, immediately after 4.59 pm on 16 September 2026, by [regulation 5(2)](../2026/230-fisheries-south-east-area-commercial-fishing-amendment-regulations-2026.md#LMS1643807) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2026 (SL 2026/230).
 - Regulation 5AAA(1)(7B): inserted, on 1 June 2009, by [regulation 5(1)](../2009/103-fisheries-south-east-area-commercial-fishing-amendment-regulations-2009.md#DLM1947208) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2009 (SR 2009/103).
+- Regulation 5AAA(1)(7B): amended, immediately after 4.59 pm on 16 September 2026, by [regulation 5(2)](../2026/230-fisheries-south-east-area-commercial-fishing-amendment-regulations-2026.md#LMS1643807) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2026 (SL 2026/230).
+- Regulation 5AAA(1)(10): amended, immediately after 4.59 pm on 16 September 2026, by [regulation 5(3)](../2026/230-fisheries-south-east-area-commercial-fishing-amendment-regulations-2026.md#LMS1643807) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2026 (SL 2026/230).
 - Regulation 5AAA(1)(10): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Regulation 5AAA(1)(11): amended, immediately after 4.59 pm on 16 September 2026, by [regulation 5(3)](../2026/230-fisheries-south-east-area-commercial-fishing-amendment-regulations-2026.md#LMS1643807) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2026 (SL 2026/230).
 - Regulation 5AAA(1)(14): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 5AAA(1)(15): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 5AAA(1)(18): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 5AAA(1)(19): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Regulation 5AAA(1)(28): amended, immediately after 4.59 pm on 16 September 2026, by [regulation 5(4)](../2026/230-fisheries-south-east-area-commercial-fishing-amendment-regulations-2026.md#LMS1643807) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2026 (SL 2026/230).
+- Regulation 5AAA(1)(29): amended, immediately after 4.59 pm on 16 September 2026, by [regulation 5(4)](../2026/230-fisheries-south-east-area-commercial-fishing-amendment-regulations-2026.md#LMS1643807) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2026 (SL 2026/230).
 - Regulation 5AAA(1)(36): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 5AAA(1)(37): amended, on 6 October 2023, by [regulation 114](../2023/243-fisheries-amendment-regulations-2023.md#LMS892085) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 - Regulation 5AAA(1)(37): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 5AAA(1)(38): amended, on 6 October 2023, by [regulation 114](../2023/243-fisheries-amendment-regulations-2023.md#LMS892085) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 - Regulation 5AAA(1)(38): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 5AAA(1A): inserted, on 1 June 2009, by [regulation 5(2)](../2009/103-fisheries-south-east-area-commercial-fishing-amendment-regulations-2009.md#DLM1947208) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2009 (SR 2009/103).
+- Regulation 5AAA(1A): amended, immediately after 4.59 pm on 16 September 2026, by [regulation 5(2)](../2026/230-fisheries-south-east-area-commercial-fishing-amendment-regulations-2026.md#LMS1643807) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2026 (SL 2026/230).
 - Regulation 5AAA(2): amended, on 1 June 2009, by [regulation 5(3)(a)](../2009/103-fisheries-south-east-area-commercial-fishing-amendment-regulations-2009.md#DLM1947208) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2009 (SR 2009/103).
 - Regulation 5AAA(2): amended, on 1 June 2009, by [regulation 5(3)(b)](../2009/103-fisheries-south-east-area-commercial-fishing-amendment-regulations-2009.md#DLM1947208) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2009 (SR 2009/103).
 
@@ -864,28 +874,28 @@ Despite [regulation 5AAA](#DLM1659915), a commercial fisher may use a low headli
 (1) A commercial fisher must not use a set net for fishing in the waters lying within an area bounded by a line that—
 
 - (1) extends from Clarence Point (at 42°10.00′S and 173°56.00′E); and
-- (2) then proceeds in a southerly direction by the mean high-water mark to the north bank of the Waiau River mouth (at 42°45.81′S and 173°23.03′E); and
-- (3) then proceeds in a straight line to the south bank of the Waiau River mouth (at 42°47.08′S and 173°22.33′E); and
+- (2) then proceeds in a southerly direction by the mean high-water mark to the north bank of the Waiau Uwha River mouth (at 42°45.81′S and 173°23.03′E); and
+- (3) then proceeds in a straight line to the south bank of the Waiau Uwha River mouth (at 42°47.08′S and 173°22.33′E); and
 - (4) then proceeds in a southerly direction by the mean high-water mark to the north bank of the Hurunui River mouth (at 42°54.07′S and 173°17.67′E); and
 - (5) then proceeds in a straight line to the south bank of the Hurunui River mouth (at 42°54.75′S and 173°16.82′E); and
-- (6) then proceeds in a southerly direction by the mean high-water mark to the north bank of the Ashley River (at 43°14.68′S and 172°44.10′E); and
-- (7) then proceeds in a straight line to the south bank of the Ashley River (at 43°17.000′S and 172°43.327′E); and
+- (6) then proceeds in a southerly direction by the mean high-water mark to the north bank of the Ashley River / Rakahuri (at 43°14.68′S and 172°44.10′E); and
+- (7) then proceeds in a straight line to the south bank of the Ashley River / Rakahuri (at 43°17.000′S and 172°43.327′E); and
 - (8) then follows in a southerly direction by the mean high-water mark to the north bank of the Waimakariri River mouth (at 43°23.29′S and 172°42.54′E); and
 - (9) then proceeds in a straight line to the south bank of the Waimakariri River mouth (at 43°23.50′S and 172°42.54′E); and
-- (9A) then follows a line in a generally southerly direction by the mean high-water mark to the northern side of the estuary of the Heathcote and Avon Rivers Ihutai (at 43°33.69′S and 172°44.97′E); and
-- (9B) then proceeds in a straight line to the southern side of the estuary of the Heathcote and Avon Rivers Ihutai (at 43°33.84′S and 172°44.97′E); and
+- (9A) then follows a line in a generally southerly direction by the mean high-water mark to the northern side of the Estuary of the Heathcote and Avon Rivers / Ihutai (at 43°33.69′S and 172°44.97′E); and
+- (9B) then proceeds in a straight line to the southern side of the Estuary of the Heathcote and Avon Rivers / Ihutai (at 43°33.84′S and 172°44.97′E); and
 - (10) then follows in a southerly direction by the mean high-water mark to the north bank of the Waitaki River mouth (at 44°55.50′S and 171°09.00′E); and
 - (11) then proceeds in a straight line to the south bank of the Waitaki River mouth (at 44°57.60′S and 171°07.70′E); and
-- (12) then proceeds in a southerly direction by the mean high-water mark to the north head of the Shag River (at 45°28.677′S and 170°49.102′E); and
-- (13) then follows a straight line to the south head of the Shag River (at 45°28.83′S and 170°49.03′E); and
+- (12) then proceeds in a southerly direction by the mean high-water mark to the north head of the Waihemo / Shag River (at 45°28.677′S and 170°49.102′E); and
+- (13) then follows a straight line to the south head of the Waihemo / Shag River (at 45°28.83′S and 170°49.03′E); and
 - (14) then proceeds in a southerly direction by the mean high-water mark to the north head of the Pleasant River (at 45°34.00′S and 170°43.67′E); and
 - (15) then proceeds in a straight line to the south head of the Pleasant River (at 45°34.20′S and 170°43.67′E); and
 - (16) then proceeds in a southerly direction by the mean high-water mark to the north head of the Waikouaiti River (at 45°38.362′S and 170°39.694′E); and
 - (17) then proceeds in a straight line to the south head of the Waikouaiti River (at 45°38.474′S and 170°39.718′E); and
 - (18) then proceeds in a southerly direction by the mean high-water mark to Warrington Spit, Blueskin Bay (at 45°43.73′S and 170°36.00′E); and
 - (19) then proceeds in a straight line to the south head of Blueskin Bay (at 45°44.00′S and 170°36.00′E); and
-- (20) then proceeds in a southerly direction by the mean high-water mark to the west head of Purakaunui Inlet (at 45°44.642′S and 170°37.479′E); and
-- (21) then proceeds in a straight line to the east head of Purakaunui Inlet (at 45°44.600′S and 170°37.663′E); and
+- (20) then proceeds in a southerly direction by the mean high-water mark to the west head of Pūrākaunui Inlet (at 45°44.642′S and 170°37.479′E); and
+- (21) then proceeds in a straight line to the east head of Pūrākaunui Inlet (at 45°44.600′S and 170°37.663′E); and
 - (22) then proceeds in a southerly direction along the mean high-water mark to the north-eastern end of the Otago Harbour mole (at 45°46.239′S and 170°43.192′E); and
 - (23) then proceeds in a straight line to a point (at 45°46.316′S and 170°43.550′E); and
 - (24) then proceeds in a south-westerly direction to a point (at 45°46.43′S and 170°43.21′E); and
@@ -899,8 +909,8 @@ Despite [regulation 5AAA](#DLM1659915), a commercial fisher may use a low headli
 - (32) then proceeds in a straight line to the Taieri River south bank (at 46°03.37′S and 170°11.92′E); and
 - (33) then follows a line in a generally southerly direction by the mean high-water mark to the northern bank of Catlins Lake (at 46°28.67′S and 169°43.13′E); and
 - (34) then proceeds in a straight line to the south bank of Catlins Lake (at 46°29.18′S and 169°43.13′E); and
-- (35) then proceeds in a southerly direction by the mean high-water mark to the northern bank of the Fleming River (at 46°35.88′S and 169°25.57′E); and
-- (36) then proceeds in a straight line to the southern bank of the Fleming River (at 46°36.03′S and 169°25.82′E); and
+- (35) then proceeds in a southerly direction by the mean high-water mark to the northern bank of the Tautuku River (at 46°35.88′S and 169°25.57′E); and
+- (36) then proceeds in a straight line to the southern bank of the Tautuku River (at 46°36.03′S and 169°25.82′E); and
 - (37) then proceeds in a southerly direction by the mean high-water mark to the northern bank of the Waipati River mouth (at 46°37.13′S and 169°21.23′E); and
 - (38) then proceeds in a straight line to the southern bank of the Waipati River mouth (at 46°37.29′S and 169°21.23′E); and
 - (39) then proceeds in a southerly direction by the mean high-water mark to the east head of Waikawa Harbour (at 46°38.09′S and 169°09.05′E); and
@@ -909,6 +919,15 @@ Despite [regulation 5AAA](#DLM1659915), a commercial fisher may use a low headli
 - (42) then proceeds in a straight line to the western side of Haldane Estuary (at 46°39.78′S and 169°01.43′E); and
 - (43) then proceeds in a southerly direction by the mean high-water mark to Slope Point (at 46°40.525′S and 169°00.107′E); and
 - (44) then proceeds 4 nautical miles in a south-easterly direction along the fishery management area 3 boundary to a point (at 46°44.369′S and 169°03.604′E); and
+- (44A) then proceeds in a northerly direction at a distance of 4 nautical miles from the mean high-water mark to a point east of the Taieri River (at 46°03.826′S and 170°18.565′E); and
+- (44B) then proceeds in a south-easterly direction to a point (at 46°05.822′S and 170°23.555′E); and
+- (44C) then proceeds in a northerly direction at a distance of 8 nautical miles from the mean high-water mark to a point (at 45°59.084′S and 170°51.361′E); and
+- (44D) then proceeds in a northerly direction to a point (at 45°57.353′S and 170°51.635′E); and
+- (44E) then proceeds in a north-easterly direction to a point (at 45°55.067′S and 170°52.867′E); and
+- (44F) then proceeds in a north-easterly direction to a point (at 45°52.677′S and 170°54.939′E); and
+- (44G) then proceeds in a north-easterly direction to a point (at 45°51.633′S and 170°56.468′E); and
+- (44H) then proceeds in a northerly direction at a distance of 8 nautical miles from the mean high-water mark to a point east of Puketeraki (at 45°39.000′S and 170°53.939′E); and
+- (44I) then proceeds due west to a point (at 45°39.000′S and 170°47.108′E); and
 - (45) then proceeds in a northerly direction at a distance of 4 nautical miles from the mean high-water mark to a point east of the Waitaki River (at 44°56.300′S and 171°14.720′E); and
 - (46) then proceeds in a north-easterly direction to a point (at 44°25.560′S and 171°32.670′E); and
 - (47) then proceeds in a northerly direction at a distance of 12 nautical miles from the mean high-water mark to a point (at 43°33.340′S and 173°18.178′E); and
@@ -928,7 +947,7 @@ Despite [regulation 5AAA](#DLM1659915), a commercial fisher may use a low headli
 - (61) then proceeds in a straight line to a point 4 nautical miles east of Clarence Point (at 42°10.00′S and 174°01.775′E); and
 - (62) then proceeds due west to the point of commencement at Clarence Point (at 42°10.00′S and 173°56.00′E).
 
-(1A) A commercial fisher must not use a set net for fishing in the waters of the estuary of the Heathcote and Avon Rivers Ihutai, which are all the waters lying within an area extending landward of a straight line joining the northern side of the estuary of the Heathcote and Avon Rivers Ihutai (at 43°33.69′S and 172°44.97′E) and the southern side of the estuary of the Heathcote and Avon Rivers Ihutai (at 43°33.84′S and 172°44.97′E).
+(1A) A commercial fisher must not use a set net for fishing in the waters of the Estuary of the Heathcote and Avon Rivers / Ihutai, which are all the waters lying within an area extending landward of a straight line joining the northern side of the Estuary of the Heathcote and Avon Rivers / Ihutai (at 43°33.69′S and 172°44.97′E) and the southern side of the Estuary of the Heathcote and Avon Rivers / Ihutai (at 43°33.84′S and 172°44.97′E).
 
 (2) For the purposes of the area defined in subclause (1), a straight line joining the mean high-water marks at each side of the natural entrance points of a river mouth must be treated as the inner boundary of that area if it extends seawards or as the outer boundary of that area if it extends landwards, except in the case of any rivers where specific co-ordinates are provided.
 
@@ -937,19 +956,40 @@ Despite [regulation 5AAA](#DLM1659915), a commercial fisher may use a low headli
 <details><summary>Amendment history</summary>
 
 - Regulation 5AAC: substituted, on 20 November 2008, by [regulation 5](../2008/407-fisheries-south-east-area-commercial-fishing-amendment-regulations-no-3-2008.md#DLM1689209) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations (No 3) 2008 (SR 2008/407).
+- Regulation 5AAC(1)(2): amended, immediately after 4.59 pm on 16 September 2026, by [regulation 6(1)](../2026/230-fisheries-south-east-area-commercial-fishing-amendment-regulations-2026.md#LMS1643808) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2026 (SL 2026/230).
+- Regulation 5AAC(1)(3): amended, immediately after 4.59 pm on 16 September 2026, by [regulation 6(1)](../2026/230-fisheries-south-east-area-commercial-fishing-amendment-regulations-2026.md#LMS1643808) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2026 (SL 2026/230).
+- Regulation 5AAC(1)(6): amended, immediately after 4.59 pm on 16 September 2026, by [regulation 6(2)](../2026/230-fisheries-south-east-area-commercial-fishing-amendment-regulations-2026.md#LMS1643808) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2026 (SL 2026/230).
+- Regulation 5AAC(1)(7): amended, immediately after 4.59 pm on 16 September 2026, by [regulation 6(2)](../2026/230-fisheries-south-east-area-commercial-fishing-amendment-regulations-2026.md#LMS1643808) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2026 (SL 2026/230).
 - Regulation 5AAC(1)(7): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 5AAC(1)(9A): inserted, on 1 June 2009, by [regulation 6(1)](../2009/103-fisheries-south-east-area-commercial-fishing-amendment-regulations-2009.md#DLM1947209) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2009 (SR 2009/103).
+- Regulation 5AAC(1)(9A): amended, immediately after 4.59 pm on 16 September 2026, by [regulation 6(3)](../2026/230-fisheries-south-east-area-commercial-fishing-amendment-regulations-2026.md#LMS1643808) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2026 (SL 2026/230).
 - Regulation 5AAC(1)(9B): inserted, on 1 June 2009, by [regulation 6(1)](../2009/103-fisheries-south-east-area-commercial-fishing-amendment-regulations-2009.md#DLM1947209) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2009 (SR 2009/103).
+- Regulation 5AAC(1)(9B): amended, immediately after 4.59 pm on 16 September 2026, by [regulation 6(3)](../2026/230-fisheries-south-east-area-commercial-fishing-amendment-regulations-2026.md#LMS1643808) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2026 (SL 2026/230).
+- Regulation 5AAC(1)(12): amended, immediately after 4.59 pm on 16 September 2026, by [regulation 6(4)](../2026/230-fisheries-south-east-area-commercial-fishing-amendment-regulations-2026.md#LMS1643808) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2026 (SL 2026/230).
 - Regulation 5AAC(1)(12): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Regulation 5AAC(1)(13): amended, immediately after 4.59 pm on 16 September 2026, by [regulation 6(4)](../2026/230-fisheries-south-east-area-commercial-fishing-amendment-regulations-2026.md#LMS1643808) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2026 (SL 2026/230).
 - Regulation 5AAC(1)(16): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 5AAC(1)(17): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Regulation 5AAC(1)(20): amended, immediately after 4.59 pm on 16 September 2026, by [regulation 6(5)](../2026/230-fisheries-south-east-area-commercial-fishing-amendment-regulations-2026.md#LMS1643808) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2026 (SL 2026/230).
 - Regulation 5AAC(1)(20): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Regulation 5AAC(1)(21): amended, immediately after 4.59 pm on 16 September 2026, by [regulation 6(5)](../2026/230-fisheries-south-east-area-commercial-fishing-amendment-regulations-2026.md#LMS1643808) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2026 (SL 2026/230).
 - Regulation 5AAC(1)(21): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 5AAC(1)(22): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 5AAC(1)(23): amended, on 1 October 2020, by [regulation 40(1)](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382997) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
+- Regulation 5AAC(1)(35): amended, immediately after 4.59 pm on 16 September 2026, by [regulation 6(6)](../2026/230-fisheries-south-east-area-commercial-fishing-amendment-regulations-2026.md#LMS1643808) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2026 (SL 2026/230).
+- Regulation 5AAC(1)(36): amended, immediately after 4.59 pm on 16 September 2026, by [regulation 6(6)](../2026/230-fisheries-south-east-area-commercial-fishing-amendment-regulations-2026.md#LMS1643808) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2026 (SL 2026/230).
 - Regulation 5AAC(1)(43): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 5AAC(1)(44): amended, on 6 October 2023, by [regulation 115](../2023/243-fisheries-amendment-regulations-2023.md#LMS892086) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 - Regulation 5AAC(1)(44): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Regulation 5AAC(1)(44A): inserted, immediately after 4.59 pm on 16 September 2026, by [regulation 6(7)](../2026/230-fisheries-south-east-area-commercial-fishing-amendment-regulations-2026.md#LMS1643808) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2026 (SL 2026/230).
+- Regulation 5AAC(1)(44B): inserted, immediately after 4.59 pm on 16 September 2026, by [regulation 6(7)](../2026/230-fisheries-south-east-area-commercial-fishing-amendment-regulations-2026.md#LMS1643808) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2026 (SL 2026/230).
+- Regulation 5AAC(1)(44C): inserted, immediately after 4.59 pm on 16 September 2026, by [regulation 6(7)](../2026/230-fisheries-south-east-area-commercial-fishing-amendment-regulations-2026.md#LMS1643808) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2026 (SL 2026/230).
+- Regulation 5AAC(1)(44D): inserted, immediately after 4.59 pm on 16 September 2026, by [regulation 6(7)](../2026/230-fisheries-south-east-area-commercial-fishing-amendment-regulations-2026.md#LMS1643808) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2026 (SL 2026/230).
+- Regulation 5AAC(1)(44E): inserted, immediately after 4.59 pm on 16 September 2026, by [regulation 6(7)](../2026/230-fisheries-south-east-area-commercial-fishing-amendment-regulations-2026.md#LMS1643808) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2026 (SL 2026/230).
+- Regulation 5AAC(1)(44F): inserted, immediately after 4.59 pm on 16 September 2026, by [regulation 6(7)](../2026/230-fisheries-south-east-area-commercial-fishing-amendment-regulations-2026.md#LMS1643808) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2026 (SL 2026/230).
+- Regulation 5AAC(1)(44G): inserted, immediately after 4.59 pm on 16 September 2026, by [regulation 6(7)](../2026/230-fisheries-south-east-area-commercial-fishing-amendment-regulations-2026.md#LMS1643808) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2026 (SL 2026/230).
+- Regulation 5AAC(1)(44H): inserted, immediately after 4.59 pm on 16 September 2026, by [regulation 6(7)](../2026/230-fisheries-south-east-area-commercial-fishing-amendment-regulations-2026.md#LMS1643808) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2026 (SL 2026/230).
+- Regulation 5AAC(1)(44I): inserted, immediately after 4.59 pm on 16 September 2026, by [regulation 6(7)](../2026/230-fisheries-south-east-area-commercial-fishing-amendment-regulations-2026.md#LMS1643808) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2026 (SL 2026/230).
 - Regulation 5AAC(1)(45): replaced, on 1 October 2020, by [regulation 40(2)](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382997) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
 - Regulation 5AAC(1)(46): replaced, on 1 October 2020, by [regulation 40(2)](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382997) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
 - Regulation 5AAC(1)(47): replaced, on 30 December 2022, by [regulation 9](../2022/314-fisheries-hectors-and-maui-dolphin-amendment-regulations-2022.md#LMS785810) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2022 (SL 2022/314).
@@ -969,6 +1009,7 @@ Despite [regulation 5AAA](#DLM1659915), a commercial fisher may use a low headli
 - Regulation 5AAC(1)(61): inserted, on 1 October 2020, by [regulation 40(2)](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382997) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
 - Regulation 5AAC(1)(62): inserted, on 1 October 2020, by [regulation 40(2)](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382997) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
 - Regulation 5AAC(1A): inserted, on 1 June 2009, by [regulation 6(2)](../2009/103-fisheries-south-east-area-commercial-fishing-amendment-regulations-2009.md#DLM1947209) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2009 (SR 2009/103).
+- Regulation 5AAC(1A): amended, immediately after 4.59 pm on 16 September 2026, by [regulation 6(8)](../2026/230-fisheries-south-east-area-commercial-fishing-amendment-regulations-2026.md#LMS1643808) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2026 (SL 2026/230).
 - Regulation 5AAC(2): amended, on 1 June 2009, by [regulation 6(3)(a)](../2009/103-fisheries-south-east-area-commercial-fishing-amendment-regulations-2009.md#DLM1947209) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2009 (SR 2009/103).
 - Regulation 5AAC(2): amended, on 1 June 2009, by [regulation 6(3)(b)](../2009/103-fisheries-south-east-area-commercial-fishing-amendment-regulations-2009.md#DLM1947209) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2009 (SR 2009/103).
 
@@ -1543,7 +1584,7 @@ No commercial fisher shall take any kina from any of the following waters, or be
 
 - (a) *Nugget Point to Kaka Point*—all those waters lying within half a nautical mile seaward of the mean high-water mark of that part of the coast between Nugget Point Lighthouse (at 46°26.889′S and 169°49.010′E) and Kaka Point (at 46°23.066′S and 169°47.168′E):
 - (b) *Cape Saunders to Taiaora Heads*—all those waters lying within half a nautical mile seaward of the mean high-water mark of that part of the coast between Cape Saunders Lighthouse (at 45°52.858′S and 170°43.714′E) and Taiaora Head Lighthouse (at 45°46.420′S and 170°43.727′E):
-- (c) *Shag River* *(Waihemo)* *to Moeraki Point*—all those waters lying within half a nautical mile seaward of the mean high-water mark of that part of the coast between Shag River (Waihemo) (at 45°28.790′S and 170°49.114′E) and Moeraki Point (at 45°21.339′S and 170°51.479′E):
+- (c) *Waihemo / Shag River* *to Moeraki Point*—all those waters lying within half a nautical mile seaward of the mean high-water mark of that part of the coast between Waihemo / Shag River (at 45°28.790′S and 170°49.114′E) and Moeraki Point (at 45°21.339′S and 170°51.479′E):
 - (d) *Lookout Bluff to Waianakarua River*—all those waters lying within half a nautical mile seaward of the mean high-water mark of that part of the coast between Lookout Bluff (at 45°16.136′S and 170°51.693′E) and Waianakarua River (at 45°15.141′S and 170°51.701′E):
 - (e) *Bridge Point to All Day Bay*—all those waters lying within half a nautical mile seaward of the mean high-water mark of that part of the coast between Bridge Point (at 45°13.269′S and 170°52.992′E) and the southern end of All Day Bay (at 45°12.785′S and 170°53.148′E):
 - (f) *Cape Wanbrow to Oamaru Breakwater*—all those waters lying within half a nautical mile seaward of the mean high-water mark of that part of the coast between Cape Wanbrow (at 45°07.306′S and 170°58.940′E) and Oamaru Breakwater (at 45°06.343′S and 170°58.838′E).
@@ -1554,8 +1595,9 @@ No commercial fisher shall take any kina from any of the following waters, or be
 - Regulation 11D: amended, on 1 October 2001, by [regulation 4](../2001/273-fisheries-south-east-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM84032) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/273).
 - Regulation 11D(a): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 11D(b): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Regulation 11D(c): amended, immediately after 4.59 pm on 16 September 2026, by [regulation 7(1)](../2026/230-fisheries-south-east-area-commercial-fishing-amendment-regulations-2026.md#LMS1643809) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2026 (SL 2026/230).
+- Regulation 11D(c): amended, immediately after 4.59 pm on 16 September 2026, by [regulation 7(2)](../2026/230-fisheries-south-east-area-commercial-fishing-amendment-regulations-2026.md#LMS1643809) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2026 (SL 2026/230).
 - Regulation 11D(c): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
-- Regulation 11D(c): amended, on 14 January 2005, by [regulation 6](../2004/439-fisheries-south-east-area-commercial-fishing-amendment-regulations-no-3-2004.md#DLM304197) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations (No 3) 2004 (SR 2004/439).
 - Regulation 11D(d): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 11D(e): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 11D(f): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
@@ -2008,6 +2050,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2026](../2026/230-fisheries-south-east-area-commercial-fishing-amendment-regulations-2026.md#LMS1643800) (SL 2026/230)
 
 Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41): [section 214](../../../act/public/2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS1009310)
 
