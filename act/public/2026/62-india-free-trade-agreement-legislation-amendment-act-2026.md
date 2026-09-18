@@ -9,7 +9,7 @@ assent: "2026-09-18"
 
 # India Free Trade Agreement Legislation Amendment Act 2026
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2026/62-india-free-trade-agreement-legislation-amendment-act-2026.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2026/62-india-free-trade-agreement-legislation-amendment-act-2026.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2026/62-india-free-trade-agreement-legislation-amendment-act-2026.md) · [Official version](https://www.legislation.govt.nz/act/public/2026/62/en/2026-09-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2026/62-india-free-trade-agreement-legislation-amendment-act-2026.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2026/62-india-free-trade-agreement-legislation-amendment-act-2026.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2026/62-india-free-trade-agreement-legislation-amendment-act-2026.md) · [Official version](https://www.legislation.govt.nz/act/public/2026/62/en/2026-09-18B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 18 September 2026
 
@@ -28,6 +28,15 @@ This Act is the India Free Trade Agreement Legislation Amendment Act 2026.
 #### 2 Commencement
 
 (1) This Act comes into force on a single date set by Order in Council.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Provisions commenced by Order in Council** |  |  |
+| **Provisions** | **Commencement date** | **Order in Council** |
+| This Act | 20 October 2026 | [Clause 2](../../../secondary-legislation/pco-drafted/2026/289-india-free-trade-agreement-legislation-amendment-act-2026-commencement-order.md#LMS1667858) of the India Free Trade Agreement Legislation Amendment Act 2026 Commencement Order 2026 |
+| *This note is not part of the Act.* |  |  |
 
 (2) An Order in Council made under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
@@ -51,7 +60,7 @@ This Act is the India Free Trade Agreement Legislation Amendment Act 2026.
 
 This Part amends the [Dairy Industry Restructuring Act 2001](../2001/51-dairy-industry-restructuring-act-2001.md#DLM106750).
 
-OIC
+OIC SL 2026/289 2026-10-20
 
 [Dairy Industry Restructuring Act 2001](../2001/51-dairy-industry-restructuring-act-2001.md#DLM106750)
 
@@ -222,7 +231,7 @@ Replace [Schedule 5B](../2001/51-dairy-industry-restructuring-act-2001.md#DLM112
 
 This subpart amends the [Overseas Investment Act 2005](../2005/82-overseas-investment-act-2005.md#DLM356880).
 
-OIC
+OIC SL 2026/289 2026-10-20
 
 [Overseas Investment Act 2005](../2005/82-overseas-investment-act-2005.md#DLM356880)
 
@@ -244,7 +253,7 @@ After [section 61A(1)(k)](../2005/82-overseas-investment-act-2005.md#LMS152218),
 
 This subpart amends the [Overseas Investment Regulations 2005](../../../secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md#DLM341365).
 
-OIC
+OIC SL 2026/289 2026-10-20
 
 [Overseas Investment Regulations 2005](../../../secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md#DLM341365)
 
@@ -355,7 +364,7 @@ In [Schedule 1AA](../../../secondary-legislation/pco-drafted/2005/220-overseas-i
 
 This subpart amends the [Tariff Act 1988](../1988/155-tariff-act-1988.md#DLM136767).
 
-OIC
+OIC SL 2026/289 2026-10-20
 
 [Tariff Act 1988](../1988/155-tariff-act-1988.md#DLM136767)
 
@@ -435,7 +444,7 @@ In the Tariff, in each footnote, after “HK,”, insert “IN,”.
 
 This subpart amends the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920).
 
-OIC
+OIC SL 2026/289 2026-10-20
 
 [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920)
 
@@ -461,7 +470,7 @@ OIC
 
 This subpart amends the [Customs and Excise Regulations 1996](../../../secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md#DLM220030).
 
-OIC
+OIC SL 2026/289 2026-10-20
 
 [Customs and Excise Regulations 1996](../../../secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md#DLM220030)
 
