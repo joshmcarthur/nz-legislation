@@ -9,7 +9,7 @@ assent: "2026-09-18"
 
 # Local Government (System Improvements) Amendment Act 2026
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2026/64-local-government-system-improvements-amendment-act-2026.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2026/64-local-government-system-improvements-amendment-act-2026.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2026/64-local-government-system-improvements-amendment-act-2026.md) · [Official version](https://www.legislation.govt.nz/act/public/2026/64/en/2026-09-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2026/64-local-government-system-improvements-amendment-act-2026.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2026/64-local-government-system-improvements-amendment-act-2026.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2026/64-local-government-system-improvements-amendment-act-2026.md) · [Official version](https://www.legislation.govt.nz/act/public/2026/64/en/2026-09-18B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 18 September 2026
 
@@ -27,9 +27,18 @@ This Act is the Local Government (System Improvements) Amendment Act 2026.
 
 #### 2 Commencement
 
-(1) This Act comes into force on the day after Royal assent.
+(1) This Act comes into force on 19 September 2026.
 
 (2) However, [section 45(3), (4), and (6)](#LMS1454381) comes into force on a single date set by Order in Council.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Provisions commenced by Order in Council** |  |  |
+| **Provisions** | **Commencement date** | **Order in Council** |
+| [Section 45(3), (4), and (6)](#LMS1454381) | 1 November 2026 | [Clause 2](../../../secondary-legislation/pco-drafted/2026/316-local-government-system-improvements-amendment-act-2026-commencement-order-2026.md#LMS1674199) of the Local Government (System Improvements) Amendment Act 2026 Commencement Order 2026 |
+| *This note is not part of the Act.* |  |  |
 
 (3) If [section 45(3), (4), and (6)](#LMS1454381) has not come into force by 30 June 2030, it comes into force then.
 
@@ -45,6 +54,12 @@ This Act is the Local Government (System Improvements) Amendment Act 2026.
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
 
+<details><summary>Amendment history</summary>
+
+- Section 2(1): editorial change made by the PCO, on 16 November 2026, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(1)(m)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
+
 <a id="LMS1454342"></a>
 
 #### 3 Principal Act
@@ -57,11 +72,11 @@ This Act amends the [Local Government Act 2002](../2002/84-local-government-act-
 
 Part 1 and Part 2 excluding section 45(3), (4), and (6)
 
-2030-06-30
+OIC SL 2026/316 2026-11-01
 
 [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872)
 
-Only section 45(3), (4), and (6), can come into force earlier by OIC (see section 2)
+Remaining provisions brought into force
 
 <a id="LMS1454372"></a>
 
@@ -657,7 +672,7 @@ After [section 260](../2002/84-local-government-act-2002.md#DLM174084), insert:
 
 #### 40 Sections repealed
 
-Repeal the sections specified in [Schedule 1](../2002/84-local-government-act-2002.md#DLM174248).
+Repeal the sections specified in [Schedule 1](#LMS1454389).
 
 <a id="LMS1454374"></a>
 
