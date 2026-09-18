@@ -9,7 +9,7 @@ assent: "2026-09-18"
 
 # India Export Quotas (Apples, Kiwifruit, and Mānuka Honey) Act 2026
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2026/63-india-export-quotas-apples-kiwifruit-and-manuka-honey-act-2026.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2026/63-india-export-quotas-apples-kiwifruit-and-manuka-honey-act-2026.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2026/63-india-export-quotas-apples-kiwifruit-and-manuka-honey-act-2026.md) · [Official version](https://www.legislation.govt.nz/act/public/2026/63/en/2026-09-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2026/63-india-export-quotas-apples-kiwifruit-and-manuka-honey-act-2026.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2026/63-india-export-quotas-apples-kiwifruit-and-manuka-honey-act-2026.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2026/63-india-export-quotas-apples-kiwifruit-and-manuka-honey-act-2026.md) · [Official version](https://www.legislation.govt.nz/act/public/2026/63/en/2026-09-18B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 18 September 2026
 
@@ -28,6 +28,15 @@ This Act is the India Export Quotas (Apples, Kiwifruit, and Mānuka Honey) Act 2
 #### 2 Commencement
 
 (1) This Act comes into force on a single date set by Order in Council.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Provisions commenced by Order in Council** |  |  |
+| **Provisions** | **Commencement date** | **Order in Council** |
+| This Act | 22 October 2026 | [Clause 2](../../../secondary-legislation/pco-drafted/2026/290-india-export-quotas-apples-kiwifruit-and-manuka-honey-act-commencement-order.md#LMS1675435) of the India Export Quotas (Apples, Kiwifruit, and Mānuka Honey) Act Commencement Order 2026 |
+| *This note is not part of the Act.* |  |  |
 
 (2) An Order in Council made under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
@@ -798,7 +807,7 @@ A quota manager may give a person a written notice or an authorisation under thi
 
 [Section 39](#LMS1670490) amends the [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500).
 
-OIC
+OIC SL 2026/290 2026-10-22
 
 [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500)
 
@@ -820,7 +829,7 @@ In [Schedule 2](../2012/24-search-and-surveillance-act-2012.md#DLM4356950), afte
 
 [Section 41](#LMS1670493) amends the [Kiwifruit Export Regulations 1999](../../../secondary-legislation/pco-drafted/1999/310-kiwifruit-export-regulations-1999.md#DLM293953).
 
-OIC
+OIC SL 2026/290 2026-10-22
 
 [Kiwifruit Export Regulations 1999](../../../secondary-legislation/pco-drafted/1999/310-kiwifruit-export-regulations-1999.md#DLM293953)
 
