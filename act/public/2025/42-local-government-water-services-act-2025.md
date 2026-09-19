@@ -9,9 +9,9 @@ assent: "2025-08-26"
 
 # Local Government (Water Services) Act 2025
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/42-local-government-water-services-act-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/42-local-government-water-services-act-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/42-local-government-water-services-act-2025.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/42/en/2026-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/42-local-government-water-services-act-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/42-local-government-water-services-act-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/42-local-government-water-services-act-2025.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/42/en/2026-09-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 September 2026
+**Version as at:** 19 September 2026
 
 **Assent:** 26 August 2025
 
@@ -119,6 +119,8 @@ In this Act, unless the context otherwise requires,—
 - (b) providing for any matters relating to providing water services (for example, a shared service agreement for technical or administrative support)
 
 **LGA 2002** means the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872)
+
+**local authority** has the meaning set out in [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the LGA 2002
 
 **Māori customary land** has the meaning set out in [section 4](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289897) of Te Ture Whenua Maori Act 1993
 
@@ -370,6 +372,7 @@ In this Act, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 4 **eligible infrastructure**: inserted, on 5 August 2026, by [section 67](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531379) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 4 **local authority**: inserted, on 19 September 2026, by [section 52](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1575760) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
 - Section 4 **responsible infrastructure authority**: inserted, on 5 August 2026, by [section 67](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531379) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
 - Section 4 **responsible levy authority that is a water organisation** or **RLA that is a water organisation**: inserted, on 5 August 2026, by [section 67](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531379) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
 - Section 4 **water services activity**: replaced, on 5 August 2026, by [section 67](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531379) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
@@ -2753,9 +2756,20 @@ In this subpart, unless the context otherwise requires,—
 
 - (a) the developer will fund or otherwise provide for the same water services infrastructure; or
 - (b) the water organisation or a territorial authority has already required and received a development contribution for the same purpose in respect of the same work, whether on the granting of a building consent or a certificate of acceptance; or
-- (c) a third party has funded or provided, or undertaken to fund or provide, the same water services infrastructure.
+- (c) a third party has provided, or undertaken to provide, the same water services infrastructure; or
+- (d) a third party has provided, or undertaken to provide, funding for the same water services infrastructure.
 
 (2) Despite subsection (1)(b), a water organisation may require an additional development contribution for the same purpose if the additional contribution is required to reflect an increase in the scale or intensity of the development since a previous contribution was required.
+
+(2A) For the purposes of subsection (1)(d), if the third party—
+
+- (a) has stated that the funding, or any specific part of the funding, is to be used to pay for the project cost attributable to growth, the whole or the specific part of the funding must be deducted from the portion of project costs being funded by development contributions; or
+- (b) has stated that the funding, or any specific part of the funding, is to be used to pay for the project cost attributable to purposes other than growth, the whole or the specific part of the funding must be deducted from the portion of project costs being funded other than by development contributions; or
+- (c) has not made a statement under paragraph (a) or (b),—
+  - (i) the funding must be divided on a pro rata basis between—
+    - (A) the project cost attributable to growth; and
+    - (B) the project cost attributable to purposes other than growth; and
+  - (ii) any funding that is attributable to growth costs must be deducted from the portion of costs being funded by development contributions.
 
 (3) This section does not prevent a water organisation from accepting from a person, with that person’s agreement, additional contributions for water services infrastructure.
 
@@ -2771,6 +2785,14 @@ In this subpart, unless the context otherwise requires,—
 (5) A territorial authority must not require a development contribution or financial contribution for the same purpose for which, and to the extent that, a water organisation has required and received a development contribution.
 
 2002 No 84 [s 200(1)–(4)](../2002/84-local-government-act-2002.md#DLM173837)
+
+<details><summary>Amendment history</summary>
+
+- Section 116(1)(c): replaced, on 19 September 2026, by [section 53(1)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1532487) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+- Section 116(1)(d): inserted, on 19 September 2026, by [section 53(1)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1532487) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+- Section 116(2A): inserted, on 19 September 2026, by [section 53(2)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1532487) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+
+</details>
 
 <a id="LMS1004449"></a>
 
@@ -5651,6 +5673,18 @@ A water organisation must give effect to a statement of expectations provided by
 
 (2) Subsection (1) applies despite [section 113](../2002/84-local-government-act-2002.md#DLM172393) of the LGA 2002.
 
+<a id="LMS1686094"></a>
+
+#### 252A Application of Financial Markets Conduct Act 2013 to local-authority-owned water organisation
+
+For the application of the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503) to a water organisation that is wholly owned by 1 or more local authorities, *see* [section 122A](../2002/84-local-government-act-2002.md#LMS1678367) of the LGA 2002.
+
+<details><summary>Amendment history</summary>
+
+- Section 252A: inserted, on 19 September 2026, by [section 54](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1575762) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+
+</details>
+
 <a id="LMS1004409"></a>
 
 #### 253 Charges as security
@@ -7358,7 +7392,15 @@ The Minister must prepare the terms of reference for the review within the scope
 - (a) starting on the date on which the water services strategy comes into force; and
 - (b) ending on 30 June 2028.
 
+(3A) [Clause 70](../2002/84-local-government-act-2002.md#LMS1678665) of Part 12 of Schedule 1AA of the LGA 2002 sets out the requirements for preparing an annual report under the LGA 2002 in respect of any period of the specified financial years for which a water service provider that is a territorial authority is not yet required to prepare a water services annual report.
+
 (4) However, this clause does not apply to a water organisation that is established after the date on which this clause comes into force (*see* [section 244](#LMS1004676), which applies to a water organisation in those circumstances).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 6(3A): inserted, on 19 September 2026, by [section 55](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1672379) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+
+</details>
 
 ### Alternative form of funding impact statement
 
@@ -7959,6 +8001,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Local Government (System Improvements) Amendment Act 2026 (2026 No 64): [sections 52–55](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1575760)
 
 Emergency Management Act 2026 (2026 No 53): [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668)
 
