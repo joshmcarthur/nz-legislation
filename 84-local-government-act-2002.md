@@ -9,9 +9,9 @@ assent: "2002-12-24"
 
 # Local Government Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2026-09-04B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2026-09-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 September 2026
+**Version as at:** 19 September 2026
 
 **Assent:** 24 December 2002
 
@@ -50,11 +50,14 @@ The purpose of this Act is to provide for democratic and effective local governm
 - (a) states the purpose of local government; and
 - (b) provides a framework and powers for local authorities to decide which activities they undertake and the manner in which they will undertake them; and
 - (c) promotes the accountability of local authorities to their communities; and
-- (d) provides for local authorities to play a broad role in promoting the social, economic, environmental, and cultural well-being of their communities, taking a sustainable development approach.
+- (d) provides for local authorities to play a broad role in meeting the current and future needs of their communities for good-quality, cost-effective, and local—
+  - (i) infrastructure; and
+  - (ii) public services; and
+  - (iii) performance of regulatory functions.
 
 <details><summary>Amendment history</summary>
 
-- Section 3(d): replaced, on 14 May 2019, by [section 4](../2019/17-local-government-community-well-being-amendment-act-2019.md#LMS30978) of the Local Government (Community Well-being) Amendment Act 2019 (2019 No 17).
+- Section 3(d): replaced, on 19 September 2026, by [section 4](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454343) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
 
 </details>
 
@@ -103,7 +106,7 @@ In order to recognise and respect the Crown's responsibility to take appropriate
 
 - (a) a committee comprising all the members of that local authority; and
 - (b) a standing committee or special committee appointed by that local authority; and
-- (c) a joint committee appointed under [clause 30](#DLM175699) of Schedule 7; and
+- (c) a joint committee appointed under [clause 19B](#LMS273193) of Schedule 3 or [clause 30](#DLM175699) of Schedule 7; and
 - (d) any subcommittee of a committee described in paragraph (a) or paragraph (b) or paragraph (c)
 
 **community** means, subject to subsection (2), a community constituted under [Schedule 6](#DLM175632)
@@ -112,9 +115,18 @@ In order to recognise and respect the Crown's responsibility to take appropriate
 
 **community facilities** has the meaning set out in [section 197(2)](#DLM173499)
 
-**community outcomes** means the outcomes that a local authority aims to achieve in order to promote the social, economic, environmental, and cultural well-being of its district or region in the present and for the future
+**community outcomes** means the outcomes that a local authority aims to achieve in meeting the current and future needs of communities for good-quality, cost-effective, and local—
+
+- (a) infrastructure; and
+- (b) public services; and
+- (c) performance of regulatory functions
 
 **consumer trust** has the meaning set out in [section 4](../2025/42-local-government-water-services-act-2025.md#LMS1004278) of the Local Government (Water Services) Act 2025
+
+**cost-effective**, in relation to the delivery of infrastructure and public services, and the performance of regulatory functions, means ensuring that the public receives value for money by—
+
+- (a) using resources effectively, economically, and without waste; and
+- (b) taking into account the total costs and benefits of any decision or action
 
 **council-controlled organisation** has the meaning set out in [section 6](#DLM171482)
 
@@ -213,6 +225,19 @@ In order to recognise and respect the Crown's responsibility to take appropriate
 
 **non-consented small stand-alone dwelling** has the same meaning as in [section 7(1)](../2004/72-building-act-2004.md#DLM306054) of the Building Act 2004
 
+**non-elected member**, in relation to a specified committee of a local authority, means a person who—
+
+- (a) is appointed to the specified committee; and
+- (b) is not—
+  - (i) an elected member of the local authority; or
+  - (ii) an elected member of a community board of the local authority; or
+  - (iii) an elected member of a local board of the local authority; or
+  - (iv) a member of a Commission appointed under [section 258F](#DLM4925976); or
+  - (v) in the case of a joint committee,—
+    - (A) an elected member of another local authority who has been appointed to the joint committee; or
+    - (B) an elected member of a community board of the local authority or of another local authority who has been appointed to the joint committee; or
+    - (C) an elected member of a local board of the local authority or of another local authority who has been appointed to the joint committee
+
 **operating expenses** and **operating revenues** have the same meaning as under generally accepted accounting practice
 
 **pecuniary interest**, in relation to a member, means a matter or activity of financial benefit to the member
@@ -222,13 +247,6 @@ In order to recognise and respect the Crown's responsibility to take appropriate
 **permanent committee** means a committee of 1 or more local authorities that is established or continued by an enactment and that cannot be disestablished or discharged by the local authority or local authorities
 
 **protected Māori land** has the same meaning as in [section 11](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS284320) of the Infrastructure Funding and Financing Act 2020
-
-**public notice**, in relation to a notice given by a local authority, means one that—
-
-- (a) is made publicly available, until any opportunity for review or appeal in relation to the matter notified has lapsed, on the local authority’s Internet site; and
-- (b) is published in at least—
-  - (i) 1 daily newspaper circulating in the region or district of the local authority; or
-  - (ii) 1 or more other newspapers that have a combined circulation in that region or district at least equivalent to that of a daily newspaper circulating in that region or district
 
 **publicly available**, in relation to a document or other information, has the meaning set out in subsection (3)
 
@@ -255,13 +273,20 @@ In order to recognise and respect the Crown's responsibility to take appropriate
 
 **significance**, in relation to any issue, proposal, decision, or other matter that concerns or is before a local authority, means the degree of importance of the issue, proposal, decision, or matter, as assessed by the local authority, in terms of its likely impact on, and likely consequences for,—
 
-- (a) the current and future social, economic, environmental, or cultural well-being of the district or region:
+- (a) the district or region:
 - (b) any persons who are likely to be particularly affected by, or interested in, the issue, proposal, decision, or matter:
 - (c) the capacity of the local authority to perform its role, and the financial and other costs of doing so
 
 **significant**, in relation to any issue, proposal, decision, or other matter, means that the issue, proposal, decision, or other matter has a high degree of significance
 
 **special consultative procedure** means the procedure set out in [section 83](#DLM172328)
+
+**specified committee**, in relation to a local authority, means—
+
+- (a) a committee or joint committee established under [clause 19B](#LMS273193) of Schedule 3; or
+- (b) a committee, standing committee, special committee, or joint committee appointed under [clause 30](#DLM175699) of Schedule 7; or
+- (c) a subcommittee of a committee described in paragraph (a) or (b); or
+- (d) another subordinate decision-making body appointed under [clause 30](#DLM175699) of Schedule 7
 
 **SPV** means a responsible SPV that is identified by a levy order made under the [Infrastructure Funding and Financing Act 2020](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS235092) as having responsibility for the construction of eligible infrastructure
 
@@ -276,6 +301,24 @@ In order to recognise and respect the Crown's responsibility to take appropriate
   - (ii) an airport company within the meaning of the [Airport Authorities Act 1966](../1966/51-airport-authorities-act-1966.md#DLM379823) or an airport operator within the meaning of [section 5](../2023/10-civil-aviation-act-2023.md#LMS49500) of the Civil Aviation Act 2023
 
 **territorial authority** means a city council or a district council named in [Part 2](#DLM174261) of Schedule 2
+
+**Treaty settlement** means—
+
+- (a) a Treaty settlement Act; or
+- (b) a Treaty settlement deed
+
+**Treaty settlement Act** means—
+
+- (a) an Act listed in [Schedule 3](../1975/114-treaty-of-waitangi-act-1975.md#DLM1347539) of the Treaty of Waitangi Act 1975; or
+- (b) any other Act that provides redress for Treaty of Waitangi claims, including Acts that provide collective redress or participation arrangements for claimant groups whose claims are, or are to be, settled by another Act
+
+**Treaty settlement deed**—
+
+- (a) means a deed or other agreement that—
+  - (i) has been signed by or on behalf of a Minister of the Crown and representatives of a group of Māori; and
+  - (ii) is in settlement of the claims of that group or in express anticipation, or on account, of that settlement; and
+- (b) to avoid doubt, includes a deed or other agreement of the kind described in paragraph (a) that relates to the claims of a collective or combination of Māori groups; but
+- (c) does not include an agreement in principle or any document that is preliminary to a signed and ratified deed
 
 **unitary authority** means a territorial authority that has the responsibilities, duties, and powers of a regional council conferred on it under—
 
@@ -339,11 +382,13 @@ In order to recognise and respect the Crown's responsibility to take appropriate
 - Section 5(1) **capital project**: inserted, on 28 June 2006, by [section 15(1)](../2006/28-local-government-rating-amendment-act-2006.md#DLM374356) of the Local Government (Rating) Amendment Act 2006 (2006 No 28).
 - Section 5(1) **capital value**: inserted, on 8 August 2014, by [section 4(1)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706814) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 5(1) **Commission**: replaced, on 5 December 2012, by [section 5(1)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499213) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+- Section 5(1) **committee** paragraph (c): replaced, on 19 September 2026, by [section 5(1)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454351) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
 - Section 5(1) **community facilities**: substituted, on 28 June 2006, by [section 4(2)](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373916) of the Local Government Act 2002 Amendment Act 2006 (2006 No 26).
 - Section 5(1) **community facilities**: amended, on 5 December 2012, by [section 5(2)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499213) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 - Section 5(1) **community infrastructure**: repealed, on 8 August 2014, by [section 4(3)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706814) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
-- Section 5(1) **community outcomes**: replaced, on 14 May 2019, by [section 5(1)](../2019/17-local-government-community-well-being-amendment-act-2019.md#LMS30986) of the Local Government (Community Well-being) Amendment Act 2019 (2019 No 17).
+- Section 5(1) **community outcomes**: replaced, on 19 September 2026, by [section 5(2)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454351) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
 - Section 5(1) **consumer trust**: inserted, on 27 August 2025, by [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 5(1) **cost-effective**: inserted, on 19 September 2026, by [section 5(3)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454351) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
 - Section 5(1) **development contribution**: amended, on 5 December 2012, by [section 5(5)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499213) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 - Section 5(1) **development contribution policy**: amended, on 5 December 2012, by [section 5(6)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499213) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 - Section 5(1) **discretionary function**: inserted, on 22 October 2019, by [section 4(1)](../2019/54-local-government-act-2002-amendment-act-2019.md#DLM6868116) of the Local Government Act 2002 Amendment Act 2019 (2019 No 54).
@@ -370,11 +415,12 @@ In order to recognise and respect the Crown's responsibility to take appropriate
 - Section 5(1) **network assets of Watercare Services Limited**: repealed, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 5(1) **network infrastructure**: amended, on 5 December 2012, by [section 5(7)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499213) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 - Section 5(1) **non-consented small stand-alone dwelling**: inserted, on 15 January 2026, by [section 28](../2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1442215) of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
+- Section 5(1) **non-elected member**: inserted, on 19 September 2026, by [section 5(3)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454351) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
 - Section 5(1) **pecuniary interest**: inserted, on 20 November 2022, by [section 5](../2022/24-local-government-pecuniary-interests-register-amendment-act-2022.md#LMS514947) of the Local Government (Pecuniary Interests Register) Amendment Act 2022 (2022 No 24).
 - Section 5(1) **pecuniary interest return**: inserted, on 20 November 2022, by [section 5](../2022/24-local-government-pecuniary-interests-register-amendment-act-2022.md#LMS514947) of the Local Government (Pecuniary Interests Register) Amendment Act 2022 (2022 No 24).
 - Section 5(1) **permanent committee**: inserted, on 22 October 2019, by [section 4(1)](../2019/54-local-government-act-2002-amendment-act-2019.md#DLM6868116) of the Local Government Act 2002 Amendment Act 2019 (2019 No 54).
 - Section 5(1) **protected Māori land**: inserted, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
-- Section 5(1) **public notice**: replaced, on 21 March 2019, by [section 14(2)](../2019/6-local-government-regulatory-systems-amendment-act-2019.md#LMS49060) of the Local Government Regulatory Systems Amendment Act 2019 (2019 No 6).
+- Section 5(1) **public notice**: repealed, on 19 September 2026, by [section 5(4)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454351) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
 - Section 5(1) **publicly available**: amended, on 8 August 2014, by [section 4(5)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706814) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 5(1) **rating unit**: inserted, on 8 August 2014, by [section 4(1)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706814) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 5(1) **remuneration and employment policy**: inserted, on 5 December 2012, by [section 5(9)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499213) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
@@ -384,11 +430,15 @@ In order to recognise and respect the Crown's responsibility to take appropriate
 - Section 5(1) **reorganisation scheme**: repealed, on 5 December 2012, by [section 5(10)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499213) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 - Section 5(1) **reserve fund**: inserted, on 27 November 2010, by [section 4(2)](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922414) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 5(1) **resource consent**: inserted, on 8 August 2014, by [section 4(1)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706814) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
-- Section 5(1) **significance** paragraph (a): replaced, on 14 May 2019, by [section 5(3)](../2019/17-local-government-community-well-being-amendment-act-2019.md#LMS30986) of the Local Government (Community Well-being) Amendment Act 2019 (2019 No 17).
+- Section 5(1) **significance** paragraph (a): replaced, on 19 September 2026, by [section 5(5)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454351) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+- Section 5(1) **specified committee**: inserted, on 19 September 2026, by [section 5(3)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454351) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
 - Section 5(1) **SPV**: inserted, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
 - Section 5(1) **statutory obligation**: inserted, on 8 August 2014, by [section 4(1)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706814) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 5(1) **strategic asset** paragraph (a): amended, on 8 August 2014, by [section 4(6)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706814) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 5(1) **strategic asset** paragraph (c)(ii): amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
+- Section 5(1) **Treaty settlement**: inserted, on 19 September 2026, by [section 5(3)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454351) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+- Section 5(1) **Treaty settlement Act**: inserted, on 19 September 2026, by [section 5(3)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454351) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+- Section 5(1) **Treaty settlement deed**: inserted, on 19 September 2026, by [section 5(3)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454351) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
 - Section 5(1) **unitary authority**: amended, on 22 October 2019, by [section 4(2)](../2019/54-local-government-act-2002-amendment-act-2019.md#DLM6868116) of the Local Government Act 2002 Amendment Act 2019 (2019 No 54).
 - Section 5(1) **water organisation**: inserted, on 27 August 2025, by [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 5(1) **water service provider**: inserted, on 27 August 2025, by [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
@@ -608,17 +658,18 @@ This Part—
 
 #### 10 Purpose of local government
 
-(1) The purpose of local government is—
+The purpose of local government is—
 
 - (a) to enable democratic local decision-making and action by, and on behalf of, communities; and
-- (b) to promote the social, economic, environmental, and cultural well-being of communities in the present and for the future.
-
-(2) *\[Repealed\]*
+- (b) to meet the current and future needs of communities for good-quality, cost-effective, and local—
+  - (i) infrastructure; and
+  - (ii) public services; and
+  - (iii) performance of regulatory functions; and
+- (c) to support local economic growth and development by fulfilling the purpose set out in paragraph (b).
 
 <details><summary>Amendment history</summary>
 
-- Section 10(1)(b): replaced, on 14 May 2019, by [section 6(1)](../2019/17-local-government-community-well-being-amendment-act-2019.md#LMS30987) of the Local Government (Community Well-being) Amendment Act 2019 (2019 No 17).
-- Section 10(2): repealed, on 14 May 2019, by [section 6(2)](../2019/17-local-government-community-well-being-amendment-act-2019.md#LMS30987) of the Local Government (Community Well-being) Amendment Act 2019 (2019 No 17).
+- Section 10: replaced, on 19 September 2026, by [section 6](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454353) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
 
 </details>
 
@@ -634,6 +685,34 @@ The role of a local authority is to—
 
 - (a) give effect, in relation to its district or region, to the purpose of local government stated in [section 10](#DLM171803); and
 - (b) perform the duties, and exercise the rights, conferred on it by or under this Act and any other enactment.
+
+<a id="LMS1678108"></a>
+
+#### 11A Core services to be considered in performing role
+
+(1) In performing its role, a local authority must have particular regard to the contribution that the following core services make to its communities:
+
+- (a) network infrastructure:
+- (b) public transport services:
+- (c) waste management and minimisation:
+- (d) emergency management:
+- (e) libraries, museums, reserves, and other community and recreational facilities.
+
+(2) In subsection (1),—
+
+**emergency management** has the meaning given to it in [section 5](../2026/53-emergency-management-act-2026.md#LMS1022439) of the Emergency Management Act 2026
+
+**public transport service** has the meaning given to it in [section 5(1)](../2003/118-land-transport-management-act-2003.md#DLM226238) of the Land Transport Management Act 2003
+
+**reserve** has the meaning given to it in [section 2(1)](../1977/66-reserves-act-1977.md#DLM444310) of the Reserves Act 1977
+
+**waste management and minimisation** has the meaning given to it in [section 5(1)](../2008/89-waste-minimisation-act-2008.md#DLM1154502) of the Waste Minimisation Act 2008.
+
+<details><summary>Amendment history</summary>
+
+- Section 11A: inserted, on 19 September 2026, by [section 7](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454356) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+
+</details>
 
 <a id="DLM3412613"></a>
 
@@ -702,7 +781,7 @@ The role of a local authority is to—
 - (c) when making a decision, a local authority should take account of—
   - (i) the diversity of the community, and the community's interests, within its district or region; and
   - (ii) the interests of future as well as current communities; and
-  - (iii) the likely impact of any decision on each aspect of well-being referred to in [section 10](#DLM171803):
+  - (iii) the likely impact of any decision on the interests referred to in subparagraphs (i) and (ii):
 - (d) a local authority should provide opportunities for Māori to contribute to its decision-making processes:
 - (e) a local authority should actively seek to collaborate and co-operate with other local authorities and bodies to improve the effectiveness and efficiency with which it achieves its identified priorities and desired outcomes; and
 - (f) a local authority should undertake any commercial transactions in accordance with sound business practices; and
@@ -711,21 +790,20 @@ The role of a local authority is to—
   - (ii) satisfy itself that the expected returns are likely to outweigh the risks inherent in the investment or activity; and
 - (g) a local authority should ensure prudent stewardship and the efficient and effective use of its resources in the interests of its district or region, including by planning effectively for the future management of its assets; and
 - (h) in taking a sustainable development approach, a local authority should take into account—
-  - (i) the social, economic, and cultural well-being of people and communities; and
+  - (i) the social, economic, and cultural interests of people and communities; and
   - (ii) the need to maintain and enhance the quality of the environment; and
   - (iii) the reasonably foreseeable needs of future generations.
 
-(2) If any of these principles, or any aspects of well-being referred to in [section 10](#DLM171803), are in conflict in any particular case, the local authority should resolve the conflict in accordance with the principle in subsection (1)(a)(i).
+(2) If any of these principles are in conflict in any particular case, the local authority must resolve the conflict in accordance with the principle in subsection (1)(a)(i).
 
 <details><summary>Amendment history</summary>
 
-- Section 14(1)(c)(iii): replaced, on 14 May 2019, by [section 7(1)](../2019/17-local-government-community-well-being-amendment-act-2019.md#LMS30988) of the Local Government (Community Well-being) Amendment Act 2019 (2019 No 17).
+- Section 14(1)(c)(iii): replaced, on 19 September 2026, by [section 8(1)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454357) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
 - Section 14(1)(e): replaced, on 8 August 2014, by [section 8(1)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706844) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 14(1)(fa): inserted, on 27 November 2010, by [section 6](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922426) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 14(1)(g): replaced, on 8 August 2014, by [section 8(2)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706844) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
-- Section 14(1)(h)(i): amended, on 14 May 2019, by [section 7(2)](../2019/17-local-government-community-well-being-amendment-act-2019.md#LMS30988) of the Local Government (Community Well-being) Amendment Act 2019 (2019 No 17).
-- Section 14(2): amended, on 14 May 2019, by [section 7(3)](../2019/17-local-government-community-well-being-amendment-act-2019.md#LMS30988) of the Local Government (Community Well-being) Amendment Act 2019 (2019 No 17).
-- Section 14(2): amended, on 5 December 2012, by [section 8(3)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499225) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+- Section 14(1)(h)(i): replaced, on 19 September 2026, by [section 8(2)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454357) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+- Section 14(2): replaced, on 19 September 2026, by [section 8(3)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454357) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
 
 </details>
 
@@ -860,7 +938,7 @@ The role of a local authority is to—
 
 (3) A transfer of responsibilities under this section must be made by agreement between the local authorities concerned and may be on the terms and conditions that are agreed between them.
 
-(3A) The terms and conditions agreed under subsection (3) must ensure effective provision for any affected co-governance or co-management arrangements that are established by legislation (including Treaty of Waitangi claim settlement legislation) and that are between local authorities and iwi or Māori organisations.
+(3A) The terms and conditions agreed under subsection (3) must ensure effective provision for any affected co-governance or co-management arrangements that are established by legislation (including any Treaty settlement Act) and that are between local authorities and iwi or Māori organisations.
 
 (4) A local authority may not agree to transfer a responsibility or agree to accept a transfer of a responsibility under this section unless it is satisfied, following consultation in accordance with [section 82](#DLM172327), that the benefits of the proposed transfer to its district or region will outweigh any negative impacts of the proposal.
 
@@ -905,6 +983,7 @@ The role of a local authority is to—
 
 - Section 17: replaced, on 8 August 2014, by [section 11](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706848) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 17(3A): inserted, on 22 October 2019, by [section 7(1)](../2019/54-local-government-act-2002-amendment-act-2019.md#DLM6868148) of the Local Government Act 2002 Amendment Act 2019 (2019 No 54).
+- Section 17(3A): amended, on 19 September 2026, by [section 9](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1672373) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
 - Section 17(4A): inserted, on 22 October 2019, by [section 7(2)](../2019/54-local-government-act-2002-amendment-act-2019.md#DLM6868148) of the Local Government Act 2002 Amendment Act 2019 (2019 No 54).
 - Section 17(8): replaced, on 22 October 2019, by [section 7(3)](../2019/54-local-government-act-2002-amendment-act-2019.md#DLM6868148) of the Local Government Act 2002 Amendment Act 2019 (2019 No 54).
 
@@ -912,32 +991,17 @@ The role of a local authority is to—
 
 <a id="DLM6236168"></a>
 
-#### 17A Delivery of services
+#### 17A Delivery of services by different entity
 
-(1) A local authority must review the cost-effectiveness of current arrangements for meeting the needs of communities within its district or region for good-quality local infrastructure, local public services, and performance of regulatory functions.
+(1) *\[Repealed\]*
 
-(2) Subject to subsection (3), a review under subsection (1) must be undertaken—
+(2) *\[Repealed\]*
 
-- (a) in conjunction with consideration of any significant change to relevant service levels; and
-- (b) within 2 years before the expiry of any contract or other binding agreement relating to the delivery of that infrastructure, service, or regulatory function; and
-- (c) at such other times as the local authority considers desirable, but not later than 6 years following the last review under subsection (1).
+(3) *\[Repealed\]*
 
-(3) Despite subsection (2)(c), a local authority is not required to undertake a review under subsection (1) in relation to the governance, funding, and delivery of any infrastructure, service, or regulatory function—
+(4) *\[Repealed\]*
 
-- (a) to the extent that the delivery of that infrastructure, service, or regulatory function is governed by legislation, contract, or other binding agreement such that it cannot reasonably be altered within the following 2 years; or
-- (b) if the local authority is satisfied that the potential benefits of undertaking a review in relation to that infrastructure, service, or regulatory function do not justify the costs of undertaking the review.
-
-(4) A review under subsection (1) must consider options for the governance, funding, and delivery of infrastructure, services, and regulatory functions, including, but not limited to, the following options:
-
-- (a) responsibility for governance, funding, and delivery is exercised by the local authority:
-- (b) responsibility for governance and funding is exercised by the local authority, and responsibility for delivery is exercised by—
-  - (i) a council-controlled organisation of the local authority; or
-  - (ii) a council-controlled organisation in which the local authority is one of several shareholders; or
-  - (iii) another local authority; or
-  - (iv) another person or agency:
-- (c) responsibility for governance and funding is delegated to a joint committee or other shared governance arrangement, and responsibility for delivery is exercised by an entity or a person listed in paragraph (b)(i) to (iv).
-
-(5) If responsibility for delivery of infrastructure, services, or regulatory functions is to be undertaken by a different entity from that responsible for governance, the entity that is responsible for governance must ensure that there is a contract or other binding agreement that clearly specifies—
+(5) If responsibility for delivery of infrastructure and public services, or the performance of regulatory functions is to be undertaken by a different entity from that responsible for governance, the entity that is responsible for governance must ensure that there is a contract or other binding agreement that clearly specifies—
 
 - (a) the required service levels; and
 - (b) the performance measures and targets to be used to assess compliance with the required service levels; and
@@ -964,6 +1028,12 @@ The role of a local authority is to—
 <details><summary>Amendment history</summary>
 
 - Section 17A: inserted, on 8 August 2014, by [section 12](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706851) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 17A heading: replaced, on 19 September 2026, by [section 10(1)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454358) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+- Section 17A(1): repealed, on 19 September 2026, by [section 10(2)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454358) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+- Section 17A(2): repealed, on 19 September 2026, by [section 10(2)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454358) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+- Section 17A(3): repealed, on 19 September 2026, by [section 10(2)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454358) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+- Section 17A(4): repealed, on 19 September 2026, by [section 10(2)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454358) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+- Section 17A(5): amended, on 19 September 2026, by [section 10(3)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454358) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
 
 </details>
 
@@ -1559,20 +1629,13 @@ There continues to be a Local Government Commission.
 
 #### 32 Review of operation of Act and Local Electoral Act 2001
 
-(1) The Commission must—
+<details><summary>Amendment history</summary>
 
-- (a) review the operation of this Act and the [Local Electoral Act 2001](../2001/35-local-electoral-act-2001.md#DLM93300); and
-- (b) present a report on the review to the Minister.
+- Section 32: repealed, on 19 September 2026, by [section 40](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454373) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
 
-(2) The report must be presented to the Minister as soon as practicable after the triennial general election of members of local authorities in 2007.
+</details>
 
-(3) Without limiting the scope of the review, the review must determine and assess—
-
-- (a) the impact of conferring on local authorities full capacity, rights, powers, and privileges; and
-- (b) the cost-effectiveness of consultation and planning procedures; and
-- (c) the impact of increasing participation in local government and improving representation on local authorities.
-
-(4) The Commission must, no later than 1 July 2005, present a report to the Minister if it considers that amendments should be made to this Act or the [Local Electoral Act 2001](../2001/35-local-electoral-act-2001.md#DLM93300) before the triennial general election of members of local authorities in 2007.
+*\[Repealed\]*
 
 <a id="DLM171844"></a>
 
@@ -1710,12 +1773,16 @@ This Part—
 - (b) a local authority should ensure that the governance structures and processes are effective, open, and transparent; and
 - (c) a local authority should ensure that, so far as is practicable, responsibility and processes for decision-making in relation to regulatory responsibilities is separated from responsibility and processes for decision-making for non-regulatory responsibilities; and
 - (d) a local authority should be a good employer; and
-- (e) a local authority should ensure that the relationship between elected members and management of the local authority is effective and understood.
+- (e) a local authority should ensure that the relationship between elected members and management of the local authority is effective and understood; and
+- (f) a local authority should foster the free exchange of information between, and expressions of opinion by, elected members; and
+- (g) a local authority should foster the responsibility of its elected members to work collaboratively to set and deliver the local authority’s policy agenda, determine its policies and budgets, and make decisions on behalf of its communities.
 
 (2) In subsection (1)(d), **good employer** has the same meaning as in [clause 36](#DLM176019) of Schedule 7.
 
 <details><summary>Amendment history</summary>
 
+- Section 39(1)(f): inserted, on 19 September 2026, by [section 11](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454359) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+- Section 39(1)(g): inserted, on 19 September 2026, by [section 11](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454359) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
 - Section 39(2): inserted, on 27 August 2025, by [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 
 </details>
@@ -1731,9 +1798,10 @@ This Part—
 - (ba) the bylaws of the local authority, including for each bylaw, its title, a general description of it, when it was made, and, if applicable, the date of its last review under [section 158](#DLM173410) or [159](#DLM173412); and
 - (c) the electoral system and the opportunity to change it; and
 - (d) representation arrangements, including the option of establishing Māori wards or constituencies, and the opportunity to change them; and
-- (e) members' roles and conduct (with specific reference to the applicable statutory requirements and code of conduct); and
+- (e) members' roles and conduct (with specific reference to the applicable statutory requirements and standard code of conduct); and
 - (f) governance structures and processes, membership, and delegations; and
-- (g) meeting processes (with specific reference to the applicable provisions of the [Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241) and standing orders); and
+- (fa) how the local authority is acting in accordance with the governance principles set out in [section 39(1)(f) and (g)](#DLM171855); and
+- (g) meeting processes (with specific reference to the applicable provisions of the [Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241) and standard standing orders); and
 - (h) consultation policies; and
 - (i) policies for liaising with, and memoranda or agreements with, Māori; and
 - (j) the management structure and the relationship between management and elected members; and
@@ -1750,6 +1818,9 @@ This Part—
 <details><summary>Amendment history</summary>
 
 - Section 40(1)(ba): inserted, on 14 October 2007, by [section 7](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373923) of the Local Government Act 2002 Amendment Act 2006 (2006 No 26).
+- Section 40(1)(e): amended, on 19 September 2026, by [section 12(1)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454360) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+- Section 40(1)(fa): inserted, on 19 September 2026, by [section 12(2)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454360) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+- Section 40(1)(g): amended, on 19 September 2026, by [section 12(3)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454360) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
 - Section 40(1)(ja): inserted, on 5 December 2012, by [section 20](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499239) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 
 </details>
@@ -1835,7 +1906,10 @@ This Part—
 - (e) maintaining systems to enable effective planning and accurate reporting of the financial and service performance of the local authority; and
 - (f) providing leadership for the staff of the local authority; and
 - (g) employing, on behalf of the local authority, the staff of the local authority (in accordance with any remuneration and employment policy); and
-- (h) negotiating the terms of employment of the staff of the local authority (in accordance with any remuneration and employment policy).
+- (h) negotiating the terms of employment of the staff of the local authority (in accordance with any remuneration and employment policy); and
+- (i) ensuring that members of the local authority have access to information that—
+  - (i) the local authority holds; and
+  - (ii) is reasonably necessary to enable each member to effectively perform their duties as a member of the local authority.
 
 (2A) In the case of a unitary authority for a district that includes 1 or more local board areas, a chief executive appointed under subsection (1) is also responsible to the unitary authority for—
 
@@ -1858,6 +1932,7 @@ This Part—
 - Section 42(2)(da): inserted, on 21 March 2019, by [section 15](../2019/6-local-government-regulatory-systems-amendment-act-2019.md#LMS119147) of the Local Government Regulatory Systems Amendment Act 2019 (2019 No 6).
 - Section 42(2)(g): amended, on 5 December 2012, by [section 22(1)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499242) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 - Section 42(2)(h): amended, on 5 December 2012, by [section 22(2)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499242) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+- Section 42(2)(i): inserted, on 19 September 2026, by [section 13](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454361) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
 - Section 42(2A): inserted, on 8 August 2014, by [section 16](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706855) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 
 </details>
@@ -2372,7 +2447,7 @@ The membership of a local board consists of—
 (5) For the purposes of subsection (2)(a), a local board agreement must, in respect of the local activities to be provided in the local board area in the year to which the agreement relates, include—
 
 - (a) a statement of the intended levels of service provision that specifies—
-  - (i) any performance measures specified in a rule made under [section 261B](#DLM3415420) for each activity described in [clause 2(2)](#DLM3419211) of Schedule 10; and
+  - (i) any performance measures specified in a rule made under [section 261B](#DLM3415420); and
   - (ii) the performance measures that the unitary authority considers will enable the public to assess the level of service for major aspects of an activity for which performance measures have not been specified as described in subparagraph (i); and
   - (iii) the performance target or targets set by the unitary authority for each performance measure; and
   - (iv) any intended changes to the level of service that was provided in the year before the year to which the agreement relates and the reasons for the change; and
@@ -2384,6 +2459,7 @@ The membership of a local board consists of—
 <details><summary>Amendment history</summary>
 
 - Section 48O: inserted, on 8 August 2014, by [section 17](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706856) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 48O(5)(a)(i): amended, on 19 September 2026, by [section 14](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454362) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
 
 </details>
 
@@ -2407,11 +2483,12 @@ The membership of a local board consists of—
 
 (1) [Part 1A](#DLM6242081) of Schedule 7 applies to a local board and its members.
 
-(2) [Part 1](#DLM175644) of Schedule 7 (excluding [clauses 15](#DLM175668) and [32AA to 36A](#DLM176004)) applies to a local board and its members, with any necessary modifications, as if the local board were a local authority and its members were members of the local authority.
+(2) [Part 1](#DLM175644) of Schedule 7 (excluding clauses [32AA to 36A](#DLM176004)) applies to a local board and its members, with any necessary modifications, as if the local board were a local authority and its members were members of the local authority.
 
 <details><summary>Amendment history</summary>
 
 - Section 48Q: inserted, on 8 August 2014, by [section 17](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706856) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 48Q(2): amended, on 19 September 2026, by [section 15](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454363) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
 
 </details>
 
@@ -2568,7 +2645,13 @@ The role of a community board is to—
 
 (1) [Part 2](#DLM176021) of Schedule 7 applies to community boards.
 
-(2) [Part 1](#DLM175644) of Schedule 7 (excluding [clauses 15](#DLM175668) and [33 to 36](#DLM176016)) applies to community boards, with all necessary modifications, as if they were local authorities.
+(2) [Part 1](#DLM175644) of Schedule 7 (excluding clauses [33 to 36](#DLM176016)) applies to community boards, with all necessary modifications, as if they were local authorities.
+
+<details><summary>Amendment history</summary>
+
+- Section 54(2): amended, on 19 September 2026, by [section 16](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454364) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+
+</details>
 
 <a id="LMS787714"></a>
 
@@ -2844,11 +2927,11 @@ This Part establishes—
 - (a) guide the organisation, given the nature and scope of its activities; and
 - (b) contribute to the achievement of the objectives of the organisation.
 
-(3) When identifying the skills, knowledge, and experience required of directors of a council-controlled organisation, the local authority must consider whether knowledge of tikanga Māori may be relevant to the governance of that council-controlled organisation.
+(3) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
-- Section 57(3): inserted, on 22 October 2019, by [section 21](../2019/54-local-government-act-2002-amendment-act-2019.md#LMS230338) of the Local Government Act 2002 Amendment Act 2019 (2019 No 54).
+- Section 57(3): repealed, on 19 September 2026, by [section 17](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454365) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
 
 </details>
 
@@ -4408,7 +4491,7 @@ Section 98A is repealed on 1 February 2021.
 - (a) the financial statements referred to in [clause 29](#DLM3419240) of Schedule 10; and
 - (b) the statement about budgeted and actual capital expenditure referred to in [clause 24](#DLM3419235) of Schedule 10; and
 - (c) the funding impact statement referred to in [clause 30](#DLM3419241) of Schedule 10; and
-- (d) the local authority's compliance with the requirements of [Schedule 10](#DLM3418900) that are applicable to the annual report.
+- (d) the local authority's compliance with the requirements of [Schedule 10](#DLM3418900) (excluding [clause 32B](#LMS1679073)) that are applicable to the annual report.
 
 (2) In addition to the information required by [section 98(5)](#DLM172354), the summary required by section 98(4)(b) must contain the Auditor-General's report on whether the summary represents, fairly and consistently, the information regarding the major matters dealt with in the annual report.
 
@@ -4418,6 +4501,7 @@ Section 98A is repealed on 1 February 2021.
 
 - Section 99(1): substituted, on 27 November 2010, by [section 16](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922435) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 99(1): amended, on 5 December 2012, by [section 28](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4900733) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+- Section 99(1)(d): amended, on 19 September 2026, by [section 18](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454366) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
 - Section 99(2): amended, on 5 December 2012, by [section 28](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4900733) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 
 </details>
@@ -4471,6 +4555,11 @@ Section 98A is repealed on 1 February 2021.
 
 #### 101 Financial management
 
+(1AAA) A local authority must, when determining its approach to financial management, have particular regard to—
+
+- (a) the purpose of local government stated in [section 10](#DLM171803); and
+- (b) the core services of a local authority stated in [section 11A](#LMS1678108).
+
 (1) A local authority must manage its revenues, expenses, assets, liabilities, investments, and general financial dealings prudently and in a manner that promotes the current and future interests of the community.
 
 (2) A local authority must make adequate and effective provision in its long-term plan and in its annual plan (where applicable) to meet the expenditure needs of the local authority identified in that long-term plan and annual plan.
@@ -4483,14 +4572,15 @@ Section 98A is repealed on 1 February 2021.
   - (iii) the period in or over which those benefits are expected to occur; and
   - (iv) the extent to which the actions or inaction of particular individuals or a group contribute to the need to undertake the activity; and
   - (v) the costs and benefits, including consequences for transparency and accountability, of funding the activity distinctly from other activities; and
-- (b) the overall impact of any allocation of liability for revenue needs on the current and future social, economic, environmental, and cultural well-being of the community.
+- (b) the overall impact of any allocation of liability for revenue needs on current and future communities.
 
 1974 No 66 [s 122C(1)(a)–(c), (f)](../1974/66-local-government-act-1974.md#DLM418460)
 
 <details><summary>Amendment history</summary>
 
+- Section 101(1AAA): inserted, on 19 September 2026, by [section 19(1)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454367) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
 - Section 101(2): amended, on 27 November 2010, by [section 49](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922484) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
-- Section 101(3)(b): replaced, on 14 May 2019, by [section 8](../2019/17-local-government-community-well-being-amendment-act-2019.md#LMS30989) of the Local Government (Community Well-being) Amendment Act 2019 (2019 No 17).
+- Section 101(3)(b): replaced, on 19 September 2026, by [section 19(2)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454367) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
 
 </details>
 
@@ -4632,6 +4722,11 @@ Section 98A is repealed on 1 February 2021.
 - (a) a liability management policy:
 - (b) an investment policy.
 
+(6) In addition, subsection (4) does not apply to a development contribution policy to the extent that the policy provides for a development in relation to which a resource consent approval has been granted under the [Fast-track Approvals Act 2024](../2024/56-fast-track-approvals-act-2024.md#LMS943184) and—
+
+- (a) the policy is a new policy that is proposed to be adopted for the first time in accordance with [section 102A](#LMS1678260); or
+- (b) the policy is an existing policy that is proposed to be amended in accordance with [section 102A](#LMS1678260).
+
 <details><summary>Amendment history</summary>
 
 - Section 102: substituted, on 27 November 2010, by [section 19](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922440) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
@@ -4641,6 +4736,39 @@ Section 98A is repealed on 1 February 2021.
 - Section 102(3A): inserted, on 1 July 2021, by [section 77](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS290598) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
 - Section 102(3A)(a): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 102(4): replaced, on 8 August 2014, by [section 37(3)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707223) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 102(6): inserted, on 19 September 2026, by [section 20](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1672388) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+
+</details>
+
+<a id="LMS1678260"></a>
+
+#### 102A Development contribution policy in relation to resource consent approval under Fast-track Approvals Act 2024
+
+(1) This section applies to a territorial authority if a resource consent approval is granted under the [Fast-track Approvals Act 2024](../2024/56-fast-track-approvals-act-2024.md#LMS943184) for a development within its district.
+
+(2) The territorial authority may, for the purposes of [section 198B(1)](#LMS1678435),—
+
+- (a) adopt for the first time a new development contribution policy under [section 102(1)](#DLM172359) that empowers the territorial authority to require a development contribution for the development; or
+- (b) amend an existing development contribution policy under [section 102(1)](#DLM172359) to empower the territorial authority to require a development contribution for the development.
+
+(3) A development contribution policy that is adopted or amended under subsection (2) must be adopted or amended by the territorial authority no later than 6 months after the resource consent approval is granted.
+
+(4) The territorial authority must, as soon as practicable after it adopts or amends the policy,—
+
+- (a) notify in writing the authorised person for the development of the new or amended policy; and
+- (b) make the new or amended policy publicly available.
+
+(5) For the purposes of this section,—
+
+**authorised person** has the meaning set out in [section 4(1)](../2024/56-fast-track-approvals-act-2024.md#LMS943260) of the Fast-track Approvals Act 2024
+
+**development** has the meaning set out in [section 197(1)](#DLM173499) and includes a project
+
+**project** has the meaning set out in [section 4(1)](../2024/56-fast-track-approvals-act-2024.md#LMS943260) of the Fast-track Approvals Act 2024.
+
+<details><summary>Amendment history</summary>
+
+- Section 102A: inserted, on 19 September 2026, by [section 21](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1672417) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
 
 </details>
 
@@ -4742,14 +4870,14 @@ A policy adopted under [section 102(1)](#DLM172359) must state the local authori
 
 (2) A policy adopted under [section 102(1)](#DLM172359) must, in relation to the purposes for which development contributions or financial contributions may be required,—
 
-- (a) summarise and explain the total cost of capital expenditure identified in the long-term plan, or identified under [clause 1(2)](#DLM176091) of Schedule 13 that the local authority expects to incur to meet the increased demand for community facilities resulting from growth; and
-- (b) state the proportion of that total cost of capital expenditure that will be funded by—
+- (a) summarise and explain the total cost of capital expenditure identified in the long-term plan or under [clause 1(2)](#DLM176091) of Schedule 13 or expenditure of the types set out in [section 199AA(3) or (5)](#LMS1678522) (or both), that the local authority expects to incur to meet the increased demand for community facilities resulting from growth; and
+- (b) state the proportion of that total cost of any expenditure referred to in paragraph (a) that will be funded by—
   - (i) development contributions:
   - (ii) financial contributions:
   - (iii) other sources of funding; and
-- (c) explain, in terms of the matters required to be considered under [section 101(3)](#DLM172358), why the local authority has determined to use these funding sources to meet the expected total cost of capital expenditure referred to in paragraph (a); and
+- (c) explain, in terms of the matters required to be considered under [section 101(3)](#DLM172358), why the local authority has determined to use these funding sources to meet the expected total cost of any expenditure referred to in paragraph (a); and
 - (d) identify separately each activity or group of activities for which a development contribution or a financial contribution will be required and, in relation to each activity or group of activities, specify the total amount of funding to be sought by development contributions or financial contributions; and
-- (e) if development contributions will be required, comply with the requirements set out in [sections 201 to 202A](#DLM173839); and
+- (e) if development contributions will be required, comply with the requirements set out in [sections 201 to 202A](#DLM173839) (but see [section 198B(3)](#LMS1678435)); and
 - (f) if financial contributions will be required, summarise the provisions that relate to financial contributions in the district plan or regional plan prepared under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
 
 (2A) This section does not prevent a local authority from calculating development contributions over the capacity life of assets or groups of assets for which development contributions are required, so long as—
@@ -4793,13 +4921,12 @@ A policy adopted under [section 102(1)](#DLM172359) must state the local authori
 - Section 106(1): replaced, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 106(2): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 106(2): amended, on 27 November 2010, by [section 23(1)](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922445) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
-- Section 106(2)(a): amended, on 8 August 2014, by [section 38(1)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707224) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
-- Section 106(2)(a): amended, on 8 August 2014, by [section 38(2)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707224) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
-- Section 106(2)(a): amended, on 27 November 2010, by [section 49](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922484) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
-- Section 106(2)(b): amended, on 8 August 2014, by [section 38(1)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707224) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 106(2)(a): replaced, on 19 September 2026, by [section 22(1)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1672418) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+- Section 106(2)(b): amended, on 19 September 2026, by [section 22(2)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1672418) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
 - Section 106(2)(b)(ii): replaced, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
-- Section 106(2)(c): amended, on 8 August 2014, by [section 38(1)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707224) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 106(2)(c): amended, on 19 September 2026, by [section 22(3)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1672418) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
 - Section 106(2)(d): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 106(2)(e): amended, on 19 September 2026, by [section 22(4)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1672418) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
 - Section 106(2)(e): amended, on 8 August 2014, by [section 38(3)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707224) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 106(2)(f): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 106(2A): inserted, on 8 August 2014, by [section 38(4)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707224) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
@@ -5061,9 +5188,17 @@ Every protected transaction entered into, or purportedly entered into, by or on 
 
 #### 118 Certificate of compliance
 
-A certificate signed, or purporting to be signed, by the chief executive of a local authority to the effect that the local authority has complied with this Act in connection with a protected transaction is conclusive proof for all purposes that the local authority has so complied.
+(1) A certificate signed, or purporting to be signed, by the chief executive of a local authority to the effect that the local authority has complied with this Act in connection with a protected transaction is conclusive proof for all purposes that the local authority has so complied.
+
+(2) If a local authority holds out a person as having the authority to exercise the power of a chief executive under subsection (1), then any certificate signed by that person under subsection (1) is conclusive proof for all purposes that the person has that authority.
 
 1974 No 66 [s 122ZG(3)](../1974/66-local-government-act-1974.md#DLM418703)
+
+<details><summary>Amendment history</summary>
+
+- Section 118(2): inserted, on 19 September 2026, by [section 23](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454368) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+
+</details>
 
 <a id="DLM172902"></a>
 
@@ -5128,6 +5263,20 @@ Nothing in [sections 117 to 119](#DLM172900) affects the ability of any person t
 - Section 122: replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 122(1): amended, on 1 July 2025, by [section 99](../2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS964574) of the Local Government (Water Services Preliminary Arrangements) Act 2024 (2024 No 31).
 - Section 122(3): amended, on 1 July 2025, by [section 99](../2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS964574) of the Local Government (Water Services Preliminary Arrangements) Act 2024 (2024 No 31).
+
+</details>
+
+<a id="LMS1678367"></a>
+
+#### 122A Financial Markets Conduct Act 2013 applies to local-authority-owned water organisation as if it were local authority
+
+(1) If a water organisation is wholly owned by 1 or more local authorities, the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503) applies to that water organisation as if it were a local authority.
+
+(2) For the ownership structure of water organisations, *see* [section 45(2)](../2025/42-local-government-water-services-act-2025.md#LMS1004332) of the Local Government (Water Services) Act 2025.
+
+<details><summary>Amendment history</summary>
+
+- Section 122A: inserted, on 19 September 2026, by [section 24](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1575756) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
 
 </details>
 
@@ -7186,7 +7335,7 @@ The purpose of the development contributions provisions in this Act is to enable
 
 #### 197AB Development contributions principles
 
-(1) All persons exercising duties and functions under this subpart must take into account the following principles when preparing a development contributions policy under [section 106](#DLM172364) or requiring development contributions under [section 198](#DLM173823):
+(1) All persons exercising duties and functions under this subpart must take into account the following principles when preparing a development contributions policy under [section 106](#DLM172364) or requiring development contributions under [section 198](#DLM173823) or [198B](#LMS1678435):
 
 - (a) development contributions should only be required if the effects or cumulative effects of developments will create or have created a requirement for the territorial authority to provide or to have provided new or additional assets or assets of increased capacity:
 - (b) development contributions should be determined in a manner that is generally consistent with the capacity life of the assets for which they are intended to be used and in a way that avoids over-recovery of costs allocated to development contribution funding:
@@ -7205,6 +7354,7 @@ The purpose of the development contributions provisions in this Act is to enable
 <details><summary>Amendment history</summary>
 
 - Section 197AB: inserted, on 8 August 2014, by [section 50](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707244) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 197AB(1): amended, on 19 September 2026, by [section 25](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1672389) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
 - Section 197AB(2): inserted, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
 
 </details>
@@ -7219,20 +7369,26 @@ The purpose of the development contributions provisions in this Act is to enable
 
 **capital expenditure** includes any funding provided by a responsible levy authority to contribute to the construction costs of eligible infrastructure that has been, or is intended to be, transferred to the authority under [section 90](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS240369) of the Infrastructure Funding and Financing Act 2020
 
+**cross-boundary development** means a development that is located within the district of a territorial authority but which relates to community facilities provided by another territorial authority within the adjacent district of that other territorial authority
+
 **development** means—
 
 - (a) any subdivision, building (as defined in [section 8](../2004/72-building-act-2004.md#DLM306318) of the Building Act 2004), land use, or work that generates a demand for reserves, network infrastructure, or community infrastructure; but
 - (b) does not include the pipes or lines of a network utility operator
 
+**host authority**, in relation to a cross-boundary development, means a territorial authority within whose district the development is located
+
 **methodology** means the methodology for calculating development contributions set out in [Schedule 13](#DLM176090)
 
-**network utility operator** has the meaning given to it by [section 166](../1991/69-resource-management-act-1991.md#DLM236206) of the Resource Management Act 1991.
+**network utility operator** has the meaning given to it by [section 166](../1991/69-resource-management-act-1991.md#DLM236206) of the Resource Management Act 1991
+
+**service provider**, in relation to a cross-boundary development, means a territorial authority that provides community facilities in its district (which district is adjacent to the district of a host authority).
 
 (2) In this Act, unless the context otherwise requires,—
 
 **accommodation units** means units, apartments, rooms in 1 or more buildings, or cabins or sites in camping grounds and holiday parks, for the purpose of providing overnight, temporary, or rental accommodation
 
-**community facilities** means reserves, network infrastructure, or community infrastructure for which development contributions may be required in accordance with [section 199](#DLM173834)
+**community facilities** means reserves, network infrastructure, or community infrastructure for which development contributions may be required in accordance with [section 199](#DLM173834) or [199AA](#LMS1678522)
 
 **community infrastructure**—
 
@@ -7271,14 +7427,18 @@ The purpose of the development contributions provisions in this Act is to enable
 - Section 197(1) **capital expenditure**: inserted, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
 - Section 197(1) **community facilities**: repealed, on 5 December 2012, by [section 30(1)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4900734) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 - Section 197(1) **community infrastructure**: repealed, on 5 December 2012, by [section 30(1)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4900734) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+- Section 197(1) **cross-boundary development**: inserted, on 19 September 2026, by [section 26(1)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1672426) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
 - Section 197(1) **development** paragraph (a): amended, on 8 August 2014, by [section 51(1)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707247) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 197(1) **development contribution**: repealed, on 5 December 2012, by [section 30(1)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4900734) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 - Section 197(1) **development contribution policy**: repealed, on 5 December 2012, by [section 30(1)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4900734) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+- Section 197(1) **host authority**: inserted, on 19 September 2026, by [section 26(1)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1672426) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
 - Section 197(1) **network infrastructure**: repealed, on 5 December 2012, by [section 30(1)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4900734) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 - Section 197(1) **network utility operator**: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 197(1) **service connection**: repealed, on 5 December 2012, by [section 30(1)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4900734) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+- Section 197(1) **service provider**: inserted, on 19 September 2026, by [section 26(1)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1672426) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
 - Section 197(2): inserted, on 5 December 2012, by [section 30(2)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4900734) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 - Section 197(2) **accommodation units**: inserted, on 8 August 2014, by [section 51(3)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707247) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 197(2) **community facilities**: amended, on 19 September 2026, by [section 26(2)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1672426) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
 - Section 197(2) **community infrastructure**: replaced, on 14 May 2019, by [section 11](../2019/17-local-government-community-well-being-amendment-act-2019.md#LMS30996) of the Local Government (Community Well-being) Amendment Act 2019 (2019 No 17).
 - Section 197(2) **development agreement**: inserted, on 8 August 2014, by [section 51(3)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707247) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 197(2) **development contribution objection**: inserted, on 8 August 2014, by [section 51(3)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707247) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
@@ -7301,18 +7461,18 @@ The purpose of the development contributions provisions in this Act is to enable
 - (ba) a project information memorandum is issued under the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035) for building work in connection with a non-consented small stand-alone dwelling within its district:
 - (c) an authorisation for a service connection is granted.
 
-(2) A territorial authority may only require the development contribution as provided for in a policy adopted under [section 102(1)](#DLM172359) that is consistent with [section 201](#DLM173839).
+(2) A territorial authority may only require the development contribution under subsection (1) as provided for in a policy adopted under [section 102(1)](#DLM172359) that is consistent with [section 201](#DLM173839).
 
 (2A) For the purposes of subsection (2), a development contribution must be consistent with the content of the policy adopted under [section 102(1)](#DLM172359) that was in force at the time that the application for a resource consent, building consent, or service connection was submitted, accompanied by all required information.
 
-(3) A requirement for a development contribution under subsection (1)(a) or (1)(b) is not—
+(3) A requirement for a development contribution under subsection (1)(a) or (1)(b) or [section 198B(1)](#LMS1678435) is not—
 
 - (a) a condition of a resource consent that gives rise to any right of objection or appeal; or
 - (b) as the case may be, a matter that gives rise to any right to apply to the chief executive for a determination under the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035).
 
 (4) Subsection (3) is for the avoidance of doubt.
 
-(4A) If a development contribution policy provides for a development contribution under subsection (1)(b), the territorial authority may require that development contribution to be made when granting a certificate of acceptance under [section 98](../2004/72-building-act-2004.md#DLM306857) of the Building Act 2004 if a development contribution would have been required had a building consent been granted for the building work in respect of which the certificate is granted.
+(4A) If a development contribution policy provides for a development contribution under subsection (1)(b) or [section 198B(1)](#LMS1678435) (if applicable), the territorial authority may require that development contribution to be made when granting a certificate of acceptance under [section 98](../2004/72-building-act-2004.md#DLM306857) of the Building Act 2004 if a development contribution would have been required had a building consent been granted for the building work in respect of which the certificate is granted.
 
 (4B) Subsection (4C) applies if Kāinga Ora–Homes and Communities is responsible for granting the consent, authorisation, or certificate referred to in subsection (1) or (4A).
 
@@ -7331,15 +7491,53 @@ The purpose of the development contributions provisions in this Act is to enable
 - Section 198(1)(a): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 198(1)(b): amended, on 28 June 2006, by [section 23(2)](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373956) of the Local Government Act 2002 Amendment Act 2006 (2006 No 26).
 - Section 198(1)(ba): inserted, on 15 January 2026, by [section 29](../2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1442216) of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
+- Section 198(2): amended, on 19 September 2026, by [section 27(1)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1672427) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
 - Section 198(2): amended, on 8 August 2014, by [section 52(1)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707262) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 198(2): amended, on 27 November 2010, by [section 49](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922484) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 198(2A): inserted, on 8 August 2014, by [section 52(2)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707262) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 198(3): substituted, on 28 June 2006, by [section 23(3)](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373956) of the Local Government Act 2002 Amendment Act 2006 (2006 No 26).
+- Section 198(3): amended, on 19 September 2026, by [section 27(2)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1672427) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
 - Section 198(4): added, on 28 June 2006, by [section 23(3)](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373956) of the Local Government Act 2002 Amendment Act 2006 (2006 No 26).
 - Section 198(4A): inserted, on 8 August 2014, by [section 52(3)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707262) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 198(4A): amended, on 19 September 2026, by [section 27(3)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1672427) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
 - Section 198(4B): inserted, on 7 August 2020, by [section 300](../2020/42-urban-development-act-2020.md#LMS291480) of the Urban Development Act 2020 (2020 No 42).
 - Section 198(4C): inserted, on 7 August 2020, by [section 300](../2020/42-urban-development-act-2020.md#LMS291480) of the Urban Development Act 2020 (2020 No 42).
 - Section 198(5): added, on 28 June 2006, by [section 23(3)](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373956) of the Local Government Act 2002 Amendment Act 2006 (2006 No 26).
+
+</details>
+
+<a id="LMS1678434"></a>
+
+#### 198A Purpose and application of section 198B
+
+(1) The purpose of [section 198B](#LMS1678435) is to provide a territorial authority with another basis on which to require a development contribution if a resource consent approval is granted under the [Fast-track Approvals Act 2024](../2024/56-fast-track-approvals-act-2024.md#LMS943184) for a development within its district.
+
+(2) [Section 198B(1)](#LMS1678435) is an alternative to, and applies in addition to, [section 198(1)](#DLM173823).
+
+<details><summary>Amendment history</summary>
+
+- Section 198A: inserted, on 19 September 2026, by [section 28](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1672430) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+
+</details>
+
+<a id="LMS1678435"></a>
+
+#### 198B Power to require development contributions in relation to resource consent approval under Fast-track Approvals Act 2024
+
+(1) If a resource consent approval is granted under the [Fast-track Approvals Act 2024](../2024/56-fast-track-approvals-act-2024.md#LMS943184) for a development within the district of a territorial authority, that territorial authority may require a development contribution to be made to it in relation to the development after the territorial authority has, in accordance with [section 102A](#LMS1678260),—
+
+- (a) adopted for the first time a new development contribution policy; or
+- (b) amended an existing development contribution policy.
+
+(2) A development contribution required under subsection (1) must be consistent with the content of the development contribution policy adopted or amended in accordance with [section 102A](#LMS1678260).
+
+(3) The requirements in [sections 106](#DLM172364) and [201 to 202A](#DLM173839) apply to that new or amended development contribution policy to the extent that the new or amended policy relates to the development for which the development contribution is required.
+
+(4) [Section 198(2A)](#DLM173823) does not apply to a development contribution that is required under subsection (1).
+
+<details><summary>Amendment history</summary>
+
+- Section 198B: inserted, on 19 September 2026, by [section 28](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1672430) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
 
 </details>
 
@@ -7376,17 +7574,58 @@ The purpose of the development contributions provisions in this Act is to enable
 
 </details>
 
+<a id="LMS1678522"></a>
+
+#### 199AA Basis on which development contributions may be required in relation to resource consent approval under Fast-track Approvals Act 2024
+
+(1) This section applies to a development contribution that is required by a territorial authority under [section 198B(1)](#LMS1678435).
+
+(2) A development contribution may be required in relation to a development if the effect of the development is to require new or additional assets or assets of increased capacity and, as a consequence, the territorial authority incurs expenditure of a type set out in subsection (3) to provide appropriately for—
+
+- (a) reserves:
+- (b) network infrastructure:
+- (c) community infrastructure.
+
+(3) The types of expenditure are—
+
+- (a) capital expenditure incurred, or to be incurred, by the territorial authority; and
+- (b) the cost of financing the capital expenditure referred to in paragraph (a).
+
+(4) To the extent that a development is a cross-boundary development, the host authority and the service provider may agree—
+
+- (a) that the host authority will require a development contribution in relation to expenditure of a type set out in subsection (5); and
+- (b) the service provider’s share of the development contribution revenue.
+
+(5) The types of expenditure are—
+
+- (a) monetary contributions by a host authority to a service provider for expenditure incurred, or to be incurred, by the service provider that would, if incurred by the host authority, be capital expenditure; and
+- (b) the cost of financing the monetary contributions referred to in paragraph (a).
+
+(6) The host authority must pay to the service provider the service provider’s agreed share of the development contribution revenue.
+
+(7) This section does not prevent a territorial authority from requiring a development contribution that is to be used to pay, in full or in part, for expenditure already incurred by the territorial authority or a service provider in anticipation of development.
+
+(8) Subsections (4) to (7) apply despite [section 197AB(1)(a)](#DLM6240117).
+
+(9) For the purposes of this section, **effect** includes the cumulative effects that a development may have in combination with other developments.
+
+<details><summary>Amendment history</summary>
+
+- Section 199AA: inserted, on 19 September 2026, by [section 29](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1672433) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+
+</details>
+
 <a id="DLM6240165"></a>
 
 #### 199A Right to reconsideration of requirement for development contribution
 
-(1) If a person is required by a territorial authority to make a development contribution under [section 198](#DLM173823), the person may request the territorial authority to reconsider the requirement if the person has grounds to believe that—
+(1) If a person is required by a territorial authority to make a development contribution under [section 198](#DLM173823) or [198B](#LMS1678435), the person may request the territorial authority to reconsider the requirement if the person has grounds to believe that—
 
 - (a) the development contribution was incorrectly calculated or assessed under the territorial authority’s development contributions policy; or
 - (b) the territorial authority incorrectly applied its development contributions policy; or
 - (c) the information used to assess the person’s development against the development contributions policy, or the way the territorial authority has recorded or used it when requiring a development contribution, was incomplete or contained errors.
 
-(2) A request for a reconsideration must be lodged and decided according to the procedure set out in a development contributions policy under [section 202A(2)](#DLM6240711).
+(2) A request for a reconsideration must be lodged and decided according to the process set out in a development contributions policy under [section 202A(2)](#DLM6240711).
 
 (3) A request for a reconsideration must be made within 10 working days after the date on which the person lodging the request receives notice from the territorial authority of the level of development contribution that the territorial authority requires.
 
@@ -7395,6 +7634,8 @@ The purpose of the development contributions provisions in this Act is to enable
 <details><summary>Amendment history</summary>
 
 - Section 199A: inserted, on 8 August 2014, by [section 55](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707266) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 199A(1): amended, on 19 September 2026, by [section 30(1)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1672434) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+- Section 199A(2): amended, on 19 September 2026, by [section 30(2)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1672434) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
 
 </details>
 
@@ -7416,7 +7657,7 @@ The purpose of the development contributions provisions in this Act is to enable
 
 #### 199C Right to object to assessed amount of development contribution
 
-(1) A person may, on any ground set out in [section 199D](#DLM6235403), object to the assessed amount of the development contribution that a territorial authority has required from the person under [section 198](#DLM173823), advised in—
+(1) A person may, on any ground set out in [section 199D](#DLM6235403), object to the assessed amount of the development contribution that a territorial authority has required from the person under [section 198](#DLM173823) or [198B](#LMS1678435), advised in—
 
 - (a) a notice given to the person for that purpose by the territorial authority; or
 - (b) if notice has not been given, such other formal advice of the requirement that the territorial authority has given to the person.
@@ -7425,9 +7666,13 @@ The purpose of the development contributions provisions in this Act is to enable
 
 (3) The right of objection conferred by this section does not apply to challenges to the content of a development contributions policy prepared in accordance with [section 102](#DLM172359).
 
+(4) If [section 199AA(4) to (7)](#LMS1678522) applies to a development contribution required under [section 198B(1)](#LMS1678435), an objection under this section may be made only against the host authority.
+
 <details><summary>Amendment history</summary>
 
 - Section 199C: inserted (with effect on 1 July 2014), on 7 August 2014, by [section 55](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707266) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 199C(1): amended, on 19 September 2026, by [section 31(1)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1672435) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+- Section 199C(4): inserted, on 19 September 2026, by [section 31(2)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1672435) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
 
 </details>
 
@@ -7676,7 +7921,8 @@ A territorial authority must supply all secretarial and administrative services 
 - (a) it has, under [section 108(2)(a)](../1991/69-resource-management-act-1991.md#DLM234810) of the Resource Management Act 1991, imposed a condition on a resource consent in relation to the same development for the same purpose; or
 - (b) the developer will fund or otherwise provide for the same reserve, network infrastructure, or community infrastructure; or
 - (ba) the territorial authority has already required a development contribution for the same purpose in respect of the same building work, whether on the granting of a building consent or a certificate of acceptance or for a project information memorandum for building work in connection with a non-consented small stand-alone dwelling situated within its district; or
-- (c) a third party has funded or provided, or undertaken to fund or provide, the same reserve, network infrastructure, or community infrastructure.
+- (c) a third party has provided, or undertaken to provide, the same reserve, network infrastructure, or community infrastructure; or
+- (d) a third party has provided, or undertaken to provide, funding for the same reserve, network infrastructure, or community infrastructure.
 
 (2) This subpart does not prevent a territorial authority from accepting from a person, with that person's agreement, additional contributions for reserves, network infrastructures, or community infrastructures.
 
@@ -7693,40 +7939,55 @@ A territorial authority must supply all secretarial and administrative services 
 
 (4) Despite subsection (1)(ba), a territorial authority may require another development contribution to be made for the same purpose if the further development contribution is required to reflect an increase in the scale or intensity of the development since the original contribution was required.
 
+(4A) For the purposes of subsection (1)(d), if the third party—
+
+- (a) has stated that the funding, or any specific part of the funding, is to be used to pay for the project cost attributable to growth, the whole or the specific part of the funding must be deducted from the portion of project costs being funded by development contributions; or
+- (b) has stated that the funding, or any specific part of the funding, is to be used to pay for the project cost attributable to purposes other than growth, the whole or the specific part of the funding must be deducted from the portion of project costs being funded other than by development contributions; or
+- (c) has not made a statement under paragraph (a) or (b),—
+  - (i) the funding must be divided on a pro rata basis between—
+    - (A) the project cost attributable to growth; and
+    - (B) the project cost attributable to purposes other than growth; and
+  - (ii) any funding that is attributable to growth costs must be deducted from the portion of project costs being funded by development contributions.
+
 (5) Subsection (6) applies if a territorial authority or a council-controlled organisation has entered a funding agreement with the New Zealand Transport Agency under which—
 
 - (a) a specified amount of additional financial assistance is to be provided from the national land transport fund to the territorial authority or the council-controlled organisation to fund a specified network infrastructure project; and
 - (b) that specified amount of additional financial assistance is to be offset by reduced funding for 1 or more other projects or programmes.
 
-(6) If this subsection applies, the specified amount of additional financial assistance must not be treated as third-party funding for the purposes of subsection (1)(c).
+(6) If this subsection applies, the specified amount of additional financial assistance must not be treated as third-party funding for the purposes of subsection (1)(d).
 
 (7) Subsection (8) applies if a funding agreement referred to in subsection (5)—
 
 - (a) provides for some or all of the specified amount of additional financial assistance to be offset by the provision of a reduced amount of financial assistance for 1 or more other network infrastructure projects; and
 - (b) specifies the amount of financial assistance for each other network infrastructure project that would otherwise have been provided.
 
-(8) If this subsection applies, to the extent that a network infrastructure project receives a reduced amount of financial assistance, subsection (1)(c) applies as if the amount of financial assistance provided for that project were the amount that would otherwise have been provided, and not the reduced amount.
+(8) If this subsection applies, to the extent that a network infrastructure project receives a reduced amount of financial assistance, subsection (1)(d) applies as if the amount of financial assistance provided for that project were the amount that would otherwise have been provided, and not the reduced amount.
 
 (9) In this section, **additional financial assistance** means an amount of financial assistance for a network infrastructure project that is greater than the amount (if any) that would otherwise be provided from the national land transport fund in respect of that project.
 
-(10) Subsections (5) to (9) prevail over subsection (1)(c).
+(10) Subsections (5) to (9) prevail over subsection (1)(d).
 
 <details><summary>Amendment history</summary>
 
 - Section 200(1)(a): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 200(1)(ba): inserted, on 8 August 2014, by [section 56(1)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707281) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 200(1)(ba): amended, on 15 January 2026, by [section 30](../2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1442217) of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
-- Section 200(1)(c): replaced, on 8 August 2014, by [section 56(2)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707281) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 200(1)(c): replaced, on 19 September 2026, by [section 32(1)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454369) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+- Section 200(1)(d): inserted, on 19 September 2026, by [section 32(1)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454369) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
 - Section 200(3): inserted, on 8 August 2014, by [section 56(3)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707281) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 200(3)(a)(v): amended, on 27 June 2018, by [section 10(3)](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24704) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
 - Section 200(3)(a)(vi): repealed, on 1 July 2024, by [section 11](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS936498) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 - Section 200(4): inserted, on 8 August 2014, by [section 56(3)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707281) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 200(4A): inserted, on 19 September 2026, by [section 32(2)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454369) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
 - Section 200(5): inserted, on 14 May 2019, by [section 13](../2019/17-local-government-community-well-being-amendment-act-2019.md#LMS30999) of the Local Government (Community Well-being) Amendment Act 2019 (2019 No 17).
 - Section 200(6): inserted, on 14 May 2019, by [section 13](../2019/17-local-government-community-well-being-amendment-act-2019.md#LMS30999) of the Local Government (Community Well-being) Amendment Act 2019 (2019 No 17).
+- Section 200(6): amended, on 19 September 2026, by [section 32(3)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454369) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
 - Section 200(7): inserted, on 14 May 2019, by [section 13](../2019/17-local-government-community-well-being-amendment-act-2019.md#LMS30999) of the Local Government (Community Well-being) Amendment Act 2019 (2019 No 17).
 - Section 200(8): inserted, on 14 May 2019, by [section 13](../2019/17-local-government-community-well-being-amendment-act-2019.md#LMS30999) of the Local Government (Community Well-being) Amendment Act 2019 (2019 No 17).
+- Section 200(8): amended, on 19 September 2026, by [section 32(3)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454369) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
 - Section 200(9): inserted, on 14 May 2019, by [section 13](../2019/17-local-government-community-well-being-amendment-act-2019.md#LMS30999) of the Local Government (Community Well-being) Amendment Act 2019 (2019 No 17).
 - Section 200(10): inserted, on 14 May 2019, by [section 13](../2019/17-local-government-community-well-being-amendment-act-2019.md#LMS30999) of the Local Government (Community Well-being) Amendment Act 2019 (2019 No 17).
+- Section 200(10): amended, on 19 September 2026, by [section 32(3)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454369) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
 
 </details>
 
@@ -7805,7 +8066,8 @@ A territorial authority must supply all secretarial and administrative services 
   - (i) granting a resource consent under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); or
   - (ii) granting a building consent under the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035); or
   - (iii) granting an authorisation for a service connection; or
-  - (iv) issuing a project information memorandum for a non-consented small stand-alone dwelling.
+  - (iv) issuing a project information memorandum for a non-consented small stand-alone dwelling; and
+- (c) the event that will give rise to a requirement for a development contribution under [section 198B(1)](#LMS1678435).
 
 (2) If different development contributions are payable in different parts of the district, subsection (1) applies in relation to the parts of the district.
 
@@ -7815,6 +8077,7 @@ A territorial authority must supply all secretarial and administrative services 
 
 - Section 202 heading: amended, on 8 August 2014, by [section 58](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707284) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 202(1)(b): replaced, on 15 January 2026, by [section 31](../2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1442218) of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
+- Section 202(1)(c): inserted, on 19 September 2026, by [section 33](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1672390) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
 
 </details>
 
@@ -8080,9 +8343,9 @@ Despite [sections 197AB(d)](#DLM6240117) and [205](#DLM173845), if the territori
 
 #### 208 Powers of territorial authority if development contributions not paid or made
 
-(1) Until a development contribution required in relation to a development has been paid or made under [section 198](#DLM173823), a territorial authority may,—
+(1) Until a development contribution required in relation to a development has been paid or made under [section 198](#DLM173823) or [198B](#LMS1678435), a territorial authority may,—
 
-- (a) in the case of a development contribution required under [section 198(1)(a)](#DLM173823),—
+- (a) in the case of a development contribution required under [section 198(1)(a)](#DLM173823) or [198B(1)](#LMS1678435),—
   - (i) withhold a certificate under [section 224(c)](../1991/69-resource-management-act-1991.md#DLM237221) of the Resource Management Act 1991:
   - (ii) prevent the commencement of a resource consent under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264):
 - (b) in the case of a development contribution required under [section 198(1)(b)](#DLM173823), withhold a code compliance certificate under [section 95](../2004/72-building-act-2004.md#DLM306852) of the Building Act 2004:
@@ -8096,6 +8359,8 @@ Despite [sections 197AB(d)](#DLM6240117) and [205](#DLM173845), if the territori
 
 <details><summary>Amendment history</summary>
 
+- Section 208(1): amended, on 19 September 2026, by [section 34(1)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1672391) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+- Section 208(1)(a): amended, on 19 September 2026, by [section 34(2)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1672391) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
 - Section 208(1)(a)(i): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 208(1)(a)(ii): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 208(1)(b): amended, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
@@ -8119,13 +8384,13 @@ Despite [sections 197AB(d)](#DLM6240117) and [205](#DLM173845), if the territori
   - (ii) is surrendered under [section 138](../1991/69-resource-management-act-1991.md#DLM235272) of that Act; or
 - (b) the building consent lapses under [section 52](../2004/72-building-act-2004.md#DLM306388) of the Building Act 2004; or
 - (c) the development or building in respect of which the resource consent or building consent was granted does not proceed; or
-- (d) the territorial authority does not provide the reserve, network infrastructure, or community infrastructure for which the development contribution was required.
+- (d) the reserve, network infrastructure, or community infrastructure for which the development contribution was required is not provided.
 
 (1A) A territorial authority must refund or return to the applicant for a project information memorandum for a non-consented small stand-alone dwelling, or to their personal representative, a development contribution paid or land set aside under this subpart if—
 
 - (a) the project information memorandum lapses (*see* [section 34A](../2004/72-building-act-2004.md#LMS1568433) of the Building Act 2004); or
 - (b) the development or building in respect of which the project information memorandum was granted does not proceed; or
-- (c) the territorial authority does not provide the reserve, network infrastructure, or community infrastructure for which the development contribution was required.
+- (c) the reserve, network infrastructure, or community infrastructure for which the development contribution was required is not provided.
 
 (2) A territorial authority may retain any portion of a development contribution or land referred to in subsection (1) or (1A), of a value equivalent to the costs incurred by the territorial authority in relation to the development or building and its discontinuance.
 
@@ -8134,7 +8399,9 @@ Despite [sections 197AB(d)](#DLM6240117) and [205](#DLM173845), if the territori
 - Section 209(1)(a)(i): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 209(1)(a)(ii): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 209(1)(b): amended, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
+- Section 209(1)(d): replaced, on 19 September 2026, by [section 35(1)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1672436) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
 - Section 209(1A): inserted, on 15 January 2026, by [section 32(1)](../2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1442219) of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
+- Section 209(1A)(c): replaced, on 19 September 2026, by [section 35(2)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1672436) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
 - Section 209(2): amended, on 15 January 2026, by [section 32(2)](../2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1442219) of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
 
 </details>
@@ -8146,9 +8413,17 @@ Despite [sections 197AB(d)](#DLM6240117) and [205](#DLM173845), if the territori
 (1) If a development contribution has been required for a specified reserve purpose, a territorial authority must—
 
 - (a) refund money received for that purpose, if the money is not applied to that purpose within 10 years after the authority receives the money or other period specified in the development contribution policy; or
-- (b) return land acquired for the specified reserve purpose, if the authority does not use the land for that purpose within 10 years after the authority acquires the land or other period agreed by the territorial authority and the person who paid the development contribution.
+- (b) return land acquired for the specified reserve purpose, if the territorial authority (or the service provider in relation to a cross-boundary development) does not use the land for that purpose within—
+  - (i) 10 years after the territorial authority or the service provider acquires the land; or
+  - (ii) another period agreed by the territorial authority and the person who paid the development contribution.
 
 (2) A territorial authority may retain part of the money or land referred to in subsection (1) of a value equivalent to the costs of the authority in refunding the money or returning the land.
+
+<details><summary>Amendment history</summary>
+
+- Section 210(1)(b): replaced, on 19 September 2026, by [section 36](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1672437) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+
+</details>
 
 <a id="DLM173856"></a>
 
@@ -10394,12 +10669,16 @@ The Minister must notify any change in the membership of a Ministerial body by n
   - (ii) for any other matter for which forms are required under this Act:
 - (da) prescribing matters, not inconsistent with generally accepted accounting practice, that must be specified in a financial statement and the manner in which they must be specified:
 - (db) prescribing forms for the funding impact statements to be included in the long-term plan, annual plan, and annual report:
-- (dc) prescribing parameters or benchmarks for assessing whether a local authority is prudently managing its revenues, expenses, assets, liabilities, investments, and general financial dealings:
+- (dc) prescribing parameters or benchmarks for assessing whether a local authority is—
+  - (i) prudently managing its revenues, expenses, assets, liabilities, investments, and general financial dealings; or
+  - (ii) performing specified activities or groups of activities in accordance with best practice:
 - (dd) prescribing the manner in which a local authority must disclose, in 1 or more of its long-term plan, annual plan, and annual report,—
   - (i) the planned performance of the local authority against parameters and benchmarks prescribed in regulations made under paragraph (dc):
   - (ii) the actual performance of the local authority against parameters and benchmarks prescribed in regulations made under paragraph (dc):
+- (de) prescribing the groups of activities that a local authority must include in its long-term plan, annual plan, and annual report:
 - (e) prescribing the form or content of applications, notices, or any other documentation or information relating to the reconsideration of requirements for development contributions or to development contribution objections, and the manner in which any document or information is to be made available or provided:
 - (f) prescribing, in addition to any matters prescribed under paragraph (e), the practice and procedure for hearing and deciding development contribution objections:
+- (fa) prescribing processes, time frames, and other matters relating to a request for access to information under [clause 26A(3)](#LMS1678829) of Schedule 7:
 - (g) providing for any matters that are contemplated by this Act, necessary for giving it full effect, or necessary for its due administration.
 
 (2) Regulations made under subsection (1)(db) may specify in greater detail the information required to be included in a funding impact statement by [Schedule 10](#DLM3418900).
@@ -10414,6 +10693,26 @@ The Minister must notify any change in the membership of a Ministerial body by n
 - (c) prescribe parameters or benchmarks in a way that includes or excludes subsidiaries, including council-controlled organisations, council-controlled trading organisations, and council organisations, of a local authority.
 
 (4) The Minister may recommend the making of regulations under subsection (1)(dc) only if the content of the recommendation has been developed in consultation with the New Zealand Local Government Association Incorporated.
+
+(4A) Regulations made under subsection (1)(de) may—
+
+- (a) differentiate between particular local authorities or types or classes of local authority (for example, regional councils and territorial authorities); and
+- (b) prescribe—
+  - (i) which activities must be included in a group of activities:
+  - (ii) which activities may be included in a group of activities:
+  - (iii) which activities must not be included in a group of activities.
+
+(4B) Regulations made under subsection (1)(de) must not include in a group of activities any activities relating to water services under the [Local Government (Water Services) Act 2025](../2025/42-local-government-water-services-act-2025.md#LMS1004207).
+
+(4C) The Minister must, before recommending the making of regulations under subsection (1)(de),—
+
+- (a) consult all relevant local authorities; and
+- (b) consult any of the following persons that the Minister considers appropriate:
+  - (i) any individual or organisation that the Minister considers representative of the local government sector as a whole:
+  - (ii) any other person; and
+- (c) have particular regard to—
+  - (i) the purpose of local government stated in [section 10](#DLM171803); and
+  - (ii) the core services of a local authority stated in [section 11A](#LMS1678108).
 
 (5) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
@@ -10435,15 +10734,20 @@ The Minister must notify any change in the membership of a Ministerial body by n
 - Section 259(1)(d)(i): amended, on 22 October 2019, by [section 29](../2019/54-local-government-act-2002-amendment-act-2019.md#DLM6868337) of the Local Government Act 2002 Amendment Act 2019 (2019 No 54).
 - Section 259(1)(da): inserted, on 27 November 2010, by [section 39(1)](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922463) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 259(1)(db): inserted, on 27 November 2010, by [section 39(1)](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922463) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
-- Section 259(1)(dc): inserted, on 5 December 2012, by [section 32(2)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499292) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+- Section 259(1)(dc): replaced, on 19 September 2026, by [section 37(1)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454370) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
 - Section 259(1)(dd): inserted, on 5 December 2012, by [section 32(2)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499292) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+- Section 259(1)(de): inserted, on 19 September 2026, by [section 37(2)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454370) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
 - Section 259(1)(e): replaced, on 8 August 2014, by [section 67](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707301) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 259(1)(f): inserted, on 8 August 2014, by [section 67](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707301) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 259(1)(fa): inserted, on 19 September 2026, by [section 37(3)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454370) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
 - Section 259(1)(g): inserted, on 8 August 2014, by [section 67](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707301) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 259(2): added, on 27 November 2010, by [section 39(2)](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922463) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 259(3): inserted, on 5 December 2012, by [section 32(3)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499292) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 - Section 259(3)(a)(ii): amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 - Section 259(4): inserted, on 5 December 2012, by [section 32(3)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499292) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+- Section 259(4A): inserted, on 19 September 2026, by [section 37(4)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454370) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+- Section 259(4B): inserted, on 19 September 2026, by [section 37(4)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454370) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+- Section 259(4C): inserted, on 19 September 2026, by [section 37(4)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454370) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
 - Section 259(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -10658,6 +10962,48 @@ Financial reporting standards incorporated by reference in regulations made unde
 
 </details>
 
+<a id="LMS1678610"></a>
+
+#### 260A Order in Council may specify exceptions in relation to non-elected member provisions
+
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, specify exceptions from the application of any of [clauses 23(4)](#DLM175683), [30A(6B)](#DLM6242077), and [31A(1)](#LMS1679043) of Schedule 7 in relation to any of the following:
+
+- (a) any class or type of specified committee:
+- (b) a particular specified committee:
+- (c) any class or type of non-elected member.
+
+(2) An order under this section may be made—
+
+- (a) for an indefinite or a specified period; and
+- (b) with or without conditions.
+
+(3) Before recommending the making of an order under subsection (1)(b), the Minister must,—
+
+- (a) in relation to a committee or joint committee established under [clause 19B](#LMS273193) of Schedule 3, consult the Commission:
+- (b) in relation to any other specified committee, consult the local authority that appointed—
+  - (i) the specified committee; or
+  - (ii) in the case of a subcommittee appointed by a committee, the local authority that appointed the committee.
+
+(4) The Minister must not recommend the making of an order under subsection (1) unless they are satisfied that the exception is necessary or desirable.
+
+(5) An order made under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104) for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 260A: inserted, on 19 September 2026, by [section 38](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1672375) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+
+</details>
+
 <a id="DLM174085"></a>
 
 #### 261 Circumstances when Order in Council may extend time or validate action taken
@@ -10709,30 +11055,24 @@ The purpose of rules made under [section 261B](#DLM3415420) is to provide standa
 
 <a id="DLM3415420"></a>
 
-#### 261B Secretary must make rules specifying performance measures
+#### 261B Secretary may make rules specifying performance measures
 
-(1) The Secretary must, as soon as is reasonably practicable, make rules specifying performance measures in relation to the following groups of activities:
-
-- (a) water supply:
-- (b) sewerage and the treatment and disposal of sewage:
-- (c) stormwater drainage:
-- (d) flood protection and control works:
-- (e) the provision of roads and footpaths.
+(1) The Secretary may make rules specifying performance measures in relation to activities or groups of activities provided by, or on behalf of, a local authority.
 
 (2) Before making a rule under subsection (1), the Secretary must—
 
-- (a) consider whether an existing performance measure is suitable for the purpose; and
-- (b) have regard to whether a performance measure—
-  - (i) measures the level of service for a major aspect of the group of activities; and
-  - (ii) addresses an aspect of the service that is of widespread interest in the communities to which a service in relation to the group of activities is provided; and
-  - (iii) contributes to the effective and efficient management of the group of activities.
+- (a) consider whether an existing performance measure, including a performance measure set by another relevant regulator, is suitable for the purpose; and
+- (b) have regard to whether a proposed performance measure—
+  - (i) measures the level of service for a major aspect of the activity or group of activities; and
+  - (ii) addresses an aspect of the activity or group of activities that is of widespread interest in the communities to which a service in relation to the activity or group of activities is provided; and
+  - (iii) contributes to the effective and efficient management of the activity or group of activities.
 
-(3) Before making a rule, the Secretary must—
+(3) Before making a rule, the Secretary must consult—
 
-- (a) consult every local authority; and
-- (b) publish in the *Gazette*, and in all of the daily newspapers published in Auckland, Hamilton, Wellington, Christchurch, and Dunedin, a notice of his or her intention to make the rule; and
-- (c) give interested persons a reasonable time, which must be specified in the notice, to make submissions on the proposal; and
-- (d) consult any other persons or groups as the Secretary considers appropriate.
+- (a) all relevant local authorities; and
+- (b) any other persons or groups that the Secretary considers appropriate.
+
+(3A) The Secretary may make minor and technical amendments to a rule without complying with the requirements set out in subsections (2) and (3).
 
 (4) Rules under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
@@ -10754,6 +11094,11 @@ The purpose of rules made under [section 261B](#DLM3415420) is to provide standa
 <details><summary>Amendment history</summary>
 
 - Section 261B: inserted, on 27 November 2010, by [section 42](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922468) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 261B heading: replaced, on 19 September 2026, by [section 39(1)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454371) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+- Section 261B(1): replaced, on 19 September 2026, by [section 39(2)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454371) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+- Section 261B(2): replaced, on 19 September 2026, by [section 39(2)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454371) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+- Section 261B(3): replaced, on 19 September 2026, by [section 39(2)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454371) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+- Section 261B(3A): inserted, on 19 September 2026, by [section 39(2)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454371) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
 - Section 261B(4): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 261B(5): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
@@ -11046,42 +11391,73 @@ The Orders in Council specified in [Schedule 20](#DLM179973) are revoked.
 
 #### 273 First triennial agreement
 
-All local authorities within a region on 1 July 2003 must, before the close of 31 December 2003, enter into an agreement under [section 15](#DLM171812), which agreement must contain protocols for communication and co-ordination among them during the period until the next triennial general election of members.
+<details><summary>Amendment history</summary>
+
+- Section 273: repealed, on 19 September 2026, by [section 40](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454373) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM174201"></a>
 
 #### 274 First local governance statement
 
-Every local authority that is in existence on 1 July 2003 must, before the close of 31 December 2003, prepare and make publicly available a local governance statement that includes the information required by [section 40(1)](#DLM171856).
+<details><summary>Amendment history</summary>
+
+- Section 274: repealed, on 19 September 2026, by [section 40](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454373) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM174202"></a>
 
 #### 275 First policy on appointment of directors
 
-Every local authority that is in existence on the passing of this Act must, before the close of 30 June 2003, adopt a policy in accordance with [section 57(1)](#DLM171879) (which relates to the appointment of directors).
+<details><summary>Amendment history</summary>
+
+- Section 275: repealed, on 19 September 2026, by [section 40](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454373) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM174203"></a>
 
 #### 276 First statement of intent and report and accounts of existing local authority trading enterprises
 
-(1) Every council-controlled organisation that is, immediately before 1 July 2003, a local authority trading enterprise within the meaning of [section 594B](../1974/66-local-government-act-1974.md#DLM422515) of the Local Government Act 1974—
+<details><summary>Amendment history</summary>
 
-- (a) must, subject to [section 64(2)](#DLM171888) of this Act, have in respect of the financial year beginning on 1 July 2003, a statement of intent in accordance with section 64(1) of this Act; and
-- (b) must, despite the repeal of [sections 594Z to 594ZC](../1974/66-local-government-act-1974.md#DLM422616) of the Local Government Act 1974, comply with those sections in respect of the financial year ending on 30 June 2003.
+- Section 276: repealed, on 19 September 2026, by [section 40](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454373) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
 
-(2) For the purposes of subsection (1)(b), [sections 594Z to 594ZC](../1974/66-local-government-act-1974.md#DLM422616) of the Local Government Act 1974 apply with all necessary modifications as if those sections were still in force.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM174204"></a>
 
 #### 277 First statement of intent of other council-controlled organisations
 
-Every council-controlled organisation (other than one to which [section 276](#DLM174203) applies) that is in existence on 1 July 2003 must, subject to [section 64(2)](#DLM171888), have, in respect of the financial year beginning on 1 July 2004, a statement of intent in accordance with section 64(1).
+<details><summary>Amendment history</summary>
+
+- Section 277: repealed, on 19 September 2026, by [section 40](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454373) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM174205"></a>
 
 #### 278 First policy on significance
 
-Every local authority that is in existence at the commencement of [section 90](#DLM172339) must, before the close of 30 June 2003, adopt under section 90(1) a policy on determining significance.
+<details><summary>Amendment history</summary>
+
+- Section 278: repealed, on 19 September 2026, by [section 40](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454373) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM174206"></a>
 
@@ -11099,14 +11475,13 @@ Every local authority that is in existence at the commencement of [section 90](#
 
 #### 280 Long-term plan for period beginning on 1 July 2006
 
-Every local authority must adopt under [section 93](#DLM172344) a long-term plan for a period beginning on 1 July 2006.
-
 <details><summary>Amendment history</summary>
 
-- Section 280 heading: amended, on 27 November 2010, by [section 49](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922484) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
-- Section 280: amended, on 27 November 2010, by [section 49](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922484) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 280: repealed, on 19 September 2026, by [section 40](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454373) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM174209"></a>
 
@@ -11136,48 +11511,61 @@ Every local authority must adopt under [section 93](#DLM172344) a long-term plan
 
 #### 283 Annual reports
 
-(1) If a local authority has prepared and adopted a report under [section 223D](../1974/66-local-government-act-1974.md#DLM419605) of the Local Government Act 1974 for any year, whether before or after the commencement of this section, the local authority must prepare an annual report under [section 223E](../1974/66-local-government-act-1974.md#DLM419610) of that Act in respect of that year, and that section and [Part 7A](../1974/66-local-government-act-1974.md#DLM418439) of that Act apply to that annual report as if they had not been repealed.
+<details><summary>Amendment history</summary>
 
-(2) For the avoidance of doubt, [sections 98](#DLM172354) and [99](#DLM172355) do not apply to the preparation and adoption, in accordance with subsection (1), of a report under [section 223E](../1974/66-local-government-act-1974.md#DLM419610) of the Local Government Act 1974.
+- Section 283: repealed, on 19 September 2026, by [section 40](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454373) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
 
-(3) This section applies to the Chatham Islands Council—
+</details>
 
-- (a) as if, in subsection (1), for the words “section 223D of the Local Government Act 1974”, there were substituted the words “section 10 of the Chatham Islands Council Act 1995”; and
-- (b) as if, in subsection (1), for the expression “section 223E”, there were substituted the expression “section 11”; and
-- (c) as if, in subsection (1), for the words “Part 7A of that Act”, there were substituted the words “Part 7A of the Local Government Act 1974”; and
-- (d) as if, in subsection (2), for the words “section 223E of the Local Government Act 1974” there were substituted the words “section 11 of the Chatham Islands Council Act 1995”.
+*\[Repealed\]*
 
 <a id="DLM174212"></a>
 
 #### 284 First annual plan
 
-A local authority in existence at the commencement of [section 95](#DLM172347) must prepare and adopt its first annual plan under section 95 for the second financial year to which its first long-term plan under [section 93](#DLM172344) relates.
-
 <details><summary>Amendment history</summary>
 
-- Section 284: amended, on 27 November 2010, by [section 49](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922484) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 284: repealed, on 19 September 2026, by [section 40](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454373) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM174213"></a>
 
 #### 285 First assessment of water and sanitary services
 
-Every territorial authority must, not later than the close of 30 June 2005, make its first assessment under [section 125](#DLM172925) (which imposes a requirement to assess water and sanitary services).
+<details><summary>Amendment history</summary>
+
+- Section 285: repealed, on 19 September 2026, by [section 40](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454373) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM174214"></a>
 
 #### 286 Waste management plan
 
-If, at the commencement of this section, a territorial authority does not have in force in respect of its district a waste management plan adopted under [section 539](../1974/66-local-government-act-1974.md#DLM421923) of the Local Government Act 1974, that territorial authority must, in the period beginning with the passing of this Act and ending with the close of 30 June 2005, adopt a waste management plan under that section.
+<details><summary>Amendment history</summary>
+
+- Section 286: repealed, on 19 September 2026, by [section 40](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454373) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM174215"></a>
 
 #### 287 Special consultative procedure
 
-(1) This section applies to any requirement under any Act that a local authority use or adopt the special consultative procedure in relation to any plan or proposal.
+<details><summary>Amendment history</summary>
 
-(2) A special consultative procedure commenced by a local authority under [section 716A](../1974/66-local-government-act-1974.md#DLM425273) of the Local Government Act 1974 before the commencement of [section 83](#DLM172328) must be treated as complying with a requirement referred to in subsection (1) if the consultative procedure followed by the local authority was substantially in accordance with the requirements of section 83, whether or not that section was in force for any part of that procedure.
+- Section 287: repealed, on 19 September 2026, by [section 40](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454373) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM174216"></a>
 
@@ -11230,44 +11618,25 @@ If, at the commencement of this section, a territorial authority does not have i
 
 #### 290 Development contributions
 
-The power that a local authority has, under [section 198](#DLM173823), to require a development contribution to be made to the local authority may be exercised only if—
-
-- (a) the requirement is made in respect of the granting, on or after 1 July 2003, of—
-  - (i) a resource consent; or
-  - (ii) a building consent; or
-  - (iii) an authorisation for a service connection; or
-- (aa) the requirement is made in respect of the issuing, on and after the commencement of this paragraph, of a project information memorandum for a non-consented small stand-alone dwelling; and
-- (b) the application for the resource consent, building, consent, authorisation, or issue of a project information memorandum—
-  - (i) is made on or after 1 July 2003; or
-  - (ii) was made in the period beginning on 19 December 2001 and ending with the close of 30 June 2003.
-
 <details><summary>Amendment history</summary>
 
-- Section 290(a)(iii): amended, on 15 January 2026, by [section 33(1)](../2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1442220) of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
-- Section 290(aa): inserted, on 15 January 2026, by [section 33(2)](../2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1442220) of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
-- Section 290(b): amended, on 15 January 2026, by [section 33(3)](../2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1442220) of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
+- Section 290: repealed, on 19 September 2026, by [section 40](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454373) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM174221"></a>
 
 #### 291 Reorganisation proposals
 
-(1) If, at the commencement of this section, any proceedings relating to—
+<details><summary>Amendment history</summary>
 
-- (a) a reorganisation proposal filed before the commencement of this section under [section 37ZP](../1974/66-local-government-act-1974.md#DLM416703) of the Local Government Act 1974; or
-- (b) any draft reorganisation scheme, appeal, review, or other matter arising from the filing of a proposal of the kind described in paragraph (a),—
+- Section 291: repealed, on 19 September 2026, by [section 40](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454373) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
 
-have not been determined or completed, those proceedings may be continued and completed and are to be dealt with under the [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531) as if this Act had not been passed, and any reorganisation scheme that results from those proceedings may proceed under [Part 2BB](../1974/66-local-government-act-1974.md#DLM416854) of that Act and be implemented under [Part 2BC](../1974/66-local-government-act-1974.md#DLM417217) of that Act.
+</details>
 
-(2) Any person who, if this Act had not been enacted, would have had—
-
-- (a) a right of appeal to the Commission or the High Court; or
-- (b) a right to make any application for review,—
-
-in respect of any proceedings to which subsection (1) applies will continue to have that right and that right may be exercised as if the enactments repealed by this Act had continued in force.
-
-(3) Nothing in this section limits the right of any person to withdraw an application, notice, or proposal.
+*\[Repealed\]*
 
 <a id="DLM174222"></a>
 
@@ -11300,31 +11669,49 @@ in respect of any proceedings to which subsection (1) applies will continue to h
 
 #### 294 Standing orders
 
-(1) Local authority bylaws, and rules made by resolution of a local authority that constitute the standing orders of a local authority when [Schedule 7](#DLM175643) comes into force, are standing orders of the local authority as if they had been adopted in the manner provided in [clause 27](#DLM175695) of Schedule 7.
+<details><summary>Amendment history</summary>
 
-(2) Standing orders established under the [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531) and in force immediately before the commencement of [Schedule 7](#DLM175643) continue in existence until replaced or altered in accordance with Schedule 7.
+- Section 294: repealed, on 19 September 2026, by [section 40](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454373) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM174226"></a>
 
 #### 295 Communities and community boards
 
-A community constituted under [section 101ZG](../1974/66-local-government-act-1974.md#DLM417880) of the Local Government Act 1974, and in existence immediately before 1 July 2003, and the community board established for any such community, and in existence immediately before 1 July 2003, continue in existence for all purposes as fully and effectually as if they had originated under the corresponding provisions of this Act, and are, where necessary, deemed to have so originated.
+<details><summary>Amendment history</summary>
+
+- Section 295: repealed, on 19 September 2026, by [section 40](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454373) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM174227"></a>
 
 #### 296 Chief executive
 
-(1) A person who, immediately before the commencement of this section, holds office under [section 119C(1)(a)](../1974/66-local-government-act-1974.md#DLM418403) of the Local Government Act 1974 as the chief executive officer of a local authority is, without further appointment, the chief executive of that local authority and is deemed to have been appointed as chief executive under [section 42](#DLM171859) for the unexpired portion of his or her term of office as the chief executive officer and on the same terms and conditions as those on which that person was employed immediately before that commencement.
+<details><summary>Amendment history</summary>
 
-(2) Nothing in subsection (1) prevents any terms or conditions of employment continued in force by that subsection from being varied or superseded by agreement.
+- Section 296: repealed, on 19 September 2026, by [section 40](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454373) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM174228"></a>
 
 #### 297 Members of Commission
 
-(1) A person who, immediately before the commencement of this section, holds office, under [section 37Y](../1974/66-local-government-act-1974.md#DLM416640) of the Local Government Act 1974, as a member of the Commission or, under [section 37ZA](../1974/66-local-government-act-1974.md#DLM416647) of that Act, as a deputy of a member of the Commission or, under [section 37ZB](../1974/66-local-government-act-1974.md#DLM416650) of that Act, as a temporary member of the Commission is deemed to have been appointed, and to hold office, under the corresponding provision of [Schedule 4](#DLM175178) of this Act.
+<details><summary>Amendment history</summary>
 
-(2) The term of office of a person deemed by subsection (1) to have been appointed under [clause 2](#DLM175185) of Schedule 4 as a member of the Commission is, unless he or she sooner vacates office under [clause 3](#DLM175186) of Schedule 4, to expire on the date on which, but for the passing of this Act, his or her term would have expired under the provisions of the [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531).
+- Section 297: repealed, on 19 September 2026, by [section 40](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454373) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM174229"></a>
 
@@ -11468,28 +11855,13 @@ The repeal of [section 684(1)(38) to (40)](../1974/66-local-government-act-1974.
 
 #### 312 Savings and validation in respect of remuneration, allowances, and expenses of elected members
 
-(1) Every determination, resolution, or other document which was in force under [Part 4C](../1974/66-local-government-act-1974.md#DLM417969) of the Local Government Act 1974 immediately before the commencement of section 4 of the Local Government (Elected Member Remuneration and Trading Enterprises) Amendment Act 2001—
+<details><summary>Amendment history</summary>
 
-- (a) is deemed to have continued in force until the commencement of this section; and
-- (b) is to continue in force after the commencement of this section until it is superseded or revoked by a determination made by the Remuneration Authority under—
-  - (i) [Part 4C](../1974/66-local-government-act-1974.md#DLM417969) of the Local Government Act 1974 (as amended by section 4 of the Local Government (Elected Member Remuneration and Trading Enterprises) Amendment Act 2001); or
-  - (ii) this Act.
+- Section 312: repealed, on 19 September 2026, by [section 40](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454373) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
 
-(2) In relation to the period beginning with the commencement of section 4 of the Local Government (Elected Member Remuneration and Trading Enterprises) Amendment Act 2001 and ending with the commencement of this section, the provisions of [Part 4C](../1974/66-local-government-act-1974.md#DLM417969) of the Local Government Act 1974 are deemed to have had effect as if that section had not been enacted.
+</details>
 
-(3) The provisions of [Part 4C](../1974/66-local-government-act-1974.md#DLM417969) of the Local Government Act 1974 (in the form of which they were immediately before the commencement of section 4 of the Local Government (Elected Member Remuneration and Trading Enterprises) Amendment Act 2001) continue to have effect in relation to any determination, resolution, or other document to which subsection (1) of this section applies until the determination, resolution, or document is superseded or revoked by a determination made by the Remuneration Authority under—
-
-- (a) [Part 4C](../1974/66-local-government-act-1974.md#DLM417969) of the Local Government Act 1974 (as amended by section 4 of the Local Government (Elected Member Remuneration and Trading Enterprises) Amendment Act 2001); or
-- (b) this Act.
-
-(4) A determination made by the Remuneration Authority under [Part 4C](../1974/66-local-government-act-1974.md#DLM417969) of the Local Government Act 1974 (as amended by section 4 of the Local Government (Elected Member Remuneration and Trading Enterprises) Amendment Act 2001) or this Act may revoke any determination, resolution, or other document to which subsection (1) of this section applies.
-
-(5) Despite subsections (1) to (4) and the provisions of sections 4 and 5 of the Local Government (Elected Member Remuneration and Trading Enterprises) Amendment Act 2001, the provision made by [section 14(aa)](../../local/1979/4-greytown-trust-lands-act-1979.md#DLM73592) of the Greytown District Trust Lands Act 1979 for the payment of a fee to members of the trust board within the meaning of that Act—
-
-- (a) is deemed to have continued in force until the commencement of this section; and
-- (b) continues in force after the commencement of this section until the earlier of—
-  - (i) the date on which the rate of the remuneration payable to members of that trust board is first approved after the commencement of this section under the [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952); or
-  - (ii) the close of 30 April 2003.
+*\[Repealed\]*
 
 <a id="DLM174246"></a>
 
@@ -11507,14 +11879,13 @@ The repeal of [section 684(1)(38) to (40)](../1974/66-local-government-act-1974.
 
 #### 314 Prohibition of vehicles and consumption or possession of intoxicating liquor in public place
 
-(1) Every prohibition that, on the commencement of this section, is in force under any provision of [sections 709A to 709H](../1974/66-local-government-act-1974.md#DLM425094) of the Local Government Act 1974 is, unless it is sooner revoked or sooner expires, to continue in force for the period of 12 months beginning with the date on which this section comes into force.
+<details><summary>Amendment history</summary>
 
-(2) A territorial authority may, by bylaw made under [section 146(b)](#DLM172979), revoke any prohibition that is continued in force by subsection (1) and is in force within the whole or any part of the territorial authority's district.
+- Section 314: repealed, on 19 September 2026, by [section 40](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454373) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
 
-(3) Every prohibition continued in force by subsection (1) is deemed,—
+</details>
 
-- (a) for the purposes of [sections 169](#DLM173433), [239](#DLM174042), and [240](#DLM174045), to be a bylaw made under [Part 8](#DLM172973); and
-- (b) for the purpose of [section 170](#DLM173443), to be a bylaw made under [section 147](#DLM172980).
+*\[Repealed\]*
 
 <a id="DLM6241709"></a>
 
@@ -12802,6 +13173,182 @@ This clause expires 3 years after coming into force. Though, it may come into fo
 
 </details>
 
+<a id="LMS1678675"></a>
+
+## Part 12 Provisions relating to Local Government (System Improvements) Amendment Act 2026
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 12: inserted, on 19 September 2026, by [section 41(a)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454374) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+
+</details>
+
+<a id="LMS1678655"></a>
+
+#### 64 Interpretation
+
+In this Part,—
+
+**amendment Act** means the [Local Government (System Improvements) Amendment Act 2026](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454325)
+
+**code of conduct** means a code of conduct adopted by a local authority under [clause 15](#DLM175668) of Schedule 7 (as in force before the commencement date)
+
+**commencement date** means the commencement date of the majority of the amendment Act under [section 2(1)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454341) of that Act
+
+**standing orders** means a set of standing orders adopted by a local authority under [clause 27](#DLM175695) of Schedule 7 (as in force before the commencement date).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 64: inserted, on 19 September 2026, by [section 41(a)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454374) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+
+</details>
+
+<a id="LMS1678656"></a>
+
+#### 65 Local governance statements
+
+(1) This clause applies to the requirement in [section 40(2)](#DLM171856) for a local authority to comply with section 40(1) within 6 months after each triennial general election of members of the local authority.
+
+(2) A local authority does not need to comply with [section 40(1)](#DLM171856) (as amended by the amendment Act) within 6 months after the 2025 general election but must instead comply with that section within 6 months after the commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 65: inserted, on 19 September 2026, by [section 41(a)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454374) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+
+</details>
+
+<a id="LMS1678657"></a>
+
+#### 66 Code of conduct
+
+(1) This clause applies to the code of conduct most recently adopted by a local authority under [clause 15](#DLM175668) of Schedule 7 before the commencement date.
+
+(2) The code of conduct and [clause 15](#DLM175668) of Schedule 7 as in force immediately before the commencement date continue to have effect on and after the commencement date as if the amendment Act had not been enacted until the Secretary approves and issues a standard code of conduct under clause 15(1) of Schedule 7 (as amended by the amendment Act).
+
+(3) When the Secretary approves and issues a standard code of conduct under [clause 15(1)](#DLM175668) of Schedule 7 (as amended by the amendment Act), the code of conduct ceases to have effect.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 66: inserted, on 19 September 2026, by [section 41(a)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454374) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+
+</details>
+
+<a id="LMS1678659"></a>
+
+#### 67 Non-elected members
+
+(1) The specified clauses do not apply until 6 months after the commencement date.
+
+(2) For the purposes of this clause, **specified clauses** means, in relation to [Schedule 7](#DLM175643),—
+
+- (a) [clause 23(4)](#DLM175683):
+- (b) [clause 30A(6B)](#DLM6242077):
+- (c) [clause 31A(1)](#LMS1679043).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 67: inserted, on 19 September 2026, by [section 41(a)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454374) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+
+</details>
+
+<a id="LMS1678660"></a>
+
+#### 68 Standing orders
+
+(1) This clause applies to the set of standing orders most recently adopted by a local authority under [clause 27](#DLM175695) of Schedule 7 before the commencement date.
+
+(2) The standing orders and [clause 27](#DLM175695) of Schedule 7 as in force immediately before the commencement date continue to have effect on and after the commencement date as if the amendment Act had not been enacted until the Secretary approves and issues a set of standard standing orders under clause 27(1) of Schedule 7 (as amended by the amendment Act).
+
+(3) When the Secretary approves and issues a set of standard standing orders under [clause 27(1)](#DLM175695) of Schedule 7 (as amended by the amendment Act), the standing orders cease to have effect.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 68: inserted, on 19 September 2026, by [section 41(a)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454374) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+
+</details>
+
+<a id="LMS1678661"></a>
+
+#### 69 Expenditure on consultants and contractors
+
+The first report under [clause 32B](#LMS1679073) of Schedule 10 prepared after the commencement date—
+
+- (a) must include a report on the relevant expenditure in the financial year ending 30 June 2027; but
+- (b) need not include a report on that expenditure in the immediately preceding financial year.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 69: inserted, on 19 September 2026, by [section 41(a)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454374) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+
+</details>
+
+<a id="LMS1678665"></a>
+
+#### 70 Local Government (Water Services) Act 2025
+
+(1) This clause applies to a territorial authority that is required to comply with [Part 4](../2025/42-local-government-water-services-act-2025.md#LMS1004688) of the Local Government (Water Services) Act 2025 (the **2025 Act**).
+
+(2) Despite [section 221(2)(c)](../2025/42-local-government-water-services-act-2025.md#LMS1004643) of the 2025 Act, the territorial authority must include information relating to water services in an annual report prepared under [section 98](#DLM172354) and [Schedule 10](#DLM3418900) of this Act—
+
+- (a) for the 2025/26 financial year; and
+- (b) for the 2026/27 financial year.
+
+(3) However, an annual report referred to in subclause (2) does not need to include information relating to water services for any period of the financial year to which the annual report relates that overlaps with the period to which the territorial authority’s first water services annual report relates.
+
+(4) For the purposes of this clause, **water services** and **water services annual report** have the meanings set out in [section 4](../2025/42-local-government-water-services-act-2025.md#LMS1004278) of the 2025 Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 70: inserted, on 19 September 2026, by [section 41(a)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454374) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+
+</details>
+
+<a id="LMS1678674"></a>
+
+#### 71 Application of amendments in relation to resource consent approvals and substantive applications for resource consent approvals under Fast-track Approvals Act 2024
+
+(1) On and from the commencement date, the provisions specified in subclause (2) do not apply to the following:
+
+- (a) a resource consent approval that has been granted:
+- (b) a substantive application for a resource consent approval in relation to which the applicant has been provided with—
+  - (i) a copy of a draft decision document under [section 69](../2024/56-fast-track-approvals-act-2024.md#LMS1012706) of the Act; or
+  - (ii) draft conditions under [section 70](../2024/56-fast-track-approvals-act-2024.md#LMS985134) of the Act.
+
+(2) The specified provisions are—
+
+- (a) [section 102(6)](#DLM172359) (funding and financial policies):
+- (b) [section 102A](#LMS1678260) (development contribution policy in relation to resource consent approval under [Fast-track Approvals Act 2024](../2024/56-fast-track-approvals-act-2024.md#LMS943184)):
+- (c) [section 106(2)(a) to (c) and (e)](#DLM172364) (policy on development contributions or financial contributions) (as replaced or amended by [section 22](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1672418) of the amendment Act):
+- (d) [section 197AB(1)](#DLM6240117) (development contributions principles) (as amended by [section 25](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1672389) of the amendment Act):
+- (e) [section 197](#DLM173499) (interpretation) (as amended by [section 26](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1672426) of the amendment Act):
+- (f) [section 198(2), (3), and (4A)](#DLM173823) (power to require contributions for developments) (as amended by [section 27](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1672427) of the amendment Act):
+- (g) [section 198A](#LMS1678434) (purpose and application of [section 198B](#LMS1678435)):
+- (h) [section 198B](#LMS1678435) (power to require development contributions in relation to resource consent approval under [Fast-track Approvals Act 2024](../2024/56-fast-track-approvals-act-2024.md#LMS943184)):
+- (i) [section 199AA](#LMS1678522) (basis on which development contributions may be required in relation to resource consent approval under [Fast-track Approvals Act 2024](../2024/56-fast-track-approvals-act-2024.md#LMS943184)):
+- (j) [section 199A(1) and (2)](#DLM6240165) (right to reconsideration of requirement for development contribution) (as amended by [section 30](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1672434) of the amendment Act):
+- (k) [section 199C(1)](#DLM6235402) (right to object to assessed amount of development contribution) (as amended by [section 31](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1672435) of the amendment Act):
+- (l) [section 199C(4)](#DLM6235402) (right to object to assessed amount of development contribution):
+- (m) [section 202(1)(c)](#DLM173840) (contents of [section 201](#DLM173839) schedule):
+- (n) [section 208(1)](#DLM173850) (powers of territorial authority if development contributions not paid or made) (as amended by [section 34](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1672391) of the amendment Act):
+- (o) [section 209(1)(d) and (1A)(c)](#DLM173853) (refund of money and return of land if development does not proceed) (as amended by [section 35](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1672436) of the amendment Act):
+- (p) [section 210(1)(b)](#DLM173855) (refund of money or return of land if not applied to specified reserve purposes) (as amended by [section 36](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1672437) of the amendment Act).
+
+(3) In this clause,—
+
+**Act** means the [Fast-track Approvals Act 2024](../2024/56-fast-track-approvals-act-2024.md#LMS943184)
+
+**applicant** has the meaning set out in [section 4(1)](../2024/56-fast-track-approvals-act-2024.md#LMS943260) of the Act
+
+**resource consent approval** means an approval of a resource consent under the Act
+
+**substantive application** has the meaning set out in [section 4(1)](../2024/56-fast-track-approvals-act-2024.md#LMS943260) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 71: inserted, on 19 September 2026, by [section 41(a)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454374) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+
+</details>
+
 <a id="DLM174248"></a>
 
 ## Schedule 1 Acts under which responsibilities, powers, and duties are conferred or imposed on Minister of Local Government and Secretary for Local Government
@@ -13393,12 +13940,13 @@ In assessing the desirability of options for the reorganisation of local governm
 - (f) enhanced effectiveness, efficiency, and sustainability of local government services; and
 - (g) better support for the ability of local and regional economies to develop and prosper; and
 - (h) enhanced ability of local government to meet the changing needs of communities for governance and services into the future; and
-- (i) effective provision for any co-governance and co-management arrangements that are established by legislation (including Treaty of Waitangi claim settlement legislation) and that are between local authorities and iwi or Māori organisations.
+- (i) effective provision for any co-governance and co-management arrangements that are established by legislation (including any Treaty settlement Act) and that are between local authorities and iwi or Māori organisations.
 - (j) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Schedule 3 clause 10: replaced, on 22 October 2019, by [section 31](../2019/54-local-government-act-2002-amendment-act-2019.md#DLM6868343) of the Local Government Act 2002 Amendment Act 2019 (2019 No 54).
+- Schedule 3 clause 10(i): amended, on 19 September 2026, by [section 42(1)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1672376) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
 - Schedule 3 clause 10(j): repealed, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
 
 </details>
@@ -13482,7 +14030,7 @@ As soon as practicable after completing an investigation, the Commission must—
 - (f) the degree and distribution of any public opposition to the proposed changes within communities in the affected area.
 - (g) *\[Repealed\]*
 
-(3) The Commission must not adopt a reorganisation plan under this clause that affects the application of any Act that establishes co-governance or co-management arrangements between local authorities and iwi or Māori organisations (including Treaty of Waitangi claim settlement legislation), without first consulting all iwi or Māori organisations to whom that Act applies, the Attorney-General, and the Minister for Treaty of Waitangi Negotiations.
+(3) The Commission must not adopt a reorganisation plan under this clause that affects the application of any Act that establishes co-governance or co-management arrangements between local authorities and iwi or Māori organisations (including any Treaty settlement Act), without first consulting all iwi or Māori organisations to whom that Act applies, the Attorney-General, and the Minister for Treaty of Waitangi Negotiations.
 
 (4) A reorganisation plan to which subclause (3) applies must provide for the same level and scope of participation in decision making by iwi or Māori organisations as the arrangement specified in the Act referred to in that subclause.
 
@@ -13494,6 +14042,7 @@ As soon as practicable after completing an investigation, the Commission must—
 
 - Schedule 3 clause 12: inserted, on 22 October 2019, by [section 31](../2019/54-local-government-act-2002-amendment-act-2019.md#DLM6868343) of the Local Government Act 2002 Amendment Act 2019 (2019 No 54).
 - Schedule 3 clause 12(2)(g): repealed, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
+- Schedule 3 clause 12(3): amended, on 19 September 2026, by [section 42(2)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1672376) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
 - Schedule 3 clause 12(5): repealed, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
 - Schedule 3 clause 12(6): repealed, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
 
@@ -13742,6 +14291,11 @@ When preparing a reorganisation plan or (if [clause 14(4)](#DLM4927107) applies)
 - (a) committees and joint committees that are permanent committees; or
 - (b) committees and joint committees that must not be disestablished before a date specified in the plan.
 
+(2A) If the reorganisation plan provides for—
+
+- (a) a committee, [clause 23](#DLM175683) of Schedule 7 applies to that committee; and
+- (b) a joint committee, [clause 30A](#DLM6242077) of Schedule 7 applies to that committee.
+
 (3) The reorganisation plan may specify—
 
 - (a) the membership of a committee:
@@ -13762,6 +14316,7 @@ When preparing a reorganisation plan or (if [clause 14(4)](#DLM4927107) applies)
 <details><summary>Amendment history</summary>
 
 - Schedule 3 clause 19B: inserted, on 22 October 2019, by [section 31](../2019/54-local-government-act-2002-amendment-act-2019.md#DLM6868343) of the Local Government Act 2002 Amendment Act 2019 (2019 No 54).
+- Schedule 3 clause 19B(2A): inserted, on 19 September 2026, by [section 42(3)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1672376) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
 
 </details>
 
@@ -15127,11 +15682,12 @@ In assessing the desirability of options for the reorganisation of local governm
 - (f) better alignment of local board areas with communities of interest:
 - (g) enhanced effectiveness of decision making for non-regulatory activities of a unitary authority:
 - (h) enhanced ability of local government to meet the changing needs of communities for governance and services into the future:
-- (i) effective provision for any co-governance and co-management arrangements that are established by legislation (including Treaty of Waitangi claim settlement legislation) and that are between local authorities and iwi or Māori organisations.
+- (i) effective provision for any co-governance and co-management arrangements that are established by legislation (including any Treaty settlement Act) and that are between local authorities and iwi or Māori organisations.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 3A clause 9: inserted, on 31 August 2023, by [section 48](../2023/57-local-government-electoral-legislation-act-2023.md#LMS721829) of the Local Government Electoral Legislation Act 2023 (2023 No 57).
+- Schedule 3A clause 9(i): amended, on 19 September 2026, by [section 43(1)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1672438) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
 
 </details>
 
@@ -15189,13 +15745,14 @@ As soon as practicable after completing an investigation, the Commission must—
 - (e) the degree and distribution of demonstrable public support for the proposed changes within communities in the affected area; and
 - (f) the degree and distribution of any public opposition to the proposed changes within communities in the affected area.
 
-(3) The Commission must not adopt a reorganisation plan under this clause that affects the application of any Act that establishes co-governance or co-management arrangements between local authorities and iwi or Māori organisations (including Treaty of Waitangi claims settlement legislation), without first consulting all iwi or Māori organisations to whom that Act applies, the Attorney-General, and the Minister for Treaty of Waitangi Negotiations.
+(3) The Commission must not adopt a reorganisation plan under this clause that affects the application of any Act that establishes co-governance or co-management arrangements between local authorities and iwi or Māori organisations (including any Treaty settlement Act), without first consulting all iwi or Māori organisations to whom that Act applies, the Attorney-General, and the Minister for Treaty of Waitangi Negotiations.
 
 (4) A reorganisation plan to which subclause (3) applies must provide for the same level and scope of participation in decision making by iwi or Māori organisations as the arrangement specified in the Act referred to in that subclause.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 3A clause 11: inserted, on 31 August 2023, by [section 48](../2023/57-local-government-electoral-legislation-act-2023.md#LMS721829) of the Local Government Electoral Legislation Act 2023 (2023 No 57).
+- Schedule 3A clause 11(3): amended, on 19 September 2026, by [section 43(2)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1672438) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
 
 </details>
 
@@ -16450,22 +17007,27 @@ The Remuneration Authority must—
 
 #### 11 Members and officers of Remuneration Authority to maintain secrecy
 
-(1) This section applies to—
+(1) This clause applies to—
 
 - (a) members of the Remuneration Authority; and
 - (b) persons engaged or employed by the Remuneration Authority in its work.
 
-(2) A person to whom this section applies—
+(2) A person to whom this clause applies—
 
-- (a) must keep secret all matters and information that come to the person's knowledge while performing or exercising his or her responsibilities, duties, or powers under this Act except the personal information specified in subsection (3); and
+- (a) must keep secret all matters and information that come to the person's knowledge while performing or exercising their responsibilities, duties, or powers under this Act except the personal information specified in subclause (3); and
 - (b) must not communicate those matters or information except—
   - (i) in performing or exercising those responsibilities, duties, and powers; or
-  - (ii) under subsection (3).
+  - (ii) under subclause (3).
 
 (3) The Remuneration Authority is required to comply with information privacy principles 6, 7, 11, and 12 set out in [section 22](../2020/31-privacy-act-2020.md#LMS23342) of the Privacy Act 2020 and disclose personal information as necessary.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 7 clause 11(1): amended, on 19 September 2026, by [section 44(1)(a)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454379) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+- Schedule 7 clause 11(2): amended, on 19 September 2026, by [section 44(1)(a)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454379) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+- Schedule 7 clause 11(2)(a): amended, on 19 September 2026, by [section 44(1)(b)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454379) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+- Schedule 7 clause 11(2)(a): amended, on 19 September 2026, by [section 44(1)(c)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454379) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+- Schedule 7 clause 11(2)(b)(ii): amended, on 19 September 2026, by [section 44(1)(c)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454379) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
 - Schedule 7 clause 11(3): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
@@ -16521,38 +17083,77 @@ In [clauses 6](#DLM175653), [7](#DLM175654), [8](#DLM175655), and [9](#DLM175656
 
 <a id="DLM175668"></a>
 
-#### 15 Code of conduct
+#### 15 Standard code of conduct
 
-(1) A local authority must adopt a code of conduct for members of the local authority as soon as practicable after the commencement of this Act.
+(1) The Secretary may approve and issue a standard code of conduct for members of local authorities.
 
-(2) The code of conduct must set out—
+(1A) The Secretary may approve and issue an amended or a replacement standard code of conduct, but may not revoke it without replacement.
 
-- (a) understandings and expectations adopted by the local authority about the manner in which members may conduct themselves while acting in their capacity as members, including—
+(1B) Before approving and issuing an amended or a replacement standard code of conduct, the Secretary must consult all local authorities.
+
+(1C) Subclause (1B) applies only to any amended or replacement standard code of conduct that is approved and issued on or after 1 January 2027.
+
+(2) The standard code of conduct must set out—
+
+- (a) understandings and expectations about the manner in which members may conduct themselves while acting in their capacity as members, including—
   - (i) behaviour toward one another, staff, and the public; and
   - (ii) disclosure of information, including (but not limited to) the provision of any document, to elected members that—
-    - (A) is received by, or is in the possession of, an elected member in his or her capacity as an elected member; and
+    - (A) is received by, or is in the possession of, an elected member in their capacity as an elected member; and
     - (B) relates to the ability of the local authority to give effect to any provision of this Act; and
 - (b) a general explanation of—
   - (i) the [Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241); and
   - (ii) any other enactment or rule of law applicable to members.
 
-(3) A local authority may amend or replace its code of conduct, but may not revoke it without replacement.
+(3) *\[Repealed\]*
 
-(4) A member of a local authority must comply with the code of conduct of that local authority.
+(4) The following persons must comply with the standard code of conduct:
 
-(5) A local authority must, when adopting a code of conduct, consider whether it must require a member or newly elected member to declare whether or not the member or newly elected member is an undischarged bankrupt.
+- (a) a member of a local authority:
+- (b) a person appointed to a committee or subcommittee of a local authority who is not a member of that local authority.
 
-(6) After the adoption of the first code of conduct, an amendment of the code of conduct or the adoption of a new code of conduct requires, in every case, a vote in support of the amendment of not less than 75% of the members present.
+(5) *\[Repealed\]*
 
-(7) To avoid doubt, a breach of the code of conduct does not constitute an offence under this Act.
+(6) *\[Repealed\]*
+
+(7) To avoid doubt, a breach of the standard code of conduct does not constitute an offence under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 15 heading: replaced, on 19 September 2026, by [section 44(2)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454379) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+- Schedule 7 clause 15(1): replaced, on 19 September 2026, by [section 44(3)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454379) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+- Schedule 7 clause 15(1A): inserted, on 19 September 2026, by [section 44(3)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454379) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+- Schedule 7 clause 15(1B): inserted, on 19 September 2026, by [section 44(3)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454379) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+- Schedule 7 clause 15(1C): inserted, on 19 September 2026, by [section 44(3)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454379) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+- Schedule 7 clause 15(2): amended, on 19 September 2026, by [section 44(4)(a)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454379) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+- Schedule 7 clause 15(2)(a): amended, on 19 September 2026, by [section 44(4)(b)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454379) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+- Schedule 7 clause 15(2)(a)(ii)(A): amended, on 19 September 2026, by [section 44(4)(c)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454379) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+- Schedule 7 clause 15(3): repealed, on 19 September 2026, by [section 44(5)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454379) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+- Schedule 7 clause 15(4): replaced, on 19 September 2026, by [section 44(6)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454379) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+- Schedule 7 clause 15(5): repealed, on 19 September 2026, by [section 44(5)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454379) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+- Schedule 7 clause 15(6): repealed, on 19 September 2026, by [section 44(5)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454379) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+- Schedule 7 clause 15(7): amended, on 19 September 2026, by [section 44(7)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454379) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+
+</details>
+
+<a id="LMS1678788"></a>
+
+#### 15A Chief executive must provide explanation of amended or replacement standard code of conduct
+
+The chief executive must, as soon as practicable after any amended or replacement standard code of conduct is issued under [clause 15(1A)](#DLM175668), provide an explanation of the amended or replacement standard code of conduct to members in a meeting of the local authority that is open to the public.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 15A: inserted, on 19 September 2026, by [section 44(8)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454379) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+
+</details>
 
 <a id="DLM175669"></a>
 
-#### 16 Members to abide by standing orders
+#### 16 Members to abide by standard standing orders
 
-(1) A member of a local authority must abide by the standing orders adopted under [clause 27](#DLM175695).
+(1) A member of a local authority must abide by the standard standing orders approved and issued under [clause 27](#DLM175695).
 
-(2) A constable, or an officer or employee of a local authority, may, at the request of the chairperson, remove or exclude a member from a meeting if that member is required to leave the meeting by a ruling made under the standing orders and that member—
+(2) A constable, or an officer or employee of a local authority, may, at the request of the chairperson, remove or exclude a member from a meeting if that member is required to leave the meeting by a ruling made under the standard standing orders and that member—
 
 - (a) refuses or fails to leave the meeting; or
 - (b) having left the meeting, attempts to re-enter the meeting without the permission of the chairperson.
@@ -16561,6 +17162,9 @@ In [clauses 6](#DLM175653), [7](#DLM175654), [8](#DLM175655), and [9](#DLM175656
 
 <details><summary>Amendment history</summary>
 
+- Schedule 7 clause 16 heading: replaced, on 19 September 2026, by [section 44(9)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454379) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+- Schedule 7 clause 16(1): amended, on 19 September 2026, by [section 44(10)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454379) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+- Schedule 7 clause 16(2): amended, on 19 September 2026, by [section 44(11)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454379) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
 - Schedule 7 clause 16(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
@@ -16627,7 +17231,7 @@ In [clauses 6](#DLM175653), [7](#DLM175654), [8](#DLM175655), and [9](#DLM175656
 
 - (a) this schedule; and
 - (b) [Part 7](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123071) of the Local Government Official Information and Meetings Act 1987; and
-- (c) the standing orders of the local authority.
+- (c) the standard standing orders approved and issued under [clause 27](#DLM175695).
 
 (4) A local authority must hold meetings at the times and places that it appoints.
 
@@ -16647,6 +17251,7 @@ In [clauses 6](#DLM175653), [7](#DLM175654), [8](#DLM175655), and [9](#DLM175656
 
 <details><summary>Amendment history</summary>
 
+- Schedule 7 clause 19(3)(c): replaced, on 19 September 2026, by [section 44(12)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454379) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
 - Schedule 7 clause 19(4): amended, on 7 July 2004, by [section 26(3)](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303931) of the Local Government Act 2002 Amendment Act 2004 (2004 No 63).
 - Schedule 7 clause 19(5): amended, on 31 August 2023, by [section 49(1)](../2023/57-local-government-electoral-legislation-act-2023.md#LMS721835) of the Local Government Electoral Legislation Act 2023 (2023 No 57).
 - Schedule 7 clause 19(5): amended, on 21 March 2019, by [section 26(1)](../2019/6-local-government-regulatory-systems-amendment-act-2019.md#LMS49075) of the Local Government Regulatory Systems Amendment Act 2019 (2019 No 6).
@@ -16689,6 +17294,7 @@ In [clauses 6](#DLM175653), [7](#DLM175654), [8](#DLM175655), and [9](#DLM175656
 - (b) the election of the chairperson (if any) and the making and attesting of the declaration required of the chairperson under [clause 14](#DLM175666); and
 - (c) a general explanation, given or arranged by the chief executive, of—
   - (i) the [Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241); and
+  - (ia) the standard code of conduct approved and issued under [clause 15](#DLM175668); and
   - (ii) other laws affecting members, including—
     - (A) the appropriate provisions of the [Local Authorities (Members' Interests) Act 1968](../1968/147-local-authorities-members-interests-act-1968.md#DLM390002); and
     - (B) [sections 99](../1961/43-crimes-act-1961.md#DLM328730), [105](../1961/43-crimes-act-1961.md#DLM328753), and [105A](../1961/43-crimes-act-1961.md#DLM328755) of the Crimes Act 1961; and
@@ -16706,6 +17312,7 @@ In [clauses 6](#DLM175653), [7](#DLM175654), [8](#DLM175655), and [9](#DLM175656
 <details><summary>Amendment history</summary>
 
 - Schedule 7 clause 21(1): replaced, on 31 August 2023, by [section 49(2)](../2023/57-local-government-electoral-legislation-act-2023.md#LMS721835) of the Local Government Electoral Legislation Act 2023 (2023 No 57).
+- Schedule 7 clause 21(5)(c)(ia): inserted, on 19 September 2026, by [section 44(13)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454379) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
 - Schedule 7 clause 21(5)(c)(ii)(D): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Schedule 7 clause 21(5)(d): amended, on 31 August 2023, by [section 49(3)](../2023/57-local-government-electoral-legislation-act-2023.md#LMS721835) of the Local Government Electoral Legislation Act 2023 (2023 No 57).
 - Schedule 7 clause 21(5)(d): amended, on 7 July 2004, by [section 26(6)](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303931) of the Local Government Act 2002 Amendment Act 2004 (2004 No 63).
@@ -16840,7 +17447,38 @@ In [clauses 6](#DLM175653), [7](#DLM175654), [8](#DLM175655), and [9](#DLM175656
   - (i) is not fewer than 2 members of the committee (as determined by the local authority or committee that appoints the committee); and
   - (ii) in the case of a committee other than a subcommittee, must include at least 1 member of the local authority.
 
+(4) For the purposes of subclause (3)(b)(i), a non-elected member is not counted as a member of a specified committee for the purpose of determining—
+
+- (a) the number of members required to constitute a quorum; or
+- (b) whether a quorum exists at a meeting.
+
+(5) Subclause (4) does not apply in respect of—
+
+- (a) a specified committee constituted or continued by, or required to be constituted or continued by,—
+  - (i) any enactment other than this Act:
+  - (ii) any Treaty settlement; or
+- (b) the Ohai Railway Fund Committee constituted under the Local Government (Southland Region) Reorganisation Amendment Order 1993; or
+- (c) the Raupo Drainage Committee established under the Local Government (Northland Region) Reorganisation Order 1989; or
+- (d) a specified committee if that specified committee is subject to an order made under [section 260A](#LMS1678610).
+
+(6) Subclause (4) does not apply to a non-elected member who is appointed to a specified committee—
+
+- (a) under, or for the purposes of, any enactment other than this Act:
+- (b) to give effect to any Treaty settlement:
+- (c) if that person is subject to an order made under [section 260A](#LMS1678610).
+
+(7) Despite subclause (6)(a), subclause (4) applies to a member of the board established under [Part 7](../2009/32-local-government-auckland-council-act-2009.md#DLM3338662) of the Local Government (Auckland Council) Act 2009 who is appointed under [section 85](../2009/32-local-government-auckland-council-act-2009.md#DLM3338667) of that Act to a committee of the Auckland Council.
+
 1974 No 66 [s 114I](../1974/66-local-government-act-1974.md#DLM418229)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 23(4): inserted, on 19 September 2026, by [section 44(14)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454379) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+- Schedule 7 clause 23(5): inserted, on 19 September 2026, by [section 44(14)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454379) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+- Schedule 7 clause 23(6): inserted, on 19 September 2026, by [section 44(14)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454379) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+- Schedule 7 clause 23(7): inserted, on 19 September 2026, by [section 44(14)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454379) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+
+</details>
 
 <a id="DLM175684"></a>
 
@@ -16861,11 +17499,12 @@ In [clauses 6](#DLM175653), [7](#DLM175654), [8](#DLM175655), and [9](#DLM175656
 (4) Subsections (1) and (2) apply unless—
 
 - (a) this Act provides otherwise; or
-- (b) the standing orders of the local authority expressly provide otherwise.
+- (b) the standard standing orders approved and issued under [clause 27](#DLM175695) expressly provide otherwise.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 7 clause 24: substituted, on 7 July 2004, by [section 26(7)](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303931) of the Local Government Act 2002 Amendment Act 2004 (2004 No 63).
+- Schedule 7 clause 24(4)(b): amended, on 19 September 2026, by [section 44(15)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454379) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
 
 </details>
 
@@ -16917,13 +17556,13 @@ In [clauses 6](#DLM175653), [7](#DLM175654), [8](#DLM175655), and [9](#DLM175656
 
 (1) A member of a local authority, or of a committee of a local authority, has, unless lawfully excluded, the right to attend any meeting of the local authority or committee by means of audio link or audiovisual link if—
 
-- (a) the standing orders of the local authority permit attendance at that meeting by means of audio link or audiovisual link; and
-- (b) the presiding member at that meeting is satisfied that all conditions and requirements in the standing orders in relation to attendance at that meeting by means of audio link or audiovisual link are met.
+- (a) the standard standing orders approved and issued under [clause 27](#DLM175695) permit attendance at that meeting by means of audio link or audiovisual link; and
+- (b) the presiding member at that meeting is satisfied that all conditions and requirements in the standard standing orders in relation to attendance at that meeting by means of audio link or audiovisual link are met.
 
 (2) A person other than a member of a local authority, or committee, may participate in a meeting of the local authority or committee by means of audio link or audiovisual link if—
 
-- (a) the standing orders of the local authority permit participation at that meeting by persons other than members by means of audio link or audiovisual link; and
-- (b) the presiding member at that meeting is satisfied that all conditions and requirements in the standing orders are met in relation to—
+- (a) the standard standing orders approved and issued under [clause 27](#DLM175695) permit participation at that meeting by persons other than members by means of audio link or audiovisual link; and
+- (b) the presiding member at that meeting is satisfied that all conditions and requirements in the standard standing orders are met in relation to—
   - (i) participation at that meeting by persons other than members; and
   - (ii) the use of audio link or audiovisual link for that participation.
 
@@ -16954,6 +17593,10 @@ In [clauses 6](#DLM175653), [7](#DLM175654), [8](#DLM175655), and [9](#DLM175656
 <details><summary>Amendment history</summary>
 
 - Schedule 7 clause 25A: inserted, on 8 August 2014, by [section 71](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707308) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Schedule 7 clause 25A(1)(a): amended, on 19 September 2026, by [section 44(16)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454379) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+- Schedule 7 clause 25A(1)(b): amended, on 19 September 2026, by [section 44(17)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454379) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+- Schedule 7 clause 25A(2)(a): amended, on 19 September 2026, by [section 44(16)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454379) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+- Schedule 7 clause 25A(2)(b): amended, on 19 September 2026, by [section 44(17)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454379) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
 - Schedule 7 clause 25A(4): replaced, on 1 October 2024, by [section 49(6)](../2023/57-local-government-electoral-legislation-act-2023.md#LMS721835) of the Local Government Electoral Legislation Act 2023 (2023 No 57).
 
 </details>
@@ -17019,35 +17662,61 @@ Schedule 7 clause 25B: is repealed when the Epidemic Preparedness (COVID-19) Not
 
 </details>
 
+### Information held by local authority
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 19 September 2026, by [section 44(18)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454379) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+
+</details>
+
+<a id="LMS1678829"></a>
+
+#### 26A Member entitled to information held by local authority
+
+(1) A member of a local authority is entitled to have access to information held by the local authority that is reasonably necessary to enable the member to effectively perform their functions and duties, and to effectively exercise their powers, as a member of the local authority.
+
+(2) [Section 42(2)(i)](#DLM171859) sets out the responsibility of a chief executive to ensure that members of the local authority have access to that information.
+
+(3) A member who requests information must specify that the request is made under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 26A: inserted, on 19 September 2026, by [section 44(18)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454379) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+
+</details>
+
 ### Procedures at meetings
 
 <a id="DLM175695"></a>
 
 #### 27 Standing orders
 
-(1) A local authority must adopt a set of standing orders for the conduct of its meetings and those of its committees.
+(1) The Secretary may approve and issue a set of standard standing orders for the conduct of meetings of local authorities and meetings of their committees.
 
-(2) The standing orders of a local authority must not contravene this Act, the [Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241), or any other Act.
+(2) The Secretary may approve and issue an amended or a replacement set of standard standing orders, but may not revoke them without replacement.
 
-(3) After the adoption of the first standing orders of the local authority, an amendment of the standing orders or the adoption of a new set of standing orders requires, in every case, a vote of not less than 75% of the members present.
+(2A) Before approving and issuing an amended or a replacement set of standard standing orders, the Secretary must consult all local authorities.
 
-(4) A local authority or committee may temporarily suspend standing orders during a meeting by a vote of not less than 75% of the members present and voting, and the reason for the suspension must be stated in the resolution of suspension.
+(2B) Subclause (2A) applies only to any amended or replacement set of standard standing orders that is approved and issued on or after 1 January 2027.
 
-(5) Where a local authority wishes to permit the use of audio link or audiovisual link for the purposes of [clause 25A(1)(a)](#DLM6242063), the local authority—
+(3) *\[Repealed\]*
 
-- (a) must first provide for this matter in its standing orders; and
-- (b) may include in its standing orders matters concerning the use of audio links or audiovisual links at meetings, including, without limitation,—
-  - (i) specifying the type or types of meeting at which members may participate by way of audio link or audiovisual link; and
-  - (ii) attendance requirements; and
-  - (iii) prescribing any method or technology of audio links and audiovisual links; and
-  - (iv) any other requirements that the local authority considers are appropriate to maintain public confidence in the transparency and integrity of decision-making processes and the conduct of members during these processes; and
-  - (v) specifying that any person wishing to participate in this manner must make prior arrangement with the local authority.
+(4) A local authority or committee may temporarily suspend standard standing orders during a meeting by a vote of not less than 75% of the members present and voting, and the reason for the suspension must be stated in the resolution of suspension.
+
+(5) *\[Repealed\]*
 
 1974 No 66 [s 114M](../1974/66-local-government-act-1974.md#DLM418242)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 7 clause 27(5): inserted, on 8 August 2014, by [section 71](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707308) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Schedule 7 clause 27(1): replaced, on 19 September 2026, by [section 44(19)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454379) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+- Schedule 7 clause 27(2): replaced, on 19 September 2026, by [section 44(19)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454379) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+- Schedule 7 clause 27(2A): inserted, on 19 September 2026, by [section 44(19)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454379) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+- Schedule 7 clause 27(2B): inserted, on 19 September 2026, by [section 44(19)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454379) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+- Schedule 7 clause 27(3): repealed, on 19 September 2026, by [section 44(20)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454379) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+- Schedule 7 clause 27(4): amended, on 19 September 2026, by [section 44(21)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454379) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+- Schedule 7 clause 27(5): repealed, on 19 September 2026, by [section 44(20)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454379) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
 
 </details>
 
@@ -17147,19 +17816,42 @@ An act or proceeding of a local authority or committee, or of a person acting as
   - (i) the procedure by which the chairperson and deputy chairperson are to be appointed:
   - (ii) the procedure by which the chairperson or deputy chairperson may be removed from that office:
   - (iii) whether a quorum must include 1 or more members appointed by each party, or any party:
-  - (iv) the extent to which the standing orders of any local authority or public body apply to meetings of the joint committee.
+  - (iv) the extent to which the standard standing orders approved and issued under [clause 27](#DLM175695) or the standing orders of any public body apply to meetings of the joint committee.
 
 (6A) For the purposes of subclause (6)(b), a mayor who is a member of the committee solely by operation of [section 41A(5)](#DLM5679200) is not counted as a member of the committee for the purposes of determining—
 
 - (a) the number of members required to constitute a quorum; or
 - (b) whether a quorum exists at a meeting.
 
+(6B) For the purposes of subclause (6)(b), a non-elected member is not counted as a member of a joint committee for the purpose of determining—
+
+- (a) the number of members required to constitute a quorum; or
+- (b) whether a quorum exists at a meeting.
+
+(6C) Subclause (6B) does not apply in respect of—
+
+- (a) a joint committee constituted or continued by, or required to be constituted or continued by,—
+  - (i) any enactment other than this Act:
+  - (ii) any Treaty settlement; or
+- (b) the Tai Poutini Plan Committee established under the Local Government Reorganisation Scheme (West Coast Region) Order 2019; or
+- (c) a joint committee if that joint committee is subject to an order made under [section 260A](#LMS1678610).
+
+(6D) Subclause (6B) does not apply to a non-elected member who is appointed to a joint committee—
+
+- (a) under, or for the purposes of, any enactment other than this Act:
+- (b) to give effect to any Treaty settlement:
+- (c) if that person is subject to an order made under [section 260A](#LMS1678610).
+
 (7) Nothing in subclauses (1) to (4) applies to a joint committee constituted or continued by, or required to be constituted or continued by, an enactment other than this Act.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 7 clause 30A: inserted, on 8 August 2014, by [section 71](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707308) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Schedule 7 clause 30A(6)(c)(iv): amended, on 19 September 2026, by [section 44(22)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454379) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
 - Schedule 7 clause 30A(6A): inserted, on 22 October 2019, by [section 34(2)](../2019/54-local-government-act-2002-amendment-act-2019.md#DLM7290981) of the Local Government Act 2002 Amendment Act 2019 (2019 No 54).
+- Schedule 7 clause 30A(6B): inserted, on 19 September 2026, by [section 44(23)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454379) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+- Schedule 7 clause 30A(6C): inserted, on 19 September 2026, by [section 44(23)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454379) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+- Schedule 7 clause 30A(6D): inserted, on 19 September 2026, by [section 44(23)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454379) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
 - Schedule 7 clause 30A(7): amended, on 22 October 2019, by [section 34(3)](../2019/54-local-government-act-2002-amendment-act-2019.md#DLM7290981) of the Local Government Act 2002 Amendment Act 2019 (2019 No 54).
 
 </details>
@@ -17187,6 +17879,36 @@ An act or proceeding of a local authority or committee, or of a person acting as
 - (b) is 2 for a subcommittee.
 
 1974 No 66 [s 114R](../1974/66-local-government-act-1974.md#DLM418259)
+
+<a id="LMS1679043"></a>
+
+#### 31A Non-elected member must not vote
+
+(1) A non-elected member must not vote at any meeting of, or in respect of any decision made by, a specified committee to which they are appointed.
+
+(2) Subclause (1) does not apply in respect of—
+
+- (a) a specified committee constituted or continued by, or required to be constituted or continued by,—
+  - (i) any enactment other than this Act:
+  - (ii) any Treaty settlement; or
+- (b) the Ohai Railway Fund Committee constituted under the Local Government (Southland Region) Reorganisation Amendment Order 1993; or
+- (c) the Raupo Drainage Committee established under the Local Government (Northland Region) Reorganisation Order 1989; or
+- (d) the Tai Poutini Plan Committee established under the Local Government Reorganisation Scheme (West Coast Region) Order 2019; or
+- (e) a specified committee if that specified committee is subject to an order made under [section 260A](#LMS1678610).
+
+(3) Subclause (1) does not apply to a non-elected member who is appointed to a specified committee—
+
+- (a) under, or for the purposes of, any enactment other than this Act:
+- (b) to give effect to any Treaty settlement:
+- (c) if that person is subject to an order made under [section 260A](#LMS1678610).
+
+(4) Despite subclause (3)(a), subclause (1) applies to a member of the board established under [Part 7](../2009/32-local-government-auckland-council-act-2009.md#DLM3338662) of the Local Government (Auckland Council) Act 2009 who is appointed to a committee of the Auckland Council under [section 85](../2009/32-local-government-auckland-council-act-2009.md#DLM3338667) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 31A: inserted, on 19 September 2026, by [section 44(24)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454379) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+
+</details>
 
 ### Delegations
 
@@ -17218,7 +17940,9 @@ For the purposes of [clauses 32](#DLM176007), [32A](#DLM176010), and [32B](#DLM1
 - (e) the power to appoint a chief executive; or
 - (f) the power to adopt policies required to be adopted and consulted on under this Act in association with the long-term plan or developed for the purpose of the local governance statement; or
 - (g) *\[Repealed\]*
-- (h) the power to adopt a remuneration and employment policy.
+- (h) the power to adopt a remuneration and employment policy; or
+- (i) the power to adopt a strategy, policy, or a management plan under the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304), or a district plan, district plan change, or variation to a district plan under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); or
+- (j) the power to approve a public consultation process for any of the items listed in paragraph (i).
 
 (2) Nothing in this clause restricts the power of a local authority to delegate to a committee or other subordinate decision-making body, community board, or member or officer of the local authority the power to do anything precedent to the exercise by the local authority (after consultation with the committee or body or person) of any power or duty specified in subclause (1).
 
@@ -17232,6 +17956,8 @@ For the purposes of [clauses 32](#DLM176007), [32A](#DLM176010), and [32B](#DLM1
 
 (7) To avoid doubt, no delegation relieves the local authority, member, or officer of the liability or legal responsibility to perform or ensure performance of any function or duty.
 
+(7A) To avoid doubt, nothing in this clause restricts the power of a local authority to change the recommendations made to it by any subordinate decision-making body.
+
 (8) The delegation powers in this clause are in addition to any power of delegation a local authority has under any other enactment.
 
 1974 No 66 [s 114Q](../1974/66-local-government-act-1974.md#DLM418255)
@@ -17243,7 +17969,10 @@ For the purposes of [clauses 32](#DLM176007), [32A](#DLM176010), and [32B](#DLM1
 - Schedule 7 clause 32(1)(f): amended, on 27 November 2010, by [section 49](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922484) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Schedule 7 clause 32(1)(g): repealed, on 7 July 2004, by [section 26(12)](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303931) of the Local Government Act 2002 Amendment Act 2004 (2004 No 63).
 - Schedule 7 clause 32(1)(h): inserted, on 5 December 2012, by [section 38(4)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499294) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+- Schedule 7 clause 32(1)(i): inserted, on 19 September 2026, by [section 44(25)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454379) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+- Schedule 7 clause 32(1)(j): inserted, on 19 September 2026, by [section 44(25)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454379) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
 - Schedule 7 clause 32(3): replaced, on 21 March 2019, by [section 26(3)](../2019/6-local-government-regulatory-systems-amendment-act-2019.md#LMS49075) of the Local Government Regulatory Systems Amendment Act 2019 (2019 No 6).
+- Schedule 7 clause 32(7A): inserted, on 19 September 2026, by [section 44(26)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454379) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
 
 </details>
 
@@ -17283,12 +18012,13 @@ For the purposes of [clauses 32](#DLM176007), [32A](#DLM176010), and [32B](#DLM1
 
 (3) An officer to whom any responsibilities, powers, or duties are delegated may, without confirmation by the officer that made the delegation, exercise or perform them in the like manner and with the same effect as if the officer who made the delegation could himself or herself have exercised or performed them.
 
-(4) To avoid doubt, no delegation relieves the officer of the liability or legal responsibility to perform or ensure performance of any function or duty.
+(4) To avoid doubt, no delegation relieves an officer acting under subclause (1) of the liability or legal responsibility to perform or ensure performance of any function or duty.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 7 clause 32B: inserted, on 7 July 2004, by [section 26(14)](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303931) of the Local Government Act 2002 Amendment Act 2004 (2004 No 63).
 - Schedule 7 clause 32B(1)(a): amended, on 28 June 2006, by [section 28(2)](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373965) of the Local Government Act 2002 Amendment Act 2006 (2006 No 26).
+- Schedule 7 clause 32B(4): amended, on 19 September 2026, by [section 44(27)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454379) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
 
 </details>
 
@@ -17320,19 +18050,21 @@ The local authority must, in making an appointment under [section 42](#DLM171859
 
 (3) When the term of appointment expires, a vacancy exists in the office of the chief executive, and that vacancy must be advertised.
 
-(4) Despite subclause (3), if the local authority has completed a review under [clause 35](#DLM176018), that local authority may, without advertising the vacancy, appoint the incumbent chief executive for a second term not exceeding 2 years on the expiry of the first term of appointment.
+(4) A local authority must not appoint or reappoint a chief executive unless the vacancy has been publicly advertised.
 
-(5) After completing a review under [clause 35](#DLM176018), but before the date on which the chief executive's contract of employment for the first term expires, the local authority must resolve whether or not to—
+(5) *\[Repealed\]*
 
-- (a) appoint the chief executive for a second term under subclause (4); or
-- (b) advertise the vacancy.
-
-(6) If a vacancy is advertised,—
-
-- (a) the incumbent chief executive may apply for the position; and
-- (b) the local authority must give due consideration to any application for the position by the incumbent chief executive.
+(6) *\[Repealed\]*
 
 (7) Despite the provisions of any other enactment or rule of law, a chief executive has no right or expectation of renewed employment at the end of any term.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 34(4): replaced, on 19 September 2026, by [section 44(28)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454379) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+- Schedule 7 clause 34(5): repealed, on 19 September 2026, by [section 44(28)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454379) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+- Schedule 7 clause 34(6): repealed, on 19 September 2026, by [section 44(28)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454379) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+
+</details>
 
 <a id="DLM176018"></a>
 
@@ -17408,13 +18140,13 @@ The local authority must, in making an appointment under [section 42](#DLM171859
 
 <a id="DLM6242082"></a>
 
-#### 36B Code of conduct
+#### 36B Standard code of conduct
 
-Each member of each local board must comply with the code of conduct adopted by the governing body under [clause 15](#DLM175668).
+Each member of each local board must comply with the standard code of conduct approved and issued under [clause 15](#DLM175668).
 
 <details><summary>Amendment history</summary>
 
-- Schedule 7 clause 36B: inserted, on 8 August 2014, by [section 71](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707308) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Schedule 7 clause 36B: replaced, on 19 September 2026, by [section 44(29)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454379) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
 
 </details>
 
@@ -17507,6 +18239,18 @@ A territorial authority within whose district the community of a community board
 <details><summary>Amendment history</summary>
 
 - Schedule 7 clause 39(1): amended, on 27 November 2010, by [section 46](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922481) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+
+</details>
+
+<a id="LMS1679055"></a>
+
+#### 40 Standard code of conduct
+
+Each member of each community board must comply with the standard code of conduct approved and issued under [clause 15](#DLM175668).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 40: inserted, on 19 September 2026, by [section 44(30)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454379) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
 
 </details>
 
@@ -17855,13 +18599,14 @@ A transfer of liabilities in relation to an undertaking from a local authority t
 
 <a id="DLM3418900"></a>
 
-## Schedule 10 Long-term plans, annual plans, and annual reports
+## Schedule 10 Long-term plans, annual plans, annual reports, and pre-election reports
 
 [ss 5(2)](#DLM170881), [75(f)](#DLM172316), [85(2)](#DLM172332), [93(7)(b)](#DLM172344), [95(6)(c)](#DLM172347), [98(1)](#DLM172354), [99A(1)](#DLM3863303)
 
 <details><summary>Amendment history</summary>
 
 - Schedule 10: substituted, on 27 November 2010, by [section 48](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922482) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Schedule 10 heading: replaced, on 19 September 2026, by [section 45(1)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454381) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
 
 </details>
 
@@ -17895,7 +18640,7 @@ A long-term plan must, to the extent determined appropriate by the local authori
 
 - (a) identify the activities within the group of activities:
 - (b) identify the rationale for delivery of the group of activities (including the community outcomes to which the group of activities primarily contributes):
-- (c) outline any significant negative effects that any activity within the group of activities may have on the social, economic, environmental, or cultural well-being of the local community:
+- (c) outline any significant negative effects that any activity within the group of activities may have on the local community:
 - (d) include the information specified in [clauses 4](#DLM3419213) and [5](#DLM3419214)—
   - (i) in detail in relation to each of the first 3 financial years covered by the plan; and
   - (ii) in outline in relation to each of the subsequent financial years covered by the plan.
@@ -17917,6 +18662,7 @@ A long-term plan must, to the extent determined appropriate by the local authori
 
 <details><summary>Amendment history</summary>
 
+- Schedule 10 clause 2(1)(c): replaced, on 19 September 2026, by [section 45(2)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454381) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
 - Schedule 10 clause 2(2)(a): repealed, on 27 August 2025, by [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Schedule 10 clause 2(2)(b): repealed, on 27 August 2025, by [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Schedule 10 clause 2(2)(c): repealed, on 27 August 2025, by [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
@@ -17947,13 +18693,21 @@ A long-term plan must, to the extent determined appropriate by the local authori
 
 #### 4 Statement of service provision
 
-A long-term plan must, in relation to each group of activities of the local authority, include a statement of the intended levels of service provision that specifies—
+(1) A long-term plan must, in relation to each group of activities of the local authority, include a statement of the intended levels of service provision that specifies—
 
 - (a) any performance measures specified in a rule made under [section 261B](#DLM3415420) for a group of activities described in [clause 2(2)](#DLM3419211); and
 - (b) the performance measures that the local authority considers will enable the public to assess the level of service for major aspects of groups of activities for which performance measures have not been specified under paragraph (a); and
 - (c) the performance target or targets set by the local authority for each performance measure; and
 - (d) any intended changes to the level of service that was provided in the year before the first year covered by the plan and the reasons for the changes; and
 - (e) the reason for any material change to the cost of a service.
+
+(2) If regulations made under [section 259(1)(de)](#DLM174083) have made a change to the groups of activities provided for in this Act in the preceding year that makes it impossible or impractical to specify the information referred to in subclause (1)(d), the local authority does not need to specify the information but must note why it is impossible or impractical to do so.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 10 clause 4(2): inserted, on 19 September 2026, by [section 45(5)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454381) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+
+</details>
 
 <a id="DLM3419214"></a>
 
@@ -18341,16 +19095,22 @@ To avoid doubt, a local authority may prepare and adopt the annual plan at the s
 
 #### 23 Groups of activities
 
-An annual report must, in relation to each group of activities of the local authority,—
+(1) An annual report must, in relation to each group of activities of the local authority,—
 
 - (a) identify the activities within the group of activities; and
 - (b) identify the community outcomes to which the group of activities primarily contributes; and
 - (c) report the results of any measurement undertaken during the year of progress towards the achievement of those outcomes; and
-- (d) describe any identified effects that any activity within the group of activities has had on the social, economic, environmental, or cultural well-being of the community.
+- (d) describe any identified effects that any activity within the group of activities has had on the community.
+
+(2) If regulations made under [section 259(1)(de)](#DLM174083) have made a change to the groups of activities provided for in this Act in the year to which the annual report relates that makes it impossible or impractical to provide—
+
+- (a) the report referred to in subclause (1)(c), the local authority does not need to provide the report but must note why it is impossible or impractical to do so:
+- (b) the description referred to in subclause (1)(d), the local authority does not need to provide the description but must note why it is impossible or impractical to do so.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 10 clause 23(d): replaced, on 14 May 2019, by [section 9(2)](../2019/17-local-government-community-well-being-amendment-act-2019.md#LMS30990) of the Local Government (Community Well-being) Amendment Act 2019 (2019 No 17).
+- Schedule 10 clause 23(1)(d): replaced, on 19 September 2026, by [section 45(7)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454381) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+- Schedule 10 clause 23(2): inserted, on 19 September 2026, by [section 45(8)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454381) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
 
 </details>
 
@@ -18359,6 +19119,8 @@ An annual report must, in relation to each group of activities of the local auth
 #### 24 Capital expenditure for groups of activities
 
 (1) An annual report must, in relation to each group of activities, include an audited statement comparing the capital expenditure budgeted by the local authority (as set out in the long-term plan or annual plan for the financial year) with the amount spent.
+
+(1A) If regulations made under [section 259(1)(de)](#DLM174083) have made a change to the groups of activities provided for in this Act in the year to which the annual report relates that makes it impossible or impractical to provide the statement referred to in subclause (1), the local authority does not need to provide the statement but must note why it is impossible or impractical to do so.
 
 (2) The statement described in subclause (1) must show separately the amount of funds that the local authority intended to spend and the amount spent to—
 
@@ -18370,6 +19132,7 @@ An annual report must, in relation to each group of activities of the local auth
 
 <details><summary>Amendment history</summary>
 
+- Schedule 10 clause 24(1A): inserted, on 19 September 2026, by [section 45(9)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454381) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
 - Schedule 10 clause 24(3): amended, on 8 August 2014, by [section 72](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707309) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 
 </details>
@@ -18378,11 +19141,19 @@ An annual report must, in relation to each group of activities of the local auth
 
 #### 25 Statement of service provision
 
-An annual report must include an audited statement that—
+(1) An annual report must include an audited statement that—
 
 - (a) compares the level of service achieved in relation to a group of activities with the performance target or targets for the group of activities; and
 - (b) specifies whether any intended changes to the level of service have been achieved; and
 - (c) gives the reasons for any significant variation between the level of service achieved and the intended level of service.
+
+(2) If regulations made under [section 259(1)(de)](#DLM174083) have made a change to the groups of activities provided for in this Act in the year to which the annual report relates that makes it impossible or impractical to include the statement referred to in subclause (1), the local authority does not need to provide the statement but must note why it is impossible or impractical to do so.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 10 clause 25(2): inserted, on 19 September 2026, by [section 45(10)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454381) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+
+</details>
 
 <a id="DLM3419237"></a>
 
@@ -18396,6 +19167,14 @@ An annual report must include an audited statement that—
   - (i) the amount of funds produced from each source of funding; and
   - (ii) how the funds were applied; and
 - (b) compare the information in paragraph (a) with information included in the long-term plan in accordance with [clause 5(2)](#DLM3419214).
+
+(3) If regulations made under [section 259(1)(de)](#DLM174083) have made a change to the groups of activities provided for in this Act in the year to which the annual report relates that makes it impossible or impractical to provide the comparison referred to in subclause (2)(b), the local authority does not need to provide the comparison but must note why it is impossible or impractical to do so.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 10 clause 26(3): inserted, on 19 September 2026, by [section 45(11)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454381) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+
+</details>
 
 <a id="LMS902553"></a>
 
@@ -18563,6 +19342,21 @@ An annual report must state, as at the end of the financial year,—
 <details><summary>Amendment history</summary>
 
 - Schedule 10 clause 32A: inserted, on 5 December 2012, by [section 39(4)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499299) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+
+</details>
+
+<a id="LMS1679073"></a>
+
+#### 32B Expenditure on consultants and contractors
+
+An annual report must include a report on all operating and capital expenditure by the local authority on consultants and contractors—
+
+- (a) in the financial year to which the report relates; and
+- (b) in the immediately preceding financial year.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 10 clause 32B: inserted, on 19 September 2026, by [section 45(12)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454381) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
 
 </details>
 
@@ -23931,6 +24725,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Local Government (System Improvements) Amendment Act 2026](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454325) (2026 No 64)
 
 Emergency Management Act 2026 (2026 No 53): Part 6 [subpart 2](../2026/53-emergency-management-act-2026.md#LMS1591665) and [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668)
 
