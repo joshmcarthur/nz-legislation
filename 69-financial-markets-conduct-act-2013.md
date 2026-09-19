@@ -9,9 +9,9 @@ assent: "2013-09-13"
 
 # Financial Markets Conduct Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/69-financial-markets-conduct-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/69/en/2026-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/69-financial-markets-conduct-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/69/en/2026-09-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2026
+**Version as at:** 19 September 2026
 
 **Assent:** 13 September 2013
 
@@ -575,7 +575,7 @@ This Act has the following additional purposes:
 
 **Lloyd’s underwriter** means an underwriting member of Lloyd’s that is treated as being a licensed insurer under [section 204](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478565) of the Insurance (Prudential Supervision) Act 2010
 
-**local authority** has the meaning set out in [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002 (and *see also* [section 8](../2011/77-local-government-borrowing-act-2011.md#DLM3620722) of the Local Government Borrowing Act 2011)
+**local authority** has the meaning set out in [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002 (and *see also* [section 8](../2011/77-local-government-borrowing-act-2011.md#DLM3620722) of the Local Government Borrowing Act 2011 and [section 122A](../2002/84-local-government-act-2002.md#LMS1678367) of the Local Government Act 2002)
 
 **managed investment product** has the meaning set out in [section 8(3)](#DLM4090911)
 
@@ -982,6 +982,7 @@ This Act has the following additional purposes:
 - Section 6(1) **Lloyd’s**: inserted, on 31 March 2025, by [section 5(2)](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS262895) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
 - Section 6(1) **Lloyd’s managing agent**: inserted, on 31 March 2025, by [section 5(2)](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS262895) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
 - Section 6(1) **Lloyd’s underwriter**: inserted, on 31 March 2025, by [section 5(2)](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS262895) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+- Section 6(1) **local authority**: amended, on 19 September 2026, by [section 47](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1585440) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
 - Section 6(1) **local authority**: amended, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
 - Section 6(1) **market service** paragraph (ca): inserted, on 31 March 2025, by [section 5(1)](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS262895) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
 - Section 6(1) **market service** paragraph (da): inserted, on 1 July 2026, by [section 57(6)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994236) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
@@ -20888,6 +20889,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Local Government (System Improvements) Amendment Act 2026 (2026 No 64): [section 47](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1585440)
 
 Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29): [Part 2](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994243)
 
