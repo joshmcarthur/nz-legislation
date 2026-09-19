@@ -9,9 +9,9 @@ assent: "2009-09-22"
 
 # Local Government (Auckland Council) Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/32-local-government-auckland-council-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/32-local-government-auckland-council-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/32-local-government-auckland-council-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/32/en/2026-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/32-local-government-auckland-council-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/32-local-government-auckland-council-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/32-local-government-auckland-council-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/32/en/2026-09-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 September 2026
+**Version as at:** 19 September 2026
 
 **Assent:** 22 September 2009
 
@@ -799,7 +799,7 @@ No person may be a member of more than 1 local board at the same time.
 (5) For the purposes of subsection (2)(a), a local board agreement must, in respect of the local activities to be provided in the local board area in the year to which the agreement relates, include—
 
 - (a) a statement of the intended levels of service provision that specifies—
-  - (i) any performance measures specified in a rule made under [section 261B](../2002/84-local-government-act-2002.md#DLM3415420) of the Local Government Act 2002 for each activity described in [clause 2(2)](../2002/84-local-government-act-2002.md#DLM3419211) of Schedule 10 of that Act; and
+  - (i) any performance measures specified in a rule made under [section 261B](../2002/84-local-government-act-2002.md#DLM3415420) of the Local Government Act 2002; and
   - (ii) the performance measures that the Auckland Council considers will enable the public to assess the level of service for major aspects of an activity for which performance measures have not been specified under subparagraph (i); and
   - (iii) the performance target or targets set by the Auckland Council for each performance measure; and
   - (iv) any intended changes to the level of service that was provided in the year before the year to which the agreement relates and the reasons for the change; and
@@ -811,6 +811,7 @@ No person may be a member of more than 1 local board at the same time.
 - Section 21: substituted, on 1 November 2010, by [section 22](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016063) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
 - Section 21(2)(b): amended, on 8 August 2014, by [section 77](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707314) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 21(5): substituted, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 21(5)(a)(i): amended, on 19 September 2026, by [section 49](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1534982) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
 - Section 21(5)(a)(ii): amended, on 8 August 2014, by [section 77](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707314) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 
 </details>
@@ -937,13 +938,14 @@ No person may be a member of more than 1 local board at the same time.
 
 (1) [Part 1A](../2002/84-local-government-act-2002.md#DLM6242081) of Schedule 7 of the Local Government Act 2002 applies to a local board and its members.
 
-(2) [Part 1](../2002/84-local-government-act-2002.md#DLM6235507) of Schedule 7 (excluding [clauses 15](../2002/84-local-government-act-2002.md#DLM175668) and [32AA to 36A](../2002/84-local-government-act-2002.md#DLM176004)) of the Local Government Act 2002 applies to a local board and its members, with any necessary modifications, as if the local board were a local authority and its members were members of the local authority.
+(2) [Part 1](../2002/84-local-government-act-2002.md#DLM6235507) of Schedule 7 (excluding clauses [32AA to 36A](../2002/84-local-government-act-2002.md#DLM176004)) of the Local Government Act 2002 applies to a local board and its members, with any necessary modifications, as if the local board were a local authority and its members were members of the local authority.
 
 <details><summary>Amendment history</summary>
 
 - Section 29 heading: amended, on 1 November 2010, by [section 27(1)](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016068) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
 - Section 29(1): replaced, on 8 August 2014, by [section 77](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707314) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 29(2): replaced, on 8 August 2014, by [section 77](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707314) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 29(2): amended, on 19 September 2026, by [section 50](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1534983) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
 
 </details>
 
@@ -5600,6 +5602,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Local Government (System Improvements) Amendment Act 2026 (2026 No 64): [sections 49](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1534982), [50](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1534983)
 
 Emergency Management Act 2026 (2026 No 53): [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668)
 
