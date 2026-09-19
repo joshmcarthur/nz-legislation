@@ -9,9 +9,9 @@ assent: "2024-09-02"
 
 # Local Government (Water Services Preliminary Arrangements) Act 2024
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/31-local-government-water-services-preliminary-arrangements-act-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2024/31-local-government-water-services-preliminary-arrangements-act-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2024/31-local-government-water-services-preliminary-arrangements-act-2024.md) · [Official version](https://www.legislation.govt.nz/act/public/2024/31/en/2026-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/31-local-government-water-services-preliminary-arrangements-act-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2024/31-local-government-water-services-preliminary-arrangements-act-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2024/31-local-government-water-services-preliminary-arrangements-act-2024.md) · [Official version](https://www.legislation.govt.nz/act/public/2024/31/en/2026-09-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2026
+**Version as at:** 19 September 2026
 
 **Assent:** 2 September 2024
 
@@ -464,7 +464,7 @@ Territorial authorities A, B, and C join together to form a joint arrangement. T
 - (a) continue in force after the relevant date; but
 - (b) cannot be amended, revoked, or replaced by further rules made under this section after the relevant date.
 
-(7) Rules made under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104) for publication requirements).
+(7) Rules made under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 **Example**
 
@@ -1229,11 +1229,12 @@ The purposes of this Part are—
     - (B) a joint water service provider arrangement under [section 26](../2025/42-local-government-water-services-act-2025.md#LMS1004310) of the Local Government (Water Services) Act 2025 (or are deciding whether or not to do so); and
   - (ii) must use when consulting or making decisions in relation to an anticipated or proposed model or arrangement for delivering water services; and
   - (iii) must use if they decide to consult on a part of a water services delivery plan other than a model or arrangement described in subparagraph (ii); and
-- (b) to give territorial authorities greater flexibility in relation to WSCCOs, water services delivery plans, and joint local government arrangements by setting out additional powers to, or exemptions from, specific provisions in the LGA2002 (*see* [sections 65 to 68](#LMS964530)).
+- (b) to give territorial authorities greater flexibility in relation to WSCCOs, water services delivery plans, and joint local government arrangements by setting out additional powers to, or exemptions from, specific provisions in the LGA2002 (*see* [sections 65 to 67](#LMS964530)).
 
 <details><summary>Amendment history</summary>
 
 - Section 58(a)(i)(B): amended, on 27 August 2025, by [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 58(b): amended, on 19 September 2026, by [section 57](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454384) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
 
 </details>
 
@@ -1465,34 +1466,31 @@ When deciding whether or not to establish, join, or amend a joint WSCCO, a joint
 
 #### 68 Exemption from cost-effectiveness review
 
-(1) This section applies if a territorial authority—
-
-- (a) is deciding whether or not to establish, join, or amend a WSCCO; or
-- (b) is deciding whether or not to establish, join, or amend a joint water service provider arrangement under [section 26](../2025/42-local-government-water-services-act-2025.md#LMS1004310) of the Local Government (Water Services) Act 2025; or
-- (c) is deciding whether or not to change its water services delivery arrangements as part of an anticipated or proposed model or arrangement for delivering water services in its water services delivery plan (*see* [section 13(1)(k)](#LMS964457)); or
-- (d) has established, joined, or amended a WSCCO; or
-- (e) has established, joined, or amended a joint local government arrangement; or
-- (f) has changed its water services delivery arrangements as part of an anticipated or proposed model or arrangement for delivering water services in its water services delivery plan.
-
-(2) The authority is not required to undertake a review under [section 17A](../2002/84-local-government-act-2002.md#DLM6236168) of the LGA2002 in relation to the WSCCO, the anticipated or proposed model or arrangement for delivering water services, or the joint local government arrangement.
-
 <details><summary>Amendment history</summary>
 
-- Section 68(1)(b): amended, on 27 August 2025, by [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 68: repealed, on 19 September 2026, by [section 58](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454385) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS964534"></a>
 
 #### 69 Repeal of section 68
 
-[Section 68](#LMS964533) and this section are repealed on the date that is 5 years after this section comes into force.
-
 2029-09-03
 
 [Local Government (Water Services Preliminary Arrangements) Act 2024](#LMS964362)
 
-Sections 68 and 69 repealed
+Sections 68 and 69 repealed.
+
+<details><summary>Amendment history</summary>
+
+- Section 69: repealed, on 19 September 2026, by [section 59](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454386) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS964622"></a>
 
@@ -1611,7 +1609,7 @@ The role of the Crown monitor is to—
 
 (1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make the Watercare charter or a part of the charter.
 
-(2) An Order in Council made under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104) for publication requirements).
+(2) An Order in Council made under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 **Example**
 
@@ -2559,5 +2557,7 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Local Government (System Improvements) Amendment Act 2026 (2026 No 64): [sections 57–59](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454384)
 
 Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43): [Part 6](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463465), [sections 111(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463582), [172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775)
