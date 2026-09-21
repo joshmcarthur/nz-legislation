@@ -10,7 +10,9 @@ gazetted: "2023-09-19"
 
 # Severe Weather Emergency Recovery (Resource Management—Streamlined Planning Process) Order 2023
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/251-severe-weather-emergency-recovery-resource-managementstreamlined-planning.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2023/251-severe-weather-emergency-recovery-resource-managementstreamlined-planning.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2023/251-severe-weather-emergency-recovery-resource-managementstreamlined-planning.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/251/en/2023-09-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/251-severe-weather-emergency-recovery-resource-managementstreamlined-planning.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2023/251-severe-weather-emergency-recovery-resource-managementstreamlined-planning.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2023/251-severe-weather-emergency-recovery-resource-managementstreamlined-planning.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/251/en/2026-09-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 21 September 2026
 
 Cindy Kiro, Governor-General
 
@@ -19,6 +21,18 @@ Cindy Kiro, Governor-General
 At Wellington this 18th day of September 2023
 
 Present:<br>Her Excellency the Governor-General in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This order is administered by the Ministry for Cities, Environment, Regions, and Transport.
+
+<details><summary>Amendment history</summary>
+
+- Severe Weather Emergency Recovery (Resource Management—Streamlined Planning Process) Order 2023: revoked, on the close of 20 September 2026, by [clause 3](#LMS905070).
+
+</details>
 
 This order is made under [section 7](../../../act/public/2023/17-severe-weather-emergency-recovery-legislation-act-2023.md#LMS825642) of the [Severe Weather Emergency Recovery Legislation Act 2023](../../../act/public/2023/17-severe-weather-emergency-recovery-legislation-act-2023.md#LMS825598)—
 
@@ -374,7 +388,7 @@ This order modifies the streamlined planning process provided for in [subpart 5]
 - a local authority does not need to apply to the responsible Minister for a direction to use the process. Instead, the local authority must satisfy itself of certain criteria before giving to the responsible Minister a notice of intention to use the process (*see [clause 10](#LMS905107)*):
 - the Minister’s direction would normally set out minimum process requirements. Instead, the minimum process requirements are set out in the order (*see* *[clause 16](#LMS905116)*). In addition to consultation with iwi authorities, the order requires the local authority to consult with affected post-settlement governance entities and groups that represent affected hapū:
 - instead of the local authority holding a hearing into submissions on its proposed planning instrument, the local authority must appoint an independent panel to hold the hearing, prepare a report on submissions, and make modifications to the proposed planning instrument in light of submissions (*see* *[clause 16](#LMS905116)*). [Clause 91](../../../act/public/1991/69-resource-management-act-1991.md#DLM7239726) of Schedule 1 of the RMA, which limits the right to appeal against decisions or actions of persons under Part 5 of Schedule 1, applies to the independent panel in addition to the local authority and responsible Minister:
-- an evaluation report or further evaluation under section 32 or 32AA of the RMA is not required to assess the efficiency and effectiveness of the provisions in the proposal in achieving the purpose of the proposal (*see [clauses 6](#LMS905094) and [7](#LMS905096)*). Instead, the evaluation report must set out how the relevant criteria for using the SWER streamlined planning process are satisfied:
+- an evaluation report or further evaluation under [section 32](../../../act/public/1991/69-resource-management-act-1991.md#DLM232582) or [32AA](../../../act/public/1991/69-resource-management-act-1991.md#DLM5602511) of the RMA is not required to assess the efficiency and effectiveness of the provisions in the proposal in achieving the purpose of the proposal (*see [clauses 6](#LMS905094) and [7](#LMS905096)*). Instead, the evaluation report must set out how the relevant criteria for using the SWER streamlined planning process are satisfied:
 - this order permits a change or variation involving freshwater to be prepared using the SWER streamlined planning process (*see [clause 8](#LMS905098)*).
 
 **Statement of reasons**
@@ -442,4 +456,22 @@ Issued under the authority of the [Legislation Act 2019](../../../act/public/201
 
 Date of notification in *Gazette*: 19 September 2023.
 
-This order is administered by the Ministry for the Environment.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Severe Weather Emergency Recovery (Resource Management—Streamlined Planning Process) Order 2023 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Severe Weather Emergency Recovery (Resource Management—Streamlined Planning Process) Order 2023 (SL 2023/251): [clause 3](#LMS905070)
