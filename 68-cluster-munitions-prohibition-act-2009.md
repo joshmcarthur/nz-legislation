@@ -9,9 +9,9 @@ assent: "2009-12-17"
 
 # Cluster Munitions Prohibition Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/68-cluster-munitions-prohibition-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/68-cluster-munitions-prohibition-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/68-cluster-munitions-prohibition-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/68/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/68-cluster-munitions-prohibition-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/68-cluster-munitions-prohibition-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/68-cluster-munitions-prohibition-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/68/en/2026-09-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 23 September 2026
 
 **Assent:** 17 December 2009
 
@@ -230,12 +230,13 @@ This Act binds the Crown.
 (6) This section does not limit any of the following:
 
 - (a) the [Anti-Personnel Mines Prohibition Act 1998](../1998/111-anti-personnel-mines-prohibition-act-1998.md#DLM17800):
-- (b) the provisions of the [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) relating to restricted weapons:
+- (b) *\[Repealed\]*
 - (c) the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221).
 
 <details><summary>Amendment history</summary>
 
 - Section 10(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 10(6)(b): repealed, on 23 September 2026, by [section 394](../2026/47-arms-act-2026.md#LMS1534153) of the Arms Act 2026 (2026 No 47).
 
 </details>
 
@@ -799,6 +800,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Arms Act 2026 (2026 No 47): [section 394](../2026/47-arms-act-2026.md#LMS1534153)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
