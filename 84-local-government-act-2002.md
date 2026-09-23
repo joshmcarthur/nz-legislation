@@ -9,9 +9,9 @@ assent: "2002-12-24"
 
 # Local Government Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2026-09-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2026-09-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 September 2026
+**Version as at:** 23 September 2026
 
 **Assent:** 24 December 2002
 
@@ -8478,9 +8478,10 @@ In [sections 215 to 221](#DLM173891) and [Schedule 14](#DLM176093), unless the c
 **unauthorised weapon**—
 
 - (a) means an article made or altered for use, or capable of being used, for causing bodily injury; and
-- (b) includes, in respect of an offence against the [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) or an imprisonable offence committed or about to be committed,—
-  - (i) a firearm, airgun, pistol, prohibited firearm, prohibited magazine, restricted weapon, or explosive, as those terms are defined in the [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md):
-  - (ii) any ammunition.
+- (b) includes, in respect of an offence against the [Arms Act 2026](../2026/47-arms-act-2026.md#LMS1533352) or an imprisonable offence committed or about to be committed,—
+  - (i) a firearm, airgun, pistol, restricted firearm, restricted magazine, restricted weapon, or explosive, as those terms are defined in the [Arms Act 2026](../2026/47-arms-act-2026.md#LMS1533352):
+  - (ii) any ammunition:
+  - (iii) any restricted ammunition.
 
 1974 No 66 [s 692ZC](../1974/66-local-government-act-1974.md#DLM424080)
 
@@ -8492,8 +8493,7 @@ In [sections 215 to 221](#DLM173891) and [Schedule 14](#DLM176093), unless the c
 - Section 212 **plan**: repealed, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 212 **proposed plan**: inserted, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 212 **proposed plan**: repealed, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 212 **unauthorised weapon** paragraph (b): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 212 **unauthorised weapon** paragraph (b)(i): replaced, on 12 April 2019, by [section 73](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Section 212 **unauthorised weapon** paragraph (b): replaced, on 23 September 2026, by [section 394](../2026/47-arms-act-2026.md#LMS1534153) of the Arms Act 2026 (2026 No 47).
 
 </details>
 
@@ -24730,6 +24730,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 Emergency Management Act 2026 (2026 No 53): Part 6 [subpart 2](../2026/53-emergency-management-act-2026.md#LMS1591665) and [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668)
 
+Arms Act 2026 (2026 No 47): [section 394](../2026/47-arms-act-2026.md#LMS1534153)
+
 Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15): [section 23](../2026/15-local-government-auckland-council-transport-governance-amendment-act-2026.md#LMS1444726)
 
 Statutes Amendment Act 2025 (2025 No 74): [Part 24](../2025/74-statutes-amendment-act-2025.md#LMS990740)
@@ -24791,8 +24793,6 @@ Local Government Act 2002 Amendment Act 2019 (2019 No 54): [Part 1](../2019/54-l
 [Local Government (Manawatū–Whanganui Regional Council) Order 2019](../../../secondary-legislation/pco-drafted/2019/221-local-government-manawatuwhanganui-regional-council-order-2019.md#LMS254088) (LI 2019/221)
 
 [Local Government (Community Well-being) Amendment Act 2019](../2019/17-local-government-community-well-being-amendment-act-2019.md#LMS30965) (2019 No 17)
-
-Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12): [section 73](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md)
 
 Local Government Regulatory Systems Amendment Act 2019 (2019 No 6): [Part 4](../2019/6-local-government-regulatory-systems-amendment-act-2019.md#LMS49077)
 
