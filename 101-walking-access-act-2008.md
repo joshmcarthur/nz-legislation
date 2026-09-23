@@ -9,9 +9,9 @@ assent: "2008-09-29"
 
 # Outdoor Access Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/101-walking-access-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/101-walking-access-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/101-walking-access-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/101/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/101-walking-access-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/101-walking-access-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/101-walking-access-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/101/en/2026-09-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 July 2026
+**Version as at:** 23 September 2026
 
 **Former title:** Walking Access Act 2008
 
@@ -102,7 +102,7 @@ In this Act, unless the context otherwise requires,—
 
 **firearm**—
 
-- (a) has the same meaning as in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Arms Act 1983; but
+- (a) has the same meaning as in [section 5](../2026/47-arms-act-2026.md#LMS1533525) of the Arms Act 2026; but
 - (b) includes anything from which a shot, bullet, missile, or other projectile can be discharged other than by force of explosive
 
 **foreshore** means the marine area that is bounded,—
@@ -199,6 +199,7 @@ In this Act, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 4 **department**: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 4 **firearm** paragraph (a): replaced, on 23 September 2026, by [section 394](../2026/47-arms-act-2026.md#LMS1534153) of the Arms Act 2026 (2026 No 47).
 - Section 4 **New Zealand Walking Access Commission** or **Commission**: repealed, on 10 July 2026, by [section 339(2)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS968053) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 4 **Outdoor Access Commission** or **Commission**: inserted, on 10 July 2026, by [section 339(1)](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS968053) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Section 4 **register**: replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
@@ -1378,7 +1379,7 @@ A court may sentence a person who commits an offence against [section 54](#DLM12
 
 (1) An entity that, immediately before the commencement of this Act, is a controlling authority appointed under [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/32-new-zealand-walkways-act-1990.md) of the New Zealand Walkways Act 1990 is to be treated as a controlling authority appointed under [section 35](#DLM1244147) of this Act.
 
-(2) If an administering authority or the Minister of Conservation is, immediately before the commencement of this Act, still deemed to be a controlling authority under [section 11(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/32-new-zealand-walkways-act-1990.md) or (4) of the New Zealand Walkways Act 1990, the administering authority or the Minister is to be treated as having become a controlling authority under [section 36](#DLM1244148) of this Act.
+(2) If an administering authority or the Minister of Conservation is, immediately before the commencement of this Act, still deemed to be a controlling authority under [section 11(3) or (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/32-new-zealand-walkways-act-1990.md) of the New Zealand Walkways Act 1990, the administering authority or the Minister is to be treated as having become a controlling authority under [section 36](#DLM1244148) of this Act.
 
 <a id="DLM1244208"></a>
 
@@ -1677,6 +1678,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Arms Act 2026 (2026 No 47): [section 394](../2026/47-arms-act-2026.md#LMS1534153)
 
 Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41): [Part 20](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850501)
 
