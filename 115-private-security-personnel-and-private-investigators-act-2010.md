@@ -9,9 +9,9 @@ assent: "2010-09-20"
 
 # Private Security Personnel and Private Investigators Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/115/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/115/en/2026-09-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 July 2026
+**Version as at:** 23 September 2026
 
 **Assent:** 20 September 2010
 
@@ -1409,7 +1409,7 @@ The grounds of disqualification for an individual applicant for a licence, or an
 - (d) has ever been convicted of a specified offence as defined in [section 4](../2004/36-criminal-records-clean-slate-act-2004.md#DLM280848) of the Criminal Records (Clean Slate) Act 2004; or
 - (e) has ever been disqualified from driving under [section 65](../1998/110-land-transport-act-1998.md#DLM434820) of the Land Transport Act 1998 or an earlier equivalent provision; or
 - (f) has, within the preceding 7 years, been convicted of any—
-  - (i) offence under the [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md); or
+  - (i) offence under the [Arms Act 2026](../2026/47-arms-act-2026.md#LMS1533352); or
   - (ii) offence under any of [sections 216H to 216J](../1961/43-crimes-act-1961.md#DLM329855) or [216Q](../1961/43-crimes-act-1961.md#LMS1616236) of the Crimes Act 1961; or
   - (iii) offence under [section 10](../1986/121-fair-trading-act-1986.md#DLM96904), [11](../1986/121-fair-trading-act-1986.md#DLM96905), [12A](../1986/121-fair-trading-act-1986.md#DLM6156605), [13](../1986/121-fair-trading-act-1986.md#DLM96908), [16](../1986/121-fair-trading-act-1986.md#DLM96923), [19](../1986/121-fair-trading-act-1986.md#DLM96945), [21](../1986/121-fair-trading-act-1986.md#DLM96947), [24](../1986/121-fair-trading-act-1986.md#DLM96950), [47F](../1986/121-fair-trading-act-1986.md#DLM97335), or [47J](../1986/121-fair-trading-act-1986.md#DLM97343) of the Fair Trading Act 1986; or
   - (iiia) offence under [section 103(1)](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213185) of the Credit Contracts and Consumer Finance Act 2003 that involves a breach of any provision of [Part 3A](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM6501334) of that Act; or
@@ -1426,6 +1426,7 @@ The grounds of disqualification for an individual applicant for a licence, or an
 
 <details><summary>Amendment history</summary>
 
+- Section 62(f)(i): amended, on 23 September 2026, by [section 394](../2026/47-arms-act-2026.md#LMS1534153) of the Arms Act 2026 (2026 No 47).
 - Section 62(f)(ii): amended, on 26 May 2026, by [section 23(1)](../2025/72-crimes-legislation-stalking-and-harassment-amendment-act-2025.md#LMS1015386) of the Crimes Legislation (Stalking and Harassment) Amendment Act 2025 (2025 No 72).
 - Section 62(f)(iii): amended, on 17 June 2014, by [section 41(2)](../2013/143-fair-trading-amendment-act-2013.md#DLM3673107) of the Fair Trading Amendment Act 2013 (2013 No 143).
 - Section 62(f)(iiia): inserted, on 6 March 2015, by [section 82](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM5146630) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
@@ -3447,6 +3448,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Arms Act 2026 (2026 No 47): [section 394](../2026/47-arms-act-2026.md#LMS1534153)
 
 Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42): [Part 4](../2026/42-regulatory-systems-tribunals-amendment-act-2026.md#LMS1017445)
 
