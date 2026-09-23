@@ -9,9 +9,9 @@ assent: "1961-11-01"
 
 # Crimes Act 1961
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2026-08-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2026-09-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 August 2026
+**Version as at:** 23 September 2026
 
 **Assent:** 1 November 1961
 
@@ -110,7 +110,7 @@ An Act to consolidate and amend the Crimes Act 1908 and certain other enactments
 
 **day**, or **daytime**, means the interval between 6 o'clock in the morning of any day and 9 o'clock at night of the same day
 
-**firearm** has the same meaning as in the [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md)
+**firearm** means a firearm, as that term is defined in [section 5](../2026/47-arms-act-2026.md#LMS1533525) of the Arms Act 2026
 
 **first responder** means any of the following:
 
@@ -246,7 +246,7 @@ An Act to consolidate and amend the Crimes Act 1908 and certain other enactments
 - Section 2(1) **crime involving dishonesty**: replaced, on 7 November 2015, by [section 4](../2015/95-crimes-amendment-act-2015.md#DLM6602004) of the Crimes Amendment Act 2015 (2015 No 95).
 - Section 2(1) **crime involving dishonesty** paragraph (b): amended, on 14 March 2025, by [section 4](../2025/8-crimes-theft-by-employer-amendment-act-2025.md#LMS969146) of the Crimes (Theft by Employer) Amendment Act 2025 (2025 No 8).
 - Section 2(1) **depositions**: repealed, on 1 July 2013, by [section 6](../2011/85-crimes-amendment-act-no-4-2011.md#DLM4057909) of the Crimes Amendment Act (No 4) 2011 (2011 No 85).
-- Section 2(1) **firearm**: inserted, on 28 October 1986, by section 2 of the Crimes Amendment Act (No 2) 1986 (1986 No 71).
+- Section 2(1) **firearm**: replaced, on 23 September 2026, by [section 394](../2026/47-arms-act-2026.md#LMS1534153) of the Arms Act 2026 (2026 No 47).
 - Section 2(1) **first responder**: inserted, on 8 August 2026, by [section 23](../2026/50-crimes-amendment-act-2026.md#LMS1455563) of the Crimes Amendment Act 2026 (2026 No 50).
 - Section 2(1) **for a material benefit**: inserted, on 20 May 2005, by [section 3(1)](../2005/41-crimes-amendment-act-2005.md#DLM346161) of the Crimes Amendment Act 2005 (2005 No 41).
 - Section 2(1) **front-line corrections worker**: inserted, on 8 August 2026, by [section 23](../2026/50-crimes-amendment-act-2026.md#LMS1455563) of the Crimes Amendment Act 2026 (2026 No 50).
@@ -11447,6 +11447,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 Crimes Amendment Act 2026 (2026 No 50): [Part 1](../2026/50-crimes-amendment-act-2026.md#LMS1455569)
+
+Arms Act 2026 (2026 No 47): [section 394](../2026/47-arms-act-2026.md#LMS1534153)
 
 Crimes Legislation (Stalking and Harassment) Amendment Act 2025 (2025 No 72): [Part 1](../2025/72-crimes-legislation-stalking-and-harassment-amendment-act-2025.md#LMS1015362)
 
