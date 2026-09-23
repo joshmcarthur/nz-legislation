@@ -10,9 +10,9 @@ gazetted: "2002-09-19"
 
 # Family Court Rules 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/261/en/2026-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/261/en/2026-09-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 September 2026
+**Version as at:** 23 September 2026
 
 **Former title:** Family Courts Rules 2002
 
@@ -8550,7 +8550,9 @@ SR 1996/148 [r 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 - (a) an information sheet on an approved form (but if multiple application forms are being filed by the applicant, only 1 information sheet is required); and
 - (b) an affidavit in support, on an approved form, deposing to the matters on which the application is based; and
-- (c) if the application is for a protection order, a notice, on an approved form, setting out information for the Police about firearms licences and weapons.
+- (c) if the application is for a protection order, a notice on an approved form setting out information for the Police about—
+  - (i) licences issued under the [Arms Act 2026](../../../act/public/2026/47-arms-act-2026.md#LMS1533352); and
+  - (ii) weapons.
 
 (2) If a protection order or property order is to be used in support of an application, then, unless a Registrar directs otherwise, the documents to be filed to make the application (*see* [rule 20(1)(f)](#DLM144174)) include either a copy of the order, or a copy of a copy of the order.
 
@@ -8559,6 +8561,7 @@ SR 1996/148 [rr 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 <details><summary>Amendment history</summary>
 
 - Rule 309: replaced, on 1 July 2019, by [rule 37](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194052) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 309(1)(c): replaced, on 23 September 2026, by [section 394](../../../act/public/2026/47-arms-act-2026.md#LMS1534153) of the Arms Act 2026 (2026 No 47).
 
 </details>
 
@@ -8960,7 +8963,7 @@ SR 1996/148 [r 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 (2) On the making of the order, a Registrar must immediately send to the District Commander at the appropriate Police district headquarters—
 
 - (a) a copy of the order; and
-- (b) in the case of a protection order made available to the District Commander under [section 174(1)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113249) of the Act, a copy of the notice, on an approved form, setting out information for the Police about firearms licences and weapons filed with the application.
+- (b) in the case of a protection order made available to the District Commander under [section 174(1)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113249) of the Act, a copy of the notice filed under [rule 309(1)(c)](#DLM148222).
 
 (3) A copy of the order may be made available by ordinary post or in one of the ways specified in [section 174(3)(a), (b), or (d)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113249) of the Act.
 
@@ -8975,6 +8978,7 @@ SR 1996/148 [rr 61](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 <details><summary>Amendment history</summary>
 
 - Rule 325: replaced, on 1 July 2019, by [rule 37](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194052) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 325(2)(b): replaced, on 23 September 2026, by [section 394](../../../act/public/2026/47-arms-act-2026.md#LMS1534153) of the Arms Act 2026 (2026 No 47).
 
 </details>
 
@@ -17578,12 +17582,13 @@ This order protects the following person(s) (the **protected person(s)**):
 
 - The respondent and any associated respondent—
   - (a) must not possess, or have under their control, any weapon; and
-  - (b) must not hold a firearms licence; and
+  - (b) must not hold a firearms licence or visitor licence; and
   - (c) must, as soon as practicable after being served with a copy of this order, but in any case no later than 24 hours after such service; and on demand made, at any time, by any constable, surrender to a constable—
     - (i) any weapon in their possession or under their control, whether or not any such weapon is lawfully in their possession or under their control; and
-    - (ii) any firearms licence held by them.
-- On the making of this temporary protection order, any firearms licence held by the respondent, and any associated respondent, is deemed to be suspended.
-- **Note**: The [Family Violence Act 2018](../../../act/public/2018/46-family-violence-act-2018.md#DLM7159300) defines a weapon as any firearm, airgun, pistol, prohibited magazine, prohibited part, restricted weapon, ammunition, or explosive, as those terms are defined in the [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md).
+    - (ii) any firearms licence or visitor licence held by them.
+- On the making of this temporary protection order, any firearms licence or visitor licence held by the respondent, and any associated respondent, is deemed to be suspended.
+- **Note**: The [Family Violence Act 2018](../../../act/public/2018/46-family-violence-act-2018.md#DLM7159300) defines a weapon as any arms item, exempt airgun, exempt standard firearm, exempt pistol, ammunition, restricted ammunition, or explosive, as those terms are defined in [section 5](../../../act/public/2026/47-arms-act-2026.md#LMS1533525) of the Arms Act 2026.
+- (*See* [sections 8](../../../act/public/2018/46-family-violence-act-2018.md#LMS112963) and [37](../../../act/public/2018/46-family-violence-act-2018.md#LMS113071) of the Family Violence Act 2018.)
 
 ###### E Special conditions
 
@@ -17729,6 +17734,7 @@ Ministry of Justice call centre: 0800 268 787
 <details><summary>Amendment history</summary>
 
 - Schedule 5 form FV 4: inserted, on 1 July 2019, by [rule 46](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194090) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Schedule 5 form FV 4: amended, on 23 September 2026, by [section 394](../../../act/public/2026/47-arms-act-2026.md#LMS1534153) of the Arms Act 2026 (2026 No 47).
 
 </details>
 
@@ -17944,12 +17950,12 @@ This order protects the following person(s) (the **protected person(s)**):
 
 - The respondent and any associated respondent—
   - (a) must not possess, or have under their control, any weapon; and
-  - (b) must not hold a firearms licence; and
+  - (b) must not hold a firearms licence or visitor licence; and
   - (c) must, as soon as practicable after being served with a copy of this order, but in any case no later than 24 hours after such service; and on demand made, at any time, by any constable, surrender to a constable—
     - (i) any weapon in their possession or under their control, whether or not any such weapon is lawfully in their possession or under their control; and
-    - (ii) any firearms licence held by them.
-- On the making of this protection order, any firearms licence held by the respondent, and any associated respondent, is deemed to be revoked.
-- **Note**: The [Family Violence Act 2018](../../../act/public/2018/46-family-violence-act-2018.md#DLM7159300) defines a weapon as any firearm, airgun, pistol, prohibited magazine, prohibited part, restricted weapon, ammunition, or explosive, as those terms are defined in the [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md).
+    - (ii) any firearms licence or visitor licence held by them.
+- On the making of this protection order, any firearms licence or visitor licence held by the respondent, and any associated respondent, is deemed to be revoked.
+- **Note**: The [Family Violence Act 2018](../../../act/public/2018/46-family-violence-act-2018.md#DLM7159300) defines a weapon as any arms item, exempt airgun, exempt standard firearm, exempt pistol, ammunition, restricted ammunition, or explosive, as those terms are defined in [section 5](../../../act/public/2026/47-arms-act-2026.md#LMS1533525) of the Arms Act 2026.
 - \[*Note: If the court has modified the terms of the standard condition relating to weapons, or directed that the standard condition relating to weapons is not a condition of the order (whether absolutely or only in so far as the order relates to the respondent or associated respondent), set out the terms of the court’s decision.*\]
 
 ###### E Special conditions
@@ -18072,6 +18078,7 @@ Ministry of Justice call centre: 0800 268 787
 <details><summary>Amendment history</summary>
 
 - Schedule 5 form FV 6: inserted, on 1 July 2019, by [rule 46](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194090) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Schedule 5 form FV 6: amended, on 23 September 2026, by [section 394](../../../act/public/2026/47-arms-act-2026.md#LMS1534153) of the Arms Act 2026 (2026 No 47).
 
 </details>
 
@@ -25546,6 +25553,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 Emergency Management Act 2026 (2026 No 53): [section 235](../../../act/public/2026/53-emergency-management-act-2026.md#LMS1591668)
+
+Arms Act 2026 (2026 No 47): [section 394](../../../act/public/2026/47-arms-act-2026.md#LMS1534153)
 
 [Family Court (E-solution) Amendment Rules 2026](../2026/134-family-court-e-solution-amendment-rules-2026.md#LMS1605958) (SL 2026/134)
 
