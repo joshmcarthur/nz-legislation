@@ -10,9 +10,9 @@ gazetted: "2021-08-19"
 
 # Customs Import Prohibition (Offensive Weapons) Order 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/215-customs-import-prohibition-offensive-weapons-order-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/215-customs-import-prohibition-offensive-weapons-order-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/215-customs-import-prohibition-offensive-weapons-order-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/215/en/2022-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/215-customs-import-prohibition-offensive-weapons-order-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/215-customs-import-prohibition-offensive-weapons-order-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/215-customs-import-prohibition-offensive-weapons-order-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/215/en/2026-09-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 December 2022
+**Version as at:** 23 September 2026
 
 Patsy Reddy, Governor-General
 
@@ -67,8 +67,14 @@ The transitional, savings, and related provisions (if any) set out in [Schedule 
 
 (2) However, a person may import those goods if the person—
 
-- (a) has the consent of the Commissioner of Police; and
+- (a) has the consent of the Arms Regulator (as defined in [section 5](../../../act/public/2026/47-arms-act-2026.md#LMS1533525) of the Arms Act 2026); and
 - (b) does so in accordance with the terms of that consent.
+
+<details><summary>Amendment history</summary>
+
+- Clause 4(2)(a): replaced, on 23 September 2026, by [section 394](../../../act/public/2026/47-arms-act-2026.md#LMS1534153) of the Arms Act 2026 (2026 No 47).
+
+</details>
 
 <a id="LMS532048"></a>
 
@@ -124,18 +130,6 @@ Bayonets.
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="LMS532055"></a>
-
-## Explanatory note
-
-**This note is not part of the order, but is intended to indicate its general effect.**
-
-This order is made under the Customs and Excise Act 2018 and prohibits the importation of certain weapons without the consent of the Commissioner of Police. The prohibited weapons are those listed in [Schedule 2](#LMS532054).
-
-This order comes into force on 1 October 2021 and continues the prohibition in clause 3 and the Schedule of the [Customs Import Prohibition Order 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/214-customs-import-prohibition-order-2017.md), which expires at the close of 30 September 2021.
-
-This order is a confirmable instrument under [section 47B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. It will be revoked at the close of 31 December 2022, unless earlier confirmed by an Act of Parliament. That stated time is the applicable deadline under [section 47C(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. If the order is confirmed, it will remain in force until revoked or amended.
-
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 19 August 2021.
@@ -157,5 +151,7 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Arms Act 2026 (2026 No 47): [section 394](../../../act/public/2026/47-arms-act-2026.md#LMS1534153)
 
 Secondary Legislation Confirmation Act 2022 (2022 No 82): [section 10(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/82-secondary-legislation-confirmation-act-2022.md)
