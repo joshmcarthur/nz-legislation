@@ -10,9 +10,9 @@ gazetted: "2015-05-28"
 
 # Children’s (Requirements for Safety Checks of Children’s Workers) Regulations 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/106-vulnerable-children-requirements-for-safety-checks-of-childrens-workers.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/106-vulnerable-children-requirements-for-safety-checks-of-childrens-workers.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/106-vulnerable-children-requirements-for-safety-checks-of-childrens-workers.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/106/en/2024-08-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/106-vulnerable-children-requirements-for-safety-checks-of-childrens-workers.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/106-vulnerable-children-requirements-for-safety-checks-of-childrens-workers.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/106-vulnerable-children-requirements-for-safety-checks-of-childrens-workers.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/106/en/2026-09-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 August 2024
+**Version as at:** 23 September 2026
 
 **Former title:** Vulnerable Children (Requirements for Safety Checks of Children’s Workers) Regulations 2015
 
@@ -289,9 +289,15 @@ This Part sets out the requirements for the safety check undertaken by a specifi
 | New Zealand refugee travel document | Department of Internal Affairs |
 | New Zealand certificate of identity (issued under the Passports Act 1992 to non-New Zealand citizens who cannot obtain a passport from their country of origin) | Department of Internal Affairs |
 | New Zealand certificate of identity (issued under the Immigration Act 1987 to people who have refugee status) | Ministry of Business, Innovation, and Employment (Immigration New Zealand) |
-| New Zealand firearms licence | New Zealand Police |
+| New Zealand firearms licence | Arms Regulator |
 | New Zealand full birth certificate that is issued on or after 1 January 1998 and that carries a unique identification number | Department of Internal Affairs |
 | New Zealand citizenship certificate | Department of Internal Affairs |
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 1 New Zealand firearms licence: amended, on 23 September 2026, by [section 394](../../../act/public/2026/47-arms-act-2026.md#LMS1534153) of the Arms Act 2026 (2026 No 47).
+
+</details>
 
 <a id="DLM6482226"></a>
 
@@ -357,6 +363,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Arms Act 2026 (2026 No 47): [section 394](../../../act/public/2026/47-arms-act-2026.md#LMS1534153)
 
 Regulatory Systems (Education) Amendment Act 2024 (2024 No 30): [section 21](../../../act/public/2024/30-regulatory-systems-education-amendment-act-2024.md#LMS824080)
 
