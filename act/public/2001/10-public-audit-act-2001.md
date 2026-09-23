@@ -9,9 +9,9 @@ assent: "2001-04-06"
 
 # Public Audit Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/10-public-audit-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/10-public-audit-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/10-public-audit-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/10/en/2026-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/10-public-audit-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/10-public-audit-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/10-public-audit-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/10/en/2026-09-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2026
+**Version as at:** 23 September 2026
 
 **Assent:** 6 April 2001
 
@@ -1150,6 +1150,8 @@ Water organisations as defined in [section 4](../2025/42-local-government-water-
 
 Armed Forces Canteen Council
 
+Arms Regulator
+
 Auckland Aotea Centre Board of Management
 
 Building Practitioners Board
@@ -1256,6 +1258,7 @@ Winston Churchill Memorial Trust
 
 - Schedule 2 A workforce development council established under section 479 of the Education Act 1989: repealed, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Schedule 2 Architects Education and Registration Board: repealed, on 1 July 2006, by [section 85(c)](../2005/38-registered-architects-act-2005.md#DLM344301) of the Registered Architects Act 2005 (2005 No 38).
+- Schedule 2 Arms Regulator: inserted, on 23 September 2026, by [section 394](../2026/47-arms-act-2026.md#LMS1534153) of the Arms Act 2026 (2026 No 47).
 - Schedule 2 Arts boards: repealed, on 30 April 2014, by [section 27](../2014/1-arts-council-of-new-zealand-toi-aotearoa-act-2014.md#DLM3007375) of the Arts Council of New Zealand Toi Aotearoa Act 2014 (2014 No 1).
 - Schedule 2 Building Practitioners Board: inserted, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
 - Schedule 2 Carter Observatory: repealed, on 1 June 2010, by [section 12](../2010/34-carter-observatory-act-repeal-act-2010.md#DLM2272429) of the Carter Observatory Act Repeal Act 2010 (2010 No 34).
@@ -2092,6 +2095,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Arms Act 2026 (2026 No 47): [section 394](../2026/47-arms-act-2026.md#LMS1534153)
 
 Parliament (Repeals and Amendments) Act 2025 (2025 No 63): Part 3 [subpart 2](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518867)
 
