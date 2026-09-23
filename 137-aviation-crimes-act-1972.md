@@ -9,9 +9,9 @@ assent: "1972-10-19"
 
 # Aviation Crimes Act 1972
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/137-aviation-crimes-act-1972.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1972/137-aviation-crimes-act-1972.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1972/137-aviation-crimes-act-1972.md) · [Official version](https://www.legislation.govt.nz/act/public/1972/137/en/2026-08-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/137-aviation-crimes-act-1972.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1972/137-aviation-crimes-act-1972.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1972/137-aviation-crimes-act-1972.md) · [Official version](https://www.legislation.govt.nz/act/public/1972/137/en/2026-09-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 August 2026
+**Version as at:** 23 September 2026
 
 **Assent:** 20 October 1972
 
@@ -507,12 +507,13 @@ the member of the Police may, without warrant, search that first-mentioned perso
 
 #### 14 Evidence of offences
 
-(1) No item or substance specified in [section 11(1)](#DLM409201) of the Aviation Crimes Act 1972 that is found in the course of a search or examination made under [section 12](#DLM409204) or [13](#DLM409207) of this Act or the [Civil Aviation Act 2023](../2023/10-civil-aviation-act-2023.md#LMS49344) is admissible as evidence in any criminal proceedings against the person who, or whose baggage, has been searched, or, as the case may be, the consignor of any cargo that has been examined, other than proceedings in respect of a crime against this Act or the crime of treason or any crime punishable by imprisonment for life or for a term of 3 years or more, or in respect of an offence against section 16 of the Arms Act 1958 (which relates to the unlawful carriage or possession of firearms, ammunition, or explosives), or in respect of an offence against the [Misuse of Drugs Act 1975](../1975/116-misuse-of-drugs-act-1975.md#DLM436100).
+(1) No item or substance specified in [section 11(1)](#DLM409201) of the Aviation Crimes Act 1972 that is found in the course of a search or examination made under [section 12](#DLM409204) or [13](#DLM409207) of this Act or the [Civil Aviation Act 2023](../2023/10-civil-aviation-act-2023.md#LMS49344) is admissible as evidence in any criminal proceedings against the person who, or whose baggage, has been searched, or, as the case may be, the consignor of any cargo that has been examined, other than proceedings in respect of a crime against this Act or the crime of treason or any crime punishable by imprisonment for life or for a term of 3 years or more, or in respect of an offence against the [Arms Act 2026](../2026/47-arms-act-2026.md#LMS1533352), or in respect of an offence against the [Misuse of Drugs Act 1975](../1975/116-misuse-of-drugs-act-1975.md#DLM436100).
 
 (2) For the purposes of this section, if dangerous goods (as defined in [section 5](../2023/10-civil-aviation-act-2023.md#LMS49500) of the Civil Aviation Act 2023) are found in the course of a search or examination made under this Act, the dangerous goods must be regarded as having been detected in the exercise of the powers conferred by [Part 5](../2023/10-civil-aviation-act-2023.md#LMS49716) of the Civil Aviation Act 2023 and not found under this Act.
 
 <details><summary>Amendment history</summary>
 
+- Section 14(1): amended, on 23 September 2026, by [section 394](../2026/47-arms-act-2026.md#LMS1534153) of the Arms Act 2026 (2026 No 47).
 - Section 14(1): amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 14(1): amended, on 1 June 1977, pursuant to [section 39(1)](../1975/116-misuse-of-drugs-act-1975.md#DLM436572) of the Misuse of Drugs Act 1975 (1975 No 116).
 - Section 14(2): replaced, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
@@ -787,6 +788,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 Crimes Amendment Act 2026 (2026 No 50): [section 40](../2026/50-crimes-amendment-act-2026.md#LMS1510994)
+
+Arms Act 2026 (2026 No 47): [section 394](../2026/47-arms-act-2026.md#LMS1534153)
 
 Civil Aviation Act 2023 (2023 No 10): [sections 475](../2023/10-civil-aviation-act-2023.md#LMS528586), [476](../2023/10-civil-aviation-act-2023.md#LMS526347), [486](../2023/10-civil-aviation-act-2023.md#LMS50163)
 
