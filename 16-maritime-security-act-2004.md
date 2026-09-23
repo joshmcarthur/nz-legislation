@@ -9,9 +9,9 @@ assent: "2004-04-05"
 
 # Maritime Security Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/16-maritime-security-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/16-maritime-security-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/16-maritime-security-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/16/en/2026-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/16-maritime-security-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/16-maritime-security-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/16-maritime-security-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/16/en/2026-09-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 September 2026
+**Version as at:** 23 September 2026
 
 **Assent:** 5 April 2004
 
@@ -1494,7 +1494,7 @@ Code, Part A s 16
 
 - (a) [section 50](#DLM241846):
 - (b) [section 73](#DLM241874):
-- (c) [section 45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Arms Act 1983 (which relates to unlawful carriage of firearms or explosives):
+- (c) [sections 14](../2026/47-arms-act-2026.md#LMS1533547), [17](../2026/47-arms-act-2026.md#LMS1550375), [19](../2026/47-arms-act-2026.md#LMS1533555), [21](../2026/47-arms-act-2026.md#LMS1533560), [32](../2026/47-arms-act-2026.md#LMS1533578), [35](../2026/47-arms-act-2026.md#LMS1533588), [254](../2026/47-arms-act-2026.md#LMS1639586), [256](../2026/47-arms-act-2026.md#LMS1639587), [257](../2026/47-arms-act-2026.md#LMS1639588), and [258](../2026/47-arms-act-2026.md#LMS1533993) of the Arms Act 2026 (which relates to unlawful carriage of firearms or explosives):
 - (d) any of [sections 4](../1999/56-maritime-crimes-act-1999.md#DLM28233), [4A](../1999/56-maritime-crimes-act-1999.md#LMS46549), [4B](../1999/56-maritime-crimes-act-1999.md#LMS46550), and [4C](../1999/56-maritime-crimes-act-1999.md#LMS46551) of the Maritime Crimes Act 1999 (which relate to offences relating to ships):
 - (e) [section 6](../1999/56-maritime-crimes-act-1999.md#DLM28235) of the Maritime Crimes Act 1999 (in relation to causing death or injury in connection with an offence against any of [sections 4](../1999/56-maritime-crimes-act-1999.md#DLM28233), [4A](../1999/56-maritime-crimes-act-1999.md#LMS46549), [4B](../1999/56-maritime-crimes-act-1999.md#LMS46550), and [4C](../1999/56-maritime-crimes-act-1999.md#LMS46551) of that Act).
 
@@ -1514,6 +1514,7 @@ Code, Part A s 16
 
 <details><summary>Amendment history</summary>
 
+- Section 56(1)(c): amended, on 23 September 2026, by [section 394](../2026/47-arms-act-2026.md#LMS1534153) of the Arms Act 2026 (2026 No 47).
 - Section 56(1)(d): replaced, on 27 May 2018, by [section 24](../2017/49-maritime-crimes-amendment-act-2017.md#DLM6831210) of the Maritime Crimes Amendment Act 2017 (2017 No 49).
 - Section 56(1)(e): inserted, on 27 May 2018, by [section 24](../2017/49-maritime-crimes-amendment-act-2017.md#DLM6831210) of the Maritime Crimes Amendment Act 2017 (2017 No 49).
 - Section 56(3): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
@@ -2199,6 +2200,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 Emergency Management Act 2026 (2026 No 53): [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668)
+
+Arms Act 2026 (2026 No 47): [section 394](../2026/47-arms-act-2026.md#LMS1534153)
 
 Civil Aviation Act 2023 (2023 No 10): [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163)
 
