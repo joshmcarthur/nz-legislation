@@ -9,9 +9,9 @@ assent: "1981-10-22"
 
 # Summary Offences Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/113-summary-offences-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/113-summary-offences-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/113-summary-offences-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/113/en/2026-08-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/113-summary-offences-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/113-summary-offences-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/113-summary-offences-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/113/en/2026-09-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 August 2026
+**Version as at:** 23 September 2026
 
 **Assent:** 23 October 1981
 
@@ -335,7 +335,7 @@ Every person is liable to a fine not exceeding $1,000 who fights in a public pla
 
 #### 8 Publishing document or thing explaining manufacture of explosives, etc
 
-(1) Every person is liable to imprisonment for a term not exceeding 3 months or a fine not exceeding $2,000 who, for the purposes of sale or distribution to the public, prints or publishes or makes any document or thing (not being a document or thing of a technical, scientific, literary, or artistic character) that describes or depicts the method of manufacture of any explosive device or incendiary device or restricted weapon (within the meaning of [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Arms Act 1983), or any part of any such device or weapon.
+(1) Every person is liable to imprisonment for a term not exceeding 3 months or a fine not exceeding $2,000 who, for the purposes of sale or distribution to the public, prints or publishes or makes any document or thing (not being a document or thing of a technical, scientific, literary, or artistic character) that describes or depicts the method of manufacture of any explosive device or incendiary device or restricted weapon (within the meaning of [section 5](../2026/47-arms-act-2026.md#LMS1533525) of the Arms Act 2026), or any part of any such device or weapon.
 
 (2) It is a defence in a prosecution under this section if the defendant proves that it was reasonable in all the circumstances to print or publish or make the description or depiction to which the prosecution relates.
 
@@ -343,6 +343,7 @@ Every person is liable to a fine not exceeding $1,000 who fights in a public pla
 
 <details><summary>Amendment history</summary>
 
+- Section 8(1): amended, on 23 September 2026, by [section 394](../2026/47-arms-act-2026.md#LMS1534153) of the Arms Act 2026 (2026 No 47).
 - Section 8(1): amended, on 7 May 1999, by [section 2(1)](../1999/48-summary-offences-amendment-act-1999.md#DLM24792) of the Summary Offences Amendment Act 1999 (1999 No 48).
 - Section 8(1): amended, on 1 January 1998, by [section 7](../1997/97-summary-offences-amendment-act-1997.md#DLM418080) of the Summary Offences Amendment Act 1997 (1997 No 97).
 
@@ -1665,12 +1666,20 @@ An employer who defaults in complying with an attachment order made in the High 
 
 <a id="DLM53768"></a>
 
-### Part 2 Offences in Arms Act 1983
+### Part 2 Offences in Arms Act 2026
 
-| **Provision of Arms Act 1983** | **Subject matter** |
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 2: replaced, on 23 September 2026, by [section 394](../2026/47-arms-act-2026.md#LMS1534153) of the Arms Act 2026 (2026 No 47).
+
+</details>
+
+| **Provision of Arms Act 2026** | **Subject matter** |
 | --- | --- |
-| [54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) | Use or attempted use of firearm, airgun, pistol, imitation firearm, restricted weapon, ammunition, or explosive to resist or prevent arrest or commit offence |
-| [55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) | Carrying firearm, airgun, pistol, imitation firearm, restricted weapon, ammunition, or explosive with criminal intent |
+| [259](../2026/47-arms-act-2026.md#LMS1533994) | Carrying restricted firearm with criminal intent |
+| [260](../2026/47-arms-act-2026.md#LMS1533996) | Carrying standard firearm, airgun, pistol, imitation firearm, restricted weapon, ammunition, restricted ammunition, or explosive with criminal intent |
+| [266](../2026/47-arms-act-2026.md#LMS1534003) | Using or attempting to use restricted firearm or pistol to resist or prevent arrest or commit offence |
+| [267](../2026/47-arms-act-2026.md#LMS1534004) | Using or attempting to use standard firearm, etc, to resist or prevent arrest or commit offence |
 
 <a id="DLM53770"></a>
 
@@ -1748,6 +1757,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 Crimes Amendment Act 2026 (2026 No 50): Part 2 [subpart 2](../2026/50-crimes-amendment-act-2026.md#LMS1510963), [section 40](../2026/50-crimes-amendment-act-2026.md#LMS1510994)
+
+Arms Act 2026 (2026 No 47): [section 394](../2026/47-arms-act-2026.md#LMS1534153)
 
 Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71): [section 17](../2025/71-crimes-countering-foreign-interference-amendment-act-2025.md#LMS1003105)
 
