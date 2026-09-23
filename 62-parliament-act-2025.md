@@ -9,11 +9,19 @@ assent: "2025-11-12"
 
 # Parliament Act 2025
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/62-parliament-act-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/62-parliament-act-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/62-parliament-act-2025.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/62/en/2025-11-12B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/62-parliament-act-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/62-parliament-act-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/62-parliament-act-2025.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/62/en/2026-09-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 23 September 2026
 
 **Assent:** 12 November 2025
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Office of the Clerk of the House of Representatives and Parliamentary Service.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -3116,14 +3124,20 @@ In this Part,—
   - (vi) [section 11B](../1981/113-summary-offences-act-1981.md#DLM1405202) (which relates to possessing graffiti implements):
   - (vii) [section 13](../1981/113-summary-offences-act-1981.md#DLM53543) (which relates to things endangering safety in a public place):
   - (viii) [section 13A](../1981/113-summary-offences-act-1981.md#DLM53545) (which relates to possessing knives in a public place); and
-- (c) the following sections of the [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md):
-  - (i) [section 45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) (which relates to carrying or possessing firearms, except for a lawful, proper, and sufficient purpose):
-  - (ii) [section 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) (which relates to carrying an imitation firearm, except for a lawful, proper, and sufficient purpose); and
+- (c) the following sections of the [Arms Act 2026](../2026/47-arms-act-2026.md#LMS1533352):
+  - (i) [sections 14](../2026/47-arms-act-2026.md#LMS1533547), [17](../2026/47-arms-act-2026.md#LMS1550375), [19](../2026/47-arms-act-2026.md#LMS1533555), [21](../2026/47-arms-act-2026.md#LMS1533560), [32](../2026/47-arms-act-2026.md#LMS1533578), [35](../2026/47-arms-act-2026.md#LMS1533588), [254](../2026/47-arms-act-2026.md#LMS1639586), [256](../2026/47-arms-act-2026.md#LMS1639587), [257](../2026/47-arms-act-2026.md#LMS1639588), and [258](../2026/47-arms-act-2026.md#LMS1533993) (which relate to carrying or possessing arms items, except for a lawful, proper, and sufficient purpose):
+  - (ii) [section 255](../2026/47-arms-act-2026.md#LMS1533990) (which relates to carrying an imitation firearm, except for a lawful, proper, and sufficient purpose); and
 - (d) the following sections of the [Misuse of Drugs Act 1975](../1975/116-misuse-of-drugs-act-1975.md#DLM436100):
   - (i) [section 7](../1975/116-misuse-of-drugs-act-1975.md#DLM436239) (which relates to procuring, possessing, using, supplying, or administering controlled drugs):
   - (ii) [section 13](../1975/116-misuse-of-drugs-act-1975.md#DLM436407) (which relates to possessing utensils for the purpose of committing an offence against that Act).
 
 1999 No 115 [s 2](../1999/115-courts-security-act-1999.md#DLM43069)
+
+<details><summary>Amendment history</summary>
+
+- Section 163(2)(c): replaced, on 23 September 2026, by [section 394](../2026/47-arms-act-2026.md#LMS1534153) of the Arms Act 2026 (2026 No 47).
+
+</details>
 
 <a id="LMS942311"></a>
 
@@ -5506,20 +5520,22 @@ As soon as practicable after 30 June in each year, the Parliamentary Service Com
 
 2000 No 17 Schedule 2 [cl 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/17-parliamentary-service-act-2000.md)
 
-**Legislative history**
+**Notes**
 
-2024-09-05 Introduction (Bill 71–1)
+### 1 General
 
-2024-09-24 First reading and referral to Parliament Bill Committee
+This is a consolidation of the Parliament Act 2025 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-2025-03-21 Reported from Parliament Bill Committee (Bill 71–2)
+### 2 Legal status
 
-2025-10-09 Second reading
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-2025-11-05 Committee of the whole House (Divided from Bill 71–2 as Bill 71–3)
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-2025-11-06 Third reading
+### 3 Editorial and format changes
 
-2025-11-12 Royal assent
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-This Act is administered by the Office of the Clerk of the House of Representatives and Parliamentary Service.
+### 4 Amendments incorporated in this consolidation
+
+Arms Act 2026 (2026 No 47): [section 394](../2026/47-arms-act-2026.md#LMS1534153)
