@@ -9,9 +9,9 @@ assent: "2012-04-05"
 
 # Search and Surveillance Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/24-search-and-surveillance-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/24/en/2026-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/24-search-and-surveillance-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/24/en/2026-09-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 September 2026
+**Version as at:** 23 September 2026
 
 **Assent:** 5 April 2012
 
@@ -96,7 +96,7 @@ The rest of this Act brought into force. (section 302 and the item in the Schedu
 
 **access information** includes codes, passwords, and encryption keys, and any related information that enables access to a computer system or any other data storage device
 
-**arms** means any firearm, airgun, pistol, pistol carbine conversion kit, restricted weapon, prohibited magazine, non-prohibited magazine, part, imitation firearm, or explosive (as those terms are defined in the [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md)), or any ammunition
+**arms** means any arms item, exempt standard firearm, exempt pistol, imitation firearm, ammunition, restricted ammunition, or explosive (as those terms are defined in [section 5](../2026/47-arms-act-2026.md#LMS1533525) of the Arms Act 2026)
 
 **business context**, in relation to the acquisition of any information by a person, means the acquisition of the information in the person's capacity as—
 
@@ -284,7 +284,7 @@ The rest of this Act brought into force. (section 302 and the item in the Schedu
 
 <details><summary>Amendment history</summary>
 
-- Section 3(1) **arms**: replaced, on 15 November 2022, by [section 18](../2022/41-firearms-prohibition-orders-legislation-act-2022.md#LMS618398) of the Firearms Prohibition Orders Legislation Act 2022 (2022 No 41).
+- Section 3(1) **arms**: replaced, on 23 September 2026, by [section 394](../2026/47-arms-act-2026.md#LMS1534153) of the Arms Act 2026 (2026 No 47).
 - Section 3(1) **chief executive**: replaced, on 1 October 2025, by [section 4(1)](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991073) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
 - Section 3(1) **Customs officer**: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 3(1) **District Court Judge**: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
@@ -567,11 +567,11 @@ A constable may, without a warrant, enter and search a vehicle that is in a publ
 - (b) search any thing in the person's possession or under his or her control (including a vehicle):
 - (c) enter a place or vehicle to carry out any activity under paragraph (a) or (b):
 - (d) seize and detain any arms found:
-- (e) seize and detain any licence under the [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) that is found.
+- (e) seize and detain any licence under the [Arms Act 2026](../2026/47-arms-act-2026.md#LMS1533352) that is found.
 
 (2) The circumstances are that the person is carrying arms, or is in possession of them, or has them under his or her control, and—
 
-- (a) he or she is in breach of the [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md); or
+- (a) he or she is in breach of the [Arms Act 2026](../2026/47-arms-act-2026.md#LMS1533352); or
 - (b) he or she, by reason of his or her physical or mental condition (however caused),—
   - (i) is incapable of having proper control of the arms; or
   - (ii) may kill or cause bodily injury to any person; or
@@ -579,14 +579,19 @@ A constable may, without a warrant, enter and search a vehicle that is in a publ
   - (i) a protection order or a police safety order is in force against the person; or
   - (ii) there are grounds to make an application against him or her for a protection order.
 
-(3) A constable may, without a warrant, enter a place or vehicle, search it, seize any arms or any licence under the [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) found there, and detain the arms or licence if he or she has reasonable grounds to suspect that there are arms in the place or vehicle—
+(3) A constable may, without a warrant, enter a place or vehicle, search it, seize any arms or any licence under the [Arms Act 2026](../2026/47-arms-act-2026.md#LMS1533352) found there, and detain the arms or licence if he or she has reasonable grounds to suspect that there are arms in the place or vehicle—
 
-- (a) in respect of which a category 3 offence, a category 4 offence, or an offence against the [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) has been committed, or is being committed, or is about to be committed; or
-- (b) that may be evidential material in relation to a category 3 offence, a category 4 offence, or an offence against the [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md).
+- (a) in respect of which a category 3 offence, a category 4 offence, or an offence against the [Arms Act 2026](../2026/47-arms-act-2026.md#LMS1533352) has been committed, or is being committed, or is about to be committed; or
+- (b) that may be evidential material in relation to a category 3 offence, a category 4 offence, or an offence against the [Arms Act 2026](../2026/47-arms-act-2026.md#LMS1533352).
 
 <details><summary>Amendment history</summary>
 
+- Section 18(1)(e): amended, on 23 September 2026, by [section 394](../2026/47-arms-act-2026.md#LMS1534153) of the Arms Act 2026 (2026 No 47).
+- Section 18(2)(a): amended, on 23 September 2026, by [section 394](../2026/47-arms-act-2026.md#LMS1534153) of the Arms Act 2026 (2026 No 47).
 - Section 18(2)(c): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+- Section 18(3): amended, on 23 September 2026, by [section 394](../2026/47-arms-act-2026.md#LMS1534153) of the Arms Act 2026 (2026 No 47).
+- Section 18(3)(a): amended, on 23 September 2026, by [section 394](../2026/47-arms-act-2026.md#LMS1534153) of the Arms Act 2026 (2026 No 47).
+- Section 18(3)(b): amended, on 23 September 2026, by [section 394](../2026/47-arms-act-2026.md#LMS1534153) of the Arms Act 2026 (2026 No 47).
 
 </details>
 
@@ -607,11 +612,12 @@ A constable may, without a warrant, enter and search a vehicle that is in a publ
 
 (2) A constable may exercise the power in subsection (1) without having reasonable grounds to suspect that any offence has been, is being, or will be committed by the person.
 
-(3) In this section, **FPO** means a firearms prohibition order made, varied, or modified under [Part 7A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Arms Act 1983.
+(3) In this section, **FPO** means a firearms prohibition order made, varied, or modified under [subpart 9](../2026/47-arms-act-2026.md#LMS1541518) of Part 6 of the Arms Act 2026.
 
 <details><summary>Amendment history</summary>
 
 - Section 18AA: inserted, on 2 March 2025, by [section 14](../2024/34-firearms-prohibition-orders-legislation-amendment-act-2024.md#LMS939530) of the Firearms Prohibition Orders Legislation Amendment Act 2024 (2024 No 34).
+- Section 18AA(3): amended, on 23 September 2026, by [section 394](../2026/47-arms-act-2026.md#LMS1534153) of the Arms Act 2026 (2026 No 47).
 
 </details>
 
@@ -1271,25 +1277,23 @@ Nothing in this Part affects the common law defence of necessity as it applies t
 (1) Nothing in this subpart authorises any enforcement officer to undertake trespass surveillance (other than by means of a tracking device) except in order to obtain evidential material in relation to an offence—
 
 - (a) that is punishable by a term of imprisonment of 7 years or more; or
-- (b) against [section 16(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [16A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [42A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [42B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [43AA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [44AA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [44A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [50A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [50AA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [50B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [50C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [50CA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [50D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [53A(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), or [55A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Arms Act 1983; or
+- (b) against [section 14](../2026/47-arms-act-2026.md#LMS1533547), [17](../2026/47-arms-act-2026.md#LMS1550375), [19](../2026/47-arms-act-2026.md#LMS1533555), [21](../2026/47-arms-act-2026.md#LMS1533560), [25](../2026/47-arms-act-2026.md#LMS1533567), [32](../2026/47-arms-act-2026.md#LMS1533578), [35](../2026/47-arms-act-2026.md#LMS1533588), [37](../2026/47-arms-act-2026.md#LMS1533591), [38](../2026/47-arms-act-2026.md#LMS1533595), [41](../2026/47-arms-act-2026.md#LMS1533603), [43](../2026/47-arms-act-2026.md#LMS1533606), [45](../2026/47-arms-act-2026.md#LMS1533609), [51](../2026/47-arms-act-2026.md#LMS1533612), [54](../2026/47-arms-act-2026.md#LMS1533621), [56](../2026/47-arms-act-2026.md#LMS1533626), [57](../2026/47-arms-act-2026.md#LMS1533628), [254](../2026/47-arms-act-2026.md#LMS1639586), [255](../2026/47-arms-act-2026.md#LMS1533990), [256](../2026/47-arms-act-2026.md#LMS1639587), [257](../2026/47-arms-act-2026.md#LMS1639588), [258](../2026/47-arms-act-2026.md#LMS1533993), [260](../2026/47-arms-act-2026.md#LMS1533996), [266](../2026/47-arms-act-2026.md#LMS1534003), [267](../2026/47-arms-act-2026.md#LMS1534004), [273](../2026/47-arms-act-2026.md#LMS1534015), [301](../2026/47-arms-act-2026.md#LMS1533981), or [302](../2026/47-arms-act-2026.md#LMS1533982) of the Arms Act 2026; or
 - (c) against [section 25](../2013/53-psychoactive-substances-act-2013.md#DLM5043034), [26](../2013/53-psychoactive-substances-act-2013.md#DLM5043035), or [70](../2013/53-psychoactive-substances-act-2013.md#DLM5043096) of the Psychoactive Substances Act 2013; or
 - (d) against [section 308A](../1961/43-crimes-act-1961.md#LMS834283) of the Crimes Act 1961.
 
 (2) Nothing in this subpart authorises any enforcement officer to use an interception device except in order to obtain evidential material in relation to an offence—
 
 - (a) that is punishable by a term of imprisonment of 7 years or more; or
-- (b) against [section 16(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [16A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [42A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [42B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [44A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [50A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [50B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [50C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [50D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [53A(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), or [55A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Arms Act 1983; or
+- (b) against [section 14](../2026/47-arms-act-2026.md#LMS1533547), [17](../2026/47-arms-act-2026.md#LMS1550375), [19](../2026/47-arms-act-2026.md#LMS1533555), [21](../2026/47-arms-act-2026.md#LMS1533560), [32](../2026/47-arms-act-2026.md#LMS1533578), [35](../2026/47-arms-act-2026.md#LMS1533588), [37](../2026/47-arms-act-2026.md#LMS1533591), [43](../2026/47-arms-act-2026.md#LMS1533606), [51](../2026/47-arms-act-2026.md#LMS1533612), [56](../2026/47-arms-act-2026.md#LMS1533626), [57](../2026/47-arms-act-2026.md#LMS1533628), [254](../2026/47-arms-act-2026.md#LMS1639586), [255](../2026/47-arms-act-2026.md#LMS1533990), [256](../2026/47-arms-act-2026.md#LMS1639587), [257](../2026/47-arms-act-2026.md#LMS1639588), [258](../2026/47-arms-act-2026.md#LMS1533993), [260](../2026/47-arms-act-2026.md#LMS1533996), [266](../2026/47-arms-act-2026.md#LMS1534003), [267](../2026/47-arms-act-2026.md#LMS1534004), [273](../2026/47-arms-act-2026.md#LMS1534015), [301](../2026/47-arms-act-2026.md#LMS1533981), or [302](../2026/47-arms-act-2026.md#LMS1533982); or
 - (c) against [section 25](../2013/53-psychoactive-substances-act-2013.md#DLM5043034), [26](../2013/53-psychoactive-substances-act-2013.md#DLM5043035), or [70](../2013/53-psychoactive-substances-act-2013.md#DLM5043096) of the Psychoactive Substances Act 2013; or
 - (d) against [section 308A](../1961/43-crimes-act-1961.md#LMS834283) of the Crimes Act 1961.
 
 <details><summary>Amendment history</summary>
 
-- Section 45(1)(b): replaced, on 25 June 2020, by [section 109](../2020/23-arms-legislation-act-2020.md#LMS256877) of the Arms Legislation Act 2020 (2020 No 23).
-- Section 45(1)(b): amended, on 15 November 2022, by [section 19](../2022/41-firearms-prohibition-orders-legislation-act-2022.md#LMS618399) of the Firearms Prohibition Orders Legislation Act 2022 (2022 No 41).
+- Section 45(1)(b): replaced, on 23 September 2026, by [section 394](../2026/47-arms-act-2026.md#LMS1534153) of the Arms Act 2026 (2026 No 47).
 - Section 45(1)(c): inserted, on 18 July 2013, by [section 108(3)](../2013/53-psychoactive-substances-act-2013.md#DLM5043145) of the Psychoactive Substances Act 2013 (2013 No 53).
 - Section 45(1)(d): inserted, on 5 April 2023, by [section 12(1)](../2023/7-criminal-activity-intervention-legislation-act-2023.md#LMS754027) of the Criminal Activity Intervention Legislation Act 2023 (2023 No 7).
-- Section 45(2)(b): replaced, on 25 June 2020, by [section 109](../2020/23-arms-legislation-act-2020.md#LMS256877) of the Arms Legislation Act 2020 (2020 No 23).
-- Section 45(2)(b): amended, on 15 November 2022, by [section 19](../2022/41-firearms-prohibition-orders-legislation-act-2022.md#LMS618399) of the Firearms Prohibition Orders Legislation Act 2022 (2022 No 41).
+- Section 45(2)(b): replaced, on 23 September 2026, by [section 394](../2026/47-arms-act-2026.md#LMS1534153) of the Arms Act 2026 (2026 No 47).
 - Section 45(2)(c): inserted, on 18 July 2013, by [section 108(5)](../2013/53-psychoactive-substances-act-2013.md#DLM5043145) of the Psychoactive Substances Act 2013 (2013 No 53).
 - Section 45(2)(d): inserted, on 5 April 2023, by [section 12(2)](../2023/7-criminal-activity-intervention-legislation-act-2023.md#LMS754027) of the Criminal Activity Intervention Legislation Act 2023 (2023 No 7).
 
@@ -1355,7 +1359,7 @@ Nothing in this Part affects the common law defence of necessity as it applies t
   - (i) to suspect that any 1 or more of the circumstances set out in [section 18(2)](#DLM2136653) exist; and
   - (ii) to believe that use of the surveillance device is necessary to facilitate the seizure of the arms:
 - (d) the enforcement officer has reasonable grounds—
-  - (i) to suspect that a category 3 or 4 offence in relation to arms or an offence against the [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) has been committed, or is being committed, or is about to be committed; and
+  - (i) to suspect that a category 3 or 4 offence in relation to arms or an offence against the [Arms Act 2026](../2026/47-arms-act-2026.md#LMS1533352) has been committed, or is being committed, or is about to be committed; and
   - (ii) to believe that use of the surveillance device would obtain evidential material in relation to the offence:
 - (e) the enforcement officer has reasonable grounds—
   - (i) to suspect that an offence has been committed, or is being committed, or is about to be committed in relation to a controlled drug specified or described in [Schedule 1](../1975/116-misuse-of-drugs-act-1975.md#DLM436576), [Part 1](../1975/116-misuse-of-drugs-act-1975.md#DLM436587) of Schedule 2, or [Part 1](../1975/116-misuse-of-drugs-act-1975.md#DLM436724) of Schedule 3 of the Misuse of Drugs Act 1975, or to a precursor substance specified or described in [Part 3](../1975/116-misuse-of-drugs-act-1975.md#DLM436780) of Schedule 4 of that Act; and
@@ -1375,6 +1379,7 @@ Nothing in this Part affects the common law defence of necessity as it applies t
 <details><summary>Amendment history</summary>
 
 - Section 48(2)(a)(i): amended, on 5 October 2021, by [section 42](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479421) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 48(2)(d)(i): amended, on 23 September 2026, by [section 394](../2026/47-arms-act-2026.md#LMS1534153) of the Arms Act 2026 (2026 No 47).
 
 </details>
 
@@ -9826,7 +9831,9 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Serious Fraud Office Amendment Act 2026: Part 2 [subpart 1](../2026/56-serious-fraud-office-amendment-act-2026.md#LMS1575249)
+Serious Fraud Office Amendment Act 2026 (2026 No 56): Part 2 [subpart 1](../2026/56-serious-fraud-office-amendment-act-2026.md#LMS1575249)
+
+Arms Act 2026 (2026 No 47): [section 394](../2026/47-arms-act-2026.md#LMS1534153)
 
 Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29): [section 78(1)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994259)
 
@@ -9866,8 +9873,6 @@ Criminal Activity Intervention Legislation Act 2023 (2023 No 7): Part 1 [subpart
 
 Natural Hazards Insurance Act 2023 (2023 No 1): [section 163](../2023/1-natural-hazards-insurance-act-2023.md#LMS544756)
 
-Firearms Prohibition Orders Legislation Act 2022 (2022 No 41): [sections 18](../2022/41-firearms-prohibition-orders-legislation-act-2022.md#LMS618398), [19](../2022/41-firearms-prohibition-orders-legislation-act-2022.md#LMS618399)
-
 Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
 
 Maritime Powers Act 2022 (2022 No 23): [section 59](../2022/23-maritime-powers-act-2022.md#LMS424647)
@@ -9889,8 +9894,6 @@ Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legi
 Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62): [section 30](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS314081)
 
 Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
-
-Arms Legislation Act 2020 (2020 No 23): [section 109](../2020/23-arms-legislation-act-2020.md#LMS256877)
 
 Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5): [section 276](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS296229)
 
