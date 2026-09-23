@@ -9,9 +9,9 @@ assent: "2004-05-16"
 
 # Criminal Records (Clean Slate) Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/36-criminal-records-clean-slate-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/36-criminal-records-clean-slate-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/36-criminal-records-clean-slate-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/36/en/2025-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/36-criminal-records-clean-slate-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/36-criminal-records-clean-slate-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/36-criminal-records-clean-slate-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/36/en/2026-09-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 November 2025
+**Version as at:** 23 September 2026
 
 **Assent:** 16 May 2004
 
@@ -537,7 +537,7 @@ This Act binds the Crown.
   - (ii) the administration of sentences or the management of remand inmates by a law enforcement agency; or
   - (iii) the exercise of the protective security advice and assistance function of the New Zealand Security Intelligence Service under [section 11](../2017/10-intelligence-and-security-act-2017.md#DLM6920930) of the Intelligence and Security Act 2017; or
 - (b) the eligible individual's criminal record or information about the eligible individual's criminal record is relevant to any criminal or civil proceedings before a court or tribunal (including sentencing) or proceedings before the New Zealand Parole Board; or
-- (c) the eligible individual has made an application of any kind under the [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) and a Police employee is considering whether the individual is a fit and proper person for the purposes of that application; or
+- (c) the eligible individual has made an application of any kind under the [Arms Act 2026](../2026/47-arms-act-2026.md#LMS1533352) and the chief executive of the Arms Regulator is considering whether the individual is a fit and proper person for the purposes of that application; or
 - (d) the eligible individual has made an application for employment—
   - (i) in a position that involves the national security of New Zealand; or
   - (ii) as a Judge, Justice of the Peace, or Community Magistrate; or
@@ -551,7 +551,7 @@ This Act binds the Crown.
 
 - Section 19(2): amended, on 10 April 2018, by [section 24(2)](../2018/7-criminal-records-expungement-of-convictions-for-historical-homosexual-offences.md#LMS9481) of the Criminal Records (Expungement of Convictions for Historical Homosexual Offences) Act 2018 (2018 No 7).
 - Section 19(3)(a)(iii): amended, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
-- Section 19(3)(c): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+- Section 19(3)(c): amended, on 23 September 2026, by [section 394](../2026/47-arms-act-2026.md#LMS1534153) of the Arms Act 2026 (2026 No 47).
 - Section 19(3)(d)(iii): amended, on 1 October 2008, by [section 123(2)](../2008/72-policing-act-2008.md#DLM1102361) of the Policing Act 2008 (2008 No 72).
 - Section 19(3)(da): inserted, on 28 February 2019, by [section 149(2)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396721) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 19(3)(f): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
@@ -676,6 +676,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Arms Act 2026 (2026 No 47): [section 394](../2026/47-arms-act-2026.md#LMS1534153)
 
 Statutes Amendment Act 2025 (2025 No 74): [Part 12](../2025/74-statutes-amendment-act-2025.md#LMS990647)
 
