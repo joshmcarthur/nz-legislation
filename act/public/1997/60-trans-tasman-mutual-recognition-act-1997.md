@@ -9,9 +9,9 @@ assent: "1997-08-20"
 
 # Trans-Tasman Mutual Recognition Act 1997
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/60/en/2024-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/60/en/2026-09-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2024
+**Version as at:** 23 September 2026
 
 **Assent:** 20 August 1997
 
@@ -1918,7 +1918,7 @@ The laws specified or described below are excluded from the operation of this Ac
 
 Animal Remedies Act 1967, to the extent that it deals with any requirement described in [section 10(2)](#DLM411288) applicable to the sale of any animal remedy (within the meaning of the Animal Remedies Act 1967)
 
-[Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), to the extent that it deals with any requirement described in [section 10(2)](#DLM411288) applicable to the sale of any item for which a dealer's licence, firearms licence, or permit is required under the Arms Act 1983
+[Arms Act 2026](../2026/47-arms-act-2026.md#LMS1533352), to the extent that it deals with any requirement described in [section 10(2)](#DLM411288) applicable to the sale of any item for which a licence or permit is required under the Arms Act 2026
 
 Crimes Act 1961, [section 124](../1961/43-crimes-act-1961.md#DLM329038), to the extent that it deals with any requirement described in [section 10(2)](#DLM411288) applicable to the sale of any indecent model or object
 
@@ -1959,6 +1959,7 @@ to the extent that it deals with any requirement described in [section 10(2)](#D
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2: amended, on 23 September 2026, by [section 394](../2026/47-arms-act-2026.md#LMS1534153) of the Arms Act 2026 (2026 No 47).
 - Schedule 2: amended, on 7 March 2017, by [section 99](../2016/6-radiation-safety-act-2016.md#DLM6339763) of the Radiation Safety Act 2016 (2016 No 6).
 - Schedule 2: amended, on 30 April 2010, by [regulation 3](../../../secondary-legislation/pco-drafted/2010/85-trans-tasman-mutual-recognition-changes-to-permanent-and-special-exemptions.md#DLM2840958) of the Trans-Tasman Mutual Recognition (Changes to Permanent and Special Exemptions) Regulations 2010 (SR 2010/85).
 - Schedule 2: amended, on 1 May 2009, by [regulation 3(2)](../../../secondary-legislation/pco-drafted/2009/71-trans-tasman-mutual-recognition-changes-to-permanent-and-special-exemptions-and.md#DLM1933806) of the Trans-Tasman Mutual Recognition (Changes to Permanent and Special Exemptions and Special Exemptions Extension) Regulations 2009 (SR 2009/71).
@@ -2015,6 +2016,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Arms Act 2026 (2026 No 47): [section 394](../2026/47-arms-act-2026.md#LMS1534153)
 
 European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10): [section 87](../2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md#LMS922759)
 
