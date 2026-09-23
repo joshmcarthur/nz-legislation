@@ -9,9 +9,9 @@ assent: "1995-10-24"
 
 # Criminal Investigations (Bodily Samples) Act 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/55/en/2026-08-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/55/en/2026-09-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 August 2026
+**Version as at:** 23 September 2026
 
 **Former title:** Criminal Investigations (Blood Samples) Act 1995
 
@@ -4661,26 +4661,30 @@ For the purpose of this clause, a **related offence** in [section 61](#DLM369802
 |  | *Animal Welfare Act 1999* |
 | Wilful ill-treatment of animals | [section 28](../1999/142-animal-welfare-act-1999.md#DLM50429) |
 | Reckless ill-treatment of animals | [section 28A](../1999/142-animal-welfare-act-1999.md#DLM3094404) |
-|  | *Arms Act 1983* |
-| Offence to import firearms, etc, without permit | [section 16(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) |
-| Offence to import prohibited ammunition | [section 16A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) |
-| Offence to sell or supply pistol or restricted weapon to person who does not hold permit to import or permit to possess | [section 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) |
-| Offence to sell or supply prohibited firearm or prohibited magazine | [section 44A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) |
-| Carrying or possessing firearms, etc, except for lawful, proper, and sufficient purpose | [section 45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) |
-| Unlawful possession of pistol or restricted weapon | [section 50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) |
-| Unlawful possession of prohibited firearm | [section 50A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) |
-| Unlawful possession of prohibited magazine | [section 50B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) |
-| Unlawfully carrying or possessing prohibited firearm in public place | [section 50D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) |
-| Unlawful carriage or possession in public place of firearm, airgun, pistol, ammunition, or explosive | [section 51(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) |
-| Use or attempted use of prohibited firearm to resist or prevent arrest or commit offence | [section 53A(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) |
-| Use or attempted use of firearm, etc, to resist or prevent arrest or commit offence | [section 54(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) |
-| Carrying prohibited firearm with criminal intent | [section 54A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) |
-| Carrying firearm, etc, with criminal intent | [section 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) |
-| Offence to assemble prohibited firearm | [section 55A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) |
-| Offences relating to illegal manufacturing of arms items | [section 55D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) |
-| Offences relating to illegal trafficking of firearms, parts, or ammunition | [section 55E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) |
-| Offences relating to falsifying firearm markings | [section 55F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) |
-| Offences relating to removing or altering firearm markings | [section 55G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) |
+|  | *Arms Act 2026* |
+| Requirement for possession of standard firearm | [section 14](../2026/47-arms-act-2026.md#LMS1533547) |
+| Requirement for possession of blank-firing gun | [section 17](../2026/47-arms-act-2026.md#LMS1550375) |
+| Requirement for possession of airgun | [section 19](../2026/47-arms-act-2026.md#LMS1533555) |
+| Requirements for possession of pistol or restricted weapon | [section 21](../2026/47-arms-act-2026.md#LMS1533560) |
+| Requirements for possession of restricted firearm | [section 32](../2026/47-arms-act-2026.md#LMS1533578) |
+| Requirements for possession of restricted magazine | [section 35](../2026/47-arms-act-2026.md#LMS1533588) |
+| Requirements for selling or supplying pistol or restricted weapon | [section 43](../2026/47-arms-act-2026.md#LMS1533606) |
+| Requirements for selling or supplying restricted firearms or restricted magazines | [section 51](../2026/47-arms-act-2026.md#LMS1533612) |
+| Requirement for importing firearms, etc | [section 56](../2026/47-arms-act-2026.md#LMS1533626) |
+| Requirement for importing restricted ammunition | [section 57](../2026/47-arms-act-2026.md#LMS1533628) |
+| Carrying or possessing restricted firearm, standard firearm, pistol, restricted weapon, airgun, restricted magazine, or explosive without lawful, proper, and sufficient purpose | [section 254](../2026/47-arms-act-2026.md#LMS1639586) |
+| Carrying or possessing restricted firearm or restricted ammunition in public place without lawful purpose | [section 256](../2026/47-arms-act-2026.md#LMS1639587) |
+| Carrying or possessing any standard firearm, pistol, restricted weapon, airgun, ammunition, or explosive in public place without lawful purpose | [section 257](../2026/47-arms-act-2026.md#LMS1639588) |
+| Carrying pistol, restricted firearm, restricted magazine, or restricted weapon without authority | [section 258](../2026/47-arms-act-2026.md#LMS1533993) |
+| Carrying restricted firearm with criminal intent | [section 259](../2026/47-arms-act-2026.md#LMS1533994) |
+| Carrying standard firearm, airgun, pistol, imitation firearm, restricted weapon, ammunition, restricted ammunition, or explosive with criminal intent | [section 260](../2026/47-arms-act-2026.md#LMS1533996) |
+| Using or attempting to use restricted firearm or pistol to resist or prevent arrest or commit offence | [section 266](../2026/47-arms-act-2026.md#LMS1534003) |
+| Using or attempting to use standard firearm, etc, to resist or prevent arrest or commit offence | [section 267](../2026/47-arms-act-2026.md#LMS1534004) |
+| Trafficking arms item, ammunition, or restricted ammunition | [section 269](../2026/47-arms-act-2026.md#LMS1534009) |
+| Manufacturing or assembling arms items without authority | [section 270](../2026/47-arms-act-2026.md#LMS1534011) |
+| Assembling restricted firearm | [section 273](../2026/47-arms-act-2026.md#LMS1534015) |
+| Falsifying identification markings | [section 340](../2026/47-arms-act-2026.md#LMS1534079) |
+| Removing or altering identification markings | [section 341](../2026/47-arms-act-2026.md#LMS1534080) |
 |  | *Crimes Act 1961* |
 | Indecent act in public place | [section 125](../1961/43-crimes-act-1961.md#DLM329045) |
 | Indecent act with intent to insult or offend | [section 126](../1961/43-crimes-act-1961.md#DLM329047) |
@@ -4703,9 +4707,8 @@ For the purpose of this clause, a **related offence** in [section 61](#DLM369802
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 Part 3: amended, on 23 September 2026, by [section 394](../2026/47-arms-act-2026.md#LMS1534153) of the Arms Act 2026 (2026 No 47).
 - Schedule 1 Part 3: amended, on 5 April 2023, by [section 14](../2023/7-criminal-activity-intervention-legislation-act-2023.md#LMS754031) of the Criminal Activity Intervention Legislation Act 2023 (2023 No 7).
-- Schedule 1 Part 3: amended, on 25 June 2020, by [section 109](../2020/23-arms-legislation-act-2020.md#LMS256877) of the Arms Legislation Act 2020 (2020 No 23).
-- Schedule 1 Part 3: amended, on 12 April 2019, by [section 73](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
 - Schedule 1 Part 3: amended, on 10 May 2011, by [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 
 </details>
@@ -4769,6 +4772,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 Crimes Amendment Act 2026 (2026 No 50): [section 40](../2026/50-crimes-amendment-act-2026.md#LMS1510994)
 
+Arms Act 2026 (2026 No 47): [section 394](../2026/47-arms-act-2026.md#LMS1534153)
+
 Statutes Amendment Act 2025 (2025 No 74): [Part 11](../2025/74-statutes-amendment-act-2025.md#LMS990643)
 
 Criminal Activity Intervention Legislation Act 2023 (2023 No 7): Part 1 [subpart 5](../2023/7-criminal-activity-intervention-legislation-act-2023.md#LMS754032)
@@ -4779,11 +4784,7 @@ Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legi
 
 Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
-Arms Legislation Act 2020 (2020 No 23): [section 109](../2020/23-arms-legislation-act-2020.md#LMS256877)
-
 Oranga Tamariki Legislation Act 2019 (2019 No 30): Part 2 [subpart 4](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158720)
-
-Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12): [section 73](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md)
 
 Courts Matters Act 2018 (2018 No 50): Part 4 [subpart 5](../2018/50-courts-matters-act-2018.md#DLM7371821)
 
