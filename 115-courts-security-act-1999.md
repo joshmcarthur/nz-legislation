@@ -9,9 +9,9 @@ assent: "1999-10-14"
 
 # Courts Security Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/115-courts-security-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/115-courts-security-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/115-courts-security-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/115/en/2024-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/115-courts-security-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/115-courts-security-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/115-courts-security-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/115/en/2026-09-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 November 2024
+**Version as at:** 23 September 2026
 
 **Assent:** 14 October 1999
 
@@ -106,7 +106,7 @@ In this Act, unless the context otherwise requires,—
   - (i) an offence under any of—
     - (A) [sections 87](../1961/43-crimes-act-1961.md#DLM328561), [121](../1961/43-crimes-act-1961.md#DLM329019), [167](../1961/43-crimes-act-1961.md#DLM329311), [168](../1961/43-crimes-act-1961.md#DLM329312), [171 to 177](../1961/43-crimes-act-1961.md#DLM329319), [188 to 194](../1961/43-crimes-act-1961.md#DLM329371), [196 to 199](../1961/43-crimes-act-1961.md#DLM329385), [202A](../1961/43-crimes-act-1961.md#DLM329710), [202C](../1961/43-crimes-act-1961.md#DLM329725), and [306](../1961/43-crimes-act-1961.md#DLM330785) of the Crimes Act 1961; and
     - (B) [sections 3](../1981/113-summary-offences-act-1981.md#DLM53398), [9](../1981/113-summary-offences-act-1981.md#DLM53528), [11](../1981/113-summary-offences-act-1981.md#DLM53538), [11A](../1981/113-summary-offences-act-1981.md#DLM1405201), [11B](../1981/113-summary-offences-act-1981.md#DLM1405202), [13](../1981/113-summary-offences-act-1981.md#DLM53543), and [13A](../1981/113-summary-offences-act-1981.md#DLM53545) of the Summary Offences Act 1981; and
-    - (C) [sections 45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) and [46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Arms Act 1983; and
+    - (C) [sections 14](../2026/47-arms-act-2026.md#LMS1533547), [17](../2026/47-arms-act-2026.md#LMS1550375), [19](../2026/47-arms-act-2026.md#LMS1533555), [21](../2026/47-arms-act-2026.md#LMS1533560), [32](../2026/47-arms-act-2026.md#LMS1533578), [35](../2026/47-arms-act-2026.md#LMS1533588), and [254 to 258](../2026/47-arms-act-2026.md#LMS1639586) of the Arms Act 2026; and
     - (D) [sections 7](../1975/116-misuse-of-drugs-act-1975.md#DLM436239) and [13](../1975/116-misuse-of-drugs-act-1975.md#DLM436407) of the Misuse of Drugs Act 1975; and
   - (ii) any other offence committed within a court that a court security officer believes on reasonable grounds—
     - (A) threatens the safety or security of another person or that person’s property; or
@@ -126,6 +126,7 @@ In this Act, unless the context otherwise requires,—
 - Section 2 **presiding judicial officer** paragraph (f): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 2 **presiding judicial officer** paragraph (h): inserted, on 14 November 2018, by [section 5(2)](../2018/50-courts-matters-act-2018.md#DLM7371542) of the Courts Matters Act 2018 (2018 No 50).
 - Section 2 **specified offence**: replaced, on 14 November 2018, by [section 5(3)](../2018/50-courts-matters-act-2018.md#DLM7371542) of the Courts Matters Act 2018 (2018 No 50).
+- Section 2 **specified offence** paragraph (a)(i)(C): replaced, on 23 September 2026, by [section 394](../2026/47-arms-act-2026.md#LMS1534153) of the Arms Act 2026 (2026 No 47).
 - Section 2 **tribunal**: inserted, on 14 November 2018, by [section 5(4)](../2018/50-courts-matters-act-2018.md#DLM7371542) of the Courts Matters Act 2018 (2018 No 50).
 
 </details>
@@ -1136,6 +1137,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Arms Act 2026 (2026 No 47): [section 394](../2026/47-arms-act-2026.md#LMS1534153)
 
 Statutes Amendment Act 2022 (2022 No 75): [Part 8](../2022/75-statutes-amendment-act-2022.md#LMS600073)
 
