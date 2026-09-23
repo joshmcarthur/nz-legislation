@@ -9,9 +9,9 @@ assent: "2003-06-27"
 
 # Prostitution Reform Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/28-prostitution-reform-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/28-prostitution-reform-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/28-prostitution-reform-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/28/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/28-prostitution-reform-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/28-prostitution-reform-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/28-prostitution-reform-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/28/en/2026-09-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 July 2026
+**Version as at:** 23 September 2026
 
 **Assent:** 27 June 2003
 
@@ -637,7 +637,7 @@ Every person commits an offence, and is liable on conviction to a fine not excee
   - (iii) [Part 8](../1961/43-crimes-act-1961.md#DLM329288) (includes murder, manslaughter, assault, and abduction):
   - (iv) [sections 231 to 239](../1961/43-crimes-act-1961.md#DLM330242) (burglary, robbery, and blackmail):
   - (v) [sections 243 to 245](../1961/43-crimes-act-1961.md#DLM330289) (money laundering):
-- (c) an offence under the [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) that is punishable by imprisonment:
+- (c) an offence under the [Arms Act 2026](../2026/47-arms-act-2026.md#LMS1533352) that is punishable by imprisonment:
 - (d) in relation to the [Misuse of Drugs Act 1975](../1975/116-misuse-of-drugs-act-1975.md#DLM436100),—
   - (i) an offence under [section 6](../1975/116-misuse-of-drugs-act-1975.md#DLM436222) (other than possession of a Class C controlled drug):
   - (ii) an offence under [section 9](../1975/116-misuse-of-drugs-act-1975.md#DLM436264), [section 12A](../1975/116-misuse-of-drugs-act-1975.md#DLM436279), or [section 12AB](../1975/116-misuse-of-drugs-act-1975.md#DLM436281):
@@ -647,6 +647,7 @@ Every person commits an offence, and is liable on conviction to a fine not excee
 
 - Section 36(2)(b)(iv): replaced, on 10 July 2026, by [section 13(1)](../2026/43-regulatory-systems-occupational-regulation-amendment-act-2026.md#LMS1017708) of the Regulatory Systems (Occupational Regulation) Amendment Act 2026 (2026 No 43).
 - Section 36(2)(b)(v): replaced, on 10 July 2026, by [section 13(1)](../2026/43-regulatory-systems-occupational-regulation-amendment-act-2026.md#LMS1017708) of the Regulatory Systems (Occupational Regulation) Amendment Act 2026 (2026 No 43).
+- Section 36(2)(c): amended, on 23 September 2026, by [section 394](../2026/47-arms-act-2026.md#LMS1534153) of the Arms Act 2026 (2026 No 47).
 - Section 36(2)(d)(ii): amended, on 10 July 2026, by [section 13(2)](../2026/43-regulatory-systems-occupational-regulation-amendment-act-2026.md#LMS1017708) of the Regulatory Systems (Occupational Regulation) Amendment Act 2026 (2026 No 43).
 
 </details>
@@ -965,6 +966,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Arms Act 2026 (2026 No 47): [section 394](../2026/47-arms-act-2026.md#LMS1534153)
 
 Regulatory Systems (Occupational Regulation) Amendment Act 2026 (2026 No 43): [section 13](../2026/43-regulatory-systems-occupational-regulation-amendment-act-2026.md#LMS1017708)
 
