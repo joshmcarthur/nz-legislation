@@ -10,9 +10,9 @@ gazetted: "2017-06-29"
 
 # Health and Safety at Work (Hazardous Substances) Regulations 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/131-health-and-safety-at-work-hazardous-substances-regulations-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/131-health-and-safety-at-work-hazardous-substances-regulations-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/131-health-and-safety-at-work-hazardous-substances-regulations-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/131/en/2026-07-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/131-health-and-safety-at-work-hazardous-substances-regulations-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/131-health-and-safety-at-work-hazardous-substances-regulations-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/131-health-and-safety-at-work-hazardous-substances-regulations-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/131/en/2026-09-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 July 2026
+**Version as at:** 23 September 2026
 
 Patsy Reddy, Governor-General
 
@@ -321,8 +321,8 @@ These regulations are the Health and Safety at Work (Hazardous Substances) Regul
 **member of the New Zealand Police** means a Police employee within the meaning of the [Policing Act 2008](../../../act/public/2008/72-policing-act-2008.md#DLM1102100) who is—
 
 - (a) a constable within the meaning of that Act; or
-- (b) authorised under [section 24(1)(b)](../../../act/public/2008/72-policing-act-2008.md#DLM1102208) of that Act to perform a policing role under the [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md); or
-- (c) authorised by the [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) to exercise powers under the Arms Act 1983
+- (b) authorised under [section 24(1)(b)](../../../act/public/2008/72-policing-act-2008.md#DLM1102208) of that Act to perform a policing role under the [Arms Act 2026](../../../act/public/2026/47-arms-act-2026.md#LMS1533352); or
+- (c) authorised by or under the [Arms Act 2026](../../../act/public/2026/47-arms-act-2026.md#LMS1533352) to exercise powers under that Act
 
 **modified SADT** means the SADT obtained by performing a modified version of the tests for determining the SADT so that, instead of the prescribed test quantity, the intended larger quantity of the substance is used
 
@@ -527,6 +527,8 @@ SR 2001/116 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - Regulation 3(1) **AS/NZS 4452:1997**: inserted, on 5 January 2022, by [regulation 4](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576414) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
 - Regulation 3(1) **below ground stationary container**: inserted, on 5 January 2022, by [regulation 4](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576414) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
 - Regulation 3(1) **handle** paragraph (b): amended, on 1 December 2017, by [regulation 5(1)](285-health-and-safety-at-work-hazardous-substances-amendment-regulations-2017.md#DLM7491804) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2017 (LI 2017/285).
+- Regulation 3(1) **member of the New Zealand Police** paragraph (b): amended, on 23 September 2026, by [section 394](../../../act/public/2026/47-arms-act-2026.md#LMS1534153) of the Arms Act 2026 (2026 No 47).
+- Regulation 3(1) **member of the New Zealand Police** paragraph (c): replaced, on 23 September 2026, by [section 394](../../../act/public/2026/47-arms-act-2026.md#LMS1534153) of the Arms Act 2026 (2026 No 47).
 - Regulation 3(1) **portable tank**: inserted, on 1 December 2017, by [regulation 5(2)](285-health-and-safety-at-work-hazardous-substances-amendment-regulations-2017.md#DLM7491804) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2017 (LI 2017/285).
 - Regulation 3(1) **retail shop**: inserted, on 5 January 2022, by [regulation 4](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576414) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
 - Regulation 3(1) **transportable container** paragraph (a): amended, on 1 December 2017, by [regulation 5(3)](285-health-and-safety-at-work-hazardous-substances-amendment-regulations-2017.md#DLM7491804) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2017 (LI 2017/285).
@@ -3130,6 +3132,8 @@ In this Part, unless the context otherwise requires,—
 
 **article** means a manufactured thing containing, incorporating, or including any hazardous substance with explosive properties
 
+**business licence** means a business licence issued under [section 85](../../../act/public/2026/47-arms-act-2026.md#LMS1533677) of the Arms Act 2026
+
 **discharge area** means a place from which class 1 category G substances are to be fired in an outdoor pyrotechnic display or indoor pyrotechnic display
 
 **electro-explosive device**—
@@ -3141,9 +3145,7 @@ In this Part, unless the context otherwise requires,—
 
 **explosive** means a class 1 substance, including an article
 
-**firearms dealer’s licence** means a dealer’s licence issued under [section 5B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Arms Act 1983
-
-**firearms licence** means a licence issued under [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Arms Act 1983
+**firearms licence** means a licence issued under [section 72](../../../act/public/2026/47-arms-act-2026.md#LMS1533655) of the Arms Act 2026
 
 **firework**—
 
@@ -3190,13 +3192,18 @@ In this Part, unless the context otherwise requires,—
 - (a) means a class 1 category G pyrotechnic that is propelled or designed to be propelled into the air on ignition; but
 - (b) does not include model rockets or rockets propelled by a rocket motor with a category C, J, or L classification
 
-**salute** means a class 1 category G pyrotechnic designed to produce a loud report.
+**salute** means a class 1 category G pyrotechnic designed to produce a loud report
+
+**visitor licence** means a licence issued under [section 125](../../../act/public/2026/47-arms-act-2026.md#LMS1533738) of the Arms Act 2026.
 
 SR 2001/116 [r 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/116-hazardous-substances-classes-1-to-5-controls-regulations-2001.md)
 
 <details><summary>Amendment history</summary>
 
-- Regulation 9.2 **firearms dealer’s licence**: amended, on 24 June 2021, by [section 109](../../../act/public/2020/23-arms-legislation-act-2020.md#LMS256877) of the Arms Legislation Act 2020 (2020 No 23).
+- Regulation 9.2 **business licence**: inserted, on 23 September 2026, by [section 394](../../../act/public/2026/47-arms-act-2026.md#LMS1534153) of the Arms Act 2026 (2026 No 47).
+- Regulation 9.2 **firearms dealer’s licence**: revoked, on 23 September 2026, by [section 394](../../../act/public/2026/47-arms-act-2026.md#LMS1534153) of the Arms Act 2026 (2026 No 47).
+- Regulation 9.2 **firearms licence**: replaced, on 23 September 2026, by [section 394](../../../act/public/2026/47-arms-act-2026.md#LMS1534153) of the Arms Act 2026 (2026 No 47).
+- Regulation 9.2 **visitor licence**: inserted, on 23 September 2026, by [section 394](../../../act/public/2026/47-arms-act-2026.md#LMS1534153) of the Arms Act 2026 (2026 No 47).
 
 </details>
 
@@ -3287,13 +3294,19 @@ SR 2001/116 [r 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (b) is a member of the New Zealand Police and is in possession of the relevant substance for the purpose of policing; or
 - (c) does not require a controlled substance licence (as provided in [regulation 7.9](#DLM7309855)).
 
-(3) Despite subclause (1), the holder of a firearms licence or a firearms dealer’s licence may possess less than 15 kg of black powder (gunpowder) UN0027.
+(3) Despite subclause (1), the holder of a firearms licence, business licence, or visitor licence may possess less than 15 kg of black powder (gunpowder) UN0027.
 
 (4) An individual is not required to hold a controlled substance licence to possess a substance described in [table 2](#DLM7311206) in Schedule 7.
 
 (5) An individual who contravenes this regulation commits an offence and is liable on conviction to a fine not exceeding $2,000.
 
 SR 2001/116 [r 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/116-hazardous-substances-classes-1-to-5-controls-regulations-2001.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9.5(3): replaced, on 23 September 2026, by [section 394](../../../act/public/2026/47-arms-act-2026.md#LMS1534153) of the Arms Act 2026 (2026 No 47).
+
+</details>
 
 <a id="DLM7309918"></a>
 
@@ -3304,9 +3317,15 @@ SR 2001/116 [r 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (a) holds a controlled substance licence authorising possession of the substance; or
 - (b) is under the direct supervision of an individual who holds any one of those licences.
 
-(2) Despite subclause (1), the holder of a firearms licence or a firearms dealer’s licence may possess less than 15 kg of a substance described in [table 3](#DLM7311208) in Schedule 7.
+(2) Despite subclause (1), the holder of a firearms licence, business licence, or visitor licence may possess less than 15 kg of a substance described in [table 3](#DLM7311208) in Schedule 7.
 
 (3) An individual who contravenes this regulation commits an offence and is liable on conviction to a fine not exceeding $2,000.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9.6(2): replaced, on 23 September 2026, by [section 394](../../../act/public/2026/47-arms-act-2026.md#LMS1534153) of the Arms Act 2026 (2026 No 47).
+
+</details>
 
 <a id="DLM7309919"></a>
 
@@ -3342,7 +3361,7 @@ SR 2001/116 [r 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (1) A PCBU must not supply a substance described in [table 1](#DLM7311204) or [3](#DLM7311208) in Schedule 7 to another person unless the person acquiring the substance holds a controlled substance licence that authorises possession of the substance.
 
-(2) Despite subclause (1), a PCBU may supply no more than 15 kg of the following substances to the holder of a firearms licence or a firearms dealer’s licence:
+(2) Despite subclause (1), a PCBU may supply no more than 15 kg of the following substances to the holder of a firearms licence, business licence, or visitor licence:
 
 - (a) black powder (gunpowder) UN0027:
 - (b) a substance described in [table 3](#DLM7311208) in Schedule 7.
@@ -3353,6 +3372,12 @@ SR 2001/116 [r 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 - (a) for an individual, to a fine not exceeding $6,000:
 - (b) for any other person, to a fine not exceeding $30,000.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9.8(2): replaced, on 23 September 2026, by [section 394](../../../act/public/2026/47-arms-act-2026.md#LMS1534153) of the Arms Act 2026 (2026 No 47).
+
+</details>
 
 <a id="DLM7309921"></a>
 
@@ -18744,7 +18769,7 @@ SR 2001/116 [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/gui
 
 | **Hazardous classification** | **UN number** | **Description** |
 | --- | --- | --- |
-| 1.1D | UN0027 | Gunpowder only in quantities not exceeding 15 kg if the person has a firearms licence |
+| 1.1D | UN0027 | Gunpowder only in quantities not exceeding 15 kg if the person has a firearms licence or visitor licence |
 | 1.3G, 1.4G, 1.4S | UN0335, UN0336, UN0337 | Fireworks in classes subject to the [Hazardous Substances (Fireworks) Regulations 2001](../2001/121-hazardous-substances-fireworks-regulations-2001.md#DLM42470) |
 | 1.4G, 1.4S | UN0349, UN0432 | Model rocket motors |
 | 1.4G, 1.4S | UN0503 | Airbag initiators and seat-belt pretensioners |
@@ -18759,9 +18784,15 @@ SR 2001/116 [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/gui
 | 1.4S | UN0192, UN0193 | Signals, railway track, explosive. Articles that contain pyrotechnic substances designed to produce signals by means of sound, flame, or smoke, or any combination of them. |
 | 1.2G | UN0238 | Rockets, line throwing |
 
+<details><summary>Amendment history</summary>
+
+- Schedule 7 table 2: amended, on 23 September 2026, by [section 394](../../../act/public/2026/47-arms-act-2026.md#LMS1534153) of the Arms Act 2026 (2026 No 47).
+
+</details>
+
 <a id="DLM7311208"></a>
 
-### Table 3 Smokeless powders and other propellants that require controlled substance licence, firearms licence, or firearms dealer’s licence
+### Table 3 Smokeless powders and other propellants that require controlled substance licence, firearms licence, visitor licence, or business licence
 
 [rr 9.6](#DLM7309918), [9.7](#DLM7309919), [9.8](#DLM7309920)
 
@@ -18769,6 +18800,12 @@ SR 2001/116 [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/gui
 | --- | --- | --- |
 | 1.1C, 1.3C | UN0160, UN0161 | Smokeless powder (single base, double base, triple base) |
 | 1.3C | UN0499 | Propellants (solid substances consisting of deflagrating solid explosive used for propulsion) |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 table 3 heading: amended, on 23 September 2026, by [section 394](../../../act/public/2026/47-arms-act-2026.md#LMS1534153) of the Arms Act 2026 (2026 No 47).
+
+</details>
 
 **Note**: Smokeless powder contained in total quantities more than 500 kg is classified as class 1.1C.
 
@@ -20417,6 +20454,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Arms Act 2026 (2026 No 47): [section 394](../../../act/public/2026/47-arms-act-2026.md#LMS1534153)
+
 [Health and Safety at Work (Hazardous Substances) Amendment Regulations 2026](../2026/207-health-and-safety-at-work-hazardous-substances-amendment-regulations-2026.md#LMS1624420) (SL 2026/207)
 
 [Health and Safety at Work (Hazardous Substances) Amendment Regulations 2025](../2025/199-health-and-safety-at-work-hazardous-substances-amendment-regulations-2025.md#LMS1468376) (SL 2025/199)
@@ -20430,8 +20469,6 @@ Civil Aviation Act 2023 (2023 No 10): [section 486](../../../act/public/2023/10-
 Education and Training Act 2020 (2020 No 38): [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713)
 
 Privacy Act 2020 (2020 No 31): [section 217](../../../act/public/2020/31-privacy-act-2020.md#LMS23706)
-
-Arms Legislation Act 2020 (2020 No 23): [section 109](../../../act/public/2020/23-arms-legislation-act-2020.md#LMS256877)
 
 Family Violence Act 2018 (2018 No 46): [section 259(2)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113400)
 
