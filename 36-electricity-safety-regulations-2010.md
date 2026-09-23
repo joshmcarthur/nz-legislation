@@ -10,9 +10,9 @@ gazetted: "2010-03-04"
 
 # Electricity (Safety) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/36/en/2026-01-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/36/en/2026-09-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 January 2026
+**Version as at:** 23 September 2026
 
 Anand Satyanand, Governor-General
 
@@ -67,7 +67,7 @@ Nothing in these regulations applies to any of the following, or to work done on
   - (ii) barges and dredges used in connection with a mining operation:
 - (da) the fittings of such ships:
 - (e) aircraft (as defined in [section 5](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS49500) of the Civil Aviation Act 2023) and the fittings of aircraft:
-- (f) restricted weapons (as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Arms Act 1983).
+- (f) restricted weapons (as defined in [section 5](../../../act/public/2026/47-arms-act-2026.md#LMS1533525) of the Arms Act 2026).
 
 SR 1997/60 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
 
@@ -78,6 +78,7 @@ SR 1997/60 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 - Regulation 3(d): replaced, on 31 December 2013, by [regulation 4(2)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806009) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
 - Regulation 3(da): inserted, on 31 December 2013, by [regulation 4(2)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806009) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
 - Regulation 3(e): amended, on 5 April 2025, by [section 486](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
+- Regulation 3(f): amended, on 23 September 2026, by [section 394](../../../act/public/2026/47-arms-act-2026.md#LMS1534153) of the Arms Act 2026 (2026 No 47).
 
 </details>
 
@@ -6953,6 +6954,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Arms Act 2026 (2026 No 47): [section 394](../../../act/public/2026/47-arms-act-2026.md#LMS1534153)
 
 Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59): [sections 56–58](../../../act/public/2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1459859)
 
