@@ -9,9 +9,9 @@ assent: "2018-11-12"
 
 # Family Violence Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/46-family-violence-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/46-family-violence-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/46-family-violence-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/46/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/46-family-violence-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/46-family-violence-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/46-family-violence-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/46/en/2026-09-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 July 2026
+**Version as at:** 23 September 2026
 
 **Assent:** 12 November 2018
 
@@ -91,19 +91,19 @@ The following principles are to guide the achievement of the purpose of this Act
 
 (1) [Part 1](#LMS112845) is about preliminary provisions and contains the purpose of this Act, principles to guide the achievement of that purpose, definitions, and other preliminary provisions.
 
-(2) [Part 2](#LMS112846) is about information sharing and contains provisions enabling information sharing, by and with stated people, for purposes related to family violence (*see*  [section 18](#LMS113005)).
+(2) [Part 2](#LMS112846) is about information sharing and contains provisions enabling information sharing, by and with stated people, for purposes related to family violence (*see* [section 18](#LMS113005)).
 
 (3) [Part 3](#LMS112847) is about Police safety orders and contains provisions on the issuing, serving, duration, effect, and contravention of Police safety orders (*see* [section 26](#LMS113040)).
 
-(4) [Part 4](#LMS112848) is about protection orders and contains provisions on applications for, and the scope, conditions, duration, variation, discharge, and enforcement of, protection orders (*see*  [section 59](#LMS113100)).
+(4) [Part 4](#LMS112848) is about protection orders and contains provisions on applications for, and the scope, conditions, duration, variation, discharge, and enforcement of, protection orders (*see* [section 59](#LMS113100)).
 
-(5) [Part 5](#LMS112849) is about property orders and contains provisions on applications for, and the effect, conditions, duration, variation, discharge, and enforcement of, property orders (*see*  [section 114](#LMS113178)).
+(5) [Part 5](#LMS112849) is about property orders and contains provisions on applications for, and the effect, conditions, duration, variation, discharge, and enforcement of, property orders (*see* [section 114](#LMS113178)).
 
-(6) [Part 6](#LMS112993) is about procedure and contains provisions on temporary orders, general procedural matters, and appeals (*see*  [section 146](#LMS113218)).
+(6) [Part 6](#LMS112993) is about procedure and contains provisions on temporary orders, general procedural matters, and appeals (*see* [section 146](#LMS113218)).
 
-(7) [Part 7](#LMS112995) is about programmes and prescribed services and contains provisions on safety programmes for protected people, mandatory non-violence programmes and discretionary prescribed services for respondents, and enforcement and powers when a matter is referred back to the court (*see*  [section 183](#LMS113263)).
+(7) [Part 7](#LMS112995) is about programmes and prescribed services and contains provisions on safety programmes for protected people, mandatory non-violence programmes and discretionary prescribed services for respondents, and enforcement and powers when a matter is referred back to the court (*see* [section 183](#LMS113263)).
 
-(8) [Part 8](#LMS112996) is about overseas protection orders and contains provisions on enforcement of New Zealand protection orders overseas and enforcement in New Zealand of foreign protection orders (*see*  [section 215](#LMS113324)).
+(8) [Part 8](#LMS112996) is about overseas protection orders and contains provisions on enforcement of New Zealand protection orders overseas and enforcement in New Zealand of foreign protection orders (*see* [section 215](#LMS113324)).
 
 (9) [Part 9](#LMS112997) is about public registers not publishing identifying information relating to a protected person (*see* [section 229](#LMS113342)).
 
@@ -203,7 +203,10 @@ In this Act, unless the context otherwise requires,—
 
 **family violence** has the meaning set out in [section 9](#LMS112966)
 
-**firearms licence** means a firearms licence issued under [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Arms Act 1983
+**firearms licence**—
+
+- (a) means a firearms licence issued under [section 72](../2026/47-arms-act-2026.md#LMS1533655) of the Arms Act 2026; and
+- (b) includes a visitor licence issued under [section 125](../2026/47-arms-act-2026.md#LMS1533738) of that Act
 
 **foreign protection order**—
 
@@ -318,14 +321,15 @@ In this Act, unless the context otherwise requires,—
 - (a) whose tenancy of that dwellinghouse has expired or been determined; and
 - (b) who is for the time being deemed, under any enactment or rule of law, to continue to be the tenant of the dwellinghouse
 
-**weapon** means any firearm, airgun, pistol, prohibited magazine, prohibited part, restricted weapon, ammunition, or explosive, as those terms are defined in the [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md).
+**weapon** means any arms item, exempt airgun, exempt standard firearm, exempt pistol, ammunition, restricted ammunition, or explosive, as those terms are defined in [section 5](../2026/47-arms-act-2026.md#LMS1533525) of the Arms Act 2026.
 
 1995 No 86 [s 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
 
 <details><summary>Amendment history</summary>
 
+- Section 8 **firearms licence**: replaced, on 23 September 2026, by [section 394](../2026/47-arms-act-2026.md#LMS1534153) of the Arms Act 2026 (2026 No 47).
 - Section 8 **government organisation** paragraph (a): replaced, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
-- Section 8 **weapon**: amended, on 12 April 2019, by [section 73](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Section 8 **weapon**: replaced, on 23 September 2026, by [section 394](../2026/47-arms-act-2026.md#LMS1534153) of the Arms Act 2026 (2026 No 47).
 
 </details>
 
@@ -2953,7 +2957,7 @@ If an application is made under [section 159](#LMS113233) or [160](#LMS113234) i
 - (a) that person is deemed, for all purposes, not to be the holder of a firearms licence during the period of the suspension; but
 - (b) at the end of that suspension, then, unless the firearms licence is revoked (whether under subsection (1) or otherwise) or ceases to be in force, that firearms licence revives.
 
-(3) If, under subsection (1) or [section 99](#LMS113159) of this Act, a firearms licence is revoked or deemed to be revoked, that revocation has effect as if the firearms licence had been revoked under [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Arms Act 1983.
+(3) If, under subsection (1) or [section 99](#LMS113159) of this Act, a firearms licence is revoked or deemed to be revoked, that revocation has effect as if the firearms licence had been revoked under [section 153](../2026/47-arms-act-2026.md#LMS1533776) or [157](../2026/47-arms-act-2026.md#LMS1533780) of the Arms Act 2026.
 
 (4) However, nothing in subsection (3)—
 
@@ -2961,6 +2965,12 @@ If an application is made under [section 159](#LMS113233) or [160](#LMS113234) i
 - (b) confers on a person any right to appeal to any court, other than under [section 177](#LMS113255), against the revocation of that firearms licence.
 
 1995 No 86 [s 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 163(3): amended, on 23 September 2026, by [section 394](../2026/47-arms-act-2026.md#LMS1534153) of the Arms Act 2026 (2026 No 47).
+
+</details>
 
 <a id="LMS113238"></a>
 
@@ -2971,8 +2981,8 @@ If an application is made under [section 159](#LMS113233) or [160](#LMS113234) i
 - (a) if the person’s firearms licence is suspended under [section 99](#LMS113159),—
   - (i) the Police must detain the weapon for the period of the suspension, and, unless the weapon may lawfully be retained under any other enactment, must return the weapon to the person as soon as practicable after that suspension ceases to be in force (subject to subparagraph (ii), to paragraphs (b) and (c), and to [sections 158 to 160](#LMS113232)):
   - (ii) the person whose firearms licence is suspended may, at any time during the period of the suspension, if the weapon is owned by that person, sell or otherwise dispose of the weapon to a person approved for the purpose by a constable, and in any such case the weapon must be delivered to that other person (subject to paragraph (c)):
-- (b) if the person’s firearms licence is revoked under [section 99](#LMS113159) or [section 163(1)](#LMS113237) of this Act, then, subject to paragraph (c) of this subsection, subsections (2) to (4) of [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Arms Act 1983 apply, with all necessary modifications, as if the weapon were a firearm that had been delivered to a constable under section 28 of the Arms Act 1983:
-- (c) if, at the time of the surrender of the weapon, the person was not lawfully entitled to possess the weapon (disregarding, for that purpose, the effect of the standard condition about weapons), the weapon is deemed to have been seized and detained under the [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), and [sections 65](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) and [70](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of that Act apply accordingly:
+- (b) if a person’s firearms licence is revoked under [section 99](#LMS113159) or [163(1)](#LMS113237) of this Act, then, subject to paragraph (c) of this subsection, [sections 159(2)](../2026/47-arms-act-2026.md#LMS1533782), [164](../2026/47-arms-act-2026.md#LMS1533788), and [168(1) and (2)](../2026/47-arms-act-2026.md#LMS1605956) of the Arms Act 2026 apply, with all necessary modifications, as if the weapon were a firearm that had been delivered to an arms officer or a Police employee under [section 159](../2026/47-arms-act-2026.md#LMS1533782) of the Arms Act 2026:
+- (c) if, at the time of the surrender of the weapon, the person was not lawfully entitled to possess the weapon (disregarding, for that purpose, the effect of the standard condition about weapons), the weapon is deemed to have been seized and detained under the [Arms Act 2026](../2026/47-arms-act-2026.md#LMS1533352), and [sections 348](../2026/47-arms-act-2026.md#LMS1534090) and [349](../2026/47-arms-act-2026.md#LMS1534091) of that Act apply accordingly:
 - (d) in any other case,—
   - (i) the Police must detain the weapon for the period during which the standard condition about weapons remains in force, and, unless the weapon may lawfully be retained under any other enactment, must return the weapon to the person as soon as practicable after the standard condition about weapons ceases to be in force (subject to subparagraph (ii), to paragraph (c), and to [sections 158 to 160](#LMS113232)):
   - (ii) the person may, at any time during the period during which the standard condition about weapons remains in force, if the weapon is owned by the person, sell or otherwise dispose of the weapon to a person approved for the purpose by a constable, and in any such case the weapon must be delivered to that other person (subject to paragraph (c)).
@@ -2981,11 +2991,18 @@ If an application is made under [section 159](#LMS113233) or [160](#LMS113234) i
 
 1995 No 86 [s 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 164(1)(b): replaced, on 23 September 2026, by [section 394](../2026/47-arms-act-2026.md#LMS1534153) of the Arms Act 2026 (2026 No 47).
+- Section 164(1)(c): amended, on 23 September 2026, by [section 394](../2026/47-arms-act-2026.md#LMS1534153) of the Arms Act 2026 (2026 No 47).
+
+</details>
+
 <a id="LMS113239"></a>
 
-#### 165 Arms Act 1983 not affected
+#### 165 Arms Act 2026 not affected
 
-(1) [Sections 98 to 102](#LMS113158) and [158 to 164](#LMS113232) do not limit or affect any provision of the [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) that authorises or permits—
+(1) [Sections 98 to 102](#LMS113158) and [158 to 164](#LMS113232) do not limit or affect any provision of the [Arms Act 2026](../2026/47-arms-act-2026.md#LMS1533352) that authorises or permits—
 
 - (a) the revocation of any firearms licence; or
 - (b) the seizure of any weapon.
@@ -2993,9 +3010,17 @@ If an application is made under [section 159](#LMS113233) or [160](#LMS113234) i
 (2) A suspension of a person’s firearms licence ceases to be in force if—
 
 - (a) that suspension is one under [section 99](#LMS113159); and
-- (b) during the period of that suspension, that firearms licence is revoked under the [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md).
+- (b) during the period of that suspension, that firearms licence is revoked under the [Arms Act 2026](../2026/47-arms-act-2026.md#LMS1533352).
 
 1995 No 86 [s 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 165 heading: amended, on 23 September 2026, by [section 394](../2026/47-arms-act-2026.md#LMS1534153) of the Arms Act 2026 (2026 No 47).
+- Section 165(1): amended, on 23 September 2026, by [section 394](../2026/47-arms-act-2026.md#LMS1534153) of the Arms Act 2026 (2026 No 47).
+- Section 165(2)(b): amended, on 23 September 2026, by [section 394](../2026/47-arms-act-2026.md#LMS1534153) of the Arms Act 2026 (2026 No 47).
+
+</details>
 
 ### General provisions
 
@@ -3203,7 +3228,7 @@ If an application is made under [section 159](#LMS113233) or [160](#LMS113234) i
 
 <a id="LMS113253"></a>
 
-#### 176 Police to consider exercise of powers under Arms Act 1983
+#### 176 Police to consider exercise of powers under Arms Act 2026
 
 (1) This section applies if a copy of an order, or a copy of a copy of an order, is made available to the officer in charge of a Police station under [section 174(2)](#LMS113249), unless—
 
@@ -3213,13 +3238,20 @@ If an application is made under [section 159](#LMS113233) or [160](#LMS113234) i
 
 (2) If this section applies, the officer in charge of the Police station must immediately establish whether or not the respondent and any associated respondent named in the order hold a firearms licence.
 
-(3) If this section applies, and the officer in charge of the Police station knows that the respondent or any associated respondent, or both, hold a firearms licence, then unless the firearms licence is deemed to be revoked under [section 99](#LMS113159), the officer in charge must arrange for an appropriate person to consider immediately whether the powers conferred by [sections 27(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) and [27A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Arms Act 1983 (which relate to the revocation of a firearms licence) should be exercised in that case.
+(3) If this section applies, and the officer in charge of the Police station knows that the respondent or any associated respondent, or both, hold a firearms licence, then unless the firearms licence is deemed to be revoked under [section 99](#LMS113159), the officer in charge must arrange for an appropriate person to consider immediately whether the powers conferred by [section 153](../2026/47-arms-act-2026.md#LMS1533776) or [157](../2026/47-arms-act-2026.md#LMS1533780) of the Arms Act 2026 (which relate to the revocation of a firearms licence) should be exercised in that case.
 
 (4) Subsection (3) applies whether that knowledge of the respondent or any associated respondent, or both, holding a firearms licence arises from inquiries under subsection (2), the terms of the protection order, or in any other way.
 
 (5) If this section applies, the officer in charge of the Police station must, in every case, arrange for an appropriate person to consider immediately whether or not the powers conferred by [section 18](../2012/24-search-and-surveillance-act-2012.md#DLM2136653) (warrantless searches associated with arms, including in cases of family violence) of the Search and Surveillance Act 2012 should be exercised in that case.
 
 1995 No 86 [s 90](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 176 heading: amended, on 23 September 2026, by [section 394](../2026/47-arms-act-2026.md#LMS1534153) of the Arms Act 2026 (2026 No 47).
+- Section 176(3): amended, on 23 September 2026, by [section 394](../2026/47-arms-act-2026.md#LMS1534153) of the Arms Act 2026 (2026 No 47).
+
+</details>
 
 ### Appeals
 
@@ -4850,7 +4882,7 @@ In this Part,—
 
 **1995 Act** means the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
 
-**changeover** means the commencement, on 1 July 2019, of the [Family Violence Act 2018](#DLM7159300).
+**changeover** means the commencement, on 1 July 2019, of the Family Violence Act 2018.
 
 ### Existing proceedings generally
 
@@ -4860,7 +4892,7 @@ In this Part,—
 
 (1) This clause applies to any application, request, or proceeding made or begun under the 1995 Act, but not determined or completed, before the changeover.
 
-(2) After the changeover, the application, request, or proceeding must be determined or completed under the 1995 Act as if the [Family Violence Act 2018](#DLM7159300) had not been enacted.
+(2) After the changeover, the application, request, or proceeding must be determined or completed under the 1995 Act as if the Family Violence Act 2018 had not been enacted.
 
 **Example**
 
@@ -4881,7 +4913,7 @@ Property order enforcement proceedings begun under section 54(2), 58(2), 64(2), 
 (2) After the changeover, the order or direction—
 
 - (a) is not subject to the 1995 Act as in force immediately before the changeover; but
-- (b) is subject to, continues in effect under, may be varied, discharged, or enforced under, and (if a temporary order) may be replaced by a final order under, the [Family Violence Act 2018](#DLM7159300).
+- (b) is subject to, continues in effect under, may be varied, discharged, or enforced under, and (if a temporary order) may be replaced by a final order under, the Family Violence Act 2018.
 
 (3) In particular, if the order is a protection order, the following apply to it whether it is made before or after 16 November 2011, 1 July 2019, or both:
 
@@ -4890,7 +4922,7 @@ Property order enforcement proceedings begun under section 54(2), 58(2), 64(2), 
 
 (4) This clause—
 
-- (a) applies as if the order or direction were made under any power in the [Family Violence Act 2018](#DLM7159300) that, with or without modification, replaces, or that corresponds to, the power under which the order or direction was made; and
+- (a) applies as if the order or direction were made under any power in the Family Violence Act 2018 that, with or without modification, replaces, or that corresponds to, the power under which the order or direction was made; and
 - (b) applies even if the order or direction can no longer be made (in the same way, or at all) under that Act; and
 - (c) allows the order or direction to be enforced under that Act only in respect of breaches that occur after the changeover; and
 - (d) is subject to [clause 5](#LMS75704) (Existing interim care and contact orders), [clause 8](#LMS75714) (Existing safety programmes), and [clause 9](#LMS75716) (Existing non-violence programmes).
@@ -4991,7 +5023,7 @@ Property order enforcement proceedings begun under section 54(2), 58(2), 64(2), 
 
 (1) Provision by a service provider of a programme under [section 51C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the 1995 Act begun, but not completed, before the changeover, must be completed under [section 187](#LMS113292) of the Family Violence Act 2018.
 
-(2) A request made under [section 51C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the 1995 Act, but not determined or completed, before the changeover, must be determined under the 1995 Act as if the [Family Violence Act 2018](#DLM7159300) had not been enacted.
+(2) A request made under [section 51C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the 1995 Act, but not determined or completed, before the changeover, must be determined under the 1995 Act as if the Family Violence Act 2018 had not been enacted.
 
 (3) The resulting referral to a service provider, and determination by the Registrar of the number of safety programme sessions to be provided to a protected person by a service provider to whom a referral has been made, have effect as if they were a referral under [section 187(4)](#LMS113292) of the Family Violence Act 2018.
 
@@ -5043,7 +5075,7 @@ No direction under [section 188(3)](#LMS113294) of the Family Violence Act 2018 
 - (a) if the registration is done, and is not cancelled, before the changeover; and
 - (b) whether or not the registered order has been varied under the 1995 Act.
 
-(2) After the changeover, the registration continues and may be cancelled, and the order may be varied or further varied, under the [Family Violence Act 2018](#DLM7159300), as if it were registered under [Part 8](#LMS112996) of that Act.
+(2) After the changeover, the registration continues and may be cancelled, and the order may be varied or further varied, under the Family Violence Act 2018, as if it were registered under [Part 8](#LMS112996) of that Act.
 
 ### Public registers not publishing identifying information related to protected person
 
@@ -5053,7 +5085,7 @@ No direction under [section 188(3)](#LMS113294) of the Family Violence Act 2018 
 
 (1) This clause applies to an application for a direction made to an agency under [section 108](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the 1995 Act, but not determined or completed, before the changeover.
 
-(2) After the changeover, the application must be determined or completed under the 1995 Act as if the [Family Violence Act 2018](#DLM7159300) had not been enacted.
+(2) After the changeover, the application must be determined or completed under the 1995 Act as if the Family Violence Act 2018 had not been enacted.
 
 (3) Any resulting direction must be treated as if were made under [section 232](#LMS113358) of the Family Violence Act 2018.
 
@@ -5071,7 +5103,7 @@ No direction under [section 188(3)](#LMS113294) of the Family Violence Act 2018 
 
 (1) This clause applies to any complaint investigation begun under [section 118](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the 1995 Act, but not completed, before the changeover.
 
-(2) After the changeover, the complaint investigation must be completed under the 1995 Act as if the [Family Violence Act 2018](#DLM7159300) had not been enacted.
+(2) After the changeover, the complaint investigation must be completed under the 1995 Act as if the Family Violence Act 2018 had not been enacted.
 
 ### Regulations
 
@@ -5237,7 +5269,7 @@ After [section 12A(2)(f)](../1980/161-family-courts-act-1980.md#DLM6025508), ins
 
 After [section 12A(3)(d)](../1980/161-family-courts-act-1980.md#DLM6025508), insert:
 
-> - (da) the District Court hearing a proceeding under Part 3  (Police safety orders) of the Family Violence Act 2018:
+> - (da) the District Court hearing a proceeding under Part 3 (Police safety orders) of the Family Violence Act 2018:
 
 Repeal [section 16A(4)(f)](../1980/161-family-courts-act-1980.md#DLM42296).
 
@@ -5683,7 +5715,7 @@ In the Schedule, [form 6](https://github.com/joshmcarthur/nz-legislation/blob/gu
 
 In the Schedule, [form 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/150-domestic-violence-general-regulations-1996.md), replace “*Section 124N(2)(b), Domestic Violence Act 1995*” with “*Section 46(2)(b), Family Violence Act 2018*”.
 
-In the Schedule, [form 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/150-domestic-violence-general-regulations-1996.md), under the heading “**Person(s) protected by the order**”, replace “ *a direction under section 16(2) of the Act*” with “ *a direction under section 87(1) of the Family Violence Act 2018*”.
+In the Schedule, [form 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/150-domestic-violence-general-regulations-1996.md), under the heading “**Person(s) protected by the order**”, replace “*a direction under section 16(2) of the Act*” with “*a direction under section 87(1) of the Family Violence Act 2018*”.
 
 In the Schedule, [form 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/150-domestic-violence-general-regulations-1996.md), heading to paragraph 1, replace “**domestic violence**” with “**family violence**”.
 
@@ -5779,6 +5811,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Arms Act 2026 (2026 No 47): [section 394](../2026/47-arms-act-2026.md#LMS1534153)
+
 Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40): [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628)
 
 Crimes Legislation (Stalking and Harassment) Amendment Act 2025 (2025 No 72): Part 2 [subpart 3](../2025/72-crimes-legislation-stalking-and-harassment-amendment-act-2025.md#LMS1015374)
@@ -5800,5 +5834,3 @@ Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education
 Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
 Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136)
-
-Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12): [section 73](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md)
