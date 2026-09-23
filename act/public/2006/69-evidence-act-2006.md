@@ -9,9 +9,9 @@ assent: "2006-12-04"
 
 # Evidence Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/69-evidence-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/69-evidence-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/69-evidence-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/69/en/2026-05-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/69-evidence-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/69-evidence-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/69-evidence-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/69/en/2026-09-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 May 2026
+**Version as at:** 23 September 2026
 
 **Assent:** 4 December 2006
 
@@ -2990,7 +2990,7 @@ If an application for directions is made under [section 103](#DLM393936), before
 - (a) for any offence that is punishable by imprisonment for life or for a term of at least 7 years; or
 - (b) for any other offence against any provisions of the [Misuse of Drugs Act 1975](../1975/116-misuse-of-drugs-act-1975.md#DLM436100) punishable by imprisonment for life or for a term of at least 5 years; or
 - (c) for an offence against [section 98A](../1961/43-crimes-act-1961.md#DLM328596) of the Crimes Act 1961; or
-- (ca) for an offence against [section 42A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) or [42B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Arms Act 1983; or
+- (ca) for an offence against [section 301](../2026/47-arms-act-2026.md#LMS1533981) or [302](../2026/47-arms-act-2026.md#LMS1533982) of the Arms Act 2026; or
 - (d) for conspiracy to commit, or for attempting to commit, an offence described in paragraph (a) or (b).
 
 (2) If, in any proceeding to which this section applies, it is intended to call an undercover Police officer as a witness for the prosecution, the Commissioner of Police may, as soon as is reasonably practicable after a defendant has pleaded not guilty, file in the court in which the proceedings are to be held a certificate signed by the Commissioner stating, in respect of that witness, the following particulars:
@@ -3017,6 +3017,7 @@ If an application for directions is made under [section 103](#DLM393936), before
 - Section 108(1): amended, on 1 July 2013, by [section 5](../2011/89-evidence-amendment-act-2011.md#DLM4058409) of the Evidence Amendment Act 2011 (2011 No 89).
 - Section 108(1)(b): amended, on 1 July 2013, by [section 5](../2011/89-evidence-amendment-act-2011.md#DLM4058409) of the Evidence Amendment Act 2011 (2011 No 89).
 - Section 108(1)(ca): inserted, on 15 November 2022, by [section 14](../2022/41-firearms-prohibition-orders-legislation-act-2022.md#LMS618388) of the Firearms Prohibition Orders Legislation Act 2022 (2022 No 41).
+- Section 108(1)(ca): amended, on 23 September 2026, by [section 394](../2026/47-arms-act-2026.md#LMS1534153) of the Arms Act 2026 (2026 No 47).
 - Section 108(2): amended, on 1 July 2013, by [section 5](../2011/89-evidence-amendment-act-2011.md#DLM4058409) of the Evidence Amendment Act 2011 (2011 No 89).
 - Section 108(2)(c): substituted, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 - Section 108(6): added, on 1 December 2009, by [section 184](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451423) of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
@@ -5967,6 +5968,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Arms Act 2026 (2026 No 47): [section 394](../2026/47-arms-act-2026.md#LMS1534153)
 
 Crimes Legislation (Stalking and Harassment) Amendment Act 2025 (2025 No 72): Part 2 [subpart 2](../2025/72-crimes-legislation-stalking-and-harassment-amendment-act-2025.md#LMS1015371)
 
