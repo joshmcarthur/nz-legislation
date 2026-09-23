@@ -10,9 +10,9 @@ gazetted: "2002-06-20"
 
 # Sentencing Regulations 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/178-sentencing-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/178-sentencing-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/178-sentencing-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/178/en/2026-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/178-sentencing-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/178-sentencing-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/178-sentencing-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/178/en/2026-09-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2026
+**Version as at:** 23 September 2026
 
 Silvia Cartwright, Governor-General
 
@@ -930,12 +930,12 @@ This order protects the following person(s) (the **protected person(s)**):
 
 - The offender—
   - (a) must not possess or have under their control, any weapon; and
-  - (b) must not hold a firearms licence; and
+  - (b) must not hold a firearms licence or visitor licence; and
   - (c) must, as soon as practicable after being served with a copy of this order, but in any case no later than 24 hours after such service; and on demand made, at any time, by any constable, surrender to a constable—
     - (i) any weapon in their possession or under their control, whether or not any such weapon is lawfully in their possession or under their control; and
-    - (ii) any firearms licence held by them.
+    - (ii) any firearms licence or visitor licence held by them.
 - On the making of this protection order, any firearms licence held by the offender is deemed to be revoked.
-- **Note**: The [Family Violence Act 2018](../../../act/public/2018/46-family-violence-act-2018.md#DLM7159300) defines a weapon as any firearm, airgun, pistol, prohibited magazine, prohibited part, restricted weapon, ammunition, or explosive, as those terms are defined in the [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md).
+- **Note**: The [Family Violence Act 2018](../../../act/public/2018/46-family-violence-act-2018.md#DLM7159300) defines a weapon as any arms item, exempt airgun, exempt standard firearm, exempt pistol, ammunition, restricted ammunition, or explosive, as those terms are defined in [section 5](../../../act/public/2026/47-arms-act-2026.md#LMS1533525) of the Arms Act 2026.
 - \[*Note: If the court has modified the terms of the standard condition relating to weapons, or directed that the standard condition relating to weapons is not a condition of the order (whether absolutely or only to the extent that the order relates to the respondent), set out the terms of the court’s decision.*\]
 
 ###### E Special conditions
@@ -1034,6 +1034,7 @@ Ministry of Justice call centre: 0800 268 787
 <details><summary>Amendment history</summary>
 
 - Schedule form 11AA: replaced, on 1 July 2019 (immediately after being amended by [section 259(2)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46)), by [regulation 5](../2019/98-sentencing-family-violence-amendment-regulations-2019.md#LMS195313) of the Sentencing (Family Violence) Amendment Regulations 2019 (LI 2019/98).
+- Schedule form 11AA: amended, on 23 September 2026, by [section 394](../../../act/public/2026/47-arms-act-2026.md#LMS1534153) of the Arms Act 2026 (2026 No 47).
 
 </details>
 
@@ -2639,6 +2640,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Arms Act 2026 (2026 No 47): [section 394](../../../act/public/2026/47-arms-act-2026.md#LMS1534153)
 
 [Sentencing (Offender Levy) Amendment Regulations 2026](../2026/168-sentencing-offender-levy-amendment-regulations-2026.md#LMS1614329) (SL 2026/168)
 
