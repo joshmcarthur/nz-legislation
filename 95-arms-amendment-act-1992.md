@@ -9,11 +9,21 @@ assent: "1992-10-27"
 
 # Arms Amendment Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/95-arms-amendment-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/95-arms-amendment-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/95-arms-amendment-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/95/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/95-arms-amendment-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/95-arms-amendment-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/95-arms-amendment-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/95/en/2026-09-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 23 September 2026
 
 **Assent:** 27 October 1992
 
-This Act is administered in the Police Department.
+Changes authorised by [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019 have been made in this consolidation. See the notes at the end of this consolidation for further details.
+
+This Act is administered by the Ministry of Justice.
+
+<details><summary>Amendment history</summary>
+
+- Arms Amendment Act 1992: repealed, on 23 September 2026, pursuant to [section 392](../2026/47-arms-act-2026.md#LMS1534151) of the Arms Act 2026 (2026 No 47).
+
+</details>
 
 An Act to amend the [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md)
 
@@ -25,13 +35,13 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 (1) This Act may be cited as the Arms Amendment Act 1992, and shall be read together with and deemed part of the [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) (hereinafter referred to as the principal Act).
 
-(2) Except as provided in section [7(2)](#DLM278378) of this Act, this Act shall come into force on the 1st day of November 1992.
+(2) Except as provided in [section 7(2)](#DLM278378) of this Act, this Act shall come into force on the 1st day of November 1992.
 
 <a id="DLM278356"></a>
 
 #### 2 Interpretation
 
-(1) Section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the principal Act is hereby amended by repealing the definition of the term **antique firearm**, and substituting the following definition:
+(1) [Section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the principal Act is hereby amended by repealing the definition of the term **antique firearm**, and substituting the following definition:
 
 **Antique firearm** means—
 
@@ -40,12 +50,12 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
   - (ii) Is not designed for firing, and is not capable of firing, rimfire or centrefire cartridge ammunition; or
 - (b) Any firearm declared by regulations made under this Act to be an antique firearm for the purposes of this Act:.
 
-(2) Section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the principal Act is hereby further amended by repealing the definition of the term **member of the Police**, and substituting the following definitions:
+(2) [Section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the principal Act is hereby further amended by repealing the definition of the term **member of the Police**, and substituting the following definitions:
 
 **Member of the Police** means—
 
 - (a) A sworn member of the Police of New Zealand of any rank; and
-- (b) Every non-sworn member of the Police of New Zealand issued, under section [6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md) of the [Police Act 1958](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md), with a warrant to exercise any particular power, function, or duty of a member of the Police under this Act (except a power to arrest or search any person):
+- (b) Every non-sworn member of the Police of New Zealand issued, under [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md) of the Police Act 1958, with a warrant to exercise any particular power, function, or duty of a member of the Police under this Act (except a power to arrest or search any person):
 
 **Military style semi-automatic firearm** means—
 
@@ -59,7 +69,7 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 - (a) In relation to a pistol, restricted weapon, or military style semi-automatic firearm, includes any thing, such as a butt, stock, magazine, silencer, or sight, which, while not essential for the discharge by a pistol, restricted weapon, or military style semi-automatic firearm of any shot, bullet, missile, or other projectile, is designed or intended to be an integral part of a pistol, restricted weapon, or military style semi-automatic firearm; and
 - (b) In relation to any other firearm, means the action for that firearm:.
 
-(3) Section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the principal Act is hereby further amended by adding, after the definition of the term **specially dangerous airgun**, the following definitions:
+(3) [Section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the principal Act is hereby further amended by adding, after the definition of the term **specially dangerous airgun**, the following definitions:
 
 **Sporting configuration**, in relation to a semi-automatic firearm, means being without any of the following features
 
@@ -80,7 +90,7 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 #### 3 Act to bind the Crown
 
-(1) Section [3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the principal Act (as amended by section 2 of the Arms Amendment Act 1989) is hereby amended by repealing paragraph [(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), and substituting the following paragraph:
+(1) [Section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the principal Act (as amended by section 2 of the Arms Amendment Act 1989) is hereby amended by repealing paragraph (a), and substituting the following paragraph:
 
 > - (a) By any person in the course of that person's duties as—
 >   - (i) A member of the New Zealand Defence Force or a member of the Cadet Forces; or
@@ -88,15 +98,13 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 >   - (iii) An employee of the Institute of Environmental Health and Forensic Sciences Limited; or
 >   - (iv) An officer or agent of Government Supply Brokerage Corporation (NZ) Limited:
 
-.
-
 (2) The Arms Amendment Act 1989 is hereby consequentially repealed.
 
 <a id="DLM278370"></a>
 
 #### 4 Gun shows
 
-The principal Act is hereby amended by inserting, after section [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), the following section:
+The principal Act is hereby amended by inserting, after [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), the following section:
 
 > #### 7A
 >
@@ -115,7 +123,7 @@ The principal Act is hereby amended by inserting, after section [7](https://gith
 
 #### 5 Offence to import firearms or parts of firearms without permit
 
-Section [16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the principal Act is hereby amended by repealing subsection [(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), and substituting the following subsection:
+[Section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the principal Act is hereby amended by repealing subsection (1), and substituting the following subsection:
 
 > (1) No person shall bring or cause to be brought or sent into New Zealand—
 >
@@ -128,7 +136,7 @@ Section [16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/publi
 
 #### 6 New sections substituted
 
-The principal Act is hereby amended by repealing sections [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) and [19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), and substituting the following sections:
+The principal Act is hereby amended by repealing [sections 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) and [19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), and substituting the following sections:
 
 > #### 18 Issue of permits to import firearms or parts of firearms
 >
@@ -173,7 +181,7 @@ The principal Act is hereby amended by repealing sections [18](https://github.co
 
 #### 7 Restrictions on possession of firearms
 
-(1) Section [20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the principal Act is hereby amended by repealing subsection [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), and substituting the following subsection:
+(1) [Section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the principal Act is hereby amended by repealing subsection (2), and substituting the following subsection:
 
 > (2) The holding of a firearms licence shall not in itself entitle any person to have a pistol or a military style semi-automatic firearm or a restricted weapon in that person's possession.
 
@@ -183,7 +191,7 @@ The principal Act is hereby amended by repealing sections [18](https://github.co
 
 #### 8 Application for firearms licence
 
-Section [23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the principal Act is hereby amended by adding the following subsection:
+[Section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the principal Act is hereby amended by adding the following subsection:
 
 > (3) A person who is the holder of a firearms licence may, before the expiration of that firearms licence, apply for a new firearms licence.
 
@@ -191,7 +199,7 @@ Section [23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/publi
 
 #### 9 Duration of firearms licence
 
-The principal Act is hereby amended by repealing section [25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), and substituting the following section:
+The principal Act is hereby amended by repealing [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), and substituting the following section:
 
 > #### 25
 >
@@ -201,7 +209,7 @@ The principal Act is hereby amended by repealing section [25](https://github.com
 
 #### 10 Domestic violence and firearms licences
 
-The principal Act is hereby amended by inserting, after section [27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), the following section:
+The principal Act is hereby amended by inserting, after [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), the following section:
 
 > #### 27A
 >
@@ -214,25 +222,23 @@ The principal Act is hereby amended by inserting, after section [27](https://git
 
 #### 11 Application for endorsements in respect of pistol or restricted weapon
 
-Section [29(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the principal Act is hereby amended by repealing paragraph [(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), and substituting the following paragraph:
+[Section 29(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the principal Act is hereby amended by repealing paragraph (e), and substituting the following paragraph:
 
 > - (e) An approved employee or approved member of any body, being—
 >   - (i) A broadcaster within the meaning of the Broadcasting Act 1989; or
 >   - (ii) A bona fide theatre company or society or cinematic or television film production company or video recording production company; or
 
-.
-
 <a id="DLM278385"></a>
 
 #### 12 Power to make endorsement in respect of pistols or restricted weapons
 
-Section [30(c)(iii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the principal Act is hereby amended by inserting, after the words “television film”, the words “or making a video recording”.
+[Section 30(c)(iii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the principal Act is hereby amended by inserting, after the words “television film”, the words “or making a video recording”.
 
 <a id="DLM278386"></a>
 
 #### 13 New sections inserted
 
-The principal Act is hereby amended by inserting, after section [30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), the following sections:
+The principal Act is hereby amended by inserting, after [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), the following sections:
 
 > #### 30A Application for endorsement in respect of military style semi-automatic firearm
 >
@@ -250,7 +256,7 @@ The principal Act is hereby amended by inserting, after section [30](https://git
 
 #### 14 Possession of firearm, pistol, military style semi-automatic firearm, or restricted weapon for stage, film, or television purposes
 
-The principal Act is hereby amended by repealing section [31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), and substituting the following section:
+The principal Act is hereby amended by repealing [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), and substituting the following section:
 
 > #### 31
 >
@@ -264,7 +270,7 @@ The principal Act is hereby amended by repealing section [31](https://github.com
 
 #### 15 New sections inserted
 
-The principal Act is hereby amended by inserting, after section [33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), the following sections:
+The principal Act is hereby amended by inserting, after [section 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), the following sections:
 
 > #### 33A Conditions of endorsement in respect of military style semi-automatic firearms
 >
@@ -289,13 +295,13 @@ The principal Act is hereby amended by inserting, after section [33](https://git
 
 #### 16 Notification of change of address
 
-Section [34(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the principal Act is hereby amended by omitting the words “pistol or restricted weapon” in both places where they occur, and substituting in each case the words “pistol, military style semi-automatic firearm, or restricted weapon”.
+[Section 34(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the principal Act is hereby amended by omitting the words “pistol or restricted weapon” in both places where they occur, and substituting in each case the words “pistol, military style semi-automatic firearm, or restricted weapon”.
 
 <a id="DLM278395"></a>
 
 #### 17 New sections inserted
 
-The principal Act is hereby amended by inserting, after section [34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), the following heading and sections:
+The principal Act is hereby amended by inserting, after [section 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), the following heading and sections:
 
 > ### Photographs
 >
@@ -318,7 +324,7 @@ The principal Act is hereby amended by inserting, after section [34](https://git
 
 #### 18 Issue of permit to procure pistol, military style semi-automatic firearm, or restricted weapon
 
-The principal Act is hereby amended by repealing section [35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), and substituting the following section:
+The principal Act is hereby amended by repealing [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), and substituting the following section:
 
 > #### 35
 >
@@ -337,22 +343,22 @@ The principal Act is hereby amended by repealing section [35](https://github.com
 
 #### 19 Removal of pistol, military style semi-automatic firearm, or restricted weapon out of New Zealand
 
-Section [38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the principal Act is hereby amended by omitting the words “pistol or restricted weapon”, and substituting the words “pistol, military style semi-automatic firearm, or restricted weapon”.
+[Section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the principal Act is hereby amended by omitting the words “pistol or restricted weapon”, and substituting the words “pistol, military style semi-automatic firearm, or restricted weapon”.
 
 <a id="DLM278802"></a>
 
 #### 20 Selling or supplying firearm or airgun to unlicensed person
 
-Section [43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the principal Act is hereby amended—
+[Section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the principal Act is hereby amended—
 
-- (a) By omitting from subsection [(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) the words “pistol or restricted weapon”, and substituting the words “pistol, military style semi-automatic firearm, or restricted weapon”:
-- (b) By omitting from subsection [(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) the words “pistol or a restricted weapon”, and substituting the words “pistol, military style semi-automatic firearm, or restricted weapon”.
+- (a) By omitting from subsection (1)(a) the words “pistol or restricted weapon”, and substituting the words “pistol, military style semi-automatic firearm, or restricted weapon”:
+- (b) By omitting from subsection (3)(a) the words “pistol or a restricted weapon”, and substituting the words “pistol, military style semi-automatic firearm, or restricted weapon”.
 
 <a id="DLM278803"></a>
 
 #### 21 New sections inserted
 
-The principal Act is hereby amended by inserting, after section [43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), the following sections:
+The principal Act is hereby amended by inserting, after [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), the following sections:
 
 > #### 43A Mail order sale of firearm or ammunition
 >
@@ -398,7 +404,7 @@ The principal Act is hereby amended by inserting, after section [43](https://git
 
 #### 22 Selling or supplying pistol, military style semi-automatic firearm, or restricted weapon to person who does not hold permit to import or to procure
 
-(1) Section [44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the principal Act is hereby amended by repealing subsections [(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) and [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), and substituting the following subsections:
+(1) [Section 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the principal Act is hereby amended by repealing subsections (1) and (2), and substituting the following subsections:
 
 > (1) Every person commits an offence and is liable on conviction on indictment to imprisonment for a term not exceeding 3 years or to a fine not exceeding $4,000 or to both who sells or supplies a pistol, military style semi-automatic firearm, or restricted weapon to any person other than a person who is authorised—
 >
@@ -412,13 +418,13 @@ The principal Act is hereby amended by inserting, after section [43](https://git
 >
 > shall lie on the defendant.
 
-(2) Section [44(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the principal Act is hereby amended by inserting, after the word “pistol”, the words “, military style semi-automatic firearm,”.
+(2) [Section 44(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the principal Act is hereby amended by inserting, after the word “pistol”, the words “, military style semi-automatic firearm,”.
 
 <a id="DLM278807"></a>
 
 #### 23 Carrying or possession of firearms, airguns, pistols, restricted weapons, or explosives, except for lawful, proper, and sufficient purpose
 
-(1) Section [45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the principal Act (as amended by section 2(1) of the Arms Amendment Act 1987) is hereby amended by omitting the words “conviction on indictment to imprisonment for a term not exceeding 2 years or to a fine not exceeding $4,000”, and substituting the words “conviction on indictment to imprisonment for a term not exceeding 4 years or to a fine not exceeding $5,000”.
+(1) [Section 45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the principal Act (as amended by section 2(1) of the Arms Amendment Act 1987) is hereby amended by omitting the words “conviction on indictment to imprisonment for a term not exceeding 2 years or to a fine not exceeding $4,000”, and substituting the words “conviction on indictment to imprisonment for a term not exceeding 4 years or to a fine not exceeding $5,000”.
 
 (2) Section 2(1) of the Arms Amendment Act 1987 is hereby consequentially repealed.
 
@@ -426,19 +432,19 @@ The principal Act is hereby amended by inserting, after section [43](https://git
 
 #### 24 Being in charge of firearm, airgun, pistol, or restricted weapon while under influence of drink or drug
 
-Section [47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the principal Act is hereby amended by omitting the expression “\$ 1,000”, and substituting the expression “\$3,000”.
+[Section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the principal Act is hereby amended by omitting the expression “\$ 1,000”, and substituting the expression “\$3,000”.
 
 <a id="DLM278809"></a>
 
 #### 25 Discharging firearm, airgun, pistol, or restricted weapon in or near dwelling-house or public place
 
-Section [48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the principal Act is hereby amended by omitting the expression “\$ 1,000”, and substituting the expression “\$3,000”.
+[Section 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the principal Act is hereby amended by omitting the expression “\$ 1,000”, and substituting the expression “\$3,000”.
 
 <a id="DLM278810"></a>
 
 #### 26 Unlawful possession of firearm or airgun after revocation of firearms licence
 
-The principal Act is hereby amended by inserting, after section [49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), the following section:
+The principal Act is hereby amended by inserting, after [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), the following section:
 
 > #### 49A
 >
@@ -448,11 +454,11 @@ The principal Act is hereby amended by inserting, after section [49](https://git
 
 #### 27 Unlawful possession of pistol, military style semi-automatic firearm, or restricted weapon
 
-(1) Section [50(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the principal Act is hereby amended by adding the following paragraph:
+(1) [Section 50(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the principal Act is hereby amended by adding the following paragraph:
 
 > - (c) Is in possession of a military style semi-automatic firearm and is not a person authorised or permitted, expressly or by implication, by or pursuant to this Act, to be in possession of that military style semi-automatic firearm.
 
-(2) Section [50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the principal Act is hereby further amended by repealing subsection [(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), and substituting the following subsection:
+(2) [Section 50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the principal Act is hereby further amended by repealing subsection (3), and substituting the following subsection:
 
 > (3) In any prosecution for an offence against subsection (1) of this section in which it is proved that the defendant was in possession of a pistol, military style semi-automatic firearm, or restricted weapon, the burden of proving that the defendant was authorised or permitted, expressly or by implication, by or pursuant to this Act to be in possession of that pistol, military style semi-automatic firearm, or restricted weapon shall lie on the defendant.
 
@@ -460,31 +466,25 @@ The principal Act is hereby amended by inserting, after section [49](https://git
 
 #### 28 Right of appeal from official decisions
 
-(1) Section [62(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the principal Act is hereby amended by inserting, after subparagraph [(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), the following subparagraph:
+(1) [Section 62(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the principal Act is hereby amended by inserting, after subparagraph (i), the following subparagraph:
 
 > - (ia) Consent under section 7A of this Act; or
 
-.
-
-(2) Section [62(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the principal Act is hereby amended by repealing subparagraphs [(iv)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) and [(v)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), and substituting the following subparagraphs:
+(2) [Section 62(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the principal Act is hereby amended by repealing subparagraphs (iv) and (v), and substituting the following subparagraphs:
 
 > - (iv) An endorsement under section 30 or section 30B or section 36 of this Act; or
 > - (v) A permit under section 35 of this Act, to procure a pistol, military style semi-automatic firearm, or restricted weapon,—
 
-.
-
-(3) Section [62(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the principal Act is hereby amended by repealing subparagraphs [(iv)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) and [(v)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), and substituting the following subparagraphs:
+(3) [Section 62(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the principal Act is hereby amended by repealing subparagraphs (iv) and (v), and substituting the following subparagraphs:
 
 > - (iv) Endorsement under section 30 or section 30B or section 36 of this Act; or
 > - (v) Permit, under section 35 of this Act, to procure a pistol, military style semi-automatic firearm, or restricted weapon,—
-
-.
 
 <a id="DLM278814"></a>
 
 #### 29 Search of suspected persons and seizure of firearms in cases of domestic violence
 
-The principal Act is hereby amended by inserting, after section [60](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), the following section:
+The principal Act is hereby amended by inserting, after [section 60](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), the following section:
 
 > #### 60A
 >
@@ -501,7 +501,7 @@ The principal Act is hereby amended by inserting, after section [60](https://git
 
 #### 30 Service of documents
 
-The principal Act is hereby amended by inserting, after section [72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), the following section:
+The principal Act is hereby amended by inserting, after [section 72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), the following section:
 
 > #### 72A
 >
@@ -534,19 +534,15 @@ The principal Act is hereby amended by inserting, after section [72](https://git
 
 #### 31 Regulations
 
-(1) Section [74(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the principal Act is hereby amended by inserting, after paragraph [(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), the following paragraph:
+(1) [Section 74(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the principal Act is hereby amended by inserting, after paragraph (b), the following paragraph:
 
 > - (ba) Providing for photographs of licence holders to be affixed to or imaged into dealers licences or firearms licences or both and prescribing requirements in relation to those photographs:
 
-.
-
-(2) Section [74(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the principal Act is hereby further amended by inserting, after paragraph [(l)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), the following paragraph:
+(2) [Section 74(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the principal Act is hereby further amended by inserting, after paragraph (l), the following paragraph:
 
 > - (la) Declaring any firearm to be an antique firearm for the purposes of this Act:
 
-.
-
-(3) Section [74(1)(o)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the principal Act is hereby amended by inserting, after the word “ammunition”, the words “or parts of firearms or restricted weapons”.
+(3) [Section 74(1)(o)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the principal Act is hereby amended by inserting, after the word “ammunition”, the words “or parts of firearms or restricted weapons”.
 
 <a id="DLM278819"></a>
 
@@ -564,9 +560,9 @@ Every firearms licence in force on the 1st day of November 1992 shall, unless so
 
 (1) At any time before the close of the 31st day of October 2002, the Commissioner may, by notice given to any person who was on the 1st day of November 1992 the holder of a firearms licence, call in that person's firearms licence.
 
-(2) Where any person who was the holder of a firearms licence on the 1st day of November 1992 is given a notice under subsection [(1)](#DLM278821) of this section, that person, if then the holder of a firearms licence, shall, by the close of such date as is specified in the notice (which date shall be not less than 2 months after the date of the notice), comply with section [34](#DLM278822) or section [35](#DLM278823) of this Act.
+(2) Where any person who was the holder of a firearms licence on the 1st day of November 1992 is given a notice under subsection (1) of this section, that person, if then the holder of a firearms licence, shall, by the close of such date as is specified in the notice (which date shall be not less than 2 months after the date of the notice), comply with [section 34](#DLM278822) or [section 35](#DLM278823) of this Act.
 
-(3) The notice shall, among other things, inform the licence holder of the substance of section [34B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the principal Act and of section [38](#DLM278826) of this Act.
+(3) The notice shall, among other things, inform the licence holder of the substance of [section 34B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the principal Act and of [section 38](#DLM278826) of this Act.
 
 <a id="DLM278822"></a>
 
@@ -583,9 +579,9 @@ If the holder of the firearms licence does not wish to continue to be the holder
 - (a) Shall attend in person at an Arms Office and there deliver to a member of the Police—
   - (i) The holder's firearms licence or a letter explaining why the holder is unable to deliver his or her firearms licence; and
   - (ii) Two photographs of the holder of the firearms licence; and
-- (b) Shall, at the same time as he or she complies with paragraph [(a)](#DLM278823) of this subsection, complete at the Arms Office—
+- (b) Shall, at the same time as he or she complies with paragraph (a) of this subsection, complete at the Arms Office—
   - (i) An application for a new firearms licence; and
-  - (ii) Such applications (if any) as are required under any of the provisions of sections [29(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [29(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [30A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), and [36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the principal Act in respect of endorsements.
+  - (ii) Such applications (if any) as are required under any of the provisions of [sections 29(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), 29(2), [30A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), and [36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the principal Act in respect of endorsements.
 
 (2) The photographs of the holder of the firearms licence (which shall be identical) shall comply with such other requirements (including requirements as to size) as are specified in the notice.
 
@@ -593,7 +589,7 @@ If the holder of the firearms licence does not wish to continue to be the holder
 
 #### 36 Re-issue of firearms licences
 
-Where a person who was the holder of a firearms licence on the 1st day of November 1992 and who wishes to continue to be the holder of a firearms licence complies with section [35](#DLM278823) of this Act by the close of the date specified in the notice given to that person under section [33(1)](#DLM278821) of this Act, a member of the Police shall consider whether that person is a fit and proper person to be in possession of a firearm or airgun, and, if satisfied that that person is such a person, shall cancel that person's existing firearms licence and, subject to section [24(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the principal Act and to compliance by that person with any notice given to that person under section [37(2)](#DLM278825) of this Act, issue a new firearms licence to that person.
+Where a person who was the holder of a firearms licence on the 1st day of November 1992 and who wishes to continue to be the holder of a firearms licence complies with [section 35](#DLM278823) of this Act by the close of the date specified in the notice given to that person under [section 33(1)](#DLM278821) of this Act, a member of the Police shall consider whether that person is a fit and proper person to be in possession of a firearm or airgun, and, if satisfied that that person is such a person, shall cancel that person's existing firearms licence and, subject to [section 24(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the principal Act and to compliance by that person with any notice given to that person under [section 37(2)](#DLM278825) of this Act, issue a new firearms licence to that person.
 
 <a id="DLM278825"></a>
 
@@ -601,32 +597,46 @@ Where a person who was the holder of a firearms licence on the 1st day of Novemb
 
 (1) Every member of the Police who issues a firearms licence or a dealers' licence on or after the 1st day of November 1992 shall ensure that a photograph of the holder of the licence is affixed to or imaged into the licence.
 
-(2) Notwithstanding that an applicant for a firearms licence or a dealers' licence, or a person to whom a notice has been given under section [33(1)](#DLM278821) of this Act, has supplied photographs of himself or herself to an Arms Office, a member of the Police may give to that person a notice requiring that person to attend at an Arms Office for the purpose of having his or her photograph taken.
+(2) Notwithstanding that an applicant for a firearms licence or a dealers' licence, or a person to whom a notice has been given under [section 33(1)](#DLM278821) of this Act, has supplied photographs of himself or herself to an Arms Office, a member of the Police may give to that person a notice requiring that person to attend at an Arms Office for the purpose of having his or her photograph taken.
 
-(3) Every notice given to a person under subsection [(2)](#DLM278825) of this section shall specify the days on which and the times during which that person may have his or her photograph taken at the Arms Office.
+(3) Every notice given to a person under subsection (2) of this section shall specify the days on which and the times during which that person may have his or her photograph taken at the Arms Office.
 
 <a id="DLM278826"></a>
 
 #### 38 Effect of failure to respond to calling-in of firearms licence
 
-(1) Where a notice under section [33(1)](#DLM278821) of this Act is given to a person who was the holder of a firearms licence on the 1st day of November 1992 and that person does not, within the period of 6 months beginning with the date on which that notice was given to that person, comply with section [34](#DLM278822) or section [35](#DLM278823) of this Act, that licence, unless sooner cancelled, revoked, or surrendered, shall be deemed to be revoked as from the close of that period.
+(1) Where a notice under [section 33(1)](#DLM278821) of this Act is given to a person who was the holder of a firearms licence on the 1st day of November 1992 and that person does not, within the period of 6 months beginning with the date on which that notice was given to that person, comply with [section 34](#DLM278822) or [section 35](#DLM278823) of this Act, that licence, unless sooner cancelled, revoked, or surrendered, shall be deemed to be revoked as from the close of that period.
 
-(2) Where a licence is deemed to be revoked by subsection [(1)](#DLM278826) of this section, the person to whom the licence was issued shall cease to be licensed to possess firearms, airguns, pistols, or restricted weapons by virtue of that licence or any endorsement on it.
+(2) Where a licence is deemed to be revoked by subsection (1) of this section, the person to whom the licence was issued shall cease to be licensed to possess firearms, airguns, pistols, or restricted weapons by virtue of that licence or any endorsement on it.
 
 <a id="DLM278827"></a>
 
 #### 39 Power to reinstate licences deemed to be revoked
 
-(1) Notwithstanding anything in section [38](#DLM278826) of this Act, where a person whose firearms licence has been revoked by section [38(1)](#DLM278826) of this Act satisfies a member of the Police, before the close of the 31st day of October 2002, that—
+(1) Notwithstanding anything in [section 38](#DLM278826) of this Act, where a person whose firearms licence has been revoked by section 38(1) of this Act satisfies a member of the Police, before the close of the 31st day of October 2002, that—
 
-- (a) That person did not receive the notice sent to that person under section [33(1)](#DLM278821) of this Act; or
-- (b) That person has a reasonable excuse for failing to comply with section [35](#DLM278823) of this Act,—
+- (a) That person did not receive the notice sent to that person under [section 33(1)](#DLM278821) of this Act; or
+- (b) That person has a reasonable excuse for failing to comply with [section 35](#DLM278823) of this Act,—
 
 that member of the Police may direct that that person's firearms licence be reinstated as from the time when it was deemed to be revoked.
 
-(2) No member of the Police shall give a direction under subsection [(1)](#DLM278827) of this section for the reinstatement of any person's firearms licence unless that member of the Police is satisfied that that person has delivered to an Arms Office—
+(2) No member of the Police shall give a direction under subsection (1) of this section for the reinstatement of any person's firearms licence unless that member of the Police is satisfied that that person has delivered to an Arms Office—
 
 - (a) That firearms licence or a letter explaining why that person is unable to produce that firearms licence; or
 - (b) The photographs required by that notice.
 
-(3) Where a firearms licence is reinstated under subsection [(1)](#DLM278827) of this section, a member of the Police shall forthwith proceed to consider under section [36](#DLM278824) of this Act whether that person is a fit and proper person to be in possession of a firearm or airgun and sections [36](#DLM278824) and [37](#DLM278825) of this Act shall, with all necessary modifications, apply accordingly.
+(3) Where a firearms licence is reinstated under subsection (1) of this section, a member of the Police shall forthwith proceed to consider under [section 36](#DLM278824) of this Act whether that person is a fit and proper person to be in possession of a firearm or airgun and sections 36 and [37](#DLM278825) of this Act shall, with all necessary modifications, apply accordingly.
+
+**Consolidation notes**
+
+### 1 General
+
+This is a consolidation of the Arms Amendment Act 1992 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+
+### 2 About this consolidation
+
+This consolidation is not an official version of the legislation under [section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
+
+### 3 Amendments incorporated in this consolidation
+
+Arms Act 2026 (2026 No 47): [section 392](../2026/47-arms-act-2026.md#LMS1534151)
