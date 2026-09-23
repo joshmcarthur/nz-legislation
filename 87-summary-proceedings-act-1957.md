@@ -9,9 +9,9 @@ assent: "1957-10-24"
 
 # Summary Proceedings Act 1957
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2026-08-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2026-09-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 August 2026
+**Version as at:** 23 September 2026
 
 **Assent:** 24 October 1957
 
@@ -148,6 +148,7 @@ Title
 - (jk) *\[Repealed\]*
 - (jl) [section 122](../2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md#LMS958683) of the Geographical Indications Registration Act 2006; or
 - (jm) [section 272](../2025/42-local-government-water-services-act-2025.md#LMS1004845) of the Local Government (Water Services) Act 2025; or
+- (jn) [section 279](../2026/47-arms-act-2026.md#LMS1534027) of the Arms Act 2026; or
 - (jn) [section 38C](../1981/113-summary-offences-act-1981.md#DLM53723) of the Summary Offences Act 1981; or
 - (k) any provision of any other Act providing for the use of the infringement notice procedure under [section 21](#DLM311346)
 
@@ -226,6 +227,7 @@ Title
 - Section 2(1) **infringement notice** paragraph (jk): repealed, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 2(1) **infringement notice** paragraph (jl): inserted, on 1 May 2024, by [section 87](../2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md#LMS922759) of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
 - Section 2(1) **infringement notice** paragraph (jm): inserted, on 27 August 2025, by [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 2(1) **infringement notice** paragraph (jn): inserted, on 23 September 2026, by [section 394](../2026/47-arms-act-2026.md#LMS1534153) of the Arms Act 2026 (2026 No 47).
 - Section 2(1) **infringement notice** paragraph (jn): inserted, on 8 August 2026, by [section 40](../2026/50-crimes-amendment-act-2026.md#LMS1510994) of the Crimes Amendment Act 2026 (2026 No 50).
 - Section 2(1) **infringement notice** paragraph (k): inserted, on 9 October 2006, by [section 4](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372259) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 2(1) **infringement offence**: inserted, on 1 November 1987, by [section 2(3)](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122222) of the Summary Proceedings Amendment Act 1987 (1987 No 165).
@@ -8010,6 +8012,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 Crimes Amendment Act 2026 (2026 No 50): [section 40](../2026/50-crimes-amendment-act-2026.md#LMS1510994)
+
+Arms Act 2026 (2026 No 47): [section 394](../2026/47-arms-act-2026.md#LMS1534153)
 
 Hauraki Gulf / Tīkapa Moana Marine Protection Act 2025 (2025 No 54): [section 78](../2025/54-hauraki-gulf-tikapa-moana-marine-protection-act-2025.md#LMS882886)
 
