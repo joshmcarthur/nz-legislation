@@ -9,9 +9,9 @@ assent: "2023-04-05"
 
 # Civil Aviation Act 2023
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/10-civil-aviation-act-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2023/10-civil-aviation-act-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2023/10-civil-aviation-act-2023.md) · [Official version](https://www.legislation.govt.nz/act/public/2023/10/en/2026-07-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/10-civil-aviation-act-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2023/10-civil-aviation-act-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2023/10-civil-aviation-act-2023.md) · [Official version](https://www.legislation.govt.nz/act/public/2023/10/en/2026-09-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 July 2026
+**Version as at:** 23 September 2026
 
 **Assent:** 5 April 2023
 
@@ -3716,12 +3716,12 @@ Except as provided in this subpart,—
 
 <a id="LMS49710"></a>
 
-#### 161 Power of arrest for crimes against Aviation Crimes Act 1972 or Arms Act 1983
+#### 161 Power of arrest for crimes against Aviation Crimes Act 1972 or Arms Act 2026
 
 (1) Every aviation security officer is justified in arresting without warrant any person on or in the vicinity of any security designated aerodrome or security designated navigation installation if the officer has reasonable grounds to believe that an offence has been or is being committed by the person against any of the following legislation:
 
 - (a) [sections 3](../1972/137-aviation-crimes-act-1972.md#DLM409172), [4](../1972/137-aviation-crimes-act-1972.md#DLM409173), [5](../1972/137-aviation-crimes-act-1972.md#DLM409174), [5A](../1972/137-aviation-crimes-act-1972.md#DLM409176), and [11](../1972/137-aviation-crimes-act-1972.md#DLM409201) of the Aviation Crimes Act 1972:
-- (b) [section 45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Arms Act 1983 (which relates to unlawful carriage of firearms, ammunition, or explosives).
+- (b) [sections 14](../2026/47-arms-act-2026.md#LMS1533547), [17](../2026/47-arms-act-2026.md#LMS1550375), [19](../2026/47-arms-act-2026.md#LMS1533555), [21](../2026/47-arms-act-2026.md#LMS1533560), [32](../2026/47-arms-act-2026.md#LMS1533578), [35](../2026/47-arms-act-2026.md#LMS1533588), [254](../2026/47-arms-act-2026.md#LMS1639586), [256](../2026/47-arms-act-2026.md#LMS1639587), [257](../2026/47-arms-act-2026.md#LMS1639588), and [258](../2026/47-arms-act-2026.md#LMS1533993) of the Arms Act 2026.
 
 (2) An aviation security officer may—
 
@@ -3748,6 +3748,13 @@ Except as provided in this subpart,—
 (8) An aviation security officer may seize an item or a substance in the possession of a person that the aviation security officer arrests if the aviation security officer has reasonable grounds to believe that the item or substance is evidence of an offence against legislation specified in subsection (1).
 
 1990 No 98 [s 85](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 161 heading: amended, on 23 September 2026, by [section 394](../2026/47-arms-act-2026.md#LMS1534153) of the Arms Act 2026 (2026 No 47).
+- Section 161(1)(b): replaced, on 23 September 2026, by [section 394](../2026/47-arms-act-2026.md#LMS1534153) of the Arms Act 2026 (2026 No 47).
+
+</details>
 
 <a id="LMS49711"></a>
 
@@ -16069,7 +16076,9 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21): [sections 129–130](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1456850)
+Arms Act 2026 (2026 No 47): [section 394](../2026/47-arms-act-2026.md#LMS1534153)
+
+Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21): [sections 129](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1456850), [130](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1451801)
 
 Civil Aviation (Montreal Convention) Order 2024 (SL 2024/269): [clause 6](../../../secondary-legislation/pco-drafted/2024/269-civil-aviation-montreal-convention-order-2024.md#LMS1013737)
 
