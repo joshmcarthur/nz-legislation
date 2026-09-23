@@ -9,9 +9,9 @@ assent: "1971-09-20"
 
 # Marine Reserves Act 1971
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/15-marine-reserves-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/15-marine-reserves-act-1971.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1971/15-marine-reserves-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/15/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/15-marine-reserves-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/15-marine-reserves-act-1971.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1971/15-marine-reserves-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/15/en/2026-09-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 23 September 2026
 
 **Assent:** 20 September 1971
 
@@ -58,7 +58,7 @@ and includes any water at any material time upon or vertically above it
 
 **Director-General** means the Director-General of Conservation
 
-**firearm** means anything from which any shot, bullet, missile, or other projectile can be discharged (whether or not by force of explosive); and includes any firearm as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Arms Act 1983; and **to shoot** has a corresponding meaning
+**firearm** means anything from which any shot, bullet, missile, or other projectile can be discharged (whether or not by force of explosive); and includes any firearm as defined in [section 5](../2026/47-arms-act-2026.md#LMS1533525) of the Arms Act 2026; and **to shoot** has a corresponding meaning
 
 **infringement fee**, in relation to an infringement offence, means the infringement fee for the offence prescribed in regulations made under this Act
 
@@ -112,6 +112,7 @@ and **sale** and **sold** have corresponding meanings
 - Section 2 **Department**: replaced, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 2 **Director-General**: replaced, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 2 **firearm**: replaced, on 1 October 1996, by [section 316(1)](../1996/88-fisheries-act-1996.md#DLM399975) of the Fisheries Act 1996 (1996 No 88).
+- Section 2 **firearm**: amended, on 23 September 2026, by [section 394](../2026/47-arms-act-2026.md#LMS1534153) of the Arms Act 2026 (2026 No 47).
 - Section 2 **hunt or kill**: repealed, on 1 October 1996, by [section 316(1)](../1996/88-fisheries-act-1996.md#DLM399975) of the Fisheries Act 1996 (1996 No 88).
 - Section 2 **infringement fee**: inserted, on 21 December 2018, by [section 21](../2018/61-conservation-infringement-system-act-2018.md#DLM7116210) of the Conservation (Infringement System) Act 2018 (2018 No 61).
 - Section 2 **infringement offence**: inserted, on 21 December 2018, by [section 21](../2018/61-conservation-infringement-system-act-2018.md#DLM7116210) of the Conservation (Infringement System) Act 2018 (2018 No 61).
@@ -1074,6 +1075,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Arms Act 2026 (2026 No 47): [section 394](../2026/47-arms-act-2026.md#LMS1534153)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
