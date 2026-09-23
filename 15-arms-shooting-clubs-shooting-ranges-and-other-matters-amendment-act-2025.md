@@ -9,11 +9,25 @@ assent: "2025-03-29"
 
 # Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Act 2025
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/15-arms-shooting-clubs-shooting-ranges-and-other-matters-amendment-act-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/15-arms-shooting-clubs-shooting-ranges-and-other-matters-amendment-act-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/15-arms-shooting-clubs-shooting-ranges-and-other-matters-amendment-act-2025.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/15/en/2025-03-29B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/15-arms-shooting-clubs-shooting-ranges-and-other-matters-amendment-act-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/15-arms-shooting-clubs-shooting-ranges-and-other-matters-amendment-act-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/15-arms-shooting-clubs-shooting-ranges-and-other-matters-amendment-act-2025.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/15/en/2026-09-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 23 September 2026
 
 **Assent:** 29 March 2025
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Ministry of Justice.
+
+<details><summary>Amendment history</summary>
+
+- Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Act 2025: repealed, on 23 September 2026, pursuant to [section 392](../2026/47-arms-act-2026.md#LMS1534151) of the Arms Act 2026 (2026 No 47).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -725,20 +739,22 @@ In [section 96(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act
 >
 > (4) An application by a non-pistol shooting range for certification made but not determined before the commencement date must be treated on and after that date as an application for enrolment under section 38XE.
 
-**Legislative history**
+**Notes**
 
-2024-09-23 Introduction (Bill 85–1)
+### 1 General
 
-2024-09-26 First reading and referral to Justice Committee
+This is a consolidation of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Act 2025 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-2025-02-04 Reported from Justice Committee (Bill 85–2)
+### 2 Legal status
 
-2025-02-18 Second reading
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-2025-03-06 Committee of the whole House
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-2025-03-25 Third reading
+### 3 Editorial and format changes
 
-2025-03-29 Royal assent
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-This Act is administered by the Ministry of Justice.
+### 4 Amendments incorporated in this consolidation
+
+Arms Act 2026 (2026 No 47): [section 392](../2026/47-arms-act-2026.md#LMS1534151)
