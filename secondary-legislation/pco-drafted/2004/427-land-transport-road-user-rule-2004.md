@@ -10,9 +10,9 @@ gazetted: "2004-12-16"
 
 # Land Transport (Road User) Rule 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/427/en/2026-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/427/en/2026-09-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 September 2026
+**Version as at:** 23 September 2026
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -2429,7 +2429,7 @@ A driver may not drive a vehicle fitted with a dual steering system from the lef
 
 #### 7.21 Loaded firearms
 
-(1) A driver must not operate a motor vehicle on or in which is carried any firearm, airgun, or restricted weapon (as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Arms Act 1983) that is loaded with a bullet, cartridge, missile, or projectile, whether in its breech, barrel, chamber, or magazine.
+(1) A driver must not operate a motor vehicle on or in which is carried any firearm, airgun, or restricted weapon (as defined in [section 5](../../../act/public/2026/47-arms-act-2026.md#LMS1533525) of the Arms Act 2026) that is loaded with a bullet, cartridge, missile, or projectile, whether in its breech, barrel, chamber, or magazine.
 
 (2) Subclause (1) does not apply in relation to the carriage of firearms—
 
@@ -2441,6 +2441,7 @@ SR 1976/227 [r 34](../1976/227-traffic-regulations-1976.md#DLM51082)
 
 <details><summary>Amendment history</summary>
 
+- Clause 7.21(1): amended, on 23 September 2026, by [section 394](../../../act/public/2026/47-arms-act-2026.md#LMS1534153) of the Arms Act 2026 (2026 No 47).
 - Clause 7.21(2)(c): amended, on 1 November 2009, by [clause 28](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255798) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
 
 </details>
@@ -3268,6 +3269,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 Emergency Management Act 2026 (2026 No 53): [section 235](../../../act/public/2026/53-emergency-management-act-2026.md#LMS1591668)
+
+Arms Act 2026 (2026 No 47): [section 394](../../../act/public/2026/47-arms-act-2026.md#LMS1534153)
 
 Hauraki Gulf / Tīkapa Moana Marine Protection Act 2025 (2025 No 54): [section 78](../../../act/public/2025/54-hauraki-gulf-tikapa-moana-marine-protection-act-2025.md#LMS882886)
 
