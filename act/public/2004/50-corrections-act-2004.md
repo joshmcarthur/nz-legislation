@@ -9,9 +9,9 @@ assent: "2004-06-03"
 
 # Corrections Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/50-corrections-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/50-corrections-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/50-corrections-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/50/en/2026-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/50-corrections-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/50-corrections-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/50-corrections-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/50/en/2026-09-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 September 2026
+**Version as at:** 23 September 2026
 
 **Assent:** 3 June 2004
 
@@ -200,7 +200,7 @@ This Act is the Corrections Act 2004.
   - (ii) to whom the person has a significant psychological attachment; or
 - (b) that is the person's whanau or other culturally recognised family group
 
-**firearm** has the same meaning as in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Arms Act 1983
+**firearm** has the same meaning as in [section 5](../2026/47-arms-act-2026.md#LMS1533525) of the Arms Act 2026
 
 **Health and Disability Commissioner** includes any employee of the Commissioner
 
@@ -458,6 +458,7 @@ This Act is the Corrections Act 2004.
 - Section 3(1) **enforcement officer** paragraph (a)(i): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 3(1) **escort duty** paragraph (a)(iii): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 3(1) **family** paragraph (b): replaced, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 3(1) **firearm**: amended, on 23 September 2026, by [section 394](../2026/47-arms-act-2026.md#LMS1534153) of the Arms Act 2026 (2026 No 47).
 - Section 3(1) **health centre manager**: inserted, on 4 June 2013, by [section 4(5)](../2013/5-corrections-amendment-act-2013.md#DLM4035927) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 3(1) **imaging technology search**: inserted, on 29 October 2019, by [section 4(2)](../2019/57-corrections-amendment-act-2019.md#LMS23117) of the Corrections Amendment Act 2019 (2019 No 57).
 - Section 3(1) **Independent Police Conduct Authority**: inserted, on 29 November 2007, by [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
@@ -977,7 +978,7 @@ If, in accordance with [section 9](../1990/28-defence-act-1990.md#DLM205887) of 
 
 (1) Despite [sections 21](#DLM295419) and [22](#DLM295420), [sections 121](../2012/24-search-and-surveillance-act-2012.md#DLM2136818), [128](../2012/24-search-and-surveillance-act-2012.md#DLM4355802), [129](../2012/24-search-and-surveillance-act-2012.md#DLM2136830), and [177](../2012/24-search-and-surveillance-act-2012.md#DLM2136893) of the Search and Surveillance Act 2012 (which relate to a general power to stop vehicles) do not apply to a member of the Armed Forces, or an officer who is not also a constable.
 
-(2) Despite [sections 21](#DLM295419) and [22](#DLM295420), [section 3(2)(a)(ii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Arms Act 1983 (which authorises the possession of firearms and restricted weapons by members of the Police) does not apply to a member of the Armed Forces, or an officer who is not also a member of the Police.
+(2) Despite [sections 21](#DLM295419) and [22](#DLM295420), [section 13(3)(a)(vi)](../2026/47-arms-act-2026.md#LMS1533543) of the Arms Act 2026 (which authorises the possession of firearms and restricted weapons by members of the Police) does not apply to a member of the Armed Forces, or an officer who is not also a member of the Police.
 
 (3) Despite [sections 21](#DLM295419) and [22](#DLM295420), the following provisions do not apply to a member of the Armed Forces, or an officer who is not also a constable:
 
@@ -993,6 +994,7 @@ If, in accordance with [section 9](../1990/28-defence-act-1990.md#DLM205887) of 
 
 - Section 23(1): amended, on 1 October 2012, by [section 324(2)](../2012/24-search-and-surveillance-act-2012.md#DLM2137118) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 23(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 23(2): amended, on 23 September 2026, by [section 394](../2026/47-arms-act-2026.md#LMS1534153) of the Arms Act 2026 (2026 No 47).
 - Section 23(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 23(3): replaced, on 3 April 2009, by [section 5](../2009/3-corrections-amendment-act-2009.md#DLM1098322) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 23(3): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
@@ -3081,7 +3083,7 @@ Subject to any restrictions set out in this Act or regulations made under this A
 
 (2) This section does not limit the powers of a constable under any other enactment.
 
-(3) The chief executive may, in writing, authorise an officer or staff member to possess, carry, or use a firearm (other than a prohibited firearm) within a prison, but only in a specified area of the prison for 1 or more of the following purposes:
+(3) The chief executive may, in writing, authorise an officer or staff member to possess, carry, or use a firearm (other than a restricted firearm) within a prison, but only in a specified area of the prison for 1 or more of the following purposes:
 
 - (a) for the purpose of any specified prison industry:
 - (b) for the purpose of humanely killing sick or injured animals:
@@ -3089,7 +3091,7 @@ Subject to any restrictions set out in this Act or regulations made under this A
 
 (4) If subsection (3) applies, a firearm—
 
-- (a) may only be used by an officer or staff member who holds a current firearms licence under [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Arms Act 1983 and in accordance with that Act; and
+- (a) may only be used by an officer or staff member who holds a current firearms licence under [section 72](../2026/47-arms-act-2026.md#LMS1533655) of the Arms Act 2026 and in accordance with that Act; and
 - (b) must not be used while prisoners are present; and
 - (c) must not be stored in a prison.
 
@@ -3101,8 +3103,10 @@ Subject to any restrictions set out in this Act or regulations made under this A
 - Section 86(1): replaced, on 3 April 2009, by [section 7(2)](../2009/3-corrections-amendment-act-2009.md#DLM1098324) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 86(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 86(3): inserted, on 3 April 2009, by [section 7(3)](../2009/3-corrections-amendment-act-2009.md#DLM1098324) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 86(3): amended, on 23 September 2026, by [section 394](../2026/47-arms-act-2026.md#LMS1534153) of the Arms Act 2026 (2026 No 47).
 - Section 86(3): amended, on 12 April 2019, by [section 73](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
 - Section 86(4): inserted, on 3 April 2009, by [section 7(3)](../2009/3-corrections-amendment-act-2009.md#DLM1098324) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 86(4)(a): amended, on 23 September 2026, by [section 394](../2026/47-arms-act-2026.md#LMS1534153) of the Arms Act 2026 (2026 No 47).
 
 </details>
 
@@ -4863,7 +4867,7 @@ An authorised intelligence person who is monitoring, collecting, or using prison
 (6) For the purpose of subsection (4),—
 
 - (a) **public service agency** has the meaning given to it in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020:
-- (b) if the information referred to in subsection (4) is held by a departmental agency or an interdepartmental executive board (within the meaning of those terms in [section 5](#DLM295298) of the Public Service Act 2020), compliance with that subsection is the responsibility of the agency’s host department or the board’s servicing department.
+- (b) if the information referred to in subsection (4) is held by a departmental agency or an interdepartmental executive board (within the meaning of those terms in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020), compliance with that subsection is the responsibility of the agency’s host department or the board’s servicing department.
 
 <details><summary>Amendment history</summary>
 
@@ -4907,7 +4911,7 @@ An authorised intelligence person who is monitoring, collecting, or using prison
 
 - (a) has been obtained by monitoring, collecting, using, or disclosing prisoner communications and information sources under this subpart; and
 - (b) but for the monitoring, collecting, using, or disclosing would have been privileged by virtue of—
-  - (i) [subpart 8 of Part 2](../2006/69-evidence-act-2006.md#DLM393646) of the Evidence Act 2006; or
+  - (i) [subpart 8](../2006/69-evidence-act-2006.md#DLM393646) of Part 2 of the Evidence Act 2006; or
   - (ii) any rule of law conferring privilege on communications of a professional character between a barrister or solicitor and a client.
 
 (2) Evidence to which subsection (1) applies remains privileged, and must not be given in any court except with the consent of the person entitled to waive the privilege.
@@ -8945,6 +8949,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 Emergency Management Act 2026 (2026 No 53): [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668)
+
+Arms Act 2026 (2026 No 47): [section 394](../2026/47-arms-act-2026.md#LMS1534153)
 
 Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34): [section 25](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002891)
 
