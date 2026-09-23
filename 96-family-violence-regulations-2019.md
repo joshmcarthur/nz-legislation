@@ -10,9 +10,9 @@ gazetted: "2019-05-16"
 
 # Family Violence Regulations 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/96-family-violence-regulations-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/96-family-violence-regulations-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/96-family-violence-regulations-2019.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/96/en/2026-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/96-family-violence-regulations-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/96-family-violence-regulations-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/96-family-violence-regulations-2019.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/96/en/2026-09-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 April 2026
+**Version as at:** 23 September 2026
 
 Patsy Reddy, Governor-General
 
@@ -476,9 +476,15 @@ This Police safety order is issued against you.
 - You must immediately surrender to a constable—
   - (a) any weapon in your possession or control; and
   - (b) any firearms licence held by you.
-- **Note**: **Weapon** means any firearm, airgun, pistol, prohibited magazine, prohibited part, restricted weapon, ammunition, or explosive, as those terms are defined in the [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md).
+- **Note**: **Weapon** means any arms item, exempt airgun, exempt standard firearm, exempt pistol, ammunition, restricted ammunition, or explosive, as those terms are defined in [section 5](../../../act/public/2026/47-arms-act-2026.md#LMS1533525) of the Arms Act 2026.
 
   (*See* [sections 8](../../../act/public/2018/46-family-violence-act-2018.md#LMS112963) and [37](../../../act/public/2018/46-family-violence-act-2018.md#LMS113071) of the Family Violence Act 2018.)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 1 clause 5 paragraph B note: replaced, on 23 September 2026, by [section 394](../../../act/public/2026/47-arms-act-2026.md#LMS1534153) of the Arms Act 2026 (2026 No 47).
+
+</details>
 
 ###### 6 Conditions of order
 
@@ -804,7 +810,7 @@ This order protects the following person(s):
     - (i) any weapon in the respondent’s possession or under the respondent’s control, whether or not any such weapon is lawfully in the respondent’s possession or under the respondent’s control; and
     - (ii) any firearms licence held by the respondent.
 - On the making of this temporary protection order, any firearms licence held by the respondent is deemed to be suspended.
-- **Note**: The [Family Violence Act 2018](../../../act/public/2018/46-family-violence-act-2018.md#DLM7159300) defines a weapon as any firearm, airgun, pistol, prohibited magazine, prohibited part, restricted weapon, ammunition, or explosive, as those terms are defined in the [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md).
+- **Note**: The [Family Violence Act 2018](../../../act/public/2018/46-family-violence-act-2018.md#DLM7159300) defines a weapon as any arms item, exempt airgun, exempt standard firearm, exempt pistol, ammunition, restricted ammunition, or explosive, as those terms are defined in [section 5](../../../act/public/2026/47-arms-act-2026.md#LMS1533525) of the Arms Act 2026.
 
 ###### E Special conditions
 
@@ -827,6 +833,12 @@ This order protects the following person(s):
   |  |
   | --- |
   | \*Omit if it does not apply. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 7 clause 1 paragraph D note: replaced, on 23 September 2026, by [section 394](../../../act/public/2026/47-arms-act-2026.md#LMS1534153) of the Arms Act 2026 (2026 No 47).
+
+</details>
 
 ###### 2 Assessment for, and attendance at, non-violence programme/Assessment for prescribed services and engagement with prescribed standard service\*
 
@@ -1097,6 +1109,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Arms Act 2026 (2026 No 47): [section 394](../../../act/public/2026/47-arms-act-2026.md#LMS1534153)
 
 Incorporated Societies Act 2022 (2022 No 12): [section 270(2)](../../../act/public/2022/12-incorporated-societies-act-2022.md#LMS101190)
 
