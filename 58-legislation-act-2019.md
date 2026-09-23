@@ -9,9 +9,9 @@ assent: "2019-10-28"
 
 # Legislation Act 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/58-legislation-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/58-legislation-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/58-legislation-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/58/en/2026-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/58-legislation-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/58-legislation-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/58-legislation-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/58/en/2026-09-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 September 2026
+**Version as at:** 23 September 2026
 
 **Assent:** 28 October 2019
 
@@ -3693,7 +3693,7 @@ A failure to comply with this schedule does not invalidate secondary legislation
 | **Act** | **Empowering section(s)**<br> | **Limits on what requires confirmation (if any)** |
 | --- | --- | --- |
 | Antarctica (Environmental Protection) Act 1994 | [55(2)](../1994/119-antarctica-environmental-protection-act-1994.md#DLM343622) |  |
-| Arms Act 1983 | [74A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) |  |
+| Arms Act 2026 | [375](../2026/47-arms-act-2026.md#LMS1534136) |  |
 | Banking (Prudential Supervision) Act 1989 | [152](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM201544) and [173](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202409) | Only if the regulations confer on the Bank, or a statutory manager of a registered bank, ancillary or additional powers necessary or desirable for the purposes of [Part 5](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM200324) |
 | Biosecurity Act 1993 | [137](../1993/95-biosecurity-act-1993.md#DLM316373) |  |
 | Civil Aviation Act 1990 | [42A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) |  |
@@ -3737,6 +3737,8 @@ A failure to comply with this schedule does not invalidate secondary legislation
 
 - Schedule 4 Part 1 Agricultural Compounds and Veterinary Medicines Act 1997: repealed, on 10 July 2026, by [section 20](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850106) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Schedule 4 Part 1 Animal Products Act 1999: repealed, on 10 July 2026, by [section 56](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850163) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Schedule 4 Part 1 Arms Act 1983: repealed, on 23 September 2026, by [section 394](../2026/47-arms-act-2026.md#LMS1534153) of the Arms Act 2026 (2026 No 47).
+- Schedule 4 Part 1 Arms Act 2026: inserted, on 23 September 2026, by [section 394](../2026/47-arms-act-2026.md#LMS1534153) of the Arms Act 2026 (2026 No 47).
 - Schedule 4 Part 1 Banking (Prudential Supervision) Act 1989: amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Schedule 4 Part 1 Biosecurity Act 1993: amended, on 10 July 2026, by [section 127](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850257) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Schedule 4 Part 1 Commodity Levies Act 1990: repealed, on 10 July 2026, by [section 135](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850266) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
@@ -3789,6 +3791,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 Emergency Management Act 2026 (2026 No 53): [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668)
+
+Arms Act 2026 (2026 No 47): [section 394](../2026/47-arms-act-2026.md#LMS1534153)
 
 Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41): [sections 20](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850106), [56](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850163), [127](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850257), [135](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850266), [202](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850334), [278](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850411), [290](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850452), [310](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850482), [335](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850494), and [388](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850528)
 
