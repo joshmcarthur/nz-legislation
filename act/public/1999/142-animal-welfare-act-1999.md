@@ -9,9 +9,9 @@ assent: "1999-10-14"
 
 # Animal Welfare Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/142-animal-welfare-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/142-animal-welfare-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/142-animal-welfare-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/142/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/142-animal-welfare-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/142-animal-welfare-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/142-animal-welfare-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/142/en/2026-09-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 July 2026
+**Version as at:** 23 September 2026
 
 **Assent:** 14 October 1999
 
@@ -117,7 +117,7 @@ An Act—
 
 **crops**, in relation to the ears of a dog, means the performance on the pinnae of the ears of the dog of a surgical procedure that is designed to make the ears of the dog stand upright
 
-**device** means any explosive (not being a firearm as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Arms Act 1983), incendiary device, or electrical or electronic thing (not being a trap) that is used for the purpose of killing, managing, entrapping, capturing, entangling, restraining, or immobilising an animal; and includes any contraption, process, or thing that is declared by the Governor-General by Order in Council (*see* subsection (4)), made on the recommendation of the Minister after consultation in accordance with [section 184](#DLM51946), to be a device for the purposes of this Act
+**device** means any explosive (not being a firearm as defined in [section 5](../2026/47-arms-act-2026.md#LMS1533525) of the Arms Act 2026), incendiary device, or electrical or electronic thing (not being a trap) that is used for the purpose of killing, managing, entrapping, capturing, entangling, restraining, or immobilising an animal; and includes any contraption, process, or thing that is declared by the Governor-General by Order in Council (*see* subsection (4)), made on the recommendation of the Minister after consultation in accordance with [section 184](#DLM51946), to be a device for the purposes of this Act
 
 **Director-General** means the chief executive of the Ministry
 
@@ -279,6 +279,7 @@ requires the declaration to be made.
 - Section 2(1) **animal** paragraph (a)(vii): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) **controlled surgical procedure**: repealed, on 9 May 2021, by [section 5(1)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174815) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 - Section 2(1) **cosmetic**: inserted, on 10 May 2015, by [section 5(2)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174815) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 2(1) **device**: amended, on 23 September 2026, by [section 394](../2026/47-arms-act-2026.md#LMS1534153) of the Arms Act 2026 (2026 No 47).
 - Section 2(1) **device**: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) **device**: amended, on 10 May 2015, by [section 5(3)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174815) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 - Section 2(1) **device**: amended, on 19 December 2002, by [section 3(1)](../2002/53-animal-welfare-amendment-act-2002.md#DLM167414) of the Animal Welfare Amendment Act 2002 (2002 No 53).
@@ -6085,6 +6086,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Arms Act 2026 (2026 No 47): [section 394](../2026/47-arms-act-2026.md#LMS1534153)
 
 Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41): [Part 4](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850204)
 
