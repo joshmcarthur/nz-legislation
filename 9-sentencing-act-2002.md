@@ -9,9 +9,9 @@ assent: "2002-05-05"
 
 # Sentencing Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/9-sentencing-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/9-sentencing-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/9-sentencing-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/9/en/2026-08-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/9-sentencing-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/9-sentencing-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/9-sentencing-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/9/en/2026-09-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 August 2026
+**Version as at:** 23 September 2026
 
 **Assent:** 5 May 2002
 
@@ -575,7 +575,7 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 - (c) the conduct of the victim:
 - (d) that there was a limited involvement in the offence on the offender's part:
 - (e) that the offender has, or had at the time the offence was committed, diminished intellectual capacity or understanding:
-- (f) any remorse shown by the offender, or anything  described in [section 10](#DLM135548):
+- (f) any remorse shown by the offender, or anything described in [section 10](#DLM135548):
 - (fa) that the offender has taken steps during the proceedings (other than steps to comply with procedural requirements) to shorten the proceedings or reduce their cost:
 - (fb) any adverse effects on the offender of a delay in the disposition of the proceedings caused by a failure by the prosecutor to comply with a procedural requirement:
 - (g) any evidence of the offender's previous good character:
@@ -6964,13 +6964,15 @@ The court must not convict and discharge an offender unless it is satisfied that
 
 #### 111A Firearms prohibition order
 
-(1) When sentencing a specified offender, the court may make a firearms prohibition order against the offender under [Part 7A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Arms Act 1983.
+(1) When sentencing a specified offender, the court may make a firearms prohibition order against the offender under [subpart 9 of Part 6](../2026/47-arms-act-2026.md#LMS1541518) of the Arms Act 2026.
 
-(2) In this section, **specified offender** means an offender described in [section 39A(1) or (1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Arms Act 1983.
+(2) In this section, **specified offender** means an offender described in [section 292(1) or (2)](../2026/47-arms-act-2026.md#LMS1533970) of the Arms Act 2026.
 
 <details><summary>Amendment history</summary>
 
 - Section 111A: replaced, on 2 March 2025, by [section 11](../2024/34-firearms-prohibition-orders-legislation-amendment-act-2024.md#LMS939525) of the Firearms Prohibition Orders Legislation Amendment Act 2024 (2024 No 34).
+- Section 111A(1): amended, on 23 September 2026, by [section 394](../2026/47-arms-act-2026.md#LMS1534153) of the Arms Act 2026 (20246 No 47).
+- Section 111A(2): replaced, on 23 September 2026, by [section 394](../2026/47-arms-act-2026.md#LMS1534153) of the Arms Act 2026 (20246 No 47).
 
 </details>
 
@@ -10828,6 +10830,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 Crimes Amendment Act 2026 (2026 No 50): [section 40](../2026/50-crimes-amendment-act-2026.md#LMS1510994)
+
+Arms Act 2026 (2026 No 47): [section 394](../2026/47-arms-act-2026.md#LMS1534153)
 
 Crimes Legislation (Stalking and Harassment) Amendment Act 2025 (2025 No 72): Part 2 [subpart 6](../2025/72-crimes-legislation-stalking-and-harassment-amendment-act-2025.md#LMS1015395)
 
