@@ -9,9 +9,9 @@ assent: "1977-12-23"
 
 # Wild Animal Control Act 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/111-wild-animal-control-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/111-wild-animal-control-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/111-wild-animal-control-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/111/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/111-wild-animal-control-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/111-wild-animal-control-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/111-wild-animal-control-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/111/en/2026-09-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 April 2025
+**Version as at:** 23 September 2026
 
 **Assent:** 23 December 1977
 
@@ -923,7 +923,7 @@ the Director-General may request the owner or occupier or person in control of t
 
 #### 17 Wild animals on land administered by the Department of Conservation under the Conservation Act 1987 or any other enactment
 
-(1) The Minister may authorise any officer or employee of the Department or any other person to hunt or kill any wild animal by day or night on land administered by the Department of Conservation under the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) or any other enactment, or any land leased to or managed by the Minister; and nothing in [section 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Arms Act 1983, or any other enactment except [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the said Act, shall prevent any officer, employee, or person so authorised from hunting or killing any wild animal on any forest road not effectively open at the time for use by the public.
+(1) The Minister may authorise any officer or employee of the Department or any other person to hunt or kill any wild animal by day or night on land administered by the Department of Conservation under the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) or any other enactment, or any land leased to or managed by the Minister; and nothing in [section 263](../2026/47-arms-act-2026.md#LMS1534000) of the Arms Act 2026, or any other enactment except [section 274](../2026/47-arms-act-2026.md#LMS1534017) of that Act, prevents any officer, employee, or person so authorised from hunting or killing any wild animal on any forest road not effectively open at the time for use by the public.
 
 (2) Every person commits an offence against this Act who wilfully obstructs or hinders or resists the Director-General or any authorised officer or employee of the Department in the exercise of any of the powers conferred by this section.
 
@@ -933,10 +933,10 @@ the Director-General may request the owner or occupier or person in control of t
 
 - Section 17 heading: amended, on 7 July 2010, pursuant to [section 5](../2010/92-wild-animal-control-amendment-act-2010.md#DLM3045006) of the Wild Animal Control Amendment Act 2010 (2010 No 92).
 - Section 17 heading: amended, on 1 April 1987, pursuant to [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/117-state-owned-enterprises-amendment-act-1987.md) of the State-Owned Enterprises Amendment Act 1987 (1987 No 117).
+- Section 17(1): amended, on 23 September 2026, by [section 394](../2026/47-arms-act-2026.md#LMS1534153) of the Arms Act 2026 (2026 No 47).
 - Section 17(1): amended, on 7 July 2010, by [section 5](../2010/92-wild-animal-control-amendment-act-2010.md#DLM3045006) of the Wild Animal Control Amendment Act 2010 (2010 No 92).
 - Section 17(1): amended, on 1 April 1987, by [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/117-state-owned-enterprises-amendment-act-1987.md) of the State-Owned Enterprises Amendment Act 1987 (1987 No 117).
 - Section 17(1): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
-- Section 17(1): amended, on 1 June 1984, pursuant to [section 77](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Arms Act 1983 (1983 No 44).
 - Section 17(1): amended, on 12 October 1982, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/26-wild-animal-control-amendment-act-1982.md) of the Wild Animal Control Amendment Act 1982 (1982 No 26).
 - Section 17(2): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 
@@ -1924,6 +1924,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Arms Act 2026 (2026 No 47): [section 394](../2026/47-arms-act-2026.md#LMS1534153)
+
 Civil Aviation Act 2023 (2023 No 10): [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
@@ -1975,8 +1977,6 @@ Conservation Act 1987 (1987 No 65): [section 65(1)](../1987/65-conservation-act-
 Residential Tenancies Act 1986 (1986 No 120): [section 144(1)](../1986/120-residential-tenancies-act-1986.md#DLM96427)
 
 [Wild Animal Control Amendment Act 1985](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/100-wild-animal-control-amendment-act-1985.md) (1985 No 100)
-
-Arms Act 1983 (1983 No 44): [section 77](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md)
 
 Pesticides (Vertebrate Pest Control) Regulations 1983 (SR 1983/16): regulation 29(a)
 
