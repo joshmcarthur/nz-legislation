@@ -10,9 +10,9 @@ gazetted: "2014-05-29"
 
 # District Court Rules 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/179/en/2026-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/179/en/2026-09-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 September 2026
+**Version as at:** 23 September 2026
 
 **Former title:** District Courts Rules 2014
 
@@ -11322,7 +11322,7 @@ A person who becomes a defendant to a proceeding by being served under a directi
 - (a) [sections 3](../../../act/public/1955/93-adoption-act-1955.md#DLM293128), [8](../../../act/public/1955/93-adoption-act-1955.md#DLM293149), [12](../../../act/public/1955/93-adoption-act-1955.md#DLM293166), [13](../../../act/public/1955/93-adoption-act-1955.md#DLM293169), and [20](../../../act/public/1955/93-adoption-act-1955.md#DLM293308) of the Adoption Act 1955:
 - (b) [sections 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/97-alcoholism-and-drug-addiction-act-1966.md), [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/97-alcoholism-and-drug-addiction-act-1966.md), [19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/97-alcoholism-and-drug-addiction-act-1966.md), and [20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/97-alcoholism-and-drug-addiction-act-1966.md), of the Alcoholism and Drug Addiction Act 1966:
 - (c) [Arbitration Act 1996](../../../act/public/1996/99-arbitration-act-1996.md#DLM403276) (other than a proceeding to enforce an award by way of action—*see* [rule 20.101](#DLM4891244)):
-- (d) [sections 62B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), and [65](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Arms Act 1983:
+- (d) [sections 348](../../../act/public/2026/47-arms-act-2026.md#LMS1534090), [352](../../../act/public/2026/47-arms-act-2026.md#LMS1534099), and [353](../../../act/public/2026/47-arms-act-2026.md#LMS1534100) of the Arms Act 2026:
 - (e) [Auctioneers Act 1928](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1928/29-auctioneers-act-1928.md):
 - (f) [sections 126](../../../act/public/2004/72-building-act-2004.md#DLM307302), [130](../../../act/public/2004/72-building-act-2004.md#DLM307306), [156](../../../act/public/2004/72-building-act-2004.md#DLM307340), [158](../../../act/public/2004/72-building-act-2004.md#DLM307342), [227](../../../act/public/2004/72-building-act-2004.md#DLM307876), [330](../../../act/public/2004/72-building-act-2004.md#DLM308657), and [381](../../../act/public/2004/72-building-act-2004.md#DLM309033) of the Building Act 2004:
 - (g) [section 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990:
@@ -11356,7 +11356,7 @@ SR 2009/257 [r 6.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 <details><summary>Amendment history</summary>
 
-- Rule 20.13(1)(d): replaced, on 24 December 2020, by [section 109](../../../act/public/2020/23-arms-legislation-act-2020.md#LMS256877) of the Arms Legislation Act 2020 (2020 No 23).
+- Rule 20.13(1)(d): replaced, on 23 September 2026, by [section 394](../../../act/public/2026/47-arms-act-2026.md#LMS1534153) of the Arms Act 2026 (2026 No 47).
 - Rule 20.13(1)(o): amended, on 4 January 2017, by [section 20(1)](../../../act/public/2016/35-health-protection-amendment-act-2016.md#DLM6459818) of the Health (Protection) Amendment Act 2016 (2016 No 35).
 - Rule 20.13(1)(r): replaced, on 1 September 2025, by [rule 4](../2025/147-district-court-amendment-rules-2025.md#LMS1457527) of the District Court Amendment Rules 2025 (SL 2025/147).
 - Rule 20.13(1)(x): revoked, on 4 January 2017, by [section 20(2)](../../../act/public/2016/35-health-protection-amendment-act-2016.md#DLM6459818) of the Health (Protection) Amendment Act 2016 (2016 No 35).
@@ -19808,6 +19808,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 Emergency Management Act 2026 (2026 No 53): [section 235](../../../act/public/2026/53-emergency-management-act-2026.md#LMS1591668)
 
+Arms Act 2026 (2026 No 47): [section 394](../../../act/public/2026/47-arms-act-2026.md#LMS1534153)
+
 [District Court Amendment Rules 2026](../2026/20-district-court-amendment-rules-2026.md#LMS1570970) (SL 2026/20)
 
 [District Court Amendment Rules 2025](../2025/147-district-court-amendment-rules-2025.md#LMS1457521) (SL 2025/147)
@@ -19823,8 +19825,6 @@ Witnesses and Interpreters Fees, Allowances, and Expenses Regulations 2023 (SL 2
 Court Rules (Te Kāhui o Matariki Public Holiday) Amendment Rules 2022 (SL 2022/154): [Part 4](../2022/154-court-rules-te-kahui-o-matariki-public-holiday-amendment-rules-2022.md#LMS690265)
 
 [District Court Amendment Rules 2021](../2021/80-district-court-amendment-rules-2021.md#LMS476776) (LI 2021/80)
-
-Arms Legislation Act 2020 (2020 No 23): [section 109](../../../act/public/2020/23-arms-legislation-act-2020.md#LMS256877)
 
 [District Court (Contempt of Court) Amendment Rules 2020](../2020/123-district-court-contempt-of-court-amendment-rules-2020.md#LMS355385) (LI 2020/123)
 
