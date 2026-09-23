@@ -9,9 +9,9 @@ assent: "2024-09-23"
 
 # Gangs Act 2024
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/36-gangs-act-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2024/36-gangs-act-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2024/36-gangs-act-2024.md) · [Official version](https://www.legislation.govt.nz/act/public/2024/36/en/2026-02-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/36-gangs-act-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2024/36-gangs-act-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2024/36-gangs-act-2024.md) · [Official version](https://www.legislation.govt.nz/act/public/2024/36/en/2026-09-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 February 2026
+**Version as at:** 23 September 2026
 
 **Assent:** 23 September 2024
 
@@ -126,7 +126,7 @@ In this Act, unless the context otherwise requires,—
 
 - (a) an offence that is punishable by a term of imprisonment of 7 years or more; or
 - (b) an offence against—
-  - (i) [section 16(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [16A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [42A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [42B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [43AA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [44AA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [44A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [50AA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [50A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [50B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [50C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [50CA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [50D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [53A(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), or [55A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Arms Act 1983; or
+  - (i) [section 14](../2026/47-arms-act-2026.md#LMS1533547), [17](../2026/47-arms-act-2026.md#LMS1550375), [19](../2026/47-arms-act-2026.md#LMS1533555), [21](../2026/47-arms-act-2026.md#LMS1533560), [25](../2026/47-arms-act-2026.md#LMS1533567), [32](../2026/47-arms-act-2026.md#LMS1533578), [35](../2026/47-arms-act-2026.md#LMS1533588), [37](../2026/47-arms-act-2026.md#LMS1533591), [38](../2026/47-arms-act-2026.md#LMS1533595), [41](../2026/47-arms-act-2026.md#LMS1533603), [43](../2026/47-arms-act-2026.md#LMS1533606), [45](../2026/47-arms-act-2026.md#LMS1533609), [51](../2026/47-arms-act-2026.md#LMS1533612), [54](../2026/47-arms-act-2026.md#LMS1533621), [56](../2026/47-arms-act-2026.md#LMS1533626), [57](../2026/47-arms-act-2026.md#LMS1533628), [254](../2026/47-arms-act-2026.md#LMS1639586), [256](../2026/47-arms-act-2026.md#LMS1639587), [257](../2026/47-arms-act-2026.md#LMS1639588), [258](../2026/47-arms-act-2026.md#LMS1533993), [260](../2026/47-arms-act-2026.md#LMS1533996), [266](../2026/47-arms-act-2026.md#LMS1534003), [267](../2026/47-arms-act-2026.md#LMS1534004), [273](../2026/47-arms-act-2026.md#LMS1534015), [301](../2026/47-arms-act-2026.md#LMS1533981), or [302](../2026/47-arms-act-2026.md#LMS1533982) of the Arms Act 2026; or
   - (ii) [section 25](../2013/53-psychoactive-substances-act-2013.md#DLM5043034), [26](../2013/53-psychoactive-substances-act-2013.md#DLM5043035), or [70](../2013/53-psychoactive-substances-act-2013.md#DLM5043096) of the Psychoactive Substances Act 2013; or
   - (iii) [section 189(2)](../1961/43-crimes-act-1961.md#DLM329374), [202C](../1961/43-crimes-act-1961.md#DLM329725), [232(2)](../1961/43-crimes-act-1961.md#DLM330245), [267(3)](../1961/43-crimes-act-1961.md#DLM330497), or [308A](../1961/43-crimes-act-1961.md#LMS834283) of the Crimes Act 1961
 
@@ -134,7 +134,7 @@ In this Act, unless the context otherwise requires,—
 
 - (a) who is a gang member; and
 - (b) who, on or after the commencement of this Act,—
-  - (i) is made subject to a firearms prohibition order under [section 39A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Arms Act 1983; or
+  - (i) is made subject to a firearms prohibition order under [section 292](../2026/47-arms-act-2026.md#LMS1533970) of the Arms Act 2026; or
   - (ii) is convicted of—
     - (A) a serious offence; or
     - (B) an offence under the law of another jurisdiction that, if committed in New Zealand, would be a serious offence.
@@ -144,6 +144,8 @@ In this Act, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 4 **public place** paragraph (b): amended, on 13 November 2025, by [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
+- Section 4 **serious offence** paragraph (b)(i): replaced, on 23 September 2026, by [section 394](../2026/47-arms-act-2026.md#LMS1534153) of the Arms Act 2026 (2026 No 47).
+- Section 4 **specified gang offender** paragraph (b)(i): amended, on 23 September 2026, by [section 394](../2026/47-arms-act-2026.md#LMS1534153) of the Arms Act 2026 (2026 No 47).
 
 </details>
 
@@ -845,6 +847,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Arms Act 2026 (2026 No 47): [section 394](../2026/47-arms-act-2026.md#LMS1534153)
 
 [Gangs (Identified Gangs) Order 2025](../../../secondary-legislation/pco-drafted/2025/308-gangs-identified-gangs-order-2025.md#LMS1554329) (SL 2025/308)
 
