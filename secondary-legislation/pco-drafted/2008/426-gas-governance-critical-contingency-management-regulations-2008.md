@@ -10,9 +10,9 @@ gazetted: "2008-11-06"
 
 # Gas Governance (Critical Contingency Management) Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/426-gas-governance-critical-contingency-management-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/426-gas-governance-critical-contingency-management-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/426-gas-governance-critical-contingency-management-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/426/en/2026-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/426-gas-governance-critical-contingency-management-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/426-gas-governance-critical-contingency-management-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/426-gas-governance-critical-contingency-management-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/426/en/2026-09-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 September 2026
+**Version as at:** 24 September 2026
 
 Anand Satyanand, Governor-General
 
@@ -75,17 +75,14 @@ In these regulations, unless the context otherwise requires,—
 
 **Act** means the [Gas Act 1992](../../../act/public/1992/124-gas-act-1992.md#DLM285411)
 
-**affected party**, in relation to any part of the transmission system affected by a critical contingency, means,—
-
-- (a) if the part of the transmission system is governed by MPOC, an interconnected party that has a contingency imbalance; and
-- (b) for all other parts of the transmission system, an interconnected party or shipper that has a contingency imbalance
+**affected party**, in relation to any part of the transmission system affected by a critical contingency, means an interconnected party or shipper that has a contingency imbalance
 
 **allocation agent** means the service provider appointed by the industry body under rule 7 of the Gas (Downstream Reconciliation) Rules 2008
 
 **business day** means any day of the week except—
 
 - (a) Saturday and Sunday; and
-- (b) any day that Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, Labour Day, Christmas Day, Boxing Day, New Year's Day, the day after New Year's Day, and Waitangi Day are observed for statutory holiday purposes; and
+- (b) any day that Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, Te Rā Aro ki a Matariki/Matariki Observance Day, Labour Day, Christmas Day, Boxing Day, New Year's Day, the day after New Year's Day, and Waitangi Day are observed for statutory holiday purposes; and
 - (c) any other day that the industry body has determined not to be a business day as published by the industry body
 
 **commencement date** means the date referred to in [regulation 2(2)](#DLM1681811)
@@ -99,7 +96,10 @@ In these regulations, unless the context otherwise requires,—
 - (a) means a person who is supplied with gas (other than a domestic consumer); but
 - (b) does not include a transmission system owner, gas distributor, or retailer, except to the extent that the transmission system owner, gas distributor, or retailer is supplied with gas for its own consumption and not for the purposes of resupply to any other person
 
-**consumer installation** means 1 or more gas installations that have a single point of connection to a distribution system or the transmission system and for which there is, or previously has been, a single consumer
+**consumer installation** means 1 or more gas installations that have—
+
+- (a) a single point of connection to a distribution system or the transmission system and for which there is, or previously has been (at any time), a single consumer:
+- (b) multiple points of connection to the same part of a distribution system or a transmission system and for which there is, or previously has been (at any time), a single consumer at a single site
 
 **contingency imbalance** means either a negative contingency imbalance or a positive contingency imbalance as defined in [regulation 74(2)](#DLM1681816)
 
@@ -107,7 +107,7 @@ In these regulations, unless the context otherwise requires,—
 
 **critical contingency** means a critical contingency as determined by the critical contingency operator in accordance with [regulation 48](#DLM1681818)
 
-**critical contingency management plan** means a plan approved by the industry body under [regulation 30](#DLM1681820) or [31](#DLM1681822)
+**critical contingency management plan** means a plan that takes effect in accordance with [regulation 25(3)](#DLM1683352)
 
 **critical contingency operator** means the person appointed in accordance with [regulation 6(1)](#DLM1681824)
 
@@ -154,8 +154,6 @@ In these regulations, unless the context otherwise requires,—
 - (b) the transmission system and a consumer installation; or
 - (c) 2 distribution systems
 
-**gas producer** has the same meaning as in [section 43D(1)](../../../act/public/1992/124-gas-act-1992.md#DLM285914) of the Act, but in respect of Maui gas means the Crown
-
 **go-live date** means 21 January 2010
 
 **ICP** and **ICP identifier** have the same meanings as in the Gas (Switching Arrangements) Rules 2008
@@ -187,9 +185,7 @@ In these regulations, unless the context otherwise requires,—
 
 **load shedding category** has the same meaning as in the Gas (Switching Arrangements) Rules 2008
 
-**Maui Pipeline Operating Code** or **MPOC** means the code, issued by the owners of that part of the transmission system identified as the Maui pipeline on the map published in accordance with [regulation 10](#DLM1681846), covering operation of the Maui pipeline, as amended or replaced from time to time
-
-**OATIS** means the online interactive open access transmission information system, or any other replacement information system, that is used to facilitate information exchange in respect of the open access regime under MPOC and VTC
+**OATIS** means the online interactive open access transmission information system, or any other replacement information system, that is used to facilitate information exchange in respect of the open access regime under a transmission system code
 
 **obligations**, in relation to a person, includes the duties, rights, powers, functions, and responsibilities of the person
 
@@ -209,8 +205,12 @@ In these regulations, unless the context otherwise requires,—
 
 **retailer**—
 
-- (a) means any person who supplies gas to another person or other persons through the transmission system, or through a distribution system where that gas has been transported through the transmission system, for any purpose other than for resupply by the other person or persons; but
-- (b) does not include a gas producer in respect of the supply of gas to a large consumer
+- (a) means any person who supplies gas to another person or other persons for any purpose other than for resupply by the other person or persons; but
+- (b) does not include—
+  - (i) a gas producer in respect of the supply of gas to a large consumer; or
+  - (ii) a person in respect of gas that is not transported to another person or other persons through the transmission system; or
+  - (iii) a transmission system owner in respect of a balancing gas transaction or a cash-out transaction under a transmission system code; or
+  - (iv) a person in respect of gas that is traded on an electronic wholesale market platform that is used for the short-term trading of gas
 
 **SCADA** means supervisory control and data acquisition
 
@@ -233,14 +233,16 @@ In these regulations, unless the context otherwise requires,—
 
 **transmission system owner** means any person or persons who own all or any part of the transmission system; and includes any agent of the transmission system owner
 
-**Vector Transmission Code** or **VTC** means the code, issued by the owners of that part of the transmission system identified as the Vector pipeline on the map published in accordance with [regulation 10](#DLM1681846), covering operation of the Vector pipeline, as amended or replaced from time to time.
-
 <details><summary>Amendment history</summary>
 
+- Regulation 5 **affected party**: replaced, on 24 September 2026, by [regulation 4(1)](../2026/235-gas-governance-critical-contingency-management-amendment-regulations-2026.md#LMS1655059) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2026 (SL 2026/235).
 - Regulation 5 **allocation agent**: inserted, on 1 March 2014, by [regulation 4(1)](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800243) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
+- Regulation 5 **business day** paragraph (b): amended, on 24 September 2026, by [regulation 4(2)](../2026/235-gas-governance-critical-contingency-management-amendment-regulations-2026.md#LMS1655059) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2026 (SL 2026/235).
 - Regulation 5 **civil defence emergency**: revoked, on 4 September 2026, by [section 235](../../../act/public/2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 - Regulation 5 **consumer**: replaced, on 1 March 2014, by [regulation 4(2)](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800243) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
+- Regulation 5 **consumer installation**: replaced, on 24 September 2026, by [regulation 4(3)](../2026/235-gas-governance-critical-contingency-management-amendment-regulations-2026.md#LMS1655059) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2026 (SL 2026/235).
 - Regulation 5 **critical care designation**: inserted, on 1 March 2014, by [regulation 4(3)](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800243) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
+- Regulation 5 **critical contingency management plan**: replaced, on 24 September 2026, by [regulation 4(4)](../2026/235-gas-governance-critical-contingency-management-amendment-regulations-2026.md#LMS1655059) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2026 (SL 2026/235).
 - Regulation 5 **critical processing**: inserted, on 1 March 2014, by [regulation 4(3)](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800243) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
 - Regulation 5 **critical processing designation**: inserted, on 1 March 2014, by [regulation 4(3)](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800243) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
 - Regulation 5 **curtailment band**: replaced, on 1 March 2014, by [regulation 4(4)](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800243) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
@@ -253,22 +255,25 @@ In these regulations, unless the context otherwise requires,—
 - Regulation 5 **emergency designation**: inserted, on 1 March 2014, by [regulation 4(5)](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800243) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
 - Regulation 5 **essential service provider**: revoked, on 1 March 2014, by [regulation 4(6)](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800243) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
 - Regulation 5 **essential services designation**: inserted, on 1 March 2014, by [regulation 4(6)](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800243) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
+- Regulation 5 **gas producer**: revoked, on 24 September 2026, by [regulation 4(7)](../2026/235-gas-governance-critical-contingency-management-amendment-regulations-2026.md#LMS1655059) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2026 (SL 2026/235).
 - Regulation 5 **go-live date**: replaced, on 1 March 2014, by [regulation 4(7)](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800243) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
 - Regulation 5 **ICP** and **ICP identifier**: inserted, on 1 March 2014, by [regulation 4(8)](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800243) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
 - Regulation 5 **large consumer**: replaced, on 1 March 2014, by [regulation 4(9)](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800243) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
 - Regulation 5 **load shedding category**: inserted, on 1 March 2014, by [regulation 4(10)](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800243) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
-- Regulation 5 **Maui Pipeline Operating Code** or **MPOC**: amended, on 1 March 2014, by [regulation 4(11)](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800243) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
+- Regulation 5 **Maui Pipeline Operating Code** or **MPOC**: revoked, on 24 September 2026, by [regulation 4(7)](../2026/235-gas-governance-critical-contingency-management-amendment-regulations-2026.md#LMS1655059) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2026 (SL 2026/235).
 - Regulation 5 **minimal load consumer**: revoked, on 1 March 2014, by [regulation 4(12)](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800243) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
 - Regulation 5 **National Gas Outage Contingency Plan** or **NGOCP**: revoked, on 1 March 2014, by [regulation 4(13)](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800243) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
+- Regulation 5 **OATIS**: amended, on 24 September 2026, by [regulation 4(5)](../2026/235-gas-governance-critical-contingency-management-amendment-regulations-2026.md#LMS1655059) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2026 (SL 2026/235).
 - Regulation 5 **publish** paragraph (a): revoked, on 1 March 2014, by [regulation 4(14)](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800243) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
 - Regulation 5 **regional critical contingency**: inserted, on 1 March 2014, by [regulation 4(15)](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800243) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
 - Regulation 5 **registry**: inserted, on 1 March 2014, by [regulation 4(15)](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800243) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
 - Regulation 5 **responsible distributor**: inserted, on 1 March 2014, by [regulation 4(15)](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800243) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
 - Regulation 5 **responsible retailer**: inserted, on 1 March 2014, by [regulation 4(15)](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800243) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
+- Regulation 5 **retailer**: replaced, on 24 September 2026, by [regulation 4(6)](../2026/235-gas-governance-critical-contingency-management-amendment-regulations-2026.md#LMS1655059) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2026 (SL 2026/235).
 - Regulation 5 **SCADA**: inserted, on 1 March 2014, by [regulation 4(15)](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800243) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
 - Regulation 5 **state of emergency**: inserted, on 4 September 2026, by [section 235](../../../act/public/2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 - Regulation 5 **technical expert**: inserted, on 1 March 2014, by [regulation 4(15)](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800243) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
-- Regulation 5 **Vector Transmission Code** or **VTC**: amended, on 1 March 2014, by [regulation 4(16)](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800243) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
+- Regulation 5 **Vector Transmission Code** or **VTC**: revoked, on 24 September 2026, by [regulation 4(7)](../2026/235-gas-governance-critical-contingency-management-amendment-regulations-2026.md#LMS1655059) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2026 (SL 2026/235).
 
 </details>
 
@@ -352,11 +357,11 @@ The industry body must publish the critical contingency operator service provide
 
 #### 10 Publication of transmission system
 
-(1) No later than 5 business days after the commencement date, each transmission system owner must provide the industry body with the information specified in [Schedule 4](#DLM5972677).
+(1) Each transmission system owner must, if requested by the industry body, provide the industry body with the information specified in [Schedule 4](#DLM5972677).
 
 (2) As soon as practicable after receiving the information described in subclause (1), the industry body must consult with all transmission system owners on a draft map depicting the transmission system.
 
-(3) As soon as practicable after that consultation and no later than the go-live date, the industry body must publish a map depicting the transmission system.
+(3) As soon as practicable after that consultation, the industry body must publish a map depicting the transmission system.
 
 (4) A transmission system owner must give notice to the industry body of any error or change in the boundaries of, and pipelines comprising, the transmission system as soon as practicable after becoming aware of the error or change.
 
@@ -364,7 +369,8 @@ The industry body must publish the critical contingency operator service provide
 
 <details><summary>Amendment history</summary>
 
-- Regulation 10(1): amended, on 1 March 2014, by [regulation 8](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800506) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
+- Regulation 10(1): replaced, on 24 September 2026, by [regulation 5(1)](../2026/235-gas-governance-critical-contingency-management-amendment-regulations-2026.md#LMS1655060) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2026 (SL 2026/235).
+- Regulation 10(3): amended, on 24 September 2026, by [regulation 5(2)](../2026/235-gas-governance-critical-contingency-management-amendment-regulations-2026.md#LMS1655060) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2026 (SL 2026/235).
 
 </details>
 
@@ -404,7 +410,7 @@ The industry body must publish the critical contingency operator service provide
 
 (1) *\[Revoked\]*
 
-(2) MPOC, VTC, and any other transmission system code must be read subject to these regulations.
+(2) A transmission system code must be read subject to these regulations.
 
 (3) If both a transmission system code and these regulations impose an obligation or liability in respect of the same matter, the obligation or liability in these regulations prevails to the extent that the obligation or liability in the code is inconsistent with these regulations.
 
@@ -412,6 +418,7 @@ The industry body must publish the critical contingency operator service provide
 
 - Regulation 13 heading: amended, on 1 March 2014, by [regulation 10(1)](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800508) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
 - Regulation 13(1): revoked, on 1 March 2014, by [regulation 10(2)](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800508) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
+- Regulation 13(2): amended, on 24 September 2026, by [regulation 6](../2026/235-gas-governance-critical-contingency-management-amendment-regulations-2026.md#LMS1655061) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2026 (SL 2026/235).
 
 </details>
 
@@ -475,39 +482,35 @@ A person is not required to comply with these regulations if that compliance pre
 
 (1) The estimated ongoing fees are payable to the industry body.
 
-(2) *\[Revoked\]*
+(2) Subclauses (3) to (6) apply to every person to whom [regulation 17(3)](#DLM1681871) applies.
 
-(3) Every person to whom [regulation 17(3)](#DLM1681871) applies must supply to the industry body a return no later than the tenth day of each month, unless otherwise agreed by the industry body. The return must state—
+(3) Each person must supply to the industry body a return no later than the tenth day of each month, unless otherwise agreed with the industry body. The return must state—
 
 - (a) the total number of gigajoules of gas that the person purchased directly from all gas producers during the previous month; and
 - (b) how many gigajoules of gas were purchased from each gas producer during that month.
 
-(4) *\[Revoked\]*
+(4) For each year, the industry body must—
 
-(5) As soon as practicable after the publication of those estimated critical contingency ongoing costs, the industry body must notify every person to whom [regulation 17(3)](#DLM1681871) applies of the estimated critical contingency ongoing costs, and that ongoing fees will be payable by that person in that year or part year in accordance with the following formula:
+- (a) estimate and publish on its Internet site, at least 2 months before the beginning of the year, a breakdown of the estimated critical contingency ongoing costs for that year; and
+- (b) as soon as practicable after publication of the estimated critical contingency ongoing costs, notify each person of those costs and the ongoing fees that will be payable by that person in that year calculated in accordance with the formula in subclause (5).
+
+(5) The formula is as follows:
 
 a × (b ÷ c)
 
 where—
 
-*a* equals the critical contingency ongoing costs estimated in accordance with subclause (4) and divided by the number of months in the applicable year or part year
+*a* is the critical contingency ongoing costs estimated in accordance with subclause (4)(a) divided by the number of months in the applicable year
 
-*b* equals the total quantity of gas purchased by that person directly from all gas producers during the month that is 2 months prior to the month in which the relevant invoice is issued under subclause (7)
+*b* is the total quantity of gas purchased by the person directly from all gas producers during the month that is 2 months before the month in which the relevant invoice is issued under subclause (6)
 
-*c* equals the total quantity of gas purchased by all persons directly from all gas producers during the month that is 2 months prior to the month in which the relevant invoice is issued under subclause (7).
+*c* is the total quantity of gas purchased by all persons directly from all gas producers during the month that is 2 months before the month in which the relevant invoice is issued under subclause (6).
 
-(6) For each year following the first year or part year of operation, the industry body must—
-
-- (a) estimate and publish on its Internet site, at least 2 months before the beginning of the year, a breakdown of the estimated critical contingency ongoing costs for that year; and
-- (b) as soon as practicable after publication of those estimated critical contingency ongoing costs, notify every person to whom [regulation 17(3)](#DLM1681871) applies of the estimated critical contingency ongoing costs, and that ongoing fees will be payable by that person in that year calculated in accordance with the formula in subclause (5).
-
-(7) On the first business day of each month following the notification in subclause (5), the industry body must invoice every person to whom [regulation 17(3)](#DLM1681871) applies for that person’s share of the estimated critical contingency ongoing costs payable during that month, calculated in accordance with the formula in subclause (5).
+(6) On the first business day of each month following the notification given to each person under subclause (4)(b), the industry body must invoice each person for that person’s share of the estimated critical contingency ongoing costs payable during that month, calculated in accordance with the formula in subclause (5).
 
 <details><summary>Amendment history</summary>
 
-- Regulation 18(2): revoked, on 1 March 2014, by [regulation 12(1)](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800510) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
-- Regulation 18(4): revoked, on 1 March 2014, by [regulation 12(1)](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800510) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
-- Regulation 18(7): amended, on 1 March 2014, by [regulation 12(2)](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800510) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
+- Regulation 18: replaced, on 24 September 2026, by [regulation 7](../2026/235-gas-governance-critical-contingency-management-amendment-regulations-2026.md#LMS1655064) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2026 (SL 2026/235).
 
 </details>
 
@@ -533,7 +536,7 @@ where—
 - (a) the 20th day of the month in which the invoice or credit note was received; or
 - (b) if the day referred to in paragraph (a) is not a business day, the following business day.
 
-(2) The fees payable under [regulations 17 to 19](#DLM1681871) are exclusive of any goods and services tax payable under the [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md#DLM81034), and goods and service tax on those fees (if any) will be added to the invoices or credit notes issued under [regulations 18(7)](#DLM1681865) and [19(3)](#DLM1681867).
+(2) The fees payable under [regulations 17 to 19](#DLM1681871) are exclusive of any goods and services tax payable under the [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md#DLM81034), and goods and service tax on those fees (if any) will be added to the invoices or credit notes issued under [regulations 18(6)](#DLM1681865) and [19(3)](#DLM1681867).
 
 (3) The industry body must ensure that all information and returns that are supplied under [regulations 17 to 19](#DLM1681871) are used only for the purposes of collecting the ongoing fees.
 
@@ -542,6 +545,7 @@ where—
 <details><summary>Amendment history</summary>
 
 - Regulation 20(2): replaced, on 1 March 2014, by [regulation 13(1)](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800511) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
+- Regulation 20(2): amended, on 24 September 2026, by [regulation 8](../2026/235-gas-governance-critical-contingency-management-amendment-regulations-2026.md#LMS1655065) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2026 (SL 2026/235).
 - Regulation 20(3): replaced, on 1 March 2014, by [regulation 13(1)](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800511) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
 - Regulation 20(4): amended, on 1 March 2014, by [regulation 13(2)](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800511) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
 
@@ -633,7 +637,7 @@ No later than 50 business days after the commencement date, each transmission sy
 - (c) actions that the transmission system owner considers it may feasibly take to remedy any breach in those thresholds resulting from the events described in accordance with paragraph (b); and
 - (d) a process, consistent with the curtailment arrangements, outlining the manner in which curtailment will be implemented, curtailment bands, how restoration will be implemented, and an explanation as to how these processes meet the objectives set out in [Schedule 2](#DLM1681830); and
 - (e) a communications plan, describing the communications that the transmission system owner must initiate by notice to the critical contingency operator, other transmission system owners, gas distributors, shippers, retailers, large consumers, and any other person it considers necessary before and during a critical contingency, the reciprocal communications, and time frames within which those communications are to take place; and
-- (f) the contact details of any suitably qualified persons employed by the transmission system owner who the transmission system owner proposes will be responsible for—
+- (f) the contact details, or a link to a data source that contains the contact details, of any suitably qualified persons employed by the transmission system owner who the transmission system owner proposes will be responsible for—
   - (i) giving communications to the critical contingency operator and receiving communications from the critical contingency operator under the communications plan; and
   - (ii) giving directions in accordance with the critical contingency management plan; and
 - (g) the circumstances, if any, in which the transmission system owner considers it may be desirable for the critical contingency operator to direct the restoration of gas supply in an order different to that (last curtailed and first restored) set out in the curtailment arrangements, including how, in those circumstances, that different order would better achieve—
@@ -643,20 +647,44 @@ No later than 50 business days after the commencement date, each transmission sy
   - (i) what information is to be used by the transmission system owner to determine contingency imbalances; and
   - (ii) how the transmission system owner is to allocate contingency imbalances to affected parties; and
   - (iii) processes outlining how the information concerning those allocated contingency imbalances is to be provided to the industry body for the invoicing of those allocated contingency imbalances; and
-- (i) a list of the contact details for the—
+- (i) the contact details, or a link to a data source that contains the contact details, for the—
   - (i) operators of gas storage facilities that are connected to the relevant part of the transmission system; and
   - (ii) operators of upstream gas production facilities that are connected to the relevant part of the transmission system; and
   - (iii) large consumers with a consumer installation connected directly to the relevant part of the transmission system; and
   - (iv) interconnected parties, retailers, and shippers who are trading across or utilising the relevant part of the transmission system; and
   - (v) gas distributors with a distribution system connected to the relevant part of the transmission system; and
+- (ia) a description of the process the transmission system owner will use to maintain the contact details referred to in paragraphs (f) and (i) in order to comply with [regulation 33(1)](#DLM1683331); and
 - (j) a description of how the transmission information referred to in [regulation 38](#DLM1683329) will be made available to the critical contingency operator; and
 - (k) any other things that the transmission system owner considers appropriate to give effect to the purpose of these regulations.
 
-(2) A proposed critical contingency management plan must be consistent with MPOC, VTC, or any other transmission system code except to the extent necessary to comply with these regulations.
+(1A) Despite subclause (1), a proposed critical contingency management plan may be consistent with—
+
+- (a) an amendment made to these regulations that is not in force as at the date on which the plan is submitted to the industry body for approval under [regulation 24](#DLM1683337):
+- (b) an amendment to a transmission system code that has been made but is not yet in effect as at the date on which the plan is submitted to the industry body for approval under [regulation 24](#DLM1683337).
+
+(1B) Subclause (1A) applies only if—
+
+- (a) the proposed critical contingency management plan, or that part of the plan that is consistent with the amendment to these regulations, comes into effect on or after the date on which the amendment to these regulations comes into force:
+- (b) the proposed critical contingency management plan, or that part of the plan that is consistent with the amendment to the transmission system code, comes into effect on or after the date on which the amendment to the transmission system code comes into effect.
+
+(2) A proposed critical contingency management plan must be consistent with a transmission system code except to the extent necessary to comply with these regulations or any amendment to these regulations that is provided for in the plan in accordance with [regulation 25(1A)](#DLM1683352).
+
+(3) A proposed critical contingency management plan—
+
+- (a) may include a date or event on which the critical contingency management plan takes effect; or
+- (b) if paragraph (a) does not apply, takes effect on the date it is published by the critical contingency operator in accordance with [regulation 32](#DLM1681805).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 25(1)(a)(i): amended, on 1 March 2014, by [regulation 16](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800514) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
+- Regulation 25(1)(f): amended, on 24 September 2026, by [regulation 9(1)](../2026/235-gas-governance-critical-contingency-management-amendment-regulations-2026.md#LMS1655066) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2026 (SL 2026/235).
+- Regulation 25(1)(i): amended, on 24 September 2026, by [regulation 9(2)](../2026/235-gas-governance-critical-contingency-management-amendment-regulations-2026.md#LMS1655066) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2026 (SL 2026/235).
+- Regulation 25(1)(ia): inserted, on 24 September 2026, by [regulation 9(3)](../2026/235-gas-governance-critical-contingency-management-amendment-regulations-2026.md#LMS1655066) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2026 (SL 2026/235).
+- Regulation 25(1A): inserted, on 24 September 2026, by [regulation 9(4)](../2026/235-gas-governance-critical-contingency-management-amendment-regulations-2026.md#LMS1655066) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2026 (SL 2026/235).
+- Regulation 25(1B): inserted, on 24 September 2026, by [regulation 9(4)](../2026/235-gas-governance-critical-contingency-management-amendment-regulations-2026.md#LMS1655066) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2026 (SL 2026/235).
+- Regulation 25(2): amended, on 24 September 2026, by [regulation 9(5)(a)](../2026/235-gas-governance-critical-contingency-management-amendment-regulations-2026.md#LMS1655066) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2026 (SL 2026/235).
+- Regulation 25(2): amended, on 24 September 2026, by [regulation 9(5)(b)](../2026/235-gas-governance-critical-contingency-management-amendment-regulations-2026.md#LMS1655066) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2026 (SL 2026/235).
+- Regulation 25(3): inserted, on 24 September 2026, by [regulation 9(6)](../2026/235-gas-governance-critical-contingency-management-amendment-regulations-2026.md#LMS1655066) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2026 (SL 2026/235).
 
 </details>
 
@@ -678,22 +706,48 @@ Before submitting the proposed critical contingency management plan to the indus
 
 #### 27 Appointment of expert adviser
 
-For each proposed critical contingency management plan, and for each proposed amendment to a critical contingency management plan submitted under [regulation 33(4)(c)](#DLM1683331), [34(6)(c)](#DLM1683333), or [65(3)(c)](#DLM1683335), the industry body must appoint an expert adviser to review the proposed plan or amendment,—
+(1) Within 30 business days after receiving a proposed critical contingency management plan submitted under [regulation 24](#DLM1683337), the industry body must appoint an expert adviser to review the plan.
 
-- (a) in the case of a proposed plan, within 30 business days of the commencement date; and
-- (b) in the case of a proposed amendment, within 5 business days of receiving the proposed amendment from the transmission system owner.
+(2) Within 10 business days after receiving a proposed amendment to a critical contingency management plan submitted under [regulation 33(4)(c)](#DLM1683331), [34(6)(c)](#DLM1683333), or [65(3)(c)](#DLM1683335), the industry body must determine whether—
+
+- (a) the proposed amendment is material or immaterial; and
+- (b) the transmission system owner has carried out consultation on the proposed amendment in accordance with [regulation 26](#DLM1681859).
+
+(3) If the industry body determines that a proposed amendment is material and that the transmission system owner has complied with [regulation 26](#DLM1681859), the body must, within 30 business days after receiving the proposed amendment, appoint an expert adviser to review the plan.
+
+(4) If the industry body determines that a proposed amendment is material but that the transmission system owner has not complied with [regulation 26](#DLM1681859), the body must require the transmission system owner to—
+
+- (a) carry out consultation on the proposed amendment in accordance with [regulation 26](#DLM1681859); and
+- (b) resubmit the proposed amendment to the industry body for further consideration under this regulation.
+
+(5) If the industry body determines that a proposed amendment is immaterial, the industry body must approve or decline the proposed amendment in accordance with [regulation 30](#DLM1681820).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 27: replaced, on 24 September 2026, by [regulation 10](../2026/235-gas-governance-critical-contingency-management-amendment-regulations-2026.md#LMS1655068) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2026 (SL 2026/235).
+
+</details>
 
 <a id="DLM1683349"></a>
 
 #### 28 Expert adviser to consult critical contingency operator
 
-(1) As soon as practicable following receipt of a proposed critical contingency management plan under [regulation 24](#DLM1683337) or a proposed amendment under [regulation 33(4)(c)](#DLM1683331), [34(6)(c)](#DLM1683333), or [65(3)(c)](#DLM1683335), the industry body must provide the proposed plan or proposed amendment to the expert adviser and the critical contingency operator.
+(1) This regulation applies in relation to a proposed critical contingency management plan submitted under [regulation 24](#DLM1683337) or a proposed amendment to a critical contingency management plan submitted under [regulation 33(4)(c)](#DLM1683331), [34(6)(c)](#DLM1683333), or [65(3)(c)](#DLM1683335) that the industry body has determined under [regulation 27(3)](#DLM1681836) is to be reviewed by an expert adviser.
+
+(1A) As soon as practicable after receiving the proposed plan or making the determination relating to the proposed amendment, the industry body must provide the proposed plan or the proposed amendment to the expert adviser and the critical contingency operator.
 
 (2) In reviewing the proposed critical contingency management plan or proposed amendment under [regulation 29](#DLM1683342), the expert adviser must consult with the critical contingency operator.
 
 (3) The critical contingency operator may provide the expert adviser with a report on the proposed critical contingency management plan or proposed amendment in relation to any issues it perceives as material to the review by the expert adviser under [regulation 29](#DLM1683342).
 
 (4) Any report prepared by the critical contingency operator under subclause (3) must be submitted to the expert adviser no later than 10 business days after the proposed critical contingency management plan or proposed amendment was received from the industry body.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28(1): replaced, on 24 September 2026, by [regulation 11](../2026/235-gas-governance-critical-contingency-management-amendment-regulations-2026.md#LMS1655069) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2026 (SL 2026/235).
+- Regulation 28(1A): inserted, on 24 September 2026, by [regulation 11](../2026/235-gas-governance-critical-contingency-management-amendment-regulations-2026.md#LMS1655069) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2026 (SL 2026/235).
+
+</details>
 
 <a id="DLM1683342"></a>
 
@@ -702,7 +756,7 @@ For each proposed critical contingency management plan, and for each proposed am
 (1) The expert adviser must review—
 
 - (a) a proposed critical contingency management plan provided by a transmission system owner under [regulation 24](#DLM1683337); or
-- (b) a proposed amendment to a critical contingency management plan under [regulation 33(4)(c)](#DLM1683331), [34(6)(c)](#DLM1683333), or [65(3)(c)](#DLM1683335),—
+- (b) a proposed amendment to a critical contingency management plan under [regulation 33(4)(c)](#DLM1683331), [34(6)(c)](#DLM1683333), or [65(3)(c)](#DLM1683335) that the industry body has determined under [regulation 27(3)](#DLM1681836) is to be reviewed by an expert adviser,—
 
 to determine whether or not to recommend approval of the proposed critical contingency management plan or proposed amendment to the industry body.
 
@@ -726,6 +780,12 @@ to determine whether or not to recommend approval of the proposed critical conti
 (6) [Regulations 27](#DLM1681836) to 30 apply to a proposed plan or proposed amendment resubmitted for approval under subclause (5).
 
 (7) The industry body must publish a proposed plan or proposed amendment resubmitted for approval under subclause (5).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 29(1)(b): amended, on 24 September 2026, by [regulation 12](../2026/235-gas-governance-critical-contingency-management-amendment-regulations-2026.md#LMS1655070) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2026 (SL 2026/235).
+
+</details>
 
 <a id="DLM1681820"></a>
 
@@ -811,7 +871,7 @@ to determine whether or not to recommend approval of the proposed critical conti
 
 - (a) prepare a proposed amendment to the critical contingency management plan that it considers would comply with [regulation 25](#DLM1683352) and better achieve the purpose of these regulations; and
 - (b) consult on the proposed amendment in accordance with [regulation 26](#DLM1681859), except if the transmission system owner and the critical contingency operator agree that the proposed amendment is immaterial; and
-- (c) submit, after consultation in accordance with paragraph (b) (if any), the proposed amendment to the industry body for approval in accordance with [regulations 27](#DLM1681836) to 30.
+- (c) submit, after consultation in accordance with paragraph (b) (if any), the proposed amendment to the industry body for approval in accordance with [regulations 27 to 30](#DLM1681836) (as applicable).
 
 (5) When the industry body approves an amended plan under [regulation 30](#DLM1681820),—
 
@@ -823,6 +883,7 @@ to determine whether or not to recommend approval of the proposed critical conti
 - Regulation 33(1A): inserted, on 1 March 2014, by [regulation 18(1)](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800516) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
 - Regulation 33(3): replaced, on 1 March 2014, by [regulation 18(2)](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800516) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
 - Regulation 33(4): amended, on 1 March 2014, by [regulation 18(3)](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800516) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
+- Regulation 33(4)(c): amended, on 24 September 2026, by [regulation 13](../2026/235-gas-governance-critical-contingency-management-amendment-regulations-2026.md#LMS1655071) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2026 (SL 2026/235).
 - Regulation 33(5): inserted, on 1 March 2014, by [regulation 18(4)](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800516) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
 
 </details>
@@ -835,9 +896,12 @@ to determine whether or not to recommend approval of the proposed critical conti
 
 - (a) the critical contingency management plans comply with [regulation 25](#DLM1683352) and give effect to the purpose of these regulations; and
 - (b) the contact details included in critical contingency management plans in accordance with [regulation 25](#DLM1683352) are current; and
+- (ba) the retailer curtailment plans comply with [regulation 43](#DLM1683378); and
 - (c) the list of emergency contact details maintained by retailers in accordance with [regulation 43](#DLM1683378) is current.
 
-(2) Transmission system owners, and any interconnected parties, shippers, retailers, gas distributors, and large consumers reasonably requested by the critical contingency operator, must participate in tests instigated under subclause (1).
+(1A) Retailers must, as requested by the critical contingency operator, participate in tests instigated under subclause (1).
+
+(2) Transmission system owners, and any interconnected parties, shippers, gas distributors, and large consumers reasonably requested by the critical contingency operator, must participate in tests instigated under subclause (1).
 
 (3) To avoid doubt, participation in an emergency management training exercise that tests the matters set out in subclause (1) is considered to be an exercise for the purposes of this regulation.
 
@@ -854,7 +918,7 @@ to determine whether or not to recommend approval of the proposed critical conti
 
 - (a) prepare a proposed amendment to the critical contingency management plan that it considers would better achieve the purpose of these regulations; and
 - (b) consult on the proposed amendment in accordance with [regulation 26](#DLM1681859), except if the transmission system owner and the critical contingency operator agree that the proposed amendment is immaterial; and
-- (c) submit, after consultation in accordance paragraph (b) (if any), the proposed amendment to the industry body for approval in accordance with [regulations 27](#DLM1681836) to 30.
+- (c) submit, after consultation in accordance paragraph (b) (if any), the proposed amendment to the industry body for approval in accordance with [regulations 27 to 30](#DLM1681836) (as applicable).
 
 (7) Within 10 business days of receiving a report provided under subclause (5), the critical contingency operator must provide a report to the industry body that—
 
@@ -864,8 +928,12 @@ to determine whether or not to recommend approval of the proposed critical conti
 
 <details><summary>Amendment history</summary>
 
+- Regulation 34(1)(ba): inserted, on 24 September 2026, by [regulation 14(1)](../2026/235-gas-governance-critical-contingency-management-amendment-regulations-2026.md#LMS1655072) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2026 (SL 2026/235).
+- Regulation 34(1A): inserted, on 24 September 2026, by [regulation 14(2)](../2026/235-gas-governance-critical-contingency-management-amendment-regulations-2026.md#LMS1655072) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2026 (SL 2026/235).
+- Regulation 34(2): amended, on 24 September 2026, by [regulation 14(3)](../2026/235-gas-governance-critical-contingency-management-amendment-regulations-2026.md#LMS1655072) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2026 (SL 2026/235).
 - Regulation 34(2): amended, on 1 March 2014, by [regulation 19(1)](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800517) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
 - Regulation 34(3): amended, on 4 September 2026, by [section 235](../../../act/public/2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
+- Regulation 34(6)(c): amended, on 24 September 2026, by [regulation 14(4)](../2026/235-gas-governance-critical-contingency-management-amendment-regulations-2026.md#LMS1655072) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2026 (SL 2026/235).
 - Regulation 34(7): inserted, on 1 March 2014, by [regulation 19(2)](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800517) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
 
 </details>
@@ -878,21 +946,25 @@ to determine whether or not to recommend approval of the proposed critical conti
 
 (1) The critical contingency operator must maintain a published communications plan prepared in consultation with transmission system owners.
 
-(2) The communications plan will govern the communications between the critical contingency operator and the transmission system owners during a critical contingency.
+(2) The communications plan will govern the communications between the critical contingency operator and the transmission system owners before a critical contingency declaration and during a critical contingency.
 
 (3) The communications plan must apply to communications from the critical contingency operator to the transmission system owners, and from the transmission system owners to the critical contingency operator, relating to—
 
-- (a) implementing curtailment of demand; and
-- (b) revising curtailment of demand; and
-- (c) restoring gas supply; and
-- (d) terminating a critical contingency; and
-- (e) identifying persons who did not comply with curtailment or restoration directions.
+- (a) monitoring the transmission system before a critical contingency declaration; and
+- (b) making a critical contingency declaration; and
+- (c) implementing curtailment of demand; and
+- (d) revising curtailment of demand; and
+- (e) restoring gas supply; and
+- (f) terminating a critical contingency; and
+- (g) identifying persons who did not comply with curtailment or restoration directions.
 
 (4) The critical contingency operator may, after consultation with transmission system owners, amend and publish a revised communications plan.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 35(1): replaced, on 1 March 2014, by [regulation 20](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800518) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
+- Regulation 35(2): amended, on 24 September 2026, by [regulation 15(1)](../2026/235-gas-governance-critical-contingency-management-amendment-regulations-2026.md#LMS1655073) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2026 (SL 2026/235).
+- Regulation 35(3): replaced, on 24 September 2026, by [regulation 15(2)](../2026/235-gas-governance-critical-contingency-management-amendment-regulations-2026.md#LMS1655073) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2026 (SL 2026/235).
 
 </details>
 
@@ -1006,7 +1078,7 @@ The critical contingency operator must maintain a published information guide th
 
 #### 39 Retailers to provide consumer information
 
-(1) Each retailer must, as required by subclause (2), provide a notice to the critical contingency operator setting out, for each gas gate at which the retailer trades and in relation to that retailer,—
+(1) Each retailer must, as required by subclause (2), provide a notice to the critical contingency operator setting out, for each gas gate at which the retailer’s consumers are connected and in relation to that retailer,—
 
 - (a) the number of consumer installations in each curtailment band and aggregate annual consumption for those consumer installations; and
 - (b) the number of domestic consumers and aggregate annual consumption for those consumers.
@@ -1023,6 +1095,7 @@ The critical contingency operator must maintain a published information guide th
 <details><summary>Amendment history</summary>
 
 - Regulation 39(1): replaced, on 1 March 2014, by [regulation 24](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800523) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
+- Regulation 39(1): amended, on 24 September 2026, by [regulation 16](../2026/235-gas-governance-critical-contingency-management-amendment-regulations-2026.md#LMS1655074) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2026 (SL 2026/235).
 - Regulation 39(2): replaced, on 1 March 2014, by [regulation 24](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800523) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
 
 </details>
@@ -1031,7 +1104,7 @@ The critical contingency operator must maintain a published information guide th
 
 #### 40 Large consumers to provide information
 
-(1) Each large consumer must, as required by subclause (2), provide a notice to the critical contingency operator setting out, for the consumer installation, the total annual consumption, maximum daily consumption, curtailment band, and any critical processing designation.
+(1) Each large consumer must, as required by subclause (2), provide a notice to the critical contingency operator setting out, for the consumer installation, the total annual consumption, maximum daily consumption, curtailment band, and any designation.
 
 (2) A large consumer must comply with subclause (1)—
 
@@ -1049,6 +1122,7 @@ The critical contingency operator must maintain a published information guide th
 <details><summary>Amendment history</summary>
 
 - Regulation 40: replaced, on 1 March 2014, by [regulation 25](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800524) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
+- Regulation 40(1): amended, on 24 September 2026, by [regulation 17](../2026/235-gas-governance-critical-contingency-management-amendment-regulations-2026.md#LMS1655075) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2026 (SL 2026/235).
 
 </details>
 
@@ -1114,11 +1188,17 @@ The critical contingency operator must maintain a published information guide th
 
 #### 43 Retailer curtailment plans
 
-(1) Each retailer must prepare a retailer curtailment plan (the **plan**) in accordance with subclauses (2) to (4).
+(1) Each retailer must—
+
+- (a) prepare a retailer curtailment plan (the **plan**) in accordance with subclauses (2) to (4); and
+- (b) provide the plan to the industry body and the critical contingency operator annually, by 1 March; and
+- (c) keep its plan up to date and, if it makes a material change to the plan, provide an updated plan to the industry body and the contingency operator; and
+- (d) ensure that the plan or updated plan is accompanied by a certificate in the form set out in [Schedule 6](#DLM5972681) signed by a person who, in relation to the retailer, is a director or occupies a position equivalent to that of a director of a body corporate.
 
 (2) For every retailer, the plan must contain the following information:
 
 - (a) its process for keeping the plan up to date; and
+- (aa) contact details for the retailer’s primary contact with the critical contingency operator; and
 - (b) staff training details.
 
 (3) If the retailer has consumers, the plan must also contain the following information:
@@ -1136,13 +1216,17 @@ The critical contingency operator must maintain a published information guide th
 - (a) how the retailer will implement any media appeals for those consumers to reduce their gas usage, if the retailer is directed by the critical contingency operator, under [regulation 53(1)(db)](#DLM1683489), to commence appeals:
 - (b) any arrangements for co-ordinating media appeals with other retailers.
 
-(5) The retailer must provide the plan to the industry body, together with a certificate in the form set out in [Schedule 6](#DLM5972681) signed by a person who, in relation to the retailer, is a director or occupies a position equivalent to that of a director of a body corporate.
+(5) *\[Revoked\]*
 
-(6) A retailer must keep its plan up to date and, if it makes any material change, subclause (5) applies to the updated plan.
+(6) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
 - Regulation 43: replaced, on 1 March 2014, by [regulation 25](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800524) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
+- Regulation 43(1): replaced, on 24 September 2026, by [regulation 18(1)](../2026/235-gas-governance-critical-contingency-management-amendment-regulations-2026.md#LMS1655077) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2026 (SL 2026/235).
+- Regulation 43(2)(aa): inserted, on 24 September 2026, by [regulation 18(2)](../2026/235-gas-governance-critical-contingency-management-amendment-regulations-2026.md#LMS1655077) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2026 (SL 2026/235).
+- Regulation 43(5): revoked, on 24 September 2026, by [regulation 18(3)](../2026/235-gas-governance-critical-contingency-management-amendment-regulations-2026.md#LMS1655077) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2026 (SL 2026/235).
+- Regulation 43(6): revoked, on 24 September 2026, by [regulation 18(3)](../2026/235-gas-governance-critical-contingency-management-amendment-regulations-2026.md#LMS1655077) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2026 (SL 2026/235).
 
 </details>
 
@@ -1201,6 +1285,33 @@ The critical contingency operator must maintain a published information guide th
 <details><summary>Amendment history</summary>
 
 - Regulation 45: replaced, on 1 March 2014, by [regulation 25](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800524) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
+
+</details>
+
+### ICP information
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 24 September 2026, by [regulation 19](../2026/235-gas-governance-critical-contingency-management-amendment-regulations-2026.md#LMS1655081) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2026 (SL 2026/235).
+
+</details>
+
+<a id="LMS1685535"></a>
+
+#### 45A Industry body to provide ICP information to critical contingency operator
+
+(1) The industry body must inform the critical contingency operator in writing of the following, as recorded on the registry:
+
+- (a) the number of ICPs by curtailment band:
+- (b) the number of ICPs by gas gate.
+
+(2) The industry body must comply with subclause (1) annually, not later than 6 weeks after receiving a request from the critical contingency operator to provide the information.
+
+(3) To avoid doubt, for the purposes of this regulation, a **gas gate** does not include a point of connection between a distribution system and a gas measurement system downstream of that distribution system.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 45A: inserted, on 24 September 2026, by [regulation 19](../2026/235-gas-governance-critical-contingency-management-amendment-regulations-2026.md#LMS1655081) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2026 (SL 2026/235).
 
 </details>
 
@@ -1275,12 +1386,14 @@ The purpose of a designation is to modify the curtailment arrangements as they a
 
 (2) The industry body must approve an essential services designation only if the industry body is satisfied that the annual gas consumption for providing the essential services at the consumer installation—
 
-- (a) was greater than 2 terajoules in any 12-month period within the 2 years before the consumer’s application; or
-- (b) will be greater than 2 terajoules in the 12-month period after the consumer’s application.
+- (a) was greater than 250 gigajoules in any 12-month period within the 2 years before the consumer’s application; or
+- (b) will be greater than 250 gigajoules in the 12-month period after the consumer’s application.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 46B: inserted, on 1 March 2014, by [regulation 25](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800524) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
+- Regulation 46B(2)(a): amended, on 24 September 2026, by [regulation 20](../2026/235-gas-governance-critical-contingency-management-amendment-regulations-2026.md#LMS1655082) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2026 (SL 2026/235).
+- Regulation 46B(2)(b): amended, on 24 September 2026, by [regulation 20](../2026/235-gas-governance-critical-contingency-management-amendment-regulations-2026.md#LMS1655082) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2026 (SL 2026/235).
 
 </details>
 
@@ -1519,12 +1632,14 @@ The industry body must use information provided in an application for a designat
 (1) If the industry body approves a designation, the designation is effective only after—
 
 - (a) the industry body has provided the consumer with a declaration form that complies with [regulation 46L](#DLM5970643); and
-- (b) the declaration form is signed by a person who, in relation to the consumer, is a director, or occupies a position equivalent to that of a director, of a body corporate; and
+- (b) the declaration form is signed,—
+  - (i) in relation to a consumer installation with a critical processing designation or electricity supply designation, by a person who, in relation to the consumer, is a director, or occupies a position equivalent to that of a director, of a body corporate; or
+  - (ii) in relation to a consumer installation with a critical care designation or essential services designation, by a person who, in relation to the consumer, is a director or chief executive, or occupies a position equivalent to that of a director or chief executive, of a body corporate; and
 - (c) the signed declaration form is returned to the industry body; and
 - (d) the applicant has paid to the industry body, in full, the costs of the technical expert in preparing the report (*see* [regulation 46H(7)](#DLM5970639)); and
-- (e) the responsible retailer or, in the case of a large consumer, the transmission system owner has confirmed that the consumer installation has a time-of-use meter that enables gas consumption to be recorded daily.
+- (e) in relation to a consumer installation with a critical processing designation or electricity supply designation, the responsible retailer or, in the case of a large consumer, the transmission system owner has confirmed that the consumer installation has a time-of-use meter that enables gas consumption to be recorded daily.
 
-(2) On receiving the signed declaration, the industry body must give notice of the approved designation to—
+(2) On receiving the signed declaration, the industry body must give notice of the approved designation and, in relation to a consumer installation with a critical processing designation, any shutdown profile determined under [regulation 46J](#DLM5970641), to—
 
 - (a) the critical contingency operator; and
 - (b) the responsible retailer or, in the case of a large consumer, the transmission system owner; and
@@ -1535,6 +1650,9 @@ The industry body must use information provided in an application for a designat
 <details><summary>Amendment history</summary>
 
 - Regulation 46K: inserted, on 1 March 2014, by [regulation 25](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800524) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
+- Regulation 46K(1)(b): replaced, on 24 September 2026, by [regulation 21(1)](../2026/235-gas-governance-critical-contingency-management-amendment-regulations-2026.md#LMS1655083) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2026 (SL 2026/235).
+- Regulation 46K(1)(e): replaced, on 24 September 2026, by [regulation 21(2)](../2026/235-gas-governance-critical-contingency-management-amendment-regulations-2026.md#LMS1655083) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2026 (SL 2026/235).
+- Regulation 46K(2): amended, on 24 September 2026, by [regulation 21(3)](../2026/235-gas-governance-critical-contingency-management-amendment-regulations-2026.md#LMS1655083) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2026 (SL 2026/235).
 
 </details>
 
@@ -1550,9 +1668,13 @@ The industry body must use information provided in an application for a designat
   - (i) the consumer may, despite the designation, be required to stop using gas at the designated consumer installation; and
   - (ii) the consumer must comply as soon as possible with any notice given by its retailer under [regulation 56](#DLM1683415); and
   - (iii) if the consumer is a large consumer, it must comply as soon as possible with any direction given by a transmission system owner under [regulation 55](#DLM1683412):
-- (d) in the case of a critical processing designation, that the consumer understands and accepts that the consumer must stop using gas at the designated consumer installation,—
-  - (i) if the consumer installation is in any of curtailment bands 1 to 3, when a curtailment direction is given in respect of curtailment band 4; and
-  - (ii) if the consumer installation is in curtailment band 4, when a curtailment direction is given in respect of curtailment band 6:
+- (d) in the case of a critical processing designation, that the consumer understands and accepts that the consumer may continue to use gas in accordance with the shutdown profile determined under [regulation 46J](#DLM5970641), except in the circumstances described in paragraph (da):
+- (da) for the purposes of paragraph (d), the circumstances are that,—
+  - (i) at the time that a critical contingency is declared, if a curtailment direction is given in respect of the consumer’s curtailment band, the consumer must, unless the shutdown profile provides otherwise, commence the shutdown of plant from the consumer installation’s gas consumption rates:
+  - (ii) the consumer must stop using gas as soon as possible if the consumer installation is in curtailment bands 1 to 3 and—
+    - (A) a curtailment direction is given in respect of curtailment band 4; or
+    - (B) the critical contingency operator directs full curtailment under [regulation 53](#DLM1683489):
+  - (iii) the consumer must stop using gas as soon as possible if a curtailment direction is given in respect of curtailment band 6:
 - (e) in the case of an electricity supply designation, that the consumer is permitted to use, at the designated consumer installation, the amount of gas specified in its designation application only when notified that it can do so by the critical contingency operator under [regulation 53(1)(da)](#DLM1683489).
 
 (2) The declaration form referred to in [regulation 46K(1)](#DLM5970642) must also contain a statement that the information provided by the consumer in its application is materially correct.
@@ -1560,6 +1682,8 @@ The industry body must use information provided in an application for a designat
 <details><summary>Amendment history</summary>
 
 - Regulation 46L: inserted, on 1 March 2014, by [regulation 25](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800524) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
+- Regulation 46L(1)(d): replaced, on 24 September 2026, by [regulation 22](../2026/235-gas-governance-critical-contingency-management-amendment-regulations-2026.md#LMS1655084) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2026 (SL 2026/235).
+- Regulation 46L(1)(da): inserted, on 24 September 2026, by [regulation 22](../2026/235-gas-governance-critical-contingency-management-amendment-regulations-2026.md#LMS1655084) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2026 (SL 2026/235).
 
 </details>
 
@@ -1658,10 +1782,24 @@ The industry body must use information provided in an application for a designat
 
 (2) When determining whether a breach of a threshold has occurred or is otherwise unavoidable, the critical contingency operator must assume that any occurring reduction in pressure in the relevant part of the transmission system will continue at a constant rate, unless the critical contingency operator has reasonable grounds for considering, based on the best available information, that a non-constant rate of reduction will provide a significantly more accurate basis for its determination.
 
+(3) Despite subclause (1), the critical contingency operator is not required to make a determination that there is a critical contingency if the critical contingency operator considers that—
+
+- (a) the breach is—
+  - (i) short-term; or
+  - (ii) unavoidable as a result of a planned outage; and
+- (b) a determination is not necessary to achieve the purpose of these regulations.
+
+(4) In this regulation, **planned outage** means a short-term reduction of pressure on a part of the transmission system that, before it occurs,—
+
+- (a) is planned for; and
+- (b) is subject to consultation between the transmission system owner or distributor and the critical contingency operator.
+
 <details><summary>Amendment history</summary>
 
 - Regulation 48(1)(a): amended, on 1 March 2014, by [regulation 27(1)](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800556) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
 - Regulation 48(1)(b)(i): amended, on 1 March 2014, by [regulation 27(2)](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800556) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
+- Regulation 48(3): inserted, on 24 September 2026, by [regulation 23](../2026/235-gas-governance-critical-contingency-management-amendment-regulations-2026.md#LMS1655086) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2026 (SL 2026/235).
+- Regulation 48(4): inserted, on 24 September 2026, by [regulation 23](../2026/235-gas-governance-critical-contingency-management-amendment-regulations-2026.md#LMS1655086) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2026 (SL 2026/235).
 
 </details>
 
@@ -1784,7 +1922,7 @@ The critical contingency operator must, as soon as is reasonably practicable aft
   - (ii) where necessary, revise curtailment of demand for gas (including, for example, by directing greater curtailment or rescinding earlier curtailment directions) in accordance with the curtailment arrangements and with these regulations; and
 - (da) in the event that a curtailment direction is or may be given in respect of curtailment band 1 or 2,—
   - (i) consult the electricity system operator on any need for a consumer installation with an electricity supply designation to use gas for the purpose set out in [regulation 46D(1)](#DLM5970634); and
-  - (ii) determine, having regard to the objectives set out in clause 1 of Schedule 2, whether to allow a consumer installation with an electricity supply designation to use gas for the purpose set out in [regulation 46D(1)](#DLM5970634); and
+  - (ii) determine, having regard to the objectives set out in [clause 1](#DLM5972671) of Schedule 2, whether to allow a consumer installation with an electricity supply designation to use gas for the purpose set out in [regulation 46D(1)](#DLM5970634); and
   - (iii) give notice of the determination under subparagraph (ii) via urgent notice to the electricity system operator and to consumers with an electricity supply designation; and
 - (db) in the event that the critical contingency operator considers that curtailment of curtailment bands 0 to 6 is insufficient to stabilise the pressure in the affected parts of the transmission system, instruct retailers to commence, in accordance with their curtailment plans (*see* [regulation 43(4)](#DLM1683378)), media appeals for domestic consumers to reduce their gas usage; and
 - (dc) if reconfiguration of part of the transmission system is feasible within the time frame of a critical contingency, and if the critical contingency operator considers that reconfiguration may contribute to achieving the purpose of these regulations,—
@@ -1807,13 +1945,15 @@ The critical contingency operator must, as soon as is reasonably practicable aft
   - (i) that a regional critical contingency has been determined and which parts of the transmission system are subject to the critical contingency determination; or
   - (ii) that the critical contingency is no longer a regional critical contingency.
 
-(2) To avoid doubt, the critical contingency operator may direct curtailment of a subset of load within a curtailment band (if it is satisfied that the direction would further the objectives set out in [Schedule 2](#DLM1681830)), including—
+(2) The critical contingency operator—
 
-- (a) subsets of gas-fired electricity generation, to enable remaining gas-fired electricity generation within a curtailment band to assist with voltage support or electricity system stability or both (provided the critical contingency operator has consulted with the electricity system operator); and
-- (b) geographical subsets of load; and
-- (c) subsets defined by a percentage of maximum consumer load; and
-- (d) subsets defined by 1 or more gas gates; and
-- (e) subsets defined by reference to transmission system pressure levels.
+- (a) may direct curtailment of a subset of load within a curtailment band (if it is satisfied that the direction would further the objectives set out in [Schedule 2](#DLM1681830)), including—
+  - (i) a subset of gas-fired electricity generation, to enable remaining gas-fired electricity generation within a curtailment band to assist with voltage support or electricity system stability, or both (provided the critical contingency operator has consulted the electricity system operator); and
+  - (ii) a geographical subset of load; and
+  - (iii) a subset of load defined by a percentage of gas consumption rates at the time the critical contingency is declared; and
+  - (iv) a subset defined by 1 or more gas gates; and
+  - (v) a subset defined by reference to transmission system pressure levels:
+- (b) must, if a consumer installation is the subject of a critical processing designation and is in bands 1 to 3, direct the consumer to fully curtail gas consumption before a curtailment direction is given in respect of curtailment band 4.
 
 <details><summary>Amendment history</summary>
 
@@ -1829,11 +1969,7 @@ The critical contingency operator must, as soon as is reasonably practicable aft
 - Regulation 53(1)(f)(ii): amended, on 1 March 2014, by [regulation 31(6)](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800562) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
 - Regulation 53(1)(g): replaced, on 1 March 2014, by [regulation 31(7)](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800562) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
 - Regulation 53(1)(h): inserted, on 1 March 2014, by [regulation 31(7)](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800562) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
-- Regulation 53(2): amended, on 1 March 2014, by [regulation 31(8)](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800562) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
-- Regulation 53(2)(b): amended, on 1 March 2014, by [regulation 31(9)](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800562) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
-- Regulation 53(2)(c): inserted, on 1 March 2014, by [regulation 31(10)](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800562) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
-- Regulation 53(2)(d): inserted, on 1 March 2014, by [regulation 31(10)](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800562) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
-- Regulation 53(2)(e): inserted, on 1 March 2014, by [regulation 31(10)](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800562) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
+- Regulation 53(2): replaced, on 24 September 2026, by [regulation 24](../2026/235-gas-governance-critical-contingency-management-amendment-regulations-2026.md#LMS1655087) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2026 (SL 2026/235).
 
 </details>
 
@@ -1862,16 +1998,18 @@ If the critical contingency operator determines that there is a critical conting
 
 (1) The purpose of this regulation is to ensure that transmission system owners, retailers, and consumers are informed about the cause of any critical contingency.
 
-(2) Subclause (3) applies if a component of the gas supply chain is damaged or fails, and that damage or failure—
+(2) Subclause (3) applies if a component of the gas supply chain is damaged, fails, or is subject to an unexpected interruption and that damage, failure, or unexpected interruption—
 
 - (a) has contributed to the critical contingency by reducing gas delivered into or from the transmission system by 5 standard cubic metres per second (a rate equivalent to 720 gigajoules per hour) or more; or
 - (b) has caused the critical contingency.
 
-(3) The owner of the damaged or failed component must publish information as required by [clause 2](#DLM5972680) of Schedule 5.
+(3) The owner of the component that is damaged, fails, or is subject to an unexpected interruption must publish information as required by [clause 2](#DLM5972680) of Schedule 5.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 54A: inserted, on 1 March 2014, by [regulation 33](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800564) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
+- Regulation 54A(2): amended, on 24 September 2026, by [regulation 25(1)](../2026/235-gas-governance-critical-contingency-management-amendment-regulations-2026.md#LMS1655088) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2026 (SL 2026/235).
+- Regulation 54A(3): amended, on 24 September 2026, by [regulation 25(2)](../2026/235-gas-governance-critical-contingency-management-amendment-regulations-2026.md#LMS1655088) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2026 (SL 2026/235).
 
 </details>
 
@@ -1886,11 +2024,14 @@ If the critical contingency operator determines that there is a critical conting
 - (a) the retailer’s or large consumer's compliance with the directions of the transmission system owner; and
 - (b) consumers’ compliance with the retailer’s directions issued in accordance with the directions of the transmission system owner.
 
+(2A) Retailers and large consumers must provide the information required by subclause (2) in the form (if any) specified in the transmission system owner’s critical contingency management plan.
+
 (3) The transmission system owner must forward to the critical contingency operator, when required to do so by the critical contingency operator, any information provided to the transmission system owner under subclause (2).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 55(1): amended, on 1 March 2014, by [regulation 34(1)](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800566) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
+- Regulation 55(2A): inserted, on 24 September 2026, by [regulation 26](../2026/235-gas-governance-critical-contingency-management-amendment-regulations-2026.md#LMS1655089) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2026 (SL 2026/235).
 - Regulation 55(3): inserted, on 1 March 2014, by [regulation 34(2)](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800566) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
 
 </details>
@@ -1919,6 +2060,8 @@ If the critical contingency operator determines that there is a critical conting
 - (a) the retailer’s compliance with the directions of the transmission system owner; and
 - (b) the consumers’ compliance with the retailer’s directions given in accordance with the directions of the transmission system owner.
 
+(4) Retailers must provide the information required by subclause (3) in the form (if any) specified in the transmission system owner’s critical contingency management plan.
+
 <details><summary>Amendment history</summary>
 
 - Regulation 56(1): amended, on 1 March 2014, by [regulation 35(1)](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800567) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
@@ -1926,6 +2069,7 @@ If the critical contingency operator determines that there is a critical conting
 - Regulation 56(2)(d): inserted, on 1 March 2014, by [regulation 35(2)](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800567) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
 - Regulation 56(2)(e): inserted, on 1 March 2014, by [regulation 35(2)](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800567) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
 - Regulation 56(3): inserted, on 1 March 2014, by [regulation 35(3)](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800567) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
+- Regulation 56(4): inserted, on 24 September 2026, by [regulation 27](../2026/235-gas-governance-critical-contingency-management-amendment-regulations-2026.md#LMS1655090) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2026 (SL 2026/235).
 
 </details>
 
@@ -2094,20 +2238,20 @@ As soon as is reasonably practicable, but no later than 5 business days after ma
 
 #### 65 Performance report
 
-(1) No later than 30 business days after making a determination to terminate a critical contingency under [regulation 60](#DLM1683417), or as otherwise agreed between the critical contingency operator and the industry body, the critical contingency operator must prepare and publish a performance report that—
+(1) No later than 20 business days after terminating a critical contingency under [regulation 60](#DLM1683417), or as otherwise agreed between the critical contingency operator and the industry body, the critical contingency operator must prepare and publish a draft of the performance report that—
 
 - (a) assesses the effectiveness of the critical contingency management plans, the communications plan, and the information guide; and
 - (b) assesses the extent to which it considers that these regulations, the critical contingency management plans, the communications plan, and the information guide achieve the purpose of these regulations; and
 - (c) identifies, where applicable, any amendments to these regulations, the critical contingency management plans, the communications plan, and the information guide that it considers would better achieve the purpose of these regulations.
 
-(2) In preparing the performance report under subclause (1), the critical contingency operator must consult with—
+(2) In preparing the draft performance report under subclause (1), the critical contingency operator must consult with—
 
 - (a) each transmission system owner; and
 - (b) any other person it considers necessary.
 
 (2A) The critical contingency operator must—
 
-- (a) publish a draft of the performance report, together with the following information:
+- (a) publish the draft report, together with the following information:
   - (i) information on how to make a submission to the critical contingency operator; and
   - (ii) the deadline for making submissions (which must not be earlier than 5 business days after the date the draft report is published); and
   - (iii) a statement that all submissions will be forwarded to the industry body for publication on the industry body's Internet site; and
@@ -2118,11 +2262,16 @@ As soon as is reasonably practicable, but no later than 5 business days after ma
 
 (2C) As soon as practicable after receiving submissions under subclause (2A)(c), the industry body must publish the submissions on its Internet site.
 
+(2D) No later than 10 business days after the deadline for making submissions under subclause (2A)(a)(ii), the critical contingency operator must,—
+
+- (a) having regard to any submissions made under subclause (2A)(a)(ii), prepare and publish the performance report; and
+- (b) send a copy of the performance report to the industry body.
+
 (3) If the performance report identifies an amendment to a critical contingency management plan, the relevant transmission system owner must—
 
 - (a) prepare a proposed amendment to the critical contingency management plan that is consistent with the amendment identified in the performance report; and
 - (b) consult on the proposed amendment in accordance with [regulation 26](#DLM1681859), except if the transmission system owner and the critical contingency operator agree that the proposed amendment is immaterial; and
-- (c) submit the proposed amendment to the industry body for approval in accordance with [regulations 27 to 30](#DLM1681836).
+- (c) submit the proposed amendment to the industry body for approval in accordance with [regulations 27 to 30](#DLM1681836) (as applicable).
 
 (4) If the performance report identifies an amendment to the communications plan or information guide, the critical contingency operator must amend and publish a revised communications plan in accordance with [regulation 35](#DLM1681814) or a revised information guide in accordance with [regulation 37](#DLM1683430), as applicable.
 
@@ -2130,12 +2279,17 @@ As soon as is reasonably practicable, but no later than 5 business days after ma
 
 <details><summary>Amendment history</summary>
 
-- Regulation 65(1): amended, on 1 March 2014, by [regulation 42(1)](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800575) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
+- Regulation 65(1): amended, on 24 September 2026, by [regulation 28(1)(a)](../2026/235-gas-governance-critical-contingency-management-amendment-regulations-2026.md#LMS1655091) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2026 (SL 2026/235).
+- Regulation 65(1): amended, on 24 September 2026, by [regulation 28(1)(b)](../2026/235-gas-governance-critical-contingency-management-amendment-regulations-2026.md#LMS1655091) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2026 (SL 2026/235).
 - Regulation 65(1)(a): amended, on 1 March 2014, by [regulation 42(2)](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800575) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
+- Regulation 65(2): amended, on 24 September 2026, by [regulation 28(2)](../2026/235-gas-governance-critical-contingency-management-amendment-regulations-2026.md#LMS1655091) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2026 (SL 2026/235).
 - Regulation 65(2)(a): amended, on 1 March 2014, by [regulation 42(3)](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800575) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
 - Regulation 65(2A): inserted, on 1 March 2014, by [regulation 42(4)](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800575) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
+- Regulation 65(2A)(a): amended, on 24 September 2026, by [regulation 28(3)](../2026/235-gas-governance-critical-contingency-management-amendment-regulations-2026.md#LMS1655091) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2026 (SL 2026/235).
 - Regulation 65(2B): inserted, on 1 March 2014, by [regulation 42(4)](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800575) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
 - Regulation 65(2C): inserted, on 1 March 2014, by [regulation 42(4)](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800575) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
+- Regulation 65(2D): inserted, on 24 September 2026, by [regulation 28(4)](../2026/235-gas-governance-critical-contingency-management-amendment-regulations-2026.md#LMS1655091) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2026 (SL 2026/235).
+- Regulation 65(3)(c): amended, on 24 September 2026, by [regulation 28(5)](../2026/235-gas-governance-critical-contingency-management-amendment-regulations-2026.md#LMS1655091) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2026 (SL 2026/235).
 - Regulation 65(5): inserted, on 1 March 2014, by [regulation 42(5)](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800575) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
 
 </details>
@@ -2144,7 +2298,7 @@ As soon as is reasonably practicable, but no later than 5 business days after ma
 
 #### 65A Industry body may audit performance of obligations
 
-(1) Within 20 business days of receiving a performance report from the critical contingency operator, the industry body may notify the critical contingency operator and industry participants that it intends to conduct an audit of the performance of the critical contingency operator, any asset owner, or any retailer and notify each person that is to be the subject of the audit.
+(1) Within 20 business days of receiving a performance report from the critical contingency operator under [regulation 65(2D)](#DLM1683335), the industry body may notify the critical contingency operator and industry participants that it intends to conduct an audit of the performance of the critical contingency operator, any asset owner, or any retailer and notify each person that is to be the subject of the audit.
 
 (2) The purpose of an audit under this regulation is to determine—
 
@@ -2155,6 +2309,7 @@ As soon as is reasonably practicable, but no later than 5 business days after ma
 <details><summary>Amendment history</summary>
 
 - Regulation 65A: inserted, on 1 March 2014, by [regulation 43](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800576) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
+- Regulation 65A(1): amended, on 24 September 2026, by [regulation 29](../2026/235-gas-governance-critical-contingency-management-amendment-regulations-2026.md#LMS1655092) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2026 (SL 2026/235).
 
 </details>
 
@@ -2175,7 +2330,7 @@ A transmission system owner must provide any information and assistance reasonab
 
 (2) The allocation agent or a transmission system owner must provide the requested data within 5 business days after the later of—
 
-- (a) the date on which the allocation agent receives the data from allocation participants or on which the transmission system owner receives the data from large consumers (as applicable); and
+- (a) the date on which the allocation agent receives the data from allocation participants or on which the transmission system owner receives the data on large consumers (as applicable); and
 - (b) the date on which the request is made.
 
 (3) The industry body must analyse the data to ascertain whether it indicates that any consumer installation continued to use gas contrary to a curtailment direction.
@@ -2202,6 +2357,7 @@ A transmission system owner must provide any information and assistance reasonab
 <details><summary>Amendment history</summary>
 
 - Regulation 66A: inserted, on 1 March 2014, by [regulation 44](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800578) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
+- Regulation 66A(2)(a): amended, on 24 September 2026, by [regulation 30](../2026/235-gas-governance-critical-contingency-management-amendment-regulations-2026.md#LMS1655093) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2026 (SL 2026/235).
 
 </details>
 
@@ -2264,17 +2420,15 @@ The purpose of [regulations 68](#DLM1683435) to 71 is to determine a critical co
 
 (2) The industry expert must seek to set the critical contingency price at a level that reflects the price that would be established by an efficient short-term market that allocated scarce gas resources to the highest value uses during the critical contingency.
 
-(3) If—
+(3) When determining the critical contingency price, the industry expert must take into account the following matters:
 
-- (a) only consumers in curtailment bands 0 and 1, or 0, 1, and 2, were curtailed during the critical contingency, the industry expert must base his or her determination on the prices in the wholesale market for electricity during the critical contingency except where that would be contrary to subclause (2); and
-- (b) any other circumstances apply, the industry expert must take into account the following matters:
-  - (i) the prices in the wholesale market for electricity during the critical contingency; and
-  - (ii) the economic cost of the loss of gas supply to those consumers who had their gas supply curtailed; and
-  - (iii) any other matters that the industry expert considers relevant to achieving subclause (2).
+- (a) the prices in the wholesale market for electricity during the critical contingency; and
+- (b) the economic cost of the loss of gas supply to those customers who had their gas supply curtailed; and
+- (c) any other matters that the industry expert considers relevant to achieving the purpose of subclause (2).
 
 <details><summary>Amendment history</summary>
 
-- Regulation 71(3)(a): amended, on 1 March 2014, by [regulation 45](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800580) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
+- Regulation 71(3): replaced, on 24 September 2026, by [regulation 31](../2026/235-gas-governance-critical-contingency-management-amendment-regulations-2026.md#LMS1655094) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2026 (SL 2026/235).
 
 </details>
 
@@ -2471,11 +2625,18 @@ where—
 
 <a id="DLM1683839"></a>
 
-#### 81 Imbalance obligations under MPOC, VTC, etc
+#### 81 Imbalance obligations under transmission system code
 
-(1) A payment made under these regulations in relation to a contingency imbalance discharges in full any payment obligation or liability under MPOC, VTC, or any other transmission system code in respect of the same contingency imbalance.
+(1) A payment made under these regulations in relation to a contingency imbalance discharges in full any payment obligation or liability under a transmission system code in respect of the same contingency imbalance.
 
 (2) This regulation does not limit [regulation 13(2)](#DLM1683473) and (3).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 81 heading: replaced, on 24 September 2026, by [regulation 32(1)](../2026/235-gas-governance-critical-contingency-management-amendment-regulations-2026.md#LMS1655095) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2026 (SL 2026/235).
+- Regulation 81(1): amended, on 24 September 2026, by [regulation 32(2)](../2026/235-gas-governance-critical-contingency-management-amendment-regulations-2026.md#LMS1655095) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2026 (SL 2026/235).
+
+</details>
 
 <a id="DLM1683840"></a>
 
@@ -2632,10 +2793,11 @@ where—
 
 #### 85 Separation of roles for critical contingency operator
 
-The critical contingency operator’s role under these regulations is distinct and independent from any other role or capacity, including as a transmission system owner or system operator, that the critical contingency operator may have under the MPOC, VTC (or other transmission system code), or any contractual agreement.
+The critical contingency operator’s role under these regulations is distinct and independent from any other role or capacity, including as a transmission system owner or system operator, that the critical contingency operator may have under a transmission system code or any contractual agreement.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 85: amended, on 24 September 2026, by [regulation 33](../2026/235-gas-governance-critical-contingency-management-amendment-regulations-2026.md#LMS1655096) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2026 (SL 2026/235).
 - Regulation 85: amended, on 1 March 2014, by [regulation 52](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800589) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
 
 </details>
@@ -2693,34 +2855,28 @@ The critical contingency operator’s role under these regulations is distinct a
 
 [r 25](#DLM1683352)
 
-In accordance with [regulation 25(1)(a)](#DLM1683352), the permissible limits for the thresholds specified in a critical contingency management plan that apply to the following parts of the transmission system (as identified on the map published in accordance with [regulation 10](#DLM1681846)) are:
-
-| **Pipeline** | **Maximum time before minimum operating pressure**<br>**is reached** | **Minimum time before minimum operating pressure**<br>**is reached** | **Minimum operating pressure range** | **Point of measurement\*** |
-| --- | --- | --- | --- | --- |
-| ***Maui pipeline*** |  |  |  |  |
-| Rotowaro | 5 hours | 2 hours | 32 (±2.5) bar g | Rotowaro Compressor Station |
-| ***Vector pipeline*** |  |  |  |  |
-| South | 10 hours | 3 hours | 35 (±2.5) bar g | Waitangirua WTG06910 |
-| Hawkes Bay lateral | 6 hours | 3 hours | 30 (±2.5) bar g | Hastings HST05210 |
-| Frankley Rd to Kapuni | 6 hours | 3 hours | 35 (±2.5) bar g | Kapuni (GTP) KAP09612 |
-| Bay of Plenty | 6 hours | 3 hours | 30 (±2.5) bar g | Gisborne GIS07810 |
-| Bay of Plenty | 6 hours | 3 hours | 30 (±2.5) bar g | Tauranga TRG07701 |
-| Bay of Plenty | 6 hours | 3 hours | 30 (±2.5) bar g | Whakatāne WHK32101 |
-| Morrinsville lateral | 6 hours | 3 hours | 30 (±2.5) bar g | Cambridge CAM17201 |
-| Central (North) | 6 hours | 3 hours | 40 (±2.5) bar g | Westfield WST03610 |
-| North | 6 hours | 3 hours | 25 (±2.5) bar g | Whangārei WHG07501 |
-| For any other gas gate on the Maui or Vector pipeline, excluding Taupō TAU07001 and Broadlands BRO36301 | 6 hours | 3 hours | 30 (±2.5) bar g | Gas gate not specified elsewhere |
-| \*The codes specified in the first and fifth columns of this table refer to the gas gate codes determined under the Gas (Switching Arrangements) Rules 2008. |  |  |  |  |
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1 table: amended, on 8 March 2024, by [regulation 4(a)](../2024/7-gas-governance-critical-contingency-management-amendment-regulations-2024.md#LMS936777) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2024 (SL 2024/7).
-- Schedule 1 table: amended, on 8 March 2024, by [regulation 4(b)](../2024/7-gas-governance-critical-contingency-management-amendment-regulations-2024.md#LMS936777) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2024 (SL 2024/7).
-- Schedule 1 table: amended, on 8 March 2024, by [regulation 4(c)](../2024/7-gas-governance-critical-contingency-management-amendment-regulations-2024.md#LMS936777) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2024 (SL 2024/7).
-- Schedule 1 table: amended, on 8 March 2024, by [regulation 4(d)](../2024/7-gas-governance-critical-contingency-management-amendment-regulations-2024.md#LMS936777) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2024 (SL 2024/7).
-- Schedule 1 table: amended, on 8 March 2024, by [regulation 4(e)](../2024/7-gas-governance-critical-contingency-management-amendment-regulations-2024.md#LMS936777) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2024 (SL 2024/7).
+- Schedule 1: replaced, on 24 September 2026, by [regulation 34](../2026/235-gas-governance-critical-contingency-management-amendment-regulations-2026.md#LMS1655097) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2026 (SL 2026/235).
 
 </details>
+
+In accordance with [regulation 25(1)(a)](#DLM1683352), the permissible limits for the thresholds specified in a critical contingency management plan that apply to the following parts of the transmission system (as identified on the map published in accordance with [regulation 10](#DLM1681846)) are as follows:
+
+| **Pipeline** | **Maximum time before minimum operating pressure is reached** | **Minimum time before minimum operating pressure is reached** | **Minimum operating pressure range** | **Point of measurement\*** |
+| --- | --- | --- | --- | --- |
+| Maui | 5 hours | 2 hours | 30.0 (±5.0) bar g | Rotowaro Compressor Station |
+| South | 10 hours | 3 hours | 27.5 (−7.5; +9.5) bar g | Waitangirua WTG06910 |
+| Hawke’s Bay lateral | 6 hours | 3 hours | 25.0 (±5.0) bar g | Hastings HST05210 |
+| Frankley Rd to Kapuni | 6 hours | 3 hours | 35.0 (±2.5) bar g | Kapuni (GTP) KAP09612 |
+| Bay of Plenty | 6 hours | 3 hours | 25.0 (±5.0) bar g | Gisborne GIS07810 |
+| Bay of Plenty | 6 hours | 3 hours | 25.0 (±5.0) bar g | Tauranga TRG07701 |
+| Bay of Plenty | 6 hours | 3 hours | 25.0 (±5.0) bar g | Whakatāne WHK32101 |
+| Morrinsville lateral | 6 hours | 3 hours | 25.0 (±5.0) bar g | Cambridge CAM17201 |
+| Central (North) | 6 hours | 3 hours | 27.5 (−7.5; +10.0) bar g | Westfield WST03610 |
+| North | 6 hours | 3 hours | 25.0 (±5.0) bar g | Whangārei WHG07501 |
+| For any other gas gate on the pipeline, excluding Taupō TAU07001 and Broadlands BRO36301 | 6 hours | 3 hours | 25.0 (±5.0) bar g | Gas gate not specified elsewhere |
+| \*The codes specified in the first and fifth columns of this table refer to the gas gate codes determined under the Gas (Switching Arrangements) Rules 2008. |  |  |  |  |
 
 <a id="DLM1681830"></a>
 
@@ -2748,6 +2904,28 @@ The objectives of the curtailment arrangements are to—
 - (f) ensure efficient utilisation of gas in storage facilities; and
 - (g) ensure effective operational management of a critical contingency.
 
+<a id="LMS1685462"></a>
+
+#### 1A Curtailment bands
+
+(1) A consumer installation’s curtailment band in [Schedule 3](#DLM5972675) is the band that specifies either or both of the following:
+
+- (a) in relation to the installation’s daily consumption of gas in the most recent 3-year period, the highest amount of gas that the installation consumes in 1 day:
+- (b) in relation to the installation’s annual consumption of gas in the most recent 3-year period, the average annual amount of gas that the installation consumes.
+
+(2) Subclause (3) applies in respect of a consumer installation that has consumed gas for a period that is less than 3 years (the **relevant period**).
+
+(3) The consumer installation’s curtailment band in [Schedule 3](#DLM5972675) is the band that specifies either or both of the following:
+
+- (a) in relation to the installation’s daily consumption of gas in the relevant period, the highest amount of gas that it is expected the installation will consume in 1 day:
+- (b) in relation to the installation’s annual consumption of gas in the relevant period, the average annual amount of gas that it is expected the installation will consume.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 1A: inserted, on 24 September 2026, by [regulation 35(1)](../2026/235-gas-governance-critical-contingency-management-amendment-regulations-2026.md#LMS1655101) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2026 (SL 2026/235).
+
+</details>
+
 <a id="DLM5972672"></a>
 
 #### 2 Effect of curtailment direction
@@ -2758,24 +2936,40 @@ The objectives of the curtailment arrangements are to—
 
 (3) To the extent that a consumer installation is the subject of an essential services designation, the consumer installation need not comply with a curtailment direction in respect of any of curtailment bands 1 to 4.
 
-(4) To the extent that a consumer installation is the subject of a critical processing designation, the consumer installation—
+(4) To the extent that a consumer installation is the subject of a critical processing designation, the consumer installation may continue to use gas in accordance with the shutdown profile determined under [regulation 46J](#DLM5970641), except in the circumstances described in subclause (4A).
 
-- (a) may continue to use gas in accordance with the shutdown profile determined under [regulation 46J](#DLM5970641)—
-  - (i) if the consumer installation is in any of curtailment bands 1 to 3 and a curtailment direction is given in respect of any of those curtailment bands; or
-  - (ii) if the consumer installation is in curtailment band 4 and a curtailment direction is given in respect of that curtailment band; but
-- (b) must stop using gas as soon as possible if—
-  - (i) the consumer installation is in any of curtailment bands 1 to 3 and a curtailment direction is given in respect of curtailment band 4; or
-  - (ii) a curtailment direction is given in respect of curtailment band 6.
+(4A) For the purposes of subclause (4), the circumstances are that,—
+
+- (a) at the time that a critical contingency is declared, if a curtailment direction is given in respect of the consumer’s curtailment band, the consumer must, unless the shutdown profile provides otherwise, commence the shutdown of plant from the consumer installation’s gas consumption rates:
+- (b) the consumer must stop using gas as soon as possible if the consumer installation is in curtailment bands 1 to 3 and—
+  - (i) a curtailment direction is given in respect of curtailment band 4; or
+  - (ii) the critical contingency operator directs full curtailment under [regulation 53](#DLM1683489):
+- (c) the consumer must stop using gas as soon as possible if a curtailment direction is given in respect of curtailment band 6:
 
 (5) To the extent that a consumer installation is the subject of an electricity supply designation, the consumer installation may, if a curtailment direction is given in respect of curtailment band 1 or 2, continue to use the amount of gas specified in the application for the designation only in accordance with a determination made by the critical contingency operator under [regulation 53(1)(da)](#DLM1683489).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 2(4): replaced, on 24 September 2026, by [regulation 35(2)](../2026/235-gas-governance-critical-contingency-management-amendment-regulations-2026.md#LMS1655101) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2026 (SL 2026/235).
+- Schedule 2 clause 2(4A): inserted, on 24 September 2026, by [regulation 35(2)](../2026/235-gas-governance-critical-contingency-management-amendment-regulations-2026.md#LMS1655101) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2026 (SL 2026/235).
+
+</details>
 
 <a id="DLM5972673"></a>
 
 #### 3 Order and priority of curtailment
 
-(1) During a critical contingency, any curtailment of gas consumption must occur in the order of the defined groups of consumer installations (**curtailment bands**), for example, curtailment band 0 is curtailed first and curtailment band 7 is curtailed last.
+During a critical contingency,—
 
-(2) Subject to [regulation 53(2)](#DLM1683489), consumer installations in each curtailment band are to be given equal priority in terms of any curtailment.
+- (a) any curtailment of gas consumption must occur in the order of the curtailment bands in [Schedule 3](#DLM5972675), for example, curtailment band 0 is curtailed first and curtailment band 7 is curtailed last; and
+- (b) subject to [regulation 53(2)](#DLM1683489), consumer installations in each curtailment band are to be given equal priority in the event of any curtailment; and
+- (c) if a consumer installation is the subject of a critical processing designation and is in bands 1 to 3, the consumer must fully curtail gas consumption before a curtailment direction is given in respect of curtailment band 4.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 3: replaced, on 24 September 2026, by [regulation 35(3)](../2026/235-gas-governance-critical-contingency-management-amendment-regulations-2026.md#LMS1655101) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2026 (SL 2026/235).
+
+</details>
 
 <a id="DLM5972674"></a>
 
@@ -2789,23 +2983,23 @@ The objectives of the curtailment arrangements are to—
 
 ## Schedule 3 Curtailment bands
 
-[r 5](#DLM1683486), [Schedule 2](#DLM1681830)
+[r 5](#DLM1683486)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3: inserted, on 1 March 2014, by [regulation 54](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800219) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
+- Schedule 3: replaced, on 24 September 2026, by [regulation 36](../2026/235-gas-governance-critical-contingency-management-amendment-regulations-2026.md#LMS1655102) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2026 (SL 2026/235).
 
 </details>
 
-|  |  |  |
+| **Curtailment band** | **Consumer installation’s gas consumption in gigajoules (GJ) or terajoules (TJ)** | **Description** |
 | --- | --- | --- |
-| **Curtailment band** | **Consumer installation's gas consumption in gigajoules (GJ) or terajoules (TJ)** | **Description** |
 | 0 | N/A | Any consumer installation, to the extent that gas is used for injection into gas storage |
-| 1 | More than 15 TJ per day | Any consumer installation supplied directly from the transmission system and that has an alternative fuel capability |
-| 2 | More than 15 TJ per day | Any consumer installation supplied directly from the transmission system and that does not have an alternative fuel capability |
-| 3 | More than 10 TJ per annum and up to 15 TJ per day | Large industrial or commercial consumer installation |
-| 4 | More than 250 GJ per annum and up to 10 TJ per annum | Medium-sized industrial or commercial consumer installation |
-| 5 | More than 2 TJ per annum | Any consumer installation (whether or not in any of curtailment bands 0 to 4), to the extent that an essential services designation applies to the installation |
+| 1 | More than 100 TJ per day | Any consumer installation supplied directly from the transmission system |
+| 2 | More than 15 TJ per day and not more than 100 TJ per day | Any consumer installation supplied directly from the transmission system |
+| 2A | More than 300 TJ per annum and not more than 15 TJ per day | Large industrial or commercial consumer installation |
+| 3 | More than 10 TJ per annum and not more than 300 TJ per annum, and not more than 15 TJ per day | Large industrial or commercial consumer installation |
+| 4 | More than 250 GJ per annum and not more than 10 TJ per annum | Medium-sized industrial or commercial consumer installation |
+| 5 | More than 250 GJ per annum | Any consumer installation (whether or not in any of curtailment bands 0 to 4), to the extent that an essential services designation applies to the installation |
 | 6 | 250 GJ or less per annum | Small commercial consumer installation |
 | 7 | Any | Any consumer installation (whether or not in any of curtailment bands 0 to 6), to the extent that a critical care designation applies to the consumer installation |
 
@@ -2817,19 +3011,23 @@ The objectives of the curtailment arrangements are to—
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4: inserted, on 1 March 2014, by [regulation 54](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800219) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
+- Schedule 4: replaced, on 24 September 2026, by [regulation 37](../2026/235-gas-governance-critical-contingency-management-amendment-regulations-2026.md#LMS1655103) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2026 (SL 2026/235).
 
 </details>
 
 The information referred to in [regulations 10(1)](#DLM1681846) and [38(1)(d)](#DLM1683329) in respect of a transmission system is as follows:
 
-- (a) a high-level map indicating the geographic location of the network:
-- (b) a diagram, with any cross-referenced information contained in an accompanying schedule, of each transmission system of the pipeline owner showing the following details:
+- (a) a high-level map indicating the geographic location of the network and the critical contingency threshold information required under [regulation 25(1)(a)](#DLM1683352) in respect of a contingency management plan approved by the industry body under [regulation 30](#DLM1681820):
+- (b) engineering drawings, provided in paper and electronic form and with any cross-referenced information contained in an accompanying schedule, of each transmission system of the pipeline owner showing the following details:
   - (i) all assets in the system with notations showing—
-    - (A) internal, external, or nominal pipe diameters used (identifying whether internal, external, or nominal pipe diameters are used); and
+    - (A) internal, external, or nominal pipe diameters used (and identifying whether internal, external, or nominal pipe diameters are used); and
     - (B) pipe design pressure ratings; and
-    - (C) all stations, main line valves, intake and offtake points, including a unique identifier for each item; and
-    - (D) the distance between the items referred to in subsubparagraph (C):
+    - (C) pipe wall thickness; and
+    - (D) operating pressure; and
+    - (E) pipeline route maps; and
+    - (F) flow control valves, system isolating valves, and non-return valves; and
+    - (G) all stations, main line valves, and intake and offtake points, including a unique identifier for each item; and
+    - (H) the distance between the items referred to in subsubparagraph (G):
   - (ii) if applicable, the points where a significant change has occurred since the previous disclosure of the information referred to in subparagraph (i), including—
     - (A) a clear description of every point on the network that is affected by the change; and
     - (B) a statement as to whether the capacity of the network, at the points where the change has occurred or other points (as the case may be), has increased or decreased or is not affected; and
@@ -2853,7 +3051,7 @@ The information referred to in [regulations 10(1)](#DLM1681846) and [38(1)(d)](#
 
 (1) The critical contingency operator is required to ensure that information is published and updated regularly so that interested parties are able to be informed of the status of a critical contingency and its expected duration, where that can be determined.
 
-(2) The critical contingency operator must, after the curtailment of consumer installations in curtailment band 3, prepare and publish a statement containing the following information:
+(2) The critical contingency operator must, after the curtailment of consumer installations in curtailment band 2A or 3, prepare and publish a statement containing the following information:
 
 - (a) the time at which the critical contingency was declared; and
 - (b) whether the critical contingency was precipitated by the failure of 1 or more production stations or the failure of a gas pipeline, or was caused by something else; and
@@ -2874,15 +3072,21 @@ The information referred to in [regulations 10(1)](#DLM1681846) and [38(1)(d)](#
 
 (5) To avoid doubt, the critical contingency operator is not required to publish any information that it does not have, but must state that it does not have the missing information.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 1(2): amended, on 24 September 2026, by [regulation 38(1)](../2026/235-gas-governance-critical-contingency-management-amendment-regulations-2026.md#LMS1655104) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2026 (SL 2026/235).
+
+</details>
+
 <a id="DLM5972680"></a>
 
 #### 2 Public statements by asset owners
 
-(1) In accordance with [regulation 54A](#DLM5972359), every owner of a component of the gas supply chain that is damaged or fails, where that damage or failure has caused or contributed to a critical contingency, is required to ensure that the information in subclause (2) is published and updated regularly so that interested parties are informed about a critical contingency.
+(1) In accordance with [regulation 54A](#DLM5972359), every owner of a component of the gas supply chain that is damaged, fails, or is subject to an unexpected interruption, where that damage, failure, or unexpected interruption has caused or contributed to a critical contingency, is required to ensure that the information in subclause (2) is published and updated regularly so that interested parties are informed about a critical contingency.
 
-(2) The owner of the component must, after the curtailment of consumer installations in curtailment band 3, prepare a statement that contains the following information:
+(2) The owner of the component must, after the curtailment of consumer installations in curtailment band 2A or 3, prepare a statement that contains the following information:
 
-- (a) a description of the damaged or failed component and the cause of the damage or failure; and
+- (a) a description of the component that was damaged, failed, or was subject to an unexpected interruption and the cause of the damage, failure, or unexpected interruption; and
 - (b) information about actions being taken by the owner to effect repairs; and
 - (c) an estimation of the likely duration of each step of the repair process, including any testing and certification required before the component can be restored to service; and
 - (d) the owner’s best estimate of the time at which the component will be returned to service; and
@@ -2890,6 +3094,16 @@ The information referred to in [regulations 10(1)](#DLM1681846) and [38(1)(d)](#
 - (f) an assessment of the likely accuracy of the times provided in paragraphs (c), (d), and (e) as well as a description of the identified risk factors and the effects that each risk factor would be expected to have on those times.
 
 (3) To avoid doubt, the owner is not required to publish any information that it does not have, but must state that it does not have that information.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 2(1): amended, on 24 September 2026, by [regulation 38(2)(a)](../2026/235-gas-governance-critical-contingency-management-amendment-regulations-2026.md#LMS1655104) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2026 (SL 2026/235).
+- Schedule 5 clause 2(1): amended, on 24 September 2026, by [regulation 38(2)(b)](../2026/235-gas-governance-critical-contingency-management-amendment-regulations-2026.md#LMS1655104) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2026 (SL 2026/235).
+- Schedule 5 clause 2(2): amended, on 24 September 2026, by [regulation 38(3)](../2026/235-gas-governance-critical-contingency-management-amendment-regulations-2026.md#LMS1655104) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2026 (SL 2026/235).
+- Schedule 5 clause 2(2)(a): amended, on 24 September 2026, by [regulation 38(4)(a)](../2026/235-gas-governance-critical-contingency-management-amendment-regulations-2026.md#LMS1655104) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2026 (SL 2026/235).
+- Schedule 5 clause 2(2)(a): amended, on 24 September 2026, by [regulation 38(4)(b)](../2026/235-gas-governance-critical-contingency-management-amendment-regulations-2026.md#LMS1655104) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2026 (SL 2026/235).
+
+</details>
 
 <a id="DLM5972681"></a>
 
@@ -2968,7 +3182,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 Emergency Management Act 2026 (2026 No 53): [section 235](../../../act/public/2026/53-emergency-management-act-2026.md#LMS1591668)
 
-[Gas Governance (Critical Contingency Management) Amendment Regulations 2024](../2024/7-gas-governance-critical-contingency-management-amendment-regulations-2024.md#LMS936771) (SL 2024/7)
+[Gas Governance (Critical Contingency Management) Amendment Regulations 2026](../2026/235-gas-governance-critical-contingency-management-amendment-regulations-2026.md#LMS1655034) (SL 2026/235)
 
 [Gas Governance (Critical Contingency Management) Amendment Regulations 2021](../2021/368-gas-governance-critical-contingency-management-amendment-regulations-2021.md#LMS586147) (SL 2021/368)
 
