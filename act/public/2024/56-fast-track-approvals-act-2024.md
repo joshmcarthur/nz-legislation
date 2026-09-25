@@ -9,9 +9,9 @@ assent: "2024-12-23"
 
 # Fast-track Approvals Act 2024
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/56-fast-track-approvals-act-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2024/56-fast-track-approvals-act-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2024/56-fast-track-approvals-act-2024.md) · [Official version](https://www.legislation.govt.nz/act/public/2024/56/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/56-fast-track-approvals-act-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2024/56-fast-track-approvals-act-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2024/56-fast-track-approvals-act-2024.md) · [Official version](https://www.legislation.govt.nz/act/public/2024/56/en/2026-09-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 July 2026
+**Version as at:** 25 September 2026
 
 **Assent:** 23 December 2024
 
@@ -3517,7 +3517,7 @@ In [subpart 2](#LMS970111) and [sections 104 to 112](#LMS1015675), unless the co
 |  |  |  |
 | --- | --- | --- |
 | **Legislation Act 2019 requirements for secondary legislation referred to in subsection (2)(a)** |  |  |
-| **Publication** | The maker must publish it in accordance with the [Legislation (Publication) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md#LMS470228) | LA19 [74(1)(aa)](../2019/58-legislation-act-2019.md#LMS260122) |
+| **Publication** | The maker must publish it in accordance with the [Legislation (Publication) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md#LMS470228) | LA19 [s 74(1)(aa)](../2019/58-legislation-act-2019.md#LMS260122) |
 | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
@@ -3579,7 +3579,7 @@ In [subpart 2](#LMS970111) and [sections 104 to 112](#LMS1015675), unless the co
 |  |  |  |
 | --- | --- | --- |
 | **Legislation Act 2019 requirements for secondary legislation referred to in subsection (6)(a)** |  |  |
-| **Publication** | The maker must publish it in accordance with the [Legislation (Publication) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md#LMS470228) | LA19 [74(1)(aa)](../2019/58-legislation-act-2019.md#LMS260122) |
+| **Publication** | The maker must publish it in accordance with the [Legislation (Publication) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md#LMS470228) | LA19 [s 74(1)(aa)](../2019/58-legislation-act-2019.md#LMS260122) |
 | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
@@ -4175,7 +4175,7 @@ Any consultation undertaken before the first commencement date that is of the ki
 | KiwiRail Holdings Limited | Marsden Point Rail Link | Construct and operate an approximately 19 kilometre rail link corridor connection | From the North Auckland line at Oakleigh via Mata Hill, along the Ruakākā River to Northport, Marsden Point, Northland |
 | KM & MG Holdings Limited | Plimmerton Farm | Develop approximately 2,400 residential dwellings, a commercial area, and a retirement village, and enable the potential development of a school | 18 State Highway 59, Plimmerton, Porirua |
 | Lake Ōmāpere Trust | The Lake Ōmāpere Restoration | Dredge and construct wetland and water-level management infrastructure to restore the mauri and water quality of Lake Ōmāpere and provide for the long-term sustainable use of the lake, and a potential irrigation water supply | Lake Ōmāpere, Northland |
-| Lochindorb Wind Limited Partnership | Kaihiku Wind Farm | Construct and operate a wind farm comprising approximately 80 wind turbines, and connect and supply electricity to the national grid | 2,000 hectares at the Kaihiku Range in South Otago, 12 kilometres northeast of Clinton and 8 kilometres south of Balclutha (accessible off Glenfalloch Road, Hillfoot Road, and Lochindorb Runs Road) |
+| Lochindorb Wind Limited Partnership | Kaihiku Wind Farm | Construct and operate a wind farm comprising approximately 73 wind turbines (including associated battery energy storage system), and connect and supply electricity to the national grid | 2,000 hectares at the Kaihiku Range in South Otago, 7 kilometres southeast of Clinton and 13 kilometres southwest of Balclutha (accessible off Glenfalloch Road, Hillfoot Road, and Lochindorb Runs Road) |
 | Lodestone Energy Limited | Haldon Solar | Construct and operate a solar farm across approximately 320 hectares, and connect and supply electricity to the national grid | 320 hectares adjacent to Lake Benmore, south of Haldon Arm Road, 14 kilometres southeast of Twizel, Waitaki District |
 | McCallum Bros Limited | Bream Bay Sand Extraction Project | Extract (using a motorised trailing suction dredge) up to approximately 150,000 cubic metres of sand per annum for an initial period of 3 years and up to approximately 250,000 cubic metres per annum thereafter | 17 square kilometre area of seabed in the marine and coastal area of Bream Bay, Northland |
 | Maia Properties Limited | Maia Properties—Mangorei Road Development | Develop approximately 119 allotments for residential development, including stormwater infrastructure | 448 Mangorei Road, between Mangorei Road and Ainslee Street, Merrilands, New Plymouth |
@@ -4302,6 +4302,10 @@ Any consultation undertaken before the first commencement date that is of the ki
 - Schedule 2 Homestead Bay: amended, on 13 March 2026, by [clause 4(2)](../../../secondary-legislation/pco-drafted/2026/43-fast-track-approvals-wairakei-south-and-other-projects-amendment-order-2026.md#LMS1575814) of the Fast-track Approvals (Wairakei South and Other Projects) Amendment Order 2026 (SL 2026/43).
 - Schedule 2 Hope Bypass: amended, on 17 December 2025, by [section 52(15)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535323) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
 - Schedule 2 Hope Bypass: amended, on 17 December 2025, by [section 52(16)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535323) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Schedule 2 Kaihiku Wind Farm: amended, on 25 September 2026, by [clause 4(1)(a)](../../../secondary-legislation/pco-drafted/2026/281-fast-track-approvals-kaihiku-wind-farm-order-2026.md#LMS1668396) of the Fast-track Approvals (Kaihiku Wind Farm) Order 2026 (SL 2026/281).
+- Schedule 2 Kaihiku Wind Farm: amended, on 25 September 2026, by [clause 4(1)(b)](../../../secondary-legislation/pco-drafted/2026/281-fast-track-approvals-kaihiku-wind-farm-order-2026.md#LMS1668396) of the Fast-track Approvals (Kaihiku Wind Farm) Order 2026 (SL 2026/281).
+- Schedule 2 Kaihiku Wind Farm: amended, on 25 September 2026, by [clause 4(2)(a)](../../../secondary-legislation/pco-drafted/2026/281-fast-track-approvals-kaihiku-wind-farm-order-2026.md#LMS1668396) of the Fast-track Approvals (Kaihiku Wind Farm) Order 2026 (SL 2026/281).
+- Schedule 2 Kaihiku Wind Farm: amended, on 25 September 2026, by [clause 4(2)(b)](../../../secondary-legislation/pco-drafted/2026/281-fast-track-approvals-kaihiku-wind-farm-order-2026.md#LMS1668396) of the Fast-track Approvals (Kaihiku Wind Farm) Order 2026 (SL 2026/281).
 - Schedule 2 Lower North Island Integrated Rail Mobility and PBC—Stage RS4.3: amended, on 17 December 2025, by [section 52(8)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535323) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
 - Schedule 2 Macraes Phase Four (MP4): amended, on 26 June 2026, by [clause 4(6)](../../../secondary-legislation/pco-drafted/2026/183-fast-track-approvals-buller-plateaux-continuation-and-other-projects-order-2026.md#LMS1621443) of the Fast-track Approvals (Buller Plateaux Continuation and Other Projects) Order 2026 (SL 2026/183).
 - Schedule 2 Mill Road: amended, on 17 December 2025, by [section 52(17)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535323) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
@@ -7017,6 +7021,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Fast-track Approvals (Kaihiku Wind Farm) Order 2026](../../../secondary-legislation/pco-drafted/2026/281-fast-track-approvals-kaihiku-wind-farm-order-2026.md#LMS1668390) (SL 2026/281)
 
 Offshore Renewable Energy Act 2026 (2026 No 39): Part 5 [subpart 3](../2026/39-offshore-renewable-energy-act-2026.md#LMS1036372)
 
