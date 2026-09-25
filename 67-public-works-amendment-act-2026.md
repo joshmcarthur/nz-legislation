@@ -9,7 +9,7 @@ assent: "2026-09-25"
 
 # Public Works Amendment Act 2026
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2026/67-public-works-amendment-act-2026.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2026/67-public-works-amendment-act-2026.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2026/67-public-works-amendment-act-2026.md) · [Official version](https://www.legislation.govt.nz/act/public/2026/67/en/2026-09-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2026/67-public-works-amendment-act-2026.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2026/67-public-works-amendment-act-2026.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2026/67-public-works-amendment-act-2026.md) · [Official version](https://www.legislation.govt.nz/act/public/2026/67/en/2026-09-25B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 25 September 2026
 
@@ -27,11 +27,19 @@ This Act is the Public Works Amendment Act 2026.
 
 #### 2 Commencement
 
-(1) This Act comes into force on the 28th day after Royal assent, with some exceptions.
+(1) This Act comes into force on the 23 October 2026, with some exceptions.
 
-(2) [Section 23](#LMS1542290) comes into force on the day after Royal assent, but only for the purpose of giving effect to the insertion of new Part 2C of the Public Works Act 1981.
+(2) [Section 23](#LMS1542290) comes into force on 26 September 2026, but only for the purpose of giving effect to the insertion of new Part 2C of the Public Works Act 1981.
 
-(3) [Section 39](#LMS1542330) comes into force on the day after Royal assent, but only for the purpose of giving effect to the insertion of new clauses 13 and 14 of Schedule 1AA of the Public Works Act 1981.
+(3) [Section 39](#LMS1542330) comes into force on 26 September 2026, but only for the purpose of giving effect to the insertion of new clauses 13 and 14 of Schedule 1AA of the Public Works Act 1981.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(1): editorial change made by the PCO, on 13 November 2026, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(1)(m)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Section 2(2): editorial change made by the PCO, on 13 November 2026, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(1)(m)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Section 2(3): editorial change made by the PCO, on 13 November 2026, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(1)(m)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="LMS1542125"></a>
 
@@ -116,7 +124,7 @@ See section 2(2) and (3), sections 23 and 39 come into force only for the purpos
 
 #### 5 New section 3 inserted (Provisions that support timely and efficient acquisition or taking of land for public works)
 
-After [section 2](../1981/35-public-works-act-1981.md#DLM45433), insert:
+After [section 2A](../1981/35-public-works-act-1981.md#DLM7237201), insert:
 
 > #### 3 Provisions that support timely and efficient acquisition or taking of land for public works
 >
@@ -130,6 +138,12 @@ After [section 2](../1981/35-public-works-act-1981.md#DLM45433), insert:
 > - (f) section 72DA, which provides for additional compensation to be paid if land is acquired by agreement before a notice of intention to take the land is issued.
 >
 > (2) This section is only a guide. It does not affect the provisions to which it refers.
+
+<details><summary>Amendment history</summary>
+
+- Section 5: editorial change made by the PCO, on 13 November 2026, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(1)(l)(i)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="LMS1542169"></a>
 
@@ -2874,11 +2888,11 @@ Replace [section 198(5)](../1991/69-resource-management-act-1991.md#DLM236746) w
 > - (a) must be assessed as if the heritage order or requirement had not been made; and
 > - (b) despite subsection (3), does not include compensation under section 72DA(1) of the Public Works Act 1981.
 
-In Schedule 12, after [clause 67](../1991/69-resource-management-act-1991.md#LMS1642866), insert:
+In Schedule 12, after [clause 71](../1991/69-resource-management-act-1991.md#LMS1691942), insert:
 
-> ## Part 12 Provision relating to Public Works Amendment Act 2026
+> ## Part 13 Provision relating to Public Works Amendment Act 2026
 >
-> #### 68 Application of section 186 to acquisition or taking of land for Transpower project or work
+> #### 72 Application of section 186 to acquisition or taking of land for Transpower project or work
 >
 > (1) Section 186 applies to the acquisition or taking of land for a project or work of Transpower if, before commencement, a notice of desire to acquire the land for the project or work is served under section 18 of the Public Works Act 1981 (whether as modified by section 39AAF of that Act or not).
 >
@@ -2926,6 +2940,12 @@ In Schedule 2A, [clause 4](../1986/124-state-owned-enterprises-act-1986.md#DLM39
 #### Wellington Town Belt Act 2016 (2016 No 1 (L))
 
 In [section 23(3)](../../local/2016/1-wellington-town-belt-act-2016.md#DLM6742902), replace “section 23(3)” with “section 23C”.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 Part 1: editorial changes made by the PCO, on 6 November 2026, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(iii) and (v)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="LMS1542452"></a>
 
