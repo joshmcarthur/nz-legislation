@@ -9,7 +9,7 @@ assent: "2026-09-25"
 
 # Policing Amendment Act 2026
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2026/69-policing-amendment-act-2026.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2026/69-policing-amendment-act-2026.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2026/69-policing-amendment-act-2026.md) · [Official version](https://www.legislation.govt.nz/act/public/2026/69/en/2026-09-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2026/69-policing-amendment-act-2026.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2026/69-policing-amendment-act-2026.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2026/69-policing-amendment-act-2026.md) · [Official version](https://www.legislation.govt.nz/act/public/2026/69/en/2026-09-25B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 25 September 2026
 
@@ -27,15 +27,15 @@ This Act is the Policing Amendment Act 2026.
 
 #### 2 Commencement
 
-(1) [Part 1](#LMS1580649) comes into force 6 months after Royal assent.
+(1) [Part 1](#LMS1580649) comes into force on 25 March 2027.
 
 (2) [Sections 6(1) and (3)](#LMS1580664), [7](#LMS1580674), and [12](#LMS1580692) come into force on 10 January 2027.
 
 (3) [Sections 6(2)](#LMS1580664), [8](#LMS1580678), [9](#LMS1580679), [10](#LMS1580688), [11](#LMS1580690), [13](#LMS1580694), and [15](#LMS1652947) come into force on a single date set by Order in Council, which must not be before 11 January 2027.
 
-(4) If [sections 6(2)](#LMS1580664), [8](#LMS1580678), [9](#LMS1580679), [10](#LMS1580688), [11](#LMS1580690), [13](#LMS1580694), and [15](#LMS1652947) have not come into force by the second anniversary of Royal assent, they come into force then.
+(4) If [sections 6(2)](#LMS1580664), [8](#LMS1580678), [9](#LMS1580679), [10](#LMS1580688), [11](#LMS1580690), [13](#LMS1580694), and [15](#LMS1652947) have not come into force by 25 September 2028, they come into force then.
 
-(5) [Section 16](#LMS1652949) comes into force on the day after Royal assent.
+(5) [Section 16](#LMS1652949) comes into force on 26 September 2026.
 
 (6) An Order in Council made under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
@@ -48,6 +48,14 @@ This Act is the Policing Amendment Act 2026.
 | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 2(1): editorial change made by the PCO, on 17 November 2026, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(1)(m) and (q)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Section 2(4): editorial change made by the PCO, on 17 November 2026, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(1)(m)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Section 2(5): editorial change made by the PCO, on 17 November 2026, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(1)(m)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="LMS1580641"></a>
 
