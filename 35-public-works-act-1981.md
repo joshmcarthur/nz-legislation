@@ -9,9 +9,9 @@ assent: "1981-10-03"
 
 # Public Works Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/35-public-works-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/35-public-works-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/35-public-works-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/35/en/2025-10-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/35-public-works-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/35-public-works-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/35-public-works-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/35/en/2026-09-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 October 2025
+**Version as at:** 26 September 2026
 
 **Assent:** 3 October 1981
 
@@ -1780,6 +1780,494 @@ To the extent that any protected Māori land is required for a critical infrastr
 <details><summary>Amendment history</summary>
 
 - Section 39AAP: inserted, on 27 August 2025, by [section 5](../2025/46-public-works-critical-infrastructure-amendment-act-2025.md#LMS1438648) of the Public Works (Critical Infrastructure) Amendment Act 2025 (2025 No 46).
+
+</details>
+
+<a id="LMS1690172"></a>
+
+## Part 2C Acquisition or taking of land for emergency recovery
+
+<details><summary>Amendment history</summary>
+
+- Part 2C: inserted, on 26 September 2026, by [section 23](../2026/67-public-works-amendment-act-2026.md#LMS1542290) of the Public Works Amendment Act 2026 (2026 No 67).
+
+</details>
+
+<a id="LMS1690148"></a>
+
+#### 39K Interpretation
+
+In this Part, unless the context otherwise requires,—
+
+**emergency** has the same meaning as in [section 6](../2026/53-emergency-management-act-2026.md#LMS1526712) of the Emergency Management Act 2026
+
+**Minister** means the Minister for Land Information
+
+**order** means an Order in Council made under [section 39L](#LMS1690150)
+
+**restoration**, in relation to a public work, includes—
+
+- (a) the restoration of part of the public work:
+- (b) the restoration of 1 or more functions served by the public work instead of, or in addition to, the restoration of the public work itself:
+- (c) the restoration of—
+  - (i) the whole or a part of the public work together with improvements or other modifications that promote the safety and resilience of the public work:
+  - (ii) 1 or more of the functions served by the public work together with improvements or other modifications that promote the safety and resilience of the means by which the functions are provided:
+- (d) any other activity necessary or desirable to restore the public work or 1 or more of the functions served by the public work
+
+**state of emergency** has the same meaning as in [section 5](../2026/53-emergency-management-act-2026.md#LMS1022439) of the Emergency Management Act 2026
+
+**submission period** means the submission period specified in the relevant order in accordance with [section 39L(4)(d)](#LMS1690150)
+
+**transition period** has the same meaning as in [section 5](../2026/53-emergency-management-act-2026.md#LMS1022439) of the Emergency Management Act 2026.
+
+<details><summary>Amendment history</summary>
+
+- Section 39K: inserted, on 26 September 2026, by [section 23](../2026/67-public-works-amendment-act-2026.md#LMS1542290) of the Public Works Amendment Act 2026 (2026 No 67).
+
+</details>
+
+### Application of this Part
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 26 September 2026, by [section 23](../2026/67-public-works-amendment-act-2026.md#LMS1542290) of the Public Works Amendment Act 2026 (2026 No 67).
+
+</details>
+
+<a id="LMS1690150"></a>
+
+#### 39L Order may declare that this Part applies
+
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, declare that this Part applies for the purpose of supporting the timely and efficient restoration of a public work following an emergency.
+
+(2) The Order in Council may be made only if—
+
+- (a) a state of emergency has been declared or a notice of a transition period has been given for the emergency; and
+- (b) the order is made before the second anniversary of the declaration being made or the notice being given (whichever is earlier).
+
+(3) The Minister may recommend that the Order in Council be made only if the Minister is satisfied that—
+
+- (a) the public work requires restoration because of damage caused to the public work by, or in connection with, the emergency; and
+- (b) restoring the public work would support the response to, or recovery from, the emergency; and
+- (c) the extent of the order is not broader (including geographically broader in application) than reasonably necessary to support the timely and efficient restoration of the public work.
+
+(4) The Order in Council must—
+
+- (a) specify the public work that requires restoration; and
+- (b) if the purpose of the order is or includes the timely and efficient restoration of 1 or more functions served by the public work, specify those functions; and
+- (c) specify the 1 or more areas of land to which the order applies; and
+- (d) specify the period within which submissions may be made on a taking of land (which must be at least 10 working days after a notice of intention to take land is given or served, as the case may be, under [section 23](#DLM45793) (as modified by [section 39Q](#LMS1690157))); and
+- (e) specify the date on which the order is revoked; and
+- (f) be published together with the Minister’s reasons for recommending that the order be made.
+
+(5) An Order in Council made under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 39L: inserted, on 26 September 2026, by [section 23](../2026/67-public-works-amendment-act-2026.md#LMS1542290) of the Public Works Amendment Act 2026 (2026 No 67).
+
+</details>
+
+<a id="LMS1690152"></a>
+
+#### 39M Order may be made for project or work of network utility operator
+
+(1) A responsible network utility operator may apply to the Minister to have an order made in relation to a project or work.
+
+(2) If the Minister approves the application, [section 39L](#LMS1690150) applies, with any necessary modifications, as if the project or work were a Government work.
+
+(3) If an order is made in relation to the project or work,—
+
+- (a) the Minister must be treated as having granted an application under [section 186(1)](../1991/69-resource-management-act-1991.md#DLM236702) of the Resource Management Act 1991 to have land required for the project or work acquired or taken under [Part 2](#DLM45772); and
+- (b) [section 186](../1991/69-resource-management-act-1991.md#DLM236702) of that Act applies accordingly in relation to any acquisition or taking of land for the project or work in reliance on [section 39O](#LMS1690155).
+
+(4) In this section, **responsible network utility operator**, in relation to a project or work, means a network utility operator that is a requiring authority for—
+
+- (a) the project or work:
+- (b) a network utility operation to which the project or work relates.
+
+<details><summary>Amendment history</summary>
+
+- Section 39M: inserted, on 26 September 2026, by [section 23](../2026/67-public-works-amendment-act-2026.md#LMS1542290) of the Public Works Amendment Act 2026 (2026 No 67).
+
+</details>
+
+<a id="LMS1690153"></a>
+
+#### 39N Review of orders
+
+(1) This section applies if the revocation date specified in an order is after the third anniversary of the date on which the order is made.
+
+(2) The Minister must review the order—
+
+- (a) on or before the third anniversary of the date on which the order is made; and
+- (b) at subsequent intervals of no more than 3 years.
+
+(3) In carrying out the review, the Minister must consider whether the order is still reasonably necessary to support the timely and efficient restoration of the public work specified in the order.
+
+(4) The Minister must publish a report of the review on an internet site that is administered by or on behalf of the Minister.
+
+<details><summary>Amendment history</summary>
+
+- Section 39N: inserted, on 26 September 2026, by [section 23](../2026/67-public-works-amendment-act-2026.md#LMS1542290) of the Public Works Amendment Act 2026 (2026 No 67).
+
+</details>
+
+### Modifications to process for acquiring or taking land under Part 2
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 26 September 2026, by [section 23](../2026/67-public-works-amendment-act-2026.md#LMS1542290) of the Public Works Amendment Act 2026 (2026 No 67).
+
+</details>
+
+<a id="LMS1690155"></a>
+
+#### 39O Land may be acquired or taken under Part 2 subject to modifications
+
+(1) The Minister or a local authority, as the case may be, may acquire or take land under [Part 2](#DLM45772) as modified by [sections 39P to 39V](#LMS1690156) and [39Y](#LMS1690171) if—
+
+- (a) the land is within an area that is specified in an order; and
+- (b) the acquisition or taking is for a public work whose purpose is to restore the public work that is specified in the order.
+
+(2) However, subsection (1) does not apply to the taking of protected Māori land.
+
+<details><summary>Amendment history</summary>
+
+- Section 39O: inserted, on 26 September 2026, by [section 23](../2026/67-public-works-amendment-act-2026.md#LMS1542290) of the Public Works Amendment Act 2026 (2026 No 67).
+
+</details>
+
+<a id="LMS1690156"></a>
+
+#### 39P Attempt to acquire land by agreement required before notifying intention to take
+
+(1) [Section 18(2)(d)](#DLM45783) must be read as if it were replaced with:
+
+> - (d) make reasonable endeavours to negotiate in good faith with the owner in an attempt to reach an agreement for the acquisition of the land.
+
+(2) [Section 18](#DLM45783) must be read as if the following subsection were inserted after subsection (3):
+
+> (3A) The requirement—
+>
+> - (a) in subsection (2)(a) to provide information to a person with a registered interest in the land applies unless it is impracticable to provide the information to that person:
+> - (b) in subsection (2)(b) to give an invitation to sell to the owner of the land applies unless it is impracticable to give the invitation to the owner.
+
+(3) [Sections 18(5)(a)](#DLM45783) and 18C(1)(a) must be read as if “3 months” were replaced with “1 month”.
+
+<details><summary>Amendment history</summary>
+
+- Section 39P: inserted, on 26 September 2026, by [section 23](../2026/67-public-works-amendment-act-2026.md#LMS1542290) of the Public Works Amendment Act 2026 (2026 No 67).
+
+</details>
+
+<a id="LMS1690157"></a>
+
+#### 39Q Notice of intention to take land
+
+(1) [Section 23(1)(c)](#DLM45793) must be read as if it were replaced with:
+
+> - (c) serve, unless impracticable to do so, a notice on the owner of the land, and persons with a registered interest in the land, of the intention to take the land in the form set out in Schedule 2C.
+
+(2) [Section 23(2)(b)](#DLM45793) must be read as if it were replaced with:
+
+> - (b) in the Minister’s or local authority’s opinion, based on the information available to the Minister or local authority at the time the Minister or local authority decides to give and serve the notices, the land is required to be taken to support the timely and efficient restoration of the public work that is specified in the order; and
+
+(3) [Section 23(3) and (4)](#DLM45793) must be read as if it were replaced with:
+
+> (3) For the purposes of forming an opinion under subsection (2)(b), the Minister or local authority must have regard to the following:
+>
+> - (a) the importance of supporting the timely and efficient restoration of the public work that is specified in the order:
+> - (b) that supporting the timely and efficient restoration of the public work may require land to be taken when less information is available to the Minister or local authority than would ordinarily be the case.
+
+<details><summary>Amendment history</summary>
+
+- Section 39Q: inserted, on 26 September 2026, by [section 23](../2026/67-public-works-amendment-act-2026.md#LMS1542290) of the Public Works Amendment Act 2026 (2026 No 67).
+
+</details>
+
+<a id="LMS1690158"></a>
+
+#### 39R Requirements for notice and related plan
+
+Section 23A(2)(b)(iv) must be read as if it were replaced with:
+
+> - (iv) the submission period.
+
+<details><summary>Amendment history</summary>
+
+- Section 39R: inserted, on 26 September 2026, by [section 23](../2026/67-public-works-amendment-act-2026.md#LMS1542290) of the Public Works Amendment Act 2026 (2026 No 67).
+
+</details>
+
+<a id="LMS1690160"></a>
+
+#### 39S Submissions on taking of land proposed in notice
+
+Section 23C must be read as if it were replaced with:
+
+> #### 23C Submissions on taking of land proposed in notice
+>
+> (1) Every person having any estate or interest in land for which a notice of intention to take is given or served under section 23 (as modified by section 39Q) may make a submission on the taking of the land to the person (whether the Minister or a local authority) who gave or served the notice.
+>
+> (2) The submission must be made in accordance with—
+>
+> - (a) the notice given under section 23(1)(b); or
+> - (b) if the submitter is the owner of, or a person with a registered interest in, the land, the notice served under section 23(1)(c) (as modified by section 39Q).
+>
+> (3) A submitter may withdraw a submission at any time before the Minister or local authority considers it for the purposes of forming an opinion under section 26(1) (as modified by section 39V).
+>
+> (4) No submitter has a right to an oral hearing by the Minister or local authority under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 39S: inserted, on 26 September 2026, by [section 23](../2026/67-public-works-amendment-act-2026.md#LMS1542290) of the Public Works Amendment Act 2026 (2026 No 67).
+
+</details>
+
+<a id="LMS1690162"></a>
+
+#### 39T When notice ceases to have effect
+
+(1) Section 23D(1)(c) must be read as if it were replaced with:
+
+> - (c) the intention to take the land is the subject of a submission to the Minister or local authority, an inquiry by an Ombudsman, or an application for judicial review for which the specified period is continuing as at the close of that anniversary.
+
+(2) Section 23D must be read as if the following were inserted after subsection (3):
+
+> (3A) Despite subsections (1) to (3), a notice of intention to take land given under this section ceases to have effect when the relevant order is revoked (unless the notice has earlier ceased to have effect under this section).
+
+(3) Section 23D(5) must be read as if it were replaced with:
+
+> (5) In this section, **specified period** means the period ending 3 months after the latest date that applies under the following:
+>
+> - (a) if the intention to take the land is the subject of a submission,—
+>   - (i) the date on which the Minister or local authority provided each submitter with a copy of their or its decision under section 26(1F) (as inserted by section 39V(2)); or
+>   - (ii) the date on which the Minister or local authority receives written notice of the withdrawal of the submission:
+> - (b) if the intention to take the land is the subject of an inquiry by an Ombudsman, the date of the completion of the inquiry:
+> - (c) if the intention to take the land is the subject of an application for judicial review,—
+>   - (i) the date of the High Court’s final determination of the application (or any earlier date on which the High Court proceedings are discontinued); or
+>   - (ii) if the High Court’s determination is appealed to the Court of Appeal within 3 months after the date of that determination, the date of the decision of the Court of Appeal (or any earlier date on which the Court of Appeal proceedings are discontinued); or
+>   - (iii) if the Court of Appeal’s decision is appealed to the Supreme Court within 3 months after the date of that decision, the date of the decision of the Supreme Court (or any earlier date on which the Supreme Court proceedings are discontinued).
+
+<details><summary>Amendment history</summary>
+
+- Section 39T: inserted, on 26 September 2026, by [section 23](../2026/67-public-works-amendment-act-2026.md#LMS1542290) of the Public Works Amendment Act 2026 (2026 No 67).
+
+</details>
+
+<a id="LMS1690163"></a>
+
+#### 39U No Environment Court proceedings
+
+[Sections 24](#DLM45797) and [25](#DLM46009) do not apply.
+
+<details><summary>Amendment history</summary>
+
+- Section 39U: inserted, on 26 September 2026, by [section 23](../2026/67-public-works-amendment-act-2026.md#LMS1542290) of the Public Works Amendment Act 2026 (2026 No 67).
+
+</details>
+
+<a id="LMS1690165"></a>
+
+#### 39V When Proclamation may issue
+
+(1) [Section 26(1) to (1B)](#DLM46014) must be read as if it were replaced with:
+
+> (1) Subsection (1C) applies if—
+>
+> - (a) the Minister or a local authority, as the case may be, has given and served notice under section 23 (as modified by section 39Q) of an intention to take land required for a public work; and
+> - (b) the submission period has expired; and
+> - (c) in the Minister’s or local authority’s opinion,—
+>   - (i) the land should be taken to support the timely and efficient restoration of the public work that is specified in the order; and
+>   - (ii) no private injury will be done for which due compensation is not provided in this Act.
+>
+> (1A) For the purposes of forming the opinions referred to in subsection (1)(c)(i) and (ii), the Minister or local authority must have regard to every submission made within the submission period and not withdrawn.
+>
+> (1B) For the purposes of forming the opinion referred to in subsection (1)(c)(i), the Minister or local authority must also have regard to the following:
+>
+> - (a) the importance of supporting the timely and efficient restoration of the public work that is specified in the order:
+> - (b) that supporting the timely and efficient restoration of the public work may require land to be taken when less information is available to the Minister or local authority than would ordinarily be the case.
+
+(2) [Section 26](#DLM46014) must be read as if the following subsections and headings were inserted after subsection (1C):
+
+> **Interim CSD may be used**
+>
+> (1D) Subject to section 32, an interim CSD may be prepared, approved, and submitted for the purposes of paragraphs (a) and (c)(i) of subsection (1C) instead of the CSD ordinarily required by those paragraphs.
+>
+> (1E) An **interim CSD** is a CSD that—
+>
+> - (a) shows the position and extent of land that is proposed to be taken with sufficient accuracy to enable the boundaries of each portion of land to be taken to be identified in relation to the affected parcel of land; and
+> - (b) complies with the cadastral survey rules (if any) that apply to an interim CSD prepared in reliance on subsection (1D).
+>
+> **Notification of decision on proceeding to take land**
+>
+> (1F) The Minister or local authority must provide each submitter with a copy of their or its decision in relation to whether to proceed under subsection (1C).
+>
+> **Record of title qualified if interim CSD is used**
+>
+> (1G) Subsection (1H) applies if—
+>
+> - (a) a Proclamation taking land is made on the basis of an interim CSD; and
+> - (b) before a CSD for the land is lodged for deposit with the Registrar-General of Land under subsection (6), a record of title is created for—
+>   - (i) the portion of land taken; or
+>   - (ii) the portion of any parcel from which the land is taken that remains in the owner’s ownership after the taking.
+>
+> (1H) The record of title must be qualified as described in section 17(1)(e) of the Land Transfer Act 2017.
+
+(3) [Section 26](#DLM46014) must be read as if the following subsections and cross-heading were inserted after subsection (3):
+
+> **Confirmation of interim CSD**
+>
+> (4) On or before the second anniversary of the date on which a Proclamation taking land is made on the basis of an interim CSD,—
+>
+> - (a) the Minister or local authority must cause a CSD to be prepared that complies with subsection (5); and
+> - (b) the CSD must be approved as to survey, and as complying with subsection (5), by the responsible chief executive.
+>
+> (5) The CSD required by subsection (4) must comply with the following:
+>
+> - (a) it must show accurately the position and extent of—
+>   - (i) the land that has been taken by Proclamation; and
+>   - (ii) the portion of any parcel from which the land was taken that remains in the owner’s ownership after the taking; and
+> - (b) the land it shows as being taken must consist only of 1 or more of the portions of land that were shown in the interim CSD as being proposed to be taken; and
+> - (c) the area of land it shows as being taken must be no greater than the area of land that was shown in the interim CSD as being proposed to be taken; and
+> - (d) it must be generally consistent with the interim CSD in all other respects.
+>
+> (6) The Registrar-General of Land must, on request, create a new record of title for the land under section 19 of the Land Transfer Act 2017 if a CSD is—
+>
+> - (a) approved under subsection (4)(b); and
+> - (b) lodged with the Registrar-General for deposit.
+>
+> (7) The Minister or local authority must notify the owner of the land, and persons with a registered interest in the land, if a new record of title is created for the land in accordance with subsection (6).
+
+<details><summary>Amendment history</summary>
+
+- Section 39V: inserted, on 26 September 2026, by [section 23](../2026/67-public-works-amendment-act-2026.md#LMS1542290) of the Public Works Amendment Act 2026 (2026 No 67).
+
+</details>
+
+### Compensation
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 26 September 2026, by [section 23](../2026/67-public-works-amendment-act-2026.md#LMS1542290) of the Public Works Amendment Act 2026 (2026 No 67).
+
+</details>
+
+<a id="LMS1690168"></a>
+
+#### 39W Compensation for acquisition or taking of land for emergency recovery
+
+(1) Compensation must be paid to an owner of land if—
+
+- (a) the land is within an area that is specified in an order; and
+- (b) the land has been notified for a public work whose purpose is to restore the public work that is specified in the order; and
+- (c) the Minister or a local authority, as the case may be, has sought agreement with the owner to acquire the land—
+  - (i) in accordance with [section 18](#DLM45783) as modified by [section 39P](#LMS1690156); or
+  - (ii) in the case of protected Māori land, in accordance with the unmodified [section 18](#DLM45783); and
+- (d) the land is acquired or taken for the public work for which it was notified; and
+- (e) the payment of compensation is not excluded by [section 39X](#LMS1690169).
+
+(2) The compensation to be paid is—
+
+- (a) compensation to which the owner is entitled under [Part 5](#DLM46329) for the acquiring or taking of the land, except any compensation payable under section 72DA; and
+- (b) compensation in recognition of the land being acquired or taken for the purposes of restoring a public work following an emergency.
+
+(3) The compensation paid under subsection (2)(b)—
+
+- (a) must be the amount calculated in accordance with section 72DA(2); and
+- (b) must not exceed the amount specified in section 72DA(3) regardless of—
+  - (i) the number of owners of the land; or
+  - (ii) the nature of the estate or interest each of the owners has in the land.
+
+(4) If compensation is paid under subsection (2)(b) for land that is owned by more than 1 person, the compensation must be—
+
+- (a) paid only to owners who qualify for compensation under that subsection; and
+- (b) apportioned between the owners in proportion to the individual value each owner has in the land.
+
+(5) To avoid doubt, this section does not limit or affect any entitlement to compensation under this Act that an owner of land to whom subsection (1) does not apply may have. (For example, if the Minister seeks agreement only with the fee simple owner of a parcel of land and the land is acquired or taken under this Part, an owner of any other estate or interest in that same parcel is entitled to compensation under this Act if the Act so provides for it.)
+
+(6) In this section and [section 39X](#LMS1690169),—
+
+- (a) a term defined in [section 59](#DLM46331) or [72B](#DLM7237226) has the same meaning as in that section; but
+- (b) **individual value** means the portion of category value that is payable to an owner who qualifies for compensation under subsection (1), determined by the percentage of the relevant category of interest or estate that is held by the owner in land.
+
+<details><summary>Amendment history</summary>
+
+- Section 39W: inserted, on 26 September 2026, by [section 23](../2026/67-public-works-amendment-act-2026.md#LMS1542290) of the Public Works Amendment Act 2026 (2026 No 67).
+
+</details>
+
+<a id="LMS1690169"></a>
+
+#### 39X Circumstances in which compensation must not be paid under section 39W
+
+(1) Compensation must not be paid to an owner of land under [section 39W(2)(b)](#LMS1690168) unless the owner gives vacant possession of the land and all buildings and structures on the land to the notifying authority—
+
+- (a) on or before the vacant possession date, or any later date that the authority allows, if the land is acquired under an agreement that specifies a vacant possession date:
+- (b) within 1 month after the date on which the authority serves notice on the vendor or the person from whom the land is taken (as the case may be) that vacant possession is required, or within any longer period that the authority allows, if—
+  - (i) the land is acquired under an agreement that does not specify a vacant possession date; or
+  - (ii) no agreement for sale is entered into and the land is taken by Proclamation.
+
+(2) Compensation must not be paid to an owner of land under [section 39W(2)(b)](#LMS1690168) unless the owner—
+
+- (a) is not a willing party to the acquisition of the land; or
+- (b) is a willing party to the acquisition principally because the land had been notified.
+
+(3) Compensation must not be paid to an owner of land under [section 39W(2)(b)](#LMS1690168) if the land is—
+
+- (a) transferred or set apart for another public work under [section 50](#DLM46305) or [52](#DLM46307):
+- (b) owned by a Crown body and acquired or taken by the Minister or a local authority:
+- (c) owned by a local authority and acquired or taken by the Minister or another local authority.
+
+<details><summary>Amendment history</summary>
+
+- Section 39X: inserted, on 26 September 2026, by [section 23](../2026/67-public-works-amendment-act-2026.md#LMS1542290) of the Public Works Amendment Act 2026 (2026 No 67).
+
+</details>
+
+### Application of this Act and other legislation
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 26 September 2026, by [section 23](../2026/67-public-works-amendment-act-2026.md#LMS1542290) of the Public Works Amendment Act 2026 (2026 No 67).
+
+</details>
+
+<a id="LMS1690171"></a>
+
+#### 39Y Application of this Act and other legislation for purposes of this Part
+
+**Application of this Act**
+
+(1) For the purposes of this Part, this Act applies—
+
+- (a) with the modifications made by this Part; and
+- (b) with the modification made by subsection (2); and
+- (c) with any other necessary modifications.
+
+(2) [Section 4(6)(a)(iii)](#DLM45738) must be read as if the reference to objections included a reference to any rights to make a submission under section 23C (as modified by [section 39S](#LMS1690160)).
+
+**Application of other legislation**
+
+(3) To avoid doubt, for the purposes of this Part, other legislation that refers to a provision of this Act that is modified by this Part in a particular case applies, in relation to that case,—
+
+- (a) as if the other legislation referred to the provision as modified by this Part; and
+- (b) with any other necessary modifications.
+
+<details><summary>Amendment history</summary>
+
+- Section 39Y: inserted, on 26 September 2026, by [section 23](../2026/67-public-works-amendment-act-2026.md#LMS1542290) of the Public Works Amendment Act 2026 (2026 No 67).
 
 </details>
 
@@ -6949,11 +7437,54 @@ In this Part,—
 The following apply if the Minister or a local authority proceeds to acquire or take land described in [clause 7(1)(a)](#LMS1498199) in accordance with [Part 2A](#LMS1498117):
 
 - (a) of itself, the acquiring or taking of the land is not a breach of the good faith obligation referred to in [section 18(1)](#DLM45783):
-- (b) the Minister or local authority is not required to repeat any of the prior negotiations required by that section before giving or serving notices of intention to take the land under section 23 (as modified by [section 39AAH](#LMS1498095)).
+- (b) the Minister or local authority is not required to repeat any of the prior negotiations required by that section before giving or serving notices of intention to take the land under [section 23](#DLM45793) (as modified by [section 39AAH](#LMS1498095)).
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1AA clause 9: inserted, on 27 August 2025, by [section 8(a)](../2025/46-public-works-critical-infrastructure-amendment-act-2025.md#LMS1438656) of the Public Works (Critical Infrastructure) Amendment Act 2025 (2025 No 46).
+
+</details>
+
+<a id="LMS1690223"></a>
+
+## Part 3 Provisions relating to Public Works Amendment Act 2026
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 3: inserted, on 26 September 2026, by [section 39(a)](../2026/67-public-works-amendment-act-2026.md#LMS1542330) of the Public Works Amendment Act 2026 (2026 No 67).
+
+</details>
+
+<a id="LMS1690215"></a>
+
+#### 13 Application of Part 2C to emergencies occurring on or before Royal assent
+
+(1) An Order in Council may be made under new [section 39L](#LMS1690150) for the purpose of supporting the timely and efficient restoration of a public work following an emergency that occurred on or before the day on which the amendment Act received Royal assent if—
+
+- (a) a state of emergency has been declared, or a notice of a transition period has been given, after 24 November 2025 for the emergency; and
+- (b) the order is otherwise made in accordance with new [section 39L](#LMS1690150).
+
+(2) If both a state of emergency has been declared and a notice of a transition period has been given for the emergency, subclause (1)(a) applies to whichever occurred first.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 13: inserted, on 26 September 2026, by [section 39(a)](../2026/67-public-works-amendment-act-2026.md#LMS1542330) of the Public Works Amendment Act 2026 (2026 No 67).
+
+</details>
+
+<a id="LMS1690216"></a>
+
+#### 14 Changes made by amendment Act apply for purposes of Part 2C before main commencement date
+
+(1) This clause applies until the main commencement date.
+
+(2) For the purposes of new [sections 39O to 39V](#LMS1690155) and [39Y](#LMS1690171), [Part 2](#DLM45772) of this Act applies as if the amendments made to that Part by the amendment Act were in force.
+
+(3) For the purposes of new [section 39W](#LMS1690168), [Part 5](#DLM46329) of this Act applies as if the amendments made to that Part by the amendment Act were in force.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 14: inserted, on 26 September 2026, by [section 39(a)](../2026/67-public-works-amendment-act-2026.md#LMS1542330) of the Public Works Amendment Act 2026 (2026 No 67).
 
 </details>
 
@@ -7454,7 +7985,7 @@ Principal Administrative Officer:
 
 #### Finance Act 1946 (1946 No 16) (Reprinted 1975, Vol 3, p 2519)
 
-*Amendment(s) incorporated in the  [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1946/16-finance-act-1946.md).*
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1946/16-finance-act-1946.md).*
 
 <a id="DLM2983780"></a>
 
@@ -7747,6 +8278,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Public Works Amendment Act 2026](../2026/67-public-works-amendment-act-2026.md#LMS1542106) (2026 No 67)
 
 Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56): [section 51](../2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md#LMS1438899)
 
