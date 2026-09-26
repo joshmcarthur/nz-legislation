@@ -9,9 +9,9 @@ assent: "1995-10-24"
 
 # Criminal Investigations (Bodily Samples) Act 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/55/en/2026-09-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/55/en/2026-09-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 September 2026
+**Version as at:** 26 September 2026
 
 **Former title:** Criminal Investigations (Blood Samples) Act 1995
 
@@ -1676,7 +1676,7 @@ Subject to [sections 60](#DLM369599), [60A](#DLM3220357), and [62](#DLM369806), 
 
 - (a) the person was a young person on the date of the offence; and
 - (b) any of the following applies:
-  - (i) the Youth Court made an order under 1 or more of paragraphs (a) to (n) of [section 283](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153436) of the Oranga Tamariki Act 1989; or
+  - (i) the Youth Court made an order under 1 or more of paragraphs (a) to (na) of [section 283](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153436) of the Oranga Tamariki Act 1989; or
   - (ii) the Youth Court made an order under [section 283(o)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153436) of the Oranga Tamariki Act 1989 but no court imposed a sentence of imprisonment for the offence; or
   - (iii) the District Court (rather than the Youth Court) convicted the person of the offence but did not impose a sentence of imprisonment.
 
@@ -1689,7 +1689,7 @@ Subject to [sections 60](#DLM369599), [60A](#DLM3220357), and [62](#DLM369806), 
 
 | **Sentence or order** | **Retention period for order or conviction** | **Retention period for subsequent offence** |
 | --- | --- | --- |
-| [Section 26(a) or (ab)](#DLM369247): [section 283(a) to (n)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153436) order made by the Youth Court | 10 years after date of that [section 283](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153436) order | If a [section 282](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153435) order is subsequently made during that 10-year period after the offence is proved, a further retention period of 4 years applies and runs concurrently with the 10-year period. |
+| [Section 26(a) or (ab)](#DLM369247): [section 283(a) to (na)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153436) order made by the Youth Court | 10 years after date of that [section 283](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153436) order | If a [section 282](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153435) order is subsequently made during that 10-year period after the offence is proved, a further retention period of 4 years applies and runs concurrently with the 10-year period. |
 | [Section 26(a) or (ab)](#DLM369247): [section 283(o)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153436) order made by the Youth Court but no imprisonment | 10 years after date of [section 283(o)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153436) order | If a [section 282](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153435) order is subsequently made during that 10-year period after the offence is proved, a further retention period of 4 years applies and runs concurrently with the 10-year period. |
 | [Section 26(a) or (ab)](#DLM369247): convicted by the District Court but no imprisonment | 10 years after date of conviction | If a [section 282](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153435) order is subsequently made during that 10-year period after the offence is proved, a further retention period of 4 years applies and runs concurrently with the 10-year period. |
 | [Section 26(ac)](#DLM369247): [section 282](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153435) order made after offence proved | 4 years after date of [section 282](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153435) order | If a [section 283](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153436) order is subsequently made during that 4-year period, a further retention period of 10 years applies and runs concurrently with the 4-year period. |
@@ -1724,6 +1724,7 @@ Subject to [sections 60](#DLM369599), [60A](#DLM3220357), and [62](#DLM369806), 
 <details><summary>Amendment history</summary>
 
 - Section 26A: inserted, on 6 September 2010, by [section 9](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM2301426) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
+- Section 26A(2)(b)(i): amended, on 26 September 2026, by [section 60](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007525) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
 - Section 26A(2)(b)(i): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 26A(2)(b)(i): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 26A(2)(b)(ii): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
@@ -1733,6 +1734,7 @@ Subject to [sections 60](#DLM369599), [60A](#DLM3220357), and [62](#DLM369806), 
 - Section 26A(3)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 26A(3)(b): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 26A(4): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 26A(4) table: amended, on 26 September 2026, by [section 60](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007525) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
 - Section 26A(5)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 26A(5)(c): amended, on 1 July 2019, by [section 43(1)](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158719) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 - Section 26A(6): added, on 5 December 2011, by [section 46](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829311) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
@@ -4769,6 +4771,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65): [section 60](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007525)
 
 Crimes Amendment Act 2026 (2026 No 50): [section 40](../2026/50-crimes-amendment-act-2026.md#LMS1510994)
 
