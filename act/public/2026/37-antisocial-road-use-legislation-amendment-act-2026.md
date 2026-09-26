@@ -9,11 +9,19 @@ assent: "2026-07-09"
 
 # Antisocial Road Use Legislation Amendment Act 2026
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2026/37-antisocial-road-use-legislation-amendment-act-2026.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2026/37-antisocial-road-use-legislation-amendment-act-2026.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2026/37-antisocial-road-use-legislation-amendment-act-2026.md) · [Official version](https://www.legislation.govt.nz/act/public/2026/37/en/2026-07-09D/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2026/37-antisocial-road-use-legislation-amendment-act-2026.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2026/37-antisocial-road-use-legislation-amendment-act-2026.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2026/37-antisocial-road-use-legislation-amendment-act-2026.md) · [Official version](https://www.legislation.govt.nz/act/public/2026/37/en/2026-09-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 26 September 2026
 
 **Assent:** 9 July 2026
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Ministry for Cities, Environment, Regions, and Transport.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -29,34 +37,18 @@ This Act is the Antisocial Road Use Legislation Amendment Act 2026.
 
 (1) This Act comes into force on 9 January 2027.
 
-(2) However, the provisions specified in subsection (3) come into force—
+(2) *\[Repealed\]*
 
-- (a) on a single date set by Order in Council; or
-- (b) to the extent not brought into force earlier, on 9 July 2028.
+(3) *\[Repealed\]*
 
-(3) The specified provisions are—
-
-- (a) [section 41(2)](#LMS1460543):
-- (b) [section 43](#LMS1460564):
-- (c) [section 44](#LMS1460572):
-- (d) [section 46](#LMS1460576).
-
-(4) An Order in Council made under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
-
-**Example**
-
-|  |  |  |
-| --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
+(4) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 2(1): editorial change made by the PCO, on 24 July 2026, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(m) and (q)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
-- Section 2(2)(b): editorial change made by the PCO, on 24 July 2026, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(m)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Section 2(2): repealed, on 26 September 2026, by [section 16(2)](69-policing-amendment-act-2026.md#LMS1652949) of the Policing Amendment Act 2026 (2026 No 69).
+- Section 2(3): repealed, on 26 September 2026, by [section 16(2)](69-policing-amendment-act-2026.md#LMS1652949) of the Policing Amendment Act 2026 (2026 No 69).
+- Section 2(4): repealed, on 26 September 2026, by [section 16(2)](69-policing-amendment-act-2026.md#LMS1652949) of the Policing Amendment Act 2026 (2026 No 69).
 
 </details>
 
@@ -966,21 +958,13 @@ this subpart EXCEPT ss 41(2), 43, 44, 46.
 >
 > **vehicle** has the meaning given to it by section 2(1) of the Land Transport Act 1998
 
-(2) In [section 4](../2008/72-policing-act-2008.md#DLM1102132), insert in their appropriate alphabetical order:
+(2) *\[Repealed\]*
 
-> **electronic address**, in relation to a person, means—
->
-> - (a) an electronic address that the person has given to a constable; or
-> - (b) if the person has not given an electronic address to a constable, the person’s last known electronic address
->
-> **infringement fee**, in relation to an infringement offence, means the infringement fee—
->
-> - (a) for the infringement offence; and
-> - (b) specified in section 35B
->
-> **infringement offence** means an infringement offence under section 35B
->
-> **regulations** means regulations made under this Act
+<details><summary>Amendment history</summary>
+
+- Section 41(2): repealed, on 26 September 2026, by [section 16(2)](69-policing-amendment-act-2026.md#LMS1652949) of the Policing Amendment Act 2026 (2026 No 69).
+
+</details>
 
 <a id="LMS1460562"></a>
 
@@ -1073,84 +1057,25 @@ Replace [section 35](../2008/72-policing-act-2008.md#DLM1102226) with:
 
 #### 43 New section 35B inserted (Infringement offence to fail to comply with direction to leave, or not to enter, accessible place)
 
-Before [section 36](../2008/72-policing-act-2008.md#DLM1102233), insert:
+<details><summary>Amendment history</summary>
 
-> #### 35B Infringement offence to fail to comply with direction to leave, or not to enter, accessible place
->
-> A person who, without reasonable excuse, fails to comply with a direction under section 35A(4) commits an infringement offence and is liable to—
->
-> - (a) an infringement fee of $1,000; or
-> - (b) a fine imposed by a court not exceeding $3,000.
+- Section 43: repealed, on 26 September 2026, by [section 16(2)](69-policing-amendment-act-2026.md#LMS1652949) of the Policing Amendment Act 2026 (2026 No 69).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS1460572"></a>
 
 #### 44 New sections 54 to 54E and cross-heading inserted
 
-After [section 53](../2008/72-policing-act-2008.md#DLM1102256), insert:
+<details><summary>Amendment history</summary>
 
-> ### Infringement offences
->
-> #### 54 Infringement offences
->
-> (1) A person who is alleged to have committed an infringement offence may—
->
-> - (a) be proceeded against by the filing of a charging document under section 14 of the Criminal Procedure Act 2011; or
-> - (b) be issued with an infringement notice under section 54A.
->
-> (2) Proceedings commenced in the way described in subsection (1)(a) do not require the leave of a District Court Judge or Registrar under section 21(1)(a) of the Summary Proceedings Act 1957.
->
-> (3) *See* section 21 of the Summary Proceedings Act 1957 for the procedure that applies if an infringement notice is issued.
->
-> #### 54A When infringement notice may be issued
->
-> A constable may issue an infringement notice to a person if the constable believes on reasonable grounds that the person is committing, or has committed, an infringement offence.
->
-> #### 54B Revocation of infringement notice before payment made
->
-> (1) The Commissioner may revoke an infringement notice before—
->
-> - (a) the infringement fee is paid; or
-> - (b) an order for payment of a fine is made or deemed to be made by a court under section 21 of the Summary Proceedings Act 1957.
->
-> (2) The Commissioner must take reasonable steps to ensure that the person to whom the notice was issued is made aware of the revocation of the notice.
->
-> (3) The revocation of an infringement notice before the infringement fee is paid is not a bar to any further action as described in section 54(1)(a) or (b) against the person to whom the notice was issued in respect of the same matter.
->
-> #### 54C What infringement notice must contain
->
-> An infringement notice must be in the form prescribed in the regulations and must contain the following particulars:
->
-> - (a) details of the alleged infringement offence that fairly inform a person of the time, place, and nature of the alleged offence:
-> - (b) the amount of the infringement fee:
-> - (c) the address of the Police:
-> - (d) how the infringement fee may be paid:
-> - (e) the time within which the infringement fee must be paid:
-> - (f) a summary of the provisions of section 21(10) of the Summary Proceedings Act 1957:
-> - (g) a statement that the person served with the notice has a right to request a hearing:
-> - (h) a statement of what will happen if the person served with the notice neither pays the infringement fee nor requests a hearing:
-> - (i) any other matters prescribed in the regulations.
->
-> #### 54D How infringement notice may be served
->
-> (1) An infringement notice may be served on the person who the constable believes is committing or has committed the infringement offence by—
->
-> - (a) delivering it to the person or, if the person refuses to accept it, bringing it to the person’s notice; or
-> - (b) leaving it for the person at the person’s last known place of residence with another person who appears to be of or over the age of 14 years; or
-> - (c) leaving it for the person at the person’s place of business or work with another person; or
-> - (d) sending it to the person by prepaid post addressed to the person’s last known—
->   - (i) place of residence; or
->   - (ii) place of business or work; or
->   - (iii) postal address; or
-> - (e) sending it to an electronic address (as defined in section 4) of the person.
->
-> (2) Unless the contrary is shown,—
->
-> - (a) an infringement notice (or a copy of it) sent by prepaid post to a person under subsection (1) is to be treated as having been served on that person on the fifth working day after the date on which it was posted; and
-> - (b) an infringement notice sent to a valid electronic address is to be treated as having been served at the time the electronic communication first enters an information system that is outside the control of the Police.
->
-> #### 54E Reminder notices
->
-> A reminder notice must be in the form prescribed in the regulations and must include the same particulars, or substantially the same particulars, as the infringement notice.
+- Section 44: repealed, on 26 September 2026, by [section 16(2)](69-policing-amendment-act-2026.md#LMS1652949) of the Policing Amendment Act 2026 (2026 No 69).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS1460577"></a>
 
@@ -1172,9 +1097,13 @@ backstop date, unless earlier brought into force by OIC under s 2.
 
 #### 46 Section 2 amended (Interpretation)
 
-In [section 2(1)](../1957/87-summary-proceedings-act-1957.md#DLM310749), definition of **infringement notice**, after paragraph (jl), insert:
+<details><summary>Amendment history</summary>
 
-> - (jm) section 54A of the Policing Act 2008; or
+- Section 46: repealed, on 26 September 2026, by [section 16(2)](69-policing-amendment-act-2026.md#LMS1652949) of the Policing Amendment Act 2026 (2026 No 69).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS1460581"></a>
 
@@ -1467,18 +1396,22 @@ Revoke [regulation 4(1B)](../../../secondary-legislation/pco-drafted/1999/85-lan
 
 In [regulation 4(2)](../../../secondary-legislation/pco-drafted/1999/85-land-transport-storage-and-towage-fees-for-impounded-vehicles-regulations-1999.md#DLM279001), delete “96AAA,”.
 
-**Legislative history**
+**Notes**
 
-2025-07-28 Introduction (Bill 189–1)
+### 1 General
 
-2025-08-12 First reading and referral to Justice Committee
+This is a consolidation of the Antisocial Road Use Legislation Amendment Act 2026 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-2025-12-15 Reported from Justice Committee (Bill 189–2)
+### 2 Legal status
 
-2026-03-03 Second reading
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-2026-06-30 Committee of the whole House, third reading
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-2026-07-09 Royal assent
+### 3 Editorial and format changes
 
-This Act is administered by the Ministry for Cities, Environment, Regions and Transport.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Policing Amendment Act 2026 (2026 No 69): [section 16](69-policing-amendment-act-2026.md#LMS1652949)
