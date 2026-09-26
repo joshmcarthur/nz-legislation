@@ -9,9 +9,9 @@ assent: "1989-05-27"
 
 # Oranga Tamariki Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/24/en/2026-08-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/24/en/2026-09-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 August 2026
+**Version as at:** 26 September 2026
 
 **Other title:** Children’s and Young People’s Well-being Act 1989
 
@@ -64,6 +64,8 @@ Title
 #### 2 Interpretation
 
 (1) In this Act, unless the context otherwise requires,—
+
+**approved worker**, in relation to a qualifying provider, means an employee or a contractor of the qualifying provider who, in accordance with regulations made under [section 447(1)(fe)](#DLM155080), is assessed and approved as being safe and suitable to carry out the functions that an approved worker is authorised to carry out under this Act
 
 **care and protection co-ordinator** means a care and protection co-ordinator appointed by the chief executive pursuant to [section 423](#DLM155027)
 
@@ -135,6 +137,8 @@ Title
 - (d) any book, map, plan, graph, or drawing:
 - (e) any photograph, film, negative, tape, or other device in which 1 or more visual images are embodied so as to be capable (with or without the aid of some other equipment) of being reproduced
 
+**eligible young serious offender** has the meaning given in [section 320U](#LMS1686883)
+
 **enforcement agency** means—
 
 - (a) the New Zealand Police:
@@ -205,6 +209,10 @@ Title
 
 **medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
 
+**military-style academy order** has the meaning given in [section 320U](#LMS1686883)
+
+**military-style academy programme** has the meaning given in [section 320U](#LMS1686883)
+
 **Minister** means, subject to any enactment, the Minister who is, with the authority of the Prime Minister, for the time being responsible for the administration of this Act
 
 **near relative** means a grandparent, aunt, uncle, brother, or sister; and includes a brother or sister of the half-blood as well as of the full-blood
@@ -221,6 +229,13 @@ Title
   - (ii) who has the day-to-day care of the child or young person pursuant to a parenting order made under [section 48](../2004/90-care-of-children-act-2004.md#DLM317610) of the Care of Children Act 2004 or because there is no other guardian who has the day-to-day care of the child or young person
 
 **psychologist** means a health practitioner who is, or is deemed to be, registered with the Psychologists Board continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of psychology
+
+**public service agency** has the meaning given to it in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020
+
+**qualifying provider** means—
+
+- (a) a body or an organisation approved as a community service under [section 403](#DLM154574), in accordance with regulations made under [section 447(1)(fc)](#DLM155080), for the purpose of providing any part of a military-style academy programme; or
+- (b) a department (as defined in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020) or a Crown entity (as defined in [section 7](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004) that is prescribed in regulations made under [section 447(1)(fd)](#DLM155080)
 
 **related charge** means a charge for a non-Schedule 1A offence that the Youth Court has determined under [section 276AA(4)](#LMS225706) to be related to a charge for a Schedule 1A offence
 
@@ -276,6 +291,10 @@ Title
 
 **young person** means a person of or over the age of 14 years but under 18 years and also has an extended meaning that includes some young adults for certain purposes under [section 386AAA](#LMS223404)
 
+**young serious offender** has the meaning given in [section 320A](#LMS1686230)
+
+**young serious offender declaration** or **YSO declaration** has the meaning given in [section 320A](#LMS1686230)
+
 **youth advocate** means a barrister or solicitor appointed under [section 248A](#LMS222642) or [323](#DLM154035) to represent a child or young person
 
 **youth justice co-ordinator** means a youth justice co-ordinator appointed by the chief executive pursuant to [section 425](#DLM155030)
@@ -303,6 +322,7 @@ but nothing in this subsection shall—
 
 <details><summary>Amendment history</summary>
 
+- Section 2(1) **approved worker**: inserted, on 26 September 2026, by [section 53](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007518) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
 - Section 2(1) **care and protection co-ordinator**: amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 2(1) **care or protection order**: inserted, on 1 July 2019, by [section 7(1)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064524) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 2(1) **chief executive**: inserted, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
@@ -327,6 +347,7 @@ but nothing in this subsection shall—
 - Section 2(1) **department**: replaced, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 2(1) **DHB**: repealed, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 2(1) **Director-General**: repealed, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 2(1) **eligible young serious offender**: inserted, on 26 September 2026, by [section 53](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007518) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
 - Section 2(1) **enforcement agency** paragraph (b): replaced, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 2(1) **enforcement agency** paragraph (ba): inserted, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 2(1) **enforcement agency office** paragraph (b)(i): replaced, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
@@ -352,6 +373,8 @@ but nothing in this subsection shall—
 - Section 2(1) **mana tamaiti (tamariki)**: inserted, on 1 July 2019, by [section 7(1)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064524) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 2(1) **Māori Health Authority**: repealed, on 30 June 2024, by [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Section 2(1) **medical practitioner**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 2(1) **military-style academy order**: inserted, on 26 September 2026, by [section 53](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007518) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+- Section 2(1) **military-style academy programme**: inserted, on 26 September 2026, by [section 53](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007518) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
 - Section 2(1) **Minister**: replaced, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 2(1) **near relative**: amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 2(1) **non-Schedule 1A offence**: inserted, on 1 July 2019, by [section 4](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS201475) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
@@ -359,7 +382,9 @@ but nothing in this subsection shall—
 - Section 2(1) **permanent caregiver**: inserted, on 30 June 2016, by [section 4](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110510) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
 - Section 2(1) **psychiatric hospital**: repealed, on 31 January 2018, by [section 4(2)](../2016/75-children-young-persons-and-their-families-amendment-act-no-2-2016.md#DLM6983908) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2016 (2016 No 75).
 - Section 2(1) **psychologist**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 2(1) **public service agency**: inserted, on 26 September 2026, by [section 41](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007495) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
 - Section 2(1) **purely indictable offence**: repealed, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
+- Section 2(1) **qualifying provider**: inserted, on 26 September 2026, by [section 53](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007518) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
 - Section 2(1) **related charge**: inserted, on 1 July 2019, by [section 4](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS201475) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 - Section 2(1) **residence** paragraph (a): amended, on 1 October 2010, by [section 5](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM2581865) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
 - Section 2(1) **residence** paragraph (a): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
@@ -390,6 +415,8 @@ but nothing in this subsection shall—
 - Section 2(1) **working day** paragraph (a): replaced, on 12 April 2022, by [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838) o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848) of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
 - Section 2(1) **working day** paragraph (ab): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 - Section 2(1) **young person**: replaced, on 1 July 2019, by [section 7(4)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064524) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 2(1) **young serious offender**: inserted, on 26 September 2026, by [section 41](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007495) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+- Section 2(1) **young serious offender declaration** or **YSO declaration**: inserted, on 26 September 2026, by [section 41](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007495) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
 - Section 2(1) **youth advocate**: replaced, on 1 July 2019, by [section 7(5)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064524) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 2(1) **youth justice co-ordinator**: amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 2(1) **youth justice residence**: inserted, on 1 July 2019, by [section 7(1)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064524) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
@@ -7124,13 +7151,16 @@ A document that purports to be the written consent of an interstate officer (or 
 
 <a id="LMS222549"></a>
 
-#### 208A Child or young person subject to youth justice jurisdiction only until allegations of offending dealt with
+#### 208A Child or young person subject to youth justice jurisdiction only until allegations of offending dealt with unless YSO declaration made
 
-Nothing in [section 4A(2)](#LMS216298), [5](#DLM149440), or [208](#DLM152193) requires or allows a court or person to make or keep a child or young person subject to any process under this Part, [Part 5](#DLM154027), or [sections 351 to 360](#DLM154093), unless the court or person is considering how allegations of offending are to be dealt with or is disposing of criminal proceedings.
+Nothing in [section 4A(2)](#LMS216298), [5](#DLM149440), or [208](#DLM152193) requires or allows a court or person to make or keep a child or young person subject to any process under this Part, [Part 5](#DLM154027), or [sections 351 to 360](#DLM154093), unless—
+
+- (a) the court or person is considering how allegations of offending are to be dealt with or is disposing of criminal proceedings; or
+- (b) in the case of a young person, the young person is subject to a YSO declaration.
 
 <details><summary>Amendment history</summary>
 
-- Section 208A: inserted, on 1 July 2019, by [section 102](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287357) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 208A: replaced, on 26 September 2026, by [section 42](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007497) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
 
 </details>
 
@@ -7206,7 +7236,7 @@ Where, in respect of any offence alleged or admitted or proved to have been comm
 - (a) the constable has reasonable cause to suspect that the child or young person has committed a category 4 offence or category 3 offence for which the maximum penalty available is or includes imprisonment for life or for at least 14 years; and
 - (b) the constable believes, on reasonable grounds, that the arrest of the child or young person is required in the public interest.
 
-(2A) Nothing in subsection (1) prevents a constable from arresting a child or young person without warrant under [section 214A](#DLM5594702) if the criteria in that section are met.
+(2A) Nothing in subsection (1) prevents a constable from arresting a child or young person without warrant under [section 214AAA](#LMS1686343) or [214A](#DLM5594702) if the criteria in that section are met.
 
 (3) Every enforcement officer who arrests a child or young person without warrant shall, within 3 days of making the arrest, furnish a written report—
 
@@ -7227,11 +7257,29 @@ Children's Services Ordinance 1986 s 31 (Australian Capital Territory)
 - Section 214(2)(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 214(2)(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 214(2A): inserted, on 17 December 2022, by [section 31(2)](../2022/81-oranga-tamariki-amendment-act-2022.md#LMS597632) of the Oranga Tamariki Amendment Act 2022 (2022 No 81).
+- Section 214(2A): amended, on 26 September 2026, by [section 5](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007389) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
 - Section 214(3)(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 214(3)(b): replaced, on 1 July 1992, by section 36 of the Transport Amendment Act (No 2) 1992 (1992 No 67).
 - Section 214(3)(b): amended, on 1 October 2008, pursuant to [section 116(d)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 214(3)(c): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 214(3)(d): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+
+</details>
+
+<a id="LMS1686343"></a>
+
+#### 214AAA Arrest of young serious offender in breach of bail condition
+
+(1) A constable may arrest a young serious offender without a warrant if—
+
+- (a) the young serious offender has been released on bail; and
+- (b) the constable believes, on reasonable grounds, that the young serious offender has breached a condition of the bail.
+
+(2) This section does not apply if a young serious offender is arrested without warrant under [section 35](../2000/38-bail-act-2000.md#DLM68957) of the Bail Act 2000.
+
+<details><summary>Amendment history</summary>
+
+- Section 214AAA: inserted, on 26 September 2026, by [section 6](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007391) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
 
 </details>
 
@@ -7248,14 +7296,17 @@ Children's Services Ordinance 1986 s 31 (Australian Capital Territory)
 
 (2) If a child or young person appears before a court and the court considers the child’s or young person’s bail, no breach of a bail condition that occurred before the appearance may be used to support a subsequent arrest under this section.
 
-(3) This section does not apply if a child or young person is arrested without warrant under [section 35](../2000/38-bail-act-2000.md#DLM68957) of the Bail Act 2000 in accordance with [section 214](#DLM152901) of this Act.
+(3) This section does not apply—
+
+- (a) in respect of a young person who is a young serious offender; or
+- (b) if a child or young person is arrested without warrant under [section 35](../2000/38-bail-act-2000.md#DLM68957) of the Bail Act 2000.
 
 <details><summary>Amendment history</summary>
 
 - Section 214A: inserted, on 4 September 2013, by [section 41(3)](../2013/66-bail-amendment-act-2013.md#DLM4454301) of the Bail Amendment Act 2013 (2013 No 66).
 - Section 214A(1)(b)(i): replaced, on 17 December 2022, by [section 32(1)](../2022/81-oranga-tamariki-amendment-act-2022.md#LMS597633) of the Oranga Tamariki Amendment Act 2022 (2022 No 81).
 - Section 214A(2): inserted, on 17 December 2022, by [section 32(2)](../2022/81-oranga-tamariki-amendment-act-2022.md#LMS597633) of the Oranga Tamariki Amendment Act 2022 (2022 No 81).
-- Section 214A(3): inserted, on 17 December 2022, by [section 32(2)](../2022/81-oranga-tamariki-amendment-act-2022.md#LMS597633) of the Oranga Tamariki Amendment Act 2022 (2022 No 81).
+- Section 214A(3): replaced, on 26 September 2026, by [section 7](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007392) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
 
 </details>
 
@@ -7362,7 +7413,13 @@ the enforcement officer shall explain to that child or young person—
 
 #### 217 Rights to be explained to child or young person who is arrested
 
-Subject to [sections 233](#DLM152936) and [244](#DLM152967), every enforcement officer shall, on arresting any child or young person pursuant to [section 214](#DLM152901), explain to that child or young person the matters specified in paragraphs (c) to (f) of [section 215(1)](#DLM152905).
+Subject to [sections 233](#DLM152936) and [244](#DLM152967), every enforcement officer shall, on arresting any child or young person pursuant to [section 214](#DLM152901), [214AAA](#LMS1686343), or [214A](#DLM5594702), explain to that child or young person the matters specified in paragraphs (c) to (f) of [section 215(1)](#DLM152905).
+
+<details><summary>Amendment history</summary>
+
+- Section 217: amended, on 26 September 2026, by [section 8](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007393) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+
+</details>
 
 <a id="DLM152912"></a>
 
@@ -7410,7 +7467,7 @@ Nothing in [section 215](#DLM152905) or [section 215A](#DLM152908) or [section 2
 
 - (a) every child or young person who is being questioned by an enforcement officer in relation to the commission or possible commission of an offence by that child or young person:
 - (b) every child or young person—
-  - (i) who has been arrested pursuant to [section 214](#DLM152901); or
+  - (i) who has been arrested pursuant to [section 214](#DLM152901), [214AAA](#LMS1686343), or [214A](#DLM5594702); or
   - (ii) whom any enforcement officer has decided to charge with the commission of an offence; or
   - (iii) who has been detained in the custody of an enforcement officer following arrest pursuant to [section 214](#DLM152901).
 
@@ -7429,6 +7486,7 @@ Nothing in [section 215](#DLM152905) or [section 215A](#DLM152908) or [section 2
 
 <details><summary>Amendment history</summary>
 
+- Section 221(1)(b)(i): amended, on 26 September 2026, by [section 9](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007394) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
 - Section 221(1)(b)(ii): amended, on 14 July 2017, by [section 137](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287367) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
@@ -7665,7 +7723,8 @@ Subject to [sections 235](#DLM152943), [236](#DLM152945), and [244](#DLM152967),
   - (iii) it is necessary to prevent—
     - (A) the loss or destruction of evidence relating to an offence committed by the child or young person or an offence that the constable has reasonable cause to suspect the child or young person of having committed; or
     - (B) interference with any witness in respect of any such offence; or
-- (b) the child or young person has been arrested under [section 214A](#DLM5594702) and is likely to continue to breach any condition of bail.
+- (b) the child or young person has been arrested under [section 214A](#DLM5594702) and is likely to continue to breach any condition of bail; or
+- (c) the young person is a young serious offender who has been arrested under [section 214AAA](#LMS1686343) and is likely to continue to breach any condition of bail.
 
 (2) A child or young person shall be placed in the custody of the chief executive pursuant to this section by—
 
@@ -7686,6 +7745,7 @@ Subject to [sections 235](#DLM152943), [236](#DLM152945), and [244](#DLM152967),
 - Section 235 heading: amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 235(1): replaced, on 4 September 2013, by [section 41(4)](../2013/66-bail-amendment-act-2013.md#DLM4454301) of the Bail Amendment Act 2013 (2013 No 66).
 - Section 235(1A): inserted, on 4 September 2013, by [section 41(4)](../2013/66-bail-amendment-act-2013.md#DLM4454301) of the Bail Amendment Act 2013 (2013 No 66).
+- Section 235(1A)(c): inserted, on 26 September 2026, by [section 10](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007395) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
 - Section 235(2): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 235(2)(a): amended, on 14 July 2017, by [section 137](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287367) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 235(2)(a): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
@@ -7758,6 +7818,11 @@ Subject to [section 244](#DLM152967), a child or young person to whom [section 2
 - (e) subject to [section 239(2)](#DLM152953), order that the young person (but cannot under this paragraph order that the child) be detained in Police custody; or
 - (f) subject to [section 239(2A)](#DLM152953), order that the young person (aged 17 years) be detained in a youth unit of a prison.
 
+(1A) However, unless the Youth Court is satisfied that there are exceptional circumstances, it must not take any of the actions referred to in subsection (1)(a) or (c) in respect of a young person referred to in that subsection who is a young serious offender if—
+
+- (a) the young serious offender has been charged with an offence alleged to have been committed by the young serious offender while subject to a YSO declaration; and
+- (b) the offence is punishable by imprisonment.
+
 (1A) *\[Expired\]*
 
 (1B) *\[Expired\]*
@@ -7796,6 +7861,7 @@ Subject to [section 244](#DLM152967), a child or young person to whom [section 2
 - Section 238(1)(d): amended, on 8 January 1995, by [section 46](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344639) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 - Section 238(1)(e): replaced, on 1 July 2019, by [section 103(2)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064671) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 238(1)(f): inserted, on 1 July 2019, by [section 103(2)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064671) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 238(1A): inserted, on 26 September 2026, by [section 11](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007396) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
 - Section 238(1A): expired, on 1 July 2004, by [section 239A](#DLM152958).
 - Section 238(1B): expired, on 1 July 2004, by [section 239A](#DLM152958).
 - Section 238(1C): expired, on 1 July 2004, by [section 239A](#DLM152958).
@@ -7810,7 +7876,7 @@ Subject to [section 244](#DLM152967), a child or young person to whom [section 2
 
 #### 239 Restrictions on power of court to order child or young person to be detained in custody
 
-(1) The court shall not make an order under [section 238(1)(d)](#DLM152948) for the detention of a child or young person in the custody of the chief executive or an iwi social service or a cultural social service unless it appears to the court that pending the determination of the charge, or if the order is being considered under [section 296F(3)](#DLM3275484), pending the determination of the breach application or variation or cancellation application,—
+(1) The court shall not make an order under [section 238(1)(d)](#DLM152948) for the detention of a child or young person in the custody of the chief executive or an iwi social service or a cultural social service unless it appears to the court that pending the determination of the charge, or if the order is being considered under [section 296F(3)](#DLM3275484), pending the determination of the breach application or variation or cancellation application, or if the order is being considered under [section 320ZF(7)](#LMS1686895), pending determination of the application mentioned in [section 320ZF(1)](#LMS1686895),—
 
 - (a) the child or young person is likely to abscond; or
 - (b) the child or young person may commit further offences; or
@@ -7833,6 +7899,7 @@ Subject to [section 244](#DLM152967), a child or young person to whom [section 2
 
 <details><summary>Amendment history</summary>
 
+- Section 239(1): amended, on 26 September 2026, by [section 54](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007519) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
 - Section 239(1): amended, on 1 October 2010, by [section 8](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM2581868) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
 - Section 239(1): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 239(1): amended, on 8 January 1995, by [section 46](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344639) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
@@ -7979,6 +8046,11 @@ Nothing in [sections 214 to 243](#DLM152901) limits or affects any provision of 
 
 (2) Notwithstanding anything in subparagraph (i) of paragraph (b) of subsection (1), where the person intending to commence the proceedings is not an enforcement officer, the consultation required by that paragraph shall be consultation between a youth justice co-ordinator and an enforcement officer authorised in that behalf by the person intending to commence the proceedings.
 
+(3) However, nothing in this section applies to a young person who is—
+
+- (a) a young serious offender; and
+- (b) alleged to have committed an offence while subject to a YSO declaration.
+
 1974 No 72 s 26; 1977 No 126 s 6(1)
 
 <details><summary>Amendment history</summary>
@@ -7989,6 +8061,7 @@ Nothing in [sections 214 to 243](#DLM152901) limits or affects any provision of 
 - Section 245(1)(a): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 - Section 245(1)(b)(i): replaced, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 - Section 245(2): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
+- Section 245(3): inserted, on 26 September 2026, by [section 12](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007397) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
 
 </details>
 
@@ -7996,17 +8069,43 @@ Nothing in [sections 214 to 243](#DLM152901) limits or affects any provision of 
 
 #### 246 Procedure where young person arrested and brought before court
 
-Where a young person is arrested for an offence (other than murder or manslaughter or a traffic offence that is an infringement offence or, in the case of a person aged 17 years, an offence specified in [Schedule 1A](#LMS224218)) and is brought before the Youth Court to answer the charge, the following provisions shall apply:
+(1) Where a young person is arrested for an offence (other than murder or manslaughter or a traffic offence that is an infringement offence or, in the case of a person aged 17 years, an offence specified in [Schedule 1A](#LMS224218)) and is brought before the Youth Court to answer the charge, the following provisions shall apply:
 
 - (a) if, after consulting with the barrister or solicitor representing the young person or with a youth advocate, the young person denies the charge, then the charge shall be dealt with in accordance with [sections 273 to 276](#DLM153419):
 - (b) in any other case the court shall not enter a plea to the charge but shall—
   - (i) direct a youth justice co-ordinator to convene a family group conference in relation to the matter; and
   - (ii) adjourn the proceedings until that family group conference had been held.
 
+(2) However, this section does not apply to a young person who is a young serious offender and who is—
+
+- (a) arrested for an offence and brought before the Youth Court to answer the charge; and
+- (b) alleged to have committed the offence while subject to a YSO declaration.
+
 <details><summary>Amendment history</summary>
 
-- Section 246: amended, on 1 July 2019, by [section 107](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287359) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
-- Section 246: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 246(1): amended, on 1 July 2019, by [section 107](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287359) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 246(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 246(2): inserted, on 26 September 2026, by [section 13](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007398) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+
+</details>
+
+<a id="LMS1686556"></a>
+
+#### 246A Procedure where young serious offender charged and brought before court
+
+(1) This section applies to a young serious offender who is—
+
+- (a) charged with an offence and brought before the Youth Court to answer the charge; and
+- (b) alleged to have committed the offence while subject to a YSO declaration.
+
+(2) If the young serious offender is charged with an offence (other than murder or manslaughter or a traffic offence that is an infringement offence or, in the case of a person aged 17 years, an offence specified in [Schedule 1A](#LMS224218)) and is brought before the Youth Court to answer the charge, the following provisions apply:
+
+- (a) if, after consulting with the barrister or solicitor representing the young serious offender or with a youth advocate, the young serious offender denies the charge, then the charge must be dealt with in accordance with [sections 273 to 276](#DLM153419):
+- (b) in any other case, unless the charge is discharged under [section 282](#DLM153435), the Youth Court must hear and determine the charge.
+
+<details><summary>Amendment history</summary>
+
+- Section 246A: inserted, on 26 September 2026, by [section 14](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007400) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
 
 </details>
 
@@ -8014,21 +8113,28 @@ Where a young person is arrested for an offence (other than murder or manslaught
 
 #### 247 Youth justice co-ordinator to convene family group conference
 
-Where—
+(1) Where—
 
 - (a) pursuant to [section 18(3)](#DLM149472), a youth justice co-ordinator is required to convene a family group conference; or
 - (b) after any consultations under [section 245(1)(b)](#DLM152969) in relation to any offence alleged to have been committed by a young person, a youth justice co-ordinator is notified by an enforcement officer that the person intending to commence the proceedings desires that the young person be charged with that offence; or
-- (c) pursuant to [section 246(a)](#DLM152970), a young person denies a charge and the court makes an order under [section 238(1)(d), (e), or (f)](#DLM152948) for the detention of the young person pending the determination of the charge; or
+- (c) pursuant to [section 246(a)](#DLM152970) or [246A(2)(a)](#LMS1686556), a young person denies a charge and the court makes an order under [section 238(1)(d), (e), or (f)](#DLM152948) for the detention of the young person pending the determination of the charge; or
 - (d) pursuant to [section 246(b)(i)](#DLM152970), a youth justice co-ordinator is directed by a court to convene a family group conference; or
 - (e) a charge against a young person is proved before the Youth Court, and a family group conference has not had an opportunity to consider ways in which the court might deal with the young person for the offence that forms the basis of that charge,—
 
 a youth justice co-ordinator shall, subject to [sections 248 to 250](#DLM152972), fix the date on which and the time and place at which a family group conference is to be held.
 
+(2) However, subsection (1)(e) does not apply to a charge proved against a young person if—
+
+- (a) the young person is a young serious offender; and
+- (b) the charge relates to an offence proved to have been committed by the young person while subject to a YSO declaration.
+
 <details><summary>Amendment history</summary>
 
-- Section 247(b): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
-- Section 247(c): amended, on 1 July 2019, by [section 6](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS198672) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
-- Section 247(e): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 247(1)(b): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
+- Section 247(1)(c): amended, on 26 September 2026, by [section 15(1)](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007401) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+- Section 247(1)(c): amended, on 1 July 2019, by [section 6](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS198672) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
+- Section 247(1)(e): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 247(2): inserted, on 26 September 2026, by [section 15(2)](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007401) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
 
 </details>
 
@@ -8233,7 +8339,7 @@ in relation to the date on which, and the time and place at which, the conferenc
   - (i) the chief executive is a guardian of the child or young person; or
   - (ii) the chief executive has the role of providing day-to-day care for the child or young person under the [Care of Children Act 2004](../2004/90-care-of-children-act-2004.md#DLM317232), or is entitled to custody of the child or young person under an order or agreement made under [Part 2](#DLM149452) of this Act; or
   - (iii) the chief executive is required, pursuant to an order made under [section 91](#DLM150402), to provide support to the child or young person; or
-  - (iv) the young person is under the supervision of the chief executive pursuant to an order made under [section 283(k)](#DLM153436) or [section 307](#DLM153497) or [section 311](#DLM154005):
+  - (iv) the young person is under the supervision of the chief executive pursuant to an order made under [section 283(k)](#DLM153436) or [section 307](#DLM153497) or [section 311](#DLM154005) or [section 320Z](#LMS1686889):
 - (i) a representative of an iwi social service, of a cultural social service, or of the director of a child and family support service, if that service or that director—
   - (i) is a guardian of the child or young person; or
   - (ii) has the role of providing day-to-day care for the child or young person under the [Care of Children Act 2004](../2004/90-care-of-children-act-2004.md#DLM317232), or is entitled to custody of the child or young person under an order or agreement made under [Part 2](#DLM149452) of this Act:
@@ -8263,6 +8369,7 @@ in relation to the date on which, and the time and place at which, the conferenc
 - Section 251(1)(h)(i): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 251(1)(h)(ii): replaced, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
 - Section 251(1)(h)(iii): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 251(1)(h)(iv): amended, on 26 September 2026, by [section 60](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007525) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
 - Section 251(1)(h)(iv): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 251(1)(i): replaced, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
 - Section 251(1)(j): replaced, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
@@ -8792,6 +8899,7 @@ shall be brought before the Youth Court to be dealt with in accordance with the 
 - (a) [sections 236](#DLM152945), [238(1)(e)](#DLM152948), [239(2)](#DLM152953), [242(2)](#DLM152963), and [365(1)](#DLM154326) (on Police custody and placements in residences) do not, despite those sections referring to a young person and [section 272(2A)(b)](#DLM153418), extend or apply to the child as if the child were a young person; and
 - (b) [sections 276(1)(a)](#DLM153423) and [277](#DLM153424) do not extend or apply to the child as if the child were a young person; and
 - (c) [section 282(1)](#DLM153435) applies as if it empowers the Youth Court to discharge a charge even if the offence is a category 4 offence; and
+- (ca) [sections 320A to 320T](#LMS1686230) do not extend or apply to the child as if the child were a young person; and
 - (d) a reference in this Act or regulations under it to the charge against the child being proved before the Youth Court must be treated as including a requirement that the Youth Court is satisfied that the child knew either—
   - (i) that the act or omission constituting the offence charged was wrong; or
   - (ii) that it was contrary to law.
@@ -8812,6 +8920,7 @@ shall be brought before the Youth Court to be dealt with in accordance with the 
 - Section 272A(1)(b): replaced, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 - Section 272A(1)(c): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 272A(1)(c): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
+- Section 272A(1)(ca): inserted, on 26 September 2026, by [section 43](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1430265) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
 - Section 272A(1)(d): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 272A(2): repealed, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 - Section 272A(3): repealed, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
@@ -9036,7 +9145,7 @@ shall be brought before the Youth Court to be dealt with in accordance with the 
 - (b) the charge for the Schedule 1A offence is to be heard separately under [section 138(4)](../2011/81-criminal-procedure-act-2011.md#DLM3360228) of the Criminal Procedure Act 2011, is withdrawn under [section 146](../2011/81-criminal-procedure-act-2011.md#DLM3360236) of that Act, or is dismissed under [section 147](../2011/81-criminal-procedure-act-2011.md#DLM3360237) of that Act; or
 - (c) the District Court or the High Court has made an order under [section 276AC(2)](#LMS225803).
 
-(5) For the purposes of [sections 283](#DLM153436), [293A](#DLM153459), [294](#DLM153468), [297](#DLM153476), [298](#DLM153478), [307](#DLM153497), [308A](#DLM3277606), [311](#DLM154005), and [334](#DLM154055), a proceeding that is transferred back following a guilty plea or finding of guilt is to be treated as if the charge were proved before the Youth Court.
+(5) For the purposes of [sections 283](#DLM153436), [293A](#DLM153459), [294](#DLM153468), [297](#DLM153476), [298](#DLM153478), [307](#DLM153497), [308A](#DLM3277606), [311](#DLM154005), [320U](#LMS1686883), and [334](#DLM154055), a proceeding that is transferred back following a guilty plea or finding of guilt is to be treated as if the charge were proved before the Youth Court.
 
 (6) Although subsection (5) does not apply to [section 281](#DLM153430), the Youth Court may direct that a family group conference be convened under [section 281B](#DLM153433).
 
@@ -9047,6 +9156,7 @@ shall be brought before the Youth Court to be dealt with in accordance with the 
 - Section 276A(3): inserted, on 1 July 2019, by [section 13(2)](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS189350) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 - Section 276A(4): inserted, on 1 July 2019, by [section 13(2)](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS189350) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 - Section 276A(5): inserted, on 1 July 2019, by [section 13(2)](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS189350) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
+- Section 276A(5): amended, on 26 September 2026, by [section 60](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007525) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
 - Section 276A(6): inserted, on 1 July 2019, by [section 13(2)](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS189350) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 
 </details>
@@ -9250,6 +9360,11 @@ Where, in any proceedings under this Part in respect of any charging document fi
 
 (1) Subject to [section 248](#DLM152972), where a charge against a young person is proved before the Youth Court, the court shall not make any order under [section 282](#DLM153435) or [section 283](#DLM153436) unless a family group conference has had an opportunity to consider ways in which the court might deal with the young person in relation to the charge.
 
+(1A) However, subsection (1) does not apply in respect of a charge proved against a young person if—
+
+- (a) the young person is a young serious offender; and
+- (b) the charge relates to an offence committed by the young person while subject to a YSO declaration.
+
 (2) The Youth Court shall not—
 
 - (a) if a young person appears before the court on a summons issued under [section 295](#DLM153471), exercise any of the powers conferred on it by [section 295(2)](#DLM153471); or
@@ -9259,16 +9374,23 @@ Where, in any proceedings under this Part in respect of any charging document fi
 
 unless a family group conference has first been convened to consider the matter, and for that purpose the court shall direct a youth justice co-ordinator to convene a family group conference in relation to the matter not later than 14 days after the date on which that direction is given.
 
+(2A) However,—
+
+- (a) subsection (2)(a) does not apply if the young person is a young serious offender and the summons was issued in respect of an order under [section 283(c)](#DLM153436) that related to offending by the young person while subject to a YSO declaration:
+- (b) subsection (2)(b) and (c) does not apply if the young person is a young serious offender and the order cancelled by the court relates to offending committed by the young person while subject to a YSO declaration.
+
 (3) The provisions of [sections 250 to 269](#DLM152977) (other than [section 259](#DLM153400)) shall apply, so far as applicable and with all necessary modifications, to every family group conference directed to be convened pursuant to subsection (2).
 
 <details><summary>Amendment history</summary>
 
 - Section 281(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 281(1A): inserted, on 26 September 2026, by [section 16(1)](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007402) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
 - Section 281(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 281(2)(a): replaced, on 1 October 2010, by [section 21](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1837951) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
 - Section 281(2)(b): replaced, on 1 October 2010, by [section 21](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1837951) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
 - Section 281(2)(c): replaced, on 1 October 2010, by [section 21](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1837951) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
 - Section 281(2)(d): repealed, on 1 October 2010, by [section 21](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1837951) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
+- Section 281(2A): inserted, on 26 September 2026, by [section 16(2)](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007402) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
 
 </details>
 
@@ -9296,11 +9418,25 @@ as the case may be, consider whether or not a family group conference should nev
 
 (1) If, at any stage of the hearing of any proceedings under this Part, it appears to the court that it is necessary or desirable for a family group conference to be held in relation to any matter relating to the young person to whom the proceedings relate, the court may direct a youth justice co-ordinator to convene a family group conference for the purpose of considering such matters relating to the young person as the court directs, and may adjourn the proceedings until the conference has been held.
 
-(2) The provisions of [sections 250 to 269](#DLM152977) shall apply with all necessary modifications with respect to the convening of a family group conference for the purposes of this section.
+(2) In deciding whether to direct that a family group conference be convened in proceedings relating to a young person who is a young serious offender alleged or proved to have committed an offence while subject to a YSO declaration, the matters that the court may consider include the following:
+
+- (a) whether the offending alleged or proved to have been committed by the young serious offender is substantially different in nature from the young serious offender’s previous offending:
+- (b) the views of the victim of the offence alleged or proved to have been committed by the young serious offender:
+- (c) whether a family group conference would serve any useful purpose, having regard to the response of the young serious offender to any decisions, recommendations, or plans made or formulated by any previous family group conference in respect of any other offence.
+
+(3) If the court directs that a family group conference be convened in proceedings relating to a young person who is a young serious offender alleged or proved to have committed an offence while subject to a YSO declaration, then, unless the court directs otherwise, the family group conference must be—
+
+- (a) convened no later than 14 days after the date on which the direction was made; and
+- (b) completed within 7 days after it is convened.
+
+(4) [Sections 250 to 269](#DLM152977) apply with all necessary modifications in respect of a family group conference convened under this section.
 
 <details><summary>Amendment history</summary>
 
 - Section 281B: inserted, on 8 January 1995, by [section 38](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344630) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 281B(2): replaced, on 26 September 2026, by [section 17](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007403) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+- Section 281B(3): inserted, on 26 September 2026, by [section 17](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007403) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+- Section 281B(4): inserted, on 26 September 2026, by [section 17](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007403) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
 
 </details>
 
@@ -9360,7 +9496,17 @@ The Youth Court before which a charge against a young person is proved may, subj
 
 **Group 4 responses**
 
-- (k) make an order placing the young person under the supervision of the chief executive, or any person or organisation specified in the order, for a period not exceeding 6 months:
+- (k) make an order placing the young person under the supervision of the chief executive, or any person or organisation specified in the order, for a period not exceeding—
+  - (i) 6 months, if the order is made in respect of a young person who is not a young serious offender; or
+  - (ii) 6 months, if—
+    - (A) the order is made in respect of a young person who is a young serious offender; and
+    - (B) the order is made in response to a charge relating to offending committed before the young person was declared a young serious offender (excluding any charge referred to in [section 320B(1)(a)(i) or (b)](#LMS1686236) in connection with which the young person was declared a young serious offender); or
+  - (iii) 18 months, if—
+    - (A) the order is made in respect of a young person who is a young serious offender; and
+    - (B) the order is made in response to a charge referred to in [section 320B(1)(a)(i) or (b)](#LMS1686236) in connection with which the young person was declared a young serious offender; or
+  - (iv) 18 months, if—
+    - (A) the order is made in respect of a young person who is a young serious offender; and
+    - (B) the order is made in response to a charge relating to offending committed while the young person is a young serious offender.
 - (l) make a community work order under [section 298](#DLM153478):
 
 **Group 5 response**
@@ -9370,6 +9516,7 @@ The Youth Court before which a charge against a young person is proved may, subj
 **Group 6 response**
 
 - (n) make a supervision with residence order under [section 311](#DLM154005):
+- (na) make a military-style academy order under [section 320U](#LMS1686883) (which only applies if the young person is an eligible young serious offender):
 
 **Group 7 response**
 
@@ -9392,6 +9539,8 @@ The Youth Court before which a charge against a young person is proved may, subj
 - Section 283(j): replaced, on 1 August 2012, by [section 5](../2011/33-children-young-persons-and-their-families-amendment-act-2011.md#DLM3555802) of the Children, Young Persons, and Their Families Amendment Act 2011 (2011 No 33).
 - Section 283(j): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 283(ja): amended, on 14 July 2017, by [section 137](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287367) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 283(k): replaced, on 26 September 2026, by [section 18](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007404) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+- Section 283(na): inserted, on 26 September 2026, by [section 55](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007520) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
 - Section 283(o): replaced, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 - Section 283(o)(i): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 283(o)(i)(B): amended, on 14 July 2017, by [section 137](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287367) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
@@ -9412,9 +9561,25 @@ The Youth Court before which a charge against a young person is proved may, subj
   - (ii) the young person themselves as a result of that offending:
 - (e) any measures taken or proposed to be taken by the young person, or the family, whanau, or family group of the young person, to make reparation or apologise to any victim of the offending:
 - (f) the effect of the offence on any victim of the offence, and the need for reparation to be made to that victim:
-- (g) any previous offence proved to have been committed by the young person (not being an offence in respect of which an order has been made under [section 282](#DLM153435) or section 35 of the Children and Young Persons Act 1974), any penalty imposed or order made in relation to that offence, and the effect on the young person of the penalty or order:
+- (g) any previous offence proved to have been committed by the young person (not being an offence in respect of which an order has been made under [section 282](#DLM153435)), any penalty imposed or order made in relation to that offence, and the effect on the young person of the penalty or order:
 - (h) any decision, recommendation, or plan made or formulated by a family group conference:
 - (i) the causes underlying the young person's offending, and the measures available for addressing those causes, so far as it is practicable to do so.
+
+(1AA) Subsection (1AB) applies at any time that the court is considering making an order under [section 283](#DLM153436) in respect of—
+
+- (a) a young person and the order will be made at the same time as a YSO declaration declaring the young person a young serious offender; or
+- (b) a young person who is a young serious offender and the order will be made in response to a charge that relates to offending committed by the young serious offender while subject to a YSO declaration.
+
+(1AB) If this subsection applies, the court must consider the following factors in addition to those in subsection (1):
+
+- (a) the seriousness of the offending:
+- (b) the criminal history of the young person (excluding any charges discharged under [section 282](#DLM153435)):
+- (c) the interests of the victim:
+- (d) the risk posed by the young person to other people:
+- (e) whether the young person did 1 or more of the following in relation to their offending, with no justification in the public interest, and that glorified the offending:
+  - (i) they livestreamed all or part of the offending on an Internet site or an online application or similar:
+  - (ii) they posted all or part of a record of the offending on an Internet site or an online application or similar:
+  - (iii) they distributed all or part of a record of the offending to others by means of a digital communication.
 
 (1A) If the court is considering whether to transfer a proceeding to another court for sentence or decision under [section 283(o)](#DLM153436), in addition to the factors in subsection (1), the court must consider and give greater weight to all of the following:
 
@@ -9428,7 +9593,10 @@ The Youth Court before which a charge against a young person is proved may, subj
 <details><summary>Amendment history</summary>
 
 - Section 284(1)(d)(ii): amended, on 14 July 2017, by [section 137](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287367) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 284(1)(g): amended, on 26 September 2026, by [section 19(1)](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007405) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
 - Section 284(1)(i): inserted, on 1 October 2010, by [section 24](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1837954) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
+- Section 284(1AA): inserted, on 26 September 2026, by [section 19(2)](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007405) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+- Section 284(1AB): inserted, on 26 September 2026, by [section 19(2)](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007405) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
 - Section 284(1A): inserted, on 1 July 2019, by [section 119](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064687) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
@@ -9437,15 +9605,15 @@ The Youth Court before which a charge against a young person is proved may, subj
 
 #### 285 Restrictions on power of court to make certain orders under section 283
 
-(1) The court shall not make an order under paragraph (c) of [section 283](#DLM153436) in any case where it makes an order under paragraph (k) or paragraph (m) or paragraph (n) of that section.
+(1) The court shall not make an order under paragraph (c) of [section 283](#DLM153436) in any case where it makes an order under paragraph (k) or paragraph (m) or paragraph (n) or paragraph (na) of that section.
 
 (2) The court shall not impose a fine under paragraph (d) of [section 283](#DLM153436) unless it is satisfied that the young person on whom the fine is imposed has the capacity to pay the fine within a period of 12 months from the date on which the fine is imposed.
 
 (3) No orders shall be made under paragraph (f) or paragraph (g) of [section 283](#DLM153436) against the chief executive or any other person who has been appointed to be a guardian of a young person under [section 110](#DLM150441).
 
-(4) Where the court exercises in respect of any young person the power conferred by paragraph (o) of [section 283](#DLM153436), it shall not exercise in respect of that young person any of its powers under paragraph (a) or paragraphs (c) to (n) of that section.
+(4) Where the court exercises in respect of any young person the power conferred by paragraph (o) of [section 283](#DLM153436), it shall not exercise in respect of that young person any of its powers under paragraph (a) or paragraphs (c) to (na) of that section.
 
-(5) The court shall not make an order under paragraph (l) or paragraph (m) or paragraph (n) of [section 283](#DLM153436) if that order would be concurrent with, or cumulative on,—
+(5) The court shall not make an order under paragraph (l) or paragraph (m) or paragraph (n) or paragraph (na) of [section 283](#DLM153436) if that order would be concurrent with, or cumulative on,—
 
 - (a) any other order made under any of those paragraphs; or
 - (b) any community-based sentence (as that term is defined in [section 4(1)](../2002/9-sentencing-act-2002.md#DLM135350) of the Sentencing Act 2002; or
@@ -9459,7 +9627,8 @@ unless that other order or that sentence will expire not later than 14 days afte
 - (a) but for subsection (5)(b), (ba), or (c), the court would have made an order under any of the following:
   - (i) [section 283(l)](#DLM153436) (community work order under [section 298](#DLM153478)):
   - (ii) [section 283(m)](#DLM153436) (supervision with activity order under [section 307](#DLM153497)):
-  - (iii) [section 283(n)](#DLM153436) (supervision with residence order under [section 311](#DLM154005)); and
+  - (iii) [section 283(n)](#DLM153436) (supervision with residence order under [section 311](#DLM154005)):
+  - (iv) [section 283(na)](#DLM153436) (military-style academy order under [section 320U](#LMS1686883)); and
 - (b) the court considers that it would not be appropriate to make an order under any of paragraphs (a) to (k) of [section 283](#DLM153436) as an alternative to such an order; and
 - (c) the order is made in respect of a young person—
   - (i) who is of or over the age of 15 years; or
@@ -9469,13 +9638,17 @@ unless that other order or that sentence will expire not later than 14 days afte
 
 <details><summary>Amendment history</summary>
 
+- Section 285(1): amended, on 26 September 2026, by [section 60](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007525) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
 - Section 285(3): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 285(4): amended, on 26 September 2026, by [section 60](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007525) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+- Section 285(5): amended, on 26 September 2026, by [section 60](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007525) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
 - Section 285(5)(b): amended, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
 - Section 285(5)(ba): inserted, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 285(5)(c): amended, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
 - Section 285(6): replaced, on 1 October 2010, by [section 25](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1837955) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
 - Section 285(6): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 285(6): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
+- Section 285(6)(a)(iv): inserted, on 26 September 2026, by [section 60](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007525) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
 - Section 285(6)(c)(ii): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 
 </details>
@@ -9560,11 +9733,17 @@ No order may be made under [section 283](#DLM153436) in respect of a parent or g
 - (a) cancels a supervision with residence order made under [section 311](#DLM154005) in respect of a young person who the court is satisfied has, at any time while that order is in force, absconded from the custody of the chief executive; and
 - (b) substitutes under [section 316(2)(b)](#DLM154016) any other order under [section 283](#DLM153436) that it could have made when the supervision with residence order was made.
 
+(4) Subsection (1)(a) and (b) also applies to any outcome imposed by a court that on an application under [section 320ZD](#LMS1686893) or [320ZE](#LMS1686894)—
+
+- (a) cancels a military-style academy order made under [section 320U](#LMS1686883) in respect of an eligible young serious offender; and
+- (b) substitutes under [section 320ZD(5)(b)](#LMS1686893) or [320ZE(8)(b)](#LMS1686894) (as the case may be) any other order that it could have made when the military-style academy order was made.
+
 2002 No 9 [s 8(g)](../2002/9-sentencing-act-2002.md#DLM135544)
 
 <details><summary>Amendment history</summary>
 
 - Section 289: replaced, on 1 October 2010, by [section 28](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1837959) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
+- Section 289(4): inserted, on 26 September 2026, by [section 56](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007521) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
 
 </details>
 
@@ -9572,11 +9751,12 @@ No order may be made under [section 283](#DLM153436) in respect of a parent or g
 
 #### 290 Judge must record in writing reasons for supervision with residence or transfer order
 
-A Judge exercising the jurisdiction of the court to make an order under [section 283(n) or (o)](#DLM153436) must when making the order record in writing the Judge’s reasons for doing so.
+A Judge exercising the jurisdiction of the court to make an order under [section 283(n), (na), or (o)](#DLM153436) must when making the order record in writing the Judge’s reasons for doing so.
 
 <details><summary>Amendment history</summary>
 
 - Section 290: replaced, on 1 October 2010, by [section 28](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1837959) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
+- Section 290: amended, on 26 September 2026, by [section 60](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007525) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
 - Section 290: amended, on 14 July 2017, by [section 137](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287367) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
@@ -9669,7 +9849,7 @@ then the Youth Court may make such order (being an order of any of the kinds ref
 
 (3) Subject to subsection (5), where the Youth Court makes an order pursuant to subsection (1)(b) or (c), [Parts 5 to 7](../1998/110-land-transport-act-1998.md#DLM434634) of the Land Transport Act 1998 shall apply, so far as applicable and with any necessary modifications, as if the order had been made under that Act.
 
-(4) In determining, for the purposes of paragraph (b) or paragraph (c) of subsection (1), whether any order would have been obligatory or could have been ordered under any of the sections referred to in either of those paragraphs, a finding (whether made before or after the commencement of this section), by a Children and Young Persons Court or the Youth Court, that a young person is proved to have committed an offence referred to in [section 32(1)](../1998/110-land-transport-act-1998.md#DLM434641) or [section 65(1)](../1998/110-land-transport-act-1998.md#DLM434820) of the Land Transport Act 1998 (not being an offence in respect of which an order has been made under [section 282](#DLM153435) of this Act or section 35 of the Children and Young Persons Act 1974) shall be deemed to be a conviction for that offence.
+(4) In determining, for the purposes of paragraph (b) or paragraph (c) of subsection (1), whether any order would have been obligatory or could have been ordered under any of the sections referred to in either of those paragraphs, a finding (whether made before or after the commencement of this section), by the Youth Court, that a young person is proved to have committed an offence referred to in [section 32(1)](../1998/110-land-transport-act-1998.md#DLM434641) or [section 65(1)](../1998/110-land-transport-act-1998.md#DLM434820) of the Land Transport Act 1998 (not being an offence in respect of which an order has been made under [section 282](#DLM153435) of this Act) shall be deemed to be a conviction for that offence.
 
 (5) Where the Youth Court makes an order pursuant to subsection (1)(c) in respect of a young person, that young person shall not be required to pay the Assessment Centre fee payable under [section 65(4)](../1998/110-land-transport-act-1998.md#DLM434820) of the Land Transport Act 1998 in respect of that order unless the Youth Court, being satisfied that the young person has the capacity to pay that fee within a period of 12 months from the date on which the fee is payable, so orders.
 
@@ -9684,6 +9864,8 @@ then the Youth Court may make such order (being an order of any of the kinds ref
 - Section 293A(2): amended, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
 - Section 293A(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 293A(3): amended, on 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) of the Land Transport Act 1998 (1998 No 110).
+- Section 293A(4): amended, on 26 September 2026, by [section 61(a)](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007527) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+- Section 293A(4): amended, on 26 September 2026, by [section 61(b)](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007527) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
 - Section 293A(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 293A(4): amended, on 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) of the Land Transport Act 1998 (1998 No 110).
 - Section 293A(5): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
@@ -9750,6 +9932,7 @@ the young person is, unless the charge is discharged under [section 282](#DLM153
 - (f) an order under [section 283(l)](#DLM153436) (a community work order under [section 298](#DLM153478)); or
 - (g) an order under [section 283(m)](#DLM153436) (a supervision with activity order under [section 307](#DLM153497)); or
 - (h) an order under [section 283(n)](#DLM153436) (a supervision with residence order under [section 311](#DLM154005)); or
+- (ha) an order under [section 283(na)](#DLM153436) (a military-style academy order under [section 320U](#LMS1686883)); or
 - (i) an intensive supervision order under [section 296G](#DLM3275488); or
 - (j) a custody order under [section 297B(5)](#DLM3276660); or
 - (k) a custody order under [section 307(4)](#DLM153497).
@@ -9766,6 +9949,7 @@ the young person is, unless the charge is discharged under [section 282](#DLM153
 <details><summary>Amendment history</summary>
 
 - Section 296: replaced, on 1 October 2010, by [section 29](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1837963) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
+- Section 296(1)(ha): inserted, on 26 September 2026, by [section 57](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007522) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
 - Section 296(1)(i): amended, on 12 December 2012, by [section 4(1)](../2012/99-children-young-persons-and-their-families-amendment-act-2012.md#DLM4989457) of the Children, Young Persons, and Their Families Amendment Act 2012 (2012 No 99).
 - Section 296(1)(j): inserted, on 12 December 2012, by [section 4(1)](../2012/99-children-young-persons-and-their-families-amendment-act-2012.md#DLM4989457) of the Children, Young Persons, and Their Families Amendment Act 2012 (2012 No 99).
 - Section 296(1)(k): inserted, on 12 December 2012, by [section 4(1)](../2012/99-children-young-persons-and-their-families-amendment-act-2012.md#DLM4989457) of the Children, Young Persons, and Their Families Amendment Act 2012 (2012 No 99).
@@ -9814,7 +9998,9 @@ the young person is, unless the charge is discharged under [section 282](#DLM153
 
 - (a) the chief executive, if the order is one under [section 283(ja), (jb), or (jc)](#DLM153436); or
 - (b) the chief executive or, as the case may be, the person or organisation specified in the order under whose supervision the young person has been placed, if the order is one under [section 283(k)](#DLM153436), [296G](#DLM3275488), or [307](#DLM153497); or
-- (c) a constable, if the order is one under [section 296G](#DLM3275488) and the failure to comply is with a curfew condition imposed under [section 296J(1)](#DLM3275491); or
+- (c) a constable, if the order is one under [section 296G](#DLM3275488) and the failure to comply is with a curfew condition imposed under [section 296J(1)](#DLM3275491), unless—
+  - (i) the order under [section 296G](#DLM3275488) is made in respect of a young serious offender; and
+  - (ii) a constable may make an application under [section 296FB](#LMS1686769) in respect of a failure to comply with a condition of that order imposed under [section 296J(1)](#DLM3275491); or
 - (d) the chief executive or the person or organisation supervising the order, if the order is one under [section 298](#DLM153478).
 
 (2) Every application under subsection (1) must be served on the young person to whom the order relates and on any parent or guardian or other person having the care of the young person.
@@ -9823,9 +10009,16 @@ the young person is, unless the charge is discharged under [section 282](#DLM153
 
 - (a) cancel the order, and in substitution for that order make any other order under [section 283](#DLM153436) the court thinks fit; or
 - (b) make any order the court is empowered to make under [section 296E](#DLM3275483) as if an application had been made under that section in relation to that order; or
-- (c) if the condition concerned is one the young person's compliance with which is the subject of judicial monitoring in accordance with a direction under [section 308A](#DLM3277606), cancel the order, and in substitution for that order make an intensive supervision order under [section 296G](#DLM3275488).
+- (c) if the condition concerned is one the young person's compliance with which is the subject of judicial monitoring in accordance with a direction under [section 308A](#DLM3277606), cancel the order, and in substitution for that order make an intensive supervision order under [section 296G](#DLM3275488); or
+- (d) make, on an application made for the purpose, a YSO declaration, and that declaration may be made—
+  - (i) on its own; or
+  - (ii) concurrently with an order under paragraph (a), (b), or (c).
+
+(3A) However, the court must not make an order under subsection (3)(a) substituting for an order specified in [section 296A(1)](#DLM3275478) in respect of which there has been a failure to comply (the **original order**) any order under [section 283](#DLM153436) that it could not have made at the time when the original order was made.
 
 (4) On or after making or varying under subsection (3)(a) or (b) a supervision order or supervision with activity order in respect of a young person, the court may in accordance with [section 308A(1)(a)](#DLM3277606) direct that the young person's compliance with 1 or more specified conditions of the order is to be monitored judicially.
+
+(4A) On or after making or varying under subsection (3)(a) or (b) any of the orders referred to in [section 308A(1B)](#DLM3277606) in respect of a young serious offender, the court may, in accordance with section 308A(1A), direct that the young serious offender’s compliance with 1 or more specified conditions of the order be monitored judicially.
 
 (5) Subsection (3) is subject to [section 289(2)](#DLM153450) (on the court imposing the least restrictive outcome that is adequate in the circumstances).
 
@@ -9833,7 +10026,11 @@ the young person is, unless the charge is discharged under [section 282](#DLM153
 
 - Section 296B: inserted, on 1 October 2010, by [section 29](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1837963) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
 - Section 296B(1)(a): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
+- Section 296B(1)(c): replaced, on 26 September 2026, by [section 36](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1432596) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
 - Section 296B(1)(d): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
+- Section 296B(3)(d): inserted, on 26 September 2026, by [section 44](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007498) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+- Section 296B(3A): inserted, on 26 September 2026, by [section 20(1)](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007407) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+- Section 296B(4A): inserted, on 26 September 2026, by [section 20(2)](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007407) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
 
 </details>
 
@@ -9940,6 +10137,159 @@ the young person is, unless the charge is discharged under [section 282](#DLM153
 
 </details>
 
+### Police powers if young serious offenders fail to comply with specified conditions
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 26 September 2026, by [section 37](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007460) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+
+</details>
+
+<a id="LMS1686768"></a>
+
+#### 296FA Meaning of specified condition
+
+In [sections 296FB to 296FG](#LMS1686769), **specified condition** means any of the following conditions:
+
+- (a) a condition imposed under any of the following provisions on a supervision order that was made under [section 283(k)(iii) or (iv)](#DLM153436) in respect of a young serious offender:
+  - (i) [section 305(1)(c)](#DLM153493):
+  - (ii) [section 305(1)(f)](#DLM153493):
+  - (iii) [section 306(1)(b)](#DLM153495):
+  - (iv) [section 306(1)(c)](#DLM153495):
+  - (v) [section 306(1)(e)](#DLM153495), relating to the young serious offender’s place of residence:
+  - (vi) [section 306(1)(f)](#DLM153495):
+  - (vii) [section 311(8)(a)](#DLM154005):
+  - (viii) [section 311(8)(b)](#DLM154005):
+  - (ix) [section 311(8)(d)](#DLM154005):
+  - (x) [section 320Z(3)(a)](#LMS1686889):
+  - (xi) [section 320Z(3)(b)](#LMS1686889):
+  - (xii) [section 320Z(3)(d)](#LMS1686889):
+- (b) a condition imposed under any of the provisions listed in paragraph (a)(i) to (vi) (pursuant to [section 296I(1)(a) or (c)](#DLM3275490)), or a condition imposed under [section 296J](#DLM3275491) (pursuant to [section 296I(1)(d)](#DLM3275490)), or a condition imposed under section 296I(1)(e), on an intensive supervision order that was made under [section 296G](#DLM3275488) in respect of a young serious offender in substitution for an order under [section 283](#DLM153436) made—
+  - (i) at the same time as the YSO declaration to which the young serious offender is subject; or
+  - (ii) in response to a charge relating to offending committed by the young serious offender while subject to the YSO declaration:
+- (c) a condition imposed under any of the following provisions on a supervision with activity order that was made under [section 307(1)](#DLM153497) for the period specified in section 307(1A)(c) or (d) in respect of a young serious offender:
+  - (i) [section 307(1)(a)](#DLM153497):
+  - (ii) [section 308(1)](#DLM153499), in relation to the conditions specified in [section 305(1)(c) and (f)](#DLM153493):
+  - (iii) [section 308(2)](#DLM153499), in relation to the conditions specified in [section 306(1)(b), (c), (e)](#DLM153495) (relating to the young serious offender’s place of residence only), and (f):
+  - (iv) [section 308AA(1)](#LMS1686649).
+
+<details><summary>Amendment history</summary>
+
+- Section 296FA: inserted, on 26 September 2026, by [section 37](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007460) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+
+</details>
+
+<a id="LMS1686769"></a>
+
+#### 296FB Application for further orders if young serious offender failed to comply with specified condition
+
+(1) If a young serious offender has, without reasonable excuse, failed to comply satisfactorily with any specified condition, a constable may make an application to the Youth Court for a further order to be made in respect of the young serious offender.
+
+(2) After making an application under subsection (1), the constable must—
+
+- (a) serve the application on—
+  - (i) the young serious offender who is the subject of the application; and
+  - (ii) the lawyer or youth advocate representing the young serious offender; and
+  - (iii) a parent or guardian of, or other person having the care of, the young serious offender; and
+- (b) notify the chief executive, person, or organisation under whose supervision the young serious offender has been placed that the application has been made.
+
+(3) If satisfied on an application under subsection (1) that the young serious offender has, without reasonable excuse, failed to comply satisfactorily with the specified condition set out in the application, the court may—
+
+- (a) suspend any specified condition for a specified period; or
+- (b) vary any specified condition; or
+- (c) impose any further condition; or
+- (d) suspend the order in respect of which the specified condition was imposed for a specified period; or
+- (e) if the specified condition is subject to judicial monitoring, cancel the order in respect of which the specified condition was imposed and, in substitution for that order, make an intensive supervision order under [section 296G](#DLM3275488); or
+- (f) cancel the order in respect of which the specified condition was imposed in any other case and, in substitution for that order, make any other order under [section 283](#DLM153436) the court thinks fit.
+
+(4) In making an order under subsection (3)(f), the court must—
+
+- (a) assess the restrictiveness of the proposed response in accordance with the hierarchy in [section 283](#DLM153436); and
+- (b) not impose a response unless satisfied that a less restrictive response would, in the circumstances and having regard to the principles in [section 208](#DLM152193) and factors in [section 284](#DLM153441), be clearly inadequate.
+
+(5) On or after making or varying under subsection (3)(b), (c), or (f) a supervision order or a supervision with activity order in respect of a young serious offender, the court may, in accordance with [section 308A(1A)](#DLM3277606), direct that the young serious offender’s compliance with 1 or more specified conditions of the order is to be monitored judicially.
+
+<details><summary>Amendment history</summary>
+
+- Section 296FB: inserted, on 26 September 2026, by [section 37](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007460) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+
+</details>
+
+<a id="LMS1686770"></a>
+
+#### 296FC Interim suspension order pending determination of application under section 296FB
+
+(1) Pending the determination of an application under [section 296FB](#LMS1686769), the court may, on the application of a party to the proceedings or the youth advocate or at its own discretion, make an interim suspension order that suspends the operation of the order in respect of which the specified condition was imposed.
+
+(2) If the court makes an interim suspension order under subsection (1), the court may also exercise, in respect of the young serious offender, any of the powers in [section 238(1)(a) to (e)](#DLM152948).
+
+(3) However, the court must not exercise the power in [section 238(1)(a) or (c)](#DLM152948) unless the court is satisfied that there are exceptional circumstances.
+
+(4) Subsection (2) is subject to [section 239(1) and (2)](#DLM152953).
+
+<details><summary>Amendment history</summary>
+
+- Section 296FC: inserted, on 26 September 2026, by [section 37](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007460) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+
+</details>
+
+<a id="LMS1686772"></a>
+
+#### 296FD Warrant to have young serious offender arrested and brought before court
+
+(1) A constable who makes an application under [section 296FB](#LMS1686769) (the **application**) may apply to the court in writing and on oath for a warrant to arrest, and to bring before the court, the young serious offender to whom the application relates if the constable believes on reasonable grounds that—
+
+- (a) all reasonable efforts have been made to locate or, as the case requires, to serve the application on, that young serious offender, but those efforts have failed; or
+- (b) the application has been served on the young serious offender, but the young serious offender has failed to appear before that court.
+
+(2) If the court is satisfied that the ground under which the application is made is established, the court may issue a warrant to arrest and bring before that court the young serious offender to whom the application relates.
+
+<details><summary>Amendment history</summary>
+
+- Section 296FD: inserted, on 26 September 2026, by [section 37](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007460) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+
+</details>
+
+<a id="LMS1686773"></a>
+
+#### 296FE Execution of warrant under section 296FD
+
+(1) A warrant issued under [section 296FD](#LMS1686772) must be executed by a constable.
+
+(2) For the purpose of executing the warrant, the constable may at any time enter any premises, by force if necessary, if the constable has reasonable grounds to believe that the young serious offender against whom the warrant is issued is on those premises.
+
+(3) [Sections 445A](#DLM155064) (person executing warrant to produce evidence of authority and identity) and [445B](#DLM155066) (authority to use facsimile copy of warrant) apply to the warrant.
+
+<details><summary>Amendment history</summary>
+
+- Section 296FE: inserted, on 26 September 2026, by [section 37](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007460) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+
+</details>
+
+<a id="LMS1686774"></a>
+
+#### 296FF Power to detain without warrant and return young serious offender who has failed to comply with specified condition
+
+If a constable has reasonable grounds to believe that a young serious offender has failed to comply satisfactorily with any specified condition, the constable may (using such reasonable force as may be necessary) detain the young serious offender without a warrant and return the young serious offender to the young serious offender’s residential address.
+
+<details><summary>Amendment history</summary>
+
+- Section 296FF: inserted, on 26 September 2026, by [section 37](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007460) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+
+</details>
+
+<a id="LMS1686775"></a>
+
+#### 296FG Power to arrest without warrant young serious offender who has failed to comply with specified condition
+
+If a constable has reasonable grounds to believe that a young serious offender has failed, without reasonable excuse, to comply satisfactorily with any specified condition, the constable may (using such force as may be reasonably necessary) arrest the young serious offender without a warrant.
+
+<details><summary>Amendment history</summary>
+
+- Section 296FG: inserted, on 26 September 2026, by [section 37](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007460) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+
+</details>
+
 ### Intensive supervision orders
 
 <details><summary>Amendment history</summary>
@@ -10008,7 +10358,12 @@ If a young person is placed under the supervision of the chief executive by an o
 
 (1) On or after making an order under [section 296G](#DLM3275488), the court may impose, and make the order also subject to, a condition (a **curfew condition**) that the young person must, for a duration no longer than the duration of the order (the **curfew duration**), comply with a curfew requiring the young person to remain, for 1 or more specified periods of each day (the **daily curfew period**), at a specified address (the **curfew address**).
 
-(2) On imposing, and making an order under [section 296G](#DLM3275488) also subject to, a curfew condition, the court must specify in that condition the curfew duration, the daily curfew period, and the curfew address.
+(2) When imposing a curfew condition, the court must specify in the condition—
+
+- (a) the start date of the curfew condition; and
+- (b) the curfew duration; and
+- (c) the daily curfew period; and
+- (d) the curfew address.
 
 (3) Every daily curfew period specified under subsection (2) must not be for a period of less than 2 hours, and the daily curfew periods for any week must not be more than 84 hours.
 
@@ -10016,13 +10371,15 @@ If a young person is placed under the supervision of the chief executive by an o
 
 - (a) during the daily curfew period, the young person must not, at any time, leave the curfew address except in the circumstances set out in subsection (5):
 - (b) during the curfew duration, the young person must co-operate with the chief executive, and must comply with any lawful direction (for example, one for the purpose of implementing an electronic monitoring condition under subsection (6)) given by the chief executive for the purpose of implementing the relevant curfew condition:
-- (c) the young person must, when required to do so by the chief executive and for the purpose of implementing an electronic monitoring condition under subsection (6), submit to the electronic monitoring of compliance with the relevant curfew condition, which may require the young person to be connected to electronic monitoring equipment throughout the period of the order under [section 296G](#DLM3275488) and not just throughout the curfew duration.
+- (ba) during the curfew duration, the young person must comply with any lawful direction given by the person nominated under [section 340A(1)](#LMS1686779) (the **nominated responsible person**) to implement or manage an electronic monitoring condition imposed under subsection (6):
+- (c) the young person must, when required to do so by the chief executive or the nominated responsible person for the purpose of implementing or managing an electronic monitoring condition under subsection (6), submit to the electronic monitoring of compliance with the relevant curfew condition, which may require the young person to be connected to electronic monitoring equipment throughout the curfew duration and not just throughout the daily curfew period.
 
 (5) A young person may leave the curfew address during the daily curfew period only—
 
 - (a) to seek urgent medical or dental treatment; or
 - (b) to avoid or minimise a serious risk of death or injury to the young person or any other person; or
 - (c) with the approval of the chief executive,—
+  - (iaaa) to seek non-urgent medical or dental treatment; or
   - (i) to seek or engage in employment; or
   - (ii) to attend educational, training, or other rehabilitative or reintegrative activities or programmes; or
   - (iii) to attend a family group conference or other process relating to the young person's offending; or
@@ -10038,6 +10395,10 @@ If a young person is placed under the supervision of the chief executive by an o
 <details><summary>Amendment history</summary>
 
 - Section 296J: inserted, on 1 October 2010, by [section 29](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1837963) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
+- Section 296J(2): replaced, on 26 September 2026, by [section 21(1)](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007409) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+- Section 296J(4)(ba): inserted, on 26 September 2026, by [section 21(2)](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007409) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+- Section 296J(4)(c): replaced, on 26 September 2026, by [section 21(3)](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007409) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+- Section 296J(5)(c)(iaaa): inserted, on 26 September 2026, by [section 21(4)](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007409) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
 - Section 296J(6): amended, on 14 July 2017, by [section 137](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287367) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 296J(7): amended, on 14 July 2017, by [section 137](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287367) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
@@ -10052,29 +10413,34 @@ If a young person is placed under the supervision of the chief executive by an o
 - (a) deter the young person from breaching the requirement of the relevant curfew condition that the young person remain at the curfew address during the daily curfew period; and
 - (b) monitor the young person's compliance with that requirement.
 
-(2) Information about a young person that is obtained through electronic monitoring may be used only for the purposes referred to in subsection (1) and for the following purposes:
+(2) Information about a young person may be collected through electronic monitoring only during the curfew duration.
 
-- (a) to verify compliance with the requirement of the relevant curfew condition that the young person remain at the curfew address during the daily curfew period:
+(3) Information about a young person collected through electronic monitoring during the curfew duration may be used to verify that the electronic monitoring equipment is operating effectively and accurately.
+
+(4) Information about a young person collected through electronic monitoring during the daily curfew period may be used only for the following purposes:
+
+- (a) to verify compliance with the requirement of the relevant curfew condition that the young person remain at the curfew address during the daily curfew period (except to the extent that [section 296J(5)](#DLM3275491) applies):
 - (b) to detect non-compliance with that requirement:
 - (c) to provide evidence of non-compliance with that requirement:
 - (d) to verify that the young person has not tampered or otherwise interfered with the ability of the electronic monitoring equipment to operate effectively and accurately.
 
-(3) Information may be collected during the whole of the period of the order under [section 296G](#DLM3275488) but may be used only if it was collected for 1 or more of the purposes set out in this section and, except for information collected for the purpose in subsection (2)(d), was collected during the curfew duration.
+(5) Any information collected by electronic monitoring during the curfew duration must not be kept for longer than is required for the purposes for which the information may lawfully be used.
 
-(4) Any information obtained by electronic monitoring outside the curfew duration must be destroyed as soon as practicable.
+(6) In this section, **curfew address**, **curfew condition**, **curfew duration**, and **daily curfew period** have the meanings given in [section 296J(1)](#DLM3275491).
 
-(5) The chief executive may from time to time, either generally or particularly, with the agreement of the Commissioner of Police delegate to that Commissioner all or any of the chief executive's functions or powers under this Act relating to implementation of electronic monitoring conditions imposed under [section 296J(6)](#DLM3275491).
-
-(6) [Clause 2(10), (13), and (15)](../2020/40-public-service-act-2020.md#LMS356992) of Schedule 6 of the Public Service Act 2020 applies with all necessary modifications to a delegation under subsection (5); but nothing in this section limits or affects [clauses 2](../2020/40-public-service-act-2020.md#LMS356992) and [3](../2020/40-public-service-act-2020.md#LMS247061) of Schedule 6 of the Public Service Act 2020 or its application to the functions or powers that may be delegated under subsection (5).
-
-(7) Functions or powers delegated under subsection (5) must be regarded as functions or powers of the Commissioner of Police for the purposes of [section 17(1)](../2008/72-policing-act-2008.md#DLM1102196) of the Policing Act 2008.
+(7) *\[Repealed\]*
 
 2002 No 9 [s 69F](../2002/9-sentencing-act-2002.md#DLM136073)
 
 <details><summary>Amendment history</summary>
 
 - Section 296K: inserted, on 1 October 2010, by [section 29](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1837963) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
-- Section 296K(6): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 296K(2): replaced, on 26 September 2026, by [section 22](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007414) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+- Section 296K(3): replaced, on 26 September 2026, by [section 22](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007414) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+- Section 296K(4): replaced, on 26 September 2026, by [section 22](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007414) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+- Section 296K(5): replaced, on 26 September 2026, by [section 22](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007414) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+- Section 296K(6): replaced, on 26 September 2026, by [section 22](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007414) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+- Section 296K(7): repealed, on 26 September 2026, by [section 22](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007414) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
 
 </details>
 
@@ -10408,15 +10774,34 @@ If a young person is placed under the supervision of the chief executive by an o
 
 #### 307 Supervision with activity order
 
-(1) If a charge against a young person is proved before the Youth Court, the court may make an order placing the young person under the supervision of the chief executive, or of any person or organisation specified in the order, for a period not exceeding 6 months, and (subject to [section 290A](#DLM3275435)) imposing either or both of the following conditions:
+(1) If a charge against a young person is proved before the Youth Court, the court may make an order placing the young person under the supervision of the chief executive, or of any person or organisation specified in the order, for a period not exceeding the period specified in subsection (1A), and (subject to [section 290A](#DLM3275435)) imposing either or both of the following conditions:
 
 - (a) that the young person attend and remain at, for any weekday, evening, and weekend hours each week and for any number of months the court thinks fit, any specified centre approved by the department, and take part in any activity required by the person in charge of the centre:
 - (b) that the young person undertake any specified programme or activity.
 
-(2) If the court makes an order under subsection (1) in respect of a young person, it may at the same time or before that order expires make an order under [section 283(k)](#DLM153436)—
+(1A) The period referred to in subsection (1) is—
 
-- (a) placing that young person under the supervision of the chief executive or such person or organisation as is specified in the order for such period (not exceeding 6 months) as the court may specify; and
-- (b) that must come into force on the expiry of the order made under subsection (1).
+- (a) 6 months, if the order is made in respect of a young person who is not a young serious offender; or
+- (b) 6 months, if—
+  - (i) the order is made in respect of a young person who is a young serious offender; and
+  - (ii) the order is made in response to a charge relating to offending committed before the young person was declared a young serious offender (excluding any charge referred to in [section 320B(1)(a)(i) or (b)](#LMS1686236) in connection with which the young person was declared a young serious offender); or
+- (c) 12 months, if—
+  - (i) the order is made in respect of a young person who is a young serious offender; and
+  - (ii) the order is made in response to a charge referred to in [section 320B(1)(a)(i) or (b)](#LMS1686236) in connection with which the young person was declared a young serious offender; or
+- (d) 12 months, if—
+  - (i) the order is made in respect of a young person who is a young serious offender; and
+  - (ii) the order is made in response to a charge relating to offending committed while the young person is a young serious offender.
+
+(2) If the court makes an order under subsection (1) in respect of a young person for the period specified in subsection (1A)(a) or (b), it may, at the same time or before that order expires, make a supervision order under [section 283(k)(i) or (ii)](#DLM153436).
+
+(2A) If the court makes an order under subsection (1) in respect of a young serious offender for the period specified in subsection (1A)(c) or (d), it may, at the same time or before that order expires, make a supervision order under [section 283(k)(iii) or (iv)](#DLM153436), but subject to the modification that the order must place the young serious offender under supervision for a period that—
+
+- (a) is equal to the period of time remaining before the YSO declaration to which the young serious offender is subject ends, if that period is less than 6 months; or
+- (b) is not less than 6 months and not more than 18 months (but which does not extend beyond the date on which the YSO declaration to which the young serious offender is subject ends), in any other case.
+
+(2B) However, the combined term of an order made under subsection (1) and a supervision order made under [section 283(k)(iii) or (iv)](#DLM153436) must not exceed 24 months.
+
+(2C) A supervision order made under [section 283(k)(i) or (ii)](#DLM153436) pursuant to subsection (2), or a supervision order made under section 283(k)(iii) or (iv) pursuant to subsection (2A), must come into force on the expiry of the order made under subsection (1).
 
 (3) This subsection applies if the court is satisfied that a programme or activity that a young person is required by a condition of an order under subsection (1) to take part in or undertake is unable to be provided to the young person while they live with the parents or guardians or other persons having the care of the young person.
 
@@ -10432,7 +10817,13 @@ If a young person is placed under the supervision of the chief executive by an o
 <details><summary>Amendment history</summary>
 
 - Section 307: replaced, on 1 October 2010, by [section 33](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1837988) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
+- Section 307(1): amended, on 26 September 2026, by [section 23(1)](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007415) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
 - Section 307(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 307(1A): inserted, on 26 September 2026, by [section 23(2)](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007415) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+- Section 307(2): replaced, on 26 September 2026, by [section 23(3)](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007415) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+- Section 307(2A): inserted, on 26 September 2026, by [section 23(3)](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007415) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+- Section 307(2B): inserted, on 26 September 2026, by [section 23(3)](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007415) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+- Section 307(2C): inserted, on 26 September 2026, by [section 23(3)](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007415) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
 - Section 307(3): amended, on 14 July 2017, by [section 137](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287367) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 307(6): replaced, on 12 December 2012, by [section 7](../2012/99-children-young-persons-and-their-families-amendment-act-2012.md#DLM4989460) of the Children, Young Persons, and Their Families Amendment Act 2012 (2012 No 99).
 
@@ -10446,9 +10837,92 @@ If a young person is placed under the supervision of the chief executive by an o
 
 (2) The court may, in making an order under [section 307(1)](#DLM153497), impose any or all of the conditions specified in [section 306](#DLM153495).
 
+(3) At the same time as making an order under [section 307(1)](#DLM153497) in respect of a young serious offender or at any later time, the court may also impose the conditions specified in [section 308AA](#LMS1686649).
+
+<details><summary>Amendment history</summary>
+
+- Section 308(3): inserted, on 26 September 2026, by [section 24](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007416) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+
+</details>
+
+<a id="LMS1686649"></a>
+
+#### 308AA Conditions imposing curfew and electronic monitoring
+
+(1) When making an order under [section 307(1)](#DLM153497) in respect of a young serious offender, or at any time while that order is in force, the court may impose a condition (a **curfew condition**) requiring the young serious offender, for a duration no longer than the duration of the order (the **curfew duration**), to remain, for 1 or more specified periods of each day (the **daily curfew period**), at a specified address (the **curfew address**).
+
+(2) When imposing a curfew condition, the court must specify in the condition—
+
+- (a) the start date of the curfew condition; and
+- (b) the curfew duration; and
+- (c) the daily curfew period; and
+- (d) the curfew address.
+
+(3) A daily curfew period specified under subsection (2) must not be a period of less than 2 hours, and the combined daily curfew periods for any week must not exceed 84 hours.
+
+(4) During the daily curfew period, the young serious offender must not, at any time, leave the curfew address except—
+
+- (a) to seek urgent medical or dental treatment; or
+- (b) to avoid or minimise a serious risk of death or injury to the young serious offender or any other person; or
+- (c) with the approval of the chief executive,—
+  - (i) to seek non-urgent medical or dental treatment; or
+  - (ii) to seek or engage in employment; or
+  - (iii) to attend educational, training, or other rehabilitative or reintegrative activities or programmes; or
+  - (iv) to attend a family group conference or other process relating to the young serious offender’s offending; or
+  - (v) to carry out any undertaking, or implement a decision, recommendation, or plan, arising from a family group conference or other process relating to the young serious offender’s offending; or
+- (d) with the approval of the chief executive, and subject to any conditions that the chief executive may impose, on humanitarian grounds.
+
+(5) During the curfew duration, the young serious offender must—
+
+- (a) co-operate with the chief executive, and must comply with any lawful direction (for example, one for the purpose of implementing or managing an electronic monitoring condition under subsection (6)) given by the chief executive for the purpose of implementing the relevant curfew condition; and
+- (b) comply with any lawful direction given by the person nominated under [section 340A(1)](#LMS1686779) (the **nominated responsible person**) to implement or manage an electronic monitoring condition imposed under subsection (6); and
+- (c) when required to do so by the chief executive or the nominated responsible person for the purpose of implementing or managing an electronic monitoring condition under subsection (6), submit to the electronic monitoring of compliance with the relevant curfew condition, which may require the young serious offender to be connected to electronic monitoring equipment throughout the curfew duration and not just throughout the daily curfew period.
+
+(6) If the court is satisfied that other conditions of the order made under [section 307(1)](#DLM153497) and any judicial monitoring of the young serious offender’s compliance with those conditions (directed under [section 308A](#DLM3277606)) are unlikely to be sufficient to secure the young serious offender’s compliance with the curfew condition, the court may impose an additional condition requiring the young serious offender to submit to electronic monitoring for a specified period not exceeding 12 months.
+
+(7) An electronic monitoring condition may be imposed by the court at the time that the curfew condition is imposed or at any time during the curfew duration.
+
+(8) A Judge exercising the jurisdiction of the court to impose an electronic monitoring condition under subsection (6) must, when imposing the condition, record in writing the Judge’s reasons for doing so.
+
+<details><summary>Amendment history</summary>
+
+- Section 308AA: inserted, on 26 September 2026, by [section 25](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007428) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+
+</details>
+
+<a id="LMS1686660"></a>
+
+#### 308AB Electronic monitoring imposed under section 308AA
+
+(1) The purposes of an electronic monitoring condition imposed under [section 308AA(6)](#LMS1686649) are to—
+
+- (a) deter the young serious offender from breaching the requirement of the relevant curfew condition that the young serious offender remain at the curfew address during the daily curfew period; and
+- (b) monitor the young serious offender’s compliance with that requirement.
+
+(2) Information about a young serious offender may be collected through electronic monitoring only during the curfew duration.
+
+(3) Information about a young serious offender collected through electronic monitoring during the curfew duration may be used to verify that the electronic monitoring equipment is operating effectively and accurately.
+
+(4) Information about a young serious offender collected through electronic monitoring during the daily curfew period may be used only for the following purposes:
+
+- (a) to verify compliance with the requirement of the relevant curfew condition that the young serious offender remain at the curfew address during the daily curfew period (except to the extent that [section 308AA(4)](#LMS1686649) applies):
+- (b) to detect non-compliance with that requirement:
+- (c) to provide evidence of non-compliance with that requirement:
+- (d) to verify that the young person has not tampered or otherwise interfered with the ability of the electronic monitoring equipment to operate effectively and accurately.
+
+(5) Any information collected by electronic monitoring during the curfew duration must not be kept for longer than is required for the purposes for which the information may lawfully be used.
+
+(6) In this section, **curfew address**, **curfew condition**, **curfew duration**, and **daily curfew period** have the meanings given in [section 308AA(1)](#LMS1686649).
+
+<details><summary>Amendment history</summary>
+
+- Section 308AB: inserted, on 26 September 2026, by [section 25](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007428) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+
+</details>
+
 <a id="DLM3277606"></a>
 
-#### 308A Judicial monitoring of compliance with conditions of supervision or supervision with activity order
+#### 308A Judicial monitoring
 
 (1) The court may direct that a young person's compliance with 1 or more specified conditions of a supervision or supervision with activity order made in respect of a young person is to be monitored judicially at the times specified in the direction (or at any other replacement monitoring times the court specifies) if—
 
@@ -10459,7 +10933,24 @@ If a young person is placed under the supervision of the chief executive by an o
   - (ii) a sentence of home detention imposed under [section 80A](../2002/9-sentencing-act-2002.md#DLM136401) of the Sentencing Act 2002; or
   - (iii) a sentence of imprisonment (as so defined).
 
-(2) The times specified in a direction under subsection (1) (and any replacement monitoring times the court specifies) must require monitoring of the young person's compliance with the conditions specified in the direction—
+(1A) The court—
+
+- (a) must consider whether to make a direction that a young serious offender’s compliance with 1 or more specified conditions on a section 283 order be judicially monitored if the court made the section 283 order when—
+  - (i) making the YSO declaration that the young serious offender is subject to:
+  - (ii) responding to a charge relating to offending committed by the young serious offender while subject to a YSO declaration:
+  - (iii) responding to a breach by a young serious offender of a condition on an order made under [section 283](#DLM153436) in respect of offending committed by the young serious offender while subject to a YSO declaration; and
+- (b) may make a direction of that kind specifying the times at which the young serious offender’s compliance with the conditions is to be judicially monitored (or at any other replacement monitoring times the court specifies).
+
+(1B) In subsection (1A), **section 283 order** means—
+
+- (a) an order under [section 283(ja)](#DLM153436) to attend a specified parenting education programme:
+- (b) an order under [section 283(jb)](#DLM153436) to attend a specified mentoring programme:
+- (c) an order under [section 283(jc)](#DLM153436) to attend a specified alcohol or drug rehabilitation programme:
+- (d) an order under [section 283(k)](#DLM153436) placing the young serious offender under supervision:
+- (e) an order referred to in [section 283(l)](#DLM153436) requiring the young serious offender to undertake community work:
+- (f) an order referred to in [section 283(m)](#DLM153436) placing the young serious offender under supervision with an activity order under [section 307](#DLM153497).
+
+(2) The times specified in a direction under subsection (1) or (1A) (and any replacement monitoring times the court specifies) must require monitoring of the young person's compliance with the conditions specified in the direction—
 
 - (a) at a time not later than 3 months after the date on which the direction was given; and
 - (b) at least once every 3 months after that time.
@@ -10472,7 +10963,11 @@ If a young person is placed under the supervision of the chief executive by an o
 <details><summary>Amendment history</summary>
 
 - Section 308A: inserted, on 1 October 2010, by [section 34](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1837990) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
+- Section 308A heading: replaced, on 26 September 2026, by [section 26(1)](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007430) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
 - Section 308A(1)(c): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 308A(1A): inserted, on 26 September 2026, by [section 26(2)](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007430) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+- Section 308A(1B): inserted, on 26 September 2026, by [section 26(2)](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007430) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+- Section 308A(2): amended, on 26 September 2026, by [section 26(3)](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007430) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
 
 </details>
 
@@ -10557,12 +11052,17 @@ If a young person is placed under the supervision of the chief executive by an o
 
 (2) If the Youth Court makes an order under subsection (1) in respect of a young person, the order may (subject to [section 290A](#DLM3275435)) be made subject to the condition that the young person undertake any specified programme or activity.
 
-(2A) If the Youth Court makes an order under subsection (1) in respect of a young person, the court must—
+(2A) If the Youth Court makes an order under subsection (1) in respect of a young person who is not a young serious offender or who was not a young serious offender at the time of the offending to which the charge relates, the court must—
 
 - (a) adjourn the proceedings to a date on which it will consider early release under [section 314](#DLM154012), and that is—
   - (i) the date on which two-thirds of the period of the order under subsection (1) will have elapsed; or
   - (ii) if it is not practicable to hold a hearing on that date, a date not more than 7 working days before that date; and
-- (b) make an order under [section 283(k)](#DLM153436) placing that young person under the supervision of the chief executive for a period of not less than 6 months and not more than 12 months.
+- (b) make an order under [section 283(k)(i) or (ii)](#DLM153436) placing the young person under supervision but subject to the modification that the order must place the young person under supervision for a period of not less than 6 months but not more than 12 months.
+
+(2B) If the Youth Court makes an order under subsection (1) in respect of a young serious offender and the period of the order continues beyond the end of the YSO declaration to which the young serious offender is subject (the **YSO declaration end date**), subsection (2A) applies in respect of the offender after the YSO declaration end date (when the offender is no longer a young serious offender), and for that purpose the date referred to in subsection (2A)(a)(i) will be the later of the following:
+
+- (a) the date on which two-thirds of the full period of the order under subsection (1) will have elapsed (which includes the period of the order that elapsed before the YSO declaration end date); and
+- (b) the YSO declaration end date.
 
 (3) The order required by subsection (2A)(b) must be made either at the same time as the order made under subsection (1) or after that time but—
 
@@ -10575,14 +11075,40 @@ If a young person is placed under the supervision of the chief executive by an o
 - (b) that the young person undertake any specified programme or activity:
 - (c) that the young person reside at an address specified by the court.
 
+(5) If the Youth Court makes an order under subsection (1) in respect of a young person who is a young serious offender, the court must make a supervision order under [section 283(k)(iii) or (iv)](#DLM153436), but subject to the modification that the order must place the young serious offender under supervision for a period that—
+
+- (a) is equal to the period of time remaining before the YSO declaration to which the young serious offender is subject ends, if that period is less than 6 months; or
+- (b) is not less than 6 months and not more than 18 months (but which does not extend beyond the date on which the YSO declaration to which the young serious offender is subject ends), in any other case.
+
+(6) However, the combined term of an order made under subsection (1) and a supervision order made under [section 283(k)(iii) or (iv)](#DLM153436) must not exceed 24 months.
+
+(7) The order required by subsection (5) must be made either at the same time as the order made under subsection (1) or at any later time before the expiry of that order.
+
+(8) The order required by subsection (5) must come into force on the expiry of the order made under subsection (1) and may be made subject to all or any of the following conditions (which, if imposed by the court, apply in addition to the conditions required by [section 305](#DLM153493) and any conditions the court imposes under [section 306](#DLM153495)):
+
+- (a) that the young serious offender attend and remain at, for any weekday, evening, and weekend hours each week and for any number of months the court thinks fit, any specified centre approved by the department, and take part in any activity required by the person in charge of the centre:
+- (b) that the young serious offender attend and remain overnight at a specified location approved by the department for 1 or more consecutive nights each week, and for any number of weeks the court thinks fit, for the purpose of attending an overnight activity that is provided by—
+  - (i) the chief executive; or
+  - (ii) a body or an organisation approved under [section 396](#DLM154552); or
+  - (iii) a body or an organisation approved as a community service for the purpose of providing an overnight activity to young serious offenders attending the overnight activity:
+- (c) that the young serious offender undertake any specified programme or activity:
+- (d) that the young serious offender reside at an address specified by the court.
+
 <details><summary>Amendment history</summary>
 
 - Section 311: replaced, on 1 October 2010, by [section 36](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1837995) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
 - Section 311(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 311(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 311(2A): amended, on 26 September 2026, by [section 27(1)](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007431) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
 - Section 311(2A): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 311(2A)(a): replaced, on 5 December 2013, by [section 5](../2013/110-children-young-persons-and-their-families-amendment-act-no-2-2013.md#DLM5621010) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2013 (2013 No 110).
+- Section 311(2A)(b): replaced, on 26 September 2026, by [section 27(2)](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007431) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+- Section 311(2B): inserted, on 26 September 2026, by [section 27(3)](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007431) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
 - Section 311(3): replaced, on 17 December 2022, by [section 40](../2022/81-oranga-tamariki-amendment-act-2022.md#LMS597641) of the Oranga Tamariki Amendment Act 2022 (2022 No 81).
+- Section 311(5): inserted, on 26 September 2026, by [section 27(4)](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007431) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+- Section 311(6): inserted, on 26 September 2026, by [section 27(4)](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007431) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+- Section 311(7): inserted, on 26 September 2026, by [section 27(4)](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007431) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+- Section 311(8): inserted, on 26 September 2026, by [section 27(4)](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007431) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
 
 </details>
 
@@ -10594,25 +11120,41 @@ If a young person is placed under the supervision of the chief executive by an o
 
 - (a) the chief executive has the role of providing day-to-day care for the child or young person as if a parenting order had been made with respect to the child or young person under [section 48(1)](../2004/90-care-of-children-act-2004.md#DLM317610) of the Care of Children Act 2004; and
 - (b) except to the extent that they are preserved by the court in any order made under [section 313](#DLM154010), all the rights, powers, and duties of every other person having custody of the young person shall be suspended and shall have no effect; and
-- (c) for the purposes of [section 91](../2004/90-care-of-children-act-2004.md#DLM317683) of the Care of Children Act 2004,—
+- (c) for the purposes of [section 92](../2004/90-care-of-children-act-2004.md#DLM317685) of the Care of Children Act 2004,—
   - (i) the order constitutes an order about the role of providing day-to-day care for the child or young person; and
   - (ii) the chief executive is a person who, under the order, has the role of providing day-to-day care for the child or young person.
+
+(1A) Any order made under [section 311(1)](#DLM154005) is sufficient authority for the detention of the young person—
+
+- (a) by the chief executive (including by a delegate or by a subdelegate of that delegate); or
+- (b) in a residence established under [section 364](#DLM154320).
 
 (2) Any order made under [section 311(1)](#DLM154005) shall be sufficient authority for any constable or the chief executive (acting through the chief executive’s delegate) or any other person authorised in that behalf by the chief executive to take the young person to whom the order relates to such residence as is specified in the plan prepared under [section 335](#DLM154056) in relation to that young person and approved by the court, and to use such force as is reasonably necessary for that purpose.
 
 (3) Where the court makes an order under [section 311](#DLM154005) placing a young person in the custody of the chief executive, the chief executive may, with the approval of the court, transfer the young person from any residence to any other residence, and may, for that purpose, use such force as is reasonably necessary.
+
+(4) Nothing in this section authorises the chief executive (including a delegate or a subdelegate of that delegate) or any other person authorised in that behalf by the chief executive to use a mechanical restraint (for example, handcuffs, head protectors, spit hoods, torso restraints, or waist restraints).
+
+(5) Nothing in this section limits or affects any other provision in this Act or any other legislation that authorises a person to use physical force, or any provision of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381), or any rule of law, that makes any specified circumstances—
+
+- (a) a justification or excuse for the use of force; or
+- (b) a defence to a charge involving the use of force.
 
 <details><summary>Amendment history</summary>
 
 - Section 312(1): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 312(1)(a): replaced, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
 - Section 312(1)(c): replaced, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
+- Section 312(1)(c): amended, on 26 September 2026, by [section 62(2)](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007528) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+- Section 312(1A): inserted, on 26 September 2026, by [section 62(1)](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007528) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
 - Section 312(2): amended, on 14 July 2017, by [section 137](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287367) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 312(2): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 312(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 312(2): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 312(3): amended, on 1 October 2010, by [section 37](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM2581883) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
 - Section 312(3): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 312(4): inserted, on 26 September 2026, by [section 62(3)](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007528) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+- Section 312(5): inserted, on 26 September 2026, by [section 62(3)](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007528) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
 
 </details>
 
@@ -10676,8 +11218,9 @@ Where a young person who is subject to an order made under [section 311(1)](#DLM
 
 (2) Where the court cancels a supervision with residence order under subsection (1) or (1A),—
 
-- (a) the court shall at the same time cancel the order required to be made under [section 311(2A)](#DLM154005) in conjunction with that order:
-- (b) the court may substitute, in relation to the young person in respect of whom the order was made, any other order that it could have made at the time when the order was made.
+- (a) the court shall at the same time cancel the order required to be made under [section 311(2A) or (5)](#DLM154005) in conjunction with that order:
+- (b) the court may substitute, in relation to the young person in respect of whom the order was made, any other order that it could have made at the time when the order was made:
+- (c) the court may make, on an application made for the purpose, a YSO declaration.
 
 (3) Every application under this section shall be served on the young person to whom the supervision with residence order relates, and on the barrister or solicitor or youth advocate representing that young person, and those persons shall be entitled to appear and be heard at the hearing of the application.
 
@@ -10690,7 +11233,8 @@ Where a young person who is subject to an order made under [section 311(1)](#DLM
 - Section 316(1): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 316(1A): inserted, on 1 July 2019, by [section 121(2)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064688) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 316(2): amended, on 1 July 2019, by [section 121(3)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064688) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
-- Section 316(2)(a): amended, on 1 October 2010, by [section 39(1)](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM2581884) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
+- Section 316(2)(a): amended, on 26 September 2026, by [section 28](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007432) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+- Section 316(2)(c): inserted, on 26 September 2026, by [section 45](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007499) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
 - Section 316(4): inserted, on 1 October 2010, by [section 39(2)](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM2581884) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
 
 </details>
@@ -10767,11 +11311,11 @@ No young person who has been placed in the custody of the chief executive pursua
 
 </details>
 
-### Review of orders for periods of at least 8 months
+### Review of certain orders exceeding 6 months
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 1 October 2010, by [section 40](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1837999) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
+- Heading: replaced, on 26 September 2026, by [section 29](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007434) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
 
 </details>
 
@@ -10783,11 +11327,15 @@ No young person who has been placed in the custody of the chief executive pursua
 
 - (a) a mentoring programme order under [section 283(jb)](#DLM153436) requiring the young person to attend in a specified manner for a period of at least 8 months a specified mentoring programme; or
 - (b) an alcohol or drug rehabilitation programme order under [section 283(jc)](#DLM153436) requiring the young person to attend in a specified manner for a period of at least 8 months a specified alcohol or drug rehabilitation programme; or
-- (c) a supervision order under [section 311(2A)](#DLM154005) that accompanies a supervision with residence order and places the young person under the supervision of the chief executive for a period of at least 8 months.
+- (c) a supervision order under [section 311(2A)](#DLM154005) that accompanies a supervision with residence order and places the young person under the supervision of the chief executive for a period of at least 8 months; or
+- (d) a supervision order under [section 283(k)(iii) or (iv)](#DLM153436) placing a young serious offender under the supervision of the chief executive, or any person or organisation specified in the order, for a period exceeding 6 months; or
+- (e) a supervision with activity order under [section 307(1)](#DLM153497) placing a young serious offender under the supervision of the chief executive, or any person or organisation specified in the order, for a period exceeding 6 months.
 
 (2) After making an order to which this section applies, the court—
 
-- (a) must fix promptly a date (which must be not later than 6 months after the order comes into force, and before it expires) for review of the plan that was prepared in respect of the order in accordance with [section 335](#DLM154056) (the **plan**); and
+- (a) must fix promptly a date for review of the plan that was prepared in respect of the order in accordance with [section 335](#DLM154056) (the **plan**), which must be,—
+  - (i) in the case of an order referred to in subsection (1)(a), (b), or (c), not later than 6 months after the order comes into force; and
+  - (ii) in the case of an order referred to in subsection (d) or (e), 6 months after the order comes into force; and
 - (b) may direct who is to review the plan (and if it does not make a direction, the person who prepared the plan is deemed to have been directed to review it under this paragraph); and
 - (c) may, at any time, and either on its own initiative or on the application of a party to the proceedings or a barrister or solicitor or youth advocate representing the young person, amend a direction made or deemed to be made under paragraph (b), or revoke it and substitute another direction.
 
@@ -10803,14 +11351,27 @@ No young person who has been placed in the custody of the chief executive pursua
 - (c) recommend, in respect of any order made by the court under this Part in relation to the young person to whom the plan relates, whether that order should continue in force, or be varied, suspended, or discharged, and whether any condition of that order should be continued in force, or be varied, suspended, or discharged, and the reasons for those recommendations:
 - (d) state, in respect of those persons who were required to be given a copy of the plan pursuant to [section 191](#DLM151637) (as applied by [section 339](#DLM154061)), whether each of those persons agrees with the recommendations contained in the report.
 
-(5) The court must consider a report furnished to it pursuant to subsection (3) and the accompanying revised plan, and, after giving such persons (if any) as it thinks fit an opportunity to be heard, the court may do either or both of the following things:
+(5) The court must consider a report furnished to it pursuant to subsection (3) and the accompanying revised plan, and, after giving such persons (if any) as it thinks fit an opportunity to be heard, the court may—
 
-- (a) exercise, in relation to the order (if it remains in force), any of the powers set out in [section 296E](#DLM3275483) as if an application had been made in relation to the order under that section:
+- (a) exercise,—
+  - (i) in relation to an order made in respect of a young serious offender under [section 283(k)(iii) or (iv)](#DLM153436), or [section 307(1)](#DLM153497) for the period specified in section 307(1A)(c) or (d), any of the following powers:
+    - (A) discharge the order:
+    - (B) reduce the term of the order:
+    - (C) discharge any condition of the order:
+    - (D) vary any condition of the order; or
+  - (ii) in relation to any other order (if it remains in force), any of the powers set out in [section 296E](#DLM3275483) as if an application had been made in relation to the order under that section; or
 - (b) if the court considers the report furnished under subsection (3), or the revised plan, or both, to be inadequate, direct the person who prepared the report to furnish to the court a further report, or a further revised plan, or both, ensuring that the direction to that person indicates any specific matter that it requires to be dealt with in that report or plan.
+
+(6) In the case of a supervision order made under [section 283(k)(iii) or (iv)](#DLM153436) placing a young serious offender under the supervision of the chief executive, or any person or organisation specified in the order, for a period exceeding 12 months, a further review of the order must be conducted under this section 12 months after the order comes into force and subsections (2) to (5) apply accordingly with any necessary modifications, including that in subsection (2)(a), the reference to 6 months must be read as a reference to 12 months.
 
 <details><summary>Amendment history</summary>
 
 - Section 319A: inserted, on 1 October 2010, by [section 40](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1837999) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
+- Section 319A(1)(d): inserted, on 26 September 2026, by [section 30(1)](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007436) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+- Section 319A(1)(e): inserted, on 26 September 2026, by [section 30(1)](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007436) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+- Section 319A(2)(a): replaced, on 26 September 2026, by [section 30(2)](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007436) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+- Section 319A(5): replaced, on 26 September 2026, by [section 30(3)](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007436) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+- Section 319A(6): inserted, on 26 September 2026, by [section 30(3)](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007436) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
 
 </details>
 
@@ -10822,11 +11383,11 @@ No young person who has been placed in the custody of the chief executive pursua
 
 (1) Where the court makes a community work order under [section 298](#DLM153478), the chief executive or, as the case may be, the person or organisation supervising the order shall, on the expiry of the order, furnish to the court a report in writing.
 
-(1A) If the court makes a parenting education programme order under [section 238(ja)](#DLM152948), a mentoring programme order under section 283(jb), or an alcohol or drug rehabilitation programme order under section 283(jc), the person or organisation providing the programme specified in the order must, on the expiry of the order, furnish to the court a report in writing.
+(1A) If the court makes a parenting education programme order under [section 238(ja)](#DLM152948), a mentoring programme order under [section 283(jb)](#DLM153436), or an alcohol or drug rehabilitation programme order under section 283(jc), the person or organisation providing the programme specified in the order must, on the expiry of the order, furnish to the court a report in writing.
 
-(2) Where, pursuant to an order made under [section 283(k)](#DLM153436) or [section 296G](#DLM3275488) or [section 307](#DLM153497) (including any order made pursuant to [section 307(2)](#DLM153497) or [section 311(2A)](#DLM154005)), a young person is placed under the supervision of the chief executive or a person or organisation, the chief executive or, as the case may be, that person or organisation shall, on the expiry of the period specified in the order, furnish to the court a report in writing.
+(2) Where, pursuant to an order made under [section 283(k)](#DLM153436) or [section 296G](#DLM3275488) or [section 307](#DLM153497) (including any order made pursuant to [section 307(2) or (2A)](#DLM153497) or [section 311(2A) or (5)](#DLM154005) or [section 320Z](#LMS1686889)), a young person is placed under the supervision of the chief executive or a person or organisation, the chief executive or, as the case may be, that person or organisation shall, on the expiry of the period specified in the order, furnish to the court a report in writing.
 
-(3) Where, pursuant to an order made under [section 311(1)](#DLM154005), a young person is placed in the custody of the chief executive, the chief executive shall, on the expiry of the order, furnish a report to the court in writing.
+(3) Where, pursuant to an order made under [section 311(1)](#DLM154005) or [section 320U](#LMS1686883), a young person is placed in the custody of the chief executive, the chief executive shall, on the expiry of the order, furnish a report to the court in writing.
 
 (4) Every report required by this section to be furnished to the court in relation to an order must contain—
 
@@ -10847,11 +11408,988 @@ No young person who has been placed in the custody of the chief executive pursua
 
 - Section 320(1): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 320(1A): inserted, on 1 October 2010, by [section 41(1)](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1839103) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
+- Section 320(2): amended, on 26 September 2026, by [section 31](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007437) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
 - Section 320(2): amended, on 1 October 2010, by [section 41(2)](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1839103) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
-- Section 320(2): amended, on 1 October 2010, by [section 41(3)](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1839103) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
 - Section 320(2): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 320(3): amended, on 26 September 2026, by [section 60](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007525) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
 - Section 320(3): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 320(4): replaced, on 1 October 2010, by [section 41(4)](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1839103) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
+
+</details>
+
+### Young serious offender declarations
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 26 September 2026, by [section 4](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007387) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+
+</details>
+
+<a id="LMS1686230"></a>
+
+#### 320A Interpretation
+
+In [sections 320B to 320T](#LMS1686236), unless the context otherwise requires,—
+
+**proved**, in relation to a charge, means a finding by the Youth Court that the charge has been proved following—
+
+- (a) an admission; or
+- (b) a guilty plea; or
+- (c) a defended hearing
+
+**specified offence** means an offence that is—
+
+- (a) committed on or after the commencement of this section by a person who at the time of the offending was of or over the age of 14 years but under the age of 18 years; and
+- (b) punishable by a term of imprisonment of 10 years or more
+
+**young serious offender** means a person under 19 years who is currently subject to a YSO declaration
+
+**young serious offender declaration** or **YSO declaration** means a declaration made by the Youth Court under [section 320J](#LMS1686244).
+
+<details><summary>Amendment history</summary>
+
+- Section 320A: inserted, on 26 September 2026, by [section 4](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007387) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+
+</details>
+
+<a id="LMS1686236"></a>
+
+#### 320B Young persons in respect of whom application for YSO declaration may be made
+
+**Application for YSO declaration**
+
+(1) An application for a YSO declaration may be made under [section 320E](#LMS1686239) in respect of a young person—
+
+- (a) who—
+  - (i) is currently charged with a specified offence that has been proved and in respect of which the Youth Court is yet to make a response under [section 282](#DLM153435) or [283](#DLM153436); and
+  - (ii) has on 1 or more previous occasions been charged with a specified offence and at least 1 of those charges has been proved or has resulted in a conviction in the District Court or High Court; or
+- (b) who is currently charged with 2 or more unrelated specified offences that have been proved and in respect of which the Youth Court is yet to make responses under [section 282](#DLM153435) or [283](#DLM153436).
+
+**Subsequent application for YSO declaration: after previous successful application**
+
+(2) If an application for a YSO declaration in respect of a young person is made at any time after the young person has been subject to a YSO declaration (an **earlier YSO declaration**) then, for the purposes of the application, subsection (1) applies subject to the modification that a specified offence referred to in subsection (1)(a) excludes—
+
+- (a) a specified offence that was committed by the young person and proved (or resulted in a conviction) before the earlier YSO declaration was made; and
+- (b) a specified offence that was relied on by the court to extend the term of an earlier YSO declaration on an application made under [section 320O](#LMS1686254).
+
+**Subsequent application for YSO declaration: after previous unsuccessful application**
+
+(3) If an application for a YSO declaration in respect of a young person has previously been declined (an **earlier application**), then, for the purposes of any subsequent application for a YSO declaration in respect of the young person, subsection (1) applies subject to the modification that a specified offence referred to in subsection (1)(a)(ii) may be the same specified offence committed by the young person and proved (or that resulted in a conviction) before the earlier application was made (unless the specified offence has been quashed on appeal).
+
+**Subsequent application for YSO declaration: after previous unsuccessful application and young person later fails to comply with terms or conditions of certain orders or absconds**
+
+(4) If an application for a YSO declaration in respect of a young person has previously been declined (an **earlier application**), then, for the purposes of any subsequent application for a YSO declaration in respect of the young person made in proceedings under [section 296B](#DLM3275479) or [316](#DLM154016), subsection (1) applies subject to the following modifications:
+
+- (a) a specified offence referred to in subsection (1)(a), or specified offences referred to in subsection (1)(b), may be the same offence or offences committed by the young person and proved (or that resulted in a conviction) before the earlier application was made (unless the specified offence or offences have been quashed on appeal) (the **earlier offences**); and
+- (b) for the purposes of the subsequent application, the earlier offences may be treated as current offences (despite the Youth Court having made a response under [section 283](#DLM153436) in relation to the charges filed in respect of those earlier offences).
+
+**Meaning of unrelated specified offences**
+
+(5) In this section, **unrelated specified offences** means 2 or more specified offences that are unrelated because the offences—
+
+- (a) are not of the same or a similar kind; or
+- (b) are of the same or a similar kind but were committed during different incidents that were not part of a series of incidents occurring at approximately the same time.
+
+<details><summary>Amendment history</summary>
+
+- Section 320B: inserted, on 26 September 2026, by [section 4](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007387) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+
+</details>
+
+<a id="LMS1686237"></a>
+
+#### 320C Police to inform youth justice co-ordinator of possibility of application for YSO declaration being made in respect of young person
+
+(1) Subsection (2) applies if a constable believes that the criteria in [section 320B](#LMS1686236) would be satisfied in respect of a young person if an offence in respect of which the young person is charged, or may be charged, is proved.
+
+(2) The constable must inform the youth justice co-ordinator of their belief as soon as practicable after forming the belief, but in any event no later than the day before the date on which the first family group conference is to be held in respect of the alleged offending.
+
+(3) This section does not apply if an application for a YSO declaration is made in respect of a young person in the circumstances described in [section 320B(4)](#LMS1686236).
+
+<details><summary>Amendment history</summary>
+
+- Section 320C: inserted, on 26 September 2026, by [section 4](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007387) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+
+</details>
+
+<a id="LMS1686238"></a>
+
+#### 320D Police to inform family group conference of possibility of application for YSO declaration being made in respect of young person
+
+(1) A constable who is attending a family group conference and who believes that the criteria in [section 320B](#LMS1686236) would be satisfied in respect of a young person if an offence in respect of which the young person is charged, or may be charged, is proved must inform the family group conference of that belief.
+
+(2) This section does not apply if an application for a YSO declaration is made in respect of a young person in the circumstances described in [section 320B(4)](#LMS1686236).
+
+<details><summary>Amendment history</summary>
+
+- Section 320D: inserted, on 26 September 2026, by [section 4](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007387) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+
+</details>
+
+<a id="LMS1686239"></a>
+
+#### 320E Application for YSO declaration
+
+(1) An application for a YSO declaration may be made under subsection (2) or (4).
+
+(2) A prosecutor may apply to the Youth Court for a YSO declaration to be made in respect of a young person no later than 10 working days after—
+
+- (a) the current charge against the young person that is referred to in [section 320B(1)(a)(i)](#LMS1686236) is proved; or
+- (b) the current charges referred to in [section 320B(1)(b)](#LMS1686236) are proved.
+
+(3) However, an application may not be made under subsection (2) after the court has made a response under [section 282](#DLM153435) or [283](#DLM153436) in respect of any current charge referred to in [section 320B(1)(a)(i) or (b)](#LMS1686236) relating to specified offences against the young person.
+
+(4) A constable may apply to the Youth Court for a YSO declaration to be made in respect of a young person in respect of whom proceedings are pending under—
+
+- (a) [section 296B](#DLM3275479); or
+- (b) [section 316](#DLM154016).
+
+(5) An application under this section must be in the form prescribed in regulations.
+
+<details><summary>Amendment history</summary>
+
+- Section 320E: inserted, on 26 September 2026, by [section 4](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007387) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+
+</details>
+
+<a id="LMS1686240"></a>
+
+#### 320F Service of application
+
+No later than 5 working days after an application is made under [section 320E](#LMS1686239), a constable must serve a copy of the application on—
+
+- (a) the young person who is the subject of the application; and
+- (b) the lawyer or youth advocate representing the young person; and
+- (c) the chief executive; and
+- (d) a parent or guardian of, or other person having the care of, the young person.
+
+<details><summary>Amendment history</summary>
+
+- Section 320F: inserted, on 26 September 2026, by [section 4](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007387) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+
+</details>
+
+<a id="LMS1686241"></a>
+
+#### 320G When YSO declaration may be made
+
+(1) A YSO declaration may only be made under [section 320J](#LMS1686244) in respect of a young person after the current charge or charges against the young person referred to in [section 320B(1)(a)(i) or (b)](#LMS1686236) are proved.
+
+(2) A YSO declaration may only be made by the Youth Court—
+
+- (a) at the same hearing at which the Youth Court is responding to the charge or charges by making 1 or more orders under [section 283](#DLM153436) (not being orders made under section 283(e) to (j) pursuant to [section 282(3)](#DLM153435)); or
+- (b) under [section 296B(3)(d)](#DLM3275479); or
+- (c) under [section 316(2)(c)](#DLM154016).
+
+<details><summary>Amendment history</summary>
+
+- Section 320G: inserted, on 26 September 2026, by [section 4](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007387) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+
+</details>
+
+<a id="LMS1686242"></a>
+
+#### 320H Family group conference must have opportunity to make recommendations to court
+
+(1) Before a YSO declaration may be made in respect of a young person in the circumstances described in [section 320B(1), (2), or (3)](#LMS1686236), a family group conference must have had an opportunity to—
+
+- (a) consider how the young person should be dealt with if—
+  - (i) any charges that may be filed, or have been filed, against the young person relating to specified offences are proved; and
+  - (ii) the court were to make a YSO declaration in respect of the young person; and
+- (b) make recommendations to the court accordingly.
+
+(2) Before a YSO declaration may be made in respect of a young person in the circumstances described in [section 320B(4)](#LMS1686236), a family group conference must have had the opportunity to—
+
+- (a) consider how the young person should be dealt with if the court were to make a YSO declaration in respect of the young person in proceedings under [section 296B](#DLM3275479) or [316](#DLM154016); and
+- (b) make recommendations to the court accordingly.
+
+(3) When a family group conference is convened and is to consider the matters in subsection (1)(a) or (2)(a) and make any recommendations under subsection (1)(b) or (2)(b),—
+
+- (a) the chief executive is entitled to attend the family group conference; and
+- (b) [sections 251(1) and (4)](#DLM152979) and [253](#DLM152993) apply accordingly.
+
+<details><summary>Amendment history</summary>
+
+- Section 320H: inserted, on 26 September 2026, by [section 4](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007387) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+
+</details>
+
+<a id="LMS1686243"></a>
+
+#### 320I Matters Youth Court must have regard to when considering application for YSO declaration
+
+In deciding whether to make a YSO declaration under [section 320J](#LMS1686244) in respect of a young person, the court must have regard to the following matters:
+
+- (a) the nature and circumstances of the specified offences proved to have been committed by the young person and the young person’s involvement in those offences:
+- (b) the personal history, social circumstances, and personal characteristics of the young person, so far as those matters are relevant to the specified offences and any order that the court is empowered to make in respect of the offences:
+- (c) the attitude of the young person towards the specified offences:
+- (d) the response of the young person’s family, whānau, or family group to—
+  - (i) the causes underlying the young person’s offending, and the measures available for addressing those causes, so far as it is practicable to do so; and
+  - (ii) the young person themselves as a result of that offending:
+- (e) any measures taken or proposed to be taken by the young person, or the family, whānau, or family group of the young person, to make reparation or apologise to any victim of the offending:
+- (f) the effect of the specified offences on any victim of the offence, and the need for reparation to be made to that victim:
+- (g) any previous offence proved to have been committed by the young person (not being an offence in respect of which an order has been made under [section 282](#DLM153435)), any penalty imposed or order made in relation to that offence, and the effect on the young person of the penalty or order:
+- (h) any decision, recommendation, or plan made or formulated by a family group conference:
+- (i) the causes underlying the young person’s offending, and the measures available for addressing those causes, so far as it is practicable to do so:
+- (j) any breaches of bail conditions imposed in respect of any offending by any court.
+
+<details><summary>Amendment history</summary>
+
+- Section 320I: inserted, on 26 September 2026, by [section 4](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007387) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+
+</details>
+
+<a id="LMS1686244"></a>
+
+#### 320J Young serious offender declaration
+
+(1) The Youth Court may, subject to [sections 320G](#LMS1686241), [320H](#LMS1686242), and [320I](#LMS1686243), grant an application made under [section 320E](#LMS1686239) and make a YSO declaration declaring the young person who is the subject of the application to be a young serious offender if, after considering a social worker’s report provided under [section 334](#DLM154055) and any other information that the court considers relevant, the court is—
+
+- (a) satisfied on reasonable grounds that—
+  - (i) the young person is likely to reoffend; and
+  - (ii) previous interventions have been unsuccessful in reducing reoffending by the young person; and
+- (b) satisfied that a YSO declaration is necessary to—
+  - (i) reduce the risk of the young person reoffending; and
+  - (ii) promote the young person’s compliance with any orders to be made under [section 283](#DLM153436) in respect of the young person.
+
+(2) When exercising the jurisdiction of the court under this section in respect of an application, a Judge must record in writing the Judge's reasons for granting or declining the application.
+
+<details><summary>Amendment history</summary>
+
+- Section 320J: inserted, on 26 September 2026, by [section 4](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007387) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+
+</details>
+
+<a id="LMS1686245"></a>
+
+#### 320K Young person subject to 1 YSO declaration only
+
+A YSO declaration may not be made under [section 320J](#LMS1686244) in respect of a young person who is already subject to a YSO declaration.
+
+<details><summary>Amendment history</summary>
+
+- Section 320K: inserted, on 26 September 2026, by [section 4](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007387) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+
+</details>
+
+<a id="LMS1686247"></a>
+
+#### 320L Duty of court to explain and provide written statement about YSO declaration
+
+(1) After making a YSO declaration under [section 320J](#LMS1686244), the Youth Court must, before the young serious offender (the **offender**) leaves the court,—
+
+- (a) explain to the offender, and to any parent or guardian or other person having the care of the offender, the matters specified in subsection (2)—
+  - (i) in sufficient detail; and
+  - (ii) in a manner and in language that can be understood by the offender and the persons; and
+- (b) satisfy itself that the offender and any parent or guardian or other person having the care of the offender understands the matters specified in subsection (2); and
+- (c) provide to the offender and the lawyer or youth advocate representing the offender a written statement setting out the matters specified in subsection (2).
+
+(2) The matters referred to in subsection (1) are—
+
+- (a) the reasons why the declaration was made; and
+- (b) the term of the declaration; and
+- (c) the consequences of the declaration having been made; and
+- (d) the right under [section 320P](#LMS1686256) to apply for a reduction in the term of the declaration; and
+- (e) the right under [section 320Q](#LMS1686258) to apply for a discharge of the declaration; and
+- (f) the right under [sections 351(1)(b)](#DLM154093) and [352(f)](#DLM154094) to appeal against the declaration.
+
+(3) The court may, for the purposes of subsection (1)(c), direct that the offender remain at the court for a period, not exceeding 1 hour, that may be necessary to enable the statement to be provided to the offender.
+
+(4) If it is not practicable to provide a written statement to the offender before the offender leaves the court, the statement must be provided to the lawyer or youth advocate representing the offender as soon as is reasonably practicable.
+
+<details><summary>Amendment history</summary>
+
+- Section 320L: inserted, on 26 September 2026, by [section 4](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007387) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+
+</details>
+
+<a id="LMS1686248"></a>
+
+#### 320M Duration of YSO declaration
+
+(1) A YSO declaration continues in force for a term of 2 years from the date it is made unless 1 of the following occurs first:
+
+- (a) the declaration expires under [section 320N](#LMS1686250):
+- (b) the term of the declaration is extended under [section 320O](#LMS1686254):
+- (c) the term of the declaration is reduced under [section 320P](#LMS1686256):
+- (d) the declaration is discharged under [section 320Q](#LMS1686258):
+- (e) the declaration is quashed on an appeal made under [section 351](#DLM154093) or [352](#DLM154094):
+- (f) the declaration is set aside under [section 320R](#LMS1686259).
+
+(2) When a YSO declaration ends, an order made under any of the following sections is discharged:
+
+- (a) [section 283(k)(iii) or (iv)](#DLM153436):
+- (b) [section 283(na)](#DLM153436):
+- (c) [section 307(1)](#DLM153497) for the period specified in section 307(1A)(c) or (d).
+
+<details><summary>Amendment history</summary>
+
+- Section 320M: inserted, on 26 September 2026, by [section 4](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007387) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+
+</details>
+
+<a id="LMS1686250"></a>
+
+#### 320N Expiry of YSO declaration
+
+(1) A YSO declaration expires when the young serious offender who is the subject of the declaration (the **offender**) attains the age of 19.
+
+(2) When a YSO declaration expires under subsection (1), an order made under any of the following sections is discharged:
+
+- (a) [section 283(k)(iii) or (iv)](#DLM153436):
+- (b) [section 283(na)](#DLM153436):
+- (c) [section 307(1)](#DLM153497) for the period specified in section 307(1A)(c) or (d).
+
+<details><summary>Amendment history</summary>
+
+- Section 320N: inserted, on 26 September 2026, by [section 4](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007387) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+
+</details>
+
+<a id="LMS1686254"></a>
+
+#### 320O Term of YSO declaration may be extended
+
+(1) This section applies if a young serious offender (the **offender**) is charged with a further specified offence while subject to a YSO declaration.
+
+(2) A prosecutor may apply to the Youth Court for an order extending the term of the YSO declaration made in respect of the offender.
+
+(3) An application must be made no later than 10 working days after the charge referred to in subsection (1) is proved.
+
+(4) No later than 5 working days after the application is made, a constable must serve a copy of the application on—
+
+- (a) the offender; and
+- (b) the lawyer or youth advocate representing the offender; and
+- (c) the chief executive; and
+- (d) a parent or guardian of, or other person having the care of, the offender.
+
+(5) The Youth Court may only extend the term of the YSO declaration made in respect of the offender—
+
+- (a) after the charge referred to in subsection (1) is proved; and
+- (b) at the same hearing at which it is responding to the charge by making 1 or more orders under [section 283](#DLM153436) (not being orders made under section 283(e) to (j) pursuant to [section 282(3)](#DLM153435)).
+
+(6) If the charge referred to in subsection (1) is proved before the date on which the YSO declaration expires (the **expiry date**) but the hearing referred to in subsection (5)(b) (the **hearing**) is later than the expiry date,—
+
+- (a) the YSO declaration continues in force until the hearing; but
+- (b) during the period between the expiry date and the hearing,—
+  - (i) any order made under the following sections to which the young serious offender is subject, and any condition imposed on the order, is suspended:
+    - (A) [section 283(k)(iii) or (iv)](#DLM153436):
+    - (B) [section 283(na)](#DLM153436):
+    - (C) [section 307(1)](#DLM153497) for the period specified in section 307(1A)(c) or (d); and
+  - (ii) the young serious offender is to be treated as if they were not a young serious offender.
+
+(7) When determining an application made under subsection (2), the Youth Court must—
+
+- (a) consider the social worker’s report provided under [section 334](#DLM154055); and
+- (b) have regard to the matters specified in [section 320I](#LMS1686243), and for this purpose the references in that section to specified offences must be read as references to the specified offence referred to in subsection (1).
+
+(8) The Youth Court may extend the term of the YSO declaration made in respect of the offender if it is satisfied that it is necessary to do so to—
+
+- (a) reduce the risk of further offending by the offender; and
+- (b) promote the offender’s compliance with any orders to be made under [section 283](#DLM153436) in respect of the offender.
+
+(9) A YSO declaration may be extended for a period not exceeding 1 year and may be extended more than once.
+
+(10) However, a YSO declaration may not be extended—
+
+- (a) beyond the date on which the offender attains the age of 19 years; or
+- (b) for a period that will result in the declaration being in force for a period exceeding 3 years.
+
+<details><summary>Amendment history</summary>
+
+- Section 320O: inserted, on 26 September 2026, by [section 4](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007387) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+
+</details>
+
+<a id="LMS1686256"></a>
+
+#### 320P Term of YSO declaration may be reduced
+
+(1) The following persons may apply to the Youth Court for an order reducing the term of a YSO declaration made against a young serious offender:
+
+- (a) the young serious offender who is subject to the YSO declaration (the **offender**):
+- (b) the lawyer or youth advocate representing the offender:
+- (c) a parent or guardian of, or other person having the care of, the offender:
+- (d) the chief executive.
+
+(2) An application may be made—
+
+- (a) on 1 occasion after the YSO declaration has been in force for 12 months; or
+- (b) on 1 occasion after the YSO declaration has been in force for 18 months; or
+- (c) on 1 occasion after the YSO declaration has been in force for 12 months and on 1 further occasion after the YSO declaration has been in force for 18 months.
+
+(3) An application made by the offender must be served on the chief executive.
+
+(4) An application made by a person specified in subsection (1)(b), (c), or (d) must be served by the person on—
+
+- (a) all of the other persons specified in subsection (1); and
+- (b) the Commissioner of Police.
+
+(5) The persons specified in subsection (1) and the Commissioner of Police are entitled to appear and be heard at the hearing of an application.
+
+(6) The court may grant an application and make an order reducing the term of a YSO declaration if the court is satisfied that—
+
+- (a) there is a low risk that the offender will reoffend; and
+- (b) the YSO declaration is not required to promote the offender’s compliance with orders made by the court.
+
+(7) Whether or not the court grants an application and makes an order reducing the term of a YSO declaration, the court may, on an application made under this section,—
+
+- (a) discharge any order that is made under the following sections to which the offender is subject:
+  - (i) [section 283(k)(iii) or (iv)](#DLM153436):
+  - (ii) [section 283(na)](#DLM153436):
+  - (iii) [section 307(1)](#DLM153497) for the period specified in section 307(1A)(c) or (d):
+- (b) reduce the term of any order referred to in paragraph (a):
+- (c) discharge any condition of an order referred to in paragraph (a):
+- (d) vary any condition of an order referred to in paragraph (a).
+
+(8) If the court grants an application and makes an order reducing the term of a YSO declaration, the court must exercise its discretion under subsection (7)(b) and reduce the term of any order made under the following sections to which the offender is subject if the term of that order would otherwise exceed the reduced term of the YSO declaration:
+
+- (a) [section 283(k)(iii) or (iv)](#DLM153436):
+- (b) [section 283(na)](#DLM153436):
+- (c) [section 307(1)](#DLM153497) for the period specified in section 307(1A)(c) or (d).
+
+<details><summary>Amendment history</summary>
+
+- Section 320P: inserted, on 26 September 2026, by [section 4](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007387) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+
+</details>
+
+<a id="LMS1686258"></a>
+
+#### 320Q Discharge of YSO declaration
+
+(1) The following persons may apply to the Youth Court for an order discharging a YSO declaration:
+
+- (a) the young serious offender who is subject to the YSO declaration (the **offender**):
+- (b) the lawyer or youth advocate representing the offender:
+- (c) a parent or guardian of, or other person having the care of, the offender:
+- (d) the chief executive.
+
+(2) The only grounds on which an application may be made under subsection (1) are compassionate grounds, including that—
+
+- (a) the offender has given birth, or is expected to soon give birth, to a child:
+- (b) the offender is seriously ill and unlikely to recover:
+- (c) any parent or guardian of the offender is seriously ill and unlikely to recover.
+
+(3) An application made by the offender must be served on the chief executive.
+
+(4) An application made by a person specified in subsection (1)(b), (c), or (d) must be served by the person on—
+
+- (a) all of the other persons specified in subsection (1); and
+- (b) the Commissioner of Police.
+
+(5) The persons specified in subsection (1) and the Commissioner of Police are entitled to appear and be heard at the hearing of an application.
+
+(6) The court may grant an application and discharge a YSO declaration if the court is satisfied that—
+
+- (a) the ground on which the application is made is established; and
+- (b) taking any of the following actions would not be a sufficient alternative to discharging the YSO declaration:
+  - (i) discharging any order that is made under the following sections to which the offender is subject:
+    - (A) [section 283(k)(iii) or (iv)](#DLM153436):
+    - (B) [section 283(na)](#DLM153436):
+    - (C) [section 307(1)](#DLM153497) for the period specified in section 307(1A)(c) or (d); or
+  - (ii) reducing the term of an order referred to in subparagraph (i); or
+  - (iii) discharging any condition of an order referred to in subparagraph (i); or
+  - (iv) varying any condition of an order referred to in subparagraph (i).
+
+(7) If a YSO declaration is discharged under subsection (6), any order that is made under the following sections to which the offender is subject is also discharged:
+
+- (a) [section 283(k)(iii) or (iv)](#DLM153436):
+- (b) [section 283(na)](#DLM153436):
+- (c) [section 307(1)](#DLM153497) for the period specified in section 307(1A)(c) or (d).
+
+(8) If subsection (7) applies, the court may, when discharging the YSO declaration, make any other orders under [section 283(c) to (o)](#DLM153436) that it considers appropriate.
+
+(9) Whether or not the court grants an application and discharges a YSO declaration, the court may, when determining an application made under this section,—
+
+- (a) discharge any order that is made under the following sections to which the offender is subject:
+  - (i) [section 283(k)(iii) or (iv)](#DLM153436):
+  - (ii) [section 283(na)](#DLM153436):
+  - (iii) [section 307(1)](#DLM153497) for the period specified in section 307(1A)(c) or (d):
+- (b) reduce the term of an order referred to in paragraph (a):
+- (c) discharge any condition of an order referred to in paragraph (a):
+- (d) vary any condition of an order referred to in paragraph (a).
+
+<details><summary>Amendment history</summary>
+
+- Section 320Q: inserted, on 26 September 2026, by [section 4](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007387) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+
+</details>
+
+<a id="LMS1686259"></a>
+
+#### 320R YSO declaration set aside if previous finding or conviction for specified offence quashed on appeal
+
+(1) A YSO declaration made in respect of a young person is set aside if—
+
+- (a) a finding by the Youth Court that a charge proved against the young person is quashed on appeal; and
+- (b) the charge related to—
+  - (i) the specified offence referred to in [section 320B(1)(a)(i)](#LMS1686236) that was relied on in applying for the YSO declaration; or
+  - (ii) the only specified offence described in [section 320B(1)(a)(ii)](#LMS1686236) that was relied on in applying for the YSO declaration; or
+  - (iii) an unrelated specified offence described in [section 320B(1)(b)](#LMS1686236) that was relied on in applying for the YSO declaration.
+
+(2) A YSO declaration made in respect of a young person is set aside if—
+
+- (a) a conviction entered in the District Court or High Court against the young person is quashed on appeal; and
+- (b) the conviction related to the only specified offence described in [section 320B(1)(a)(ii)](#LMS1686236) that was relied on in applying for the YSO declaration.
+
+(3) If a YSO declaration is set aside under subsection (1) or (2), any order made under [section 283](#DLM153436) related to the YSO declaration is not set aside but the Youth Court, on an application for the purpose made by the chief executive (which must be made promptly after the YSO declaration is set aside), must—
+
+- (a) discharge the order; and
+- (b) make any other order under [section 283](#DLM153436) that it considers appropriate, other than an order under—
+  - (i) [section 283(k)(iii) or (iv)](#DLM153436); or
+  - (ii) [section 283(m)](#DLM153436) for a supervision with activity order under [section 307](#DLM153497) that is for a period specified in section 307(1A)(c) or (d); or
+  - (iii) [section 283(na)](#DLM153436).
+
+<details><summary>Amendment history</summary>
+
+- Section 320R: inserted, on 26 September 2026, by [section 4](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007387) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+
+</details>
+
+### Military-style academy orders
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 26 September 2026, by [section 40](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007485) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+
+</details>
+
+<a id="LMS1686883"></a>
+
+#### 320U Military-style academy order
+
+(1) If a charge against an eligible young serious offender is proved before the Youth Court, the court may make an order (a **military-style academy order**)—
+
+- (a) requiring the eligible young serious offender to undertake a military-style academy programme for a period of—
+  - (i) not less than 3 months; and
+  - (ii) not more than 12 months; and
+- (b) placing the eligible young serious offender in the custody of the chief executive for that period.
+
+(2) However, subsection (1) is subject to subsections (3) and (4).
+
+(3) The Youth Court may not make a military-style academy order—
+
+- (a) in response to a charge relating to offending committed by the eligible young serious offender before they were declared to be a young serious offender, except if it is in response to a charge referred to in [section 320B(1)(a)(i) or (b)](#LMS1686236) in connection with which the declaration was made; or
+- (b) in substitution for a cancelled order under [section 296B(3)(a)](#DLM3275479) that was made against the eligible young serious offender before they were declared to be a young serious offender.
+
+(4) The Youth Court may make a military-style academy order in respect of an eligible young serious offender at the same time as declaring them to be a young serious offender.
+
+(5) In this section,—
+
+**eligible young serious offender** means a young serious offender who was of or over the age of 15 years, but under 18 years, at the time that they committed the offence in respect of which the charge mentioned in subsection (1) is brought
+
+**military-style academy programme** means a programme under which the eligible young serious offender is, in accordance with a plan approved by the Youth Court under [section 335(3)](#DLM154056) and any regulations made under [section 447(1)(ff)](#DLM155080),—
+
+- (a) to be placed in a residence established under [section 364](#DLM154320); and
+- (b) to undertake military-style activities as well as daily activities to support their health, learning, and well-being (which may be provided outside the residence and may include an overnight component (but *see* [section 335(5)](#DLM154056))); and
+- (c) to follow a tailored programme of learning to further their educational, vocational, and training needs; and
+- (d) to receive support with regard to:
+  - (i) their rehabilitation; and
+  - (ii) their reintegration into the community.
+
+<details><summary>Amendment history</summary>
+
+- Section 320U: inserted, on 26 September 2026, by [section 40](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007485) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+
+</details>
+
+<a id="LMS1686884"></a>
+
+#### 320V Effect of military-style academy order: chief executive to provide day-to-day care
+
+While an eligible young serious offender is in the custody of the chief executive under a military-style academy order,—
+
+- (a) the chief executive has the role of providing day-to-day care for the eligible young serious offender as if a parenting order had been made with respect to the eligible young serious offender under [section 48(1)](../2004/90-care-of-children-act-2004.md#DLM317610) of the Care of Children Act 2004; and
+- (b) except to the extent that they are preserved by the court in any order made under [section 320ZA](#LMS1686890), all the rights, powers, and duties of every other person having custody of the eligible young serious offender are suspended and have no effect; and
+- (c) for the purposes of [section 92](../2004/90-care-of-children-act-2004.md#DLM317685) of the Care of Children Act 2004,—
+  - (i) the military-style academy order constitutes an order about the role of providing day-to-day care for the eligible young serious offender; and
+  - (ii) the chief executive is a person who, under the military-style academy order, has the role of providing day-to-day care for the eligible young serious offender.
+
+<details><summary>Amendment history</summary>
+
+- Section 320V: inserted, on 26 September 2026, by [section 40](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007485) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+
+</details>
+
+<a id="LMS1686885"></a>
+
+#### 320W Effect of military-style academy order: authority to require uniform
+
+While an eligible young serious offender is in the custody of the chief executive under a military-style academy order, the chief executive may require the eligible young serious offender to wear a uniform or standard-issue clothing.
+
+<details><summary>Amendment history</summary>
+
+- Section 320W: inserted, on 26 September 2026, by [section 40](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007485) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+
+</details>
+
+<a id="LMS1686886"></a>
+
+#### 320X Effect of military-style academy order: authority to detain
+
+A military-style academy order is sufficient authority for the detention of the eligible young serious offender who is subject to the order—
+
+- (a) by the chief executive (including by a delegate or by a subdelegate of that delegate); or
+- (b) by an approved worker of a qualifying provider if both of the following conditions are met:
+  - (i) the qualifying provider provides any part of a military-style academy programme that the eligible young serious offender is required to undertake at a location other than a residence established under [section 364](#DLM154320):
+  - (ii) a plan approved by the Youth Court under [section 335(3)](#DLM154056) in connection with the order provides that approved workers of the qualifying provider have authority to detain the eligible young serious offender for the purposes of this paragraph; or
+- (c) in a residence established under [section 364](#DLM154320).
+
+<details><summary>Amendment history</summary>
+
+- Section 320X: inserted, on 26 September 2026, by [section 40](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007485) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+
+</details>
+
+<a id="LMS1686887"></a>
+
+#### 320Y Effect of military-style academy order: authority to use reasonable force
+
+(1) A military-style academy order is sufficient authority for any of the following to use physical force if they have reasonable grounds for believing that the use of such physical force is reasonably necessary to prevent the eligible young serious offender who is subject to the order from being harmed, harming themselves, or harming another:
+
+- (a) the chief executive (including a delegate or a subdelegate of that delegate):
+- (b) an approved worker of a qualifying provider that provides any part of a military-style academy programme that the eligible young serious offender is required to undertake at a location other than a residence established under [section 364](#DLM154320).
+
+(2) A military-style academy order is sufficient authority for anyone who is authorised to detain an eligible young serious offender under [section 320X](#LMS1686886) to use physical force if they have reasonable grounds for believing that the use of such physical force is reasonably necessary to prevent the offender from absconding.
+
+(3) A person who uses physical force for any of the purposes referred to in subsection (1) or (2) may not use any more physical force than is reasonably necessary in the circumstances.
+
+(4) A military-style academy order is sufficient authority for any of the following to take the eligible young serious offender to any location that is permitted or required under a plan approved by the Youth Court under [section 335(3)](#DLM154056) and to use such force as is reasonably necessary for that purpose:
+
+- (a) a constable:
+- (b) the chief executive (including a delegate or a subdelegate of that delegate):
+- (c) an approved worker of a qualifying provider who has the eligible young serious offender in their charge in accordance with the plan.
+
+(5) Before the chief executive (including a delegate or a subdelegate of that delegate) or an approved worker uses physical force in dealing with an eligible young serious offender under this section, they must be satisfied on reasonable grounds that—
+
+- (a) appropriate techniques to de-escalate the eligible young serious offender’s behaviour have been used and have not been effective; or
+- (b) the use of such techniques is not reasonably practicable in the circumstances.
+
+(6) If the chief executive (including a delegate or a subdelegate of that delegate) or an approved worker decides to use physical force under this section, the eligible young serious offender must, as soon as practicable after the application of that force, be examined by a health practitioner.
+
+(7) Nothing in this section authorises the chief executive (including a delegate or a subdelegate of that delegate) or an approved worker to use a mechanical restraint (for example, handcuffs, head protectors, spit hoods, torso restraints, or waist restraints).
+
+(8) Particulars of the use of any force under this section must—
+
+- (a) be recorded; and
+- (b) be given by notice in writing to the chief executive and to any other person specified in regulations.
+
+(9) Nothing in this section limits or affects any other provision in this Act or any other legislation that authorises a person to use physical force, or any provision of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381), or any rule of law, that makes any specified circumstances—
+
+- (a) a justification or excuse for the use of force; or
+- (b) a defence to a charge involving the use of force.
+
+<details><summary>Amendment history</summary>
+
+- Section 320Y: inserted, on 26 September 2026, by [section 40](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007485) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+
+</details>
+
+<a id="LMS1686889"></a>
+
+#### 320Z Youth Court must make supervision order in conjunction with military-style academy order
+
+(1) If the Youth Court makes a military-style academy order, the court must also make an order under [section 283(k)(iii) or (iv)](#DLM153436) (a **supervision order**) that—
+
+- (a) is subject to the modification that the supervision order must place the offender under supervision for a period of—
+  - (i) not less than 6 months; and
+  - (ii) not more than the shorter of the following:
+    - (A) 18 months:
+    - (B) the length of time that would result in the combined term of the military-style academy order and the supervision order being 24 months; and
+- (b) comes into force on the expiry of the military-style academy order.
+
+(2) The supervision order must be made either at the same time as the military-style academy order or at any later time before the expiry of that order.
+
+(3) The supervision order may be subject to all or any of the following conditions (which, if imposed by the court, apply in addition to the conditions required by [section 305](#DLM153493) and to any conditions the court imposes under [section 306](#DLM153495)):
+
+- (a) that the eligible young serious offender attend and remain at, for any weekday, evening, and weekend hours each week and for any number of months the court thinks fit, any specified location approved by the department, and take part in any activity required by the person in charge of the location:
+- (b) that the eligible young serious offender attend and remain overnight at a specified location approved by the department for 1 or more consecutive nights each week, and for any number of weeks, the court thinks fit, for the purpose of attending an overnight activity that is provided by—
+  - (i) the chief executive; or
+  - (ii) a body or an organisation approved under [section 396](#DLM154552); or
+  - (iii) a body or an organisation approved as a community service for the purpose of providing an overnight activity to young serious offenders attending the overnight activity:
+- (c) that the eligible young serious offender undertake any specified programme or activity:
+- (d) that the eligible young serious offender reside at an address specified by the court.
+
+<details><summary>Amendment history</summary>
+
+- Section 320Z: inserted, on 26 September 2026, by [section 40](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007485) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+
+</details>
+
+<a id="LMS1686890"></a>
+
+#### 320ZA Youth Court may make orders for access and exercise of other rights by parents and other persons
+
+(1) Where the Youth Court makes a military-style academy order in relation to an eligible young serious offender, it may on making the order, or at any time after, on application made by any parent of that eligible young serious offender or by any other person, make an order—
+
+- (a) granting access to that eligible young serious offender to that parent or other person:
+- (b) conferring on that parent or other person such other rights in relation to the eligible young serious offender as it thinks fit.
+
+(2) Any such order may be made on such terms and conditions as the court thinks fit.
+
+<details><summary>Amendment history</summary>
+
+- Section 320ZA: inserted, on 26 September 2026, by [section 40](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007485) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+
+</details>
+
+<a id="LMS1686891"></a>
+
+#### 320ZB Search without warrant in connection with military-style academy order
+
+(1) For the purpose of exercising the powers conferred by [section 320Y(4)](#LMS1686887) in respect of any eligible young serious offender, any constable or the chief executive (including a delegate or a subdelegate of that delegate) may, without a warrant, enter and search, by force if necessary, any dwelling house, building, aircraft, ship, carriage, vehicle, premises, or place, and remove the eligible young serious offender.
+
+(2) A person who exercises any powers under this section must, on entering any dwelling house, building, aircraft, ship, carriage, vehicle, premises, or place, and, if requested at any subsequent time,—
+
+- (a) produce evidence of identity; and
+- (b) disclose that those powers are being exercised under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 320ZB: inserted, on 26 September 2026, by [section 40](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007485) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+
+</details>
+
+<a id="LMS1686892"></a>
+
+#### 320ZC Military-style academy order to cease to run if eligible young serious offender absconds
+
+Where an eligible young serious offender who is subject to a military-style academy order absconds from the custody of the chief executive, any time during which that offender is unlawfully at large does not count as part of the period during which that offender is in the custody of the chief executive under that military-style academy order.
+
+<details><summary>Amendment history</summary>
+
+- Section 320ZC: inserted, on 26 September 2026, by [section 40](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007485) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+
+</details>
+
+<a id="LMS1686893"></a>
+
+#### 320ZD Youth Court may cancel or vary military-style academy order or plan if eligible young serious offender absconds or fails to comply
+
+(1) The Youth Court may, on the application of the chief executive, cancel or vary a military-style academy order, or vary the plan that was approved by the court under [section 335(3)](#DLM154056) in connection with that order, if the court is satisfied that the eligible young serious offender subject to the order has, at any time while the order is in force,—
+
+- (a) absconded from the custody of the chief executive; or
+- (b) without reasonable excuse, failed to comply satisfactorily with the order or the plan.
+
+(2) The chief executive must serve an application under subsection (1) on—
+
+- (a) the eligible young serious offender; and
+- (b) the barrister or solicitor or youth advocate representing the eligible young serious offender; and
+- (c) a parent or guardian of, or other person having the care of, the eligible young serious offender; and
+- (d) the Commissioner of Police.
+
+(3) The persons specified in subsection (2) are entitled to appear and be heard at the hearing of the application.
+
+(4) Where the application is for a variation, the court may—
+
+- (a) approve any or all of the variations proposed in the application; or
+- (b) reject any or all of the variations proposed in the application; or
+- (c) direct the applicant to make a revised application to the court that deals with any specific matter that the court requires.
+
+(5) Where the court cancels a military-style academy order,—
+
+- (a) the court must at the same time cancel the order required to be made under [section 320Z](#LMS1686889) in conjunction with the military-style academy order; and
+- (b) the court may substitute, in relation to the eligible young serious offender in respect of whom the military-style academy order was made, any other order that it could have made at the time when the military-style academy order was made.
+
+(6) Subsection (5) is subject to [section 289(4)](#DLM153450) (on the court imposing the least restrictive outcome that is adequate in the circumstances).
+
+<details><summary>Amendment history</summary>
+
+- Section 320ZD: inserted, on 26 September 2026, by [section 40](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007485) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+
+</details>
+
+<a id="LMS1686894"></a>
+
+#### 320ZE Youth Court may cancel or vary military-style academy order or plan on compassionate grounds
+
+(1) The Youth Court may, on the application of any of the persons mentioned in subsection (3), cancel or vary a military-style academy order or vary the plan that was approved by the court under [section 335(3)](#DLM154056) in connection with that order.
+
+(2) The only grounds on which an application may be made under subsection (1) are compassionate grounds, including that—
+
+- (a) the eligible young serious offender subject to the military-style academy order has given birth, or is expected soon to give birth, to a child; or
+- (b) the eligible young serious offender is seriously ill and unlikely to recover; or
+- (c) any parent or guardian of the eligible young serious offender is seriously ill and unlikely to recover.
+
+(3) The following persons may make an application under subsection (1):
+
+- (a) the eligible young serious offender:
+- (b) the barrister or solicitor or youth advocate representing the eligible young serious offender:
+- (c) a parent or guardian of, or other person having the care of, the eligible young serious offender:
+- (d) the chief executive.
+
+(4) An application made by the eligible young serious offender must be served on the chief executive.
+
+(5) An application made by a person specified in subsection (3)(b), (c), or (d) must be served by the person on—
+
+- (a) all of the other persons specified in subsection (3); and
+- (b) the Commissioner of Police.
+
+(6) The persons specified in subsection (3) and the Commissioner of Police are entitled to appear and be heard at the hearing of the application.
+
+(7) Where the application is for a variation, the court may—
+
+- (a) approve any or all of the variations proposed in the application; or
+- (b) reject any or all of the variations proposed in the application; or
+- (c) direct the applicant to make a revised application to the court that deals with any specific matter that the court requires.
+
+(8) Where the court cancels a military-style academy order,—
+
+- (a) the court must at the same time cancel the order required to be made under [section 320Z](#LMS1686889) in conjunction with the military-style academy order; and
+- (b) the court may substitute, in relation to the eligible young serious offender in respect of whom the military-style academy order was made, any other order that it could have made at the time when the military-style academy order was made.
+
+(9) Subsection (8) is subject to [section 289(4)](#DLM153450) (on the court imposing the least restrictive outcome that is adequate in the circumstances).
+
+<details><summary>Amendment history</summary>
+
+- Section 320ZE: inserted, on 26 September 2026, by [section 40](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007485) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+
+</details>
+
+<a id="LMS1686895"></a>
+
+#### 320ZF Youth Court may make interim suspension order while disposing of application to cancel or vary military-style academy order or plan
+
+(1) This section applies if an application to cancel or vary a military-style academy order, or to vary the plan that was approved by the Youth Court under [section 335(3)](#DLM154056) in connection with that order, has been made under [section 320ZD](#LMS1686893) or [320ZE](#LMS1686894).
+
+(2) The Youth Court may, on the application of any of the persons mentioned in subsection (3), or of its own motion, make an interim suspension order that suspends the operation of the military-style academy order until the court disposes of the application referred to in subsection (1).
+
+(3) The following persons may make an application under subsection (2):
+
+- (a) the eligible young serious offender subject to the military-style academy order:
+- (b) the barrister or solicitor or youth advocate representing the eligible young serious offender:
+- (c) a parent or guardian of, or other person having the care of, the eligible young serious offender:
+- (d) the chief executive.
+
+(4) An application made by the eligible young serious offender must be served on the chief executive.
+
+(5) An application made by a person specified in subsection (3)(b), (c), or (d) must be served by the person on—
+
+- (a) all of the other persons specified in subsection (3); and
+- (b) the Commissioner of Police.
+
+(6) The persons specified in subsection (3) and the Commissioner of Police are entitled to appear and be heard at the hearing of the application or motion.
+
+(7) If the court makes an interim suspension order under subsection (2), the court may also exercise, in respect of the eligible young serious offender, any power conferred by [section 238(1)(a) to (e)](#DLM152948).
+
+(8) However, unless the court is satisfied that there are exceptional circumstances, it must not take any of the actions referred to in [section 238(1)(a) or (c)](#DLM152948).
+
+(9) Subsection (7) is subject to [section 239(1) and (2)](#DLM152953).
+
+<details><summary>Amendment history</summary>
+
+- Section 320ZF: inserted, on 26 September 2026, by [section 40](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007485) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+
+</details>
+
+<a id="LMS1686897"></a>
+
+#### 320ZG When military-style academy order ceases to have effect
+
+(1) Every military-style academy order ceases to have effect when the period for which the eligible young serious offender subject to the order is placed in the custody of the chief executive under [section 320U(1)(b)](#LMS1686883) elapses.
+
+(2) If the period elapses on a day that is a non-release day, the order ceases to have effect instead on the nearest preceding day that is not a non-release day.
+
+(3) When a military-style academy order ceases to have effect or is cancelled under [section 320ZD](#LMS1686893) or [320ZE](#LMS1686894), custody of the eligible young serious offender reverts to the person having custody of the eligible young serious offender immediately before the order was made.
+
+(4) In this section, **non-release day** means—
+
+- (a) Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign’s birthday, Te Rā Aro ki a Matariki/Matariki Observance Day, or Waitangi Day; or
+- (b) a day in the period commencing with 25 December in a year and ending with 15 January in the following year; or
+- (c) in respect of release from a particular place, the anniversary day of the region in which that place is situated.
+
+<details><summary>Amendment history</summary>
+
+- Section 320ZG: inserted, on 26 September 2026, by [section 40](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007485) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+
+</details>
+
+<a id="LMS1686268"></a>
+
+#### 320S Further offending by young person subject to YSO declaration
+
+(1) This section applies if—
+
+- (a) a young serious offender is charged in respect of an offence and that charge is proved; and
+- (b) the Youth Court is deciding the response to be made in respect of the charge under [section 283](#DLM153436).
+
+(2) In addition to making a YSO response to the charge, the Youth Court may, at the same time, make a non-YSO response to the charge that is to immediately follow the YSO response.
+
+(3) In reliance on subsection (2), and despite [section 285(5)(a)](#DLM153442), a non-YSO supervision with activity order may be made to immediately follow a YSO supervision with activity order.
+
+(4) However, subsection (2) is subject to subsections (5) and (6).
+
+(5) A non-YSO supervision order that immediately follows a YSO supervision order may only be made if the actual period for which the young serious offender will be subject to a supervision order under both orders is not more than—
+
+- (a) 12 months, if the non-YSO supervision order is made to follow a YSO supervision order made under [section 311(5)](#DLM154005); or
+- (b) 12 months, if the non-YSO supervision order is made to follow a supervision order made under [section 320Z(1)](#LMS1686889); or
+- (c) 6 months, in any other case.
+
+(6) A non-YSO supervision with activity order that immediately follows a YSO supervision with activity order may only be made if the actual period for which the young serious offender will be subject to a supervision with activity order under both orders is not more than 6 months.
+
+(7) In this section,—
+
+**non-YSO response** means any response that may be made under [section 283](#DLM153436) in respect of a charge proved against a young person who is not a young serious offender, including—
+
+- (a) a response under [section 283(k)](#DLM153436) making a supervision order for a period not exceeding 6 months (a **non-YSO supervision order**):
+- (b) a response under [section 283(m)](#DLM153436) making a supervision with activity order under [section 307(1)](#DLM153497) for a period not exceeding 6 months (a **non-YSO supervision with activity order**)
+
+**YSO response** means any response that may be made under [section 283](#DLM153436) in respect of a charge proved against a young serious offender, including—
+
+- (a) a response under [section 283(k)](#DLM153436) making a supervision order for a period not exceeding 18 months (a **YSO supervision order**):
+- (b) a response under [section 283(m)](#DLM153436) making a supervision with activity order under [section 307(1)](#DLM153497) for a period not exceeding 12 months (a **YSO supervision with activity order**):
+- (c) a response under [section 283(n)](#DLM153436) making a supervision with residence order under [section 311(1)](#DLM154005) for a period of not less than 3 months and not more than 6 months together with a supervision order under section 311(5) for a period of not more than 18 months:
+- (d) a response under [section 283(na)](#DLM153436) making a military-style academy order under [section 320U](#LMS1686883) requiring the young serious offender to undertake a military-style academy programme for a period of not less than 3 months and not more than 12 months and placing the young serious offender in the custody of the chief executive for that period (that must be followed by a supervision order made under [section 320Z](#LMS1686889)).
+
+<details><summary>Amendment history</summary>
+
+- Section 320S: inserted, on 26 September 2026, by [section 4](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007387) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+
+</details>
+
+<a id="LMS1686277"></a>
+
+#### 320T Failure of young serious offender to comply with conditions of orders, etc
+
+(1) This section applies if the Youth Court is satisfied that—
+
+- (a) a young serious offender has without reasonable excuse failed to comply satisfactorily with a term, condition, or other requirement of a YSO order and the court is considering, pursuant to [section 296B(3)(a)](#DLM3275479), cancelling the YSO order and in substitution of that order making another order under [section 283](#DLM153436); or
+- (b) a young serious offender has without reasonable excuse failed to comply satisfactorily with a specified condition (as defined in [section 296FA](#LMS1686768)) and the court is considering, pursuant to [section 296FB(3)(f)](#LMS1686769), cancelling the YSO order and in substitution of that order making another order under [section 283](#DLM153436); or
+- (c) a young serious offender who is subject to a supervision with residence order made under [section 311](#DLM154005) has absconded from the custody of the chief executive, or that the young serious offender’s behaviour and compliance with any obligations placed on them by the order have been unsatisfactory to more than a minor extent, and the court has, under [section 316(1) or (1A)](#DLM154016), cancelled the order and is considering, pursuant to section 316(2)(b), substituting another order under [section 283](#DLM153436); or
+- (d) a young serious offender who is subject to a military-style academy order made under [section 320U](#LMS1686883) has absconded from the custody of the chief executive, or has without reasonable excuse failed to comply satisfactorily with the order, and the court has, under [section 320ZD(1)](#LMS1686893), cancelled the order and is considering, pursuant to section 320ZD(5)(b), substituting another order under [section 283](#DLM153436).
+
+(2) In addition to making a YSO order, the Youth Court may, at the same time, make a non-YSO order that is to immediately follow the YSO order.
+
+(3) In reliance on subsection (2), and despite [section 285(5)(a)](#DLM153442), a non-YSO supervision with activity order may be made to immediately follow a YSO supervision with activity order.
+
+(4) However, subsection (2) is subject to subsections (5) and (6).
+
+(5) A non-YSO supervision order that immediately follows a YSO supervision order may only be made if the actual period for which the young serious offender will be subject to a supervision order under both orders is not more than—
+
+- (a) 12 months, if the non-YSO supervision order is made to follow a YSO supervision order made under [section 311(5)](#DLM154005); or
+- (b) 12 months, if the non-YSO supervision order is made to follow a supervision order made under [section 320Z(1)](#LMS1686889); or
+- (c) 6 months, in any other case.
+
+(6) A non-YSO supervision with activity order that immediately follows a YSO supervision with activity order may only be made if the actual period for which the young serious offender will be subject to a supervision with activity order under both orders is not more than 6 months.
+
+(7) In this section,—
+
+**non-YSO order** means any order that may be made in respect of a young person who is not a young serious offender, including—
+
+- (a) a supervision order made for a period not exceeding 6 months made under [section 283(k)](#DLM153436) (a **non-YSO supervision order**):
+- (b) a supervision with activity order made under [section 307(1)](#DLM153497) for a period not exceeding 6 months (referred to in [section 283(m)](#DLM153436)) (a **non-YSO supervision with activity order**)
+
+**YSO order** means an order that may be made in respect of a young person who is a young serious offender, including—
+
+- (a) a supervision order made for a period not exceeding 18 months made under [section 283(k)](#DLM153436) (a **YSO supervision order**):
+- (b) a supervision with activity order made under [section 307(1)](#DLM153497) for a period not exceeding 12 months (referred to in [section 283(m)](#DLM153436)) (a **YSO supervision with activity order**):
+- (c) a YSO supervision with residence order made under [section 311(1)](#DLM154005) for a period of not less than 3 months and not more than 6 months together with a supervision order under section 311(5) for a period of not more than 18 months (referred to in [section 283(n)](#DLM153436)):
+- (d) a military-style academy order made under [section 320U](#LMS1686883) requiring the young serious offender to undertake a military-style academy programme for a period of not less than 3 months and not more than 12 months and placing the young serious offender in the custody of the chief executive for that period (referred to in [section 283(na)](#DLM153436)) (that must be followed by a supervision order made under [section 320Z](#LMS1686889)).
+
+<details><summary>Amendment history</summary>
+
+- Section 320T: inserted, on 26 September 2026, by [section 4](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007387) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
 
 </details>
 
@@ -10959,6 +12497,8 @@ that youth advocate shall, if the young person agrees, be entitled to represent 
   - (ii) on any appeal against that sentence or decision:
   - (iii) in relation to any matter arising out of that sentence or decision while that young person is detained in custody pursuant to that sentence or decision.
 
+(2A) If a youth advocate represents a young person in any proceedings in which the court makes a YSO declaration in respect of the young person, the youth advocate is entitled, with the consent of the young person, to represent the young person on any appeal under [section 351](#DLM154093) or [352](#DLM154094) in respect of those proceedings and any subsequent proceedings under [Part 4](#DLM152191) in relation to the YSO declaration.
+
 (3) A youth advocate appointed to represent a child or young person in any proceedings may, if requested to do so by the child or young person,—
 
 - (a) attend any family group conference held under [Part 4](#DLM152191) in respect of the child or young person, and may make representations on behalf of the child or young person at any such conference:
@@ -10968,6 +12508,7 @@ that youth advocate shall, if the young person agrees, be entitled to represent 
 
 - Section 324(1): amended, on 14 July 2017, by [section 137](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287367) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 324(2)(d): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 324(2A): inserted, on 26 September 2026, by [section 46](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007500) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
 
 </details>
 
@@ -11189,15 +12730,28 @@ So far as practicable the sittings of the Youth Court shall be so arranged that�
 
 #### 334 Report by social worker
 
-(1) Where the court makes a finding that a charge against a young person is proved, the court may, before making any order under [section 283](#DLM153436), obtain a report from a social worker.
+(1) After a charge against a young person is proved, the court—
 
-(2) The court shall not make an order under paragraph (ja) or paragraph (jb) or paragraph (jc) or paragraph (k) or paragraph (l) or paragraph (m) or paragraph (n) or paragraph (o) of [section 283](#DLM153436), or under [section 296G](#DLM3275488), unless a report from a social worker is first obtained by the court.
+- (a) may, before making any order under [section 283](#DLM153436) described as a group 1 or 2 response (an order under section 283(a) to (j)), request a report from a social worker:
+- (b) must, before taking any of the following actions, request a report from a social worker:
+  - (i) making an order under [section 283](#DLM153436) described as a group 3, 4, 5, 6, or 7 response (an order under section 283(ja) to (o)):
+  - (ii) making an order under [section 296FB(3)](#LMS1686769):
+  - (iii) making an order under [section 296G](#DLM3275488):
+  - (iv) making a YSO declaration under [section 320J](#LMS1686244):
+  - (v) making an order extending the term of a YSO declaration under [section 320O](#LMS1686254):
+  - (vi) varying a military-style academy order under [section 320ZD](#LMS1686893) or [320ZE](#LMS1686894).
+
+(2) After receiving a request under subsection (1), a social worker must prepare a report and provide the report to the court.
+
+(2A) If requests under any of subsection (1)(b)(i), (iii), and (iv) are received concurrently, a social worker may prepare and provide 1 report only dealing with all requests.
+
+(2B) A report provided to the court under subsection (2) or (2A) must be considered by the court before the court makes an order, declaration, or variation of the kind specified in subsection (1).
 
 (3) The court shall consider every report furnished to it pursuant to this section.
 
 (4) Every report furnished to the court pursuant to this section shall include—
 
-- (a) such information relating to the disposition of the case as will assist the court in its consideration of the matter:
+- (a) such information relating to the disposition of the case as will assist the court in its consideration of the matters:
 - (b) such information as the court may direct.
 
 (5) Every report required pursuant to this section shall be prepared, where appropriate, in consultation with a Maatua Whangai worker.
@@ -11206,8 +12760,11 @@ So far as practicable the sittings of the Youth Court shall be so arranged that�
 
 <details><summary>Amendment history</summary>
 
-- Section 334(2): amended, on 1 October 2010, by [section 42(a)](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1839104) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
-- Section 334(2): amended, on 1 October 2010, by [section 42(b)](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1839104) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
+- Section 334(1): replaced, on 26 September 2026, by [section 47(1)](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007501) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+- Section 334(2): replaced, on 26 September 2026, by [section 47(1)](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007501) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+- Section 334(2A): inserted, on 26 September 2026, by [section 47(1)](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007501) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+- Section 334(2B): inserted, on 26 September 2026, by [section 47(1)](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007501) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+- Section 334(4)(a): amended, on 26 September 2026, by [section 47(2)](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007501) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
 
 </details>
 
@@ -11215,7 +12772,7 @@ So far as practicable the sittings of the Youth Court shall be so arranged that�
 
 #### 335 Report to be accompanied by plan
 
-(1) Every report required under [section 334](#DLM154055) in relation to any order proposed to be made under paragraph (ja) or paragraph (jb) or paragraph (jc) or paragraph (k) or paragraph (l) or paragraph (m) or paragraph (n) of [section 283](#DLM153436), or under [section 296G](#DLM3275488), shall be accompanied by a plan containing details of how that order is to be implemented, including details of—
+(1) Every report required under [section 334](#DLM154055) in relation to any order proposed to be made under paragraph (ja) or paragraph (jb) or paragraph (jc) or paragraph (k) or paragraph (l) or paragraph (m) or paragraph (n) or paragraph (na) of [section 283](#DLM153436), or under [section 296G](#DLM3275488), or in relation to any variation proposed to be made to a military-style academy order under [section 320ZD](#LMS1686893) or [320ZE](#LMS1686894), shall be accompanied by a plan containing details of how that order is to be implemented, including details of—
 
 - (a) the arrangements that would be made for the care and control of the young person during the period in which the young person would be in the custody, or under the supervision, of the chief executive or any other person or organisation; and
 - (b) the nature of any programme that would be provided to the young person during that period.
@@ -11225,13 +12782,97 @@ So far as practicable the sittings of the Youth Court shall be so arranged that�
 - (a) where it is proposed to place the young person under the supervision of any person (other than the chief executive), or any organisation, by that person or organisation:
 - (b) by the chief executive in any other case.
 
+**Plans relating to military-style academy orders**
+
+(3) A plan that accompanies a report in respect of an order under [section 283(na)](#DLM153436) (a military-style academy order under [section 320U](#LMS1686883)) must be approved by the Youth Court before, or at the same time as, the court makes the order.
+
+(4) For the purposes of subsection (1)(b), the details in the plan about the nature of the military-style academy programme that would be provided to the eligible young serious offender must include—
+
+- (a) the period of time for which the eligible young serious offender is to undertake the military-style academy programme; and
+- (b) details about the residence established under [section 364](#DLM154320) in which the eligible young serious offender is to be placed while undertaking the military-style academy programme; and
+- (c) details about any parts of the military-style academy programme that are to be provided outside of the residence, including details about—
+  - (i) the duration of those parts of the programme; and
+  - (ii) the providers of those parts of the programme (*see* subsection (5)); and
+  - (iii) the locations and times at which those parts of the programme are to be provided (including whether any are to be provided overnight); and
+- (d) if the plan provides that approved workers of a qualifying provider have authority to detain the eligible young serious offender for the purposes of [section 320X(b)](#LMS1686886), details about the qualifying provider; and
+- (e) details about the activities that the eligible young serious offender is to undertake to support their health, learning, and well-being; and
+- (f) details about the tailored programme of learning that the eligible young serious offender is to follow to further their educational, vocational, and training needs; and
+- (g) details about the support that the eligible young serious offender is to receive with regard to—
+  - (i) their rehabilitation; and
+  - (ii) their reintegration into the community.
+
+(5) The Youth Court must not approve a plan under subsection (3) that would involve the eligible young serious offender undertaking any part of the military-style academy programme at a specified location other than a residence established under [section 364](#DLM154320), unless that part of the programme is provided by, or under the supervision of,—
+
+- (a) the chief executive (including a delegate or a subdelegate of that delegate); or
+- (b) a qualifying provider.
+
 <details><summary>Amendment history</summary>
 
+- Section 335(1): amended, on 26 September 2026, by [section 58(1)](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007523) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+- Section 335(1): amended, on 26 September 2026, by [section 58(2)](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007523) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
 - Section 335(1): amended, on 1 October 2010, by [section 43(a)](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1839105) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
 - Section 335(1): amended, on 1 October 2010, by [section 43(b)](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1839105) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
 - Section 335(1)(a): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 335(2)(a): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 335(2)(b): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
+- Section 335(3) heading: inserted, on 26 September 2026, by [section 58(3)](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007523) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+- Section 335(3): inserted, on 26 September 2026, by [section 58(3)](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007523) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+- Section 335(4): inserted, on 26 September 2026, by [section 58(3)](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007523) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+- Section 335(5): inserted, on 26 September 2026, by [section 58(3)](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007523) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+
+</details>
+
+<a id="LMS1687235"></a>
+
+#### 335A Chief executive may apply to vary plan in relation to supervision with residence order
+
+(1) The chief executive may make an application to the Youth Court to vary a plan made under [section 335](#DLM154056) that relates to a supervision with residence order.
+
+(2) The chief executive must serve the application on—
+
+- (a) the young person subject to the supervision with residence order; and
+- (b) the barrister or solicitor or youth advocate representing the young person; and
+- (c) a parent or guardian of, or other person having the care of, the young person; and
+- (d) the Commissioner of Police.
+
+(3) The persons mentioned in subsection (2) are entitled to appear and be heard at the hearing of the application.
+
+(4) The Youth Court may—
+
+- (a) approve any or all of the variations proposed in the application; or
+- (b) reject any or all of the variations proposed in the application; or
+- (c) direct the chief executive to make a revised application to the court that deals with any specific matter that the court requires.
+
+<details><summary>Amendment history</summary>
+
+- Section 335A: inserted, on 26 September 2026, by [section 63](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007531) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+
+</details>
+
+<a id="LMS1687267"></a>
+
+#### 335B Chief executive may apply to vary plan in relation to military-style academy order
+
+(1) The chief executive may make an application to the Youth Court to vary a plan made under [section 335](#DLM154056) that relates to a military-style academy order.
+
+(2) The chief executive must serve the application on—
+
+- (a) the eligible young serious offender subject to the military-style academy order; and
+- (b) the barrister or solicitor or youth advocate representing the eligible young serious offender; and
+- (c) a parent or guardian of, or other person having the care of, the eligible young serious offender; and
+- (d) the Commissioner of Police.
+
+(3) The persons mentioned in subsection (2) are entitled to appear and be heard at the hearing of the application.
+
+(4) The Youth Court may—
+
+- (a) approve any or all of the variations proposed in the application; or
+- (b) reject any or all of the variations proposed in the application; or
+- (c) direct the chief executive to make a revised application to the court that deals with any specific matter that the court requires.
+
+<details><summary>Amendment history</summary>
+
+- Section 335B: inserted, on 26 September 2026, by [section 63](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007531) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
 
 </details>
 
@@ -11290,11 +12931,11 @@ The provisions of [sections 191 to 194](#DLM151637) shall apply with such modifi
 
 #### 340 Written statement of terms of certain orders to be given to young person
 
-(1) After making an order under paragraph (ja), (jb), (jc), (k), (l), (m), (n), or (o) of [section 283](#DLM153436) or under [section 296G](#DLM3275488), the court must, before the young person leaves the court, cause a written statement to be supplied to the young person to whom the order relates, and to the barrister or solicitor or youth advocate representing the young person, specifying—
+(1) After making an order under paragraph (ja), (jb), (jc), (k), (l), (m), (n), (na), or (o) of [section 283](#DLM153436) or under [section 296G](#DLM3275488), the court must, before the young person leaves the court, cause a written statement to be supplied to the young person to whom the order relates, and to the barrister or solicitor or youth advocate representing the young person, specifying—
 
-- (a) the terms and conditions of the order (for example, in the case of an intensive supervision order under [section 296G](#DLM3275488), any additional curfew and electronic monitoring conditions under [section 296J](#DLM3275491)):
+- (a) the terms and conditions of the order (for example, in the case of an intensive supervision order under [section 296G](#DLM3275488), or a supervision with activity order under [section 307(1)](#DLM153497), any additional curfew and electronic monitoring conditions under [section 296J](#DLM3275491) or [308AA](#LMS1686649)):
 - (b) if the young person's compliance with any of the conditions of the order is to be monitored judicially in accordance with a direction under [section 308A](#DLM3277606), the terms of that direction:
-- (c) in the case of an order under [section 283(n) or (o)](#DLM153436), the reasons for the making of that order:
+- (c) in the case of an order under [section 283(n), (na), or (o)](#DLM153436), the reasons for the making of that order:
 - (d) in the case of an intensive supervision order under [section 296G](#DLM3275488) that is subject to additional curfew and electronic monitoring conditions under [section 296J](#DLM3275491), the reasons for the imposition of that additional electronic monitoring condition:
 - (e) possible consequences of a failure to comply with the order:
 - (f) provisions for variation of the order:
@@ -11311,6 +12952,71 @@ The provisions of [sections 191 to 194](#DLM151637) shall apply with such modifi
 <details><summary>Amendment history</summary>
 
 - Section 340: replaced, on 1 October 2010, by [section 46](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1839108) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
+- Section 340(1): amended, on 26 September 2026, by [section 60](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007525) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+- Section 340(1)(a): replaced, on 26 September 2026, by [section 32](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007438) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+- Section 340(1)(c): amended, on 26 September 2026, by [section 60](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007525) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+
+</details>
+
+### Implementing electronic monitoring conditions
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 26 September 2026, by [section 33](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007443) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+
+</details>
+
+<a id="LMS1686779"></a>
+
+#### 340A Responsibility for implementing and managing electronic monitoring conditions
+
+(1) The Minister may at any time, by notice in writing, nominate 1 or more persons to be responsible for implementing and managing electronic monitoring conditions imposed under [section 296J(6)](#DLM3275491) or [308AA(6)](#LMS1686649) (the **electronic monitoring conditions**).
+
+(2) A person nominated under subsection (1) (a **nominated responsible person**) may be nominated to—
+
+- (a) implement all or any part of the electronic monitoring conditions; or
+- (b) manage all or any part of the electronic monitoring conditions; or
+- (c) implement and manage all or any part of the electronic monitoring conditions.
+
+(3) The Minister may nominate—
+
+- (a) the Commissioner of Police; or
+- (b) 1 or more chief executives of public service agencies; or
+- (c) the Commissioner of Police and 1 or more chief executives of public service agencies.
+
+(4) The Minister may, at any time, by notice in writing, revoke a nomination made under subsection (1).
+
+(5) Before nominating, or revoking the nomination of, the Commissioner of Police, the Minister and the Minister of Police must agree on the nomination or revocation.
+
+(6) Before nominating, or revoking the nomination of, a chief executive of a public service agency, the Minister and the Minister responsible for that agency must agree on the nomination or revocation (unless the public service agency is Oranga Tamariki—Ministry for Children).
+
+(7) A nominated responsible person (other than the chief executive of Oranga Tamariki) may not exercise any of the powers conferred on the chief executive of Oranga Tamariki under [section 296J(5)](#DLM3275491) or [308AA(4)](#LMS1686649).
+
+<details><summary>Amendment history</summary>
+
+- Section 340A: inserted, on 26 September 2026, by [section 33](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007443) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+
+</details>
+
+<a id="LMS1686781"></a>
+
+#### 340B Delegation of functions and powers of nominated person
+
+(1) The Commissioner of Police as a nominated responsible person may, in relation to the Commissioner’s responsibilities under [section 340A(2)](#LMS1686779) and in accordance with [section 17](../2008/72-policing-act-2008.md#DLM1102196) of the Policing Act 2008, delegate—
+
+- (a) the Commissioner’s functions:
+- (b) the Commissioner’s powers.
+
+(2) A chief executive who is a nominated responsible person may, in relation to the chief executive’s responsibilities under [section 340A(2)](#LMS1686779) and in accordance with [clauses 2 to 4](../2020/40-public-service-act-2020.md#LMS356992) of Schedule 6 of the Public Service Act 2020, delegate—
+
+- (a) the chief executive’s functions:
+- (b) the chief executive’s powers.
+
+(3) In this section, **nominated responsible person** means a person nominated by the Minister under [section 340A(1)](#LMS1686779).
+
+<details><summary>Amendment history</summary>
+
+- Section 340B: inserted, on 26 September 2026, by [section 33](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007443) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
 
 </details>
 
@@ -11494,7 +13200,7 @@ Except where the court making the order appealed from otherwise directs, the ope
 (1) Every young person who has been found by the Youth Court to have committed an offence may appeal to the High Court against—
 
 - (a) the finding of the court:
-- (b) any order made by the court based on that finding:
+- (b) any order (including a YSO declaration) made by the court based on that finding:
 - (c) both the finding of the court and any order made based on that finding.
 
 (1A) For the purposes of subsection (1), an order made by the court based on that finding includes, without limitation, an order varying, or made in substitution for, an earlier order made by the court based on that finding.
@@ -11505,12 +13211,20 @@ Except where the court making the order appealed from otherwise directs, the ope
 
 (4) In any case where a young person has not been dealt with by the court under [section 283](#DLM153436) within 1 month after the date of the finding of the court and has not appealed to the High Court under subsection (3), the young person may appeal to the High Court in accordance with subsection (1) after the court has made any order or imposed any sentence on the young person.
 
+(5) A young person subject to a YSO declaration may appeal to the High Court against any order of the Youth Court made—
+
+- (a) under [section 320O](#LMS1686254) extending the term of the YSO declaration; or
+- (b) under [section 320P](#LMS1686256) declining an application to reduce the term of the YSO declaration; or
+- (c) under [section 320Q](#LMS1686258) declining an application to discharge a YSO declaration.
+
 1974 No 72 s 53(1), (2); 1980 No 87 s 2
 
 <details><summary>Amendment history</summary>
 
 - Section 351(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 351(1)(b): replaced, on 26 September 2026, by [section 48(1)](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007502) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
 - Section 351(1A): inserted, on 1 October 2010, by [section 47](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1839110) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
+- Section 351(5): inserted, on 26 September 2026, by [section 48(2)](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007502) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
 
 </details>
 
@@ -11520,24 +13234,33 @@ Except where the court making the order appealed from otherwise directs, the ope
 
 Any parent or guardian or other person having the care of a young person may appeal to the High Court against—
 
-- (a) any order made by the Youth Court under [section 283(k) or (m) or (n)](#DLM153436) in respect of that young person:
+- (a) any order made by the Youth Court under [section 283(k) or (m) or (n) or (na)](#DLM153436) in respect of that young person:
 - (ab) an order made under [section 297B(5)](#DLM3276660) placing that young person in the custody of the chief executive, an iwi social service, a cultural social service, or the director of a child and family support service to enable the provision to that young person of a programme that that young person is required by an order under [section 283(jc)](#DLM153436) to attend:
 - (ac) an order made under [section 307(4)](#DLM153497) placing that young person in the custody of the chief executive, an iwi social service, a cultural social service, or the director of a child and family support service to enable the provision to that young person of a programme or activity that that young person is required by a condition of an order under section 307(1) to take part in or undertake:
 - (ad) an intensive supervision order made under [section 296G](#DLM3275488) in respect of that young person:
 - (b) any order made under [section 283(e)](#DLM153436) requiring that parent or guardian to pay a sum towards the cost of the prosecution:
 - (c) any order made under [section 283(f)](#DLM153436) requiring that parent or guardian to make reparation to any person:
 - (d) any order made under [section 283(g)](#DLM153436) requiring that parent or guardian to make restitution:
-- (e) an order made under [section 283(ja)](#DLM153436) requiring that parent or guardian or other person having the care of that young person to attend a parenting education programme.
+- (e) an order made under [section 283(ja)](#DLM153436) requiring that parent or guardian or other person having the care of that young person to attend a parenting education programme:
+- (f) any order made under [section 320J](#LMS1686244) making a YSO declaration in respect of the young person:
+- (g) any order made under [section 320O](#LMS1686254) extending the term of the YSO declaration made in respect of the young person:
+- (h) any order made under [section 320P](#LMS1686256) declining an application to reduce the term of the YSO declaration made in respect of the young person:
+- (i) any order made under [section 320Q](#LMS1686258) declining an application to discharge a YSO declaration made in respect of the young person.
 
 1974 No 72 s 54; 1982 No 135 s 12
 
 <details><summary>Amendment history</summary>
 
+- Section 352(a): amended, on 26 September 2026, by [section 60](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007525) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
 - Section 352(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 352(ab): inserted, on 1 October 2010, by [section 48(1)](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1839111) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
 - Section 352(ac): inserted, on 1 October 2010, by [section 48(1)](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1839111) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
 - Section 352(ad): inserted, on 1 October 2010, by [section 48(1)](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1839111) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
 - Section 352(e): inserted, on 1 October 2010, by [section 48(2)](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1839111) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
+- Section 352(f): inserted, on 26 September 2026, by [section 49](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007503) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+- Section 352(g): inserted, on 26 September 2026, by [section 49](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007503) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+- Section 352(h): inserted, on 26 September 2026, by [section 49](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007503) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+- Section 352(i): inserted, on 26 September 2026, by [section 49](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007503) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
 
 </details>
 
@@ -11610,7 +13333,7 @@ Any parent or guardian or other person having the care of a young person may app
 
 #### 356 Effect of notice of appeal on certain orders
 
-(1) The operation of any order made by the Youth Court under paragraph (k) or paragraph (l) or paragraph (m) or paragraph (n) of [section 283](#DLM153436) shall not be affected by the filing of a notice of appeal relating to the order, unless the Youth Court Judge who presided over the court making the order or, if that Youth Court Judge is not available, some other Youth Court Judge exercising jurisdiction in the Youth Court, on application by the appellant, directs that the operation of the order shall be suspended pending the determination of the appeal.
+(1) The operation of any order made by the Youth Court under [section 283(k), (l), (m), (n), or (na)](#DLM153436), or a YSO declaration, is not affected by the filing of a notice of appeal relating to the order or declaration, unless the Youth Court Judge who presided over the court making the order or declaration or, if that Youth Court Judge is not available, some other Youth Court Judge exercising jurisdiction in the Youth Court, on application by the appellant, directs that the operation of the order or declaration be suspended pending the determination of the appeal.
 
 (2) Notice of any application or direction under subsection (1) shall be given by the Registrar to the principal manager of the department for the area in which the court is situated.
 
@@ -11618,7 +13341,7 @@ Any parent or guardian or other person having the care of a young person may app
 
 <details><summary>Amendment history</summary>
 
-- Section 356(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 356(1): replaced, on 26 September 2026, by [section 50](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007504) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
 - Section 356(2): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 356(3): amended, on 5 December 2013, by [section 8](../2013/110-children-young-persons-and-their-families-amendment-act-no-2-2013.md#DLM5621014) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2013 (2013 No 110).
 
@@ -11642,20 +13365,34 @@ The provisions of [section 329](#DLM154045), with all necessary modifications, s
 
 #### 358 Presence of young person at hearing of appeal
 
-(1) On the hearing of any appeal relating to an order under paragraph (k) or paragraph (l) or paragraph (m) or paragraph (n) of [section 283](#DLM153436) (not being an appeal on a point of law only), the young person, if the young person is then, pursuant to that order, under the supervision of the chief executive or any other person or organisation, or, as the case may be, is in the custody of the chief executive, shall be entitled to be present unless the High Court or a Judge of that court otherwise directs.
+(1) On the hearing of any appeal relating to an order under paragraph (k) or paragraph (l) or paragraph (m) or paragraph (n) or paragraph (na) of [section 283](#DLM153436) (not being an appeal on a point of law only), the young person, if the young person is then, pursuant to that order, under the supervision of the chief executive or any other person or organisation, or, as the case may be, is in the custody of the chief executive, shall be entitled to be present unless the High Court or a Judge of that court otherwise directs.
 
-(2) On the hearing of any appeal relating to an order made under [section 283(n)](#DLM153436) (being an appeal on a point of law only), the young person, if the young person is then in the custody of the chief executive, shall not be entitled to be present except with the leave of the High Court or a Judge of that court.
+(1A) On the hearing of any appeal (not being an appeal on a point of law only) relating to a YSO declaration made under [section 320J](#LMS1686244) or an order under [section 320O](#LMS1686254) extending the term of a YSO declaration, the young serious offender in respect of whom the YSO declaration is made, if under the supervision of the chief executive or any other person or organisation, or in the custody of the chief executive (pursuant to an order made under [section 283(k), (l), (m), (n), or (na)](#DLM153436)), is entitled to be present unless the High Court or a Judge of that court otherwise directs.
+
+(2) On the hearing of any appeal relating to an order made under [section 283(n) or (na)](#DLM153436) (being an appeal on a point of law only), the young person, if the young person is then in the custody of the chief executive, shall not be entitled to be present except with the leave of the High Court or a Judge of that court.
+
+(2A) On the hearing of any appeal (being an appeal on a point of law only) relating to a YSO declaration made under [section 320J](#LMS1686244), or an order under [section 320O](#LMS1686254) extending the term of a YSO declaration, the young serious offender in respect of whom the YSO declaration is made, if under the supervision of the chief executive or any other person or organisation, or in the custody of the chief executive (pursuant to an order made under [section 283(k), (l), (m), (n), or (na)](#DLM153436)), is not entitled to be present except with the leave of the High Court or a Judge of that court.
 
 (3) Where under this section a young person is entitled to be present in the High Court on the hearing of any appeal, the person having custody of that young person may, without further authority than this subsection, cause that young person to be taken to the High Court for the hearing.
 
+(3A) If under this section a young serious offender is entitled to be present in the High Court on the hearing of any appeal, the person supervising, or having the custody of, the young serious offender may, without further authority than this subsection, cause the young serious offender to be taken to the High Court for the hearing.
+
 (4) Where any appeal relating to a young person is made under this Part, the High Court or a Judge of that court may order that the young person shall be present at the hearing.
+
+(5) If any appeal relating to a young serious offender is made under this Part, the High Court or a Judge of that court may order that the young serious offender be present at the hearing.
 
 1974 No 72 s 60
 
 <details><summary>Amendment history</summary>
 
+- Section 358(1): amended, on 26 September 2026, by [section 60](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007525) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
 - Section 358(1): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 358(1A): inserted, on 26 September 2026, by [section 51(1)](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007505) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+- Section 358(2): amended, on 26 September 2026, by [section 60](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007525) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
 - Section 358(2): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 358(2A): inserted, on 26 September 2026, by [section 51(2)](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007505) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+- Section 358(3A): inserted, on 26 September 2026, by [section 51(3)](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007505) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+- Section 358(5): inserted, on 26 September 2026, by [section 51(4)](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007505) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
 
 </details>
 
@@ -11683,7 +13420,7 @@ The provisions of [section 329](#DLM154045), with all necessary modifications, s
 
 #### 360 Notification of appeal and result of appeal to local principal manager
 
-(1) Where any appeal under this Part relates to an order made under paragraph (k) or paragraph (m) or paragraph (n) of [section 283](#DLM153436), an additional copy of the notice of appeal shall be filed, and the Registrar of the Youth Court shall forthwith deliver or post that copy to the principal manager of the department for the area in which the court is situated.
+(1) Where any appeal under this Part relates to an order made under paragraph (k) or paragraph (m) or paragraph (n) or paragraph (na) of [section 283](#DLM153436), or a YSO declaration, an additional copy of the notice of appeal shall be filed, and the Registrar of the Youth Court shall forthwith deliver or post that copy to the principal manager of the department for the area in which the court is situated.
 
 (2) Where the decision of the High Court on any such appeal has been given, the Registrar of the High Court shall send to that principal manager a certificate setting out the result of the appeal.
 
@@ -11696,6 +13433,8 @@ The provisions of [section 329](#DLM154045), with all necessary modifications, s
 <details><summary>Amendment history</summary>
 
 - Section 360 heading: amended, on 1 April 1992, pursuant to [section 4(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/15-social-security-amendment-act-1992.md) of the Social Security Amendment Act 1992 (1992 No 15).
+- Section 360(1): amended, on 26 September 2026, by [section 52](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007506) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+- Section 360(1): amended, on 26 September 2026, by [section 60](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007525) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
 - Section 360(1): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 360(2): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 360(3): replaced, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
@@ -11727,6 +13466,7 @@ The provisions of [section 329](#DLM154045), with all necessary modifications, s
 - (f) any child or young person who is placed in the custody of the chief executive pursuant to [section 235](#DLM152943):
 - (g) any child or young person who is ordered to be detained in the custody of the chief executive or an iwi social service or a cultural social service pursuant to [section 238(1)(d)](#DLM152948):
 - (h) any young person who is placed in the custody of the chief executive pursuant to a supervision with residence order made under [section 283(n)](#DLM153436):
+- (haa) any eligible young serious offender who is placed in the custody of the chief executive pursuant to a military-style academy order made under [section 283(na)](#DLM153436):
 - (ha) any child or young person who is placed in the custody of the chief executive or an iwi social service or a cultural social service or the director of a child and family support service pursuant to an order made under [section 297B(5)](#DLM3276660) or [307(4)](#DLM153497) (except that, under section 297B(7)(b) or 307(6)(b), [section 365](#DLM154326) does not apply to the child or young person):
 - (i) any child or young person who is placed in the custody of the chief executive or an iwi social service or a cultural social service or the director of a child and family support service pursuant to an order made under [section 345](#DLM154077).
 
@@ -11745,6 +13485,7 @@ The provisions of [section 329](#DLM154045), with all necessary modifications, s
 - Section 361(g): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 361(g): amended, on 8 January 1995, by [section 46](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344639) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 - Section 361(h): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 361(haa): inserted, on 26 September 2026, by [section 60](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007525) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
 - Section 361(ha): inserted, on 12 December 2012, by [section 10](../2012/99-children-young-persons-and-their-families-amendment-act-2012.md#DLM4989463) of the Children, Young Persons, and Their Families Amendment Act 2012 (2012 No 99).
 - Section 361(i): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 361(i): amended, on 8 January 1995, by [section 46](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344639) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
@@ -11765,6 +13506,26 @@ Subject to [sections 43](#DLM150012), [81](#DLM150076), [104](#DLM150427), and [
 
 - Section 362: amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 362: amended, on 8 January 1995, by [section 46](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344639) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+
+</details>
+
+<a id="LMS1686757"></a>
+
+#### 362A Placement of young serious offenders in care of approved persons
+
+(1) Subsection (2) applies when—
+
+- (a) a young serious offender is, pursuant to a provision in [Part 4](#DLM152191), in the custody of the chief executive, an iwi social service, a cultural social service, or the director of a child and family support service; and
+- (b) the chief executive, iwi social service, cultural social service, or director of a child and family support service is considering whether to place the young serious offender in the charge of any person or organisation under [section 362](#DLM154313).
+
+(2) The chief executive, iwi social service, cultural social service, or director of a child and family support service must have regard to the risk of the young serious offender—
+
+- (a) absconding:
+- (b) committing further offences.
+
+<details><summary>Amendment history</summary>
+
+- Section 362A: inserted, on 26 September 2026, by [section 34](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007445) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
 
 </details>
 
@@ -11940,11 +13701,33 @@ Subject to [sections 43](#DLM150012), [81](#DLM150076), [104](#DLM150427), and [
 
 </details>
 
+<a id="LMS1686760"></a>
+
+#### 365A Placement of young serious offenders in residences
+
+(1) This section applies when—
+
+- (a) a young serious offender is, pursuant to a provision in [Part 4](#DLM152191), in the custody of the chief executive; and
+- (b) the chief executive is considering whether to place the young serious offender in a residence under [section 365](#DLM154326).
+
+(2) The chief executive must, in addition to complying with the requirements of [section 365](#DLM154326), have regard to the risk of the young serious offender—
+
+- (a) absconding:
+- (b) committing further offences.
+
+<details><summary>Amendment history</summary>
+
+- Section 365A: inserted, on 26 September 2026, by [section 35](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007447) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+
+</details>
+
 <a id="DLM154328"></a>
 
 #### 366 Closing of residences and transfer of residents
 
 (1) The chief executive may at any time, with the Minister's approval, direct the closing of any residence established under [section 364](#DLM154320), and may transfer the children and young persons in any such residence to any other residence under this Act, or place any such children and young persons in the care of any person or organisation pursuant to [section 362](#DLM154313).
+
+(1A) However, subsection (1) does not apply to a residence in which any eligible young serious offender is required to be placed under a plan approved by the Youth Court under [section 335(3)](#DLM154056).
 
 (2) This section is subject to [section 312](#DLM154007) (which requires the court's approval for the placement in a residence, and for the transfer between residences, of a young person placed in the chief executive's custody by an order under [section 311](#DLM154005)).
 
@@ -11953,6 +13736,7 @@ Subject to [sections 43](#DLM150012), [81](#DLM150076), [104](#DLM150427), and [
 <details><summary>Amendment history</summary>
 
 - Section 366(1): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 366(1A): inserted, on 26 September 2026, by [section 60](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007525) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
 - Section 366(2): inserted, on 1 October 2010, by [section 50](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM2581886) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
 
 </details>
@@ -12166,8 +13950,14 @@ whichever first occurs.
 
 (2) Where a child or young person who is the subject of an application under [section 371](#DLM154339) is not represented by a barrister or solicitor, the court shall—
 
-- (a) in the case of a young person to whom [section 361(h)](#DLM154309) applies, appoint a youth advocate under [section 323](#DLM154035) to represent that young person, and the provisions of that section and of [sections 324](#DLM154036) and [325](#DLM154037) shall apply with all necessary modifications with respect to that appointment:
+- (a) in the case of a young person to whom [section 361(h) or (haa)](#DLM154309) applies, appoint a youth advocate under [section 323](#DLM154035) to represent that young person, and the provisions of that section and of [sections 324](#DLM154036) and [325](#DLM154037) shall apply with all necessary modifications with respect to that appointment:
 - (b) in any other case, appoint a barrister or solicitor under [section 159](#DLM151084) to represent that child or young person, and the provisions of that section and of [sections 161](#DLM151088) and [162](#DLM151089) shall apply with all necessary modifications with respect to that appointment.
+
+<details><summary>Amendment history</summary>
+
+- Section 374(2)(a): amended, on 26 September 2026, by [section 60](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007525) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+
+</details>
 
 <a id="DLM154346"></a>
 
@@ -12628,11 +14418,16 @@ A child or young person who has had their mail inspected under [section 384B](#D
 
 (2) Any child or young person to whom this section applies may be detained without warrant by any constable or the chief executive (acting through the chief executive’s delegate) and returned to any residence or to the care of any person or organisation, as the case may be, or otherwise dealt with in accordance with this Act.
 
-(3) A child or young person to whom this section applies, unless that child or young person was being detained pursuant to [section 238(1)(d) or (e)](#DLM152948) or [section 34A](../2004/50-corrections-act-2004.md#DLM5340700) of the Corrections Act 2004, does not, by reason only of an act or omission referred to in subsection (1), commit an offence against [section 120](../1961/43-crimes-act-1961.md#DLM329014) of the Crimes Act 1961.
+(3) A child or young person to whom this section applies does not, by reason only of an act or omission referred to in subsection (1), commit an offence against [section 120](../1961/43-crimes-act-1961.md#DLM329014) of the Crimes Act 1961, unless the child or young person was being detained pursuant to—
+
+- (a) an order made under [section 238(1)(d) or (e)](#DLM152948):
+- (b) an order made under [section 311(1)](#DLM154005):
+- (c) an order made under [section 320U](#LMS1686883):
+- (d) [section 34A](../2004/50-corrections-act-2004.md#DLM5340700) of the Corrections Act 2004.
 
 (4) For the purpose of detaining without warrant any child or young person who leaves or is taken without authority from a residence under this Act, every member of the staff of any such residence shall, if it is administered by the Crown, have the powers conferred on the chief executive by subsection (2).
 
-(5) Subsection (6) applies if a young person in respect of whom a supervision with residence order is made under [section 283(n)](#DLM153436)—
+(5) Subsection (6) applies if a young person in respect of whom a supervision with residence order is made under [section 311](#DLM154005) or a military-style academy order is made under [section 320U](#LMS1686883)—
 
 - (a) leaves or is taken without authority from a residence; or
 - (b) refuses or neglects to return to a residence.
@@ -12646,9 +14441,10 @@ A child or young person who has had their mail inspected under [section 384B](#D
 - Section 385(2): amended, on 14 July 2017, by [section 137](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287367) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 385(2): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 385(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 385(3): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
+- Section 385(3): replaced, on 26 September 2026, by [section 64(1)](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007532) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
 - Section 385(4): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 385(5): inserted, on 6 December 2014, by [section 10](../2014/36-children-young-persons-and-their-families-amendment-act-2014.md#DLM6054030) of the Children, Young Persons, and Their Families Amendment Act 2014 (2014 No 36).
+- Section 385(5): amended, on 26 September 2026, by [section 64(2)](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007532) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
 - Section 385(6): inserted, on 6 December 2014, by [section 10](../2014/36-children-young-persons-and-their-families-amendment-act-2014.md#DLM6054030) of the Children, Young Persons, and Their Families Amendment Act 2014 (2014 No 36).
 
 </details>
@@ -12847,7 +14643,7 @@ A caregiver is expected to—
 
 (1) This section applies to any young person (as defined in [section 386AAA](#LMS223404)) who, after the age of 14 years and 9 months, is or has been, at any time for a continuous period of at least 3 months, in 1 or more of the following types of care or custody:
 
-- (a) a residential placement under [section 234(c)(ii) or (iii)](#DLM152939), [235](#DLM152943), [238(1)(d)](#DLM152948), [307(4)](#DLM153497), or [311](#DLM154005):
+- (a) a residential placement under [section 234(c)(ii) or (iii)](#DLM152939), [235](#DLM152943), [238(1)(d)](#DLM152948), [307(4)](#DLM153497), [311](#DLM154005), or [320U](#LMS1686883):
 - (aa) Police custody under [section 236](#DLM152945) or [238(1)(e)](#DLM152948):
 - (ab) detention in a youth unit of a prison under [section 238(1)(f)](#DLM152948):
 - (b) the care or custody of the chief executive, an iwi social service, a cultural social service, or the director of a child and family support service under any agreement or order referred to in [section 361(a), (c), or (d)](#DLM154309):
@@ -12879,6 +14675,7 @@ A caregiver is expected to—
 
 - Section 386A: replaced, on 1 July 2019, by [section 129](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064709) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 386A(1)(a): replaced, on 17 December 2022, by [section 45](../2022/81-oranga-tamariki-amendment-act-2022.md#LMS597646) of the Oranga Tamariki Amendment Act 2022 (2022 No 81).
+- Section 386A(1)(a): amended, on 26 September 2026, by [section 60](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007525) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
 - Section 386A(1)(aa): inserted, on 17 December 2022, by [section 45](../2022/81-oranga-tamariki-amendment-act-2022.md#LMS597646) of the Oranga Tamariki Amendment Act 2022 (2022 No 81).
 - Section 386A(1)(ab): inserted, on 17 December 2022, by [section 45](../2022/81-oranga-tamariki-amendment-act-2022.md#LMS597646) of the Oranga Tamariki Amendment Act 2022 (2022 No 81).
 
@@ -13019,13 +14816,14 @@ The chief executive may, from time to time, make grants or provide financial ass
 
 - (a) who has ceased to be subject to—
   - (i) an agreement made under [section 139](#DLM151023) or [section 140](#DLM151026) or [section 141](#DLM151029) or [section 142](#DLM151035); or
-  - (ii) an order made under [section 78](#DLM150069) or [section 86](#DLM150089) or [section 91](#DLM150402) or [section 101](#DLM150420) or [section 110](#DLM150441) or [section 283(n)](#DLM153436); and
+  - (ii) an order made under [section 78](#DLM150069) or [section 86](#DLM150089) or [section 91](#DLM150402) or [section 101](#DLM150420) or [section 110](#DLM150441) or [section 283(n) or (na)](#DLM153436); and
 - (b) who, in the circumstances of the particular case, is in need of special assistance.
 
 <details><summary>Amendment history</summary>
 
 - Section 389 heading: amended, on 30 June 2016, by [section 38](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110579) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
 - Section 389: amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 389(a)(ii): amended, on 26 September 2026, by [section 60](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007525) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
 
 </details>
 
@@ -13241,12 +15039,19 @@ Where a child or young person to whom this section applies dies, the following p
   - (i) on remand or the subject of an order under [section 283(n)](#DLM153436) (supervision with residence order); and
   - (ii) residing in a residence established under [section 364](#DLM154320).
 
-(2) The chief executive must make all reasonable efforts to notify each victim of the offence committed by the child or young person of the death of that child or young person.
+(1A) This section also applies if—
+
+- (a) an eligible young serious offender dies; and
+- (b) at the time of their death, the eligible young serious offender was the subject of an order under [section 283(na)](#DLM153436) (military-style academy order).
+
+(2) The chief executive must make all reasonable efforts to notify each victim of the offence committed by the child, young person, or eligible young serious offender of the death of that child, young person, or eligible young serious offender.
 
 <details><summary>Amendment history</summary>
 
 - Section 395A: inserted, on 6 December 2014, by [section 11](../2014/36-children-young-persons-and-their-families-amendment-act-2014.md#DLM6054031) of the Children, Young Persons, and Their Families Amendment Act 2014 (2014 No 36).
 - Section 395A(1)(b): amended, on 14 July 2017, by [section 137](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287367) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 395A(1A): inserted, on 26 September 2026, by [section 60](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007525) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+- Section 395A(2): amended, on 26 September 2026, by [section 60](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007525) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
 
 </details>
 
@@ -14269,7 +16074,7 @@ No person who furnishes a report to any court for the purposes of any proceeding
 
 #### 445A Person executing warrant to produce evidence of authority and identity
 
-Any person executing any warrant issued under [section 122](#DLM150481) or [section 157(2)](#DLM151074) or [section 205(2)(b)](#DLM151666) or [section 296C](#DLM3275480)—
+Any person executing any warrant issued under [section 122](#DLM150481), [157(2)](#DLM151074), [205(2)(b)](#DLM151666), [296C](#DLM3275480), or [296FD](#LMS1686772)—
 
 - (a) shall have that warrant with them; and
 - (b) shall produce it on initial entry and, if requested, at any subsequent time; and
@@ -14283,10 +16088,10 @@ Any person executing any warrant issued under [section 122](#DLM150481) or [sect
 <details><summary>Amendment history</summary>
 
 - Section 445A: inserted, on 2 September 1996, by section 2(1) of the Children, Young Persons, and Their Families Amendment Act 1996 (1996 No 112).
+- Section 445A: amended, on 26 September 2026, by [section 38](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007461) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
 - Section 445A: amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 445A: amended, on 1 October 2012, by [section 208(1)(a)](../2012/24-search-and-surveillance-act-2012.md#DLM3330256) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 445A: amended, on 1 October 2012, by [section 208(1)(b)](../2012/24-search-and-surveillance-act-2012.md#DLM3330256) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 445A: amended, on 1 October 2010, by [section 51](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM2581887) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
 - Section 445A(a): amended, on 14 July 2017, by [section 137](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287367) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 445A(c): amended, on 14 July 2017, by [section 137](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287367) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 445A(d): amended, on 14 July 2017, by [section 137](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287367) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
@@ -14302,7 +16107,7 @@ Any person executing any warrant issued under [section 122](#DLM150481) or [sect
 
 (1) In this section, the term **facsimile copy**, in relation to a warrant, means a copy of the warrant that is produced by a facsimile machine, computer, or other electronic device when the warrant is sent by facsimile transmission.
 
-(2) Any District Court Judge, Justice, Community Magistrate, or Registrar (not being a constable) may authorise the use of a facsimile copy of a warrant issued under [section 122](#DLM150481), [157(2)](#DLM151074), [205(2)(b)](#DLM151666), or [296C](#DLM3275480) in the execution of that warrant.
+(2) Any District Court Judge, Justice, Community Magistrate, or Registrar (not being a constable) may authorise the use of a facsimile copy of a warrant issued under [section 122](#DLM150481), [157(2)](#DLM151074), [205(2)(b)](#DLM151666), [296C](#DLM3275480), or [296FD](#LMS1686772) in the execution of that warrant.
 
 (2A) The use of a facsimile copy of a warrant may be authorised when the warrant is issued, or later.
 
@@ -14317,7 +16122,7 @@ Any person executing any warrant issued under [section 122](#DLM150481) or [sect
 
 and shall sign that endorsement.
 
-(5) A facsimile copy of a warrant in respect of which an authorisation granted under this section is in force shall be treated, for all purposes, as if it were the warrant, and the provisions of this Act (including, without limitation, [sections 445A](#DLM155064) and [445C](#DLM155070) and [section 446(1)(a)](#DLM155073) and (b)) shall apply accordingly with all necessary modifications.
+(5) A facsimile copy of a warrant in respect of which an authorisation granted under this section is in force shall be treated, for all purposes, as if it were the warrant, and the provisions of this Act (including, without limitation, [sections 445A](#DLM155064) and [445C](#DLM155070) and [section 446(1)(a) and (b)](#DLM155073)) shall apply accordingly with all necessary modifications.
 
 (6) Without limiting any other enactment or rule of law, it is hereby declared that [section 44](../2008/72-policing-act-2008.md#DLM1102245) of the Policing Act 2008 (which relates to protection of Police employees for acts pursuant to process) applies in relation to a facsimile copy of a warrant in respect of which an authorisation granted under this section is in force as if that facsimile copy were the warrant.
 
@@ -14325,6 +16130,7 @@ and shall sign that endorsement.
 
 - Section 445B: inserted, on 2 September 1996, by section 2(1) of the Children, Young Persons, and Their Families Amendment Act 1996 (1996 No 112).
 - Section 445B(2): replaced, on 20 September 2007, by [section 4](../2007/46-children-young-persons-and-their-families-amendment-act-2007.md#DLM968127) of the Children, Young Persons, and Their Families Amendment Act 2007 (2007 No 46).
+- Section 445B(2): amended, on 26 September 2026, by [section 39](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007462) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
 - Section 445B(2): amended, on 1 October 2012, by [section 208(2)](../2012/24-search-and-surveillance-act-2012.md#DLM3330256) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 445B(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 445B(2A): inserted, on 20 September 2007, by [section 4](../2007/46-children-young-persons-and-their-families-amendment-act-2007.md#DLM968127) of the Children, Young Persons, and Their Families Amendment Act 2007 (2007 No 46).
@@ -14538,10 +16344,11 @@ Any warrant issued under any provision of this Act may be issued or executed at 
   - (ii) any lay advocate appointed under [section 163](#DLM151090) or [section 326](#DLM154039):
   - (iii) any youth advocate appointed under [section 323](#DLM154035):
 - (f) prescribing forms of applications, licences, notices, or other documents for the purposes of this Act, or authorising the chief executive to prescribe or approve forms, and requiring the use of such forms:
-- (fa) prescribing the actions or steps that must be taken by the chief executive or the chief executive’s delegates, or bodies or organisations approved under [section 396](#DLM154552), to help ensure that children and young persons in care or custody under [Part 2](#DLM149452) or [4](#DLM152191) of this Act receive an appropriate standard of care that is consistent with the application of the principles in [sections 4A](#LMS216298), [5](#DLM149440), [13](#DLM149454), and [208](#DLM152193), including actions and steps relating to—
+- (faa) prescribing the actions or steps that must be taken by the chief executive or the chief executive’s delegates, or any provider of a programme or activity, to help ensure that young serious offenders who are required to attend and remain at any specified location, or undertake any programme or activity, as a condition of a supervision order made under [section 311(5)](#DLM154005) or [320Z](#LMS1686889), receive an appropriate standard of care that is consistent with the application of the principles in [sections 4A](#LMS216298), [5](#DLM149440), and [208](#DLM152193), including actions and steps relating to the assessment of the safety and suitability, and the approval, of bodies or organisations as community services for the purposes of providing overnight activities:
+- (fa) prescribing the actions or steps that must be taken by the chief executive or the chief executive’s delegates, or bodies or organisations approved under [section 396](#DLM154552), or qualifying providers, to help ensure that children and young persons in care or custody under [Part 2](#DLM149452) or [4](#DLM152191) of this Act receive an appropriate standard of care that is consistent with the application of the principles in [sections 4A](#LMS216298), [5](#DLM149440), [13](#DLM149454), and [208](#DLM152193), including actions and steps relating to—
   - (i) the provision of care, services, and support to address the rights and needs of children and young persons in care:
   - (ii) the assessment and monitoring of care arrangements and residences, including youth justice residences:
-  - (iii) the provision of training and support for —
+  - (iii) the provision of training and support for—
     - (A) caregivers; and
     - (B) organisations in which children or young persons may be placed:
   - (iv) the creation and maintenance of records for a child or young person recording important matters in their life (including significant life events and significant achievements) occurring while they are in care, and the provision of access to those records for the child or young person:
@@ -14560,7 +16367,13 @@ Any warrant issued under any provision of this Act may be issued or executed at 
     - (E) the method of determining the remuneration of a person appointed to conduct a review:
     - (F) the powers of the reviewer on reviewing the outcomes of a complaints process (which may, without limitation, include a power for the reviewer to set aside the outcome of the complaints mechanism, a power to award compensation up to a specified limit, a power to substitute the reviewer’s decision as the outcome, and any other remedies specified in the regulations that may be granted by the reviewer):
     - (G) how the costs of undertaking the review are to be apportioned:
-    - (H) any other matters that are necessary or desirable to establish or operate the review process.
+    - (H) any other matters that are necessary or desirable to establish or operate the review process:
+- (fc) prescribing the actions or steps that must be taken by the chief executive or the chief executive’s delegates to assess the safety and suitability of, and to approve, a body or an organisation as a community service for the purposes of paragraph (a) of the definition of qualifying provider in [section 2(1)](#DLM147094):
+- (fd) prescribing a department or Crown entity for the purposes of paragraph (b) of the definition of qualifying provider in [section 2(1)](#DLM147094):
+- (fe) prescribing the actions or steps that must be taken by the chief executive, the chief executive’s delegates, or qualifying providers to assess the safety and suitability of, and to approve, an employee or a contractor of a qualifying provider as an approved worker:
+- (ff) providing for the implementation, operation, and monitoring of military-style academy programmes:
+- (fg) prescribing safeguards that must be put in place and precautions that must be taken in relation to the use of force under this Act:
+- (fh) prescribing matters relating to the recording and notification of particulars of the use of force under [section 320Y(8)](#LMS1686887):
 - (g) conferring rights of review of any decision or determination made or any requirements or conditions imposed under regulations made pursuant to this section:
 - (ga) designating, after consultation with the Privacy Commissioner, the Children’s Commissioner, and persons representing the affected organisations,—
   - (i) organisations or classes of organisations as child welfare and protection agencies:
@@ -14603,12 +16416,20 @@ Any warrant issued under any provision of this Act may be issued or executed at 
 - Section 447(1)(e)(i): repealed, on 31 March 2014, by [section 9](../2013/76-children-young-persons-and-their-families-amendment-act-2013.md#DLM5616418) of the Children, Young Persons, and Their Families Amendment Act 2013 (2013 No 76).
 - Section 447(1)(e)(ii): amended, on 1 November 1989, by section 5 of the Children, Young Persons, and Their Families Amendment Act 1989 (1989 No 70).
 - Section 447(1)(f): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 447(1)(faa): inserted, on 26 September 2026, by [section 59(1)](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007524) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
 - Section 447(1)(fa): inserted, on 14 July 2017, by [section 134(3)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064718) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 447(1)(fa): amended, on 26 September 2026, by [section 59(2)](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007524) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
 - Section 447(1)(fa)(iii): replaced, on 17 December 2022, by [section 46(1)](../2022/81-oranga-tamariki-amendment-act-2022.md#LMS597647) of the Oranga Tamariki Amendment Act 2022 (2022 No 81).
 - Section 447(1)(fa)(vi): inserted, on 17 December 2022, by [section 46(2)](../2022/81-oranga-tamariki-amendment-act-2022.md#LMS597647) of the Oranga Tamariki Amendment Act 2022 (2022 No 81).
 - Section 447(1)(fa)(vii): inserted, on 17 December 2022, by [section 46(2)](../2022/81-oranga-tamariki-amendment-act-2022.md#LMS597647) of the Oranga Tamariki Amendment Act 2022 (2022 No 81).
 - Section 447(1)(fa)(v): replaced, on 1 May 2023, by [section 69](../2022/43-oversight-of-oranga-tamariki-system-act-2022.md#LMS591552) of the Oversight of Oranga Tamariki System Act 2022 (2022 No 43).
 - Section 447(1)(fb): inserted, on 14 July 2017, by [section 134(3)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064718) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 447(1)(fc): inserted, on 26 September 2026, by [section 59(3)](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007524) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+- Section 447(1)(fd): inserted, on 26 September 2026, by [section 59(3)](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007524) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+- Section 447(1)(fe): inserted, on 26 September 2026, by [section 59(3)](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007524) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+- Section 447(1)(ff): inserted, on 26 September 2026, by [section 59(3)](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007524) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+- Section 447(1)(fg): inserted, on 26 September 2026, by [section 59(3)](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007524) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+- Section 447(1)(fh): inserted, on 26 September 2026, by [section 59(3)](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007524) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
 - Section 447(1)(ga): inserted, on 14 July 2017, by [section 134(4)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064718) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 447(1)(ga): amended, on 1 August 2025, by [section 25](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002891) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
 - Section 447(1)(gb): inserted, on 14 July 2017, by [section 134(4)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064718) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
@@ -15938,6 +17759,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007326) (2026 No 65)
 
 Crimes Amendment Act 2026 (2026 No 50): [section 40](../2026/50-crimes-amendment-act-2026.md#LMS1510994)
 
