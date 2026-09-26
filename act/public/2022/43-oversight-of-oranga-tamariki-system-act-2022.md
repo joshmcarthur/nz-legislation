@@ -9,9 +9,9 @@ assent: "2022-08-29"
 
 # Oversight of Oranga Tamariki System Act 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/43-oversight-of-oranga-tamariki-system-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/43-oversight-of-oranga-tamariki-system-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/43-oversight-of-oranga-tamariki-system-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/43/en/2025-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/43-oversight-of-oranga-tamariki-system-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/43-oversight-of-oranga-tamariki-system-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/43-oversight-of-oranga-tamariki-system-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/43/en/2026-09-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2025
+**Version as at:** 26 September 2026
 
 **Assent:** 29 August 2022
 
@@ -212,11 +212,12 @@ In order to recognise and respect the Crown’s responsibility to give effect to
 
 **board member** means a member of the board
 
-**care or custody provider** means any of the following, in their role as such an organisation or body under the [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087):
+**care or custody provider** means any of the following, in their role as such an organisation, body, or provider under the [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087):
 
 - (a) an organisation into whose care any child or young person is placed under [section 362](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154313) of that Act:
 - (b) an organisation that operates a residence established under [section 364](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154320) of that Act:
-- (c) an organisation or body approved under [section 396](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154552) of that Act
+- (c) an organisation or body approved under [section 396](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154552) of that Act:
+- (d) a qualifying provider as defined in [section 2(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of that Act
 
 **caregiver**—
 
@@ -294,6 +295,8 @@ In order to recognise and respect the Crown’s responsibility to give effect to
 
 - Section 8(1) **board**: inserted, on 1 August 2025, by [section 4(3)](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002854) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
 - Section 8(1) **board member**: inserted, on 1 August 2025, by [section 4(3)](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002854) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+- Section 8(1) **care or custody provider**: amended, on 26 September 2026, by [section 60](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007525) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+- Section 8(1) **care or custody provider** paragraph (d): inserted, on 26 September 2026, by [section 60](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007525) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
 - Section 8(1) **Children and Young People’s Commission**: repealed, on 1 August 2025, by [section 25](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002891) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
 - Section 8(1) **Children’s Commissioner**: inserted, on 1 August 2025, by [section 25](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002891) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
 - Section 8(1) **Independent Monitor of the Oranga Tamariki System** or **Monitor**: replaced, on 1 August 2025, by [section 4(1)](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002854) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
@@ -890,9 +893,16 @@ When dealing with a complaint or an investigation involving Oranga Tamariki or a
 - (f) allegations and substantiated findings of abuse (being actions or omissions that cause emotional, physical, or sexual harm) or neglect by a caregiver against a child or young person in care or custody:
 - (g) allegations and substantiated findings of abuse (being actions or omissions that cause emotional, physical, or sexual harm) or neglect by any other person against a child or young person in care or custody:
 - (h) use of force against a child or young person in care or custody by a staff member of a residence established under [section 364](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154320) of the Oranga Tamariki Act 1989:
+- (ha) use of force in the course of providing a military-style academy programme (see [sections 320U](../1989/24-children-young-persons-and-their-families-act-1989.md#LMS1686883) and [320Y](../1989/24-children-young-persons-and-their-families-act-1989.md#LMS1686887) of the Oranga Tamariki Act 1989):
 - (i) an event or a situation in which imminent serious injury to or death of a child or young person in care or custody was averted:
 - (j) an event or a situation in a youth justice residence or facility, or involving staff of the residence or facility, in which imminent serious injury to or death of a child or young person was averted:
 - (k) a report that a child or young person is missing from their placement or has absconded from a youth justice residence or other secure care.
+
+<details><summary>Amendment history</summary>
+
+- Section 42(4)(ha): inserted, on 26 September 2026, by [section 60](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007525) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+
+</details>
 
 ### Arrangements with hapū, iwi, and Māori organisations
 
@@ -1835,6 +1845,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65): [section 60](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007525)
 
 Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34): [Part 1](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002868)
 
