@@ -9,9 +9,9 @@ assent: "2014-06-30"
 
 # Children’s Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/40-vulnerable-children-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/40-vulnerable-children-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/40-vulnerable-children-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/40/en/2026-08-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/40-vulnerable-children-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/40-vulnerable-children-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/40-vulnerable-children-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/40/en/2026-09-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 August 2026
+**Version as at:** 26 September 2026
 
 **Former title:** Vulnerable Children Act 2014
 
@@ -166,7 +166,7 @@ The duties of the responsible Minister set out in [sections 6D(1)(d)](#LMS150084
 - (a) have relevant portfolio responsibilities for 1 or more of the children’s agencies (but excluding all related Associate Ministers of the Crown, if any); or
 - (b) are designated by the Prime Minister as children’s Ministers for the purpose of this Part
 
-**core populations of interest to the department** means the following groups of children:
+**core populations of interest to the department** means the following groups:
 
 - (a) children who have early risk factors for future involvement in the statutory care, protection, and youth justice systems under the [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087):
 - (b) children who are all or any of the following:
@@ -174,7 +174,8 @@ The duties of the responsible Minister set out in [sections 6D(1)(d)](#LMS150084
   - (ii) children who are subject to a custody order, an order appointing a person specified in [section 110(1)(a) to (e)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM150441) of that Act as their sole guardian, or an agreement for care, under [Part 2](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM149452) of that Act:
   - (iii) children who are subject to proceedings or orders under [Part 4](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM152191) of that Act (which relates to youth justice), or who are remanded in the custody of the chief executive of the department under [section 173](../2011/81-criminal-procedure-act-2011.md#DLM3360302) or [174](../2011/81-criminal-procedure-act-2011.md#DLM3360303) of the Criminal Procedure Act 2011:
   - (iv) children receiving transition support from the department under [Part 7](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154308) of the Oranga Tamariki Act 1989:
-- (c) children who are any persons who are under the age of 21 years and who have been in care (as defined in this subsection)
+- (c) children who are any persons who are under the age of 21 years and who have been in care (as defined in this subsection):
+- (d) young serious offenders (as defined in [section 320A](../1989/24-children-young-persons-and-their-families-act-1989.md#LMS1686230) of the Oranga Tamariki Act 1989)
 
 **department** means the department of State that is, with the authority of the Prime Minister, for the time being responsible for the administration of the [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)
 
@@ -222,6 +223,8 @@ The duties of the responsible Minister set out in [sections 6D(1)(d)](#LMS150084
 - Section 5(1) **children’s agencies** paragraph (c): replaced, on 10 July 2026, by [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 - Section 5(1) **Children’s Commissioner**: inserted, on 1 August 2025, by [section 25](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002891) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
 - Section 5(1) **Children’s Commissioner**: repealed, on 1 July 2023, by [section 41](../2022/44-children-and-young-peoples-commission-act-2022.md#LMS733241) of the Children and Young People's Commission Act 2022 (2022 No 44).
+- Section 5(1) **core populations of interest to the department**: amended, on 26 September 2026, by [section 60](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007525) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
+- Section 5(1) **core populations of interest to the department** paragraph (d): inserted, on 26 September 2026, by [section 60](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007525) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
 - Section 5(1) **UNCROC**: amended, on 1 August 2025, by [section 25](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002891) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
 - Section 5(1) **UNCROC**: amended, on 1 July 2023, by [section 41](../2022/44-children-and-young-peoples-commission-act-2022.md#LMS733241) of the Children and Young People's Commission Act 2022 (2022 No 44).
 - Section 5(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
@@ -1535,6 +1538,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65): [section 60](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007525)
 
 Crimes Amendment Act 2026 (2026 No 50): [section 40](../2026/50-crimes-amendment-act-2026.md#LMS1510994)
 
