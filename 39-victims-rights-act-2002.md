@@ -9,9 +9,9 @@ assent: "2002-10-17"
 
 # Victims' Rights Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/39-victims-rights-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/39-victims-rights-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/39-victims-rights-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/39/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/39-victims-rights-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/39-victims-rights-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/39-victims-rights-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/39/en/2026-09-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 July 2026
+**Version as at:** 26 September 2026
 
 **Assent:** 17 October 2002
 
@@ -1387,13 +1387,16 @@ As soon as practicable after receiving a notice under [section 32](#DLM157899) i
 - (a) means detention in a prison (or in a Police station or other place of confinement, in accordance with [section 35](../2004/50-corrections-act-2004.md#DLM295441) of the Corrections Act 2004); and
 - (b) includes, if a child or young person is serving a sentence of imprisonment, detention of the child or young person under that sentence in a residence of the kind referred to in [section 34A](../2004/50-corrections-act-2004.md#DLM5340700) of the Corrections Act 2004; but
 - (c) does not include—
-  - (i) detention of a child or young person in Police custody, or in the custody of the chief executive, an Iwi Social Service, or a Cultural Social Service, and pending hearing, under [section 238(1)(d) or (e)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM152948) of the Oranga Tamariki Act 1989; and
+  - (i) detention of a child or young person in Police custody, or in the custody of the chief executive, an Iwi Social Service, or a Cultural Social Service, and pending hearing, under [section 238(1)(d) or (e)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM152948) of the Oranga Tamariki Act 1989; or
+  - (ia) detention of a child or young person under a supervision with residence order made under [section 311](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154005) or a military-style academy order made under section [320U](../1989/24-children-young-persons-and-their-families-act-1989.md#LMS1686883) of that Act; or
   - (ii) detention of a kind referred to in [section 37(1)(a) or (b)](#DLM158522) of this Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 35: replaced, on 6 December 2014, by [section 19](../2014/35-victims-rights-amendment-act-2014.md#DLM3942676) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+- Section 35(2)(c)(i): amended, on 26 September 2026, by [section 60](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007525) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
 - Section 35(2)(c)(i): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 35(2)(c)(ia): inserted, on 26 September 2026, by [section 60](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007525) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
 
 </details>
 
@@ -2111,6 +2114,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65): [section 60](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007525)
 
 Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40): [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628)
 
