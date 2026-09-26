@@ -9,9 +9,9 @@ assent: "2004-08-24"
 
 # Building Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/72-building-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/72-building-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/72-building-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/72/en/2026-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/72-building-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/72-building-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/72-building-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/72/en/2026-09-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 September 2026
+**Version as at:** 26 September 2026
 
 **Assent:** 24 August 2004
 
@@ -18015,6 +18015,250 @@ In this Part,—
 
 </details>
 
+<a id="LMS1689942"></a>
+
+## Part 7 Provisions relating to Building (Earthquake-prone Buildings) Amendment Act 2026
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 7: inserted, on 26 September 2026, by [section 17(a)](../2026/68-building-earthquake-prone-buildings-amendment-act-2026.md#LMS1558679) of the Building (Earthquake-prone Buildings) Amendment Act 2026 (2026 No 68).
+
+</details>
+
+<a id="LMS1689925"></a>
+
+#### 20 Interpretation
+
+In this Part, unless the context otherwise requires,—
+
+**amendment Act** means the [Building (Earthquake-prone Buildings) Amendment Act 2026](../2026/68-building-earthquake-prone-buildings-amendment-act-2026.md#LMS1558561)
+
+**commencement date** means 1 July 2027
+
+**transitional period** means the period starting on the day after Royal assent of the amendment Act and ending immediately before the commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 20: inserted, on 26 September 2026, by [section 17(a)](../2026/68-building-earthquake-prone-buildings-amendment-act-2026.md#LMS1558679) of the Building (Earthquake-prone Buildings) Amendment Act 2026 (2026 No 68).
+
+</details>
+
+### Provisions about transitional period leading up to commencement date
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA heading: inserted, on 26 September 2026, by [section 17(a)](../2026/68-building-earthquake-prone-buildings-amendment-act-2026.md#LMS1558679) of the Building (Earthquake-prone Buildings) Amendment Act 2026 (2026 No 68).
+
+</details>
+
+<a id="LMS1689928"></a>
+
+#### 21 What happens to buildings in low seismic zones during transitional period
+
+(1) This clause applies to a building, or a part of a building, if the building will be in a low seismic zone on the commencement date.
+
+(2) If the building or part is an earthquake-prone building or part under [subpart 6A](#DLM7333519) of Part 2 immediately before the start of the transitional period, it ceases to be an earthquake-prone building or part at the start of the transitional period.
+
+(3) During the transitional period,—
+
+- (a) the building or part may not be determined to be an earthquake-prone building or part under [subpart 6A](#DLM7333519) of Part 2; and
+- (b) [subpart 6A](#DLM7333519) of Part 2 does not require a territorial authority to take steps to identify whether the building or part is earthquake prone and, if a territorial authority is in the process of taking those steps in relation to the building or part, it must bring that process to an end.
+
+(4) If a territorial authority is required to bring a process to an end under subclause (3)(b), an owner who has been asked to provide an engineering assessment as part of the process no longer needs to provide the engineering assessment (and nothing in [section 133AI(3)](#DLM7340950) applies to the building or part).
+
+(5) In this clause, a building is in a **low seismic zone on the commencement date** if, on that date, it will be in an area marked as no EPB requirements on the map in Schedule 2A (as inserted by [section 18](../2026/68-building-earthquake-prone-buildings-amendment-act-2026.md#LMS1558680) and [Schedule 2](../2026/68-building-earthquake-prone-buildings-amendment-act-2026.md#LMS1558715) of the amendment Act on the commencement date).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 21: inserted, on 26 September 2026, by [section 17(a)](../2026/68-building-earthquake-prone-buildings-amendment-act-2026.md#LMS1558679) of the Building (Earthquake-prone Buildings) Amendment Act 2026 (2026 No 68).
+
+</details>
+
+<a id="LMS1689929"></a>
+
+#### 22 Territorial authority must identify earthquake-prone buildings and parts in low seismic zone and remove them from EPB register
+
+(1) As soon as is reasonably practicable after, and within 3 months of, the start of the transitional period, each territorial authority whose district includes 1 or more buildings, or parts of buildings, to which [clause 21(2)](#LMS1689928) applies must—
+
+- (a) identify whether any of those buildings or parts are recorded in the EPB register as earthquake-prone buildings or parts; and
+- (b) if a building or part is recorded as earthquake prone in the EPB register, do the following in relation to it:
+  - (i) notify the owner, in writing, that the building or part has ceased to be an earthquake-prone building or part; and
+  - (ii) remove the details of the building or part from the EPB register; and
+  - (iii) remove, or authorise the owner of the building or part to remove, any EPB notice or EPB exemption notice that is attached on or adjacent to the building.
+
+(2) However, if a territorial authority fails to do the things specified in subclause (1)(a) or (b) by the end of the 3-month period specified in subclause (1), the territorial authority must finish doing those things as soon as possible after the end of the 3-month period.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 22: inserted, on 26 September 2026, by [section 17(a)](../2026/68-building-earthquake-prone-buildings-amendment-act-2026.md#LMS1558679) of the Building (Earthquake-prone Buildings) Amendment Act 2026 (2026 No 68).
+
+</details>
+
+<a id="LMS1689930"></a>
+
+#### 23 Chief executive must publish digital version of Schedule 2A map during transitional period
+
+(1) Despite [section 133AF](#DLM7340942) not being in force during the transitional period, the chief executive’s obligation to publish and maintain a digital version of a map under that section (as it will read on the commencement date) also applies during the transitional period.
+
+(2) However, during the transitional period, the digital version of the map only needs to meet the requirements in [section 133AF(2)(b)(i)](#DLM7340942).
+
+(3) To avoid doubt, during the transitional period, the map that the chief executive’s obligation relates to is the map that will be set out in Schedule 2A on the commencement date (as inserted by [section 18](../2026/68-building-earthquake-prone-buildings-amendment-act-2026.md#LMS1558680) and [Schedule 2](../2026/68-building-earthquake-prone-buildings-amendment-act-2026.md#LMS1558715) of the amendment Act).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 23: inserted, on 26 September 2026, by [section 17(a)](../2026/68-building-earthquake-prone-buildings-amendment-act-2026.md#LMS1558679) of the Building (Earthquake-prone Buildings) Amendment Act 2026 (2026 No 68).
+
+</details>
+
+<a id="LMS1689934"></a>
+
+#### 24 Territorial authorities may review status of roads, footpaths, thoroughfares, and strategic transport routes used to identify priority buildings during transitional period
+
+(1) This clause applies if, at the start of the transitional period, a territorial authority has identified 1 or more buildings, in whole or in part, as priority buildings because, in an earthquake,—
+
+- (a) a part of the building could fall onto a part of a public road, footpath, or other thoroughfare that a territorial authority has identified under [section 133AF(2)(a)](#DLM7340942) (a **part of a road, footpath, or thoroughfare that warrants prioritisation**); or
+- (b) the building has the potential to impede a transport route of strategic importance (a **strategic transport route**) if it were to collapse (*see* [section 133AE(1)(f)](#DLM7340930)).
+
+(2) The territorial authority may review whether a part of a road, footpath, or thoroughfare that warrants prioritisation or a strategic transport route in its district, in respect of which a priority building has been identified, should continue to hold that status on and after the commencement date.
+
+(3) A review under this clause—
+
+- (a) must be carried out using the special consultative procedure in [section 83](../2002/84-local-government-act-2002.md#DLM172328) of the Local Government Act 2002; and
+- (b) must be completed before the commencement date; and
+- (c) may be carried out even if the applicable time frame for identifying buildings as potentially earthquake prone under [section 133AG(4)](#DLM7340939) has elapsed.
+
+(4) If a review under this clause relates to a strategic transport route that is a State highway, the territorial authority carrying out the review must also—
+
+- (a) consult the New Zealand Transport Agency about whether the route should continue to be a strategic transport route; and
+- (b) take its views into account when deciding how the route should be dealt with.
+
+(5) If, as a result of a review under this clause, a territorial authority decides that a part of a road, footpath, or thoroughfare that warrants prioritisation or a strategic transport route should cease to hold that status on and after the commencement date,—
+
+- (a) the part or the route ceases to hold that status on the commencement date; and
+- (b) the territorial authority must take the part’s or route’s change in status into account when determining whether buildings in its district are priority buildings under [section 133AQ(1)(c)](#DLM7340970) (as it will read on the commencement date).
+
+(6) A review under this clause may not identify new parts of a road, footpath, or thoroughfare that warrant prioritisation or new strategic transport routes.
+
+(7) In this clause, **State highway** has the meaning given to it by [section 5(1)](../2003/118-land-transport-management-act-2003.md#DLM226238) of the Land Transport Management Act 2003.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 24: inserted, on 26 September 2026, by [section 17(a)](../2026/68-building-earthquake-prone-buildings-amendment-act-2026.md#LMS1558679) of the Building (Earthquake-prone Buildings) Amendment Act 2026 (2026 No 68).
+
+</details>
+
+### Provisions about transition that occurs on commencement date
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA heading: inserted, on 26 September 2026, by [section 17(a)](../2026/68-building-earthquake-prone-buildings-amendment-act-2026.md#LMS1558679) of the Building (Earthquake-prone Buildings) Amendment Act 2026 (2026 No 68).
+
+</details>
+
+<a id="LMS1689936"></a>
+
+#### 25 Pending applications at commencement date
+
+(1) If any application is made under [subpart 6A](#DLM7333519) of Part 2 of this Act before the commencement date but has not been determined before that date, it must be determined under the corresponding provision or provisions of subpart 6A (as replaced by [section 9](../2026/68-building-earthquake-prone-buildings-amendment-act-2026.md#LMS1558674) of the amendment Act).
+
+(2) Without limiting subclause (1),—
+
+- (a) an application for an exemption made under [section 133AN](#DLM7333548) before the commencement date but not determined before the commencement date must be determined under [section 133AW](#DLM7341501); and
+- (b) an application for an extension to a deadline made under [section 133AO](#DLM7333551) before the commencement date but not determined before the commencement date must be determined under [section 133AY](#DLM7340965).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 25: inserted, on 26 September 2026, by [section 17(a)](../2026/68-building-earthquake-prone-buildings-amendment-act-2026.md#LMS1558679) of the Building (Earthquake-prone Buildings) Amendment Act 2026 (2026 No 68).
+
+</details>
+
+<a id="LMS1689937"></a>
+
+#### 26 Existing deadlines for seismic work in medium seismic zone that was previously an area of low seismic risk unaffected
+
+If a building in a medium seismic zone that was previously an area of low seismic risk was an earthquake-prone building immediately before the commencement date, [section 133AV(1)(a)](#DLM7337100) applies to the building as if the specified deadline for completion of required seismic work were 35 years (instead of 25 years) on and after the commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 26: inserted, on 26 September 2026, by [section 17(a)](../2026/68-building-earthquake-prone-buildings-amendment-act-2026.md#LMS1558679) of the Building (Earthquake-prone Buildings) Amendment Act 2026 (2026 No 68).
+
+</details>
+
+<a id="LMS1689938"></a>
+
+#### 27 Exemptions and extensions granted before commencement date
+
+If, before the commencement date, an exemption was granted under [section 133AN](#DLM7333548) or an extension to a deadline was granted under [section 133AO](#DLM7333551),—
+
+- (a) the exemption, if it has not been revoked, is deemed to have been granted under [section 133AW](#DLM7341501) on and after the commencement date:
+- (b) the extension, if it has not expired, is deemed to have been granted under [section 133AY](#DLM7340965) on and after the commencement date, but only for the period for which it was granted under [section 133AO](#DLM7333551) (as it read immediately before the commencement date).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 27: inserted, on 26 September 2026, by [section 17(a)](../2026/68-building-earthquake-prone-buildings-amendment-act-2026.md#LMS1558679) of the Building (Earthquake-prone Buildings) Amendment Act 2026 (2026 No 68).
+
+</details>
+
+<a id="LMS1689939"></a>
+
+#### 28 Extension may be applied for after deadline for completion of seismic work in specified circumstances
+
+(1) This clause applies if—
+
+- (a) a building is determined to be a building within scope under [section 133AQ(1)(b)](#DLM7340970); and
+- (b) the deadline for completing the building’s seismic work expired—
+  - (i) on or before the date on which the building was determined to be a building within scope (including if the deadline expired before the commencement date); or
+  - (ii) on or before the date on which the owner is given the EPB notice that is issued in relation to the determination (*see* [section 133AR(2)(b)](#DLM7340999)); or
+  - (iii) within 3 months of the date on which the owner is given that EPB notice.
+
+(2) If this clause applies, [section 133AY(3)(a)](#DLM7340965) does not apply to an application by the building’s owner under section 133AY(2) for an extension of time to complete the building’s required seismic work.
+
+(3) If an extension application to which subclause (2) applies is granted,—
+
+- (a) subclause (2) ceases to apply in relation to the building; and
+- (b) [section 133AV(2)(b)](#DLM7337100) applies in relation to the building as if the period of the extension, and any further cumulative extensions granted in relation to the building, ran from the date on which the extension was granted (instead of the deadline that would apply under section 133AV(1) or (2)(a)); and
+- (c) [section 133AV(4)](#DLM7337100) (which requires specified automatic extensions granted before the commencement date to be added to deadlines set under section 133AV(1) and (2)(a)) does not apply when determining the date the extension runs from.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 28: inserted, on 26 September 2026, by [section 17(a)](../2026/68-building-earthquake-prone-buildings-amendment-act-2026.md#LMS1558679) of the Building (Earthquake-prone Buildings) Amendment Act 2026 (2026 No 68).
+
+</details>
+
+<a id="LMS1689940"></a>
+
+#### 29 Work already completed by territorial authorities under section 133AG need not be repeated
+
+If a territorial authority has carried out any of its obligations under [section 133AG](#DLM7340939) (as it read before the commencement date), the territorial authority—
+
+- (a) is not required to carry out the same obligations again under [section 133AI](#DLM7340950) on and after the commencement date; but
+- (b) must carry out any obligations it has not completed under [section 133AG](#DLM7340939) before the commencement date, to the extent that it is required to do so by [section 133AI](#DLM7340950), and must carry out obligations (whether of a continuing nature or otherwise) arising on or after the commencement date under section 133AI.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 29: inserted, on 26 September 2026, by [section 17(a)](../2026/68-building-earthquake-prone-buildings-amendment-act-2026.md#LMS1558679) of the Building (Earthquake-prone Buildings) Amendment Act 2026 (2026 No 68).
+
+</details>
+
+<a id="LMS1689941"></a>
+
+#### 30 Building owners may elect to complete existing seismic improvements
+
+(1) This clause applies if an EPB notice was issued in respect of a building before the commencement date and work has commenced on completing the required seismic work before that date.
+
+(2) On or after the commencement date, the owner may elect to—
+
+- (a) seek an assessment of the building under section 133AZD; or
+- (b) complete the work required under the existing EPB notice.
+
+(3) If the building owner completes the work required under the EPB notice, the building ceases to be an earthquake-prone building and must be treated as if the work completed were the work required to complete the building’s remediation for the purposes of section 133AZB.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 30: inserted, on 26 September 2026, by [section 17(a)](../2026/68-building-earthquake-prone-buildings-amendment-act-2026.md#LMS1558679) of the Building (Earthquake-prone Buildings) Amendment Act 2026 (2026 No 68).
+
+</details>
+
 <a id="DLM5770963"></a>
 
 ## Schedule 1 Building work for which building consent not required
@@ -19879,6 +20123,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Building (Earthquake-prone Buildings) Amendment Act 2026 (2026 No 68): [Part 1](../2026/68-building-earthquake-prone-buildings-amendment-act-2026.md#LMS1558681)
 
 Emergency Management Act 2026 (2026 No 53): [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668)
 
