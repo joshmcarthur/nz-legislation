@@ -9,9 +9,9 @@ assent: "2018-09-28"
 
 # Social Security Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/32-social-security-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/32-social-security-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/32-social-security-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/32/en/2026-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/32-social-security-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/32-social-security-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/32-social-security-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/32/en/2026-09-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 September 2026
+**Version as at:** 26 September 2026
 
 **Assent:** 28 September 2018
 
@@ -15352,7 +15352,7 @@ In this Act, unless the context otherwise requires,—
 
 **CYPFA order or agreement** means—
 
-- (a) an order made under [section 78](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM150069), [101](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM150420), or [283(n)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153436) of the Oranga Tamariki Act 1989; or
+- (a) an order made under [section 78](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM150069), [101](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM150420), or [283(n) or (na)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153436) of the Oranga Tamariki Act 1989; or
 - (b) a sole guardianship order made under [section 110](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM150441) of that Act; or
 - (c) an agreement made under [section 140](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM151026) of that Act
 
@@ -16215,6 +16215,7 @@ The person’s obligation under [section 147(1)](#DLM6783388) to undertake and p
 - Schedule 2 **contributions**: inserted, on 2 March 2026, by [section 13(2)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443018) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
 - Schedule 2 **COVID-19 income relief payment**: repealed, on 11 February 2021, by [clause 80(2)](#LMS353711) of Schedule 1.
 - Schedule 2 **COVID-19 Income Relief Payment Programme**: repealed, on 11 February 2021, by [clause 80(2)](#LMS353711) of Schedule 1.
+- Schedule 2 **CYPFA order or agreement** paragraph (a): amended, on 26 September 2026, by [section 60](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007525) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
 - Schedule 2 **debtor’s payer** paragraph (b): replaced, on 11 March 2026, by [section 6(2)](../2026/6-social-security-accident-compensation-and-calculation-of-weekly-income.md#LMS1572751) of the Social Security (Accident Compensation and Calculation of Weekly Income) Amendment Act 2026 (2026 No 6).
 - Schedule 2 **debtor’s payer** paragraph (c): replaced, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Schedule 2 **deemed receipt**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
@@ -21554,6 +21555,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65): [section 60](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007525)
 
 Disability Support Services Act 2026 (2026 No 55): [section 17](../2026/55-disability-support-services-act-2026.md#LMS1643578)
 
