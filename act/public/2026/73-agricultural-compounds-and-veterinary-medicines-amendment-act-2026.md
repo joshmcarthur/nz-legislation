@@ -9,7 +9,7 @@ assent: "2026-09-30"
 
 # Agricultural Compounds and Veterinary Medicines Amendment Act 2026
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2026/73-agricultural-compounds-and-veterinary-medicines-amendment-act-2026.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2026/73-agricultural-compounds-and-veterinary-medicines-amendment-act-2026.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2026/73-agricultural-compounds-and-veterinary-medicines-amendment-act-2026.md) · [Official version](https://www.legislation.govt.nz/act/public/2026/73/en/2026-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2026/73-agricultural-compounds-and-veterinary-medicines-amendment-act-2026.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2026/73-agricultural-compounds-and-veterinary-medicines-amendment-act-2026.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2026/73-agricultural-compounds-and-veterinary-medicines-amendment-act-2026.md) · [Official version](https://www.legislation.govt.nz/act/public/2026/73/en/2026-09-30B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 30 September 2026
 
@@ -29,9 +29,9 @@ This Act is the Agricultural Compounds and Veterinary Medicines Amendment Act 20
 
 (1) This Act comes into force on a date set by Order in Council.
 
-(2) However, [sections 4(2)](#LMS1596812), [6](#LMS1596814), [7](#LMS1596816), [9](#LMS1596821) (to the extent that it inserts a subpart heading and a cross-heading), [10](#LMS1596826) (to the extent that it inserts a cross-heading), [14(1)](#LMS1596830), [17(1)](#LMS1596834), [18](#LMS1596835), [20(2)](#LMS1596838), [21](#LMS1596840), [24(6) and (7)](#LMS1596844), [25(2) and (4)](#LMS1631028), [30(1) and (3)](#LMS1596849), [35(1), (2), and (5)](#LMS1596855), [36](#LMS1596857), [43 to 45](#LMS1596894), [52(2)](#LMS1596916), [53(2)](#LMS1596917), [70](#LMS1596947), and [75 to 79](#LMS1596953) come into force on the day after Royal assent.
+(2) However, [sections 4(2)](#LMS1596812), [6](#LMS1596814), [7](#LMS1596816), [9](#LMS1596821) (to the extent that it inserts a subpart heading and a cross-heading), [10](#LMS1596826) (to the extent that it inserts a cross-heading), [14(1)](#LMS1596830), [17(1)](#LMS1596834), [18](#LMS1596835), [20(2)](#LMS1596838), [21](#LMS1596840), [24(6) and (7)](#LMS1596844), [25(2) and (4)](#LMS1631028), [30(1) and (3)](#LMS1596849), [35(1), (2), and (5)](#LMS1596855), [36](#LMS1596857), [43 to 45](#LMS1596894), [52(2)](#LMS1596916), [53(2)](#LMS1596917), [70](#LMS1596947), and [75 to 79](#LMS1596953) come into force on 1 October 2026.
 
-(3) Any part of this Act that has not come into force 2 years after Royal assent comes into force then.
+(3) Any part of this Act that has not come into force before 30 September 2028 comes into force then.
 
 (4) An Order in Council made under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
@@ -44,6 +44,13 @@ This Act is the Agricultural Compounds and Veterinary Medicines Amendment Act 20
 | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 2(2): editorial change made by the PCO, on 17 November 2026, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(1)(m)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Section 2(3): editorial change made by the PCO, on 17 November 2026, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(1)(m) and (q)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="LMS1596805"></a>
 
