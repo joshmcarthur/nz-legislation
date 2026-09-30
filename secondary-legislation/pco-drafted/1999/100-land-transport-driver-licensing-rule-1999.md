@@ -10,9 +10,9 @@ gazetted: "1999-04-01"
 
 # Land Transport (Driver Licensing) Rule 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/100/en/2026-09-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/100/en/2026-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 September 2026
+**Version as at:** 30 September 2026
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -3417,6 +3417,7 @@ A person who holds a current full New Zealand driver licence issued or having ef
 The Director may approve the following courses:
 
 - (a) courses teaching advanced driving skills, to reduce the period of time for which a person must hold a Class 1R licence before being allowed to apply for a Class 1 full licence:
+- (aa) courses teaching driving skills, to reduce the period of time for which a person must hold a Class 1L licence before being allowed to apply for a Class 1R licence:
 - (b) courses teaching specialist knowledge and skills required to obtain—
   - (i) *\[Revoked\]*
   - (ii) a vehicle recovery endorsement; or
@@ -3441,6 +3442,7 @@ The Director may approve the following courses:
 - Clause 93: substituted, on 1 October 2011, by [clause 39](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956519) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
 - Clause 93 heading: amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Clause 93: amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Clause 93(aa): inserted, on 30 September 2026, by [clause 26(1)](../2026/79-land-transport-driver-licensing-amendment-rule-2026.md#LMS1583869) of the Land Transport (Driver Licensing) Amendment Rule 2026 (SL 2026/79).
 - Clause 93(b)(i): revoked, on 1 October 2017, by [section 110(8)](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Clause 93(d), (e), (j), and (k): brought into force, on 1 October 2012, by [clause 2(1)(j)](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956578) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
 
@@ -3457,6 +3459,11 @@ The Director may approve the following courses:
 - (c) the ability to assess the person's own performance against the criteria that define a safe driver; and
 - (d) an understanding of risks and the consequences of risk taking while driving; and
 - (e) the ability to develop appropriate methods of monitoring the person's performance as a driver so that the person's driving skills do not deteriorate over time.
+
+(1A) To be approved, a course for the purpose specified in [clause 93(aa)](#DLM281990) must—
+
+- (a) prepare drivers to drive safely on a Class 1R licence, including by developing the experience, knowledge, and skills required to meet and maintain over time the standard of driving expected of a Class 1R licence holder, beyond the ability to pass the Class 1R practical test; and
+- (b) include a combination of theory and practical instruction and assessment.
 
 (2) To be approved, a course for a purpose specified in either of [clause 93(b)(i) or (ii)](#DLM281990) must be designed so that a person who has completed the course will be able to demonstrate knowledge of the theoretical requirements to legally and safely drive a motor vehicle for the activity that requires the endorsement.
 
@@ -3476,6 +3483,7 @@ The Director may approve the following courses:
 <details><summary>Amendment history</summary>
 
 - Clause 94(1): amended, on 1 October 2011, by [clause 40(1)](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956521) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
+- Clause 94(1A): inserted, on 30 September 2026, by [clause 27(1)](../2026/79-land-transport-driver-licensing-amendment-rule-2026.md#LMS1583870) of the Land Transport (Driver Licensing) Amendment Rule 2026 (SL 2026/79).
 - Clause 94(2): amended, on 1 October 2011, by [clause 40(2)](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956521) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
 - Clause 94(3): amended, on 1 October 2011, by [clause 40(3)](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956521) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
 - Clause 94(5): substituted, on 1 June 2006, by [clause 38](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376137) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
@@ -3566,17 +3574,45 @@ if the Director is satisfied that the modification is necessary or desirable in 
 
 </details>
 
+<a id="LMS1690729"></a>
+
+#### 99AAA Interpretation for purposes of approval of course providers
+
+In [clauses 99 to 103C](#DLM282200),—
+
+**adverse decision** means any decision of the Director—
+
+- (a) to refuse to grant an applicant approval as a course provider under [clause 102(1)(a)](#DLM282203); or
+- (b) that an applicant for approval as a course provider, or a person in control of the applicant, is not a fit and proper person under [clause 102(1)(b)](#DLM282203) or [103A(2)](#LMS1690780); or
+- (c) to impose bespoke conditions on an applicant for approval as a course provider or to amend any bespoke conditions previously imposed on a course provider under [clause 102(2) or (5)](#DLM282203), respectively; or
+- (d) to revoke approval as a course provider under [clause 103(1)](#DLM282204); or
+- (e) to suspend approval as a course provider under [clause 103(1)](#DLM282204); or
+- (f) to disqualify a course provider, or a person in control of a course provider, under [clause 103(2)](#DLM282204)
+
+**bespoke condition** means a condition that applies to 1 or more course providers but not to all course providers
+
+**control**, in relation to an organisation, means direct or indirect control of the management of the whole or part of the organisation by a shareholding or the holding of any position (however described) in the management of the whole or part of the organisation that gives the person a significant influence on the operation of the whole or part of the organisation (whether or not other persons are also involved)
+
+**person directly affected**, in relation to any adverse decision, means the person who would be entitled under [section 106](../../../act/public/1998/110-land-transport-act-1998.md#DLM435083) of the Act to appeal against that adverse decision.
+
+<details><summary>Amendment history</summary>
+
+- Clause 99AAA: inserted, on 30 September 2026, by [clause 28](../2026/79-land-transport-driver-licensing-amendment-rule-2026.md#LMS1583880) of the Land Transport (Driver Licensing) Amendment Rule 2026 (SL 2026/79).
+
+</details>
+
 ### Approval of course providers
 
 <a id="DLM282200"></a>
 
 #### 99 Director may approve course providers
 
-The Director may approve specific individuals or organisations to provide courses referred to in [clause 93](#DLM281990).
+The Director may approve specific individuals or organisations to provide courses referred to in [clause 93](#DLM281990) for a term of 5 years.
 
 <details><summary>Amendment history</summary>
 
 - Clause 99 heading: amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Clause 99: amended, on 30 September 2026, by [clause 29](../2026/79-land-transport-driver-licensing-amendment-rule-2026.md#LMS1583881) of the Land Transport (Driver Licensing) Amendment Rule 2026 (SL 2026/79).
 - Clause 99: amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
@@ -3612,60 +3648,225 @@ An applicant for approval as a course provider must—
 
 </details>
 
+<a id="LMS1690733"></a>
+
+#### 101A Renewal of approval as course provider
+
+(1) An approved course provider must apply for a new approval not more than 60 days before the provider’s existing approval expires.
+
+(2) The approved course provider must follow the application process outlined in [clause 101](#DLM282202).
+
+(3) If an approved course provider fails to apply for a new approval in accordance with subclause (1), the Director may extend the provider’s existing approval for a term not exceeding 6 months if the Director is satisfied that extending the provider’s existing approval is appropriate in all the circumstances.
+
+<details><summary>Amendment history</summary>
+
+- Clause 101A: inserted, on 30 September 2026, by [clause 30](../2026/79-land-transport-driver-licensing-amendment-rule-2026.md#LMS1583883) of the Land Transport (Driver Licensing) Amendment Rule 2026 (SL 2026/79).
+
+</details>
+
 <a id="DLM282203"></a>
 
 #### 102 Approval as course provider
 
-(1) The Director may approve a course provider if the applicant has complied with [clause 101](#DLM282202) and the Director is satisfied that the course provider will meet the requirements specified in [clause 100](#DLM282201).
+(1) The Director may approve an application for approval as a course provider if the applicant has complied with [clause 101](#DLM282202) and the Director is satisfied that—
+
+- (a) the applicant will meet the requirements specified in [clause 100](#DLM282201); and
+- (b) if the applicant—
+  - (i) is an individual, the applicant is a fit and proper person to be a course provider; or
+  - (ii) is an organisation, the organisation and the person in control of the organisation are fit and proper persons to be a course provider.
 
 (2) When approving a course provider, the Director may impose conditions under which the course provider must conduct courses.
 
 (3) The Director must issue a certificate to the approved course provider, specifying—
 
 - (a) the name of the course provider; and
-- (b) the name of the approved course or courses that the course provider is approved to provide.
+- (b) the name of the approved course or courses that the course provider is approved to provide; and
+- (c) any conditions imposed under subclause (2) or (5); and
+- (d) the expiry date of the approval.
 
 (4) It is a condition of approval as a course provider that—
 
 - (a) the course provider must only credit a person with completing an approved course if that person has successfully completed the course in accordance with the course syllabus; and
-- (b) the course provider must retain for at least 12 months after an approved course has been conducted a record of the matters specified in subparagraphs (i), (ii), (iv), and (v) of [clauses 101(d)](#DLM282202) in relation to that course; and
+- (b) the course provider must retain for at least 12 months after an approved course has been conducted a record of the matters specified in subparagraphs (i), (ii), (iv), and (v) of [clause 101(d)](#DLM282202) in relation to that course; and
 - (c) the course provider must comply with any requirements made in writing by the Director to the course provider arising out of any audit under [section 198](../../../act/public/1998/110-land-transport-act-1998.md#DLM435602) of the Act.
+
+(5) In addition to the Director’s powers under subclause (2), the Director may, at any time,—
+
+- (a) impose conditions under which a course provider must conduct courses:
+- (b) revoke or amend any conditions previously imposed on a course provider.
+
+(6) The Director may impose conditions that apply to all course providers or bespoke conditions.
+
+(7) If the Director imposes bespoke conditions or revokes or amends bespoke conditions under subclause (5), the Director must issue a replacement certificate to the approved course provider that complies with the requirements specified in subclause (3).
 
 <details><summary>Amendment history</summary>
 
-- Clause 102(1): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Clause 102(1): replaced, on 30 September 2026, by [clause 31(1)](../2026/79-land-transport-driver-licensing-amendment-rule-2026.md#LMS1583884) of the Land Transport (Driver Licensing) Amendment Rule 2026 (SL 2026/79).
 - Clause 102(2): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Clause 102(3): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Clause 102(3)(c): inserted, on 30 September 2026, by [clause 31(2)](../2026/79-land-transport-driver-licensing-amendment-rule-2026.md#LMS1583884) of the Land Transport (Driver Licensing) Amendment Rule 2026 (SL 2026/79).
+- Clause 102(3)(d): inserted, on 30 September 2026, by [clause 31(2)](../2026/79-land-transport-driver-licensing-amendment-rule-2026.md#LMS1583884) of the Land Transport (Driver Licensing) Amendment Rule 2026 (SL 2026/79).
+- Clause 102(4)(b): amended, on 30 September 2026, by [clause 31(3)](../2026/79-land-transport-driver-licensing-amendment-rule-2026.md#LMS1583884) of the Land Transport (Driver Licensing) Amendment Rule 2026 (SL 2026/79).
 - Clause 102(4)(c): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Clause 102(5): inserted, on 30 September 2026, by [clause 31(4)](../2026/79-land-transport-driver-licensing-amendment-rule-2026.md#LMS1583884) of the Land Transport (Driver Licensing) Amendment Rule 2026 (SL 2026/79).
+- Clause 102(6): inserted, on 30 September 2026, by [clause 31(4)](../2026/79-land-transport-driver-licensing-amendment-rule-2026.md#LMS1583884) of the Land Transport (Driver Licensing) Amendment Rule 2026 (SL 2026/79).
+- Clause 102(7): inserted, on 30 September 2026, by [clause 31(4)](../2026/79-land-transport-driver-licensing-amendment-rule-2026.md#LMS1583884) of the Land Transport (Driver Licensing) Amendment Rule 2026 (SL 2026/79).
+
+</details>
+
+<a id="LMS1690742"></a>
+
+#### 102A Criteria and procedure in relation to fit and proper person test (approval as course provider)
+
+(1) In determining whether a person is a fit and proper person to be a course provider for the purposes of [clause 102(1)(b)](#DLM282203) or [103A(2)](#LMS1690780), the Director may—
+
+- (a) consider, and give such relative weight as the Director considers fit to, the criteria in [sections 30C](../../../act/public/1998/110-land-transport-act-1998.md#DLM434593) and [30D](../../../act/public/1998/110-land-transport-act-1998.md#DLM434594) of the Act; and
+- (b) seek and receive such information as the Director thinks fit; and
+- (c) consider information obtained from any source.
+
+(2) If the Director proposes to take into account any information that is or may be prejudicial to a person, the Director must disclose that information to the person and give them reasonable opportunity to refute it or comment on it.
+
+(3) Nothing in subclause (2) requires the Director to disclose any information the disclosure of which would be likely to endanger the safety of any person.
+
+<details><summary>Amendment history</summary>
+
+- Clause 102A: inserted, on 30 September 2026, by [clause 32](../2026/79-land-transport-driver-licensing-amendment-rule-2026.md#LMS1583889) of the Land Transport (Driver Licensing) Amendment Rule 2026 (SL 2026/79).
+
+</details>
+
+<a id="LMS1690745"></a>
+
+#### 102B Director to notify proposal to make adverse decision
+
+(1) If the Director proposes to make an adverse decision in respect of any person, the Director must, by notice in writing,—
+
+- (a) notify the person directly affected of the proposed decision; and
+- (b) subject to subclause (3), inform that person of the grounds for the proposed decision; and
+- (c) specify a date by which submissions may be made to the Director in respect of the proposed decision (which must be at least 21 days after the date on which the notice is given); and
+- (d) if appropriate, specify the date on which the proposed decision will, unless the Director otherwise determines, take effect (which must be at least 28 days after the date on which the notice is given); and
+- (e) notify the person of the person’s right of appeal under [section 106](../../../act/public/1998/110-land-transport-act-1998.md#DLM435083) of the Act in the event of the Director proceeding with the proposed decision; and
+- (f) specify such other matters that in any particular case may be required by the Act or any other Act.
+
+(2) If the Director gives a notice under subclause (1), the Director must also supply a copy of the notice to any other person in control of the person directly affected if the Director considers that the proposed adverse decision is likely to have a significant impact on that person.
+
+(3) No notice or copy of a notice given under this clause may include or be accompanied by any information referred to in [clause 102A(2)](#LMS1690742) except to the extent that—
+
+- (a) the notice or copy is supplied to the person to whom the information relates; or
+- (b) the person to whom the information relates consents to the supply of that information to any other person.
+
+<details><summary>Amendment history</summary>
+
+- Clause 102B: inserted, on 30 September 2026, by [clause 32](../2026/79-land-transport-driver-licensing-amendment-rule-2026.md#LMS1583889) of the Land Transport (Driver Licensing) Amendment Rule 2026 (SL 2026/79).
+
+</details>
+
+<a id="LMS1690746"></a>
+
+#### 102C Procedure for consideration of information
+
+If any notice or copy of a notice is given to any person under [clause 102B](#LMS1690745),—
+
+- (a) it is the responsibility of the person to ensure that all information that the person wants to have considered by the Director in relation to the proposed adverse decision is received by the Director within the period specified in the notice, or within any further period that the Director may allow:
+- (b) the Director may, but is not obliged to, consider any information supplied by the person after the expiry of the period referred to in paragraph (a), other than information requested by the Director and supplied by the person within such reasonable time as the Director may specify:
+- (c) the Director must consider any submissions made in accordance with paragraph (a), and any information supplied under a request referred to in paragraph (b), but is not obliged to hear any person on the matter.
+
+<details><summary>Amendment history</summary>
+
+- Clause 102C: inserted, on 30 September 2026, by [clause 32](../2026/79-land-transport-driver-licensing-amendment-rule-2026.md#LMS1583889) of the Land Transport (Driver Licensing) Amendment Rule 2026 (SL 2026/79).
+
+</details>
+
+<a id="LMS1690747"></a>
+
+#### 102D Director’s determination
+
+After considering the submissions and information referred to in [clause 102C(c)](#LMS1690746), the Director must—
+
+- (a) finally determine whether or not to make the proposed adverse decision; and
+- (b) as soon as practicable after making the final determination, give notice in writing to the person directly affected, and any other person of a kind referred to in [clause 102B(2)](#LMS1690745), of—
+  - (i) the Director’s decision; and
+  - (ii) if appropriate, the date on which the decision will take effect; and
+  - (iii) if appropriate, the right of appeal under [section 106](../../../act/public/1998/110-land-transport-act-1998.md#DLM435083) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Clause 102D: inserted, on 30 September 2026, by [clause 32](../2026/79-land-transport-driver-licensing-amendment-rule-2026.md#LMS1583889) of the Land Transport (Driver Licensing) Amendment Rule 2026 (SL 2026/79).
 
 </details>
 
 <a id="DLM282204"></a>
 
-#### 103 Director may revoke or suspend approval of course provider
+#### 103 Director may revoke or suspend approval of course provider or disqualify course provider from applying for approval
 
 (1) The Director may, by notice in writing, revoke or suspend (in whole or in part) the approval of a course provider granted under [clause 102](#DLM282203) if—
 
 - (a) the course provider fails to comply with any instruction given under [section 198](../../../act/public/1998/110-land-transport-act-1998.md#DLM435602) of the Act; or
 - (b) the course provider fails to comply with a requirement made in writing by the Director to the course provider arising out of an audit under [section 198](../../../act/public/1998/110-land-transport-act-1998.md#DLM435602) of the Act; or
-- (c) the course provider ceases to meet the requirements described in paragraphs (a) and (b) of [clause 100](#DLM282201).
+- (c) the course provider ceases to meet the requirements described in paragraphs (a) and (b) of [clause 100](#DLM282201); or
+- (d) the Director is no longer satisfied that the course provider, or any other person in control of the course provider, is a fit and proper person under [clause 102(1)(b)](#DLM282203) or [103A(2)](#LMS1690780).
 
-(2) The notice of revocation or suspension must—
+(2) If the Director revokes the approval of a course provider under subclause (1)(d), the Director may, by notice in writing, disqualify, for a period not exceeding 10 years, the course provider, or any other person in control of the course provider whose fitness and propriety was the basis of, or contributed to, the decision to revoke the approval of the course provider, from applying for approval as a course provider under [clause 101](#DLM282202).
 
-- (a) state the date and time from which the approval is revoked or suspended, which must not be earlier than the date and time at which the notice is given to the course provider and, except in exceptional circumstances where public safety is at immediate risk, must not be less than 14 days after the date on which the notice is given; and
-- (b) state the reason for the revocation or suspension; and
+(3) The notice of revocation, suspension, or disqualification must—
+
+- (a) state the date and time from which the approval is revoked or suspended, or the course provider or other person is disqualified, which must not be before the date and time at which the notice is given; and
+- (b) state the reason for the revocation, suspension, or disqualification; and
 - (c) outline the rights of appeal given by [section 106](../../../act/public/1998/110-land-transport-act-1998.md#DLM435083) of the Act.
+
+(4) Despite subclause (1) or paragraph (e) of the definition of adverse decision in [clause 99AAA](#LMS1690729), the Director may, without notice, immediately suspend the approval of a course provider if the Director is satisfied that exceptional circumstances mean public safety is at immediate risk and require immediate suspension of the approval of the course provider.
 
 <details><summary>Amendment history</summary>
 
+- Clause 103 heading: amended, on 30 September 2026, by [clause 33(1)](../2026/79-land-transport-driver-licensing-amendment-rule-2026.md#LMS1583890) of the Land Transport (Driver Licensing) Amendment Rule 2026 (SL 2026/79).
 - Clause 103 heading: amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Clause 103 heading: amended, on 1 October 2011, by [clause 41(1)](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956747) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
 - Clause 103(1): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Clause 103(1): amended, on 1 October 2011, by [clause 41(2)](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956747) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
 - Clause 103(1)(b): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
-- Clause 103(2): amended, on 1 October 2011, by [clause 41(3)](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956747) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
-- Clause 103(2)(a): amended, on 1 October 2011, by [clause 41(4)](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956747) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
-- Clause 103(2)(b): amended, on 1 October 2011, by [clause 41(5)](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956747) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
+- Clause 103(1)(d): inserted, on 30 September 2026, by [clause 33(2)](../2026/79-land-transport-driver-licensing-amendment-rule-2026.md#LMS1583890) of the Land Transport (Driver Licensing) Amendment Rule 2026 (SL 2026/79).
+- Clause 103(2): replaced, on 30 September 2026, by [clause 33(3)](../2026/79-land-transport-driver-licensing-amendment-rule-2026.md#LMS1583890) of the Land Transport (Driver Licensing) Amendment Rule 2026 (SL 2026/79).
+- Clause 103(3): inserted, on 30 September 2026, by [clause 33(3)](../2026/79-land-transport-driver-licensing-amendment-rule-2026.md#LMS1583890) of the Land Transport (Driver Licensing) Amendment Rule 2026 (SL 2026/79).
+- Clause 103(4): inserted, on 30 September 2026, by [clause 33(3)](../2026/79-land-transport-driver-licensing-amendment-rule-2026.md#LMS1583890) of the Land Transport (Driver Licensing) Amendment Rule 2026 (SL 2026/79).
+
+</details>
+
+<a id="LMS1690780"></a>
+
+#### 103A Course provider must notify proposed change to person in control
+
+(1) A course provider must notify the Director of any proposed change to any person in control of the course provider.
+
+(2) If the Director receives notice under subclause (1), the Director may consider whether the Director is satisfied that the proposed new person in control of the course provider is a fit and proper person to be a course provider.
+
+<details><summary>Amendment history</summary>
+
+- Clause 103A: inserted, on 30 September 2026, by [clause 34](../2026/79-land-transport-driver-licensing-amendment-rule-2026.md#LMS1583894) of the Land Transport (Driver Licensing) Amendment Rule 2026 (SL 2026/79).
+
+</details>
+
+<a id="LMS1690791"></a>
+
+#### 103B Course provider may surrender approval
+
+(1) A course provider may surrender its approval as a course provider to the Director if it provides to the Director any information or documents that the Director may reasonably require, for example, course materials and blank course certificates.
+
+(2) If the Director is satisfied that the course provider has complied with subclause (1), the Director must notify the course provider and the course provider’s approval expires on the date that such notice is given.
+
+<details><summary>Amendment history</summary>
+
+- Clause 103B: inserted, on 30 September 2026, by [clause 34](../2026/79-land-transport-driver-licensing-amendment-rule-2026.md#LMS1583894) of the Land Transport (Driver Licensing) Amendment Rule 2026 (SL 2026/79).
+
+</details>
+
+<a id="LMS1690792"></a>
+
+#### 103C Transfer, assignment, or lease of approval as course provider prohibited
+
+An approval as a course provider may not be transferred, assigned, or leased to any person.
+
+<details><summary>Amendment history</summary>
+
+- Clause 103C: inserted, on 30 September 2026, by [clause 34](../2026/79-land-transport-driver-licensing-amendment-rule-2026.md#LMS1583894) of the Land Transport (Driver Licensing) Amendment Rule 2026 (SL 2026/79).
 
 </details>
 
@@ -4046,6 +4247,34 @@ This rule, as amended by the [Land Transport (Driver Licensing) Amendment Rule 2
 <details><summary>Amendment history</summary>
 
 - Schedule 1AA clause 2: inserted, on 7 May 2026, by [clause 35(1)](../2026/79-land-transport-driver-licensing-amendment-rule-2026.md#LMS1583895) of the Land Transport (Driver Licensing) Amendment Rule 2026 (SL 2026/79).
+
+</details>
+
+<a id="LMS1690788"></a>
+
+### Subpart 2 Provision commencing on 30 September 2026
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 2 subpart 2: inserted, on 30 September 2026, by [clause 35(2)(a)](../2026/79-land-transport-driver-licensing-amendment-rule-2026.md#LMS1583895) of the Land Transport (Driver Licensing) Amendment Rule 2026 (SL 2026/79).
+
+</details>
+
+<a id="LMS1690787"></a>
+
+#### 3 Transitional provision in relation to approved course providers
+
+(1) This clause applies for the purposes of [clause 101A](#LMS1690733).
+
+(2) An approved course provider who holds an approval granted before 30 September 2026 (an **existing approval**) must apply for a new approval no later than 25 January 2028.
+
+(3) The approved course provider must follow the application process set out in [clause 101](#DLM282202).
+
+(4) If the approved course provider fails to apply before 25 January 2028, the Director may treat the provider’s existing approval as having expired on that date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 3: inserted, on 30 September 2026, by [clause 35(2)(a)](../2026/79-land-transport-driver-licensing-amendment-rule-2026.md#LMS1583895) of the Land Transport (Driver Licensing) Amendment Rule 2026 (SL 2026/79).
 
 </details>
 
