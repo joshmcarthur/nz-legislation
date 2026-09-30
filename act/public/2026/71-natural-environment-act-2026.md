@@ -9,7 +9,7 @@ assent: "2026-09-30"
 
 # Natural Environment Act 2026
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2026/71-natural-environment-act-2026.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2026/71-natural-environment-act-2026.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2026/71-natural-environment-act-2026.md) · [Official version](https://www.legislation.govt.nz/act/public/2026/71/en/2026-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2026/71-natural-environment-act-2026.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2026/71-natural-environment-act-2026.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2026/71-natural-environment-act-2026.md) · [Official version](https://www.legislation.govt.nz/act/public/2026/71/en/2026-09-30B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 30 September 2026
 
@@ -27,7 +27,7 @@ This Act is the Natural Environment Act 2026.
 
 #### 2 Commencement
 
-(1) This Act comes into force on the day after Royal assent, with some exceptions.
+(1) This Act comes into force on 1 October 2026, with some exceptions.
 
 (2) The following provisions come into force on a date or dates set by Order in Council:
 
@@ -43,7 +43,7 @@ This Act is the Natural Environment Act 2026.
 - (j) [sections 313 to 317](#LMS1521382) (provisions relating to emergency works):
 - (k) [section 345](#LMS1639226) (obligations relating to contaminated land or land used for hazardous activity or industry).
 
-(3) Any part of this Act that has not come into force 4 years after Royal assent comes into force then.
+(3) Any part of this Act that has not come into force before 30 September 2030 comes into force then.
 
 (4) An Order in Council made under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
@@ -56,6 +56,13 @@ This Act is the Natural Environment Act 2026.
 | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 2(1): editorial change made by the PCO, on 17 November 2026, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(1)(m)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Section 2(3): editorial change made by the PCO, on 17 November 2026, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(1)(m) and (q)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="LMS1520787"></a>
 
