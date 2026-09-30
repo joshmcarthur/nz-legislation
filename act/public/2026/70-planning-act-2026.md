@@ -9,7 +9,7 @@ assent: "2026-09-30"
 
 # Planning Act 2026
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2026/70-planning-act-2026.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2026/70-planning-act-2026.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2026/70-planning-act-2026.md) · [Official version](https://www.legislation.govt.nz/act/public/2026/70/en/2026-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2026/70-planning-act-2026.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2026/70-planning-act-2026.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2026/70-planning-act-2026.md) · [Official version](https://www.legislation.govt.nz/act/public/2026/70/en/2026-09-30B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 30 September 2026
 
@@ -27,9 +27,9 @@ This Act is the Planning Act 2026.
 
 #### 2 Commencement
 
-(1) This Act comes into force on the day after Royal assent, with some exceptions.
+(1) This Act comes into force on 1 October 2026, with some exceptions.
 
-(2) The following provisions come into force 1 month after Royal assent:
+(2) The following provisions come into force 30 October 2026:
 
 - (a) [section 343(2)](#LMS1633219) (amendments to the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) set out in [Part 2](#LMS1628576) of Schedule 12):
 - (b) [section 343(3)](#LMS1633219) (amendments to the [Fast-track Approvals Act 2024](../2024/56-fast-track-approvals-act-2024.md#LMS943184) set out in [Part 3](#LMS1647486) of Schedule 12).
@@ -55,7 +55,7 @@ This Act is the Planning Act 2026.
 
 (7) [Section 344](#LMS1646796) comes into force on a date set by Order in Council (repeal of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)).
 
-(8) Any part of this Act that has not come into force 4 years after Royal assent comes into force then.
+(8) Any part of this Act that has not come into force before 30 September 2030 comes into force then.
 
 (9) An Order in Council made under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
@@ -68,6 +68,14 @@ This Act is the Planning Act 2026.
 | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 2(1): editorial change made by the PCO, on 17 November 2026, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(1)(m)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Section 2(2): editorial change made by the PCO, on 17 November 2026, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(1)(m)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Section 2(8): editorial change made by the PCO, on 17 November 2026, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(1)(m) and (q)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="LMS1035816"></a>
 
