@@ -10,7 +10,15 @@ gazetted: "2026-09-28"
 
 # Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2026
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2026/300/en/2026-09-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2026/300/en/2026-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 30 September 2026
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This notice is administered by the Ministry for Primary Industries.
 
 This notice is made by the Minister for Oceans and Fisheries under [sections 13](../../../act/public/1996/88-fisheries-act-1996.md#DLM395507), [14](../../../act/public/1996/88-fisheries-act-1996.md#DLM395514), [20](../../../act/public/1996/88-fisheries-act-1996.md#DLM395549), and [75](../../../act/public/1996/88-fisheries-act-1996.md#DLM396539) of the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191) after complying with [sections 11](../../../act/public/1996/88-fisheries-act-1996.md#DLM395397), [12](../../../act/public/1996/88-fisheries-act-1996.md#DLM395504), [13](../../../act/public/1996/88-fisheries-act-1996.md#DLM395507), [14](../../../act/public/1996/88-fisheries-act-1996.md#DLM395514), [75](../../../act/public/1996/88-fisheries-act-1996.md#DLM396539), and [75A](../../../act/public/1996/88-fisheries-act-1996.md#DLM396542) of that Act.
 
@@ -26,13 +34,29 @@ This notice is the Fisheries (Total Allowable Catch, Total Allowable Commercial 
 
 #### 2 Commencement
 
-This notice comes into force on 30 September 2026.
+(1) This notice comes into force on 30 September 2026.
+
+(2) However, [clause 6](#LMS1684886) comes into force on 31 January 2027.
+
+<details><summary>Amendment history</summary>
+
+- Clause 2(2): inserted, on the close of 29 September 2026, by [clause 4](301-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1677477) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2026 Amendment Notice 2026 (SL 2026/301).
+
+</details>
 
 <a id="LMS1675911"></a>
 
 #### 3 Application
 
-This notice applies on and from the first day of the fishing year starting on 1 October 2026.
+(1) This notice applies on and from the first day of the fishing year starting on 1 October 2026.
+
+(2) However, [clause 6](#LMS1684886) applies on and from the first day of the fishing year starting on 1 February 2027.
+
+<details><summary>Amendment history</summary>
+
+- Clause 3: replaced, on the close of 29 September 2026, by [clause 5](301-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1677479) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2026 Amendment Notice 2026 (SL 2026/301).
+
+</details>
 
 <a id="LMS1675912"></a>
 
@@ -44,7 +68,13 @@ This notice amends the [Fisheries (Total Allowable Catch, Total Allowable Commer
 
 [Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Notice 2015](../2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#DLM6581929)
 
-s 3 application.
+Clause 3 application.
+
+2027-01-31
+
+[Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Notice 2015](../2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#DLM6581929)
+
+Clause 6 only, and see cl 3 application.
 
 <a id="LMS1675913"></a>
 
@@ -129,10 +159,7 @@ s 3 application.
 - (a) column 2, replace “428” with “525”:
 - (b) column 3, replace “408” with “500”.
 
-(17) In [Schedule 1](../2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#DLM6581959), item relating to SFE13,—
-
-- (a) column 2, replace “171.94” with “90.82”:
-- (b) column 3, replace “134.12” with “53”.
+(17) *\[Revoked\]*
 
 (18) In [Schedule 1](../2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#DLM6581959), item relating to SKI3,—
 
@@ -191,39 +218,51 @@ s 3 application.
 - (b) column 5, replace “0.33” with “0.75”:
 - (c) column 6, replace “None” with “Standard”.
 
+<details><summary>Amendment history</summary>
+
+- Clause 5(17): revoked, on the close of 29 September 2026, by [clause 6](301-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1677480) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2026 Amendment Notice 2026 (SL 2026/301).
+
+</details>
+
+<a id="LMS1684886"></a>
+
+#### 6 Schedule 1 amended
+
+In [Schedule 1](../2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#DLM6581959), item relating to SFE13,—
+
+- (a) column 2, replace “171.94” with “90.82”:
+- (b) column 3, replace “134.12” with “53”.
+
+<details><summary>Amendment history</summary>
+
+- Clause 6: inserted, on the close of 29 September 2026, by [clause 7](301-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1677482) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2026 Amendment Notice 2026 (SL 2026/301).
+
+</details>
+
 Dated at Wellington this 23rd day of September 2026.
 
 Hon Shane Jones,<br>Minister for Oceans and Fisheries.
-
-<a id="LMS1675916"></a>
-
-## Explanatory note
-
-**This note is not part of the notice but is intended to indicate its general effect.**
-
-This notice amends the [Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Notice 2015](../2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#DLM6581929) (the **principal notice**).
-
-The amendments come into force on 30 September 2026 but apply on and from the first day of the fishing year starting on 1 October 2026.
-
-This notice amends [Schedule 1](../2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#DLM6581959) of the principal notice to make changes to the total allowable catch, total allowable commercial catch, and deemed value rates for the October 2026 fishing year.
-
-The stocks affected by the changes are butterfish, greenbone (BUT7), alfonsino (BYX3), elephant fish (ELE3, ELE5), blue (English) mackerel (EMA7), frostfish (FRO3), leatherjacket (LEA3), ling (LIN1, LIN7), parore (PAR1, PAR9), paua (PAU5D, PAU7), school shark (SCH3, SCH5), scampi (SCI3), short-finned freshwater eel (SFE13), gemfish (SKI3), snapper (SNA2), stargazer (STA7), tarakihi (TAR1, TAR2, TAR3, TAR7, TAR8), trevally (TRE2), and yellow-eyed mullet (YEM1, YEM9).
-
-**Consistency with principles of responsible regulation**
-
-The Ministry for Primary Industries provided the following documents relating to its review of this secondary legislation, and its process for developing it, for consistency with the principles of responsible regulation under the [Regulatory Standards Act 2025](../../../act/public/2025/68-regulatory-standards-act-2025.md#LMS1016438):
-
-- a consistency accountability statement on 21 September 2026:
-- a summary of underpinning analysis on 21 September 2026.
-
-Copies of these documents can be found at—
-
-- https://www.mpi.govt.nz/dmsdocument/72680
-
-The Ministry for Primary Industries considers that a statement from the maker under [section 14(1)(b)](../../../act/public/2025/68-regulatory-standards-act-2025.md#LMS1016717) of the Regulatory Standards Act 2025 is not required for this secondary legislation.
 
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 28 September 2026.
 
-This notice is administered by the Ministry for Primary Industries.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2026 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+[Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2026 Amendment Notice 2026](301-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1677471) (SL 2026/301)
