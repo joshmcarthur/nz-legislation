@@ -10,9 +10,9 @@ gazetted: "2015-09-17"
 
 # Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Notice 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/211/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/211/en/2026-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 July 2026
+**Version as at:** 30 September 2026
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -229,7 +229,7 @@ See cl 9(2)
 |  |  |  | \*1.18 | \*1.31 | Standard\* |
 | BUT5 | 66 | 45 | 2.06 | 2.29 | Standard |
 | BUT6 | 0 | 0 | 2.06 | 2.29 | Standard |
-| BUT7 | 69 | 38 | 2.06 | 2.29 | Standard |
+| BUT7 | 41 | 14 | 2.06 | 2.29 | Standard |
 | BUT10 | 0 | 0 | 2.06 | 2.29 | Standard |
 | **Blue shark** |  |  |  |  |  |
 | BWS1 | 2,080 | 1,860 | 0.14 | 0.15 | None |
@@ -245,7 +245,7 @@ See cl 9(2)
 | **Alfonsino** |  |  |  |  |  |
 | BYX1 | 304 | 300 | 1.98 | 2.20 | Standard |
 | BYX2 |  | 1,480 | 2.16 | 2.40 | Special |
-| BYX3 |  | 1,000 | 1.98 | 2.20 | Standard |
+| BYX3 | 510 | 505 | 1.98 | 2.20 | Standard |
 |  |  |  | \*0.99 | \*1.10 | Standard\* |
 | BYX7 | 63.4 | 60.4 | 1.98 | 2.20 | Standard |
 | BYX8 |  | 20 | 1.98 | 2.20 | Standard |
@@ -318,15 +318,15 @@ See cl 9(2)
 | **Elephant fish** |  |  |  |  |  |
 | ELE1 |  | 10 | 1.35 | 1.50 | Standard |
 | ELE2 |  | 20 | 1.35 | 1.50 | Standard |
-| ELE3 | 1,285 | 1,150 | 1.50 | 1.65 | Standard |
-| ELE5 | 188.5 | 170 | 1.50 | 1.65 | Standard |
+| ELE3 | 609 | 540 | 1.50 | 1.65 | Standard |
+| ELE5 | 79 | 63 | 1.50 | 1.65 | Standard |
 | ELE7 | 149 | 122 | 1.50 | 1.65 | Standard |
 | ELE10 |  | 10 | 1.50 | 1.67 | Standard |
 | **Blue (English) mackerel** |  |  |  |  |  |
 | EMA1 | 7,741 | 7,630 | 0.23 | 0.26 | Standard |
 | EMA2 | 187 | 180 | 0.23 | 0.26 | Standard |
 | EMA3 | 392 | 390 | 0.23 | 0.26 | Standard |
-| EMA7 | 5,082 | 5,025 | 0.23 | 0.26 | Special |
+| EMA7 | 6,096 | 6,030 | 0.23 | 0.26 | Special |
 | EMA10 | 0 | 0 | 0.23 | 0.26 | Standard |
 | **Flatfish (includes black flounder, brill, greenback flounder, lemon sole, NZ sole, sand flounder, turbot, and yellowbelly flounder)** |  |  |  |  |  |
 | FLA1 | 986 | 890 | 1.35 | 1.50 | Standard |
@@ -338,7 +338,7 @@ See cl 9(2)
 | **Frostfish** |  |  |  |  |  |
 | FRO1 | 115 | 111 | 0.03 | 0.04 | None |
 | FRO2 | 112 | 110 | 0.23 | 0.26 | None |
-| FRO3 | 82 | 80 | 0.31 | 0.34 | None |
+| FRO3 | 765 | 750 | 0.31 | 0.34 | None |
 | FRO4 | 126 | 124 | 0.22 | 0.24 | None |
 | FRO5 | 135 | 135 | 0.14 | 0.15 | None |
 | FRO6 | 11 | 11 | 0.14 | 0.15 | None |
@@ -487,7 +487,7 @@ See cl 9(2)
 | **Leatherjacket** |  |  |  |  |  |
 | LEA1 | 152 | 137 | 0.40 | 0.45 | Standard |
 | LEA2 | 1,196 | 1,136 | 0.40 | 0.45 | Standard |
-| LEA3 | 224 | 200 | 0.40 | 0.45 | Special |
+| LEA3 | 388 | 350 | 0.40 | 0.45 | Special |
 | LEA4 | 10 | 7 | 0.40 | 0.45 | Standard |
 | LEA10 | 0 | 0 | 0.21 | 0.23 | None |
 | **Long-finned freshwater eel** |  |  |  |  |  |
@@ -503,14 +503,14 @@ See cl 9(2)
 | LFE22 | 26 | 13 | 7.20 | 8.00 | Standard |
 | LFE23 | 30 | 5 | 7.20 | 8.00 | Standard |
 | **Ling** |  |  |  |  |  |
-| LIN1 | 463 | 400 | 2.14 | 2.38 | Special |
+| LIN1 | 351 | 318 | 2.14 | 2.38 | Special |
 | LIN2 |  | 910 | 2.14 | 2.38 | Special |
 | LIN3 | 2,060 | 2,060 | 2.14 | 2.38 | Special |
 | LIN4 | 4,200 | 4,200 | 2.14 | 2.38 | Special |
 |  |  |  | \*1.01 | \*1.12 | Standard\* |
 | LIN5 | 5,314 | 5,208 | 2.14 | 2.38 | Special |
 | LIN6 | 8,590 | 8,505 | 2.14 | 2.38 | Special |
-| LIN7 | 3,458 | 3,387 | 2.14 | 2.38 | Special |
+| LIN7 | 2,317 | 2,280 | 2.14 | 2.38 | Special |
 | LIN10 |  | 10 | 1.52 | 1.69 | Standard |
 | **Mako shark** |  |  |  |  |  |
 | MAK1 | 276 | 200 | 0.14 | 0.15 | Standard |
@@ -581,9 +581,9 @@ See cl 9(2)
 | PAD9 | 130 | 100 | 0.81 | 0.90 | None |
 | PAD10 | 0 | 0 | 1.89 | 2.10 | None |
 | **Parore** |  |  |  |  |  |
-| PAR1 | 74 | 61 | 0.31 | 0.34 | None |
+| PAR1 | 74 | 61 | 0.70 | 0.78 | Standard |
 | PAR2 | 4 | 2 | 0.31 | 0.34 | None |
-| PAR9 | 25 | 21 | 0.31 | 0.34 | None |
+| PAR9 | 25 | 21 | 0.70 | 0.78 | Standard |
 | PAR10 | 0 | 0 | 0.31 | 0.34 | None |
 | **Paua** |  |  |  |  |  |
 | PAU1 |  | 1 | 59.40 | 66.00 | Standard |
@@ -593,10 +593,10 @@ See cl 9(2)
 | PAU4 | 334 | 326 | 59.40 | 66.00 | Standard |
 | PAU5A | 102 | 89 | 59.40 | 66.00 | Standard |
 | PAU5B | 123 | 107 | 59.40 | 66.00 | Standard |
-| PAU5D | 134 | 89 | 59.40 | 66.00 | Standard |
+| PAU5D | 113 | 66 | 59.40 | 66.00 | Standard |
 | PAU6 |  | 1 | 59.40 | 66.00 | Standard |
 | PAU6A |  |  | 54.00 | 60.00 | Standard |
-| PAU7 | 121.8 | 84.2 | 59.40 | 66.00 | Standard |
+| PAU7 | 80 | 47 | 59.40 | 66.00 | Standard |
 | PAU10 |  | 1 | 59.40 | 66.00 | Standard |
 | **Surf clam—deepwater tuatua** |  |  |  |  |  |
 | PDO1 | 1 | 1 | 1.30 | 1.44 | Special |
@@ -753,17 +753,17 @@ See cl 9(2)
 | **School shark** |  |  |  |  |  |
 | SCH1 | 893 | 689 | 1.78 | 1.98 | Standard |
 | SCH2 |  | 160 | 1.58 | 1.75 | Standard |
-| SCH3 | 502 | 387 | 3.20 | 3.60 | Standard |
+| SCH3 | 502 | 387 | 1.87 | 2.08 | Standard |
 | SCH4 |  | 200 | 0.95 | 1.05 | Standard |
 |  |  |  | \*0.72 | \*0.80 | Standard\* |
-| SCH5 | 558 | 520 | 1.66 | 2.08 | Standard |
+| SCH5 | 558 | 520 | 1.87 | 2.08 | Standard |
 | SCH7 | 789 | 641 | 1.56 | 1.73 | Standard |
 | SCH8 | 597 | 529 | 1.58 | 1.75 | Standard |
 | SCH10 |  | 10 | 1.78 | 1.98 | Standard |
 | **Scampi** |  |  |  |  |  |
 | SCI1 | 153 | 145 | 46.17 | 51.30 | Standard |
 | SCI2 | 161 | 153 | 46.17 | 51.30 | Standard |
-| SCI3 | 428 | 408 | 46.17 | 51.30 | Standard |
+| SCI3 | 525 | 500 | 46.17 | 51.30 | Standard |
 | SCI4A | 126 | 120 | 46.17 | 51.30 | Standard |
 | SCI5 | 42 | 40 | 46.17 | 51.30 | Standard |
 | SCI6A | 321 | 306 | 46.17 | 51.30 | Standard |
@@ -787,12 +787,12 @@ See cl 9(2)
 | **Gemfish** |  |  |  |  |  |
 | SKI1 | 418 | 353 | 1.35 | 1.50 | Standard |
 | SKI2 | 451 | 403 | 0.90 | 1.00 | Special |
-| SKI3 | 2,294 | 2,269 | 0.65 | 0.72 | Special |
+| SKI3 | 2,981 | 2,950 | 0.65 | 0.72 | Special |
 | SKI7 | 2,294 | 2,269 | 0.65 | 0.72 | Special |
 | SKI10 |  | 10 | 1.35 | 1.50 | Standard |
 | **Snapper** |  |  |  |  |  |
 | SNA1 | 8,050 | 4,500 | 7.20 | 8.00 | Special |
-| SNA2 | 585 | 409 | 4.03 | 4.48 | Standard |
+| SNA2 | 875 | 672 | 4.03 | 4.48 | Standard |
 | SNA3 |  | 30 | 5.40 | 6.00 | Standard |
 | SNA7 | 1,214 | 810 | 4.05 | 4.50 | Standard |
 | SNA8 | 3,769 | 2,240 | 4.05 | 4.50 | Standard |
@@ -846,7 +846,7 @@ See cl 9(2)
 | STA3 | 904.6 | 901.6 | 0.90 | 1.00 | Standard |
 | STA4 |  | 2,013.8 | 0.90 | 1.00 | Standard |
 | STA5 | 1,264 | 1,264 | 0.90 | 1.00 | Standard |
-| STA7 | 1,017 | 966 | 0.90 | 1.00 | Standard |
+| STA7 | 583 | 550 | 0.90 | 1.00 | Standard |
 | STA8 | 22 | 22 | 0.90 | 1.00 | Standard |
 | STA10 |  | 10 | 0.61 | 0.68 | Standard |
 | **Southern bluefin tuna** |  |  |  |  |  |
@@ -873,20 +873,20 @@ See cl 9(2)
 | **Swordfish** |  |  |  |  |  |
 | SWO1 | 919 | 885 | 2.70 | 3.00 | None |
 | **Tarakihi** |  |  |  |  |  |
-| TAR1 | 1,259 | 978 | 3.15 | 3.50 | Special |
-| TAR2 | 1,387 | 1,104 | 3.15 | 3.50 | Special |
-| TAR3 | 793 | 694 | 2.25 | 2.50 | Special |
+| TAR1 | 644 | 487 | 3.15 | 3.50 | Special |
+| TAR2 | 1,172 | 938 | 3.15 | 3.50 | Special |
+| TAR3 | 619 | 540 | 2.25 | 2.50 | Special |
 | TAR4 |  | 300 | 0.83 | 0.84 | Standard |
 |  |  |  | \*0.75 | \*0.83 | Standard\* |
 | TAR5 |  | 140 | 0.75 | 0.83 | Standard |
-| TAR7 | 1,121 | 994 | 2.25 | 2.50 | Special |
-| TAR8 |  | 190 | 2.48 | 2.75 | Special |
+| TAR7 | 483 | 427 | 2.25 | 2.50 | Special |
+| TAR8 | 263.4 | 225.4 | 2.48 | 2.75 | Special |
 | TAR10 |  | 10 | 2.70 | 3.00 | Standard |
 | **Pacific bluefin tuna** |  |  |  |  |  |
 | TOR1 | 235.5 | 200 | 24.98 | 27.75 | Standard |
 | **Trevally** |  |  |  |  |  |
 | TRE1 |  | 1,210 | 1.35 | 1.50 | Special |
-| TRE2 | 387 | 260 | 1.13 | 1.25 | Standard |
+| TRE2 | 660 | 504 | 1.13 | 1.25 | Standard |
 | TRE3 |  | 20 | 0.51 | 0.57 | Standard |
 | TRE7 |  | 1,800 | 0.69 | 0.77 | Standard |
 | TRE10 |  | 10 | 0.99 | 1.10 | Standard |
@@ -930,7 +930,7 @@ See cl 9(2)
 | WWA9 | 1 | 1 | 0.49 | 0.54 | None |
 | WWA10 | 0 | 0 | 0.49 | 0.54 | None |
 | **Yellow-eyed mullet** |  |  |  |  |  |
-| YEM1 | 50 | 20 | 0.30 | 0.33 | None |
+| YEM1 | 50 | 20 | 0.68 | 0.75 | Standard |
 | YEM2 | 14 | 2 | 0.30 | 0.33 | None |
 | YEM3 | 14 | 8 | 0.30 | 0.33 | None |
 | YEM4 | 0 | 0 | 0.30 | 0.33 | None |
@@ -938,7 +938,7 @@ See cl 9(2)
 | YEM6 | 0 | 0 | 0.30 | 0.33 | None |
 | YEM7 | 20 | 5 | 0.30 | 0.33 | None |
 | YEM8 | 18 | 3 | 0.30 | 0.33 | None |
-| YEM9 | 26 | 17 | 0.30 | 0.33 | None |
+| YEM9 | 26 | 17 | 0.68 | 0.75 | Standard |
 | YEM10 | 0 | 0 | 0.30 | 0.33 | None |
 | **Yellowfin tuna** |  |  |  |  |  |
 | YFN1 | 358 | 263 | 6.07 | 6.74 | Standard |
@@ -949,18 +949,30 @@ See cl 9(2)
 - Schedule 1 Blue cod BCO5: amended, on 30 September 2024, by [clause 5(1)(a)](../2024/206-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS993565) (and see [clause 3](../2024/206-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS993562) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2024 (SL 2024/206).
 - Schedule 1 Blue cod BCO5: amended, on 30 September 2024, by [clause 5(2)](../2024/206-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS993565) (and see [clause 3](../2024/206-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS993562) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2024 (SL 2024/206).
 - Schedule 1 Blue cod BCO8: replaced, on 30 September 2025, by [clause 5(2)](../2025/219-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1519143) (and see [clause 3](../2025/219-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1519118) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2025 (SL 2025/219).
+- Schedule 1 Butterfish, greenbone BUT7: amended, on 30 September 2026, by [clause 5(1)(a)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675913) (and see [clause 3(1)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675911) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2026 (SL 2026/300).
+- Schedule 1 Butterfish, greenbone BUT7: amended, on 30 September 2026, by [clause 5(1)(b)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675913) (and see [clause 3(1)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675911) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2026 (SL 2026/300).
 - Schedule 1 Alfonsino BYX7: replaced, on 30 September 2025, by [clause 5(3)](../2025/219-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1519143) (and see [clause 3](../2025/219-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1519118) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2025 (SL 2025/219).
+- Schedule 1 Alfonsino BYX3: amended, on 30 September 2026, by [clause 5(2)(a)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675913) (and see [clause 3(1)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675911) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2026 (SL 2026/300).
+- Schedule 1 Alfonsino BYX3: amended, on 30 September 2026, by [clause 5(2)(b)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675913) (and see [clause 3(1)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675911) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2026 (SL 2026/300).
 - Schedule 1 Rock lobster—spiny (red) CRA3: amended, on 31 March 2026, by [clause 5(1)](../2026/54-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1579969) (and see [clause 3](../2026/54-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1579967) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice 2026 (SL 2026/54).
 - Schedule 1 Rock lobster—spiny (red) CRA3: amended, on 31 March 2026, by [clause 5(2)](../2026/54-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1579969) (and see [clause 3](../2026/54-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1579967) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice 2026 (SL 2026/54).
 - Schedule 1 Rock lobster—spiny (red) CRA7: amended, on 31 March 2026, by [clause 5(3)](../2026/54-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1579969) (and see [clause 3](../2026/54-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1579967) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice 2026 (SL 2026/54).
 - Schedule 1 Rock lobster—spiny (red) CRA7: amended, on 31 March 2026, by [clause 5(4)](../2026/54-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1579969) (and see [clause 3](../2026/54-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1579967) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice 2026 (SL 2026/54).
+- Schedule 1 Elephant fish ELE3: amended, on 30 September 2026, by [clause 5(3)(a)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675913) (and see [clause 3(1)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675911) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2026 (SL 2026/300).
+- Schedule 1 Elephant fish ELE3: amended, on 30 September 2026, by [clause 5(3)(b)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675913) (and see [clause 3(1)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675911) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2026 (SL 2026/300).
+- Schedule 1 Elephant fish ELE5: amended, on 30 September 2026, by [clause 5(4)(a)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675913) (and see [clause 3(1)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675911) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2026 (SL 2026/300).
+- Schedule 1 Elephant fish ELE5: amended, on 30 September 2026, by [clause 5(4)(b)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675913) (and see [clause 3(1)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675911) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2026 (SL 2026/300).
 - Schedule 1 Elephant fish ELE7: amended, on 30 September 2024, by [clause 5(1)(a)](../2024/206-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS993565) (and see [clause 3](../2024/206-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS993562) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2024 (SL 2024/206).
 - Schedule 1 Elephant fish ELE7: amended, on 30 September 2024, by [clause 5(2)](../2024/206-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS993565) (and see [clause 3](../2024/206-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS993562) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2024 (SL 2024/206).
 - Schedule 1 Blue (English) mackerel EMA1: replaced, on 30 September 2025, by [clause 5(4)](../2025/219-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1519143) (and see [clause 3](../2025/219-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1519118) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2025 (SL 2025/219).
 - Schedule 1 Blue (English) mackerel EMA7: replaced, on 30 September 2025, by [clause 5(5)](../2025/219-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1519143) (and see [clause 3](../2025/219-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1519118) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2025 (SL 2025/219).
+- Schedule 1 Blue (English) mackerel EMA7: amended, on 30 September 2026, by [clause 5(5)(a)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675913) (and see [clause 3(1)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675911) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2026 (SL 2026/300).
+- Schedule 1 Blue (English) mackerel EMA7: amended, on 30 September 2026, by [clause 5(5)(b)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675913) (and see [clause 3(1)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675911) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2026 (SL 2026/300).
 - Schedule 1 Flatfish FLA7: amended, on 30 September 2024, by [clause 5(1)(b)](../2024/206-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS993565) (and see [clause 3](../2024/206-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS993562) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2024 (SL 2024/206).
 - Schedule 1 Flatfish FLA7: amended, on 30 September 2024, by [clause 5(2)](../2024/206-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS993565) (and see [clause 3](../2024/206-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS993562) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2024 (SL 2024/206).
 - Schedule 1 Frostfish FRO1: replaced, on 30 September 2025, by [clause 5(6)](../2025/219-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1519143) (and see [clause 3](../2025/219-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1519118) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2025 (SL 2025/219).
+- Schedule 1 Frostfish FRO3: amended, on 30 September 2026, by [clause 5(6)(a)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675913) (and see [clause 3(1)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675911) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2026 (SL 2026/300).
+- Schedule 1 Frostfish FRO3: amended, on 30 September 2026, by [clause 5(6)(b)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675913) (and see [clause 3(1)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675911) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2026 (SL 2026/300).
 - Schedule 1 Ghost shark GSH7: replaced, on 30 September 2025, by [clause 5(7)](../2025/219-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1519143) (and see [clause 3](../2025/219-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1519118) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2025 (SL 2025/219).
 - Schedule 1 John dory JDO2: amended, on 30 September 2024, by [clause 5(1)(b)](../2024/206-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS993565) (and see [clause 3](../2024/206-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS993562) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2024 (SL 2024/206).
 - Schedule 1 John dory JDO2: amended, on 30 September 2024, by [clause 5(2)](../2024/206-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS993565) (and see [clause 3](../2024/206-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS993562) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2024 (SL 2024/206).
@@ -974,26 +986,47 @@ See cl 9(2)
 - Schedule 1 Kingfish KIN8: amended, on 30 September 2024, by [clause 5(1)(a)](../2024/206-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS993565) (and see [clause 3](../2024/206-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS993562) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2024 (SL 2024/206).
 - Schedule 1 Kingfish KIN8: amended, on 30 September 2024, by [clause 5(2)](../2024/206-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS993565) (and see [clause 3](../2024/206-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS993562) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2024 (SL 2024/206).
 - Schedule 1 Leatherjacket LEA1: replaced, on 30 September 2025, by [clause 5(9)](../2025/219-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1519143) (and see [clause 3](../2025/219-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1519118) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2025 (SL 2025/219).
-- Schedule 1 Leatherjacket LEA3: amended, on 30 September 2024, by [clause 5(1)(a)](../2024/206-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS993565) (and see [clause 3](../2024/206-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS993562) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2024 (SL 2024/206).
-- Schedule 1 Leatherjacket LEA3: amended, on 30 September 2024, by [clause 5(2)](../2024/206-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS993565) (and see [clause 3](../2024/206-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS993562) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2024 (SL 2024/206).
+- Schedule 1 Leatherjacket LEA3: amended, on 30 September 2026, by [clause 5(7)(a)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675913) (and see [clause 3(1)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675911) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2026 (SL 2026/300).
+- Schedule 1 Leatherjacket LEA3: amended, on 30 September 2026, by [clause 5(7)(b)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675913) (and see [clause 3(1)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675911) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2026 (SL 2026/300).
+- Schedule 1 Ling LIN1: amended, on 30 September 2026, by [clause 5(8)(a)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675913) (and see [clause 3(1)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675911) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2026 (SL 2026/300).
+- Schedule 1 Ling LIN1: amended, on 30 September 2026, by [clause 5(8)(b)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675913) (and see [clause 3(1)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675911) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2026 (SL 2026/300).
+- Schedule 1 Ling LIN7: amended, on 30 September 2026, by [clause 5(9)(a)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675913) (and see [clause 3(1)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675911) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2026 (SL 2026/300).
+- Schedule 1 Ling LIN7: amended, on 30 September 2026, by [clause 5(9)(b)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675913) (and see [clause 3(1)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675911) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2026 (SL 2026/300).
 - Schedule 1 Orange roughy ORH3B: replaced, on 30 September 2025, by [clause 5(10)](../2025/219-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1519143) (and see [clause 3](../2025/219-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1519118) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2025 (SL 2025/219).
 - Schedule 1 Orange roughy ORH7A: amended, on 30 September 2024, by [clause 5(1)(a)](../2024/206-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS993565) (and see [clause 3](../2024/206-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS993562) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2024 (SL 2024/206).
 - Schedule 1 Orange roughy ORH7A: amended, on 30 September 2024, by [clause 5(2)](../2024/206-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS993565) (and see [clause 3](../2024/206-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS993562) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2024 (SL 2024/206).
+- Schedule 1 Parore PAR1: amended, on 30 September 2026, by [clause 5(10)(a)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675913) (and see [clause 3(1)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675911) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2026 (SL 2026/300).
+- Schedule 1 Parore PAR1: amended, on 30 September 2026, by [clause 5(10)(b)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675913) (and see [clause 3(1)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675911) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2026 (SL 2026/300).
+- Schedule 1 Parore PAR1: amended, on 30 September 2026, by [clause 5(10)(c)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675913) (and see [clause 3(1)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675911) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2026 (SL 2026/300).
+- Schedule 1 Parore PAR9: amended, on 30 September 2026, by [clause 5(11)(a)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675913) (and see [clause 3(1)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675911) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2026 (SL 2026/300).
+- Schedule 1 Parore PAR9: amended, on 30 September 2026, by [clause 5(11)(b)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675913) (and see [clause 3(1)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675911) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2026 (SL 2026/300).
+- Schedule 1 Parore PAR9: amended, on 30 September 2026, by [clause 5(11)(c)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675913) (and see [clause 3(1)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675911) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2026 (SL 2026/300).
 - Schedule 1 Paua PAU2: replaced, on 30 September 2025, by [clause 5(11)](../2025/219-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1519143) (and see [clause 3](../2025/219-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1519118) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2025 (SL 2025/219).
 - Schedule 1 Paua PAU3A: amended, on 30 September 2024, by [clause 5(1)(a)](../2024/206-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS993565) (and see [clause 3](../2024/206-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS993562) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2024 (SL 2024/206).
 - Schedule 1 Paua PAU3A: amended, on 30 September 2024, by [clause 5(2)](../2024/206-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS993565) (and see [clause 3](../2024/206-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS993562) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2024 (SL 2024/206).
 - Schedule 1 Paua PAU5A: replaced, on 30 September 2025, by [clause 5(12)](../2025/219-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1519143) (and see [clause 3](../2025/219-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1519118) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2025 (SL 2025/219).
+- Schedule 1 Paua PAU5D: amended, on 30 September 2026, by [clause 5(12)(a)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675913) (and see [clause 3(1)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675911) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2026 (SL 2026/300).
+- Schedule 1 Paua PAU5D: amended, on 30 September 2026, by [clause 5(12)(b)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675913) (and see [clause 3(1)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675911) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2026 (SL 2026/300).
+- Schedule 1 Paua PAU7: amended, on 30 September 2026, by [clause 5(13)(a)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675913) (and see [clause 3(1)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675911) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2026 (SL 2026/300).
+- Schedule 1 Paua PAU7: amended, on 30 September 2026, by [clause 5(13)(b)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675913) (and see [clause 3(1)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675911) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2026 (SL 2026/300).
 - Schedule 1 Pilchard PIL7: amended, on 30 September 2024, by [clause 5(1)(a)](../2024/206-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS993565) (and see [clause 3](../2024/206-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS993562) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2024 (SL 2024/206).
 - Schedule 1 Pilchard PIL7: amended, on 30 September 2024, by [clause 5(2)](../2024/206-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS993565) (and see [clause 3](../2024/206-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS993562) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2024 (SL 2024/206).
 - Schedule 1 Pilchard PIL8: amended, on 30 September 2024, by [clause 5(1)(a)](../2024/206-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS993565) (and see [clause 3](../2024/206-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS993562) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2024 (SL 2024/206).
 - Schedule 1 Pilchard PIL8: amended, on 30 September 2024, by [clause 5(2)](../2024/206-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS993565) (and see [clause 3](../2024/206-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS993562) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2024 (SL 2024/206).
 - Schedule 1 Redbait RBT3: replaced, on 30 September 2025, by [clause 5(13)](../2025/219-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1519143) (and see [clause 3](../2025/219-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1519118) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2025 (SL 2025/219).
 - Schedule 1 Rough skate RSK3: replaced, on 30 September 2025, by [clause 5(14)](../2025/219-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1519143) (and see [clause 3](../2025/219-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1519118) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2025 (SL 2025/219).
+- Schedule 1 School shark SCH3: amended, on 30 September 2026, by [clause 5(14)(a)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675913) (and see [clause 3(1)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675911) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2026 (SL 2026/300).
+- Schedule 1 School shark SCH3: amended, on 30 September 2026, by [clause 5(14)(b)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675913) (and see [clause 3(1)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675911) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2026 (SL 2026/300).
 - Schedule 1 School shark SCH5: replaced, on 30 September 2025, by [clause 5(15)](../2025/219-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1519143) (and see [clause 3](../2025/219-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1519118) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2025 (SL 2025/219).
+- Schedule 1 School shark SCH5: amended, on 30 September 2026, by [clause 5(15)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675913) (and see [clause 3(1)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675911) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2026 (SL 2026/300).
+- Schedule 1 Scampi SCI3: amended, on 30 September 2026, by [clause 5(16)(a)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675913) (and see [clause 3(1)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675911) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2026 (SL 2026/300).
+- Schedule 1 Scampi SCI3: amended, on 30 September 2026, by [clause 5(16)(b)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675913) (and see [clause 3(1)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675911) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2026 (SL 2026/300).
 - Schedule 1 Gemfish SKI3: replaced, on 30 September 2025, by [clause 5(16)](../2025/219-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1519143) (and see [clause 3](../2025/219-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1519118) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2025 (SL 2025/219).
+- Schedule 1 Gemfish SKI3: amended, on 30 September 2026, by [clause 5(18)(a)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675913) (and see [clause 3(1)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675911) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2026 (SL 2026/300).
+- Schedule 1 Gemfish SKI3: amended, on 30 September 2026, by [clause 5(18)(b)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675913) (and see [clause 3(1)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675911) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2026 (SL 2026/300).
 - Schedule 1 Gemfish SKI7: replaced, on 30 September 2025, by [clause 5(17)](../2025/219-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1519143) (and see [clause 3](../2025/219-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1519118) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2025 (SL 2025/219).
-- Schedule 1 Snapper SNA2: amended, on 30 September 2024, by [clause 5(1)(a)](../2024/206-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS993565) (and see [clause 3](../2024/206-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS993562) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2024 (SL 2024/206).
-- Schedule 1 Snapper SNA2: amended, on 30 September 2024, by [clause 5(2)](../2024/206-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS993565) (and see [clause 3](../2024/206-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS993562) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2024 (SL 2024/206).
+- Schedule 1 Snapper SNA2: amended, on 30 September 2026, by [clause 5(19)(a)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675913) (and see [clause 3(1)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675911) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2026 (SL 2026/300).
+- Schedule 1 Snapper SNA2: amended, on 30 September 2026, by [clause 5(19)(b)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675913) (and see [clause 3(1)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675911) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2026 (SL 2026/300).
 - Schedule 1 Snapper SNA7: replaced, on 30 September 2025, by [clause 5(18)](../2025/219-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1519143) (and see [clause 3](../2025/219-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1519118) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2025 (SL 2025/219).
 - Schedule 1 Snapper SNA8: replaced, on 30 September 2024, by [clause 5(3)](../2024/206-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS993565) (and see [clause 3](../2024/206-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS993562) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2024 (SL 2024/206).
 - Schedule 1 Rig SPO2: amended, on 30 September 2024, by [clause 5(1)(a)](../2024/206-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS993565) (and see [clause 3](../2024/206-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS993562) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2024 (SL 2024/206).
@@ -1001,14 +1034,34 @@ See cl 9(2)
 - Schedule 1 Rig SPO7: replaced, on 30 September 2025, by [clause 5(19)](../2025/219-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1519143) (and see [clause 3](../2025/219-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1519118) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2025 (SL 2025/219).
 - Schedule 1 Rig SPO8: replaced, on 30 September 2025, by [clause 5(20)](../2025/219-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1519143) (and see [clause 3](../2025/219-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1519118) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2025 (SL 2025/219).
 - Schedule 1 Smooth skate SSK1: replaced, on 30 September 2025, by [clause 5(21)](../2025/219-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1519143) (and see [clause 3](../2025/219-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1519118) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2025 (SL 2025/219).
+- Schedule 1 Stargazer STA7: amended, on 30 September 2026, by [clause 5(20)(a)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675913) (and see [clause 3(1)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675911) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2026 (SL 2026/300).
+- Schedule 1 Stargazer STA7: amended, on 30 September 2026, by [clause 5(20)(b)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675913) (and see [clause 3(1)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675911) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2026 (SL 2026/300).
 - Schedule 1 Southern bluefin tuna STN1: amended, on 30 September 2024, by [clause 5(1)(a)](../2024/206-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS993565) (and see [clause 3](../2024/206-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS993562) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2024 (SL 2024/206).
 - Schedule 1 Southern bluefin tuna STN1: amended, on 30 September 2024, by [clause 5(2)](../2024/206-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS993565) (and see [clause 3](../2024/206-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS993562) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2024 (SL 2024/206).
 - Schedule 1 Sea urchin, kina, sea egg SUR3: amended, on 30 September 2024, by [clause 5(1)(a)](../2024/206-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS993565) (and see [clause 3](../2024/206-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS993562) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2024 (SL 2024/206).
 - Schedule 1 Sea urchin, kina, sea egg SUR3: amended, on 30 September 2024, by [clause 5(2)](../2024/206-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS993565) (and see [clause 3](../2024/206-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS993562) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2024 (SL 2024/206).
 - Schedule 1 Silver warehou SWA3: replaced, on 30 September 2025, by [clause 5(22)](../2025/219-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1519143) (and see [clause 3](../2025/219-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1519118) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2025 (SL 2025/219).
 - Schedule 1 Silver warehou SWA4: replaced, on 30 September 2025, by [clause 5(23)](../2025/219-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1519143) (and see [clause 3](../2025/219-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1519118) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2025 (SL 2025/219).
+- Schedule 1 Tarakihi TAR1: amended, on 30 September 2026, by [clause 5(21)(a)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675913) (and see [clause 3(1)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675911) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2026 (SL 2026/300).
+- Schedule 1 Tarakihi TAR1: amended, on 30 September 2026, by [clause 5(21)(b)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675913) (and see [clause 3(1)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675911) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2026 (SL 2026/300).
+- Schedule 1 Tarakihi TAR2: amended, on 30 September 2026, by [clause 5(22)(a)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675913) (and see [clause 3(1)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675911) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2026 (SL 2026/300).
+- Schedule 1 Tarakihi TAR2: amended, on 30 September 2026, by [clause 5(22)(b)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675913) (and see [clause 3(1)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675911) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2026 (SL 2026/300).
+- Schedule 1 Tarakihi TAR3: amended, on 30 September 2026, by [clause 5(23)(a)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675913) (and see [clause 3(1)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675911) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2026 (SL 2026/300).
+- Schedule 1 Tarakihi TAR3: amended, on 30 September 2026, by [clause 5(23)(b)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675913) (and see [clause 3(1)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675911) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2026 (SL 2026/300).
+- Schedule 1 Tarakihi TAR7: amended, on 30 September 2026, by [clause 5(24)(a)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675913) (and see [clause 3(1)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675911) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2026 (SL 2026/300).
+- Schedule 1 Tarakihi TAR7: amended, on 30 September 2026, by [clause 5(24)(b)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675913) (and see [clause 3(1)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675911) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2026 (SL 2026/300).
+- Schedule 1 Tarakihi TAR8: amended, on 30 September 2026, by [clause 5(25)(a)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675913) (and see [clause 3(1)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675911) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2026 (SL 2026/300).
+- Schedule 1 Tarakihi TAR8: amended, on 30 September 2026, by [clause 5(25)(b)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675913) (and see [clause 3(1)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675911) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2026 (SL 2026/300).
 - Schedule 1 Pacific bluefin tuna TOR1: amended, on 30 September 2025, by [clause 5(2)](../2025/54-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1032563) (and see [clause 3(2)](../2025/54-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1032561) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice 2025 (SL 2025/54).
 - Schedule 1 Pacific bluefin tuna TOR1: amended, on 30 September 2025, by [clause 5(3)](../2025/54-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1032563) (and see [clause 3(2)](../2025/54-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1032561) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice 2025 (SL 2025/54).
+- Schedule 1 Trevally TRE2: amended, on 30 September 2026, by [clause 5(26)(a)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675913) (and see [clause 3(1)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675911) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2026 (SL 2026/300).
+- Schedule 1 Trevally TRE2: amended, on 30 September 2026, by [clause 5(26)(b)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675913) (and see [clause 3(1)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675911) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2026 (SL 2026/300).
+- Schedule 1 Yellow-eyed mullet YEM1: amended, on 30 September 2026, by [clause 5(27)(a)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675913) (and see [clause 3(1)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675911) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2026 (SL 2026/300).
+- Schedule 1 Yellow-eyed mullet YEM1: amended, on 30 September 2026, by [clause 5(27)(b)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675913) (and see [clause 3(1)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675911) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2026 (SL 2026/300).
+- Schedule 1 Yellow-eyed mullet YEM1: amended, on 30 September 2026, by [clause 5(27)(c)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675913) (and see [clause 3(1)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675911) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2026 (SL 2026/300).
+- Schedule 1 Yellow-eyed mullet YEM9: amended, on 30 September 2026, by [clause 5(28)(a)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675913) (and see [clause 3(1)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675911) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2026 (SL 2026/300).
+- Schedule 1 Yellow-eyed mullet YEM9: amended, on 30 September 2026, by [clause 5(28)(b)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675913) (and see [clause 3(1)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675911) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2026 (SL 2026/300).
+- Schedule 1 Yellow-eyed mullet YEM9: amended, on 30 September 2026, by [clause 5(28)(c)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675913) (and see [clause 3(1)](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675911) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2026 (SL 2026/300).
 
 </details>
 
@@ -1305,6 +1358,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2026](../2026/300-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1675906) (SL 2026/300) (as amended by [Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2026 Amendment Notice 2026](../2026/301-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1677471) (SL 2026/301))
 
 Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41): [section 220](../../../act/public/2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850337)
 
