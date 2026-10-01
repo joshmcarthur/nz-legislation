@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Crown Minerals Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/70-crown-minerals-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/70-crown-minerals-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/70-crown-minerals-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/70/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/70-crown-minerals-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/70-crown-minerals-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/70-crown-minerals-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/70/en/2026-10-01B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 July 2026
+**Version as at:** 1 October 2026
 
 **Assent:** 22 July 1991
 
@@ -122,7 +122,7 @@ Schedule 1 contains savings and transitional provisions that affect other provis
 
 **coal** means anthracite, bituminous coal, sub-bituminous coal, lignite, and peat; and includes every other substance worked or normally worked with coal
 
-**coastal marine area** has the meaning given in [section 2(1)](69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
+**coastal marine area** has the meaning given in [section 3](../2026/71-natural-environment-act-2026.md#LMS1545368) of the Natural Environment Act 2026
 
 **common marine and coastal area** has the meaning given in [section 9(1)](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213146) of the Marine and Coastal Area (Takutai Moana) Act 2011
 
@@ -430,7 +430,7 @@ and, except in [sections 10](#DLM246310) and [11](#DLM246311), includes any petr
 - Section 2(1) **chief executive**: inserted, on 24 May 2013, by [section 9(1)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756127) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) **coal**: amended, on 24 May 2013, by [section 9(2)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756127) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) **coastal marine area**: inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
-- Section 2(1) **coastal marine area**: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 2(1) **coastal marine area**: amended, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 2(1) **common marine and coastal area**: inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 2(1) **consent authority**: inserted, on 24 May 2013, by [section 9(1)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756127) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) **consent authority**: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
@@ -8512,7 +8512,7 @@ are exercisable or performable by the chief executive, and the provisions of the
 
 (4) A copy of the notice of appeal must be served on the regional council and on the chief executive either before or immediately after it is lodged with the Environment Court.
 
-(5) Subject to subclauses (6) and (7), for the purposes of an appeal under this clause, the Environment Court has all the powers, duties, functions, immunities, and discretions conferred on it under the [Resource Management Act 1991](69-resource-management-act-1991.md#DLM230264).
+(5) Subject to subclauses (6) and (7), for the purposes of an appeal under this clause, the Environment Court has all the powers, duties, functions, immunities, and discretions conferred on it under the [Natural Environment Act 2026](../2026/71-natural-environment-act-2026.md#LMS1520773) and the [Planning Act 2026](../2026/70-planning-act-2026.md#LMS1035805).
 
 (6) In hearing an appeal under this clause, the Environment Court must have regard to—
 
@@ -8529,7 +8529,7 @@ are exercisable or performable by the chief executive, and the provisions of the
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 16(5): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Schedule 1 clause 16(5): amended, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
 
@@ -9541,6 +9541,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Planning Act 2026 (2026 No 70): [section 343(1), (5)](../2026/70-planning-act-2026.md#LMS1633219)
 
 Offshore Renewable Energy Act 2026 (2026 No 39): Part 5 [subpart 1](../2026/39-offshore-renewable-energy-act-2026.md#LMS1594179)
 
