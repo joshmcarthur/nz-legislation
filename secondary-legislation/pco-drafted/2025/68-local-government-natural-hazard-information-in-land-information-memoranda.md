@@ -10,7 +10,9 @@ gazetted: "2025-04-17"
 
 # Local Government (Natural Hazard Information in Land Information Memoranda) Regulations 2025
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/68-local-government-natural-hazard-information-in-land-information-memoranda.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2025/68-local-government-natural-hazard-information-in-land-information-memoranda.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2025/68-local-government-natural-hazard-information-in-land-information-memoranda.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2025/68/en/2025-04-14B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/68-local-government-natural-hazard-information-in-land-information-memoranda.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2025/68-local-government-natural-hazard-information-in-land-information-memoranda.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2025/68-local-government-natural-hazard-information-in-land-information-memoranda.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2025/68/en/2026-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2026
 
 Cindy Kiro, Governor-General
 
@@ -19,6 +21,12 @@ Cindy Kiro, Governor-General
 At Wellington this 14th day of April 2025
 
 Present:<br>Her Excellency the Governor-General in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by the Ministry for Cities, Environment, Regions, and Transport.
 
 These regulations are made under [section 55](../../../act/public/1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123612) of the [Local Government Official Information and Meetings Act 1987](../../../act/public/1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241)—
 
@@ -58,11 +66,28 @@ In these regulations, unless the context otherwise requires,—
 - (a) has the meaning given in [section 43AA](../../../act/public/1991/69-resource-management-act-1991.md#DLM2412743) of the Resource Management Act 1991; and
 - (b) includes a proposed district plan that has been notified under [clause 5(1)(b)](../../../act/public/1991/69-resource-management-act-1991.md#DLM241213) of Schedule 1 of that Act
 
-**land information memorandum or LIM** means a land information memorandum under Part 6A of the Act
+**land information memorandum or LIM** means a land information memorandum under [Part 6A](../../../act/public/1987/174-local-government-official-information-and-meetings-act-1987.md#LMS1456086) of the Act
 
-**natural hazard information** means information that is contained in a land information memorandum under section 44B of the Act
+**land use plan**—
 
-**natural hazard section** means a section of a land information memorandum that only includes information relating to natural hazards in relation to the land concerned.
+- (a) has the meaning given in [section 3](../../../act/public/2026/70-planning-act-2026.md#LMS1035813) of the Planning Act 2026; and
+- (b) includes a proposed land use plan that has been notified under that Act
+
+**natural hazard information** means information that is contained in a land information memorandum under [section 44B](../../../act/public/1987/174-local-government-official-information-and-meetings-act-1987.md#LMS1456109) of the Act
+
+**natural hazard section** means a section of a land information memorandum that only includes information relating to natural hazards in relation to the land concerned
+
+**regional spatial plan**—
+
+- (a) has the meaning given in [section 3](../../../act/public/2026/70-planning-act-2026.md#LMS1035813) of the Planning Act 2026; and
+- (b) includes a draft regional spatial plan that has been notified under that Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3 **land use plan**: inserted, on 1 October 2026, by [section 343(7)](../../../act/public/2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Regulation 3 **regional spatial plan**: inserted, on 1 October 2026, by [section 343(7)](../../../act/public/2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+
+</details>
 
 <a id="LMS1240621"></a>
 
@@ -86,7 +111,7 @@ These regulations do not require a territorial authority—
 
 - (a) to prepare a risk assessment that relates to the land concerned; or
 - (b) to undertake any further analysis that relates to the land concerned; or
-- (c) to search for, or make inquiries as to the existence of, information about natural hazards in relation to the land concerned, other than information that the territorial authority is required to include under section 44B of the Act.
+- (c) to search for, or make inquiries as to the existence of, information about natural hazards in relation to the land concerned, other than information that the territorial authority is required to include under [section 44B](../../../act/public/1987/174-local-government-official-information-and-meetings-act-1987.md#LMS1456109) of the Act.
 
 <a id="LMS1240625"></a>
 
@@ -95,7 +120,7 @@ These regulations do not require a territorial authority—
 (1) A territorial authority must ensure that—
 
 - (a) each LIM it issues includes a natural hazard section; and
-- (b) the natural hazard section includes the information about natural hazards that is required under section 44B of the Act; and
+- (b) the natural hazard section includes the information about natural hazards that is required under [section 44B](../../../act/public/1987/174-local-government-official-information-and-meetings-act-1987.md#LMS1456109) of the Act; and
 - (c) each LIM it issues complies with this regulation and [regulations 8 to 14](#LMS1240626).
 
 (2) In accordance with [section 44A(3)](../../../act/public/1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123065), a natural hazard section may include such other information about natural hazards as the territorial authority considers, at its discretion, to be relevant.
@@ -107,7 +132,7 @@ These regulations do not require a territorial authority—
 (1) The natural hazard section of a LIM—
 
 - (a) must include—
-  - (i) the natural hazard information provided under [regulation 12](#LMS1240631) under a heading that identifies the information as being sourced from the territorial authority’s district plan; and
+  - (i) the natural hazard information provided under [regulation 12](#LMS1240631) under a heading that identifies the information as being sourced from the territorial authority’s district plan, land use plan, or relevant regional spatial plan (if applicable); and
   - (ii) the natural hazard information provided under [regulation 13](#LMS1240632) under a heading that identifies the information as relating to the [Building Act 2004](../../../act/public/2004/72-building-act-2004.md#DLM306035); and
   - (iii) all other natural hazard information about the land concerned under headings that reflect the nature of the hazards (for example, headings for earthquakes, wind, or flooding); and
 - (b) may include 1 or more subheadings under a heading.
@@ -119,11 +144,17 @@ These regulations do not require a territorial authority—
 - (a) the natural hazard information need not be repeated in the natural hazard section; but
 - (b) the natural hazard section (under the relevant heading specified in subclause (1)) must refer to where that information is included.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 8(1)(a)(i): replaced, on 1 October 2026, by [section 343(7)](../../../act/public/2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+
+</details>
+
 <a id="LMS1240627"></a>
 
 #### 9 Minimum requirements in relation to technical report
 
-(1) This regulation applies if, for the purposes of providing information about natural hazards under section 44B of the Act, a territorial authority refers the recipient of the LIM to information that is contained in a technical report.
+(1) This regulation applies if, for the purposes of providing information about natural hazards under [section 44B](../../../act/public/1987/174-local-government-official-information-and-meetings-act-1987.md#LMS1456109) of the Act, a territorial authority refers the recipient of the LIM to information that is contained in a technical report.
 
 (2) The information included in the natural hazard section of the LIM must include at least the following details in relation to the report:
 
@@ -141,11 +172,11 @@ These regulations do not require a territorial authority—
 
 #### 10 LIM must include certain maps
 
-(1) This regulation applies if information about natural hazards that is required to be included in a LIM under section 44B of the Act is included in a map that—
+(1) This regulation applies if information about natural hazards that is required to be included in a LIM under [section 44B](../../../act/public/1987/174-local-government-official-information-and-meetings-act-1987.md#LMS1456109) of the Act is included in a map that—
 
 - (a) the territorial authority—
   - (i) has produced or commissioned; or
-  - (ii) has received from a regional council under section 44C of the Act; and
+  - (ii) has received from a regional council under [section 44C](../../../act/public/1987/174-local-government-official-information-and-meetings-act-1987.md#LMS1456112) of the Act; and
 - (b) shows the natural hazards that affect or have the potential to affect the land concerned; and
 - (c) the territorial authority considers will assist the recipient of the LIM to understand the hazard identified.
 
@@ -176,12 +207,12 @@ These regulations do not require a territorial authority—
 
 <a id="LMS1240631"></a>
 
-#### 12 LIM must include information contained in district plan
+#### 12 LIM must include information contained in district plan, land use plan, or relevant regional spatial plan
 
 (1) The natural hazard information contained in a LIM must—
 
-- (a) note whether the territorial authority’s district plan contains any information about a natural hazard that affects, or has the potential to affect, the land concerned; and
-- (b) if the district plan contains such information, direct the recipient of the LIM to the relevant part of the district plan; and
+- (a) note whether the territorial authority’s district plan, land use plan, or relevant regional spatial plan contains any information about a natural hazard that affects, or has the potential to affect, the land concerned; and
+- (b) if the district plan, land use plan, or relevant regional spatial plan contains such information, direct the recipient of the LIM to the relevant part of the district plan, land use plan, or relevant regional spatial plan; and
 - (c) if the information noted under paragraph (a) includes a map, include that map.
 
 (2) For the purposes of subclause (1)(c), the LIM must include—
@@ -190,6 +221,14 @@ These regulations do not require a territorial authority—
 - (b) a link to a publicly available internet site or online portal that provides access to the map.
 
 (3) To avoid doubt, the territorial authority is not required to include a map, or a link to a map, in a LIM under this regulation if the territorial authority has included it under [regulation 10](#LMS1240628).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 12 heading: amended, on 1 October 2026, by [section 343(7)](../../../act/public/2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Regulation 12(1)(a): amended, on 1 October 2026, by [section 343(7)](../../../act/public/2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Regulation 12(1)(b): amended, on 1 October 2026, by [section 343(7)](../../../act/public/2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+
+</details>
 
 <a id="LMS1240632"></a>
 
@@ -213,7 +252,7 @@ These regulations do not require a territorial authority—
 
 #### 14 Natural hazard information provided by regional council
 
-(1) This regulation applies when a LIM includes natural hazard information provided by a regional council to a territorial authority under section 44C of the Act.
+(1) This regulation applies when a LIM includes natural hazard information provided by a regional council to a territorial authority under [section 44C](../../../act/public/1987/174-local-government-official-information-and-meetings-act-1987.md#LMS1456112) of the Act.
 
 (2) The territorial authority must ensure that—
 
@@ -231,14 +270,14 @@ These regulations do not require a regional council—
 
 - (a) to prepare a risk assessment in relation to any land; or
 - (b) to undertake any further analysis in relation to any land; or
-- (c) to search for, or make inquiries as to the existence of, information about natural hazards in relation to any land, other than information that the regional council is required to provide under section 44C of the Act; or
+- (c) to search for, or make inquiries as to the existence of, information about natural hazards in relation to any land, other than information that the regional council is required to provide under [section 44C](../../../act/public/1987/174-local-government-official-information-and-meetings-act-1987.md#LMS1456112) of the Act; or
 - (d) to provide a territorial authority with information about natural hazards in response to each application for a LIM that the territorial authority receives.
 
 <a id="LMS1240636"></a>
 
 #### 16 How regional council must provide information about natural hazards
 
-(1) A regional council that provides information about natural hazards to a territorial authority under section 44C of the Act—
+(1) A regional council that provides information about natural hazards to a territorial authority under [section 44C](../../../act/public/1987/174-local-government-official-information-and-meetings-act-1987.md#LMS1456112) of the Act—
 
 - (a) must provide the information in a manner that enables the territorial authority to comply with the Act and these regulations; but
 - (b) if the information is available on a publicly available internet site or online portal, may provide the information by providing access to that site or portal.
@@ -270,35 +309,26 @@ There are no transitional, savings, or related provisions in these regulations a
 
 Rachel Hayward,<br>Clerk of the Executive Council.
 
-<a id="LMS1240642"></a>
-
-## Explanatory note
-
-**This note is not part of the regulations but is intended to indicate their general effect.**
-
-A territorial authority prepares a land information memorandum (**LIM**) to provide information to a prospective buyer of a property within the authority’s district. These regulations, which come into force 6 months after being notified in the *Gazette*, relate to information about natural hazards that must be contained in a LIM. They set out the following requirements for providing natural hazard information in a LIM (in addition to the requirements in section 44B of the Local Government Official Information and Meetings Act 1987 (the **Act**)):
-
-- various headings relating to types of natural hazards:
-- minimum details in relation to technical reports:
-- maps (including maps from the territorial authority’s district plan):
-- a plain language summary of some of the information:
-- specified notifications or assessments provided under the [Building Act 2004](../../../act/public/2004/72-building-act-2004.md#DLM306035) or other related enactments.
-
-These regulations also require regional councils to provide natural hazard information to territorial authorities in a way that means territorial authorities are able to comply with the Act and these regulations.
-
-The regulations do not require a territorial authority or regional council to prepare risk assessments or undertake further analysis for each property.
-
-**Regulatory impact statement**
-
-The Department of Internal Affairs produced a regulatory impact statement on 6 June 2024 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-A copy of this regulatory impact statement can be found at—
-
-- https://www.regulation.govt.nz/assets/RIS-Documents/ris-dia-nhilim-may24.pdf
-- https://treasury.govt.nz/publications/informationreleases/ris
-
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 17 April 2025.
 
-These regulations are administered by the Department of Internal Affairs.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Local Government (Natural Hazard Information in Land Information Memoranda) Regulations 2025 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Planning Act 2026 (2026 No 70): [section 343(7)](../../../act/public/2026/70-planning-act-2026.md#LMS1633219)
