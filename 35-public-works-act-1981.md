@@ -9,9 +9,9 @@ assent: "1981-10-03"
 
 # Public Works Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/35-public-works-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/35-public-works-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/35-public-works-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/35/en/2026-09-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/35-public-works-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/35-public-works-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/35-public-works-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/35/en/2026-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 September 2026
+**Version as at:** 1 October 2026
 
 **Assent:** 3 October 1981
 
@@ -61,7 +61,7 @@ In this Act, unless the context otherwise requires,—
 
 **eligible infrastructure** has the same meaning as in [section 8](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS235115) of the Infrastructure Funding and Financing Act 2020
 
-**Environment Court** means the Environment Court constituted under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)
+**Environment Court** has the meaning given in [section 3](../2026/70-planning-act-2026.md#LMS1035813) of the Planning Act 2026
 
 **Government work** means a work or an intended work that is to be constructed, undertaken, established, managed, operated, or maintained by or under the control of the Crown or any Minister of the Crown for any public purpose; and includes land held or to be acquired for the purposes of the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) or any of the Acts specified in [Schedule 1](../1987/65-conservation-act-1987.md#DLM107200) of that Act (except the common marine and coastal area), even where the purpose of holding or acquiring the land is to ensure that it remains in an undeveloped state
 
@@ -149,7 +149,7 @@ In this Act, unless the context otherwise requires,—
 - Section 2 **critical infrastructure project**: inserted, on 27 August 2025, by [section 4](../2025/46-public-works-critical-infrastructure-amendment-act-2025.md#LMS1438599) of the Public Works (Critical Infrastructure) Amendment Act 2025 (2025 No 46).
 - Section 2 **District Land Registrar**: repealed, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 2 **eligible infrastructure**: inserted, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
-- Section 2 **Environment Court**: replaced, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 2 **Environment Court**: replaced, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 2 **essential work**: repealed, on 31 March 1987, by section 2(1) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
 - Section 2 **Government work**: substituted, on 31 March 1987, by section 2(2) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
 - Section 2 **Government work**: amended, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
@@ -767,7 +767,7 @@ Any notifying authority, as defined in [section 59](#DLM46331), may acquire any 
 
 (6A) The Environment Court may, whether or not the parties consent,—
 
-- (a) accept evidence that was presented at a hearing described in [section 39(1)](../1991/69-resource-management-act-1991.md#DLM233065) of the Resource Management Act 1991, or at a related inquiry or appeal heard by the court; and
+- (a) accept evidence that was presented at a hearing described in [section 39(1)](../1991/69-resource-management-act-1991.md#DLM233065) of the Resource Management Act 1991, [section 339](../2026/70-planning-act-2026.md#LMS1614494) of the Planning Act 2026, or [section 341](../2026/71-natural-environment-act-2026.md#LMS1615139) of the Natural Environment Act 2026, or at a related inquiry or appeal heard by the court; and
 - (b) direct how evidence is to be given to the court.
 
 (7) The Environment Court shall—
@@ -791,7 +791,7 @@ Any notifying authority, as defined in [section 59](#DLM46331), may acquire any 
 
 (13) The Environment Court may award such costs as it considers just either in favour of or against the objector, the Crown, or the local authority.
 
-(14) Subject to [sections 299](../1991/69-resource-management-act-1991.md#DLM238272) and [308](../1991/69-resource-management-act-1991.md#DLM238503) of the Resource Management Act 1991, no appeal shall lie from any report or recommendation of the Environment Court under this section.
+(14) Subject to [clauses 75](../2026/70-planning-act-2026.md#LMS1549703) and [84](../2026/70-planning-act-2026.md#LMS1553747) of Schedule 9 of the Planning Act 2026, no appeal shall lie from any report or recommendation of the Environment Court under this section.
 
 1928 No 21 s 22A(3)–(10); 1973 No 44 s 7(1)
 
@@ -805,6 +805,7 @@ Any notifying authority, as defined in [section 59](#DLM46331), may acquire any 
 - Section 24(5): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 24(6): amended, on 1 April 1988, by section 8 of the Public Works Amendment Act 1988 (1988 No 43).
 - Section 24(6A): inserted, on 19 April 2017, by [section 192](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669509) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 24(6A)(a): amended, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 24(6A)(a): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 24(7): substituted, on 31 March 1987, by section 8(1) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
 - Section 24(7): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
@@ -821,7 +822,7 @@ Any notifying authority, as defined in [section 59](#DLM46331), may acquire any 
 - Section 24(12): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 24(13): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 24(14): substituted, on 16 December 1983, by section 38(1) of the Town and Country Planning Amendment Act 1983 (1983 No 149).
-- Section 24(14): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 24(14): amended, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 24(14): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 24(14): amended, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 
@@ -1087,13 +1088,13 @@ The acquisition or taking of any land under this Act shall not operate as a merg
 
 #### 36A Transitional procedures for defining middle line
 
-Where a notice has been issued in the *Gazette* defining the middle line of a road or railway line under [sections 36 to 39](#DLM46041), that notice shall continue to have effect until its expiry or until the fifth anniversary of the date of commencement of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), whichever date first occurs, as if [sections 36 to 39](#DLM46041) had not been repealed.
-
 <details><summary>Amendment history</summary>
 
-- Section 36A: inserted, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
+- Section 36A: repealed, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM46045"></a>
 
@@ -2825,6 +2826,7 @@ In this Part and in [Part 6](#DLM46963), unless the context otherwise requires,�
 **notified**, in relation to any land, means—
 
 - (a) made the subject of a requirement by a Minister of the Crown, a local authority, or a network utility operator under [section 168](../1991/69-resource-management-act-1991.md#DLM236221) of the Resource Management Act 1991, or by a heritage protection authority under [section 189](../1991/69-resource-management-act-1991.md#DLM236720) of that Act, or by any such body or person under [clause 4](../1991/69-resource-management-act-1991.md#DLM241208) of Part 1 of Schedule 1 of that Act or under the corresponding provisions of any former enactment; or
+- (aa) made the subject of a proposed designation by a Minister of the Crown, a local authority, or a core infrastructure operator under the [Planning Act 2026](../2026/70-planning-act-2026.md#LMS1035805), or under the corresponding provisions of any former enactment; or
 - (b) designated for a public work or a project or work, or made the subject of a heritage order, included in an operative or proposed district plan under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); or
 - (c) made subject to a notice of intention to take, or to the powers conferred by a middle line notice, issued under this Act; or
 - (d) *\[Repealed\]*
@@ -2853,6 +2855,7 @@ In this Part and in [Part 6](#DLM46963), unless the context otherwise requires,�
 - Section 59 **Minister**: inserted, on 1 April 1988, by section 17(1) of the Public Works Amendment Act 1988 (1988 No 43).
 - Section 59 **notified** paragraph (a): substituted, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 - Section 59 **notified** paragraph (a): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 59 **notified** paragraph (aa): inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 59 **notified** paragraph (b): substituted, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 - Section 59 **notified** paragraph (b): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 59 **notified** paragraph (d): repealed, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
@@ -4591,12 +4594,12 @@ the Minister or territorial authority may notify the Registrar-General of Land t
 - (a) [section 345(3)](../1974/66-local-government-act-1974.md#DLM420626) of the Local Government Act 1974 (relating to esplanade reserves) shall apply to the land comprising the road or portion of the road so stopped if that land was formerly a road vested in a local authority (including a State highway vested in a local authority):
 - (b) [Part 4A](../1987/65-conservation-act-1987.md#DLM104697) of the Conservation Act 1987 (relating to marginal strips) shall apply to the land comprising the road or portion of the road so stopped if that land was formerly a Government road or a State highway or other road vested in the Crown.
 
-(2) For the purpose of subsection (1), **lake** and **river** have the same meaning as in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991.
+(2) For the purpose of subsection (1), **lake** and **river** have the same meaning as in [section 3](../2026/71-natural-environment-act-2026.md#LMS1545368) of the Natural Environment Act 2026.
 
 <details><summary>Amendment history</summary>
 
 - Section 118: substituted, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
-- Section 118(2): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 118(2): amended, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
 
@@ -8278,6 +8281,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Planning Act 2026 (2026 No 70): [section 343(1), (5)](../2026/70-planning-act-2026.md#LMS1633219)
 
 [Public Works Amendment Act 2026](../2026/67-public-works-amendment-act-2026.md#LMS1542106) (2026 No 67)
 
