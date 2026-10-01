@@ -9,9 +9,9 @@ assent: "1987-07-17"
 
 # Local Government Official Information and Meetings Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/174/en/2026-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/174/en/2026-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 June 2026
+**Version as at:** 1 October 2026
 
 **Assent:** 17 July 1987
 
@@ -21,7 +21,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-This Act is administered by the Department of Internal Affairs.
+This Act is administered by the Ministry for Cities, Environment, Regions, and Transport.
 
 An Act to make official information held by local authorities more freely available, to provide for proper access by each person to official information relating to that person which is held by local authorities, to provide for the admission of the public to meetings of local authorities, to protect official information held by local authorities and the deliberations of local authorities to the extent consistent with the public interest and the preservation of personal privacy, and to establish procedures for the achievement of those purposes
 
@@ -39,7 +39,7 @@ An Act to make official information held by local authorities more freely availa
 
 (1) In this Act, unless the context otherwise requires,—
 
-**climate change** has the meaning given in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
+**climate change** means a change of climate that is attributed directly or indirectly to human activity that alters the composition of the global atmosphere and that is in addition to natural climate variability observed over comparable time periods
 
 **department** means a government department named in [Part 1](../1975/9-ombudsmen-act-1975.md#DLM431205) of Schedule 1 of the Ombudsmen Act 1975 (other than the Parliamentary Counsel Office)
 
@@ -72,7 +72,7 @@ and, in both cases, includes—
 
 **member**, in relation to a local authority, means any person elected or appointed to that local authority or to any committee or subcommittee of that local authority, and includes the presiding member of that local authority or of any committee or subcommittee of that local authority
 
-**natural hazard** has the meaning given in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
+**natural hazard** has the meaning given in [section 3](../2026/70-planning-act-2026.md#LMS1035813) of the Planning Act 2026
 
 **non-consented small stand-alone dwelling** has the same meaning as in [section 7(1)](../2004/72-building-act-2004.md#DLM306054) of the Building Act 2004
 
@@ -130,10 +130,10 @@ and, in both cases, includes—
 
 <details><summary>Amendment history</summary>
 
-- Section 2(1) **climate change**: inserted, on 1 July 2025, by [section 4](../2023/41-local-government-official-information-and-meetings-amendment-act-2023.md#LMS748469) of the Local Government Official Information and Meetings Amendment Act 2023 (2023 No 41).
+- Section 2(1) **climate change**: replaced, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 2(1) **enactment** paragraph (a)(ii): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) **Internet site**: inserted, on 21 March 2019, by [section 29(1)](../2019/6-local-government-regulatory-systems-amendment-act-2019.md#LMS49085) of the Local Government Regulatory Systems Amendment Act 2019 (2019 No 6).
-- Section 2(1) **natural hazard**: inserted, on 1 July 2025, by [section 4](../2023/41-local-government-official-information-and-meetings-amendment-act-2023.md#LMS748469) of the Local Government Official Information and Meetings Amendment Act 2023 (2023 No 41).
+- Section 2(1) **natural hazard**: replaced, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 2(1) **non-consented small stand-alone dwelling**: inserted, on 15 January 2026, by [section 36](../2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1459821) of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
 - Section 2(1) **official information** paragraph (b): amended, on 1 July 1993, by [section 2(1)](../1993/37-local-government-official-information-and-meetings-amendment-act-1993.md#DLM300503) of the Local Government Official Information and Meetings Amendment Act 1993 (1993 No 37).
 - Section 2(1) **official information** paragraph (c): added, on 1 July 1993, by [section 2(2)](../1993/37-local-government-official-information-and-meetings-amendment-act-1993.md#DLM300503) of the Local Government Official Information and Meetings Amendment Act 1993 (1993 No 37).
@@ -1323,6 +1323,12 @@ Except as expressly provided in this Act, nothing in this Act shall derogate fro
 - (a) the board or tribunal holds under [section 149L](../1991/69-resource-management-act-1991.md#DLM2417780) or [206](../1991/69-resource-management-act-1991.md#DLM236760) of the Resource Management Act 1991; and
 - (b) the freshwater hearings panel holds under [clause 39](../1991/69-resource-management-act-1991.md#DLM7239172) of Schedule 1 of that Act.
 
+(1AB) Despite subsections (1) and (1A), meeting, in relation to an independent hearings panel under the [Planning Act 2026](../2026/70-planning-act-2026.md#LMS1035805), is limited to any hearing that the independent hearings panel holds in relation to—
+
+- (a) a regional spatial plan under [Schedule 2](../2026/70-planning-act-2026.md#LMS1035955) of the Planning Act 2026; or
+- (b) a land use plan under [Schedule 3](../2026/70-planning-act-2026.md#LMS1035956) of the Planning Act 2026; or
+- (c) a natural environment plan under [section 102](../2026/71-natural-environment-act-2026.md#LMS1554155) of the Natural Environment Act 2026 that applies the provisions of [Schedule 3](../2026/70-planning-act-2026.md#LMS1035956) of the Planning Act 2026.
+
 (1B) Despite paragraph (b) of the definition of meeting in subsection (1), **meeting**, in relation to a water organisation within the meaning of the [Local Government (Water Services) Act 2025](../2025/42-local-government-water-services-act-2025.md#LMS1004207), means a meeting of the board of the organisation and does not include a meeting of a committee or subcommittee of the board.
 
 (2) For the avoidance of doubt, it is hereby declared that any meeting of a local authority or of any committee or subcommittee of a local authority, at which no resolutions or decisions are made is not a meeting for the purposes of this Part.
@@ -1332,6 +1338,7 @@ Except as expressly provided in this Act, nothing in this Act shall derogate fro
 - Section 45(1) **meeting**: amended, on 1 October 1991, by section 3(1) of the Local Government Official Information and Meetings Amendment Act 1991 (1991 No 54).
 - Section 45(1) **meeting** paragraph (a): substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 45(1A): replaced, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 45(1AB): inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 45(1B): inserted, on 27 August 2025, by [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 45(2): added, on 1 October 1991, by section 3(2) of the Local Government Official Information and Meetings Amendment Act 1991 (1991 No 54).
 
@@ -1345,8 +1352,9 @@ The only provisions of this Part that apply to the following local authorities a
 
 - (a) a board of inquiry given authority to conduct hearings under [section 149J](../1991/69-resource-management-act-1991.md#DLM2417778) of the Resource Management Act 1991; and
 - (b) a special tribunal given authority to conduct hearings under [section 202](../1991/69-resource-management-act-1991.md#DLM236756) of the Resource Management Act 1991; and
-- (c) a freshwater hearings panel given authority to conduct hearings under [clause 58](../1991/69-resource-management-act-1991.md#DLM7239191) of Schedule 1 of the Resource Management Act 1991.
+- (c) a freshwater hearings panel given authority to conduct hearings under [clause 58](../1991/69-resource-management-act-1991.md#DLM7239191) of Schedule 1 of the Resource Management Act 1991; and
 - (c) *\[Repealed\]*
+- (d) an independent hearings panel given authority to conduct hearings under the [Planning Act 2026](../2026/70-planning-act-2026.md#LMS1035805).
 
 <details><summary>Amendment history</summary>
 
@@ -1355,6 +1363,7 @@ The only provisions of this Part that apply to the following local authorities a
 - Section 45A(b): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 45A(c): inserted, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 45A(c): repealed, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 45A(d): inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
 
@@ -1790,6 +1799,8 @@ Community boards
 
 Community boards, boards of inquiry, freshwater hearings panels, public bodies, special tribunals, or any person given authority to conduct hearings under [section 33](../1991/69-resource-management-act-1991.md#DLM232593), [34](../1991/69-resource-management-act-1991.md#DLM233000), [34A](../1991/69-resource-management-act-1991.md#DLM233006), [117](../1991/69-resource-management-act-1991.md#DLM234875), [149J](../1991/69-resource-management-act-1991.md#DLM2417778), or [202](../1991/69-resource-management-act-1991.md#DLM236756) or [clause 58](../1991/69-resource-management-act-1991.md#DLM7239191) of Schedule 1 of the Resource Management Act 1991
 
+Independent hearings panels established under the [Planning Act 2026](../2026/70-planning-act-2026.md#LMS1035805) (including their functions under the [Natural Environment Act 2026](../2026/71-natural-environment-act-2026.md#LMS1520773), set out in [Schedule 3](../2026/70-planning-act-2026.md#LMS1035956) of the Planning Act 2026 and applied through [section 102](../2026/71-natural-environment-act-2026.md#LMS1554155) of the Natural Environment Act 2026)
+
 Irrigation boards
 
 Licensing trusts
@@ -1800,12 +1811,15 @@ Public reserves special boards, trusts, or trust boards
 
 Regional councils
 
+Spatial plan committees within the meaning given in [section 3](../2026/70-planning-act-2026.md#LMS1035813) of the Planning Act 2026
+
 Territorial authorities
 
 Water organisations within the meaning of the [Local Government (Water Services) Act 2025](../2025/42-local-government-water-services-act-2025.md#LMS1004207)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 Part 1: amended, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Schedule 1 Part 1: amended, on 27 August 2025, by [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Schedule 1 Part 1: amended, on 1 July 2025, by [section 10](../2023/41-local-government-official-information-and-meetings-amendment-act-2023.md#LMS748487) of the Local Government Official Information and Meetings Amendment Act 2023 (2023 No 41).
 - Schedule 1 Part 1: amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
@@ -2257,6 +2271,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Planning Act 2026 (2026 No 70): [section 343(1), (5)](../2026/70-planning-act-2026.md#LMS1633219)
 
 Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26): [Part 17](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1560242)
 
