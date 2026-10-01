@@ -9,9 +9,9 @@ assent: "2001-10-08"
 
 # Summit Road (Canterbury) Protection Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/2001/3-summit-road-canterbury-protection-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/2001/3-summit-road-canterbury-protection-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/2001/3-summit-road-canterbury-protection-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/local/2001/3/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/2001/3-summit-road-canterbury-protection-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/2001/3-summit-road-canterbury-protection-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/2001/3-summit-road-canterbury-protection-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/local/2001/3/en/2026-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 July 2026
+**Version as at:** 1 October 2026
 
 **Assent:** 8 October 2001
 
@@ -53,7 +53,7 @@ The purposes of this Act are as follows:
 
 **contributory local bodies** means the councils named in [Schedule 1](#DLM85798)
 
-**Environment Court** means the Environment Court referred to in [section 247](../../public/1991/69-resource-management-act-1991.md#DLM237638) of the Resource Management Act 1991
+**Environment Court** means the Environment Court referred to in [clause 3](../../public/2026/70-planning-act-2026.md#LMS1549597) of Schedule 9 of the Planning Act 2026
 
 **natural** means—
 
@@ -135,6 +135,7 @@ The purposes of this Act are as follows:
 <details><summary>Amendment history</summary>
 
 - Section 4(1) **Environment Court**: replaced, on 23 December 2023, by [section 6](../../public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 4(1) **Environment Court**: amended, on 1 October 2026, by [section 343(1)](../../public/2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 4(1) **subdivision**: amended, on 23 December 2023, by [section 6](../../public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 4(1) **walkway**: substituted, on 30 September 2008, by [section 82](../../public/2008/101-walking-access-act-2008.md#DLM1244216) of the Walking Access Act 2008 (2008 No 101).
 - Section 4(1) **walkway**: amended, on 10 July 2026, by [section 364](../../public/2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS1009330) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
@@ -970,6 +971,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Planning Act 2026 (2026 No 70): [section 343(1), (5)](../../public/2026/70-planning-act-2026.md#LMS1633219)
 
 Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41): [section 364](../../public/2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS1009330)
 
