@@ -9,9 +9,9 @@ assent: "2025-08-26"
 
 # Local Government (Water Services) Act 2025
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/42-local-government-water-services-act-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/42-local-government-water-services-act-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/42-local-government-water-services-act-2025.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/42/en/2026-09-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/42-local-government-water-services-act-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/42-local-government-water-services-act-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/42-local-government-water-services-act-2025.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/42/en/2026-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 September 2026
+**Version as at:** 1 October 2026
 
 **Assent:** 26 August 2025
 
@@ -647,11 +647,17 @@ All persons performing and exercising functions, duties, and powers under this A
 
 **good employer** has the same meaning as in [clause 36(2)](../2002/84-local-government-act-2002.md#DLM176019) of Schedule 7 of the LGA 2002 and applies to a water organisation as if it were a local authority
 
-**natural hazard** has the meaning set out in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
+**natural hazard** has the meaning set out in [section 3](../2026/70-planning-act-2026.md#LMS1035813) of the Planning Act 2026
 
 **safe** has the meaning set out in [section 7](../2021/36-water-services-act-2021.md#LMS374661) of the Water Services Act 2021
 
 **urban development** has the meaning set out in [section 10(1)](../2020/42-urban-development-act-2020.md#LMS291015) of the Urban Development Act 2020.
+
+<details><summary>Amendment history</summary>
+
+- Section 17(2) **natural hazard**: amended, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+
+</details>
 
 <a id="LMS1008980"></a>
 
@@ -1435,7 +1441,7 @@ The purposes of [sections 50 to 63](#LMS1004343) are to—
     - (A) reasonable costs of the trustees’ performance of their role as shareholders in the organisation:
     - (B) reasonable costs of the election of trustees under [section 56](#LMS1004348):
     - (C) reasonable administrative costs:
-- (q) how the trustees and the territorial authority that established the consumer trust will engage with one another in relation to the territorial authority’s resource management planning and land use planning in its district:
+- (q) how the trustees and the territorial authority that established the consumer trust will engage with one another in relation to the territorial authority’s land use planning, spatial planning, and natural environment planning (as relevant) in its district:
 - (r) how the trustees, in performing their role under this Act, will engage with the consumers on whose behalf the trustees own or co-own the water organisation, including Māori communities among those consumers:
 - (s) how the trustees will ensure that the water organisation will, as a water service provider, act consistently with Treaty settlement obligations (*see* [section 7](#LMS1444335)):
 - (t) in what circumstances, and how, the trust deed may be varied:
@@ -1445,6 +1451,12 @@ The purposes of [sections 50 to 63](#LMS1004343) are to—
 - (v) any further matters required by regulations, including any detailed requirements relating to any of the matters referred to in paragraphs (a) to (u).
 
 (2) If regulations under this Act provide for how a trust deed must provide for any matter referred to in subsection (1), the trust deed must comply with those regulations.
+
+<details><summary>Amendment history</summary>
+
+- Section 52(1)(q): amended, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+
+</details>
 
 <a id="LMS1010431"></a>
 
@@ -5095,7 +5107,7 @@ A water organisation must give effect to a statement of expectations provided by
 (1) A statement of expectations prepared under this subpart must include—
 
 - (a) the outcomes that the shareholders expect the water organisation to achieve by providing water services; and
-- (b) requirements relating to the territorial authority’s resource management planning and land use planning that are relevant to the water organisation’s service area; and
+- (b) requirements relating to land use planning, spatial planning, and natural environment planning that are relevant to the water organisation’s service area; and
 - (c) a requirement that the water organisation must act in accordance with any relevant statutory obligation that applies to a shareholder that is a territorial authority; and
 - (d) the information that the water organisation must include in its water services half-yearly report (*see* [section 248](#LMS1004682)).
 
@@ -5118,6 +5130,12 @@ A water organisation must give effect to a statement of expectations provided by
 
 - (a) to all or a specified part of the water services provided by the water organisation (for example, a matter that applies only to wastewater):
 - (b) to all or a specified part of the water organisation’s service area (for example, a matter that applies only to a territorial authority’s district).
+
+<details><summary>Amendment history</summary>
+
+- Section 227(1)(b): replaced, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219)of the Planning Act 2026 (2026 No 70).
+
+</details>
 
 <a id="LMS1004659"></a>
 
@@ -5362,9 +5380,9 @@ A water organisation must give effect to a statement of expectations provided by
 - (c) adopt the final water services strategy in accordance with [section 230](#LMS1004663); and
 - (d) provide the final water services strategy to shareholders before the start of the first financial year to which the strategy relates.
 
-(6) When consulting its shareholders under this section, a water organisation that is owned by the trustees of 1 or more consumer trusts must also consult each territorial authority in whose district the water organisation operates on the following content of the organisation’s water services strategy:
+(6) When consulting its shareholders under this section, a water organisation that is owned by the trustees of 1 or more consumer trusts must also consult each territorial authority and regional council (if relevant) in whose district or region the water organisation operates on the following content of the organisation’s water services strategy:
 
-- (a) the territorial authority’s resource management planning and land use planning in the water organisation’s service area, including how the water organisation intends to respond to any requirements in the organisation’s statement of expectations (*see* [section 227(1)(b)](#LMS1004658)):
+- (a) the land use planning, spatial planning, and natural environment planning (as relevant) in the water organisation’s service area, including how the water organisation intends to respond to any requirements in the organisation’s statement of expectations (*see* [section 227(1)(b)](#LMS1004658)):
 - (b) the information relating to expected significant water infrastructure issues that is included in the strategy under [clause 2(3)](#LMS1005055) of Schedule 3.
 
 (7) Except as required under subsection (8) or (9), this Act does not require a water organisation or its shareholders to consult communities or consumers on a draft water services strategy.
@@ -5390,6 +5408,13 @@ A water organisation must give effect to a statement of expectations provided by
 - (a) whether a water services asset is a strategic water services asset; and
 - (b) whether a proposed change to the level of service is a significant change; and
 - (c) how to comply with subsections (9) and (10).
+
+<details><summary>Amendment history</summary>
+
+- Section 236(6): amended, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219)of the Planning Act 2026 (2026 No 70).
+- Section 236(6)(a): amended, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219)of the Planning Act 2026 (2026 No 70).
+
+</details>
 
 <a id="LMS1004670"></a>
 
@@ -7569,8 +7594,14 @@ A transfer agreement must specify all matters referred to in [clause 3](#LMS1005
 (2) Those matters include how the parties to the agreement will work together in relation to—
 
 - (a) when the territorial authority is performing and exercising its functions, duties, and powers under the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035); and
-- (b) land use planning and resource management planning (including consent processes); and
+- (b) spatial planning, natural environment planning (as relevant), and land use planning (including resource consents, natural resource permits, and planning consents); and
 - (c) the performance or exercise of any other statutory functions, duties, and powers of the parties that are relevant to both parties (for example, emergency management).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 5(2)(b): inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+
+</details>
 
 <a id="LMS1005046"></a>
 
@@ -7668,16 +7699,30 @@ A water services strategy must, in relation to each group of water services acti
   - (iii) the expected capital and operating costs required to address the expected changes specified under subparagraphs (i) and (ii):
   - (iv) any expected investment needed to meet objectives relating to housing growth and urban development:
   - (v) any other significant issues affecting the water service provider’s ability to maintain existing levels of service to consumers and to meet additional demands for water services:
-- (g) information relating to a territorial authority’s resource management planning and land use planning in the water service provider’s service area, including, in the case of a water organisation, how the organisation intends to respond to any relevant requirements that are included in the organisation’s statement of expectations:
+- (fa) the steps that the water service provider will take to implement, or otherwise progress, any actions that the water service provider is responsible for as identified in a regional spatial plan or an implementation plan under the [Planning Act 2026](../2026/70-planning-act-2026.md#LMS1035805):
+- (g) information relating to land use planning, spatial planning, and natural environment planning (as relevant) in the water service provider’s service area, including, in the case of a water organisation, how the organisation intends to respond to any relevant requirements that are included in the organisation’s statement of expectations:
 - (h) a description of any stormwater service zones in the provider’s service area and of any proposals to change them.
 
 (2) The information required by subclause (1) must cover the period of at least 10 consecutive financial years to which the water services strategy relates (but not individually for each financial year), or such other period as is specified in this schedule or in [Part 4](#LMS1004688) of this Act.
+
+(2A) The steps referred to in subclause (1)(fa) must provide for the water service provider to implement or progress the actions only to the extent that the provider is reasonably able to do so—
+
+- (a) in the period covered by the water services strategy; and
+- (b) consistently with the water service provider’s functions, duties, and powers under this Act and any other legislation.
 
 (3) A water services strategy must also, for a period of at least 30 consecutive financial years, identify—
 
 - (a) any expected significant water infrastructure issues for the provider over that period; and
 - (b) the principal options for managing any issues under paragraph (a); and
 - (c) the implications of the options under paragraph (b).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 2(1)(fa): inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Schedule 3 clause 2(1)(g): amended, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Schedule 3 clause 2(2A): inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+
+</details>
 
 ### Operational matters
 
@@ -7858,6 +7903,17 @@ A water services strategy for a water organisation must include—
 - (b) identify the outcomes and objectives to which the group of water services activities primarily contributes (as referred to in the provider’s water services strategy); and
 - (c) report the results of any measurement undertaken during the financial year of progress towards achieving those outcomes and objectives.
 
+(3) A water services annual report must include a statement that sets out—
+
+- (a) the steps that the water service provider has taken to implement or progress any actions that the water service provider is responsible for as identified in a regional spatial plan or an implementation plan under the [Planning Act 2026](../2026/70-planning-act-2026.md#LMS1035805); and
+- (b) the steps that the water service provider intended to take (but has not taken) to implement or progress the actions and an explanation of why the water service provider has not taken them.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 1(3): inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+
+</details>
+
 ### Financial statements
 
 <a id="LMS1005071"></a>
@@ -8001,6 +8057,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Planning Act 2026 (2026 No 70): [section 343(1), (5)](../2026/70-planning-act-2026.md#LMS1633219)
 
 Local Government (System Improvements) Amendment Act 2026 (2026 No 64): [sections 52–55](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1575760)
 
