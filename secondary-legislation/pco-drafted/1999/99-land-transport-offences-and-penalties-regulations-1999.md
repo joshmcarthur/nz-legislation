@@ -10,9 +10,9 @@ gazetted: "1999-04-01"
 
 # Land Transport (Offences and Penalties) Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/99/en/2026-08-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/99/en/2026-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 August 2026
+**Version as at:** 1 October 2026
 
 Michael Hardie Boys, Governor-General
 
@@ -531,6 +531,7 @@ For the purpose of [section 167(1)(i)](../../../act/public/1998/110-land-transpo
 | [2.10](../2004/427-land-transport-road-user-rule-2004.md#DLM303052) | Pass vehicle at school crossing point or pedestrian crossing | 1,000 | — | 150 | — |
 | [2.11(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303053) | Pass vehicle stopped at level crossing | 1,000 | — | 150 | — |
 | [2.11(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM303053) | Unauthorised pass of vehicle at or within 60 m of level crossing | 1,000 | — | 150 | — |
+| [2.11A](../2004/427-land-transport-road-user-rule-2004.md#LMS1684331) | Failure to pass other road user at minimum distance of 1.5 m | 1,500 | — | 300 | — |
 | [2.12(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303055) | Enter motorway at a speed or manner that creates danger | 1,000 | — | 150 | — |
 | [2.12(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM303055) | Stop, stand, or park on motorway | 1,000 | — | 255 | — |
 | [2.12(3)](../2004/427-land-transport-road-user-rule-2004.md#DLM303055) | Drive in emergency stopping lane | 1,000 | — | 150 | — |
@@ -581,6 +582,7 @@ For the purpose of [section 167(1)(i)](../../../act/public/1998/110-land-transpo
 | [4.2(4)](../2004/427-land-transport-road-user-rule-2004.md#DLM303076) | Driver on terminating road approaching or crossing T-intersection fails to give way to vehicle on continuing road | 1,000 | — | 150 | — |
 | [4.4(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303078) | Driver fails to give way to road user on footpath, cycle path, or shared path when entering/exiting driveway | 1,000 | — | 150 | — |
 | [4.4(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM303078) | Driver fails to give way to vehicle on roadway when exiting driveway | 1,000 | — | 150 | — |
+| [4.4A(2) and (3)](../2004/427-land-transport-road-user-rule-2004.md#LMS1684341) | Failure to give way to bus on road that has limit of 60 km/h or less | 250 | — | 50 | — |
 | [4.5(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303079) | Increase speed when approaching intersection | 1,000 | — | 150 | — |
 | [4.5(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM303079) | Enter intersection when passage blocked | 1,000 | — | 150 | — |
 | [4.6(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303080) | Driver entering roundabout fails to give way | 1,000 | — | 150 | — |
@@ -725,9 +727,9 @@ For the purpose of [section 167(1)(i)](../../../act/public/1998/110-land-transpo
 | [11.1(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303667) | Pedestrian fails to remain on footpath | 35 | — | — | — |
 | [11.1(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM303667) | Drive mobility device on roadway when practicable to drive on footpath | 35 | — | — | — |
 | [11.1(3)](../2004/427-land-transport-road-user-rule-2004.md#DLM303667) | Pedestrian driver of mobility device using roadway fails to keep to edge of roadway | 35 | — | — | — |
-| [11.1(4)](../2004/427-land-transport-road-user-rule-2004.md#DLM303667) | Operate mobility device or wheeled recreational device without care/inconsiderately/at hazardous speed on footpath | 1,000 | — | 100 | — |
-| [11.1(5)](../2004/427-land-transport-road-user-rule-2004.md#DLM303667) | Driver of wheeled recreational device on footpath fails to give way to pedestrians, drivers of mobility devices | 1,000 | — | 50 | — |
-| [11.1(6)](../2004/427-land-transport-road-user-rule-2004.md#DLM303667) | Pedestrian unduly impedes mobility device or wheeled recreational device on footpath or a moped or motorcycle permitted to use the footpath | 35 | — | — | — |
+| [11.1(4)](../2004/427-land-transport-road-user-rule-2004.md#DLM303667) | Operate mobility device, wheeled recreational device, or specified cycle without care/inconsiderately/at hazardous speed on footpath | 1,000 | — | 100 | — |
+| [11.1(5)](../2004/427-land-transport-road-user-rule-2004.md#DLM303667) | Specified cyclist, or driver of wheeled recreational device, on footpath fails to give way to pedestrians, drivers of mobility devices | 1,000 | — | 50 | — |
+| [11.1(6)](../2004/427-land-transport-road-user-rule-2004.md#DLM303667) | Pedestrian unduly impedes mobility device or wheeled recreational device on footpath or a moped, motorcycle, or cycle permitted to use the footpath | 35 | — | — | — |
 | [11.1A(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM2510854) | Person uses a shared path without care or consideration or in a hazardous manner | 35 | — | — | — |
 | [11.1A(3)](../2004/427-land-transport-road-user-rule-2004.md#DLM2510854) | Rider of cycle, mobility device, or wheeled recreational device operates cycle or device on a shared path at a hazardous speed | 1,000 | — | 100 | — |
 | [11.1A(4)](../2004/427-land-transport-road-user-rule-2004.md#DLM2510854) | Failure to give priority on a shared path | 35 | — | — | — |
@@ -745,7 +747,7 @@ For the purpose of [section 167(1)(i)](../../../act/public/1998/110-land-transpo
 | [11.9(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303676) | Ride cycle/moped when towing vehicle other than trailer | 1,000 | — | 55 | — |
 | [11.9(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM303676) | Rider permits cycle/mobility device/wheeled recreational device to be towed | 1,000 | — | 55 | — |
 | [11.10](../2004/427-land-transport-road-user-rule-2004.md#DLM303677) | Ride cycle or moped abreast | 1,000 | — | 55 | — |
-| [11.11(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303678) | Ride cycle/moped on footpath, lawn, etc | 1,000 | — | 55 | — |
+| [11.11(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303678) | Ride cycle not permitted on footpath, lawn, etc | 1,000 | — | 55 | — |
 | [11.12(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303679) | Ride cycle during hours of darkness without headlamp, reflector and rearward-facing position lamp | 1,000 | — | 55 | — |
 | [11.12(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM303679) | Ride cycle during hours of darkness without pedal reflectors or wearing reflecting material | 1,000 | — | 55 | — |
 | [11.13](../2004/427-land-transport-road-user-rule-2004.md#DLM303680) | Ride moped during hours of darkness without headlamp, reflector and rearward-facing position lamp | 1,000 | — | 55 | — |
@@ -925,6 +927,12 @@ For the purpose of [section 167(1)(i)](../../../act/public/1998/110-land-transpo
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 1 October 2026, by [regulation 4(1)](../2026/249-land-transport-offences-and-penalties-amendment-regulations-no-2-2026.md#LMS1656197) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2026 (SL 2026/249).
+- Schedule 1: amended, on 1 October 2026, by [regulation 4(2)](../2026/249-land-transport-offences-and-penalties-amendment-regulations-no-2-2026.md#LMS1656197) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2026 (SL 2026/249).
+- Schedule 1: amended, on 1 October 2026, by [regulation 4(3)](../2026/249-land-transport-offences-and-penalties-amendment-regulations-no-2-2026.md#LMS1656197) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2026 (SL 2026/249).
+- Schedule 1: amended, on 1 October 2026, by [regulation 4(4)](../2026/249-land-transport-offences-and-penalties-amendment-regulations-no-2-2026.md#LMS1656197) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2026 (SL 2026/249).
+- Schedule 1: amended, on 1 October 2026, by [regulation 4(5)](../2026/249-land-transport-offences-and-penalties-amendment-regulations-no-2-2026.md#LMS1656197) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2026 (SL 2026/249).
+- Schedule 1: amended, on 1 October 2026, by [regulation 4(6)](../2026/249-land-transport-offences-and-penalties-amendment-regulations-no-2-2026.md#LMS1656197) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2026 (SL 2026/249).
 - Schedule 1: amended, on 6 August 2026, by [regulation 5(2)](../2026/184-land-transport-offences-and-penalties-amendment-regulations-2026.md#LMS1621460) of the Land Transport (Offences and Penalties) Amendment Regulations 2026 (SL 2026/184).
 - Schedule 1: amended, on 19 May 2026, by [section 172(1)](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1456922) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Schedule 1: amended, on 19 May 2026, by [section 172(2)](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1456922) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
@@ -2612,6 +2620,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2026](../2026/249-land-transport-offences-and-penalties-amendment-regulations-no-2-2026.md#LMS1656189) (SL 2026/249)
 
 [Land Transport (Offences and Penalties) Amendment Regulations 2026](../2026/184-land-transport-offences-and-penalties-amendment-regulations-2026.md#LMS1621449) (SL 2026/184)
 
