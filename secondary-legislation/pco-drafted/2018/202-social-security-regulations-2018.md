@@ -10,9 +10,9 @@ gazetted: "2018-10-18"
 
 # Social Security Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2026-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2026-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 September 2026
+**Version as at:** 1 October 2026
 
 Patsy Reddy, Governor-General
 
@@ -8743,13 +8743,25 @@ In this Part, unless the context otherwise requires,—
 - (a) of a kind specified in [regulation 176D(1)(a), (c), and (e) to (h)](#LMS1637764); and
 - (b) that commences before [regulation 176D(1)](#LMS1637764) starts to apply under [clause 32](#LMS1637753) to a specified benefit of that kind.
 
-(2) The first review start deadline for a review under [section 310A](../../../act/public/2018/32-social-security-act-2018.md#LMS1577258) of the Act of a specified benefit to which this clause applies is a date determined by MSD that is no later than 52 weeks after the specified benefit commences.
+(2) The first review start deadline for a review under [section 310A](../../../act/public/2018/32-social-security-act-2018.md#LMS1577258) of the Act of a specified benefit to which this clause applies is—
+
+- (a) 52 weeks after the specified benefit was last reviewed under [section 304](../../../act/public/2018/32-social-security-act-2018.md#DLM6783774) of the Act, if the specified benefit—
+  - (i) was reviewed under [section 304](../../../act/public/2018/32-social-security-act-2018.md#DLM6783774) of the Act in the 52 weeks before [regulation 176D(1)](#LMS1637764) starts to apply under [clause 32](#LMS1637753) to a specified benefit of that kind (the **starts to apply time**); and
+  - (ii) commenced at any time (whether more than 52 weeks, or 52 weeks or less) before the starts to apply time; or
+- (b) 52 weeks after the starts to apply time, if the specified benefit—
+  - (i) was not reviewed under [section 304](../../../act/public/2018/32-social-security-act-2018.md#DLM6783774) of the Act in the 52 weeks before the starts to apply time; and
+  - (ii) commenced more than 52 weeks before the starts to apply time; or
+- (c) a date determined by MSD that is no later than 52 weeks after the specified benefit commences, if—
+  - (i) the specified benefit was not reviewed under [section 304](../../../act/public/2018/32-social-security-act-2018.md#DLM6783774) of the Act in the 52 weeks before the starts to apply time; and
+  - (ii) the specified benefit commenced 52 weeks or less before the starts to apply time; and
+  - (iii) the date determined is not before the starts to apply time.
 
 (3) After the review mentioned in subclause (2) is completed, the date on which it was completed becomes the last review date under [regulation 176D(2)(b) or (3)(b)](#LMS1637764) of a specified benefit to which this clause applies.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 33: inserted, on 1 July 2026, by [section 65(a)](../../../act/public/2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612766) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+- Schedule 1 clause 33(2): replaced, on 1 October 2026, by [regulation 4](../2026/255-social-security-modernisation-amendment-regulations-2026.md#LMS1662663) of the Social Security (Modernisation) Amendment Regulations 2026 (SL 2026/255).
 
 </details>
 
@@ -10526,6 +10538,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 Disability Support Services Act 2026 (2026 No 55): [section 17](../../../act/public/2026/55-disability-support-services-act-2026.md#LMS1643578)
 
 Emergency Management Act 2026 (2026 No 53): [section 235](../../../act/public/2026/53-emergency-management-act-2026.md#LMS1591668)
+
+[Social Security (Modernisation) Amendment Regulations 2026](../2026/255-social-security-modernisation-amendment-regulations-2026.md#LMS1662656) (SL 2026/255)
 
 Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40): [section 41(2)](../../../act/public/2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628)
 
