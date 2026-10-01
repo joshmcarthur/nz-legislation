@@ -9,9 +9,9 @@ assent: "2024-12-23"
 
 # Fast-track Approvals Act 2024
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/56-fast-track-approvals-act-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2024/56-fast-track-approvals-act-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2024/56-fast-track-approvals-act-2024.md) · [Official version](https://www.legislation.govt.nz/act/public/2024/56/en/2026-09-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/56-fast-track-approvals-act-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2024/56-fast-track-approvals-act-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2024/56-fast-track-approvals-act-2024.md) · [Official version](https://www.legislation.govt.nz/act/public/2024/56/en/2026-10-01B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 September 2026
+**Version as at:** 1 October 2026
 
 **Assent:** 23 December 2024
 
@@ -553,7 +553,7 @@ This Act binds the Crown.
 - (b) notify in writing—
   - (i) the relevant local authorities; and
   - (ii) any relevant iwi authorities, hapū, and Treaty settlement entities, including—
-    - (A) iwi authorities and groups that represent hapū that are parties to relevant Mana Whakahono ā Rohe or joint management agreements; and
+    - (A) iwi authorities and groups that represent hapū that are parties to relevant joint management agreements; and
     - (B) the tangata whenua of any area within the project area that is a taiāpure-local fishery, a mātaitai reserve, or an area that is subject to bylaws or regulations made under [Part 9](../1996/88-fisheries-act-1996.md#DLM397957) of the Fisheries Act 1996; and
   - (iii) the relevant administering agencies; and
   - (iv) if the proposed approvals for the project are to include an approval described in [section 42(4)(f)](#LMS981887) (land exchange), the holder of an interest in the land that is to be exchanged by the Crown; and
@@ -567,6 +567,7 @@ This Act binds the Crown.
 
 - Section 11 heading: amended, on 31 March 2026, by [section 6(1)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535989) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
 - Section 11(1): replaced, on 31 March 2026, by [section 6(2)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535989) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 11(1)(b)(ii)(A): amended, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 11(1A): inserted, on 31 March 2026, by [section 6(2)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535989) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
 
 </details>
@@ -629,7 +630,7 @@ This Act binds the Crown.
 
 - (j) a list of the persons and groups the applicant considers are likely to be affected by the project, including—
   - (i) relevant local authorities:
-  - (ii) iwi authorities and groups that represent hapū that are parties to relevant Mana Whakahono ā Rohe or joint management agreements:
+  - (ii) iwi authorities and groups that represent hapū that are parties to relevant joint management agreements:
   - (iii) other relevant iwi authorities:
   - (iv) relevant Treaty settlement entities:
   - (v) relevant protected customary rights groups and customary marine title groups:
@@ -699,6 +700,7 @@ This Act binds the Crown.
 <details><summary>Amendment history</summary>
 
 - Section 13(4)(h): amended, on 31 March 2026, by [section 7(1)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535255) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 13(4)(j)(ii): amended, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 13(4)(k)(i): amended, on 31 March 2026, by [section 7(2)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535255) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
 - Section 13(4)(ka): inserted, on 31 March 2026, by [section 7(3)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535255) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
 - Section 13(4)(y)(vi): replaced, on 31 March 2026, by [section 7(4)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535255) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
@@ -773,7 +775,7 @@ If the Minister receives a referral application from the responsible agency unde
 
 #### 16 Effect of Treaty settlements and other obligations on decision making
 
-(1) This section applies if a Treaty settlement, the [Marine and Coastal Area (Takutai Moana) Act 2011](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213102), the [Ngā Rohe Moana o Ngā Hapū o Ngāti Porou Act 2019](../2019/19-nga-rohe-moana-o-nga-hapu-o-ngati-porou-act-2019.md#LMS16646), a Mana Whakahono ā Rohe, or a joint management agreement provides for—
+(1) This section applies if a Treaty settlement, the [Marine and Coastal Area (Takutai Moana) Act 2011](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213102), the [Ngā Rohe Moana o Ngā Hapū o Ngāti Porou Act 2019](../2019/19-nga-rohe-moana-o-nga-hapu-o-ngati-porou-act-2019.md#LMS16646), or a joint management agreement provides for—
 
 - (a) the consideration of any document:
 - (b) procedural requirements.
@@ -788,6 +790,12 @@ If the Minister receives a referral application from the responsible agency unde
 
 - (a) means any document, arrangement, or other matter; and
 - (b) includes any statutory planning document amended as a result of the settlement, Act, arrangement, or agreement referred to in subsection (1).
+
+<details><summary>Amendment history</summary>
+
+- Section 16(1): amended, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+
+</details>
 
 <a id="LMS943292"></a>
 
@@ -863,8 +871,8 @@ If the Minister receives a referral application from the responsible agency unde
 - (h) whether the project area includes any taiāpure-local fisheries, mātaitai reserves, or areas that are subject to bylaws or regulations made under [Part 9](../1996/88-fisheries-act-1996.md#DLM397957) of the Fisheries Act 1996 (and, if so, who the tangata whenua are):
 - (i) whether the project involves an activity that could be the subject of a determination under [section 23](#LMS988760) (and, if so, who the owners of the land are):
 - (j) if the proposed approvals include an approval described in any of [section 42(4)(a) to (d)](#LMS981887) (resource consent, change or cancellation of resource consent condition, certificate of compliance, or designation),—
-  - (i) iwi authorities and groups that represent hapū that are parties to any relevant Mana Whakahono ā Rohe or joint management agreements; and
-  - (ii) the relevant principles and provisions in those Mana Whakahono ā Rohe and joint management agreements:
+  - (i) iwi authorities and groups that represent hapū that are parties to relevant joint management agreements; and
+  - (ii) the relevant principles and provisions in those joint management agreements:
 - (k) any other Māori groups with relevant interests:
 - (l) a summary of—
   - (i) comments received by the Minister after inviting comments from Māori groups under [section 17(1)(d) and (e)](#LMS943292); and
@@ -882,6 +890,8 @@ If the Minister receives a referral application from the responsible agency unde
 <details><summary>Amendment history</summary>
 
 - Section 18(1): replaced, on 31 March 2026, by [section 10(1)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535258) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 18(2)(j)(i): amended, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Section 18(2)(j)(ii): amended, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 18(3): replaced, on 31 March 2026, by [section 10(2)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535258) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
 - Section 18(4): replaced, on 31 March 2026, by [section 10(2)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535258) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
 - Section 18(5): inserted, on 31 March 2026, by [section 10(2)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535258) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
@@ -959,7 +969,7 @@ If the Minister receives a referral application from the responsible agency unde
   - (i) a Treaty settlement:
   - (ii) the [Ngā Rohe Moana o Ngā Hapū o Ngāti Porou Act 2019](../2019/19-nga-rohe-moana-o-nga-hapu-o-ngati-porou-act-2019.md#LMS16646):
   - (iii) the [Marine and Coastal Area (Takutai Moana) Act 2011](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213102):
-  - (iv) a Mana Whakahono ā Rohe:
+  - (iv) *\[Repealed\]*
   - (v) a joint management agreement:
 - (b) it would be more appropriate to deal with the matters that would be authorised by the proposed approvals under another Act or Acts:
 - (c) the project may have significant adverse effects on the environment:
@@ -982,6 +992,12 @@ If the Minister receives a referral application from the responsible agency unde
 **staged project** means a project for which the referral application states under [section 13(4)(f)(ii)](#LMS943280) that a separate substantive application is to be lodged for each stage of the project.
 
 2020 No 35 [ss 23(1), (2), (5)–(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md), [24(2)(a), (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md); 2023 No 46 Schedule 10 [cl 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 21(5)(a)(iv): repealed, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+
+</details>
 
 <a id="LMS979047"></a>
 
@@ -1671,7 +1687,7 @@ If a substantive application seeks an approval under this Act,—
 
 (7) A substantive application may seek an approval described in subsection (4)(c) only if the substantive application also seeks an approval described in subsection (4)(a) or (d).
 
-(7A) A substantive application that, under subsection (7), seeks an approval described in subsection (4)(a) or (d) may also seek an approval of that kind in relation to an activity that would not require a resource consent under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
+(7A) A substantive application that, under subsection (7), seeks an approval described in subsection (4)(c) may only seek an approval of that kind in relation to an activity that would not require a resource consent under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
 
 (8) A substantive application that seeks an approval described in subsection (4)(f) must comply with [section 35(9)](#LMS969695).
 
@@ -1706,6 +1722,7 @@ If a substantive application seeks an approval under this Act,—
 - Section 42(4)(c): amended, on 31 March 2026, by [section 21(2)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535276) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
 - Section 42(4)(j): replaced, on 31 March 2026, by [section 21(3)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535276) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
 - Section 42(7A): inserted, on 31 March 2026, by [section 21(4)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535276) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Section 42(7A): amended, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
 
@@ -2209,9 +2226,15 @@ There is no requirement for a panel to hold a hearing in respect of a substantiv
 
 **Application of Local Government Official Information and Meetings Act 1987**
 
-(7) For the purposes of this section and [sections 58](#LMS987111) and [59](#LMS987112), [Part 1](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122284) and [sections 48](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123095) and [53](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123608) of the Local Government Official Information and Meetings Act 1987 apply, with any necessary modifications, as if a panel were a board of inquiry given authority to conduct a hearing under [section 149J](../1991/69-resource-management-act-1991.md#DLM2417778) of the Resource Management Act 1991.
+(7) For the purposes of this section and [sections 58](#LMS987111) and [59](#LMS987112), [Part 1](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122284) and [sections 48](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123095) and [53](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123608) of the Local Government Official Information and Meetings Act 1987 apply, with any necessary modifications, as if a panel were an independent hearings panel given authority to conduct a hearing under the [Planning Act 2026](../2026/70-planning-act-2026.md#LMS1035805).
 
 2020 No 35 Schedule 6 [cl 21(1)–(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 57(7): amended, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+
+</details>
 
 <a id="LMS987111"></a>
 
@@ -4106,6 +4129,182 @@ Any consultation undertaken before the first commencement date that is of the ki
 
 </details>
 
+<a id="LMS1691228"></a>
+
+## Part 3 Provisions relating to Planning Act 2026 and Natural Environment Act 2026
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 3: inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+
+</details>
+
+<a id="LMS1691219"></a>
+
+#### 16 Interpretation
+
+In this Part,—
+
+**determined**,—
+
+- (a) in relation to a referral application, means the application has been granted or declined under [section 21](#LMS983062); and
+- (b) in relation to a substantive application, means a decision document has been issued under [section 88](#LMS969626)
+
+**RMA** means the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)
+
+**specified transition date** has the meaning given in [clause 1(1)](../2026/70-planning-act-2026.md#LMS1529093) of Schedule 1 of the Planning Act 2026
+
+**transition period** has the meaning given in [clause 1(1)](../2026/70-planning-act-2026.md#LMS1529093) of Schedule 1 of the Planning Act 2026.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 16: inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+
+</details>
+
+<a id="LMS1691220"></a>
+
+#### 17 Referral applications lodged before transition period
+
+If a referral application for a project that would otherwise require approval under the RMA is lodged before the date of commencement of the transition period, the application must continue to be processed and determined under this Act, and in relation to the RMA, as in force at the time the application was made.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 17: inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+
+</details>
+
+<a id="LMS1691221"></a>
+
+#### 18 Referral applications lodged during transition period
+
+If a referral application for a project that would otherwise require approval under the RMA is lodged during the transition period and is not determined before the specified transition date, the application must continue to be processed and determined—
+
+- (a) under this Act as in force immediately before it was amended by [Part 5](../2026/70-planning-act-2026.md#LMS1629152) of Schedule 12 of the Planning Act 2026; and
+- (b) in relation to the RMA as in force at the time the application was made.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 18: inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+
+</details>
+
+<a id="LMS1691222"></a>
+
+#### 19 Substantive applications lodged before transition period
+
+If a substantive application seeking an approval under [section 42(4)(a), (b), (c), or (d)](#LMS981887) is lodged before the date of commencement of the transition period, the application must continue to be processed and determined under this Act, and in relation to the RMA, as in force at the time the application was made.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 19: inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+
+</details>
+
+<a id="LMS1691223"></a>
+
+#### 20 Substantive applications lodged during transition period
+
+If a substantive application seeking an approval under [section 42(4)(a), (b), (c), or (d)](#LMS981887) is lodged during the transition period and is not determined before the specified transition date, the application must continue to be processed and determined—
+
+- (a) under this Act as in force immediately before it was amended by [Part 5](../2026/70-planning-act-2026.md#LMS1629152) of Schedule 12 of the Planning Act 2026; and
+- (b) in relation to the RMA as in force at the time the application was made.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 20: inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+
+</details>
+
+<a id="LMS1691224"></a>
+
+#### 21 Status of approvals sought under section 42(4)(a) where clause 20 applies
+
+(1) If [clause 20](#LMS1691223) applies and a substantive application seeking an approval under [section 42(4)(a)](#LMS981887) is granted,—
+
+- (a) any land use consent or subdivision consent granted must be treated as—
+  - (i) a land use consent or subdivision consent granted under the [Planning Act 2026](../2026/70-planning-act-2026.md#LMS1035805); and
+  - (ii) subject to the same terms and conditions; and
+- (b) any regional land use consent, discharge permit, water permit, or coastal permit granted must be treated as—
+  - (i) a land use permit, discharge permit, water permit, or coastal permit granted under the [Natural Environment Act 2026](../2026/71-natural-environment-act-2026.md#LMS1520773); and
+  - (ii) subject to the same terms and conditions.
+
+(2) If [clause 20](#LMS1691223) applies and a substantive application seeking an approval for resource consent that authorises activities that are regulated under both the [Planning Act 2026](../2026/70-planning-act-2026.md#LMS1035805) and the [Natural Environment Act 2026](../2026/71-natural-environment-act-2026.md#LMS1520773) is granted, the resource consent must be treated (as applicable) as—
+
+- (a) a land use consent or subdivision consent granted under the [Planning Act 2026](../2026/70-planning-act-2026.md#LMS1035805); and
+- (b) a land use permit, discharge permit, water permit, or coastal permit granted under the [Natural Environment Act 2026](../2026/71-natural-environment-act-2026.md#LMS1520773); and
+- (c) subject to the same terms and conditions.
+
+(3) Subclauses (4) and (5) apply in respect of a resource consent described in subclause (2).
+
+(4) An application to vary any conditions of the resource consent or a council-initiated review of those conditions must be considered or carried out—
+
+- (a) by the regional council or territorial authority whose functions relate to the conditions; and
+- (b) in accordance with the [Planning Act 2026](../2026/70-planning-act-2026.md#LMS1035805) or the [Natural Environment Act 2026](../2026/71-natural-environment-act-2026.md#LMS1520773), as applicable.
+
+(5) If the resource consent includes conditions relating to activities or effects that, under the [Planning Act 2026](../2026/70-planning-act-2026.md#LMS1035805) or the [Natural Environment Act 2026](../2026/71-natural-environment-act-2026.md#LMS1520773), fall within the functions of an authority other than the relevant authority with those functions under the RMA, each condition is treated as a condition administered under the provisions of the Planning Act 2026 or the Natural Environment Act 2026 (as applicable) that regulate the relevant activity or effect.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 21: inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+
+</details>
+
+<a id="LMS1691225"></a>
+
+#### 22 Status of approvals sought under section 42(4)(b) where clause 20 applies
+
+(1) If [clause 20](#LMS1691223) applies and a substantive application seeking an approval under [section 42(4)(b)](#LMS981887) is granted, nothing in [clauses 33 to 37](../2026/70-planning-act-2026.md#LMS1529096) of Schedule 1 of the Planning Act 2026 affects that approval.
+
+(2) To avoid doubt, the approval may result in changes to the conditions of the consent or permit.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 22: inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+
+</details>
+
+<a id="LMS1691226"></a>
+
+#### 23 Status of approvals sought under section 42(4)(c) where clause 20 applies
+
+If [clause 20](#LMS1691223) applies and a substantive application seeking an approval under [section 42(4)(c)](#LMS981887) is granted,—
+
+- (a) on the date that the certificate is issued, the certificate is treated as a certificate of compliance issued under—
+  - (i) [section 208](../2026/70-planning-act-2026.md#LMS1499644) of the Planning Act 2026, if the certificate relates to an activity that is regulated under that Act; and
+  - (ii) [section 214](../2026/71-natural-environment-act-2026.md#LMS1537103) of the Natural Environment Act 2026, if the certificate relates to an activity that is regulated under that Act; and
+- (b) the certificate lapses on the date on which it would have lapsed under the RMA.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 23: inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+
+</details>
+
+<a id="LMS1691227"></a>
+
+#### 24 Status of approvals sought under section 42(4)(d)
+
+(1) Subclause (2) applies if—
+
+- (a) [clause 20](#LMS1691223) applies and a substantive application seeking an approval under [section 42(4)(d)](#LMS981887) is granted; or
+- (b) an approval under [section 42(4)(d)](#LMS981887) is granted before the specified transition date, but the designation or alteration has not been included in a district plan before that date under [clause 30](#LMS985275) of Schedule 5; or
+- (c) a designation or alteration is confirmed after the specified transition date and there is no operative land use plan.
+
+(2) If a designation or alteration is confirmed,—
+
+- (a) the designation or alteration must be included in an operative land use plan and, if applicable, a proposed land use plan under [clause 32](../2026/70-planning-act-2026.md#LMS1557718) of Schedule 5 of the Planning Act 2026; and
+- (b) if there is no operative land use plan,—
+  - (i) the designation or alteration must be treated as if it were included in an operative land use plan under [clause 32](../2026/70-planning-act-2026.md#LMS1557718) of Schedule 5 of the Planning Act 2026; and
+  - (ii) the designation cannot be altered by decisions on the proposed land use plan; and
+- (c) the designation, including any alteration, must be treated as a designation under the [Planning Act 2026](../2026/70-planning-act-2026.md#LMS1035805).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 24: inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+
+</details>
+
 <a id="LMS943327"></a>
 
 ## Schedule 2 Listed projects with significant regional or national benefits
@@ -4463,7 +4662,7 @@ Any consultation undertaken before the first commencement date that is of the ki
 
 #### 5 Conduct of hearings and other procedural matters in context of Treaty settlements and other arrangements
 
-(1) This clause applies if any Treaty settlement Act, the [Ngā Rohe Moana o Ngā Hapū o Ngāti Porou Act 2019](../2019/19-nga-rohe-moana-o-nga-hapu-o-ngati-porou-act-2019.md#LMS16646), or any other iwi participation legislation, or any Mana Whakahono a Rohe or joint management agreement, includes procedural arrangements relating to the appointment of a decision-making body for hearings and other procedural matters, such as the following:
+(1) This clause applies if any Treaty settlement Act, the [Ngā Rohe Moana o Ngā Hapū o Ngāti Porou Act 2019](../2019/19-nga-rohe-moana-o-nga-hapu-o-ngati-porou-act-2019.md#LMS16646), or any other iwi participation legislation, or joint management agreement, includes procedural arrangements relating to the appointment of a decision-making body for hearings and other procedural matters, such as the following:
 
 - (a) a requirement for iwi or hapū to participate in the appointment of hearing commissioners to determine resource consent applications or notice of requirement lodged under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264):
 - (b) a requirement that notice be given to any person or specified class of person of any steps in a resource management process:
@@ -4489,6 +4688,12 @@ Any consultation undertaken before the first commencement date that is of the ki
 (6) The panel and a person referred to in subclause (5)(b) or (c) must stop processing the substantive application if they receive notice of the stoppage.
 
 2020 No 35 Schedule 5 [cl 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 5(1): amended, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+
+</details>
 
 <a id="LMS943334"></a>
 
@@ -4933,7 +5138,13 @@ For the purposes of [section 43(3)(b)](#LMS965483) an application for the change
 For the purposes of [section 53(2)(m)(i)](#LMS969156), the persons or groups are—
 
 - (a) the Director-General of Conservation:
-- (b) iwi authorities and groups that represent hapū that are parties to relevant Mana Whakahono ā Rohe or joint management agreements.
+- (b) iwi authorities and groups that represent hapū that are parties to relevant joint management agreements.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 13(b): amended, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+
+</details>
 
 ### Recommendation by relevant chief executive on aquaculture decision requested under section 48
 
@@ -5027,7 +5238,7 @@ For the purposes of [section 53(2)(m)(i)](#LMS969156), the persons or groups are
 
 - (a) a reference in the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) to [Part 2](../1991/69-resource-management-act-1991.md#DLM231904) of that Act must be read as a reference to [sections 5](../1991/69-resource-management-act-1991.md#DLM231905), [6](../1991/69-resource-management-act-1991.md#DLM231907), and [7](../1991/69-resource-management-act-1991.md#DLM231910) of that Act; and
 - (b) if the consent application relates to an activity that is the subject of a determination under [section 23](#LMS988760) of this Act, the panel must treat the effects of the activity on the relevant land and on the rights or interests of Māori as a relevant matter under [section 6(e)](../1991/69-resource-management-act-1991.md#DLM231907) of the Resource Management Act 1991; and
-- (c) to avoid doubt, for the purposes of subclause (1)(b), when taking into account [section 104(1)(c)](../1991/69-resource-management-act-1991.md#DLM234355) of the Resource Management Act 1991, any Mana Whakahono ā Rohe or joint management agreement that is relevant to the approval is a relevant matter.
+- (c) to avoid doubt, for the purposes of subclause (1)(b), when taking into account [section 104(1)(c)](../1991/69-resource-management-act-1991.md#DLM234355) of the Resource Management Act 1991, any joint management agreement that is relevant to the approval is a relevant matter.
 
 (3) Subclause (4) applies to any provision of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) (including, for example, [section 87A(6)](../1991/69-resource-management-act-1991.md#DLM2414711)) or any other Act referred to in subclause (1)(c) that would require a decision maker to decline an application for a resource consent.
 
@@ -5038,6 +5249,12 @@ For the purposes of [section 53(2)(m)(i)](#LMS969156), the persons or groups are
 (6) For the purposes of subclause (1), the provisions referred to in that subclause must be read with all necessary modifications, including that a reference to a consent authority must be read as a reference to a panel.
 
 (7) [Sections 123](../1991/69-resource-management-act-1991.md#DLM235205) and [123A](../1991/69-resource-management-act-1991.md#DLM4119047) of the Resource Management Act 1991 apply to a decision of the panel on the consent.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 17(2)(c): amended, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+
+</details>
 
 <a id="LMS985263"></a>
 
@@ -5147,8 +5364,14 @@ For the purposes of [section 81](#LMS978159), when considering an application fo
 - (a) the panel must apply [section 127(1) and (3)](../1991/69-resource-management-act-1991.md#DLM235220) of the Resource Management Act 1991 as if—
   - (i) in [section 127(3)](../1991/69-resource-management-act-1991.md#DLM235220) of the Resource Management Act 1991, the reference to [sections 88 to 121](../1991/69-resource-management-act-1991.md#DLM233858) of that Act were to the provisions of [Part 6](../1991/69-resource-management-act-1991.md#DLM233845) of that Act that relate to decision making on a resource consent; and
   - (ii) the provisions of [Part 6](../1991/69-resource-management-act-1991.md#DLM233845) of that Act were read with all necessary modifications, including that a reference to a consent authority must be read as a reference to a panel; and
-- (b) the panel must consider any Mana Whakahono ā Rohe or joint management agreement that is relevant to the approval; and
+- (b) the panel must consider any joint management agreement that is relevant to the approval; and
 - (c) to avoid doubt, [section 127(4)](../1991/69-resource-management-act-1991.md#DLM235220) of the Resource Management Act 1991 does not apply.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 23(b): amended, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+
+</details>
 
 <a id="LMS990210"></a>
 
@@ -5160,7 +5383,7 @@ For the purposes of [section 81](#LMS978159), when considering an application fo
   - (i) the purpose of this Act; and
   - (ii) the provisions of [Part 8](../1991/69-resource-management-act-1991.md#DLM236204) of the Resource Management Act 1991 that direct decision making on an application for a designation (except [section 170](../1991/69-resource-management-act-1991.md#DLM236240)); and
   - (iii) the relevant provisions of any other legislation that directs decision making under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); and
-- (b) consider any Mana Whakahono ā Rohe or joint management agreement that is relevant to the approval.
+- (b) consider any joint management agreement that is relevant to the approval.
 
 (2) For the purpose of applying any provisions in subclause (1),—
 
@@ -5168,6 +5391,12 @@ For the purposes of [section 81](#LMS978159), when considering an application fo
 - (b) if the notice of requirement relates to an activity that is the subject of a determination under [section 23](#LMS988760) of this Act, the panel must treat the effects of the activity on the relevant land and on the rights or interests of Māori as a relevant matter under [section 6(e)](../1991/69-resource-management-act-1991.md#DLM231907) of the Resource Management Act 1991.
 
 (3) For the purposes of subclause (1), the provisions referred to in that subclause must be read with all necessary modifications, including (where appropriate) that a reference to a consent authority must be read as a reference to a panel.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 24(1)(b): amended, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+
+</details>
 
 <a id="LMS990211"></a>
 
@@ -7021,6 +7250,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Planning Act 2026 (2026 No 70): [section 343(1), (3), (5), (6)](../2026/70-planning-act-2026.md#LMS1633219)
 
 [Fast-track Approvals (Kaihiku Wind Farm) Order 2026](../../../secondary-legislation/pco-drafted/2026/281-fast-track-approvals-kaihiku-wind-farm-order-2026.md#LMS1668390) (SL 2026/281)
 
