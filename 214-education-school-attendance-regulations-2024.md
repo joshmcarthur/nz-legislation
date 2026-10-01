@@ -10,9 +10,9 @@ gazetted: "2024-10-24"
 
 # Education (School Attendance) Regulations 2024
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/214-education-school-attendance-regulations-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2024/214-education-school-attendance-regulations-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2024/214-education-school-attendance-regulations-2024.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2024/214/en/2026-01-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/214-education-school-attendance-regulations-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2024/214-education-school-attendance-regulations-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2024/214-education-school-attendance-regulations-2024.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2024/214/en/2026-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 January 2026
+**Version as at:** 1 October 2026
 
 Rt Hon Dame Helen Winkelmann, Administrator of the Government
 
@@ -50,7 +50,9 @@ These regulations come into force on 1 January 2025.
 
 (1) [Regulations 5A to 5C](#LMS1567806) apply only to State schools (other than distance schools) on and after the first day after 25 January 2026 on which the school is open for instruction.
 
-(2) [Regulations 6](#LMS999224) and [7](#LMS999225) apply to only to State schools (other than distance schools) on and after—
+(1A) [Regulations 5D to 5F](#LMS1690665) apply to a distance school on and after the first day after 1 October 2026 on which the distance school is open for instruction.
+
+(2) [Regulations 6](#LMS999224) and [7](#LMS999225) apply only to State schools (other than distance schools) on and after—
 
 - (a) 1 July 2025, in relation to a State school that is governed by a specified kura board:
 - (b) 1 January 2025, in relation to any other State school.
@@ -58,6 +60,8 @@ These regulations come into force on 1 January 2025.
 <details><summary>Amendment history</summary>
 
 - Regulation 3: replaced, on 15 January 2026, by [regulation 4](../2025/303-education-school-attendance-amendment-regulations-2025.md#LMS1554091) of the Education (School Attendance) Amendment Regulations 2025 (SL 2025/303).
+- Regulation 3(1A): inserted, on 1 October 2026, by [regulation 4(1)](../2026/253-education-school-attendance-amendment-regulations-2026.md#LMS1658170) of the Education (School Attendance) Amendment Regulations 2026 (SL 2026/253).
+- Regulation 3(2): amended, on 1 October 2026, by [regulation 4(2)](../2026/253-education-school-attendance-amendment-regulations-2026.md#LMS1658170) of the Education (School Attendance) Amendment Regulations 2026 (SL 2026/253).
 
 </details>
 
@@ -73,6 +77,13 @@ In these regulations, unless the context otherwise requires,—
 
 **attendance record**, for a student, means the record kept under [section 237A](../../../act/public/2020/38-education-and-training-act-2020.md#LMS998198) of the Act in relation to the student
 
+**engagement management plan** means the type of attendance management plan required by [section 137A](../../../act/public/2020/38-education-and-training-act-2020.md#LMS1555057) of the Act for a distance school
+
+**non-engagement**, in relation to a student, means the student is not taking part as agreed in the teaching, learning, or work that a distance school provides, including (without limitation)—
+
+- (a) by not returning assignments or other requested evidence of learning within agreed timelines:
+- (b) by not communicating with the school about not returning assignments or other requested evidence of learning within agreed timelines
+
 **specified kura board** means the board of any of the following:
 
 - (a) a Kura Kaupapa Māori:
@@ -82,6 +93,8 @@ In these regulations, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Regulation 4 **attendance management plan**: inserted, on 15 January 2026, by [regulation 5](../2025/303-education-school-attendance-amendment-regulations-2025.md#LMS1554094) of the Education (School Attendance) Amendment Regulations 2025 (SL 2025/303).
+- Regulation 4 **engagement management plan**: inserted, on 1 October 2026, by [regulation 5](../2026/253-education-school-attendance-amendment-regulations-2026.md#LMS1658175) of the Education (School Attendance) Amendment Regulations 2026 (SL 2026/253).
+- Regulation 4 **non-engagement**: inserted, on 1 October 2026, by [regulation 5](../2026/253-education-school-attendance-amendment-regulations-2026.md#LMS1658175) of the Education (School Attendance) Amendment Regulations 2026 (SL 2026/253).
 
 </details>
 
@@ -91,11 +104,11 @@ In these regulations, unless the context otherwise requires,—
 
 The transitional, savings, and related provisions (if any) set out in [Schedule 1](#LMS999230) have effect according to their terms.
 
-### Attendance management plans
+### Attendance management plans for schools (other than distance schools)
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 15 January 2026, by [regulation 6](../2025/303-education-school-attendance-amendment-regulations-2025.md#LMS1554099) of the Education (School Attendance) Amendment Regulations 2025 (SL 2025/303).
+- Heading: replaced, on 1 October 2026, by [regulation 6](../2026/253-education-school-attendance-amendment-regulations-2026.md#LMS1658177) of the Education (School Attendance) Amendment Regulations 2026 (SL 2026/253).
 
 </details>
 
@@ -144,6 +157,62 @@ A board must review its attendance management plan at least once every 3 years o
 <details><summary>Amendment history</summary>
 
 - Regulation 5C: inserted, on 15 January 2026, by [regulation 6](../2025/303-education-school-attendance-amendment-regulations-2025.md#LMS1554099) of the Education (School Attendance) Amendment Regulations 2025 (SL 2025/303).
+
+</details>
+
+### Engagement management plans for distance schools
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 October 2026, by [regulation 7](../2026/253-education-school-attendance-amendment-regulations-2026.md#LMS1658182) of the Education (School Attendance) Amendment Regulations 2026 (SL 2026/253).
+
+</details>
+
+<a id="LMS1690665"></a>
+
+#### 5D Thresholds for actions and responses under engagement management plan
+
+The thresholds of non-engagement that trigger a distance school’s actions and responses under its engagement management plan in respect of a student are 7, 14, 30, and 60 days of non-engagement by the student.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5D: inserted, on 1 October 2026, by [regulation 7](../2026/253-education-school-attendance-amendment-regulations-2026.md#LMS1658182) of the Education (School Attendance) Amendment Regulations 2026 (SL 2026/253).
+
+</details>
+
+<a id="LMS1690666"></a>
+
+#### 5E Contents of engagement management plan
+
+An engagement management plan must—
+
+- (a) set out the board’s overarching engagement objectives and strategic priorities relating to student non-engagement; and
+- (b) specify the processes that the distance school uses to identify—
+  - (i) patterns of non-engagement:
+  - (ii) students’ barriers to engagement:
+  - (iii) any underlying causes of student non-engagement; and
+- (c) explain how the board will monitor and measure progress relating to student engagement (including, without limitation, through any targets set by the board or the Government); and
+- (d) describe the strategies, actions, or interventions that the board will use at each of the thresholds of non-engagement specified in [regulation 5D](#LMS1690665) to address the underlying causes of student non-engagement; and
+- (e) contain a statement that each time a student reaches a threshold of non-engagement specified in [regulation 5D](#LMS1690665), the board will—
+  - (i) investigate that student’s non-engagement; and
+  - (ii) respond to that non-engagement in accordance with the distance school’s strategy and processes for responding to the relevant threshold of non-engagement; and
+  - (iii) record the action the board has taken in relation to that non-engagement (or, if no action was taken, record why no action was taken).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5E: inserted, on 1 October 2026, by [regulation 7](../2026/253-education-school-attendance-amendment-regulations-2026.md#LMS1658182) of the Education (School Attendance) Amendment Regulations 2026 (SL 2026/253).
+
+</details>
+
+<a id="LMS1690667"></a>
+
+#### 5F Review of engagement management plan
+
+A board must review its engagement management plan at least once every 3 years or when directed to do so by the Secretary.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5F: inserted, on 1 October 2026, by [regulation 7](../2026/253-education-school-attendance-amendment-regulations-2026.md#LMS1658182) of the Education (School Attendance) Amendment Regulations 2026 (SL 2026/253).
 
 </details>
 
@@ -225,5 +294,7 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Education (School Attendance) Amendment Regulations 2026](../2026/253-education-school-attendance-amendment-regulations-2026.md#LMS1658164) (SL 2026/253)
 
 [Education (School Attendance) Amendment Regulations 2025](../2025/303-education-school-attendance-amendment-regulations-2025.md#LMS1554084) (SL 2025/303)
