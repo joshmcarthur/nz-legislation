@@ -9,9 +9,9 @@ assent: "1993-08-26"
 
 # Biosecurity Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/95-biosecurity-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/95-biosecurity-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/95-biosecurity-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/95/en/2026-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/95-biosecurity-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/95-biosecurity-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/95-biosecurity-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/95/en/2026-10-01B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 September 2026
+**Version as at:** 1 October 2026
 
 **Assent:** 26 August 1993
 
@@ -4564,7 +4564,7 @@ If the council is satisfied that [section 73](#DLM315730) has been complied with
 
 (5) The application must be made within 15 working days after the date of the public notice.
 
-(6) The application is made under [section 291](../1991/69-resource-management-act-1991.md#DLM238240) of the Resource Management Act 1991 and regulations made under that Act.
+(6) The application is made under [clause 49](../2026/70-planning-act-2026.md#LMS1549665) of Schedule 9 of the Planning Act 2026 and regulations made under that Act.
 
 (7) The court must hold a public hearing on the application.
 
@@ -4577,6 +4577,7 @@ If the council is satisfied that [section 73](#DLM315730) has been complied with
 
 - Section 76: replaced, on 18 September 2012, by [section 39](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388250) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 76(6): replaced, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 76(6): amended, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
 
@@ -5348,7 +5349,7 @@ If the council is satisfied that [section 93](#DLM316003) has been complied with
 
 (5) The application must be made within 15 working days after the date of the public notice.
 
-(6) The application is made under [section 291](../1991/69-resource-management-act-1991.md#DLM238240) of the Resource Management Act 1991 and regulations made under that Act.
+(6) The application is made under [clause 49](../2026/70-planning-act-2026.md#LMS1549665) of Schedule 9 of the Planning Act 2026 and regulations made under that Act.
 
 (7) The court must hold a public hearing on the application.
 
@@ -5361,6 +5362,7 @@ If the council is satisfied that [section 93](#DLM316003) has been complied with
 
 - Section 96: replaced, on 18 September 2012, by [section 39](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388250) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 96(6): replaced, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 96(6): amended, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
 
@@ -5716,7 +5718,7 @@ A plan ceases to have effect when the earliest of the following occurs:
 
 (2) A person may apply to the Environment Court on the basis that there is an inconsistency between the national policy direction and the regional pest management plan or the regional pathway management plan.
 
-(3) The application is made under [section 291](../1991/69-resource-management-act-1991.md#DLM238240) of the Resource Management Act 1991 and regulations made under that Act.
+(3) The application is made under [clause 49](../2026/70-planning-act-2026.md#LMS1549665) of Schedule 9 of the Planning Act 2026 and regulations made under that Act.
 
 (4) The court must hold a public hearing on the application.
 
@@ -5731,6 +5733,7 @@ A plan ceases to have effect when the earliest of the following occurs:
 
 - Section 100F: inserted, on 18 September 2012, by [section 39](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388250) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 100F(3): replaced, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 100F(3): amended, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
 
@@ -12642,6 +12645,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Planning Act 2026 (2026 No 70): [section 343(1), (5)](../2026/70-planning-act-2026.md#LMS1633219)
 
 Emergency Management Act 2026 (2026 No 53): [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668)
 
