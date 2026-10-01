@@ -9,9 +9,9 @@ assent: "2020-08-06"
 
 # Infrastructure Funding and Financing Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/47-infrastructure-funding-and-financing-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/47-infrastructure-funding-and-financing-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/47-infrastructure-funding-and-financing-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/47/en/2026-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/47-infrastructure-funding-and-financing-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/47-infrastructure-funding-and-financing-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/47-infrastructure-funding-and-financing-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/47/en/2026-10-01B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2026
+**Version as at:** 1 October 2026
 
 **Assent:** 6 August 2020
 
@@ -327,7 +327,7 @@ This Act binds the Crown.
 - (a) managing risks from natural hazards, including by avoiding or mitigating those hazards and reducing those risks; and
 - (b) environmental restoration generally
 
-**natural hazard** has the same meaning as in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
+**natural hazard** has the same meaning as in [section 3](../2026/70-planning-act-2026.md#LMS1035813) of the Planning Act 2026
 
 **transport infrastructure** means—
 
@@ -337,7 +337,7 @@ This Act binds the Crown.
 <details><summary>Amendment history</summary>
 
 - Section 8(3) **community infrastructure**: replaced, on 5 August 2026, by [section 6(1)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531220) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
-- Section 8(3) **natural hazard**: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 8(3) **natural hazard**: amended, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 8(3) **water services infrastructure**: repealed, on 5 August 2026, by [section 6(2)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531220) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
 
 </details>
@@ -390,7 +390,7 @@ This Act binds the Crown.
 **establishment costs** includes—
 
 - (a) costs incurred in the establishment of a responsible SPV; and
-- (b) costs incurred in relation to the acquisition and preparation of land on which eligible infrastructure is to be constructed, including the costs of purchasing or otherwise acquiring land and the costs of procuring designations under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); and
+- (b) costs incurred in relation to the acquisition and preparation of land on which eligible infrastructure is to be constructed, including the costs of purchasing or otherwise acquiring land and the costs of procuring designations under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) or the [Planning Act 2026](../2026/70-planning-act-2026.md#LMS1035805); and
 - (c) costs incurred by a responsible SPV in relation to planning and arranging for the commencement of construction work and in relation to any levy proposal; and
 - (d) costs incurred by any other person (including levy proposal costs) in relation to any matters set out in paragraphs (a) to (c), if the responsible SPV is contractually liable to fund or reimburse that person’s costs
 
@@ -409,6 +409,7 @@ This Act binds the Crown.
 - Section 9(3)(c): replaced, on 5 August 2026, by [section 7(2)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1620132) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
 - Section 9(5)(a): amended, on 5 August 2026, by [section 66](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531378) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
 - Section 9(5)(b): amended, on 5 August 2026, by [section 66](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531378) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
+- Section 9(6) **establishment costs** paragraph (b): amended, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 9(6) **establishment costs** paragraph (b): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
@@ -584,7 +585,7 @@ This Act binds the Crown.
 
 **local authority** has the same meaning as in [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002
 
-**mana whenua** has the same meaning as in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
+**mana whenua** has the same meaning as in [section 3](../2026/70-planning-act-2026.md#LMS1035813) of the Planning Act 2026
 
 **Maori** has the same meaning as in [section 4](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289897) of Te Ture Whenua Maori Act 1993
 
@@ -635,7 +636,7 @@ This Act binds the Crown.
 - Section 11(2) **Crown body** paragraph (b): amended, on 5 August 2026, by [section 9(2)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531241) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
 - Section 11(2) **General land**: inserted, on 5 August 2026, by [section 9(3)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531241) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
 - Section 11(2) **General land owned by Maori**: repealed, on 5 August 2026, by [section 9(4)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531241) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
-- Section 11(2) **mana whenua**: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 11(2) **mana whenua**: amended, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 11(2) **preferred classes of alienees**: inserted, on 5 August 2026, by [section 9(3)](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531241) of the Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46).
 
 </details>
@@ -5111,6 +5112,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Planning Act 2026 (2026 No 70): [section 343(1), (5)](../2026/70-planning-act-2026.md#LMS1633219)
 
 Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46): [Part 1](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531380)
 
