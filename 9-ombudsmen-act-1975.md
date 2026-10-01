@@ -9,9 +9,9 @@ assent: "1975-06-26"
 
 # Ombudsmen Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2026-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2026-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 September 2026
+**Version as at:** 1 October 2026
 
 **Assent:** 26 June 1975
 
@@ -1569,6 +1569,8 @@ New Zealand Railways Corporation
 
 New Zealand Registered Architects' Board and every subsidiary of the New Zealand Registered Architects' Board
 
+New Zealand School Property Agency
+
 New Zealand Symphony Orchestra and any subsidiary of the New Zealand Symphony Orchestra
 
 New Zealand Tourism Board
@@ -1901,6 +1903,7 @@ WorkSafe New Zealand
 - Schedule 1 Part 2 New Zealand Qualifications Authority: inserted, on 23 July 1990, by [section 50(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 - Schedule 1 Part 2 New Zealand Railways Corporation: inserted, on 1 April 1982, by [section 120(3)(b)](../1981/119-new-zealand-railways-corporation-act-1981.md#DLM58277) of the New Zealand Railways Corporation Act 1981 (1981 No 119).
 - Schedule 1 Part 2 New Zealand Registered Architects' Board and every subsidiary of the New Zealand Registered Architects' Board: inserted, on 1 July 2005, by [section 82(1)](../2005/38-registered-architects-act-2005.md#DLM344094) of the Registered Architects Act 2005 (2005 No 38).
+- Schedule 1 Part 2 New Zealand School Property Agency: inserted, on 1 October 2026, by [section 76](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546760) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
 - Schedule 1 Part 2 New Zealand Sports Drug Agency: repealed, on 1 July 2007, by [section 61](../2006/58-sports-anti-doping-act-2006.md#DLM390404) of the Sports Anti-Doping Act 2006 (2006 No 58).
 - Schedule 1 Part 2 New Zealand Symphony Orchestra and any subsidiary of the New Zealand Symphony Orchestra: inserted, on 6 April 2004, by [section 36](../2004/20-new-zealand-symphony-orchestra-act-2004.md#DLM243147) of the New Zealand Symphony Orchestra Act 2004 (2004 No 20).
 - Schedule 1 Part 2 New Zealand Symphony Orchestra Limited: repealed, on 6 April 2004, by [section 36](../2004/20-new-zealand-symphony-orchestra-act-2004.md#DLM243147) of the New Zealand Symphony Orchestra Act 2004 (2004 No 20).
@@ -2123,6 +2126,8 @@ Scenic boards
 
 South Canterbury Wallaby Board
 
+Spatial plan committees
+
 Transitional Fish and Game Councils
 
 Waimakariri-Ashley Water Supply Board
@@ -2193,6 +2198,7 @@ Wellington Regional Water Board
 - Schedule 1 Part 3 Rotorua Area Electricity Supply Authority: repealed, on 7 October 1994, by [section 96(1)](../1992/56-energy-companies-act-1992.md#DLM268395) of the Energy Companies Act 1992 (1992 No 56).
 - Schedule 1 Part 3 Secondary schools councils: repealed, on 1 October 1989, pursuant to [section 143(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 - Schedule 1 Part 3 Selwyn Plantation Board: repealed, on 8 October 1998, by [section 20(2)](../../local/1992/4-selwyn-plantation-board-empowering-act-1992.md#DLM80697) of the Selwyn Plantation Board Empowering Act 1992 (1992 No 4 (L)).
+- Schedule 1 Part 3 Spatial plan committees: inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Schedule 1 Part 3 Town councils: repealed, on 1 July 1991, by [section 25(1)](../1991/49-local-government-amendment-act-1991.md#DLM229888) of the Local Government Amendment Act 1991 (1991 No 49).
 - Schedule 1 Part 3 Transitional Fish and Game Councils: inserted, on 10 April 1990, by [section 37](../1990/31-conservation-law-reform-act-1990.md#DLM208750) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Schedule 1 Part 3 United councils: repealed, on 1 July 1991, by [section 25(1)](../1991/49-local-government-amendment-act-1991.md#DLM229888) of the Local Government Amendment Act 1991 (1991 No 49).
@@ -2338,6 +2344,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Planning Act 2026 (2026 No 70): [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219)
+
 Emergency Management Act 2026 (2026 No 53): [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668)
 
 Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46): Part 2 [subpart 3](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1625760)
@@ -2345,6 +2353,8 @@ Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46): Part 2 [su
 Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41): [section 362](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS1009328)
 
 [Ombudsmen (Digital Executive Board Disestablishment) Order 2026](../../../secondary-legislation/pco-drafted/2026/199-ombudsmen-digital-executive-board-disestablishment-order-2026.md#LMS1572398) (SL 2026/199)
+
+Education and Training (System Reform) Amendment Act 2026 (2026 No 32): [section 76](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546760)
 
 Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26): [section 87](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438126)
 
