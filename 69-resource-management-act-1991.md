@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Resource Management Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2026-09-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2026-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 September 2026
+**Version as at:** 1 October 2026
 
 **Assent:** 22 July 1991
 
@@ -5687,7 +5687,7 @@ Not later than 1 year after the date on which the approval of the first set of n
 
 <details><summary>Amendment history</summary>
 
-- Subpart 2: inserted, on 19 April 2017, by [section 51](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132642) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Subpart 2: repealed, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
 
@@ -5695,39 +5695,19 @@ Not later than 1 year after the date on which the approval of the first set of n
 
 #### 58L Definitions
 
-In this subpart and [Schedule 1](#DLM240686),—
-
-**area of interest** means the area that the iwi and hapū represented by an iwi authority identify as their traditional rohe
-
-**initiating iwi authority** has the meaning given in [section 58O(1)](#DLM7236260)
-
-**iwi participation legislation** means legislation (other than this Act), including any legislation listed in [Schedule 3](../1975/114-treaty-of-waitangi-act-1975.md#DLM1347539) of the Treaty of Waitangi Act 1975, that provides a role for iwi or hapū in processes under this Act
-
-**Mana Whakahono a Rohe** means an iwi participation arrangement entered into under this subpart
-
-**participating authorities** has the meaning given in [section 58O(5)](#DLM7236260)
-
-**participating iwi authorities** means the iwi authorities that—
-
-- (a) have agreed to participate in a Mana Whakahono a Rohe; and
-- (b) have agreed the order in which negotiations are to be conducted
-
-**relevant iwi authority** means an iwi authority whose area of interest overlaps with, or is adjacent to, the area of interest of an initiating iwi authority
-
-**relevant local authority** means a local authority whose area of interest overlaps with, or is adjacent to, the area of interest represented by the initiating iwi authority.
-
 <details><summary>Amendment history</summary>
 
-- Section 58L: inserted, on 19 April 2017, by [section 51](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132642) of the Resource Legislation Amendment Act 2017 (2017 No 15).
-- Section 58L **relevant local authority**: amended, on 24 October 2019, by [section 127](../2019/56-statutes-amendment-act-2019.md#LMS59081) of the Statutes Amendment Act 2019 (2019 No 56).
+- Section 58L: repealed, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 ### Purpose and guiding principles
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 19 April 2017, by [section 51](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132642) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Heading: repealed, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
 
@@ -5735,45 +5715,31 @@ In this subpart and [Schedule 1](#DLM240686),—
 
 #### 58M Purpose of Mana Whakahono a Rohe
 
-The purpose of a Mana Whakahono a Rohe is—
-
-- (a) to provide a mechanism for iwi authorities and local authorities to discuss, agree, and record ways in which tangata whenua may, through their iwi authorities, participate in resource management and decision-making processes under this Act; and
-- (b) to assist local authorities to comply with their statutory duties under this Act, including through the implementation of [sections 6(e)](#DLM231907), [7(a)](#DLM231910), and [8](#DLM231915).
-
 <details><summary>Amendment history</summary>
 
-- Section 58M: inserted, on 19 April 2017, by [section 51](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132642) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 58M: repealed, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM7236258"></a>
 
 #### 58N Guiding principles
 
-In initiating, developing, and implementing a Mana Whakahono a Rohe, the participating authorities must use their best endeavours—
-
-- (a) to achieve the purpose of the Mana Whakahono a Rohe in an enduring manner:
-- (b) to enhance the opportunities for collaboration amongst the participating authorities, including by promoting—
-  - (i) the use of integrated processes:
-  - (ii) co-ordination of the resources required to undertake the obligations and responsibilities of the parties to the Mana Whakahono a Rohe:
-- (c) in determining whether to proceed to negotiate a joint or multi-party Mana Whakahono a Rohe, to achieve the most effective and efficient means of meeting the statutory obligations of the participating authorities:
-- (d) to work together in good faith and in a spirit of co-operation:
-- (e) to communicate with each other in an open, transparent, and honest manner:
-- (f) to recognise and acknowledge the benefit of working together by sharing their respective vision and expertise:
-- (g) to commit to meeting statutory time frames and minimise delays and costs associated with the statutory processes:
-- (h) to recognise that a Mana Whakahono a Rohe under this subpart does not limit the requirements of any relevant iwi participation legislation or the agreements associated with that legislation.
-
 <details><summary>Amendment history</summary>
 
-- Section 58N: inserted, on 19 April 2017, by [section 51](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132642) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 58N: repealed, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 ### Initiating Mana Whakahono a Rohe
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 19 April 2017, by [section 51](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132642) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Heading: repealed, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
 
@@ -5781,93 +5747,43 @@ In initiating, developing, and implementing a Mana Whakahono a Rohe, the partici
 
 #### 58O Initiation of Mana Whakahono a Rohe
 
-**Invitation from 1 or more iwi authorities**
-
-(1) At any time other than in the period that is 90 days before the date of a triennial election under the [Local Electoral Act 2001](../2001/35-local-electoral-act-2001.md#DLM93300), 1 or more iwi authorities representing tangata whenua (the **initiating iwi authorities**) may invite 1 or more relevant local authorities in writing to enter into a Mana Whakahono a Rohe with the 1 or more iwi authorities.
-
-**Obligations of local authorities that receive invitation**
-
-(2) As soon as is reasonably practicable after receiving an invitation under subsection (1), the local authorities—
-
-- (a) may advise any relevant iwi authorities and relevant local authorities that the invitation has been received; and
-- (b) must convene a hui or meeting of the initiating iwi authority and any iwi authority or local authority identified under paragraph (a) (the **parties**) that wishes to participate to discuss how they will work together to develop a Mana Whakahono a Rohe under this subpart.
-
-(3) The hui or meeting required by subsection (2)(b) must be held not later than 60 working days after the invitation sent under subsection (1) is received, unless the parties agree otherwise.
-
-(4) The purpose of the hui or meeting is to provide an opportunity for the iwi authorities and local authorities concerned to discuss and agree on—
-
-- (a) the process for negotiation of 1 or more Mana Whakahono a Rohe; and
-- (b) which parties are to be involved in the negotiations; and
-- (c) the times by which specified stages of the negotiations must be concluded.
-
-(5) The iwi authorities and local authorities that are able to agree at the hui or meeting how they will develop a Mana Whakahono a Rohe (the **participating authorities**) must proceed to negotiate the terms of the Mana Whakahono a Rohe in accordance with that agreement and this subpart.
-
-(6) If 1 or more local authorities in an area are negotiating a Mana Whakahono a Rohe and a further invitation is received under subsection (1), the participating iwi authorities and relevant local authorities may agree on the order in which they negotiate the Mana Whakahono a Rohe.
-
-**Other matters relevant to Mana Whakahono a Rohe**
-
-(7) If an iwi authority and a local authority have at any time entered into a relationship agreement, to the extent that the agreement relates to resource management matters, the parties to that agreement may, by written agreement, treat that agreement as if it were a Mana Whakahono a Rohe entered into under this subpart.
-
-(8) The participating authorities must take account of the extent to which resource management matters are included in any iwi participation legislation and seek to minimise duplication between the functions of the participating authorities under that legislation and those arising under the Mana Whakahono a Rohe.
-
-(9) Nothing in this subpart prevents a local authority from commencing, continuing, or completing any process under the Act while waiting for a response from, or negotiating a Mana Whakahono a Rohe with, 1 or more iwi authorities.
-
 <details><summary>Amendment history</summary>
 
-- Section 58O: inserted, on 19 April 2017, by [section 51](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132642) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 58O: repealed, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM7236264"></a>
 
 #### 58P Other opportunities to initiate Mana Whakahono a Rohe
 
-**Later initiation by iwi authority**
-
-(1) An iwi authority that, at the time of receiving an invitation to a meeting or hui under [section 58O(2)(b)](#DLM7236260), does not wish to participate in negotiating a Mana Whakahono a Rohe, or withdraws from negotiations before a Mana Whakahono a Rohe is agreed, may participate in, or initiate, a Mana Whakahono a Rohe at any later time (other than within the period that is 90 days before a triennial election under the [Local Electoral Act 2001](../2001/35-local-electoral-act-2001.md#DLM93300)).
-
-(2) If a Mana Whakahono a Rohe exists and another iwi authority in the same area as the initiating iwi wishes to initiate a Mana Whakahono a Rohe under [section 58O(1)](#DLM7236260), that iwi authority must first consider joining the existing Mana Whakahono a Rohe.
-
-(3) The provisions of this subpart apply to any initiation under subsection (1).
-
-**Initiation by local authority**
-
-(4) A local authority may initiate a Mana Whakahono a Rohe with an iwi authority or with hapū.
-
-(5) The local authority and iwi authority or hapū concerned must agree on—
-
-- (a) the process to be adopted; and
-- (b) the time period within which the negotiations are to be concluded; and
-- (c) how the Mana Whakahono a Rohe is to be implemented after negotiations are concluded.
-
-(6) If 1 or more hapū are invited to enter a Mana Whakahono a Rohe under subsection (4), the provisions of this subpart apply as if the references to an iwi authority were references to 1 or more hapū, to the extent that the provisions relate to the contents of a Mana Whakahono a Rohe (*see* [sections 58M](#DLM7236257), [58N](#DLM7236258), [58R](#DLM7236267), [58T](#DLM7236269), and [58U](#DLM7236270)).
-
 <details><summary>Amendment history</summary>
 
-- Section 58P: inserted, on 19 April 2017, by [section 51](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132642) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 58P: repealed, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM7236265"></a>
 
 #### 58Q Time frame for concluding Mana Whakahono a Rohe
 
-If an invitation is initiated under [section 58O(1)](#DLM7236260), the participating authorities must conclude a Mana Whakahono a Rohe within—
-
-- (a) 18 months after the date on which the invitation is received; or
-- (b) any other period agreed by all the participating authorities.
-
 <details><summary>Amendment history</summary>
 
-- Section 58Q: inserted, on 19 April 2017, by [section 51](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132642) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 58Q: repealed, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 ### Contents
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 19 April 2017, by [section 51](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132642) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Heading: repealed, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
 
@@ -5875,117 +5791,49 @@ If an invitation is initiated under [section 58O(1)](#DLM7236260), the participa
 
 #### 58R Contents of Mana Whakahono a Rohe
 
-(1) A Mana Whakahono a Rohe must—
-
-- (a) be recorded in writing; and
-- (b) identify the participating authorities; and
-- (c) record the agreement of the participating authorities about—
-  - (i) how an iwi authority may participate in the preparation or change of a policy statement or plan, including the use of any of the pre-notification or streamlined planning processes under [Schedule 1](#DLM240686); and
-  - (ii) how the participating authorities will undertake consultation requirements, including the requirements of [section 34A(1A)](#DLM233006) and [clause 4A](#DLM7238802) of Schedule 1; and
-  - (iii) how the participating authorities will work together to develop and agree on methods for monitoring under this Act; and
-  - (iv) how the participating authorities will give effect to the requirements of any relevant iwi participation legislation, or of any agreements associated with, or entered into under, that legislation; and
-  - (v) a process for identifying and managing conflicts of interest; and
-  - (vi) the process that the parties will use for resolving disputes about the implementation of the Mana Whakahono a Rohe, including the matters described in subsection (2).
-
-(2) The dispute resolution process recorded under subsection (1)(c)(vi) must—
-
-- (a) set out the extent to which the outcome of a dispute resolution process may constitute an agreement—
-  - (i) to alter or terminate a Mana Whakahono a Rohe (*see* subsection (5)):
-  - (ii) *\[Repealed\]*
-  - (iii) to complete the review of a local authority’s policies and processes (to ensure that they are consistent with a Mana Whakahono a Rohe) at a later date (*see* [section 58T(2)](#DLM7236269)):
-  - (iv) jointly to review the effectiveness of a Mana Whakahono a Rohe at a later date (*see* [section 58T(3)](#DLM7236269)):
-  - (v) to undertake any additional reporting (*see* [section 58T(5)](#DLM7236269)); and
-- (b) require each of the participating authorities to bear its own costs for any dispute resolution process undertaken.
-
-(3) The dispute resolution process must not require a local authority to suspend commencing, continuing, or completing any process under the Act while the dispute resolution process is in contemplation or is in progress.
-
-(4) A Mana Whakahono a Rohe may also specify—
-
-- (a) how a local authority is to consult or notify an iwi authority on resource consent matters, where the Act provides for consultation or notification:
-- (b) the circumstances in which an iwi authority may be given limited notification as an affected party:
-- (c) any arrangement relating to other functions, duties, or powers under this Act:
-- (d) if there are 2 or more iwi authorities participating in a Mana Whakahono a Rohe, how those iwi authorities will work collectively together to participate with local authorities:
-- (e) whether a participating iwi authority has delegated to a person or group of persons (including hapū) a role to participate in particular processes under this Act.
-
-(5) Unless the participating authorities agree,—
-
-- (a) the contents of a Mana Whakahono a Rohe must not be altered; and
-- (b) a Mana Whakahono a Rohe must not be terminated.
-
-(6) If 2 or more iwi authorities collectively have entered into a Mana Whakahono a Rohe with a local authority, any 1 of the iwi authorities, if seeking to amend the contents of the Mana Whakahono a Rohe, must negotiate with the local authority for that purpose rather than seek to enter into a new Mana Whakahono a Rohe.
-
 <details><summary>Amendment history</summary>
 
-- Section 58R: inserted, on 19 April 2017, by [section 51](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132642) of the Resource Legislation Amendment Act 2017 (2017 No 15).
-- Section 58R(1)(c)(i): amended, on 1 July 2020, by [section 16](../2020/30-resource-management-amendment-act-2020.md#LMS322233) of the Resource Management Amendment Act 2020 (2020 No 30).
-- Section 58R(2)(a)(ii): repealed, on 24 October 2019, by [section 128(1)](../2019/56-statutes-amendment-act-2019.md#LMS59082) of the Statutes Amendment Act 2019 (2019 No 56).
-- Section 58R(2)(a)(iii): amended, on 24 October 2019, by [section 128(2)](../2019/56-statutes-amendment-act-2019.md#LMS59082) of the Statutes Amendment Act 2019 (2019 No 56).
+- Section 58R: repealed, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM7236268"></a>
 
 #### 58S Resolution of disputes that arise in course of negotiating Mana Whakahono a Rohe
 
-(1) This section applies if a dispute arises among participating authorities in the course of negotiating a Mana Whakahono a Rohe.
-
-(2) The participating authorities—
-
-- (a) may by agreement undertake a binding process of dispute resolution; but
-- (b) if they do not reach agreement on a binding process, must undertake a non-binding process of dispute resolution.
-
-(3) Whether the participating authorities choose a binding process or a non-binding process, each authority must—
-
-- (a) jointly appoint an arbitrator or a mediator; and
-- (b) meet its own costs of the process.
-
-(4) If the dispute remains unresolved after a non-binding process has been undertaken, the participating authorities may individually or jointly seek the assistance of the Minister.
-
-(5) The Minister, with a view to assisting the participating authorities to resolve the dispute and conclude a Mana Whakahono a Rohe, may—
-
-- (a) appoint, and meet the costs of, a Crown facilitator:
-- (b) direct the participating authorities to use a particular alternative dispute resolution process for that purpose.
-
 <details><summary>Amendment history</summary>
 
-- Section 58S: inserted, on 19 April 2017, by [section 51](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132642) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 58S: repealed, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM7236269"></a>
 
 #### 58T Review and monitoring
 
-(1) A local authority that enters into a Mana Whakahono a Rohe under this subpart must review its policies and processes to ensure that they are consistent with the Mana Whakahono a Rohe.
-
-(2) The review required by subsection (1) must be completed not later than 6 months after the date of the Mana Whakahono a Rohe, unless a later date is agreed by the participating authorities.
-
-(3) Every sixth anniversary after the date of a Mana Whakahono a Rohe, or at any other time by agreement, the participating authorities must jointly review the effectiveness of the Mana Whakahono a Rohe, having regard to the purpose of a Mana Whakahono a Rohe stated in [section 58M](#DLM7236257) and the guiding principles set out in [section 58N](#DLM7236258).
-
-(4) The obligations under this section are in addition to the obligations of a local authority under—
-
-- (a) [section 27](#DLM232545) (the provision of information to the Minister):
-- (b) [section 35](#DLM233009) (monitoring and record keeping).
-
-(5) Any additional reporting may be undertaken by agreement of the participating authorities.
-
 <details><summary>Amendment history</summary>
 
-- Section 58T: inserted, on 19 April 2017, by [section 51](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132642) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 58T: repealed, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM7236270"></a>
 
 #### 58U Relationship with iwi participation legislation
 
-A Mana Whakahono a Rohe does not limit any relevant provision of any iwi participation legislation or any agreement under that legislation.
-
 <details><summary>Amendment history</summary>
 
-- Section 58U: inserted, on 19 April 2017, by [section 51](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132642) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 58U: repealed, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM7236302"></a>
 
@@ -6440,9 +6288,12 @@ include rules in a regional plan.
 - (a) any person may act, or continue to act, in accordance with the rule until any alteration of the rule has legal effect; but
 - (b) a regional council must, as soon as is reasonably practicable and not later than 2 years after the commencement of [section 17](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959740) of the Resource Management Amendment Act (No 2) 2011, initiate a review of the rule under [section 79](#DLM233814) and propose to alter any provisions necessary to ensure compliance with subsection (1), in the manner set out in [Part 1](#DLM240690) of Schedule 1 and this Part.
 
+(3) Despite subsection (1), a rule that is made operative after the commencement of this subsection may be included in a regional coastal plan that authorises as a permitted activity any aquaculture activity in the coastal marine area if the rule applies solely to a space where an aquaculture activity is authorised by a current coastal permit.
+
 <details><summary>Amendment history</summary>
 
 - Section 68A: replaced, on 1 October 2011, by [section 17](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959740) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 68A(3): inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
 
@@ -6493,7 +6344,7 @@ the regional council shall be satisfied that none of the following effects are l
 
 the inclusion of that rule in the plan is the most efficient and effective means of preventing or minimising those adverse effects on the environment.
 
-(3) Despite subsection (1), a regional council may include in a regional plan a rule that allows as a permitted activity a discharge described in subsection (1)(a) or (b) that may allow the effects described in subsection (1)(d), (f), or (g) if—
+(3) Despite subsection (1), a regional council may include in a regional plan a rule that allows as a permitted activity a discharge described in subsection (1)(a) or (b) that may allow the effects described in subsection (1)(c) to (g) if—
 
 - (a) the council is satisfied that those effects are already in the receiving waters; and
 - (b) the rule includes standards for the permitted activity; and
@@ -6505,6 +6356,7 @@ the inclusion of that rule in the plan is the most efficient and effective means
 
 - Section 70(1)(c): replaced, on 21 August 2025, by [section 16(1)](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1468370) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
 - Section 70(3): inserted, on 21 August 2025, by [section 16(2)](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1468370) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
+- Section 70(3): amended, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
 
@@ -11473,11 +11325,11 @@ if, after reasonable mixing, the contaminant or water discharged (either by itse
 
 and that it is consistent with the purpose of this Act to do so.
 
-(2A) A consent authority may grant a discharge permit or a coastal permit to do something that would otherwise contravene [section 15](#DLM231978) or [15A](#DLM231983) that may allow the effects described in subsection (1)(g) if the consent authority—
+(2A) A consent authority may grant a discharge permit or a coastal permit to do something that would otherwise contravene [section 15](#DLM231978) or [15A](#DLM231983) that may allow the effects described in subsection (1)(c) to (g) if the consent authority—
 
-- (a) is satisfied that, at the time of granting, there are already effects described in subsection (1)(g) in the receiving waters; and
+- (a) is satisfied that, at the time of granting, there are already effects described in subsection (1)(c) to (g) in the receiving waters; and
 - (b) imposes conditions on the permit; and
-- (c) is satisfied that those conditions will contribute to a reduction of the effects described in subsection (1)(g) over the duration of the permit.
+- (c) is satisfied that those conditions will contribute to a reduction of the effects described in subsection (1)(c) to (g) over the duration of the permit.
 
 (3) In addition to any other conditions imposed under this Act, a discharge permit or coastal permit may include conditions requiring the holder of the permit to undertake such works in such stages throughout the term of the permit as will ensure that upon the expiry of the permit the holder can meet the requirements of subsection (1) and of any relevant regional rules.
 
@@ -11496,6 +11348,9 @@ and that it is consistent with the purpose of this Act to do so.
 - Section 107(2): replaced, on 17 December 1997, by [section 23(1)](../1997/104-resource-management-amendment-act-1997.md#DLM421729) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Section 107(2): amended, on 20 August 1998, by [section 14(2)](../1994/105-resource-management-amendment-act-1994.md#DLM341415) of the Resource Management Amendment Act 1994 (1994 No 105).
 - Section 107(2A): inserted, on 25 October 2024, by [section 24(2)](../2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS983873) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
+- Section 107(2A): amended, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Section 107(2A)(a): amended, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Section 107(2A)(c): amended, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 107(3): replaced, on 7 July 1993, by [section 57(4)](../1993/65-resource-management-amendment-act-1993.md#DLM303375) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 107(4): inserted, on 27 August 2025, by [section 85](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463525) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 
@@ -26140,15 +25995,17 @@ It is a defence to prosecution for an offence of contravening or permitting a co
 (2) A person must not—
 
 - (a) enter into, or offer to enter into, a contract described in subsection (1); or
-- (b) indemnify, or offer to indemnify, another person for the other person’s liability to pay a fine or an infringement fee under this Act; or
-- (c) be indemnified, or agree to be indemnified, by another person for that person’s liability to pay a fine or an infringement fee under this Act; or
-- (d) pay to another person, or receive from another person, an indemnity for a fine or an infringement fee under this Act.
+- (b) through a contract of insurance (as defined in [section 7(1)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478259) of the Insurance (Prudential Supervision) Act 2010)—
+  - (i) indemnify, or offer to indemnify, another person for the other person’s liability to pay a fine or an infringement fee under this Act; or
+  - (ii) be indemnified, or agree to be indemnified, by another person for that person’s liability to pay a fine or an infringement fee under this Act; or
+  - (iii) pay to another person, or receive from another person, an indemnity for a fine or an infringement fee under this Act.
 
 (3) The prohibition in this section against insurance does not apply to legal or remediation costs connected with an activity under this Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 342A: inserted, on 21 August 2025, by [section 82](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015117) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
+- Section 342A(2): replaced, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
 
@@ -37733,6 +37590,143 @@ Nothing in the amendment Act affects the validity of anything done or omitted un
 
 </details>
 
+<a id="LMS1691943"></a>
+
+## Part 12 Provisions relating to Planning Act 2026
+
+<details><summary>Amendment history</summary>
+
+- Schedule 12 Part 12: inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+
+</details>
+
+<a id="LMS1691931"></a>
+
+#### 68 Application of amendments to section 70(3) (rules about discharges)
+
+The amendments to [section 70(3)](#DLM233654) made by [section 343](../2026/70-planning-act-2026.md#LMS1633219) and [Schedule 12](../2026/70-planning-act-2026.md#LMS1628350) of the Planning Act 2026 apply to the following:
+
+- (a) a proposed plan that is notified on or after the date on which that Act received Royal assent:
+- (b) a proposed plan notified before the date on which that Act received Royal assent that is the subject of an appeal and any ongoing court proceedings.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 12 clause 68: inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+
+</details>
+
+<a id="LMS1691932"></a>
+
+#### 69 Effect of amendments to section 107(2A) on applications for discharge or coastal permits
+
+The amendments made to [section 107(2A)](#DLM234392) by [section 343](../2026/70-planning-act-2026.md#LMS1633219) and [Schedule 12](../2026/70-planning-act-2026.md#LMS1628350) of the Planning Act 2026 apply to an application for a discharge permit or coastal permit—
+
+- (a) that is lodged with a consent authority on or after the date on which that Act received Royal assent; or
+- (b) that is lodged with a consent authority before the date on which that Act received Royal assent, but the consent authority has not, before that date, served notice of its decision on the application; or
+- (c) if a consent authority has served notice of its decision to grant consent, but the consent is the subject of an appeal or any on-going court proceedings.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 12 clause 69: inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+
+</details>
+
+### Provisions relating to Manawatū-Whanganui Regional Council One Plan
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+
+</details>
+
+<a id="LMS1691936"></a>
+
+#### 70 Modification of aspects of One Plan
+
+(1) Until the close of 31 December 2032, Rule LF-LW-R14 of One Plan must be treated as amended by replacing conditions 3b, 3c, and 3d with:
+
+> - (b) for *commercial vegetable growing*\*, *good management practices*\* will be implemented, and the growing area does not exceed the *baseline commercial growing area*\*; or
+> - (c) for other intensive farming *land*\* uses, *good management practices*\* will be implemented; and
+> - (d) the *good management practices*\* proposed under 3b and 3c above will be implemented within two years of the grant of the consent.
+
+(2) Until the close of 31 December 2032, Rule LF-LW-R14 of One Plan must be treated as amended by replacing matter of control 2 with:
+
+> - (2) the nitrogen leaching loss from the *land*\* where relevant under condition 3a and the *good management practices*\* and *best management practices*\* (and additional measures where necessary) to limit nitrogen leaching loss from the *land*\* to the limit specified in condition 3a and to avoid, remedy, or mitigate nutrient leaching and run-off, faecal contamination, and sediment losses from the *land*\*
+> - (2A) the *good management practices*\* implemented under conditions 3b, 3c, and 3d to avoid, remedy, or mitigate nutrient leaching and run-off, faecal contamination, and sediment losses from the *land*\*
+
+(3) Until the close of 31 December 2032, Rule LW-LF-R14 must be treated as amended by replacing matter of control 8 with:
+
+> - (8) compliance monitoring and reporting, including, where relevant under condition 3(a), the timing and frequency of supply to the regional council of nitrogen leaching estimates calculated using OVERSEER®
+
+(4) Until the close of 31 December 2032, the definition of Baseline Commercial Growing Area in One Plan must be treated as replaced by the following definition:
+
+> #### Baseline Commercial Growing Area
+>
+> means the aggregated area of land utilised for commercial vegetable production in the 2012/2013 growing season and includes all land utilised for commercial vegetable production in the 2012/2013 growing season that:
+>
+> - (a.) remains under the control (owned or leased) of a single grower or enterprise, and
+> - (b.) includes any area of land that has been brought under the control (purchased, leased or otherwise) of the grower or enterprise from another grower or enterprise since the 2012/2013 growing season, and
+> - (c.) excludes any area of land transferred out of the control (sold, leased, or otherwise) of the grower or enterprise to another grower or enterprise.
+
+(5) In this clause, **One Plan** means the operative Manawatū-Whanganui Regional Council One Plan as amended from time to time.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 12 clause 70: inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+
+</details>
+
+### Provisions relating to Waikato Regional Council’s Plan Change 1
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+
+</details>
+
+<a id="LMS1691942"></a>
+
+#### 71 Provisions relating to Waikato Regional Council’s PC1
+
+**Relevant dates**
+
+(1) No relevant date under PC1 occurs before the close of 31 December 2032.
+
+**Commercial vegetable production expansion**
+
+(2) Commercial vegetable production expansion that occurred lawfully as a permitted activity under PC1 before the commencement of this clause—
+
+- (a) continues to be a permitted activity until the close of 31 December 2032; and
+- (b) remains subject to compliance with the minimum farming standards in Schedule C of PC1.
+
+(3) The provisions in the Waikato Regional Plan apply to commercial vegetable production expansion occurring after the commencement of this clause.
+
+**Stock exclusion requirements**
+
+(4) Despite PC1,—
+
+- (a) any reference to “as soon as practicable” in relation to stock exclusion requirements in Schedule C of PC1 does not apply before the close of 31 December 2032; but
+- (b) PC1 and the other provisions of Schedule C continue to apply subject to paragraph (a).
+
+**General matters**
+
+(5) Waikato Regional Council must, as soon as practicable after the commencement of this clause, make publicly available a version of PC1 that reflects the effect of the provisions of this clause without a process under [Schedule 1](#DLM240686) and thereafter keep the publicly available version up to date.
+
+(6) In this clause,—
+
+**PC1** means the Proposed Plan Change 1 to the Waikato Regional Plan as notified on 22 October 2016, including amendments arising through decisions, variations, withdrawals, appeals, and other proceedings relating to that plan change and, once operative, includes Chapter 3.11 as incorporated into the Waikato Regional Plan
+
+**relevant date** means any date under PC1 that would require a person to—
+
+- (a) prepare, certify, implement, lodge, submit for approval, or otherwise comply with a Farm Environment Plan; or
+- (b) apply for a resource consent.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 12 clause 71: inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+
+</details>
+
 **Resource Management Amendment Act 2003**
 
 2003-05-19
@@ -38259,6 +38253,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Planning Act 2026 (2026 No 70): [section 343(1), (2), (4)](../2026/70-planning-act-2026.md#LMS1633219)
 
 Ngā Hapū o Te Iwi o Whanganui Claims Settlement Act 2026 (2026 No 58): [section 45](../2026/58-nga-hapu-o-te-iwi-o-whanganui-claims-settlement-act-2026.md#LMS1599021)
 
