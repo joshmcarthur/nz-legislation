@@ -9,9 +9,9 @@ assent: "1949-10-10"
 
 # Forests Act 1949
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1949/19-forests-act-1949.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1949/19-forests-act-1949.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1949/19-forests-act-1949.md) · [Official version](https://www.legislation.govt.nz/act/public/1949/19/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1949/19-forests-act-1949.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1949/19-forests-act-1949.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1949/19-forests-act-1949.md) · [Official version](https://www.legislation.govt.nz/act/public/1949/19/en/2026-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 July 2026
+**Version as at:** 1 October 2026
 
 **Assent:** 11 October 1949
 
@@ -2832,14 +2832,14 @@ The representative area that may be set aside and accordingly be unavailable for
 - (a) the decision is to approve a beech coupe size exceeding 0.5 hectares; or
 - (b) the decision is the granting of an exemption under [section 67J(2)](#DLM256645) in respect of beech coupe size provisions in a sustainable forest management plan.
 
-(3) For the purposes of this section, [Part 11](../1991/69-resource-management-act-1991.md#DLM237637) of the Resource Management Act 1991 shall apply, with the necessary modifications, as if the decision appealed against were a resource consent under that Act.
+(3) For the purposes of this section, [Schedule 9](../2026/70-planning-act-2026.md#LMS1035963) of the Planning Act 2026 applies, with the necessary modifications, as if the decision appealed against were a planning consent under that Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 67P: inserted, on 1 July 1993, by [section 3](../1993/7-forests-amendment-act-1993.md#DLM293067) of the Forests Amendment Act 1993 (1993 No 7).
 - Section 67P(1): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 67P(2): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Section 67P(3): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 67P(3): replaced, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
 
@@ -4145,7 +4145,9 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41): [sections 286–288](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850425)
+Planning Act 2026 (2026 No 70): [section 343(1), (5)](../2026/70-planning-act-2026.md#LMS1633219)
+
+Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41): [Part 11](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850453)
 
 Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25): [Part 1](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963713)
 
