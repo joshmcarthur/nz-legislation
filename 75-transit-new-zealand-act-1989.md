@@ -9,9 +9,9 @@ assent: "1989-09-28"
 
 # Government Roading Powers Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/75-transit-new-zealand-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/75-transit-new-zealand-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/75-transit-new-zealand-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/75/en/2026-05-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/75-transit-new-zealand-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/75-transit-new-zealand-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/75-transit-new-zealand-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/75/en/2026-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 May 2026
+**Version as at:** 1 October 2026
 
 **Former title:** Transit New Zealand Act 1989
 
@@ -23,7 +23,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-This Act is administered by the Ministry of Transport.
+This Act is administered by the Ministry for Cities, Environment, Regions, and Transport.
 
 <details><summary>Amendment history</summary>
 
@@ -1211,7 +1211,7 @@ This Act shall bind the Crown.
 
 **drain** means a passage, channel, or pipe on, over, or under the ground for the reception and discharge of stormwater or pollutants, whether continuously or intermittently
 
-**Environment Court** means the Environment Court constituted under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)
+**Environment Court** means the Environment Court continued under the [Planning Act 2026](../2026/70-planning-act-2026.md#LMS1035805)
 
 **Government work** means a work or an intended work that is to be constructed, undertaken, established, managed, operated, or maintained by or under the control of the Crown or any Minister of the Crown for any public purpose
 
@@ -1252,6 +1252,7 @@ and, unless repugnant to the context, includes all roads which have been or may 
 - Section 43(1) **Chief Surveyor**: repealed, on 30 November 2022, by [section 60(1)](../2022/75-statutes-amendment-act-2022.md#LMS600146) of the Statutes Amendment Act 2022 (2022 No 75).
 - Section 43(1) **District Land Registrar**: repealed, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 43(1) **Environment Court**: replaced, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 43(1) **Environment Court**: amended, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 43(1) **Planning Tribunal**: repealed, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 43(1) **road** paragraph (c): amended, on 31 August 1990, by section 4 of the Transit New Zealand Amendment Act 1990 (1990 No 122).
 - Section 43(1) **road** paragraph (d): amended, on 30 November 2022, by [section 60(2)](../2022/75-statutes-amendment-act-2022.md#LMS600146) of the Statutes Amendment Act 2022 (2022 No 75).
@@ -3505,6 +3506,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Planning Act 2026 (2026 No 70): [section 343(1), (5)](../2026/70-planning-act-2026.md#LMS1633219)
 
 Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21): [Part 1](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443472)
 
