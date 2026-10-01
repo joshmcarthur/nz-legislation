@@ -10,9 +10,9 @@ gazetted: "1998-12-10"
 
 # Fisheries (Kaimoana Customary Fishing) Regulations 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/434-fisheries-kaimoana-customary-fishing-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/434-fisheries-kaimoana-customary-fishing-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/434-fisheries-kaimoana-customary-fishing-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/434/en/2025-04-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/434-fisheries-kaimoana-customary-fishing-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/434-fisheries-kaimoana-customary-fishing-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/434-fisheries-kaimoana-customary-fishing-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/434/en/2026-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 April 2025
+**Version as at:** 1 October 2026
 
 Michael Hardie Boys, Governor-General
 
@@ -346,11 +346,15 @@ Any Tangata Kaitiaki/Tiaki may provide input to and participate in the process o
 (2) When a plan is prepared by a Tangata Kaitiaki/Tiaki and that plan is agreed to be authorised by the tangata whenua of the area/rohe moana for which the Tangata Kaitiaki/Tiaki was appointed, the plan—
 
 - (a) may be treated as a planning document recognised by an iwi authority for the purposes of the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264), if it meets the requirements of that Act:
+- (aa) may be treated as a planning document recognised by an iwi authority for the purposes of the [Natural Environment Act 2026](../../../act/public/2026/71-natural-environment-act-2026.md#LMS1520773), if it meets the requirements of that Act:
+- (ab) may be treated as a planning document recognised by an iwi authority for the purposes of the [Planning Act 2026](../../../act/public/2026/70-planning-act-2026.md#LMS1035805), if it meets the requirements of that Act:
 - (b) must be taken into account by the Minister for the purposes of [section 10(b)](../../../act/public/1992/121-treaty-of-waitangi-fisheries-claims-settlement-act-1992.md#DLM281461) of the Treaty of Waitangi (Fisheries Claims) Settlement Act 1992.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 16(2)(a): amended, on, 23 December 2023, by [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Regulation 16(2)(a): amended, on 23 December 2023, by [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Regulation 16(2)(aa): inserted, on 1 October 2026, by [section 343(7)](../../../act/public/2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Regulation 16(2)(ab): inserted, on 1 October 2026, by [section 343(7)](../../../act/public/2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
 
@@ -1069,6 +1073,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Planning Act 2026 (2026 No 70): [section 343(7)](../../../act/public/2026/70-planning-act-2026.md#LMS1633219)
 
 [Fisheries (Kaimoana Customary Fishing) Amendment Regulations 2025](../2025/34-fisheries-kaimoana-customary-fishing-amendment-regulations-2025.md#LMS1029845) (SL 2025/34)
 
