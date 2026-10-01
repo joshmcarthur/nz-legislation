@@ -9,9 +9,9 @@ assent: "2006-03-20"
 
 # Lawyers and Conveyancers Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/1/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/1/en/2026-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 July 2026
+**Version as at:** 1 October 2026
 
 **Assent:** 20 March 2006
 
@@ -7201,7 +7201,7 @@ instructs the practitioner or incorporated firm to invest all or some of the mon
 **conveyance** means—
 
 - (a) a deed or agreement in writing—
-  - (i) for the sale and purchase of, or relating to, any interest in land or buildings, including a company lease within the meaning of [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991:
+  - (i) for the sale and purchase of, or relating to, any interest in land or buildings, including a company lease within the meaning of [clause 1](../2026/70-planning-act-2026.md#LMS1533252) of Schedule 7 of the Planning Act 2026:
   - (ii) for the granting, in relation to any land or buildings, of a lease, tenancy, or licence to occupy, or for the sale and purchase or transfer or assignment of any such lease, tenancy, or licence:
   - (iii) for the sale and purchase of a business (including its shares and securities) and for any leases, licences, or rights connected with the business:
   - (iv) for the sale and purchase or lease of chattels, either separately or as part of an agreement to which subparagraph (i) or subparagraph (ii) or subparagraph (iii) applies:
@@ -7219,7 +7219,7 @@ instructs the practitioner or incorporated firm to invest all or some of the mon
 - Section 322(5)(d)(i): amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 322(6) **company** paragraph (a): replaced, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 322(6) **company** paragraph (c): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 322(6) **conveyance** paragraph (a)(i): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 322(6) **conveyance** paragraph (a)(i): amended, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 322(6) **listed issuer**: inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
@@ -9781,9 +9781,9 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Regulatory Systems (Occupational Regulation) Amendment Act 2026 (2026 No 43): [Part 1](../2026/43-regulatory-systems-occupational-regulation-amendment-act-2026.md#LMS1017706)
+Planning Act 2026 (2026 No 70): [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219)
 
-Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
+Regulatory Systems (Occupational Regulation) Amendment Act 2026 (2026 No 43): [Part 1](../2026/43-regulatory-systems-occupational-regulation-amendment-act-2026.md#LMS1017706)
 
 Incorporated Societies Act 2022 (2022 No 12): [section 270(1)](../2022/12-incorporated-societies-act-2022.md#LMS101190)
 
