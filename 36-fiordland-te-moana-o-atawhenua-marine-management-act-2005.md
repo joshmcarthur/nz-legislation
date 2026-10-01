@@ -9,9 +9,9 @@ assent: "2005-04-20"
 
 # Fiordland (Te Moana o Atawhenua) Marine Management Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/36-fiordland-te-moana-o-atawhenua-marine-management-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/36-fiordland-te-moana-o-atawhenua-marine-management-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/36-fiordland-te-moana-o-atawhenua-marine-management-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/36/en/2026-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/36-fiordland-te-moana-o-atawhenua-marine-management-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/36-fiordland-te-moana-o-atawhenua-marine-management-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/36-fiordland-te-moana-o-atawhenua-marine-management-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/36/en/2026-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2026
+**Version as at:** 1 October 2026
 
 **Assent:** 20 April 2005
 
@@ -1243,10 +1243,15 @@ Insert, in their appropriate numerical order, the following items:
 
 [Marine Reserves Act 1971](../1971/15-marine-reserves-act-1971.md#DLM397837)
 
+[Natural Environment Act 2026](../2026/71-natural-environment-act-2026.md#LMS1520773)
+
+[Planning Act 2026](../2026/70-planning-act-2026.md#LMS1035805)
+
 [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 13: amended, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Schedule 13: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
@@ -1268,6 +1273,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Planning Act 2026 (2026 No 70): [section 343(1), (5)](../2026/70-planning-act-2026.md#LMS1633219)
 
 Environment (Disestablishment of Ministry for the Environment) Amendment Act 2026 (2026 No 22): [section 18](../2026/22-environment-disestablishment-of-ministry-for-the-environment-amendment-act-2026.md#LMS1573413)
 
