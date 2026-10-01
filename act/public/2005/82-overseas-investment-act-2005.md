@@ -9,9 +9,9 @@ assent: "2005-06-21"
 
 # Overseas Investment Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/82-overseas-investment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/82-overseas-investment-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/82-overseas-investment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/82/en/2026-03-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/82-overseas-investment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/82-overseas-investment-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/82-overseas-investment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/82/en/2026-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 March 2026
+**Version as at:** 1 October 2026
 
 **Assent:** 21 June 2005
 
@@ -249,7 +249,7 @@ This Act is the Overseas Investment Act 2005.
 
 **guidelines** means guidelines issued by the regulator under [section 36](#DLM358049)
 
-**historic heritage** has the meaning set out in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
+**historic heritage** has the meaning set out in [section 3](../2026/70-planning-act-2026.md#LMS1035813) of the Planning Act 2026
 
 **incidental residential use test** means the test set out in [clause 14](#LMS112344) of Schedule 2
 
@@ -275,9 +275,9 @@ This Act is the Overseas Investment Act 2005.
 
 **involved**, in relation to a contravention, an offence, or a failure to comply, has the meaning set out in subsection (7)
 
-**kaitiakitanga** has the meaning set out in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
+**kaitiakitanga** has the meaning set out in [section 3](../2026/71-natural-environment-act-2026.md#LMS1545368) of the Natural Environment Act 2026
 
-**lake** means a lake (as defined in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991) that has a bed that exceeds 8 hectares in area
+**lake** means a lake (as defined in [section 3](../2026/71-natural-environment-act-2026.md#LMS1545368) of the Natural Environment Act 2026) that has a bed that exceeds 8 hectares in area
 
 **land decision** means a decision under this Act on whether or not to consent to an overseas investment in sensitive land
 
@@ -324,7 +324,7 @@ where terms used in this definition have the same meanings as in the [Financial 
 
 **national interest test** means the test set out in [section 19](#LMS1579094)
 
-**natural and physical resources** has the meaning set out in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
+**natural and physical resources** has the meaning set out in [section 3](../2026/71-natural-environment-act-2026.md#LMS1545368) of the Natural Environment Act 2026
 
 **natural environment** includes land, water, air, soil, all forms of plants and animals (whether native to New Zealand or introduced), and ecosystems and their constituent parts
 
@@ -447,7 +447,7 @@ where terms used in this definition have the same meanings as in the [Financial 
 
 **risk management action** means the making of a direction order, prohibition order, disposal order, or recommendation under [section 96](#LMS358859) that a person be put into statutory management
 
-**river** means a river (as defined in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991) that has a bed of an average width, for its length on or adjoining the relevant land, of 3 metres or more
+**river** means a river (as defined in [section 3](../2026/71-natural-environment-act-2026.md#LMS1545368) of the Natural Environment Act 2026) that has a bed of an average width, for its length on or adjoining the relevant land, of 3 metres or more
 
 **section 12 interest** has the meaning set out in [section 12](#DLM358017)
 
@@ -617,6 +617,7 @@ and references to other ownership or control interests (for example, of 10% or m
 - Section 6(1) **governing body** paragraph (ca): inserted, on 5 July 2021, by [section 4(4)](../2021/17-overseas-investment-amendment-act-2021.md#LMS342686) of the Overseas Investment Amendment Act 2021 (2021 No 17).
 - Section 6(1) **governing body** paragraph (d): amended, on 5 July 2021, by [section 4(5)](../2021/17-overseas-investment-amendment-act-2021.md#LMS342686) of the Overseas Investment Amendment Act 2021 (2021 No 17).
 - Section 6(1) **historic heritage**: inserted, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 6(1) **historic heritage**: amended, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 6(1) **incidental residential use test**: inserted, on 22 October 2018, by [section 8(1)](../2018/25-overseas-investment-amendment-act-2018.md#DLM7512926) of the Overseas Investment Amendment Act 2018 (2018 No 25).
 - Section 6(1) **increased housing test**: inserted, on 22 October 2018, by [section 8(1)](../2018/25-overseas-investment-amendment-act-2018.md#DLM7512926) of the Overseas Investment Amendment Act 2018 (2018 No 25).
 - Section 6(1) **initial national interest risk assessment**: inserted, on 6 March 2026, by [section 5(1)](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449574) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
@@ -626,8 +627,8 @@ and references to other ownership or control interests (for example, of 10% or m
 - Section 6(1) **investor test factors**: inserted, on 16 June 2020, by [section 6(3)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342381) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 6(1) **involved**: replaced, on 16 June 2020, by [section 6(5)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342381) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 6(1) **kaitiakitanga**: inserted, on 5 July 2021, by [section 4(1)](../2021/17-overseas-investment-amendment-act-2021.md#LMS342686) of the Overseas Investment Amendment Act 2021 (2021 No 17).
-- Section 6(1) **kaitiakitanga**: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
-- Section 6(1) **lake**: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 6(1) **kaitiakitanga**: amended, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Section 6(1) **lake**: amended, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 6(1) **large rental development test**: inserted, on 25 February 2025, by [section 4](../2025/4-overseas-investment-build-to-rent-and-similar-rental-developments-amendment-act.md#LMS967542) of the Overseas Investment (Build-to-rent and Similar Rental Developments) Amendment Act 2025 (2025 No 4).
 - Section 6(1) **listed issuer**: inserted, on 16 June 2020, by [section 6(3)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342381) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 6(1) **long-term accommodation facility**: inserted, on 22 October 2018, by [section 8(1)](../2018/25-overseas-investment-amendment-act-2018.md#DLM7512926) of the Overseas Investment Amendment Act 2018 (2018 No 25).
@@ -641,7 +642,7 @@ and references to other ownership or control interests (for example, of 10% or m
 - Section 6(1) **more than 25% subsidiary**: inserted, on 16 June 2020, by [section 6(3)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342381) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 6(1) **national interest assessment**: inserted, on 6 March 2026, by [section 5(1)](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449574) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
 - Section 6(1) **national interest test**: inserted, on 6 March 2026, by [section 5(1)](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449574) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
-- Section 6(1) **natural and physical resources**: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 6(1) **natural and physical resources**: amended, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 6(1) **natural environment**: inserted, on 5 July 2021, by [section 4(1)](../2021/17-overseas-investment-amendment-act-2021.md#LMS342686) of the Overseas Investment Amendment Act 2021 (2021 No 17).
 - Section 6(1) **New Zealand listed issuer**: inserted, on 16 June 2020, by [section 6(3)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342381) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 6(1) **New Zealand listed issuer**: amended, on 6 March 2026, by [section 5(3)](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449574) of the Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 (2025 No 81).
@@ -662,7 +663,7 @@ and references to other ownership or control interests (for example, of 10% or m
 - Section 6(1) **residential dwelling**: inserted, on 22 October 2018, by [section 8(1)](../2018/25-overseas-investment-amendment-act-2018.md#DLM7512926) of the Overseas Investment Amendment Act 2018 (2018 No 25).
 - Section 6(1) **residential land**: inserted, on 22 October 2018, by [section 4](../2018/25-overseas-investment-amendment-act-2018.md#LMS45767) of the Overseas Investment Amendment Act 2018 (2018 No 25).
 - Section 6(1) **risk management action**: inserted, on 16 June 2020, by [section 6(3)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342381) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
-- Section 6(1) **river**: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 6(1) **river**: amended, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 6(1) **securities of the same class**: inserted, on 5 July 2021, by [section 4(1)](../2021/17-overseas-investment-amendment-act-2021.md#LMS342686) of the Overseas Investment Amendment Act 2021 (2021 No 17).
 - Section 6(1) **section 12 interest**: inserted, on 16 June 2020, by [section 6(3)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342381) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 6(1) **security arrangement**: inserted, on 22 October 2018, by [section 8(1)](../2018/25-overseas-investment-amendment-act-2018.md#DLM7512926) of the Overseas Investment Amendment Act 2018 (2018 No 25).
@@ -6702,7 +6703,7 @@ Land is **sensitive** under this Act if—
 | 5 | marine and coastal area | — |
 | 6 | bed of a lake | 0.4 hectares |
 | 7 | land held for conservation purposes under the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) | 0.4 hectares |
-| 8 | land that a district plan or proposed district plan under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) provides is to be used as a reserve, as a public park, for recreation purposes, or as open space | 0.4 hectares |
+| 8 | land that a district plan or proposed district plan under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), or proposed land use plan under the [Planning Act 2026](../2026/70-planning-act-2026.md#LMS1035805) provides is to be used as a reserve, as a public park, for recreation purposes, or as open space | 0.4 hectares |
 | 9 | land subject to a heritage order, or a requirement for a heritage order, under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) or by Heritage New Zealand Pouhere Taonga under the [Heritage New Zealand Pouhere Taonga Act 2014](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005402) | 0.4 hectares |
 | 10 | a historic place, historic area, wahi tapu, or wahi tapu area that is entered on the New Zealand Heritage List/Rārangi Kōrero or for which there is an application that is notified under [section 67(4)](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM5034916) or [68(4)](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM5034917) of the Heritage New Zealand Pouhere Taonga Act 2014 | 0.4 hectares |
 | 11 | land that is set apart as Māori reservation and that is wahi tapu under [section 338](../1993/4-te-ture-whenua-maori-act-1993.md#DLM292881) of Te Ture Whenua Maori Act 1993 | 0.4 hectares |
@@ -6712,6 +6713,7 @@ Land is **sensitive** under this Act if—
 - Schedule 1 Part 1 Table 1: amended, on 5 July 2021, by [section 32(2)](../2021/17-overseas-investment-amendment-act-2021.md#LMS342731) of the Overseas Investment Amendment Act 2021 (2021 No 17).
 - Schedule 1 Part 1 Table 1 item 1: inserted, on 22 October 2018, by [section 5(1)](../2018/25-overseas-investment-amendment-act-2018.md#DLM7512922) of the Overseas Investment Amendment Act 2018 (2018 No 25).
 - Schedule 1 Part 1 Table 1 item 5: amended, on 5 July 2021, by [section 32(1)](../2021/17-overseas-investment-amendment-act-2021.md#LMS342731) of the Overseas Investment Amendment Act 2021 (2021 No 17).
+- Schedule 1 Part 1 Table 1 item 8: amended, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Schedule 1 Part 1 Table 1 item 8: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Schedule 1 Part 1 Table 1 item 9: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Schedule 1 Part 1 Table 1 item 9: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
@@ -8404,6 +8406,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Planning Act 2026 (2026 No 70): [section 343(1), (5)](../2026/70-planning-act-2026.md#LMS1633219)
 
 [Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449547) (2025 No 81)
 
