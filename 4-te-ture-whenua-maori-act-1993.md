@@ -9,9 +9,9 @@ assent: "1993-03-21"
 
 # Te Ture Whenua Maori Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/4/en/2026-04-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/4/en/2026-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 April 2026
+**Version as at:** 1 October 2026
 
 **Other title:** Maori Land Act 1993
 
@@ -3252,7 +3252,7 @@ The Chief Judge, with the concurrence of at least 2 other Judges, may from time 
 
 (3A) *\[Repealed\]*
 
-(4) A duplicate of any order made by the court under subsection (3) shall be forwarded  to the Legal Services Commissioner as soon as practicable after the making of the order.
+(4) A duplicate of any order made by the court under subsection (3) shall be forwarded to the Legal Services Commissioner as soon as practicable after the making of the order.
 
 (5) No person in whose favour an order has been made under subsection (3) may apply for or be granted assistance under the [Legal Services Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) in respect of the same matter.
 
@@ -3699,7 +3699,7 @@ In making an order under this Part, the Judge or the court may do 1 or more of t
 
 (2) For the purposes of this Part, a beneficial interest in Maori freehold land shall be deemed to include the interest of the freehold owner in all buildings and other fixtures attached to the land, and all things growing on the land.
 
-(3) For the purposes of this Part, a beneficial interest in Maori freehold land shall be deemed to include a leasehold interest in Maori freehold land arising from the registration of a cross lease as defined in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991.
+(3) For the purposes of this Part, a beneficial interest in Maori freehold land shall be deemed to include a leasehold interest in Maori freehold land arising from the registration of a cross lease as defined in [section 3](../2026/70-planning-act-2026.md#LMS1035813) of the Planning Act 2026.
 
 1953 No 94 ss 132A(1), 146; 1967 No 124 s 74
 
@@ -3711,7 +3711,7 @@ In making an order under this Part, the Judge or the court may do 1 or more of t
 - Section 99(1) **administrator**: amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
 - Section 99(1) **Maori freehold land**: amended, on 1 July 2009, pursuant to [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 99(3): added, on 1 July 1994, by [section 2](../1994/69-te-ture-whenua-maori-amendment-act-1994.md#DLM332840) of Te Ture Whenua Maori Amendment Act 1994 (1994 No 69).
-- Section 99(3): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 99(3): amended, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
 
@@ -4461,7 +4461,7 @@ This Part applies to every order made by the Maori Land Court or the Maori Appel
 
 (6) Notwithstanding anything in this section or in the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), no separate record of title shall be issued under that Act in respect of any undivided interest in any Maori freehold land.
 
-(6A) Nothing in subsection (6) shall prevent the issue of a separate record of title in respect of any cross lease within the meaning of [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991.
+(6A) Nothing in subsection (6) shall prevent the issue of a separate record of title in respect of any cross lease within the meaning of [section 3](../2026/70-planning-act-2026.md#LMS1035813) of the Planning Act 2026.
 
 (7) In the case of an aggregation order made under [section 308](#DLM292596), the Registrar-General of Land shall enter on each instrument of title affected by the order a memorial to the effect that alienation of the interests comprised in that instrument is restricted by [section 148(4)](#DLM291522).
 
@@ -4481,7 +4481,7 @@ This Part applies to every order made by the Maori Land Court or the Maori Appel
 - Section 123(5): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 123(6): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 123(6A): inserted, on 1 July 1994, by [section 4](../1994/69-te-ture-whenua-maori-amendment-act-1994.md#DLM332842) of Te Ture Whenua Maori Amendment Act 1994 (1994 No 69).
-- Section 123(6A): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 123(6A): amended, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 123(6A): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 123(7): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 123(7A): inserted, on 24 June 1996, by section 2(2) of Te Ture Whenua Maori Amendment Act 1996 (1996 No 35).
@@ -4638,7 +4638,7 @@ The Registrar-General of Land shall not register any instrument affecting Maori 
 
 #### 128A Registrar may advise local authority whether rating units were previously part of same block of Maori freehold land
 
-(1) This section applies if a local authority makes an application under section 20A(4) of the Local Government (Rating) Act 2002 for a determination as to whether 2 or more rating units were previously part of the same block of Maori freehold land.
+(1) This section applies if a local authority makes an application under [section 20A(4)](../2002/6-local-government-rating-act-2002.md#LMS515228) of the Local Government (Rating) Act 2002 for a determination as to whether 2 or more rating units were previously part of the same block of Maori freehold land.
 
 (2) The Registrar may make a determination as to whether the rating units were previously part of the same block of Maori freehold land.
 
@@ -4761,7 +4761,7 @@ No land shall acquire or lose the status of Maori customary land or of Maori fre
 
 #### 132 Change from Maori customary land to Maori freehold land by vesting order
 
-(1) The Maori Land Court shall continue to have exclusive jurisdiction to investigate the title to Maori customary land, and to determine  the owners of the land.
+(1) The Maori Land Court shall continue to have exclusive jurisdiction to investigate the title to Maori customary land, and to determine the owners of the land.
 
 (2) Every title to and interest in Maori customary land shall be determined according to tikanga Maori.
 
@@ -10960,13 +10960,15 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Planning Act 2026 (2026 No 70): [section 343(1), (5)](../2026/70-planning-act-2026.md#LMS1633219)
+
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
 Māori Purposes Act 2022 (2022 No 73): [Part 1](../2022/73-maori-purposes-act-2022.md#LMS585942)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
-Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12): [sections 80–81](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS291691)
+Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12): [sections 80](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS291691), [81](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS290603)
 
 Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51): [Part 1](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155279)
 
