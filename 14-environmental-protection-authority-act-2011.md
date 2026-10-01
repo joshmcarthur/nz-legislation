@@ -9,9 +9,9 @@ assent: "2011-05-17"
 
 # Environmental Protection Authority Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/14-environmental-protection-authority-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/14-environmental-protection-authority-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/14-environmental-protection-authority-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/14/en/2024-12-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/14-environmental-protection-authority-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/14-environmental-protection-authority-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/14-environmental-protection-authority-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/14/en/2026-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 December 2024
+**Version as at:** 1 October 2026
 
 **Assent:** 17 May 2011
 
@@ -21,7 +21,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-This Act is administered by the Ministry for the Environment.
+This Act is administered by the Ministry for Cities, Environment, Regions, and Transport.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -102,6 +102,8 @@ In this Act, unless the context otherwise requires,—
 - (a) the [Climate Change Response Act 2002](../2002/40-climate-change-response-act-2002.md#DLM158583):
 - (ab) the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410):
 - (b) the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221):
+- (ba) the [Natural Environment Act 2026](../2026/71-natural-environment-act-2026.md#LMS1520773):
+- (bb) the [Planning Act 2026](../2026/70-planning-act-2026.md#LMS1035805):
 - (c) the [Imports and Exports (Restrictions) Act 1988](../1988/157-import-control-act-1988.md#DLM137587):
 - (ca) the [Fast-track Approvals Act 2024](../2024/56-fast-track-approvals-act-2024.md#LMS943184):
 - (d) the [Ozone Layer Protection Act 1996](../1996/40-ozone-layer-protection-act-1996.md#DLM391468):
@@ -130,6 +132,8 @@ In this Act, unless the context otherwise requires,—
 
 - Section 5 **environment**: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 5 **environmental Act** paragraph (ab): inserted, on 28 June 2013, by [section 174](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3956365) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72).
+- Section 5 **environmental Act** paragraph (ba): inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Section 5 **environmental Act** paragraph (bb): inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 5 **environmental Act** paragraph (ca): replaced, on 24 December 2024, by [section 121](../2024/56-fast-track-approvals-act-2024.md#LMS943311) of the Fast-track Approvals Act 2024 (2024 No 56).
 - Section 5 **environmental Act** paragraph (f): repealed, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
@@ -1509,6 +1513,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Planning Act 2026 (2026 No 70): [section 343(1), (6)](../2026/70-planning-act-2026.md#LMS1633219)
 
 Fast-track Approvals Act 2024 (2024 No 56): [section 121](../2024/56-fast-track-approvals-act-2024.md#LMS943311)
 
