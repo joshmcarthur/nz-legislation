@@ -9,9 +9,9 @@ assent: "2014-05-19"
 
 # Heritage New Zealand Pouhere Taonga Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/26/en/2026-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/26/en/2026-10-01B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 September 2026
+**Version as at:** 1 October 2026
 
 **Assent:** 19 May 2014
 
@@ -1450,7 +1450,7 @@ The following applications may be made by any person to Heritage New Zealand Pou
 
 - (a) to inform members of the public about historic places, historic areas, wāhi tūpuna, wāhi tapu, and wāhi tapu areas:
 - (b) to notify the owners of historic places, historic areas, wāhi tūpuna, wāhi tapu, and wāhi tapu areas, as needed, for the purposes of this Act:
-- (c) to be a source of information about historic places, historic areas, wāhi tūpuna, wāhi tapu, and wāhi tapu areas for the purposes of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
+- (c) to be a source of information about historic places, historic areas, wāhi tūpuna, wāhi tapu, and wāhi tapu areas for the purposes of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), the [Natural Environment Act 2026](../2026/71-natural-environment-act-2026.md#LMS1520773), and the [Planning Act 2026](../2026/70-planning-act-2026.md#LMS1035805).
 
 (4) The New Zealand Heritage List/Rārangi Kōrero must—
 
@@ -1469,6 +1469,7 @@ The following applications may be made by any person to Heritage New Zealand Pou
 
 <details><summary>Amendment history</summary>
 
+- Section 65(3)(c): amended, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 65(3)(c): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
@@ -3806,6 +3807,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Planning Act 2026 (2026 No 70): [section 343(1), (5), (6)](../2026/70-planning-act-2026.md#LMS1633219)
 
 Emergency Management Act 2026 (2026 No 53): [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668)
 
