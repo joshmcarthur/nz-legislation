@@ -9,9 +9,9 @@ assent: "1986-12-18"
 
 # Environment Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/127-environment-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/127-environment-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/127-environment-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/127/en/2026-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/127-environment-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/127-environment-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/127-environment-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/127/en/2026-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2026
+**Version as at:** 1 October 2026
 
 **Assent:** 18 December 1986
 
@@ -832,6 +832,10 @@ Iron and Steel Industry Act 1959
 
 [National Parks Act 1980](../1980/66-national-parks-act-1980.md#DLM36962)
 
+[Natural Environment Act 2026](../2026/71-natural-environment-act-2026.md#LMS1520773)
+
+[Planning Act 2026](../2026/70-planning-act-2026.md#LMS1035805)
+
 [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426)
 
 [Radiation Safety Act 2016](../2016/6-radiation-safety-act-2016.md#DLM6339500)
@@ -877,9 +881,11 @@ Transport Act 1962: [section 70AA](https://github.com/joshmcarthur/nz-legislatio
 - Schedule 2 Mining Act 1971: repealed, on 1 October 1991, by [section 121](../1991/70-crown-minerals-act-1991.md#DLM247364) of the Crown Minerals Act 1991 (1991 No 70).
 - Schedule 2 National Roads Act 1953: repealed, on 1 October 1989, by [section 116(4)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Transit New Zealand Act 1989 (1989 No 75).
 - Schedule 2 Natural and Built Environment Act 2023: repealed, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Schedule 2 Natural Environment Act 2026: inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Schedule 2 Noise Control Act 1982: repealed, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 - Schedule 2 Pesticides Act 1979: repealed, on 2 July 2001, by [section 150(1)](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385161) of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
 - Schedule 2 Petroleum Act 1937: repealed, on 1 October 1991, by [section 121](../1991/70-crown-minerals-act-1991.md#DLM247364) of the Crown Minerals Act 1991 (1991 No 70).
+- Schedule 2 Planning Act 2026: inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Schedule 2 Plants Act 1970: repealed, on 29 July 1998, by [section 150(1)](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385161) of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
 - Schedule 2 Radiation Protection Act 1965: repealed, on 7 March 2017, by [section 99](../2016/6-radiation-safety-act-2016.md#DLM6339763) of the Radiation Safety Act 2016 (2016 No 6).
 - Schedule 2 Radiation Safety Act 2016: inserted, on 7 March 2017, by [section 99](../2016/6-radiation-safety-act-2016.md#DLM6339763) of the Radiation Safety Act 2016 (2016 No 6).
@@ -915,9 +921,20 @@ Transport Act 1962: [section 70AA](https://github.com/joshmcarthur/nz-legislatio
 
 [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221)
 
+[Natural Environment Act 2026](../2026/71-natural-environment-act-2026.md#LMS1520773)
+
+[Planning Act 2026](../2026/70-planning-act-2026.md#LMS1035805)
+
 [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)
 
 [Waste Minimisation Act 2008](../2008/89-waste-minimisation-act-2008.md#DLM999800)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Natural Environment Act 2026: inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Schedule 3 Planning Act 2026: inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+
+</details>
 
 **Notes**
 
@@ -936,6 +953,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Planning Act 2026 (2026 No 70): [section 343(1), (6)](../2026/70-planning-act-2026.md#LMS1633219)
 
 [Environment (Disestablishment of Ministry for the Environment) Amendment Act 2026](../2026/22-environment-disestablishment-of-ministry-for-the-environment-amendment-act-2026.md#LMS1573377) (2026 No 22)
 
