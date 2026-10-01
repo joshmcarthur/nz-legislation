@@ -9,9 +9,9 @@ assent: "2020-08-06"
 
 # Water Services Authority—Taumata Arowai Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/52-taumata-arowaithe-water-services-regulator-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/52-taumata-arowaithe-water-services-regulator-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/52-taumata-arowaithe-water-services-regulator-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/52/en/2025-08-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/52-taumata-arowaithe-water-services-regulator-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/52-taumata-arowaithe-water-services-regulator-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/52-taumata-arowaithe-water-services-regulator-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/52/en/2026-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 August 2025
+**Version as at:** 1 October 2026
 
 **Former title:** Taumata Arowai–the Water Services Regulator Act 2020
 
@@ -23,7 +23,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-This Act is administered by the Department of Internal Affairs.
+This Act is administered by the Ministry for Cities, Environment, Regions, and Transport.
 
 <details><summary>Amendment history</summary>
 
@@ -239,6 +239,7 @@ In order to recognise and respect the Crown’s responsibility to consider and p
   - (i) building and maintaining credibility and integrity, so that the Water Services Authority is trusted by Māori (among others); and
   - (ii) partnering and engaging early and meaningfully with Māori, including to inform how the Water Services Authority can—
     - (A) take into account any relevant national direction issued under [Part 5](../1991/69-resource-management-act-1991.md#DLM233301) of the Resource Management Act 1991 and any regional plans (as defined in [section 43AA](../1991/69-resource-management-act-1991.md#DLM2412743) of that Act) that relate to freshwater; and
+    - (AA) take into account any relevant national instruments and natural environment plans issued under the [Natural Environment Act 2026](../2026/71-natural-environment-act-2026.md#LMS1520773) that relate to freshwater; and
     - (B) understand, support, and enable the exercise of mātauranga Māori, tikanga Māori, and kaitiakitanga:
 - (g) [section 19](#LMS294396) requires the board to maintain systems and processes to ensure that, for the purposes of carrying out its functions under this Act, the Water Services Authority has the capability and capacity—
   - (i) to uphold the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) ([Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)) and its principles; and
@@ -253,6 +254,7 @@ In order to recognise and respect the Crown’s responsibility to consider and p
 - Section 5(f): amended, on 27 August 2025, by [section 111(1)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463582) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 5(f)(i): amended, on 27 August 2025, by [section 111(1)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463582) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 5(f)(ii): replaced, on 27 August 2025, by [section 104(3)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463573) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 5(f)(ii)(AA): inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 5(g): amended, on 27 August 2025, by [section 111(1)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463582) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 
 </details>
@@ -538,7 +540,9 @@ The board may delegate any of its functions or powers in accordance with [sectio
 - (e) partnering and engaging early and meaningfully with Māori, including to inform how the Water Services Authority can—
   - (i) take into account—
     - (A) any relevant national directions made under [Part 5](../1991/69-resource-management-act-1991.md#DLM233301) of the Resource Management Act 1991; and
-    - (B) any regional plans prepared under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) that relate to freshwater:
+    - (B) any regional plans prepared under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) that relate to freshwater; and
+    - (C) any relevant national instruments made under [Part 2](../2026/71-natural-environment-act-2026.md#LMS1520811) of the Natural Environment Act 2026; and
+    - (D) any natural environment plans prepared under the [Natural Environment Act 2026](../2026/71-natural-environment-act-2026.md#LMS1520773):
   - (ii) understand, support, and enable the exercise of mātauranga Māori, tikanga Māori, and kaitiakitanga:
 - (f) ensuring that the Water Services Authority takes costs into account, including by—
   - (i) taking suppliers’ compliance costs into account while protecting and promoting public health outcomes relating to drinking water safety; and
@@ -550,6 +554,8 @@ The board may delegate any of its functions or powers in accordance with [sectio
 <details><summary>Amendment history</summary>
 
 - Section 18: replaced, on 27 August 2025, by [section 110](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463581) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 18(2)(e)(i)(C): inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Section 18(2)(e)(i)(D): inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
 
@@ -753,6 +759,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Planning Act 2026 (2026 No 70): [section 343(1), (6)](../2026/70-planning-act-2026.md#LMS1633219)
 
 Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43): [Part 9](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463583), [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775)
 
