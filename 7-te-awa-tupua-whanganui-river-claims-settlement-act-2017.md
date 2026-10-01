@@ -9,9 +9,9 @@ assent: "2017-03-20"
 
 # Te Awa Tupua (Whanganui River Claims Settlement) Act 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/7-te-awa-tupua-whanganui-river-claims-settlement-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/7-te-awa-tupua-whanganui-river-claims-settlement-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/7-te-awa-tupua-whanganui-river-claims-settlement-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/7/en/2026-07-10B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/7-te-awa-tupua-whanganui-river-claims-settlement-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/7-te-awa-tupua-whanganui-river-claims-settlement-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/7-te-awa-tupua-whanganui-river-claims-settlement-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/7/en/2026-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 July 2026
+**Version as at:** 1 October 2026
 
 **Assent:** 20 March 2017
 
@@ -146,7 +146,7 @@ In this Act, unless the context otherwise requires,—
 
 - (a) the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872):
 - (b) the [Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241):
-- (c) the Local Authorities (Members’ Interests) Act 1968
+- (c) the [Local Authorities (Members’ Interests) Act 1968](../1968/147-local-authorities-members-interests-act-1968.md#DLM390002)
 
 **Ruruku Whakatupua—Te Mana o Te Awa Tupua** means the part of the deed of settlement referred to by that name
 
@@ -274,7 +274,7 @@ In this Act, unless the context otherwise requires,—
 - (b) any person, including any trustee, acting for or on behalf of—
   - (i) the collective group referred to in [section 8(1)(a)](#DLM6831443); or
   - (ii) 1 or more members of Whanganui Iwi; or
-  - (iii) 1 or more of the whānau, hapū, or groups referred to in [section 8(1)(c)](#DLM6831443) or (d).
+  - (iii) 1 or more of the whānau, hapū, or groups referred to in [section 8(1)(c) or (d)](#DLM6831443).
 
 <a id="DLM6831452"></a>
 
@@ -752,6 +752,8 @@ The purpose of Te Heke Ngahuru is to provide for the collaboration of persons wi
 
 - (a) the Acts listed in [clause 1](#DLM6831752) of Schedule 2; and
 - (b) the [Heritage New Zealand Pouhere Taonga Act 2014](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005402); and
+- (ba) the rest of the [Natural Environment Act 2026](../2026/71-natural-environment-act-2026.md#LMS1520773); and
+- (bb) the rest of the [Planning Act 2026](../2026/70-planning-act-2026.md#LMS1035805); and
 - (c) the rest of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
 
 (3) The obligations under subsection (1) apply—
@@ -767,6 +769,13 @@ The purpose of Te Heke Ngahuru is to provide for the collaboration of persons wi
 (5) A person exercising or performing a function, power, or duty to which this section applies may, in his or her discretion, adopt or implement Te Heke Ngahuru, wholly or in part, including as part of an RMA planning document, but may do so only in accordance with the applicable statutory process.
 
 (6) In this section and [section 38](#DLM6831506), **RMA planning document** means a regional policy statement, regional plan, or district plan as these terms are defined in [section 43AA](../1991/69-resource-management-act-1991.md#DLM2412743) of the Resource Management Act 1991.
+
+<details><summary>Amendment history</summary>
+
+- Section 37(2)(ba): inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Section 37(2)(bb): inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+
+</details>
 
 <a id="DLM6831506"></a>
 
@@ -2539,7 +2548,9 @@ Whanganui Iwi do not include—
 - (m) [Maritime Transport Act 1994](../1994/104-maritime-transport-act-1994.md#DLM334659):
 - (n) [National Parks Act 1980](../1980/66-national-parks-act-1980.md#DLM36962):
 - (o) [Native Plants Protection Act 1934](../1934/15-native-plants-protection-act-1934.md#DLM216730):
+- (oa) [Natural Environment Act 2026](../2026/71-natural-environment-act-2026.md#LMS1520773) (in relation to preparing or changing a natural environment plan):
 - (p) [New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008](../2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md#DLM1065400):
+- (pa) [Planning Act 2026](../2026/70-planning-act-2026.md#LMS1035805) (in relation to preparing or changing a regional spatial plan or land use plan):
 - (q) [Queen Elizabeth the Second National Trust Act 1977](../1977/102-queen-elizabeth-the-second-national-trust-act-1977.md#DLM8800):
 - (r) [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304):
 - (s) [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) (in relation to preparing or changing a regional policy statement, regional plan, or district plan):
@@ -2556,6 +2567,8 @@ Whanganui Iwi do not include—
 <details><summary>Amendment history</summary>
 
 - Schedule 2 clause 1(ba): inserted, on 24 December 2024, by [section 121](../2024/56-fast-track-approvals-act-2024.md#LMS943311) of the Fast-track Approvals Act 2024 (2024 No 56).
+- Schedule 2 clause 1(oa): inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Schedule 2 clause 1(pa): inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Schedule 2 clause 1(ua): repealed, on 27 August 2025, by [section 111(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463582) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Schedule 2 clause 1(w): amended, on 10 July 2026, by [section 366](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS1009332) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Schedule 2 clause 1(wa): inserted, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
@@ -2570,8 +2583,17 @@ Whanganui Iwi do not include—
 [Section 15(3)](#DLM6831462) applies to the following Acts:
 
 - (a) [Heritage New Zealand Pouhere Taonga Act 2014](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005402):
+- (aa) [Natural Environment Act 2026](../2026/71-natural-environment-act-2026.md#LMS1520773), to the extent that it is not within [clause 1(oa)](#DLM6831752):
+- (ab) [Planning Act 2026](../2026/70-planning-act-2026.md#LMS1035805), to the extent that it is not within [clause 1(pa)](#DLM6831752):
 - (b) [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426):
 - (c) [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), to the extent that it is not within [clause 1(s)](#DLM6831752).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 2(aa): inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Schedule 2 clause 2(ab): inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+
+</details>
 
 <a id="DLM6831754"></a>
 
@@ -3195,6 +3217,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Planning Act 2026 (2026 No 70): [section 343(1), (5)](../2026/70-planning-act-2026.md#LMS1633219)
 
 Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41): [section 366](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS1009332)
 
