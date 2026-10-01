@@ -10,7 +10,9 @@ gazetted: "2025-01-30"
 
 # Fast-track Approvals (Cost Recovery) Regulations 2025
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/3-fast-track-approvals-cost-recovery-regulations-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2025/3-fast-track-approvals-cost-recovery-regulations-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2025/3-fast-track-approvals-cost-recovery-regulations-2025.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2025/3/en/2025-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/3-fast-track-approvals-cost-recovery-regulations-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2025/3-fast-track-approvals-cost-recovery-regulations-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2025/3-fast-track-approvals-cost-recovery-regulations-2025.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2025/3/en/2026-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2026
 
 Cindy Kiro, Governor-General
 
@@ -19,6 +21,12 @@ Cindy Kiro, Governor-General
 At Wellington this 28th day of January 2025
 
 Present:<br>Her Excellency the Governor-General in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by the Ministry for Cities, Environment, Regions, and Transport.
 
 These regulations are made under [sections 108](../../../act/public/2024/56-fast-track-approvals-act-2024.md#LMS1012365), [109](../../../act/public/2024/56-fast-track-approvals-act-2024.md#LMS1012366), and [116](../../../act/public/2024/56-fast-track-approvals-act-2024.md#LMS943310) of the [Fast-track Approvals Act 2024](../../../act/public/2024/56-fast-track-approvals-act-2024.md#LMS943184) on the advice and with the consent of the Executive Council.
 
@@ -57,19 +65,25 @@ In these regulations, unless the context otherwise requires,—
 **Māori consultation group** means any of the following who have been invited to comment on a referral application, a land exchange application, or a substantive application:
 
 - (a) iwi authorities:
-- (b) iwi authorities and groups that represent hapū that are parties to relevant Mana Whakahono ā Rohe or joint management agreements:
+- (b) iwi authorities and groups that represent hapū that are parties to relevant joint management agreements:
 - (c) Treaty settlement entities:
 - (d) groups with recognised negotiation mandates for, or current negotiations for, Treaty settlements:
 - (e) protected customary rights groups and customary marine title groups:
-- (f) applicant groups with applications for customary marine title under the Marine and Coastal Area (Takutai Moana) Act 2011:
+- (f) applicant groups with applications for customary marine title under the [Marine and Coastal Area (Takutai Moana) Act 2011](../../../act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213102):
 - (g) the tangata whenua of any area within the project area that is a taiāpure-local fishery, a mātaitai reserve, or an area that is subject to bylaws made under [Part 9](../../../act/public/1996/88-fisheries-act-1996.md#DLM397957) of the Fisheries Act 1996:
 - (h) ngā hapū o Ngāti Porou:
 - (i) the owners of Māori land in the project area:
-- (j) any Māori group identified under [section 17(2)](../../../act/public/2024/56-fast-track-approvals-act-2024.md#LMS943292), [35(1)(c)](../../../act/public/2024/56-fast-track-approvals-act-2024.md#LMS969695), [53(2)(n)](../../../act/public/2024/56-fast-track-approvals-act-2024.md#LMS969156), or 53(3) of the Act
+- (j) any Māori group identified under [section 17(2)](../../../act/public/2024/56-fast-track-approvals-act-2024.md#LMS943292), [35(1)(c)](../../../act/public/2024/56-fast-track-approvals-act-2024.md#LMS969695), [53(2)(n)](../../../act/public/2024/56-fast-track-approvals-act-2024.md#LMS969156), or [53(3)](../../../act/public/2024/56-fast-track-approvals-act-2024.md#LMS969156) of the Act
 
 **referral application** has the meaning set out in [section 4(1)](../../../act/public/2024/56-fast-track-approvals-act-2024.md#LMS943260) of the Act
 
 **substantive application** has the meaning set out in [section 4(1)](../../../act/public/2024/56-fast-track-approvals-act-2024.md#LMS943260) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3 **Māori consultation group** paragraph (b): amended, on 1 October 2026, by [section 343(7)](../../../act/public/2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+
+</details>
 
 <a id="LMS1019811"></a>
 
@@ -174,29 +188,26 @@ The fees, levies, and contributions set out in [Schedules 1](#LMS1019819) and [2
 
 Rachel Hayward,<br>Clerk of the Executive Council.
 
-<a id="LMS1019823"></a>
-
-## Explanatory note
-
-**This note is not part of the regulations but is intended to indicate their general effect.**
-
-These regulations, which come into force on 7 February 2025, prescribe estimated fees and levies that are payable in respect of various applications under the [Fast-track Approvals Act 2024](../../../act/public/2024/56-fast-track-approvals-act-2024.md#LMS943184) (the **Act**) at the time of application. They also provide for the payment of further fees or refunds to ensure that the total actual and reasonable costs that are recoverable by agencies and the Minister under the Act are recovered. The fees and levies are payable to the EPA.
-
-The regulations also provide that the EPA must pay prescribed contributions to the costs of Māori consultation groups who comment on applications in response to an invitation to comment. Contributions are funded from fees paid under these regulations.
-
-The regulations provide that the EPA may waive or refund the payment of any fee or levy payable under these regulations, in whole or in part, if the EPA is satisfied that the waiver or refund is reasonable in the circumstances.
-
-**Regulatory impact statement**
-
-The Ministry for the Environment produced a cost recovery impact statement on 1 November 2024 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-A copy of this cost recovery impact statement can be found at—
-
-- https://environment.govt.nz/what-government-is-doing/cabinet-papers-and-regulatory-impact-statements/
-- https://www.regulation.govt.nz/our-work/regulatory-impact-statements/
-
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 30 January 2025.
 
-These regulations are administered by the Ministry for the Environment.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Fast-track Approvals (Cost Recovery) Regulations 2025 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Planning Act 2026 (2026 No 70): [section 343(7)](../../../act/public/2026/70-planning-act-2026.md#LMS1633219)
