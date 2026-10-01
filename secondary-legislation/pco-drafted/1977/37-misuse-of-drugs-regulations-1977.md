@@ -10,9 +10,9 @@ gazetted: "1977-03-10"
 
 # Misuse of Drugs Regulations 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1977/37/en/2026-05-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1977/37/en/2026-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 May 2026
+**Version as at:** 1 October 2026
 
 Denis Blundell, Governor-General
 
@@ -60,6 +60,8 @@ Pursuant to the [Misuse of Drugs Act 1975](../../../act/public/1975/116-misuse-o
 
 **advertisement** means any words, whether written, printed, or spoken, and any pictorial representation or design, used or appearing to be used to promote the sale of a controlled drug; and includes any trade circular, any label, and any advertisement in a trade journal
 
+**Armed Forces** has the same meaning as in [section 2(1)](../../../act/public/1990/28-defence-act-1990.md#DLM204978) of the Defence Act 1990
+
 **container**, in relation to a controlled drug, means the bottle, jar, box, packet, or other receptacle that contains or is to contain the drug, not being a capsule, cachet, or other article in which a controlled drug is or is to be administered; but, where any such receptacle is or is to be contained in another receptacle, does not include the latter receptacle
 
 **controlled drug prescriber** means—
@@ -75,6 +77,8 @@ Pursuant to the [Misuse of Drugs Act 1975](../../../act/public/1975/116-misuse-o
 **to deal in** means to manufacture, to use in manufacture, to supply, or to administer
 
 **dealer's licence** means a licence authorising a person to deal in controlled drugs
+
+**Defence Force Order** means a Defence Force Order made under [section 27](../../../act/public/1990/28-defence-act-1990.md#DLM206023) of the Defence Act 1990
 
 **designated prescriber nurse** means a registered nurse who—
 
@@ -107,6 +111,8 @@ Pursuant to the [Misuse of Drugs Act 1975](../../../act/public/1975/116-misuse-o
 
 **manufacture** means any process by which controlled drugs may be obtained, other than the separation of opium, coca leaves, cannabis resin, cannabis fruit, or cannabis seed from plants; and includes refining and the transformation of controlled drugs into other controlled drugs
 
+**member of the Defence Force** has the same meaning as in [section 2(1)](../../../act/public/1990/28-defence-act-1990.md#DLM204978) of the Defence Act 1990
+
 **name**, in relation to a controlled drug, means the name, if any, by which the controlled drug is for the time being called in any Schedule of the Act; and **named** has a corresponding meaning
 
 **officer** means a person for the time being authorised by the Minister to exercise the powers referred to in [section 19(1)](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436439) of the Act
@@ -130,8 +136,10 @@ Pursuant to the [Misuse of Drugs Act 1975](../../../act/public/1975/116-misuse-o
 
 <details><summary>Amendment history</summary>
 
+- Regulation 2(1) **Armed Forces**: inserted, on 1 October 2026, by [regulation 4](../2026/252-misuse-of-drugs-amendment-regulations-no-2-2026.md#LMS1660450) of the Misuse of Drugs Amendment Regulations (No 2) 2026 (SL 2026/252).
 - Regulation 2(1) **CBD product**: revoked, on 18 December 2018, by [section 12(2)](../../../act/public/2018/54-misuse-of-drugs-medicinal-cannabis-amendment-act-2018.md#DLM7518730) of the Misuse of Drugs (Medicinal Cannabis) Amendment Act 2018 (2018 No 54).
 - Regulation 2(1) **controlled drug prescriber**: inserted, on 1 July 2014, by [regulation 4(2)](../2014/199-misuse-of-drugs-amendment-regulations-2014.md#DLM6156035) of the Misuse of Drugs Amendment Regulations 2014 (LI 2014/199).
+- Regulation 2(1) **Defence Force Order**: inserted, on 1 October 2026, by [regulation 4](../2026/252-misuse-of-drugs-amendment-regulations-no-2-2026.md#LMS1660450) of the Misuse of Drugs Amendment Regulations (No 2) 2026 (SL 2026/252).
 - Regulation 2(1) **dentist**: revoked, on 1 July 2014, by [regulation 4(1)(a)](../2014/199-misuse-of-drugs-amendment-regulations-2014.md#DLM6156035) of the Misuse of Drugs Amendment Regulations 2014 (LI 2014/199).
 - Regulation 2(1) **designated pharmacist prescriber**: revoked, on 1 July 2014, by [regulation 4(1)(b)](../2014/199-misuse-of-drugs-amendment-regulations-2014.md#DLM6156035) of the Misuse of Drugs Amendment Regulations 2014 (LI 2014/199).
 - Regulation 2(1) **designated prescriber nurse**: replaced, on 1 July 2014, by [regulation 4(2)](../2014/199-misuse-of-drugs-amendment-regulations-2014.md#DLM6156035) of the Misuse of Drugs Amendment Regulations 2014 (LI 2014/199).
@@ -144,6 +152,7 @@ Pursuant to the [Misuse of Drugs Act 1975](../../../act/public/1975/116-misuse-o
 - Regulation 2(1) **industrial hemp**: revoked, on 28 May 2026, by [regulation 4(1)](../2026/85-misuse-of-drugs-amendment-regulations-2026.md#LMS1591499) of the Misuse of Drugs Amendment Regulations 2026 (SL 2026/85).
 - Regulation 2(1) **manager**: inserted, on 1 July 1993, by regulation 2(1) of the Misuse of Drugs Regulations 1977, Amendment No 10 (SR 1993/157).
 - Regulation 2(1) **medical practitioner**: revoked, on 1 July 2014, by [regulation 4(1)(d)](../2014/199-misuse-of-drugs-amendment-regulations-2014.md#DLM6156035) of the Misuse of Drugs Amendment Regulations 2014 (LI 2014/199).
+- Regulation 2(1) **member of the Defence Force**: inserted, on 1 October 2026, by [regulation 4](../2026/252-misuse-of-drugs-amendment-regulations-no-2-2026.md#LMS1660450) of the Misuse of Drugs Amendment Regulations (No 2) 2026 (SL 2026/252).
 - Regulation 2(1) **midwife**: revoked, on 1 July 2014, by [regulation 4(1)(e)](../2014/199-misuse-of-drugs-amendment-regulations-2014.md#DLM6156035) of the Misuse of Drugs Amendment Regulations 2014 (LI 2014/199).
 - Regulation 2(1) **nurse**: revoked, on 20 September 2016, by [regulation 4(2)](../2016/139-misuse-of-drugs-amendment-regulations-2016.md#DLM6870423) of the Misuse of Drugs Amendment Regulations 2016 (LI 2016/139).
 - Regulation 2(1) **partially exempted drug**: replaced, on 12 April 2024, by [section 7](../../../act/public/2024/13-misuse-of-drugs-pseudoephedrine-amendment-act-2024.md#LMS938427) of the Misuse of Drugs (Pseudoephedrine) Amendment Act 2024 (2024 No 13).
@@ -692,6 +701,28 @@ Without prejudice to any provision of [section 8(1)](../../../act/public/1975/11
 
 - Regulation 19(1)(b): amended, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Regulation 19(7): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+
+</details>
+
+<a id="LMS1692931"></a>
+
+#### 19A First-aid kits: Armed Forces
+
+**Permission to procure and possess**
+
+(1) A member of the Armed Forces may procure and possess controlled drugs supplied to the member in an individual first-aid kit issued to the member by the Armed Forces.
+
+(2) The permission conferred by subclause (1) is subject to the condition that the member complies with applicable Defence Force Orders.
+
+**Permission to administer to self or administer or supply to others**
+
+(3) A member of the Armed Forces issued with an individual first-aid kit by the Armed Forces may administer to themselves, or administer or supply to others, the controlled drugs contained in the individual first-aid kit.
+
+(4) The permission conferred by subclause (3) is subject to the condition that the member complies with applicable Defence Force Orders.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 19A: inserted, on 1 October 2026, by [regulation 5](../2026/252-misuse-of-drugs-amendment-regulations-no-2-2026.md#LMS1660452) of the Misuse of Drugs Amendment Regulations (No 2) 2026 (SL 2026/252).
 
 </details>
 
@@ -1271,7 +1302,12 @@ provided that a room shall be deemed to be attended—
 (1) A person may not supply a controlled drug on a prescription—
 
 - (a) more than once on that same prescription; or
-- (b) more than 7 days after the date of the prescription, in the case of a Class A controlled drug or a Class B controlled drug; or
+- (b) more than 7 days after the date of the prescription, in the case of either or both of the following that is, or are, not supplied on a prescription under [section 24A(1)(a) and (7)(a)](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#LMS9604) of the Act:
+  - (i) a Class A controlled drug:
+  - (ii) a Class B controlled drug; or
+- (ba) more than 28 days after the date of the prescription, in the case of either or both of the following that is, or are, supplied on a prescription under [section 24A(1)(a) and (7)(a)](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#LMS9604) of the Act:
+  - (i) a Class A controlled drug:
+  - (ii) a Class B controlled drug; or
 - (c) more than 6 months after the date of the prescription, in the case of a Class C controlled drug; or
 - (d) in a quantity that, having regard to the dose and frequency of dose or the directions given by the controlled drug prescriber, is greater than a quantity sufficient for use for a period of 1 month.
 
@@ -1301,6 +1337,8 @@ provided that a room shall be deemed to be attended—
 <details><summary>Amendment history</summary>
 
 - Regulation 31: replaced, on 1 July 2014, by [regulation 11](../2014/199-misuse-of-drugs-amendment-regulations-2014.md#DLM6156064) of the Misuse of Drugs Amendment Regulations 2014 (LI 2014/199).
+- Regulation 31(1)(b): replaced, on 1 October 2026, by [regulation 6](../2026/252-misuse-of-drugs-amendment-regulations-no-2-2026.md#LMS1660453) of the Misuse of Drugs Amendment Regulations (No 2) 2026 (SL 2026/252).
+- Regulation 31(1)(ba): inserted, on 1 October 2026, by [regulation 6](../2026/252-misuse-of-drugs-amendment-regulations-no-2-2026.md#LMS1660453) of the Misuse of Drugs Amendment Regulations (No 2) 2026 (SL 2026/252).
 - Regulation 31(3): amended, on 22 December 2022, by [regulation 11(1)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784033) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
 - Regulation 31(4): amended, on 22 December 2022, by [regulation 11(2)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784033) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
 - Regulation 31(5): amended, on 22 December 2022, by [regulation 11(3)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784033) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
@@ -1482,6 +1520,8 @@ provided that, if the proprietor of the business from which the controlled drug 
 
 (3) It shall be sufficient compliance with the requirements of subclause (2) if the person supplying the controlled drug provides the Medical Officer of Health, within 1 month after the date of the supply or, if the prescription authorises the supply of a controlled drug on more occasions than 1, the date of the first supply, with a copy of the prescription to which the supply relates.
 
+(3A) However, a member of the Defence Force supplying the controlled drug is not required to comply with subclause (2) if Defence Force Orders are in force that require the member to record information that corresponds to the information required under subclause (2) or (3).
+
 (4) In this regulation, **prescription** includes any written authority, order, or request for the supply of controlled drugs signed by a controlled drug prescriber, not being an authority, order, or request relating to a disposal by wholesale within the meaning of [regulation 47](#DLM55975); and **prescribing** has a corresponding meaning:
 
 provided that subclause (2)(a) shall not apply to any such authority, order, or request not having reference to a particular patient.
@@ -1493,6 +1533,7 @@ provided that subclause (2)(a) shall not apply to any such authority, order, or 
 - Regulation 35(2): replaced, on 1 July 1993, by regulation 8(1) of the Misuse of Drugs Regulations 1977, Amendment No 10 (SR 1993/157).
 - Regulation 35(2): amended, on 1 July 2014, by [regulation 14(2)](../2014/199-misuse-of-drugs-amendment-regulations-2014.md#DLM6156073) of the Misuse of Drugs Amendment Regulations 2014 (LI 2014/199).
 - Regulation 35(2)(b): replaced, on 1 July 2014, by [regulation 14(3)](../2014/199-misuse-of-drugs-amendment-regulations-2014.md#DLM6156073) of the Misuse of Drugs Amendment Regulations 2014 (LI 2014/199).
+- Regulation 35(3A): inserted, on 1 October 2026, by [regulation 7](../2026/252-misuse-of-drugs-amendment-regulations-no-2-2026.md#LMS1660454) of the Misuse of Drugs Amendment Regulations (No 2) 2026 (SL 2026/252).
 - Regulation 35(4): amended, on 1 July 2014, by [regulation 14(4)(a)](../2014/199-misuse-of-drugs-amendment-regulations-2014.md#DLM6156073) of the Misuse of Drugs Amendment Regulations 2014 (LI 2014/199).
 - Regulation 35(4): amended, on 1 July 2014, by [regulation 14(4)(b)](../2014/199-misuse-of-drugs-amendment-regulations-2014.md#DLM6156073) of the Misuse of Drugs Amendment Regulations 2014 (LI 2014/199).
 - Regulation 35(4): amended, on 1 July 1993, by regulation 8(2) of the Misuse of Drugs Regulations 1977, Amendment No 10 (SR 1993/157).
@@ -1537,23 +1578,64 @@ provided that subclause (2)(a) shall not apply to any such authority, order, or 
 - (b) a practitioner who dispenses his or her own medicines but does not deal in any controlled drug except by supply or administration to patients or animals under his or her care and by the compounding and dispensing of prescriptions containing controlled drugs; or
 - (c) a person who is licensed to supply controlled drugs on prescription.
 
-(2) Subject to these regulations, every person to whom this regulation applies shall keep—
+(2) Every person to whom this regulation applies must keep—
 
-- (a) a Controlled Drugs Register consisting of a bound volume of consecutively numbered pages in [form 1](#DLM56105) of Schedule 1, in which each page shall have entries relating only to 1 form of 1 controlled drug:
+- (a) a Controlled Drugs Register described in subclause (2A); and
 - (b) a Prescription Book described in subclause (3).
 
-(3) The Prescription Book shall be a bound volume in which shall be entered a separate record of every prescription dispensed (including any repeated prescription) that contains any portion of a controlled drug showing—
+(2A) The Controlled Drugs Register must consist of—
+
+- (a) a bound volume of consecutively numbered pages in [form 1](#DLM56105) of Schedule 1, in which each page must have entries relating only to 1 form of 1 controlled drug; or
+- (b) a collection, retained in a qualifying electronic system (*see* [regulation 37A](#LMS1693088)), of uniquely identifiable electronic records in [form 1](#DLM56105) of Schedule 1, in which each uniquely identifiable electronic record must have entries relating only to 1 form of 1 controlled drug.
+
+(2B) Subsections (2) and (2A) are subject to these regulations.
+
+(3) The Prescription Book must be a bound volume or a collection of uniquely identifiable electronic records retained in a qualifying electronic system (*see* [regulation 37A](#LMS1693088)) in which must be entered a separate record of every prescription dispensed (including any repeated prescription) that contains any portion of a controlled drug showing—
 
 - (a) the surname, initials of the first names, and address of the person for whose use the controlled drug is intended:
 - (b) the surname, initials of the first names, and address of the person prescribing the controlled drug:
 - (c) the proportion and total amount of the controlled drug so dispensed:
 - (d) the date on which the controlled drug was delivered to the person for whose use it was dispensed or to some other authorised person on his or her behalf.
 
-(4) In the case of every pharmacy, the Controlled Drugs Register and the Prescription Book kept under subclause (2) shall be retained continuously, subject to [regulation 42](#DLM55966), on the premises as a permanent record of the business carried on there.
+(4) In the case of every pharmacy, the Controlled Drugs Register and the Prescription Book kept under subclause (2) must,—
+
+- (a) if it is a bound volume, be retained continuously, subject to [regulation 42](#DLM55966), on the premises as a permanent record of the business carried on at the premises; and
+- (b) if it is a collection of uniquely identifiable electronic records, be retained in a qualifying electronic system (*see* [regulation 37A](#LMS1693088)) continuously, subject to [regulation 42](#DLM55966), in a form that is accessible from the premises as a permanent record of the business carried on at the premises (*see also* regulation 42(2)).
 
 <details><summary>Amendment history</summary>
 
-- Regulation 37(4): amended, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Regulation 37(2): replaced, on 1 October 2026, by [regulation 8(1)](../2026/252-misuse-of-drugs-amendment-regulations-no-2-2026.md#LMS1660455) of the Misuse of Drugs Amendment Regulations (No 2) 2026 (SL 2026/252).
+- Regulation 37(2A): inserted, on 1 October 2026, by [regulation 8(1)](../2026/252-misuse-of-drugs-amendment-regulations-no-2-2026.md#LMS1660455) of the Misuse of Drugs Amendment Regulations (No 2) 2026 (SL 2026/252).
+- Regulation 37(2B): inserted, on 1 October 2026, by [regulation 8(1)](../2026/252-misuse-of-drugs-amendment-regulations-no-2-2026.md#LMS1660455) of the Misuse of Drugs Amendment Regulations (No 2) 2026 (SL 2026/252).
+- Regulation 37(3): amended, on 1 October 2026, by [regulation 8(2)](../2026/252-misuse-of-drugs-amendment-regulations-no-2-2026.md#LMS1660455) of the Misuse of Drugs Amendment Regulations (No 2) 2026 (SL 2026/252).
+- Regulation 37(4): replaced, on 1 October 2026, by [regulation 8(3)](../2026/252-misuse-of-drugs-amendment-regulations-no-2-2026.md#LMS1660455) of the Misuse of Drugs Amendment Regulations (No 2) 2026 (SL 2026/252).
+
+</details>
+
+<a id="LMS1693088"></a>
+
+#### 37A Qualifying electronic system
+
+(1) In [regulations 37](#DLM55960) and [42](#DLM55966), a **qualifying electronic system** means an electronic system that meets all the requirements set out in this regulation.
+
+(2) The electronic system must retain uniquely identifiable electronic records, including the time and date of entry.
+
+(3) The electronic system must ensure that the uniquely identifiable electronic records cannot be altered (for example, corrected) or deleted after they are created, unless the electronic system retains—
+
+- (a) a uniquely identifiable electronic record of all details of the original entry; and
+- (b) the details of the individual who made the alteration (for example, the correction), or who effected the deletion; and
+- (c) the time and date of the alteration or deletion.
+
+(4) The electronic system must have security features to protect appropriately the uniquely identifiable electronic records from corruption and from unauthorised access, alteration, or deletion.
+
+(5) The electronic system, if it is used for a Controlled Drugs Register under [regulation 37(2)(a) and (2A)(b)](#DLM55960), must be able to generate—
+
+- (a) a report of controlled drug transactions in [form 1](#DLM56105) of Schedule 1:
+- (b) a printable report of entries showing manual stock adjustments.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 37A: inserted, on 1 October 2026, by [regulation 9](../2026/252-misuse-of-drugs-amendment-regulations-no-2-2026.md#LMS1660458) of the Misuse of Drugs Amendment Regulations (No 2) 2026 (SL 2026/252).
 
 </details>
 
@@ -1575,13 +1657,27 @@ Every person who is licensed to deal in or to possess controlled drugs shall kee
 
 #### 40 Entries in Controlled Drugs Register and Prescription Book
 
-(1) Every person who is required under this Part to maintain a Controlled Drugs Register or a Prescription Book shall enter therein, legibly and indelibly, the particulars indicated in [form 1](#DLM56105) of Schedule 1 or in [regulation 37(3)](#DLM55960), as the case may require, in relation to all controlled drugs dealt in, possessed, or dispensed by him or her; and the appropriate entries relating to any matter shall be made therein not later than the ordinary business day next following the day on which that matter arose.
+**Requirements that apply whether register or book is bound volume or collection of uniquely identifiable electronic records**
+
+(1) Every person who is required under this Part to maintain a Controlled Drugs Register or a Prescription Book shall enter therein, in a way that is clear and that is capable of being altered (for example, corrected) or deleted only as provided in these regulations, the particulars indicated in [form 1](#DLM56105) of Schedule 1 or in [regulation 37(3)](#DLM55960), as the case may require, in relation to all controlled drugs dealt in, possessed, or dispensed by him or her; and the appropriate entries relating to any matter shall be made therein not later than the ordinary business day next following the day on which that matter arose.
 
 (2) No person shall make or cause or permit to be made in any Controlled Drugs Register or Prescription Book any entry that is untrue in any particular, unless it is forthwith corrected as hereinafter provided, or obliterate, or cancel, or alter, or cause or permit to be obliterated, or cancelled, or altered, any entry made in any such register or book.
 
-(3) Every person who is required under this Part to maintain a Controlled Drugs Register or a Prescription Book shall initial every entry made therein.
+**Requirements that apply only if register or book is bound volume**
 
-(4) Any mistake in any entry may be corrected by a marginal note or footnote giving the correct particulars and containing, as part of the note, the date on which the note is written.
+(3) Every person who is required under this Part to maintain a Controlled Drugs Register or a Prescription Book must, if it is a bound volume, initial every entry made therein.
+
+(4) Any mistake in any entry in a Controlled Drugs Register or a Prescription Book (if that register or book is a bound volume) may be corrected by a marginal note or footnote giving the correct particulars and containing, as part of the note, the date on which the note is written.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 40(1) heading: inserted, on 1 October 2026, by [regulation 10(1)](../2026/252-misuse-of-drugs-amendment-regulations-no-2-2026.md#LMS1660459) of the Misuse of Drugs Amendment Regulations (No 2) 2026 (SL 2026/252).
+- Regulation 40(1): amended, on 1 October 2026, by [regulation 10(2)](../2026/252-misuse-of-drugs-amendment-regulations-no-2-2026.md#LMS1660459) of the Misuse of Drugs Amendment Regulations (No 2) 2026 (SL 2026/252).
+- Regulation 40(3) heading: inserted, on 1 October 2026, by [regulation 10(3)](../2026/252-misuse-of-drugs-amendment-regulations-no-2-2026.md#LMS1660459) of the Misuse of Drugs Amendment Regulations (No 2) 2026 (SL 2026/252).
+- Regulation 40(3): amended, on 1 October 2026, by [regulation 10(4)](../2026/252-misuse-of-drugs-amendment-regulations-no-2-2026.md#LMS1660459) of the Misuse of Drugs Amendment Regulations (No 2) 2026 (SL 2026/252).
+- Regulation 40(4): amended, on 1 October 2026, by [regulation 10(5)](../2026/252-misuse-of-drugs-amendment-regulations-no-2-2026.md#LMS1660459) of the Misuse of Drugs Amendment Regulations (No 2) 2026 (SL 2026/252).
+
+</details>
 
 <a id="DLM55965"></a>
 
@@ -1595,16 +1691,43 @@ Every person who is licensed to deal in or to possess controlled drugs shall kee
 
 #### 42 Retention of records
 
-(1) Subject to the provisions of this Part, every person who is required to maintain a Controlled Drugs Register or a Prescription Book shall keep that register or book in a neat and orderly manner in some place of security at the premises at which he or she is for the time being authorised to deal in or possess controlled drugs or at such other place as may be approved from time to time by the Director-General, and shall so keep every such register or book for a period of 4 years following the date of the last entry made therein:
+**If register or book is bound volume**
 
-provided that if he or she ceases to be so authorised he or she shall deliver every such register and book to, or deposit them at a place approved by, the Director-General for custody, or, after the expiration of the said period of 4 years, for destruction.
+(1) Every person who is required to maintain a Controlled Drugs Register or a Prescription Book must keep that register or book, if it is a bound volume,—
 
-(2) Every person who is required to maintain a Controlled Drugs Register or Prescription Book shall at all times permit any constable or any officer to inspect that register or book and to make copies of any entries appearing therein.
+- (a) in a neat and orderly manner in some place of security—
+  - (i) at the premises at which he or she is for the time being authorised to deal in or possess controlled drugs; or
+  - (ii) at any other place that may be approved from time to time by the Director-General; and
+- (b) for 4 years after the date of the last entry made in it.
+
+(1A) However, if the person mentioned in subclause (1) ceases to be authorised to deal in or possess controlled drugs, they must deliver every Controlled Drugs Register or Prescription Book mentioned in subclause (1) to, or deposit a copy of them at or to, a place approved by the Director-General—
+
+- (a) for custody; or
+- (b) after the 4 years mentioned in subclause (1), for destruction.
+
+(1B) Subclauses (1) and (1A) are subject to the provisions of this Part.
+
+**If register or book is collection of uniquely identifiable electronic records**
+
+(1C) Every person who is required to maintain a Controlled Drugs Register or a Prescription Book must keep that register or book, if it is a collection of uniquely identifiable electronic records retained in a qualifying electronic system (*see* [regulation 37A](#LMS1693088)), for 4 years after the date of the last entry made in it.
+
+(1D) However, if the person mentioned in subclause (1C) ceases to be authorised to deal in or possess controlled drugs, they must deliver every Controlled Drugs Register or Prescription Book mentioned in subclause (1C) to, or deposit a copy of them at or to, a place approved by the Director-General—
+
+- (a) for custody; or
+- (b) after the 4 years mentioned in subclause (1C), for destruction.
+
+(1E) Subclauses (1C) and (1D) are subject to the provisions of this Part.
+
+**Inspection and copying of entries in register or book (whether it is bound volume or collection of uniquely identifiable electronic records)**
+
+(2) Every person who is required to maintain a Controlled Drugs Register or Prescription Book, whether it is a bound volume or a collection of uniquely identifiable electronic records retained in a qualifying electronic system (*see* [regulation 37A](#LMS1693088)), must at all times permit any constable or any officer—
+
+- (a) to inspect that register or book; and
+- (b) to make copies of any entries appearing in it.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 42(1): amended, on 19 May 1978, by regulation 4 of the Misuse of Drugs Regulations 1977, Amendment No 2 (SR 1978/142).
-- Regulation 42(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Regulation 42: replaced, on 1 October 2026, by [regulation 11](../2026/252-misuse-of-drugs-amendment-regulations-no-2-2026.md#LMS1660461) of the Misuse of Drugs Amendment Regulations (No 2) 2026 (SL 2026/252).
 
 </details>
 
@@ -1614,16 +1737,28 @@ provided that if he or she ceases to be so authorised he or she shall deliver ev
 
 (1) Every person who is required to maintain a Controlled Drugs Register under this Part shall—
 
-- (a) as at the close of business on 30 June and 31 December in every year; and
+- (a) as at the close of business on the last business day in each stocktaking period; and
 - (b) as at the date on which he or she transfers the stock in his or her possession at the place where he or she carries on his or her profession, calling, or business to any other person,—
 
 record the actual stock of all controlled drugs in his or her possession at that date, and prepare a quantity stock account covering the period since the previous stocktaking, and enter in the stock account a proper explanation of any variation between the calculated balance and the actual stock.
+
+(1A) Each stocktaking period under subclause (1)(a) must end on a date that is recorded by the person who is required to maintain a Controlled Drugs Register under this Part, and that is no more than 6 months after—
+
+- (a) the date on which this subclause comes into force (for the first stocktaking period recorded under this subclause for the register); or
+- (b) the end of the last stocktaking period under subclause (1)(a) recorded under this subclause for the register (for any later stocktaking period recorded under this subclause for the register).
 
 (2) The stock record, quantity stock account, and explanation of variations shall be entered on the page of the Controlled Drug Register appropriate to the controlled drug or form of controlled drug to which the information refers, and shall be completed within 14 days after the date as at which stock is taken.
 
 (3) Where any person transfers his or her stock to another person the record of stock shall, as far as is practicable, be verified by the signatures of both such persons.
 
 (4) An arrangement whereby a person who is authorised by or under these regulations to deal in a controlled drug carries on a practice or business on behalf of another person who is so authorised and who is temporarily absent therefrom, shall not constitute a transfer of stock within the meaning of this regulation, but in any such case the first-mentioned person shall, for the purposes of these regulations, be deemed to be the servant of the last-mentioned person in respect of that practice or business during the currency of that arrangement.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 43(1)(a): amended, on 1 October 2026, by [regulation 12(1)](../2026/252-misuse-of-drugs-amendment-regulations-no-2-2026.md#LMS1660462) of the Misuse of Drugs Amendment Regulations (No 2) 2026 (SL 2026/252).
+- Regulation 43(1A): inserted, on 1 October 2026, by [regulation 12(2)](../2026/252-misuse-of-drugs-amendment-regulations-no-2-2026.md#LMS1660462) of the Misuse of Drugs Amendment Regulations (No 2) 2026 (SL 2026/252).
+
+</details>
 
 <a id="DLM55969"></a>
 
@@ -1881,6 +2016,71 @@ An industrial hemp licence holder who intends to continue cultivating industrial
 
 </details>
 
+<a id="LMS1693341"></a>
+
+## Part 3 Provisions relating to Misuse of Drugs Amendment Regulations (No 2) 2026
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AAA Part 3: inserted, on 1 October 2026, by [regulation 13(a)](../2026/252-misuse-of-drugs-amendment-regulations-no-2-2026.md#LMS1660463) of the Misuse of Drugs Amendment Regulations (No 2) 2026 (SL 2026/252).
+
+</details>
+
+<a id="LMS1693336"></a>
+
+#### 4 Definition for this Part
+
+In this Part, unless the context otherwise requires, **commencement** means the start of 1 October 2026.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AAA clause 4: inserted, on 1 October 2026, by [regulation 13(a)](../2026/252-misuse-of-drugs-amendment-regulations-no-2-2026.md#LMS1660463) of the Misuse of Drugs Amendment Regulations (No 2) 2026 (SL 2026/252).
+
+</details>
+
+<a id="LMS1693337"></a>
+
+#### 5 Application of regulation 19A
+
+[Regulation 19A](#LMS1692931) applies, at and after commencement, to an individual first-aid kit issued to a person before, at, or after commencement.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AAA clause 5: inserted, on 1 October 2026, by [regulation 13(a)](../2026/252-misuse-of-drugs-amendment-regulations-no-2-2026.md#LMS1660463) of the Misuse of Drugs Amendment Regulations (No 2) 2026 (SL 2026/252).
+
+</details>
+
+<a id="LMS1693338"></a>
+
+#### 6 Application of regulation 31(1)(ba)
+
+[Regulation 31(1)(ba)](#DLM55920) applies, at and after commencement, to a prescription—
+
+- (a) under [section 24A(1)(a) and (7)(a)](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#LMS9604) of the Act; and
+- (b) given at any time that is after 28 days before commencement.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AAA clause 6: inserted, on 1 October 2026, by [regulation 13(a)](../2026/252-misuse-of-drugs-amendment-regulations-no-2-2026.md#LMS1660463) of the Misuse of Drugs Amendment Regulations (No 2) 2026 (SL 2026/252).
+
+</details>
+
+<a id="LMS1693340"></a>
+
+#### 7 Application of regulation 43(1)(a) and (1A)
+
+(1) This clause applies if a person who is required to maintain a Controlled Drugs Register under [Part 6](#DLM55959) of these regulations enters the required information for a first recorded stocktaking period under [regulation 43(1)(a) and (1A)](#DLM55968) (as in force at and after commencement).
+
+(2) The person is not required by [regulation 43(1)(a)](#DLM55968) (as in force immediately before commencement) to enter the required information for the 6 months ending at the close of business on 31 December 2026.
+
+(3) In this clause, the **required information** means a stock record, quantity stock account, and explanation of variations, required under [regulation 43(1)(a)](#DLM55968) (as in force before, at, and after commencement).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AAA clause 7: inserted, on 1 October 2026, by [regulation 13(a)](../2026/252-misuse-of-drugs-amendment-regulations-no-2-2026.md#LMS1660463) of the Misuse of Drugs Amendment Regulations (No 2) 2026 (SL 2026/252).
+
+</details>
+
 <a id="DLM55997"></a>
 
 ## Schedule 1AA Licence fees
@@ -2063,15 +2263,22 @@ A reference in this schedule to a substance is a reference to the substance in e
 
 ### 1 Controlled Drugs Register/Main Controlled Drugs Register/Ward Book
 
-[rr 37(2)](#DLM55960), [38](#DLM55962), [40(1)](#DLM55964), [44(2)](#DLM55969)
+[rr 37(2)](#DLM55960), [37A(5)(a)](#LMS1693088), [38](#DLM55962), [40(1)](#DLM55964), [44(2)](#DLM55969)
 
-Name and form of controlled drug (1 kind and 1 strength only to each page).
+Name and form of controlled drug (1 kind and 1 strength only to each page or to each uniquely identifiable electronic record).
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  |  |  |  |
 | **Date** | **Name and address of person from whom received; or**<br>**Name of patient; or**<br>**Name and address of person supplied; or**<br>**Form from which or into which made; or**<br>**Declaration: “Physical stocktaking”** | **Prescription or order number or time** | **In** | **Out** | **Balance** | **Name of authority** | **Issued, dispensed, or administered by** | **Initials of person making entry or checking balance** |
 |  |  |  |  |  |  |  |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 1 heading: amended, on 1 October 2026, by [regulation 14(a)](../2026/252-misuse-of-drugs-amendment-regulations-no-2-2026.md#LMS1660464) of the Misuse of Drugs Amendment Regulations (No 2) 2026 (SL 2026/252).
+- Schedule 1 form 1: amended, on 1 October 2026, by [regulation 14(b)](../2026/252-misuse-of-drugs-amendment-regulations-no-2-2026.md#LMS1660464) of the Misuse of Drugs Amendment Regulations (No 2) 2026 (SL 2026/252).
+
+</details>
 
 <a id="DLM56106"></a>
 
@@ -2155,6 +2362,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Misuse of Drugs Amendment Regulations (No 2) 2026](../2026/252-misuse-of-drugs-amendment-regulations-no-2-2026.md#LMS1660438) (SL 2026/252)
 
 [Misuse of Drugs Amendment Regulations 2026](../2026/85-misuse-of-drugs-amendment-regulations-2026.md#LMS1591486) (SL 2026/85)
 
