@@ -9,15 +9,15 @@ assent: "1908-08-04"
 
 # Land Drainage Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/96-land-drainage-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/96-land-drainage-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/96-land-drainage-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/96/en/2026-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/96-land-drainage-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/96-land-drainage-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/96-land-drainage-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/96/en/2026-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 June 2026
+**Version as at:** 1 October 2026
 
 **Assent:** 4 August 1908
 
 Changes authorised by [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019 have been made in this consolidation. See the notes at the end of this consolidation for further details.
 
-This Act is administered by the Department of Internal Affairs.
+This Act is administered by the Ministry for Cities, Environment, Regions, and Transport.
 
 An Act to consolidate certain enactments of the General Assembly relating to the drainage of land
 
@@ -76,13 +76,13 @@ In this Act, if not inconsistent with the context,—
 
 <a id="DLM166804"></a>
 
-#### 2A Relationship to Resource Management Act 1991
+#### 2A Relationship to Resource Management Act 1991, Natural Environment Act 2026, and Planning Act 2026
 
-Nothing in this Act derogates from the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
+Nothing in this Act derogates from the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), the [Natural Environment Act 2026](../2026/71-natural-environment-act-2026.md#LMS1520773), or the [Planning Act 2026](../2026/70-planning-act-2026.md#LMS1035805).
 
 <details><summary>Amendment history</summary>
 
-- Section 2A: replaced, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 2A: replaced, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
 
@@ -1478,9 +1478,9 @@ This consolidation is not an official version of the legislation under [section 
 
 ### 3 Amendments incorporated in this consolidation
 
-Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26): [sections 139–143](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1561553)
+Planning Act 2026 (2026 No 70): [section 343(1), (5)](../2026/70-planning-act-2026.md#LMS1633219)
 
-Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
+Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26): [sections 139–143](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1561553)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
