@@ -9,9 +9,9 @@ assent: "1941-09-29"
 
 # Soil Conservation and Rivers Control Act 1941
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1941/12-soil-conservation-and-rivers-control-act-1941.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1941/12-soil-conservation-and-rivers-control-act-1941.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1941/12-soil-conservation-and-rivers-control-act-1941.md) · [Official version](https://www.legislation.govt.nz/act/public/1941/12/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1941/12-soil-conservation-and-rivers-control-act-1941.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1941/12-soil-conservation-and-rivers-control-act-1941.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1941/12-soil-conservation-and-rivers-control-act-1941.md) · [Official version](https://www.legislation.govt.nz/act/public/1941/12/en/2026-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 December 2023
+**Version as at:** 1 October 2026
 
 **Assent:** 29 September 1941
 
@@ -232,11 +232,12 @@ The objects of this Act are—
 
 #### 10A Relationship to Resource Management Act 1991
 
-Despite [section 10](#DLM230669), nothing in this Act derogates from the provisions of sections 176 to 182 of the Harbours Act 1950 or the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
+Despite [section 10](#DLM230669), nothing in this Act derogates from the provisions of sections 176 to 182 of the Harbours Act 1950, the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), or the [Natural Environment Act 2026](../2026/71-natural-environment-act-2026.md#LMS1520773).
 
 <details><summary>Amendment history</summary>
 
 - Section 10A: replaced, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 10A: amended, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
 
@@ -895,7 +896,7 @@ When any party to the appeal notifies the Registrar of the High Court in Welling
 
 - (a) that the notice of appeal has been served on all parties to the proceedings; and
 - (b) either—
-  - (i) that no application has been lodged under [section 33E](#DLM231064)  and that no order has been made under that section; or
+  - (i) that no application has been lodged under [section 33E](#DLM231064) and that no order has been made under that section; or
   - (ii) that any application lodged under [section 33E](#DLM231064) has been heard and that any order under that section has been complied with,—
 
 the appeal shall be, in all respects, ready for hearing and the Registrar shall arrange a date for the hearing as soon as is practicable.
@@ -3306,6 +3307,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Planning Act 2026 (2026 No 70): [section 343(1), (5)](../2026/70-planning-act-2026.md#LMS1633219)
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
