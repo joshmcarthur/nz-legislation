@@ -9,9 +9,9 @@ assent: "2012-09-03"
 
 # Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/72/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/72/en/2026-10-01B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 July 2026
+**Version as at:** 1 October 2026
 
 **Assent:** 3 September 2012
 
@@ -200,6 +200,8 @@ This Act is the Exclusive Economic Zone and Continental Shelf (Environmental Eff
 **adaptive management approach** has the meaning given in [section 64(2)](#DLM4464018)
 
 **applicant** means a person who makes an application for a marine consent under [section 38](#DLM3956189)
+
+**biological diversity** means the variability among living organisms, and the ecological complexes of which they are a part, including diversity within species, between species, and of ecosystems
 
 **chief executive** means the chief executive of the department
 
@@ -415,9 +417,9 @@ This Act is the Exclusive Economic Zone and Continental Shelf (Environmental Eff
 - (b) if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
 - (c) a day in the period commencing on 20 December in any year and ending with 10 January in the following year.
 
-(2) The following terms have the same meanings as in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991:
+(2) The following terms have the same meanings as in [section 3](../2026/71-natural-environment-act-2026.md#LMS1545368) of the Natural Environment Act 2026:
 
-- (a) **biological diversity**:
+- (a) *\[Repealed\]*
 - (b) **iwi authority**:
 - (c) **region**:
 - (d) **tikanga Māori**.
@@ -428,6 +430,7 @@ This Act is the Exclusive Economic Zone and Continental Shelf (Environmental Eff
 - Section 4(1) **accepted decommissioning plan**: amended, on 10 July 2026, by [section 189(1)](../2026/39-offshore-renewable-energy-act-2026.md#LMS992371) of the Offshore Renewable Energy Act 2026 (2026 No 39).
 - Section 4(1) **activity**: replaced, on 31 October 2015, by [section 5(2)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644767) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 4(1) **applicant**: amended, on 1 June 2017, by [section 210(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669560) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 4(1) **biological diversity**: inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 4(1) **customary marine title group**: inserted, on 28 February 2014, by [section 5(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644767) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 4(1) **discharge**: inserted, on 28 February 2014, by [section 5(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644767) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 4(1) **dumping**: replaced, on 1 June 2017, by [section 210(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669560) of the Resource Legislation Amendment Act 2017 (2017 No 15).
@@ -473,8 +476,8 @@ This Act is the Exclusive Economic Zone and Continental Shelf (Environmental Eff
 - Section 4(1) **waste or other matter**: replaced, on 31 October 2015, by [section 5(6)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644767) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 4(1) **working day**: inserted, on 28 February 2014, by [section 5(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644767) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 4(1) **working day** paragraph (a): replaced, on 12 April 2022, by [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838) o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848) of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
-- Section 4(2): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
-- Section 4(2)(a): replaced, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 4(2): amended, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Section 4(2)(a): repealed, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
 
@@ -526,6 +529,8 @@ This Act is the Exclusive Economic Zone and Continental Shelf (Environmental Eff
 - (i) [Marine Mammals Protection Act 1978](../1978/80-marine-mammals-protection-act-1978.md#DLM25110):
 - (j) [Marine Reserves Act 1971](../1971/15-marine-reserves-act-1971.md#DLM397837):
 - (k) [Maritime Transport Act 1994](../1994/104-maritime-transport-act-1994.md#DLM334659):
+- (ka) [Natural Environment Act 2026](../2026/71-natural-environment-act-2026.md#LMS1520773):
+- (kb) [Planning Act 2026](../2026/70-planning-act-2026.md#LMS1035805):
 - (l) [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264):
 - (la) *\[Repealed\]*
 - (m) [Submarine Cables and Pipelines Protection Act 1996](../1996/22-submarine-cables-and-pipelines-protection-act-1996.md#DLM375802):
@@ -538,6 +543,8 @@ This Act is the Exclusive Economic Zone and Continental Shelf (Environmental Eff
 - Section 7(1): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 7(2)(gaaa): inserted, on 25 October 2025, by [section 78](../2025/54-hauraki-gulf-tikapa-moana-marine-protection-act-2025.md#LMS882886) of the Hauraki Gulf / Tīkapa Moana Marine Protection Act 2025 (2025 No 54).
 - Section 7(2)(ga): inserted, on 8 August 2014, by [section 30](../2014/59-kaikoura-te-tai-o-marokura-marine-management-act-2014.md#DLM5869200) of the Kaikōura (Te Tai o Marokura) Marine Management Act 2014 (2014 No 59).
+- Section 7(2)(ka): inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Section 7(2)(kb): inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 7(2)(l): replaced, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 7(2)(la): repealed, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 7(3): repealed, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
@@ -3677,9 +3684,7 @@ A marine consent authority may issue an amended consent to correct minor omissio
 
 In this subpart, unless the context otherwise requires,—
 
-**assessment of environmental effects** means the assessment of effects on the environment required by [section 88(2)(b)](../1991/69-resource-management-act-1991.md#DLM233858) of the Resource Management Act 1991
-
-**coastal marine area** has the meaning given to it by [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
+**coastal marine area** has the meaning given to it by [section 3](../2026/71-natural-environment-act-2026.md#LMS1545368) of the Natural Environment Act 2026
 
 **cross-boundary activity** means an activity that is carried out partly in the exclusive economic zone or in or on the continental shelf and partly in New Zealand
 
@@ -3701,8 +3706,8 @@ In this subpart, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 88 **assessment of environmental effects**: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
-- Section 88 **coastal marine area**: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 88 **assessment of environmental effects**: repealed, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Section 88 **coastal marine area**: amended, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 88 **consent authority**: repealed, on 1 June 2017, by [section 250(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669649) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 88 **joint application for consent** or **joint application**: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 88 **processing**: inserted, on 1 June 2017, by [section 250(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669649) of the Resource Legislation Amendment Act 2017 (2017 No 15).
@@ -7114,6 +7119,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Planning Act 2026 (2026 No 70): [section 343(1), (5), (6)](../2026/70-planning-act-2026.md#LMS1633219)
 
 Offshore Renewable Energy Act 2026 (2026 No 39): Part 5 [subpart 2](../2026/39-offshore-renewable-energy-act-2026.md#LMS992385)
 
