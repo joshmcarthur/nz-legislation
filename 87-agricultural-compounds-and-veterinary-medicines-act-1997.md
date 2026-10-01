@@ -9,9 +9,9 @@ assent: "1997-11-21"
 
 # Agricultural Compounds and Veterinary Medicines Act 1997
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/87/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/87/en/2026-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 July 2026
+**Version as at:** 1 October 2026
 
 **Assent:** 21 November 1997
 
@@ -133,8 +133,6 @@ An Act to reform and restate the law relating to agricultural compounds, and to 
 - (a) a notice of recognition given to a recognised agency or a recognised person in accordance with [section 44N(1)(b)](#DLM4724167); or
 - (b) a notification given to a recognised class in accordance with [section 44N(1)(c)(i)](#DLM4724167)
 
-**operating plan** means a plan approved under [section 28(2)](#DLM415097), and includes a code of practice deemed by [section 21(2)](#DLM970114) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 to be an operating plan approved under section 28(2)
-
 **permissible functions and activities** means functions and activities that may be carried out by a recognised agency, recognised person, or recognised class for the purposes of this Act
 
 **pest**—
@@ -241,7 +239,7 @@ An Act to reform and restate the law relating to agricultural compounds, and to 
 - Section 2(1) **inspector**: repealed, on 18 October 2007, by [section 4(4)(e)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970079) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 2(1) **Ministry**: inserted, on 18 October 2007, by [section 4(5)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970079) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 2(1) **notice of recognition**: inserted, on 31 August 2012, by [section 4(2)](../2012/58-agricultural-compounds-and-veterinary-medicines-amendment-act-2012.md#DLM3453023) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).
-- Section 2(1) **operating plan**: inserted, on 18 October 2007, by [section 4(6)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970079) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 2(1) **operating plan**: repealed, on 1 October 2026, by [section 4(2)](../2026/73-agricultural-compounds-and-veterinary-medicines-amendment-act-2026.md#LMS1596812) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2026 (2026 No 73).
 - Section 2(1) **permissible functions and activities**: inserted, on 31 August 2012, by [section 4(2)](../2012/58-agricultural-compounds-and-veterinary-medicines-amendment-act-2012.md#DLM3453023) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).
 - Section 2(1) **person**: repealed, on 31 August 2012, by [section 4(1)](../2012/58-agricultural-compounds-and-veterinary-medicines-amendment-act-2012.md#DLM3453023) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).
 - Section 2(1) **public health**: inserted, on 18 October 2007, by [section 4(7)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970079) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
@@ -389,9 +387,31 @@ The purpose of this Act is to—
 
 <a id="DLM415061"></a>
 
-## Part 2 Importation, manufacture, and sale of agricultural compounds
+## Part 2 Importation, manufacture, sale, and use of agricultural compounds
+
+<details><summary>Amendment history</summary>
+
+- Part 2 heading: amended, on 1 October 2026, by [section 6](../2026/73-agricultural-compounds-and-veterinary-medicines-amendment-act-2026.md#LMS1596814) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2026 (2026 No 73).
+
+</details>
+
+<a id="LMS1690835"></a>
+
+### Subpart 1 Specific controls relating to importation
+
+<details><summary>Amendment history</summary>
+
+- Subpart 1 heading: inserted, on 1 October 2026, by [section 7](../2026/73-agricultural-compounds-and-veterinary-medicines-amendment-act-2026.md#LMS1596816) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2026 (2026 No 73).
+
+</details>
 
 ### Importation
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 October 2026, by [section 7](../2026/73-agricultural-compounds-and-veterinary-medicines-amendment-act-2026.md#LMS1596816) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2026 (2026 No 73).
+
+</details>
 
 <a id="DLM415063"></a>
 
@@ -489,6 +509,24 @@ The importer of any goods may, for the purposes of [section 6(3)(a)(i)](#DLM4150
 
 </details>
 
+<a id="LMS1690841"></a>
+
+### Subpart 2 Main controls on importation, manufacture, sale, or use of agricultural compounds
+
+<details><summary>Amendment history</summary>
+
+- Subpart 2 heading: inserted, on 1 October 2026, by [section 9](../2026/73-agricultural-compounds-and-veterinary-medicines-amendment-act-2026.md#LMS1596821) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2026 (2026 No 73).
+
+</details>
+
+### General restrictions
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 October 2026, by [section 9](../2026/73-agricultural-compounds-and-veterinary-medicines-amendment-act-2026.md#LMS1596821) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2026 (2026 No 73).
+
+</details>
+
 <a id="DLM415069"></a>
 
 #### 8 Prohibition on sale, use, manufacture, or import of agricultural compound
@@ -513,6 +551,14 @@ The importer of any goods may, for the purposes of [section 6(3)(a)(i)](#DLM4150
 <details><summary>Amendment history</summary>
 
 - Section 8: replaced, on 18 October 2007, by [section 11](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970100) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+
+</details>
+
+### Exemptions from registration
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 October 2026, by [section 10](../2026/73-agricultural-compounds-and-veterinary-medicines-amendment-act-2026.md#LMS1596826) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2026 (2026 No 73).
 
 </details>
 
@@ -612,7 +658,7 @@ The importer of any goods may, for the purposes of [section 6(3)(a)(i)](#DLM4150
 
 <a id="DLM415071"></a>
 
-#### 9 Application for registration
+#### 9 Application for registration or variation of conditions
 
 (1) Any person may apply to the Director-General to register a trade name product unless that product contains an agricultural compound that is—
 
@@ -625,6 +671,7 @@ The importer of any goods may, for the purposes of [section 6(3)(a)(i)](#DLM4150
 
 <details><summary>Amendment history</summary>
 
+- Section 9 heading: amended, on 1 October 2026, by [section 14(1)](../2026/73-agricultural-compounds-and-veterinary-medicines-amendment-act-2026.md#LMS1596830) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2026 (2026 No 73).
 - Section 9(1)(b): amended, on 18 October 2007, by [section 12](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970105) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 9(3): inserted, on 10 July 2026, by [section 5](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS1002008) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 
@@ -708,7 +755,7 @@ the Director-General must make all reasonable efforts to contact and notify imme
 
 #### 14 Notification of application
 
-(1) The Director-General must, upon receipt of an application, publish a notice in the *Gazette* and give such further notice of the application as the Director-General thinks fit having regard to the nature of the application and the persons likely to have an interest in the application.
+(1) On receiving an application, the Director-General must arrange for the application to be publicly notified (*see* [section 82](#DLM415180)).
 
 (2) The notice must include—
 
@@ -721,6 +768,7 @@ the Director-General must make all reasonable efforts to contact and notify imme
 
 <details><summary>Amendment history</summary>
 
+- Section 14(1): replaced, on 1 October 2026, by [section 17(1)](../2026/73-agricultural-compounds-and-veterinary-medicines-amendment-act-2026.md#LMS1596834) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2026 (2026 No 73).
 - Section 14(2)(f): amended, on 8 November 2016, by [section 10](../2016/82-agricultural-compounds-and-veterinary-medicines-amendment-act-2016.md#DLM6554463) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
 
 </details>
@@ -732,27 +780,35 @@ the Director-General must make all reasonable efforts to contact and notify imme
 (1) The Director-General may waive the requirement to notify an application under [sections 13](#DLM415077) and [14](#DLM415078) if—
 
 - (a) the application is made under [section 9(1)](#DLM415071) and there is a registered trade name product with the same active ingredients and an equivalent formulation as the trade name product that is the subject of the application; or
-- (b) the application is made under [section 9(2)](#DLM415071) and the proposed variation of conditions does not affect the evaluation of the risks relevant to the trade name product under [section 21](#DLM415087), when compared to the original evaluation under that section.
+- (b) the application is made under [section 9(2)](#DLM415071) and the proposed variation of conditions does not affect the evaluation of the risks relevant to the trade name product when compared with the original evaluation under [section 21](#DLM415087).
 
-(2) The Director-General may waive the requirement to notify an application in accordance with [section 14](#DLM415078) if, in the Director-General’s opinion, a trade name product is likely to be required for use in—
+(2) The Director-General may waive the requirement to notify an application in accordance with [section 14](#DLM415078) if, in the Director-General’s opinion, the trade name product that is the subject of the application is likely to be required for use in—
 
 - (a) a biosecurity emergency declared under [section 144](../1993/95-biosecurity-act-1993.md#DLM316395) of the Biosecurity Act 1993; or
 - (b) a special emergency declared under [section 49B](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384019) of the Hazardous Substances and New Organisms Act 1996.
 
 (3) The Director-General may waive the requirement to notify an application in accordance with [section 14](#DLM415078) if—
 
-- (a) the trade name product is not, and does not contain, a hazardous substance or new organism (within the meaning of the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221)); and
+- (a) the trade name product that is the subject of the application is not, and does not contain, a hazardous substance or new organism (within the meaning of the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221)); and
 - (b) the Minister has advised the Director-General in writing that—
   - (i) an emergency has arisen under that Act; and
   - (ii) the Minister agrees to the Director-General considering whether to grant a waiver; and
 - (c) the Director-General is of the opinion that the trade name product is likely to be required for use in the emergency.
 
+(4) The Director-General may waive the requirement to publicly notify an application under [section 14](#DLM415078) if, in the Director-General’s opinion,—
+
+- (a) an emergency has arisen that involves risks to public health, risks to trade in primary produce, risks to animal welfare, or risks to agricultural security; and
+- (b) the trade name product that is the subject of the application is likely to be required for use in that emergency.
+
 <details><summary>Amendment history</summary>
 
-- Section 15(1)(b): replaced, on 18 October 2007, by [section 13](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970106) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 15(1)(b): replaced, on 1 October 2026, by [section 18(1)](../2026/73-agricultural-compounds-and-veterinary-medicines-amendment-act-2026.md#LMS1596835) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2026 (2026 No 73).
 - Section 15(2): replaced, on 30 October 2003, by [section 4](../2003/55-agricultural-compounds-and-veterinary-medicines-amendment-act-2003.md#DLM215839) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2003 (2003 No 55).
+- Section 15(2): amended, on 1 October 2026, by [section 18(2)](../2026/73-agricultural-compounds-and-veterinary-medicines-amendment-act-2026.md#LMS1596835) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2026 (2026 No 73).
 - Section 15(3): inserted, on 30 October 2003, by [section 4](../2003/55-agricultural-compounds-and-veterinary-medicines-amendment-act-2003.md#DLM215839) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2003 (2003 No 55).
+- Section 15(3)(a): amended, on 1 October 2026, by [section 18(3)](../2026/73-agricultural-compounds-and-veterinary-medicines-amendment-act-2026.md#LMS1596835) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2026 (2026 No 73).
 - Section 15(3)(b)(i): amended, on 7 July 2010, by [section 4](../2010/46-agricultural-compounds-and-veterinary-medicines-amendment-act-2010.md#DLM2567562) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2010 (2010 No 46).
+- Section 15(4): inserted, on 1 October 2026, by [section 18(4)](../2026/73-agricultural-compounds-and-veterinary-medicines-amendment-act-2026.md#LMS1596835) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2026 (2026 No 73).
 
 </details>
 
@@ -843,12 +899,66 @@ The only risks and benefits relevant to a decision under [section 21](#DLM415087
 The Director-General must, when evaluating the risks and benefits under [section 21](#DLM415087), have regard to—
 
 - (a) all relevant scientific and technical information held by the Director-General other than information protected in accordance with [section 74A](#DLM7027986); and
+- (aa) any assessment of a recognised overseas regulator that—
+  - (i) is held by the Director-General; and
+  - (ii) has been carried out by that regulator for the purpose of determining whether to register, or grant a licence or similar authorisation relating to, an agricultural compound that has the same formulation as the trade name product concerned under a legislative scheme that is comparable to the scheme for registration set out in this subpart; and
 - (b) New Zealand’s international obligations, assurances, and reputation; and
 - (c) any submissions received under [section 17](#DLM415083).
 
 <details><summary>Amendment history</summary>
 
 - Section 20(a): amended, on 8 November 2016, by [section 10](../2016/82-agricultural-compounds-and-veterinary-medicines-amendment-act-2016.md#DLM6554463) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
+- Section 20(aa): inserted, on 1 October 2026, by [section 20(2)](../2026/73-agricultural-compounds-and-veterinary-medicines-amendment-act-2026.md#LMS1596838) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2026 (2026 No 73).
+
+</details>
+
+<a id="LMS1690854"></a>
+
+#### 20A Recognition of overseas regulators for purposes of section 20(aa)
+
+(1) The Director-General may declare that a person in another jurisdiction is a recognised overseas regulator for the purposes of [section 20(aa)](#DLM415086).
+
+(2) The declaration may apply in relation to all agricultural compounds or a class of agricultural compounds.
+
+(3) The Director-General may make a declaration in relation to the person only if the Director-General is satisfied that the following criteria are met:
+
+- (a) the person operates in a way that is comparable to the Director-General in regulating agricultural compounds or the class of agricultural compounds concerned:
+- (b) the person operates under a legislative scheme for regulating agricultural compounds or the class of agricultural compounds that is comparable to the scheme for registration set out in this subpart:
+- (c) the person is willing and able to provide assessments of a kind referred to in [section 20(aa)](#DLM415086) to the Director-General:
+- (d) any criteria prescribed by the regulations.
+
+(4) The Director-General must review the declaration at intervals not exceeding 10 years.
+
+(5) The Director-General must declare that the recognition of a person under this section is withdrawn (in whole or in part) if satisfied that 1 or more of the criteria set out in subsection (3) are no longer met.
+
+(6) Before making a declaration or completing a review under this section, the Director-General must—
+
+- (a) publicly notify the Director-General’s proposal to make the declaration or the review (*see* [section 82](#DLM415180)); and
+- (b) consult any person that the Director-General considers appropriate; and
+- (c) have regard to any written submissions received by the Director-General, and the results of consultation, on or before the date specified under subsection (7)(d).
+
+(7) The notice that is published under subsection (6)(a) must—
+
+- (a) state that the Director-General proposes to make, or is reviewing, the declaration; and
+- (b) state the effect of the proposed or existing declaration; and
+- (c) invite written submissions in relation to the proposed or existing declaration; and
+- (d) specify the closing date by which written submissions must be received by the Director-General (being a date that allows for a reasonable period within which submissions must be received).
+
+(8) A declaration under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in accordance with the [Legislation (Publication) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md#LMS470228) | LA19 [s 74(1)(aa)](../2019/58-legislation-act-2019.md#LMS260122) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 20A: inserted, on 1 October 2026, by [section 21](../2026/73-agricultural-compounds-and-veterinary-medicines-amendment-act-2026.md#LMS1596840) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2026 (2026 No 73).
 
 </details>
 
@@ -911,8 +1021,8 @@ The Director-General must, when evaluating the risks and benefits under [section
 (3) Where registration of a trade name product, other than a provisional registration under [section 27](#DLM415094), has ceased in accordance with a provision in subsection (1) of this section, the Director-General—
 
 - (a) must remove the trade name product from the register under [section 24](#DLM415090); and
-- (b) must, by notice in the *Gazette*, give notice of the removal of the trade name product from the register; and
-- (c) may allow the sale and use of the trade name product (but not its manufacture) to continue for a period specified in the *Gazette* notice; and
+- (b) must publicly notify the removal of the trade name product from the register (*see* [section 82](#DLM415180)); and
+- (c) may allow the sale and use of the trade name product (but not its manufacture) to continue for a period specified in the public notice required to be given under paragraph (b); and
 - (d) may require any person holding the trade name product—
   - (i) to surrender that product to the Director-General; or
   - (ii) to dispose of that product in the manner determined by the Director-General at the expense of the person holding the product.
@@ -925,6 +1035,8 @@ The Director-General must, when evaluating the risks and benefits under [section
 - Section 22(1)(b): amended, on 31 August 2012, by [section 5](../2012/58-agricultural-compounds-and-veterinary-medicines-amendment-act-2012.md#DLM3453040) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).
 - Section 22(2)(b): amended, on 18 October 2007, by [section 15(1)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970108) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 22(3): replaced, on 18 October 2007, by [section 15(2)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970108) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 22(3)(b): replaced, on 1 October 2026, by [section 24(6)](../2026/73-agricultural-compounds-and-veterinary-medicines-amendment-act-2026.md#LMS1596844) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2026 (2026 No 73).
+- Section 22(3)(c): amended, on 1 October 2026, by [section 24(7)](../2026/73-agricultural-compounds-and-veterinary-medicines-amendment-act-2026.md#LMS1596844) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2026 (2026 No 73).
 
 </details>
 
@@ -942,15 +1054,17 @@ The Director-General must, when evaluating the risks and benefits under [section
 - (a) for an application granted under [section 22B(1)](#LMS1646705), the date on which the application is granted; and
 - (b) for an application refused under [section 22B(3)](#LMS1646705), the later of the following:
   - (i) the date on which the application is refused:
-  - (ii) the date on which registration expires in accordance with [section 21(2)](#DLM415087) or [27(3)](#DLM415094).
+  - (ii) the date on which registration expires in accordance with [section 21(2)](#DLM415087), [22B(2)](#LMS1646705), or [27(3)](#DLM415094).
 
 (3) [Sections 11](#DLM415073) and [12](#DLM415074) apply to an application for renewal.
 
-(4) [Sections 9](#DLM415071) and [13 to 21](#DLM415077) do not apply to an application for renewal.
+(4) [Sections 9](#DLM415071), [13 to 20](#DLM415077), and [21](#DLM415087) do not apply to an application for renewal.
 
 <details><summary>Amendment history</summary>
 
 - Section 22A: inserted, on 10 July 2026, by [section 7](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850082) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Section 22A(2)(b)(ii): amended, on 1 October 2026, by [section 25(2)](../2026/73-agricultural-compounds-and-veterinary-medicines-amendment-act-2026.md#LMS1631028) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2026 (2026 No 73).
+- Section 22A(4): amended, on 1 October 2026, by [section 25(4)](../2026/73-agricultural-compounds-and-veterinary-medicines-amendment-act-2026.md#LMS1631028) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2026 (2026 No 73).
 
 </details>
 
@@ -1071,9 +1185,13 @@ The Director-General must, when evaluating the risks and benefits under [section
 
 #### 25 Certificate of registration
 
+**Issue of certificate**
+
 (1) The Director-General, when registering any trade name product in accordance with [section 21](#DLM415087) or [section 27](#DLM415094), must issue to the applicant a certificate of registration which must specify the matters in [section 24(2)(a), (b), (d), (f), and (i)](#DLM415090), and may specify the matters in section 24(2)(k).
 
 (2) Where the Director-General is satisfied that a certificate of registration has been lost, destroyed, or cannot be produced, the Director-General may at any time, on application made to him or her by the registrant on a form approved by the Director-General for the purpose, issue a further certificate of registration to the registrant.
+
+**Certificate and application to be kept**
 
 (3) The Director-General must keep a copy of—
 
@@ -1082,7 +1200,9 @@ The Director-General must, when evaluating the risks and benefits under [section
 
 <details><summary>Amendment history</summary>
 
+- Section 25(1) heading: inserted, on 1 October 2026, by [section 30(1)](../2026/73-agricultural-compounds-and-veterinary-medicines-amendment-act-2026.md#LMS1596849) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2026 (2026 No 73).
 - Section 25(1): amended, on 18 October 2007, by [section 18(1)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970111) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 25(3) heading: inserted, on 1 October 2026, by [section 30(3)](../2026/73-agricultural-compounds-and-veterinary-medicines-amendment-act-2026.md#LMS1596849) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2026 (2026 No 73).
 - Section 25(3): inserted, on 18 October 2007, by [section 18(2)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970111) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 
 </details>
@@ -1212,18 +1332,16 @@ The Director-General must, when evaluating the risks and benefits under [section
 
 #### 30A Suspension of registration
 
-(1) The Director-General may at any time suspend registration of a trade name product registered under [section 21](#DLM415087) or [section 27](#DLM415094) for a period of up to 3 months if the Director-General has reasonable grounds to believe that any condition imposed upon registration is not being complied with.
+(1) The Director-General may suspend the registration of a registered trade name product, for a period of up to 3 months, if the Director-General has reasonable grounds to believe that—
+
+- (a) a condition imposed on the registered trade name product is not being complied with; or
+- (b) the registered trade name product poses a risk to public health, trade in primary produce, animal welfare, or agricultural security.
 
 (2) The Director-General may impose conditions and requirements in respect of the implementation and operation of a suspension under this section.
 
-(3) Where the Director-General proposes to suspend registration under this section, he or she must give written notice of that fact to the registrant, specifying—
+(3) The effect of a suspension of registration under this section is that no person may import, manufacture, sell, or use the relevant trade name product during the period of suspension, except as authorised by the Director-General and subject to any condition or requirement imposed under subsection (2).
 
-- (a) the reason for the suspension; and
-- (b) the period of the suspension; and
-- (c) the date on which or time at which it commences (which may not be earlier than the date or time of notification); and
-- (d) any conditions or requirements in relation to the suspension.
-
-(4) If the Director-General considers it necessary in the circumstances, and after having notified the registrant of the proposed extension and the reasons for it, and having given the registrant a reasonable opportunity to be heard, the period of suspension may be extended once for such further period not exceeding 3 months as the Director-General notifies to the registrant in writing before the expiry of the original suspension.
+(4) If satisfied that it is necessary in the circumstances, the Director-General may extend the period of suspension once for a further period not exceeding 3 months that the Director-General notifies to the registrant in writing before the original suspension expires.
 
 (5) The Director-General must notify any suspension of registration of a trade name product registered under [section 21](#DLM415087) in the *Gazette*.
 
@@ -1233,11 +1351,39 @@ The Director-General must, when evaluating the risks and benefits under [section
 
 (8) If a person acting under the delegated authority of the Director-General suspends any registration under this section, the registrant may seek a review of the suspension under [section 77A](#DLM1102974).
 
-(9) The effect of a suspension of registration under this section is that no person may import, manufacture, sell, or use the relevant trade name product during the period of suspension, unless allowed to do so by a condition or requirement imposed under subsection (2).
+(9) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 30A: inserted, on 18 October 2007, by [section 22](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970116) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 30A(1): replaced, on 1 October 2026, by [section 35(1)](../2026/73-agricultural-compounds-and-veterinary-medicines-amendment-act-2026.md#LMS1596855) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2026 (2026 No 73).
+- Section 30A(3): replaced, on 1 October 2026, by [section 35(2)](../2026/73-agricultural-compounds-and-veterinary-medicines-amendment-act-2026.md#LMS1596855) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2026 (2026 No 73).
+- Section 30A(4): replaced, on 1 October 2026, by [section 35(2)](../2026/73-agricultural-compounds-and-veterinary-medicines-amendment-act-2026.md#LMS1596855) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2026 (2026 No 73).
+- Section 30A(9): repealed, on 1 October 2026, by [section 35(5)](../2026/73-agricultural-compounds-and-veterinary-medicines-amendment-act-2026.md#LMS1596855) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2026 (2026 No 73).
+
+</details>
+
+<a id="LMS1690867"></a>
+
+#### 30B Provisions to be complied with before suspension or extension
+
+(1) Before suspending or extending the suspension of a registration under [section 30A](#DLM1101343), the Director-General must—
+
+- (a) notify the registrant in writing of the proposed suspension or extension and the reasons for it and, in the case of a proposed suspension,—
+  - (i) the date on which or the time at which it is proposed to commence (being no earlier than the date or time of notification); and
+  - (ii) any conditions or requirements proposed to be imposed in relation to the suspension; and
+- (b) give the registrant a reasonable opportunity to be heard.
+
+(2) The Director-General is not required to give the registrant an opportunity to be heard before suspending or extending the suspension of a registration if—
+
+- (a) the Director-General is satisfied that the suspension or extension is required to respond to an emergency involving a risk to public health, trade in primary produce, animal welfare, or agricultural security; and
+- (b) the written notice states that it is required to respond to an emergency of that kind.
+
+(3) However, the registrant must be given a reasonable opportunity to be heard as soon as practicable after the suspension or extension commences.
+
+<details><summary>Amendment history</summary>
+
+- Section 30B: inserted, on 1 October 2026, by [section 36](../2026/73-agricultural-compounds-and-veterinary-medicines-amendment-act-2026.md#LMS1596857) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2026 (2026 No 73).
 
 </details>
 
@@ -1352,11 +1498,21 @@ No compensation or damages are payable to any person for any loss whatsoever ari
 
 (2) The provisions of this Act do give the registrant of a trade name product registered under [section 27](#DLM415094) the sole right to import, manufacture, sell, or use that trade name product.
 
+<a id="LMS1690871"></a>
+
+### Subpart 3 Certifying compliance of agricultural compounds with Act
+
+<details><summary>Amendment history</summary>
+
+- Subpart 3 heading: inserted, on 1 October 2026, by [section 43](../2026/73-agricultural-compounds-and-veterinary-medicines-amendment-act-2026.md#LMS1596894) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2026 (2026 No 73).
+
+</details>
+
 ### Certificates of compliance for agricultural compounds
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 18 October 2007, by [section 25](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970121) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Heading: repealed, on 1 October 2026, by [section 43](../2026/73-agricultural-compounds-and-veterinary-medicines-amendment-act-2026.md#LMS1596894) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2026 (2026 No 73).
 
 </details>
 
@@ -1458,11 +1614,202 @@ The Crown, the Director-General, and employees of the Ministry are not liable, b
 
 </details>
 
+<a id="LMS1690886"></a>
+
+### Subpart 4 Manufacturing practice standards
+
+<details><summary>Amendment history</summary>
+
+- Subpart 4: inserted, on 1 October 2026, by [section 44](../2026/73-agricultural-compounds-and-veterinary-medicines-amendment-act-2026.md#LMS1596907) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2026 (2026 No 73).
+
+</details>
+
+### Specification and application of manufacturing practice standards
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 October 2026, by [section 44](../2026/73-agricultural-compounds-and-veterinary-medicines-amendment-act-2026.md#LMS1596907) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2026 (2026 No 73).
+
+</details>
+
+<a id="LMS1690877"></a>
+
+#### 35FA Specification of standards
+
+(1) The Director-General may, by notice, specify standards (**manufacturing practice standards**) that apply to manufacturing agricultural compounds in New Zealand.
+
+(2) The manufacturing practice standards may relate to 1 or more of the following:
+
+- (a) the standards to be maintained, and the plant and equipment to be used, at premises used for manufacturing agricultural compounds:
+- (b) procedures for quality assurance and quality control to be applied in manufacturing agricultural compounds:
+- (c) the people engaged in manufacturing agricultural compounds, including (for example) the qualifications, training, and experience required of those people:
+- (d) the manufacturing practices to be applied in manufacturing agricultural compounds:
+- (e) procedures relating to complaints about, and the tracing and recall of, agricultural compounds:
+- (f) records to be kept in connection with the manufacture of, sale of, complaints about, and tracing and recall of agricultural compounds and the periods for which those records are to be kept:
+- (g) audits, and other checks, of compliance with the manufacturing practice standards that relate to 1 or more of the matters set out in the other paragraphs of this subsection:
+- (h) other matters relating to—
+  - (i) the prevention and management of the risks referred to in section 4(a); or
+  - (ii) the quality and efficacy of agricultural compounds that are manufactured in New Zealand.
+
+(3) A manufacturing practice standard may apply to—
+
+- (a) all agricultural compounds; or
+- (b) a class of agricultural compounds; or
+- (c) particular agricultural compounds.
+
+(4) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in accordance with the [Legislation (Publication) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md#LMS470228) | LA19 [s 74(1)(aa)](../2019/58-legislation-act-2019.md#LMS260122) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 35FA: inserted, on 1 October 2026, by [section 44](../2026/73-agricultural-compounds-and-veterinary-medicines-amendment-act-2026.md#LMS1596907) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2026 (2026 No 73).
+
+</details>
+
+<a id="LMS1690878"></a>
+
+#### 35FB Certain manufacturers required to comply with manufacturing practice standards
+
+A manufacturer of an agricultural compound must comply with the manufacturing practice standards, and ensure that the people engaged in manufacturing the agricultural compound for the manufacturer comply with those standards, to the extent required by a condition of—
+
+- (a) registration of the agricultural compound as a trade name product; or
+- (b) a consent under section 35AAD in respect of the agricultural compound; or
+- (c) an exemption from the requirement to register the agricultural compound.
+
+<details><summary>Amendment history</summary>
+
+- Section 35FB: inserted, on 1 October 2026, by [section 44](../2026/73-agricultural-compounds-and-veterinary-medicines-amendment-act-2026.md#LMS1596907) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2026 (2026 No 73).
+
+</details>
+
+### Certifying compliance with manufacturing practice standards
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 October 2026, by [section 44](../2026/73-agricultural-compounds-and-veterinary-medicines-amendment-act-2026.md#LMS1596907) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2026 (2026 No 73).
+
+</details>
+
+<a id="LMS1690881"></a>
+
+#### 35FC Meaning of certificate of compliance: sections 35FD to 35FF
+
+For the purposes of [sections 35FD to 35FF](#LMS1690883), a **certificate of compliance** is a certificate attesting that the manufacturer of specified agricultural compounds, or a specified class of agricultural compounds,—
+
+- (a) has complied with any manufacturing practice standards specified in the certificate; and
+- (b) has ensured that the people engaged in manufacturing the agricultural compounds, or compounds of the specified class, for the manufacturer have complied with any manufacturing practice standards specified in the certificate.
+
+<details><summary>Amendment history</summary>
+
+- Section 35FC: inserted, on 1 October 2026, by [section 44](../2026/73-agricultural-compounds-and-veterinary-medicines-amendment-act-2026.md#LMS1596907) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2026 (2026 No 73).
+
+</details>
+
+<a id="LMS1690883"></a>
+
+#### 35FD Application and issue of certificate of compliance
+
+**General**
+
+(1) The Director-General may issue a certificate of compliance on—
+
+- (a) an application made in the approved form and containing, or accompanied by, the approved information; and
+- (b) payment of the fee prescribed by the regulations.
+
+**Additional information to assess application**
+
+(2) If, in the opinion of the Director-General, information additional to the relevant information is required to assess the application, the Director-General may—
+
+- (a) request the applicant to provide any additional information that the Director-General specifies in writing; and
+- (b) with the permission of the applicant, request any other person to supply any additional information that the Director-General specifies in writing.
+
+(3) The **relevant information** is—
+
+- (a) the approved information that is required to be contained in, or to accompany, the application; and
+- (b) the results of any audit or other checks (*see* [section 35FA(2)(g)](#LMS1690877)).
+
+**Matters to be taken into account**
+
+(4) In deciding whether to issue a certificate of compliance, the Director-General may take into account any matters that the Director-General considers relevant, including the results of any audit or other checks.
+
+**Other**
+
+(5) A certificate of compliance may be issued in respect of the manufacture of an agricultural compound, or an agricultural compound of a specified class, whether or not the manufacturer is required to comply with the specified manufacturing practice standards as referred to in [section 35FB](#LMS1690878).
+
+**Example**
+
+**Guidance note**
+
+For example, the agricultural compounds may not be required by [section 8](#DLM415069) to be registered, consented to, or exempted as referred to in [section 35FB](#LMS1690878) and may be manufactured for export only (*see* section 8(2)(a)(iii)).
+
+(6) A certificate of compliance must be in the approved form.
+
+(7) A certificate of compliance may be communicated to its appropriate destination by writing, electronic means, or any other form of communication that is accurate, clear, and verifiable.
+
+<details><summary>Amendment history</summary>
+
+- Section 35FD: inserted, on 1 October 2026, by [section 44](../2026/73-agricultural-compounds-and-veterinary-medicines-amendment-act-2026.md#LMS1596907) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2026 (2026 No 73).
+
+</details>
+
+<a id="LMS1690884"></a>
+
+#### 35FE Withdrawal and reissue of certificate of compliance
+
+(1) A certificate of compliance may be withdrawn by the Director-General if the Director-General is satisfied that—
+
+- (a) the certificate was incorrectly or inappropriately given; or
+- (b) events or circumstances occurring since the certificate was issued mean that it no longer holds true or is misleading.
+
+(2) The Director-General may reissue a withdrawn certificate of compliance as a new certificate of compliance (with modifications, if appropriate) on—
+
+- (a) an application made in the approved form and containing, or accompanied by, the approved information; and
+- (b) payment of the fee prescribed by the regulations.
+
+(3) [Section 35FD(2)](#LMS1690883) applies in relation to the decision of the Director-General about whether to reissue a certificate of compliance.
+
+<details><summary>Amendment history</summary>
+
+- Section 35FE: inserted, on 1 October 2026, by [section 44](../2026/73-agricultural-compounds-and-veterinary-medicines-amendment-act-2026.md#LMS1596907) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2026 (2026 No 73).
+
+</details>
+
+<a id="LMS1690885"></a>
+
+#### 35FF No Crown liability
+
+The Crown, the Director-General, and employees of the Ministry are not liable, by reason of the issue, refusal or failure to issue, or withdrawal of a certificate of compliance in respect of the manufacture of any agricultural compound, for any loss arising through the refusal or failure of the relevant authority of an overseas market to admit an agricultural compound intended to be exported to that market.
+
+<details><summary>Amendment history</summary>
+
+- Section 35FF: inserted, on 1 October 2026, by [section 44](../2026/73-agricultural-compounds-and-veterinary-medicines-amendment-act-2026.md#LMS1596907) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2026 (2026 No 73).
+
+</details>
+
+<a id="LMS1690954"></a>
+
+### Subpart 5 Recall of agricultural compounds
+
+<details><summary>Amendment history</summary>
+
+- Subpart 5 heading: inserted, on 1 October 2026, by [section 45](../2026/73-agricultural-compounds-and-veterinary-medicines-amendment-act-2026.md#LMS1596909) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2026 (2026 No 73).
+
+</details>
+
 ### Recall of agricultural compound
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 18 October 2007, by [section 25](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970121) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Heading: repealed, on 1 October 2026, by [section 45](../2026/73-agricultural-compounds-and-veterinary-medicines-amendment-act-2026.md#LMS1596909) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2026 (2026 No 73).
 
 </details>
 
@@ -2275,13 +2622,14 @@ Nothing in [section 44V](#DLM4724177) or [44W](#DLM4724178) prevents a recognise
   - (v) any conditions or corrective actions imposed under [section 44Y(3)](#DLM4724181) or [44Z(3)](#DLM4724182); and
 - (d) if applicable, set out the right of the recognised agency, recognised person, or recognised class (under [section 77A](#DLM1102974)) to seek a review of the decision to suspend the recognition of the agency, person, or class.
 
-(3) The Director-General may notify any suspension of recognition in the *Gazette*.
+(3) The Director-General may publicly notify any suspension of recognition (*see* [section 82](#DLM415180)).
 
 (4) In subsections (1) to (3), **suspension** includes an extension of a suspension.
 
 <details><summary>Amendment history</summary>
 
 - Section 44ZA: inserted, on 31 August 2012, by [section 11](../2012/58-agricultural-compounds-and-veterinary-medicines-amendment-act-2012.md#DLM3453048) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).
+- Section 44ZA(3): replaced, on 1 October 2026, by [section 52(2)](../2026/73-agricultural-compounds-and-veterinary-medicines-amendment-act-2026.md#LMS1596916) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2026 (2026 No 73).
 
 </details>
 
@@ -2376,7 +2724,7 @@ A suspension under [section 44Y](#DLM4724181) or an extension of a suspension un
   - (iii) the specified functions and activities that the withdrawal relates to; and
 - (d) if applicable, set out the right of the recognised agency, recognised person, or recognised class (under [section 77A](#DLM1102974)) to seek a review of the decision to withdraw the recognition.
 
-(3) The Director-General may notify any withdrawal of recognition in the *Gazette*.
+(3) The Director-General may publicly notify any withdrawal of recognition (*see* [section 82](#DLM415180)).
 
 (4) An agency or a person who is recognised under any of [sections 44C to 44F](#DLM4724154) and whose recognition is withdrawn must return the agency’s or person’s notice of recognition to the Director-General as soon as practicable after the withdrawal of recognition takes effect.
 
@@ -2385,6 +2733,7 @@ A suspension under [section 44Y](#DLM4724181) or an extension of a suspension un
 <details><summary>Amendment history</summary>
 
 - Section 44ZE: inserted, on 31 August 2012, by [section 11](../2012/58-agricultural-compounds-and-veterinary-medicines-amendment-act-2012.md#DLM3453048) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).
+- Section 44ZE(3): replaced, on 1 October 2026, by [section 53(2)](../2026/73-agricultural-compounds-and-veterinary-medicines-amendment-act-2026.md#LMS1596917) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2026 (2026 No 73).
 
 </details>
 
@@ -3480,6 +3829,16 @@ In this Part, **protected period** means,—
 
 ## Part 7 Miscellaneous provisions
 
+<a id="LMS1690962"></a>
+
+### Subpart 1 Regulations and other secondary legislation
+
+<details><summary>Amendment history</summary>
+
+- Subpart 1 heading: inserted, on 1 October 2026, by [section 70](../2026/73-agricultural-compounds-and-veterinary-medicines-amendment-act-2026.md#LMS1596947) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2026 (2026 No 73).
+
+</details>
+
 <a id="DLM415171"></a>
 
 #### 75 Regulations
@@ -3846,11 +4205,21 @@ Where any mistake exists in the register or in any other document made or issued
 
 </details>
 
+<a id="LMS1690963"></a>
+
+### Subpart 2 Cost recovery
+
+<details><summary>Amendment history</summary>
+
+- Subpart 2 heading: inserted, on 1 October 2026, by [section 75](../2026/73-agricultural-compounds-and-veterinary-medicines-amendment-act-2026.md#LMS1596953) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2026 (2026 No 73).
+
+</details>
+
 ### Cost recovery
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 18 October 2007, by [section 51](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970164) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Heading: repealed, on 1 October 2026, by [section 75](../2026/73-agricultural-compounds-and-veterinary-medicines-amendment-act-2026.md#LMS1596953) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2026 (2026 No 73).
 
 </details>
 
@@ -4140,7 +4509,7 @@ Any fee, levy, or charge that has become payable is a debt due to the Director-G
 (2) For the purposes of subsection (1)(c) of this section and [section 16](100-ministries-of-agriculture-and-forestry-restructuring-act-1997.md#DLM418633) of the Ministries of Agriculture and Forestry (Restructuring) Act 1997, and without limiting the generality of that section 16, the references in those provisions to the withdrawal or refusal to provide any service are to be treated as also authorising the Director-General, in an appropriate case, to—
 
 - (a) withhold or suspend any registration or approval under this Act, or refuse to perform any function under this Act in relation to the person in default:
-- (b) withhold any certificate of compliance.
+- (b) withhold any certificate of compliance issued under [subpart 3](#LMS1690871) or [4](#LMS1690886) of Part 2.
 
 (3) Where any registration or approval is suspended under subsection (2)(a), no person may import, manufacture, or sell a trade name product or agricultural compound under the authority of that registration or approval.
 
@@ -4149,6 +4518,7 @@ Any fee, levy, or charge that has become payable is a debt due to the Director-G
 <details><summary>Amendment history</summary>
 
 - Section 81J: inserted, on 18 October 2007, by [section 51](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970164) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 81J(2)(b): amended, on 1 October 2026, by [section 76](../2026/73-agricultural-compounds-and-veterinary-medicines-amendment-act-2026.md#LMS1596954) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2026 (2026 No 73).
 
 </details>
 
@@ -4175,6 +4545,38 @@ The obligation of a person to pay any fee, levy, or charge under this Act (inclu
 </details>
 
 *\[Repealed\]*
+
+<a id="LMS1690968"></a>
+
+### Subpart 3 Other
+
+<details><summary>Amendment history</summary>
+
+- Subpart 3: inserted, on 1 October 2026, by [section 77](../2026/73-agricultural-compounds-and-veterinary-medicines-amendment-act-2026.md#LMS1596957) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2026 (2026 No 73).
+
+</details>
+
+<a id="LMS1690967"></a>
+
+#### 82 Method of public notification
+
+(1) If any matter is required to be publicly notified under this Act, it must be notified—
+
+- (a) by notice in the *Gazette*; and
+- (b) by publication on the Ministry’s Internet site.
+
+(2) The matter may also be publicly notified in any other way that the Director-General is reasonably satisfied will ensure that the matter is sufficiently notified to members of the public (including, for example, by publication in all major metropolitan daily newspapers on at least 2 occasions).
+
+(3) In deciding which methods of notification under subsection (2) are most appropriate in any particular case, the Director-General must consider—
+
+- (a) the nature and significance of the matter required to be publicly notified; and
+- (b) the desirability of ensuring that the matter is brought to the attention of people likely to have an interest in the matter.
+
+<details><summary>Amendment history</summary>
+
+- Section 82: inserted, on 1 October 2026, by [section 77](../2026/73-agricultural-compounds-and-veterinary-medicines-amendment-act-2026.md#LMS1596957) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2026 (2026 No 73).
+
+</details>
 
 <a id="DLM415180"></a>
 
@@ -4204,7 +4606,7 @@ The obligation of a person to pay any fee, levy, or charge under this Act (inclu
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 18 October 2007, by [section 52](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970180) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Heading: repealed, on 1 October 2026, by [section 78](../2026/73-agricultural-compounds-and-veterinary-medicines-amendment-act-2026.md#LMS1596958) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2026 (2026 No 73).
 
 </details>
 
@@ -4224,15 +4626,25 @@ The obligation of a person to pay any fee, levy, or charge under this Act (inclu
 
 #### 85 Amendments to other Acts
 
-The enactments specified in [Schedule 2](#DLM415460) are amended in the manner indicated in that schedule.
+<details><summary>Amendment history</summary>
+
+- Section 85: repealed, on 1 October 2026, by [section 78](../2026/73-agricultural-compounds-and-veterinary-medicines-amendment-act-2026.md#LMS1596958) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2026 (2026 No 73).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM415184"></a>
 
 #### 86 Repeals and revocations
 
-(1) The enactments specified in [Schedule 3](#DLM415467) are repealed.
+<details><summary>Amendment history</summary>
 
-(2) The regulations and orders specified in [Schedule 4](#DLM415468) are revoked.
+- Section 86: repealed, on 1 October 2026, by [section 78](../2026/73-agricultural-compounds-and-veterinary-medicines-amendment-act-2026.md#LMS1596958) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2026 (2026 No 73).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM415185"></a>
 
@@ -4763,6 +5175,460 @@ The enactments specified in [Schedule 2](#DLM415460) are amended in the manner i
 
 (4) [Part 6](#DLM415152) as in force on commencement applies to the application as if it were made in respect of a non-innovative trade name product.
 
+<a id="LMS1691025"></a>
+
+## Part 2 Provisions relating to Agricultural Compounds and Veterinary Medicines Amendment Act 2026
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 2: inserted, on 1 October 2026, by [section 79(a)](../2026/73-agricultural-compounds-and-veterinary-medicines-amendment-act-2026.md#LMS1596960) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2026 (2026 No 73).
+
+</details>
+
+### Interpretation
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 October 2026, by [section 79(a)](../2026/73-agricultural-compounds-and-veterinary-medicines-amendment-act-2026.md#LMS1596960) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2026 (2026 No 73).
+
+</details>
+
+<a id="LMS1690984"></a>
+
+#### 4 Interpretation
+
+(1) In this Part,—
+
+**2011 regulations** means the [Agricultural Compounds and Veterinary Medicines (Exemptions and Prohibited Substances) Regulations 2011](../../../secondary-legislation/pco-drafted/2011/327-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md#DLM3982847)
+
+**amendment Act** means the [Agricultural Compounds and Veterinary Medicines Amendment Act 2026](../2026/73-agricultural-compounds-and-veterinary-medicines-amendment-act-2026.md#LMS1596789).
+
+(2) In this Part,—
+
+- (a) a reference to a **new** provision is a reference to the provision as inserted or replaced by the amendment Act; and
+- (b) a reference to an **old** provision is a reference to the provision as in force immediately before it was repealed or replaced by the amendment Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 4: inserted, on 1 October 2026, by [section 79(a)](../2026/73-agricultural-compounds-and-veterinary-medicines-amendment-act-2026.md#LMS1596960) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2026 (2026 No 73).
+
+</details>
+
+### Exemptions
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 October 2026, by [section 79(a)](../2026/73-agricultural-compounds-and-veterinary-medicines-amendment-act-2026.md#LMS1596960) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2026 (2026 No 73).
+
+</details>
+
+<a id="LMS1690986"></a>
+
+#### 5 Expiry of clauses 6 and 8
+
+[Clauses 6](#LMS1690987) and [8](#LMS1690989) expire on the earlier of the following dates:
+
+- (a) 30 June 2029:
+- (b) the date on which [regulations 5](../../../secondary-legislation/pco-drafted/2011/327-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md#DLM3982217) and [6](../../../secondary-legislation/pco-drafted/2011/327-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md#DLM3982817) of the 2011 regulations are revoked by regulations made under [section 75](#DLM415171).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 5: inserted, on 1 October 2026, by [section 79(a)](../2026/73-agricultural-compounds-and-veterinary-medicines-amendment-act-2026.md#LMS1596960) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2026 (2026 No 73).
+
+</details>
+
+<a id="LMS1690987"></a>
+
+#### 6 Exemptions in regulations continued
+
+(1) [Regulations 5](../../../secondary-legislation/pco-drafted/2011/327-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md#DLM3982217) and [6](../../../secondary-legislation/pco-drafted/2011/327-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md#DLM3982817) of the 2011 regulations—
+
+- (a) continue in force until the expiry of this clause; and
+- (b) are revoked when this clause expires.
+
+(2) However, any of [regulations 5](../../../secondary-legislation/pco-drafted/2011/327-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md#DLM3982217) and [6](../../../secondary-legislation/pco-drafted/2011/327-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md#DLM3982817) and [Schedule 2](../../../secondary-legislation/pco-drafted/2011/327-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md#DLM3982204) of the 2011 regulations may be amended or revoked (by regulations made under [section 75](#DLM415171)) at any time before they would otherwise be revoked by this clause.
+
+(3) An agricultural compound that, immediately before old [section 8A(1)(a)](#DLM1100239) is repealed by the amendment Act, is exempt from registration under the 2011 regulations is to be treated as exempt from registration under new section 8AA (subject to any conditions and requirements applying under the 2011 regulations).
+
+(4) Subclause (3) does not apply to an agricultural compound that ceases to be exempt from registration under the 2011 regulations.
+
+(5) Until the expiry of this clause, old [section 24(4)](#DLM415090) continues to apply in relation to an agricultural compound that is to be treated as exempt from registration under subclause (3).
+
+2029-06-30
+
+[Agricultural Compounds and Veterinary Medicines Act 1997](#DLM414576)
+
+Clause 6 expires, see clause 5.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 6: inserted, on 1 October 2026, by [section 79(a)](../2026/73-agricultural-compounds-and-veterinary-medicines-amendment-act-2026.md#LMS1596960) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2026 (2026 No 73).
+
+</details>
+
+<a id="LMS1690988"></a>
+
+#### 7 Certain conditions in 2011 regulations continued
+
+(1) On and from the commencement of new section 8AA, the conditions set out in [regulations 7 to 13](../../../secondary-legislation/pco-drafted/2011/327-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md#DLM3982210) of the 2011 regulations, as in force immediately before that commencement, are to be treated as being prescribed for the purposes of new section 8AA(2)(a).
+
+(2) However, nothing prevents any of those regulations from being amended or revoked at any time on or after that commencement.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 7: inserted, on 1 October 2026, by [section 79(a)](../2026/73-agricultural-compounds-and-veterinary-medicines-amendment-act-2026.md#LMS1596960) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2026 (2026 No 73).
+
+</details>
+
+<a id="LMS1690989"></a>
+
+#### 8 Preconditions and requirement to publish reasons switched off
+
+(1) The Director-General may grant an exemption under new section 8AA that—
+
+- (a) applies to any agricultural compound or class of agricultural compounds that is exempt from registration under that section because of [clause 6](#LMS1690987); and
+- (b) specifies conditions that have the same effect as, or a similar effect to, all or any of the conditions and requirements applying to the compound or class of compounds under the 2011 regulations.
+
+(2) The Director-General is not required to comply with the preconditions set out in new section 8AA(4) and (5) before granting an exemption under subclause (1).
+
+(3) The requirement in section 8AA(8) does not apply in relation to an exemption granted under subclause (1).
+
+(4) Subclauses (2) and (3) cease to apply in relation to an agricultural compound or a class of agricultural compounds when an exemption under subclause (1) that applies to the agricultural compound or class of agricultural compounds commences.
+
+(5) If an agricultural compound or a class of agricultural compounds ceases to be the subject of an exemption granted by the Director-General under subclause (1), the authority conferred by subclauses (2) and (3) is not revived.
+
+2029-06-30
+
+[Agricultural Compounds and Veterinary Medicines Act 1997](#DLM414576)
+
+Clause 8 expires, see clause 5.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 8: inserted, on 1 October 2026, by [section 79(a)](../2026/73-agricultural-compounds-and-veterinary-medicines-amendment-act-2026.md#LMS1596960) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2026 (2026 No 73).
+
+</details>
+
+### Registrations other than provisional registrations
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 October 2026, by [section 79(a)](../2026/73-agricultural-compounds-and-veterinary-medicines-amendment-act-2026.md#LMS1596960) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2026 (2026 No 73).
+
+</details>
+
+<a id="LMS1690992"></a>
+
+#### 9 Existing applications for registration
+
+(1) This clause applies to an application for registration of a trade name product under [section 21](#DLM415087) that is made, but is not finally decided, before new [section 16](#DLM415082) commences.
+
+(2) Each of the following is to be done in accordance with this Act as in force immediately before new [section 16](#DLM415082) commences:
+
+- (a) the giving of any waiver relating to the notification of the application:
+- (b) the giving of any waiver or extension of, or any direction concerning, the time or time period by or within which any action relating to the application must be carried out:
+- (c) the giving of any waiver or any direction concerning—
+  - (i) information that must be supplied in connection with the application; or
+  - (ii) the terms on which that information must be supplied.
+
+(3) The application is to be notified (if required) and decided, and the decision is to be notified, in accordance with this Act as in force immediately before new section 16 commences.
+
+(4) However, if the Director-General proposes to grant the application and register the trade name product on or after the specified commencement,—
+
+- (a) the Director-General may approve specifications under new section 23A(1) for the purposes of a condition to be imposed under any of section 23(1)(d) (as amended by the amendment Act) and new section 23(1)(la) and (lb) on the registration; and
+- (b) the Director-General may register the trade name product with the condition.
+
+(5) This clause does not limit [clause 14](#LMS1691001) (applications for registration that are called in by the Minister).
+
+(6) In this clause, **specified commencement** means the commencement of each of the following:
+
+- (a) new section 23A(1):
+- (b) the amendment of [section 23(1)(d)](#DLM415089) by the amendment Act:
+- (c) new [section 23(1)(la) and (lb)](#DLM415089).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 9: inserted, on 1 October 2026, by [section 79(a)](../2026/73-agricultural-compounds-and-veterinary-medicines-amendment-act-2026.md#LMS1596960) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2026 (2026 No 73).
+
+</details>
+
+<a id="LMS1690994"></a>
+
+#### 10 Application for variation of conditions
+
+(1) This clause applies to an application for the variation of 1 or more of the conditions on a registered trade name product that is made, but is not finally decided, before new [section 16](#DLM415082) and new section 21A commence.
+
+(2) Each of the following matters is to be done in accordance with this Act as in force immediately before new [section 16](#DLM415082) commences:
+
+- (a) the giving of any waiver relating to the notification of the application:
+- (b) the giving of any waiver or extension of, or any direction concerning, the time or time period by or within which any action relating to the application must be carried out:
+- (c) the giving of any waiver or any direction concerning—
+  - (i) information that must be supplied in connection with the application; or
+  - (ii) the terms on which that information must be supplied.
+
+(3) The application is to be notified (if required) and decided, and the decision is to be notified, in accordance with this Act as in force immediately before new [section 16](#DLM415082) commences.
+
+(4) New section 21A does not apply in relation to the application.
+
+(5) This clause does not limit [clause 14](#LMS1691001) (applications for registration that are called in by the Minister).
+
+(6) In this clause, **registered trade name product** means a trade name product that is registered under [section 21](#DLM415087).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 10: inserted, on 1 October 2026, by [section 79(a)](../2026/73-agricultural-compounds-and-veterinary-medicines-amendment-act-2026.md#LMS1596960) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2026 (2026 No 73).
+
+</details>
+
+<a id="LMS1690996"></a>
+
+#### 11 Approved product and manufacturing specifications
+
+(1) This clause applies to any condition—
+
+- (a) that is imposed, in accordance with [section 23](#DLM415089) or [44](#DLM415116), on a trade name product’s registration before the specified commencement; and
+- (b) that requires the labelling or manufacturing of the product or any other matter relating to the product to comply with the product and manufacturing specifications approved as part of the product’s registration.
+
+(2) The condition is to be treated as being imposed under whichever of the conditions referred to in [section 23(1)(d)](#DLM415089) (as amended by the amendment Act) and new section 23(1)(la) or (lb) most closely corresponds to the condition.
+
+(3) For that purpose, a reference in the condition to the product and manufacturing specifications approved as part of the product’s registration is to be treated as a reference to specifications approved by the Director-General under new section 23A.
+
+(4) New section 23A applies in relation to the variation of those specifications.
+
+(5) In this clause, **specified commencement** has the same meaning as in [clause 9](#LMS1690992).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 11: inserted, on 1 October 2026, by [section 79(a)](../2026/73-agricultural-compounds-and-veterinary-medicines-amendment-act-2026.md#LMS1596960) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2026 (2026 No 73).
+
+</details>
+
+<a id="LMS1690998"></a>
+
+#### 12 Reassessment of trade name products
+
+(1) This clause applies to a decision under [section 29(1)](#DLM415098) that—
+
+- (a) is deemed under [section 29(3)](#DLM415098) to be a new application for registration of a trade name product; and
+- (b) is made, but is not finally decided, before the commencement of the amendments made to [section 29(3)](#DLM415098) by the amendment Act.
+
+(2) [Section 29(3)](#DLM415098), as in force before that commencement, continues to apply in relation to the deemed application.
+
+(3) However, if the Director-General proposes to grant the application and register the trade name product on or after the specified commencement, the Director-General may—
+
+- (a) approve specifications under new section 23A(1) for the purposes of a condition to be imposed under any of [section 23(1)(d)](#DLM415089) (as amended by the amendment Act) and new section 23(1)(la) and (lb) on the registration; and
+- (b) register the trade name product with the condition.
+
+(4) In this clause, **specified commencement** has the same meaning as in [clause 9](#LMS1690992).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 12: inserted, on 1 October 2026, by [section 79(a)](../2026/73-agricultural-compounds-and-veterinary-medicines-amendment-act-2026.md#LMS1596960) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2026 (2026 No 73).
+
+</details>
+
+<a id="LMS1690999"></a>
+
+#### 13 Extension of suspension of registration
+
+**Requirement for public notification**
+
+(1) New [section 30A(5)](#DLM1101343) does not apply in relation to the extension, before that new provision commences, of a suspension of a trade name product (even if the extended suspension is in force when that new provision commences).
+
+**Provisions to be complied with before extension**
+
+(2) New [section 30B](#LMS1690867) applies in relation to any extension, on or after that new section commences, of a suspension of a trade name product (even if the original suspension is in force before that new section commences).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 13: inserted, on 1 October 2026, by [section 79(a)](../2026/73-agricultural-compounds-and-veterinary-medicines-amendment-act-2026.md#LMS1596960) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2026 (2026 No 73).
+
+</details>
+
+<a id="LMS1691001"></a>
+
+#### 14 Applications for registration that are called in by Minister
+
+(1) This clause applies to an application for registration of a trade name product under [section 21](#DLM415087) that—
+
+- (a) is made, but is not finally decided, before [section 42](#DLM415114) is amended by the amendment Act; and
+- (b) is the subject of a direction under [section 39](#DLM415111) made before or after the commencement of those amendments.
+
+(2) This Act, as in force immediately before [section 42](#DLM415114) is amended by the amendment Act, continues to apply in relation to the application.
+
+(3) However, if the Minister proposes to grant the application and register the trade name product on or after the specified commencement,—
+
+- (a) the Director-General may approve specifications under new section 23A(1) for the purposes of a condition to be imposed under any of [section 23(1)(d)](#DLM415089) (as amended by the amendment Act) and new section 23(1)(la) and (lb) on the registration; and
+- (b) the Minister may register the trade name product with the condition.
+
+(4) This clause does not affect the treatment of a decision under [section 44](#DLM415116) as a decision by the Director-General (*see* [section 44(3)](#DLM415116)).
+
+(5) In this clause, **specified commencement** has the same meaning as in [clause 9](#LMS1690992).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 14: inserted, on 1 October 2026, by [section 79(a)](../2026/73-agricultural-compounds-and-veterinary-medicines-amendment-act-2026.md#LMS1596960) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2026 (2026 No 73).
+
+</details>
+
+<a id="LMS1691003"></a>
+
+#### 15 Application for variation of conditions
+
+(1) This clause applies to an application for the variation of 1 or more of the conditions on a registered trade name product that—
+
+- (a) is made, but is not finally decided, before [section 42](#DLM415114) is amended by the amendment Act; and
+- (b) is the subject of a direction under [section 39](#DLM415111) before or after the commencement of those amendments.
+
+(2) This Act, as in force immediately before [section 42](#DLM415114) is amended by the amendment Act, continues to apply in relation to the application.
+
+(3) In this clause, **registered trade name product** means a trade name product that is registered under [section 21](#DLM415087).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 15: inserted, on 1 October 2026, by [section 79(a)](../2026/73-agricultural-compounds-and-veterinary-medicines-amendment-act-2026.md#LMS1596960) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2026 (2026 No 73).
+
+</details>
+
+### Provisional registrations
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 October 2026, by [section 79(a)](../2026/73-agricultural-compounds-and-veterinary-medicines-amendment-act-2026.md#LMS1596960) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2026 (2026 No 73).
+
+</details>
+
+<a id="LMS1691005"></a>
+
+#### 16 Application for provisional registration
+
+(1) An application for registration of a trade name product under old [section 27](#DLM415094) that is made, but is not finally decided, before the repeal of that section is to be decided under this Act as in force immediately before that repeal.
+
+(2) If the application is granted, this Act, as in force immediately before the repeal of old [section 27](#DLM415094), applies in relation to—
+
+- (a) the trade name product; and
+- (b) the trade name product’s provisional registration.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 16: inserted, on 1 October 2026, by [section 79(a)](../2026/73-agricultural-compounds-and-veterinary-medicines-amendment-act-2026.md#LMS1596960) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2026 (2026 No 73).
+
+</details>
+
+<a id="LMS1691006"></a>
+
+#### 17 Saving of provisional registrations and old law
+
+This Act, as in force immediately before the repeal of old [section 27](#DLM415094), continues to apply in relation to—
+
+- (a) a trade name product that is provisionally registered immediately before that repeal; and
+- (b) the trade name product’s provisional registration.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 17: inserted, on 1 October 2026, by [section 79(a)](../2026/73-agricultural-compounds-and-veterinary-medicines-amendment-act-2026.md#LMS1596960) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2026 (2026 No 73).
+
+</details>
+
+<a id="LMS1691007"></a>
+
+#### 18 Director-General may approve operating plans
+
+(1) This clause applies if an approved operating plan is required as a condition of the registration of a trade name product that is referred to in [clause 16(2)](#LMS1691005) or [17](#LMS1691006).
+
+(2) The Director-General may—
+
+- (a) approve the operating plan (whether it is submitted before or after the commencement of the amendments made to [section 28](#DLM415097) by the amendment Act); or
+- (b) amend or revoke any approval of an operating plan (following consultation with the person whose operating plan it is) that is approved under—
+  - (i) paragraph (a); or
+  - (ii) [section 28](#DLM415097) before the commencement of the amendments made to that section by the amendment Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 18: inserted, on 1 October 2026, by [section 79(a)](../2026/73-agricultural-compounds-and-veterinary-medicines-amendment-act-2026.md#LMS1596960) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2026 (2026 No 73).
+
+</details>
+
+### Protection of confidential information, etc
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 October 2026, by [section 79(a)](../2026/73-agricultural-compounds-and-veterinary-medicines-amendment-act-2026.md#LMS1596960) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2026 (2026 No 73).
+
+</details>
+
+<a id="LMS1691010"></a>
+
+#### 19 Requests under Official Information Act 1982 involving trade secrets, etc
+
+(1) A reference in new section 35AAP(1)(a) to an application under subpart 2 of Part 2 includes a reference to a relevant application that is made before new section 35AAP commences.
+
+(2) In this section, **relevant application** means—
+
+- (a) an application for an exemption under [section 8C](#DLM1100249); or
+- (b) an application for registration of a trade name product under [section 21](#DLM415087); or
+- (c) an application for registration of a trade name product under old [section 27](#DLM415094); or
+- (d) a decision under [section 29(1)](#DLM415098) that is deemed under section 29(3) to be a new application for a trade name product.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 19: inserted, on 1 October 2026, by [section 79(a)](../2026/73-agricultural-compounds-and-veterinary-medicines-amendment-act-2026.md#LMS1596960) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2026 (2026 No 73).
+
+</details>
+
+<a id="LMS1691013"></a>
+
+#### 20 Confidential information supporting old section 26 applications: unamended Part 6 continues to protect
+
+(1) This clause applies to any information received by the Director-General that—
+
+- (a) is provided in support of an innovative TNP application or a non-innovative TNP application made under old [section 26](#DLM415093); and
+- (b) is confidential information (within the meaning of [section 73(2)](#DLM415168)) about the trade name product that is the subject of that application.
+
+(2) [Part 6](#DLM415152), as in force immediately before it is amended by the amendment Act, continues to apply in relation to any information to which this clause applies.
+
+(3) In this clause, **innovative TNP application** and **non-innovative TNP application** have the same meanings as in [section 72(1)](#DLM415153) (as in force immediately before it is amended by the amendment Act).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 20: inserted, on 1 October 2026, by [section 79(a)](../2026/73-agricultural-compounds-and-veterinary-medicines-amendment-act-2026.md#LMS1596960) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2026 (2026 No 73).
+
+</details>
+
+<a id="LMS1691024"></a>
+
+#### 21 Restricted use of certain confidential information in deciding section 35AA application
+
+(1) This clause applies to any information received by the Director-General that is—
+
+- (a) provided in support of—
+  - (i) an innovative TNP application or a non-innovative TNP application made under old [section 26](#DLM415093); or
+  - (ii) a deemed application to which [clause 12](#LMS1690998) applies; and
+- (b) is confidential information (within the meaning of [section 73(2)](#DLM415168)) about the trade name product that is the subject of that application or deemed application.
+
+(2) During the protected period that applies to the information, the Director-General must not use that information in determining whether to grant an innovative application, or a non-innovative application, that is a section 35AA application.
+
+(3) Subclause (2)—
+
+- (a) does not limit [section 74A](#DLM7027986) (as in force before its amendment by the amendment Act), as applied by [clause 12(2)](#LMS1690998) or [20(2)](#LMS1691013); and
+- (b) is subject to [section 74H](#DLM7027984) (as amended by the amendment Act).
+
+(4) In this clause,—
+
+**innovative application** and **non-innovative application** have the same meanings as in [section 72(1)](#DLM415153) (as amended by the amendment Act)
+
+**innovative TNP application** and **non-innovative TNP application** have the same meanings as in [section 72(1)](#DLM415153) (as in force immediately before it is amended by the amendment Act)
+
+**protected period** has the same meaning as in [section 74](#DLM415169) (as in force immediately before it is amended by the amendment Act)
+
+**section 35AA application** has the same meaning as in [section 72(1)](#DLM415153) (as amended by the amendment Act).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 21: inserted, on 1 October 2026, by [section 79(a)](../2026/73-agricultural-compounds-and-veterinary-medicines-amendment-act-2026.md#LMS1596960) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2026 (2026 No 73).
+
+</details>
+
 <a id="DLM415460"></a>
 
 ## Schedule 2 Enactments amended
@@ -5133,6 +5999,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Agricultural Compounds and Veterinary Medicines Amendment Act 2026](../2026/73-agricultural-compounds-and-veterinary-medicines-amendment-act-2026.md#LMS1596789) (2026 No 73)
 
 Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41): [Part 1](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850119)
 
