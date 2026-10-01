@@ -9,9 +9,9 @@ assent: "2002-03-30"
 
 # Local Government (Rating) Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/6-local-government-rating-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/6-local-government-rating-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/6-local-government-rating-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/6/en/2026-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/6-local-government-rating-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/6-local-government-rating-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/6-local-government-rating-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/6/en/2026-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2026
+**Version as at:** 1 October 2026
 
 **Assent:** 30 March 2002
 
@@ -4808,6 +4808,15 @@ The activities that are proposed to be permitted, controlled, or discretionary a
 - (a) no submissions in opposition have been made under [clause 6](../1991/69-resource-management-act-1991.md#DLM241221) of Schedule 1 of that Act on those proposed activities or rules, and the time for making submissions has expired; or
 - (b) all submissions in opposition, and any appeals, have been determined, withdrawn, or dismissed.
 
+<a id="LMS1692660"></a>
+
+#### 3A
+
+The activities that are proposed to be permitted, controlled, restricted discretionary, or discretionary activities and the proposed rules for the area in which the land is situated under a proposed natural environment plan under the [Natural Environment Act 2026](../2026/71-natural-environment-act-2026.md#LMS1520773) or proposed land use plan under the [Planning Act 2026](../2026/70-planning-act-2026.md#LMS1035805), but only if—
+
+- (a) no submissions in opposition have been made under [section 102](../2026/71-natural-environment-act-2026.md#LMS1554155) of the Natural Environment Act 2026 or [clause 17](../2026/70-planning-act-2026.md#LMS1459688) of Schedule 3 of the Planning Act 2026 on those proposed activities or rules, and the time for making submissions has expired; or
+- (b) all submissions in opposition, and any appeals, have been determined, withdrawn, or dismissed.
+
 <a id="DLM1758648"></a>
 
 #### 4
@@ -4848,6 +4857,7 @@ The land value of the land.
 
 - Schedule 2 item 2: replaced, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Schedule 2 item 3: replaced, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Schedule 2 item 3A: inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
 
@@ -5876,6 +5886,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Planning Act 2026 (2026 No 70): [section 343(1), (5)](../2026/70-planning-act-2026.md#LMS1633219)
 
 Infrastructure Funding and Financing Amendment Act 2026 (2026 No 46): Part 2 [subpart 1](../2026/46-infrastructure-funding-and-financing-amendment-act-2026.md#LMS1531388)
 
