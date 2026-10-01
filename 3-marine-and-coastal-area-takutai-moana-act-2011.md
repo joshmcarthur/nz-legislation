@@ -9,9 +9,9 @@ assent: "2011-03-31"
 
 # Marine and Coastal Area (Takutai Moana) Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/3/en/2026-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/3/en/2026-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 September 2026
+**Version as at:** 1 October 2026
 
 **Assent:** 31 March 2011
 
@@ -318,13 +318,35 @@ To avoid doubt, this Act does not affect—
 - (a) in the case of a recognition order made under [section 98](#DLM3213435), the date on which the order is sealed under [section 113](#DLM3597415); and
 - (b) in the case of an agreement entered into under [section 95](#DLM3213431), the date on which the agreement is brought into effect under [section 96(1)](#DLM3597409)
 
-**environment** has the meaning given in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
+**environment** includes—
+
+- (a) ecosystems and their constituent parts, including people and communities; and
+- (b) all natural and physical resources; and
+- (c) amenity values; and
+- (d) the social, economic, aesthetic, and cultural conditions that affect the matters in paragraphs (a) to (c) or that are affected by those matters
 
 **exclusive use and occupation** has the meaning given in [section 57A](#LMS1539488)
 
-**infrastructure** has the meaning given in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
+**infrastructure** means—
 
-**kaitiakitanga** has the meaning given in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
+- (a) pipelines that distribute or transmit natural or manufactured gas, petroleum, biofuel, or geothermal energy:
+- (b) a network for the purpose of telecommunication as defined in [section 5](../2001/103-telecommunications-act-2001.md#DLM124974) of the Telecommunications Act 2001:
+- (c) a network for the purpose of radiocommunication as defined in [section 2(1)](../1989/148-radiocommunications-act-1989.md#DLM195581) of the Radiocommunications Act 1989:
+- (d) facilities for the generation of electricity, lines used or intended to be used to convey electricity, and support structures for lines used or intended to be used to convey electricity, excluding facilities, lines, and support structures if a person—
+  - (i) uses them in connection with the generation of electricity for the person’s use; and
+  - (ii) does not use them to generate any electricity for supply to any other person:
+- (e) a water supply distribution system, including a system for irrigation:
+- (f) a drainage or sewerage system:
+- (g) structures for transport on land by cycleways, rail, roads, walkways, or any other means:
+- (h) facilities for the loading or unloading of cargo or passengers transported on land by any means:
+- (i) an aerodrome as defined in [section 5](../2023/10-civil-aviation-act-2023.md#LMS49500) of the Civil Aviation Act 2023:
+- (j) a navigation installation as defined in [section 5](../2023/10-civil-aviation-act-2023.md#LMS49500) of the Civil Aviation Act 2023:
+- (k) facilities for the loading or unloading of cargo or passengers carried by sea, including a port related commercial undertaking as defined in [section 2(1)](../1988/91-port-companies-act-1988.md#DLM131688) of the Port Companies Act 1988:
+- (l) any operation that is prescribed by regulations under the [Planning Act 2026](../2026/70-planning-act-2026.md#LMS1035805) as a core infrastructure operation
+
+**kaitiakitanga** has the meaning given in [section 3](../2026/71-natural-environment-act-2026.md#LMS1545368) of the Natural Environment Act 2026
+
+**land use plan** has the meaning given in [section 3](../2026/70-planning-act-2026.md#LMS1035813) of the Planning Act 2026
 
 **local authority** has the meaning given in [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002
 
@@ -339,11 +361,15 @@ To avoid doubt, this Act does not affect—
 - (a) means the area that is bounded,—
   - (i) on the landward side, by the line of mean high-water springs; and
   - (ii) on the seaward side, by the outer limits of the territorial sea; and
-- (b) includes the beds of rivers that are part of the coastal marine area (within the meaning of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)); and
+- (b) includes the beds of rivers that are part of the coastal marine area (within the meaning of the [Natural Environment Act 2026](../2026/71-natural-environment-act-2026.md#LMS1520773)); and
 - (c) includes the airspace above, and the water space (but not the water) above, the areas described in paragraphs (a) and (b); and
 - (d) includes the subsoil, bedrock, and other matter under the areas described in paragraphs (a) and (b)
 
 **mineral** has the meaning given in [section 2(1)](../1991/70-crown-minerals-act-1991.md#DLM242543) of the Crown Minerals Act 1991
+
+**natural and physical resources** has the meaning given in [section 3](../2026/71-natural-environment-act-2026.md#LMS1545368) of the Natural Environment Act 2026
+
+**natural environment plan** has the meaning given in [section 3](../2026/71-natural-environment-act-2026.md#LMS1545368) of the Natural Environment Act 2026
 
 **plan** has the meaning given in [section 43AA](../1991/69-resource-management-act-1991.md#DLM2412743) of the Resource Management Act 1991, and also includes any proposed plan
 
@@ -353,6 +379,8 @@ To avoid doubt, this Act does not affect—
 
 - (a) has the same meaning as the definition of existing privilege in [section 2(1)](../1991/70-crown-minerals-act-1991.md#DLM242543) of the Crown Minerals Act 1991; and
 - (b) also means prospecting, exploration, and mining permits granted under that Act, and their associated mining operations (within the meaning of [section 2(1)](../1991/70-crown-minerals-act-1991.md#DLM242543) of that Act)
+
+**proposed natural environment plan** has the meaning given in [section 3](../2026/71-natural-environment-act-2026.md#LMS1545368) of the Natural Environment Act 2026
 
 **proposed plan** has the meaning given in [section 43AAC](../1991/69-resource-management-act-1991.md#DLM2412769) of the Resource Management Act 1991
 
@@ -372,13 +400,11 @@ To avoid doubt, this Act does not affect—
 
 **protected customary rights order** means an order of the Court granted in recognition of the protected customary rights of a protected customary rights group in respect of a protected customary rights area and sealed under [section 113](#DLM3597415)
 
-**public notice** has the meaning given in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
-
 **quota management system** has the meaning given in [section 2(1)](../1996/88-fisheries-act-1996.md#DLM394199) of the Fisheries Act 1996
 
 **recognition order** means a protected customary rights order or a customary marine title order, as the case requires, made under [section 98(1)](#DLM3213435)
 
-**regional council** has the meaning given in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
+**regional council** has the meaning given in [section 3](../2026/71-natural-environment-act-2026.md#LMS1545368) of the Natural Environment Act 2026
 
 **regional document** has the meaning given in [section 92](#DLM3597403)
 
@@ -409,10 +435,7 @@ To avoid doubt, this Act does not affect—
 - (c) registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) and in which a person other than the Crown or a local authority has an estate in fee simple that is registered under that Act; or
 - (d) subject to the [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134) and in which a person other than the Crown or a local authority has an estate in fee simple under an instrument that is registered under that Act
 
-**structure**—
-
-- (a) has the meaning given in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991; and
-- (b) includes any breakwater, groyne, mole, or other such structure that is made by people and fixed to land
+**structure** has the meaning given in [section 3](../2026/71-natural-environment-act-2026.md#LMS1545368) of the Natural Environment Act 2026
 
 **substantial interruption** has the meaning given in [section 57B](#LMS1539490)
 
@@ -430,6 +453,14 @@ To avoid doubt, this Act does not affect—
 
 (2) In [Schedule 1](#DLM3213506) and elsewhere as the context requires, **effect** has the meaning given in [section 3](../1991/69-resource-management-act-1991.md#DLM231795) of the Resource Management Act 1991.
 
+(3) If this Act requires a person to give **public notice** of something, the person must—
+
+- (a) publish on an internet site to which the public has free access a notice that—
+  - (i) includes all the information that is required to be publicly notified; and
+  - (ii) is in the prescribed form (if any); and
+  - (iii) is worded in a way that is clear and concise; and
+- (b) publish a short summary of the notice, along with details of the internet site where the notice can be accessed, in 1 or more newspapers circulating in the entire area likely to be affected by the matter to which the notice relates.
+
 <details><summary>Amendment history</summary>
 
 - Section 9(1) **applicable period**: inserted, on 25 October 2025, by [section 5](../2025/58-marine-and-coastal-area-takutai-moana-customary-marine-title-amendment-act-2025.md#LMS993631) of the Marine and Coastal Area (Takutai Moana) (Customary Marine Title) Amendment Act 2025 (2025 No 58).
@@ -438,24 +469,28 @@ To avoid doubt, this Act does not affect—
 - Section 9(1) **CMT amendments**: inserted, on 25 October 2025, by [section 5](../2025/58-marine-and-coastal-area-takutai-moana-customary-marine-title-amendment-act-2025.md#LMS993631) of the Marine and Coastal Area (Takutai Moana) (Customary Marine Title) Amendment Act 2025 (2025 No 58).
 - Section 9(1) **coastal permit**: replaced, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 9(1) **consent authority**: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
-- Section 9(1) **environment**: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 9(1) **environment**: replaced, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 9(1) **environmental limit**: repealed, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 9(1) **exclusive use and occupation**: inserted, on 25 October 2025, by [section 5](../2025/58-marine-and-coastal-area-takutai-moana-customary-marine-title-amendment-act-2025.md#LMS993631) of the Marine and Coastal Area (Takutai Moana) (Customary Marine Title) Amendment Act 2025 (2025 No 58).
 - Section 9(1) **High Court Rules**: repealed, on 18 October 2016, by [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
-- Section 9(1) **infrastructure**: replaced, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
-- Section 9(1) **kaitiakitanga**: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
-- Section 9(1) **marine and coastal area** paragraph (b): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 9(1) **infrastructure**: replaced, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Section 9(1) **kaitiakitanga**: replaced, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Section 9(1) **land use plan**: inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Section 9(1) **marine and coastal area** paragraph (b): amended, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 9(1) **Minister responsible for aquaculture**: repealed, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 9(1) **national planning framework**: repealed, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 9(1) **natural and physical resources**: inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Section 9(1) **natural environment plan**: inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 9(1) **NBEA permission right**: repealed, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 9(1) **network utility operator**: repealed, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 9(1) **permitted activity**: repealed, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 9(1) **permitted activity notice**: repealed, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 9(1) **plan**: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 9(1) **privilege** paragraph (a): amended, on 24 May 2013, by [section 65](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081570) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 9(1) **proposed natural environment plan**: inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 9(1) **proposed plan**: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
-- Section 9(1) **public notice**: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
-- Section 9(1) **regional council**: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 9(1) **public notice**: repealed, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Section 9(1) **regional council**: replaced, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 9(1) **regional planning committee**: repealed, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 9(1) **regional spatial strategy**: repealed, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 9(1) **Registrar**: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
@@ -463,12 +498,13 @@ To avoid doubt, this Act does not affect—
 - Section 9(1) **RMA permission right**: inserted, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 9(1) **RMA permission right**: repealed, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 9(1) **specified freehold land** paragraph (c): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
-- Section 9(1) **structure** paragraph (a): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 9(1) **structure**: replaced, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 9(1) **substantial interruption**: inserted, on 25 October 2025, by [section 5](../2025/58-marine-and-coastal-area-takutai-moana-customary-marine-title-amendment-act-2025.md#LMS993631) of the Marine and Coastal Area (Takutai Moana) (Customary Marine Title) Amendment Act 2025 (2025 No 58).
 - Section 9(1) **target**: repealed, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 9(1) **te Oranga o te Taiao**: repealed, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 9(1) **wāhi tapu** and **wāhi tapu area**: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 9(2): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 9(3): inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
 
@@ -542,7 +578,7 @@ To avoid doubt, this Act does not affect—
 
 #### 9C Transitional, savings, and related provisions
 
-The transitional, savings, and related provisions set out in Schedule 1AA have effect according to their terms.
+The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS1539462) have effect according to their terms.
 
 <details><summary>Amendment history</summary>
 
@@ -585,7 +621,13 @@ This Act binds the Crown.
 - (e) any power, by or under an enactment, to accord a status of any kind to a part of the common marine and coastal area, or to set aside a part of the common marine and coastal area for a specific purpose; or
 - (f) any status that is, by or under an enactment, accorded to a part of the common marine and coastal area or a specific purpose for which a part of the common marine and coastal area is, by or under an enactment, set aside, or any rights or powers that may, by or under an enactment, be exercised in relation to that status or purpose.
 
-(6) In this section, **enactment** includes bylaws, regional plans, and district plans.
+(6) In this section, **enactment** includes bylaws, regional plans, district plans, natural environment plans, and land use plans.
+
+<details><summary>Amendment history</summary>
+
+- Section 11(6): amended, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+
+</details>
 
 <a id="DLM3213283"></a>
 
@@ -1448,14 +1490,14 @@ If the Director-General is advised by iwi, hapū, or whānau and accepts, or det
 - (d) that relates to—
   - (i) wildlife within the meaning of the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813), or any animals specified in [Schedule 6](../1953/31-wildlife-act-1953.md#DLM278592) of that Act:
   - (ii) marine mammals within the meaning of the [Marine Mammals Protection Act 1978](../1978/80-marine-mammals-protection-act-1978.md#DLM25110); or
-- (e) that is based on a spiritual or cultural association, unless that association is manifested by the relevant group in a physical activity or use related to a natural or physical resource (within the meaning of [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991).
+- (e) that is based on a spiritual or cultural association, unless that association is manifested by the relevant group in a physical activity or use related to a natural or physical resource (within the meaning of [section 3](../2026/70-planning-act-2026.md#LMS1035813) of the Planning Act 2026).
 
 (3) An applicant group does not need to have an interest in land in or abutting the specified part of the common marine and coastal area in order to establish protected customary rights.
 
 <details><summary>Amendment history</summary>
 
 - Section 51(1)(c): amended, on 25 October 2025, by [section 7](../2025/58-marine-and-coastal-area-takutai-moana-customary-marine-title-amendment-act-2025.md#LMS1469349) of the Marine and Coastal Area (Takutai Moana) (Customary Marine Title) Amendment Act 2025 (2025 No 58).
-- Section 51(2)(e): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 51(2)(e): amended, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
 
@@ -1679,8 +1721,8 @@ In this Act, **substantial interruption**, to a group’s exclusive use and occu
 
 (1A) In considering whether the requirements of subsection (1)(b)(i), (3)(c)(ii), or (3)(d)(ii) are met, no inference may be drawn about all or any of the geographic scope, continuity, or exclusivity of a group’s use and occupation of a specified area in a period unless that inference—
 
-- (a) is based on evidence of a physical activity, or of a use, related to natural and physical resources (within the meaning of [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991) in all or part of the area, by the group in that period; and
-- (b) is not based on a spiritual or cultural association with all or part of the area unless that association is manifested in a physical activity, or in a use, related to natural and physical resources (within the meaning stated in paragraph (a)) in all or part of the area, by the group in that period.
+- (a) is based on evidence of a physical activity, or of a use, related to natural and physical resources in all or part of the area, by the group in that period; and
+- (b) is not based on a spiritual or cultural association with all or part of the area unless that association is manifested in a physical activity, or in a use, related to natural and physical resources in all or part of the area, by the group in that period.
 
 (2) *\[Repealed\]*
 
@@ -1721,6 +1763,8 @@ In this Act, **substantial interruption**, to a group’s exclusive use and occu
 <details><summary>Amendment history</summary>
 
 - Section 58(1A): inserted, on 25 October 2025, by [section 9(1)](../2025/58-marine-and-coastal-area-takutai-moana-customary-marine-title-amendment-act-2025.md#LMS993643) of the Marine and Coastal Area (Takutai Moana) (Customary Marine Title) Amendment Act 2025 (2025 No 58).
+- Section 58(1A)(a): amended, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Section 58(1A)(b): amended, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 58(2): repealed, on 25 October 2025, by [section 9(2)](../2025/58-marine-and-coastal-area-takutai-moana-customary-marine-title-amendment-act-2025.md#LMS993643) of the Marine and Coastal Area (Takutai Moana) (Customary Marine Title) Amendment Act 2025 (2025 No 58).
 - Section 58(4): replaced, on 25 October 2025, by [section 9(3)](../2025/58-marine-and-coastal-area-takutai-moana-customary-marine-title-amendment-act-2025.md#LMS993643) of the Marine and Coastal Area (Takutai Moana) (Customary Marine Title) Amendment Act 2025 (2025 No 58).
 - Section 58(5): inserted, on 25 October 2025, by [section 9(3)](../2025/58-marine-and-coastal-area-takutai-moana-customary-marine-title-amendment-act-2025.md#LMS993643) of the Marine and Coastal Area (Takutai Moana) (Customary Marine Title) Amendment Act 2025 (2025 No 58).
@@ -1885,6 +1929,7 @@ The altered aspects of the law referred to in [section 9A(1)(b)](#LMS1539384) in
 - (d) rights in relation to—
   - (i) marine mammal watching permits (*see* [section 76](#DLM3213397)); and
   - (ii) the process for preparing, issuing, changing, reviewing, or revoking a New Zealand coastal policy statement (*see* [section 77](#DLM3213399)); and
+  - (iii) the process for preparing, issuing, changing, reviewing, or revoking a national policy direction under the [Natural Environment Act 2026](../2026/71-natural-environment-act-2026.md#LMS1520773) and the [Planning Act 2026](../2026/70-planning-act-2026.md#LMS1035805) (*see* [section 77A](#LMS1691771)); and
 - (e) the prima facie ownership of newly found taonga tūturu (*see* [section 82](#DLM3213407)); and
 - (f) the ownership of minerals other than—
   - (i) minerals within the meaning of [section 10](../1991/70-crown-minerals-act-1991.md#DLM246310) of the Crown Minerals Act 1991; or
@@ -1906,6 +1951,7 @@ The altered aspects of the law referred to in [section 9A(1)(b)](#LMS1539384) in
 <details><summary>Amendment history</summary>
 
 - Section 62(1)(a): replaced, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 62(1)(d)(iii): inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
 
@@ -2369,6 +2415,20 @@ If the Minister of Conservation is proposing to prepare, issue, change, review, 
 
 </details>
 
+<a id="LMS1691771"></a>
+
+#### 77A Consultation on national policy direction
+
+(1) If the Minister of the Crown who, under the authority of a warrant or with the authority of the Prime Minister, is responsible for the administration of the [Natural Environment Act 2026](../2026/71-natural-environment-act-2026.md#LMS1520773) proposes to prepare, issue, change, review, or revoke a national policy direction in respect of the coastal marine area under [section 92](../2026/71-natural-environment-act-2026.md#LMS1639214) of that Act, the Minister must seek and consider the views of the customary marine title groups recorded on the register.
+
+(2) If the Minister of the Crown who, under the authority of a warrant or with the authority of the Prime Minister, is responsible for the administration of the [Planning Act 2026](../2026/70-planning-act-2026.md#LMS1035805) proposes to prepare, issue, change, review, or revoke a national policy direction in respect of the coastal marine area under [section 65](../2026/70-planning-act-2026.md#LMS1621046) of that Act, the Minister must seek and consider the views of the customary marine title groups recorded on the register.
+
+<details><summary>Amendment history</summary>
+
+- Section 77A: inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+
+</details>
+
 ### Wāhi tapu protection right
 
 <a id="DLM3213401"></a>
@@ -2571,7 +2631,9 @@ If the Minister of Conservation is proposing to prepare, issue, change, review, 
 - (a) the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) or the Acts listed in [Schedule 1](../1987/65-conservation-act-1987.md#DLM107200) of that Act:
 - (b) the [Heritage New Zealand Pouhere Taonga Act 2014](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005402):
 - (c) the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872):
-- (d) the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
+- (d) the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264):
+- (e) the [Natural Environment Act 2026](../2026/71-natural-environment-act-2026.md#LMS1520773):
+- (f) the [Planning Act 2026](../2026/70-planning-act-2026.md#LMS1035805).
 
 <details><summary>Amendment history</summary>
 
@@ -2582,6 +2644,8 @@ If the Minister of Conservation is proposing to prepare, issue, change, review, 
 - Section 85(5): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 85(5)(b): amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 85(5)(d): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 85(5)(e): inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Section 85(5)(f): inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
 
@@ -2681,13 +2745,21 @@ In this section and [section 93](#DLM3597408), unless the context otherwise requ
 **regional document** means any of the following:
 
 - (a) a regional plan or regional policy statement (within the meanings given in [section 43AA](../1991/69-resource-management-act-1991.md#DLM2412743) of the Resource Management Act 1991):
-- (b) a proposed regional plan or proposed policy statement (within the meanings of [sections 43AA](../1991/69-resource-management-act-1991.md#DLM2412743) and [43AAC](../1991/69-resource-management-act-1991.md#DLM2412769) of that Act)
+- (b) a proposed regional plan or proposed policy statement (within the meanings of [sections 43AA](../1991/69-resource-management-act-1991.md#DLM2412743) and [43AAC](../1991/69-resource-management-act-1991.md#DLM2412769) of that Act):
+- (c) a natural environment plan:
+- (d) a proposed natural environment plan:
+- (e) a land use plan prepared by a regional council, to the extent that it applies to the coastal marine area:
+- (f) a proposed land use plan prepared by a regional council, to the extent that it applies to the coastal marine area
 
 **relevant regional document** means a regional document that relates, directly or indirectly, to all or part of the area to which a planning document applies.
 
 <details><summary>Amendment history</summary>
 
 - Section 92 **regional document**: replaced, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 92 **regional document** paragraph (c): inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Section 92 **regional document** paragraph (d): inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Section 92 **regional document** paragraph (e): inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Section 92 **regional document** paragraph (f): inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
 
@@ -2701,7 +2773,7 @@ In this section and [section 93](#DLM3597408), unless the context otherwise requ
 
 **Identification and application of resource management matters included in planning document**
 
-(2) Between the time that a planning document is lodged under [section 86(1)](#DLM3213414) and the time it is deemed to be registered under section 86(2), a regional council must identify the matters in the planning document that relate to resource management issues within its functions under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), to the extent that those matters are relevant within—
+(2) Between the time that a planning document is lodged under [section 86(1)](#DLM3213414) and the time it is deemed to be registered under section 86(2), a regional council must identify the matters in the planning document that relate to resource management issues within its functions under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), the [Natural Environment Act 2026](../2026/71-natural-environment-act-2026.md#LMS1520773), and the [Planning Act 2026](../2026/70-planning-act-2026.md#LMS1035805), to the extent that those matters are relevant within—
 
 - (a) the customary marine title area to which the planning document relates; and
 - (b) any parts of the common marine and coastal area to which the planning document relates other than the customary marine title area.
@@ -2712,30 +2784,41 @@ In this section and [section 93](#DLM3597408), unless the context otherwise requ
 
 (5) The obligation under subsection (3) continues until—
 
-- (a) a regional document, altered in accordance with this section, becomes operative in accordance with [Schedule 1](../1991/69-resource-management-act-1991.md#DLM240686) of the Resource Management Act 1991; or
+- (a) a regional document, altered in accordance with this section, becomes operative in accordance with [Schedule 1](../1991/69-resource-management-act-1991.md#DLM240686) of the Resource Management Act 1991 or [Schedule 3](../2026/70-planning-act-2026.md#LMS1035956) of the Planning Act 2026 (including as that schedule is applied for the purposes of the [Natural Environment Act 2026](../2026/71-natural-environment-act-2026.md#LMS1520773)); or
 - (b) 30 working days after the date that the customary marine title group is informed of the decision under subsection (11) that no alterations are to be made to the relevant regional documents.
 
 **Obligations with respect to relevant regional documents**
 
-(6) A regional council must initiate a process to determine whether to alter its relevant regional documents, if and to the extent that any alteration would achieve the purpose of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), in order to—
+(6) A regional council must initiate a process to determine whether to alter its relevant regional documents made under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), if and to the extent that any alteration would achieve the purpose of the Resource Management Act 1991, in order to—
 
 - (a) recognise and provide for any matters identified under subsection (2)(a); and
 - (b) take into account any matters identified under subsection (2)(b).
 
-(7) The process required by subsection (6) may be commenced—
+(6A) A regional council must initiate a process to determine whether to alter its relevant regional documents made under the [Natural Environment Act 2026](../2026/71-natural-environment-act-2026.md#LMS1520773) if and to the extent that any alteration would achieve the goals in [section 13](../2026/71-natural-environment-act-2026.md#LMS1520800) of that Act (including as specified in relevant key instruments under that Act), in order to—
+
+- (a) recognise and provide for any matters identified under subsection (2)(a); and
+- (b) take into account any matters identified under subsection (2)(b).
+
+(6B) A regional council must initiate a process to determine whether to alter its relevant regional documents made under the [Planning Act 2026](../2026/70-planning-act-2026.md#LMS1035805) if and to the extent that any alteration would achieve the goals in [section 13](../2026/70-planning-act-2026.md#LMS1448828) of that Act (including as specified in relevant key instruments under that Act), in order to—
+
+- (a) recognise and provide for any matters identified under subsection (2)(a); and
+- (b) take into account any matters identified under subsection (2)(b).
+
+(7) The process required by subsections (6) to (6B) may be commenced—
 
 - (a) at any time after a planning document is registered; but
 - (b) not later than the first proposed change to, or variation or review of, any provision in a relevant regional document that applies to a customary marine title area.
 
-(8) In making a determination under subsection (6), a regional council must consider the extent to which alterations must be made to its relevant regional documents to—
+(8) In making a determination under subsections (6) to (6B), a regional council must consider the extent to which alterations must be made to its relevant regional documents to—
 
 - (a) recognise and provide for the matters in a planning document that relate to the customary marine title area; and
 - (b) take into account the matters in a planning document that relate to the parts of the common marine and coastal area other than the customary marine title area.
 
-(9) The obligations on a regional council under subsection (8) must be carried out in accordance with the requirements and procedures that relate to regional documents in—
+(9) The obligations on a regional council under subsection (8) must be carried out in accordance with the applicable requirements and procedures that apply to the relevant regional document under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), the [Natural Environment Act 2026](../2026/71-natural-environment-act-2026.md#LMS1520773), or the [Planning Act 2026](../2026/70-planning-act-2026.md#LMS1035805) (as the case requires).
 
-- (a) [Part 5](../1991/69-resource-management-act-1991.md#DLM233301) of the Resource Management Act 1991; and
-- (b) [Schedule 1](../1991/69-resource-management-act-1991.md#DLM240686) of that Act.
+(9A) A regional council may, despite [section 105](../2026/71-natural-environment-act-2026.md#LMS1539729) of the Natural Environment Act 2026 or [section 102](../2026/70-planning-act-2026.md#LMS1537734) of the Planning Act 2026, include a bespoke plan provision in a natural environment plan, proposed natural environment plan, land use plan, or proposed land use plan in order to carry out its obligations under this section.
+
+(9B) A regional council and any independent hearings panel are not required to prepare a justification report or further justification report (as would otherwise be required by [Schedule 3](../2026/70-planning-act-2026.md#LMS1035956) of the Planning Act 2026) in relation to a bespoke plan provision or provision on a specified topic that is included in a natural environment plan, proposed natural environment plan, land use plan, or proposed land use plan in order to meet the regional council’s obligations under this section.
 
 (10) A regional council may decide, in conducting the process required by subsection (6), not to alter its relevant regional documents, but only on the grounds that the matters in the planning document—
 
@@ -2743,16 +2826,42 @@ In this section and [section 93](#DLM3597408), unless the context otherwise requ
 - (b) would not achieve the purpose of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); or
 - (c) would be more effectively and efficiently addressed in another way.
 
-(11) If a regional council determines that no alterations should be notified in a proposed policy statement or plan that is notified under [clause 5](../1991/69-resource-management-act-1991.md#DLM241213) of Schedule 1 of the Resource Management Act 1991, it must inform the customary marine title group in writing and provide reasons for its decision within 5 working days of that decision.
+(10A) A regional council may decide, in conducting the process required by subsection (6A) or (6B), not to alter its relevant regional documents, but only on the grounds that the matters in the planning document—
+
+- (a) are already provided for in a relevant regional document; or
+- (b) would not achieve—
+  - (i) the goals in [section 13](../2026/71-natural-environment-act-2026.md#LMS1520800) of the Natural Environment Act 2026, including as specified in key instruments under that Act (in the case of a relevant regional document prepared under that Act); or
+  - (ii) the goals in [section 13](../2026/70-planning-act-2026.md#LMS1448828) of the Planning Act 2026, including as specified in key instruments under that Act (in the case of a relevant regional document prepared under that Act); or
+- (c) would be more effectively and efficiently addressed in another way.
+
+(11) If a regional council determines that no alterations should be notified in a proposed policy statement or plan that is notified under [clause 5](../1991/69-resource-management-act-1991.md#DLM241213) of Schedule 1 of the Resource Management Act 1991, or notified in a proposed natural environment plan or proposed land use plan notified for submissions under [clause 15](../2026/70-planning-act-2026.md#LMS1462340) or [16](../2026/70-planning-act-2026.md#LMS1459687) of Schedule 3 of the Planning Act 2026,, it must inform the customary marine title group in writing and provide reasons for its decision within 5 working days of that decision.
 
 (12) If an application is made to a regional council under [Part 2](../1991/69-resource-management-act-1991.md#DLM241513) of Schedule 1 of the Resource Management Act 1991 for a private plan change that includes a customary marine title area in respect of which a planning document has been lodged,—
 
 - (a) the provisions of [Part 2](../1991/69-resource-management-act-1991.md#DLM241513) of that schedule apply to the application, subject to the regional council having regard to any matters in the planning document when making a decision under [clause 25](../1991/69-resource-management-act-1991.md#DLM241526) of that schedule; and
 - (b) if the private plan change is not rejected or treated as a resource consent application, the regional council must adopt the request and initiate the process required by subsection (6).
 
+(13) In this section, **bespoke plan provision** and **specified topic** have the meanings given in—
+
+- (a) [section 3](../2026/71-natural-environment-act-2026.md#LMS1545368) of the Natural Environment Act 2026, in relation to a natural environment plan or proposed natural environment plan; and
+- (b) [section 3](../2026/70-planning-act-2026.md#LMS1035813) of the Planning Act 2026, in relation to a land use plan or proposed land use plan.
+
 <details><summary>Amendment history</summary>
 
 - Section 93: replaced, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 93(2): amended, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Section 93(5)(a): amended, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Section 93(6): amended, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Section 93(6A): inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Section 93(6B): inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Section 93(7): amended, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Section 93(8): amended, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Section 93(9): replaced, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Section 93(9A): inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Section 93(9B): inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Section 93(10A): inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Section 93(11): amended, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Section 93(13): inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
 
@@ -4830,6 +4939,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Planning Act 2026 (2026 No 70): [section 343(1), (5), (6)](../2026/70-planning-act-2026.md#LMS1633219)
 
 Emergency Management Act 2026 (2026 No 53): [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668)
 
