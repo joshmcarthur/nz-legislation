@@ -9,9 +9,9 @@ assent: "1998-06-23"
 
 # Crown Pastoral Land Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/65-crown-pastoral-land-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/65-crown-pastoral-land-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/65-crown-pastoral-land-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/65/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/65-crown-pastoral-land-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/65-crown-pastoral-land-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/65-crown-pastoral-land-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/65/en/2026-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 July 2026
+**Version as at:** 1 October 2026
 
 **Assent:** 23 June 1998
 
@@ -919,7 +919,7 @@ For the purpose of securing more suitable boundaries of pastoral land held under
 
 (1) The chief executive must—
 
-- (a) prepare, regularly update, and make available to the public a framework (the **monitoring framework**) for the overall performance of the department in relation to the purpose of this Act and the exercise of the department’s stewardship responsibilities (under section 11A(1)(j) of the Public Service Act 2020) in relation to this Act; and
+- (a) prepare, regularly update, and make available to the public a framework (the **monitoring framework**) for the overall performance of the department in relation to the purpose of this Act and the exercise of the department’s stewardship responsibilities (under [section 11A(1)(j)](../2020/40-public-service-act-2020.md#LMS1621350) of the Public Service Act 2020) in relation to this Act; and
 - (b) regularly report on performance against the monitoring framework in relation to the purpose of this Act and those stewardship responsibilities.
 
 (2) In developing the monitoring framework, the chief executive must—
@@ -2445,7 +2445,7 @@ In acting under this Part, the Commissioner must (to the extent that those matte
 (3) The actions are—
 
 - (a) undertaking a review under [section 86(1)](#DLM427091); and
-- (b) devising a preliminary proposal under section 86(4); and
+- (b) devising a preliminary proposal under [section 86(4)](#DLM427091); and
 - (c) adopting a substantive proposal under [section 89](#DLM427094).
 
 ### Procedure
@@ -3687,7 +3687,7 @@ subject (in addition to any other conditions) to the creation of 1 or more prote
 
 #### 43 Commissioner to give notice of preliminary proposals
 
-(1) The Commissioner must give notice of every preliminary proposal put under section 34(1),—
+(1) The Commissioner must give notice of every preliminary proposal put under [section 34(1)](#DLM427029),—
 
 - (a) specifying the land, a day (no sooner than 40 working days after the publication of the last of the notices to be published), and an address; and
 - (b) describing the proposal in general terms; and
@@ -3713,13 +3713,13 @@ subject (in addition to any other conditions) to the creation of 1 or more prote
 
 The Commissioner must—
 
-- (a) have a copy of every notice under section 43 given to the iwi authority (within the meaning of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)) of the area where the land concerned is situated; and
+- (a) have a copy of every notice under [section 43](#DLM427038) given to the iwi authority (within the meaning of the [Planning Act 2026](../2026/70-planning-act-2026.md#LMS1035805)) of the area where the land concerned is situated; and
 - (b) consult the authority on the proposal.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1AC clause 44: inserted, on 18 May 2022, by [section 17(2)](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371588) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
-- Schedule 1AC clause 44(a): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Schedule 1AC clause 44(a): amended, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
 
@@ -3730,9 +3730,9 @@ The Commissioner must—
 The Commissioner must—
 
 - (a) prepare, and give the Minister of Conservation,—
-  - (i) a summary of all matters raised by an iwi authority during consultation on a preliminary proposal under section 44; and
+  - (i) a summary of all matters raised by an iwi authority during consultation on a preliminary proposal under [section 44](#DLM427039); and
   - (ii) a statement as to the extent to which objections to and comments on the proposal raised during the consultation have been allowed or accepted, or disallowed or not accepted; and
-  - (iii) a statement as to the extent to which objections to and comments on the proposal contained in the written submissions relating to the proposal received by the Commissioner (from any person or organisation) on or before the day specified in the notice given under section 43 at the address specified in the notice have been allowed or accepted, or disallowed or not accepted; and
+  - (iii) a statement as to the extent to which objections to and comments on the proposal contained in the written submissions relating to the proposal received by the Commissioner (from any person or organisation) on or before the day specified in the notice given under [section 43](#DLM427038) at the address specified in the notice have been allowed or accepted, or disallowed or not accepted; and
 - (b) give the Minister of Conservation copies of all those submissions.
 
 <details><summary>Amendment history</summary>
@@ -3747,8 +3747,8 @@ The Commissioner must—
 
 (1) The Commissioner must not put a substantive proposal to any holder of a reviewable instrument without having considered—
 
-- (a) all matters raised by the iwi authority concerned during consultation on the preliminary proposal concerned under section 44; and
-- (b) all written submissions relating to that preliminary proposal received by the Commissioner (from any person or organisation) on or before the day specified in the notice given under section 43 at the address specified in that notice.
+- (a) all matters raised by the iwi authority concerned during consultation on the preliminary proposal concerned under [section 44](#DLM427039); and
+- (b) all written submissions relating to that preliminary proposal received by the Commissioner (from any person or organisation) on or before the day specified in the notice given under [section 43](#DLM427038) at the address specified in that notice.
 
 (2) Nothing in subsection (1) prevents the Commissioner from considering any late or oral submission.
 
@@ -3798,7 +3798,7 @@ the Commissioner must—
 
 If (and only if) satisfied that—
 
-- (a) the boundaries of the various areas shown on a plan submitted under section 62(4)(d) are, in the light of any discovered imprecisions in the boundaries shown or described in the accepted substantive proposal concerned, as close as may reasonably practicably be achieved to the boundaries shown or described in the proposal; and
+- (a) the boundaries of the various areas shown on a plan submitted under [section 62(4)(d)](#DLM427064) are, in the light of any discovered imprecisions in the boundaries shown or described in the accepted substantive proposal concerned, as close as may reasonably practicably be achieved to the boundaries shown or described in the proposal; and
 - (b) to the extent allowed by the position of the boundaries shown on the plan,—
   - (i) the areas they define; and
   - (ii) the designations of those areas,—
@@ -3854,7 +3854,7 @@ On receiving an approved plan, the Commissioner must lodge it and a copy of the 
 
 - (a) the Commissioner is deemed for the purposes of this subsection to be the owner of the land; and
 - (b) the Commissioner must promptly execute an open space covenant in favour of the trust over it, on the terms and conditions specified in the substantive proposal concerned; and
-- (c) the board of directors of the Trust is deemed (by virtue of having given its consent under section 40) to have agreed those terms and conditions, and must promptly do everything necessary to enable the creation of the covenant.
+- (c) the board of directors of the Trust is deemed (by virtue of having given its consent under [section 40](#DLM427035)) to have agreed those terms and conditions, and must promptly do everything necessary to enable the creation of the covenant.
 
 (5) When an approved plan designating any land as land over which a covenant under [section 77](../1977/66-reserves-act-1977.md#DLM444912) of the Reserves Act 1977 or [section 27](../1987/65-conservation-act-1987.md#DLM106603) of the Conservation Act 1987 is to be created has been registered, the Commissioner—
 
@@ -3865,7 +3865,7 @@ On receiving an approved plan, the Commissioner must lodge it and a copy of the 
 
 - (a) the Commissioner is deemed for the purposes of that section to be the owner of the land; and
 - (b) the Commissioner must promptly execute a heritage covenant over the land in favour of Heritage New Zealand Pouhere Taonga, on the terms and conditions specified in the substantive proposal concerned; and
-- (c) the Board of Trustees of the Trust is deemed (by virtue of having given its consent under section 40) to have agreed those terms and conditions, and must promptly do everything necessary to enable the creation of the covenant.
+- (c) the Board of Trustees of the Trust is deemed (by virtue of having given its consent under [section 40](#DLM427035)) to have agreed those terms and conditions, and must promptly do everything necessary to enable the creation of the covenant.
 
 <details><summary>Amendment history</summary>
 
@@ -3993,6 +3993,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Planning Act 2026 (2026 No 70): [section 343(1), (5)](../2026/70-planning-act-2026.md#LMS1633219)
 
 Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41): [section 352](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS1009318)
 
