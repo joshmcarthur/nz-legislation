@@ -10,9 +10,9 @@ gazetted: "2025-11-20"
 
 # Water Services (Wastewater Environmental Performance Standards) Regulations 2025
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/258-water-services-wastewater-environmental-performance-standards-regulations-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2025/258-water-services-wastewater-environmental-performance-standards-regulations-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2025/258-water-services-wastewater-environmental-performance-standards-regulations-2025.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2025/258/en/2026-09-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/258-water-services-wastewater-environmental-performance-standards-regulations-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2025/258-water-services-wastewater-environmental-performance-standards-regulations-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2025/258-water-services-wastewater-environmental-performance-standards-regulations-2025.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2025/258/en/2026-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 September 2026
+**Version as at:** 1 October 2026
 
 Rt Hon Dame Helen Winkelmann, Administrator of the Government
 
@@ -110,7 +110,10 @@ In these regulations, unless the context otherwise requires,—
 
 **district plan** has the meaning set out in [section 2(1)](../../../act/public/1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
 
-**drinking water supply protection area** means an area that a district plan, proposed district plan, regional plan, or proposed regional plan designates for the purpose of protecting a drinking water supply
+**drinking water supply protection area** means an area that is designated for the purpose of protecting a drinking water supply by—
+
+- (a) a regional plan, proposed regional plan, or proposed natural environment plan under the [Natural Environment Act 2026](../../../act/public/2026/71-natural-environment-act-2026.md#LMS1520773); or
+- (b) a district plan, proposed district plan, or proposed land use plan under the [Planning Act 2026](../../../act/public/2026/70-planning-act-2026.md#LMS1035805)
 
 **effect** has the meaning set out in [section 3](../../../act/public/1991/69-resource-management-act-1991.md#DLM231795) of the Resource Management Act 1991
 
@@ -162,7 +165,7 @@ In these regulations, unless the context otherwise requires,—
 
 - (a) wāhi tapu:
 - (b) wāhi tūpuna:
-- (c) identified as being a site of cultural significance in a district plan, regional plan, regional policy statement, or iwi management plan:
+- (c) identified as being a site of cultural significance in a district plan, regional plan, regional policy statement, regional spatial plan under the [Planning Act 2026](../../../act/public/2026/70-planning-act-2026.md#LMS1035805), or iwi management plan:
 - (d) entered on the New Zealand Heritage List/Rārangi Kōrero as defined in [section 6](../../../act/public/2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005423) of the Heritage New Zealand Pouhere Taonga Act 2014
 
 **small wastewater treatment plant** means a wastewater treatment plant that meets the criteria specified in [regulation 58](#LMS1541050) for being a small wastewater treatment plant
@@ -204,12 +207,14 @@ In these regulations, unless the context otherwise requires,—
 - Regulation 4 **bypass**: amended, on 14 August 2026, by [regulation 5(1)(a)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644473) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
 - Regulation 4 **bypass**: amended, on 14 August 2026, by [regulation 5(1)(b)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644473) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
 - Regulation 4 **bypass** paragraph (a): amended, on 14 August 2026, by [regulation 5(1)(c)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644473) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 4 **drinking water supply protection area**: replaced, on 1 October 2026, by [section 343(7)](../../../act/public/2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Regulation 4 **flow data**: inserted, on 14 August 2026, by [regulation 5(6)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644473) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
 - Regulation 4 **iwi management plan**: replaced, on 14 August 2026, by [regulation 5(2)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644473) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
 - Regulation 4 **on-site wastewater treatment system**: inserted, on 14 August 2026, by [regulation 5(6)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644473) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
 - Regulation 4 **publicly owned wastewater treatment plant**: revoked, on 14 August 2026, by [regulation 5(3)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644473) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
 - Regulation 4 **resource consent**: replaced, on 14 August 2026, by [regulation 5(4)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644473) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
 - Regulation 4 **reticulated wastewater network**: inserted, on 14 August 2026, by [regulation 5(6)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644473) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
+- Regulation 4 **site of cultural significance** paragraph (c): amended, on 1 October 2026, by [section 343(7)](../../../act/public/2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Regulation 4 **wastewater treatment plant**: replaced, on 14 August 2026, by [regulation 5(5)](../2026/228-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1644473) of the Water Services (Wastewater Environmental Performance Standards) Amendment Regulations 2026 (SL 2026/228).
 
 </details>
@@ -240,7 +245,11 @@ If these regulations require the slope of land to be measured, the slope must be
 
 **2017 Act** means [Te Awa Tupua (Whanganui River Claims Settlement) Act 2017](../../../act/public/2017/7-te-awa-tupua-whanganui-river-claims-settlement-act-2017.md#DLM6830821)
 
-**relevant document** means a regional policy statement, proposed regional policy statement, regional plan, proposed regional plan, district plan, or proposed district plan
+**relevant document** means—
+
+- (a) a regional policy statement, proposed regional policy statement, regional plan, proposed regional plan, or proposed natural environment plan under the [Natural Environment Act 2026](../../../act/public/2026/71-natural-environment-act-2026.md#LMS1520773); or
+- (b) a district plan, proposed district plan, or proposed land use plan under the [Planning Act 2026](../../../act/public/2026/70-planning-act-2026.md#LMS1035805); or
+- (c) a regional spatial plan or proposed regional spatial plan under the [Planning Act 2026](../../../act/public/2026/70-planning-act-2026.md#LMS1035805)
 
 **Te Awa Tupua** has the meaning set out in [section 7](../../../act/public/2017/7-te-awa-tupua-whanganui-river-claims-settlement-act-2017.md#DLM6830862) of the 2017 Act
 
@@ -249,6 +258,12 @@ If these regulations require the slope of land to be measured, the slope must be
 **Whanganui River** has the meaning set out in [section 7](../../../act/public/2017/7-te-awa-tupua-whanganui-river-claims-settlement-act-2017.md#DLM6830862) of the 2017 Act
 
 **Whanganui River catchment** has the meaning set out in [section 7](../../../act/public/2017/7-te-awa-tupua-whanganui-river-claims-settlement-act-2017.md#DLM6830862) of the 2017 Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6(3) **relevant document**: replaced, on 1 October 2026, by [section 343(7)](../../../act/public/2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+
+</details>
 
 <a id="LMS1540901"></a>
 
@@ -270,7 +285,11 @@ If these regulations require the slope of land to be measured, the slope must be
 
 **2019 Act** means the [Ngāti Rangi Claims Settlement Act 2019](../../../act/public/2019/40-ngati-rangi-claims-settlement-act-2019.md#LMS47924)
 
-**relevant document** means a regional policy statement, proposed regional policy statement, regional plan, proposed regional plan, district plan, or proposed district plan
+**relevant document** means—
+
+- (a) a regional policy statement, proposed regional policy statement, regional plan, proposed regional plan, or proposed natural environment plan under the [Natural Environment Act 2026](../../../act/public/2026/71-natural-environment-act-2026.md#LMS1520773); or
+- (b) a district plan, proposed district plan, or proposed land use plan under the [Planning Act 2026](../../../act/public/2026/70-planning-act-2026.md#LMS1035805); or
+- (c) a regional spatial plan or proposed regional spatial plan under the [Planning Act 2026](../../../act/public/2026/70-planning-act-2026.md#LMS1035805)
 
 **Te Mana Tupua** has the meaning set out in [section 12](../../../act/public/2019/40-ngati-rangi-claims-settlement-act-2019.md#LMS48115) of the 2019 Act
 
@@ -279,6 +298,12 @@ If these regulations require the slope of land to be measured, the slope must be
 **Te Waiū-o-Te-Ika catchment** has the meaning set out in [section 12](../../../act/public/2019/40-ngati-rangi-claims-settlement-act-2019.md#LMS48115) of the 2019 Act
 
 **Whangaehu River** has the meaning set out in [section 12](../../../act/public/2019/40-ngati-rangi-claims-settlement-act-2019.md#LMS48115) of the 2019 Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7(3) **relevant document**: replaced, on 1 October 2026, by [section 343(7)](../../../act/public/2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+
+</details>
 
 <a id="LMS1540902"></a>
 
@@ -1002,7 +1027,7 @@ A person must not discharge wastewater to land or into water from a new engineer
 
 Regulations [38](#LMS1540969) and [39](#LMS1540971) apply only to—
 
-- (a) the discharge of wastewater to land or into water from a bypass of a  wastewater treatment plant.
+- (a) the discharge of wastewater to land or into water from a bypass of a wastewater treatment plant.
 - (b) *\[Revoked\]*
 - (c) *\[Revoked\]*
 
@@ -1019,7 +1044,7 @@ Regulations [38](#LMS1540969) and [39](#LMS1540971) apply only to—
 
 #### 37 Discharge of wastewater from bypass is controlled activity
 
-The discharge of wastewater to land or into water from a bypass of a  wastewater treatment plant, and any odour resulting from that discharge, is a controlled activity.
+The discharge of wastewater to land or into water from a bypass of a wastewater treatment plant, and any odour resulting from that discharge, is a controlled activity.
 
 <details><summary>Amendment history</summary>
 
@@ -1893,7 +1918,7 @@ The person or consent authority preparing the periphyton risk assessment must de
 
 #### 72 Application of regulations 73 to 76
 
-Regulations [73 to 76](#LMS1541079) apply to the discharge of treated wastewater from a wastewater treatment plant  if—
+Regulations [73 to 76](#LMS1541079) apply to the discharge of treated wastewater from a wastewater treatment plant if—
 
 - (a) the wastewater is discharged into a specific river (including a hard-bottomed river) in certain circumstances; but
 - (b) when those circumstances do not apply, the wastewater is discharged to another receiving environment (for example, land or a different river), stored, or managed in another way.
@@ -1911,7 +1936,7 @@ Regulations [73 to 76](#LMS1541079) apply to the discharge of treated wastewater
 
 #### 73 Requirement for resource consent
 
-A person must not discharge wastewater  except in accordance with a resource consent.
+A person must not discharge wastewater except in accordance with a resource consent.
 
 <details><summary>Amendment history</summary>
 
@@ -1923,7 +1948,7 @@ A person must not discharge wastewater  except in accordance with a resource con
 
 #### 74 Application for resource consent
 
-(1) An application for a resource consent to discharge wastewater  must—
+(1) An application for a resource consent to discharge wastewater must—
 
 - (a) be for a consent under which the consent holder would be authorised to discharge wastewater into a river that is specified in the consent—
   - (i) only during a time period specified in the consent, but at all other times would be required to discharge the wastewater to another receiving environment (for example, land or a different river), store the wastewater, or manage it in another way; or
@@ -1981,7 +2006,7 @@ A person must not discharge wastewater  except in accordance with a resource con
 
 #### 76 Condition specified in resource consent
 
-A resource consent that is granted to discharge wastewater  must include a condition that wastewater be discharged into a river only during the period used to calculate the dilution ratio class under [regulation 75(1)](#LMS1541085).
+A resource consent that is granted to discharge wastewater must include a condition that wastewater be discharged into a river only during the period used to calculate the dilution ratio class under [regulation 75(1)](#LMS1541085).
 
 <details><summary>Amendment history</summary>
 
@@ -2403,17 +2428,17 @@ A person must not discharge wastewater from a wastewater treatment plant to land
 (4) After assessing the site soil type and suitability under subclause (2)(b), the person must categorise the site as follows:
 
 - (a) if the soil is fine sand, loamy sand, sandy loam, loam, or silt loam, the site is in site classification category 1:
-- (b) if the soil is  clay loam or silty clay loam, the site is in site classification category 3:
+- (b) if the soil is clay loam or silty clay loam, the site is in site classification category 3:
 - (c) if the soil is moderate to strong structured clay soil, the site is in site classification category 4:
-- (d) if the soil is  clay or peat soil, the site is in site classification category 5.
+- (d) if the soil is clay or peat soil, the site is in site classification category 5.
 
 (5) After assessing the site climate and soil moisture attributes under subclause (2)(c), the person must categorise the site as follows:
 
 - (a) if the soil remains below field capacity year-round with irrigation, the site is in site classification category 1:
 - (b) if irrigation brings the soil above field capacity but the soil never reaches field saturation, the site is in site classification category 2:
 - (c) if irrigation occasionally brings the soil to field saturation, the site is in site classification category 3:
-- (d) if the soil occasionally reaches field saturation  without irrigation, the site is in site classification category 4:
-- (e) if the soil reaches soil saturation for prolonged periods  without irrigation, the site is in site classification category 5.
+- (d) if the soil occasionally reaches field saturation without irrigation, the site is in site classification category 4:
+- (e) if the soil reaches soil saturation for prolonged periods without irrigation, the site is in site classification category 5.
 
 (6) After assessing the nutrient uptake from land use on the site under subclause (2)(d), the person must categorise the site as follows:
 
@@ -2500,7 +2525,7 @@ A person must not discharge wastewater from a wastewater treatment plant to land
 - (b) if the site soil is fine sand, loamy sand, or sandy loam, the site is in site classification category 2:
 - (c) if the site soil is clay loam or silty clay loam with moderate to strong structure, the site is in site classification category 3:
 - (d) if the site soil is silty clay or loamy clay with no structure or weak structure, the site is in site classification category 4:
-- (e) if the site soil is  clay, peat, or water-repellent soil, the site is in site classification category 5.
+- (e) if the site soil is clay, peat, or water-repellent soil, the site is in site classification category 5.
 
 (5) After assessing the slope of the site under subclause (2)(c), the person must categorise the site as follows:
 
@@ -2709,7 +2734,7 @@ The purposes of an operations and maintenance manual prepared under this subpart
 - (a) the date on which the consent commences; and
 - (b) the date that the consent authority specifies under subclause (2).
 
-(4) A consent authority may specify alternative discharge concentration limits for total nitrogen, total phosphorus, or *E. coli* that replace the discharge concentration limits set out in [regulations 96 and 97](#LMS1541140).
+(4) A consent authority may specify alternative discharge concentration limits for total nitrogen, total phosphorus, or *E. coli* that replace the discharge concentration limits set out in [regulations 96](#LMS1541140) and [97](#LMS1541141).
 
 (5) To avoid doubt, an alternative discharge concentration limit may be more or less stringent than the corresponding limit set out in [regulation 96](#LMS1541140) or [97](#LMS1541141).
 
@@ -3610,6 +3635,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Planning Act 2026 (2026 No 70): [section 343(7)](../../../act/public/2026/70-planning-act-2026.md#LMS1633219)
 
 [Water Services (Wastewater Environmental Performance Standards) Amendment Regulations (No 2) 2026](../2026/258-water-services-wastewater-environmental-performance-standards-amendment.md#LMS1662518) (SL 2026/258)
 
