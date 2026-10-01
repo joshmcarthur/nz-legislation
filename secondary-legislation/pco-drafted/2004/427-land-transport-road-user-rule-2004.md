@@ -10,9 +10,9 @@ gazetted: "2004-12-16"
 
 # Land Transport (Road User) Rule 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/427/en/2026-09-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/427/en/2026-10-01B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 September 2026
+**Version as at:** 1 October 2026
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -156,10 +156,12 @@ In this rule, unless the context otherwise requires,—
 
 **cycle**—
 
-- (a) means a vehicle that has at least 2 wheels and that is designed primarily to be propelled by the muscular energy of the rider; and
+- (a) means a vehicle that—
+  - (i) has at least 2 wheels; and
+  - (ii) is designed primarily to be propelled by the muscular energy of the rider by means of a crank; and
 - (b) includes a power-assisted cycle
 
-**cycle lane** means a longitudinal strip within a roadway designed for the passage of cycles
+**cycle lane** means a longitudinal strip within a roadway reserved for the passage of cycles or electric scooters (or both)
 
 **cycle path**—
 
@@ -188,6 +190,8 @@ In this rule, unless the context otherwise requires,—
 **driver** means a person driving a vehicle; and includes the rider of an all terrain vehicle, a motorcycle, a moped, a cycle, a mobility device, or a wheeled recreational device
 
 **driveway** means a place used or appearing to be used as a vehicle entrance to or exit from land fronting a roadway
+
+**electric scooter** means a vehicle that the Agency, under [section 168A(2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435415) of the Act, declares is not a motor vehicle under the E–Scooters (Declaration Not to be Motor Vehicles) Notice 2023 *Gazette* 2023-au4565
 
 **electric vehicle** means a motor vehicle with motive power wholly or partly derived from an external source of electricity
 
@@ -601,6 +605,8 @@ In this rule, unless the context otherwise requires,—
 - Clause 1.6 **civil defence emergency vehicle**: revoked, on 4 September 2026, by [section 235](../../../act/public/2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 - Clause 1.6 **clearway**: inserted, on 1 October 2023, by [clause 6](../2023/268-land-transport-road-user-amendment-rule-2023.md#LMS881944) of the Land Transport (Road User) Amendment Rule 2023 (SL 2023/268).
 - Clause 1.6 **controlled intersection**: amended, on 1 June 2019, by [clause 6(2)](../2019/83-land-transport-road-user-amendment-rule-2019.md#LMS136241) of the Land Transport (Road User) Amendment Rule 2019 (LI 2019/83).
+- Clause 1.6 **cycle** paragraph (a): replaced, on 1 October 2026, by [clause 5(2)](../2026/248-land-transport-road-user-amendment-rule-2026.md#LMS1655660) of the Land Transport (Road User) Amendment Rule 2026 (SL 2026/248).
+- Clause 1.6 **cycle lane**: amended, on 1 October 2026, by [clause 5(3)](../2026/248-land-transport-road-user-amendment-rule-2026.md#LMS1655660) of the Land Transport (Road User) Amendment Rule 2026 (SL 2026/248).
 - Clause 1.6 **daytime running lamp**: inserted, on 1 November 2009, by [clause 6(1)](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255745) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
 - Clause 1.6 **defence fire brigade**: amended, on 1 July 2017, by [section 197](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Clause 1.6 **defence force emergency vehicle**: replaced, on 1 November 2012, by [clause 6(1)](../2012/303-land-transport-road-user-amendment-rule-2012.md#DLM4773739) of the Land Transport (Road User) Amendment Rule 2012 (SR 2012/303).
@@ -608,6 +614,7 @@ In this rule, unless the context otherwise requires,—
 - Clause 1.6 **defence force emergency vehicle** paragraph (c): amended, on 1 December 2016, by [clause 6(b)](../2016/251-land-transport-road-user-amendment-rule-2016.md#DLM6986988) of the Land Transport (Road User) Amendment Rule 2016 (LI 2016/251).
 - Clause 1.6 **defence force emergency vehicle** paragraph (d): inserted, on 1 December 2016, by [clause 6(c)](../2016/251-land-transport-road-user-amendment-rule-2016.md#DLM6986988) of the Land Transport (Road User) Amendment Rule 2016 (LI 2016/251).
 - Clause 1.6 **Director**: revoked, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 1.6 **electric scooter**: inserted, on 1 October 2026, by [clause 5(1)](../2026/248-land-transport-road-user-amendment-rule-2026.md#LMS1655660) of the Land Transport (Road User) Amendment Rule 2026 (SL 2026/248).
 - Clause 1.6 **electric vehicle**: inserted, on 1 September 2017, by [clause 6(1)](../2017/171-land-transport-road-user-amendment-rule-2017.md#DLM7359818) of the Land Transport (Road User) Amendment Rule 2017 (LI 2017/171).
 - Clause 1.6 **emergency management vehicle**: inserted, on 4 September 2026, by [section 235](../../../act/public/2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 - Clause 1.6 **emergency vehicle** paragraph (d): amended, on 4 September 2026, by [section 235](../../../act/public/2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
@@ -891,7 +898,7 @@ A driver must not pass or attempt to pass on the right of another vehicle moving
   - (i) intends to turn right from the road marked with the flush median into another road or vehicle entrance; or
   - (ii) has turned right onto the road marked with the flush median; or
   - (iii) can make the entire movement without encroaching on the flush median; or
-  - (iv) is passing a cyclist and encroaches on the flush median for the minimum distance necessary to complete the manoeuvre safely.
+  - (iv) is passing a cyclist and encroaches on the flush median in order to pass the cyclist at the distance required by [clause 2.11A](#LMS1684331) and complete the manoeuvre safely.
 
 SR 1976/227 [r 8(2), (2A)](../1976/227-traffic-regulations-1976.md#DLM50840)
 
@@ -899,6 +906,7 @@ SR 1976/227 [r 8(2), (2A)](../1976/227-traffic-regulations-1976.md#DLM50840)
 
 - Clause 2.7(b)(iii): amended, on 1 December 2016, by [clause 7(1)](../2016/251-land-transport-road-user-amendment-rule-2016.md#DLM6986990) of the Land Transport (Road User) Amendment Rule 2016 (LI 2016/251).
 - Clause 2.7(b)(iv): inserted, on 1 December 2016, by [clause 7(2)](../2016/251-land-transport-road-user-amendment-rule-2016.md#DLM6986990) of the Land Transport (Road User) Amendment Rule 2016 (LI 2016/251).
+- Clause 2.7(b)(iv): amended, on 1 October 2026, by [clause 6](../2026/248-land-transport-road-user-amendment-rule-2026.md#LMS1655661) of the Land Transport (Road User) Amendment Rule 2026 (SL 2026/248).
 
 </details>
 
@@ -950,6 +958,29 @@ SR 1976/227 [r 12(2)](../1976/227-traffic-regulations-1976.md#DLM50859)
 (2) A driver must not pass or attempt to pass another vehicle moving in the same direction at or within 60 m of a level crossing unless, if the roadway is marked in lanes, the driver's vehicle does not encroach on a lane available for opposing traffic.
 
 SR 1976/227 [r 8(5), (5A)](../1976/227-traffic-regulations-1976.md#DLM50840)
+
+<a id="LMS1684331"></a>
+
+#### 2.11A Passing requirements for vehicles in relation to other road users
+
+(1) This clause applies if—
+
+- (a) a person, other than a driver or passenger in a motor vehicle, is lawfully on a road (**person A**); and
+- (b) person A is moving in the same direction as a driver of a motor vehicle (**person B**); and
+- (c) in respect of a road that is marked in lanes, person A and person B are moving in the same direction in the same lane.
+
+(2) Person B must not pass person A at a lateral distance of less than 1.5 m from person A.
+
+(3) In this clause, **lateral distance**, from person A to person B, means the distance between the following points:
+
+- (a) the furthermost point to the right of person A, or the vehicle or animal that person A is driving or riding, including any projection from the person, vehicle, or animal (whether or not attached to the person, vehicle, or animal); and
+- (b) the furthermost point to the left on person B’s motor vehicle or any projection from the vehicle (whether or not attached to the vehicle).
+
+<details><summary>Amendment history</summary>
+
+- Clause 2.11A: inserted, on 1 October 2026, by [clause 7](../2026/248-land-transport-road-user-amendment-rule-2026.md#LMS1655666) of the Land Transport (Road User) Amendment Rule 2026 (SL 2026/248).
+
+</details>
 
 ### Motorways
 
@@ -1391,6 +1422,29 @@ SR 1976/227 [r 9(6)](../1976/227-traffic-regulations-1976.md#DLM50848)
 
 </details>
 
+<a id="LMS1684341"></a>
+
+#### 4.4A Giving way to buses
+
+(1) This clause applies to a driver of a vehicle if—
+
+- (a) the driver is on a road that has a speed limit of 60 km per hour or less; and
+- (b) a bus in front of the driver’s vehicle is—
+  - (i) stopped at a bus stop or at the side of the road; or
+  - (ii) leaving a bus stop or leaving the side of the road; or
+  - (iii) moving out of a bus lane; and
+- (c) a direction-indicator lamp of the bus is flashing to signal that the bus is about to proceed in or enter the line of traffic in which the driver is travelling.
+
+(2) If the road is not marked in lanes, the driver must give way to the bus.
+
+(3) If the road is marked in lanes, the driver must give way to the bus if the bus is about to proceed in or enter the lane in which the driver is travelling.
+
+<details><summary>Amendment history</summary>
+
+- Clause 4.4A: inserted, on 1 October 2026, by [clause 8](../2026/248-land-transport-road-user-amendment-rule-2026.md#LMS1655668) of the Land Transport (Road User) Amendment Rule 2026 (SL 2026/248).
+
+</details>
+
 <a id="DLM303079"></a>
 
 #### 4.5 Approaching and entering intersections
@@ -1399,13 +1453,14 @@ SR 1976/227 [r 9(6)](../1976/227-traffic-regulations-1976.md#DLM50848)
 
 (2) Despite anything in [Part 3](#DLM303059), a driver approaching an intersection or an area controlled by traffic signals must not enter the intersection or controlled area if the driver's intended passage or exit is blocked by stationary traffic.
 
-(3) Despite [clause 2.3(4)](#DLM303043) and anything in [Part 3](#DLM303059), a driver (other than a cyclist) approaching an intersection or an area controlled by traffic signals must not enter a cycle lane if the driver’s intended passage or exit from that cycle lane is blocked by stationary traffic.
+(3) Despite [clause 2.3(4)](#DLM303043) and anything in [Part 3](#DLM303059), a driver (other than a cyclist or a rider of an electric scooter) approaching an intersection or an area controlled by traffic signals must not enter a cycle lane if the driver’s intended passage or exit from that cycle lane is blocked by stationary traffic.
 
 SR 1976/227 [r 10](../1976/227-traffic-regulations-1976.md#DLM50851)
 
 <details><summary>Amendment history</summary>
 
 - Clause 4.5(3): inserted, on 1 December 2016, by [clause 10](../2016/251-land-transport-road-user-amendment-rule-2016.md#DLM6986993) of the Land Transport (Road User) Amendment Rule 2016 (LI 2016/251).
+- Clause 4.5(3): amended, on 1 October 2026, by [clause 9](../2026/248-land-transport-road-user-amendment-rule-2026.md#LMS1655669) of the Land Transport (Road User) Amendment Rule 2026 (SL 2026/248).
 
 </details>
 
@@ -2823,11 +2878,12 @@ SR 1976/227 [r 12A](../1976/227-traffic-regulations-1976.md#DLM50862)
 
 ## Part 11 Requirements for particular road users
 
-### Pedestrians and riders of mobility devices or wheeled recreational devices
+### Pedestrians, cyclists, and riders of mobility devices or wheeled recreational devices
 
 <details><summary>Amendment history</summary>
 
 - Heading: substituted, on 1 November 2009, by [clause 35](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2257006) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
+- Heading: amended, on 1 October 2026, by [clause 10](../2026/248-land-transport-road-user-amendment-rule-2026.md#LMS1655670) of the Land Transport (Road User) Amendment Rule 2026 (SL 2026/248).
 
 </details>
 
@@ -2841,21 +2897,33 @@ SR 1976/227 [r 12A](../1976/227-traffic-regulations-1976.md#DLM50862)
 
 (3) A pedestrian or driver of a mobility device or a wheeled recreational device using the roadway must remain as near as practicable to the edge of the roadway.
 
-(4) A driver of a mobility device or wheeled recreational device on a footpath—
+(4) A driver of a mobility device or wheeled recreational device on a footpath, and a specified cyclist on a footpath,—
 
-- (a) must operate the device in a careful and considerate manner; and
-- (b) must not operate the device at a speed that constitutes a hazard to other footpath users.
+- (a) must operate the device or cycle in a careful and considerate manner; and
+- (b) must not operate the device or cycle at a speed that constitutes a hazard to other footpath users.
 
-(5) A person using a wheeled recreational device on a footpath must give way to pedestrians and drivers of mobility devices.
+(5) The following persons on a footpath must give way to pedestrians and drivers of mobility devices:
+
+- (a) a driver of a wheeled recreational device:
+- (b) a specified cyclist.
 
 (6) A pedestrian must not unduly impede the passage of—
 
 - (a) a mobility device or wheeled recreational device permitted to use the footpath by this clause; or
-- (b) a moped or motorcycle permitted to use the footpath by [clause 2.13(2)](#DLM303057).
+- (b) a moped or motorcycle permitted to use the footpath by [clause 2.13(2)](#DLM303057); or
+- (c) a cycle ridden on a footpath by a specified cyclist.
+
+(7) In this clause, **specified cyclist** means a person referred to in [clause 11.11(2)](#DLM303678).
 
 <details><summary>Amendment history</summary>
 
+- Clause 11.1(4): amended, on 1 October 2026, by [clause 11(1)](../2026/248-land-transport-road-user-amendment-rule-2026.md#LMS1655672) of the Land Transport (Road User) Amendment Rule 2026 (SL 2026/248).
+- Clause 11.1(4)(a): amended, on 1 October 2026, by [clause 11(2)](../2026/248-land-transport-road-user-amendment-rule-2026.md#LMS1655672) of the Land Transport (Road User) Amendment Rule 2026 (SL 2026/248).
+- Clause 11.1(4)(b): amended, on 1 October 2026, by [clause 11(2)](../2026/248-land-transport-road-user-amendment-rule-2026.md#LMS1655672) of the Land Transport (Road User) Amendment Rule 2026 (SL 2026/248).
+- Clause 11.1(5): replaced, on 1 October 2026, by [clause 11(3)](../2026/248-land-transport-road-user-amendment-rule-2026.md#LMS1655672) of the Land Transport (Road User) Amendment Rule 2026 (SL 2026/248).
 - Clause 11.1(6): substituted, on 1 November 2009, by [clause 36](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2257008) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
+- Clause 11.1(6)(c): inserted, on 1 October 2026, by [clause 11(4)](../2026/248-land-transport-road-user-amendment-rule-2026.md#LMS1655672) of the Land Transport (Road User) Amendment Rule 2026 (SL 2026/248).
+- Clause 11.1(7): inserted, on 1 October 2026, by [clause 11(5)](../2026/248-land-transport-road-user-amendment-rule-2026.md#LMS1655672) of the Land Transport (Road User) Amendment Rule 2026 (SL 2026/248).
 
 </details>
 
@@ -3048,7 +3116,11 @@ SR 1976/227 [r 40](../1976/227-traffic-regulations-1976.md#DLM51117)
 
 (1) A person must not ride a cycle on a footpath or on a lawn, garden, or other cultivation forming part of a road.
 
-(2) Subclause (1) does not apply to a person who rides a cycle on a footpath in the course of delivering newspapers, mail, or printed material to letterboxes.
+(2) Subclause (1) does not apply to a person who rides a cycle on a footpath—
+
+- (a) who is of or under the age of 12 years (a **child cyclist**); or
+- (b) to accompany a child cyclist on the footpath for the purpose of supporting that child cyclist’s safety; or
+- (c) in the course of delivering newspapers, mail, or printed material to letterboxes.
 
 SR 1976/227 [r 41](../1976/227-traffic-regulations-1976.md#DLM51121)
 
@@ -3056,6 +3128,7 @@ SR 1976/227 [r 41](../1976/227-traffic-regulations-1976.md#DLM51121)
 
 - Clause 11.11 heading: amended, on 1 November 2009, by [clause 38(1)](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2257011) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
 - Clause 11.11(1): amended, on 1 November 2009, by [clause 38(2)](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2257011) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
+- Clause 11.11(2): replaced, on 1 October 2026, by [clause 12](../2026/248-land-transport-road-user-amendment-rule-2026.md#LMS1655674) of the Land Transport (Road User) Amendment Rule 2026 (SL 2026/248).
 
 </details>
 
@@ -3269,6 +3342,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 Emergency Management Act 2026 (2026 No 53): [section 235](../../../act/public/2026/53-emergency-management-act-2026.md#LMS1591668)
+
+[Land Transport (Road User) Amendment Rule 2026](../2026/248-land-transport-road-user-amendment-rule-2026.md#LMS1655649) (SL 2026/248)
 
 Arms Act 2026 (2026 No 47): [section 394](../../../act/public/2026/47-arms-act-2026.md#LMS1534153)
 
