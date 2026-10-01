@@ -9,9 +9,9 @@ assent: "1977-12-23"
 
 # Remuneration Authority Act 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/110-higher-salaries-commission-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/110/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/110-higher-salaries-commission-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/110/en/2026-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 July 2026
+**Version as at:** 1 October 2026
 
 **Former title:** Higher Salaries Commission Act 1977
 
@@ -1296,7 +1296,7 @@ The Chief of Air Force
 
 The Chief of Army
 
-The Chief Censor  and the Deputy Chief Censor
+The Chief Censor and the Deputy Chief Censor
 
 The Chief Community Magistrate and the Community Magistrates
 
@@ -1372,6 +1372,8 @@ The Ombudsmen (including the Chief Ombudsman)
 
 The Parliamentary Commissioner for the Environment
 
+The Principal Adjudicator, Deputy Principal Adjudicator, and adjudicators of the Planning Tribunal established under [clause 2](../2026/70-planning-act-2026.md#LMS1549757) of Schedule 10 of the Planning Act 2026
+
 The Principal Disputes Referee and the Referees of the Disputes Tribunal
 
 The Principal Tenancy Adjudicator, the Deputy Principal Tenancy Adjudicator, and the Tenancy Adjudicators of the Tenancy Tribunal
@@ -1390,6 +1392,7 @@ The Solicitor-General
 
 <details><summary>Amendment history</summary>
 
+- Schedule 4: amended, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Schedule 4: amended, on 10 July 2026, by [section 17](../2026/42-regulatory-systems-tribunals-amendment-act-2026.md#LMS1017414) of the Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42).
 - Schedule 4: amended, on 6 June 2026, by [section 89](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438129) of the Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26).
 - Schedule 4: amended, on 3 June 2026, by [section 66](../2026/23-public-service-amendment-act-2026.md#LMS1461374) of the Public Service Amendment Act 2026 (2026 No 23).
@@ -1587,6 +1590,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Planning Act 2026 (2026 No 70): [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219)
 
 Regulatory Systems (Tribunals) Amendment Act 2026 (2026 No 42): [section 17](../2026/42-regulatory-systems-tribunals-amendment-act-2026.md#LMS1017414)
 
