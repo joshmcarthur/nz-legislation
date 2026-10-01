@@ -9,9 +9,9 @@ assent: "2008-04-08"
 
 # Waitakere Ranges Heritage Area Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/2008/1-waitakere-ranges-heritage-area-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/2008/1-waitakere-ranges-heritage-area-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/2008/1-waitakere-ranges-heritage-area-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/local/2008/1/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/2008/1-waitakere-ranges-heritage-area-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/2008/1-waitakere-ranges-heritage-area-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/2008/1-waitakere-ranges-heritage-area-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/local/2008/1/en/2026-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 December 2023
+**Version as at:** 1 October 2026
 
 **Assent:** 8 April 2008
 
@@ -258,11 +258,11 @@ The objectives of establishing and maintaining the heritage area are—
 - (k) to protect those features of the area that relate to its water catchment and supply functions:
 - (l) to protect in perpetuity the natural and historic resources of the Waitakere Ranges Regional Park for their intrinsic worth and for the benefit, use, and enjoyment of the people and communities of the Auckland region and New Zealand.
 
-### Matters relating to Resource Management Act 1991
+### Matters relating to Resource Management Act 1991, Natural Environment Act 2026, and Planning Act 2026
 
 <details><summary>Amendment history</summary>
 
-- Heading: replaced, on 23 December 2023, by [section 6](../../public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Heading: replaced, on 1 October 2026, by [section 343(1)](../../public/2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
 
@@ -277,6 +277,50 @@ The objectives of establishing and maintaining the heritage area are—
 <details><summary>Amendment history</summary>
 
 - Section 9: replaced, on 23 December 2023, by [section 6](../../public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+
+</details>
+
+<a id="LMS1694734"></a>
+
+#### 9A Relationship between this Act and Natural Environment Act 2026 and Planning Act 2026
+
+If a conflict arises between this Act and the [Natural Environment Act 2026](../../public/2026/71-natural-environment-act-2026.md#LMS1520773) or the [Planning Act 2026](../../public/2026/70-planning-act-2026.md#LMS1035805), those Acts prevail.
+
+<details><summary>Amendment history</summary>
+
+- Section 9A: inserted, on 1 October 2026, by [section 343(1)](../../public/2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+
+</details>
+
+<a id="LMS1694923"></a>
+
+#### 9B Regional spatial plan
+
+(1) To the extent of any inconsistency, this Act prevails over a regional spatial plan prepared under [subpart 1](../../public/2026/70-planning-act-2026.md#LMS1526615) of Part 3 of the Planning Act 2026.
+
+(2) When adopting or amending a regional spatial plan, the Council must ensure that its provisions are not inconsistent with the purpose of this Act or the objectives.
+
+<details><summary>Amendment history</summary>
+
+- Section 9B: inserted, on 1 October 2026, by [section 343(1)](../../public/2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+
+</details>
+
+<a id="LMS1694924"></a>
+
+#### 9C Natural environment plan
+
+(1) When preparing or reviewing a natural environment plan that affects the heritage area, the Council must give effect to the purpose of this Act and the objectives.
+
+(2) The requirements in subsection (1) are in addition to the requirements in [sections 106](../../public/2026/71-natural-environment-act-2026.md#LMS1527041) and [119](../../public/2026/71-natural-environment-act-2026.md#LMS1526783) of the Natural Environment Act 2026.
+
+(3) When evaluating a proposed natural environment plan, change, or variation that affects the heritage area, the Council must also examine whether the plan, change, or variation is the most appropriate way to achieve the objectives (having regard to the purpose of this Act).
+
+(4) The requirements in subsection (3) are in addition to the requirements in [clause 10](../../public/2026/70-planning-act-2026.md#LMS1459517) of Schedule 3 of the Planning Act 2026.
+
+<details><summary>Amendment history</summary>
+
+- Section 9C: inserted, on 1 October 2026, by [section 343(1)](../../public/2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
 
@@ -327,6 +371,24 @@ The objectives of establishing and maintaining the heritage area are—
 </details>
 
 *\[Repealed\]*
+
+<a id="LMS1694851"></a>
+
+#### 11A Land use plans
+
+(1) When preparing or reviewing a land use plan that affects the heritage area, the Council must give effect to the purpose of this Act and the objectives.
+
+(2) The requirements in subsection (1) are in addition to the requirements in [sections 103](../../public/2026/70-planning-act-2026.md#LMS1536357) and [120](../../public/2026/70-planning-act-2026.md#LMS1519230) of the Planning Act 2026.
+
+(3) When evaluating a proposed land use plan, change, or variation that affects the heritage area, the Council must examine whether the plan, change, or variation is the most appropriate way to achieve the objectives (having regard to the purpose of this Act).
+
+(4) The requirements in subsection (3) are in addition to the requirements in [clause 10](../../public/2026/70-planning-act-2026.md#LMS1459517) of Schedule 3 of the Planning Act 2026.
+
+<details><summary>Amendment history</summary>
+
+- Section 11A: inserted, on 1 October 2026, by [section 343(1)](../../public/2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+
+</details>
 
 <a id="DLM1076084"></a>
 
@@ -422,19 +484,44 @@ If a consent authority grants resource consent for an activity in the heritage a
 
 <a id="DLM1076091"></a>
 
-#### 16 Applications for declarations
+#### 16 Applications for declarations in relation to Resource Management Act 1991
 
 [Sections 309 to 313](../../public/1991/69-resource-management-act-1991.md#DLM238505) of the Resource Management Act 1991 apply as if the following matters were stated in [section 310](../../public/1991/69-resource-management-act-1991.md#DLM238510) of that Act as matters that a declaration may declare:
 
 - (a) the application of [section 9](#DLM1076078) of the Waitakere Ranges Heritage Area Act 2008; or
-- (b) the existence or extent of any function, power, right, or duty under any of [sections 10 to 15](#DLM1076080) of the Waitakere Ranges Heritage Area Act 2008; or
-- (c) whether an act or omission, or a proposed act or omission, contravenes or is likely to contravene any of [sections 10 to 15](#DLM1076080) of the Waitakere Ranges Heritage Area Act 2008; or
-- (d) any other issue or matter relating to the interpretation, administration, or enforcement of any of [sections 10 to 15](#DLM1076080) of the Waitakere Ranges Heritage Area Act 2008; or
+- (b) the existence or extent of any function, power, right, or duty under any of [sections 10](#DLM1076080), [11](#LMS933909), and [12 to 15](#DLM1076084) of the Waitakere Ranges Heritage Area Act 2008; or
+- (c) whether an act or omission, or a proposed act or omission, contravenes or is likely to contravene any of [sections 10](#DLM1076080), [11](#LMS933909), and [12 to 15](#DLM1076084) of the Waitakere Ranges Heritage Area Act 2008; or
+- (d) any other issue or matter relating to the interpretation, administration, or enforcement of any of [sections 10](#DLM1076080), [11](#LMS933909), and [12 to 15](#DLM1076084) of the Waitakere Ranges Heritage Area Act 2008; or
 - (e) the matters provided for in [section 36](#DLM1076127) of the Waitakere Ranges Heritage Area Act 2008.
 
 <details><summary>Amendment history</summary>
 
+- Section 16 heading: amended, on 1 October 2026, by [section 343(1)](../../public/2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 16: amended, on 23 December 2023, by [section 6](../../public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 16(b): amended, on 1 October 2026, by [section 343(1)](../../public/2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Section 16(c): amended, on 1 October 2026, by [section 343(1)](../../public/2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Section 16(d): amended, on 1 October 2026, by [section 343(1)](../../public/2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+
+</details>
+
+<a id="LMS1694919"></a>
+
+#### 16A Applications for declarations in relation to Natural Environment Act 2026 or Planning Act 2026
+
+(1) [Sections 250 to 254](../../public/2026/71-natural-environment-act-2026.md#LMS1541891) of the Natural Environment Act 2026 apply as if the matters referred to in subsection (3) were stated in [section 251](../../public/2026/71-natural-environment-act-2026.md#LMS1527610) of that Act as matters that a declaration may declare.
+
+(2) [Sections 254 to 258](../../public/2026/70-planning-act-2026.md#LMS1528593) of the Planning Act 2026 apply as if the matters referred to in subsection (3) were stated in [section 255](../../public/2026/70-planning-act-2026.md#LMS1528595) of that Act as matters that a declaration may declare.
+
+(3) The matters are—
+
+- (a) the application of [section 9A](#LMS1694734); or
+- (b) the existence or extent of any function, power, right, or duty under any of [sections 9B](#LMS1694923), [9C](#LMS1694924), and [11A](#LMS1694851); or
+- (c) whether an act or omission, or a proposed act or omission, contravenes or is likely to contravene any of [sections 9B](#LMS1694923), [9C](#LMS1694924), and [11A](#LMS1694851); or
+- (d) any other issue or matter relating to the interpretation, administration, or enforcement of any of [sections 9B](#LMS1694923), [9C](#LMS1694924), and [11A](#LMS1694851).
+
+<details><summary>Amendment history</summary>
+
+- Section 16A: inserted, on 1 October 2026, by [section 343(1)](../../public/2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
 
@@ -565,9 +652,16 @@ The Council must have particular regard to the purpose of this Act and the objec
 
 <a id="DLM1076108"></a>
 
-#### 24 Relationship between this Act and Foreshore and Seabed Act 2004
+#### 24 Relationship between this Act and Marine and Coastal Area (Takutai Moana) Act 2011
 
-This Act does not limit or affect the [Foreshore and Seabed Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md).
+This Act does not limit or affect the [Marine and Coastal Area (Takutai Moana) Act 2011](../../public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213102).
+
+<details><summary>Amendment history</summary>
+
+- Section 24 heading: amended, on 1 October 2026, by [section 343(1)](../../public/2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Section 24: amended, on 1 October 2026, by [section 343(1)](../../public/2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+
+</details>
 
 ### Local area plans
 
@@ -664,6 +758,42 @@ In preparing, amending, revoking, or replacing a LAP, the Council may decide for
 - Section 28(2): amended, on 23 December 2023, by [section 6](../../public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 28(3): amended, on 23 December 2023, by [section 6](../../public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 28(4): amended, on 23 December 2023, by [section 6](../../public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+
+</details>
+
+<a id="LMS1694962"></a>
+
+#### 28A Relationship between LAP and Planning Act 2026
+
+(1) The Council may include in its land use plan any part of a LAP that may be included in a land use plan under the [Planning Act 2026](../../public/2026/70-planning-act-2026.md#LMS1035805).
+
+(2) For the purposes of subsection (1), the LAP or the parts of the LAP must be treated as a proposed plan change, and [Part 1](../../public/2026/70-planning-act-2026.md#LMS1513160) of Schedule 3 of the Planning Act 2026 applies accordingly, with any necessary modification.
+
+(3) For the avoidance of doubt, a LAP or a provision of a LAP has no effect on any decision under the [Planning Act 2026](../../public/2026/70-planning-act-2026.md#LMS1035805).
+
+(4) Subsection (3) is subject to subsections (1) and (2) and the [Planning Act 2026](../../public/2026/70-planning-act-2026.md#LMS1035805).
+
+<details><summary>Amendment history</summary>
+
+- Section 28A: inserted, on 1 October 2026, by [section 343(1)](../../public/2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+
+</details>
+
+<a id="LMS1694965"></a>
+
+#### 28B Relationship between LAP and Natural Environment Act 2026
+
+(1) The Council may include in its natural environment plan any part of a LAP that may be included in a natural environment plan under the [Natural Environment Act 2026](../../public/2026/71-natural-environment-act-2026.md#LMS1520773).
+
+(2) For the purposes of subsection (1), the LAP or the parts of the LAP must be treated as a proposed plan change, and [Part 1](../../public/2026/70-planning-act-2026.md#LMS1513160) of Schedule 3 of the Planning Act 2026 applies accordingly, with any necessary modification.
+
+(3) For the avoidance of doubt, a LAP or a provision of a LAP has no effect on any decision under the [Natural Environment Act 2026](../../public/2026/71-natural-environment-act-2026.md#LMS1520773).
+
+(4) Subsection (3) is subject to subsections (1) and (2) and the [Natural Environment Act 2026](../../public/2026/71-natural-environment-act-2026.md#LMS1520773).
+
+<details><summary>Amendment history</summary>
+
+- Section 28B: inserted, on 1 October 2026, by [section 343(1)](../../public/2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
 
@@ -798,14 +928,14 @@ A deed of acknowledgement entered into by the Crown or a local authority with ta
 This Act does not limit or affect—
 
 - (a) any title or right to ownership of any land or natural resources within the heritage area, whether the title or right is conferred by enactment, at common law, or in any other manner:
-- (b) any statutory acknowledgement included in any enactment and listed in [Schedule 11](../../public/1991/69-resource-management-act-1991.md#DLM242504) of the Resource Management Act 1991:
+- (b) any statutory acknowledgement included in any enactment and listed in [Schedule 11](../../public/1991/69-resource-management-act-1991.md#DLM242504) of the Resource Management Act 1991, [Schedule 7](../../public/2026/71-natural-environment-act-2026.md#LMS1521758) of the Natural Environment Act 2026, or [Schedule 13](../../public/2026/70-planning-act-2026.md#LMS1540106) of the Planning Act 2026:
 - (c) the ability of any person to bring a claim (or continue to bring a claim) or seek a remedy in any court or tribunal—
   - (i) arising from the Treaty of Waitangi, an Act, the common law, or in any other manner; and
   - (ii) relating to heritage area land or its natural resources.
 
 <details><summary>Amendment history</summary>
 
-- Section 35(b): amended, on 23 December 2023, by [section 6](../../public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 35(b): replaced, on 1 October 2026, by [section 343(1)](../../public/2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
 
@@ -889,6 +1019,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Planning Act 2026 (2026 No 70): [section 343(1), (5)](../../public/2026/70-planning-act-2026.md#LMS1633219)
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../../public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
