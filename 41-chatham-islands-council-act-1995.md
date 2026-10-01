@@ -9,9 +9,9 @@ assent: "1995-07-29"
 
 # Chatham Islands Council Act 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/41-chatham-islands-council-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/41-chatham-islands-council-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/41-chatham-islands-council-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/41/en/2025-11-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/41-chatham-islands-council-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/41-chatham-islands-council-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/41-chatham-islands-council-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/41/en/2026-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 November 2025
+**Version as at:** 1 October 2026
 
 **Assent:** 29 July 1995
 
@@ -21,7 +21,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-This Act is administered by the Department of Internal Affairs.
+This Act is administered by the Ministry for Cities, Environment, Regions, and Transport.
 
 An Act—
 
@@ -57,6 +57,8 @@ In this Act, unless the context otherwise requires,—
 - (b) includes animals; but
 - (c) does not include ships' stores or aircraft stores
 
+**region**, in relation to the purposes of the [Natural Environment Act 2026](../2026/71-natural-environment-act-2026.md#LMS1520773) or the [Planning Act 2026](../2026/70-planning-act-2026.md#LMS1035805), means the area of the Chatham Islands Territory
+
 **ship**—
 
 - (a) means every description of vessel, boat, ferry, or craft used in navigation, whether or not it has any means of propulsion, and regardless of that means; and
@@ -68,6 +70,7 @@ In this Act, unless the context otherwise requires,—
 
 - Section 2 **council-controlled organisation**: inserted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 2 **generally accepted accounting practice**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 2 **region**: inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
 
@@ -114,8 +117,12 @@ A territorial authority to be known as the Chatham Islands Council is hereby con
   - (ii) the [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531); and
   - (iii) the [Local Government (Rating) Act 2002](../2002/6-local-government-rating-act-2002.md#DLM131393); and
   - (iv) the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); and
+  - (iva) the [Planning Act 2026](../2026/70-planning-act-2026.md#LMS1035805); and
   - (v) any other public Act; and
-- (b) a regional council under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); and
+- (b) a regional council under—
+  - (i) the [Natural Environment Act 2026](../2026/71-natural-environment-act-2026.md#LMS1520773); or
+  - (ii) the [Planning Act 2026](../2026/70-planning-act-2026.md#LMS1035805); or
+  - (iii) the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); and
 - (c) a regional authority under the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035).
 
 (2) Except as otherwise provided in this Act or any other Act, the Chatham Islands Council shall have the functions, duties, and powers conferred on the former council by or under any Act that is for the time being in force.
@@ -124,8 +131,8 @@ A territorial authority to be known as the Chatham Islands Council is hereby con
 
 - Section 7(1): substituted, on 7 July 2004, by [section 3](../2004/60-chatham-islands-council-amendment-act-2004.md#DLM303110) of the Chatham Islands Council Amendment Act 2004 (2004 No 60).
 - Section 7(1)(a)(iv): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
-- Section 7(1)(b): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
-- Section 7(1)(b): amended, on 7 July 2010, by [section 4](../2010/52-chatham-islands-council-amendment-act-2010.md#DLM3040505) of the Chatham Islands Council Amendment Act 2010 (2010 No 52).
+- Section 7(1)(a)(iva): inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Section 7(1)(b): replaced, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 7(1)(c): added, on 7 July 2010, by [section 4](../2010/52-chatham-islands-council-amendment-act-2010.md#DLM3040505) of the Chatham Islands Council Amendment Act 2010 (2010 No 52).
 
 </details>
@@ -516,6 +523,21 @@ The amount of any unpaid council dues may be recovered by the Chatham Islands Co
 
 *\[Repealed\]*
 
+<a id="LMS1691629"></a>
+
+#### 26A Requirement for natural environment plan
+
+Despite anything in this Act or the [Natural Environment Act 2026](../2026/71-natural-environment-act-2026.md#LMS1520773), a natural environment plan for the Chatham Islands Territory—
+
+- (a) is required to cover the coastal marine area of the Territory; and
+- (b) is not required for other areas.
+
+<details><summary>Amendment history</summary>
+
+- Section 26A: inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+
+</details>
+
 <a id="DLM368039"></a>
 
 #### 27 Time periods for consent hearings
@@ -807,6 +829,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Planning Act 2026 (2026 No 70): [section 343(1), (5)](../2026/70-planning-act-2026.md#LMS1633219)
 
 Parliament (Repeals and Amendments) Act 2025 (2025 No 63): [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868)
 
