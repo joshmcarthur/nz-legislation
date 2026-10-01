@@ -9,9 +9,9 @@ assent: "2022-06-14"
 
 # Healthy Futures (Pae Ora) Act 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/30-pae-ora-healthy-futures-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/30-pae-ora-healthy-futures-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/30-pae-ora-healthy-futures-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/30/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/30-pae-ora-healthy-futures-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/30-pae-ora-healthy-futures-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/30-pae-ora-healthy-futures-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/30/en/2026-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 July 2026
+**Version as at:** 1 October 2026
 
 **Former title:** Pae Ora (Healthy Futures) Act 2022
 
@@ -110,6 +110,8 @@ In this Act, unless the context otherwise requires,—
 
 **infrastructure** includes any physical assets, including buildings, facilities, and land, that are, or may be in the future, owned or controlled by Health New Zealand for the purpose of providing services
 
+**inpatient postnatal care** means inpatient care provided to a mother and baby immediately after labour and birth for the purposes of post-birth recovery
+
 **iwi-Māori partnership board** means an organisation listed in [Schedule 4](#LMS575973)
 
 **locality** means a geographically defined area determined under [section 54](#LMS575541)
@@ -174,6 +176,7 @@ In this Act, unless the context otherwise requires,—
 - Section 4 **health sector principles**: repealed, on 10 July 2026, by [section 6(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453583) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 - Section 4 **health strategy** paragraph (g): inserted, on 25 October 2024, by [section 4](../2024/45-pae-ora-healthy-futures-improving-mental-health-outcomes-amendment-act-2024.md#LMS896045) of the Pae Ora (Healthy Futures) (Improving Mental Health Outcomes) Amendment Act 2024 (2024 No 45).
 - Section 4 **infrastructure**: inserted, on 10 July 2026, by [section 6(2)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453583) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
+- Section 4 **inpatient postnatal care**: inserted, on 1 October 2026, by [section 4](../2026/74-healthy-futures-pae-ora-3-day-postnatal-stay-amendment-act-2026.md#LMS946624) of the Healthy Futures (Pae Ora) (3-Day Postnatal Stay) Amendment Act 2026 (2026 No 74).
 - Section 4 **Māori Health Authority**: repealed, on 30 June 2024, by [section 4(2)](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939834) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Section 4 **New Zealand health charter** or **charter**: repealed, on 10 July 2026, by [section 6(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453583) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 
@@ -2220,6 +2223,108 @@ to consider matters specified by the Minister and to report to the Minister or a
 
 </details>
 
+<a id="LMS1690601"></a>
+
+## Part 3A Access to inpatient postnatal care
+
+<details><summary>Amendment history</summary>
+
+- Part 3A: inserted, on 1 October 2026, by [section 5](../2026/74-healthy-futures-pae-ora-3-day-postnatal-stay-amendment-act-2026.md#LMS946630) of the Healthy Futures (Pae Ora) (3-Day Postnatal Stay) Amendment Act 2026 (2026 No 74).
+
+</details>
+
+<a id="LMS1690596"></a>
+
+#### 93A Purpose of this Part
+
+(1) The purpose of this Part is to provide mothers and babies with access to a minimum of 72 hours of inpatient postnatal care.
+
+(2) This Part applies despite anything to the contrary in any funding agreement or other instrument.
+
+<details><summary>Amendment history</summary>
+
+- Section 93A: inserted, on 1 October 2026, by [section 5](../2026/74-healthy-futures-pae-ora-3-day-postnatal-stay-amendment-act-2026.md#LMS946630) of the Healthy Futures (Pae Ora) (3-Day Postnatal Stay) Amendment Act 2026 (2026 No 74).
+
+</details>
+
+<a id="LMS1690597"></a>
+
+#### 93B Seventy-two hours of inpatient postnatal care to be provided
+
+(1) Every mother and baby is entitled to be provided with publicly funded inpatient postnatal care for a minimum period of 72 hours following birth.
+
+(2) The 72-hour period starts at the later of—
+
+- (a) the time of delivery; or
+- (b) the time of admission to inpatient postnatal care.
+
+(3) This section does not limit or affect any requirement to provide a longer period of publicly funded inpatient postnatal care based on clinical need.
+
+<details><summary>Amendment history</summary>
+
+- Section 93B: inserted, on 1 October 2026, by [section 5](../2026/74-healthy-futures-pae-ora-3-day-postnatal-stay-amendment-act-2026.md#LMS946630) of the Healthy Futures (Pae Ora) (3-Day Postnatal Stay) Amendment Act 2026 (2026 No 74).
+
+</details>
+
+<a id="LMS1690598"></a>
+
+#### 93C Obligation to ensure 72 hours of inpatient postnatal care available
+
+Health New Zealand must ensure that sufficient maternity services are available to provide 72 hours of inpatient postnatal care in accordance with [section 93B](#LMS1690597).
+
+<details><summary>Amendment history</summary>
+
+- Section 93C: inserted, on 1 October 2026, by [section 5](../2026/74-healthy-futures-pae-ora-3-day-postnatal-stay-amendment-act-2026.md#LMS946630) of the Healthy Futures (Pae Ora) (3-Day Postnatal Stay) Amendment Act 2026 (2026 No 74).
+
+</details>
+
+<a id="LMS1690599"></a>
+
+#### 93D Circumstances where requirements do not apply
+
+[Sections 93B](#LMS1690597) and [93C](#LMS1690598) do not apply if—
+
+- (a) a state of emergency has been declared or a transition period has been notified under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) (to the extent of the area covered by that state of emergency or transition period); or
+- (b) an epidemic notice made under [section 5](../2006/85-epidemic-preparedness-act-2006.md#DLM404483) of the Epidemic Preparedness Act 2006 is in force; or
+- (c) the Director-General has made an exemption notice under [section 93E](#LMS1690600) (to the extent of that exemption).
+
+<details><summary>Amendment history</summary>
+
+- Section 93D: inserted, on 1 October 2026, by [section 5](../2026/74-healthy-futures-pae-ora-3-day-postnatal-stay-amendment-act-2026.md#LMS946630) of the Healthy Futures (Pae Ora) (3-Day Postnatal Stay) Amendment Act 2026 (2026 No 74).
+
+</details>
+
+<a id="LMS1690600"></a>
+
+#### 93E Exemption notices
+
+(1) The Director-General may make an exemption notice where, due to circumstances outside Health New Zealand’s control, meeting the requirements of [sections 93B](#LMS1690597) and [93C](#LMS1690598) would be likely to cause serious harm or risk to life.
+
+(2) The exemption notice must specify—
+
+- (a) the facilities or areas to which the exemption applies:
+- (b) the start date and the period of the exemption.
+
+(3) An exemption notice made under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+(4) Health New Zealand must publish the exemption notice on its Internet site.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in accordance with the [Legislation (Publication) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md#LMS470228) | LA19 [s 74(1)(aa)](../2019/58-legislation-act-2019.md#LMS260122) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 93E: inserted, on 1 October 2026, by [section 5](../2026/74-healthy-futures-pae-ora-3-day-postnatal-stay-amendment-act-2026.md#LMS946630) of the Healthy Futures (Pae Ora) (3-Day Postnatal Stay) Amendment Act 2026 (2026 No 74).
+
+</details>
+
 <a id="LMS575634"></a>
 
 ## Part 4 General
@@ -3387,6 +3492,81 @@ Health New Zealand must develop a new New Zealand Health Plan within 24 months a
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 52: inserted, on 10 July 2026, by [section 35(2)(a)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453626) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
+
+</details>
+
+<a id="LMS1690627"></a>
+
+## Part 5 Provisions relating to Healthy Futures (Pae Ora) (3-Day Postnatal Stay) Amendment Act 2026
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 5: inserted, on 1 October 2026, by [section 6(a)](../2026/74-healthy-futures-pae-ora-3-day-postnatal-stay-amendment-act-2026.md#LMS1603913) of the Healthy Futures (Pae Ora) (3-Day Postnatal Stay) Amendment Act 2026 (2026 No 74).
+
+</details>
+
+<a id="LMS1690623"></a>
+
+#### 53 Interpretation
+
+In this Part,—
+
+**amendment Act** means the [Healthy Futures (Pae Ora) (3-Day Postnatal Stay) Amendment Act 2026](../2026/74-healthy-futures-pae-ora-3-day-postnatal-stay-amendment-act-2026.md#LMS946612)
+
+**commencement date** means the date on which the amendment Act comes into force.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 53: inserted, on 1 October 2026, by [section 6(a)](../2026/74-healthy-futures-pae-ora-3-day-postnatal-stay-amendment-act-2026.md#LMS1603913) of the Healthy Futures (Pae Ora) (3-Day Postnatal Stay) Amendment Act 2026 (2026 No 74).
+
+</details>
+
+<a id="LMS1690624"></a>
+
+#### 54 Requirement to provide 72 hours of postnatal care applies from 1 July 2029
+
+(1) [Part 3A](#LMS1690601) takes effect from 1 July 2029.
+
+(2) [Clauses 55](#LMS1690625) and [56](#LMS1690626) do not apply after 30 June 2029.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 54: inserted, on 1 October 2026, by [section 6(a)](../2026/74-healthy-futures-pae-ora-3-day-postnatal-stay-amendment-act-2026.md#LMS1603913) of the Healthy Futures (Pae Ora) (3-Day Postnatal Stay) Amendment Act 2026 (2026 No 74).
+
+</details>
+
+<a id="LMS1690625"></a>
+
+#### 55 Preparation, approval, and publication of inpatient postnatal care plan
+
+(1) Health New Zealand must prepare an inpatient postnatal care plan at the times required by subclause (5).
+
+(2) The plan must set out how Health New Zealand will progressively increase maternity services to meet its obligation under [section 93C](#LMS1690598).
+
+(3) Health New Zealand must submit the plan to the Minister for approval as soon as is reasonably practicable.
+
+(4) Health New Zealand must publish the approved plan on its Internet site.
+
+(5) Health New Zealand must prepare a plan at the following times:
+
+- (a) within 12 months after the commencement date:
+- (b) within 12 months after the approval of the previous plan.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 55: inserted, on 1 October 2026, by [section 6(a)](../2026/74-healthy-futures-pae-ora-3-day-postnatal-stay-amendment-act-2026.md#LMS1603913) of the Healthy Futures (Pae Ora) (3-Day Postnatal Stay) Amendment Act 2026 (2026 No 74).
+
+</details>
+
+<a id="LMS1690626"></a>
+
+#### 56 Health NZ must give effect to inpatient postnatal care plan
+
+Health NZ must give effect to an inpatient postnatal care plan.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 56: inserted, on 1 October 2026, by [section 6(a)](../2026/74-healthy-futures-pae-ora-3-day-postnatal-stay-amendment-act-2026.md#LMS1603913) of the Healthy Futures (Pae Ora) (3-Day Postnatal Stay) Amendment Act 2026 (2026 No 74).
 
 </details>
 
@@ -5911,6 +6091,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Healthy Futures (Pae Ora) (3-Day Postnatal Stay) Amendment Act 2026](../2026/74-healthy-futures-pae-ora-3-day-postnatal-stay-amendment-act-2026.md#LMS946612) (2026 No 74)
 
 Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40): [Part 1](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453627)
 
