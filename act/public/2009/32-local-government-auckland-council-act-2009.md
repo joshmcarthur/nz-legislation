@@ -9,9 +9,9 @@ assent: "2009-09-22"
 
 # Local Government (Auckland Council) Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/32-local-government-auckland-council-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/32-local-government-auckland-council-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/32-local-government-auckland-council-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/32/en/2026-09-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/32-local-government-auckland-council-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/32-local-government-auckland-council-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/32-local-government-auckland-council-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/32/en/2026-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 September 2026
+**Version as at:** 1 October 2026
 
 **Assent:** 22 September 2009
 
@@ -1852,11 +1852,12 @@ After a 30-year transport plan for Auckland has been approved under [section 42(
 - (b) government strategies and policies that have implications for transport and land use:
 - (c) Auckland Council strategies and policies that have implications for transport and land use.
 
-(3) In subsection (2)(b), **strategies and policies** includes a national environmental standard, a national policy statement, or a national planning standard made under [Part 5](../1991/69-resource-management-act-1991.md#DLM233301) of the Resource Management Act 1991.
+(3) In subsection (2)(b), **strategies and policies** includes a national environmental standard, a national policy statement, or a national planning standard made under [Part 5](../1991/69-resource-management-act-1991.md#DLM233301) of the Resource Management Act 1991, a national instrument made under the [Planning Act 2026](../2026/70-planning-act-2026.md#LMS1035805), and a national instrument made under the [Natural Environment Act 2026](../2026/71-natural-environment-act-2026.md#LMS1520773).
 
 <details><summary>Amendment history</summary>
 
 - Section 42B: inserted, on 7 May 2026, by [section 14](../2026/15-local-government-auckland-council-transport-governance-amendment-act-2026.md#LMS1444721) of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).
+- Section 42B(3): amended, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
 
@@ -5602,6 +5603,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Planning Act 2026 (2026 No 70): [section 343(1), (5)](../2026/70-planning-act-2026.md#LMS1633219)
 
 Local Government (System Improvements) Amendment Act 2026 (2026 No 64): [sections 49](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1534982), [50](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1534983)
 
