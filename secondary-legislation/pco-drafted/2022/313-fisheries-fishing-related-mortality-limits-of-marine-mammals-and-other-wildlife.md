@@ -10,7 +10,9 @@ gazetted: "2022-12-01"
 
 # Fisheries (Fishing-related Mortality Limits of Marine Mammals and Other Wildlife) Regulations 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/313-fisheries-fishing-related-mortality-limits-of-marine-mammals-and-other-wildlife.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/313-fisheries-fishing-related-mortality-limits-of-marine-mammals-and-other-wildlife.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/313-fisheries-fishing-related-mortality-limits-of-marine-mammals-and-other-wildlife.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/313/en/2022-11-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/313-fisheries-fishing-related-mortality-limits-of-marine-mammals-and-other-wildlife.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/313-fisheries-fishing-related-mortality-limits-of-marine-mammals-and-other-wildlife.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/313-fisheries-fishing-related-mortality-limits-of-marine-mammals-and-other-wildlife.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/313/en/2026-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2026
 
 Cindy Kiro, Governor-General
 
@@ -20,7 +22,13 @@ At Wellington this 28th day of November 2022
 
 Present:<br>Her Excellency the Governor-General in Council
 
-These regulations are made under [sections 15](../../../act/public/1996/88-fisheries-act-1996.md#DLM395524), [297](../../../act/public/1996/88-fisheries-act-1996.md#DLM399599), and [298](../../../act/public/1996/88-fisheries-act-1996.md#DLM399919) of the Fisheries Act 1996—
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by the Ministry for Primary Industries.
+
+These regulations are made under [sections 15](../../../act/public/1996/88-fisheries-act-1996.md#DLM395524), [297](../../../act/public/1996/88-fisheries-act-1996.md#DLM399599), and [298](../../../act/public/1996/88-fisheries-act-1996.md#DLM399919) of the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191)—
 
 - (a) on the advice and with the consent of the Executive Council; and
 - (b) on the recommendation of the Minister for Oceans and Fisheries, made after complying with [sections 12(1)](../../../act/public/1996/88-fisheries-act-1996.md#DLM395504) and [15(2)](../../../act/public/1996/88-fisheries-act-1996.md#DLM395524) of that Act.
@@ -51,7 +59,15 @@ In these regulations, unless the context otherwise requires,—
 
 **Hector’s dolphin** means a dolphin of the subspecies *Cephalorhynchus hectori hectori*
 
+**hoiho** means the yellow-eyed penguin of the species *Megadyptes antipodes*
+
 **Māui dolphin** means a dolphin of the subspecies *Cephalorhynchus hectori maui*.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3 **hoiho**: inserted, on 1 October 2026, by [regulation 4](../2026/229-fisheries-fishing-related-mortality-limits-of-marine-mammals-and-other-wildlife.md#LMS1643747) of the Fisheries (Fishing-related Mortality Limits of Marine Mammals and Other Wildlife) Amendment Regulations 2026 (SL 2026/229).
+
+</details>
 
 <a id="LMS785575"></a>
 
@@ -220,6 +236,47 @@ In these regulations, the **south coast South Island zone** means the waters wit
 
 The fishing-related mortality limit of Hector’s dolphin within the south coast South Island zone is 3 in any 2 consecutive fishing years.
 
+<a id="LMS1690692"></a>
+
+## Part 3 Fishing-related mortality limit of hoiho in hoiho northern habitat zone
+
+<details><summary>Amendment history</summary>
+
+- Part 3: inserted, on 1 October 2026, by [regulation 5](../2026/229-fisheries-fishing-related-mortality-limits-of-marine-mammals-and-other-wildlife.md#LMS1643752) of the Fisheries (Fishing-related Mortality Limits of Marine Mammals and Other Wildlife) Amendment Regulations 2026 (SL 2026/229).
+
+</details>
+
+<a id="LMS1690690"></a>
+
+#### 20 Hoiho northern habitat zone
+
+In these regulations, the **hoiho northern habitat zone** means the waters within the area bounded by a line—
+
+- (a) commencing at 41°00.000′S and 176°00.000′E; then
+- (b) proceeding south to a point at 47°00.000′S and 176°00.000′E; then
+- (c) proceeding in a south-westerly direction to a point at 49°00.000′S and 172°00.000′E; then
+- (d) proceeding west to a point on the outer boundary of the exclusive economic zone (at 49°00.000′S and 161°26.214′E); then
+- (e) proceeding in a northerly direction along the outer boundary of the exclusive economic zone to a point at 41°00.000′S and 166°24.757′E; then
+- (f) proceeding east to the starting point (at 41°00.000′S and 176°00.000′E).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 20: inserted, on 1 October 2026, by [regulation 5](../2026/229-fisheries-fishing-related-mortality-limits-of-marine-mammals-and-other-wildlife.md#LMS1643752) of the Fisheries (Fishing-related Mortality Limits of Marine Mammals and Other Wildlife) Amendment Regulations 2026 (SL 2026/229).
+
+</details>
+
+<a id="LMS1690691"></a>
+
+#### 21 Fishing-related mortality limit of hoiho within hoiho northern habitat zone
+
+The fishing-related mortality limit of hoiho within the hoiho northern habitat zone is 4 in any fishing year.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 21: inserted, on 1 October 2026, by [regulation 5](../2026/229-fisheries-fishing-related-mortality-limits-of-marine-mammals-and-other-wildlife.md#LMS1643752) of the Fisheries (Fishing-related Mortality Limits of Marine Mammals and Other Wildlife) Amendment Regulations 2026 (SL 2026/229).
+
+</details>
+
 <a id="LMS785609"></a>
 
 ## Schedule 1 Transitional, savings, and related provisions
@@ -238,29 +295,26 @@ In [regulations 9](#LMS785584), [11](#LMS785588), [13](#LMS785592), [15](#LMS785
 
 Rachel Hayward,<br>Clerk of the Executive Council.
 
-<a id="LMS785611"></a>
-
-## Explanatory note
-
-**This note is not part of the regulations, but is intended to indicate their general effect.**
-
-These regulations, which come into force on 30 December 2022, address fishing-related adverse impacts on Hector’s and Māui dolphins.
-
-*[Part 1](#LMS785580)* sets out the existing fishing-related mortality limit for the North Island Māui dolphin habitat zone (the **existing limit**). The existing limit in the [Fisheries (Amateur Fishing) Regulations 2013](../2013/482-fisheries-amateur-fishing-regulations-2013.md#DLM3629900) and the [Fisheries (Commercial Fishing) Regulations 2001](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM76406) is revoked on 30 December 2022 by the [Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2022](314-fisheries-hectors-and-maui-dolphin-amendment-regulations-2022.md#LMS785797). The existing limit is set out in these regulations so that all fishing-related mortality limits can be found in a single instrument.
-
-*[Part 2](#LMS785605)* establishes new fishing-related mortality limits for Hector’s dolphin in various South Island zones.
-
-**Regulatory impact statement**
-
-The Ministry for Primary Industries produced a regulatory impact statement in August 2022 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-A copy of this regulatory impact statement can be found at—
-
-- https://www.mpi.govt.nz/legal/regulatory-impact-statements/
-- https://treasury.govt.nz/publications/informationreleases/ris
-
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 1 December 2022.
 
-These regulations are administered by the Ministry for Primary Industries.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Fisheries (Fishing-related Mortality Limits of Marine Mammals and Other Wildlife) Regulations 2022 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+[Fisheries (Fishing-related Mortality Limits of Marine Mammals and Other Wildlife) Amendment Regulations 2026](../2026/229-fisheries-fishing-related-mortality-limits-of-marine-mammals-and-other-wildlife.md#LMS1643739) (SL 2026/229)
