@@ -9,9 +9,9 @@ assent: "1987-03-31"
 
 # Conservation Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/65-conservation-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/65-conservation-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/65-conservation-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/65/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/65-conservation-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/65-conservation-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/65-conservation-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/65/en/2026-10-01B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 July 2026
+**Version as at:** 1 October 2026
 
 **Assent:** 31 March 1987
 
@@ -102,7 +102,7 @@ under [Part 3B](#DLM104633)
 
 **conservation management strategy** means a conservation management strategy approved under [section 17F](#DLM104608)
 
-**contaminant** has the same meaning as it has in the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)
+**contaminant** has the same meaning as it has in the [Natural Environment Act 2026](../2026/71-natural-environment-act-2026.md#LMS1520773)
 
 **controlled dog area** means any area declared, by notice published under [section 26ZS](#DLM106043), to be a controlled dog area
 
@@ -122,7 +122,7 @@ under [Part 3B](#DLM104633)
 
 **Director-General** means the Director-General of Conservation
 
-**effect** has the same meaning as it has in [section 3](../1991/69-resource-management-act-1991.md#DLM231795) of the Resource Management Act 1991
+**effect** has the same meaning as it has in [section 3](../2026/71-natural-environment-act-2026.md#LMS1545368) of the Natural Environment Act 2026
 
 **Fish and Game Council** means a Fish and Game Council established under [section 26P](#DLM105723)
 
@@ -392,7 +392,7 @@ but does not include any person who has seized or taken custody of the dog under
 - Section 2(1) **conservation management plan**: amended, on 27 September 2001, by [section 3(a)](../2001/59-conservation-amendment-act-2001.md#DLM112103) of the Conservation Amendment Act 2001 (2001 No 59).
 - Section 2(1) **conservation management strategy**: inserted, on 10 April 1990, by [section 3(1)](../1990/31-conservation-law-reform-act-1990.md#DLM207919) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) **contaminant**: inserted, on 13 March 1996, by [section 2(3)](../1996/1-conservation-amendment-act-1996.md#DLM372890) of the Conservation Amendment Act 1996 (1996 No 1).
-- Section 2(1) **contaminant**: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 2(1) **contaminant**: amended, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 2(1) **controlled dog area**: inserted, on 2 May 1996, by section 2(1) of the Conservation Amendment Act (No 2) 1996 (1996 No 14).
 - Section 2(1) **controlled dog area**: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) **customary marine title area**: inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
@@ -401,7 +401,7 @@ but does not include any person who has seized or taken custody of the dog under
 - Section 2(1) **Director**: inserted, on 25 November 1994, by [section 2(1)](../1994/108-conservation-amendment-act-1994.md#DLM341436) of the Conservation Amendment Act 1994 (1994 No 108).
 - Section 2(1) **District Anglers Notice**: repealed, on 13 March 1996, by [section 2(1)](../1996/1-conservation-amendment-act-1996.md#DLM372890) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 2(1) **effect**: inserted, on 13 March 1996, by [section 2(4)](../1996/1-conservation-amendment-act-1996.md#DLM372890) of the Conservation Amendment Act 1996 (1996 No 1).
-- Section 2(1) **effect**: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 2(1) **effect**: amended, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 2(1) **Fish and Game Council**: inserted, on 10 April 1990, by [section 3(1)](../1990/31-conservation-law-reform-act-1990.md#DLM207919) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) **fish and game ranger**: inserted, on 25 November 1994, by [section 2(2)](../1994/108-conservation-amendment-act-1994.md#DLM341436) of the Conservation Amendment Act 1994 (1994 No 108).
 - Section 2(1) **fishery**: inserted, on 10 April 1990, by [section 3(1)](../1990/31-conservation-law-reform-act-1990.md#DLM207919) of the Conservation Law Reform Act 1990 (1990 No 31).
@@ -2022,7 +2022,7 @@ Every application for a concession must include the following information:
 
 (3) An environmental impact assessment that is provided for the purposes of this section must be—
 
-- (a) in the form set out in [Schedule 4](../1991/69-resource-management-act-1991.md#DLM242008) of the Resource Management Act 1991; or
+- (a) in the form set out in [Schedule 2](../2026/71-natural-environment-act-2026.md#LMS1521528) of the Natural Environment Act 2026; or
 - (b) in any other form that the Minister requires.
 
 (4) If the applicant does not provide all of the information within the specified time and the Minister determines that the information not provided is necessary to enable a decision to be made on the application, the Minister may return the application to the applicant with the reasons for the determination.
@@ -2037,6 +2037,7 @@ Every application for a concession must include the following information:
 - Section 17SD: inserted, on 18 October 2017, by [section 202](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669545) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 17SD(1): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 17SD(3): replaced, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 17SD(3)(a): replaced, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
 
@@ -8691,6 +8692,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Planning Act 2026 (2026 No 70): [section 343(1), (5)](../2026/70-planning-act-2026.md#LMS1633219)
 
 Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41): [section 294](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850455)
 
