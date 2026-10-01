@@ -9,9 +9,9 @@ assent: "2010-05-07"
 
 # Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/24/en/2025-08-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/24/en/2026-10-01B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 August 2025
+**Version as at:** 1 October 2026
 
 **Assent:** 7 May 2010
 
@@ -21,7 +21,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-This Act is administered by Te Puni Kōkiri.
+This Act is administered by the Ministry of Māori Development—Te Puni Kōkiri.
 
 <a id="DLM1630004"></a>
 
@@ -431,7 +431,7 @@ This Act binds the Crown.
 - (c) a national planning standard published under [section 58F](../1991/69-resource-management-act-1991.md#DLM7236201) of the Resource Management Act 1991, to the extent that it contains provisions referred to in [section 58C(1)(b)](../1991/69-resource-management-act-1991.md#DLM7235898) of that Act (which refers to matters that may be included in a national policy statement); and
 - (d) a wastewater environmental performance standard made under [section 138](../2021/36-water-services-act-2021.md#LMS556268) of the Water Services Act 2021; and
 - (e) a stormwater environmental performance standard made under [section 139A](../2021/36-water-services-act-2021.md#LMS914658) of the Water Services Act 2021; and
-- (f) an infrastructure design solution made under section 139C of the Water Services Act 2021.
+- (f) an infrastructure design solution made under [section 139C](../2021/36-water-services-act-2021.md#LMS1509571) of the Water Services Act 2021.
 
 (2) The Council must not review or amend under [section 79](../1991/69-resource-management-act-1991.md#DLM233814) of the Resource Management Act 1991 the vision and strategy inserted in the Waikato Regional Policy Statement.
 
@@ -445,7 +445,7 @@ This Act binds the Crown.
 - (b) a water conservation order made under [section 214](../1991/69-resource-management-act-1991.md#DLM236777) of the Resource Management Act 1991:
 - (c) a wastewater environmental performance standard made under [section 138](../2021/36-water-services-act-2021.md#LMS556268) of the Water Services Act 2021:
 - (d) a stormwater environmental performance standard made under [section 139A](../2021/36-water-services-act-2021.md#LMS914658) of the Water Services Act 2021:
-- (e) an infrastructure design solution made under section 139C of the Water Services Act 2021.
+- (e) an infrastructure design solution made under [section 139C](../2021/36-water-services-act-2021.md#LMS1509571) of the Water Services Act 2021.
 
 <details><summary>Amendment history</summary>
 
@@ -595,6 +595,8 @@ This Act binds the Crown.
 - (a) [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609):
 - (aa) [Fast-track Approvals Act 2024](../2024/56-fast-track-approvals-act-2024.md#LMS943184):
 - (b) [National Parks Act 1980](../1980/66-national-parks-act-1980.md#DLM36962):
+- (ba) [Natural Environment Act 2026](../2026/71-natural-environment-act-2026.md#LMS1520773):
+- (bb) [Planning Act 2026](../2026/70-planning-act-2026.md#LMS1035805):
 - (c) [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304):
 - (d) [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264):
 - (e) [Wild Animal Control Act 1977](../1977/111-wild-animal-control-act-1977.md#DLM16622):
@@ -640,6 +642,8 @@ This Act binds the Crown.
 <details><summary>Amendment history</summary>
 
 - Section 17(4)(aa): inserted, on 24 December 2024, by [section 121](../2024/56-fast-track-approvals-act-2024.md#LMS943311) of the Fast-track Approvals Act 2024 (2024 No 56).
+- Section 17(4)(ba): inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Section 17(4)(bb): inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 17(7)(e): replaced, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 17(8): inserted, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
 - Section 17(9): inserted, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
@@ -2631,7 +2635,7 @@ As soon as practicable after the Authority receives a submission, it must ensure
 
 In this schedule, unless the context requires another meaning,—
 
-**object**  means the object of the trust described in [clause 3](#DLM2819705)
+**object** means the object of the trust described in [clause 3](#DLM2819705)
 
 **property**—
 
@@ -3478,9 +3482,11 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43): [sections 111(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463582), [115–116](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463589)
+Planning Act 2026 (2026 No 70): [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219)
 
-Fast-track Approvals Act 2024 (2024 56): [section 121](../2024/56-fast-track-approvals-act-2024.md#LMS943311)
+Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43): [sections 111(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463582), [115](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463589), [116](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463590)
+
+Fast-track Approvals Act 2024 (2024 No 56): [section 121](../2024/56-fast-track-approvals-act-2024.md#LMS943311)
 
 Water Services Acts Repeal Act 2024 (2024 No 2): [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md)
 
