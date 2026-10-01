@@ -9,9 +9,9 @@ assent: "2002-12-24"
 
 # Local Government Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2026-09-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2026-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 September 2026
+**Version as at:** 1 October 2026
 
 **Assent:** 24 December 2002
 
@@ -219,7 +219,7 @@ In order to recognise and respect the Crown's responsibility to take appropriate
 
 **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
-**natural hazard** has the meaning given to it in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
+**natural hazard** has the meaning given to it in [section 3](../2026/70-planning-act-2026.md#LMS1035813) of the Planning Act 2026
 
 **network infrastructure** has the meaning set out in [section 197(2)](#DLM173499)
 
@@ -411,7 +411,7 @@ In order to recognise and respect the Crown's responsibility to take appropriate
 - Section 5(1) **lump sum contribution**: inserted, on 28 June 2006, by [section 15(1)](../2006/28-local-government-rating-amendment-act-2006.md#DLM374356) of the Local Government (Rating) Amendment Act 2006 (2006 No 28).
 - Section 5(1) **member** paragraph (ca): inserted, on 8 August 2014, by [section 4(4)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706814) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 5(1) **natural hazard**: inserted, on 27 November 2010, by [section 4(2)](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922414) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
-- Section 5(1) **natural hazard**: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 5(1) **natural hazard**: amended, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 5(1) **network assets of Watercare Services Limited**: repealed, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 5(1) **network infrastructure**: amended, on 5 December 2012, by [section 5(7)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499213) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 - Section 5(1) **non-consented small stand-alone dwelling**: inserted, on 15 January 2026, by [section 28](../2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1442215) of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
@@ -2249,7 +2249,7 @@ The membership of a local board consists of—
 
 (1) The governing body is responsible and democratically accountable for—
 
-- (a) the decision making of the unitary authority in relation to any regulatory responsibility, duty, or power conferred on, or applying to, the unitary authority under this Act or any other enactment (for example, the responsibilities, duties, or powers conferred on, or applying to, a local authority under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), the [Health Act 1956](../1956/65-health-act-1956.md#DLM305839), the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035), and the [Emergency Management Act 2026](../2026/53-emergency-management-act-2026.md#LMS1022326)); and
+- (a) the decision making of the unitary authority in relation to any regulatory responsibility, duty, or power conferred on, or applying to, the unitary authority under this Act or any other enactment (for example, the responsibilities, duties, or powers conferred on, or applying to, a local authority under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), the [Natural Environment Act 2026](../2026/71-natural-environment-act-2026.md#LMS1520773), the [Planning Act 2026](../2026/70-planning-act-2026.md#LMS1035805), the [Health Act 1956](../1956/65-health-act-1956.md#DLM305839), the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035), and the [Emergency Management Act 2026](../2026/53-emergency-management-act-2026.md#LMS1022326)); and
 - (b) the decision making of the unitary authority in relation to—
   - (i) transport networks and infrastructure; and
   - (ii) any non-regulatory activities of the unitary authority that are allocated to the governing body in accordance with [section 48L](#DLM6236195); and
@@ -2267,6 +2267,7 @@ The membership of a local board consists of—
 <details><summary>Amendment history</summary>
 
 - Section 48J: inserted, on 8 August 2014, by [section 17](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706856) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 48J(1)(a): amended, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 48J(1)(a): amended, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 - Section 48J(1)(a): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
@@ -3514,7 +3515,7 @@ This Part—
 - (b) the extent of the local authority's resources; and
 - (c) the extent to which the nature of a decision, or the circumstances in which a decision is taken, allow the local authority scope and opportunity to consider a range of options or the views and preferences of other persons.
 
-(3) The nature and circumstances of a decision referred to in subsection (2)(c) include the extent to which the requirements for such decision-making are prescribed in or under any other enactment (for example, the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)).
+(3) The nature and circumstances of a decision referred to in subsection (2)(c) include the extent to which the requirements for such decision-making are prescribed in or under any other enactment (for example, the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), the [Natural Environment Act 2026](../2026/71-natural-environment-act-2026.md#LMS1520773), or the [Planning Act 2026](../2026/70-planning-act-2026.md#LMS1035805)).
 
 (4) Subsection (3) is for the avoidance of doubt.
 
@@ -3526,6 +3527,7 @@ This Part—
 
 - Section 79(1)(a): amended, on 8 August 2014, by [section 22](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706893) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 79(3): added, on 7 July 2004, by [section 9](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303906) of the Local Government Act 2002 Amendment Act 2004 (2004 No 63).
+- Section 79(3): amended, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 79(3): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 79(4): added, on 7 July 2004, by [section 9](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303906) of the Local Government Act 2002 Amendment Act 2004 (2004 No 63).
 - Section 79(5) heading: inserted, on 27 August 2025, by [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
@@ -3589,9 +3591,12 @@ This Part—
 
 (5) Where a local authority is authorised or required by this Act or any other enactment to undertake consultation in relation to any decision or matter and the procedure in respect of that consultation is prescribed by this Act or any other enactment, such of the provisions of the principles set out in subsection (1) as are inconsistent with specific requirements of the procedure so prescribed are not to be observed by the local authority in respect of that consultation.
 
+(5A) Despite what may be set out in a policy adopted under [section 76AA](#DLM6236805), consultation on matters provided for in a regional spatial plan under the [Planning Act 2026](../2026/70-planning-act-2026.md#LMS1035805) must be limited to options for dealing with those matters in a way that is consistent with the spatial plan.
+
 <details><summary>Amendment history</summary>
 
 - Section 82(1)(f): replaced, on 8 August 2014, by [section 23](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706894) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 82(5A): inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
 
@@ -13671,7 +13676,7 @@ In this schedule, unless the context otherwise requires,—
 - (c) in relation to a reorganisation initiative or plan that relates solely to 1 or more matters described in [section 24(1)(i) to (m)](#DLM171833) (which relates to local board areas),—
   - (i) for the purposes of any of [clauses 3(1)(b)](#DLM4926393), [4(1)(b)(i)](#DLM4926394), 4(1)(c)(ii), and [5(1)(a)](#DLM4926395), means the area of the local board or proposed local board; and
   - (ii) for all other purposes, means the area comprising the district of the unitary authority; and
-- (d) in the case of a plan to which [clause 23(1)(e)](#DLM4927118) applies (which relates to the transfer from one local authority to another of responsibilities, duties, and powers under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) or in relation to water services or transport services) means the districts or regions of both local authorities
+- (d) in the case of a plan to which [clause 23(1)(e)](#DLM4927118) applies (which relates to the transfer from one local authority to another of responsibilities, duties, and powers under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), the [Natural Environment Act 2026](../2026/71-natural-environment-act-2026.md#LMS1520773), or the [Planning Act 2026](../2026/70-planning-act-2026.md#LMS1035805) or in relation to water services or transport services) means the districts or regions of both local authorities
 
 **affected elector** means—
 
@@ -13709,6 +13714,7 @@ In this schedule, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Schedule 3 clause 2 **affected area**: replaced, on 22 October 2019, by [section 31](../2019/54-local-government-act-2002-amendment-act-2019.md#DLM6868343) of the Local Government Act 2002 Amendment Act 2019 (2019 No 54).
+- Schedule 3 clause 2 **affected area** paragraph (d): amended, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Schedule 3 clause 2 **affected area** paragraph (d): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Schedule 3 clause 2 **affected iwi or hapū**: inserted, on 22 October 2019, by [section 31](../2019/54-local-government-act-2002-amendment-act-2019.md#DLM6868343) of the Local Government Act 2002 Amendment Act 2019 (2019 No 54).
 - Schedule 3 clause 2 **implementation date**: replaced, on 22 October 2019, by [section 31](../2019/54-local-government-act-2002-amendment-act-2019.md#DLM6868343) of the Local Government Act 2002 Amendment Act 2019 (2019 No 54).
@@ -14477,7 +14483,9 @@ When preparing a reorganisation plan or (if [clause 14(4)](#DLM4927107) applies)
 - (d) the assumption by a territorial authority of the powers of a regional council as a unitary authority:
 - (e) the transfer from one local authority to another of—
   - (i) responsibilities, duties, and powers in relation to water services or transport services; or
-  - (ii) responsibilities, duties, and powers under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
+  - (ii) responsibilities, duties, and powers under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); or
+  - (iii) responsibilities, duties, and powers under the [Natural Environment Act 2026](../2026/71-natural-environment-act-2026.md#LMS1520773); or
+  - (iv) responsibilities, duties, and powers under the [Planning Act 2026](../2026/70-planning-act-2026.md#LMS1035805).
 
 (2) Despite subclause (1)(e), this subpart does not apply to a transfer of responsibilities, duties, and powers described in that subclause if the Commission is satisfied, on reasonable grounds, that the transfer—
 
@@ -14487,13 +14495,15 @@ When preparing a reorganisation plan or (if [clause 14(4)](#DLM4927107) applies)
 (3) For the purposes of subclause (2), a transfer of responsibilities, duties, and powers is a **major transfer** if the responsibilities, duties, or powers to be transferred—
 
 - (a) represent 50% or more of the transferring local authority’s operational expenditure, or assets, or staff, in respect of water services, transport services, or resource management functions (as the case may be); or
-- (b) include responsibility for preparing a policy statement, plan, variation, or plan change under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
+- (b) include responsibility for preparing regional policy statements, regional plans, regional coastal plans, and district plans under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), natural environment plans under the [Natural Environment Act 2026](../2026/71-natural-environment-act-2026.md#LMS1520773), and land use plans and regional spatial plans under the [Planning Act 2026](../2026/70-planning-act-2026.md#LMS1035805).
 
 <details><summary>Amendment history</summary>
 
 - Schedule 3 clause 23: replaced, on 22 October 2019, by [section 31](../2019/54-local-government-act-2002-amendment-act-2019.md#DLM6868343) of the Local Government Act 2002 Amendment Act 2019 (2019 No 54).
 - Schedule 3 clause 23(1)(e)(ii): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
-- Schedule 3 clause 23(3)(b): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Schedule 3 clause 23(1)(e)(iii): inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Schedule 3 clause 23(1)(e)(iv): inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Schedule 3 clause 23(3)(b): replaced, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
 
@@ -15008,6 +15018,8 @@ Without limiting [clause 42](#DLM4927150), a reorganisation implementation schem
 - (e) provisions dealing with—
   - (i) the administration of an existing, proposed, or operative district plan or regional plan under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264):
   - (ii) the administration of any designations, resource consents, and notices of requirement under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), but subject to [sections 81 to 180](../1991/69-resource-management-act-1991.md#DLM233822) of that Act:
+  - (iii) the administration of an existing, proposed, or operative natural environment plan under the [Natural Environment Act 2026](../2026/71-natural-environment-act-2026.md#LMS1520773):
+  - (iv) the administration of an existing, proposed, or operative land use plan under the [Planning Act 2026](../2026/70-planning-act-2026.md#LMS1035805):
 - (f) if an area is included in the district of another territorial authority, provisions that the regional emergency management plan for the district in which the area is included applies to the area so included and is the only operative local emergency management plan to apply in that area:
 - (g) if a new district or region is constituted, provisions that every regional emergency management plan that is in force in respect of any area included in that district or region continues in force until a new plan is prepared and approved for the district under the [Emergency Management Act 2026](../2026/53-emergency-management-act-2026.md#LMS1022326):
 - (h) provisions requiring the establishment, by 1 or more affected local authorities, of a council-controlled organisation, which may specify—
@@ -15043,6 +15055,8 @@ Without limiting [clause 42](#DLM4927150), a reorganisation implementation schem
 - Schedule 3 clause 43(1): amended, on 22 October 2019, by [section 31](../2019/54-local-government-act-2002-amendment-act-2019.md#DLM6868343) of the Local Government Act 2002 Amendment Act 2019 (2019 No 54).
 - Schedule 3 clause 43(1)(b): replaced, on 22 October 2019, by [section 31](../2019/54-local-government-act-2002-amendment-act-2019.md#DLM6868343) of the Local Government Act 2002 Amendment Act 2019 (2019 No 54).
 - Schedule 3 clause 43(1)(e): replaced, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Schedule 3 clause 43(1)(e)(iii): inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Schedule 3 clause 43(1)(e)(iv): inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Schedule 3 clause 43(1)(f): replaced, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 - Schedule 3 clause 43(1)(g): replaced, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 - Schedule 3 clause 43(1)(h): replaced, on 8 August 2014, by [section 69](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707306) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
@@ -18620,6 +18634,25 @@ A transfer of liabilities in relation to an undertaking from a local authority t
 
 A long-term plan must, to the extent determined appropriate by the local authority, describe the community outcomes for the local authority's district or region.
 
+<a id="LMS1692762"></a>
+
+#### 1A Implementation of regional spatial plan
+
+(1) A long-term plan must set out steps to implement or progress the actions identified in the relevant regional spatial plan for which the local authority is responsible under the [Planning Act 2026](../2026/70-planning-act-2026.md#LMS1035805).
+
+(2) The steps must provide for the local authority to implement or progress the actions in a way that the local authority considers appropriate, having regard to competing demands and any other relevant circumstances.
+
+(3) The steps must provide for the local authority to implement or progress the actions only to the extent that the local authority is reasonably able to do so—
+
+- (a) in the period covered by the long-term plan; and
+- (b) consistently with the local authority’s role, functions, duties, and powers under this Act and any other legislation.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 10 clause 1A: inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+
+</details>
+
 <a id="LMS902538"></a>
 
 #### 1A Implementation of regional spatial strategy
@@ -19173,6 +19206,21 @@ To avoid doubt, a local authority may prepare and adopt the annual plan at the s
 <details><summary>Amendment history</summary>
 
 - Schedule 10 clause 26(3): inserted, on 19 September 2026, by [section 45(11)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454381) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+
+</details>
+
+<a id="LMS1692764"></a>
+
+#### 26A Statement on implementation of regional spatial plan
+
+An annual report must include a statement that sets out—
+
+- (a) the steps that the local authority has taken to implement or progress the actions identified in the relevant regional spatial plan for which the local authority is responsible under the [Planning Act 2026](../2026/70-planning-act-2026.md#LMS1035805); and
+- (b) the steps that the local authority intended to take (but has not taken) to implement or progress the actions and an explanation of why the local authority has not taken them.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 10 clause 26A: inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
 
@@ -24725,6 +24773,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Planning Act 2026 (2026 No 70): [section 343(1), (5)](../2026/70-planning-act-2026.md#LMS1633219)
 
 [Local Government (System Improvements) Amendment Act 2026](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454325) (2026 No 64)
 
