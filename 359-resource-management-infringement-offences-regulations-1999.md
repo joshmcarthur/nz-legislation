@@ -10,9 +10,9 @@ gazetted: "1999-10-14"
 
 # Resource Management (Infringement Offences) Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/359-resource-management-infringement-offences-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/359-resource-management-infringement-offences-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/359-resource-management-infringement-offences-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/359/en/2026-05-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/359-resource-management-infringement-offences-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/359-resource-management-infringement-offences-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/359-resource-management-infringement-offences-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/359/en/2026-10-01B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 May 2026
+**Version as at:** 1 October 2026
 
 Michael Hardie Boys, Governor-General
 
@@ -26,7 +26,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-These regulations are administered by the Ministry for the Environment.
+These regulations are administered by the Ministry for Cities, Environment, Regions, and Transport.
 
 Pursuant to [section 360(1)(ba) and (bb)](../../../act/public/1991/69-resource-management-act-1991.md#DLM239372) of the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264), His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, makes the following regulations.
 
@@ -105,7 +105,7 @@ Every infringement offence reminder notice issued under [section 343C(4)](../../
 
 </details>
 
-| **Offence specified as infringement offence** | **Description of offence** | **Infringement fee for offence (individual) ($)** | **Infringement fee for offence (company) ($)** |
+| **Offence specified as infringement offence** | **Description of offence** | **Infringement fee for offence (natural person) ($)** | **Infringement fee for offence (other person) ($)** |
 | --- | --- | --- | --- |
 | [Section 338(1)(a)](../../../act/public/1991/69-resource-management-act-1991.md#DLM239038) | Contravention of [section 9(1) and 9(2)](../../../act/public/1991/69-resource-management-act-1991.md#DLM231918) (restrictions on use of land in a manner that contravenes a national environmental standard or regional rule) | 1,500 | 3,000 |
 |  | Contravention of [section 9(3) and 9(4)](../../../act/public/1991/69-resource-management-act-1991.md#DLM231918) (restrictions on use of land in a manner that contravenes a district rule, designation, or heritage order) | 600 | 1,200 |
@@ -122,6 +122,12 @@ Every infringement offence reminder notice issued under [section 343C(4)](../../
 | [Section 338(2)(a)](../../../act/public/1991/69-resource-management-act-1991.md#DLM239038) | Contravention of [section 22](../../../act/public/1991/69-resource-management-act-1991.md#DLM232531) (failure to give certain information to an enforcement officer) | 1,000 | 2,000 |
 | [Section 338(2)(c)](../../../act/public/1991/69-resource-management-act-1991.md#DLM239038) | Contravention of an excessive noise direction under [section 327](../../../act/public/1991/69-resource-management-act-1991.md#DLM238596) | 1,000 | 2,000 |
 | [Section 338(2)(d)](../../../act/public/1991/69-resource-management-act-1991.md#DLM239038) | Contravention of an abatement notice for unreasonable noise under [section 322(1)(c)](../../../act/public/1991/69-resource-management-act-1991.md#DLM238562) | 1,500 | 3,000 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1: amended, on 1 October 2026, by [section 343(7)](../../../act/public/2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+
+</details>
 
 <a id="LMS412570"></a>
 
@@ -265,8 +271,6 @@ The contact details of the enforcement authority are as follows:
 
 \_\_\_\_
 
-Payments by cheque should be crossed “Not Transferable”.
-
 \_\_\_\_ <br>Signature of enforcement officer
 
 |  |
@@ -357,6 +361,7 @@ Full details of your rights and obligations are set out in [sections 340](../../
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2: amended, on 1 October 2026, by [section 343(7)](../../../act/public/2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Schedule 2: amended, on 4 September 2025, by [regulation 5(1)](../2025/162-resource-management-infringement-offences-amendment-regulations-2025.md#LMS1459723) of the Resource Management (Infringement Offences) Amendment Regulations 2025 (SL 2025/162).
 - Schedule 2: amended, on 4 September 2025, by [regulation 5(2)](../2025/162-resource-management-infringement-offences-amendment-regulations-2025.md#LMS1459723) of the Resource Management (Infringement Offences) Amendment Regulations 2025 (SL 2025/162).
 - Schedule 2: amended, on 1 August 2023, by [regulation 51](../2023/113-resource-management-freshwater-farm-plans-regulations-2023.md#LMS849190) of the Resource Management (Freshwater Farm Plans) Regulations 2023 (SL 2023/113).
@@ -447,8 +452,6 @@ The infringement fee remains payable to the enforcement authority at \[*full add
 The contact details of the enforcement authority are as follows:
 
 \_\_\_\_
-
-Payments by cheque should be crossed “Not Transferable”.
 
 \_\_\_\_ <br>Signature of enforcement officer
 
@@ -541,6 +544,7 @@ Full details of your rights and obligations are set out in [sections 340](../../
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3: amended, on 1 October 2026, by [section 343(7)](../../../act/public/2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Schedule 3: amended, on 4 September 2025, by [regulation 6](../2025/162-resource-management-infringement-offences-amendment-regulations-2025.md#LMS1459724) of the Resource Management (Infringement Offences) Amendment Regulations 2025 (SL 2025/162).
 - Schedule 3: amended, on 1 August 2023, by [regulation 52](../2023/113-resource-management-freshwater-farm-plans-regulations-2023.md#LMS849191) of the Resource Management (Freshwater Farm Plans) Regulations 2023 (SL 2023/113).
 - Schedule 3: amended, on 3 September 2020, by [regulation 20(6)](../2020/175-resource-management-stock-exclusion-regulations-2020.md#LMS379927) of the Resource Management (Stock Exclusion) Regulations 2020 (LI 2020/175).
@@ -577,6 +581,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Planning Act 2026 (2026 No 70): [section 343(7)](../../../act/public/2026/70-planning-act-2026.md#LMS1633219)
 
 Resource Management (Freshwater Farm Plans) Amendment Regulations 2026 (SL 2026/131): [regulation 6](../2026/131-resource-management-freshwater-farm-plans-amendment-regulations-2026.md#LMS1603454)
 
