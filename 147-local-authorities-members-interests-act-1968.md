@@ -9,9 +9,9 @@ assent: "1968-12-18"
 
 # Local Authorities (Members' Interests) Act 1968
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1968/147-local-authorities-members-interests-act-1968.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1968/147-local-authorities-members-interests-act-1968.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1968/147-local-authorities-members-interests-act-1968.md) · [Official version](https://www.legislation.govt.nz/act/public/1968/147/en/2026-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1968/147-local-authorities-members-interests-act-1968.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1968/147-local-authorities-members-interests-act-1968.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1968/147-local-authorities-members-interests-act-1968.md) · [Official version](https://www.legislation.govt.nz/act/public/1968/147/en/2026-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 September 2026
+**Version as at:** 1 October 2026
 
 **Assent:** 18 December 1968
 
@@ -254,6 +254,8 @@ Every person commits an offence who does any act as a member of any local author
 - (b) any contract of insurance insuring members against personal accident; or
 - (c) an election or appointment of a member of the local authority to any office, notwithstanding that any remuneration or allowance is or may be payable in respect of that office; or
 - (d) any formal resolution to seal or otherwise complete any contract or document in accordance with a resolution already adopted; or
+- (da) the preparation, recommendation, approval, or review of a regional spatial plan or land use plan under the [Planning Act 2026](../2026/70-planning-act-2026.md#LMS1035805); or
+- (db) the preparation, recommendation, approval, or review of a natural environment plan under the [Natural Environment Act 2026](../2026/71-natural-environment-act-2026.md#LMS1520773); or
 - (e) the preparation, recommendation, approval, or review of a district plan under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) or any section of a district plan, unless the matter relates to any variation or change of or departure from a district plan or section of it or to the conditional use of land as defined in that Act; or
 - (ea) the preparation, recommendation, approval, or review of general schemes under the [Soil Conservation and Rivers Control Act 1941](../1941/12-soil-conservation-and-rivers-control-act-1941.md#DLM230364) for the preventing or minimising of damage by floods and by erosion; or
 - (eb) the preparation, recommendation, approval, or review of reports as to the effect or likely effect on the environment of any public work or proposed public work within the meaning of the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426); or
@@ -297,6 +299,8 @@ shall be entitled to take part in the discussion before that body, or any commit
 - Section 6(2B): inserted, on 26 October 1971, by section 5 of the Local Authorities (Members' Interests) Amendment Act 1971 (1971 No 40).
 - Section 6(2B): amended, on 13 October 2007, by [section 4(2)](../2005/3-relationships-statutory-references-act-2005.md#DLM333777) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 6(3)(a): substituted, on 13 December 1979, by section 3 of the Local Authorities (Members' Interests) Amendment Act 1979 (1979 No 97).
+- Section 6(3)(da): inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Section 6(3)(db): inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 6(3)(e): replaced, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 6(3)(ea): inserted, on 8 November 1974, by section 3(2) of the Local Authorities (Members' Interests) Amendment Act 1974 (1974 No 97).
 - Section 6(3)(eb): inserted, on 8 November 1974, by section 3(2) of the Local Authorities (Members' Interests) Amendment Act 1974 (1974 No 97).
@@ -895,6 +899,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Planning Act 2026 (2026 No 70): [section 343(1), (5)](../2026/70-planning-act-2026.md#LMS1633219)
 
 Emergency Management Act 2026 (2026 No 53): [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668)
 
