@@ -9,9 +9,9 @@ assent: "1974-11-08"
 
 # Local Government Act 1974
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/66-local-government-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/66-local-government-act-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1974/66-local-government-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/66/en/2026-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/66-local-government-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/66-local-government-act-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1974/66-local-government-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/66/en/2026-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 June 2026
+**Version as at:** 1 October 2026
 
 **Assent:** 8 November 1974
 
@@ -21,7 +21,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-This Act is administered by the Department of Internal Affairs.
+This Act is administered by the Ministry for Cities, Environment, Regions, and Transport.
 
 An Act to consolidate and amend the law relating to the reorganisation of the districts and functions of local authorities, to make better provision for the administration of those functions which can most effectively be carried out on a regional basis, and to make provision for the establishment of united councils, regional councils, district councils, district community councils, and community councils and to consolidate and amend the Municipal Corporations Act 1954, the Counties Act 1956, the Local Authorities (Petroleum Tax) Act 1970, and provisions of other Acts of the Parliament of New Zealand relating to the powers and functions of regional councils, united councils, and territorial local authorities
 
@@ -97,7 +97,7 @@ An Act to consolidate and amend the law relating to the reorganisation of the di
 
 **engineer**, in relation to any council, means the engineer appointed by the council; and includes any person for the time being appointed by the council to perform the duties of engineer thereto
 
-**Environment Court** means the Environment Court as defined in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
+**Environment Court** means the Environment Court as defined in [section 3](../2026/70-planning-act-2026.md#LMS1035813) of the Planning Act 2026
 
 **equity security** has the same meaning as in the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)
 
@@ -194,7 +194,7 @@ An Act to consolidate and amend the law relating to the reorganisation of the di
 
 **road** has the meaning defined in [section 315](#DLM420326)
 
-**rural area** means an area zoned rural in a proposed or an operative district plan
+**rural area** means an area zoned rural in a proposed or an operative district plan or a proposed land use plan under the [Planning Act 2026](../2026/70-planning-act-2026.md#LMS1035805)
 
 **Secretary** means the Secretary for Local Government
 
@@ -278,6 +278,7 @@ An Act to consolidate and amend the law relating to the reorganisation of the di
 - Section 2(1) **elector**: amended, on 1 July 2001, by [section 151](../2001/35-local-electoral-act-2001.md#DLM95330) of the Local Electoral Act 2001 (2001 No 35).
 - Section 2(1) **engineer**: inserted, on 1 April 1978, by [section 7(2)](../1977/122-local-government-amendment-act-no-3-1977.md#DLM18559) of the Local Government Amendment Act (No 3) 1977 (1977 No 122).
 - Section 2(1) **Environment Court**: replaced, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 2(1) **Environment Court**: amended, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 2(1) **equity security**: inserted, on 1 November 1989, by [section 2(5)](../1989/29-local-government-amendment-act-no-2-1989.md#DLM159208) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
 - Section 2(1) **farm land**: inserted, on 1 April 1979, by [section 3(2)](../1978/43-local-government-amendment-act-1978.md#DLM21254) of the Local Government Amendment Act 1978 (1978 No 43).
 - Section 2(1) **final scheme**: replaced, on 6 June 1989, by [section 2(6)](../1989/29-local-government-amendment-act-no-2-1989.md#DLM159208) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
@@ -336,8 +337,7 @@ An Act to consolidate and amend the law relating to the reorganisation of the di
 - Section 2(1) **riding**: repealed, on 1 November 1989, by [section 2(16)](../1989/29-local-government-amendment-act-no-2-1989.md#DLM159208) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
 - Section 2(1) **road** first definition: repealed, on 20 November 1981, by section 2 of the Local Government Amendment Act (No 2) 1981 (1981 No 111).
 - Section 2(1) **road**: inserted, on 1 April 1980, by [section 8(1)](../1979/59-local-government-amendment-act-1979.md#DLM34672) of the Local Government Amendment Act 1979 (1979 No 59).
-- Section 2(1) **rural area**: inserted, on 1 April 1979, by [section 3(2)](../1978/43-local-government-amendment-act-1978.md#DLM21254) of the Local Government Amendment Act 1978 (1978 No 43).
-- Section 2(1) **rural area**: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 2(1) **rural area**: replaced, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 2(1) **scheme**: repealed, on 1 November 1989, by [section 2(16)](../1989/29-local-government-amendment-act-no-2-1989.md#DLM159208) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
 - Section 2(1) **ship**: inserted, on 29 April 1999, by [section 2(1)](../1999/24-local-government-amendment-act-no-2-1999.md#DLM23534) of the Local Government Amendment Act (No 2) 1999 (1999 No 24).
 - Section 2(1) **special consultative procedure**: replaced, on 7 July 2004, by [section 3(3)](../2004/64-local-government-act-1974-amendment-act-2004.md#DLM303973) of the Local Government Act 1974 Amendment Act 2004 (2004 No 64).
@@ -11094,7 +11094,7 @@ the council may construct the crossing and recover the cost from him.
 
 (3) Any person may, within 1 month after the making of a declaration, or within such further time as the Environment Court may allow, appeal to the Environment Court against the declaration.
 
-(4) The appeal must be made and determined by the Environment Court in accordance with the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) and any regulations made under that Act and the court may quash or affirm the declaration, or affirm the declaration with modification.
+(4) The appeal must be made and determined by the Environment Court in accordance with the [Planning Act 2026](../2026/70-planning-act-2026.md#LMS1035805) and any regulations made under that Act and the court may quash or affirm the declaration, or affirm the declaration with modification.
 
 (5) The decision of the Environment Court under subsection (4) is final.
 
@@ -11117,7 +11117,7 @@ the council may construct the crossing and recover the cost from him.
 <details><summary>Amendment history</summary>
 
 - Section 336: replaced, on 7 July 2004, by [section 9](../2004/64-local-government-act-1974-amendment-act-2004.md#DLM303988) of the Local Government Act 1974 Amendment Act 2004 (2004 No 64).
-- Section 336(4): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 336(4): amended, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 336(6): replaced, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 336(9): replaced, on 21 March 2019, by [section 12](../2019/6-local-government-regulatory-systems-amendment-act-2019.md#LMS49048) of the Local Government Regulatory Systems Amendment Act 2019 (2019 No 6).
 
@@ -11585,9 +11585,9 @@ Without restricting any provision of any other Act, it is hereby declared that n
 - (a) the refusal of the council to issue a notice to the Registrar-General of Land under subsection (1); or
 - (b) any condition subject to which any such notice is issued—
 
-may object in writing to the Environment Court within 1 month after being notified of that refusal or condition, or within such further time as the Environment Court may allow, and the objection shall be made and determined by the Environment Court in the manner prescribed by the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) and the regulations under that Act.
+may object in writing to the Environment Court within 1 month after being notified of that refusal or condition, or within such further time as the Environment Court may allow, and the objection shall be made and determined by the Environment Court in the manner prescribed by the [Planning Act 2026](../2026/70-planning-act-2026.md#LMS1035805) and the regulations under that Act.
 
-(3) Subject to [section 299](../1991/69-resource-management-act-1991.md#DLM238272) of the Resource Management Act 1991, the decision of the Environment Court on any such objection shall be final.
+(3) Subject to [clause 75](../2026/70-planning-act-2026.md#LMS1549703) of Schedule 9 of the Planning Act 2026, the decision of the Environment Court on any such objection shall be final.
 
 1954 No 76 s 170B(6); 1970 No 89 s 4
 
@@ -11595,11 +11595,11 @@ may object in writing to the Environment Court within 1 month after being notifi
 
 - Section 346G: inserted, on 1 April 1979, by [section 2](../1978/43-local-government-amendment-act-1978.md#DLM21252) of the Local Government Amendment Act 1978 (1978 No 43).
 - Section 346G(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
-- Section 346G(2): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 346G(2): amended, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 346G(2): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 346G(2): amended, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 - Section 346G(2)(a): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
-- Section 346G(3): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 346G(3): amended, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 346G(3): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 346G(3): amended, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 
@@ -15035,6 +15035,7 @@ The transfer proposal must—
 - (h) propose a procedure for the transfer of such of the scheme assets and scheme liabilities as are proposed to be transferred with the scheme and a timetable for their transfer; and
 - (i) identify any rights conferred by designations under operative district plans applying to any land relating to the scheme; and
 - (j) identify any rules or proposed rules in any regional plan or proposed regional plan relating to the scheme; and
+- (ja) identify any rules or proposed rules in any natural environment plan or proposed natural environment plan under the [Natural Environment Act 2026](../2026/71-natural-environment-act-2026.md#LMS1520773) relating to the scheme; and
 - (k) identify any resource consents relating to the scheme, including any water permits or discharge permits that have become resource consents under [section 386](../1991/69-resource-management-act-1991.md#DLM239872) of the Resource Management Act 1991; and
 - (l) identify any leases, easements, permits, or rights of any kind in respect of any scheme assets or scheme liabilities.
 
@@ -15043,6 +15044,7 @@ The transfer proposal must—
 - Section 517I: inserted, on 15 October 1999, by [section 11](../1999/125-local-government-amendment-act-no-5-1999.md#DLM45529) of the Local Government Amendment Act (No 5) 1999 (1999 No 125).
 - Section 517I(i): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 517I(j): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 517I(ja): inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 517I(k): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
@@ -23703,6 +23705,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Planning Act 2026 (2026 No 70): [section 343(1), (5)](../2026/70-planning-act-2026.md#LMS1633219)
 
 Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26): Part 26 [subpart 4](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1572286)
 
