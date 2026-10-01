@@ -9,9 +9,9 @@ assent: "2004-12-21"
 
 # Crown Entities Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/115-crown-entities-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/115-crown-entities-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/115-crown-entities-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/115/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/115-crown-entities-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/115-crown-entities-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/115-crown-entities-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/115/en/2026-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 July 2026
+**Version as at:** 1 October 2026
 
 **Assent:** 21 December 2004
 
@@ -3414,7 +3414,7 @@ See s 156(5) (inserted on 13 July 2021)
 - (a) must be read as if it required the statement or report to include consolidated information in respect of the Crown entity group comprising entity A and its subsidiaries, rather than information in respect of entity A only; and
 - (b) otherwise applies with any necessary modifications.
 
-(4) In this section,—
+(4) In this section and [section 156B](#DLM6178691),—
 
 **relevant time**, in relation to a statement or report, means—
 
@@ -3435,6 +3435,7 @@ See s 156(5) (inserted on 13 July 2021)
 <details><summary>Amendment history</summary>
 
 - Section 156A: inserted, on 1 July 2014, by [section 67](../2013/51-crown-entities-amendment-act-2013.md#DLM5327142) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 156A(4): editorial change made by the PCO, on 10 December 2026, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(1)(l)(iii)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 
 </details>
 
@@ -4195,11 +4196,12 @@ The commencement of this Act does not affect the completion of a matter or thing
 
 #### 199A Application, savings, and transitional provisions relating to amendments to Act
 
-The application, savings, and transitional provisions set out in [Schedule 1AAA](#DLM5466904), which relate to amendments made to this Act on or after 1 January 2013, have effect for the purposes of this Act.
+The application, savings, and transitional provisions set out in [Schedule 1AAA](#DLM5466904), which relate to amendments made to this Act after 1 January 2013, have effect for the purposes of this Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 199A: inserted, on 18 July 2013, by [section 38](../2013/51-crown-entities-amendment-act-2013.md#DLM5326972) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 199A: editorial change made by the PCO, on 10 December 2026, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(1)(l)(i)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 
 </details>
 
@@ -4263,10 +4265,16 @@ In this schedule,—
 
 #### 2 Application of new sections 150 and 151 (annual reports)
 
-New [sections 150(3), (5), and (6)](#DLM330552) and [151(1)(f)](#DLM330553), as inserted on the commencement date by [section 36](../2013/51-crown-entities-amendment-act-2013.md#DLM5326970) of the amendment Act,—
+New [sections 150(3), (5), and (6)](#DLM330552) and [151(1)(f)](#DLM330553), as inserted on the commencement date by [section 36](../2013/51-crown-entities-amendment-act-2013.md#DLM5326970) and [section 37](../2013/51-crown-entities-amendment-act-2013.md#DLM5326971) of the amendment Act,—
 
 - (a) apply to an annual report for the 2013/14 financial year and subsequent financial years; but
 - (b) do not apply to an annual report for any prior financial year.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AAA clause 2: editorial change made by the PCO, on 10 December 2026, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(1)(l)(iii)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="DLM5466488"></a>
 
@@ -4342,6 +4350,7 @@ Note: A tick alongside the name of a statutory entity means that the statutory e
 | New Zealand Antarctic Institute |  |  |  |  |  |
 | New Zealand Blood and Organ Service |  |  |  |  |  |
 | New Zealand Qualifications Authority |  |  |  |  | ✓ |
+| New Zealand School Property Agency |  |  |  |  |  |
 | New Zealand Tourism Board |  |  |  |  |  |
 | New Zealand Trade and Enterprise |  |  |  |  |  |
 | New Zealand Transport Agency |  |  |  |  |  |
@@ -4381,6 +4390,7 @@ Note: A tick alongside the name of a statutory entity means that the statutory e
 - Schedule 1 Part 1 New Zealand Blood and Organ Service: inserted, on 27 November 2025, by [section 45](../2025/74-statutes-amendment-act-2025.md#LMS990652) of the Statutes Amendment Act 2025 (2025 No 74).
 - Schedule 1 Part 1 New Zealand Blood Service: repealed, on 27 November 2025, by [section 45](../2025/74-statutes-amendment-act-2025.md#LMS990652) of the Statutes Amendment Act 2025 (2025 No 74).
 - Schedule 1 Part 1 New Zealand Fire Service Commission: repealed, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+- Schedule 1 Part 1 New Zealand School Property Agency: inserted, on 1 October 2026, by [section 74](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546757) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
 - Schedule 1 Part 1 New Zealand Transport Agency: inserted, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Schedule 1 Part 1 New Zealand Walking Access Commission: repealed, on 10 July 2026, by [section 350](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS1009316) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Schedule 1 Part 1 Outdoor Access Commission: inserted, on 10 July 2026, by [section 350](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS1009316) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
@@ -5319,6 +5329,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41): [section 350](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS1009316)
+
+Education and Training (System Reform) Amendment Act 2026 (2026 No 32): [section 74](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546757)
 
 Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26): [section 85](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438123)
 
