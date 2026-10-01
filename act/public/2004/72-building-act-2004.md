@@ -9,9 +9,9 @@ assent: "2004-08-24"
 
 # Building Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/72-building-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/72-building-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/72-building-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/72/en/2026-09-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/72-building-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/72-building-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/72-building-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/72/en/2026-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 September 2026
+**Version as at:** 1 October 2026
 
 **Assent:** 24 August 2004
 
@@ -719,7 +719,7 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 
 - (a) means a city council or district council named in [Part 2](../2002/84-local-government-act-2002.md#DLM174261) of Schedule 2 of the Local Government Act 2002; and,—
   - (i) in relation to land within the district of a territorial authority, or a building on or proposed to be built on any such land, means that territorial authority; and
-  - (ii) in relation to any part of a coastal marine area (within the meaning of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)) that is not within the district of a territorial authority, or a building on or proposed to be built on any such part, means the territorial authority whose district is adjacent to that part; and
+  - (ii) in relation to any part of a coastal marine area (within the meaning of the [Natural Environment Act 2026](../2026/71-natural-environment-act-2026.md#LMS1520773)) that is not within the district of a territorial authority, or a building on or proposed to be built on any such part, means the territorial authority whose district is adjacent to that part; and
 - (b) includes the Minister of Conservation or the Minister of Local Government, as the case may be, in any case in which the Minister of Conservation or the Minister of Local Government is the territorial authority under [section 22](../2002/84-local-government-act-2002.md#DLM171830) of the Local Government Act 2002
 
 **trade** means any trade, business, industry, profession, occupation, activity of commerce, or undertaking relating to—
@@ -869,7 +869,7 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 - Section 7(1) **standards certification scheme**: inserted, on 8 April 2025, by [section 4](../2025/19-building-overseas-building-products-standards-and-certification-schemes.md#LMS986771) of the Building (Overseas Building Products, Standards, and Certification Schemes) Amendment Act 2025 (2025 No 19).
 - Section 7(1) **supervise** paragraph (b): amended, on 25 October 2025, by [section 4(2)](../2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1442182) of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
 - Section 7(1) **territorial authority**: replaced, on 13 March 2012, by [section 6(6)](../2012/23-building-amendment-act-2012.md#DLM3387719) of the Building Amendment Act 2012 (2012 No 23).
-- Section 7(1) **territorial authority** paragraph (a)(ii): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 7(1) **territorial authority** paragraph (a)(ii): amended, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 7(1) **verification method**: replaced, on 28 November 2013, by [section 4(5)](../2013/100-building-amendment-act-2013.md#DLM3957243) of the Building Amendment Act 2013 (2013 No 100).
 - Section 7(1) **working day** paragraph (a): replaced, on 12 April 2022, by [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838) o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848) of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
 - Section 7(1) **working day** paragraph (ab): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
@@ -9994,7 +9994,7 @@ A person who wilfully obstructs, hinders, or resists the investigation of a buil
 
 #### 212 Territorial authority must act as building consent authority for its district
 
-(1) A territorial authority must perform the functions of a building consent authority within its district, and for any coastal marine area (within the meaning of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)) adjacent to its district that is not within the district of another territorial authority, in relation to—
+(1) A territorial authority must perform the functions of a building consent authority within its district, and for any coastal marine area (within the meaning of the [Natural Environment Act 2026](../2026/71-natural-environment-act-2026.md#LMS1520773)) adjacent to its district that is not within the district of another territorial authority, in relation to—
 
 - (a) any application for a building consent made to the territorial authority; and
 - (b) any building consent granted under that application.
@@ -10011,7 +10011,7 @@ A person who wilfully obstructs, hinders, or resists the investigation of a buil
 <details><summary>Amendment history</summary>
 
 - Section 212 heading: amended, on 14 April 2005, by [section 17(1)](../2005/31-building-amendment-act-2005.md#DLM340870) of the Building Amendment Act 2005 (2005 No 31).
-- Section 212(1): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 212(1): amended, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 212(1): amended, on 14 April 2005, by [section 17(2)](../2005/31-building-amendment-act-2005.md#DLM340870) of the Building Amendment Act 2005 (2005 No 31).
 - Section 212(3): replaced, on 1 February 2010, by [section 26](../2009/25-building-amendment-act-2009.md#DLM1524758) of the Building Amendment Act 2009 (2009 No 25).
 - Section 212(3): amended, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
@@ -20123,6 +20123,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Planning Act 2026 (2026 No 70): [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219)
 
 Building (Earthquake-prone Buildings) Amendment Act 2026 (2026 No 68): [Part 1](../2026/68-building-earthquake-prone-buildings-amendment-act-2026.md#LMS1558681)
 
