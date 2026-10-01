@@ -9,9 +9,9 @@ assent: "2004-12-21"
 
 # Maori Commercial Aquaculture Claims Settlement Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/107-maori-commercial-aquaculture-claims-settlement-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/107-maori-commercial-aquaculture-claims-settlement-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/107-maori-commercial-aquaculture-claims-settlement-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/107/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/107-maori-commercial-aquaculture-claims-settlement-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/107-maori-commercial-aquaculture-claims-settlement-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/107-maori-commercial-aquaculture-claims-settlement-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/107/en/2026-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 December 2023
+**Version as at:** 1 October 2026
 
 **Assent:** 21 December 2004
 
@@ -67,7 +67,7 @@ In this Act, unless the context otherwise requires,—
 
 **authorisation** has the same meaning as in [section 165C](../1991/69-resource-management-act-1991.md#DLM236025) of the Resource Management Act 1991
 
-**coastal marine area** has the same meaning as in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
+**coastal marine area** has the meaning given in [section 3](../2026/71-natural-environment-act-2026.md#LMS1545368) of the Natural Environment Act 2026
 
 **coastal permit** has the same meaning as in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
 
@@ -83,7 +83,7 @@ In this Act, unless the context otherwise requires,—
 
 **new space**—
 
-- (a) means space that, after the commencement of the [Maori Commercial Aquaculture Claims Settlement Amendment Act 2011](../2011/69-maori-commercial-aquaculture-claims-settlement-amendment-act-2011.md#DLM3960635), first becomes subject to a coastal permit to occupy the space for the purpose of aquaculture activities that has commenced under [section 116A](../1991/69-resource-management-act-1991.md#DLM4119044) of the Resource Management Act 1991; and
+- (a) means space that, after the commencement of the [Maori Commercial Aquaculture Claims Settlement Amendment Act 2011](../2011/69-maori-commercial-aquaculture-claims-settlement-amendment-act-2011.md#DLM3960635), first becomes subject to a coastal permit to occupy the space for the purpose of aquaculture activities that has commenced under [section 116A](../1991/69-resource-management-act-1991.md#DLM4119044) of the Resource Management Act 1991 or [section 97](../2024/56-fast-track-approvals-act-2024.md#LMS969625) of the Fast-track Approvals Act 2024; and
 - (b) does not include—
   - (i) space that is pre-commencement space as defined in [section 20](#DLM324515); or
   - (ii) space in respect of which a regional council is or was required to comply with sections 44B to 44D and, if necessary, section 44E of the [Aquaculture Reform (Repeals and Transitional Provisions) Act 2004](109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM324737); or
@@ -91,15 +91,13 @@ In this Act, unless the context otherwise requires,—
 
 **occupy** has the same meaning as in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
 
-**public notice** has the same meaning as in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
-
 **recognised iwi organisation** has the same meaning as in [section 5](78-maori-fisheries-act-2004.md#DLM311475) of the Maori Fisheries Act 2004
 
 **region** means the region of a regional council or the district of a unitary authority under the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872)
 
 **regional agreement** means an agreement of a kind described in [section 29A](#DLM2854009) (whether entered into before, on, or after the date of commencement of the [Maori Commercial Aquaculture Claims Settlement (Regional Agreements) Amendment Act 2010](../2010/8-maori-commercial-aquaculture-claims-settlement-regional-agreements-amendment.md#DLM2015600))
 
-**regional council** has the same meaning as in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
+**regional council** has the meaning given in [section 3](../2026/71-natural-environment-act-2026.md#LMS1545368) of the Natural Environment Act 2026
 
 **relevant iwi**, in relation to an allocation of assets, means those iwi in a region who, in the trustee's opinion, are directly affected by the allocation
 
@@ -114,7 +112,7 @@ In this Act, unless the context otherwise requires,—
 - (e) the use by a person of fish, aquatic life, or seaweed as bait in that person's commercial fishing operations; and
 - (f) any other use by a person of fish, aquatic life, or seaweed as part of that person's commercial activities
 
-**space** has the same meaning as in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
+**space**, in relation to the coastal marine area, means any part of the foreshore, seabed, and coastal water, and the airspace above the water
 
 **trustee** means Te Ohu Kai Moana Trustee Limited, a company established in accordance with [section 33](78-maori-fisheries-act-2004.md#DLM312084) of the Maori Fisheries Act 2004.
 
@@ -126,20 +124,21 @@ In this Act, unless the context otherwise requires,—
 - Section 4 **aquaculture settlement area**: inserted, on 1 October 2011, by [section 4(2)](../2011/69-maori-commercial-aquaculture-claims-settlement-amendment-act-2011.md#DLM3960640) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2011 (2011 No 69).
 - Section 4 **authorisation**: substituted, on 1 October 2011, by [section 4(2)](../2011/69-maori-commercial-aquaculture-claims-settlement-amendment-act-2011.md#DLM3960640) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2011 (2011 No 69).
 - Section 4 **authorisation**: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
-- Section 4 **coastal marine area**: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 4 **coastal marine area**: amended, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 4 **coastal permit**: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 4 **iwi**: inserted, on 1 October 2011, by [section 4(2)](../2011/69-maori-commercial-aquaculture-claims-settlement-amendment-act-2011.md#DLM3960640) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2011 (2011 No 69).
 - Section 4 **Minister**: inserted, on 1 October 2011, by [section 4(2)](../2011/69-maori-commercial-aquaculture-claims-settlement-amendment-act-2011.md#DLM3960640) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2011 (2011 No 69).
 - Section 4 **new space**: substituted, on 1 October 2011, by [section 4(3)](../2011/69-maori-commercial-aquaculture-claims-settlement-amendment-act-2011.md#DLM3960640) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2011 (2011 No 69).
+- Section 4 **new space** paragraph (a): amended, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 4 **new space** paragraph (a): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 4 **occupy**: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
-- Section 4 **public notice**: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 4 **public notice**: repealed, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 4 **region**: inserted, on 1 October 2011, by [section 4(2)](../2011/69-maori-commercial-aquaculture-claims-settlement-amendment-act-2011.md#DLM3960640) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2011 (2011 No 69).
 - Section 4 **regional agreement**: inserted, on 30 March 2010, by [section 5](../2010/8-maori-commercial-aquaculture-claims-settlement-regional-agreements-amendment.md#DLM2015612) of the Maori Commercial Aquaculture Claims Settlement (Regional Agreements) Amendment Act 2010 (2010 No 8).
 - Section 4 **regional council**: inserted, on 28 September 2008, by [section 4(6)](../2008/94-maori-commercial-aquaculture-claims-settlement-amendment-act-2008.md#DLM1629401) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2008 (2008 No 94).
-- Section 4 **regional council**: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 4 **regional council**: amended, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 4 **relevant iwi**: inserted, on 12 April 2022, by [section 4](../2022/15-maori-commercial-aquaculture-claims-settlement-amendment-act-2022.md#LMS383898) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2022 (2022 No 15).
-- Section 4 **space**: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 4 **space**: replaced, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
 
@@ -1763,6 +1762,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Planning Act 2026 (2026 No 70): [section 343(1), (5)](../2026/70-planning-act-2026.md#LMS1633219)
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
