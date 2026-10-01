@@ -9,9 +9,9 @@ assent: "2011-04-11"
 
 # Legal Services Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/4-legal-services-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/4-legal-services-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/4-legal-services-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/4/en/2026-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/4-legal-services-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/4-legal-services-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/4-legal-services-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/4/en/2026-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 June 2026
+**Version as at:** 1 October 2026
 
 **Assent:** 11 April 2011
 
@@ -335,7 +335,7 @@ Legal aid may be granted in respect of the following criminal matters:
 - (l) any proceedings before the District Court or High Court following an application made under [section 316](../2009/51-immigration-act-2009.md#DLM1441108) or [324](../2009/51-immigration-act-2009.md#DLM1441118) of the Immigration Act 2009:
 - (m) any appeal or review proceedings (as defined in [section 4](../2009/51-immigration-act-2009.md#DLM1440311) of the Immigration Act 2009) in respect of proceedings or matters to which paragraph (j) or (k) applies:
 - (n) any proceedings or application under or in relation to the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) for which legal aid could have been granted under any of paragraphs (j), (k), (l), and (m) of [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) of the Legal Services Act 2000 as in force before their repeal by the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300):
-- (o) all applications, submissions, and appeals under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) or to the Environment Court under any other Act:
+- (o) all applications, submissions, and appeals under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), the [Natural Environment Act 2026](../2026/71-natural-environment-act-2026.md#LMS1520773), or the [Planning Act 2026](../2026/70-planning-act-2026.md#LMS1035805) or to the Environment Court or the Planning Tribunal under any Act:
 - (p) all applications, submissions, and appeals to any Council or body in any case where an appeal in relation to its decision lies to the Environment Court:
 - (pa) proceedings before the tribunal under the [Canterbury Earthquakes Insurance Tribunal Act 2019](../2019/21-canterbury-earthquakes-insurance-tribunal-act-2019.md#LMS35662):
 - (q) proceedings before the tribunal under the [Weathertight Homes Resolution Services Act 2006](../2006/84-weathertight-homes-resolution-services-act-2006.md#DLM403529):
@@ -380,7 +380,7 @@ Legal aid may be granted in respect of the following criminal matters:
 - Section 7(1)(i): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 7(1)(ia): inserted, on 14 April 2014, by [section 25](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5646466) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 7(1)(ia): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
-- Section 7(1)(o): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 7(1)(o): replaced, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 7(1)(pa): inserted, on 10 June 2019, by [section 69](../2019/21-canterbury-earthquakes-insurance-tribunal-act-2019.md#LMS35775) of the Canterbury Earthquakes Insurance Tribunal Act 2019 (2019 No 21).
 - Section 7(3A): repealed, on 1 July 2020, by [section 9](../2020/17-family-court-supporting-families-in-court-legislation-act-2020.md#LMS344722) of the Family Court (Supporting Families in Court) Legislation Act 2020 (2020 No 17).
 - Section 7(3B): repealed, on 1 July 2020, by [section 9](../2020/17-family-court-supporting-families-in-court-legislation-act-2020.md#LMS344722) of the Family Court (Supporting Families in Court) Legislation Act 2020 (2020 No 17).
@@ -4338,6 +4338,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Planning Act 2026 (2026 No 70): [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219)
+
 Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26): [section 149](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438233)
 
 [Legal Services (Distribution of Special Fund) Amendment Act 2025](../2025/76-legal-services-distribution-of-special-fund-amendment-act-2025.md#LMS1441780) (2025 No 76)
@@ -4345,8 +4347,6 @@ Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26): [section 
 Gangs Act 2024 (2024 No 36): [section 35](../2024/36-gangs-act-2024.md#LMS939427)
 
 [Legal Services Amendment Act 2024](../2024/7-legal-services-amendment-act-2024.md#LMS936553) (2024 No 7)
-
-Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
 Legal Services Amendment Act 2023 (2023 No 61): [Part 1](../2023/61-legal-services-amendment-act-2023.md#LMS784891)
 
