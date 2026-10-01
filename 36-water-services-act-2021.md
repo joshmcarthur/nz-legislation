@@ -9,9 +9,9 @@ assent: "2021-10-04"
 
 # Water Services Act 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/36-water-services-act-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2021/36-water-services-act-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2021/36-water-services-act-2021.md) · [Official version](https://www.legislation.govt.nz/act/public/2021/36/en/2026-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/36-water-services-act-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2021/36-water-services-act-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2021/36-water-services-act-2021.md) · [Official version](https://www.legislation.govt.nz/act/public/2021/36/en/2026-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 September 2026
+**Version as at:** 1 October 2026
 
 **Assent:** 4 October 2021
 
@@ -21,7 +21,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-This Act is administered by the Ministry for Cities, Environment, Regions and Transport.
+This Act is administered by the Ministry for Cities, Environment, Regions, and Transport.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -298,7 +298,7 @@ In this Act, unless the context otherwise requires,—
 
 **water**—
 
-- (a) has the same meaning as in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991; but
+- (a) has the same meaning as in [section 3](../2026/71-natural-environment-act-2026.md#LMS1545368) of the Natural Environment Act 2026; but
 - (b) includes water in any form while in any pipe, tank, or cistern
 
 **water carrier** means a drinking water supplier that transports drinking water (other than by reticulation) for the purpose of supplying it to consumers or another drinking water supplier.
@@ -343,6 +343,7 @@ In this Act, unless the context otherwise requires,—
 - Section 5 **wastewater network operator** paragraph (a): amended, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
 - Section 5 **wastewater network operator** paragraph (a)(i): amended, on 27 August 2025, by [section 121(6)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463620) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 5 **water**: inserted, on 23 August 2023, by [section 48](../2023/44-water-services-entities-amendment-act-2023.md#LMS871556) of the Water Services Entities Amendment Act 2023 (2023 No 44).
+- Section 5 **water** paragraph (a): amended, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 5 **water organisation**: inserted, on 27 August 2025, by [section 121(7)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463620) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 5 **water service provider**: inserted, on 27 August 2025, by [section 121(7)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463620) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 5 **water services**: inserted, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
@@ -6889,6 +6890,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Planning Act 2026 (2026 No 70): [section 343(1), (5)](../2026/70-planning-act-2026.md#LMS1633219)
 
 Emergency Management Act 2026 (2026 No 53): [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668)
 
