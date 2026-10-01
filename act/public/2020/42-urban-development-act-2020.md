@@ -9,9 +9,9 @@ assent: "2020-08-06"
 
 # Urban Development Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/42-urban-development-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/42-urban-development-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/42-urban-development-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/42/en/2026-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/42-urban-development-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/42-urban-development-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/42-urban-development-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/42/en/2026-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 September 2026
+**Version as at:** 1 October 2026
 
 **Assent:** 6 August 2020
 
@@ -1667,11 +1667,22 @@ A development plan must not be inconsistent with—
     - (A) matters of structure, format, definitions, and metrics; and
     - (B) the requirements for electronic functionality and accessibility; and
     - (C) regional and district spatial layers standards (*see* National Planning Standard clauses 11 and 12); or
-- (b) any national land transport policy.
+- (b) any national land transport policy; or
+- (c) the following instruments made under the [Natural Environment Act 2026](../2026/71-natural-environment-act-2026.md#LMS1520773):
+  - (i) national policy direction:
+  - (ii) national standards:
+  - (iii) regulations; or
+- (d) the following instruments made under the [Planning Act 2026](../2026/70-planning-act-2026.md#LMS1035805):
+  - (i) national policy direction:
+  - (ii) national standards:
+  - (iii) regulations.
 
 <details><summary>Amendment history</summary>
 
 - Section 58(a): replaced, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 58(b): amended, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Section 58(c): inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Section 58(d): inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
 
@@ -2459,13 +2470,13 @@ On and from the date on which a development plan is notified under [section 83(5
 - (a) to a local authority were a reference to Kāinga Ora; and
 - (b) to a planning instrument were a reference to a development plan made under this Act.
 
-(3) Kāinga Ora is not bound by a Mana Whakahono a Rohe (*see* [subpart 2](../1991/69-resource-management-act-1991.md#DLM7236238) of Part 5 of the Resource Management Act 1991).
+(3) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 89(1): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 89(2)(b): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
-- Section 89(3): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 89(3): repealed, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
 
@@ -2604,12 +2615,13 @@ On and from the date on which a development plan is notified under [section 83(5
 In the transitional period for a specified development project, except as modified by this subpart,—
 
 - (a) the planning instruments that apply in a project area continue to apply in the project area; and
-- (b) the relevant local authorities retain all of their functions, powers, and duties under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) in relation to the project area.
+- (b) the relevant local authorities retain all of their functions, powers, and duties under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), the [Natural Environment Act 2026](../2026/71-natural-environment-act-2026.md#LMS1520773), and the [Planning Act 2026](../2026/70-planning-act-2026.md#LMS1035805) in relation to the project area.
 
 <details><summary>Amendment history</summary>
 
 - Section 95 heading: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 95(a): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 95(b): amended, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 95(b): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
@@ -2654,11 +2666,11 @@ In the transitional period for a specified development project, except as modifi
 
 </details>
 
-### Regional or district plan changes in transitional period
+### Regional, district, land use, or natural environment plan changes in transitional period
 
 <details><summary>Amendment history</summary>
 
-- Heading: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Heading: replaced, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
 
@@ -2666,13 +2678,15 @@ In the transitional period for a specified development project, except as modifi
 
 #### 98 Local authority preparing or changing plan must have regard to certain additional matters
 
-(1) This section applies if, in a transitional period, a local authority is preparing or changing a district or regional plan that applies (or would apply) in the relevant project area.
+(1) This section applies if, in a transitional period, a local authority is preparing or changing a land use plan, natural environment plan, district plan, or regional plan that applies (or would apply) in the relevant project area.
 
-(2) The local authority must have regard to the project area and the relevant project objectives, to the extent that their content has a bearing on resource management issues in the district or region (as relevant).
+(2) The local authority must have regard to the project area and the relevant project objectives, to the extent that their content has a bearing on resource management, land use, planning, or natural resource issues in the district or region (as relevant).
 
 <details><summary>Amendment history</summary>
 
+- Section 98(1): amended, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 98(1): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 98(2): amended, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 98(2): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
@@ -2877,6 +2891,8 @@ Kāinga Ora and every relevant territorial authority for a project area (the **a
 (1) Subsection (2) applies if a Treaty settlement Act, Treaty settlement deed, or other iwi participation legislation applying in a project area requires a local authority—
 
 - (a) to keep and maintain records under [section 35A](../1991/69-resource-management-act-1991.md#DLM233021) of the Resource Management Act 1991:
+- (aa) to keep and maintain records under [section 232](../2026/71-natural-environment-act-2026.md#LMS1624742) of the Natural Environment Act 2026:
+- (ab) to keep and maintain records under [section 220](../2026/70-planning-act-2026.md#LMS1526467) of the Planning Act 2026:
 - (b) to provide certain information or advice at the request of a Māori entity.
 
 (2) Kāinga Ora must—
@@ -2895,6 +2911,8 @@ Kāinga Ora and every relevant territorial authority for a project area (the **a
 
 - Section 108(1): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 108(1)(a): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 108(1)(aa): inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Section 108(1)(ab): inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 108(3): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
@@ -3396,13 +3414,15 @@ If a right is granted under a Treaty settlement Act, Treaty settlement deed, or 
 
 <a id="LMS291211"></a>
 
-#### 130 Right of appeal against direction given under section 85 of Resource Management Act 1991
+#### 130 Right of appeal against direction given under section 128 of Planning Act 2026 or section 128 of Natural Environment Act 2026
 
-Nothing in this Act limits or affects a right of appeal to the High Court on points of law under [section 299](../1991/69-resource-management-act-1991.md#DLM238272) of the Resource Management Act 1991 that a person may have against a direction given under [section 85](../1991/69-resource-management-act-1991.md#DLM233831) of that Act (which relates to the reasonable use of land that is subject to controls).
+Nothing in this Act limits or affects a right of appeal to the High Court on points of law under [clause 75](../2026/70-planning-act-2026.md#LMS1549703) of Schedule 9 of the Planning Act 2026 or [section 248](../2026/71-natural-environment-act-2026.md#LMS1651868) of the Natural Environment Act 2026, which applies that schedule that a person may have against a direction given under [section 128](../2026/70-planning-act-2026.md#LMS1548603) of the Planning Act 2026 or [section 128](../2026/71-natural-environment-act-2026.md#LMS1548608) of the Natural Environment Act 2026 (which relates to the reasonable use of land that is subject to controls).
 
 <details><summary>Amendment history</summary>
 
 - Section 130: replaced, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 130 heading: amended, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Section 130: amended, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
 
@@ -7123,7 +7143,7 @@ A specified development project lapses and is disestablished if a draft developm
 
 (1) The IHP must hold a hearing of submissions on a draft development plan if a submitter requests to be heard.
 
-(2) For the purposes of subclause (1), the [Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241) applies, with any necessary modifications, to an IHP as if the IHP were a board of inquiry with authority to conduct a hearing under [section 149J](../1991/69-resource-management-act-1991.md#DLM2417778) of the Resource Management Act 1991.
+(2) For the purposes of subclause (1), the [Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241) applies, with any necessary modifications, to an IHP as if the IHP were an independent hearings panel with the authority to conduct a hearing under the [Planning Act 2026](../2026/70-planning-act-2026.md#LMS1035805).
 
 (3) A hearing must be held in public unless otherwise permitted under—
 
@@ -7132,7 +7152,7 @@ A specified development project lapses and is disestablished if a draft developm
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3 clause 8(2): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Schedule 3 clause 8(2): amended, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
 
@@ -7670,6 +7690,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Planning Act 2026 (2026 No 70): [section 343(1), (5)](../2026/70-planning-act-2026.md#LMS1633219)
 
 Emergency Management Act 2026 (2026 No 53): [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668)
 
