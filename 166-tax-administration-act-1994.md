@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2026-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2026-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 September 2026
+**Version as at:** 1 October 2026
 
 **Assent:** 20 December 1994
 
@@ -18913,9 +18913,9 @@ If a taxpayer sets off a tax credit for a supplementary dividend against its inc
 
 (1) This section applies if—
 
-- (a) a person has an amount of FIF income or loss under section EX 56B(3) of the Income Tax Act 2007 for an income year (the **departure year**) that arises because—
-  - (i) the person is treated as having disposed of an attributing interest in a FIF under section EX 56B(12) of that Act; and
-  - (ii) the person actually disposes of the interest within the period set out in section EX 56B(14) of that Act; and
+- (a) a person has an amount of FIF income or loss under [section EX 56B(3)](../2007/97-income-tax-act-2007.md#LMS1588597) of the Income Tax Act 2007 for an income year (the **departure year**) that arises because—
+  - (i) the person is treated as having disposed of an attributing interest in a FIF under [section EX 56B(12)](../2007/97-income-tax-act-2007.md#LMS1588597) of that Act; and
+  - (ii) the person actually disposes of the interest within the period set out in [section EX 56B(14)](../2007/97-income-tax-act-2007.md#LMS1588597) of that Act; and
 - (b) the disposal referred to in paragraph (a)(ii) takes place in an income year (the **disposal year**) that is later than the departure year.
 
 (2) To the extent the actual disposal of the attributing interest alters the person’s liability to tax for the departure year (the extent of that altered liability being called the **affected tax**), no interest is payable to the Commissioner under this Part on the affected tax to the extent to which it is unpaid tax before the person’s terminal tax date for the disposal year.
@@ -21537,9 +21537,9 @@ The purposes of this Part are—
 
 (1) This section applies if—
 
-- (a) a person has an amount of FIF income or loss under section EX 56B(3) of the Income Tax Act 2007 for an income year (the **departure year**) that arises because—
-  - (i) the person is treated as having disposed of an attributing interest in a FIF under section EX 56B(12) of that Act; and
-  - (ii) the person actually disposes of the interest within the period set out in section EX 56B(14) of that Act; and
+- (a) a person has an amount of FIF income or loss under [section EX 56B(3)](../2007/97-income-tax-act-2007.md#LMS1588597) of the Income Tax Act 2007 for an income year (the **departure year**) that arises because—
+  - (i) the person is treated as having disposed of an attributing interest in a FIF under [section EX 56B(12)](../2007/97-income-tax-act-2007.md#LMS1588597) of that Act; and
+  - (ii) the person actually disposes of the interest within the period set out in [section EX 56B(14)](../2007/97-income-tax-act-2007.md#LMS1588597) of that Act; and
 - (b) the disposal referred to in paragraph (a)(ii) takes place in an income year (the **disposal year**) that is later than the departure year.
 
 (2) For the purposes of [section 139B](#DLM356138), to the extent the actual disposal of the attributing interest alters the person’s liability to tax for the departure year (the extent of that altered liability being called the **affected tax**), the default date for the affected tax is the person’s terminal tax date for the disposal year.
@@ -30046,22 +30046,13 @@ Despite [section 18](#DLM350412), the Commissioner may supply information to an 
 
 #### 36 Registrar of Companies: offences under Companies Act 1993
 
-(1) [Section 18](#DLM350412) does not prevent the Commissioner communicating information relating to some offences under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) to the Registrar of Companies.
-
-(2) The purpose of this clause is to facilitate the exchange between the Commissioner and the Registrar of Companies (the **Registrar**) of information for the purpose of preventing, detecting, investigating, or providing evidence of, some offences under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) that have been, are being, or will be committed.
-
-(3) The Commissioner may communicate the information only if—
-
-- (a) the Commissioner or the Registrar reasonably suspects that—
-  - (i) an offence under [section 138A(1)](../1993/105-companies-act-1993.md#DLM6183100), [377](../1993/105-companies-act-1993.md#DLM323244), [382(4)](../1993/105-companies-act-1993.md#DLM323249), [383(6)](../1993/105-companies-act-1993.md#DLM323252), [385(9)](../1993/105-companies-act-1993.md#DLM323259), [385AA(9)](../1993/105-companies-act-1993.md#DLM6463614), or [386A(2)](../1993/105-companies-act-1993.md#DLM323263) of the Companies Act 1993 has been, is being, or will be committed; and
-  - (ii) the information is relevant for the purposes of preventing, detecting, investigating, or providing evidence of, the offence; and
-- (b) the Commissioner is satisfied that the information is readily available, that it is reasonable and practicable to communicate the information, and that communication of the information is in the public interest.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 7 clause 36: inserted, on 18 March 2019, by [section 111(a)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55455) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Schedule 7 clause 36: repealed, on 1 October 2026, by [section 231(2)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544256) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS185654"></a>
 
