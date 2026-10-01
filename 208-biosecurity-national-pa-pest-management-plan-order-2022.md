@@ -10,9 +10,9 @@ gazetted: "2022-07-05"
 
 # Biosecurity (National PA Pest Management Plan) Order 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/208-biosecurity-national-pa-pest-management-plan-order-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/208-biosecurity-national-pa-pest-management-plan-order-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/208-biosecurity-national-pa-pest-management-plan-order-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/208/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/208-biosecurity-national-pa-pest-management-plan-order-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/208-biosecurity-national-pa-pest-management-plan-order-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/208-biosecurity-national-pa-pest-management-plan-order-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/208/en/2026-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 December 2023
+**Version as at:** 1 October 2026
 
 Cindy Kiro, Governor-General
 
@@ -518,11 +518,13 @@ A local authority may contribute to the implementation of the Plan by—
 - (a) contributing to the funding of the implementation of the Plan in its region or district; and
 - (b) co-ordinating and undertaking compliance activities to implement the Plan in its region or district; and
 - (c) actively managing PA on publicly owned lands; and
-- (d) regulating earthworks under its district or regional plans under the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264).
+- (d) regulating earthworks under its district or regional plans under the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264); and
+- (e) regulating earthworks under its natural environment plan under the [Natural Environment Act 2026](../../../act/public/2026/71-natural-environment-act-2026.md#LMS1520773) or its land use plan under the [Planning Act 2026](../../../act/public/2026/70-planning-act-2026.md#LMS1035805).
 
 <details><summary>Amendment history</summary>
 
 - Clause 26(d): replaced, on 23 December 2023, by [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Clause 26(e): inserted, on 1 October 2026, by [section 343(7)](../../../act/public/2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
 
@@ -612,5 +614,7 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Planning Act 2026 (2026 No 70): [section 343(7)](../../../act/public/2026/70-planning-act-2026.md#LMS1633219)
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
