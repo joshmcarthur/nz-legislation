@@ -10,7 +10,9 @@ gazetted: "2025-09-18"
 
 # Commodity Levies (Harvested Wood Material) Order 2025
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/198-commodity-levies-harvested-wood-material-order-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2025/198-commodity-levies-harvested-wood-material-order-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2025/198-commodity-levies-harvested-wood-material-order-2025.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2025/198/en/2025-09-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/198-commodity-levies-harvested-wood-material-order-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2025/198-commodity-levies-harvested-wood-material-order-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2025/198-commodity-levies-harvested-wood-material-order-2025.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2025/198/en/2026-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2026
 
 Cindy Kiro, Governor-General
 
@@ -19,6 +21,12 @@ Cindy Kiro, Governor-General
 At Wellington this 15th day of September 2025
 
 Present:<br>Her Excellency the Governor-General in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This order is administered by the Ministry for Primary Industries.
 
 This order is made under [section 4](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227326) of the [Commodity Levies Act 1990](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM226673)—
 
@@ -38,6 +46,12 @@ This order is the Commodity Levies (Harvested Wood Material) Order 2025.
 #### 2 Commencement
 
 This order comes into force on 18 November 2025.
+
+<details><summary>Amendment history</summary>
+
+- Order: confirmed, on 1 October 2026, by [section 8(c)](../../../act/public/2026/72-secondary-legislation-confirmation-act-2026.md#LMS1627553) of the Secondary Legislation Confirmation Act 2026 (2026 No 72).
+
+</details>
 
 <a id="LMS1510876"></a>
 
@@ -466,4 +480,22 @@ Issued under the authority of the [Legislation Act 2019](../../../act/public/201
 
 Date of notification in *Gazette*: 18 September 2025.
 
-This order is administered by the Ministry for Primary Industries.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Commodity Levies (Harvested Wood Material) Order 2025 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Confirmation Act 2026 (2026 No 72): [section 8(c)](../../../act/public/2026/72-secondary-legislation-confirmation-act-2026.md#LMS1627553)
