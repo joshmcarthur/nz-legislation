@@ -9,9 +9,9 @@ assent: "2020-07-31"
 
 # Education and Training Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/38-education-and-training-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/38-education-and-training-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/38-education-and-training-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/38/en/2026-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/38-education-and-training-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/38-education-and-training-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/38-education-and-training-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/38/en/2026-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 September 2026
+**Version as at:** 1 October 2026
 
 **Assent:** 31 July 2020
 
@@ -219,6 +219,7 @@ The purpose of this Act is to establish and regulate an education system that—
 - (e) [section 314(d)](#LMS253318), which provides that one of the characteristics of polytechnics is that they improve outcomes for Māori students and trainees and Māori communities in collaboration with Māori and iwi and interested persons or bodies; and
 - (f) [section 402](#LMS172350), which provides that TEC comprises members appointed in accordance with [section 28(1)(a)](../2004/115-crown-entities-act-2004.md#DLM329954) of the Crown Entities Act 2004 after consultation with the Minister for Māori Development; and
 - (g) [section 476(4)(b)(v)](#LMS172255), which provides that when considering whether to appoint a person as a member of the Teaching Council, the Minister must have regard to the collective skills, experience, and knowledge making up the overall composition of the Teaching Council, including understanding of the partnership principles of [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834); and
+- (gaa) [section 517F(1)(h)](#LMS1690350), which provides that the New Zealand School Property Agency must support the Crown in its responsibility to give effect to Te Tiriti o Waitangi; and
 - (ga) [section 535B](#LMS731147), which provides for how a code administrator must exercise and perform its functions, powers, and duties in relation to [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013); and
 - (gb) [section 536A(1)](#LMS731220), which provides for how a DRS operator must exercise and perform its functions, powers, and duties in relation to [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013); and
 - (h) [section 597(2)(d)](#LMS242159), which provides that a good employer in the education service is an employer who operates an employment policy containing provisions requiring recognition of the aims and aspirations of Māori, the employment requirements of Māori, and the need for greater involvement of Māori in the education service.
@@ -234,6 +235,7 @@ The purpose of this Act is to establish and regulate an education system that—
 - Section 9(2)(ba): inserted, on 19 November 2025, by [section 6(3)](../2025/65-education-and-training-amendment-act-2025.md#LMS1426293) of the Education and Training Amendment Act 2025 (2025 No 65).
 - Section 9(2)(c): amended, on 22 October 2025, by [section 39](../2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md#LMS1438876) of the Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56).
 - Section 9(2)(e): replaced, on 22 October 2025, by [section 4(2)](../2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md#LMS1438724) of the Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56).
+- Section 9(2)(gaa): inserted, on 1 October 2026, by [section 4](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546595) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
 - Section 9(2)(ga): inserted, on 1 August 2022, by [section 5(2)](../2022/38-education-and-training-amendment-act-2022.md#LMS607981) of the Education and Training Amendment Act 2022 (2022 No 38).
 - Section 9(2)(gb): inserted, on 1 August 2022, by [section 5(2)](../2022/38-education-and-training-amendment-act-2022.md#LMS607981) of the Education and Training Amendment Act 2022 (2022 No 38).
 
@@ -527,7 +529,7 @@ The purpose of this Act is to establish and regulate an education system that—
 - (e) any senior manager:
 - (f) any shareholder with a controlling interest in the establishment
 
-**Government policy statement** or **GPS** means the Government policy statement issued under section 517T
+**Government policy statement** or **GPS** means the Government policy statement issued under [section 517T](#LMS1690367)
 
 **government training establishment** means—
 
@@ -631,7 +633,7 @@ The purpose of this Act is to establish and regulate an education system that—
 
 **NCEA** means national certificate of educational achievement
 
-**New Zealand School Property Agency** or **NZSPA** means the entity established by section 517B
+**New Zealand School Property Agency** or **NZSPA** means the entity established by [section 517B](#LMS1690345)
 
 **NZQA** means the New Zealand Qualifications Authority continued by [section 430](#LMS172320)
 
@@ -769,7 +771,7 @@ The purpose of this Act is to establish and regulate an education system that—
 
 **regular teacher** means a teacher who is not a relieving teacher or an employment-based trainee teacher
 
-**regulated entity**, for the purposes of subpart 5A of Part 5, means—
+**regulated entity**, for the purposes of [subpart 5A](#LMS1690374) of Part 5, means—
 
 - (a) a State school board; and
 - (b) a proprietor occupying education property; and
@@ -781,7 +783,7 @@ The purpose of this Act is to establish and regulate an education system that—
 
 **relevant industry** means the industry described in the levy order or proposed levy order
 
-**relevant person**, for the purposes of subpart 5A of Part 5, means an occupier of education property or person in charge of that property
+**relevant person**, for the purposes of [subpart 5A](#LMS1690374) of Part 5, means an occupier of education property or person in charge of that property
 
 **relevant school** means—
 
@@ -4768,10 +4770,12 @@ Except as provided in [section 159](#LMS289491), a board may not acquire an inte
 
 #### 161 Occupancy of property and buildings
 
-(1) The Secretary may—
+(1) The Board of the NZSPA may—
 
 - (a) specify terms and conditions applying generally to land and buildings occupied by boards:
 - (b) by written notice to a particular board, specify terms and conditions applying to land and buildings occupied by the board.
+
+(1A) Before specifying any terms and conditions under this section, the Board of the NZSPA must consult the Secretary.
 
 (2) Terms and conditions under subsection (1)—
 
@@ -4794,7 +4798,7 @@ Except as provided in [section 159](#LMS289491), a board may not acquire an inte
 
 - (a) the land and buildings were owned by the Crown and the Crown has leased them to the board; and
 - (b) the terms and conditions were part of the lease; and
-- (c) the Crown had empowered the Secretary to exercise the Crown’s powers concerning the lease.
+- (c) the Crown had empowered the Board of the NZSPA to exercise the Crown’s powers concerning the lease.
 
 1989 No 80 Schedule 6 [cl 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
@@ -4813,8 +4817,11 @@ Except as provided in [section 159](#LMS289491), a board may not acquire an inte
 <details><summary>Amendment history</summary>
 
 - Section 161(1): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 161(1): amended, on 1 October 2026, by [section 20(1)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546644) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Section 161(1A): inserted, on 1 October 2026, by [section 20(2)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546644) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
 - Section 161(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 161(6): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 161(7)(c): amended, on 1 October 2026, by [section 20(1)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546644) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
 
 </details>
 
@@ -4822,9 +4829,9 @@ Except as provided in [section 159](#LMS289491), a board may not acquire an inte
 
 #### 162 Leases and licences granted by boards
 
-(1) A board may, with the written consent of the Secretary, grant a lease or a licence to occupy to any person in respect of any land, buildings, or facilities occupied by the board.
+(1) A board may, with the written consent of the Board of the NZSPA, grant a lease or a licence to occupy to any person in respect of any land, buildings, or facilities occupied by the board.
 
-(2) The Secretary may agree to the grant of a lease or a licence by the board only if satisfied that—
+(2) The Board of the NZSPA may agree to the grant of a lease or a licence by the board only if satisfied that—
 
 - (a) the land, building, or facilities are not needed or used for the purposes of the school during the time covered by the lease or licence; and
 - (b) the lease or licence is in the public interest; and
@@ -4832,7 +4839,7 @@ Except as provided in [section 159](#LMS289491), a board may not acquire an inte
   - (i) is for a purpose associated with educational outcomes and is to bring educational benefit to the school or its community, or to any other school; or
   - (ii) is for a community purpose, and has no educational disadvantage for the school.
 
-(3) The Secretary must determine the terms and conditions of any lease or licence granted by a board by doing either or both of the following:
+(3) The Board of the NZSPA must determine the terms and conditions of any lease or licence granted by a board by doing either or both of the following:
 
 - (a) specifying the general terms and conditions that apply to all, or specified classes of, leases or licences:
 - (b) giving written notice to the board.
@@ -4857,6 +4864,9 @@ Except as provided in [section 159](#LMS289491), a board may not acquire an inte
 
 <details><summary>Amendment history</summary>
 
+- Section 162(1): amended, on 1 October 2026, by [section 21](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546645) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Section 162(2): amended, on 1 October 2026, by [section 21](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546645) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Section 162(3): amended, on 1 October 2026, by [section 21](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546645) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
 - Section 162(3)(a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 162(4): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
@@ -4875,7 +4885,7 @@ Except as provided in [section 159](#LMS289491), a board may not acquire an inte
 
 (3) No person has the right under an agreement to use or occupy any land, buildings, or facilities in such a way as to unduly interfere with the use, by the board for school purposes, of that land or those buildings or facilities, or any other land, buildings, or facilities of the school.
 
-(4) The Secretary may, by notice,—
+(4) The Board of the NZSPA may, by notice,—
 
 - (a) identify the kinds of agreements (for example, agreements for the use of playing fields) that boards may enter into; and
 - (b) specify conditions to which agreements, or specified types of agreements, are subject.
@@ -4904,6 +4914,7 @@ Except as provided in [section 159](#LMS289491), a board may not acquire an inte
 
 - Section 163(1)(a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 163(1)(b): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 163(4): amended, on 1 October 2026, by [section 22](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546646) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
 - Section 163(4): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 163(5): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
@@ -12885,6 +12896,8 @@ If a wānanga is disestablished, any surplus assets vested in the iwi or Māori 
 
 (6) [Subpart 5](#LMS172429) concerns Education New Zealand.
 
+(6A) [Subpart 5A](#LMS1690374) concerns the New Zealand School Property Agency.
+
 (7) [Subpart 6](#LMS273035) concerns international students.
 
 (8) [Subpart 7](#LMS267266) concerns the well-being and safety of students.
@@ -12895,6 +12908,7 @@ If a wānanga is disestablished, any surplus assets vested in the iwi or Māori 
 
 <details><summary>Amendment history</summary>
 
+- Section 399(6A): inserted, on 1 October 2026, by [section 40](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546671) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
 - Section 399(8): amended, on 1 August 2022, by [section 73](../2022/38-education-and-training-amendment-act-2022.md#LMS608105) of the Education and Training Amendment Act 2022 (2022 No 38).
 
 </details>
@@ -16078,6 +16092,670 @@ The chief executive is responsible for—
 
 1989 No 80 [s 274](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
+<a id="LMS1690374"></a>
+
+### Subpart 5A New Zealand School Property Agency
+
+<details><summary>Amendment history</summary>
+
+- Subpart 5A: inserted, on 1 October 2026, by [section 57](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546715) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
+
+### Establishment of New Zealand School Property Agency
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 October 2026, by [section 57](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546715) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
+
+<a id="LMS1690344"></a>
+
+#### 517A Persons responsible for administration of subpart
+
+(1) The following persons are responsible for the administration of this subpart:
+
+- (a) the Minister who, under any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act:
+- (b) if an additional Minister is given responsibility for the administration of this subpart (or 1 or more sections in this subpart), that person and the person referred to in paragraph (a).
+
+(2) If subsection (1)(b) applies, the persons referred to in that subsection must act jointly in the performance of their functions and duties, and the exercise of their powers under this subpart (or 1 or more sections of this subpart).
+
+<details><summary>Amendment history</summary>
+
+- Section 517A: inserted, on 1 October 2026, by [section 57](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546715) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
+
+<a id="LMS1690345"></a>
+
+#### 517B New Zealand School Property Agency established
+
+The New Zealand School Property Agency is established.
+
+<details><summary>Amendment history</summary>
+
+- Section 517B: inserted, on 1 October 2026, by [section 57](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546715) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
+
+<a id="LMS1690346"></a>
+
+#### 517C NZSPA is Crown entity
+
+(1) The New Zealand School Property Agency is a Crown agent.
+
+(2) The [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) applies to the New Zealand School Property Agency, except to the extent that this Act expressly provides otherwise.
+
+<details><summary>Amendment history</summary>
+
+- Section 517C: inserted, on 1 October 2026, by [section 57](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546715) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
+
+<a id="LMS1690347"></a>
+
+#### 517D Membership of NZSPA
+
+(1) The Board of the NZSPA consists of at least 5, but not more than 9, members.
+
+(2) The members of the Board of the NZSPA must be appointed by the Minister.
+
+(3) When appointing members, the Minister must be satisfied that the Board of the NZSPA collectively has knowledge of, and experience and expertise in, the following areas:
+
+- (a) governance relating to—
+  - (i) construction; and
+  - (ii) infrastructure delivery; and
+  - (iii) asset management; and
+  - (iv) the public sector:
+- (b) management of large infrastructure or property portfolios:
+- (c) financial and risk management:
+- (d) government processes:
+- (e) the New Zealand schooling system:
+- (f) perspectives of State school boards and their employees, and school communities.
+
+<details><summary>Amendment history</summary>
+
+- Section 517D: inserted, on 1 October 2026, by [section 57](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546715) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
+
+### Objective, functions, and additional duties of NZSPA
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 October 2026, by [section 57](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546715) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
+
+<a id="LMS1690349"></a>
+
+#### 517E Objective of NZSPA
+
+The objective of the NZSPA is to support and contribute to the achievement of the purpose of this Act by ensuring that the administration of education property is—
+
+- (a) effective and efficient; and
+- (b) consistent with good practice for investment and asset management, including standards and directions issued by the Government.
+
+<details><summary>Amendment history</summary>
+
+- Section 517E: inserted, on 1 October 2026, by [section 57](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546715) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
+
+<a id="LMS1690350"></a>
+
+#### 517F Functions of NZSPA
+
+(1) The functions of the NZSPA are to—
+
+- (a) administer the following as agent of the Crown:
+  - (i) education property and associated rights:
+  - (ii) improvements to education property:
+  - (iii) agreements relating to education property and associated rights:
+- (b) manage the planning, design, construction, acquisition, maintenance, repair, and disposal of education property—
+  - (i) in accordance with this Act and the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426); and
+  - (ii) in a manner that gives effect to standards and priorities set by the Government:
+- (c) support the regulated entities in planning and managing capital projects and maintenance works funded by the Ministry:
+- (d) monitor the performance of education property, including by ensuring that the maintenance by a relevant person and the regulated entities of their land, buildings, and associated infrastructure complies with the following requirements:
+  - (i) terms and conditions specified under [section 161](#LMS325634) or [560](#LMS172497) (as applicable):
+  - (ii) other legislative requirements:
+  - (iii) other standards and policies specified by the Secretary or the NZSPA:
+- (e) report to the Secretary, if required under [section 517G(1)(b)](#LMS1690351), on a failure of a regulated entity to comply with 1 or more requirements referred to in paragraph (d):
+- (f) provide advice about property planning and delivery to the Minister and the Secretary to support decision-making related to property investment:
+- (g) maintain relationships with the regulated entities and provide advice to them about education property:
+- (h) support the Crown in its responsibility to give effect to Te Tiriti o Waitangi, including by—
+  - (i) supporting the Crown in negotiating and agreeing the settlement of claims made by Māori in relation to breaches or alleged breaches of Te Tiriti o Waitangi or its principles; and
+  - (ii) understanding and administering Te Tiriti o Waitangi settlement commitments in relation to education property as agent of the Crown:
+- (i) carry out any additional function—
+  - (i) conferred on it by this Act or any other legislation; or
+  - (ii) relevant to its objective that the Minister directs in accordance with [section 112](../2004/115-crown-entities-act-2004.md#DLM330360) of the Crown Entities Act 2004.
+
+(2) The Board of the NZSPA may employ any person—
+
+- (a) it thinks necessary or desirable for the effective and efficient administration of its functions; and
+- (b) who is not an existing member of the Board of the NZSPA or a State school board; and
+- (c) subject to the condition that the person does not become a member of the Board of the NZSPA or a State school board during their employment term.
+
+<details><summary>Amendment history</summary>
+
+- Section 517F: inserted, on 1 October 2026, by [section 57](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546715) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
+
+<a id="LMS1690351"></a>
+
+#### 517G Additional collective duties of NZSPA Board
+
+(1) The Board of the NZSPA must ensure that—
+
+- (a) the NZSPA maintains systems and processes to ensure that the NZSPA has the capability and capacity to perform its functions under [section 517F](#LMS1690350); and
+- (b) the NZSPA makes a report to the Secretary if—
+  - (i) a regulated entity has failed to comply with, or is not complying with, 1 or more requirements referred to in [section 517F(1)(d)](#LMS1690350); and
+  - (ii) the non-compliance is significant or recurring; and
+  - (iii) intervention by the NZSPA has failed to address the non-compliance within a reasonable time; and
+- (c) it appoints a chief executive—
+  - (i) who is not an existing member of the Board of the NZSPA or a State school board; and
+  - (ii) subject to the condition that they do not become a member of the Board of the NZSPA or a State school board during their appointment term; and
+  - (iii) in accordance with [section 117](../2004/115-crown-entities-act-2004.md#DLM330367) of the Crown Entities Act 2004.
+
+(2) The duties of the Board of the NZSPA in subsection (1) are—
+
+- (a) in addition to the duties in [sections 49 to 52](../2004/115-crown-entities-act-2004.md#DLM329978) of the Crown Entities Act 2004; and
+- (b) collective duties owed to the Minister for the purposes of [section 58](../2004/115-crown-entities-act-2004.md#DLM329989) of the Crown Entities Act 2004.
+
+<details><summary>Amendment history</summary>
+
+- Section 517G: inserted, on 1 October 2026, by [section 57](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546715) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
+
+### Powers of NZSPA Board
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 October 2026, by [section 57](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546715) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
+
+<a id="LMS1690354"></a>
+
+#### 517H Power to authorise entry, inspection, construction, repairs, and maintenance
+
+(1) The Board of the NZSPA may, for the purpose of performing the functions of the NZSPA under [section 517F](#LMS1690350), authorise a person in writing to exercise the powers in subsection (2).
+
+(2) A person holding an authorisation under subsection (1) (the **authorised person**) may, at any reasonable time and having given reasonable notice to a relevant person,—
+
+- (a) enter and inspect education property:
+- (b) inspect, photocopy, print, or copy onto a storage device a document (whether held in electronic or paper form) that the authorised person believes on reasonable grounds to belong to the relevant person:
+- (c) remove a document described in paragraph (b), whether in its original form or as an electronic or a paper copy:
+- (d) require the relevant person to—
+  - (i) produce documents or provide information relating to the operation of the school or early childhood education and care centre that is operated on the education property:
+  - (ii) permit the authorised person to copy or take extracts from the documents or information:
+- (e) enter education property and carry out, or arrange for the carrying out of,—
+  - (i) any construction related to that property; or
+  - (ii) necessary repairs or maintenance.
+
+**Additional requirements for entry of dwelling house**
+
+(3) An authorised person may only enter education property that is a dwelling house—
+
+- (a) in the case of an emergency; or
+- (b) for the purpose of inspecting the premises, between 8 am and 7 pm on any day after giving the relevant person at least 48 hours’ notice of the intended entry, and not more frequently than once in any period of 4 weeks; or
+- (c) for the purpose of carrying out construction, necessary repairs, or maintenance on the premises between 8 am and 7 pm on any day after giving the relevant person at least 24 hours’ notice of—
+  - (i) the intended entry; and
+  - (ii) the reason for the intended entry.
+
+(4) An authorised person may only exercise the powers in subsection (2)(b) to (d) in relation to a dwelling house if the person has reasonable grounds to believe the documents or information relate to the operation of the school or the early childhood education and care centre that employs the relevant person.
+
+**Duties of relevant person**
+
+(5) The relevant person must facilitate the exercise of powers under subsection (2)(a) and (e).
+
+**General requirements for exercise of power**
+
+(6) An authorisation under subsection (1) must contain—
+
+- (a) a reference to this section; and
+- (b) the full name of the authorised person; and
+- (c) a statement of the powers conferred on that person by this section.
+
+(7) A person exercising a power under subsection (2) must have the appropriate written authorisation and evidence of identity, and must produce them to the relevant person—
+
+- (a) on first entering the premises; and
+- (b) whenever subsequently reasonably required to do so by the relevant person.
+
+**Duties of authorised person after exercise of certain powers**
+
+(8) If the authorised person removes documents from the premises under subsection (2)(c) or copies them under subsection (2)(d), the authorised person must—
+
+- (a) leave at the premises a list of the documents removed or copied; and
+- (b) return the documents, or a copy of them, to the relevant person as soon as practicable.
+
+(9) The authorised person must list any construction, repairs, or maintenance carried out under subsection (2)(e) and provide the list to the relevant person as soon as is reasonably practicable.
+
+<details><summary>Amendment history</summary>
+
+- Section 517H: inserted, on 1 October 2026, by [section 57](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546715) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
+
+<a id="LMS1690355"></a>
+
+#### 517I Recovery of money expended for necessary repairs and maintenance
+
+Costs reasonably incurred by the NZSPA for necessary repairs or maintenance carried out or arranged under [section 517H(2)(e)(ii)](#LMS1690354)—
+
+- (a) must be paid by the relevant person on demand by the Board of the NZSPA; and
+- (b) if not paid by the relevant person in accordance with the NZSPA Board’s demand, are recoverable from the relevant person in a court of competent jurisdiction as a debt due to the NZSPA.
+
+<details><summary>Amendment history</summary>
+
+- Section 517I: inserted, on 1 October 2026, by [section 57](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546715) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
+
+<a id="LMS1690356"></a>
+
+#### 517J Power to require information
+
+(1) The Board of the NZSPA may, by written notice that complies with subsection (2), require a relevant person to provide information relating to 1 or more of the following:
+
+- (a) the land:
+- (b) any buildings on the land:
+- (c) any associated infrastructure:
+- (d) any maintenance or repairs planned or carried out in relation to the land, buildings, or associated infrastructure.
+
+(2) The notice must specify the information required and the date by which it must be provided to the Board of the NZSPA or a person authorised by the Board of the NZSPA.
+
+(3) The relevant person must provide the information in writing by the date specified in the notice.
+
+<details><summary>Amendment history</summary>
+
+- Section 517J: inserted, on 1 October 2026, by [section 57](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546715) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
+
+<a id="LMS1690357"></a>
+
+#### 517K Interventions in State school by NZSPA
+
+(1) The following interventions may be used in relation to a State school:
+
+- (a) a requirement by the Board of the NZSPA for a board to engage specialist help:
+- (b) a requirement by the Board of the NZSPA for a board to prepare and carry out an action plan:
+- (c) a requirement by the Board of the NZSPA that the board attend a case conference to enable a particular issue or particular issues to be discussed and actions to be agreed:
+- (d) a requirement by the Board of the NZSPA that the board engage an appropriately qualified person to undertake a specialist audit of any aspect of the school’s affairs:
+- (e) the issuing by the Board of the NZSPA to the board of a performance notice requiring the board to carry out a specified action by a specified date.
+
+(2) The Board of the NZSPA may use an intervention described in subsection (1) only if the Board has reasonable grounds for concern about land, buildings, or associated infrastructure occupied or used by the board.
+
+(3) When applying an intervention, the Board of the NZSPA must apply whichever intervention it considers is reasonable to deal with the risk without intervening more than necessary in the affairs of the board.
+
+(4) The application of any one intervention does not preclude applying any other intervention, either concurrently or at any other time.
+
+<details><summary>Amendment history</summary>
+
+- Section 517K: inserted, on 1 October 2026, by [section 57](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546715) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
+
+<a id="LMS1690358"></a>
+
+#### 517L Specialist help
+
+(1) The Board of the NZSPA may, by written notice to a board, require the board to engage specified specialist help to remedy an issue with land, buildings, or associated infrastructure occupied or used by the board.
+
+(2) A notice given under subsection (1) must identify particular persons or organisations, or types of persons or organisations, whom the board must engage.
+
+(3) The Board of the NZSPA may also require, in the notice, that the board provide to the Secretary a report or reports (for example, a progress report and a final report) on the specialist help—
+
+- (a) by the specified time or times; or
+- (b) at the specified intervals; or
+- (c) both.
+
+(4) A board that receives a notice under subsection (1) must—
+
+- (a) engage the specialist help as soon as practicable; and
+- (b) pay the fees and reasonable expenses of any person or organisation engaged to provide specialist help, unless the Board of the NZSPA determines otherwise; and
+- (c) if applicable, provide a report to the Board of the NZSPA at the time or times, or intervals, specified in the notice.
+
+<details><summary>Amendment history</summary>
+
+- Section 517L: inserted, on 1 October 2026, by [section 57](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546715) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
+
+<a id="LMS1690359"></a>
+
+#### 517M Action plans
+
+(1) The Board of the NZSPA may, by written notice to a board, require the board to prepare and carry out an action plan to remedy an issue with land, buildings, or associated infrastructure occupied or used by the board.
+
+(2) A notice under subsection (1) must specify—
+
+- (a) the matters that the action plan must address; and
+- (b) the outcomes sought; and
+- (c) the time within which a draft action plan must be prepared.
+
+(3) A board that receives a notice under subsection (1) must comply with it by—
+
+- (a) preparing a draft action plan within the time specified in the notice; and
+- (b) presenting it to the Board of the NZSPA for approval.
+
+(4) The Board of the NZSPA may negotiate with the board over the draft action plan in order to reach an agreed plan.
+
+(5) However, if, after a reasonable period, the board and the Board of the NZSPA have not reached agreement over the content of the action plan, the Board of the NZSPA may give notice to the board that the Board of the NZSPA will approve a particular version of the plan.
+
+(6) If the Board of the NZSPA has approved an action plan, the board must—
+
+- (a) implement it in accordance with its terms, unless the Board of the NZSPA directs otherwise; and
+- (b) make the plan available as if it were part of the strategic plan required under [section 138](#LMS262279).
+
+<details><summary>Amendment history</summary>
+
+- Section 517M: inserted, on 1 October 2026, by [section 57](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546715) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
+
+<a id="LMS1690360"></a>
+
+#### 517N Case conference
+
+(1) The Board of the NZSPA may, by written notice to a board, require the board to attend a case conference on a specified date to—
+
+- (a) discuss an issue with land, buildings, or associated infrastructure occupied or used by the board; and
+- (b) agree actions to address that issue.
+
+(2) The notice must specify the issue or issues to be discussed.
+
+(3) A board that receives a notice under subsection (1) must attend the case conference.
+
+(4) The Board of the NZSPA may invite any person to attend the case conference if the Board considers that the person’s presence at the conference is desirable.
+
+**Parties agree on action**
+
+(5) If the case conference results in the parties reaching agreement on an action to address an issue, the agreement—
+
+- (a) must be recorded in writing; and
+- (b) is binding on the parties.
+
+**Parties not able to agree on action**
+
+(6) If the Board of the NZSPA and the board are not able to agree on an action to address an issue, the Board of the NZSPA may, by written notice to the board, require it to—
+
+- (a) take a particular action; and
+- (b) provide the Board of the NZSPA with a report or reports (for example, a progress report and a final report) on the action taken—
+  - (i) at a given time or given times; or
+  - (ii) at specified intervals; or
+  - (iii) both.
+
+(7) A board that receives a notice under subsection (6) must,—
+
+- (a) in relation to a requirement to take a particular action, take the action as soon as practicable; and
+- (b) if the notice includes a requirement to report to the Board of the NZSPA, provide a report or reports at the time or times, or intervals, specified in the notice.
+
+<details><summary>Amendment history</summary>
+
+- Section 517N: inserted, on 1 October 2026, by [section 57](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546715) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
+
+<a id="LMS1690361"></a>
+
+#### 517O Specialist audit
+
+(1) The Board of the NZSPA may, by written notice to the board, require a board to engage an appropriately qualified person to undertake a specialist audit in relation to land, buildings, or associated infrastructure occupied or used by the board.
+
+(2) A notice under subsection (1) must identify particular persons or organisations, or types of persons or organisations, whom the board must engage.
+
+(3) The Board of the NZSPA may also require, in the notice, that the board provide the Board of the NZSPA with a report or reports (for example, a progress report and a final report) on the audit—
+
+- (a) as at a given time or times; or
+- (b) at specified intervals; or
+- (c) both.
+
+(4) A board that receives a notice under subsection (1) must—
+
+- (a) undertake the audit as soon as practicable; and
+- (b) pay the fees and reasonable expenses of any person or organisation engaged to undertake the audit, unless the Board of the NZSPA determines otherwise; and
+- (c) provide a report or reports to the Board of the NZSPA at the time or times, or intervals, specified in the notice.
+
+<details><summary>Amendment history</summary>
+
+- Section 517O: inserted, on 1 October 2026, by [section 57](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546715) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
+
+<a id="LMS1690362"></a>
+
+#### 517P Performance notice
+
+(1) The Board of the NZSPA may, by written notice to a board, issue a performance notice requiring the board to carry out a specified action by a specified date in relation to land, buildings, or associated infrastructure occupied or used by the board.
+
+(2) The Board of the NZSPA may also require, in the notice, that the board provide the Board of the NZSPA with a report or reports (for example, a progress report and a final report) on the action taken—
+
+- (a) as at a given time or given times; or
+- (b) at specified intervals; or
+- (c) both.
+
+(3) A board that receives a notice under subsection (1) must—
+
+- (a) take the action by the date specified in the notice; and
+- (b) if applicable, provide a report or reports to the Board of the NZSPA at the time or times, or intervals, specified in the notice.
+
+<details><summary>Amendment history</summary>
+
+- Section 517P: inserted, on 1 October 2026, by [section 57](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546715) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
+
+<a id="LMS1690363"></a>
+
+#### 517Q Power to delegate and subdelegate
+
+(1) Despite [section 73](../2004/115-crown-entities-act-2004.md#DLM330308) of the Crown Entities Act 2004, the Board of the NZSPA must not delegate the duty to appoint a chief executive under [section 517G(1)(c)](#LMS1690351) to a person other than a person acting in place of the chief executive.
+
+(2) A delegation under [section 73](../2004/115-crown-entities-act-2004.md#DLM330308) of the Crown Entities Act 2004 to the chief executive, if there is no chief executive for the time being, or if the chief executive is absent from duty, continues to have effect as if made to the person for the time being acting in place of the chief executive.
+
+**Subdelegation**
+
+(3) Despite [clause 2(7)](40-public-service-act-2020.md#LMS356992) of Schedule 6 of the Public Service Act 2020, the Board of the NZSPA may subdelegate a power or function delegated to it by the Secretary to the following persons:
+
+- (a) a member of the Board:
+- (b) the chief executive of the NZSPA:
+- (c) an employee of the NZSPA.
+
+(4) The remaining provisions of [clause 2](40-public-service-act-2020.md#LMS356992) of Schedule 6 of the Public Service Act 2020 apply to a subdelegation under subsection (3) with any necessary modifications.
+
+(5) The Board of the NZSPA may subdelegate a function, duty, or power delegated to it under [section 517S](#LMS1690366) to the following persons:
+
+- (a) a member of the Board:
+- (b) the chief executive of the NZSPA:
+- (c) an employee of the NZSPA.
+
+<details><summary>Amendment history</summary>
+
+- Section 517Q: inserted, on 1 October 2026, by [section 57](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546715) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
+
+<a id="LMS1690364"></a>
+
+#### 517R NZSPA powers elsewhere in this Act
+
+The Board of the NZSPA also has the powers set out in [sections 161 to 163](#LMS325634) and [560](#LMS172497).
+
+<details><summary>Amendment history</summary>
+
+- Section 517R: inserted, on 1 October 2026, by [section 57](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546715) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
+
+### Role of Minister
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 October 2026, by [section 57](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546715) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
+
+<a id="LMS1690366"></a>
+
+#### 517S Responsible Minister may delegate functions, duties, or powers to NZSPA
+
+(1) The Minister may, either generally or specifically, delegate to the Board of the NZSPA any or all of the Minister’s functions, duties, or powers under this Act or any other Act, including functions, duties, and powers delegated to the Minister under this Act or any other Act.
+
+(2) A delegation—
+
+- (a) must be in writing; and
+- (b) may be revoked at will in writing; and
+- (c) may be subject to instructions or conditions.
+
+(3) Despite subsection (1), the Minister must not delegate—
+
+- (a) the general power of delegation:
+- (b) any functions, duties, or powers that are inconsistent with the objective of the NZSPA set out in [section 517E](#LMS1690349):
+- (c) the powers in [sections 517T to 517Z](#LMS1690367).
+
+(4) The power of the Minister to delegate under this section—
+
+- (a) is subject to any prohibitions, restrictions, or conditions contained in any other Act in relation to the delegation of the Minister’s functions, duties, or powers; but
+- (b) does not limit any power of delegation conferred on the Minister by any other Act.
+
+(5) The NZSPA may perform or exercise any functions, duties, or powers delegated to it in the same manner and with the same effect as if they had been conferred on it directly and not by delegation (subject to any general or special directions given or conditions imposed by the Minister).
+
+(6) If the NZSPA purports to act under any delegation, it is, in the absence of proof to the contrary, presumed to be acting in accordance with the terms of the delegation.
+
+(7) A delegation does not affect or prevent the Minister from performing or exercising a function, duty, or power or affect the Minister’s responsibility for the actions of any person acting under the delegation.
+
+<details><summary>Amendment history</summary>
+
+- Section 517S: inserted, on 1 October 2026, by [section 57](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546715) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
+
+<a id="LMS1690367"></a>
+
+#### 517T Minister may issue GPS
+
+(1) The Minister may issue a GPS in relation to either or both of the following:
+
+- (a) the network of State and charter schools:
+- (b) the school property portfolio.
+
+(2) The purpose of the GPS is to set an overall direction and priorities in relation to either or both of the following:
+
+- (a) the network of State and charter schools:
+- (b) the school property portfolio.
+
+(3) The Minister—
+
+- (a) may review the GPS at any time; but
+- (b) must review the GPS at intervals that are no more than 3 years apart.
+
+<details><summary>Amendment history</summary>
+
+- Section 517T: inserted, on 1 October 2026, by [section 57](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546715) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
+
+<a id="LMS1690368"></a>
+
+#### 517U Preparation or review of GPS
+
+When preparing or reviewing a GPS, the Minister must—
+
+- (a) be satisfied that the GPS contributes to the objective of the NZSPA as set out in [section 517E](#LMS1690349); and
+- (b) consult the Ministry and the NZSPA, and have regard to their views; and
+- (c) engage with other persons that the Minister considers appropriate.
+
+<details><summary>Amendment history</summary>
+
+- Section 517U: inserted, on 1 October 2026, by [section 57](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546715) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
+
+<a id="LMS1690369"></a>
+
+#### 517V Content of GPS
+
+(1) The GPS must include the following:
+
+- (a) the Government’s overall direction and priorities in relation to either or both of the following:
+  - (i) the network of State and charter schools, including in relation to Kaupapa Māori, Māori medium, and learning support:
+  - (ii) the school property portfolio:
+- (b) how the Government expects—
+  - (i) the Ministry and the NZSPA to give effect to the Government’s priorities for the network of State and charter schools and the school property portfolio; and
+  - (ii) the NZSPA to manage and deliver its objective and carry out its functions:
+- (c) a framework for regular monitoring of progress and reporting requirements.
+
+(2) The GPS may include any other matters the Minister considers relevant.
+
+<details><summary>Amendment history</summary>
+
+- Section 517V: inserted, on 1 October 2026, by [section 57](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546715) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
+
+<a id="LMS1690370"></a>
+
+#### 517W GPS must be made available
+
+(1) As soon as practicable after issuing a GPS, the Minister must present a copy of the GPS to the House of Representatives.
+
+(2) The GPS must be made publicly available as soon as practicable after it is issued by publishing a copy on the Ministry’s Internet site in a format that is readily accessible.
+
+<details><summary>Amendment history</summary>
+
+- Section 517W: inserted, on 1 October 2026, by [section 57](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546715) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
+
+<a id="LMS1690371"></a>
+
+#### 517X Status of GPS
+
+(1) A GPS is not a direction for the purposes of [Part 3](../2004/115-crown-entities-act-2004.md#DLM330348) of the Crown Entities Act 2004.
+
+(2) [Sections 517T to 517Z](#LMS1690367) do not limit other provisions relating to directions in the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
+
+<details><summary>Amendment history</summary>
+
+- Section 517X: inserted, on 1 October 2026, by [section 57](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546715) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
+
+<a id="LMS1690372"></a>
+
+#### 517Y Effect of GPS
+
+(1) The Ministry and the NZSPA must give effect to the GPS.
+
+(2) The Minister may, by notice in the *Gazette*, require a central government education agency to give effect to the GPS.
+
+(3) Before exercising a power under subsection (2), the Minister must consult the agency likely to be affected by the exercise of the power.
+
+<details><summary>Amendment history</summary>
+
+- Section 517Y: inserted, on 1 October 2026, by [section 57](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546715) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
+
+<a id="LMS1690373"></a>
+
+#### 517Z Amending GPS
+
+(1) The Minister may amend the GPS at any time.
+
+(2) [Sections 517U](#LMS1690368), [517V](#LMS1690369), and [517W](#LMS1690370) do not apply to an amendment to the GPS if the Minister considers the amendment is not significant.
+
+<details><summary>Amendment history</summary>
+
+- Section 517Z: inserted, on 1 October 2026, by [section 57](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546715) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
+
 <a id="LMS273035"></a>
 
 ### Subpart 6 International students
@@ -17778,23 +18456,34 @@ When determining the amount of a grant payable to a board under [section 550](#L
 - (a) a lease, tenancy, or licence between the Crown and the service provider who operates the centre under [section 45](../1981/35-public-works-act-1981.md#DLM46096) of the Public Works Act 1981; or
 - (b) a lease or licence between a board and the service provider; or
 - (c) a lease between a third party (to whom a lease has been granted by the Crown) and the service provider; or
-- (d) an occupancy document notified to the service provider who operates the centre by the Secretary.
+- (d) an occupancy document notified to the service provider who operates the centre by the Board of the NZSPA.
 
 (2) If subsection (1)(d) applies to an early childhood education and care centre, the following provisions also apply:
 
-- (a) the Secretary may direct the building of any capital works on that land that are intended for the centre's use:
+- (a) the Board of the NZSPA may direct the building of any capital works on that land that are intended for the centre's use:
 - (b) the service provider who operates the centre must—
-  - (i) pay to the Secretary the rent for the time being charged by the Secretary; and
-  - (ii) comply with standards of maintenance and capital works as determined by the Secretary:
-- (c) the service provider who operates the centre may not, without the Secretary's approval,—
+  - (i) pay to the Board of the NZSPA the rent for the time being charged by the Board of the NZSPA; and
+  - (ii) comply with standards of maintenance and capital works as determined by the Board of the NZSPA:
+- (c) the service provider who operates the centre may not, without the approval of the Board of the NZSPA,—
   - (i) carry out any capital works on the land; or
   - (ii) grant any lease or sublease of, or grant any licence or permit in respect of, or assign any rights in respect of, or part with possession or control of, or allow any other person to share possession, control, or use of, the land or any other property of the Crown.
 
-(3) The Secretary may amend an occupancy document by written notice to the service provider who operates the early childhood education and care centre.
+(3) The Board of the NZSPA may amend an occupancy document by written notice to the service provider who operates the early childhood education and care centre.
 
 (4) In this section, **lease** includes a sublease.
 
 1989 No 80 [s 319J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 560(1)(d): amended, on 1 October 2026, by [section 59(1)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546717) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Section 560(2)(a): amended, on 1 October 2026, by [section 59(1)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546717) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Section 560(2)(b)(i): amended, on 1 October 2026, by [section 59(1)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546717) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Section 560(2)(b)(ii): amended, on 1 October 2026, by [section 59(1)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546717) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Section 560(2)(c): amended, on 1 October 2026, by [section 59(2)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546717) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Section 560(3): amended, on 1 October 2026, by [section 59(1)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546717) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
 
 <a id="LMS172500"></a>
 
@@ -19785,7 +20474,15 @@ The purpose of [sections 631](#LMS177708), [632](#LMS177709), and [643](#LMS1777
 
 #### 635 Entry and inspection powers elsewhere in Act
 
-The right of parents who have children in early childhood centres to enter the premises is set out in [section 27](#LMS171342).
+(1) The right of parents who have children in early childhood centres to enter the premises is set out in [section 27](#LMS171342).
+
+(2) The right of persons authorised by the NZSPA to enter and inspect education property and to carry out (or arrange for the carrying out of) any construction, necessary repairs, or maintenance is set out in [section 517H](#LMS1690354).
+
+<details><summary>Amendment history</summary>
+
+- Section 635(2): inserted, on 1 October 2026, by [section 66](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546742) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
 
 <a id="LMS272351"></a>
 
@@ -26103,6 +26800,226 @@ On and after the commencement date,—
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 214: inserted, on 1 September 2026, by [section 67(1)(a)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546749) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
+
+<a id="LMS1690486"></a>
+
+### Subpart 6 Transitional provisions relating to NZSPA
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 10 subpart 6: inserted, on 1 October 2026, by [section 67(1)(a)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546749) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
+
+<a id="LMS1690477"></a>
+
+#### 215 Interpretation
+
+In this subpart,—
+
+**affected employee** means an employee whose position ceases to exist in the Ministry as a result of a transferred function
+
+**Chief Executive for School Property** means the functional chief executive for school property listed in [Schedule 5](40-public-service-act-2020.md#LMS247015) of the Public Service Act 2020
+
+**commencement date** means the date on which [subpart 5A](#LMS1690374) of Part 5 (as inserted by the amendment Act) comes into force
+
+**equivalent position** means employment that, relative to the employee’s current position,—
+
+- (a) involves comparable duties and responsibilities; and
+- (b) is in the same general locality or a locality within reasonable commuting distance; and
+- (c) is on terms and conditions of employment that are no less favourable than those that applied to the employee immediately before the offer of an equivalent position (including any service-related, redundancy, and superannuation conditions); and
+- (d) is on terms that treat the period of service with the Ministry (and every other period of service recognised for the purposes of the previous position as continuous service) as if it were continuous service with the NZSPA
+
+**transferred functions** means functions carried out by the Ministry’s school property unit and the Chief Executive for School Property that become functions of the NZSPA on and after the commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 215: inserted, on 1 October 2026, by [section 67(1)(a)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546749) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
+
+<a id="LMS1690478"></a>
+
+#### 216 Consequences of transfer of functions
+
+(1) On and after the commencement date,—
+
+- (a) information (including personal information) held by the Ministry or the Secretary in relation to transferred functions before the commencement date is to be treated as having been held by the NZSPA; and
+- (b) all rights, liabilities, entitlements, and engagements of the Crown, the Ministry, or the Secretary in relation to transferred functions become the rights, liabilities, entitlements, and engagements of the NZSPA; and
+- (c) anything done or omitted to be done or that is to be done in relation to transferred functions by, or in relation to, the Crown, the Ministry, or the Secretary must be treated as having been done or omitted or to be done by, or in relation to, the NZSPA; and
+- (d) the commencement, continuation, or enforcement of proceedings by or against the Crown, the Ministry, or the Secretary in relation to transferred functions may instead be commenced, continued, or enforced by or against the NZSPA without amendment to the proceedings; and
+- (e) the NZSPA may complete any matter or thing that would, but for the amendment Act, have been completed by the Crown, the Ministry, or the Secretary; and
+- (f) a reference to the Crown, the Ministry, or the Secretary (whether express or implied) in a notice, instrument, agreement, deed, other document, or legislation must, in relation to transferred functions, be read as a reference to the NZSPA unless the context otherwise requires.
+
+(2) However, subclause (1)(f) does not apply to the following:
+
+- (a) this Act:
+- (b) an agreement, a deed, and any legislation resulting from negotiations relating to Te Tiriti o Waitangi claims made by Māori in relation to breaches, or alleged breaches, of Te Tiriti o Waitangi or its principles (unless the parties to the agreement or deed agree otherwise).
+
+(3) The transfer of a Ministry function to the NZSPA does not, of itself, affect—
+
+- (a) a decision made, or anything done or omitted to be done, by the Crown, the Ministry, or the Secretary in relation to a transferred function before the commencement date; or
+- (b) any other matter or thing arising out of the Crown, the Ministry, or the Secretary performing a transferred function before the commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 216: inserted, on 1 October 2026, by [section 67(1)(a)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546749) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
+
+<a id="LMS1690481"></a>
+
+#### 217 Transfer of employees
+
+**Options that may be offered to affected employee**
+
+(1) An affected employee may be offered one of the following:
+
+- (a) an equivalent position in the NZSPA (by the NZSPA):
+- (b) other employment in the NZSPA (by the NZSPA):
+- (c) redeployment within the Ministry (by the Ministry).
+
+**When employee regarded as redundant**
+
+(2) Subclause (3) applies to an affected employee who—
+
+- (a) is not offered employment in the NZSPA; or
+- (b) is not offered redeployment within the Ministry; or
+- (c) is offered, but does not accept, redeployment within the Ministry; or
+- (d) is offered, but does not accept, a position in the NZSPA (whether or not it is an equivalent position).
+
+(3) The affected employee—
+
+- (a) is regarded as redundant; and
+- (b) ceases to be employed by the Ministry 1 month after the employee has been given written notice by the Secretary; and
+- (c) unless subclause (4) or [section 88](40-public-service-act-2020.md#LMS356922) of the Public Service Act 2020 (other restrictions on redundancy payments) applies, is entitled to any redundancy payment in accordance with their employment agreement.
+
+(4) An affected employee is not entitled to receive a payment or other benefit (including redundancy compensation) on the ground that the position held by the affected employee has ceased to exist if the employee—
+
+- (a) is offered an equivalent position in the NZSPA (whether or not the employee accepts the offer); or
+- (b) is offered, and accepts, other employment in the NZSPA; or
+- (c) accepts redeployment within the Ministry.
+
+**No new employment**
+
+(5) The employment of an affected employee by the NZSPA does not—
+
+- (a) constitute new employment, including for the purposes of the [Holidays Act 2003](../2003/129-holidays-act-2003.md#DLM236386), the [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371), or any service-related entitlements or benefits (whether legislative or otherwise); or
+- (b) treat that employee as a new employee for the purposes of the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316).
+
+**Application of collective agreement**
+
+(6) Subclause (7) applies if—
+
+- (a) an affected employee accepts employment with the NZSPA; and
+- (b) immediately before the commencement date, the affected employee was covered by a collective agreement (the **earlier agreement**) between the Secretary and a union of which the employee was a member (the **union**).
+
+(7) On the date the affected employee accepts employment with the NZSPA, the following apply:
+
+- (a) the NZSPA and the union are parties to a new collective agreement:
+- (b) the terms and conditions of the new collective agreement are the same as the earlier agreement, subject to any necessary modifications:
+- (c) the employee is covered by the new collective agreement as long as they remain—
+  - (i) a member of the union; and
+  - (ii) in a role covered by that collective agreement.
+
+(8) Subclause (7) does not—
+
+- (a) entitle an employee who was not covered by the earlier agreement to be covered by the new collective agreement; and
+- (b) prevent the parties to the new collective agreement from varying or terminating the agreement in accordance with the terms of the agreement and other applicable law.
+
+**Relationship with other legislation and employment agreement**
+
+(9) This clause overrides—
+
+- (a) [Part 6A](../2000/24-employment-relations-act-2000.md#DLM59172) of the Employment Relations Act 2000; and
+- (b) the following provisions in a relevant employment agreement:
+  - (i) an employment protection provision:
+  - (ii) a change management provision:
+  - (iii) a process or procedural provision, including notification.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 217: inserted, on 1 October 2026, by [section 67(1)(a)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546749) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
+
+<a id="LMS1690482"></a>
+
+#### 218 Government Superannuation Fund
+
+(1) A person who, immediately before becoming an employee of the NZSPA, was a contributor to the Government Superannuation Fund under [Part 2](../1956/47-superannuation-act-1956.md#DLM446395) or [2A](../1956/47-superannuation-act-1956.md#DLM446842) of the Government Superannuation Fund Act 1956 is treated, for the purposes of that Act, as being employed in the Government service as long as the person continues to be employed by the NZSPA.
+
+(2) The [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) applies to the person in all respects as if the person’s service as an employee of the NZSPA were government service.
+
+(3) Subclause (1) does not entitle a person to become a contributor to the Government Superannuation Fund if the person has ceased to be a contributor.
+
+(4) For the purpose of applying the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000), the NZSPA is the controlling authority.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 218: inserted, on 1 October 2026, by [section 67(1)(a)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546749) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
+
+<a id="LMS1690483"></a>
+
+#### 219 Transfer of agreements and deeds to NZSPA
+
+(1) This clause applies to an agreement (other than an employment agreement or an agreement or deed to which [clause 216(1)(f)](#LMS1690478) applies) or a deed made between, or on behalf of, the Crown and another person before the commencement date that—
+
+- (a) relates to a transferred function; and
+- (b) the Secretary notifies the NZSPA is an agreement or deed, or class or category of agreement or deed, to which this clause applies.
+
+(2) On and after the commencement date, the NZSPA is treated as a party to the agreement or deed in place of the Crown.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 219: inserted, on 1 October 2026, by [section 67(1)(a)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546749) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
+
+<a id="LMS1690484"></a>
+
+#### 220 Transfer of property to NZSPA
+
+(1) This clause applies to property that—
+
+- (a) is owned by the Crown immediately before the commencement date; and
+- (b) relates to a transferred function; and
+- (c) the Secretary notifies the NZSPA is property to which this clause applies.
+
+(2) On and after the commencement date, the property vests in the NZSPA.
+
+(3) Despite subclause (1), this clause does not apply to Crown land held for education purposes or purposes incidental to those purposes.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 220: inserted, on 1 October 2026, by [section 67(1)(a)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546749) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+
+</details>
+
+<a id="LMS1690485"></a>
+
+#### 221 Other consequences of transfer
+
+Nothing effected or authorised by [clauses 215 to 220](#LMS1690477)—
+
+- (a) places the Crown, the Ministry, the Secretary, or any other person in breach of contract or confidence or otherwise makes them liable for a civil wrong; or
+- (b) gives rise to a right for any person to—
+  - (i) terminate or cancel or modify an agreement or deed; or
+  - (ii) enforce or accelerate the performance of an obligation; or
+  - (iii) require the performance of an obligation not otherwise arising for performance; or
+- (c) places any person in breach of—
+  - (i) information privacy principle 11 set out in [section 22](31-privacy-act-2020.md#LMS23342) of the Privacy Act 2020; or
+  - (ii) the provisions of any other Act, or any secondary legislation, rule of law, or contractual provision prohibiting, restricting, or regulating the assignment or transfer of property or the disclosure of information; or
+- (d) releases a surety wholly or in part from any obligation; or
+- (e) invalidates or discharges any agreement or deed.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 221: inserted, on 1 October 2026, by [section 67(1)(a)](../2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546749) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
 
 </details>
 
