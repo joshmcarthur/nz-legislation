@@ -9,9 +9,9 @@ assent: "2003-11-12"
 
 # Land Transport Management Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/118-land-transport-management-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/118-land-transport-management-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/118-land-transport-management-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/118/en/2026-05-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/118-land-transport-management-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/118-land-transport-management-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/118-land-transport-management-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/118/en/2026-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 May 2026
+**Version as at:** 1 October 2026
 
 **Assent:** 12 November 2003
 
@@ -21,7 +21,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-This Act is administered by the Ministry of Transport.
+This Act is administered by the Ministry for Cities, Environment, Regions, and Transport.
 
 <a id="DLM226233"></a>
 
@@ -991,21 +991,27 @@ Before a regional transport committee submits a regional land transport plan to 
 - (a) be satisfied that the regional land transport plan—
   - (i) contributes to the purpose of this Act; and
   - (ii) is consistent with the GPS on land transport; and
-  - (iii) *\[Repealed\]*
+  - (iii) is consistent with the regional spatial plan that is in force for the region under the [Planning Act 2026](../2026/70-planning-act-2026.md#LMS1035805) to the extent that—
+    - (A) the regional spatial plan is relevant to the content of the regional land transport plan; and
+    - (B) consistency with the regional spatial plan does not prevent compliance with subparagraph (i) or (ii); and
 - (b) have considered—
   - (i) alternative regional land transport objectives that would contribute to the purpose of this Act; and
   - (ii) the feasibility and affordability of those alternative objectives; and
 - (c) have taken into account any—
   - (i) national energy efficiency and conservation strategy; and
   - (ii) relevant national policy statements and any relevant regional policy statements or plans that are for the time being in force under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); and
+  - (iia) relevant national instruments and any relevant natural environment plans that are for the time being in force under the [Natural Environment Act 2026](../2026/71-natural-environment-act-2026.md#LMS1520773); and
+  - (iib) relevant national instruments and any relevant land use plans that are for the time being in force under the [Planning Act 2026](../2026/70-planning-act-2026.md#LMS1035805); and
   - (iii) likely funding from any source.
 
 <details><summary>Amendment history</summary>
 
 - Section 14: replaced, on 13 June 2013, by [section 14](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662967) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 14: amended, on 7 May 2026, by [section 23](../2026/15-local-government-auckland-council-transport-governance-amendment-act-2026.md#LMS1444726) of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).
-- Section 14(a)(iii): repealed, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 14(a)(iii): inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 14(c)(ii): replaced, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 14(c)(iia): inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Section 14(c)(iib): inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
 
@@ -1020,11 +1026,13 @@ Before the ARTC submits a regional land transport plan to Auckland Council for a
   - (i) Auckland Council is in the process of using the special consultative procedure in relation to the adoption or amendment of a long-term plan under the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872); and
   - (ii) the long-term plan has not yet been adopted or the amendment has not yet been made; and
 - (c) have regard to any Auckland Council transport policy statement that has been approved by the governing body of Auckland Council; and
-- (d) ensure that the regional land transport plan is consistent with the 30-year transport plan for Auckland approved under [section 42](../2009/32-local-government-auckland-council-act-2009.md#LMS1604519) of the Local Government (Auckland Council) Act 2009.
+- (d) ensure that the regional land transport plan is consistent with the 30-year transport plan for Auckland approved under [section 42](../2009/32-local-government-auckland-council-act-2009.md#LMS1604519) of the Local Government (Auckland Council) Act 2009; and
+- (e) be satisfied that the regional land transport plan is consistent with the regional spatial plan that is in force for the region under the [Planning Act 2026](../2026/70-planning-act-2026.md#LMS1035805) to the extent that consistency with the regional spatial plan does not prevent compliance with paragraph (d).
 
 <details><summary>Amendment history</summary>
 
 - Section 15: inserted, on 7 May 2026, by [section 23](../2026/15-local-government-auckland-council-transport-governance-amendment-act-2026.md#LMS1444726) of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).
+- Section 15(e): inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
 
@@ -1557,7 +1565,9 @@ The Agency must, in preparing a national land transport programme,—
   - (iii) regional land transport plans; and
   - (iv) national energy efficiency and conservation strategy; and
   - (v) relevant national policy statements and any relevant regional policy statements or plans that are for the time being in force under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); and
-  - (vi) 30-year transport plan for Auckland.
+  - (vi) 30-year transport plan for Auckland; and
+  - (vii) relevant national instruments and any relevant natural environment plans that are for the time being in force under the [Natural Environment Act 2026](../2026/71-natural-environment-act-2026.md#LMS1520773); and
+  - (viii) relevant national instruments and any relevant land use plans that are for the time being in force under the [Planning Act 2026](../2026/70-planning-act-2026.md#LMS1035805).
 
 <details><summary>Amendment history</summary>
 
@@ -1570,6 +1580,8 @@ The Agency must, in preparing a national land transport programme,—
 - Section 19B(b)(iii): amended, on 13 June 2013, by [section 29(5)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662988) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 19B(b)(v): replaced, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 19B(b)(vi): inserted, on 7 May 2026, by [section 23](../2026/15-local-government-auckland-council-transport-governance-amendment-act-2026.md#LMS1444726) of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).
+- Section 19B(b)(vii): inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Section 19B(b)(viii): inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
 
@@ -1683,6 +1695,8 @@ The Agency must make a copy of the national land transport programme publicly av
 - (a) take into account—
   - (i) any national energy efficiency and conservation strategy; and
   - (ii) any relevant national policy statements and relevant regional policy statements that are for the time being in force under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); and
+  - (iii) any relevant national instruments and any relevant natural environment plans that are for the time being in force under the [Natural Environment Act 2026](../2026/71-natural-environment-act-2026.md#LMS1520773); and
+  - (iv) any relevant national instruments and any relevant land use plans that are for the time being in force under the [Planning Act 2026](../2026/70-planning-act-2026.md#LMS1035805); and
 - (b) act in accordance with its operating principles.
 
 (4) Despite subsections (2) and (3), the Agency may approve for payment under subsection (1) any activity or combination of activities that, in the opinion of the Agency,—
@@ -1705,6 +1719,8 @@ The Agency must make a copy of the national land transport programme publicly av
 - Section 20(2)(d): replaced, on 13 June 2013, by [section 33(2)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662992) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 20(3): replaced, on 13 June 2013, by [section 33(3)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662992) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 20(3)(a)(ii): replaced, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 20(3)(a)(iii): inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Section 20(3)(a)(iv): inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 20(5)(a): amended, on 13 June 2013, by [section 33(4)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662992) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 20(5)(b)(iii): amended, on 13 June 2013, by [section 33(5)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662992) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
@@ -1974,7 +1990,9 @@ The Agency and KiwiRail must make available on their Internet sites each rail ne
 - (b) whether the activity or combinations of activities take into account—
   - (i) any relevant regional land transport plan; and
   - (ii) any national energy efficiency and conservation strategy; and
-  - (iii) any relevant national policy statements or regional policy statements for the time being in force under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264):
+  - (iii) any relevant national policy statements or regional policy statements for the time being in force under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); and
+  - (iv) any relevant national instruments and any relevant natural environment plans that are for the time being in force under the [Natural Environment Act 2026](../2026/71-natural-environment-act-2026.md#LMS1520773); and
+  - (v) any relevant national instruments and any relevant land use plans that are for the time being in force under the [Planning Act 2026](../2026/70-planning-act-2026.md#LMS1035805):
 - (c) whether the activity or combinations of activities will contribute to the purpose of this Act and are consistent with the GPS on land transport:
 - (d) whether the activity or combinations of activities are efficient and effective:
 - (e) whether, based on the matters set out in paragraphs (a) to (d), and any other matter the Agency thinks relevant, the Agency considers that the Minister should approve the funding of the activity or combinations of activities.
@@ -1992,6 +2010,8 @@ The Agency and KiwiRail must make available on their Internet sites each rail ne
 
 - Section 22G: inserted, on 1 July 2020, by [section 11](../2020/33-land-transport-rail-legislation-act-2020.md#LMS286625) of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).
 - Section 22G(1)(b)(iii): replaced, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 22G(1)(b)(iv): inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Section 22G(1)(b)(v): inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
 
@@ -4258,6 +4278,9 @@ If a lease under [section 63](#DLM227572) is in the form of a deed and no record
   - (i) any national energy efficiency and conservation strategy; and
   - (ii) any relevant national policy statement that is in force under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); and
   - (iii) any 30-year transport plan for Auckland; and
+  - (iv) any relevant regional spatial plan that is in force under the [Planning Act 2026](../2026/70-planning-act-2026.md#LMS1035805); and
+  - (v) any relevant national instrument that is in force under the [Natural Environment Act 2026](../2026/71-natural-environment-act-2026.md#LMS1520773); and
+  - (vi) any relevant national instrument that is in force under the [Planning Act 2026](../2026/70-planning-act-2026.md#LMS1035805); and
 - (c) have regard to the views of Local Government New Zealand and representative groups of land transport users and providers.
 
 (2) For the purposes of subsection (1), the Minister must, at least once in every period of 3 financial years, review the Crown's land transport investment strategy required under [section 68(1)(b)](#DLM227586).
@@ -4271,6 +4294,9 @@ If a lease under [section 63](#DLM227572) is in the form of a deed and no record
 - Section 67: replaced, on 13 June 2013, by [section 55(1)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663320) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 67(1)(b)(ii): replaced, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 67(1)(b)(iii): inserted, on 7 May 2026, by [section 23](../2026/15-local-government-auckland-council-transport-governance-amendment-act-2026.md#LMS1444726) of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).
+- Section 67(1)(b)(iv): inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Section 67(1)(b)(v): inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Section 67(1)(b)(vi): inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
 
@@ -6071,6 +6097,8 @@ A regional council must, before adopting a regional public transport plan,—
 - (c) take into account—
   - (i) any national energy efficiency and conservation strategy; and
   - (ii) any relevant regional policy statement, regional plan, district plan, or proposed regional plan or district plan under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); and
+  - (iiaaa) any relevant natural environment plan or proposed natural environment plan under the [Natural Environment Act 2026](../2026/71-natural-environment-act-2026.md#LMS1520773); and
+  - (iiaab) any relevant regional spatial plan, proposed regional spatial plan, land use plan, or proposed land use plan under the [Planning Act 2026](../2026/70-planning-act-2026.md#LMS1035805); and
   - (iia) the transport component of any plan or strategy that has been developed and publicly consulted on by—
     - (A) a territorial authority within the region; or
     - (B) the regional council if it has transferred its public transport responsibilities to a territorial authority under [section 17](../2002/84-local-government-act-2002.md#DLM171822) of the Local Government Act 2002; and
@@ -6085,6 +6113,8 @@ A regional council must, before adopting a regional public transport plan,—
 
 - Section 124: inserted, on 13 June 2013, by [section 70](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663344) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 124(c)(ii): replaced, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 124(c)(iiaaa): inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Section 124(c)(iiaab): inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 124(c)(iia): inserted, on 31 August 2023, by [section 14(1)](../2023/56-land-transport-management-regulation-of-public-transport-amendment-act-2023.md#LMS796305) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
 - Section 124(c)(iv): amended, on 31 August 2023, by [section 14(2)](../2023/56-land-transport-management-regulation-of-public-transport-amendment-act-2023.md#LMS796305) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
 - Section 124(c)(iva): inserted, on 31 August 2023, by [section 14(3)](../2023/56-land-transport-management-regulation-of-public-transport-amendment-act-2023.md#LMS796305) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
@@ -7918,6 +7948,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Planning Act 2026 (2026 No 70): [section 343(1), (5), (6)](../2026/70-planning-act-2026.md#LMS1633219)
 
 Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21): [Part 3](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443571)
 
