@@ -10,9 +10,9 @@ gazetted: "2017-07-06"
 
 # Maritime Transport (Infringement Fees for Offences—Bay of Plenty Regional Navigation Safety Bylaw 2017) Regulations 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/150-maritime-transport-infringement-fees-for-offencesbay-of-plenty-regional.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/150-maritime-transport-infringement-fees-for-offencesbay-of-plenty-regional.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/150-maritime-transport-infringement-fees-for-offencesbay-of-plenty-regional.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/150/en/2026-05-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/150-maritime-transport-infringement-fees-for-offencesbay-of-plenty-regional.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/150-maritime-transport-infringement-fees-for-offencesbay-of-plenty-regional.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/150-maritime-transport-infringement-fees-for-offencesbay-of-plenty-regional.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/150/en/2026-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 May 2026
+**Version as at:** 1 October 2026
 
 Patsy Reddy, Governor-General
 
@@ -27,6 +27,12 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry of Transport.
+
+<details><summary>Amendment history</summary>
+
+- Maritime Transport (Infringement Fees for Offences—Bay of Plenty Regional Navigation Safety Bylaw 2017) Regulations 2017: revoked, on 1 October 2026, by [regulation 6](../2026/251-maritime-transport-infringement-fees-for-offencesbay-of-plenty-regional.md#LMS1657388) of the Maritime Transport (Infringement Fees for Offences—Bay of Plenty Regional Navigation Safety Bylaw 2024) Regulations 2026 (SL 2026/251).
+
+</details>
 
 These regulations are made under [section 33O](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM5689838) of the [Maritime Transport Act 1994](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM334659) on the advice and with the consent of the Executive Council.
 
@@ -352,5 +358,7 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Maritime Transport (Infringement Fees for Offences—Bay of Plenty Regional Navigation Safety Bylaw 2024) Regulations 2026 (SL 2026/251): [regulation 6](../2026/251-maritime-transport-infringement-fees-for-offencesbay-of-plenty-regional.md#LMS1657388)
 
 Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21): [section 201](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1452091)
