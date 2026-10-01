@@ -9,9 +9,9 @@ assent: "2008-09-25"
 
 # Waste Minimisation Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/89-waste-minimisation-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/89-waste-minimisation-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/89-waste-minimisation-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/89/en/2026-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/89-waste-minimisation-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/89-waste-minimisation-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/89-waste-minimisation-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/89/en/2026-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 September 2026
+**Version as at:** 1 October 2026
 
 **Assent:** 25 September 2008
 
@@ -111,7 +111,12 @@ This Act binds the Crown.
 
 **enforcement officer** means a person appointed as an enforcement officer under [section 76(1)](#DLM1154662) or (2)
 
-**environment** has the same meaning as in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
+**environment** includes—
+
+- (a) ecosystems and their constituent parts, including people and communities; and
+- (b) all natural and physical resources; and
+- (c) amenity values; and
+- (d) the social, economic, aesthetic, and cultural conditions that affect the matters stated in paragraphs (a) to (c) or that are affected by those matters
 
 **financial year** means a period of 12 months ending with 30 June
 
@@ -135,6 +140,8 @@ This Act binds the Crown.
 **Medical Officer of Health** has the same meaning as in [section 2(1)](../1956/65-health-act-1956.md#DLM305845) of the Health Act 1956
 
 **Minister** means the Minister for the Environment
+
+**natural and physical resources** has the meaning given in [section 3](../2026/71-natural-environment-act-2026.md#LMS1545368) of the Natural Environment Act 2026
 
 **nuisance** has the same meaning as in [section 29](../1956/65-health-act-1956.md#DLM306935) of the Health Act 1956
 
@@ -221,10 +228,11 @@ This Act binds the Crown.
 - Section 5(1) **emergency**: inserted, on 1 July 2024, by [section 5](../2024/21-waste-minimisation-waste-disposal-levy-amendment-act-2024.md#LMS964864) of the Waste Minimisation (Waste Disposal Levy) Amendment Act 2024 (2024 No 21).
 - Section 5(1) **emergency**: amended, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
 - Section 5(1) **emergency waste**: inserted, on 1 July 2024, by [section 5](../2024/21-waste-minimisation-waste-disposal-levy-amendment-act-2024.md#LMS964864) of the Waste Minimisation (Waste Disposal Levy) Amendment Act 2024 (2024 No 21).
-- Section 5(1) **environment**: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 5(1) **environment**: replaced, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 5(1) **judicial officer**: editorial change made by the PCO, on 29 April 2026, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(o)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 5(1) **hazardous substance**: inserted, on 1 July 2024, by [section 5](../2024/21-waste-minimisation-waste-disposal-levy-amendment-act-2024.md#LMS964864) of the Waste Minimisation (Waste Disposal Levy) Amendment Act 2024 (2024 No 21).
 - Section 5(1) **local authority**: inserted, on 1 July 2024, by [section 5](../2024/21-waste-minimisation-waste-disposal-levy-amendment-act-2024.md#LMS964864) of the Waste Minimisation (Waste Disposal Levy) Amendment Act 2024 (2024 No 21).
+- Section 5(1) **natural and physical resources**: inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 5(1) **remediate**: inserted, on 1 July 2024, by [section 5](../2024/21-waste-minimisation-waste-disposal-levy-amendment-act-2024.md#LMS964864) of the Waste Minimisation (Waste Disposal Levy) Amendment Act 2024 (2024 No 21).
 - Section 5(1) **Secretary**: replaced, on 1 July 2026, by [section 18](../2026/22-environment-disestablishment-of-ministry-for-the-environment-amendment-act-2026.md#LMS1573413) of the Environment (Disestablishment of Ministry for the Environment) Amendment Act 2026 (2026 No 22).
 - Section 5(1) **waste management and minimisation infrastructure**: inserted, on 1 July 2024, by [section 5](../2024/21-waste-minimisation-waste-disposal-levy-amendment-act-2024.md#LMS964864) of the Waste Minimisation (Waste Disposal Levy) Amendment Act 2024 (2024 No 21).
@@ -2230,6 +2238,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Planning Act 2026 (2026 No 70): [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219)
+
 Emergency Management Act 2026 (2026 No 53): [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668)
 
 Environment (Disestablishment of Ministry for the Environment) Amendment Act 2026 (2026 No 22): [section 18](../2026/22-environment-disestablishment-of-ministry-for-the-environment-amendment-act-2026.md#LMS1573413)
@@ -2237,8 +2247,6 @@ Environment (Disestablishment of Ministry for the Environment) Amendment Act 202
 Customs (Levies and Other Matters) Amendment Act 2025 (2025 No 51): [Part 2](../2025/51-customs-levies-and-other-matters-amendment-act-2025.md#LMS1016158)
 
 [Waste Minimisation (Waste Disposal Levy) Amendment Act 2024](../2024/21-waste-minimisation-waste-disposal-levy-amendment-act-2024.md#LMS964829) (2024 No 21)
-
-Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
