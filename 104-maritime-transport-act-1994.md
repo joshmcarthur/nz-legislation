@@ -9,9 +9,9 @@ assent: "1994-11-17"
 
 # Maritime Transport Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/104-maritime-transport-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/104-maritime-transport-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/104-maritime-transport-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/104/en/2026-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/104-maritime-transport-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/104-maritime-transport-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/104-maritime-transport-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/104/en/2026-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 September 2026
+**Version as at:** 1 October 2026
 
 **Assent:** 17 November 1994
 
@@ -9193,11 +9193,11 @@ if he or she considers such action necessary in the interests of protecting the 
 
 (2) Where this section applies, the Director may have regard to, and give such weight as the Director considers appropriate to, the following matters:
 
-- (a) the person’s compliance history with any regulatory requirements relating to protection of the sea from harmful substances or ballast water and the person’s compliance history with the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) or the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410) in respect of the discharge of harmful substances:
+- (a) the person’s compliance history with any regulatory requirements relating to protection of the sea from harmful substances or ballast water and the person’s compliance history with the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), the [Natural Environment Act 2026](../2026/71-natural-environment-act-2026.md#LMS1520773), or the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410) in respect of the discharge of harmful substances:
 - (b) any conviction for any offence related to the discharge of harmful substances or ballast water into the sea, whether or not—
   - (i) the conviction was in a New Zealand court; or
   - (ii) the offence was committed before the commencement of this Act:
-- (c) any conviction for any offence under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) or the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410) in respect of the discharge of harmful substances.
+- (c) any conviction for any offence under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), the [Natural Environment Act 2026](../2026/71-natural-environment-act-2026.md#LMS1520773), or the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410) in respect of the discharge of harmful substances.
 
 (3) The Director shall not be confined to consideration of the matters specified in subsection (2) and may take into account such other matters and evidence as may be relevant.
 
@@ -9228,10 +9228,12 @@ if he or she considers such action necessary in the interests of protecting the 
 
 <details><summary>Amendment history</summary>
 
+- Section 276(2)(a): amended, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 276(2)(a): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 276(2)(a): amended, on 8 September 2017, by [section 86(8)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388532) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 276(2)(a): amended, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 276(2)(b): amended, on 8 September 2017, by [section 86(9)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388532) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 276(2)(c): amended, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 276(2)(c): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 276(2)(c): amended, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 276(7): substituted, on 15 December 2005, by [section 10](../2005/108-maritime-transport-amendment-act-no-2-2005.md#DLM362235) of the Maritime Transport Amendment Act (No 2) 2005 (2005 No 108).
@@ -13953,13 +13955,14 @@ the costs of and incidental to the detention and to any inspection and audit und
 
 (1) This section applies to a person (the **agent**) who enters into an agreement to act as the agent in New Zealand of the owner, charterer, manager, or operator of a ship.
 
-(2) The agent may enter into a contract of indemnity under which the owner, charterer, manager, or operator agrees to indemnify the agent for any sum for which the agent may become liable as a result of proceedings (whether civil or criminal) against the agent, in that capacity, in any court under any provision of any 1 or more of this Act, the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), and the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012.
+(2) The agent may enter into a contract of indemnity under which the owner, charterer, manager, or operator agrees to indemnify the agent for any sum for which the agent may become liable as a result of proceedings (whether civil or criminal) against the agent, in that capacity, in any court under any provision of any 1 or more of this Act, the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), the [Natural Environment Act 2026](../2026/71-natural-environment-act-2026.md#LMS1520773), the [Planning Act 2026](../2026/70-planning-act-2026.md#LMS1035805), and the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012.
 
 (3) A New Zealand court may enforce the contract of indemnity only if the proceedings do not result from the wilful act or neglect or default of the agent.
 
 <details><summary>Amendment history</summary>
 
 - Section 464: replaced, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 464(2): amended, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 464(2): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
@@ -17136,6 +17139,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Planning Act 2026 (2026 No 70): [section 343(1), (5), (6)](../2026/70-planning-act-2026.md#LMS1633219)
 
 Emergency Management Act 2026 (2026 No 53): [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668)
 
