@@ -9,9 +9,9 @@ assent: "1992-12-17"
 
 # Electricity Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/122-electricity-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/122-electricity-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/122-electricity-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/122/en/2025-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/122-electricity-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/122-electricity-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/122-electricity-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/122/en/2026-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 March 2025
+**Version as at:** 1 October 2026
 
 **Assent:** 17 December 1992
 
@@ -1073,21 +1073,21 @@ The owner or occupier of the land may set reasonable conditions relating to the 
 
 (5) The Environment Court must give not less than 15 working days' notice of any time and place so appointed to the objector and to the other party to the dispute.
 
-(6) The Environment Court has power to make a declaration as if the proceeding had been brought under [sections 310 to 313](../1991/69-resource-management-act-1991.md#DLM238510) of the Resource Management Act 1991.
+(6) The Environment Court has power to make a declaration as if the proceeding had been brought under [sections 255 to 258](../2026/70-planning-act-2026.md#LMS1528595) of the Planning Act 2026.
 
 (7) The findings of the Environment Court are binding on the objector and the other party to the dispute.
 
 (8) The Environment Court may award those costs that it considers just either in favour of or against either party.
 
-(9) Subject to [sections 299 to 308](../1991/69-resource-management-act-1991.md#DLM238272) of the Resource Management Act 1991, no appeal lies from any declaration of the Environment Court under this section.
+(9) Subject to [clauses 75 to 84](../2026/70-planning-act-2026.md#LMS1549703) of Schedule 9 of the Planning Act 2026, no appeal lies from any declaration of the Environment Court under this section.
 
 1981 No 35 [s 24](../1981/35-public-works-act-1981.md#DLM45797)
 
 <details><summary>Amendment history</summary>
 
 - Section 23F: inserted, on 8 August 2001, by [section 12](../2001/40-electricity-amendment-act-2001.md#DLM97439) of the Electricity Amendment Act 2001 (2001 No 40).
-- Section 23F(6): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
-- Section 23F(9): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 23F(6): amended, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Section 23F(9): amended, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
 
@@ -8414,6 +8414,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Planning Act 2026 (2026 No 70): [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219)
 
 Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10): [Part 1](../2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS963932)
 
