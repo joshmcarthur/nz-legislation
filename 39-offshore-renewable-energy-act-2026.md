@@ -9,11 +9,19 @@ assent: "2026-07-09"
 
 # Offshore Renewable Energy Act 2026
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2026/39-offshore-renewable-energy-act-2026.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2026/39-offshore-renewable-energy-act-2026.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2026/39-offshore-renewable-energy-act-2026.md) · [Official version](https://www.legislation.govt.nz/act/public/2026/39/en/2026-07-09D/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2026/39-offshore-renewable-energy-act-2026.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2026/39-offshore-renewable-energy-act-2026.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2026/39-offshore-renewable-energy-act-2026.md) · [Official version](https://www.legislation.govt.nz/act/public/2026/39/en/2026-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2026
 
 **Assent:** 9 July 2026
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -361,8 +369,8 @@ For the purposes of this Act, a permit area, safety zone, or other relevant poin
 
 A person must have a feasibility permit before they can apply for—
 
-- a resource consent for ORE generation infrastructure activities (*see* section 88AA of the Resource Management Act 1991):
-- a marine consent for ORE generation infrastructure activities (*see* section 38A of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012):
+- a resource consent for ORE generation infrastructure activities (*see* [section 88AA](../1991/69-resource-management-act-1991.md#LMS1642852) of the Resource Management Act 1991):
+- a marine consent for ORE generation infrastructure activities (*see* [section 38A](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#LMS1644009) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012):
 - a commercial permit (*see* [section 25(a)](#LMS992156)).
 
 (2) The purpose of a commercial permit is to enable the permit holder to give effect to a resource consent or marine consent that authorises ORE generation infrastructure activities.
@@ -379,7 +387,7 @@ A person must have a feasibility permit before they can apply for—
 
 *See* [section 151](#LMS998000), which provides that a person who is not a commercial permit holder commits an offence against this Act if they contravene this section.
 
-*See also* section 38B of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 and section 88AB of the Resource Management Act 1991, which provide that consents are automatically cancelled if the commercial permit expires or is revoked or surrendered in full.
+*See also* [section 38B](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#LMS1644018) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 and [section 88AB](../1991/69-resource-management-act-1991.md#LMS1642853) of the Resource Management Act 1991, which provide that consents are automatically cancelled if the commercial permit expires or is revoked or surrendered in full.
 
 *See also* [section 4](#LMS992132) for the definition of excluded infrastructure.
 
@@ -421,10 +429,16 @@ A person must have a feasibility permit before they can apply for—
 The person who intends to make an application for a feasibility permit must consult the following groups before making the application:
 
 - (a) any relevant iwi authorities, hapū, and Treaty settlement entities, including—
-  - (i) iwi authorities and groups that represent hapū that are parties to relevant Mana Whakahono ā Rohe or joint management agreements; and
+  - (i) iwi authorities and groups that represent hapū that are parties to relevant joint management agreements; and
   - (ii) the tangata whenua of any area within the permit area that is a taiāpure-local fishery, a mātaitai reserve, or an area that is subject to bylaws made under [Part 9](../1996/88-fisheries-act-1996.md#DLM397957) of the Fisheries Act 1996; and
 - (b) any relevant protected customary rights groups, customary marine title groups, and applicant groups with applications for customary marine title under the [Marine and Coastal Area (Takutai Moana) Act 2011](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213102); and
 - (c) ngā hapū o Ngāti Porou, if the permit area is within or adjacent to, or the development would directly affect, ngā rohe moana o ngā hapū o Ngāti Porou.
+
+<details><summary>Amendment history</summary>
+
+- Section 14(a)(i): amended, on 1 October 2026, by [section 343(1)](70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+
+</details>
 
 <a id="LMS992145"></a>
 
@@ -566,12 +580,18 @@ A feasibility permit must specify all of the following:
 (1) The person who intends to make an application for a commercial permit must consult the following groups before making the application:
 
 - (a) any relevant iwi authorities, hapū, and Treaty settlement entities, including—
-  - (i) iwi authorities and groups that represent hapū that are parties to relevant Mana Whakahono ā Rohe or joint management agreements; and
+  - (i) iwi authorities and groups that represent hapū that are parties to relevant joint management agreements; and
   - (ii) the tangata whenua of any area within the permit area that is a taiāpure-local fishery, a mātaitai reserve, or an area that is subject to bylaws made under [Part 9](../1996/88-fisheries-act-1996.md#DLM397957) of the Fisheries Act 1996; and
 - (b) any relevant protected customary rights groups, customary marine title groups, and applicant groups with applications for customary marine title under the [Marine and Coastal Area (Takutai Moana) Act 2011](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213102); and
 - (c) ngā hapū o Ngāti Porou, if the permit area is within or adjacent to, or the development would directly affect, ngā rohe moana o ngā hapū o Ngāti Porou.
 
 (2) The consultation under subsection (1)(a) must be separate from, and in addition to, the consultation carried out under [section 14](#LMS992143).
+
+<details><summary>Amendment history</summary>
+
+- Section 23(1)(a)(i): amended, on 1 October 2026, by [section 343(1)](70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+
+</details>
 
 <a id="LMS1037161"></a>
 
@@ -790,11 +810,17 @@ For a reduction in permit area, *see* [section 54](#LMS992203) (which relates to
 (2) The Minister must consult about the decision with any of the following groups that the Minister has reasonable cause to believe are likely to be significantly impacted by the decision:
 
 - (a) any relevant iwi authorities, hapū, and Treaty settlement entities, including—
-  - (i) iwi authorities and groups that represent hapū that are parties to relevant Mana Whakahono ā Rohe or joint management agreements; and
+  - (i) iwi authorities and groups that represent hapū that are parties to relevant joint management agreements; and
   - (ii) the tangata whenua of any area within the permit area that is a taiāpure-local fishery, a mātaitai reserve, or an area that is subject to bylaws made under [Part 9](../1996/88-fisheries-act-1996.md#DLM397957) of the Fisheries Act 1996; and
 - (b) any relevant protected customary rights groups, customary marine title groups, and applicant groups with applications for customary marine title under the [Marine and Coastal Area (Takutai Moana) Act 2011](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213102); and
 - (c) ngā hapū o Ngāti Porou, if the extension is within or adjacent to, or the extension would directly affect, ngā rohe moana o ngā hapū o Ngāti Porou; and
 - (d) in the case of a decision under [section 33(3)(c)](#LMS992170) or [34(2)](#LMS992173) (relating to a minor extension of permit area), any permit holder who the Minister considers may be affected by the proposed extension to the permit area.
+
+<details><summary>Amendment history</summary>
+
+- Section 35(2)(a)(i): amended, on 1 October 2026, by [section 343(1)](70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+
+</details>
 
 <a id="LMS992175"></a>
 
@@ -1226,12 +1252,18 @@ The persons who may be affected by a proposed designation notice include, but ar
 - (c) persons who hold a current marine consent or resource consent, or another relevant current permit or consent, in relation to the proposed ORE designated areas; and
 - (d) relevant local authorities; and
 - (e) any relevant iwi authorities, hapū, and Treaty settlement entities, including—
-  - (i) iwi authorities and groups that represent hapū that are parties to relevant Mana Whakahono ā Rohe or joint management agreements; and
+  - (i) iwi authorities and groups that represent hapū that are parties to relevant joint management agreements; and
   - (ii) the tangata whenua of any area within the proposed ORE designated areas that is a taiāpure-local fishery, a mātaitai reserve, or an area that is subject to bylaws made under [Part 9](../1996/88-fisheries-act-1996.md#DLM397957) of the Fisheries Act 1996; and
 - (f) any relevant protected customary rights groups, customary marine title groups, and applicant groups with applications for customary marine title under the [Marine and Coastal Area (Takutai Moana) Act 2011](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213102); and
 - (g) ngā hapū o Ngāti Porou, if the proposed ORE designated areas are within or adjacent to, or would directly affect, ngā rohe moana o ngā hapū o Ngāti Porou; and
 - (h) other persons with an interest in a lawfully established existing activity in relation to the areas, whether or not authorised under any legislation, including rights of access, navigation, and fishing; and
 - (i) the Environmental Protection Authority.
+
+<details><summary>Amendment history</summary>
+
+- Section 62(e)(i): amended, on 1 October 2026, by [section 343(1)](70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+
+</details>
 
 <a id="LMS1594127"></a>
 
@@ -1241,7 +1273,7 @@ A designated area is an **ORE designated area** for the purposes of the followin
 
 - (a) [sections 21(3)](../1991/70-crown-minerals-act-1991.md#DLM246323), [23A(2)](../1991/70-crown-minerals-act-1991.md#DLM5227519), [24(5A)](../1991/70-crown-minerals-act-1991.md#DLM246327), and [25(7A)](../1991/70-crown-minerals-act-1991.md#DLM246328), which defer or restrict new seabed minerals permits in the ORE designated area:
 - (b) [section 36(2A)](../1991/70-crown-minerals-act-1991.md#DLM246348), which restricts certain changes to existing seabed minerals permits and petroleum permits in the ORE designated area:
-- (c) Part 7 of [Schedule 1](../1991/70-crown-minerals-act-1991.md#DLM247367), which restricts certain applications for seabed minerals permits in the ORE designated area that have been received but not yet determined.
+- (c) [Part 7](../1991/70-crown-minerals-act-1991.md#LMS1642935) of Schedule 1, which restricts certain applications for seabed minerals permits in the ORE designated area that have been received but not yet determined.
 
 <a id="LMS1594128"></a>
 
@@ -1343,10 +1375,16 @@ The regulations may prescribe matters relating to ORE designated areas (for exam
 - (b) persons who hold a current marine consent or resource consent, or another relevant permit or consent, in relation to the area; and
 - (c) relevant local authorities; and
 - (d) any relevant iwi authorities, hapū, and Treaty settlement entities, including—
-  - (i) iwi authorities and groups that represent hapū that are parties to relevant Mana Whakahono ā Rohe or joint management agreements; and
+  - (i) iwi authorities and groups that represent hapū that are parties to relevant joint management agreements; and
   - (ii) the tangata whenua of any area within the permit area that is a taiāpure-local fishery, a mātaitai reserve, or an area that is subject to bylaws made under [Part 9](../1996/88-fisheries-act-1996.md#DLM397957) of the Fisheries Act 1996; and
 - (e) any relevant protected customary rights groups, customary marine title groups, and applicant groups with applications for customary marine title under the [Marine and Coastal Area (Takutai Moana) Act 2011](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213102); and
 - (f) ngā hapū o Ngāti Porou, if the proposed safety zone is within or adjacent to, or would directly affect, ngā rohe moana o ngā hapū o Ngāti Porou.
+
+<details><summary>Amendment history</summary>
+
+- Section 68(5)(d)(i): amended, on 1 October 2026, by [section 343(1)](70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+
+</details>
 
 <a id="LMS1427116"></a>
 
@@ -1943,9 +1981,9 @@ A former permit holder is not prevented from carrying out their decommissioning 
 
 **Guidance notes**
 
-*See also* section 38C of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012, which requires a commercial permit holder to submit an accepted decommissioning plan under that Act when they make an application for a marine consent under that Act to decommission ORE infrastructure.
+*See also* [section 38C](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#LMS1644019) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012, which requires a commercial permit holder to submit an accepted decommissioning plan under that Act when they make an application for a marine consent under that Act to decommission ORE infrastructure.
 
-*See also* sections 100E to 100H of that Act, which relate to decommissioning plans required under that Act in respect of ORE infrastructure.
+*See also* [sections 100E to 100H](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#LMS1644013) of that Act, which relate to decommissioning plans required under that Act in respect of ORE infrastructure.
 
 <a id="LMS992368"></a>
 
@@ -3533,20 +3571,22 @@ In [Schedule 12](../1991/69-resource-management-act-1991.md#DLM242515),—
 >
 > (2) The application is stayed, and cannot be granted, until the applicant is the holder of a current feasibility permit or commercial permit that has been granted under that Act in respect of those activities.
 
-**Legislative history**
+**Notes**
 
-2024-12-09 Introduction (Bill 102–1)
+### 1 General
 
-2024-12-17 First reading and referral to Transport and Infrastructure Committee
+This is a consolidation of the Offshore Renewable Energy Act 2026 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-2025-06-17 Reported from Transport and Infrastructure Committee
+### 2 Legal status
 
-(Bill 102–2)
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-2025-10-22 Second reading
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-2026-06-30 Committee of the whole House, third reading
+### 3 Editorial and format changes
 
-2026-07-09 Royal assent
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-This Act is administered by the Ministry of Business, Innovation, and Employment.
+### 4 Amendments incorporated in this consolidation
+
+Planning Act 2026 (2026 No 70): [section 343(1), (5)](70-planning-act-2026.md#LMS1633219)
