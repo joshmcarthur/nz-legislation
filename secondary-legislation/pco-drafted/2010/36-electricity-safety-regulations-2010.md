@@ -10,9 +10,9 @@ gazetted: "2010-03-04"
 
 # Electricity (Safety) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/36/en/2026-09-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/36/en/2026-10-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 September 2026
+**Version as at:** 2 October 2026
 
 Anand Satyanand, Governor-General
 
@@ -4844,6 +4844,38 @@ The [Electricity Regulations 1997](https://github.com/joshmcarthur/nz-legislatio
 
 </details>
 
+<a id="LMS1693020"></a>
+
+## Part 2 Provisions relating to Electricity (Safety) Amendment Regulations 2026
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 2: inserted, on 2 October 2026, by [regulation 4(a)](../2026/309-electricity-safety-amendment-regulations-2026.md#LMS1674155) of the Electricity (Safety) Amendment Regulations 2026 (SL 2026/309).
+
+</details>
+
+<a id="LMS1693025"></a>
+
+#### 3 Existing and in-process works, installations, fittings, and appliances
+
+(1) This clause applies to works, installations, fittings, and appliances that, immediately before 2 October 2026, were—
+
+- (a) installed, for sale, or in use in New Zealand; or
+- (b) under construction or being installed in New Zealand.
+
+(2) Despite anything to the contrary in these regulations, the works, installations, fittings, and appliances—
+
+- (a) may continue to be constructed, installed, sold, used, or maintained provided that they—
+  - (i) are not electrically unsafe; and
+  - (ii) complied immediately before 2 October 2026, and continue to comply, with the requirements of these regulations as in force immediately before 2 October 2026; and
+- (b) may be tested, certified, inspected, or connected in accordance with the requirements of these regulations as in force immediately before 2 October 2026 if they meet the requirements in paragraph (a)(ii).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 3: inserted, on 2 October 2026, by [regulation 4(a)](../2026/309-electricity-safety-amendment-regulations-2026.md#LMS1674155) of the Electricity (Safety) Amendment Regulations 2026 (SL 2026/309).
+
+</details>
+
 <a id="DLM2763779"></a>
 
 ## Schedule 1 Prescribed electrical work
@@ -5016,7 +5048,7 @@ The following work is not prescribed electrical work:
 | AS/NZS 3000 |  | AS/NZS 3000:2018: Electrical installations (known as the Australian/New Zealand Wiring Rules), including Amendments 1, 2, and 3, subject to the following modifications: |
 |  |  | 1. In clause 1.5.6.3, after “predetermined value.”, insert: “Any RCD that forms part of an installation shall be selected and installed to be compatible with the types of load intended to be used within the installation. Consideration shall be given for potential pulsating and constant DC fault currents and waveform distortion.” |
 |  |  | 2. In clause 1.6.2(c), delete note (b). |
-|  |  | 3. Delete clause 2.3.2.1.2(b) and (c). |
+|  |  | 3. \[*Revoked*\] |
 |  |  | 4. Replace clause 2.6.2.2.3(b) with: <br>“(b) be of a type that provides protection against electric shock that complies with the requirements of a Type A RCD in accordance with IEC 61009.1 or IEC 61008.1 or a Type F or Type B RCD in accordance with IEC 62423.” |
 |  |  | 5. In clause 2.6.3.3.2, exception 2, delete the second bullet point. |
 |  |  | 6. Replace clause 2.6.3.3.3 with: <br>“The installation of medical electrical equipment in home care medical installations is not required to comply with clause 2.6.3.3.1 if it is installed in accordance with AS/NZS 3003.” |
@@ -5116,6 +5148,7 @@ The following work is not prescribed electrical work:
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2: amended, on 2 October 2026, by [regulation 5](../2026/309-electricity-safety-amendment-regulations-2026.md#LMS1674156) of the Electricity (Safety) Amendment Regulations 2026 (SL 2026/309).
 - Schedule 2: amended, on 13 November 2025, by [regulation 12](../2025/225-electricity-safety-amendment-regulations-2025.md#LMS1525395) of the Electricity (Safety) Amendment Regulations 2025 (SL 2025/225).
 
 </details>
@@ -6954,6 +6987,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Electricity (Safety) Amendment Regulations 2026](../2026/309-electricity-safety-amendment-regulations-2026.md#LMS1674149) (SL 2026/309)
 
 Arms Act 2026 (2026 No 47): [section 394](../../../act/public/2026/47-arms-act-2026.md#LMS1534153)
 
