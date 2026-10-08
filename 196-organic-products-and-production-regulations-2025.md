@@ -10,7 +10,9 @@ gazetted: "2025-09-18"
 
 # Organic Products and Production Regulations 2025
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/196-organic-products-and-production-regulations-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2025/196-organic-products-and-production-regulations-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2025/196-organic-products-and-production-regulations-2025.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2025/196/en/2025-09-15B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/196-organic-products-and-production-regulations-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2025/196-organic-products-and-production-regulations-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2025/196-organic-products-and-production-regulations-2025.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2025/196/en/2026-10-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 8 October 2026
 
 Cindy Kiro, Governor-General
 
@@ -19,6 +21,12 @@ Cindy Kiro, Governor-General
 At Wellington this 15th day of September 2025
 
 Present:<br>Her Excellency the Governor-General in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by the Ministry for Primary Industries.
 
 These regulations are made under [sections 133 to 135](../../../act/public/2023/14-organic-products-and-production-act-2023.md#LMS312883) and [138](../../../act/public/2023/14-organic-products-and-production-act-2023.md#LMS312885) of the [Organic Products and Production Act 2023](../../../act/public/2023/14-organic-products-and-production-act-2023.md#LMS312644)—
 
@@ -107,6 +115,8 @@ These regulations come into force on 3 October 2025.
 
 **production unit** has the same meaning as in [regulation 3](197-organic-standards-regulations-2025.md#LMS1510335) of the Organic Standards Regulations 2025
 
+**relevant annual turnover** has the same meaning as in [regulation 4](../2026/273-organic-products-and-production-fees-charges-and-levies-regulations-2026.md#LMS1659700) of the Organic Products and Production (Fees, Charges, and Levies) Regulations 2026
+
 **relevant export requirements** means export requirements specified under [section 63](../../../act/public/2023/14-organic-products-and-production-act-2023.md#LMS312796) of the Act by notice issued under [section 143(1)](../../../act/public/2023/14-organic-products-and-production-act-2023.md#LMS512871) of the Act that apply to an operator’s product
 
 **relevant service provider** means a person that provides services to an operator—
@@ -147,6 +157,12 @@ These regulations come into force on 3 October 2025.
 (2) In this regulation, a reference to the **law of a foreign country** includes a reference to the law of a part of a foreign country.
 
 (3) Any term or expression that is defined in the Act and used, but not defined, in these regulations has the same meaning as in the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3(1) **relevant annual turnover**: inserted, on 8 October 2026, by [regulation 4](../2026/274-organic-products-and-production-amendment-regulations-2026.md#LMS1659662) of the Organic Products and Production Amendment Regulations 2026 (SL 2026/274).
+
+</details>
 
 <a id="LMS1458717"></a>
 
@@ -1577,7 +1593,9 @@ Verification under this Part must be carried out by a verifier or verifying agen
 - (c) the operator’s organic management plan:
 - (d) the services of any relevant service provider:
 - (e) if the operator is approved as one of a group of operators, the group operating plan:
-- (f) the operator’s compliance with the Act, secondary legislation made under it, and directions given under it.
+- (f) the operator’s compliance with the Act, secondary legislation made under it, and directions given under it:
+- (g) the operator’s relevant annual turnover:
+- (h) if the operator has applied under [section 64](../../../act/public/2023/14-organic-products-and-production-act-2023.md#LMS312798) of the Act for an official assurance for a product, whether the product meets the requirements for the official assurance (*see* [subpart 6](#LMS1693250)).
 
 (2) The verifier or verifying agency must carry out verification in accordance with any requirements specified in a supplementary notice.
 
@@ -1585,6 +1603,13 @@ Verification under this Part must be carried out by a verifier or verifying agen
 
 - (a) the matters that a verifier or verifying agency must consider when carrying out a verification of the matters specified in subclause (1); and
 - (b) the manner in which verification must be carried out.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 79(1)(g): inserted, on 8 October 2026, by [regulation 5](../2026/274-organic-products-and-production-amendment-regulations-2026.md#LMS1659663) of the Organic Products and Production Amendment Regulations 2026 (SL 2026/274).
+- Regulation 79(1)(h): inserted, on 8 October 2026, by [regulation 5](../2026/274-organic-products-and-production-amendment-regulations-2026.md#LMS1659663) of the Organic Products and Production Amendment Regulations 2026 (SL 2026/274).
+
+</details>
 
 <a id="LMS1458843"></a>
 
@@ -1748,7 +1773,8 @@ The relevant chief executive may, in respect of a particular operator, or a grou
 - (b) if the operator’s product is, or is intermixed or processed with, a product or a class of product imported from an overseas organic products regime and described as organic, the imported product may not comply with—
   - (i) a notice issued under [section 143(1)](../../../act/public/2023/14-organic-products-and-production-act-2023.md#LMS512871) of the Act giving the approval described in [section 62](../../../act/public/2023/14-organic-products-and-production-act-2023.md#LMS312795) of the Act; or
   - (ii) an organic standard, to the extent that is practicable given that the product was not produced or processed in New Zealand:
-- (c) if the operator is approved to export products described as organic, or to sell or market products described as organic and compliant with relevant export requirements, unscheduled verification is necessary to meet any overseas market access requirements specified under [section 63](../../../act/public/2023/14-organic-products-and-production-act-2023.md#LMS312796) of the Act by notice issued under [section 143(1)](../../../act/public/2023/14-organic-products-and-production-act-2023.md#LMS512871) of the Act.
+- (c) if the operator is approved to export products described as organic, or to sell or market products described as organic and compliant with relevant export requirements, unscheduled verification is necessary to meet any overseas market access requirements specified under [section 63](../../../act/public/2023/14-organic-products-and-production-act-2023.md#LMS312796) of the Act by notice issued under [section 143(1)](../../../act/public/2023/14-organic-products-and-production-act-2023.md#LMS512871) of the Act:
+- (d) the relevant chief executive has reasonable grounds to believe that the operator provided incorrect information regarding its relevant annual turnover under [regulation 10(1)(a)](../2026/273-organic-products-and-production-fees-charges-and-levies-regulations-2026.md#LMS1659714) of the Organic Products and Production (Fees, Charges, and Levies) Regulations 2026.
 
 (2) The chief executive may determine that 1 or more of the grounds specified in subclause (1) are met because of—
 
@@ -1771,6 +1797,12 @@ The relevant chief executive may, in respect of a particular operator, or a grou
 - (c) comply with any detailed requirements specified in the supplementary notice in relation to unscheduled verification.
 
 (5) A supplementary notice may specify detailed requirements relating to the obligations of the verifier or verifying agency carrying out unscheduled verification.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 91(1)(d): inserted, on 8 October 2026, by [regulation 6](../2026/274-organic-products-and-production-amendment-regulations-2026.md#LMS1659664) of the Organic Products and Production Amendment Regulations 2026 (SL 2026/274).
+
+</details>
 
 ### Verification of multi-site organic management plan
 
@@ -1815,13 +1847,22 @@ The relevant chief executive may, in respect of a particular operator, or a grou
 
 #### 94 Verification outcome
 
-A verifier or verifying agency must,—
+(1) A verifier or verifying agency must,—
 
 - (a) as soon as is reasonably practicable after completing the verification,—
   - (i) assign an outcome to the verification in accordance with [regulation 95](#LMS1458867); and
   - (ii) advise the operator of the main findings of the verification; and
-- (b) within 5 working days after completing the verification, provide an interim report to the operator setting out the verification outcome and reasons for it; and
+- (b) within 5 working days after completing the verification, provide an interim report to the operator setting out the verification outcome (including any relevant annual turnover identified by the verifier or verifying agency) and reasons for it; and
 - (c) within 20 working days after completing the verification, provide a written report to the operator in accordance with [regulation 96](#LMS1458868).
+
+(2) However, subclause (1)(a)(i) does not apply in relation to any verification of the operator’s relevant annual turnover.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 94(1)(b): amended, on 8 October 2026, by [regulation 7(1)](../2026/274-organic-products-and-production-amendment-regulations-2026.md#LMS1659665) of the Organic Products and Production Amendment Regulations 2026 (SL 2026/274).
+- Regulation 94(2): inserted, on 8 October 2026, by [regulation 7(2)](../2026/274-organic-products-and-production-amendment-regulations-2026.md#LMS1659665) of the Organic Products and Production Amendment Regulations 2026 (SL 2026/274).
+
+</details>
 
 <a id="LMS1458867"></a>
 
@@ -1873,8 +1914,8 @@ A verifier or verifying agency must,—
 - (e) the date the interim report was provided under [regulation 94(b)](#LMS1458864):
 - (f) the type of verification, including whether it was an initial, subsequent, or unscheduled verification:
 - (g) the scope of the verification:
-- (h) the methods, procedures, tests, and other checks applied during the verification, and the results of those checks:
-- (i) the verification outcome assigned under [regulation 95](#LMS1458867) and, in the case of an unacceptable outcome, the reason for that outcome:
+- (h) the methods, procedures, tests, and other checks applied during the verification, and the results of those checks (including any relevant annual turnover identified by the verifier or verifying agency):
+- (i) any verification outcome assigned under [regulation 95](#LMS1458867) and, in the case of an unacceptable outcome, the reason for that outcome:
 - (j) any change to the verification frequency applying to the operator as a result of the outcome (unless the operator is approved as one of a group of operators):
 - (k) details of any non-compliance identified:
 - (l) details of any matter that the verifier or verifying agency considers could become a non-compliance if not addressed:
@@ -1887,14 +1928,22 @@ A verifier or verifying agency must,—
 
 (2) A supplementary notice may specify further information that must be included in a verification report.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 96(1)(h): amended, on 8 October 2026, by [regulation 8(1)](../2026/274-organic-products-and-production-amendment-regulations-2026.md#LMS1659666) of the Organic Products and Production Amendment Regulations 2026 (SL 2026/274).
+- Regulation 96(1)(i): amended, on 8 October 2026, by [regulation 8(2)](../2026/274-organic-products-and-production-amendment-regulations-2026.md#LMS1659666) of the Organic Products and Production Amendment Regulations 2026 (SL 2026/274).
+
+</details>
+
 <a id="LMS1458869"></a>
 
 #### 97 Report to relevant chief executive
 
 (1) The verifier or verifying agency must report to the relevant chief executive, as soon as practicable following completion of the verification (including any corrective action),—
 
-- (a) the verification outcome assigned under [regulation 95](#LMS1458867); and
-- (b) any change to the verification frequency applying to the operator as a result of the outcome.
+- (a) any verification outcome assigned under [regulation 95](#LMS1458867); and
+- (b) any change to the verification frequency applying to the operator as a result of the outcome; and
+- (c) any relevant annual turnover identified by the verifier or verifying agency.
 
 (2) A verifier or verifying agency must report to the chief executive as soon as practicable—
 
@@ -1905,6 +1954,13 @@ A verifier or verifying agency must,—
 (3) A verifier or verifying agency must provide a report required by this regulation in accordance with any supplementary notice.
 
 (4) A supplementary notice may specify detailed requirements relating to the verifier or verifying agency’s report to the relevant chief executive.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 97(1)(a): amended, on 8 October 2026, by [regulation 9(1)](../2026/274-organic-products-and-production-amendment-regulations-2026.md#LMS1659667) of the Organic Products and Production Amendment Regulations 2026 (SL 2026/274).
+- Regulation 97(1)(c): inserted, on 8 October 2026, by [regulation 9(2)](../2026/274-organic-products-and-production-amendment-regulations-2026.md#LMS1659667) of the Organic Products and Production Amendment Regulations 2026 (SL 2026/274).
+
+</details>
 
 <a id="LMS1458879"></a>
 
@@ -1945,7 +2001,7 @@ A verifier or verifying agency must,—
 
 #### 100 Reconsideration
 
-(1) An operator may seek a reconsideration of a verification outcome by applying,—
+(1) An operator may seek a reconsideration of a verification outcome (including any relevant annual turnover identified by the verifier or verifying agency) by applying,—
 
 - (a) in the case of a decision of a verifier, to the verifying agency of the verifier or, if there is no verifying agency, to the relevant chief executive; or
 - (b) in the case of a decision of a verifying agency, to the relevant chief executive.
@@ -1958,6 +2014,12 @@ A verifier or verifying agency must,—
 - (b) give written notice of their decision to the applicant and the verifier or verifying agency.
 
 (4) [Regulations 94](#LMS1458864) to [96](#LMS1458868) apply, with any necessary modifications, to the reconsideration of a verification decision.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 100(1): amended, on 8 October 2026, by [regulation 10](../2026/274-organic-products-and-production-amendment-regulations-2026.md#LMS1659668) of the Organic Products and Production Amendment Regulations 2026 (SL 2026/274).
+
+</details>
 
 <a id="LMS1458874"></a>
 
@@ -2000,11 +2062,20 @@ An operator must notify the relevant chief executive of any change to the operat
 - (a) another operator in the group of operators; or
 - (b) a verifier or verifying agency.
 
-(3) [Regulations 79](#LMS1458842) (except subclause (1)(e)), [81](#LMS1458844) to [83](#LMS1458848), [87](#LMS1458854) to [91](#LMS1458859), and [94](#LMS1458864) to [99](#LMS1458872) apply to internal verification—
+(3) [Regulations 79](#LMS1458842) (except subclause (1)(e) and (h)), [81](#LMS1458844) to [83](#LMS1458848), [87](#LMS1458854) to [91](#LMS1458859), and [94](#LMS1458864) to [99](#LMS1458872) apply to internal verification—
 
 - (a) as if a reference to a verifier or verifying agency were also a reference to an operator in the group of operators who is carrying out the verification; and
 - (b) in relation to [regulation 97](#LMS1458869), as if a reference to a relevant chief executive were a reference to a group manager; and
 - (c) with any other necessary modifications.
+
+(4) If an internal verification of relevant annual turnover is carried out, the group manager must report the relevant annual turnover identified by the verification for each operator in the group to the relevant chief executive as soon as practicable after the relevant annual turnover is reported to the group manager under [regulation 97](#LMS1458869).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 103(3): amended, on 8 October 2026, by [regulation 11(1)](../2026/274-organic-products-and-production-amendment-regulations-2026.md#LMS1659669) of the Organic Products and Production Amendment Regulations 2026 (SL 2026/274).
+- Regulation 103(4): inserted, on 8 October 2026, by [regulation 11(2)](../2026/274-organic-products-and-production-amendment-regulations-2026.md#LMS1659669) of the Organic Products and Production Amendment Regulations 2026 (SL 2026/274).
+
+</details>
 
 <a id="LMS1458878"></a>
 
@@ -2049,6 +2120,37 @@ An operator must notify the relevant chief executive of any change to the operat
 - (f) [regulation 98](#LMS1458871) (verifier or verifying agency must require corrective action):
 - (g) [regulation 99](#LMS1458872) (corrective action plan for unacceptable outcome):
 - (h) [regulation 100](#LMS1458873) (reconsideration).
+
+<a id="LMS1693250"></a>
+
+### Subpart 6 Verification for official assurance
+
+<details><summary>Amendment history</summary>
+
+- Subpart 6 heading: inserted, on 8 October 2026, by [regulation 12](../2026/274-organic-products-and-production-amendment-regulations-2026.md#LMS1659672) of the Organic Products and Production Amendment Regulations 2026 (SL 2026/274).
+
+</details>
+
+<a id="LMS1693251"></a>
+
+#### 104A Verification for official assurance
+
+(1) This regulation applies if the relevant chief executive receives an application under [section 64](../../../act/public/2023/14-organic-products-and-production-act-2023.md#LMS312798) of the Act from an operator for an official assurance for a product.
+
+(2) The relevant chief executive may require a verifier or verifying agency to carry out a verification for the purpose of verifying whether the product meets the requirements for the official assurance.
+
+(3) The verifier or verifying agency must, as soon as practicable after the verification is completed,—
+
+- (a) report the outcome of the verification to the relevant chief executive; and
+- (b) notify the operator that the verification has been completed.
+
+(4) This Part (other than [regulations 77 to 79](#LMS1458840) and [81](#LMS1458844)) does not apply to a verification that is carried out for the purposes of this regulation.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 104A: inserted, on 8 October 2026, by [regulation 12](../2026/274-organic-products-and-production-amendment-regulations-2026.md#LMS1659672) of the Organic Products and Production Amendment Regulations 2026 (SL 2026/274).
+
+</details>
 
 <a id="LMS1458906"></a>
 
@@ -2123,7 +2225,13 @@ An operator must notify the relevant chief executive of any change to the operat
 
 <a id="LMS1458884"></a>
 
-### Subpart 2 Information to be provided by operators
+### Subpart 2 Information to be provided by operators or exempted persons
+
+<details><summary>Amendment history</summary>
+
+- Subpart 2 heading: amended, on 8 October 2026, by [regulation 13](../2026/274-organic-products-and-production-amendment-regulations-2026.md#LMS1659674) of the Organic Products and Production Amendment Regulations 2026 (SL 2026/274).
+
+</details>
 
 <a id="LMS1458883"></a>
 
@@ -2136,6 +2244,34 @@ For the purposes of [section 58(1)(c)](../../../act/public/2023/14-organic-produ
   - (i) the specified functions and duties of the recognised entity that are relevant to their oversight of the operator’s activities; and
   - (ii) if those specified functions and duties include verification functions and duties, the matters in relation to which the recognised entity is to carry out verification:
 - (c) if the operator is approved as one of a group of operators, identifying particulars of the group.
+
+<a id="LMS1693252"></a>
+
+#### 106A Information to be provided by exempted persons and kept up to date
+
+(1) This regulation applies if—
+
+- (a) a person is,—
+  - (i) by or under the Act, exempt from the requirement to be approved as an operator; and
+  - (ii) selling or marketing a product that is restricted by an organic standard or importing a product that is restricted by an organic standard to sell or market it; and
+- (b) the product is described as organic.
+
+(2) Despite the person’s exemption, they must, for the purposes of [section 58](../../../act/public/2023/14-organic-products-and-production-act-2023.md#LMS312791) of the Act, provide the information referred to in subsection (1)(a) to (c) of that section.
+
+(3) For the purposes of [section 58(1)(c)](../../../act/public/2023/14-organic-products-and-production-act-2023.md#LMS312791) of the Act, the prescribed information for the person is that they are—
+
+- (a) exempt from the requirement to be approved as an operator; and
+- (b) as the case may be, selling or marketing, or importing for sale or marketing, a product that is—
+  - (i) restricted by an organic standard; and
+  - (ii) described as organic.
+
+(4) Subclause (3) applies to the person instead of [regulation 106](#LMS1458883).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 106A: inserted, on 8 October 2026, by [regulation 14](../2026/274-organic-products-and-production-amendment-regulations-2026.md#LMS1659676) of the Organic Products and Production Amendment Regulations 2026 (SL 2026/274).
+
+</details>
 
 <a id="LMS1458905"></a>
 
@@ -2912,72 +3048,26 @@ An organic management plan must include details of when, and how often, any task
 
 Rachel Hayward,<br>Clerk of the Executive Council.
 
-<a id="LMS1458963"></a>
-
-## Explanatory note
-
-**This note is not part of the regulations but is intended to indicate their general effect.**
-
-These regulations, which come into force on 3 October 2025, are made under the [Organic Products and Production Act 2023](../../../act/public/2023/14-organic-products-and-production-act-2023.md#LMS312644) (the **Act**). They prescribe various procedural and administrative matters to support the regime for organic products and production established by the Act. The regulations also permit the making of supplementary notices under [section 143](../../../act/public/2023/14-organic-products-and-production-act-2023.md#LMS512871) of the Act to supplement these regulations with matters of detail.
-
-### Part 1—Operators
-
-*[Part 1](#LMS1458789)* relates to operators under the Act.
-
-*[Subpart 1](#LMS1458736) of Part 1* prescribes matters relating to applications for approval as an operator, including the information required in applications. *[Subpart 2](#LMS1458748)* fills in details on the processes for renewing an operator’s approval, changing conditions of approval, withdrawing approval, and suspending approval. *[Subpart 3](#LMS1458766)* requires operators to prepare and maintain organic management plans to show how the operator will comply with various obligations under the Act (including relevant organic standards). *[Subpart 4](#LMS1458782)* sets procedures relating to groups of operators, and *[subpart 5](#LMS1458788)* requires operators to have tracing and recall procedures for their products.
-
-### Part 2—Recognised entities
-
-*[Part 2](#LMS1458839)* contains matters relating to recognised entities, which are entities recognised under the Act to carry out certain functions and duties relating to organic compliance.
-
-*[Subpart 1](#LMS1458808) of Part 2* prescribes matters relating to how an entity becomes a recognised entity. *[Subpart 2](#LMS1458834)* covers the process for maintaining, renewing, and ceasing recognition. *[Subpart 3](#LMS1458838)* sets reporting requirements for recognised entities.
-
-### Part 3—Verification
-
-*[Part 3](#LMS1458880)* sets out requirements relating to verification, which is a process for checking compliance with the regime established by the Act.
-
-*[Subpart 1](#LMS1458845) of Part 3* sets general verification requirements, such as the subject matter and conduct of verification. *[Subpart 2](#LMS1458862)* relates to the timing and frequency of verification. *[Subpart 3](#LMS1458870)* sets requirements relating to the scope and outcomes of verification, including requirements for verification reports. *[Subpart 4](#LMS1458879)* deals with the consequences of verification, including by setting requirements for corrective action where issues are identified. *[Subpart 5](#LMS1459556)* specifies further matters relating to verification that apply to groups of operators, including enabling members of groups to verify each other’s activities in certain situations.
-
-### Part 4—Public register, information requirements, and record-keeping
-
-*[Part 4](#LMS1458906)* sets requirements relating to information and records.
-
-*[Subpart 1](#LMS1458882) of Part 4* prescribes further information that the relevant chief executive must hold in the public register required under the Act. *[Subpart 2](#LMS1458884)* requires operators to provide certain information to the chief executive and keep that information up to date. *[Subpart 3](#LMS1458905)* sets record-keeping requirements, including the matters that operators and recognised entities must keep records about.
-
-### Part 5—Imports and exports
-
-*[Part 5](#LMS1458917)* sets out requirements for importing and exporting products covered by the Act. *[Subpart 1](#LMS1458911) of Part 5* deals with imports and *[subpart 2](#LMS1458916)* with exports.
-
-### Part 6—Sampling and testing
-
-*[Part 6](#LMS1458925)* establishes a programme of sampling and testing of products restricted by an organic standard to test for the presence of—
-
-- any input in a product that is not an acceptable input under the applicable organic standard; and
-- any contaminant in a product.
-
-### Part 7—Exemptions
-
-*[Part 7](#LMS1458935)* provides for certain class exemptions. It exempts people in the low-turnover class from the requirement to be approved as an operator, and people in the export-only class from requirements relating to verification and organic management plans.
-
-### Schedules
-
-There are 3 schedules, as follows:
-
-- *[Schedule 1](#LMS1458944)* contains transitional, savings, and related provisions:
-- *[Schedule 2](#LMS1458946)* sets out eligibility requirements for internal verification, in which members of a group of operators verify each other’s activities:
-- *[Schedule 3](#LMS1458962)* sets out the information that must be included in organic management plans.
-
-**Regulatory impact statement**
-
-The Ministry for Primary Industries produced a regulatory impact statement on 8 March 2023 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-A copy of this regulatory impact statement can be found at—
-
-- https://www.mpi.govt.nz/dmsdocument/58411-Proposals-for-regulating-organic-businesses-in-the-primary-sector-Regulatory-impact-statement/
-- https://www.regulation.govt.nz/our-work/regulatory-impact-statements/regulatory-impact-statement-proposals-for-regulating-organic-businesses-in-the-primary-sector/
-
-Issued under the authority of the Legislation Act 2019.
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 18 September 2025.
 
-These regulations are administered by the Ministry for Primary Industries.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Organic Products and Production Regulations 2025 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+[Organic Products and Production Amendment Regulations 2026](../2026/274-organic-products-and-production-amendment-regulations-2026.md#LMS1659653) (SL 2026/274)
