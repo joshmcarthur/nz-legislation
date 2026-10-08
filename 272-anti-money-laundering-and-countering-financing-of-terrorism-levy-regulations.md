@@ -10,7 +10,9 @@ gazetted: "2026-09-10"
 
 # Anti-Money Laundering and Countering Financing of Terrorism (Levy) Regulations 2026
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2026/272-anti-money-laundering-and-countering-financing-of-terrorism-levy-regulations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2026/272-anti-money-laundering-and-countering-financing-of-terrorism-levy-regulations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2026/272-anti-money-laundering-and-countering-financing-of-terrorism-levy-regulations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2026/272/en/2026-09-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2026/272-anti-money-laundering-and-countering-financing-of-terrorism-levy-regulations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2026/272-anti-money-laundering-and-countering-financing-of-terrorism-levy-regulations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2026/272-anti-money-laundering-and-countering-financing-of-terrorism-levy-regulations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2026/272/en/2026-10-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 8 October 2026
 
 Cindy Kiro, Governor-General
 
@@ -19,6 +21,12 @@ Cindy Kiro, Governor-General
 At Wellington this 7th day of September 2026
 
 Present:<br>Her Excellency the Governor-General in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by the Ministry of Justice.
 
 These regulations are made under [section 155A](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#LMS1632534) of the [Anti-Money Laundering and Countering Financing of Terrorism Act 2009](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700)—
 
@@ -245,7 +253,7 @@ Until [section 477](../../../act/public/2023/35-deposit-takers-act-2023.md#LMS46
 
 | **Class** | **Description** | **Amount of levy for a financial year** |
 | --- | --- | --- |
-| 1 | Licensed deposit takers who are authorised under [section 428](../../../act/public/2023/35-deposit-takers-act-2023.md#LMS581773) or [429](../../../act/public/2023/35-deposit-takers-act-2023.md#LMS475576) of the Deposit Takers Act 2023 to use a name or title that includes the word bank | If the value of the total assets of the reporting entity (as required to be disclosed under any disclosure standard made under [section 88](../../../act/public/2023/35-deposit-takers-act-2023.md#LMS579796) of the Deposit Takers Act 2023) is—<br>- (a) not less than $2 billion and not more than $101 billion at the start of the financial year, 0.001725% of that value:<br>- (b) more than $101 billion at the start of the financial year, 0.003334% of that value |
+| 1 | Licensed deposit takers who are authorised under [section 428](../../../act/public/2023/35-deposit-takers-act-2023.md#LMS581773) or [429](../../../act/public/2023/35-deposit-takers-act-2023.md#LMS475576) of the Deposit Takers Act 2023 to use a name or title that includes the word bank | If the value of the total assets of the reporting entity (as required to be disclosed under any disclosure standard made under [section 88](../../../act/public/2023/35-deposit-takers-act-2023.md#LMS579796) of the Deposit Takers Act 2023) is—<br>- (a) not less than $2 billion and not more than $101 billion at the start of the financial year, 0.000875% of that value:<br>- (b) more than $101 billion at the start of the financial year, 0.003334% of that value |
 | 2 | Casinos, online casino operators, and Entain New Zealand Limited (being the company that has entered into a partnering arrangement with TAB NZ in accordance with [section 54(4)](../../../act/public/2020/28-racing-industry-act-2020.md#LMS292103) of the Racing Industry Act 2020) | 0.2668% of,—<br>- (a) in the case of a casino, its casino win (as defined in [section 12M](../../../act/public/1971/34-gaming-duties-act-1971.md#DLM399201) of the Gaming Duties Act 1971) for the previous financial year:<br>- (b) in the case of an online casino operator, its turnover (as defined in [section 4(1)](../../../act/public/2003/51-gambling-act-2003.md#DLM207804) of the Gambling Act 2003) less prizes paid and payable for the previous financial year:<br>- (c) in the case of Entain New Zealand Limited, the betting profits (as defined in [section 73(3)](../../../act/public/2020/28-racing-industry-act-2020.md#LMS292127) of the Racing Industry Act 2020) for the previous financial year |
 | 3 | Real estate agents | If the estimated value of all transactions settled by the reporting entity in the previous financial year (as required to be reported in the annual report prepared for that financial year under [section 60](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140918) of the Act) is—<br>- (a) not less than $10 million and not more than $50 million, $398:<br>- (b) more than $50 million, $769 |
 | 4 | Currency exchange providers | If the estimated value of all transactions settled by the reporting entity in the previous financial year (as required to be reported in the annual report prepared for that financial year under [section 60](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140918) of the Act) is—<br>- (a) not less than $10 million and not more than $100 million, $1,529:<br>- (b) more than $100 million, $3,568 |
@@ -258,52 +266,34 @@ Until [section 477](../../../act/public/2023/35-deposit-takers-act-2023.md#LMS46
 | 11 | Law firms | If the estimated number of customers that the reporting entity had a business relationship with in the previous financial year (as required to be reported in the annual report prepared for that financial year under [section 60](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140918) of the Act) is—<br>- (a) not less than 101 and not more than 200 customers, $544:<br>- (b) not less than 201 and not more than 300 customers, $710:<br>- (c) not less than 301 and not more than 400 customers, $875:<br>- (d) not less than 401 and not more than 500 customers, $1,041:<br>- (e) not less than 501 and not more than 600 customers, $1,206:<br>- (f) not less than 601 and not more than 700 customers, $1,371:<br>- (g) not less than 701 and not more than 800 customers, $1,537:<br>- (h) not less than 801 and not more than 900 customers, $1,702:<br>- (i) not less than 901 and not more than 1,000 customers, $1,868:<br>- (j) not less than 1,001 and not more than 2,500 customers, $2,033:<br>- (k) more than 2,500 customers, $2,492 |
 | 12 | Trust and company service providers | If the estimated number of customers that the reporting entity had a business relationship with in the previous financial year (as required to be reported in the annual report prepared for that financial year under [section 60](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140918) of the Act) is—<br>- (a) not less than 101 and not more than 200 customers, $2,236:<br>- (b) not less than 201 and not more than 300 customers, $2,795:<br>- (c) not less than 301 and not more than 400 customers, $3,354:<br>- (d) not less than 401 and not more than 500 customers, $3,913:<br>- (e) not less than 501 and not more than 600 customers, $4,472:<br>- (f) more than 600 customers, $7,475 |
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2: amended, on 8 October 2026, by [regulation 4](320-anti-money-laundering-and-countering-financing-of-terrorism-levy-amendment.md#LMS1678043) of the Anti-Money Laundering and Countering Financing of Terrorism (Levy) Amendment Regulations 2026 (SL 2026/320).
+
+</details>
+
 Rachel Hayward,<br>Clerk of the Executive Council.
-
-<a id="LMS1663984"></a>
-
-## Explanatory note
-
-**This note is not part of the regulations but is intended to indicate their general effect.**
-
-These regulations, which come into force on 8 October 2026 and are made under [section 155A](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#LMS1632534) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (the **Act**),—
-
-- prescribe classes of reporting entities that are required to pay a levy:
-- provide different levies for different classes of reporting entities:
-- provide for the calculation, invoicing, payment, collection, challenge, and adjustment of the levies.
-
-The levies are exclusive of goods and services tax.
-
-The levies are prescribed on the basis that the following costs should be met out of the levies (in accordance with [section 155A(3)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#LMS1632534) of the Act):
-
-- a portion of the costs incurred by the Ministry of Justice, the AML/CFT supervisor, and the Commissioner of Police in performing or exercising their functions, powers, and duties under the Act; and
-- a portion of any additional costs associated with giving effect to the national strategy adopted under [section 149A](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#LMS1632632) of the Act and with the work programme issued under [section 149D](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#LMS1632635); and
-- the full costs of collecting the levy money.
-
-**Cost recovery impact statement**
-
-The Ministry of Justice produced a cost recovery impact statement on 10 June 2026 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-A copy of this cost recovery impact statement can be found at—
-
-- https://www.justice.govt.nz/justice-sector-policy/regulatory-stewardship/regulatory-analysis-summaries/
-- https://www.regulation.govt.nz/publications-and-resources/regulatory-analysis-summaries/
-
-**Consistency with principles of responsible regulation**
-
-The Ministry of Justice provided the following documents relating to its review of this secondary legislation, and its process for developing it, for consistency with the principles of responsible regulation under the [Regulatory Standards Act 2025](../../../act/public/2025/68-regulatory-standards-act-2025.md#LMS1016438):
-
-- a consistency accountability statement on 24 August 2026:
-- a summary of underpinning analysis on 24 August 2026.
-
-Copies of these documents can be found at—
-
-- https://www.justice.govt.nz/justice-sector-policy/regulatory-stewardship/consistency-accountability-statements-and-related-documents/
-
-The Ministry of Justice considers that a statement from the maker under [section 14(1)(b)](../../../act/public/2025/68-regulatory-standards-act-2025.md#LMS1016717) of the Regulatory Standards Act 2025 is not required for this secondary legislation.
 
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 10 September 2026.
 
-These regulations are administered by the Ministry of Justice.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Anti-Money Laundering and Countering Financing of Terrorism (Levy) Regulations 2026 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+[Anti-Money Laundering and Countering Financing of Terrorism (Levy) Amendment Regulations 2026](320-anti-money-laundering-and-countering-financing-of-terrorism-levy-amendment.md#LMS1678037) (SL 2026/320)
