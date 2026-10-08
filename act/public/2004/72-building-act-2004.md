@@ -9,9 +9,9 @@ assent: "2004-08-24"
 
 # Building Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/72-building-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/72-building-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/72-building-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/72/en/2026-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/72-building-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/72-building-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/72-building-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/72/en/2026-10-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2026
+**Version as at:** 8 October 2026
 
 **Assent:** 24 August 2004
 
@@ -19241,7 +19241,9 @@ This schedule applies to building work in connection with a small stand-alone dw
 - (b) it has a maximum height of 4 metres above the floor:
 - (c) it has a floor level of up to 1 metre above the supporting ground:
 - (d) it must not contain a mezzanine floor:
-- (e) it has a frame made of lightweight building products (being steel or timber):
+- (e) it either—
+  - (i) has a frame made of lightweight building products (being steel or timber); or
+  - (ii) is built using a certified composite structural building product:
 - (f) it is at least 2 metres away from any other residential building or any legal boundary:
 - (g) it is built using lightweight building products for the roof that have a maximum weight of 20 kilograms per square metre:
 - (h) its wall cladding has a maximum weight of 220 kilograms per square metre or less:
@@ -19250,10 +19252,11 @@ This schedule applies to building work in connection with a small stand-alone dw
     - (A) E1/AS1, E1/AS2, or E1/VM1 for its surface water system; and
     - (B) G12/AS1 or G12/AS3 for its water supply system; and
     - (C) both G13/AS1 and G13/AS2 or G13/AS3 for its foul water drainage system; and
-  - (ii) connect to network utility operator systems (**NUO systems**), if those systems are available, or, if not available (within the meaning of [clause 3](#LMS1568570)), connect to on-site systems:
-- (j) an on-site system referred to in paragraph (i)(ii) must be designed and built in accordance with—
+  - (ii) connect to network utility operator systems (**NUO systems**), if those systems are available, or, if not available (within the meaning of [clause 3](#LMS1568570)), connect to new on-site systems or existing on-site systems:
+- (j) a new on-site system referred to in paragraph (i)(ii) must be designed and built in accordance with—
   - (i) any applicable acceptable solution specified in paragraph (i)(i) of this clause of this schedule; or
   - (ii) verification methods E1/VM1 and G13/VM4 (if applicable):
+- (ja) an existing on-site system referred to in paragraph (i)(ii) must satisfy the building code:
 - (k) it must have an independent source of supply for electricity and, if gas is to be used in the dwelling, an independent source of supply for gas:
 - (l) where heaters are installed, they must be either electric or gas heaters:
 - (m) it does not have a level entry shower requiring a waterproof membrane.
@@ -19267,7 +19270,7 @@ This schedule applies to building work in connection with a small stand-alone dw
 - (e) upstream vents in connection with any branch or main drain must be no less than DN65:
 - (f) there must be no uncontrolled water heating.
 
-(3) For the purposes of subclause (1)(i) and (j),—
+(3) For the purposes of subclause (1)(i), (j), and (ja),—
 
 - (a) a connection to an NUO system or an on-site system does not require a building consent:
 - (b) building work in connection with an on-site system does not require a building consent.
@@ -19277,6 +19280,11 @@ This schedule applies to building work in connection with a small stand-alone dw
 <details><summary>Amendment history</summary>
 
 - Schedule 1A clause 2: inserted, on 15 January 2026, by [section 26](../2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1442209) of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
+- Schedule 1A clause 2(1)(e): replaced, on 8 October 2026, by [regulation 4(1)](../../../secondary-legislation/pco-drafted/2026/270-building-exempt-small-stand-alone-dwellings-order-2026.md#LMS1663186) of the Building (Exempt Small Stand-alone Dwellings) Order 2026 (SL 2026/270).
+- Schedule 1A clause 2(1)(i)(ii): amended, on 8 October 2026, by [regulation 4(2)](../../../secondary-legislation/pco-drafted/2026/270-building-exempt-small-stand-alone-dwellings-order-2026.md#LMS1663186) of the Building (Exempt Small Stand-alone Dwellings) Order 2026 (SL 2026/270).
+- Schedule 1A clause 2(1)(j): amended, on 8 October 2026, by [regulation 4(3)](../../../secondary-legislation/pco-drafted/2026/270-building-exempt-small-stand-alone-dwellings-order-2026.md#LMS1663186) of the Building (Exempt Small Stand-alone Dwellings) Order 2026 (SL 2026/270).
+- Schedule 1A clause 2(1)(ja): inserted, on 8 October 2026, by [regulation 4(4)](../../../secondary-legislation/pco-drafted/2026/270-building-exempt-small-stand-alone-dwellings-order-2026.md#LMS1663186) of the Building (Exempt Small Stand-alone Dwellings) Order 2026 (SL 2026/270).
+- Schedule 1A clause 2(3): amended, on 8 October 2026, by [regulation 4(5)](../../../secondary-legislation/pco-drafted/2026/270-building-exempt-small-stand-alone-dwellings-order-2026.md#LMS1663186) of the Building (Exempt Small Stand-alone Dwellings) Order 2026 (SL 2026/270).
 
 </details>
 
@@ -19292,11 +19300,29 @@ In this schedule, unless the context otherwise requires,—
 
 **branch drain** has the same meaning as in AS/NZS 3500.0.2021
 
+**certified composite structural building product** means a building product made of composite material that—
+
+- (a) has a registered product certificate; and
+- (b) includes at least 1 of the following materials:
+  - (i) steel:
+  - (ii) timber:
+  - (iii) a wood-based product; and
+- (c) contributes to the structural performance of the building; and
+- (d) is designed for use as, or as a component of, a roof, floor, or wall of a building; and
+- (e) when used in accordance with the manufacturer’s instructions, contributes to the small stand-alone dwelling complying with the provisions of the building code listed in that building product’s registered product certificate
+
 **E1/AS1** means Acceptable Solution E1/AS1 as set out in the Acceptable Solutions for New Zealand Building Code Clause E1 Surface Water, issued by the chief executive under [section 22](#DLM306347) and available on the Ministry’s Internet site, as in force on 2 November 2023
 
 **E1/AS2** means Acceptable Solution E1/AS2 as set out in the Acceptable Solutions for New Zealand Building Code Clause E1 Surface Water, issued by the chief executive under [section 22](#DLM306347) and available on the Ministry’s Internet site, as in force on 2 November 2023
 
 **E1/VM1** means Verification Method E1/VM1 as set out in the Verification Methods for New Zealand Building Code Clause E1 Surface Water, issued by the chief executive under [section 22](#DLM306347) and available on the Ministry’s Internet site, as in force on 2 November 2023
+
+**existing on-site system** means an on-site system that—
+
+- (a) is located at the site of the small stand-alone dwelling; and
+- (b) immediately before the commencement of the construction of the small stand-alone dwelling, served a—
+  - (i) residential building; or
+  - (ii) marae
 
 **floor area**, in relation to a small stand-alone dwelling, means the overall internal dimensions measured between the finished internal faces of the external walls of the building
 
@@ -19314,6 +19340,11 @@ In this schedule, unless the context otherwise requires,—
 
 **main drain** has the same meaning as in AS/NZS 3500.0.2021
 
+**new on-site system** means an on-site system that is—
+
+- (a) not an existing on-site system; or
+- (b) an existing system that has been materially altered
+
 **not available**, in relation to an NUO system, means—
 
 - (a) there is no NUO system sufficiently close to the relevant small stand-alone dwelling to enable a connection to be made between that dwelling and an NUO system; or
@@ -19326,6 +19357,9 @@ In this schedule, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Schedule 1A clause 3: inserted, on 15 January 2026, by [section 26](../2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md#LMS1442209) of the Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 (2025 No 59).
+- Schedule 1A clause 3 **certified composite structural building product**: inserted, on 8 October 2026, by [regulation 4(6)](../../../secondary-legislation/pco-drafted/2026/270-building-exempt-small-stand-alone-dwellings-order-2026.md#LMS1663186) of the Building (Exempt Small Stand-alone Dwellings) Order 2026 (SL 2026/270).
+- Schedule 1A clause 3 **existing on-site system**: inserted, on 8 October 2026, by [regulation 4(6)](../../../secondary-legislation/pco-drafted/2026/270-building-exempt-small-stand-alone-dwellings-order-2026.md#LMS1663186) of the Building (Exempt Small Stand-alone Dwellings) Order 2026 (SL 2026/270).
+- Schedule 1A clause 3 **new on-site system**: inserted, on 8 October 2026, by [regulation 4(6)](../../../secondary-legislation/pco-drafted/2026/270-building-exempt-small-stand-alone-dwellings-order-2026.md#LMS1663186) of the Building (Exempt Small Stand-alone Dwellings) Order 2026 (SL 2026/270).
 
 </details>
 
@@ -20124,9 +20158,11 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Planning Act 2026 (2026 No 70): [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219)
+Planning Act 2026 (2026 No 70): [section 343(1), (5)](../2026/70-planning-act-2026.md#LMS1633219)
 
 Building (Earthquake-prone Buildings) Amendment Act 2026 (2026 No 68): [Part 1](../2026/68-building-earthquake-prone-buildings-amendment-act-2026.md#LMS1558681)
+
+[Building (Exempt Small Stand-alone Dwellings) Order 2026](../../../secondary-legislation/pco-drafted/2026/270-building-exempt-small-stand-alone-dwellings-order-2026.md#LMS1663174) (SL 2026/270)
 
 Emergency Management Act 2026 (2026 No 53): [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668)
 
