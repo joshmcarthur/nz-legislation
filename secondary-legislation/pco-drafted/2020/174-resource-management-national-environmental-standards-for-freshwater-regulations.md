@@ -10,9 +10,9 @@ gazetted: "2020-08-05"
 
 # Resource Management (National Environmental Standards for Freshwater) Regulations 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/174-resource-management-national-environmental-standards-for-freshwater-regulations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/174-resource-management-national-environmental-standards-for-freshwater-regulations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/174-resource-management-national-environmental-standards-for-freshwater-regulations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/174/en/2026-01-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/174-resource-management-national-environmental-standards-for-freshwater-regulations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/174-resource-management-national-environmental-standards-for-freshwater-regulations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/174-resource-management-national-environmental-standards-for-freshwater-regulations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/174/en/2026-10-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 January 2026
+**Version as at:** 8 October 2026
 
 Patsy Reddy, Governor-General
 
@@ -26,7 +26,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-These regulations are administered by the Ministry for the Environment.
+These regulations are administered by the Ministry for Cities, Environment, Regions, and Transport.
 
 These regulations are made under [section 43](../../../act/public/1991/69-resource-management-act-1991.md#DLM233303) of the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264)—
 
@@ -124,7 +124,7 @@ In these regulations, unless the context otherwise requires,—
 **distribution network**—
 
 - (a) means lines and associated equipment that are used for conveying electricity and are operated by a business engaged in the distribution of electricity; but
-- (b) does not include lines and associated equipment that are part of the national grid
+- (b) does not include lines and associated equipment that are part of the electricity transmission network
 
 **drain**—
 
@@ -136,6 +136,8 @@ In these regulations, unless the context otherwise requires,—
 **ecosystem health** has the meaning given by the National Policy Statement for Freshwater Management
 
 **effects management hierarchy** has the meaning given by the National Policy Statement for Freshwater Management
+
+**electricity transmission network** has the meaning given in [regulation 3(1)](../2009/397-resource-management-national-environmental-standards-for-electricity.md#DLM2626032) of the Resource Management (National Environmental Standards for Electricity Network Activities) Regulations 2009
 
 **farm** means a landholding whose activities include agriculture
 
@@ -157,7 +159,7 @@ In these regulations, unless the context otherwise requires,—
 
 **horticultural land use** has the meaning given by [section 217B](../../../act/public/1991/69-resource-management-act-1991.md#LMS375844) of the Act
 
-**hydro-electricity infrastructure** means infrastructure for generating hydro-electricity that is to be transmitted through the national grid or a distribution network
+**hydro-electricity infrastructure** means infrastructure for generating hydro-electricity that is to be transmitted through the electricity transmission network or a distribution network
 
 **hydrological regime** means the characteristic changes in hydrological variables over time, including changes to water levels, water flows, and discharges of water
 
@@ -175,8 +177,6 @@ In these regulations, unless the context otherwise requires,—
 **landholding** means 1 or more parcels of land (whether or not they are contiguous) that are managed as a single operation
 
 **Māori freshwater values** has the meaning given by the National Policy Statement for Freshwater Management
-
-**national grid** has the meaning given by [regulation 3(1)](../2009/397-resource-management-national-environmental-standards-for-electricity.md#DLM2626032) of the Resource Management (National Environmental Standards for Electricity Transmission Activities) Regulations 2009
 
 **National Planning Standards 2019** means the National Planning Standards whose approval under [section 58E](../../../act/public/1991/69-resource-management-act-1991.md#DLM7236200) of the Act was notified on 5 April 2019 (as amended or replaced from time to time)
 
@@ -293,12 +293,16 @@ In these regulations, unless the context otherwise requires,—
 - Regulation 3 **biosecurity**: inserted, on 5 January 2023, by [regulation 4(2)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786446) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
 - Regulation 3 **cleanfill area**: inserted, on 5 January 2023, by [regulation 4(2)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786446) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
 - Regulation 3 **critical source area**: inserted, on 1 May 2022, by [regulation 5(4)](../2022/119-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS674176) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations 2022 (SL 2022/119).
+- Regulation 3 **distribution network** paragraph (b): amended, on 8 October 2026, by [regulation 58(1)](../2026/260-resource-management-national-environmental-standards-for-electricity-network.md#LMS1663494) of the Resource Management (National Environmental Standards for Electricity Network Activities) Amendment Regulations 2026 (SL 2026/260).
 - Regulation 3 **drain**: replaced, on 1 May 2022, by [regulation 5(2)](../2022/119-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS674176) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations 2022 (SL 2022/119).
 - Regulation 3 **effects management hierarchy**: inserted, on 5 January 2023, by [regulation 4(2)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786446) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 3 **electricity transmission network**: inserted, on 8 October 2026, by [regulation 58(4)](../2026/260-resource-management-national-environmental-standards-for-electricity-network.md#LMS1663494) of the Resource Management (National Environmental Standards for Electricity Network Activities) Amendment Regulations 2026 (SL 2026/260).
 - Regulation 3 **functional need**: inserted, on 5 January 2023, by [regulation 4(2)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786446) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 3 **hydro-electricity infrastructure**: amended, on 8 October 2026, by [regulation 58(2)](../2026/260-resource-management-national-environmental-standards-for-electricity-network.md#LMS1663494) of the Resource Management (National Environmental Standards for Electricity Network Activities) Amendment Regulations 2026 (SL 2026/260).
 - Regulation 3 **improved pasture**: revoked, on 5 January 2023, by [regulation 4(1)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786446) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
 - Regulation 3 **intensive winter grazing**: replaced, on 1 May 2022, by [regulation 5(3)](../2022/119-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS674176) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations 2022 (SL 2022/119).
 - Regulation 3 **landfill**: inserted, on 5 January 2023, by [regulation 4(2)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786446) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 3 **national grid**: revoked, on 8 October 2026, by [regulation 58(3)](../2026/260-resource-management-national-environmental-standards-for-electricity-network.md#LMS1663494) of the Resource Management (National Environmental Standards for Electricity Network Activities) Amendment Regulations 2026 (SL 2026/260).
 - Regulation 3 **natural inland wetland**: inserted, on 5 January 2023, by [regulation 4(2)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786446) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
 - Regulation 3 **natural wetland**: revoked, on 5 January 2023, by [regulation 4(1)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786446) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
 - Regulation 3 **operational need**: inserted, on 15 January 2026, by [regulation 4](../2025/316-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS1556173) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations 2025 (SL 2025/316).
@@ -2915,6 +2919,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Resource Management (National Environmental Standards for Electricity Network Activities) Amendment Regulations 2026 (SL 2026/260): [regulation 58](../2026/260-resource-management-national-environmental-standards-for-electricity-network.md#LMS1663494)
 
 [Resource Management (National Environmental Standards for Freshwater) Amendment Regulations 2025](../2025/316-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS1556165) (SL 2025/316)
 
