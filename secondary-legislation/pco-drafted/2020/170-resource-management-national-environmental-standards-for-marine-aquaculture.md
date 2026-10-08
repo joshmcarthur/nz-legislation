@@ -10,9 +10,9 @@ gazetted: "2020-07-30"
 
 # Resource Management (National Environmental Standards for Marine Aquaculture) Regulations 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/170-resource-management-national-environmental-standards-for-marine-aquaculture.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/170-resource-management-national-environmental-standards-for-marine-aquaculture.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/170-resource-management-national-environmental-standards-for-marine-aquaculture.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/170/en/2026-06-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/170-resource-management-national-environmental-standards-for-marine-aquaculture.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/170-resource-management-national-environmental-standards-for-marine-aquaculture.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/170-resource-management-national-environmental-standards-for-marine-aquaculture.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/170/en/2026-10-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 June 2026
+**Version as at:** 8 October 2026
 
 Patsy Reddy, Governor-General
 
@@ -26,7 +26,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-These regulations are administered by the Ministry for the Environment.
+These regulations are administered by the Ministry for Cities, Environment, Regions, and Transport.
 
 These regulations are made under [sections 43](../../../act/public/1991/69-resource-management-act-1991.md#DLM233303) and [43A](../../../act/public/1991/69-resource-management-act-1991.md#DLM233307) of the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264)—
 
@@ -1404,12 +1404,13 @@ In this Part, **offshore** means a location—
   - (ii) a significant marine ecological area; or
   - (iii) a mooring area identified in a plan or proposed plan; or
   - (iv) a port zone identified in a plan or proposed plan; or
-  - (v) a nationally or regionally significant navigation corridor identified in a plan or proposed plan; or
-  - (vi) an area of effects around the footprint of the activity that is an area defined in a scientific report prepared by subject matter experts, using best-practice criteria for ecologically significant effects endorsed by the regional council.
+  - (v) a nationally or regionally significant navigation corridor identified in a plan or proposed plan.
+  - (vi) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
 - Regulation 62: inserted, on 4 June 2026, by [regulation 19](../2026/93-resource-management-national-environmental-standards-for-marine-aquaculture.md#LMS1593143) of the Resource Management (National Environmental Standards for Marine Aquaculture) Amendment Regulations 2026 (SL 2026/93).
+- Regulation 62(2)(f)(vi): revoked, on 8 October 2026, by [regulation 4](../2026/263-resource-management-national-environmental-standards-for-marine-aquaculture.md#LMS1661618) of the Resource Management (National Environmental Standards for Marine Aquaculture) Amendment Regulations (No 2) 2026 (SL 2026/263).
 
 </details>
 
@@ -2386,5 +2387,7 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Resource Management (National Environmental Standards for Marine Aquaculture) Amendment Regulations (No 2) 2026](../2026/263-resource-management-national-environmental-standards-for-marine-aquaculture.md#LMS1661612) (SL 2026/263)
 
 [Resource Management (National Environmental Standards for Marine Aquaculture) Amendment Regulations 2026](../2026/93-resource-management-national-environmental-standards-for-marine-aquaculture.md#LMS1593072) (SL 2026/93)
