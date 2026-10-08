@@ -10,9 +10,9 @@ gazetted: "2025-10-16"
 
 # Customer and Product Data (General Requirements) Regulations 2025
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/229-customer-and-product-data-general-requirements-regulations-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2025/229-customer-and-product-data-general-requirements-regulations-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2025/229-customer-and-product-data-general-requirements-regulations-2025.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2025/229/en/2026-05-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/229-customer-and-product-data-general-requirements-regulations-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2025/229-customer-and-product-data-general-requirements-regulations-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2025/229-customer-and-product-data-general-requirements-regulations-2025.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2025/229/en/2026-10-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 May 2026
+**Version as at:** 8 October 2026
 
 Cindy Kiro, Governor-General
 
@@ -47,11 +47,11 @@ These regulations are the Customer and Product Data (General Requirements) Regul
 
 (1) These regulations come into force on 1 December 2025.
 
-(2) However, [regulation 6](#LMS1519301) comes into force on 1 June 2027.
+(2) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
-- Regulation 2(2): amended, on 29 May 2026, by [regulation 4](../2026/151-customer-and-product-data-general-requirements-amendment-regulations-2026.md#LMS1605325) of the Customer and Product Data (General Requirements) Amendment Regulations 2026 (SL 2026/151).
+- Regulation 2(2): revoked, on 8 October 2026, by [regulation 4](../2026/267-customer-and-product-data-general-requirements-amendment-regulations-no-2-2026.md#LMS1662595) of the Customer and Product Data (General Requirements) Amendment Regulations (No 2) 2026 (SL 2026/267).
 
 </details>
 
@@ -101,22 +101,23 @@ The transitional, savings, and related provisions set out in [Schedule 1](#LMS14
 
 ### System to enable individual to act on behalf of customer to authorise data requests
 
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 8 October 2026, by [regulation 5](../2026/267-customer-and-product-data-general-requirements-amendment-regulations-no-2-2026.md#LMS1662596) of the Customer and Product Data (General Requirements) Amendment Regulations (No 2) 2026 (SL 2026/267).
+
+</details>
+
 <a id="LMS1519301"></a>
 
 #### 6 System to enable individual to act on behalf of customer to authorise data requests
 
-(1) For the purposes of [section 31(1)](../../../act/public/2025/14-customer-and-product-data-act-2025.md#LMS789750) of the Act, a data holder must have a system in place to enable a customer to do the following:
+<details><summary>Amendment history</summary>
 
-- (a) approve an individual (acting alone) to act on the customer’s behalf to give an authorisation under the Act in respect of requests under [section 15](../../../act/public/2025/14-customer-and-product-data-act-2025.md#LMS709487) of the Act:
-- (b) revoke that approval:
-- (c) notify the data holder of that approval or the revocation of that approval.
+- Regulation 6: revoked, on 8 October 2026, by [regulation 6](../2026/267-customer-and-product-data-general-requirements-amendment-regulations-no-2-2026.md#LMS1662597) of the Customer and Product Data (General Requirements) Amendment Regulations (No 2) 2026 (SL 2026/267).
 
-(2) The system must allow the customer to give an approval under subclause (1)(a) separately from the customer approving an individual to act on their behalf to do any of the following:
+</details>
 
-- (a) give an authorisation under the Act in respect of requests under [section 19](../../../act/public/2025/14-customer-and-product-data-act-2025.md#LMS710007) of the Act:
-- (b) instruct the data holder to perform an action otherwise than under the Act relating to authorising payments or opening or closing accounts:
-- (c) agree to any change to account access:
-- (d) agree to any change to the terms and conditions of an account.
+*\[Revoked\]*
 
 ### Data holder must give accredited requestor access to system
 
@@ -405,5 +406,7 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Customer and Product Data (General Requirements) Amendment Regulations (No 2) 2026](../2026/267-customer-and-product-data-general-requirements-amendment-regulations-no-2-2026.md#LMS1662589) (SL 2026/267)
 
 [Customer and Product Data (General Requirements) Amendment Regulations 2026](../2026/151-customer-and-product-data-general-requirements-amendment-regulations-2026.md#LMS1605319) (SL 2026/151)
