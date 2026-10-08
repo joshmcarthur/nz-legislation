@@ -10,9 +10,9 @@ gazetted: "2017-08-03"
 
 # Privacy (Information Sharing Agreement between Inland Revenue and Ministry of Social Development) Order 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/176-privacy-information-sharing-agreement-between-inland-revenue-and-ministry-of.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/176-privacy-information-sharing-agreement-between-inland-revenue-and-ministry-of.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/176-privacy-information-sharing-agreement-between-inland-revenue-and-ministry-of.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/176/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/176-privacy-information-sharing-agreement-between-inland-revenue-and-ministry-of.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/176-privacy-information-sharing-agreement-between-inland-revenue-and-ministry-of.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/176-privacy-information-sharing-agreement-between-inland-revenue-and-ministry-of.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/176/en/2026-10-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 July 2026
+**Version as at:** 8 October 2026
 
 Patsy Reddy, Governor-General
 
@@ -124,9 +124,16 @@ This order comes into force on 31 August 2017.
 
 **party** means a party to the agreement under [clause 5(1)](#DLM7358715)
 
+**PAYE income payment** has the same meaning as in [section RD 3](../../../act/public/2007/97-income-tax-act-2007.md#DLM1519941) of the Income Tax Act 2007
+
 **personal information** has the same meaning as in [section 7(1)](../../../act/public/2020/31-privacy-act-2020.md#LMS23312) of the Act
 
 **Revenue Acts** means the Acts referred to in [section 16C(1)](../../../act/public/1994/166-tax-administration-act-1994.md#DLM350195) of the Tax Administration Act 1994
+
+**specified subsidy** means any of the following:
+
+- (a) income-related rent payable under the [Public and Community Housing Management Act 1992](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM269427):
+- (b) social housing available under the [Public and Community Housing Management Act 1992](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM269427)
 
 **subsidies** means 1 or more of—
 
@@ -158,8 +165,10 @@ This order comes into force on 31 August 2017.
 - Clause 3(1) **benefit**: replaced, on 26 November 2018, by [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Clause 3(1) **dependent child**: amended, on 26 November 2018, by [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Clause 3(1) **information privacy principle**: amended, on 1 July 2023, by [clause 4(2)](../2023/80-privacy-information-sharing-agreement-between-inland-revenue-and-ministry-of.md#LMS836497) of the Privacy (Information Sharing Agreement between Inland Revenue and Ministry of Social Development) Amendment Order 2023 (SL 2023/80).
+- Clause 3(1) **PAYE income payment**: inserted, on 8 October 2026, by [clause 4](../2026/271-privacy-information-sharing-agreement-between-inland-revenue-and-ministry-of.md#LMS1662469) of the Privacy (Information Sharing Agreement between Inland Revenue and Ministry of Social Development) Amendment Order 2026 (SL 2026/271).
 - Clause 3(1) **personal information**: amended, on 1 July 2023, by [clause 4(3)](../2023/80-privacy-information-sharing-agreement-between-inland-revenue-and-ministry-of.md#LMS836497) of the Privacy (Information Sharing Agreement between Inland Revenue and Ministry of Social Development) Amendment Order 2023 (SL 2023/80).
 - Clause 3(1) **Revenue Acts**: replaced, on 1 July 2023, by [clause 4(4)](../2023/80-privacy-information-sharing-agreement-between-inland-revenue-and-ministry-of.md#LMS836497) of the Privacy (Information Sharing Agreement between Inland Revenue and Ministry of Social Development) Amendment Order 2023 (SL 2023/80).
+- Clause 3(1) **specified subsidy**: inserted, on 8 October 2026, by [clause 4](../2026/271-privacy-information-sharing-agreement-between-inland-revenue-and-ministry-of.md#LMS1662469) of the Privacy (Information Sharing Agreement between Inland Revenue and Ministry of Social Development) Amendment Order 2026 (SL 2026/271).
 - Clause 3(1) **subsidies** paragraph (b): replaced, on 26 November 2018, by [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Clause 3(1) **subsidies** paragraph (b)(i): amended, on 10 July 2026, by [section 41(2)](../../../act/public/2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 - Clause 3(1) **subsidies** paragraph (b)(i): amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
@@ -177,14 +186,20 @@ This order comes into force on 31 August 2017.
 
 (1) The information sharing agreement described in subclause (2) is approved.
 
-(2) The agreement is the Information Sharing Agreement Between Ministry of Social Development And Inland Revenue Department made in July 2017, as amended in September 2021 and July 2023.
+(2) The agreement is the Information Sharing Agreement Between Ministry of Social Development And Inland Revenue Department made in July 2017, as amended in September 2021, July 2023, and October 2026.
 
 (3) The amendments made in September 2021 come into force on 8 October 2021.
+
+(4) The amendments made in October 2026 come into force on 8 October 2026.
+
+(5) However, in respect of specified subsidies, the amendments made in October 2026 in connection with [clause 12A(2A)(b)](#LMS866139) of this order (adverse actions as a result of information about PAYE income payments) come into force on 3 July 2028.
 
 <details><summary>Amendment history</summary>
 
 - Clause 4: replaced, on 8 October 2021, by [clause 4](../2021/300-privacy-information-sharing-agreement-between-inland-revenue-and-ministry-of.md#LMS553868) of the Privacy (Information Sharing Agreement between Inland Revenue and Ministry of Social Development) Amendment Order 2021 (LI 2021/300).
-- Clause 4(2): amended, on 1 July 2023, by [clause 5](../2023/80-privacy-information-sharing-agreement-between-inland-revenue-and-ministry-of.md#LMS836498) of the Privacy (Information Sharing Agreement between Inland Revenue and Ministry of Social Development) Amendment Order 2023 (SL 2023/80).
+- Clause 4(2): amended, on 8 October 2026, by [clause 5(1)](../2026/271-privacy-information-sharing-agreement-between-inland-revenue-and-ministry-of.md#LMS1662470) of the Privacy (Information Sharing Agreement between Inland Revenue and Ministry of Social Development) Amendment Order 2026 (SL 2026/271).
+- Clause 4(4): inserted, on 8 October 2026, by [clause 5(2)](../2026/271-privacy-information-sharing-agreement-between-inland-revenue-and-ministry-of.md#LMS1662470) of the Privacy (Information Sharing Agreement between Inland Revenue and Ministry of Social Development) Amendment Order 2026 (SL 2026/271).
+- Clause 4(5): inserted, on 8 October 2026, by [clause 5(2)](../2026/271-privacy-information-sharing-agreement-between-inland-revenue-and-ministry-of.md#LMS1662470) of the Privacy (Information Sharing Agreement between Inland Revenue and Ministry of Social Development) Amendment Order 2026 (SL 2026/271).
 
 </details>
 
@@ -349,25 +364,35 @@ The following types of personal information may be shared under the agreement:
 
 <a id="LMS866139"></a>
 
-#### 12A Procedure for adverse actions by Ministry of Social Development in relation to child support payments
+#### 12A Procedure for adverse actions by Ministry of Social Development in certain circumstances
 
-(1) This clause applies to adverse actions in respect of benefits (for example, a decision to reduce or suspend the benefit).
+(1) This clause applies to adverse actions in respect of benefits or specified subsidies (for example, a decision to reduce a benefit).
 
-(2) The agreement provides that the Ministry of Social Development will not provide notice of an adverse action under [section 152](../../../act/public/2020/31-privacy-act-2020.md#LMS23585) of the Act in respect of adverse actions specified in Schedule 2 of the agreement that may be taken by the Ministry in relation to child support payments.
+(2) The agreement provides that, in the circumstances described in subclause (2A), the Ministry of Social Development will not provide notice of an adverse action under [section 152](../../../act/public/2020/31-privacy-act-2020.md#LMS23585) of the Act.
+
+(2A) The circumstances are adverse actions specified in [Schedule 2](../../../act/public/2020/31-privacy-act-2020.md#LMS23733) of the agreement that may be taken by the Ministry—
+
+- (a) in relation to child support payments; or
+- (b) as a result of information about PAYE income payments.
 
 (3) Before taking any of those adverse actions against an individual as a result of sharing personal information under the agreement, the Ministry must comply with—
 
 - (a) all applicable internal policies and guidelines of the Ministry; and
 - (b) the Solicitor-General’s Prosecution Guidelines (as applicable).
 
-(4) The Ministry must, immediately after any decision to reduce or suspend a benefit, take steps that are reasonable to notify the individual of—
+(4) The Ministry must, immediately after any decision to change a benefit or specified subsidy as a result of personal information shared under the agreement, take steps that are reasonable to notify the individual of—
 
-- (a) the details of their benefit change; and
+- (a) the details of their benefit or subsidy change; and
 - (b) their right to review and appeal the Ministry’s decision.
 
 <details><summary>Amendment history</summary>
 
 - Clause 12A: inserted, on 1 July 2023, by [clause 10](../2023/80-privacy-information-sharing-agreement-between-inland-revenue-and-ministry-of.md#LMS836504) of the Privacy (Information Sharing Agreement between Inland Revenue and Ministry of Social Development) Amendment Order 2023 (SL 2023/80).
+- Clause 12A heading: amended, on 8 October 2026, by [clause 6(1)](../2026/271-privacy-information-sharing-agreement-between-inland-revenue-and-ministry-of.md#LMS1662471) of the Privacy (Information Sharing Agreement between Inland Revenue and Ministry of Social Development) Amendment Order 2026 (SL 2026/271).
+- Clause 12A(1): replaced, on 8 October 2026, by [clause 6(2)](../2026/271-privacy-information-sharing-agreement-between-inland-revenue-and-ministry-of.md#LMS1662471) of the Privacy (Information Sharing Agreement between Inland Revenue and Ministry of Social Development) Amendment Order 2026 (SL 2026/271).
+- Clause 12A(2): replaced, on 8 October 2026, by [clause 6(3)](../2026/271-privacy-information-sharing-agreement-between-inland-revenue-and-ministry-of.md#LMS1662471) of the Privacy (Information Sharing Agreement between Inland Revenue and Ministry of Social Development) Amendment Order 2026 (SL 2026/271).
+- Clause 12A(2A): inserted, on 8 October 2026, by [clause 6(3)](../2026/271-privacy-information-sharing-agreement-between-inland-revenue-and-ministry-of.md#LMS1662471) of the Privacy (Information Sharing Agreement between Inland Revenue and Ministry of Social Development) Amendment Order 2026 (SL 2026/271).
+- Clause 12A(4): replaced, on 8 October 2026, by [clause 6(4)](../2026/271-privacy-information-sharing-agreement-between-inland-revenue-and-ministry-of.md#LMS1662471) of the Privacy (Information Sharing Agreement between Inland Revenue and Ministry of Social Development) Amendment Order 2026 (SL 2026/271).
 
 </details>
 
@@ -412,7 +437,7 @@ The following types of personal information may be shared under the agreement:
 
 (6) However, subclause (5)(b), to the extent that it might otherwise apply, does not apply if the adverse action is taken by Inland Revenue in the circumstance referred to in subclause (2).
 
-(7) This clause does not apply to adverse actions referred to in [clause 12A](#LMS866139) (that is, by the Ministry of Social Development in relation to child support payments).
+(7) This clause does not apply to adverse actions referred to in [clause 12A](#LMS866139) (that is, by the Ministry of Social Development in certain circumstances).
 
 <details><summary>Amendment history</summary>
 
@@ -424,6 +449,7 @@ The following types of personal information may be shared under the agreement:
 - Clause 13(3)(a)(ii): amended, on 1 July 2018, by [section 44(1)](../../../act/public/2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512395) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Clause 13(3)(b)(i): amended, on 1 July 2018, by [section 44(2)](../../../act/public/2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512395) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Clause 13(7): inserted, on 1 July 2023, by [clause 11(6)](../2023/80-privacy-information-sharing-agreement-between-inland-revenue-and-ministry-of.md#LMS836505) of the Privacy (Information Sharing Agreement between Inland Revenue and Ministry of Social Development) Amendment Order 2023 (SL 2023/80).
+- Clause 13(7): amended, on 8 October 2026, by [clause 7](../2026/271-privacy-information-sharing-agreement-between-inland-revenue-and-ministry-of.md#LMS1662472) of the Privacy (Information Sharing Agreement between Inland Revenue and Ministry of Social Development) Amendment Order 2026 (SL 2026/271).
 
 </details>
 
@@ -482,6 +508,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Privacy (Information Sharing Agreement between Inland Revenue and Ministry of Social Development) Amendment Order 2026](../2026/271-privacy-information-sharing-agreement-between-inland-revenue-and-ministry-of.md#LMS1662459) (SL 2026/271)
 
 Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40): [section 41(2)](../../../act/public/2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628)
 
