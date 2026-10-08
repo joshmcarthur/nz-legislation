@@ -10,7 +10,9 @@ gazetted: "2016-11-24"
 
 # Resource Management (National Environmental Standards for Telecommunication Facilities) Regulations 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/281-resource-management-national-environmental-standards-for-telecommunication.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/281-resource-management-national-environmental-standards-for-telecommunication.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/281-resource-management-national-environmental-standards-for-telecommunication.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/281/en/2016-11-21B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/281-resource-management-national-environmental-standards-for-telecommunication.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/281-resource-management-national-environmental-standards-for-telecommunication.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/281-resource-management-national-environmental-standards-for-telecommunication.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/281/en/2026-10-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 8 October 2026
 
 Patsy Reddy, Governor-General
 
@@ -20,7 +22,13 @@ At Wellington this 21st day of November 2016
 
 Present:<br>Her Excellency the Governor-General in Council
 
-These regulations are made under [sections 43](../../../act/public/1991/69-resource-management-act-1991.md#DLM233303) and [43A](../../../act/public/1991/69-resource-management-act-1991.md#DLM233307) of the Resource Management Act 1991—
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
+
+These regulations are made under [sections 43](../../../act/public/1991/69-resource-management-act-1991.md#DLM233303) and [43A](../../../act/public/1991/69-resource-management-act-1991.md#DLM233307) of the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264)—
 
 - (a) on the recommendation of the Minister for the Environment made in accordance with [section 44](../../../act/public/1991/69-resource-management-act-1991.md#DLM233335) of that Act; and
 - (b) on the advice and with the consent of the Executive Council.
@@ -49,8 +57,14 @@ These regulations come into force on 1 January 2017.
 
 These regulations—
 
-- (a) prescribe the standards that must be complied with in relation to the use of land for regulated activities for the purposes of [sections 9](../../../act/public/1991/69-resource-management-act-1991.md#DLM231918) and [15](../../../act/public/1991/69-resource-management-act-1991.md#DLM231978) of the Act; and
+- (a) prescribe the standards that must be complied with in relation to the use of land for regulated activities in respect of telecommunications for the purposes of [sections 9](../../../act/public/1991/69-resource-management-act-1991.md#DLM231918) and [15](../../../act/public/1991/69-resource-management-act-1991.md#DLM231978) of the Act; and
 - (b) classify regulated activities for the purposes of [section 87A](../../../act/public/1991/69-resource-management-act-1991.md#DLM2414711) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3(a): amended, on 8 October 2026, by [regulation 4](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657155) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+
+</details>
 
 <a id="DLM6985850"></a>
 
@@ -60,42 +74,54 @@ In these regulations, unless the context otherwise requires,—
 
 **Act** means the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264)
 
-**ancillary equipment** means telecommunications, radiocommunications, electrical or similar equipment it is necessary to install with a facility to enable the facility to operate as intended, but not a self-contained power unit or a lightning rod
+**ancillary equipment** has the meaning given in [regulation 4A](#LMS1694695)
 
 **antenna** means a device that receives or transmits radiocommunication or telecommunication signals, but not a small cell unit
 
-**antenna A** has the meaning given in regulation [26](#DLM6985609)
+**antenna A** has the meaning given in [regulation 26](#DLM6985609)
 
-**antenna B** has the meaning given in regulation [28](#DLM6985611)
+**antenna B** has the meaning given in [regulation 28](#DLM6985611)
 
-**antenna C** has the meaning given in regulation [30](#DLM6985613)
+**antenna C** has the meaning given in [regulation 30](#DLM6985613)
 
-**antenna D** has the meaning given in regulation [32](#DLM6985616)
+**antenna D** has the meaning given in [regulation 32](#DLM6985616)
 
-**baseline date** has the meaning given in regulation [6](#DLM7026383)
+**antenna DA** has the meaning given in [regulation 33A](#LMS1695086)
 
-**baseline pole** has the meaning given in regulation [6](#DLM7026383)
+**antenna E** has the meaning given in [regulation 34](#DLM6985618)
 
-**cabinet** means a casing around equipment that is necessary to operate a telecommunication network, but not any of the following:
+**baseline date** has the meaning given in [regulation 6](#DLM7026383)
+
+**baseline pole** has the meaning given in [regulation 6](#DLM7026383)
+
+**cabinet** means a casing around equipment (including battery storage) that is necessary to operate a telecommunication network, but not any of the following:
 
 - (a) a casing around an antenna, a small cell unit, ancillary equipment, or any part of a telecommunication line:
 - (b) a casing that is wholly underground:
 - (c) a casing that is inside a building:
 - (d) a building
 
+**city centre zone** means,—
+
+- (a) as listed in standard 8, a city centre zone:
+- (b) any other zone that is equivalent to a city centre zone (however described)
+
+**commercial zone** means,—
+
+- (a) as listed in standard 8, a commercial zone:
+- (b) any other zone that is equivalent to a commercial zone (however described)
+
 **customer connection line** means a telecommunication line that connects a telecommunications distribution network to a premises for the purpose of enabling a facility operator to provide telecommunication services to a customer
 
-**date A** has the meaning given in regulation [26](#DLM6985609)
+**date A** has the meaning given in [regulation 26](#DLM6985609)
 
-**date B** has the meaning given in regulation [28](#DLM6985611)
+**date C** has the meaning given in [regulation 30](#DLM6985613)
 
-**date C** has the meaning given in regulation [30](#DLM6985613)
-
-**date D** has the meaning given in regulation [32](#DLM6985616)
+**date D** has the meaning given in [regulation 32](#DLM6985616)
 
 **earthworks** means a disturbance of soil, earth, or substrate land surfaces (including by blading, boring, contouring, cutting, drilling, excavating, filling, moving, piling, placing, removing, replacing, ripping, thrusting, or trenching)
 
-**facility** means an antenna, cabinet, telecommunication line, or small cell unit
+**facility** means an antenna, cabinet, telecommunication line, small cell unit, or temporary facility
 
 **facility operator** means—
 
@@ -103,14 +129,48 @@ In these regulations, unless the context otherwise requires,—
 - (b) the Crown (as defined in [section 2(1)](../../../act/public/1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989); or
 - (c) a Crown agent (as defined in [section 10(1)](../../../act/public/2004/115-crown-entities-act-2004.md#DLM329649) of the Crown Entities Act 2004)
 
+**flange** means any projecting component connecting one part of a pole to another part of the pole
+
 **headframe** means a structure attached to a pole that—
 
 - (a) enables more than 1 antenna to be attached to the pole; and
-- (b) results in the notional envelope of the pole being larger than 0.7 m in diameter
+- (b) results in the notional envelope of the pole being larger than 1.2 m in diameter
 
-**installing and operating**, in relation to a facility, has the meaning given in regulation [5](#DLM6985605)
+**historic heritage building or structure** means any historic heritage building or structure protected by a rule in a plan because of its historic heritage value
 
-**location**, in relation to a facility that has not yet been installed, means the location where the facility will be once it has been installed
+**industrial zone** means,—
+
+- (a) as listed in standard 8, any of the following zones:
+  - (i) general industrial zone:
+  - (ii) heavy industrial zone:
+  - (iii) light industrial zone:
+- (b) any other zone that is equivalent to a zone listed in paragraph (a) (however described)
+
+**installing and operating**, in relation to a facility, self-contained power unit, or battery storage, has the meaning given in [regulation 5](#DLM6985605)
+
+**large format retail zone** means,—
+
+- (a) as listed in standard 8, a large format retail zone:
+- (b) any other zone that is equivalent to a large format retail zone (however described)
+
+**line A** has the meaning given in [regulation 41](#DLM6985626)
+
+**local centre zone** means,—
+
+- (a) as listed in standard 8, a local centre zone:
+- (b) any other zone that is equivalent to a local centre zone (however described)
+
+**location**, in relation to a facility or self-contained power unit that has not yet been installed, means the location where the facility or self-contained power unit will be once it has been installed
+
+**metropolitan centre zone** means,—
+
+- (a) as listed in standard 8, a metropolitan centre zone:
+- (b) any other zone that is equivalent to a metropolitan centre zone (however described)
+
+**mixed use zone** means,—
+
+- (a) as listed in standard 8, a mixed use zone:
+- (b) any other zone that is equivalent to a mixed use zone (however described)
 
 **mount** means equipment used to attach—
 
@@ -119,79 +179,226 @@ In these regulations, unless the context otherwise requires,—
 - (c) an antenna to a headframe; or
 - (d) a headframe to a pole
 
+**National Planning Standards** means the National Planning Standards whose approval under [section 58E](../../../act/public/1991/69-resource-management-act-1991.md#DLM7236200) of the Act was notified on 5 April 2019 (as amended or replaced from time to time)
+
+**neighbourhood centre zone** means,—
+
+- (a) as listed in standard 8, a neighbourhood centre zone:
+- (b) any other zone that is equivalent to a neighbourhood centre zone (however described)
+
 **non-dish antenna** means an antenna that is not a dish antenna
 
 **notional envelope**, for a pole, means the smallest notional cylindrical shape into which all non-dish antennas attached to the pole (including any shroud but not including any mount or ancillary equipment) would fit
 
+**open space and recreation zone** means,—
+
+- (a) as listed in standard 8, any of the following zones:
+  - (i) natural open space zone:
+  - (ii) open space zone:
+  - (iii) sport and active recreation zone:
+- (b) any other zone that is equivalent to a zone listed in paragraph (a) (however described)
+
 **pole** means a pole, mast, lattice tower, or similar structure, of a kind that is able to be used (with or without modification) to support antennas
 
-**pole A** has the meaning given in regulation [26](#DLM6985609)
+**pole A** has the meaning given in [regulation 26](#DLM6985609)
 
-**pole B** has the meaning given in regulation [28](#DLM6985611)
+**pole B** has the meaning given in [regulation 28](#DLM6985611)
 
-**pole C** has the meaning given in regulation [30](#DLM6985613)
+**pole C** has the meaning given in [regulation 30](#DLM6985613)
 
-**pole D** has the meaning given in regulation [32](#DLM6985616)
+**pole D** has the meaning given in [regulation 32](#DLM6985616)
+
+**pole DA** has the meaning given in [regulation 33A](#LMS1695086)
+
+**pole E** has the meaning given in [regulation 34](#DLM6985618)
 
 **protrusion distance** means the amount by which the outer edge of a dish antenna protrudes from the edge of the pole to which it is attached
 
-**regulated activity** means an activity that is declared by regulation [19](#DLM6985607), [26](#DLM6985609), [28](#DLM6985611), [30](#DLM6985613), [32](#DLM6985616), [34](#DLM6985618), [36](#DLM6985620), [38](#DLM6985622), [39](#DLM6985624), [41](#DLM6985626), or [43](#DLM6985628) to be a regulated activity
+**regulated activity** means an activity that is declared to be a regulated activity by these regulations
 
-**residential zone** means an area identified in a district plan or proposed district plan as being zoned primarily for residential activities, but not an area zoned for rural/residential or countryside living activities (however described)
+**residential height setback** has the meaning set out in [regulation 7B(2)](#LMS1694751)
 
-**RFG facility** means—
+**residential zone** means,—
 
-- (a) an antenna or a small cell unit, if it generates radiofrequency fields or will do so when it is in operation; or
-- (b) a cabinet, if the equipment in the cabinet generates radiofrequency fields or will do so when the equipment is in operation
+- (a) as listed in standard 8, any of the following zones:
+  - (i) general residential zone:
+  - (ii) high density residential zone:
+  - (iii) large lot residential zone:
+  - (iv) low density residential zone:
+  - (v) Māori purpose zone:
+  - (vi) medium density residential zone:
+  - (vii) settlement zone:
+- (b) any other zone that is equivalent to a zone listed in paragraph (a) (however described)
+
+**residential zone boundary** means the boundary between a residential zone and a commercial zone, industrial zone, large format retail zone, local centre zone, mixed use zone, or neighbourhood centre zone
+
+**RFG facility** means a facility or ancillary equipment that generates radiofrequency fields, or will do so when in operation
 
 **road reserve** means a formed legal road and any land next to it up to the legal boundary of the adjoining land
 
-**rural zone** means an area identified in a district plan or proposed district plan as being zoned primarily for rural activities, including an area zoned for rural/residential or countryside living activities (however described)
+**rural setback** has the meaning set out in [regulation 7C](#LMS1694754)
+
+**rural zone** means,—
+
+- (a) as listed in standard 8, any of the following zones:
+  - (i) general rural zone:
+  - (ii) rural lifestyle zone:
+  - (iii) rural production zone:
+- (b) any other zone that is equivalent to a zone listed in paragraph (a) (however described)
 
 **self-contained power unit** means equipment installed with a facility for the purpose of generating power for that facility (such as solar panels), including cables connecting the equipment to the facility
 
 **small cell unit** means a device—
 
 - (a) that receives or transmits radiocommunication or telecommunication signals; and
-- (b) the volume of which (including any ancillary equipment, but not including any cabling) is not more than 0.11 m<sup>3</sup>
+- (b) the volume of which (including any ancillary equipment, but not including any cabling) is not more than 0.33 m<sup>3</sup>
+
+**small-scale renewable electricity generation** means the operation of a self-contained power unit for the purpose of generating electricity from a solar panel, solar panel array, or 1 or more wind turbines, where the primary purpose is to provide electricity for on-site use at a facility
+
+**special purpose zone** means,—
+
+- (a) as listed in standard 8, any of the following zones:
+  - (i) airport zone:
+  - (ii) corrections zone:
+  - (iii) future urban zone:
+  - (iv) hospital zone:
+  - (v) port zone:
+  - (vi) stadium zone:
+  - (vii) tertiary education zone:
+- (b) any other zone that is equivalent to a zone listed in paragraph (a) (however described)
 
 **standard**, in relation to a regulated activity, means the standard set out for that activity in the regulation that declares it to be a regulated activity
 
+**standard 8** means standard 8 (zone framework standard) of the National Planning Standards
+
+**state of emergency** has the meaning set out in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002
+
 **surface-mounted line** means a telecommunication line that is mounted on the surface of a structure (such as a wall, fence, or paving)
 
-**telecommunication line** means a wire, or conductor of any other kind (including a fibre optic cable), referred to in paragraph (a) of the definition of line in [section 5](../../../act/public/2001/103-telecommunications-act-2001.md#DLM124974) of the Telecommunications Act 2001.
+**telecommunication line** means a wire, or conductor of any other kind (including a fibre optic cable), referred to in paragraph (a) of the definition of line in [section 5](../../../act/public/2001/103-telecommunications-act-2001.md#DLM124974) of the Telecommunications Act 2001
+
+**temporary facility** means an antenna, cabinet, telecommunication line, or small cell unit that—
+
+- (a) is not intended to be permanently fixed or installed at a site; and
+- (b) provides network coverage or capacity during—
+  - (i) a state of emergency; or
+  - (ii) an unplanned outage of an existing facility; or
+  - (iii) maintenance, replacement, or upgrading of an existing facility; or
+  - (iv) an event, such as a concert or festival; or
+  - (v) a high-capacity demand period
+
+**town centre zone** means,—
+
+- (a) as listed in standard 8, a town centre zone:
+- (b) any other zone that is equivalent to a town centre zone (however described).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4 **ancillary equipment**: replaced, on 8 October 2026, by [regulation 5(1)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657220) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+- Regulation 4 **antenna DA**: inserted, on 8 October 2026, by [regulation 5(13)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657220) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+- Regulation 4 **antenna E**: inserted, on 8 October 2026, by [regulation 5(13)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657220) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+- Regulation 4 **cabinet**: amended, on 8 October 2026, by [regulation 5(2)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657220) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+- Regulation 4 **city centre zone**: inserted, on 8 October 2026, by [regulation 5(13)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657220) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+- Regulation 4 **commercial zone**: inserted, on 8 October 2026, by [regulation 5(13)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657220) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+- Regulation 4 **date B**: revoked, on 8 October 2026, by [regulation 5(12)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657220) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+- Regulation 4 **facility**: replaced, on 8 October 2026, by [regulation 5(3)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657220) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+- Regulation 4 **flange**: inserted, on 8 October 2026, by [regulation 5(13)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657220) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+- Regulation 4 **headframe** paragraph (b): amended, on 8 October 2026, by [regulation 5(4)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657220) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+- Regulation 4 **historic heritage building or structure**: inserted, on 8 October 2026, by [regulation 5(13)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657220) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+- Regulation 4 **industrial zone**: inserted, on 8 October 2026, by [regulation 5(13)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657220) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+- Regulation 4 **installing and operating**: replaced, on 8 October 2026, by [regulation 5(5)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657220) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+- Regulation 4 **large format retail zone**: inserted, on 8 October 2026, by [regulation 5(13)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657220) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+- Regulation 4 **line A**: inserted, on 8 October 2026, by [regulation 5(13)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657220) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+- Regulation 4 **local centre zone**: inserted, on 8 October 2026, by [regulation 5(13)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657220) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+- Regulation 4 **location**: amended, on 8 October 2026, by [regulation 5(6)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657220) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+- Regulation 4 **metropolitan centre zone**: inserted, on 8 October 2026, by [regulation 5(13)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657220) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+- Regulation 4 **mixed use zone**: inserted, on 8 October 2026, by [regulation 5(13)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657220) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+- Regulation 4 **National Planning Standards**: inserted, on 8 October 2026, by [regulation 5(13)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657220) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+- Regulation 4 **neighbourhood centre zone**: inserted, on 8 October 2026, by [regulation 5(13)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657220) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+- Regulation 4 **open space and recreation zone**: inserted, on 8 October 2026, by [regulation 5(13)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657220) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+- Regulation 4 **pole DA**: inserted, on 8 October 2026, by [regulation 5(13)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657220) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+- Regulation 4 **pole E**: inserted, on 8 October 2026, by [regulation 5(13)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657220) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+- Regulation 4 **regulated activity**: replaced, on 8 October 2026, by [regulation 5(7)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657220) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+- Regulation 4 **residential height setback**: inserted, on 8 October 2026, by [regulation 5(13)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657220) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+- Regulation 4 **residential zone**: replaced, on 8 October 2026, by [regulation 5(8)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657220) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+- Regulation 4 **residential zone boundary**: inserted, on 8 October 2026, by [regulation 5(13)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657220) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+- Regulation 4 **RFG facility**: replaced, on 8 October 2026, by [regulation 5(9)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657220) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+- Regulation 4 **rural setback**: inserted, on 8 October 2026, by [regulation 5(13)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657220) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+- Regulation 4 **rural zone**: replaced, on 8 October 2026, by [regulation 5(10)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657220) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+- Regulation 4 **small cell unit** paragraph (b): amended, on 8 October 2026, by [regulation 5(11)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657220) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+- Regulation 4 **small-scale renewable electricity generation**: inserted, on 8 October 2026, by [regulation 5(13)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657220) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+- Regulation 4 **special purpose zone**: inserted, on 8 October 2026, by [regulation 5(13)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657220) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+- Regulation 4 **standard 8**: inserted, on 8 October 2026, by [regulation 5(13)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657220) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+- Regulation 4 **state of emergency**: inserted, on 8 October 2026, by [regulation 5(13)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657220) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+- Regulation 4 **temporary facility**: inserted, on 8 October 2026, by [regulation 5(13)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657220) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+- Regulation 4 **town centre zone**: inserted, on 8 October 2026, by [regulation 5(13)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657220) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+
+</details>
+
+<a id="LMS1694695"></a>
+
+#### 4A Meaning of ancillary equipment
+
+(1) In these regulations, **ancillary equipment** means the following equipment installed with a facility or self-contained power unit:
+
+- (a) telecommunications, radiocommunications, electrical, or similar equipment necessary to enable the facility or self-contained power unit to operate as intended, including remote radio heads and units, GPS antenna, cable trays, and conduits; and
+- (b) guy wires and associated anchor structures; and
+- (c) security devices and cameras; and
+- (d) lightning rods.
+
+(2) **Ancillary equipment** does not include a self-contained power unit or battery storage.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4A: inserted, on 8 October 2026, by [regulation 6](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657224) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+
+</details>
 
 <a id="DLM6985605"></a>
 
-#### 5 Installing and operating a facility
+#### 5 Installing and operating facility, self-contained power unit, or battery storage
 
-(1) **Installing and operating** a facility means—
+(1) **Installing and operating**, in respect of relevant equipment, means—
 
-- (a) installing and operating the facility; and
-- (b) installing and operating any of the following:
-  - (i) ancillary equipment for the facility:
+- (a) installing and operating the relevant equipment, including upgrading, replacing, removing, and decommissioning the relevant equipment; and
+- (b) installing and operating, including upgrading, replacing, removing, and decommissioning, any of the following:
+  - (i) in relation to a facility or self-contained power unit, ancillary equipment:
   - (ii) in relation to an antenna attached to a pole, the pole and any headframe, mount, or shroud:
-  - (iii) in relation to an antenna on a building, any mount or shroud:
-  - (iv) in relation to a cabinet, the equipment in the cabinet:
-  - (v) in relation to a telecommunication line, any structure supporting the line:
-  - (vi) a lightning rod for the facility:
-  - (vii) a plinth or other foundation supporting the facility or anything referred to in this paragraph; and
-- (c) carrying out repairs and maintenance of the facility or anything referred to in paragraph (b); and
-- (d) carrying out earthworks associated with anything referred to in paragraph (a), (b), or (c).
+  - (iii) in relation to a temporary facility, a structure, enclosure, or platform that houses or supports the temporary facility, for example, a trailer or container:
+  - (iv) in relation to an antenna on a building, any mount or shroud:
+  - (v) in relation to a cabinet, the equipment in the cabinet:
+  - (vi) in relation to a telecommunication line, any structure supporting the line:
+  - (vii) a plinth or other foundation supporting the relevant equipment or anything referred to in this paragraph:
+  - (viii) any other equipment, other than a self-contained power unit or battery storage, reasonably necessary to enable the relevant equipment to operate as intended; and
+- (c) carrying out repairs and maintenance of the relevant equipment or anything referred to in paragraph (b); and
+- (d) carrying out earthworks associated with anything referred to in paragraph (a), (b), or (c); and
+- (e) in relation to a temporary facility or a self-contained power unit or battery installed to power a temporary facility, leaving the temporary facility, self-contained power unit, battery storage, and any ancillary equipment at a site when the facility, unit, or storage is not in operation.
 
-(2) However, **installing and operating** a facility does not include—
+(2) However, **installing and operating** relevant equipment does not include—
 
-- (a) installing and operating either of the following:
-  - (i) a self-contained power unit:
-  - (ii) a track that provides access to the facility; or
-- (b) carrying out repairs and maintenance of anything referred to in paragraph (a); or
-- (c) carrying out earthworks associated with anything referred to in paragraph (a) or (b).
+- (a) installing or operating, including upgrading, replacing, removing, or decommissioning, a track that provides access to the relevant equipment; or
+- (b) carrying out repairs or maintenance of anything referred to in paragraph (a); or
+- (c) carrying out earthworks associated with—
+  - (i) anything referred to in paragraphs (a) and (b); or
+  - (ii) a temporary facility or a self-contained power unit or battery storage installed to power a temporary facility, except—
+    - (A) earthworks required for the temporary ground anchoring of guy wires; or
+    - (B) micro-trenching to install cables for power or telecommunication lines to the temporary facility.
+
+(3) All micro-trenching referred to in subclause (2)(c)(ii) must be carried out in accordance with the requirements that apply to item 2.2.1 of [Schedule 3](../2017/82-telecommunications-property-access-regulations-2017.md#DLM7233544) of the Telecommunications (Property Access) Regulations 2017.
+
+(4) In this regulation, **relevant equipment** means a facility, self-contained power unit, or battery storage.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5: replaced, on 8 October 2026, by [regulation 7](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657228) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+
+</details>
 
 <a id="DLM7026383"></a>
 
 #### 6 Meaning of baseline pole and baseline date
 
-(1) This regulation defines the terms **baseline pole** and **baseline date** in relation to pole A in regulation [27](#DLM6985680), pole C in regulation [31](#DLM6985688), and pole D in regulation [33](#DLM6985699) (the **relevant pole**).
+(1) This regulation defines the terms **baseline pole** and **baseline date** in relation to pole A in [regulation 27](#DLM6985680), pole C in [regulation 31](#DLM6985688), and pole D in [regulation 33](#DLM6985699) (the **relevant pole**).
 
 (2) If the relevant pole was erected before 1 January 2017,—
 
@@ -201,12 +408,12 @@ In these regulations, unless the context otherwise requires,—
 (3) If the relevant pole was erected after 1 January 2017 for a purpose other than the installation of an antenna,—
 
 - (a) the baseline pole is the relevant pole; and
-- (b) the baseline date is date A for regulation [27](#DLM6985680), date C for regulation [31](#DLM6985688), and date D for regulation [33](#DLM6985699).
+- (b) the baseline date is date A for [regulation 27](#DLM6985680), date C for [regulation 31](#DLM6985688), and date D for [regulation 33](#DLM6985699).
 
 (4) If the relevant pole was erected after 1 January 2017, for the purpose of installing 1 or more antennas on it, and is not a replacement for another pole,—
 
 - (a) the baseline pole is the relevant pole; and
-- (b) the baseline date is date A for regulation [27](#DLM6985680), date C for regulation [31](#DLM6985688), and date D for regulation [33](#DLM6985699).
+- (b) the baseline date is date A for [regulation 27](#DLM6985680), date C for [regulation 31](#DLM6985688), and date D for [regulation 33](#DLM6985699).
 
 (5) If the relevant pole was erected after 1 January 2017, for the purpose of installing 1 or more antennas on it, and is a replacement for another pole (**pole X**),—
 
@@ -224,9 +431,11 @@ In these regulations, unless the context otherwise requires,—
 - (a) from the bottom of the cabinet at its lowest point (not including any plinth or other foundation):
 - (b) to the highest point of the cabinet.
 
-(2) The width of a pole is to be measured at the widest point of the pole (not including any antenna, headframe, mount, shroud, or ancillary equipment).
+(1A) The total footprint of all cabinets in a group designed and installed to accommodate 2 or more facility operators is to be measured not including the space between the cabinets in the group.
 
-(3) The width of a headframe is to be measured at the widest point of the headframe and all antennas attached to it (not including any shroud or ancillary equipment).
+(2) The width of a pole is to be measured at the widest point of the pole (not including any antenna, flange, headframe, mount, shroud, or ancillary equipment).
+
+(3) The width of a headframe is to be measured at the widest point of the headframe (not including any antenna, shroud, flange, or ancillary equipment).
 
 (4) The width of a support structure for a telecommunication line is to be measured at the widest point of the structure (not including the line or any ancillary equipment).
 
@@ -248,9 +457,84 @@ In these regulations, unless the context otherwise requires,—
 - (a) from the point described in subclause (6)(a):
 - (b) to the highest point of the pole, any headframe, and all antennas (not including any mount, shroud, or ancillary equipment).
 
+(7A) The height of a solar panel, solar panel array, or wind turbine is to be measured from,—
+
+- (a) if it is erected on the ground and with no plinth or other foundation, ground level; or
+- (b) if it is erected on the ground with a plinth or other foundation, the top of the plinth or foundation.
+
+(7B) The total footprint of a solar panels or solar panel arrays for all facility operators at a site is to be measured not including the space between the solar panels.
+
 (8) All measurements are to be made not including any lightning rod.
 
 (9) The distance between 2 things is to be measured at their closest point.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7(1A): inserted, on 8 October 2026, by [regulation 8(1)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657229) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+- Regulation 7(2): amended, on 8 October 2026, by [regulation 8(2)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657229) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+- Regulation 7(3): replaced, on 8 October 2026, by [regulation 8(3)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657229) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+- Regulation 7(7A): inserted, on 8 October 2026, by [regulation 8(4)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657229) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+- Regulation 7(7B): inserted, on 8 October 2026, by [regulation 8(4)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657229) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+
+</details>
+
+<a id="LMS1694709"></a>
+
+#### 7A Determination and effect of zone adjoining road reserve
+
+(1) Subclause (2) applies if a part of a road reserve is not zoned or is in a different zone from the land that it is immediately next to (**zone A**).
+
+(2) For the purposes of [regulations 7C](#LMS1694754), [20](#DLM6985647), [24](#DLM6985653), [27](#DLM6985680), and [29](#DLM6985684), the part of the road reserve **adjoins** zone A if it is on the same side of a formed legal road (divided by the centre line) as land in zone A.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7A: inserted, on 8 October 2026, by [regulation 9](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657239) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+
+</details>
+
+<a id="LMS1694751"></a>
+
+#### 7B Meaning of exceeding residential height setback
+
+(1) In these regulations, a pole and all its headframes and antennas **exceeds** the residential height setback if any part of the pole, or the antenna or headframe attached to the pole,—
+
+- (a) projects beyond the 60° recession plane; and
+- (b) is located within a commercial zone, industrial zone, large format retail zone, local centre zone, mixed use zone, or neighbourhood centre zone.
+
+(2) In this regulation, **residential height setback** means a 60° recession plane measured from a point 4 m vertically above ground level along a residential zone boundary, as shown in the following diagram:
+
+![Residential Zone Boundary Diagram](281-resource-management-national-environmental-standards-for-telecommunication/resmang1v2.jpg)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7B: inserted, on 8 October 2026, by [regulation 9](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657239) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+
+</details>
+
+<a id="LMS1694754"></a>
+
+#### 7C Meaning of rural setback
+
+(1) **Rural setback** means land that—
+
+- (a) is in a rural zone or in a road reserve that adjoins a rural zone; and
+- (b) falls within 50 m (measured horizontally) of any relevant building.
+
+(2) When determining whether a pole, headframe, solar panel, or wind turbine falls within the rural setback, the relevant measurement is between—
+
+- (a) the exterior wall of a relevant building (excluding staircases, decks, and patios); and
+- (b) the point of the pole, antenna, headframe, solar panel, or wind turbine that is closest to the relevant building.
+
+(3) In this regulation, a **relevant building** is a building that is located in any zone and is—
+
+- (a) used for residential or educational purposes, or is a marae, papakāinga, or place of worship; and
+- (b) not located at a site on which a relevant pole, headframe, solar panel, or wind turbine is being installed.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7C: inserted, on 8 October 2026, by [regulation 9](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657239) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+
+</details>
 
 <a id="DLM6985904"></a>
 
@@ -289,10 +573,61 @@ A regulated activity is a permitted activity if it is carried out in accordance 
 
 #### 12 Status if not permitted activity
 
-If a regulated activity is not a permitted activity under regulation [11](#DLM6985630),—
+(1) This regulation applies if a regulated activity is not a permitted activity under [regulation 11](#DLM6985630).
 
-- (a) if the facility is an RFG facility, the status of the activity is to be determined under regulation [13](#DLM6985636); or
-- (b) otherwise, the status of the activity is to be determined under regulations [14](#DLM6985634) to [18](#DLM6985632).
+(2) If the activity is the installation and operation of a customer connection line by a facility operator on a historic heritage building or structure, the status of the activity is to be determined under [regulation 12A](#LMS1694996).
+
+(3) If the activity is installing and operating a self-contained power unit for the purposes of small-scale renewable electricity generation, the status of the activity is to be determined under [regulation 12B](#LMS1695079).
+
+(4) If the facility is an RFG facility, the status of the activity is to be determined under [regulation 13](#DLM6985636).
+
+(5) Otherwise, the status of the activity is to be determined under [regulations 14 to 18](#DLM6985634).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 12: replaced, on 8 October 2026, by [regulation 10](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657240) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+
+</details>
+
+<a id="LMS1694996"></a>
+
+#### 12A Status in respect of installation of customer connection on historic heritage building or structure
+
+(1) The installation and operation of a customer connection line by a facility operator on a historic heritage building or structure is a restricted discretionary activity if [regulations 39](#DLM6985624) and [40(2)(c)](#DLM6985809) are not complied with.
+
+(2) If an activity is a restricted discretionary activity under subclause (1), discretion is limited to the following matters:
+
+- (a) the effects on historic heritage:
+- (b) any reasonable alternative installation solution.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 12A: inserted, on 8 October 2026, by [regulation 11](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657243) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+
+</details>
+
+<a id="LMS1695079"></a>
+
+#### 12B Status in respect of small-scale renewable electricity generation
+
+(1) Installing and operating a self-contained power unit for the purposes of small-scale renewable electricity generation to power a facility, ancillary equipment, or battery storage is a restricted discretionary activity if [regulation 43D](#LMS1695211) is not complied with.
+
+(2) If an activity is a restricted discretionary activity under subclause (1), discretion is limited to the following matters:
+
+- (a) the effects on the safe and efficient operation of telecommunication or other infrastructure networks:
+- (b) the effects of the operation of the activity, including noise:
+- (c) the visual dominance (including impacts of bulk and scale of the facility or self-contained power unit), shadow flicker, and shading effects of the facility or self-contained power unit on adjacent properties and the surrounding environment:
+- (d) the impact on the existing rural character of the surrounding environment:
+- (e) the extent to which a non-compliance is due to evolving technology:
+- (f) the measures available to avoid, mitigate, or remedy any adverse environmental effects.
+
+(3) Subclause (1) does not apply to a self-contained power unit that powers a temporary facility.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 12B: inserted, on 8 October 2026, by [regulation 11](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657243) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+
+</details>
 
 <a id="DLM6985636"></a>
 
@@ -301,19 +636,19 @@ If a regulated activity is not a permitted activity under regulation [11](#DLM69
 (1) This regulation applies to a regulated activity if—
 
 - (a) the facility is an RFG facility; and
-- (b) the activity is not a permitted activity under regulation [11](#DLM6985630).
+- (b) the activity is not a permitted activity under [regulation 11](#DLM6985630).
 
-(2) If regulation [55](#DLM6985640) is complied with,—
+(2) If [regulation 55](#DLM6985640) is complied with,—
 
 - (a) in respect of the generation of radiofrequency fields, the activity is a permitted activity; and
-- (b) in all other respects, the status of the activity is to be determined in accordance with regulations [14](#DLM6985634) to [18](#DLM6985632).
+- (b) in all other respects, the status of the activity is to be determined in accordance with [regulations 14 to 18](#DLM6985634).
 
-(3) If regulation [55](#DLM6985640) is not complied with—
+(3) If [regulation 55](#DLM6985640) is not complied with—
 
 - (a) in respect of the generation of radiofrequency fields, the activity is a non-complying activity; and
 - (b) in all other respects,—
   - (i) if all other regulations compliance with which are part of the standard are complied with, the activity is a permitted activity; or
-  - (ii) otherwise, the status of the activity is to be determined in accordance with regulations [14](#DLM6985634) to [18](#DLM6985632).
+  - (ii) otherwise, the status of the activity is to be determined in accordance with [regulations 14 to 18](#DLM6985634).
 
 <a id="DLM6985634"></a>
 
@@ -388,20 +723,28 @@ A regulated activity is a prohibited activity if—
 
 (2) The standard for the activity is that—
 
-- (a) regulation [20](#DLM6985647) or [21](#DLM6985645), as applicable, must be complied with; and
+- (a) [regulation 20](#DLM6985647) or [21](#DLM6985645), as applicable, must be complied with; and
 - (b) if the cabinet is in a road reserve,—
-  - (i) regulation [22](#DLM6985649) must be complied with (subject to regulation [23](#DLM6985651)); and
-  - (ii) regulation [24](#DLM6985653) must be complied with; and
-- (c) if the cabinet is not in a road reserve, regulation [25](#DLM6985655) must be complied with; and
-- (d) each regulation in subpart [5](#DLM6985992), if it applies, must be complied with; and
-- (e) if the activity includes earthworks, regulation [54](#DLM6985657) must be complied with; and
-- (f) if the cabinet is an RFG facility, regulation [55](#DLM6985640) must be complied with.
+  - (i) [regulation 22](#DLM6985649) must be complied with (subject to [regulation 23](#DLM6985651)); and
+  - (ii) [regulation 24](#DLM6985653) must be complied with; and
+- (c) if the cabinet is not in a road reserve, [regulation 25](#DLM6985655) must be complied with; and
+- (d) each regulation in [subpart 5](#DLM6985992), if it applies, must be complied with; and
+- (e) if the activity includes earthworks, [regulation 54](#DLM6985657) must be complied with; and
+- (f) if the cabinet is an RFG facility, [regulation 55](#DLM6985640) must be complied with.
+
+(3) This regulation does not apply to a cabinet that is or is part of a temporary facility.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 19(3): inserted, on 8 October 2026, by [regulation 12](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657245) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+
+</details>
 
 <a id="DLM6985647"></a>
 
 #### 20 Cabinet not servicing antenna on building
 
-(1) This regulation applies to any cabinet other than one to which regulation [21](#DLM6985645) applies.
+(1) This regulation applies to any cabinet other than one to which [regulation 21](#DLM6985645) applies.
 
 (2) This regulation is complied with if—
 
@@ -415,20 +758,30 @@ A regulated activity is a prohibited activity if—
 
 - (a) if the cabinet is in a road reserve that is in, or adjoins, a residential zone,—
   - (i) the height of the cabinet must not be more than 1.8 m; and
-  - (ii) the footprint of the cabinet must not be more than 1.4 m<sup>2</sup>; and
-  - (iii) the group rules in regulation [22](#DLM6985649) must be complied with (subject to regulation [23](#DLM6985651)):
+  - (ii) the footprint of the cabinet must not be more than 2.25 m<sup>2</sup>; and
+  - (iii) the group rules in [regulation 22](#DLM6985649) must be complied with (subject to [regulation 23](#DLM6985651)):
 - (b) if the cabinet is in any other road reserve,—
   - (i) the height of the cabinet must not be more than 2 m; and
-  - (ii) the footprint of the cabinet must not be more than 2 m<sup>2</sup>; and
-  - (iii) the group rules in regulation [22](#DLM6985649) must be complied with (subject to regulation [23](#DLM6985651)):
+  - (ii) the footprint of the cabinet must not be more than 3 m<sup>2</sup>; and
+  - (iii) the group rules in [regulation 22](#DLM6985649) must be complied with (subject to [regulation 23](#DLM6985651)):
 - (c) if the cabinet is not in a road reserve and is in a residential zone,—
   - (i) the height of the cabinet must not be more than 2 m; and
   - (ii) the footprint of the cabinet must not more than 2 m<sup>2</sup>:
 - (d) if the cabinet is not in a road reserve and is not in a residential zone,—
   - (i) the height of the cabinet must not be more than 2.5 m; and
-  - (ii) the footprint of the cabinet must not be more than 5 m<sup>2</sup>.
+  - (ii) the footprint of the cabinet must not be more than 5 m<sup>2</sup>:
+- (e) despite paragraphs (a) to (d), if the cabinet is designed and installed to accommodate 2 or more facility operators, the footprint of the cabinet may be up to 5 m<sup>2</sup>.
 
-(4) In this regulation, part of a road reserve **adjoins** a residential zone if that part of the road reserve adjoins, and is on the same side of the road as, land that is in a residential zone.
+(4) *\[Revoked\]*
+
+<details><summary>Amendment history</summary>
+
+- Regulation 20(3)(a)(ii): amended, on 8 October 2026, by [regulation 13(1)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657246) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+- Regulation 20(3)(b)(ii): amended, on 8 October 2026, by [regulation 13(2)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657246) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+- Regulation 20(3)(d): inserted, on 8 October 2026, by [regulation 13(3)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657246) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+- Regulation 20(4): revoked, on 8 October 2026, by [regulation 13(4)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657246) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+
+</details>
 
 <a id="DLM6985645"></a>
 
@@ -448,8 +801,14 @@ A regulated activity is a prohibited activity if—
 
 - (a) if the cabinet is on the building,—
   - (i) the height of the cabinet must not be more than 2 m; and
-  - (ii) the footprint of the cabinet must not be more than 2 m<sup>2</sup>:
-- (b) if the cabinet is not on the building, the requirements set out in regulation [20](#DLM6985647)(3) must be complied with.
+  - (ii) the footprint of the cabinet must not be more than 3 m<sup>2</sup>:
+- (b) if the cabinet is not on the building, the requirements set out in [regulation 20(3)](#DLM6985647) must be complied with.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 21(3)(a)(ii): amended, on 8 October 2026, by [regulation 14](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657247) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+
+</details>
 
 <a id="DLM6985649"></a>
 
@@ -458,13 +817,25 @@ A regulated activity is a prohibited activity if—
 (1) The **group rules** for a cabinet in a road reserve are that, at the time a cabinet is installed,—
 
 - (a) the cabinet must be—
-  - (i) at least 30 m away from any other cabinet that is on the same side of the road; or
+  - (i) at least 10 m away from any other cabinet that is on the same side of the road; or
   - (ii) in a group of cabinets; and
 - (b) if the cabinet is in a group,—
-  - (i) each cabinet in the group must be at least 30 m away from any cabinet that is on the same side of the road and is not in the group; and
-  - (ii) the total footprint of all cabinets in the group must not be more than 2 m<sup>2</sup>.
+  - (i) each cabinet in the group must be at least 10 m away from any cabinet that is on the same side of the road and is not in the group; and
+  - (ii) the total footprint of all cabinets in the group must not be more than 3 m<sup>2</sup>; and
+- (c) if a cabinet is in a group designed and installed to accommodate 2 or more facility operators in separate cabinets (a **multi-operator group**),—
+  - (i) the total footprint of all cabinets in a multi-operator group designed to accommodate 2 facility operators must not be more than 6 m<sup>2</sup>; and
+  - (ii) the total footprint of all cabinets in a multi-operator group designed to accommodate 3 or more facility operators must not be more than 9 m<sup>2</sup>.
 
 (2) Two or more cabinets are in a **group** if the distance between each cabinet and the one nearest to it is not more than 0.5 m.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 22(1)(a)(i): amended, on 8 October 2026, by [regulation 15(1)(a)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657249) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+- Regulation 22(1)(b)(i): amended, on 8 October 2026, by [regulation 15(1)(a)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657249) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+- Regulation 22(1)(b)(ii): amended, on 8 October 2026, by [regulation 15(1)(b)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657249) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+- Regulation 22(1)(c): inserted, on 8 October 2026, by [regulation 15(2)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657249) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+
+</details>
 
 <a id="DLM6985651"></a>
 
@@ -476,7 +847,7 @@ A regulated activity is a prohibited activity if—
 - (b) the equipment in the new cabinet—
   - (i) is for the purposes of the same telecommunications network as the equipment in the old cabinet; or
   - (ii) relates to a telecommunications network that will replace the network to which the equipment in the old cabinet relates; and
-- (c) in the absence of this regulation, the group rules in regulation [22](#DLM6985649) would not be complied with in relation to the new cabinet.
+- (c) in the absence of this regulation, the group rules in [regulation 22](#DLM6985649) would not be complied with in relation to the new cabinet.
 
 (2) For the purposes of determining whether the group rules are complied with in relation to the new cabinet, compliance with the group rules—
 
@@ -495,7 +866,7 @@ A regulated activity is a prohibited activity if—
 
 (2) This regulation is complied with if the noise from the cabinet does not exceed the noise limits set out in subclauses (3) and (4).
 
-(3) If the cabinet is located in a residential zone or an adjoining road reserve, the noise limits for the cabinet are,—
+(3) If the cabinet is located in a residential zone or a road reserve that is in, or adjoins, a residential zone, the noise limits for the cabinet are,—
 
 - (a) between 7 am and 10 pm, 50 dB L<sub>Aeq(5min)</sub>; and
 - (b) between 10 pm and 7 am,—
@@ -529,8 +900,6 @@ A regulated activity is a prohibited activity if—
 
 (8) In this regulation,—
 
-**adjoining road reserve**, in relation to a zone in a district plan or proposed district plan, means that part of a road reserve that adjoins, and is on the same side of the road as, land that is in that zone
-
 **L<sub>Aeq(5min)</sub>** has the same meaning as in NZS 6801
 
 **L<sub>AFmax</sub>** has the same meaning as in NZS 6801
@@ -539,6 +908,13 @@ A regulated activity is a prohibited activity if—
 
 **NZS 6802** means NZS 6802:2008 Acoustics – Environmental noise.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 24(3): amended, on 8 October 2026, by [regulation 16(1)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657251) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+- Regulation 24(8) **adjoining road reserve**: revoked, on 8 October 2026, by [regulation 16(2)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657251) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+
+</details>
+
 <a id="DLM6985655"></a>
 
 #### 25 Noise limits for cabinet not in road reserve
@@ -546,6 +922,32 @@ A regulated activity is a prohibited activity if—
 (1) This regulation applies to a cabinet not located in a road reserve.
 
 (2) This regulation is complied with if the cabinet is installed and operated in accordance with the district rules about noise from a facility at the place where the cabinet is located.
+
+**How noise to be measured**
+
+(3) The measurement of the noise from a cabinet must be made, adjusted, and assessed in accordance with [regulation 24(5)](#DLM6985653).
+
+**Where noise to be measured**
+
+(4) If a building containing a habitable room is within 4 m of where a cabinet is located, the noise must be measured at a point that is—
+
+- (a) 1 m from the side of the building; or
+- (b) on the vertical plane of the side of the building.
+
+(5) In any other case, the noise must be measured at a point that is—
+
+- (a) at least 3 m from the cabinet; and
+- (b) within the boundaries of land adjoining the site where the cabinet is located.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 25(3) heading: inserted, on 8 October 2026, by [regulation 17](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657252) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+- Regulation 25(3): inserted, on 8 October 2026, by [regulation 17](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657252) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+- Regulation 25(4) heading: inserted, on 8 October 2026, by [regulation 17](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657252) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+- Regulation 25(4): inserted, on 8 October 2026, by [regulation 17](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657252) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+- Regulation 25(5): inserted, on 8 October 2026, by [regulation 17](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657252) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+
+</details>
 
 <a id="DLM6985927"></a>
 
@@ -569,22 +971,30 @@ A regulated activity is a prohibited activity if—
 
 (2) The standard for the activity is that—
 
-- (a) regulation [27](#DLM6985680) must be complied with; and
-- (b) each regulation in subpart 5, if it applies, must be complied with; and
-- (c) if the activity includes earthworks, regulation [54](#DLM6985657) must be complied with; and
-- (d) if the antenna is an RFG facility, regulation [55](#DLM6985640) must be complied with.
+- (a) [regulation 27](#DLM6985680) must be complied with; and
+- (b) each regulation in [subpart 5](#DLM6985992), if it applies, must be complied with; and
+- (c) if the activity includes earthworks, [regulation 54](#DLM6985657) must be complied with; and
+- (d) if the antenna is an RFG facility, [regulation 55](#DLM6985640) must be complied with.
+
+(3) This regulation does not apply to an antenna that is or is part of a temporary facility.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 26(3): inserted, on 8 October 2026, by [regulation 18](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657254) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+
+</details>
 
 <a id="DLM6985680"></a>
 
 #### 27 Antenna on existing pole in road reserve
 
-(1) This regulation applies to the regulated activity described in regulation [26](#DLM6985609).
+(1) This regulation applies to the regulated activity described in [regulation 26](#DLM6985609).
 
 (2) This regulation is complied with if, at the time antenna A is installed,—
 
 - (a) if pole A is moved or replaced, the location of the pole on which antenna A is installed (the **final pole**)—
   - (i) is in the road reserve; and
-  - (ii) is not more than 5 m from pole A’s location on date A; and
+  - (ii) if pole A was within a rural setback in a road reserve on date A, not more than 5 m from pole A’s location on date A; and
 - (b) the antenna size rules in subclause (3) or (4) are complied with; and
 - (c) the number of dish antennas attached to the final pole is not more than,—
   - (i) if more than 2 dish antennas were attached to pole A on date A, that number; or
@@ -599,34 +1009,70 @@ A regulated activity is a prohibited activity if—
   - (i) if antenna A is a replacement for an existing non-dish antenna the width of which was more than 0.7 m, the width of the replaced antenna; or
   - (ii) otherwise, 0.7 m; or
 - (b) if the final pole does not have a headframe, the notional envelope for the final pole must not be larger than,—
-  - (i) if pole A’s notional envelope on date A was larger than 3.5 m in length and 0.7 m in diameter, the size of pole A’s notional envelope on date A; or
-  - (ii) otherwise, 3.5 m in length and 0.7 m in diameter.
+  - (i) if pole A’s notional envelope on date A was larger than 5 m in length and 1.2 m in diameter, the size of pole A’s notional envelope on date A; or
+  - (ii) otherwise, 5 m in length and 1.2 m in diameter.
 
 (4) If antenna A is a dish antenna, the **antenna size rules** are that—
 
 - (a) the diameter of the dish must not be more than,—
-  - (i) if antenna A is a replacement for an existing dish antenna the diameter of which was more than 0.38 m, the diameter of the replaced antenna; or
-  - (ii) otherwise, 0.38 m; and
+  - (i) if antenna A is a replacement for an existing dish antenna the diameter of which was more than 0.6 m, the diameter of the replaced antenna; or
+  - (ii) otherwise, 0.6 m; and
 - (b) antenna A’s protrusion distance must not be more than,—
-  - (i) if antenna A is a replacement for an existing dish antenna that had a protrusion distance of more than 0.6 m, the protrusion distance of the replaced antenna; or
-  - (ii) otherwise, 0.6 m.
+  - (i) if antenna A is a replacement for an existing dish antenna that had a protrusion distance of more than 0.8 m, the protrusion distance of the replaced antenna; or
+  - (ii) otherwise, 0.8 m.
 
-(5) The **pole height rules** are that the height of the final pole and all antennas must not be more than the greater of—
+(5) The **pole height rules** are that the height of the final pole and all antennas must not be more than,—
 
-- (a) the height of the baseline pole on the baseline date plus 3.5 m; and
-- (b) the height of the baseline pole and all antennas on the baseline date.
+- (a) if the pole is in a road reserve that is in, or adjoins, a residential zone, 20 m; or
+- (b) if the pole is in a road reserve that is in, or adjoins, a local centre zone or a neighbourhood centre zone,—
+  - (i) 20 m; or
+  - (ii) if the pole is designed and installed to accommodate 2 or more facility operators, 25 m; or
+- (c) if the pole is in a road reserve that is in, or adjoins, a rural zone (but not within the rural setback),—
+  - (i) 35 m; or
+  - (ii) if the pole is designed and installed to accommodate 2 or more facility operators, 40 m; or
+- (d) if the pole is in a road reserve that is in, or adjoins, a rural zone and within the rural setback, the height of the baseline pole on the baseline date plus 5 m; or
+- (e) otherwise,—
+  - (i) 25 m; or
+  - (ii) if the pole is designed and installed to accommodate 2 or more facility operators, 30 m.
 
-(6) The **pole width rules** are that the width of the final pole must not be more than the width of the baseline pole on the baseline date multiplied by,—
+(6) The **pole width rules** are that the width of the final pole must not be more than,—
 
-- (a) if 1 or more antennas were attached to the baseline pole on the baseline date, 1.3; or
-- (b) otherwise, 2.
+- (a) if the pole is in a road reserve that is in, or adjoins, a rural zone (but not within the rural setback), 1.7 m; or
+- (b) if the pole is in a road reserve that is in, or adjoins, a residential zone, 0.9 m; or
+- (c) if the pole is in a road reserve that is in, or adjoins, a rural zone and within the rural setback, the width of the baseline pole on the baseline date multiplied by,—
+  - (i) if 1 or more antennas were attached to the baseline pole on the baseline date, 1.3; or
+  - (ii) otherwise, 2; or
+- (d) if the pole is in a road reserve that is in, or adjoins, any other zone, 1.5 m.
 
-(7) The **headframe rules** are that—
+(7) The **headframe rules** are that,—
 
-- (a) the headframe was on pole A on date A; or
-- (b) the headframe—
-  - (i) is a replacement for a headframe that was on pole A on date A; and
-  - (ii) has a width that is not more than the width of the replaced headframe.
+- (a) if the headframe is in a road reserve that is in, or adjoins, an open space and recreation zone or a residential zone,—
+  - (i) the width of the headframe must not be more than 1.6 m; and
+  - (ii) the lowest point of the headframe, excluding antennas, must be at least 15 m from the ground; or
+- (b) if the headframe is in a road reserve that is in, or adjoins, a city centre zone, local centre zone, metropolitan centre zone, mixed use zone, neighbourhood centre zone, special purpose zone, or town centre zone,—
+  - (i) the width of the headframe must not be more than 2.5 m; and
+  - (ii) the lowest point of the headframe, excluding antennas, must be at least 15 m from the ground; or
+- (c) if the headframe is in a road reserve that is in, or adjoins, a commercial zone, industrial zone, large format retail zone, or rural zone (but not within the rural setback), the width of the headframe must not be more than 4.5 m; or
+- (d) if the headframe is in a road reserve that is in, or adjoins, a rural zone and within the rural setback,—
+  - (i) the headframe must be a replacement for a headframe that was on pole A on date A; and
+  - (ii) the headframe must have a width that is not more than the width of the replaced headframe.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 27(2)(a)(ii): replaced, on 8 October 2026, by [regulation 19(1)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657258) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+- Regulation 27(3)(b)(i): amended, on 8 October 2026, by [regulation 19(2)(a)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657258) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+- Regulation 27(3)(b)(i): amended, on 8 October 2026, by [regulation 19(2)(b)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657258) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+- Regulation 27(3)(b)(ii): amended, on 8 October 2026, by [regulation 19(2)(a)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657258) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+- Regulation 27(3)(b)(ii): amended, on 8 October 2026, by [regulation 19(2)(b)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657258) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+- Regulation 27(4)(a)(i): amended, on 8 October 2026, by [regulation 19(3)(a)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657258) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+- Regulation 27(4)(a)(ii): amended, on 8 October 2026, by [regulation 19(3)(a)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657258) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+- Regulation 27(4)(b)(i): amended, on 8 October 2026, by [regulation 19(3)(b)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657258) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+- Regulation 27(4)(b)(ii): amended, on 8 October 2026, by [regulation 19(3)(b)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657258) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+- Regulation 27(5): replaced, on 8 October 2026, by [regulation 19(4)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657258) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+- Regulation 27(6): replaced, on 8 October 2026, by [regulation 19(4)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657258) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+- Regulation 27(7): replaced, on 8 October 2026, by [regulation 19(4)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657258) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+
+</details>
 
 ### Antennas on new poles in road reserve
 
@@ -637,60 +1083,91 @@ A regulated activity is a prohibited activity if—
 (1) The installation and operation of an antenna (**antenna B**) by a facility operator is a regulated activity if,—
 
 - (a) before work to install antenna B begins, a pole (**pole B**) is to be erected—
-  - (i) at a location that—
-    - (A) is in a road reserve; and
-    - (B) is within 100 m of an existing pole in the road reserve; and
+  - (i) at a location that is in a road reserve; and
   - (ii) for the purpose of installing antenna B (alone or with 1 or more other antennas) on pole B; and
 - (b) pole B is not a replacement for an existing pole.
 
 (2) The standard for the activity is that—
 
-- (a) regulation [29](#DLM6985684) must be complied with; and
-- (b) each regulation in subpart 5, if it applies, must be complied with; and
-- (c) if the activity includes earthworks, regulation [54](#DLM6985657) must be complied with; and
-- (d) if the antenna is an RFG facility, regulation [55](#DLM6985640) must be complied with.
+- (a) [regulation 29](#DLM6985684) must be complied with; and
+- (b) each regulation in [subpart 5](#DLM6985992), if it applies, must be complied with; and
+- (c) if the activity includes earthworks, [regulation 54](#DLM6985657) must be complied with; and
+- (d) if the antenna is an RFG facility, [regulation 55](#DLM6985640) must be complied with.
+
+(3) This regulation does not apply to an antenna that is or is part of a temporary facility.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28(1)(a)(i): replaced, on 8 October 2026, by [regulation 20(1)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657259) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+- Regulation 28(3): inserted, on 8 October 2026, by [regulation 20(2)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657259) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+
+</details>
 
 <a id="DLM6985684"></a>
 
 #### 29 Antenna on new pole in road reserve
 
-(1) This regulation applies to the regulated activity described in regulation [28](#DLM6985611).
+(1) This regulation applies to the regulated activity described in [regulation 28](#DLM6985611).
 
 (2) This regulation is complied with if, at the time antenna B is installed,—
 
-- (a) pole B does not have a headframe; and
+- (a) pole B is not located within the rural setback; and
 - (b) the antenna size rules in subclause (3) are complied with; and
 - (c) no more than 2 dish antenna are attached to pole B; and
 - (d) the pole height rules in subclause (4) are complied with; and
-- (e) the pole width rules in subclause (5) are complied with.
+- (e) the pole width rules in subclause (5) are complied with; and
+- (f) if pole B has a headframe, the headframe rules in subclause (6) are complied with.
 
 (3) The **antenna size rules** are that,—
 
-- (a) if antenna B is a non-dish antenna, pole B’s notional envelope must not be larger than 3.5 m in length and 0.7 m in diameter; or
+- (a) if pole B—
+  - (i) has a headframe and antenna B is a non-dish antenna, the width of antenna B must not be more than 0.7 m; or
+  - (ii) does not have a headframe and antenna B is a non-dish antenna, the notional envelope for pole B must not be larger than 5 m in length and 1.2 m in diameter; or
 - (b) if antenna B is a dish antenna,—
-  - (i) the diameter of the dish must not be more than 0.38 m; and
-  - (ii) antenna B’s protrusion distance must not be more than 0.6 m.
+  - (i) the diameter of the dish must not be more than 0.6 m; and
+  - (ii) antenna B’s protrusion distance must not be more than 0.8 m.
 
 (4) The **pole height rules** are that the height of pole B and all antennas must not be more than,—
 
-- (a) if pole B has a neighbouring pole in only 1 direction along the road reserve, the height of the neighbouring pole plus 3.5 m; or
-- (b) if pole B has a neighbouring pole in 2 or more directions along the road reserve, the average of the heights of all the neighbouring poles plus 3.5 m.
+- (a) if the pole is in a road reserve that is in, or adjoins, a local centre zone or neighbourhood centre zone,—
+  - (i) 20 m; or
+  - (ii) if the pole is designed and installed to accommodate 2 or more facility operators, 25 m; or
+- (b) if the pole is in a road reserve that is in, or adjoins, a city centre zone, commercial zone, industrial zone, large format retail zone, metropolitan centre zone, mixed use zone, open space and recreation zone, special purpose zone, or town centre zone,—
+  - (i) 25 m; or
+  - (ii) if the pole is designed and installed to accommodate 2 or more facility operators, 30 m; or
+- (c) if the pole is in a road reserve that is in, or adjoins, a rural zone,—
+  - (i) 35 m; or
+  - (ii) if the pole is designed and installed to accommodate 2 or more facility operators, 40 m; or
+- (d) if the pole is in a road reserve that is in, or adjoins, a residential zone, 20 m.
 
 (5) The **pole width rules** are that the width of pole B must not be more than,—
 
-- (a) if pole B has a neighbouring pole in only 1 direction along the road reserve, the width of the neighbouring pole multiplied by,—
-  - (i) if the neighbouring pole has 1 or more antennas attached to it, 1.3; or
-  - (ii) otherwise, 2; or
-- (b) if pole B has a neighbouring pole in 2 or more directions along the road reserve, the average of the widths of the neighbouring poles multiplied by,—
-  - (i) if any of the neighbouring poles has 1 or more antennas attached to it, 1.3; or
-  - (ii) otherwise, 2.
+- (a) if the pole is in a road reserve that is in, or adjoins, a rural zone (but not within the rural setback), 1.7 m; or
+- (b) if the pole is in a road reserve that is in, or adjoins, a residential zone, 0.9 m; or
+- (c) if the pole is in a road reserve that is in, or adjoins, any other zone, 1.5 m.
 
-(6) In this regulation, a pole is a **neighbour** of pole B in a particular direction along the road reserve if the pole—
+(6) The **headframe rules** are that,—
 
-- (a) is in the road reserve; and
-- (b) was erected before pole B; and
-- (c) is not more than 100 m from pole B; and
-- (d) is the pole nearest to pole B in that direction along the road reserve.
+- (a) if the headframe is in a road reserve that is in, or adjoins, an open space and recreation zone or a residential zone,—
+  - (i) the width of the headframe must not be more than 1.6 m; and
+  - (ii) the lowest point of the headframe, excluding antennas, must be at least 15 m from the ground; or
+- (b) if the headframe is in a road reserve that is in, or adjoins, a city centre zone, local centre zone, metropolitan centre zone, mixed use zone, neighbourhood centre zone, special purpose zone, or town centre zone,—
+  - (i) the width of the headframe must not be more than 2.5 m; and
+  - (ii) the lowest point of the headframe, excluding antennas, must be at least 15 m from the ground; or
+- (c) if the headframe is in a road reserve that is in, or adjoins, a commercial zone, industrial zone, large format retail zone, or rural zone (but not within the rural setback), the width of the headframe must not be more than 4.5 m.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 29(2)(a): replaced, on 8 October 2026, by [regulation 21(1)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657263) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+- Regulation 29(2)(f): inserted, on 8 October 2026, by [regulation 21(2)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657263) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+- Regulation 29(3)(a): replaced, on 8 October 2026, by [regulation 21(3)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657263) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+- Regulation 29(3)(b)(i): amended, on 8 October 2026, by [regulation 21(4)(a)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657263) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+- Regulation 29(3)(b)(ii): amended, on 8 October 2026, by [regulation 21(4)(b)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657263) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+- Regulation 29(4): replaced, on 8 October 2026, by [regulation 21(5)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657263) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+- Regulation 29(5): replaced, on 8 October 2026, by [regulation 21(5)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657263) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+- Regulation 29(6): replaced, on 8 October 2026, by [regulation 21(5)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657263) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+
+</details>
 
 ### Antennas on existing poles with antennas not in road reserve and in residential zone
 
@@ -715,16 +1192,24 @@ A regulated activity is a prohibited activity if—
 
 (2) The standard for the activity is that—
 
-- (a) regulation [31](#DLM6985688) must be complied with; and
-- (b) each regulation in subpart [5](#DLM6985992), if it applies, must be complied with; and
-- (c) if the activity includes earthworks, regulations [53](#DLM6985691) and [54](#DLM6985657) must be complied with; and
-- (d) if the antenna is an RFG facility, regulation [55](#DLM6985640) must be complied with.
+- (a) [regulation 31](#DLM6985688) must be complied with; and
+- (b) each regulation in [subpart 5](#DLM6985992), if it applies, must be complied with; and
+- (c) if the activity includes earthworks, [regulations 53](#DLM6985691) and [54](#DLM6985657) must be complied with; and
+- (d) if the antenna is an RFG facility, [regulation 55](#DLM6985640) must be complied with.
+
+(3) This regulation does not apply to an antenna that is or is part of a temporary facility.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 30(3): inserted, on 8 October 2026, by [regulation 22](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657264) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+
+</details>
 
 <a id="DLM6985688"></a>
 
 #### 31 Antenna on existing pole with antenna not in road reserve and in residential zone
 
-(1) This regulation applies to the regulated activity described in regulation [30](#DLM6985613).
+(1) This regulation applies to the regulated activity described in [regulation 30](#DLM6985613).
 
 (2) This regulation is complied with if, at the time antenna C is installed,—
 
@@ -749,11 +1234,11 @@ A regulated activity is a prohibited activity if—
 (4) If antenna C is a dish antenna, the **antenna size rules** are that—
 
 - (a) the diameter of the dish must not be more than,—
-  - (i) if antenna C is a replacement for an existing dish antenna the diameter of which was more than 0.38 m, the diameter of the replaced antenna; or
-  - (ii) otherwise, 0.38 m; and
+  - (i) if antenna C is a replacement for an existing dish antenna the diameter of which was more than 0.6 m, the diameter of the replaced antenna; or
+  - (ii) otherwise, 0.6 m; and
 - (b) antenna C’s protrusion distance must not be more than,—
-  - (i) if antenna C is a replacement for an existing dish antenna the protrusion distance of which was more than 0.6 m, the protrusion distance of the replaced antenna; or
-  - (ii) otherwise, 0.6 m.
+  - (i) if antenna C is a replacement for an existing dish antenna the protrusion distance of which was more than 0.8 m, the protrusion distance of the replaced antenna; or
+  - (ii) otherwise, 0.8 m.
 
 (5) The **headframe width rules** are that the width of the headframe on the final pole must not be more than,—
 
@@ -766,6 +1251,15 @@ A regulated activity is a prohibited activity if—
 
 - (a) the height of the baseline pole on the baseline date plus 3.5 m; and
 - (b) the height of the baseline pole and all antennas on the baseline date.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 31(4)(a)(i): amended, on 8 October 2026, by [regulation 23(1)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657265) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+- Regulation 31(4)(a)(ii): amended, on 8 October 2026, by [regulation 23(2)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657265) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+- Regulation 31(4)(b)(i): amended, on 8 October 2026, by [regulation 23(3)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657265) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+- Regulation 31(4)(b)(ii): amended, on 8 October 2026, by [regulation 23(4)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657265) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+
+</details>
 
 ### Antennas on existing poles with antennas not in road reserve and not in residential zone
 
@@ -790,67 +1284,217 @@ A regulated activity is a prohibited activity if—
 
 (2) The standard for the activity is that—
 
-- (a) regulation [33](#DLM6985699) must be complied with; and
-- (b) each regulation in subpart 5, if it applies, must be complied with; and
-- (c) if the activity includes earthworks, regulations [53](#DLM6985691) and [54](#DLM6985657) must be complied with; and
-- (d) if the antenna is an RFG facility, regulation [55](#DLM6985640) must be complied with.
+- (a) [regulation 33](#DLM6985699) must be complied with; and
+- (b) each regulation in [subpart 5](#DLM6985992), if it applies, must be complied with; and
+- (c) if the activity includes earthworks, [regulations 53](#DLM6985691) and [54](#DLM6985657) must be complied with; and
+- (d) if the antenna is an RFG facility, [regulation 55](#DLM6985640) must be complied with.
+
+(3) This regulation does not apply to an antenna that is or is part of a temporary facility.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 32(3): inserted, on 8 October 2026, by [regulation 24](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657266) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+
+</details>
 
 <a id="DLM6985699"></a>
 
 #### 33 Antenna on existing pole with antenna not in road reserve and not in residential zone
 
-(1) This regulation applies to the regulated activity described in regulation [32](#DLM6985616).
+(1) This regulation applies to the regulated activity described in [regulation 32](#DLM6985616).
 
 (2) This regulation is complied with if, at the time antenna D is installed,—
 
-- (a) if pole D is moved or replaced, the location of the final pole—
-  - (i) is not in a road reserve; and
-  - (ii) is not in a residential zone; and
-  - (iii) is not more than 5 m from pole D’s location on date D; and
+- (a) if pole D is moved or replaced, the pole relocation rules in subclause (2A) (if applicable) are complied with; and
 - (b) if the antenna is a dish or panel antenna, the antenna size rules in subclause (3) are complied with; and
-- (c) the pole width rules in subclause (4) or (5) are complied with; and
-- (d) if the final pole has a headframe, the headframe width rules in subclause (6) are complied with; and
+- (c) the pole width rules in subclause (4) are complied with; and
+- (d) if the final pole has a headframe, the headframe rules in subclause (6) are complied with; and
 - (e) the pole height rules in subclause (7) are complied with.
+
+(2A) The **pole relocation rules** are that,—
+
+- (a) if pole D’s location on date D was in a rural zone and within the rural setback, the final pole must not be more than 5 m from the baseline pole on the baseline date; or
+- (b) if pole D’s location on date D was in a city centre zone, metropolitan centre zone, open space and recreation zone, special purpose zone, or town centre zone, the final pole must not be more than 10 m from the baseline pole on the baseline date.
 
 (3) The **antenna size rules** are that,—
 
 - (a) if antenna D is a panel antenna, the width of the panel must not be more than,—
-  - (i) if antenna D is a replacement for an existing panel antenna the width of which was more than 0.7 m, the width of the replaced antenna; or
-  - (ii) otherwise, 0.7 m; or
+  - (i) if antenna D is a replacement for an existing panel antenna the width of which was more than 1 m, the width of the replaced antenna; or
+  - (ii) otherwise, 1 m; or
 - (b) if antenna D is a dish antenna, the diameter of the dish must not be more than,—
-  - (i) if antenna D is a replacement for an existing dish antenna the diameter of which was more than 1.2 m, the diameter of the replaced antenna; or
-  - (ii) otherwise, 1.2 m.
+  - (i) if antenna D is in a commercial zone, industrial zone, large format retail zone, or special purpose zone,—
+    - (A) if antenna D is a replacement for an existing dish antenna the diameter of which was more than 2 m, the diameter of the replaced antenna; or
+    - (B) otherwise, 2 m; or
+  - (ii) if antenna D is in any other zone,—
+    - (A) if antenna D is a replacement for an existing dish antenna the diameter of which was more than 1.2 m, the diameter of the replaced antenna; or
+    - (B) otherwise, 1.2 m.
 
-(4) If the final pole is in a rural zone, the **pole width rules** are that the width of the final pole must not be more than,—
+(4) The **pole width rules** are that the width of the final pole must not be,—
 
-- (a) if the width of pole D on date D was more than 6 m, that width; or
-- (b) otherwise, the lesser of—
-  - (i) 6 m; and
-  - (ii) the width of pole D on date D multiplied by,—
-    - (A) if the number of antennas attached to the final pole is more than the number that were attached to pole D on date D, 2; or
-    - (B) otherwise, 1.3.
+- (a) if the pole is in a rural zone (but not within the rural setback),—
+  - (i) if the width of pole D on date D was more than 6 m, that width; or
+  - (ii) otherwise, 6 m; or
+- (b) if the pole is in a rural zone and within the rural setback, the width of the baseline pole on the baseline date multiplied by,—
+  - (i) if 1 or more antennas were attached to the baseline pole on the baseline date, 1.3; or
+  - (ii) otherwise, 2; or
+- (c) if the final pole exceeds, or its headframes and antennas exceed, the residential height setback, more than the width of pole D on date D; or
+- (d) in any other case,—
+  - (i) if the width of pole D on date D was more than 1.5 m, that width; or
+  - (ii) otherwise, 1.5 m.
 
-(5) If the final pole is not in a rural zone, the **pole width rules** are that the width of the final pole must not be more than the width of the baseline pole on the baseline date multiplied by,—
+(5) *\[Revoked\]*
 
-- (a) if the number of antenna attached to the final pole is more than the number that were attached to the baseline pole on the baseline date, 2; or
-- (b) otherwise, 1.3.
+(6) The **headframe rules** are set out in subclauses (6A) and (6B) (as applicable).
 
-(6) The **headframe width rules** are that the width of the headframe on the final pole must not be more than,—
+(6A) If the headframe is in—
 
-- (a) if pole D had a headframe on date D the width of which was more than 6 m, the width of that headframe; or
-- (b) otherwise, 6 m.
+- (a) a local centre zone, mixed use zone, or neighbourhood centre zone,—
+  - (i) the width of the headframe on the final pole must not be more than 2.5 m; and
+  - (ii) the lowest point of the headframe on the final pole, excluding antennas, must be at least 15 m from the ground; or
+- (b) a commercial zone, industrial zone, or large format retail zone, the width of the headframe on the final pole must not be more than 4.5 m; or
+- (c) a city centre zone, metropolitan centre zone, or open space and recreation zone, the width of the headframe on the final pole must not be more than,—
+  - (i) if pole D had a headframe on date D with a width of more than 6 m, the width of that headframe; or
+  - (ii) otherwise, 6 m; or
+- (d) a rural zone, the width of the headframe on the final pole must not be more than 6 m.
 
-(7) The **pole height rules** are that the height of the final pole and all antennas must not be more than,—
+(6B) If the headframe is located on a pole that exceeds, or has headframes and antennas that exceed, the residential height setback or is within the rural setback,—
 
-- (a) if the pole was installed without a resource consent in reliance on regulation [34](#DLM6985618), the lesser of—
-  - (i) the height of pole D and all antennas on date D plus the permitted height increase; and
-  - (ii) 25 m; or
-- (b) otherwise, the height of the baseline pole and all antennas on the baseline date plus the permitted height increase.
+- (a) the headframe must be a replacement for a headframe located on pole D on date D; and
+- (b) the maximum width of the headframe on the final pole is the width of that headframe on date D.
+
+(7) The **pole height rules** are set out in subclauses (7A) and (7B).
+
+(7A) The height of the final pole and all antennas must not be more than,—
+
+- (a) if the pole is in a commercial zone, industrial zone, large format retail zone, or mixed use zone,—
+  - (i) 25 m; or
+  - (ii) if the pole is designed and installed to accommodate 2 or more facility operators, 30 m; or
+- (b) if the pole is in a local centre zone or neighbourhood centre zone,—
+  - (i) 20 m; or
+  - (ii) if the pole is designed and installed to accommodate 2 or more facility operators, 25 m; or
+- (c) if the pole is in a city centre zone, metropolitan centre zone, or open space and recreation zone, the height of the final pole and all antennas must not be more than,—
+  - (i) if the pole was installed without a resource consent in reliance on [regulation 34](#DLM6985618), the lesser of—
+    - (A) the height of pole D and all antennas on date D plus the permitted height increase; and
+    - (B) 25 m; or
+  - (ii) otherwise, the height of the baseline pole and all antennas on the baseline date plus the permitted height increase; or
+- (d) if the pole is in a rural zone (but not within the rural setback),—
+  - (i) 35 m; or
+  - (ii) if the pole is designed and installed to accommodate 2 or more facility operators, 40 m; or
+- (e) if the pole is in a rural zone and within the rural setback, the height of the baseline pole on the baseline date plus 5 m.
+
+(7B) The height of the final pole or its headframes and antennas must not exceed the residential height setback, unless—
+
+- (i) pole D or its headframes and antennas exceeded the residential height setback on date D; and
+- (ii) the final pole is located in the same location as pole D’s location on date D.
 
 (8) In this regulation, the **permitted height increase** is,—
 
 - (a) if the facility operator for antenna D is the facility operator for all antennas attached to the final pole, 3.5 m; or
 - (b) otherwise, 5 m.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 33(2)(a): replaced, on 8 October 2026, by [regulation 25(1)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657271) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+- Regulation 33(2)(c): amended, on 8 October 2026, by [regulation 25(2)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657271) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+- Regulation 33(2)(d): amended, on 8 October 2026, by [regulation 25(3)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657271) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+- Regulation 33(2A): inserted, on 8 October 2026, by [regulation 25(4)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657271) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+- Regulation 33(3)(a)(i): amended, on 8 October 2026, by [regulation 25(5)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657271) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+- Regulation 33(3)(a)(ii): amended, on 8 October 2026, by [regulation 25(5)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657271) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+- Regulation 33(3)(b): replaced, on 8 October 2026, by [regulation 25(6)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657271) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+- Regulation 33(4): replaced, on 8 October 2026, by [regulation 25(7)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657271) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+- Regulation 33(5): revoked, on 8 October 2026, by [regulation 25(8)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657271) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+- Regulation 33(6): replaced, on 8 October 2026, by [regulation 25(9)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657271) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+- Regulation 33(6A): inserted, on 8 October 2026, by [regulation 25(9)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657271) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+- Regulation 33(6B): inserted, on 8 October 2026, by [regulation 25(9)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657271) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+- Regulation 33(7): replaced, on 8 October 2026, by [regulation 25(9)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657271) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+- Regulation 33(7A): inserted, on 8 October 2026, by [regulation 25(9)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657271) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+- Regulation 33(7B): inserted, on 8 October 2026, by [regulation 25(9)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657271) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+
+</details>
+
+### Antennas on new poles not in road reserve and not in residential zone
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 8 October 2026, by [regulation 26](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657280) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+
+</details>
+
+<a id="LMS1695086"></a>
+
+#### 33A Regulated activity and standard
+
+(1) The installation and operation of an antenna (**antenna DA**) by a facility operator is a regulated activity if,—
+
+- (a) before work to install antenna DA begins, a pole (**pole DA**) is to be erected—
+  - (i) at a location that is—
+    - (A) not in a road reserve; and
+    - (B) in a commercial zone, industrial zone, large format retail zone, local centre zone, mixed use zone, or neighbourhood centre zone; and
+  - (ii) for the purpose of installing antenna DA (alone or with 1 or more other antennas) on pole DA; and
+- (b) pole DA is not a replacement for an existing pole.
+
+(2) The standard for the activity is that—
+
+- (a) [regulation 33B](#LMS1695091) must be complied with; and
+- (b) each regulation in [subpart 5](#DLM6985992), if it applies, must be complied with; and
+- (c) if the activity includes earthworks, [regulations 53](#DLM6985691) and [54](#DLM6985657) must be complied with; and
+- (d) if the antenna is an RFG facility, [regulation 55](#DLM6985640) must be complied with.
+
+(3) This regulation does not apply to an antenna that is or is part of a temporary facility.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 33A: inserted, on 8 October 2026, by [regulation 26](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657280) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+
+</details>
+
+<a id="LMS1695091"></a>
+
+#### 33B Antenna on new poles not in road reserve and not in residential zone
+
+(1) This regulation applies to the regulated activity described in [regulation 33A](#LMS1695086).
+
+(2) This regulation is complied with if, at the time antenna DA is installed,—
+
+- (a) the antenna size rules in subclause (3) are complied with; and
+- (b) the pole height rules in subclause (4) are complied with; and
+- (c) the pole width rules in subclause (5) are complied with; and
+- (d) the headframe rules in subclause (6) are complied with.
+
+(3) The **antenna size rules** are that,—
+
+- (a) if antenna DA is a panel antenna, the width of the panel must not be more than 1 m; or
+- (b) if antenna DA is a dish antenna, the diameter of the dish must not be more than,—
+  - (i) if antenna DA is in a commercial zone, industrial zone, or large format retail zone, 2 m; or
+  - (ii) if antenna DA is in a mixed use zone, neighbourhood centre zone, or local centre zone, 1.2 m.
+
+(4) The **pole height rules** are set out in subclauses (5) and (6).
+
+(5) The height of pole DA and all antennas must not be more than,—
+
+- (a) if the pole is in a commercial zone, industrial zone, large format retail zone, or mixed use zone,—
+  - (i) 25 m; or
+  - (ii) if the pole is designed and installed to accommodate 2 or more facility operators, 30 m; or
+- (b) if the pole is in a local centre zone or neighbourhood centre zone,—
+  - (i) 20 m; or
+  - (ii) if the pole is designed and installed to accommodate 2 or more facility operators, 25 m.
+
+(6) The height of pole DA or its headframes and antennas must not exceed the residential height setback.
+
+(7) The **pole width rules** are that the width of pole DA must not be more than 1.5 m.
+
+(8) The **headframe rules** are that,—
+
+- (a) if the headframe is in a local centre zone, mixed use zone, or neighbourhood centre zone,—
+  - (i) the width of the headframe must not be more than 2.5 m; and
+  - (ii) the lowest point of the headframe, excluding antennas, must be at least 15 m from the ground; or
+- (b) if the headframe is in a commercial zone, industrial zone, or large format retail zone, the width of the headframe must not be more than 4.5 m.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 33B: inserted, on 8 October 2026, by [regulation 26](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657280) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+
+</details>
 
 ### Antennas on new poles not in road reserve and in rural zone
 
@@ -869,25 +1513,42 @@ A regulated activity is a prohibited activity if—
 
 (2) The standard for the activity is that—
 
-- (a) regulation [35](#DLM6985803) must be complied with; and
-- (b) each regulation in subpart [5](#DLM6985992), if it applies, must be complied with; and
-- (c) if the activity includes earthworks, regulations [53](#DLM6985691) and [54](#DLM6985657) must be complied with; and
-- (d) if the antenna is an RFG facility, regulation [55](#DLM6985640) must be complied with.
+- (a) [regulation 35](#DLM6985803) must be complied with; and
+- (b) each regulation in [subpart 5](#DLM6985992), if it applies, must be complied with; and
+- (c) if the activity includes earthworks, [regulations 53](#DLM6985691) and [54](#DLM6985657) must be complied with; and
+- (d) if the antenna is an RFG facility, [regulation 55](#DLM6985640) must be complied with.
+
+(3) This regulation does not apply to an antenna that is or is part of a temporary facility.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 34(3): inserted, on 8 October 2026, by [regulation 27](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657281) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+
+</details>
 
 <a id="DLM6985803"></a>
 
 #### 35 Antenna on new pole not in road reserve and in rural zone
 
-(1) This regulation applies to the regulated activity described in regulation [34](#DLM6985618).
+(1) This regulation applies to the regulated activity described in [regulation 34](#DLM6985618).
 
 (2) This regulation is complied with if, at the time antenna E is installed,—
 
-- (a) the height of pole E and all antennas is not more than 25 m; and
+- (a) the height of pole E and all antennas is not more than 35 m, or 40 m if pole E is designed and installed to accommodate 2 or more facility operators; and
 - (b) the width of pole E is not more than 6 m; and
 - (c) if pole E has a headframe, the width of the headframe is not more than 6 m; and
-- (d) pole E is at least 50 m away from any building used for residential or educational purposes; and
-- (e) if antenna E is a panel antenna, the width of the panel is not more than 0.7 m; and
-- (f) if antenna E is a dish antenna, the diameter of the dish is not more than 1.2 m.
+- (d) pole E is not within the rural setback; and
+- (e) if antenna E is a panel antenna, the width of the panel is not more than 1 m; and
+- (f) if antenna E is a dish antenna, the diameter of the dish is not more than 2 m.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 35(2)(a): amended, on 8 October 2026, by [regulation 28(1)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657282) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+- Regulation 35(2)(d): replaced, on 8 October 2026, by [regulation 28(2)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657282) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+- Regulation 35(2)(e): amended, on 8 October 2026, by [regulation 28(3)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657282) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+- Regulation 35(2)(f): amended, on 8 October 2026, by [regulation 28(4)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657282) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+
+</details>
 
 ### Antennas on buildings
 
@@ -899,33 +1560,53 @@ A regulated activity is a prohibited activity if—
 
 (2) The standard for the activity is that—
 
-- (a) regulation [37](#DLM6985807) must be complied with; and
-- (b) each regulation in subpart [5](#DLM6985992), if it applies, must be complied with; and
-- (c) if the activity includes earthworks, regulation [54](#DLM6985657) must be complied with; and
-- (d) if the antenna is an RFG facility, regulation [55](#DLM6985640) must be complied with.
+- (a) [regulation 37](#DLM6985807) must be complied with; and
+- (b) each regulation in [subpart 5](#DLM6985992), if it applies, must be complied with; and
+- (c) if the activity includes earthworks, [regulation 54](#DLM6985657) must be complied with; and
+- (d) if the antenna is an RFG facility, [regulation 55](#DLM6985640) must be complied with.
+
+(3) This regulation does not apply to an antenna that is or is part of a temporary facility.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 36(3): inserted, on 8 October 2026, by [regulation 29](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657283) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+
+</details>
 
 <a id="DLM6985807"></a>
 
 #### 37 Antenna on building
 
-(1) This regulation applies to the regulated activity described in regulation [36](#DLM6985620).
+(1) This regulation applies to the regulated activity described in [regulation 36](#DLM6985620).
 
 (2) This regulation is complied with if,—
 
 - (a) for a dish or panel antenna, the size rules in subclause (3) are complied with; and
-- (b) the antenna is attached to the building in a way that complies with the attachment rules in subclause (4).
+- (b) the antenna is attached to the building in a way that complies with the height rules in subclause (4).
 
 (3) The **size rules** are that,—
 
-- (a) if the antenna is a panel antenna, the area of the panel must not be more than 1.5 m<sup>2</sup>; or
-- (b) if the antenna is a dish antenna, the diameter of the dish must not be more than 1.2 m.
+- (a) if the antenna is a panel antenna in a residential zone, the front face of the panel must not be more than 1.5 m<sup>2</sup>; or
+- (b) if the antenna is a panel antenna in any other zone, the width of the panel at its widest point must not be more than 1 m; or
+- (c) if the antenna is a dish antenna in a residential zone, the diameter of the dish must not be more than 1.2 m; or
+- (d) if the antenna is a dish antenna in any other zone, the diameter of the dish must not be more than 2 m.
 
-(4) The **attachment rules** are that—
+(4) The **height rules** are that,—
 
-- (a) the top of the antenna must not be more than 5 m above,—
-  - (i) if the antenna is attached to a vertical surface, the top of that surface, directly above the point at which the antenna is attached to the building; or
-  - (ii) otherwise, the point at which the antenna is attached to the building; and
-- (b) if the building is in a residential zone, the lowest point at which the antenna is attached to the building must be at least 15 m above the ground.
+- (a) if the antenna is in a residential zone,—
+  - (i) the top of the antenna must not be more than 5 m above the highest point of the building; and
+  - (ii) the lowest point at which the antenna is attached to the building must be at least 15 m above the ground; or
+- (b) if the antenna is in any other zone,—
+  - (i) if the maximum permitted building height in a district plan for that zone is 15 m or more, the top of the antenna must not be more than 10 m above the highest point of the building; or
+  - (ii) in any other case, the top of the antenna must not be more than 5 m above the highest point of the building.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 37(2)(b): amended, on 8 October 2026, by [regulation 30(1)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657286) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+- Regulation 37(3): replaced, on 8 October 2026, by [regulation 30(2)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657286) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+- Regulation 37(4): replaced, on 8 October 2026, by [regulation 30(3)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657286) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+
+</details>
 
 <a id="DLM6985980"></a>
 
@@ -939,9 +1620,17 @@ A regulated activity is a prohibited activity if—
 
 (2) The standard for the activity is that—
 
-- (a) each regulation in subpart [5](#DLM6985992), if it applies, must be complied with; and
-- (b) if the activity includes earthworks, regulation [54](#DLM6985657) must be complied with; and
-- (c) if the small cell unit is an RFG facility, regulation [55](#DLM6985640) must be complied with.
+- (a) each regulation in [subpart 5](#DLM6985992), if it applies, must be complied with; and
+- (b) if the activity includes earthworks, [regulation 54](#DLM6985657) must be complied with; and
+- (c) if the small cell unit is an RFG facility, [regulation 55](#DLM6985640) must be complied with.
+
+(3) This regulation does not apply to a small cell unit that is or is part of a temporary facility.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 38(3): inserted, on 8 October 2026, by [regulation 31](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657288) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+
+</details>
 
 <a id="DLM6985981"></a>
 
@@ -957,18 +1646,26 @@ A regulated activity is a prohibited activity if—
 
 (2) The standard for the activity is that—
 
-- (a) regulation [40](#DLM6985809) must be complied with; and
-- (b) regulations [44](#DLM6985813) and [45](#DLM6985811), if they apply, must be complied with; and
-- (c) in relation to any part of the customer connection line that is a surface-mounted line, each regulation in subpart [5](#DLM6985992), if it applies, must be complied with; and
+- (a) [regulation 40](#DLM6985809) must be complied with; and
+- (b) [regulations 44](#DLM6985813) and [45](#DLM6985811), if they apply, must be complied with; and
+- (c) in relation to any part of the customer connection line that is a surface-mounted line, each regulation in [subpart 5](#DLM6985992), if it applies, must be complied with; and
 - (d) if the activity includes earthworks,—
-  - (i) in relation to any earthworks that are undertaken at a place that is not in a road reserve, each regulation in subpart [5](#DLM6985992), if it applies, must be complied with; and
-  - (ii) regulation [54](#DLM6985657) must be complied with.
+  - (i) in relation to any earthworks that are undertaken at a place that is not in a road reserve, each regulation in [subpart 5](#DLM6985992), if it applies, must be complied with; and
+  - (ii) [regulation 54](#DLM6985657) must be complied with.
+
+(3) This regulation does not apply to a customer connection line that is or is part of a temporary facility.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 39(3): inserted, on 8 October 2026, by [regulation 32](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657290) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+
+</details>
 
 <a id="DLM6985809"></a>
 
 #### 40 Customer connection line
 
-(1) This regulation applies to a customer connection line.
+(1) This regulation applies to the regulated activity described in [regulation 39](#DLM6985624).
 
 (2) This regulation is complied with if,—
 
@@ -978,7 +1675,20 @@ A regulated activity is a prohibited activity if—
   - (iii) the line (and any conduit) is supported solely by existing structures; and
 - (b) for any part of the customer connection line that is an aerial line,—
   - (i) the diameter of the line is not more than 30 mm; and
-  - (ii) the line is supported solely by existing structures.
+  - (ii) the line is supported solely by existing structures; and
+- (c) for any part of a customer connection line that is installed on a historic heritage building or structure,—
+  - (i) if there is an existing and lawfully established customer connection line that is attached to the front facade or a primary feature of the building, a new customer connection line may be installed using the existing entry point, attachment points, and fixings, and enclosed within the existing conduit; or
+  - (ii) if there is an existing and lawfully established customer connection line that is not attached to the front facade or a primary feature of the building, an additional customer connection line may be installed—
+    - (A) using, if reasonably practicable, the same route, entry point, attachment points, and fixings as an existing line; or
+    - (B) if it is not reasonably practicable to use the same route, entry point, attachment points, or fixings as an existing line, using a different route, entry point, attachment points, or fixings, provided that there is no modification or attachment to the front facade or a primary feature; or
+  - (iii) if there is no existing and lawfully established customer connection line attached to the building, a customer connection line may be installed provided that there is no modification or attachment to the front facade or a primary feature of the building.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 40(1): amended, on 8 October 2026, by [regulation 33(1)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657291) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+- Regulation 40(2)(c): inserted, on 8 October 2026, by [regulation 33(2)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657291) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+
+</details>
 
 ### Aerial telecommunication lines along same routes as existing telecommunication or power lines
 
@@ -998,30 +1708,38 @@ A regulated activity is a prohibited activity if—
 
 (2) The standard for the activity is that—
 
-- (a) regulation [42](#DLM6985815) must be complied with; and
-- (b) regulations [44](#DLM6985813) and [45](#DLM6985811), if they apply, must be complied with; and
+- (a) [regulation 42](#DLM6985815) must be complied with; and
+- (b) [regulations 44](#DLM6985813) and [45](#DLM6985811), if they apply, must be complied with; and
 - (c) if the activity includes earthworks, in relation to those earthworks,—
-  - (i) each regulation in subpart [5](#DLM6985992), if it applies, must be complied with; and
-  - (ii) regulation [54](#DLM6985657) must be complied with.
+  - (i) each regulation in [subpart 5](#DLM6985992), if it applies, must be complied with; and
+  - (ii) [regulation 54](#DLM6985657) must be complied with.
+
+(2A) This regulation does not apply to a telecommunication line that is or is part of a temporary facility.
 
 (3) In this regulation, **existing support structure** means a structure that supported the current line before the installation of line A.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 41(2A): inserted, on 8 October 2026, by [regulation 34](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657292) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+
+</details>
 
 <a id="DLM6985815"></a>
 
 #### 42 Aerial telecommunication line along same route as existing telecommunication or power line
 
-(1) This regulation applies to the regulated activity described in regulation [41](#DLM6985626).
+(1) This regulation applies to the regulated activity described in [regulation 41](#DLM6985626).
 
 (2) This regulation is complied with if—
 
 - (a) the diameter of line A is not more than 30 mm; and
 - (b) the total volume of ancillary equipment for line A on each support structure (not including any spare line) is not more than 0.4 m<sup>3</sup>; and
-- (c) if an existing support structure (as defined in regulation [41](#DLM6985626)) is moved or replaced, the location of the moved or replacement structure is not more than 3 m from the existing support structure’s original location; and
+- (c) if an existing support structure (as defined in [regulation 41](#DLM6985626)) is moved or replaced, the location of the moved or replacement structure is not more than 10 m from the existing support structure’s original location; and
 - (d) if an existing support structure is moved or replaced, the structure size rules in subclauses (3) and (4) are complied with.
 
 (3) The **structure size rules** are that—
 
-- (a) the height of the replacement structure must not be more than the height of the existing support structure plus 1 m; and
+- (a) the height of the replacement structure must not be more than the height of the existing support structure plus 3 m; and
 - (b) the width of the replacement structure must not be more than 1.5 times the width of the existing support structure.
 
 (4) However, if the minimum road clearance height for the replacement structure is greater than the height permitted under subclause (3)(a), the **structure size rules** are that—
@@ -1030,6 +1748,13 @@ A regulated activity is a prohibited activity if—
 - (b) the width of the replacement structure must not be more than is reasonably necessary for a structure of that height.
 
 (5) The **minimum road clearance height** for a support structure means the minimum height necessary to enable the facility operator to meet its obligations under the [Telecommunications Act 2001](../../../act/public/2001/103-telecommunications-act-2001.md#DLM124960) relating to the height of line A.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 42(2)(c): amended, on 8 October 2026, by [regulation 35(1)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657293) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+- Regulation 42(3)(a): amended, on 8 October 2026, by [regulation 35(2)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657293) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+
+</details>
 
 ### Underground telecommunication lines
 
@@ -1044,9 +1769,199 @@ A regulated activity is a prohibited activity if—
 
 (2) The standard for the activity is that,—
 
-- (a) to the extent that the activity is carried out in a road reserve, regulation [44](#DLM6985813), if it applies, must be complied with; and
-- (b) to the extent that the activity is carried out at a place that is not in a road reserve, regulations [45](#DLM6985811) to [51](#DLM6985839), if they apply, must be complied with; and
-- (c) regulation [54](#DLM6985657) must be complied with.
+- (a) to the extent that the activity is carried out in a road reserve, [regulation 44](#DLM6985813), if it applies, must be complied with; and
+- (b) to the extent that the activity is carried out at a place that is not in a road reserve, [regulations 45 to 51](#DLM6985811), if they apply, must be complied with; and
+- (c) [regulation 54](#DLM6985657) must be complied with.
+
+(3) This regulation does not apply to a telecommunication line that is or is part of a temporary facility.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 43(3): inserted, on 8 October 2026, by [regulation 36](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657294) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+
+</details>
+
+<a id="LMS1695209"></a>
+
+### Subpart 4A Temporary facilities
+
+<details><summary>Amendment history</summary>
+
+- Subpart 4A: inserted, on 8 October 2026, by [regulation 37](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657309) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+
+</details>
+
+<a id="LMS1695204"></a>
+
+#### 43A Regulated activity and standard
+
+(1) The installation and operation of a temporary facility by a facility operator is a regulated activity.
+
+(2) The standard for the activity is that—
+
+- (a) [regulation 43B](#LMS1695206) must be complied with; and
+- (b) if the activity includes earthworks, [regulation 54](#DLM6985657) must be complied with; and
+- (c) if the temporary facility is an RFG facility, [regulation 55](#DLM6985640) must be complied with.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 43A: inserted, on 8 October 2026, by [regulation 37](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657309) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+
+</details>
+
+<a id="LMS1695206"></a>
+
+#### 43B Temporary facilities
+
+(1) This regulation applies to the regulated activity described in [regulation 43A](#LMS1695204).
+
+(2) This regulation is complied with if—
+
+- (a) the temporary facility is removed within the relevant time frame; and
+- (b) the site on which the temporary facility is installed and operated is restored to its previous condition as soon as practicable, and no later than 3 months, after the relevant time frame; and
+- (c) the maximum height of the temporary facility is not more than 25 m; and
+- (d) the maximum footprint of the temporary facility is not more than 20 m<sup>2</sup>.
+
+(3) In this regulation, **relevant time frame** means,—
+
+- (a) in relation to a state of emergency, 12 months after the date that an emergency is declared; and
+- (b) in relation to the unplanned outage of an existing facility, or planned maintenance, replacement, or upgrade of an existing facility, 12 months after the date that the temporary facility is installed; and
+- (c) in relation to an event or high capacity demand period, 3 months after the date that the temporary facility is installed.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 43B: inserted, on 8 October 2026, by [regulation 37](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657309) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+
+</details>
+
+<a id="LMS1695208"></a>
+
+#### 43C Operation in emergency
+
+(1) [Regulations 44 to 52](#DLM6985813) do not apply to a temporary facility that is operating in response to a state of emergency if—
+
+- (a) the facility operator takes reasonable steps to prevent damage to or alteration of protected areas or values; and
+- (b) the facility operator provides written notice to the regional council or territorial authority, specifying the number, location, and proposed time frame for operation for all temporary facilities in operation for more than 30 days.
+
+(2) In this regulation, **protected areas or values** means the areas and values that are subject to the specific district or regional rules referred to in [regulations 44 to 52](#DLM6985813).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 43C: inserted, on 8 October 2026, by [regulation 37](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657309) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+
+</details>
+
+<a id="LMS1695215"></a>
+
+### Subpart 4B Self-contained power units
+
+<details><summary>Amendment history</summary>
+
+- Subpart 4B: inserted, on 8 October 2026, by [regulation 37](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657309) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+
+</details>
+
+<a id="LMS1695211"></a>
+
+#### 43D Regulated activity and standard
+
+(1) Installing and operating a self-contained power unit is a regulated activity if it is for the purposes of small-scale renewable electricity generation to power—
+
+- (a) a facility, ancillary equipment, or battery storage if the facility, ancillary equipment, or battery storage is—
+  - (i) in a rural zone; and
+  - (ii) not in the road reserve; or
+- (b) a temporary facility.
+
+(2) The standard for the activity is that,—
+
+- (a) if the self-contained power unit powers an antenna on a pole, [regulation 43E](#LMS1695212) or [43F](#LMS1695214), as applicable, must be complied with; and
+- (b) if the self-contained power unit powers a temporary facility, [regulation 43B](#LMS1695206) must be complied with as if the self-contained power unit forms part of the temporary facility; and
+- (c) each regulation in [subpart 5](#DLM6985992), if it applies, must be complied with; and
+- (d) if the activity includes earthworks, [regulations 53](#DLM6985691) and [54](#DLM6985657) must be complied with.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 43D: inserted, on 8 October 2026, by [regulation 37](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657309) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+
+</details>
+
+<a id="LMS1695212"></a>
+
+#### 43E Solar panels
+
+(1) This regulation applies to the regulated activity described in [regulation 43D](#LMS1695211) if the small-scale renewable electricity generation involves a solar panel or solar panel array.
+
+(2) This regulation is complied with if,—
+
+- (a) for a solar panel or solar panel array that is ground-mounted,—
+  - (i) the highest point of the solar panel or solar panel array, including any structure it is attached to (not being a plinth or other foundation), does not exceed 5 m; and
+  - (ii) each solar panel (excluding wiring and ancillary equipment) falls outside the rural setback; and
+- (b) in all cases, the footprint of the solar panel or solar panel array for all facility operators at a site does not exceed 100 m<sup>2</sup>.
+
+(3) Solar panels and solar panel arrays are excluded from all reflectivity, glare, and colour requirements (however described) in a district plan, proposed district plan, regional plan, or combined plan.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 43E: inserted, on 8 October 2026, by [regulation 37](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657309) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+
+</details>
+
+<a id="LMS1695214"></a>
+
+#### 43F Wind turbines
+
+(1) This regulation applies to the regulated activity described in [regulation 43D](#LMS1695211) if the small-scale renewable electricity generation involves 1 or more wind turbines.
+
+(2) This regulation is complied with if—
+
+- (a) there are 2 or fewer wind turbines at a single location; and
+- (b) each wind turbine, including any structure it is attached to (not being a plinth or other foundation), the rotor, and the tip of the blade, has a maximum height of 25 m; and
+- (c) each wind turbine is operated in compliance with NZS 6808; and
+- (d) each turbine (excluding wiring and ancillary equipment) falls outside the rural setback.
+
+(3) In this regulation, **NZS 6808** means NZS 6808:2010 Acoustics—Wind farm noise.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 43F: inserted, on 8 October 2026, by [regulation 37](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657309) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+
+</details>
+
+<a id="LMS1695217"></a>
+
+### Subpart 4C Battery storage
+
+<details><summary>Amendment history</summary>
+
+- Subpart 4C: inserted, on 8 October 2026, by [regulation 37](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657309) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+
+</details>
+
+<a id="LMS1695216"></a>
+
+#### 43G Regulated activity and standard
+
+(1) Installing and operating battery storage is a regulated activity if the battery storage powers—
+
+- (a) a facility that is—
+  - (i) outside the road reserve and in a rural zone; and
+  - (ii) powered by small-scale renewable electricity generation; or
+- (b) a temporary facility.
+
+(2) The standard for the activity is that the battery storage,—
+
+- (a) if powering a facility that is outside the road reserve and in a rural zone, must—
+  - (i) be contained within a cabinet; and
+  - (ii) must not exceed—
+    - (A) the height of 2.5 m; and
+    - (B) a footprint of 5 m<sup>2</sup>; and
+- (b) if powering a temporary facility, must comply with [regulation 43B](#LMS1695206) as if it forms part of the temporary facility.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 43G: inserted, on 8 October 2026, by [regulation 37](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657309) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+
+</details>
 
 <a id="DLM6985992"></a>
 
@@ -1082,9 +1997,17 @@ A regulated activity is a prohibited activity if—
 
 (1) This regulation applies to a regulated activity if it is carried out at a place identified in the relevant district plan or proposed district plan as being subject to historic heritage rules.
 
+(1A) However, this regulation does not apply to a customer connection line that is installed on a historic heritage building or structure.
+
 (2) This regulation is complied with if the regulated activity is carried out in accordance with the historic heritage rules that apply to that place.
 
 (3) In this regulation, **historic heritage rules** means district rules about the protection of historic heritage values (however described).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 46(1A): inserted, on 8 October 2026, by [regulation 38](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657311) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+
+</details>
 
 <a id="DLM6985830"></a>
 
@@ -1140,7 +2063,7 @@ A regulated activity is a prohibited activity if—
 
 #### 52 Rivers and lakes
 
-(1) This regulation applies to a regulated activity if it is carried out over a river or lake (as referred to in regulation [8](#DLM6985904)(2)).
+(1) This regulation applies to a regulated activity if it is carried out over a river or lake (as referred to in [regulation 8(2)](#DLM6985904)).
 
 (2) This regulation is complied with if the regulated activity is carried out in accordance with any applicable regional rules about carrying out that activity over the river or lake.
 
@@ -1154,14 +2077,14 @@ A regulated activity is a prohibited activity if—
 
 (1) This regulation applies to a regulated activity if it—
 
-- (a) is a regulated activity under regulation [30](#DLM6985613), [32](#DLM6985616), or [34](#DLM6985618); and
-- (b) includes earthworks (as referred to in regulation [5](#DLM6985605)(1)(d)).
+- (a) is a regulated activity under [regulation 30](#DLM6985613), [32](#DLM6985616), [33A](#LMS1695086), [34](#DLM6985618), or [43D](#LMS1695211); and
+- (b) includes earthworks (as referred to in [regulation 5(1)(d) and (2)(c)(ii)](#DLM6985605)).
 
 (2) This regulation is complied with if—
 
 - (a) all special place earthworks are carried out in accordance with the district rules about earthworks that apply to earthworks carried out at that place; and
-- (b) each time rural earthworks are carried out in relation to the facility,—
-  - (i) the volume of the earthworks is not more than 450 m<sup>3</sup>; and
+- (b) each time rural earthworks are carried out in relation to the facility or self-contained power unit,—
+  - (i) the volume of the earthworks is not more than 450 m<sup>3</sup> per site; and
   - (ii) the management plan requirements in subclause (3) are complied with.
 
 (3) The **management plan requirements** are that—
@@ -1200,15 +2123,30 @@ A regulated activity is a prohibited activity if—
 - (a) are carried out in a rural zone and not in a road reserve; and
 - (b) are not special place earthworks
 
-**special place earthworks** means earthworks that are carried out at a place referred to in regulation [45](#DLM6985811)(1), [46](#DLM6985828)(1), [47](#DLM6985830)(1), [48](#DLM6985832)(1), [49](#DLM6985835)(1), [50](#DLM6985837)(1), or [51](#DLM6985839)(1).
+**special place earthworks** means earthworks that are carried out at a place referred to in [regulation 45(1)](#DLM6985811), [46(1)](#DLM6985828), [47(1)](#DLM6985830), [48(1)](#DLM6985832), [49(1)](#DLM6985835), [50(1)](#DLM6985837), or [51(1)](#DLM6985839).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 53(1)(a): amended, on 8 October 2026, by [regulation 39(1)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657312) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+- Regulation 53(1)(b): amended, on 8 October 2026, by [regulation 39(2)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657312) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+- Regulation 53(2)(b): amended, on 8 October 2026, by [regulation 39(3)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657312) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+- Regulation 53(2)(b)(i): amended, on 8 October 2026, by [regulation 39(4)](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657312) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+
+</details>
 
 <a id="DLM6985657"></a>
 
 #### 54 Earthworks: regional rules apply
 
-(1) This regulation applies to a regulated activity if it includes earthworks (as referred to in regulation [5](#DLM6985605)(1)(d)).
+(1) This regulation applies to a regulated activity if it includes earthworks (as referred to in [regulation 5(1)(d) and (2)(c)(ii)](#DLM6985605)).
 
 (2) This regulation is complied with if the earthworks are carried out in accordance with any applicable regional rules about earthworks.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 54(1): amended, on 8 October 2026, by [regulation 40](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657313) of the Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026 (SL 2026/261).
+
+</details>
 
 <a id="DLM6986006"></a>
 
@@ -1257,7 +2195,7 @@ A regulated activity is a prohibited activity if—
 
 #### 56 District and regional rules may be more stringent
 
-For the purposes of [sections 43B](../../../act/public/1991/69-resource-management-act-1991.md#DLM233317) and [44A](../../../act/public/1991/69-resource-management-act-1991.md#DLM2413621) of the Act, the district and regional rules referred to in regulations [25](#DLM6985655) and [44](#DLM6985813) to [54](#DLM6985657) may be more stringent than the standards imposed by the rest of these regulations.
+For the purposes of [sections 43B](../../../act/public/1991/69-resource-management-act-1991.md#DLM233317) and [44A](../../../act/public/1991/69-resource-management-act-1991.md#DLM2413621) of the Act, the district and regional rules referred to in [regulations 25](#DLM6985655) and [44 to 54](#DLM6985813) may be more stringent than the standards imposed by the rest of these regulations.
 
 <a id="DLM7027210"></a>
 
@@ -1283,7 +2221,7 @@ The [Resource Management (National Environmental Standards for Telecommunication
 
 ## Schedule Transitional, savings, and related provisions
 
-r [9](#DLM6985843)
+[r 9](#DLM6985843)
 
 <a id="DLM6857408"></a>
 
@@ -1293,45 +2231,26 @@ There are no transitional, savings, or related provisions relating to these regu
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="DLM6697197"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations are the Resource Management (National Environmental Standards for Telecommunication Facilities) Regulations 2016 and come into force on 1 January 2017. The regulations are made under the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264) (the **RMA**) and replace the Resource Management (National Environmental Standards for Telecommunication Facilities) Regulations 2008, which are revoked.
-
-The regulations prescribe standards for installing and operating antennas, cabinets, small cell units, and telecommunication lines (**facilities**) in the circumstances set out in *regulations [19](#DLM6985607), [26](#DLM6985609), [28](#DLM6985611), [30](#DLM6985613), [32](#DLM6985616), [34](#DLM6985618), [36](#DLM6985620), [38](#DLM6985622), [39](#DLM6985624), [41](#DLM6985626), and [43](#DLM6985628)* (the **regulated activities**).
-
-*[Part 2](#DLM6985905)* classifies regulated activities for the purposes of [section 87A](../../../act/public/1991/69-resource-management-act-1991.md#DLM2414711) of the RMA (which sets out the classes of activities for which a resource consent is required and the scope of the consent authority's power to grant or refuse consent or to impose conditions). If a regulated activity is carried out in accordance with the standard, it will be a permitted activity and resource consent will not be required. If it is not carried out in accordance with the standard, the status of the activity will be determined under *regulations [12](#DLM6985846) to [18](#DLM6985632)* and will depend on the status given to the activity by the relevant district plan. If the activity is classified as a controlled, restricted discretionary, discretionary, or non-complying activity, a resource consent will be required. For controlled and restricted discretionary activities, *regulations [14](#DLM6985634) and [15](#DLM6985907)* limit the scope of the consent authority's power to grant or refuse consent or to impose conditions.
-
-The standard for each regulated activity is that the specified regulations in *[Part 3](#DLM6985910)* must be complied with. Some of these regulations, such as those in *subpart [5](#DLM6985992) of Part 3*, require compliance with certain district and regional rules.
-
-Even if a regulated activity is a permitted activity under these regulations, other provisions of the RMA, regulations under the RMA, and district and regional plans may also be applicable. For example,—
-
-- [section 17](../../../act/public/1991/69-resource-management-act-1991.md#DLM232500) of the RMA requires a person carrying on an activity to avoid, remedy, or mitigate any adverse effects of the activity, even if it is carried on in accordance with a national environmental standard; and
-- [section 43A(5)](../../../act/public/1991/69-resource-management-act-1991.md#DLM233307) of the RMA allows a district plan to impose terms or conditions on an activity to deal with effects of the activity that are different from those dealt with in a national environmental standard.
-
-These regulations do not apply to—
-
-- activities that relate to facilities but that are not within the scope of installing and operating as defined in *regulation [5](#DLM6985605)*; or
-- the installation and operation of facilities in circumstances other than those that constitute regulated activities; or
-- the installation and operation of other kinds of telecommunications equipment; or
-- anything done in the coastal marine area or in, on, under, or over the bed of a river or lake, although they do apply to things done over rivers or lakes (such as on a bridge).
-
-Those activities are governed by the RMA, other regulations under the RMA, district and regional plans, and other applicable laws.
-
-**Regulatory impact statement**
-
-The Ministry for the Environment and Ministry of Business, Innovation and Employment produced a regulatory impact statement on 20 August 2015 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-A copy of this regulatory impact statement can be found at—
-
-- http://www.mfe.govt.nz/ris/nestf-2016
-- http://www.treasury.govt.nz/publications/informationreleases/ris
-
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 24 November 2016.
 
-These regulations are administered by the Ministry of Business, Innovation, and Employment.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Resource Management (National Environmental Standards for Telecommunication Facilities) Regulations 2016 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+[Resource Management (National Environmental Standards for Telecommunication Facilities) Amendment Regulations 2026](../2026/261-resource-management-national-environmental-standards-for-telecommunication.md#LMS1657149) (SL 2026/261)
