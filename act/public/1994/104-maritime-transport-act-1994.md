@@ -9,9 +9,9 @@ assent: "1994-11-17"
 
 # Maritime Transport Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/104-maritime-transport-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/104-maritime-transport-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/104-maritime-transport-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/104/en/2026-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/104-maritime-transport-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/104-maritime-transport-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/104-maritime-transport-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/104/en/2026-10-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2026
+**Version as at:** 9 October 2026
 
 **Assent:** 17 November 1994
 
@@ -14561,6 +14561,56 @@ The [Lake Taupō (Crown Facilities, Permits, and Fees) Regulations 2004](../../.
 
 </details>
 
+<a id="LMS1695638"></a>
+
+## Part 5 Provisions relating to Maritime Transport (Lifejackets on Recreational Craft) Amendment Act 2026
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 5: inserted, on 9 October 2026, by [section 4(a)](../2026/57-maritime-transport-lifejackets-on-recreational-craft-amendment-act-2026.md#LMS1624210) of the Maritime Transport (Lifejackets on Recreational Craft) Amendment Act 2026 (2026 No 57).
+
+</details>
+
+<a id="LMS1695656"></a>
+
+#### 15 Interpretation
+
+In this Part,—
+
+**amendment Act** means the [Maritime Transport (Lifejackets on Recreational Craft) Amendment Act 2026](../2026/57-maritime-transport-lifejackets-on-recreational-craft-amendment-act-2026.md#LMS1427182)
+
+**commencement date** means the date on which the amendment Act comes into force.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 15: inserted, on 9 October 2026, by [section 4(a)](../2026/57-maritime-transport-lifejackets-on-recreational-craft-amendment-act-2026.md#LMS1624210) of the Maritime Transport (Lifejackets on Recreational Craft) Amendment Act 2026 (2026 No 57).
+
+</details>
+
+<a id="LMS1695657"></a>
+
+#### 16 Process for amending inconsistent navigation bylaw
+
+(1) This clause applies in relation to a navigation bylaw that—
+
+- (a) was in force immediately before the commencement date; and
+- (b) becomes inconsistent with or repugnant to the Maritime Rules Part 91: Navigation Safety Rules on the commencement date as a result of the amendments to those rules made by the amendment Act.
+
+(2) The regional council that made the navigation bylaw may, under [section 33M(1)](#DLM5689848), amend or revoke the bylaw to remove the inconsistency or repugnancy without consulting any person other than the Director (in accordance with section 33M(1)).
+
+(3) If the regional council reviews the navigation bylaw in accordance with [section 158](../2002/84-local-government-act-2002.md#DLM173410) or [159](../2002/84-local-government-act-2002.md#DLM173412) of the Local Government Act 2002,—
+
+- (a) section [160(3)(a)](../2002/84-local-government-act-2002.md#DLM173414) of that Act does not apply to a proposal to amend or revoke the bylaw to remove the inconsistency or repugnancy; and
+- (b) the regional council may, for that purpose, amend or revoke the bylaw by resolution publicly notified without being required to—
+  - (i) consult in accordance with [section 82](../2002/84-local-government-act-2002.md#DLM172327) of that Act; or
+  - (ii) use the special consultative procedure set out in [section 83](../2002/84-local-government-act-2002.md#DLM172328) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 16: inserted, on 9 October 2026, by [section 4(a)](../2026/57-maritime-transport-lifejackets-on-recreational-craft-amendment-act-2026.md#LMS1624210) of the Maritime Transport (Lifejackets on Recreational Craft) Amendment Act 2026 (2026 No 57).
+
+</details>
+
 <a id="DLM339228"></a>
 
 ## Schedule 1 Provisions relating to Maritime New Zealand
@@ -17141,6 +17191,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 Planning Act 2026 (2026 No 70): [section 343(1), (5), (6)](../2026/70-planning-act-2026.md#LMS1633219)
+
+Maritime Transport (Lifejackets on Recreational Craft) Amendment Act 2026 (2026 No 57): [Part 1](../2026/57-maritime-transport-lifejackets-on-recreational-craft-amendment-act-2026.md#LMS1625557)
 
 Emergency Management Act 2026 (2026 No 53): [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668)
 
