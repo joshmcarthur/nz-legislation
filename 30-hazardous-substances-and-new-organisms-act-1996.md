@@ -9,9 +9,9 @@ assent: "1996-06-10"
 
 # Hazardous Substances and New Organisms Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/30/en/2026-10-01B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/30/en/2026-10-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2026
+**Version as at:** 9 October 2026
 
 **Assent:** 10 June 1996
 
@@ -9036,6 +9036,8 @@ Done at Stockholm on this twenty-second day of May, two thousand and one.
 | Use | Local ectoparasiticide<br>Insecticide<br>Termiticide<br>Termiticide in buildings and dams<br>Termiticide in roads<br>Additive in plywood adhesives |  |
 | Chlordecone\*<br>CAS No: 143-50-0 | Production | None |
 | Use | None |  |
+| Chlorpyrifos\* <br>CAS No. 2921-88-2 | Production | As allowed for the Parties listed in the Register |
+| Use | - Crop-pest complexes as listed in accordance with the provisions of part XV of this Annex<br>- Control of leaf-cutting ants (*Atta* spp. and *Acromyrmex* spp.) for agricultural use only<br>- Control of locusts for agricultural use only<br>- Control of ticks in cattle<br>- Wood preservation against borers and termites in building foundations |  |
 | Decabromodiphenyl ether (BDE-209) present in commercial decabromodiphenyl ether <br>CAS No: 1163-19-5 | Production | As allowed for the Parties listed in the Register |
 | Use | In accordance with Part IX of this Annex:<br>- Parts for use in vehicles specified in paragraph 2 of Part IX of this Annex<br>- Aircraft for which type approval has been applied for before December 2018 and has been received before December 2022 and spare parts for those aircraft<br>- Textile products that require anti-flammable characteristics, excluding clothing and toys<br>- Additives in plastic housings and parts used for heating home appliances, irons, fans, immersion heaters that contain or are in direct contact with electrical parts or are required to comply with fire retardancy standards, at concentrations lower than 10 per cent by weight of the part<br>- Polyurethane foam for building insulation |  |
 | Dechlorane Plus<br>CAS No: 13560-89-9<br>“Dechlorane Plus” includes its *syn*-isomer (CAS No: 135821-03-3) and its *anti*-isomer (CAS No: 135821-74-8) | Production | None |
@@ -9060,6 +9062,10 @@ Done at Stockholm on this twenty-second day of May, two thousand and one.
 | Use | None |  |
 | Lindane\*<br>CAS No: 58-89-9 | Production | None |
 | Use | Human health pharmaceutical for control of head lice and scabies as second line treatment |  |
+| Long-chain perfluorocarboxylic acids, their salts and related compounds<br>“Long-chain perfluorocarboxylic acids, their salts and related compounds” means the following:<br>- (i) Long-chain perfluorocarboxylic acids or their salts, for the purposes of the Convention, are a homologous series of substances with the molecular formula of C<sub>n</sub>F<sub>2n+1</sub>COOH (where 8 ≤ n ≤ 20);<br>- (ii) Compounds related to long-chain perfluorocarboxylic acids, for the purposes of the Convention, are any substance that is a precursor and may transform to long-chain perfluorocarboxylic acids, where the perfluorinated alkyl moiety has the formula C<sub>n</sub>F<sub>2n+1</sub> (where 8 ≤ n ≤ 20) and is directly bonded to any chemical moiety other than a fluorine, chlorine or bromine atom.<br>The following compounds are not included as long-chain perfluorocarboxylic acids, their salts and related compounds: perfluorooctanoic acid (PFOA), its salts and PFOA-related compounds as listed in Annex A to the Convention. | Production | As allowed for the Parties listed in the Register in accordance with the provisions of Part XIV of this Annex |
+| Use | In accordance with Part XIV of this Annex:<br>- Semiconductors designed for replacement parts not covered in paragraphs 2 (a) and (b) of Part XIV of this Annex<br>- Semiconductors designed for replacement parts for combustion-engine-powered vessels in accordance with the provisions of paragraph 2 of Part XIV of this Annex<br>- Replacement parts for motor vehicles that have ceased mass production in accordance with the provisions of paragraph 2 of Part XIV of this Annex |  |
+| Medium-chain chlorinated paraffins (MCCPs)<br>For the purposes of this Convention, substances or mixtures are considered as “Medium-chain chlorinated paraffins (MCCPs)” when they meet the definition in (i), (ii), or both (i) and (ii):<br>- (i) Substances or mixtures that contain linear chloroalkanes with carbon chain lengths in the range C<sub>14–17</sub> and chlorination levels at or exceeding 45 per cent chlorine by weight;<br>- (ii) Substances or mixtures that contain linear C<sub>14–17</sub> chloroalkanes of the following molecular formulae:<br>- C<sub>14</sub>H<sub>(30−y)</sub>Cl<sub>y</sub> where y ≥ 5;<br>- C<sub>15</sub>H<sub>(32−y)</sub>Cl<sub>y</sub> where y ≥ 5;<br>- C<sub>16</sub>H<sub>(34−y)</sub>Cl<sub>y</sub> where y ≥ 6;<br>- C<sub>17</sub>H<sub>(36−y)</sub>Cl<sub>y</sub> where y ≥ 6. | Production | As allowed for the Parties listed in the Register in accordance with the provisions of Part XIII of this Annex |
+| Use | In accordance with Part XIII of this Annex:<br>- Flexible polyvinyl chloride (PVC), limited to the following uses:<br>- Construction sector, including maintenance of buildings and other structures, for uses other than flooring in indoor spaces that are not used for commercial purposes<br>- Wires and cables in the construction sector<br>- Wires and cables in medical devices and in-vitro diagnostic devices<br>- Calendered films in the packaging field, excluding food packaging<br>- Solid woven conveyor belts used in underground coal mines<br>- Flexible elastomeric foam for thermal insulation<br>- Adhesives and sealants, limited to the following uses:<br>- Polysulfide sealant and one-component polyurethane foam used in sealing for doors and windows<br>- Waterproof coatings and anticorrosion coatings<br>- Aerospace and defence applications (e.g. polyurethane adhesives and tamper-proof putty)<br>- Tape used for non-structural bonding in aerospace and defence products<br>- Fatliquoring component in leather, except in children’s products<br>- Emergency response pyrotechnic devices<br>- Paints and coatings for ammunition and ammunition markings<br>- Metalworking fluids, in accordance with the provisions of paragraphs 5 and 6 of Part XIII of this Annex<br>- Polymers and rubbers (including PVC, ethylene propylene diene monomer (EPDM) rubber, chloroprene (CR), nitrile butadiene rubber (NBR) and chlorinated polyethylene (CPE)) used in repair and replacement parts, in accordance with the provisions of paragraph 7 of Part XIII of this Annex<br>- Ammunition pyrotechnic defence devices to achieve specific effects (e.g. sound, smoke, light), in accordance with the provisions of paragraphs 8 and 12 of Part XIII of this Annex<br>- Intumescent coating and paint for space and defence equipment and its packaging to protect against extreme temperature, in accordance with the provisions of paragraphs 9 and 12 of Part XIII of this Annex<br>- Coating and paint for the repair of, and use in replacement parts for, space and defence equipment, in accordance with the provisions of paragraphs 10 and 11 of Part XIII of this Annex |  |
 | Methoxychlor\*<br>“Methoxychlor” refers to any possible isomer of dimethoxydiphenyltrichloroethane or any combination thereof.<br>For example:<br>CAS No: 72-43-5;<br>CAS No: 30667-99-3;<br>CAS No: 76733-77-2;<br>CAS No: 255065-25-9;<br>CAS No: 255065-26-0;<br>CAS No: 59424-81-6;<br>CAS No: 1348358-72-4. | Production | None |
 | Use | None |  |
 | Mirex\*<br>CAS No: 2385-85-5 | Production | As allowed for the Parties listed in the Register |
@@ -9085,7 +9091,7 @@ Done at Stockholm on this twenty-second day of May, two thousand and one.
 | Toxaphene\*<br>CAS No: 8001-35-2 | Production | None |
 | Use | None |  |
 | UV-328<br>CAS No: 25973-55-1 | Production | As allowed for the Parties listed in the Register in accordance with the provisions of part XII of this Annex |
-| Use | In accordance with part XII of this Annex:<br>- Parts of motor vehicles (covering all land-based vehicles, such as cars, motorcycles, agricultural and construction vehicles and industrial trucks), such as bumper systems, radiator grills, spoilers, car garnish, roof modules, soft/hard tops, trunk lids and rear window wipers<br>- Industrial coating applications for motor vehicles, engineering machines, rail transportation vehicles, and heavy-duty coatings for large steel structures<br>- Mechanical separators in blood collection tubes<br>- Triacetyl cellulose (TAC) film in polarizers<br>- Photographic paper<br>- Replacement parts for articles in applications in accordance with the provisions of paragraphs 2 and 3 of part XII of this Annex |  |
+| Use | In accordance with part XII of this Annex:<br>- Parts of motor vehicles (covering all land-based vehicles, such as cars, motorcycles, agricultural and construction vehicles and industrial trucks), such as bumper systems, radiator grills, spoilers, car garnish, roof modules, soft/hard tops, trunk lids and rear window wipers<br>- Industrial coating applications for motor vehicles, engineering machines, rail transportation vehicles, and heavy-duty coatings for large steel structures<br>- Mechanical separators in blood collection tubes<br>- Triacetyl cellulose (TAC) film in polarizers<br>- Photographic paper<br>- Replacement parts for articles in applications in accordance with the provisions of paragraphs 2 and 3 of part XII of this Annex<br>- Water-seal tape for insulation blankets and decking on aircraft; and polyurethane and polyamide adhesives, and polyurethane coatings, for structural, mechanical, interior and electrical assemblies, and emergency, propulsion, environmental control, and flight control systems, on aircraft |  |
 
 Notes:
 
@@ -9102,6 +9108,7 @@ Notes:
 - Schedule 1AA Annex A Part I table Alpha hexachlorocyclohexane: inserted, on 18 August 2011, by [clause 3](../../../secondary-legislation/pco-drafted/2011/255-hazardous-substances-and-new-organisms-schedules-1aa-and-2a-order-2011.md#DLM3867071) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2011 (SR 2011/255).
 - Schedule 1AA Annex A Part I table Beta hexachlorocyclohexane: inserted, on 18 August 2011, by [clause 3](../../../secondary-legislation/pco-drafted/2011/255-hazardous-substances-and-new-organisms-schedules-1aa-and-2a-order-2011.md#DLM3867071) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2011 (SR 2011/255).
 - Schedule 1AA Annex A Part I table Chlordecone: inserted, on 18 August 2011, by [clause 3](../../../secondary-legislation/pco-drafted/2011/255-hazardous-substances-and-new-organisms-schedules-1aa-and-2a-order-2011.md#DLM3867071) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2011 (SR 2011/255).
+- Schedule 1AA Annex A Part I table Chlorpyrifos: inserted, on 9 October 2026, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2026/264-hazardous-substances-and-new-organisms-schedules-1aa-and-2a-order-2026.md#LMS1660864) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2026 (SL 2026/264).
 - Schedule 1AA Annex A Part I table Decabromodiphenyl ether (BDE-209): inserted, on 18 December 2018, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2018/256-hazardous-substances-and-new-organisms-schedules-1aa-and-2a-order-2018.md#LMS133835) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2018 (LI 2018/256).
 - Schedule 1AA Annex A Part I table Dechlorane Plus: inserted, on 14 March 2025, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2025/44-hazardous-substances-and-new-organisms-schedules-1aa-and-2a-order-2025.md#LMS1028323) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2025 (SL 2025/44).
 - Schedule 1AA Annex A Part I table Dicofol: inserted, on 3 December 2020, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2020/286-hazardous-substances-and-new-organisms-schedules-1aa-and-2a-order-2020.md#LMS426309) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2020 (LI 2020/286).
@@ -9110,6 +9117,8 @@ Notes:
 - Schedule 1AA Annex A Part I table Hexabromodiphenyl ether and heptabromodiphenyl ether: inserted, on 18 August 2011, by [clause 3](../../../secondary-legislation/pco-drafted/2011/255-hazardous-substances-and-new-organisms-schedules-1aa-and-2a-order-2011.md#DLM3867071) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2011 (SR 2011/255).
 - Schedule 1AA Annex A Part I table Hexachlorobutadiene: inserted, on 15 December 2016, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2016/299-hazardous-substances-and-new-organisms-schedules-1aa-and-2a-order-2016.md#DLM7050708) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2016 (LI 2016/299).
 - Schedule 1AA Annex A Part I table Lindane: inserted, on 18 August 2011, by [clause 3](../../../secondary-legislation/pco-drafted/2011/255-hazardous-substances-and-new-organisms-schedules-1aa-and-2a-order-2011.md#DLM3867071) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2011 (SR 2011/255).
+- Schedule 1AA Annex A Part I table Long-chain perfluorocarboxylic acids: inserted, on 9 October 2026, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2026/264-hazardous-substances-and-new-organisms-schedules-1aa-and-2a-order-2026.md#LMS1660864) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2026 (SL 2026/264).
+- Schedule 1AA Annex A Part I table Medium-chain chlorinated paraffins (MCCPs): inserted, on 9 October 2026, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2026/264-hazardous-substances-and-new-organisms-schedules-1aa-and-2a-order-2026.md#LMS1660864) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2026 (SL 2026/264).
 - Schedule 1AA Annex A Part I table Methoxychlor: inserted, on 14 March 2025, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2025/44-hazardous-substances-and-new-organisms-schedules-1aa-and-2a-order-2025.md#LMS1028323) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2025 (SL 2025/44).
 - Schedule 1AA Annex A Part I table Pentachlorobenzene: inserted, on 18 August 2011, by [clause 3](../../../secondary-legislation/pco-drafted/2011/255-hazardous-substances-and-new-organisms-schedules-1aa-and-2a-order-2011.md#DLM3867071) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2011 (SR 2011/255).
 - Schedule 1AA Annex A Part I table Pentachlorophenol: inserted, on 15 December 2016, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2016/299-hazardous-substances-and-new-organisms-schedules-1aa-and-2a-order-2016.md#DLM7050708) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2016 (LI 2016/299).
@@ -9120,6 +9129,7 @@ Notes:
 - Schedule 1AA Annex A Part I table Technical endosulfan: inserted, on 18 August 2011, by [clause 3](../../../secondary-legislation/pco-drafted/2011/255-hazardous-substances-and-new-organisms-schedules-1aa-and-2a-order-2011.md#DLM3867071) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2011 (SR 2011/255).
 - Schedule 1AA Annex A Part I table Tetrabromodiphenyl ether and pentabromodiphenyl ether: inserted, on 18 August 2011, by [clause 3](../../../secondary-legislation/pco-drafted/2011/255-hazardous-substances-and-new-organisms-schedules-1aa-and-2a-order-2011.md#DLM3867071) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2011 (SR 2011/255).
 - Schedule 1AA Annex A Part I table UV-328: inserted, on 14 March 2025, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2025/44-hazardous-substances-and-new-organisms-schedules-1aa-and-2a-order-2025.md#LMS1028323) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2025 (SL 2025/44).
+- Schedule 1AA Annex A Part I table UV-328: amended, on 9 October 2026, by [clause 4(2)](../../../secondary-legislation/pco-drafted/2026/264-hazardous-substances-and-new-organisms-schedules-1aa-and-2a-order-2026.md#LMS1660864) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2026 (SL 2026/264).
 - Schedule 1AA Annex A Part I note (iv): substituted, on 18 August 2011, by [clause 3](../../../secondary-legislation/pco-drafted/2011/255-hazardous-substances-and-new-organisms-schedules-1aa-and-2a-order-2011.md#DLM3867071) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2011 (SR 2011/255).
 - Schedule 1AA Annex A Part I note (v): added, on 18 August 2011, by [clause 3](../../../secondary-legislation/pco-drafted/2011/255-hazardous-substances-and-new-organisms-schedules-1aa-and-2a-order-2011.md#DLM3867071) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2011 (SR 2011/255).
 - Schedule 1AA Annex A Part I note (vi): inserted, on 15 December 2016, by [clause 4(2)](../../../secondary-legislation/pco-drafted/2016/299-hazardous-substances-and-new-organisms-schedules-1aa-and-2a-order-2016.md#DLM7050708) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2016 (LI 2016/299).
@@ -9403,6 +9413,104 @@ With regard to the specific exemption for the use of perfluorooctyl iodide for t
 - (3.) Specific exemptions for the use of UV-328 for replacement parts for articles for the following applications for medical purposes shall apply where UV-328 was originally used in the manufacture of those articles and may be available until the end of the service life of those articles, subject to review by the Conference of the Parties no later than 2041:
   - (a) Liquid crystal displays in medical and in-vitro diagnostic devices (such as ultrasound diagnostic devices, flexible endoscopes, immunoassay analysers, clinical chemistry analysers and blood coagulation analysers);
   - (b) Liquid crystal displays in instruments for analysis, measurements, control, monitoring, testing, production and inspection (such as recorders, infrared radiation thermometers, digital storage oscilloscopes and radiographic testing instruments).
+- (4.) Regarding the specific exemption for “water-seal tape for insulation blankets and decking on aircraft; and polyurethane and polyamide adhesives, and polyurethane coatings, for structural, mechanical, interior and electrical assemblies, and emergency, propulsion, environmental control, and flight control systems, on aircraft”, it is limited to use only. This exemption shall in any case expire by the end of 2030.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Annex A Part XII paragraph 4: inserted, on 9 October 2026, by [clause 4(3)](../../../secondary-legislation/pco-drafted/2026/264-hazardous-substances-and-new-organisms-schedules-1aa-and-2a-order-2026.md#LMS1660864) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2026 (SL 2026/264).
+
+</details>
+
+<a id="LMS1695569"></a>
+
+### Part XIII Medium-chain chlorinated paraffins
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Annex A Part XIII: inserted, on 9 October 2026, by [clause 4(4)](../../../secondary-legislation/pco-drafted/2026/264-hazardous-substances-and-new-organisms-schedules-1aa-and-2a-order-2026.md#LMS1660864) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2026 (SL 2026/264).
+
+</details>
+
+- (1.) The production and use of medium-chain chlorinated paraffins shall be eliminated except for Parties that have notified the Secretariat of their intention to produce and/or use them in accordance with Article 4.
+- (2.) Note (i) of Annex A does not apply when the summed concentration of the following C<sub>14–17</sub> chloroalkanes (C<sub>14</sub>H<sub>(30−y)</sub>Cl<sub>y</sub> where y ≥ 5; C<sub>15</sub>H<sub>(32−y)</sub>Cl<sub>y</sub> where y ≥ 5; C<sub>16</sub>H<sub>(34−y)</sub>Cl<sub>y</sub> where y ≥ 6; C<sub>17</sub>H<sub>(36−y)</sub>Cl<sub>y</sub> where y ≥ 6) in substances or mixtures occurs at a concentration greater than 3 per cent by weight, subject to review by the Conference of the Parties at its fourteenth ordinary meeting and every second ordinary meeting thereafter, with the aim to reduce this limit over time.
+- (3.) Each Party is encouraged to require that manufacturers of chlorinated paraffins within their jurisdiction disclose information, including to others in the supply chain, on the summed concentration of the following linear C<sub>14–17</sub> chloroalkanes in those chlorinated paraffins:
+  - (a) ΣC<sub>14</sub>H<sub>(30−y)</sub>Cl<sub>y</sub> where y ≥ 5;
+  - (b) ΣC<sub>15</sub>H<sub>(32−y)</sub>Cl<sub>y</sub> where y ≥ 5;
+  - (c) ΣC<sub>16</sub>H<sub>(34−y)</sub>Cl<sub>y</sub> where y ≥ 6;
+  - (d) ΣC<sub>17</sub>H<sub>(36−y)</sub>Cl<sub>y</sub> where y ≥ 6.
+- Alternatively, manufacturers of chlorinated paraffins can provide information, including to others in the supply chain, on the concentration of linear C<sub>14–17</sub> alkanes present in the feedstock used to produce the corresponding chlorinated paraffins.
+- (4.) For mixtures containing more than one chlorinated paraffin product, or containing chlorinated paraffin products and other substances, Parties are encouraged to require that the information on the concentrations specified in paragraph 3 above be provided for all chlorinated paraffin products present in the mixture.
+- (5.) Specific exemptions for the production and use of medium-chain chlorinated paraffins for metalworking fluids shall apply where they are used in professional or industrial settings with collection systems, and may be available until 2036, limited to use as extreme temperature and pressure additives for metalworking fluids used in “heavy-duty” processes (including deep drawing, broaching and fine blanking, drawing with ironing, precision metalworking (cutting/punching/drilling), tapping, cold drawing, cold rolling (pilgering), stamping, forging and grinding) for the production and repair of metals and metal alloy components (including steel, titanium, nickel, aluminium, copper, magnesium and beryllium) such as those used in the following applications and sectors:
+  - (a) Aerospace;
+  - (b) Defence;
+  - (c) Motor vehicles covering all land-based vehicles, such as cars, motorcycles, agriculture and construction vehicles, and industrial trucks;
+  - (d) Electrical and electronic equipment (EEE) used in medical devices, in-vitro diagnostics devices, and instruments for measurement, analysis, manufacturing, control, monitoring, testing and inspection;
+  - (e) Machinery and tools used in agriculture, building/construction, forestry and landscaping;
+  - (f) Energy and power generation;
+  - (g) Oil and gas extraction;
+  - (h) Chemical production and refining;
+  - (i) Nuclear power facilities;
+  - (j) Low-carbon and renewable energy technologies;
+  - (k) Non-EEE medical devices.
+- (6.) Each Party that has registered for a specific exemption pursuant to Article 4 for the use of medium-chain chlorinated paraffins for metalworking fluids in professional or industrial settings with collection systems shall take measures to ensure protection of workers from risks associated with these uses.
+- (7.) Specific exemptions for the production and use of medium-chain chlorinated paraffins for polymers and rubbers (including PVC, ethylene propylene diene monomer (EPDM) rubber, chloroprene (CR), nitrile butadiene rubber (NBR) and chlorinated polyethylene (CPE)), used in replacement parts for, and repair of, articles shall apply where the substances were originally used in the manufacture of those articles, and may be available, limited to use in the following applications, until the end of service life of the articles or 2041, whichever comes earlier:
+  - (a) Parts for land-based motor vehicles and machinery used in agriculture, construction, forestry, and landscaping (including powertrain and under-hood applications such as powertrains, wiring and under-hood harnesses (engine wiring, etc.); hoses, caps, tubes, filters; fuel system applications such as fuel hoses, fuel tanks, caps and underbodies; suspension and interior applications such as trim components, acoustic material and seat belts; exterior vehicle applications such as foam pads, sealers, gaskets, fasteners and windows; pyrotechnical devices and applications affected by pyrotechnical devices such as airbag ignition cables, seat covers/fabrics (only if airbag-relevant) and airbags);
+  - (b) EEE used for medical devices, in-vitro diagnostics devices, and instruments for measurement, analysis, manufacturing, control, monitoring, testing and inspection;
+  - (c) Aerospace and defence applications.
+- (8.) Specific exemptions for the production and use of medium-chain chlorinated paraffins for ammunition pyrotechnic defence devices to achieve specific effects (e.g. sound, smoke, light) may be available until 2041.
+- (9.) Specific exemptions for the production and use of medium-chain chlorinated paraffins for intumescent coating and paint for space and defence equipment and its packaging to protect against extreme temperature may be available until 2041.
+- (10.) Specific exemptions for the production and use of medium-chain chlorinated paraffins in coating and paint for the repair of, and use in replacement parts for, space and defence equipment shall apply where medium-chain chlorinated paraffins were originally used in the manufacture of that equipment and may remain available until the end of service life of that equipment for its repair and maintenance, subject to review by the Conference of the Parties no later than 2041.
+- (11.) Each Party that has registered for a specific exemption pursuant to Article 4 for the use of medium-chain chlorinated paraffins in coating and paint for the repair of, and use in replacement parts for, space and defence equipment shall take measures to ensure the protection of workers from risks associated with this use.
+- (12.) With regard to the specific exemptions for the production and use of medium-chain chlorinated paraffins for the applications referred to in paragraphs 8 and 9, at its fifteenth ordinary meeting and at every second ordinary meeting thereafter, the Conference of the Parties shall review the continued need for these specific exemptions.
+
+<a id="LMS1695570"></a>
+
+### Part XIV Long-chain perfluorocarboxylic acids, their salts and related compounds
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Annex A Part XIV: inserted, on 9 October 2026, by [clause 4(4)](../../../secondary-legislation/pco-drafted/2026/264-hazardous-substances-and-new-organisms-schedules-1aa-and-2a-order-2026.md#LMS1660864) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2026 (SL 2026/264).
+
+</details>
+
+- (1.) The production and use of long-chain perfluorocarboxylic acids, their salts and related compounds shall be eliminated except for Parties that have notified the Secretariat of their intention to produce and/or use them in accordance with Article 4.
+- (2.) Specific exemptions for the production and use of long-chain perfluorocarboxylic acids, their salts and related compounds, limited to the following applications, may be available until the end of the service life of articles being repaired or until 2041, whichever comes earlier:
+  - (a) Semiconductors designed for replacement parts for combustion-engine-powered vessels;
+  - (b) Replacement parts for motor vehicles that have ceased mass production, covering all land-based vehicles, such as cars, motorcycles, agricultural and construction vehicles, and industrial trucks. Applications include semiconductors, coatings, cables, electronics, engines and under-hood applications, modules, hydraulic system components and relay assemblies.
+
+<a id="LMS1695577"></a>
+
+### Part XV Chlorpyrifos
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Annex A Part XV: inserted, on 9 October 2026, by [clause 4(4)](../../../secondary-legislation/pco-drafted/2026/264-hazardous-substances-and-new-organisms-schedules-1aa-and-2a-order-2026.md#LMS1660864) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2026 (SL 2026/264).
+
+</details>
+
+- (1.) The production and use of chlorpyrifos shall be eliminated except for Parties that have notified the Secretariat of their intention to produce and/or use it in accordance with Article 4 of the Convention.
+- (2.) Specific exemptions for chlorpyrifos may be available for agricultural use only for the following crop-pest complexes:
+
+  | **Crop** | **Pest** |
+  | --- | --- |
+  | Barley | Termites |
+  | Cabbage | Diamondback moth (*Plutella xylostella*) |
+  | Cacao | Cacao-mosquitos (*Helopeltis* spp.), cacao pod borer (*Conopomorpha cramerella*) |
+  | Chickpea | Cutworms |
+  | Citrus | Scale insects |
+  | Cotton, cotton seed | Aphids, carpophagous caterpillars, cutworms, spider mites, cotton leaf roller (*Syllepte derogata*), whitefly larvae, whitefly adults |
+  | Eggplant | Shoot and fruit borer (*Leucinodes orbonalis*) |
+  | Maize | Armyworms (*Spodoptera cosmioides* and *Spodoptera frugiperda*), lesser cornstalk borer (*Elasmopalpus lignosellus*), variegated cutworm (*Peridroma saucia*), corn earworm (*Helicoverpa armigera*), sugarcane white grub (*Lepidiota stigma*), seedling flies (*Atherigona* spp.), stem borer (*Ostrinia furnacalis*), green stink bug (*Nezara viridula*) |
+  | Onion | Root grubs |
+  | Peanut | White grubs |
+  | Pineapple | Mealybug (*Dysmicoccus brevipes*), pineapple weevil (*Metamasius dimidiatipennis*), glasshouse symphylid (*Scutigerella immaculata*) |
+  | Rapeseed | Crucifer flea beetle, turnip sawfly, common pollen beetle, turnip gall weevil |
+  | Rice | Rice planthoppers, rice stemborers, rice leaf rollers |
+  | Sorghum | Armyworms (*Spodoptera cosmioides* and *Spodoptera frugiperda*), lesser cornstalk borer (*Elasmopalpus lignosellus*) |
+  | Soya bean | Armyworm (*Spodoptera litura*), soybean pod borer (*Etiella zinckenella*), soybean seed fly (*Ophiomyia phaseoli*), soybean leaf beetle (*Phaedonia inclusa stall*), tobacco whitefly (*Bemisia tabaci*), soybean aphid (*Aphis glycines*), spiralling whitefly (*Aleurodicus dispersus*), green stink bug (*Nezara viridula*), brown stink bug (*Riptortus linearis*), spider mite (*Tetranychus cinnabarinus*) |
+  | Sugar cane | Termites, beetles, sugarcane white grub (*Lepidiota stigma*), sugarcane top borer (*Triporyza vinella*), sugarcane stem borer (*Proceras sacchariphagus*) |
+  | Teff | Termites |
+  | Wheat | Termites, corn bugs, wheat chafers, leaf beetles, aphids, thrips |
 
 <a id="DLM386017"></a>
 
@@ -9864,7 +9972,7 @@ An evaluation should be undertaken regarding possible control measures for chemi
 | Technical endosulfan (CAS No: 115-29-7) and its related isomers (CAS No: 959-98-8 and CAS No: 33213-65-9) |  |  |  |
 | Tetrabromodiphenyl ether and pentabromodiphenyl ether |  |  |  |
 | Toxaphene<br>CAS No: 8001-35-2 |  |  |  |
-| UV-328<br>CAS No: 25973-55-1<br>Phenol, 2-(*2H*-benzotriazol-2-yl)-4,6-*bis*(1,1-dimethylpropyl)- | - (a) parts of land-based motor vehicles:<br>- (b) industrial coating applications for land-based motor vehicles, engineering machines, and rail transportation vehicles, and heavy-duty coatings for large steel structures:<br>- (c) mechanical separators in blood collection tubes:<br>- (d) triacetyl cellulose (TAC) film in polarizers:<br>- (e) photographic paper:<br>- (f) replacement parts for articles where UV-328 was used in the manufacture of those articles in the following applications:<br>- (i) land-based motor vehicles:<br>- (ii) stationary industrial machines for use in agriculture, forestry, and construction:<br>- (iii) liquid crystal displays in instruments for analysis, measurements, control, monitoring, testing, production, and inspection (other than for medical applications):<br>- (g) replacement parts for articles where UV-328 was used in the manufacture of those articles in the following applications for medical purposes:<br>- (i) liquid crystal displays in medical devices and in-vitro diagnostic devices:<br>- (ii) liquid crystal displays in instruments for analysis, measurements, control, monitoring, testing, production, and inspection:<br>- (h) articles where UV-328 has been used as an additive in paints, coatings, sealants, adhesives, plastics and rubbers, printing inks, cooling and hydraulic liquids, lubricants, and construction materials (in applications such as land-based motor vehicles, industrial machinery, electrical equipment, electronic equipment, medical and analytical equipment, air conditioning, and heat pumps) present in New Zealand on or before 26 February 2025 |  | - (a) 25 February 2030:<br>- (b) 25 February 2030:<br>- (c) 25 February 2030:<br>- (d) 25 February 2030:<br>- (e) 25 February 2030:<br>- (f) end of the service life of the articles or 31 December 2043, whichever comes earlier:<br>- (g) end of the service life of the articles:<br>- (h) (no expiry date) |
+| UV-328<br>CAS No: 25973-55-1<br>Phenol, 2-(*2H*-benzotriazol-2-yl)-4,6-*bis*(1,1-dimethylpropyl)- | - (a) parts of land-based motor vehicles:<br>- (b) industrial coating applications for land-based motor vehicles, engineering machines, and rail transportation vehicles, and heavy-duty coatings for large steel structures:<br>- (c) mechanical separators in blood collection tubes:<br>- (d) triacetyl cellulose (TAC) film in polarizers:<br>- (e) photographic paper:<br>- (f) replacement parts for articles where UV-328 was used in the manufacture of those articles in the following applications:<br>- (i) land-based motor vehicles:<br>- (ii) stationary industrial machines for use in agriculture, forestry, and construction:<br>- (iii) liquid crystal displays in instruments for analysis, measurements, control, monitoring, testing, production, and inspection (other than for medical applications):<br>- (g) replacement parts for articles where UV-328 was used in the manufacture of those articles in the following applications for medical purposes:<br>- (i) liquid crystal displays in medical devices and in-vitro diagnostic devices:<br>- (ii) liquid crystal displays in instruments for analysis, measurements, control, monitoring, testing, production, and inspection:<br>- (h) articles where UV-328 has been used as an additive in paints, coatings, sealants, adhesives, plastics and rubbers, printing inks, cooling and hydraulic liquids, lubricants, and construction materials (in applications such as land-based motor vehicles, industrial machinery, electrical equipment, electronic equipment, medical and analytical equipment, air conditioning, and heat pumps) present in New Zealand on or before 26 February 2025:<br>- (i) water-seal tape for insulation blankets and decking on aircraft:<br>- (j) polyurethane and polyamide adhesives, and polyurethane coatings, for any of the following on aircraft:<br>- (i) structural, mechanical, interior, and electrical assemblies:<br>- (ii) emergency, propulsion, environmental control, and flight control systems |  | - (a) 25 February 2030:<br>- (b) 25 February 2030:<br>- (c) 25 February 2030:<br>- (d) 25 February 2030:<br>- (e) 25 February 2030:<br>- (f) end of the service life of the articles or 31 December 2043, whichever comes earlier:<br>- (g) end of the service life of the articles:<br>- (h) (no expiry date):<br>- (i) 31 December 2030:<br>- (j) 31 December 2030 |
 
 <details><summary>Amendment history</summary>
 
@@ -9892,6 +10000,8 @@ An evaluation should be undertaken regarding possible control measures for chemi
 - Schedule 2A Technical endosulfan: inserted, on 18 August 2011, by [clause 4](../../../secondary-legislation/pco-drafted/2011/255-hazardous-substances-and-new-organisms-schedules-1aa-and-2a-order-2011.md#DLM3867073) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2011 (SR 2011/255).
 - Schedule 2A Tetrabromodiphenyl ether and pentabromodiphenyl ether: inserted, on 18 August 2011, by [clause 4](../../../secondary-legislation/pco-drafted/2011/255-hazardous-substances-and-new-organisms-schedules-1aa-and-2a-order-2011.md#DLM3867073) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2011 (SR 2011/255).
 - Schedule 2A UV-328: inserted, on 14 March 2025, by [clause 5](../../../secondary-legislation/pco-drafted/2025/44-hazardous-substances-and-new-organisms-schedules-1aa-and-2a-order-2025.md#LMS1028325) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2025 (SL 2025/44).
+- Schedule 2A UV-328: amended, on 9 October 2026, by [clause 5(3)](../../../secondary-legislation/pco-drafted/2026/264-hazardous-substances-and-new-organisms-schedules-1aa-and-2a-order-2026.md#LMS1660867) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2026 (SL 2026/264).
+- Schedule 2A UV-328: amended, on 9 October 2026, by [clause 5(4)](../../../secondary-legislation/pco-drafted/2026/264-hazardous-substances-and-new-organisms-schedules-1aa-and-2a-order-2026.md#LMS1660867) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2026 (SL 2026/264).
 
 </details>
 
@@ -10980,6 +11090,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 Planning Act 2026 (2026 No 70): [section 343(1), (5)](../2026/70-planning-act-2026.md#LMS1633219)
+
+[Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2026](../../../secondary-legislation/pco-drafted/2026/264-hazardous-substances-and-new-organisms-schedules-1aa-and-2a-order-2026.md#LMS1660852) (SL 2026/264)
 
 Emergency Management Act 2026 (2026 No 53): [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668)
 
