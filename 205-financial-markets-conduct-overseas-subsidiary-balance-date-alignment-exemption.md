@@ -10,7 +10,21 @@ gazetted: "2021-08-11"
 
 # Financial Markets Conduct (Overseas Subsidiary Balance Date Alignment) Exemption Notice 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/205-financial-markets-conduct-overseas-subsidiary-balance-date-alignment-exemption.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/205-financial-markets-conduct-overseas-subsidiary-balance-date-alignment-exemption.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/205-financial-markets-conduct-overseas-subsidiary-balance-date-alignment-exemption.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/205/en/2021-08-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/205-financial-markets-conduct-overseas-subsidiary-balance-date-alignment-exemption.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/205-financial-markets-conduct-overseas-subsidiary-balance-date-alignment-exemption.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/205-financial-markets-conduct-overseas-subsidiary-balance-date-alignment-exemption.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/205/en/2026-10-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 14 October 2026
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This notice is administered by the Financial Markets Authority.
+
+<details><summary>Amendment history</summary>
+
+- Financial Markets Conduct (Overseas Subsidiary Balance Date Alignment) Exemption Notice 2021: revoked, on the close of 13 October 2026, by [clause 3](#LMS531956).
+
+</details>
 
 Pursuant to [section 556](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091821) of the [Financial Markets Conduct Act 2013](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090503), the Financial Markets Authority, being satisfied of the matters set out in [section 557](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091822) of that Act, gives the following notice.
 
@@ -101,8 +115,26 @@ The Financial Markets Authority (the **FMA**), after satisfying itself as to the
 - for these reasons, the exemption is necessary or desirable to promote the purposes of the Act, specifically, avoiding unnecessary compliance costs and promoting flexibility in the financial markets:
 - the exemption is not broader than is reasonably necessary to address the matters that gave rise to the exemption. This is because the exemption is limited to addressing only the particular difficulties experienced by an FMC reporting entity with overseas subsidiaries that operate in jurisdictions with inflexible balance dates and investors will still have access to consolidated group financial statements, lodged in New Zealand, for the FMC reporting entity and its subsidiaries.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 11 August 2021.
 
-This notice is administered by the Financial Markets Authority.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Financial Markets Conduct (Overseas Subsidiary Balance Date Alignment) Exemption Notice 2021 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Financial Markets Conduct (Overseas Subsidiary Balance Date Alignment) Exemption Notice 2021 (LI 2021/205): [clause 3](#LMS531956)
