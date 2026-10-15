@@ -10,9 +10,9 @@ gazetted: "2023-06-29"
 
 # Education (School Planning and Reporting) Regulations 2023
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/155-education-school-planning-and-reporting-regulations-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2023/155-education-school-planning-and-reporting-regulations-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2023/155-education-school-planning-and-reporting-regulations-2023.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/155/en/2026-07-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/155-education-school-planning-and-reporting-regulations-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2023/155-education-school-planning-and-reporting-regulations-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2023/155-education-school-planning-and-reporting-regulations-2023.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/155/en/2026-10-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 July 2026
+**Version as at:** 15 October 2026
 
 Cindy Kiro, Governor-General
 
@@ -62,9 +62,15 @@ In these regulations, unless the context otherwise requires,—
 
 **annual target** means a target included in a board’s annual implementation plan under [regulation 9(1)(a)](#LMS858879)
 
+**assessment or aromatawai tool** means a tool specified by the Minister in a national curriculum statement made under [section 90](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171470) of the Act
+
+**educational achievement goal** means a strategic goal of a board set under [regulation 7(1)(b)](#LMS858875) that relates to educational achievement in 1 or more of the matters listed in regulation 7(4)
+
 **election year** means a year divisible by 3
 
 **oranga tamariki action plan** has the same meaning as in [section 5(1)](../../../act/public/2014/40-vulnerable-children-act-2014.md#DLM5501627) of the Children’s Act 2014
+
+**qualifications system data** means data relating to a qualifications system that is offered by a school in accordance with [section 164](../../../act/public/2020/38-education-and-training-act-2020.md#LMS262183) of the Act
 
 **specified kura board** means the board of any of the following:
 
@@ -85,6 +91,14 @@ In these regulations, unless the context otherwise requires,—
 - (e) students who are, or are at risk of, not progressing towards or achieving against curriculum expectations:
 - (f) students in respect of whom a care or protection order has been made under the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087):
 - (g) students in the youth justice system.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3 **assessment or aromatawai tool**: inserted, on 15 October 2026, by [regulation 4](../2026/275-education-school-planning-and-reporting-amendment-regulations-2026.md#LMS1665129) of the Education (School Planning and Reporting) Amendment Regulations 2026 (SL 2026/275).
+- Regulation 3 **educational achievement goal**: inserted, on 15 October 2026, by [regulation 4](../2026/275-education-school-planning-and-reporting-amendment-regulations-2026.md#LMS1665129) of the Education (School Planning and Reporting) Amendment Regulations 2026 (SL 2026/275).
+- Regulation 3 **qualifications system data**: inserted, on 15 October 2026, by [regulation 4](../2026/275-education-school-planning-and-reporting-amendment-regulations-2026.md#LMS1665129) of the Education (School Planning and Reporting) Amendment Regulations 2026 (SL 2026/275).
+
+</details>
 
 <a id="LMS858871"></a>
 
@@ -130,12 +144,9 @@ A board must submit a strategic plan to the Secretary and publish it before 1 Ma
 (1) A board’s strategic plan must include—
 
 - (a) the board’s vision for its school:
-- (b) the board’s strategic goals, as developed in consultation with the school community, for meeting the board’s objectives as set out in [section 127](../../../act/public/2020/38-education-and-training-act-2020.md#LMS274508) of the Act:
+- (b) at least 3 strategic goals of the board, as developed in consultation with the school community, for meeting the board’s objectives as set out in [section 127](../../../act/public/2020/38-education-and-training-act-2020.md#LMS274508) of the Act:
 - (c) information relating to how the board has prioritised its strategic goals:
-- (d) information relating to the link between the board’s strategic goals and—
-  - (i) *\[Revoked\]*
-  - (ii) any relevant national education strategies or plans, including Ka Hikitia, the Action Plan for Pacific Education, and the oranga tamariki action plan; and
-  - (iii) any national curriculum statements made under [section 90](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171470) of the Act:
+- (d) information relating to the link between the board’s strategic goals and national curriculum statements made under [section 90](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171470) of the Act:
 - (e) the board’s strategies for achieving or making progress towards its strategic goals based on the identities, needs, and aspirations of its school community, including, without limitation, strategies for identifying and catering to students whose needs have not yet been well met:
 - (f) the board’s strategies for—
   - (i) seeking to achieve equitable outcomes for Māori students; and
@@ -153,13 +164,28 @@ A board must submit a strategic plan to the Secretary and publish it before 1 Ma
 - (a) the requirement in subclause (1)(f) does not apply; and
 - (b) the board’s strategic plan must instead include a general statement about how the kaupapa of the board’s school reflects Te Tiriti o Waitangi.
 
+(4) At least 1 of the board’s strategic goals must be an educational achievement goal that supports educational achievement in 1 or more of the following:
+
+- (a) reading:
+- (b) writing:
+- (c) mathematics:
+- (d) pānui:
+- (e) tuhituhi:
+- (f) pāngarau.
+
+(5) In relation to an educational achievement goal, information describing the measures, evidence, and processes the board intends to use to evaluate its progress towards achieving the goal—
+
+- (a) must be informed by the school’s students’ results from relevant assessment or aromatawai tools; and
+- (b) in relation to senior secondary students, may be informed by qualifications system data.
+
 <details><summary>Amendment history</summary>
 
+- Regulation 7(1)(b): amended, on 15 October 2026, by [regulation 5(1)(a)](../2026/275-education-school-planning-and-reporting-amendment-regulations-2026.md#LMS1665130) of the Education (School Planning and Reporting) Amendment Regulations 2026 (SL 2026/275).
 - Regulation 7(1)(b): amended, on 19 November 2025, by [section 35](../../../act/public/2025/65-education-and-training-amendment-act-2025.md#LMS1426342) of the Education and Training Amendment Act 2025 (2025 No 65).
-- Regulation 7(1)(d)(i): revoked, on 19 November 2025, by [section 35](../../../act/public/2025/65-education-and-training-amendment-act-2025.md#LMS1426342) of the Education and Training Amendment Act 2025 (2025 No 65).
-- Regulation 7(1)(d)(ii): amended, on 19 November 2025, by [section 35](../../../act/public/2025/65-education-and-training-amendment-act-2025.md#LMS1426342) of the Education and Training Amendment Act 2025 (2025 No 65).
-- Regulation 7(1)(d)(iii): amended, on 6 July 2026, by [section 77](../../../act/public/2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546762) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
+- Regulation 7(1)(d): replaced, on 15 October 2026, by [regulation 5(1)(b)](../2026/275-education-school-planning-and-reporting-amendment-regulations-2026.md#LMS1665130) of the Education (School Planning and Reporting) Amendment Regulations 2026 (SL 2026/275).
 - Regulation 7(1)(f): replaced, on 19 November 2025, by [section 35](../../../act/public/2025/65-education-and-training-amendment-act-2025.md#LMS1426342) of the Education and Training Amendment Act 2025 (2025 No 65).
+- Regulation 7(4): inserted, on 15 October 2026, by [regulation 5(2)](../2026/275-education-school-planning-and-reporting-amendment-regulations-2026.md#LMS1665130) of the Education (School Planning and Reporting) Amendment Regulations 2026 (SL 2026/275).
+- Regulation 7(5): inserted, on 15 October 2026, by [regulation 5(2)](../2026/275-education-school-planning-and-reporting-amendment-regulations-2026.md#LMS1665130) of the Education (School Planning and Reporting) Amendment Regulations 2026 (SL 2026/275).
 
 </details>
 
@@ -178,7 +204,7 @@ A board must prepare and publish its annual implementation plan for each year be
 (1) A board’s annual implementation plan must include—
 
 - (a) annual targets for each of the board’s strategic goals:
-- (b) the actions the board intends to take to meet the annual targets (**intended actions**):
+- (b) the actions the board intends to take to meet the annual targets:
 - (c) information addressing how the board intends to allocate resources to meet the annual targets:
 - (d) information describing the measures and evidence the board intends to use to evaluate its progress towards achieving the annual targets:
 - (e) information regarding the board’s performance in meeting its annual targets from the previous year and, if relevant, a plan setting out how the board will address any annual targets from the previous year that were not achieved:
@@ -190,11 +216,22 @@ A board must prepare and publish its annual implementation plan for each year be
 - (a) *\[Revoked\]*
 - (b) the board’s annual implementation plan must include a general description of how the kaupapa of the kura reflects Te Tiriti o Waitangi.
 
+(3) In relation to an educational achievement goal,—
+
+- (a) a relevant annual target—
+  - (i) must be informed by the school’s students’ results from relevant assessment or aromatawai tools; and
+  - (ii) in relation to senior secondary students, may be informed by qualifications system data; and
+- (b) information describing the measures and evidence the board intends to use to evaluate its progress towards achieving a relevant annual target—
+  - (i) must be informed by the school’s students’ results from relevant assessment or aromatawai tools; and
+  - (ii) in relation to senior secondary students, may be informed by qualifications system data.
+
 <details><summary>Amendment history</summary>
 
+- Regulation 9(1)(b): amended, on 15 October 2026, by [regulation 6(1)](../2026/275-education-school-planning-and-reporting-amendment-regulations-2026.md#LMS1665132) of the Education (School Planning and Reporting) Amendment Regulations 2026 (SL 2026/275).
 - Regulation 9(1)(g): revoked, on 19 November 2025, by [section 35](../../../act/public/2025/65-education-and-training-amendment-act-2025.md#LMS1426342) of the Education and Training Amendment Act 2025 (2025 No 65).
 - Regulation 9(2)(a): revoked, on 19 November 2025, by [section 35](../../../act/public/2025/65-education-and-training-amendment-act-2025.md#LMS1426342) of the Education and Training Amendment Act 2025 (2025 No 65).
 - Regulation 9(2)(b): amended, on 19 November 2025, by [section 35](../../../act/public/2025/65-education-and-training-amendment-act-2025.md#LMS1426342) of the Education and Training Amendment Act 2025 (2025 No 65).
+- Regulation 9(3): inserted, on 15 October 2026, by [regulation 6(2)](../2026/275-education-school-planning-and-reporting-amendment-regulations-2026.md#LMS1665132) of the Education (School Planning and Reporting) Amendment Regulations 2026 (SL 2026/275).
 
 </details>
 
@@ -206,15 +243,18 @@ A board must prepare and publish its annual implementation plan for each year be
 
 (1) For the purposes of [section 134(2)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS262217) of the Act, a board’s annual report must include—
 
-- (a) an evaluation and analysis in plain language of the school’s students’ progress and achievement as assessed against expectations across any national curriculum statements issued under [section 90](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171470) of the Act, and based on good quality assessment or aromatawai information, including an evaluation and analysis in plain language of the progress and achievement of students whose needs have not yet been well met:
-- (b) *\[Revoked\]*
+- (a) an evaluation and analysis in plain language of the school’s students’ progress and achievement as assessed against expectations across any national curriculum statements issued under [section 90](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171470) of the Act, and based on good quality assessment or aromatawai information:
+- (b) a general assessment of how the board’s strategies set under [regulation 7(1)(e)](#LMS858875) have contributed to the educational progress of students whose needs have not yet been well met, including how the school is supporting students who are not meeting curriculum expectations:
+- (c) information about the actions the board has taken in response to a recommendation (if any) for improvement that the Education Review Office has made as part of a review under [subpart 3](../../../act/public/2020/38-education-and-training-act-2020.md#LMS891797) of Part 5 of the Act and, if applicable, an explanation as to why no action has been taken in relation to any recommendation.
 
 (2) In subclause (1)(a), **good quality**, in relation to assessment or aromatawai information, means that the information draws on a range of evidence to evaluate the progress and achievement of each student and build a comprehensive picture of that student’s learning.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 10(1)(a): amended, on 15 October 2026, by [regulation 7(a)](../2026/275-education-school-planning-and-reporting-amendment-regulations-2026.md#LMS1665133) of the Education (School Planning and Reporting) Amendment Regulations 2026 (SL 2026/275).
 - Regulation 10(1)(a): amended, on 6 July 2026, by [section 77](../../../act/public/2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546762) of the Education and Training (System Reform) Amendment Act 2026 (2026 No 32).
-- Regulation 10(1)(b): revoked, on 19 November 2025, by [section 35](../../../act/public/2025/65-education-and-training-amendment-act-2025.md#LMS1426342) of the Education and Training Amendment Act 2025 (2025 No 65).
+- Regulation 10(1)(b): inserted, on 15 October 2026, by [regulation 7(b)](../2026/275-education-school-planning-and-reporting-amendment-regulations-2026.md#LMS1665133) of the Education (School Planning and Reporting) Amendment Regulations 2026 (SL 2026/275).
+- Regulation 10(1)(c): inserted, on 15 October 2026, by [regulation 7(b)](../2026/275-education-school-planning-and-reporting-amendment-regulations-2026.md#LMS1665133) of the Education (School Planning and Reporting) Amendment Regulations 2026 (SL 2026/275).
 
 </details>
 
@@ -293,6 +333,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Education (School Planning and Reporting) Amendment Regulations 2026](../2026/275-education-school-planning-and-reporting-amendment-regulations-2026.md#LMS1665117) (SL 2026/275)
 
 Education and Training (System Reform) Amendment Act 2026 (2026 No 32): [section 77](../../../act/public/2026/32-education-and-training-system-reform-amendment-act-2026.md#LMS1546762)
 
