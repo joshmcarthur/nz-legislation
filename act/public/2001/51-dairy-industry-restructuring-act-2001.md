@@ -9,9 +9,9 @@ assent: "2001-09-26"
 
 # Dairy Industry Restructuring Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/51-dairy-industry-restructuring-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/51-dairy-industry-restructuring-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/51-dairy-industry-restructuring-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/51/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/51-dairy-industry-restructuring-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/51-dairy-industry-restructuring-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/51-dairy-industry-restructuring-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/51/en/2026-10-20B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 July 2026
+**Version as at:** 20 October 2026
 
 **Assent:** 26 September 2001
 
@@ -102,6 +102,12 @@ The purpose of this Act is to—
 
 **Access Panel** means the Access Panel established by regulations made under [section 63](#DLM109137)
 
+**albumin designated market** means the tariff quota for albumins of New Zealand origin, as provided for in the TRQ on Albumins, paragraph 5, Section B, Annex 2A of the India FTA, including any amendment or any successor to that annex
+
+**albumin export licence** means an export licence for the albumin designated market
+
+**albumin reserve portion** means the portion of available albumin export licences that have been reserved under regulations made under [section 26AB](#LMS1695360)
+
 **amalgamation date** means the date on which the new co-op amalgamation becomes effective
 
 **application period** means a period set by new co-op as an application period under [section 75](#DLM109152)
@@ -171,7 +177,14 @@ The purpose of this Act is to—
 **eligible participant**, in relation to the allocation of export licences for a designated market, means a person who—
 
 - (a) is eligible to hold an export licence; and
-- (b) based on their export volume history, is entitled to receive a share of export licences (not including reserve export licences) that equates to a volume of 20 tonnes or more of the product for the quota year that the participant is applying for
+- (b) based on their export volume history, is entitled to receive a share of export licences (not including reserve export licences and reserve albumin export licences) that equates to a volume of 20 tonnes or more of the product for the quota year that the participant is applying for
+
+**eligible reserve albumin participant**, in relation to the allocation of reserve albumin export licences, means a person who—
+
+- (a) is eligible to hold an albumin export licence; and
+- (b) based on their export volume history, is one of the following:
+  - (i) a person who does not fall within the definition of eligible participant for the albumin designated market because they do not meet the criteria set out in paragraph (b) of that definition:
+  - (ii) an eligible participant who is only entitled to receive a share of albumin export licences (not including reserve albumin export licences) that equates to a volume of less than 50 tonnes of albumins for the quota year that the participant is applying for
 
 **eligible reserve participant**, in relation to the allocation of reserve export licences for a designated market, means a person who—
 
@@ -193,7 +206,7 @@ The purpose of this Act is to—
 
 **export** means any shipment in any craft for transportation to a point outside New Zealand
 
-**export licence**, in respect of a designated market, means a licence allocated under [section 26](#DLM108991) and includes a reserve export licence
+**export licence**, in respect of a designated market, means a licence allocated under [section 26](#DLM108991) and includes a reserve export licence and a reserve albumin export licence
 
 **export volume history**, in relation to a person eligible to hold an export licence, means the total volume of products exported under a Tariff heading to all export markets over the previous 3 consecutive seasons
 
@@ -218,6 +231,8 @@ The purpose of this Act is to—
 
 - (a) means a processor of milk or milk solids or dairy products who is not an associated person of new co-op; and
 - (b) includes New Zealand Dairy Foods Limited and any associated person of that company other than new co-op
+
+**India FTA** means the Free Trade Agreement between the Government of New Zealand and the Government of the Republic of India, done at New Delhi on 27 April 2026
 
 **insolvency**, in relation to the Board, means—
 
@@ -301,7 +316,7 @@ The purpose of this Act is to—
 
 **quota year** means, for designated markets in—
 
-- (a) the European Union, the United States of America, the Dominican Republic, and the United Kingdom, a period of 12 months beginning on 1 January and ending on 31 December; and
+- (a) India, the European Union, the United States of America, the Dominican Republic, and the United Kingdom, a period of 12 months beginning on 1 January and ending on 31 December; and
 - (b) Japan, a period of 12 months beginning on 1 April and ending on 31 March in the following year
 
 **quoted** has the same meaning as in [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013
@@ -326,6 +341,8 @@ The purpose of this Act is to—
 - (g) a parent, step-parent, brother, or sister, including a stepbrother or stepsister, of that person's spouse, civil union partner, or de facto partner
 
 **relevant interest** has the same meaning as in [sections 235 to 238](../2013/69-financial-markets-conduct-act-2013.md#DLM4091299) of the Financial Markets Conduct Act 2013
+
+**reserve albumin export licence** means an albumin export licence that has been reserved under regulations made under [section 26AB](#LMS1695360)
 
 **reserve export licence** means an export licence that has been reserved under [section 26AA](#LMS1436195)
 
@@ -359,7 +376,7 @@ The purpose of this Act is to—
   - (i) the total organic milk premium for the season; and
   - (ii) the total winter milk premium for the season
 
-**total export volume history** means the combined total volume of all products exported under a Tariff heading to all export markets over the previous 3 consecutive seasons by the eligible participants and eligible reserve participants who are seeking to be allocated export licences in the upcoming quota year
+**total export volume history** means the combined total volume of all products exported under a Tariff heading to all export markets over the previous 3 consecutive seasons by the eligible participants, eligible reserve participants, and eligible reserve albumin participants who are seeking to be allocated export licences in the upcoming quota year
 
 **total organic milk premium** means the total premium paid to shareholding farmers for the supply of organic milk to new co-op and any body that is an interconnected body corporate of new co-op in a season
 
@@ -383,6 +400,9 @@ The purpose of this Act is to—
 <details><summary>Amendment history</summary>
 
 - Section 5(1) **Access Panel**: inserted, on 1 June 2021, by [section 5(1)](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243491) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Section 5(1) **albumin designated market**: inserted, on 20 October 2026, by [section 4(5)](../2026/62-india-free-trade-agreement-legislation-amendment-act-2026.md#LMS1584240) of the India Free Trade Agreement Legislation Amendment Act 2026 (2026 No 62).
+- Section 5(1) **albumin export licence**: inserted, on 20 October 2026, by [section 4(5)](../2026/62-india-free-trade-agreement-legislation-amendment-act-2026.md#LMS1584240) of the India Free Trade Agreement Legislation Amendment Act 2026 (2026 No 62).
+- Section 5(1) **albumin reserve portion**: inserted, on 20 October 2026, by [section 4(5)](../2026/62-india-free-trade-agreement-legislation-amendment-act-2026.md#LMS1584240) of the India Free Trade Agreement Legislation Amendment Act 2026 (2026 No 62).
 - Section 5(1) **allocation period**: repealed, on 1 May 2025, by [section 4(1)](../2025/16-dairy-industry-restructuring-export-licences-allocation-amendment-act-2025.md#LMS997444) of the Dairy Industry Restructuring (Export Licences Allocation) Amendment Act 2025 (2025 No 16).
 - Section 5(1) **approved restructuring day**: repealed, on 1 June 2021, by [section 5(4)](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243491) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 - Section 5(1) **base milk price**: inserted, on 27 July 2012, by [section 4(1)](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4371913) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
@@ -395,17 +415,21 @@ The purpose of this Act is to—
 - Section 5(1) **described as organic**: inserted, on 6 April 2023, by [section 161(2)](../2023/14-organic-products-and-production-act-2023.md#LMS456121) of the Organic Products and Production Act 2023 (2023 No 14).
 - Section 5(1) **designated market**: replaced, on 1 May 2024, by [section 6(1)](../2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md#LMS912457) of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
 - Section 5(1) **eligible participant**: replaced, on 1 May 2025, by [section 4(2)](../2025/16-dairy-industry-restructuring-export-licences-allocation-amendment-act-2025.md#LMS997444) of the Dairy Industry Restructuring (Export Licences Allocation) Amendment Act 2025 (2025 No 16).
+- Section 5(1) **eligible participant** paragraph (b): amended, on 20 October 2026, by [section 4(1)](../2026/62-india-free-trade-agreement-legislation-amendment-act-2026.md#LMS1584240) of the India Free Trade Agreement Legislation Amendment Act 2026 (2026 No 62).
+- Section 5(1) **eligible reserve albumin participant**: inserted, on 20 October 2026, by [section 4(5)](../2026/62-india-free-trade-agreement-legislation-amendment-act-2026.md#LMS1584240) of the India Free Trade Agreement Legislation Amendment Act 2026 (2026 No 62).
 - Section 5(1) **eligible reserve participant**: inserted, on 1 May 2025, by [section 4(4)](../2025/16-dairy-industry-restructuring-export-licences-allocation-amendment-act-2025.md#LMS997444) of the Dairy Industry Restructuring (Export Licences Allocation) Amendment Act 2025 (2025 No 16).
 - Section 5(1) **entity**: inserted, on 1 June 2021, by [section 5(1)](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243491) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 - Section 5(1) **EU FTA**: inserted, on 1 May 2024, by [section 6(5)](../2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md#LMS912457) of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
 - Section 5(1) **exiting company**: repealed, on 27 July 2012, by [section 18](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4372012) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 - Section 5(1) **export licence**: replaced, on 1 May 2024, by [section 6(2)](../2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md#LMS912457) of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
+- Section 5(1) **export licence**: amended, on 20 October 2026, by [section 4(2)](../2026/62-india-free-trade-agreement-legislation-amendment-act-2026.md#LMS1584240) of the India Free Trade Agreement Legislation Amendment Act 2026 (2026 No 62).
 - Section 5(1) **export licence**: amended, on 1 May 2025, by [section 4(3)](../2025/16-dairy-industry-restructuring-export-licences-allocation-amendment-act-2025.md#LMS997444) of the Dairy Industry Restructuring (Export Licences Allocation) Amendment Act 2025 (2025 No 16).
 - Section 5(1) **export volume history**: inserted, on 1 May 2025, by [section 4(4)](../2025/16-dairy-industry-restructuring-export-licences-allocation-amendment-act-2025.md#LMS997444) of the Dairy Industry Restructuring (Export Licences Allocation) Amendment Act 2025 (2025 No 16).
 - Section 5(1) **farm gate milk price**: inserted, on 1 June 2021, by [section 5(1)](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243491) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 - Section 5(1) **general export licence**: inserted, on 15 December 2007, by [section 4(1)](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1062948) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
 - Section 5(1) **holder**: inserted, on 15 December 2007, by [section 4(1)](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1062948) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
 - Section 5(1) **independent**: inserted, on 27 July 2012, by [section 4(1)](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4371913) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+- Section 5(1) **India FTA**: inserted, on 20 October 2026, by [section 4(5)](../2026/62-india-free-trade-agreement-legislation-amendment-act-2026.md#LMS1584240) of the India Free Trade Agreement Legislation Amendment Act 2026 (2026 No 62).
 - Section 5(1) **initial licence**: repealed, on 1 May 2024, by [section 6(3)(a)](../2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md#LMS912457) of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
 - Section 5(1) **initial period**: repealed, on 1 May 2024, by [section 6(3)(b)](../2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md#LMS912457) of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
 - Section 5(1) **intended manager**: inserted, on 1 June 2021, by [section 5(1)](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243491) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
@@ -438,6 +462,7 @@ The purpose of this Act is to—
 - Section 5(1) **qualifying company**: repealed, on 1 June 2021, by [section 5(4)](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243491) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 - Section 5(1) **qualifying products or services**: repealed, on 1 June 2021, by [section 5(4)](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243491) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 - Section 5(1) **quota year**: inserted, on 15 December 2007, by [section 4(1)](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1062948) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+- Section 5(1) **quota year** paragraph (a): amended, on 20 October 2026, by [section 4(3)](../2026/62-india-free-trade-agreement-legislation-amendment-act-2026.md#LMS1584240) of the India Free Trade Agreement Legislation Amendment Act 2026 (2026 No 62).
 - Section 5(1) **quota year** paragraph (a): amended, on 1 May 2024, by [section 6(4)](../2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md#LMS912457) of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
 - Section 5(1) **quota year** paragraph (a): amended, on 31 May 2023, by [section 6](../2022/59-united-kingdom-free-trade-agreement-legislation-act-2022.md#LMS701525) of the United Kingdom Free Trade Agreement Legislation Act 2022 (2022 No 59).
 - Section 5(1) **quoted**: inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
@@ -445,6 +470,7 @@ The purpose of this Act is to—
 - Section 5(1) **registered market**: repealed, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5(1) **relative**: inserted, on 27 July 2012, by [section 4(1)](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4371913) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 - Section 5(1) **relevant interest**: replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 5(1) **reserve albumin export licence**: inserted, on 20 October 2026, by [section 4(5)](../2026/62-india-free-trade-agreement-legislation-amendment-act-2026.md#LMS1584240) of the India Free Trade Agreement Legislation Amendment Act 2026 (2026 No 62).
 - Section 5(1) **reserve export licence**: inserted, on 1 May 2025, by [section 4(4)](../2025/16-dairy-industry-restructuring-export-licences-allocation-amendment-act-2025.md#LMS997444) of the Dairy Industry Restructuring (Export Licences Allocation) Amendment Act 2025 (2025 No 16).
 - Section 5(1) **reserve portion**: inserted, on 1 May 2025, by [section 4(4)](../2025/16-dairy-industry-restructuring-export-licences-allocation-amendment-act-2025.md#LMS997444) of the Dairy Industry Restructuring (Export Licences Allocation) Amendment Act 2025 (2025 No 16).
 - Section 5(1) **restricted by an organic standard**: inserted, on 6 April 2023, by [section 161(2)](../2023/14-organic-products-and-production-act-2023.md#LMS456121) of the Organic Products and Production Act 2023 (2023 No 14).
@@ -452,6 +478,7 @@ The purpose of this Act is to—
 - Section 5(1) **Tariff heading**: inserted, on 1 May 2025, by [section 4(4)](../2025/16-dairy-industry-restructuring-export-licences-allocation-amendment-act-2025.md#LMS997444) of the Dairy Industry Restructuring (Export Licences Allocation) Amendment Act 2025 (2025 No 16).
 - Section 5(1) **total cost of milk**: inserted, on 1 June 2021, by [section 5(1)](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243491) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 - Section 5(1) **total export volume history**: inserted, on 1 May 2025, by [section 4(4)](../2025/16-dairy-industry-restructuring-export-licences-allocation-amendment-act-2025.md#LMS997444) of the Dairy Industry Restructuring (Export Licences Allocation) Amendment Act 2025 (2025 No 16).
+- Section 5(1) **total export volume history**: amended, on 20 October 2026, by [section 4(4)](../2026/62-india-free-trade-agreement-legislation-amendment-act-2026.md#LMS1584240) of the India Free Trade Agreement Legislation Amendment Act 2026 (2026 No 62).
 - Section 5(1) **total organic milk premium**: inserted, on 1 June 2021, by [section 5(1)](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243491) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 - Section 5(1) **total winter milk premium**: inserted, on 1 June 2021, by [section 5(1)](../2020/46-dairy-industry-restructuring-amendment-act-2020.md#LMS243491) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 - Section 5(1) **trade**: replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
@@ -806,7 +833,13 @@ In this subpart, any reference to dairy products includes—
 
 </details>
 
-### Export licences conferred on Board
+### Export licences
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 20 October 2026, by [section 5](../2026/62-india-free-trade-agreement-legislation-amendment-act-2026.md#LMS1591857) of the India Free Trade Agreement Legislation Amendment Act 2026 (2026 No 62).
+
+</details>
 
 <a id="DLM108988"></a>
 
@@ -920,6 +953,8 @@ In this subpart, any reference to dairy products includes—
   - (ii) ascertain the potential impact that reserving export licences will have on their business; and
   - (iii) ascertain their views on the creation of a reserve portion.
 
+(3A) An eligible reserve participant who is allocated reserve export licences under [clause 4(1)(b)](#LMS1436211) or [5(1)](#LMS1436212) of Schedule 5B must not transfer those reserve export licences under [section 28A](#DLM1124174).
+
 (4) Regulations made under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 **Example**
@@ -935,6 +970,46 @@ In this subpart, any reference to dairy products includes—
 <details><summary>Amendment history</summary>
 
 - Section 26AA: inserted, on 1 May 2025, by [section 7](../2025/16-dairy-industry-restructuring-export-licences-allocation-amendment-act-2025.md#LMS997451) of the Dairy Industry Restructuring (Export Licences Allocation) Amendment Act 2025 (2025 No 16).
+- Section 26AA(3A): inserted, on 20 October 2026, by [section 6](../2026/62-india-free-trade-agreement-legislation-amendment-act-2026.md#LMS1594105) of the India Free Trade Agreement Legislation Amendment Act 2026 (2026 No 62).
+
+</details>
+
+<a id="LMS1695360"></a>
+
+#### 26AB Reserve albumin export licences
+
+(1) For the purposes of this section, the definition of albumin export licence in [section 5](#DLM106759) does not include a reserve albumin export licence.
+
+(2) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations that reserve 10% of albumin export licences per quota year for any eligible reserve albumin participants.
+
+(3) Before making a recommendation under subsection (2), the Minister must be satisfied that—
+
+- (a) there is demand for reserve albumin export licences from eligible reserve albumin participants; and
+- (b) there is evidence that eligible reserve albumin participants will be able to use those reserve albumin export licences; and
+- (c) the proposal to reserve the albumin export licences is consistent with—
+  - (i) the India FTA; and
+  - (ii) the purpose in [section 21(1)](#DLM108984); and
+- (d) consultation has been undertaken with holders of albumin export licences to ascertain—
+  - (i) the potential impact that reserving albumin export licences will have on their business; and
+  - (ii) their views on the creation of an albumin reserve portion.
+
+(4) An eligible reserve albumin participant who is allocated reserve albumin export licences under [clause 4(1)(c)](#LMS1436211) or [6(1)](#LMS1436213) of Schedule 5B must not transfer those reserve albumin export licences under [section 28A](#DLM1124174).
+
+(5) Regulations made under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 26AB: inserted, on 20 October 2026, by [section 7](../2026/62-india-free-trade-agreement-legislation-amendment-act-2026.md#LMS1584246) of the India Free Trade Agreement Legislation Amendment Act 2026 (2026 No 62).
 
 </details>
 
@@ -976,11 +1051,25 @@ In this subpart, any reference to dairy products includes—
 
 </details>
 
+<a id="LMS1695365"></a>
+
+#### 26C Commencement of India FTA tariff quota
+
+(1) If the India FTA comes into force on a day other than 1 January in any year, an India FTA tariff quota must be applied in that year on a pro rata basis.
+
+(2) In this section, **India FTA tariff quota** means an India FTA tariff quota listed in [Schedule 5A](#DLM1125418).
+
+<details><summary>Amendment history</summary>
+
+- Section 26C: inserted, on 20 October 2026, by [section 8](../2026/62-india-free-trade-agreement-legislation-amendment-act-2026.md#LMS1655862) of the India Free Trade Agreement Legislation Amendment Act 2026 (2026 No 62).
+
+</details>
+
 <a id="LMS1436201"></a>
 
 #### 27 Quota compliance programmes
 
-(1) This section applies to eligible participants and eligible reserve participants who did not obtain an approved quota compliance programme under the [Animal Products (Regulated Control Scheme—Dairy Export Quota Products) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/123-animal-products-regulated-control-schemedairy-export-quota-products-regulations.md#DLM1317600), for any 1 or more of the 3 quota years immediately before the quota year that the participant is applying for and in which they were also allocated an export licence.
+(1) This section applies to eligible participants, eligible reserve participants, and eligible reserve albumin participants who did not obtain an approved quota compliance programme under the [Animal Products (Regulated Control Scheme—Dairy Export Quota Products) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/123-animal-products-regulated-control-schemedairy-export-quota-products-regulations.md#DLM1317600), for any 1 or more of the 3 quota years immediately before the quota year that the participant is applying for and in which they were also allocated an export licence.
 
 (2) Before those participants can be allocated licences under [section 26(3)](#DLM108991), they must submit a statutory declaration to the Minister or a person authorised by the Minister setting out—
 
@@ -1004,6 +1093,7 @@ In this subpart, any reference to dairy products includes—
 <details><summary>Amendment history</summary>
 
 - Section 27: inserted, on 1 May 2025, by [section 8](../2025/16-dairy-industry-restructuring-export-licences-allocation-amendment-act-2025.md#LMS997453) of the Dairy Industry Restructuring (Export Licences Allocation) Amendment Act 2025 (2025 No 16).
+- Section 27(1): amended, on 20 October 2026, by [section 9](../2026/62-india-free-trade-agreement-legislation-amendment-act-2026.md#LMS1595073) of the India Free Trade Agreement Legislation Amendment Act 2026 (2026 No 62).
 
 </details>
 
@@ -1279,24 +1369,25 @@ For the purpose of determining and monitoring compliance with the rules set out 
 
 #### 29G Power to require information
 
-(1) For the purpose of determining and monitoring compliance with the rules set out in [Schedule 5B](#DLM1125420), the chief executive, or a person authorised by the chief executive, may require an eligible participant, eligible reserve participant, or an employee or agent of a participant to provide any relevant information or documents or answer any relevant questions.
+(1) For the purpose of determining and monitoring compliance with the rules set out in [Schedule 5B](#DLM1125420), the chief executive, or a person authorised by the chief executive, may require an eligible participant, eligible reserve participant, eligible reserve albumin participant, or an employee or agent of a participant to provide any relevant information or documents or answer any relevant questions.
 
 (2) Any information, documents, or answers required under subsection (1) must be provided within a reasonable time to a person or place as directed by the chief executive, or a person authorised by the chief executive.
 
-(3) An eligible participant, eligible reserve participant, or an employee or agent of a participant may not refuse to answer a question under subsection (1) on the ground that the answer would be likely to incriminate the eligible participant or eligible reserve participant.
+(3) An eligible participant, eligible reserve participant, eligible reserve albumin participant, or employee or agent of a participant may not refuse to answer a question under subsection (1) on the ground that the answer would be likely to incriminate the eligible participant, eligible reserve participant, or eligible reserve albumin participant.
 
 (4) An incriminating answer under this section—
 
-- (a) may be used in civil or criminal proceedings against the eligible participant or eligible reserve participant if it is a body corporate; but
-- (b) may not be used in civil or criminal proceedings against the employee or agent of the eligible participant or eligible reserve participant who gave the incriminating answer.
+- (a) may be used in civil or criminal proceedings against the eligible participant, eligible reserve participant, or eligible reserve albumin participant if it is a body corporate; but
+- (b) may not be used in civil or criminal proceedings against the employee or agent of the eligible participant, eligible reserve participant, or eligible reserve albumin participant who gave the incriminating answer.
 
 <details><summary>Amendment history</summary>
 
 - Section 29G: inserted, on 15 December 2007, by [section 14](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1062992) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+- Section 29G(1): amended, on 20 October 2026, by [section 10(1)](../2026/62-india-free-trade-agreement-legislation-amendment-act-2026.md#LMS1589504) of the India Free Trade Agreement Legislation Amendment Act 2026 (2026 No 62).
 - Section 29G(1): amended, on 1 May 2025, by [section 12(1)](../2025/16-dairy-industry-restructuring-export-licences-allocation-amendment-act-2025.md#LMS997458) of the Dairy Industry Restructuring (Export Licences Allocation) Amendment Act 2025 (2025 No 16).
-- Section 29G(3): replaced, on 1 May 2025, by [section 12(2)](../2025/16-dairy-industry-restructuring-export-licences-allocation-amendment-act-2025.md#LMS997458) of the Dairy Industry Restructuring (Export Licences Allocation) Amendment Act 2025 (2025 No 16).
-- Section 29G(4)(a): amended, on 1 May 2025, by [section 12(3)](../2025/16-dairy-industry-restructuring-export-licences-allocation-amendment-act-2025.md#LMS997458) of the Dairy Industry Restructuring (Export Licences Allocation) Amendment Act 2025 (2025 No 16).
-- Section 29G(4)(b): amended, on 1 May 2025, by [section 12(3)](../2025/16-dairy-industry-restructuring-export-licences-allocation-amendment-act-2025.md#LMS997458) of the Dairy Industry Restructuring (Export Licences Allocation) Amendment Act 2025 (2025 No 16).
+- Section 29G(3): replaced, on 20 October 2026, by [section 10(2)](../2026/62-india-free-trade-agreement-legislation-amendment-act-2026.md#LMS1589504) of the India Free Trade Agreement Legislation Amendment Act 2026 (2026 No 62).
+- Section 29G(4)(a): amended, on 20 October 2026, by [section 10(3)](../2026/62-india-free-trade-agreement-legislation-amendment-act-2026.md#LMS1589504) of the India Free Trade Agreement Legislation Amendment Act 2026 (2026 No 62).
+- Section 29G(4)(b): amended, on 20 October 2026, by [section 10(3)](../2026/62-india-free-trade-agreement-legislation-amendment-act-2026.md#LMS1589504) of the India Free Trade Agreement Legislation Amendment Act 2026 (2026 No 62).
 
 </details>
 
@@ -1304,7 +1395,7 @@ For the purpose of determining and monitoring compliance with the rules set out 
 
 #### 29H Power to audit export volume history
 
-(1) For the purpose of determining and monitoring compliance with the rules set out in [Schedule 5B](#DLM1125420), the chief executive, or a person authorised by the chief executive, may audit the export volume history received from an eligible participant or eligible reserve participant.
+(1) For the purpose of determining and monitoring compliance with the rules set out in [Schedule 5B](#DLM1125420), the chief executive, or a person authorised by the chief executive, may audit the export volume history received from an eligible participant, eligible reserve participant, or eligible reserve albumin participant.
 
 (2) Participants must be notified of the possibility of an audit on a cost-recovery basis at the time of an application for an export licence.
 
@@ -1314,6 +1405,7 @@ For the purpose of determining and monitoring compliance with the rules set out 
 
 - Section 29H: inserted, on 15 December 2007, by [section 14](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1062992) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
 - Section 29H heading: amended, on 1 May 2025, by [section 13(1)](../2025/16-dairy-industry-restructuring-export-licences-allocation-amendment-act-2025.md#LMS997459) of the Dairy Industry Restructuring (Export Licences Allocation) Amendment Act 2025 (2025 No 16).
+- Section 29H(1): amended, on 20 October 2026, by [section 11](../2026/62-india-free-trade-agreement-legislation-amendment-act-2026.md#LMS1595082) of the India Free Trade Agreement Legislation Amendment Act 2026 (2026 No 62).
 - Section 29H(1): amended, on 1 May 2025, by [section 13(2)](../2025/16-dairy-industry-restructuring-export-licences-allocation-amendment-act-2025.md#LMS997459) of the Dairy Industry Restructuring (Export Licences Allocation) Amendment Act 2025 (2025 No 16).
 
 </details>
@@ -1624,7 +1716,7 @@ The Crown is not liable to any person for—
 (2) Without limiting subsection (1), information may be shared between the Ministry and the New Zealand Customs Service, or between the Minister and the Minister of Customs, for the following purposes:
 
 - (a) to allow the Ministry or Minister to assess and calculate export volume history and total export volume history in relation to the allocation of export licences:
-- (b) to allow the Ministry or Minister to verify that an eligible participant or eligible reserve participant is providing correct information:
+- (b) to allow the Ministry or Minister to verify that an eligible participant, eligible reserve participant, or eligible reserve albumin participant is providing correct information:
 - (c) to allow the Minister to decide whether to recommend the making of secondary legislation under this subpart.
 
 (3) Information shared under subsection (1) must not include any personal information *(see* definition in [section 5](#DLM106759)), unless the information relates to a sole trader applying for export licences under this Act.
@@ -1634,6 +1726,7 @@ The Crown is not liable to any person for—
 <details><summary>Amendment history</summary>
 
 - Section 42: replaced, on 1 May 2025, by [section 15](../2025/16-dairy-industry-restructuring-export-licences-allocation-amendment-act-2025.md#LMS997462) of the Dairy Industry Restructuring (Export Licences Allocation) Amendment Act 2025 (2025 No 16).
+- Section 42(2)(b): amended, on 20 October 2026, by [section 12](../2026/62-india-free-trade-agreement-legislation-amendment-act-2026.md#LMS1595083) of the India Free Trade Agreement Legislation Amendment Act 2026 (2026 No 62).
 
 </details>
 
@@ -6084,6 +6177,30 @@ In this Part, **commencement date** means the date on which [section 28](../2022
 
 </details>
 
+<a id="LMS1695391"></a>
+
+## Part 3 Provision relating to India Free Trade Agreement Legislation Amendment Act 2026
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 3: inserted, on 20 October 2026, by [section 13(a)](../2026/62-india-free-trade-agreement-legislation-amendment-act-2026.md#LMS1655648) of the India Free Trade Agreement Legislation Amendment Act 2026 (2026 No 62).
+
+</details>
+
+<a id="LMS1695390"></a>
+
+#### 8 Consultation undertaken before commencement date
+
+(1) Any consultation undertaken before the commencement date that is of the kind referred to in [section 26AB(3)(d)](#LMS1695360) must be treated as consultation required for the purposes of that section.
+
+(2) In this clause, **commencement date** means the date on which this Part comes into force.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 8: inserted, on 20 October 2026, by [section 13(a)](../2026/62-india-free-trade-agreement-legislation-amendment-act-2026.md#LMS1655648) of the India Free Trade Agreement Legislation Amendment Act 2026 (2026 No 62).
+
+</details>
+
 <a id="DLM110118"></a>
 
 ## Schedule 1 Specified provisions of new co-op constitution
@@ -6181,9 +6298,12 @@ In this Part, **commencement date** means the date on which [section 28](../2022
 | *UK transitional tariff rate quotas* |  |  |
 | United Kingdom | Butter | Destined for import into the United Kingdom under the transitional tariff rate quota for butter of New Zealand origin, as provided for in TRQ-3 Butter, Part 2B-2, Annex 2A of the Free Trade Agreement between the United Kingdom and New Zealand, including any amendment or any successor to that Annex. |
 | United Kingdom | Cheese | Destined for import into the United Kingdom under the transitional tariff rate quota for cheese of New Zealand origin, as provided for in TRQ-4 Cheese, Part 2B-2, Annex 2A of the Free Trade Agreement between the United Kingdom and New Zealand, including any amendment or successor to that Annex. |
+| *India FTA tariff quota* |  |  |
+| India | Milk albumin, including concentrates of 2 or more whey proteins | Destined for import into India under the tariff quota for albumins of New Zealand origin, as provided for in the TRQ on Albumins, paragraph 5, Section B, Annex 2A of the India FTA, including any amendment or any successor to that annex. |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 5A table: amended, on 20 October 2026, by [section 14](../2026/62-india-free-trade-agreement-legislation-amendment-act-2026.md#LMS1584248) of the India Free Trade Agreement Legislation Amendment Act 2026 (2026 No 62).
 - Schedule 5A table: amended, on 1 May 2024, by [section 19(2)](../2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md#LMS912476) of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
 - Schedule 5A table: amended, on 1 May 2024, by [section 19(3)](../2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md#LMS912476) of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
 - Schedule 5A table: amended, on 1 May 2024, by [section 19(4)](../2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md#LMS912476) of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
@@ -6199,7 +6319,7 @@ In this Part, **commencement date** means the date on which [section 28](../2022
 
 <details><summary>Amendment history</summary>
 
-- Schedule 5B: replaced, on 1 May 2025, by [section 9](../2025/16-dairy-industry-restructuring-export-licences-allocation-amendment-act-2025.md#LMS997454) of the Dairy Industry Restructuring (Export Licences Allocation) Amendment Act 2025 (2025 No 16).
+- Schedule 5B: replaced, on 20 October 2026, by [section 15](../2026/62-india-free-trade-agreement-legislation-amendment-act-2026.md#LMS1594104) of the India Free Trade Agreement Legislation Amendment Act 2026 (2026 No 62).
 
 </details>
 
@@ -6207,13 +6327,13 @@ In this Part, **commencement date** means the date on which [section 28](../2022
 
 #### 1 Notification of application dates
 
-(1) The Minister must provide notice in the *Gazette* of the dates that applications for export licences for a quota year will open and close.
+(1) The Minister must provide notice in the *Gazette* of the dates on which applications for export licences for a quota year will open and close.
 
 (2) The *Gazette* notice under subclause (1) must also specify the applicable Tariff headings that must be used for that quota year when submitting export volume history under [clause 2](#LMS1436209).
 
 <details><summary>Amendment history</summary>
 
-- Schedule 5B clause 1: inserted, on 1 May 2025, by [section 9](../2025/16-dairy-industry-restructuring-export-licences-allocation-amendment-act-2025.md#LMS997454) of the Dairy Industry Restructuring (Export Licences Allocation) Amendment Act 2025 (2025 No 16).
+- Schedule 5B clause 1: replaced, on 20 October 2026, by [section 15](../2026/62-india-free-trade-agreement-legislation-amendment-act-2026.md#LMS1594104) of the India Free Trade Agreement Legislation Amendment Act 2026 (2026 No 62).
 
 </details>
 
@@ -6221,22 +6341,27 @@ In this Part, **commencement date** means the date on which [section 28](../2022
 
 #### 2 Application requirements
 
-(1) Each eligible participant must submit their export volume history for each designated market for which they are seeking an export licence (including if they are also seeking any reserve export licences as an eligible reserve participant).
+(1) Each eligible participant must submit their export volume history for each designated market for which they are seeking an export licence, including if they are also seeking either or both of the following:
 
-(2) The data must be submitted to the chief executive (or a person authorised by the chief executive) by statutory declaration (as set out in [Schedule 5C](#DLM1125422)).
+- (a) any reserve export licences as an eligible reserve participant:
+- (b) any reserve albumin export licences as an eligible reserve albumin participant.
 
-(3) Each eligible reserve participant who does not have any export volume history (and therefore has not submitted any data under subclause (1)) must submit a statutory declaration in accordance with subclause (2), confirming that they do not have any export volume history for each designated market for which they are seeking a reserve export licence.
+(2) The eligible participant must submit the history to the chief executive (or a person authorised by the chief executive) by statutory declaration (as set out in [Schedule 5C](#DLM1125422)).
 
-(4) If an eligible participant or eligible reserve participant relies on an agent (for example a freight forwarder or consolidator) to export their products, the following statutory declarations must also be submitted in accordance with subclause (2):
+(3) Each eligible reserve participant who does not have any export volume history (and therefore has not submitted any data under subclause (1)) must submit a statutory declaration in accordance with subclause (2), confirming that they do not have any export volume history in each designated market for which they are seeking a reserve export licence.
 
-- (a) a statutory declaration by the eligible participant confirming their business relationship with the agent; and
+(4) Each eligible reserve albumin participant who does not have any export volume history (and therefore has not submitted any data under subclause (1)) must submit a statutory declaration in accordance with subclause (2), confirming that they do not have any export volume history in the albumin designated market.
+
+(5) If an eligible participant, eligible reserve participant, or eligible reserve albumin participant relies on an agent (for example, a freight forwarder or consolidator) to export their products, the following statutory declarations must also be submitted in accordance with subclause (2):
+
+- (a) a statutory declaration by the participant confirming their business relationship with the agent; and
 - (b) a statutory declaration by the agent, or by each agent if there is more than 1,—
-  - (i) confirming their business relationship with the eligible participant; and
-  - (ii) confirming that the data being submitted by the eligible participant under subclause (1) accurately records what the agent exported for the participant.
+  - (i) confirming their business relationship with the participant; and
+  - (ii) confirming that the data being submitted by the participant under subclause (1) accurately records what the agent exported for the participant.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 5B clause 2: inserted, on 1 May 2025, by [section 9](../2025/16-dairy-industry-restructuring-export-licences-allocation-amendment-act-2025.md#LMS997454) of the Dairy Industry Restructuring (Export Licences Allocation) Amendment Act 2025 (2025 No 16).
+- Schedule 5B clause 2: replaced, on 20 October 2026, by [section 15](../2026/62-india-free-trade-agreement-legislation-amendment-act-2026.md#LMS1594104) of the India Free Trade Agreement Legislation Amendment Act 2026 (2026 No 62).
 
 </details>
 
@@ -6249,11 +6374,11 @@ In this Part, **commencement date** means the date on which [section 28](../2022
 - (a) for the Japan prepared edible fat market, the Minister must use Tariff heading 0405:
 - (b) for the European Union dairy processed agricultural products and high protein whey market, the Minister must use Tariff heading 0404.
 
-(2) Where a Tariff heading published under [clause 1(2)](#LMS1436204) conflicts with the Tariff headings listed in this clause, the Tariff headings in this clause prevail.
+(2) If a Tariff heading published under [clause 1(2)](#LMS1436204) conflicts with the Tariff headings listed in this clause, the Tariff headings in this clause prevail.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 5B clause 3: inserted, on 1 May 2025, by [section 9](../2025/16-dairy-industry-restructuring-export-licences-allocation-amendment-act-2025.md#LMS997454) of the Dairy Industry Restructuring (Export Licences Allocation) Amendment Act 2025 (2025 No 16).
+- Schedule 5B clause 3: replaced, on 20 October 2026, by [section 15](../2026/62-india-free-trade-agreement-legislation-amendment-act-2026.md#LMS1594104) of the India Free Trade Agreement Legislation Amendment Act 2026 (2026 No 62).
 
 </details>
 
@@ -6261,12 +6386,13 @@ In this Part, **commencement date** means the date on which [section 28](../2022
 
 #### 4 Allocations
 
-(1) Subject to this clause and [clause 5](#LMS1436212), export licences for each designated market listed in [Schedule 5A](#DLM1125418) are allocated,—
+(1) Subject to this clause and [clauses 5](#LMS1436212) and [6](#LMS1436213) (as applicable), the Minister must allocate export licences for each designated market listed in [Schedule 5A](#DLM1125418),—
 
-- (a) excluding any reserve export licences, proportionately to eligible participants based on their percentage of the total export volume history, as submitted under [clause 2(1)](#LMS1436209), up to the maximum number each participant has applied for or is eligible for; and
-- (b) where a portion of export licences have been reserved under [section 26AA](#LMS1436195), to eligible reserve participants up to the maximum number each participant has applied for or is eligible for.
+- (a) excluding any reserve export licences and reserve albumin export licences, proportionately to eligible participants based on their percentage of the total export volume history, as submitted under [clause 2(1)](#LMS1436209), up to the maximum number each participant has applied for or is eligible for; and
+- (b) if a portion of export licences have been reserved under regulations made under [section 26AA](#LMS1436195), to eligible reserve participants up to the maximum number each participant has applied for or is eligible for; and
+- (c) if a portion of albumin export licences have been reserved under regulations made under [section 26AB](#LMS1695360), to eligible reserve albumin participants up to the maximum number each participant has applied for or is eligible for.
 
-(2) Except where [section 27A](#DLM1124170) applies, the maximum number of export licences that an eligible reserve participant can be allocated is the number that equates to a volume of 200 tonnes of the product in a designated market, whether that is—
+(2) Unless [section 27A](#DLM1124170) applies, the maximum number of export licences that the Minister can allocate to an eligible reserve participant is the number that equates to a volume of 200 tonnes of the product in a designated market, whether that is—
 
 - (a) through a combination of allocations under subclause (1)(a) and (b); or
 - (b) allocations made only under subclause (1)(b).
@@ -6277,18 +6403,27 @@ In this Part, **commencement date** means the date on which [section 28](../2022
 
 Under subclause (2)(a), if an eligible participant is eligible for export licences to export 30 tonnes of the relevant product based on their export volume history, then they may also be allocated (as an eligible reserve participant) further export licences from the reserve portion up to an additional 170 tonnes of the product so that their total export licences equate up to 200 tonnes of the relevant product.
 
-(3) Export licences allocated from the reserve portion under subclause (1)(b) or [clause 5(1)](#LMS1436212) cannot be traded under [section 28A](#DLM1124174).
+(3) Unless [section 27A](#DLM1124170) applies, the maximum number of albumin export licences that the Minister can allocate to an eligible reserve albumin participant is the number that equates to a volume of 50 tonnes of albumins in the albumin designated market, whether that is—
+
+- (a) through a combination of allocations under subclause (1)(a) and (c); or
+- (b) allocations made only under subclause (1)(c).
+
+**Example**
+
+**Example**
+
+Under subclause (3)(a), if an eligible participant is eligible for albumin export licences to export 30 tonnes of albumins based on their export volume history, then they may also be allocated (as an eligible reserve albumin participant) further albumin export licences from the albumin reserve portion up to an additional 20 tonnes of albumins so that their total albumin export licences equates up to 50 tonnes of albumins.
 
 (4) Export licences may only be used for products for which the dairy components are derived only from New Zealand origin milk.
 
-(5) An export licence is to be allocated—
+(5) The Minister must allocate export licences—
 
-- (a) before the commencement of a quota year; and
-- (b) for a period of 1 quota year.
+- (a) for a period of 1 quota year; and
+- (b) before the commencement of that quota year.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 5B clause 4: inserted, on 1 May 2025, by [section 9](../2025/16-dairy-industry-restructuring-export-licences-allocation-amendment-act-2025.md#LMS997454) of the Dairy Industry Restructuring (Export Licences Allocation) Amendment Act 2025 (2025 No 16).
+- Schedule 5B clause 4: replaced, on 20 October 2026, by [section 15](../2026/62-india-free-trade-agreement-legislation-amendment-act-2026.md#LMS1594104) of the India Free Trade Agreement Legislation Amendment Act 2026 (2026 No 62).
 
 </details>
 
@@ -6296,7 +6431,7 @@ Under subclause (2)(a), if an eligible participant is eligible for export licenc
 
 #### 5 Excess or shortfall in reserve export licences applications
 
-(1) If the applications for reserve export licences exceed the number of export licences available under the reserve portion, then the Minister must allocate the reserve export licences equally between the eligible reserve participants, up to the maximum number each participant applied for or is eligible for.
+(1) If applications for reserve export licences exceed the number of export licences available under the reserve portion, the Minister must allocate the reserve export licences equally between the eligible reserve participants, up to the maximum number each participant has applied for or is eligible for.
 
 **Example**
 
@@ -6308,25 +6443,51 @@ Three people apply for 20 reserve export licences each and 7 people apply for 7 
 
 An even split would give each participant 10 reserve export licences. However, because 7 people have applied for only 7 reserve export licences, that means they can only be allocated 7 licences each (using 49 of the 100 reserve export licences available).
 
-This leaves 51 reserve export licences, which are then split equally between the other 3 participants. These 3 participants would receive 17 reserve export licences each. Although they had applied for 20 reserve export licences each, there are not enough reserve export licences to meet the full number they applied for.
+This leaves 51 reserve export licences, which are then split equally between the other 3 participants. Those 3 participants would receive 17 reserve export licences each. Although they had applied for 20 reserve export licences each, there are not enough reserve export licences to meet the full number they applied for.
 
-(2) If there are excess reserve export licences after allocations have been made under [clause 4(1)(b)](#LMS1436211), then the Minister must allocate the excess reserve export licences proportionately to eligible participants as though the excess was being allocated under clause 4(1)(a).
+(2) If there are excess reserve export licences after the Minister has allocated the reserve export licences under [clause 4(1)(b)](#LMS1436211), the Minister must allocate the excess reserve export licences proportionately to eligible participants as though the excess were being allocated under clause 4(1)(a).
 
 <details><summary>Amendment history</summary>
 
-- Schedule 5B clause 5: inserted, on 1 May 2025, by [section 9](../2025/16-dairy-industry-restructuring-export-licences-allocation-amendment-act-2025.md#LMS997454) of the Dairy Industry Restructuring (Export Licences Allocation) Amendment Act 2025 (2025 No 16).
+- Schedule 5B clause 5: replaced, on 20 October 2026, by [section 15](../2026/62-india-free-trade-agreement-legislation-amendment-act-2026.md#LMS1594104) of the India Free Trade Agreement Legislation Amendment Act 2026 (2026 No 62).
 
 </details>
 
 <a id="LMS1436213"></a>
 
-#### 6 Notification of allocations
+#### 6 Excess or shortfall in reserve albumin export licences applications
 
-The Minister must ensure all allocations of export licences are notified in the *Gazette*.
+(1) If applications for reserve albumin export licences exceed the number of albumin export licences available under the reserve albumin portion, the Minister must allocate the reserve albumin export licences equally between the eligible reserve albumin participants, up to the maximum number each participant has applied for or is eligible for.
+
+**Example**
+
+**Example**
+
+There are 100 reserve albumin export licences available for allocation.
+
+Three people apply for 20 reserve albumin export licences each and 7 people apply for 7 reserve albumin export licences each. That is a total of 109 reserve albumin export licences applied for, which exceeds the number available.
+
+An even split would give each participant 10 reserve albumin export licences. However, because 7 people have applied for only 7 reserve albumin export licences, that means they can only be allocated 7 licences each (using 49 of the 100 reserve albumin export licences available).
+
+This leaves 51 reserve albumin export licences, which are then split equally between the other 3 participants. Those 3 participants would receive 17 reserve albumin export licences each. Although they had applied for 20 reserve albumin export licences each, there are not enough reserve albumin export licences to meet the full number they applied for.
+
+(2) If there are excess reserve albumin export licences after the Minister has allocated the reserve albumin export licences under [clause 4(1)(c)](#LMS1436211), the Minister must allocate excess reserve albumin export licences proportionately to eligible participants as though the excess were being allocated under clause 4(1)(a).
 
 <details><summary>Amendment history</summary>
 
-- Schedule 5B clause 6: inserted, on 1 May 2025, by [section 9](../2025/16-dairy-industry-restructuring-export-licences-allocation-amendment-act-2025.md#LMS997454) of the Dairy Industry Restructuring (Export Licences Allocation) Amendment Act 2025 (2025 No 16).
+- Schedule 5B clause 6: replaced, on 20 October 2026, by [section 15](../2026/62-india-free-trade-agreement-legislation-amendment-act-2026.md#LMS1594104) of the India Free Trade Agreement Legislation Amendment Act 2026 (2026 No 62).
+
+</details>
+
+<a id="LMS1695410"></a>
+
+#### 7 Notification of allocations
+
+The Minister must ensure that all allocations of export licences are notified in the *Gazette*.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5B clause 7: inserted, on 20 October 2026, by [section 15](../2026/62-india-free-trade-agreement-legislation-amendment-act-2026.md#LMS1594104) of the India Free Trade Agreement Legislation Amendment Act 2026 (2026 No 62).
 
 </details>
 
@@ -6900,6 +7061,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+India Free Trade Agreement Legislation Amendment Act 2026 (2026 No 62): [Part 1](../2026/62-india-free-trade-agreement-legislation-amendment-act-2026.md#LMS1584249)
 
 Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41): [Part 7](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850270)
 
