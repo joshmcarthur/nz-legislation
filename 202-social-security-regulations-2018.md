@@ -10,9 +10,9 @@ gazetted: "2018-10-18"
 
 # Social Security Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2026-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2026-10-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2026
+**Version as at:** 20 October 2026
 
 Patsy Reddy, Governor-General
 
@@ -414,9 +414,15 @@ SR 2012/207 [r 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 #### 16 Cash assets exemptions
 
-A person’s cash assets, under [sections 68(2)(c)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783259) and [423(1)(b)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783993) of the Act, exclude any amount, item, or kind of cash assets, declared by [Part 1](#LMS96993) of Schedule 8 of these regulations not to be cash assets.
+A person’s cash assets, under [sections 68(2)(b)(ii)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783259) and [423(1)(b)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783993) of the Act, exclude any amount, item, or kind of cash assets, declared by [Part 1](#LMS96993) of Schedule 8 of these regulations not to be cash assets.
 
 1964 No 136 [s 61E(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), definition of cash assets, paragraph (b); SR 2011/287
+
+<details><summary>Amendment history</summary>
+
+- Regulation 16: amended, on 20 October 2026, by [regulation 4](../2026/269-social-security-cash-asset-exemptionbonus-payments-amendment-regulations-2026.md#LMS1662423) of the Social Security (Cash Asset Exemption—Bonus Payments) Amendment Regulations 2026 (SL 2026/269).
+
+</details>
 
 <a id="LMS96264"></a>
 
@@ -8930,7 +8936,7 @@ Every service provider (within the meaning of [section 10(1)](../../../act/publi
 
 #### 1 Cash assets exemptions (for accommodation supplement)
 
-The following are exemptions for the purposes of [sections 68(2)(c)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783259) and [423(1)(b)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783993) of the Act (*see* [regulation 16](#LMS96257)):
+The following are exemptions for the purposes of [sections 68(2)(b)(ii)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783259) and [423(1)(b)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783993) of the Act (*see* [regulation 16](#LMS96257)):
 
 | **Item** | **What is exempted** | **Exemption** | **Limit (if any)** |
 | --- | --- | --- | --- |
@@ -8961,9 +8967,11 @@ The following are exemptions for the purposes of [sections 68(2)(c)](../../../ac
 | 24 | A child support payment to which [clause 62](#LMS866711) applies if the person to whom the payment was made was in exceptional circumstances (as defined in [clause 61](#LMS866710)) at all or any times in the weeks that, under [Part 3A](../../../act/public/2018/32-social-security-act-2018.md#LMS867964) of Schedule 3 of the Act, the payment is charged as all or any of their weekly income | Not cash assets of the person to whom the payment was made | Only for 28 days after the weeks that, under [Part 3A](../../../act/public/2018/32-social-security-act-2018.md#LMS867964) of Schedule 3 of the Act, the payment is charged as all or any of their weekly income |
 | 25 | A relevant severe weather event payment and interest to which [clause 66](#LMS922923) applies | Not cash assets of the person to whom the payment was made | Only for the specified period (as defined in [clause 67](#LMS922925)) |
 | 26 | A FamilyBoost payment to which [clause 69](#LMS995746) applies | Not cash assets of the person to whom the payment was made | Only for the first 12 months after the payment is made |
+| 27 | A lump sum payment to which [clause 71](#LMS1695260) applies | Not cash assets of the person to whom the payment was made | Only for the first 12 months after the payment is made |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 8 clause 1: amended, on 20 October 2026, by [regulation 5(1)](../2026/269-social-security-cash-asset-exemptionbonus-payments-amendment-regulations-2026.md#LMS1662425) of the Social Security (Cash Asset Exemption—Bonus Payments) Amendment Regulations 2026 (SL 2026/269).
 - Schedule 8 clause 1 item 1A: inserted, on 1 April 2019, by [regulation 7(1)](../2019/28-social-security-amendment-regulations-2019.md#LMS157390) of the Social Security Amendment Regulations 2019 (LI 2019/28).
 - Schedule 8 clause 1 item 6: amended, on 21 June 2019, by [regulation 4(1)(a)](../2019/128-social-security-cash-assets-and-income-exemptionsex-gratia-and-compensation.md#LMS209294) of the Social Security (Cash Assets and Income Exemptions—Ex Gratia and Compensation Payments) Amendment Regulations 2019 (LI 2019/128).
 - Schedule 8 clause 1 item 6: amended, on 21 June 2019, by [regulation 4(1)(b)](../2019/128-social-security-cash-assets-and-income-exemptionsex-gratia-and-compensation.md#LMS209294) of the Social Security (Cash Assets and Income Exemptions—Ex Gratia and Compensation Payments) Amendment Regulations 2019 (LI 2019/128).
@@ -8979,6 +8987,7 @@ The following are exemptions for the purposes of [sections 68(2)(c)](../../../ac
 - Schedule 8 clause 1 item 24: inserted, on 1 July 2023, by [section 58](../../../act/public/2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825457) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Schedule 8 clause 1 item 25: inserted, on 6 November 2023, by [regulation 4(1)](../2023/274-social-security-cash-assets-and-income-exemptionssevere-weather-events.md#LMS913283) of the Social Security (Cash Assets and Income Exemptions—Severe Weather Events) Amendment Regulations 2023 (SL 2023/274).
 - Schedule 8 clause 1 item 26: inserted, on 1 October 2024, by [regulation 4(1)](../2024/163-social-security-cash-assets-and-income-exemptionsfamilyboost-amendment.md#LMS981018) of the Social Security (Cash Assets and Income Exemptions—FamilyBoost) Amendment Regulations 2024 (SL 2024/163).
+- Schedule 8 clause 1 item 27: inserted, on 20 October 2026, by [regulation 5(2)](../2026/269-social-security-cash-asset-exemptionbonus-payments-amendment-regulations-2026.md#LMS1662425) of the Social Security (Cash Asset Exemption—Bonus Payments) Amendment Regulations 2026 (SL 2026/269).
 
 </details>
 
@@ -10511,6 +10520,40 @@ This clause applies to a FamilyBoost payment.
 
 </details>
 
+<a id="LMS1695188"></a>
+
+## Part 40 Bonus Payment Programme payments
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 Part 40: inserted, on 20 October 2026, by [regulation 5(3)](../2026/269-social-security-cash-asset-exemptionbonus-payments-amendment-regulations-2026.md#LMS1662425) of the Social Security (Cash Asset Exemption—Bonus Payments) Amendment Regulations 2026 (SL 2026/269).
+
+</details>
+
+<a id="LMS1695259"></a>
+
+#### 70 Interpretation
+
+In this Part, **Bonus Payment Programme** means the Bonus Payment Programme approved and established under [section 101](../../../act/public/2018/32-social-security-act-2018.md#DLM6783311) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 70: inserted, on 20 October 2026, by [regulation 5(3)](../2026/269-social-security-cash-asset-exemptionbonus-payments-amendment-regulations-2026.md#LMS1662425) of the Social Security (Cash Asset Exemption—Bonus Payments) Amendment Regulations 2026 (SL 2026/269).
+
+</details>
+
+<a id="LMS1695260"></a>
+
+#### 71 Lump sum payments made under Bonus Payment Programme
+
+This clause applies to a lump sum payment made under the Bonus Payment Programme.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 71: inserted, on 20 October 2026, by [regulation 5(3)](../2026/269-social-security-cash-asset-exemptionbonus-payments-amendment-regulations-2026.md#LMS1662425) of the Social Security (Cash Asset Exemption—Bonus Payments) Amendment Regulations 2026 (SL 2026/269).
+
+</details>
+
 Michael Webster,<br>Clerk of the Executive Council.
 
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
@@ -10534,6 +10577,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Social Security (Cash Asset Exemption—Bonus Payments) Amendment Regulations 2026](../2026/269-social-security-cash-asset-exemptionbonus-payments-amendment-regulations-2026.md#LMS1662417) (SL 2026/269)
 
 Disability Support Services Act 2026 (2026 No 55): [section 17](../../../act/public/2026/55-disability-support-services-act-2026.md#LMS1643578)
 
