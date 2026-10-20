@@ -9,9 +9,9 @@ assent: "2005-06-21"
 
 # Overseas Investment Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/82-overseas-investment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/82-overseas-investment-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/82-overseas-investment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/82/en/2026-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/82-overseas-investment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/82-overseas-investment-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/82-overseas-investment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/82/en/2026-10-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2026
+**Version as at:** 20 October 2026
 
 **Assent:** 21 June 2005
 
@@ -3930,7 +3930,8 @@ The court must not refuse to make an order under [sections 47 to 51](#DLM358064)
 - (h) the Comprehensive and Progressive Agreement for Trans-Pacific Partnership, done at Santiago on 8 March 2018:
 - (i) the Free Trade Agreement between New Zealand and the United Kingdom of Great Britain and Northern Ireland, done at London on 28 February 2022:
 - (j) the Free Trade Agreement between New Zealand and the European Union, done at Brussels on 9 July 2023:
-- (k) the New Zealand–United Arab Emirates Comprehensive Economic Partnership Agreement, done at Abu Dhabi on 14 January 2025.
+- (k) the New Zealand–United Arab Emirates Comprehensive Economic Partnership Agreement, done at Abu Dhabi on 14 January 2025:
+- (l) the Free Trade Agreement between the Government of New Zealand and the Government of the Republic of India, done at New Delhi on 27 April 2026.
 
 (2) Regulations made under subsection (1) may provide for alternative monetary thresholds under [section 13](#DLM358019) that apply, on terms and conditions (if any), to 1 or more classes of transactions, persons, interests, rights, and assets.
 
@@ -3968,6 +3969,7 @@ The court must not refuse to make an order under [sections 47 to 51](#DLM358064)
 - Section 61A(1)(i): inserted, on 31 May 2023, by [section 14](../2022/59-united-kingdom-free-trade-agreement-legislation-act-2022.md#LMS701542) of the United Kingdom Free Trade Agreement Legislation Act 2022 (2022 No 59).
 - Section 61A(1)(j): inserted, on 1 May 2024, by [section 89(3)](../2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md#LMS912479) of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
 - Section 61A(1)(k): inserted, on 28 August 2025, by [section 4](../2025/37-united-arab-emirates-comprehensive-economic-partnership-agreement-legislation.md#LMS1028129) of the United Arab Emirates Comprehensive Economic Partnership Agreement Legislation Amendment Act 2025 (2025 No 37).
+- Section 61A(1)(l): inserted, on 20 October 2026, by [section 17](../2026/62-india-free-trade-agreement-legislation-amendment-act-2026.md#LMS1584251) of the India Free Trade Agreement Legislation Amendment Act 2026 (2026 No 62).
 - Section 61A(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -8408,6 +8410,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 Planning Act 2026 (2026 No 70): [section 343(1), (5)](../2026/70-planning-act-2026.md#LMS1633219)
+
+India Free Trade Agreement Legislation Amendment Act 2026 (2026 No 62): Part 2 [subpart 1](../2026/62-india-free-trade-agreement-legislation-amendment-act-2026.md#LMS1584252)
 
 [Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025](../2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md#LMS1449547) (2025 No 81)
 
