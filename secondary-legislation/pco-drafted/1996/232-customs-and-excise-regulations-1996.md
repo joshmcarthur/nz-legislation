@@ -10,9 +10,9 @@ gazetted: "1996-08-22"
 
 # Customs and Excise Regulations 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/232/en/2026-09-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/232/en/2026-10-20B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 September 2026
+**Version as at:** 20 October 2026
 
 Michael Hardie Boys, Governor General
 
@@ -3841,7 +3841,7 @@ In [regulation 51ZZN](#LMS956142), unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 51ZZM: inserted, on 1 May 2024, by [section 109](../../../act/public/2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md#LMS912525) of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
+- Regulation 51ZZM: inserted, on 1 May 2024, by [section 109](../../../act/public/2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md#LMS912525) of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
 
 </details>
 
@@ -3865,7 +3865,7 @@ In [regulation 51ZZN](#LMS956142), unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 51ZZN: inserted, on 1 May 2024, by [section 109](../../../act/public/2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md#LMS912525) of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
+- Regulation 51ZZN: inserted, on 1 May 2024, by [section 109](../../../act/public/2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md#LMS912525) of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
 
 </details>
 
@@ -3892,7 +3892,34 @@ In [regulation 51ZZN](#LMS956142), unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 51ZZO: inserted, on 28 August 2025, by [section 21](../../../act/public/2025/37-united-arab-emirates-comprehensive-economic-partnership-agreement-legislation.md#LMS1028187) of the United Arab Emirates Comprehensive Economic Partnership Agreement Legislation Amendment Act 2025 (2025 No 37).
+- Regulation 51ZZO: inserted, on 28 August 2025, by [section 21](../../../act/public/2025/37-united-arab-emirates-comprehensive-economic-partnership-agreement-legislation.md#LMS1028187) of the United Arab Emirates Comprehensive Economic Partnership Agreement Legislation Amendment Act 2025 (2025 No 37).
+
+</details>
+
+### Provisions relating to India
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 20 October 2026, by [section 38](../../../act/public/2026/62-india-free-trade-agreement-legislation-amendment-act-2026.md#LMS1584301) of the India Free Trade Agreement Legislation Amendment Act 2026 (2026 No 62).
+
+</details>
+
+<a id="LMS1695979"></a>
+
+#### 51ZZP Originating goods
+
+(1) Particular goods are treated for the purposes of the Act and the [Tariff Act 1988](../../../act/public/1988/155-tariff-act-1988.md#DLM136767) as being the produce or manufacture of India if the goods meet all applicable requirements set out in the following provisions of the India FTA:
+
+- (a) Chapter 3 (Rules of Origin); and
+- (b) Annex 3A (Product Specific Rules of Origin); and
+- (c) Annex 3B (Certificate of Origin Template); and
+- (d) Annex 3C (Origin Declaration Template).
+
+(2) In this regulation, **India FTA** means the Free Trade Agreement between the Government of New Zealand and the Government of the Republic of India, done at New Delhi on 27 April 2026.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 51ZZP: inserted, on 20 October 2026, by [section 38](../../../act/public/2026/62-india-free-trade-agreement-legislation-amendment-act-2026.md#LMS1584301) of the India Free Trade Agreement Legislation Amendment Act 2026 (2026 No 62).
 
 </details>
 
@@ -4895,7 +4922,7 @@ Regulation 71E revoked on 25 March 2024.
 
 <details><summary>Amendment history</summary>
 
-- Section 71F: revoked, on 25 March 2023, by regulation 71F(4).
+- Regulation 71F: revoked, on 25 March 2023, by regulation 71F(4).
 
 </details>
 
@@ -6866,6 +6893,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+India Free Trade Agreement Legislation Amendment Act 2026 (2026 No 62): Part 3 [subpart 4](../../../act/public/2026/62-india-free-trade-agreement-legislation-amendment-act-2026.md#LMS1584302)
 
 [Customs and Excise Amendment Regulations (No 2) 2026](../2026/231-customs-and-excise-amendment-regulations-no-2-2026.md#LMS1643902) (SL 2026/231)
 
