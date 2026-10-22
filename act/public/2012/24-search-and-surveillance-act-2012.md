@@ -9,9 +9,9 @@ assent: "2012-04-05"
 
 # Search and Surveillance Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/24-search-and-surveillance-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/24/en/2026-09-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/24-search-and-surveillance-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/24/en/2026-10-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 September 2026
+**Version as at:** 22 October 2026
 
 **Assent:** 5 April 2012
 
@@ -9651,6 +9651,7 @@ A reference in new [section 79E](#LMS1528019) to an offence that it is suspected
 | [Immigration Advisers Licensing Act 2007](../2007/15-immigration-advisers-licensing-act-2007.md#DLM406944) |  | [57(1)(e)](../2007/15-immigration-advisers-licensing-act-2007.md#DLM407365) |  | Person authorised by Registrar who enters premises for purposes of administering licensing regime may retain certain documents if there are grounds for believing they are evidence of commission of offence |  | [Subparts 1](#DLM2136771), [5](#DLM2136842), [6](#DLM2136860), [7](#DLM2136877), [9](#DLM2136888), and [10](#DLM2136896) |
 |  |  | [61(1)](../2007/15-immigration-advisers-licensing-act-2007.md#DLM407369) |  | Person may obtain entry warrant for dwellinghouse if there are reasonable grounds to believe that immigration adviser, former immigration adviser, or applicant for licence as immigration adviser has worked there, and obtaining entry warrant is only practicable way in which to obtain entry |  | [Subparts 1](#DLM2136771), [3](#DLM2136781), and [9](#DLM2136888) |
 |  |  | [61A](../2007/15-immigration-advisers-licensing-act-2007.md#DLM4844438) |  | Registrar may apply for a search warrant in relation to an offence under the Act |  | [Section 6](#DLM2136635) |
+| [India Export Quotas (Apples, Kiwifruit, and Mānuka Honey) Act 2026](../2026/63-india-export-quotas-apples-kiwifruit-and-manuka-honey-act-2026.md#LMS1670396) |  | [29](../2026/63-india-export-quotas-apples-kiwifruit-and-manuka-honey-act-2026.md#LMS1670475) |  | Enforcement officer may obtain and execute search warrant to search for evidence of offence against [India Export Quotas (Apples, Kiwifruit, and Mānuka Honey) Act 2026](../2026/63-india-export-quotas-apples-kiwifruit-and-manuka-honey-act-2026.md#LMS1670396) |  | All (except [sections 118](#DLM2136813), [119](#DLM2136815), [123B](#LMS833436), [123C](#LMS833438), [123D](#LMS833440), and [123E](#LMS833441)) |
 | [Insurance (Prudential Supervision) Act 2010](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478100) |  | [132(1)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478472) |  | Investigator may enter and search any place by consent or with warrant for purposes of investigating affairs of licensed insurer or associated person |  | All (except [sections 118](#DLM2136813) and [119](#DLM2136815)) |
 |  |  | [230](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478603), [231](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478604) |  | Protection from liability for acts done in good faith |  | [Subpart 7](#DLM2136877) |
 | [International Crimes and International Criminal Court Act 2000](../2000/26-international-crimes-and-international-criminal-court-act-2000.md#DLM63090) |  | [102(1) and (2)](../2000/26-international-crimes-and-international-criminal-court-act-2000.md#DLM64903) |  | Constable may obtain and execute search warrant to search for evidence of international crime or anything related to such crime |  | [Subparts 1 to 5](#DLM2136771), [7](#DLM2136877), [9](#DLM2136888), and [10](#DLM2136896) and also [sections 161](#DLM2136874) and [162](#DLM2136875) |
@@ -9756,6 +9757,7 @@ A reference in new [section 79E](#LMS1528019) to an offence that it is suspected
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2: amended, on 22 October 2026, by [section 39](../2026/63-india-export-quotas-apples-kiwifruit-and-manuka-honey-act-2026.md#LMS1670490) of the India Export Quotas (Apples, Kiwifruit, and Mānuka Honey) Act 2026 (2026 No 63).
 - Schedule 2: amended, on 4 September 2026, by [section 13](../2026/56-serious-fraud-office-amendment-act-2026.md#LMS1575248) of the Serious Fraud Office Amendment Act 2026 (2026 No 56).
 - Schedule 2: amended, on 1 July 2026, by [section 78(1)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994259) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 - Schedule 2: amended, on 19 May 2026, by [section 134](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1552442) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
@@ -9830,6 +9832,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+India Export Quotas (Apples, Kiwifruit, and Mānuka Honey) Act 2026 (2026 No 63): [section 39](../2026/63-india-export-quotas-apples-kiwifruit-and-manuka-honey-act-2026.md#LMS1670490)
 
 Serious Fraud Office Amendment Act 2026 (2026 No 56): Part 2 [subpart 1](../2026/56-serious-fraud-office-amendment-act-2026.md#LMS1575249)
 
