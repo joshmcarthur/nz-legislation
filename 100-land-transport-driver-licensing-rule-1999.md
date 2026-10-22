@@ -10,9 +10,9 @@ gazetted: "1999-04-01"
 
 # Land Transport (Driver Licensing) Rule 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/100/en/2026-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/100/en/2026-10-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 September 2026
+**Version as at:** 22 October 2026
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -678,10 +678,11 @@ An applicant must pass an eyesight test as specified in [clause 38](#DLM281512) 
 
 #### 14 Fees
 
-When applying to obtain, renew, replace, or reinstate a driver licence, an endorsement, or a driver identification card or any application under [Part 4A](#DLM4786438) a person must pay the appropriate fee or fees (if any) specified in or assessed in accordance with regulations made under the Act.
+When applying to obtain, renew, replace, or reinstate a driver licence, an endorsement, or a driver identification card a person must pay the appropriate fee or fees (if any) specified in or assessed in accordance with regulations made under the Act.
 
 <details><summary>Amendment history</summary>
 
+- Clause 14: amended, on 22 October 2026, by [clause 9](../2026/282-land-transport-driver-licensing-amendment-rule-no-2-2026.md#LMS1668270) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2026 (SL 2026/282).
 - Clause 14: amended, on 1 October 2011, by [clause 9](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956593) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
 - Clause 14: amended, on 10 May 2011, by [section 100(3)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 
@@ -854,18 +855,17 @@ A person is entitled to be issued with a full licence of the class specified in 
 |  | **or** | - (a) holds a Class 2L licence<br>- (b) provides a certificate showing successful completion by the person of an approved course of a type specified in clause 93(c) in a motor vehicle for which a Class 2 licence is required<br>- (c) produces a medical certificate in accordance with [clause 44](#DLM281522) |
 | Class 3 | **either** | - (a) holds, and has held for at least 6 months, a Class 3L licence<br>- (b) passes the full licence test under clause 48<br>- (c) produces a medical certificate in accordance with [clause 44](#DLM281522) |
 |  | **or** | - (a) holds a Class 3L licence<br>- (b) provides a certificate showing successful completion by the person of an approved course of a type specified in clause 93(c) in a motor vehicle for which a Class 3 licence is required<br>- (c) produces a medical certificate in accordance with [clause 44](#DLM281522) |
-| Class 4 | **either** | - (a) holds, and has held for at least 6 months, a Class 4L licence<br>- (b) passes the full licence test under clause 48<br>- (c) produces a medical certificate in accordance with [clause 44](#DLM281522) |
+| Class 4 | **either** | - (a) holds, and has held for at least 6 months, a Class 4L licence<br>- (b) passes the full licence test under [clause 48](#DLM281540)<br>- (c) produces a medical certificate in accordance with [clause 44](#DLM281522) |
 |  | **or** | - (a) holds a Class 4L licence<br>- (b) provides a certificate showing successful completion by the person of an approved course of a type specified in [clause 93(c)](#DLM281990) in a motor vehicle for which a Class 4 licence is required<br>- (c) produces a medical certificate in accordance with [clause 44](#DLM281522) |
-|  | **or** | - (a) if under 25 years of age,—<br>- (i) holds and has held a Class 1 licence for at least 2 years; and<br>- (ii) holds a Class 2 licence<br>- (b) if 25 years of age or over,—<br>- (i) holds and has held a Class 1 licence for at least 12 months; and<br>- (ii) holds a Class 2 licence<br>- (c) provides a certificate showing successful completion of an approved course of a type specified under [clause 93(k)](#DLM281990) in a motor vehicle requiring a class 4 licence<br>- (d) produces a medical certificate in accordance with [clause 44](#DLM281522) |
-| Class 5 | **either** | - (a) holds, and has held for at least 6 months, a Class 5L licence<br>- (b) passes the full licence test under clause 48<br>- (c) produces a medical certificate in accordance with [clause 44](#DLM281522) |
-|  | **or** | - (a) holds a Class 5L licence<br>- (b) provides a certificate showing successful completion by the person of an approved course of a type specified in clause 93(c) in a motor vehicle for which a Class 5 licence is required<br>- (c) produces a medical certificate in accordance with clause 44 |
-|  | **or** | - (a) if under 25 years of age,—<br>- (i) holds and has held a Class 1 licence for at least 2 years; and<br>- (ii) holds a Class 2 licence<br>- (b) if 25 years of age or over,—<br>- (i) holds and has held a Class 1 licence for at least 12 months; and<br>- (ii) holds a Class 2 licence<br>- (c) provides a certificate showing successful completion of an approved course of a type specified under [clause 93(k)](#DLM281990) in a motor vehicle requiring a Class 5 licence<br>- (d) produces a medical certificate in accordance with [clause 44](#DLM281522)<br>- (e) passes the theory test for a Class 5 licence under [clause 45(1)](#DLM281531) |
+| Class 5 | **either** | - (a) holds, and has held for at least 6 months, a Class 5L licence<br>- (b) passes the full licence test under [clause 48](#DLM281540)<br>- (c) produces a medical certificate in accordance with [clause 44](#DLM281522) |
+|  | **or** | - (a) holds a Class 5L licence<br>- (b) provides a certificate showing successful completion by the person of an approved course of a type specified in [clause 93(c)](#DLM281990) in a motor vehicle for which a Class 5 licence is required<br>- (c) produces a medical certificate in accordance with [clause 44](#DLM281522) |
 | Class 6 |  | - (a) if 18 years of age or over on the date of application,—<br>- (i) holds, and has held for at least 18 months, a Class 6R licence; and<br>- (ii) passes the full licence test under clause 48<br>- (b) if 17 years and 6 months of age or over on the date of application,—<br>- (i) holds, and has held for at least 12 months, a Class 6R licence; and<br>- (ii) provides a certificate showing successful completion by the person of an approved course of a type specified in [clause 93(e)](#DLM281990)<br>- (c) if 75 years of age or over or if renewing a licence under clause 67(5)(a), produces a medical certificate in accordance with [clause 44](#DLM281522) |
 
 <details><summary>Amendment history</summary>
 
 - Clause 19(a): replaced, on 1 December 2014, by [clause 10](../2014/265-land-transport-driver-licensing-amendment-rule-2014.md#DLM6216923) of the Land Transport (Driver Licensing) Amendment Rule 2014 (LI 2014/265).
 - Clause 19 table: replaced, on 1 October 2012, by [clause 13](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956509) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
+- Clause 19 table: amended, on 22 October 2026, by [clause 10](../2026/282-land-transport-driver-licensing-amendment-rule-no-2-2026.md#LMS1668272) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2026 (SL 2026/282).
 
 </details>
 
@@ -875,7 +875,7 @@ A person is entitled to be issued with a full licence of the class specified in 
 
 <details><summary>Amendment history</summary>
 
-- Part 4A: inserted, on 1 October 2012, by [clause 14](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956511) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
+- Part 4A: revoked, on 22 October 2026, by [clause 11](../2026/282-land-transport-driver-licensing-amendment-rule-no-2-2026.md#LMS1668273) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2026 (SL 2026/282).
 
 </details>
 
@@ -883,115 +883,67 @@ A person is entitled to be issued with a full licence of the class specified in 
 
 #### 19A Interpretation
 
-In this Part,—
-
-**application** means an application to take part in the accelerated licensing process under this Part
-
-**approved employer** means a transport service operator approved by the Director under [clause 19D](#DLM4786448)
-
-**hours of darkness** has the same meaning as in [clause 1.6](../2004/427-land-transport-road-user-rule-2004.md#DLM302197) of the Land Transport (Road User) Rule 2004.
-
 <details><summary>Amendment history</summary>
 
-- Clause 19A: inserted, on 1 October 2012, by [clause 14](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956511) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
-- Clause 19A **approved employer**: amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Clause 19A: revoked, on 22 October 2026, by [clause 11](../2026/282-land-transport-driver-licensing-amendment-rule-no-2-2026.md#LMS1668273) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2026 (SL 2026/282).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM4786446"></a>
 
 #### 19B Accelerated licensing process: who may apply
 
-(1) A person may apply to the Director under this Part to take part as a driver in the accelerated licensing process to obtain a Class 4 licence or a Class 5 licence (as the case may be), if the person—
-
-- (a) holds, and has held a Class 1 licence for—
-  - (i) at least 2 years, if under 25 years of age; or
-  - (ii) at least 12 months, if 25 years of age or over; and
-- (b) holds a Class 2 licence.
-
-(2) A transport service operator may apply to the Director under this Part to take part as an approved employer in the accelerated licensing process if the operator has—
-
-- (a) an operator safety rating of 4 stars or more as specified in clause 2.1(2) of Land Transport Rule: Operator Safety Rating 2008, if a rating has been assigned; and
-- (b) a reporting and control system that is—
-  - (i) approved by the Director in writing; and
-  - (ii) designed to provide appropriate supervision of a driver participating in the accelerated licensing process.
-
 <details><summary>Amendment history</summary>
 
-- Clause 19B: inserted, on 1 October 2012, by [clause 14](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956511) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
-- Clause 19B(1): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
-- Clause 19B(2): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
-- Clause 19B(2)(b)(i): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Clause 19B: revoked, on 22 October 2026, by [clause 11](../2026/282-land-transport-driver-licensing-amendment-rule-no-2-2026.md#LMS1668273) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2026 (SL 2026/282).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM4786447"></a>
 
 #### 19C Form of application
 
-(1) An application to take part in the accelerated licensing process must be made on an application form approved by the Director.
-
-(2) The application must include the following information:
-
-- (a) the applicant's full name and address:
-- (aa) the applicant’s electronic address (if the applicant has an electronic address):
-- (ab) the applicant’s mobile phone number (if the applicant has a mobile phone number):
-- (b) the applicant's driver licence number:
-- (c) if the application is to take part as a driver, the name of the applicant's employer during the accelerated licensing process and the employer's transport service licence number:
-- (d) the licence class to which the application relates:
-- (e) details of any traffic offences committed by the applicant.
-
-(3) If the application is to take part as a driver, the applicant must produce to the Director a medical certificate in accordance with [clause 44](#DLM281522).
-
 <details><summary>Amendment history</summary>
 
-- Clause 19C: inserted, on 1 October 2012, by [clause 14](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956511) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
-- Clause 19C(1): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
-- Clause 19C(2)(aa): inserted, on 19 May 2026, by [section 144](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1456894) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
-- Clause 19C(2)(ab): inserted, on 19 May 2026, by [section 144](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1456894) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
-- Clause 19C(3): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Clause 19C: revoked, on 22 October 2026, by [clause 11](../2026/282-land-transport-driver-licensing-amendment-rule-no-2-2026.md#LMS1668273) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2026 (SL 2026/282).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM4786448"></a>
 
 #### 19D Approval to take part in accelerated licensing process
 
-The Director may approve an application to take part in the accelerated licensing process as a driver or an employer if the Director considers that the applicant is—
-
-- (a) a suitable candidate for the process; and
-- (b) likely to comply with the requirements of this Part.
-
 <details><summary>Amendment history</summary>
 
-- Clause 19D: inserted, on 1 October 2012, by [clause 14](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956511) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
-- Clause 19D: amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Clause 19D: revoked, on 22 October 2026, by [clause 11](../2026/282-land-transport-driver-licensing-amendment-rule-no-2-2026.md#LMS1668273) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2026 (SL 2026/282).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM4786449"></a>
 
 #### 19E Revocation of approval
 
-The Director may revoke an approval of a driver or an employer under [clause 19D](#DLM4786448) if—
-
-- (a) the driver does not comply with any of the conditions specified in [clause 19H(3)](#DLM4786454) or [19K(3)](#DLM4786458); or
-- (b) the employer is assigned an operator safety rating of 1, 2, or 3 stars under clause 2.1(2) of Land Transport Rule: Operator Safety Rating 2008, if a rating has been assigned; or
-- (c) the Director considers that the employer's reporting and control system does not provide appropriate supervision of the driver.
-
 <details><summary>Amendment history</summary>
 
-- Clause 19E: inserted, on 1 October 2012, by [clause 14](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956511) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
-- Clause 19E: amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
-- Clause 19E(c): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Clause 19E: revoked, on 22 October 2026, by [clause 11](../2026/282-land-transport-driver-licensing-amendment-rule-no-2-2026.md#LMS1668273) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2026 (SL 2026/282).
 
 </details>
+
+*\[Revoked\]*
 
 ### Stage 1: Preliminary assessment
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 1 October 2012, by [clause 14](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956511) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
+- Heading: revoked, on 22 October 2026, by [clause 11](../2026/282-land-transport-driver-licensing-amendment-rule-no-2-2026.md#LMS1668273) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2026 (SL 2026/282).
 
 </details>
 
@@ -999,41 +951,31 @@ The Director may revoke an approval of a driver or an employer under [clause 19D
 
 #### 19F Notice of approval to commence stage 1
 
-(1) On approving an application under [clause 19D](#DLM4786448), the Director must provide the driver with a written notice of approval to commence stage 1.
-
-(2) The notice of approval must state—
-
-- (a) the applicant's name and driver licence number; and
-- (b) whether the approval is in respect of a Class 4 or Class 5 licence.
-
-(3) The Director must specify an expiry date on the notice of approval after which date the approval is no longer valid for the purpose of commencing stage 1.
-
 <details><summary>Amendment history</summary>
 
-- Clause 19F: inserted, on 1 October 2012, by [clause 14](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956511) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
-- Clause 19F(1): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
-- Clause 19F(3): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Clause 19F: revoked, on 22 October 2026, by [clause 11](../2026/282-land-transport-driver-licensing-amendment-rule-no-2-2026.md#LMS1668273) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2026 (SL 2026/282).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM4786452"></a>
 
 #### 19G Stage 1: preliminary assessment
 
-A driver whose application has been approved by the Director must successfully complete a preliminary assessment to determine the driver's suitability to drive a vehicle for which either a Class 4 or Class 5 licence is required in accordance with the conditions set out in [clause 19H(3)](#DLM4786454).
-
 <details><summary>Amendment history</summary>
 
-- Clause 19G: inserted, on 1 October 2012, by [clause 14](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956511) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
-- Clause 19G: amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Clause 19G: revoked, on 22 October 2026, by [clause 11](../2026/282-land-transport-driver-licensing-amendment-rule-no-2-2026.md#LMS1668273) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2026 (SL 2026/282).
 
 </details>
+
+*\[Revoked\]*
 
 ### Stage 2: Supervised driving with conditions and assessment
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 1 October 2012, by [clause 14](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956511) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
+- Heading: revoked, on 22 October 2026, by [clause 11](../2026/282-land-transport-driver-licensing-amendment-rule-no-2-2026.md#LMS1668273) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2026 (SL 2026/282).
 
 </details>
 
@@ -1041,82 +983,43 @@ A driver whose application has been approved by the Director must successfully c
 
 #### 19H Stage 2: supervised driving with conditions
 
-(1) A driver who has successfully completed the stage 1 assessment under [clause 19G](#DLM4786452) may be issued with a written notice of approval by the Director to drive a motor vehicle for which either a Class 4 or Class 5 licence would otherwise be required.
-
-(2) The notice of approval must state the conditions with which the driver must comply.
-
-(3) The conditions are that the driver—
-
-- (a) must carry the notice of approval at all times when driving a vehicle to which the approval relates:
-- (b) must produce the notice of approval for inspection without delay after being required to do so by an enforcement officer:
-- (c) may only be employed by the approved employer specified under [clause 19C(2)(c)](#DLM4786447) while driving a vehicle for which either a Class 4 or Class 5 licence is required:
-- (d) must maintain a logbook in a format specified in clause 8.1(6) of Land Transport Rule: Work Time and Logbooks 2007:
-- (e) must comply with the rest breaks requirements specified in clause 2.1(1) of Land Transport Rule: Work Time and Logbooks 2007 or in any variation of those requirements that are approved by the Director (including an alternative fatigue management scheme):
-- (f) must not drive the vehicle for more than 8 hours in a cumulative work day:
-- (g) must not undertake any other work time duties, except those specified in the notice of approval:
-- (h) must not drive the vehicle during the hours of darkness:
-- (i) must not drive the vehicle unless accompanied by a supervisor.
-
-(4) Despite subclause (3)(c), a driver who changes employment may continue to take part in the accelerated licensing process only if the driver's new employer is an approved employer and the Director has approved the change for the purposes of this Part.
-
-(5) The driver must not drive a vehicle to which the approval relates unless accompanied by a supervisor who—
-
-- (a) holds, and has held for at least 2 years, a New Zealand full licence of a class that authorises the person to drive that vehicle; and
-- (b) is in charge of the vehicle; and
-- (c) is seated next to the driver at all times.
-
-(6) The Director must specify an expiry date on the notice of approval after which date the approval is no longer valid.
-
 <details><summary>Amendment history</summary>
 
-- Clause 19H: inserted, on 1 October 2012, by [clause 14](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956511) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
-- Clause 19H(1): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
-- Clause 19H(3)(e): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
-- Clause 19H(4): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
-- Clause 19H(6): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Clause 19H: revoked, on 22 October 2026, by [clause 11](../2026/282-land-transport-driver-licensing-amendment-rule-no-2-2026.md#LMS1668273) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2026 (SL 2026/282).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM4786455"></a>
 
 #### 19I Application to undertake stage 2 assessment
 
-(1) A driver who has completed at least 60 hours of supervised driving in a vehicle for which a Class 4 or Class 5 licence is required may apply to the Director to undertake a stage 2 assessment.
-
-(2) The application must be in a form approved by the Director and be accompanied by a signed statement from the driver and the applicant's approved employer that the conditions set out in [clause 19H(3)](#DLM4786454) have been complied with.
-
-(3) The Director may approve an application to take part in a stage 2 assessment if the Director considers that the applicant is a suitable candidate for the process and has completed the requirements set out in [clause 19G](#DLM4786452).
-
 <details><summary>Amendment history</summary>
 
-- Clause 19I: inserted, on 1 October 2012, by [clause 14](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956511) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
-- Clause 19I(1): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
-- Clause 19I(2): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
-- Clause 19I(3): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Clause 19I: revoked, on 22 October 2026, by [clause 11](../2026/282-land-transport-driver-licensing-amendment-rule-no-2-2026.md#LMS1668273) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2026 (SL 2026/282).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM4786456"></a>
 
 #### 19J Stage 2 assessment
 
-(1) A driver whose application has been approved under [clause 19I(3)](#DLM4786455) must successfully complete a course specified in [clause 93(j)](#DLM281990) to determine the driver's suitability for an approval to drive a vehicle for which either a Class 4 or Class 5 licence is required in accordance with the conditions set out in [clause 19K(3)](#DLM4786458).
-
-(2) The course provider must issue a driver who successfully completes the course with a certificate of completion.
-
-(3) The certificate must show the licence class for which the assessment was taken.
-
 <details><summary>Amendment history</summary>
 
-- Clause 19J: inserted, on 1 October 2012, by [clause 14](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956511) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
+- Clause 19J: revoked, on 22 October 2026, by [clause 11](../2026/282-land-transport-driver-licensing-amendment-rule-no-2-2026.md#LMS1668273) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2026 (SL 2026/282).
 
 </details>
+
+*\[Revoked\]*
 
 ### Stage 3: Unsupervised driving with conditions and assessment
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 1 October 2012, by [clause 14](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956511) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
+- Heading: revoked, on 22 October 2026, by [clause 11](../2026/282-land-transport-driver-licensing-amendment-rule-no-2-2026.md#LMS1668273) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2026 (SL 2026/282).
 
 </details>
 
@@ -1124,40 +1027,19 @@ A driver whose application has been approved by the Director must successfully c
 
 #### 19K Stage 3: unsupervised driving with conditions
 
-(1) A driver who has successfully completed the requirements of a course specified in [clause 93(j)](#DLM281990) may be issued with a written notice of approval by the Director to drive a vehicle for which either a Class 4 or Class 5 licence would otherwise be required.
-
-(2) A notice of approval must state the conditions with which the driver must comply.
-
-(3) The conditions are that the driver—
-
-- (a) must carry the notice of approval at all times when driving a vehicle to which the approval relates:
-- (b) must produce the notice of approval for inspection without delay if required to do so by an enforcement officer:
-- (c) may only be employed by the approved employer specified under [clause 19C(2)(c)](#DLM4786447) while driving a vehicle for which either a Class 4 or Class 5 licence is required:
-- (d) must maintain a logbook in a format specified in clause 8.1(6) of Land Transport Rule: Work Time and Logbooks 2007:
-- (e) must comply with the rest breaks requirements specified in clause 2.1(1) of Land Transport Rule: Work Time and Logbooks 2007 or in any variation of those requirements that are approved by the Director (including an alternative fatigue management scheme):
-- (f) may only drive for more than 8 hours in each cumulative work day when 140 hours or more of unsupervised driving of the vehicle have been completed:
-- (g) must not undertake any other work time duties, except those specified in the notice of approval:
-- (h) may only drive during the hours of darkness when 60 hours or more of unsupervised driving of the vehicle have been completed.
-
-(4) Despite subclause (3)(c), a driver who changes employment may continue to take part in the accelerated licensing process only if the driver's new employer is an approved employer and the Director has approved the change for the purposes of this Part.
-
-(5) The Director must state an expiry date on the notice of approval after which date the approval is no longer valid.
-
 <details><summary>Amendment history</summary>
 
-- Clause 19K: inserted, on 1 October 2012, by [clause 14](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956511) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
-- Clause 19K(1): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
-- Clause 19K(3)(e): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
-- Clause 19K(4): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
-- Clause 19K(5): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Clause 19K: revoked, on 22 October 2026, by [clause 11](../2026/282-land-transport-driver-licensing-amendment-rule-no-2-2026.md#LMS1668273) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2026 (SL 2026/282).
 
 </details>
+
+*\[Revoked\]*
 
 ### Exit assessment and obtaining Class 4 or Class 5 licence
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 1 October 2012, by [clause 14](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956511) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
+- Heading: revoked, on 22 October 2026, by [clause 11](../2026/282-land-transport-driver-licensing-amendment-rule-no-2-2026.md#LMS1668273) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2026 (SL 2026/282).
 
 </details>
 
@@ -1165,49 +1047,37 @@ A driver whose application has been approved by the Director must successfully c
 
 #### 19L Application to undertake exit assessment
 
-(1) A driver who has completed at least 200 hours of unsupervised driving may apply to the Director for an approval to undertake a course assessing the driver's driving skills specified in [clause 93(k)](#DLM281990).
-
-(2) The application must be in a form approved by the Director and be accompanied by a signed statement from the driver and the driver's employer that the conditions specified in [clause 19K(3)](#DLM4786458) have been complied with.
-
-(3) To avoid doubt, the hours of unsupervised driving accumulated for the purposes of an exit assessment are in addition to the hours of supervised driving specified in [clause 19I(1)](#DLM4786455).
-
-(4) An applicant under this clause must have completed at least 20 hours of unsupervised driving during the hours of darkness.
-
 <details><summary>Amendment history</summary>
 
-- Clause 19L: inserted, on 1 October 2012, by [clause 14](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956511) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
-- Clause 19L(1): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
-- Clause 19L(2): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Clause 19L: revoked, on 22 October 2026, by [clause 11](../2026/282-land-transport-driver-licensing-amendment-rule-no-2-2026.md#LMS1668273) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2026 (SL 2026/282).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM4786461"></a>
 
 #### 19M Exit assessment
 
-(1) A driver whose application has been approved under clause 19L must successfully complete an exit assessment specified in [clause 93(k)](#DLM281990) to determine the driver's suitability to hold a Class 4 or Class 5 licence.
-
-(2) The course provider must issue a driver who successfully completes the exit assessment with a certificate of completion.
-
-(3) The certificate must show the licence class for which the assessment was taken.
-
 <details><summary>Amendment history</summary>
 
-- Clause 19M: inserted, on 1 October 2012, by [clause 14](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956511) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
+- Clause 19M: revoked, on 22 October 2026, by [clause 11](../2026/282-land-transport-driver-licensing-amendment-rule-no-2-2026.md#LMS1668273) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2026 (SL 2026/282).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM4786462"></a>
 
 #### 19N Obtaining Class 4 or Class 5 licence
 
-On successful completion of an exit assessment, a person is entitled to apply for and to be issued with a Class 4 or Class 5 licence (as the case may be) if the person complies with the requirements of [clause 19](#DLM281356) in relation to a Class 4 or Class 5 licence.
-
 <details><summary>Amendment history</summary>
 
-- Clause 19N: inserted, on 1 October 2012, by [clause 14](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956511) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
+- Clause 19N: revoked, on 22 October 2026, by [clause 11](../2026/282-land-transport-driver-licensing-amendment-rule-no-2-2026.md#LMS1668273) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2026 (SL 2026/282).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM281359"></a>
 
@@ -3433,9 +3303,9 @@ The Director may approve the following courses:
 - (f) driving improvement courses for the purposes of [section 92(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435016) of the Act:
 - (g) dangerous goods courses for the purposes of [section 92(2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435016) of the Act:
 - (h) courses assessing the driving experience, knowledge, and skills of a person 25 years of age or over and holding a Class 2, 3, or 4 driver licence, for the purpose of waiving the requirement for that person to hold the licence for at least 3 months:
-- (i) work time and fatigue management courses for the purposes of [Part 4B](../../../act/public/1998/110-land-transport-act-1998.md#DLM434620) of the Act:
-- (j) courses assessing the driving experience, knowledge, and skills of the holder of a Class 2 licence for the purpose of an approval to drive a vehicle for which a Class 4 or Class 5 licence is required under the conditions specified in [clause 19H](#DLM4786454):
-- (k) courses assessing advanced driving skills for the purpose of enabling a person to apply for a Class 4 or Class 5 licence on completion of the accelerated licensing process set out in [Part 4A](#DLM4786438).
+- (i) work time and fatigue management courses for the purposes of [Part 4B](../../../act/public/1998/110-land-transport-act-1998.md#DLM434620) of the Act.
+- (j) *\[Revoked\]*
+- (k) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
@@ -3445,6 +3315,8 @@ The Director may approve the following courses:
 - Clause 93(aa): inserted, on 30 September 2026, by [clause 26(1)](../2026/79-land-transport-driver-licensing-amendment-rule-2026.md#LMS1583869) of the Land Transport (Driver Licensing) Amendment Rule 2026 (SL 2026/79).
 - Clause 93(b)(i): revoked, on 1 October 2017, by [section 110(8)](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Clause 93(d), (e), (j), and (k): brought into force, on 1 October 2012, by [clause 2(1)(j)](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956578) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
+- Clause 93(j): revoked, on 22 October 2026, by [clause 21](../2026/282-land-transport-driver-licensing-amendment-rule-no-2-2026.md#LMS1668290) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2026 (SL 2026/282).
+- Clause 93(k): revoked, on 22 October 2026, by [clause 21](../2026/282-land-transport-driver-licensing-amendment-rule-no-2-2026.md#LMS1668290) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2026 (SL 2026/282).
 
 </details>
 
@@ -3478,7 +3350,7 @@ The Director may approve the following courses:
 
 (6) To be approved, a course for a purpose specified in [clause 93(i)](#DLM281990) must be designed so that a person who has completed the course will be able to demonstrate knowledge of work time and logbook requirements, and to describe causes and symptoms of fatigue and its effect on driving performance.
 
-(7) To be approved, a course for a purpose specified in [clause 93(j) or (k)](#DLM281990) must be designed so that a person who has completed the course will have demonstrated the experience, knowledge, and skills to operate safely and proficiently a vehicle for which a Class 4 or Class 5 licence is required under the accelerated licensing process set out in [Part 4A](#DLM4786438).
+(7) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
@@ -3489,7 +3361,7 @@ The Director may approve the following courses:
 - Clause 94(5): substituted, on 1 June 2006, by [clause 38](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376137) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
 - Clause 94(5): amended, on 1 October 2011, by [clause 40(4)](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956521) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
 - Clause 94(6): added, on 1 October 2011, by [clause 40(5)](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956521) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
-- Clause 94(7): added, on 1 October 2011, by [clause 40(5)](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956521) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
+- Clause 94(7): revoked, on 22 October 2026, by [clause 22](../2026/282-land-transport-driver-licensing-amendment-rule-no-2-2026.md#LMS1668291) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2026 (SL 2026/282).
 
 </details>
 
@@ -4342,17 +4214,21 @@ Overseas best practice and New Zealand's international obligations have been tak
 | --- | --- |
 | Classes 1L and 1R | - (a) a motor vehicle (including a tractor but excluding a motorcycle) that has a gross laden weight of not more than 4 500 kg, or a combination vehicle that has a gross combined weight of not more than 4 500 kg<br>- (b) a motorised mobile home or self-propelled caravan that has a gross laden weight of not more than 6 000 kg, provided its on-road weight does not exceed 4 500 kg<br>- (c) a tradeperson's vehicle that has a gross laden weight of not more than 6 000 kg, provided its on-road weight does not exceed 4 500 kg |
 | Class 1R | an agricultural tractor that has a gross laden weight of not more than 18 000 kg, or a combination vehicle (consisting of an agricultural tractor and agricultural trailer) that has a gross combined weight of not more than 25 000 kg, if driven (in either case) at a speed not exceeding 40 kph |
-| Class 1 | - (a) a special-type vehicle that is a forklift or runs on rollers or self-laying tracks and has a gross laden weight of not more than 18 000 kg<br>- (b) a special-type vehicle that runs on wheels and has a gross laden weight of—<br>- (i) not more than 6 000 kg; or<br>- (ii) more than 6 000 kg but not more than 18 000 kg, if driven at a speed not exceeding—<br>- (A) 40 kph, in the case of a special-type vehicle that is an agricultural motor vehicle; or<br>- (B) 30 kph, in the case of any other special-type vehicle<br>- (c) any tractor with a gross laden weight of not more than 6 000 kg<br>- (d) a tractor (other than an agricultural tractor) with a gross laden weight of more than 6 000 kg but not more that 18 000 kg, if driven at a speed not exceeding 30 kph<br>- (e) a combination vehicle, consisting of a tractor (other than an agricultural tractor) towing a trailer, with a gross combined weight of not more than 25 000 kg, if it is being used in non-agricultural land management operations and is driven at a speed not exceeding 30 kph<br>- (ea) an agricultural tractor with a gross laden weight of more than 6 000 kg but not more than 18 000 kg, or a combination vehicle (consisting of an agricultural tractor and agricultural trailer) with a gross combined weight of not more than 25 000 kg, if (in either case) driven at a speed not exceeding 40 kph<br>- (eb) an agricultural tractor with a gross laden weight of more than 6 000 kg but not more than 18 000 kg, or a combination vehicle (consisting of an agricultural tractor and agricultural trailer) with a gross combined weight of not more than 25 000 kg, if (in either case) the driver holds a special-type vehicle endorsement<br>- (f) a rigid vehicle with a gross laden weight of not more than 6 000 kg<br>- (g) a combination vehicle (other than a combination vehicle that comes within paragraph (e), (ea), or (eb) of this definition) with a gross combined weight of not more than 6 000 kg<br>- (h) a zero-emission vehicle with a gross laden weight of not more than 7 500 kg |
-| Classes 2 and 2L | - (a) a rigid vehicle with a gross laden weight of more than 6 000 kg but not more than 18 000 kg<br>- (b) a combination vehicle (other than a combination vehicle that comes within paragraph (d) of the definition of Class 1 licence) that has a gross combined weight of more than 6 000 kg but not more than 12 000 kg<br>- (c) a combination vehicle (other than a combination vehicle that comes within paragraphs (d) or (f) of the definition of Class 1 licence or paragraph (b) of this definition) consisting of a rigid vehicle (with a gross laden weight of not more than 18 000 kg) towing a light trailer<br>- (d) a rigid vehicle with a gross laden weight of more than 18 000 kg with not more than 2 axles<br>- (e) a tractor with a gross laden weight of more than 6 000 kg but not more than 18 000 kg, if driven at a speed exceeding 30 kph<br>- (f) a rigid vehicle that is also a zero-emission vehicle or an electric vehicle with—<br>- (i) a gross laden weight of more than 18 000 kg but not more than 22 000 kg; and<br>- (ii) more than 2 axles |
-| Class 2 | - (a) a special-type vehicle that is a forklift or runs on rollers or self-laying tracks and has a gross laden weight of more than 18 000 kg<br>- (b) a special-type vehicle that runs on wheels and has a gross laden weight of more than 6 000 kg but not more than 18 000 kg, if driven at a speed exceeding 30 kph<br>- (c) a special-type vehicle that runs on wheels and has a gross laden weight of more than 18 000 kg, if driven at a speed not exceeding 30 kph<br>- (d) a special-type vehicle that is an agricultural motor vehicle that runs on wheels and has a gross laden weight of more than 6 000 kg but not more than 18 000 kg, if driven (whether or not the driver holds a special-type vehicle endorsement) at a speed not exceeding 40 kph |
+| Class 1 | - (a) a special-type vehicle that is a forklift or runs on rollers or self-laying tracks and has a gross laden weight of not more than 18 000 kg<br>- (b) a special-type vehicle that runs on wheels and has a gross laden weight of—<br>- (i) not more than 6 000 kg; or<br>- (ii) more than 6 000 kg but not more than 18 000 kg, if driven at a speed not exceeding—<br>- (A) 40 kph, in the case of a special-type vehicle that is an agricultural motor vehicle; or<br>- (B) 40 kph, in the case of any other special-type vehicle<br>- (c) any tractor with a gross laden weight of not more than 6 000 kg<br>- (d) a tractor (other than an agricultural tractor) with a gross laden weight of more than 6 000 kg but not more that 18 000 kg, if driven at a speed not exceeding 40 kph<br>- (e) a combination vehicle, consisting of a tractor (other than an agricultural tractor) towing a trailer, with a gross combined weight of not more than 25 000 kg, if it is being used in non-agricultural land management operations and is driven at a speed not exceeding 40 kph<br>- (ea) an agricultural tractor with a gross laden weight of more than 6 000 kg but not more than 18 000 kg, or a combination vehicle (consisting of an agricultural tractor and agricultural trailer) with a gross combined weight of not more than 25 000 kg, if (in either case) driven at a speed not exceeding 40 kph<br>- (eb) an agricultural tractor with a gross laden weight of more than 6 000 kg but not more than 18 000 kg, or a combination vehicle (consisting of an agricultural tractor and agricultural trailer) with a gross combined weight of not more than 25 000 kg, if (in either case) the driver holds a special-type vehicle endorsement<br>- (f) a rigid vehicle with a gross laden weight of not more than 6 000 kg<br>- (g) a combination vehicle (other than a combination vehicle that comes within paragraph (e), (ea), or (eb) of this definition) with a gross combined weight of not more than 6 000 kg<br>- (h) a zero-emission vehicle with a gross laden weight of not more than 7 500 kg |
+| Classes 2 and 2L | - (a) a rigid vehicle with a gross laden weight of more than 6 000 kg but not more than 18 000 kg<br>- (b) a combination vehicle (other than a combination vehicle that comes within paragraph (d) of the definition of Class 1 licence) that has a gross combined weight of more than 6 000 kg but not more than 12 000 kg<br>- (c) a combination vehicle (other than a combination vehicle that comes within paragraphs (d) or (f) of the definition of Class 1 licence or paragraph (b) of this definition) consisting of a rigid vehicle (with a gross laden weight of not more than 18 000 kg) towing a light trailer<br>- (d) a rigid vehicle with a gross laden weight of more than 18 000 kg with not more than 2 axles<br>- (e) a tractor with a gross laden weight of more than 6 000 kg but not more than 18 000 kg, if driven at a speed exceeding 40 kph<br>- (f) a rigid vehicle that is also a zero-emission vehicle or an electric vehicle with—<br>- (i) a gross laden weight of more than 18 000 kg but not more than 22 000 kg; and<br>- (ii) more than 2 axles |
+| Class 2 | - (a) a special-type vehicle that is a forklift or runs on rollers or self-laying tracks and has a gross laden weight of more than 18 000 kg<br>- (b) a special-type vehicle that runs on wheels and has a gross laden weight of more than 6 000 kg but not more than 18 000 kg, if driven at a speed exceeding 40 kph<br>- (c) a special-type vehicle that runs on wheels and has a gross laden weight of more than 18 000 kg, if driven at a speed not exceeding 40 kph<br>- (d) a special-type vehicle that is an agricultural motor vehicle that runs on wheels and has a gross laden weight of more than 6 000 kg but not more than 18 000 kg, if driven (whether or not the driver holds a special-type vehicle endorsement) at a speed not exceeding 40 kph |
 | Classes 3 and 3L | a combination vehicle that has a gross combined weight of more than 12 000 kg but not more than 25 000 kg |
 | Classes 4 and 4L | - (a) a rigid vehicle (including a tractor) with a gross laden weight of more than 18 000 kg<br>- (b) a combination vehicle consisting of a rigid vehicle (with a gross laden weight of more than 18 000 kg) towing a light trailer |
-| Class 4 | a special-type vehicle that runs on wheels and has a gross laden weight of more than 18 000 kg, if driven at a speed exceeding 30 kph |
+| Class 4 | a special-type vehicle that runs on wheels and has a gross laden weight of more than 18 000 kg, if driven at a speed exceeding 40 kph |
 | Classes 5 and 5L | a combination vehicle with a gross combined weight of more than 25 000 kg |
 | Classes 6, 6L, and 6R | a motorcycle, moped, or all-terrain vehicle |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3: amended, on 22 October 2026, by [clause 23(1)](../2026/282-land-transport-driver-licensing-amendment-rule-no-2-2026.md#LMS1668292) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2026 (SL 2026/282).
+- Schedule 3: amended, on 22 October 2026, by [clause 23(2)](../2026/282-land-transport-driver-licensing-amendment-rule-no-2-2026.md#LMS1668292) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2026 (SL 2026/282).
+- Schedule 3: amended, on 22 October 2026, by [clause 23(3)](../2026/282-land-transport-driver-licensing-amendment-rule-no-2-2026.md#LMS1668292) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2026 (SL 2026/282).
+- Schedule 3: amended, on 22 October 2026, by [clause 23(4)](../2026/282-land-transport-driver-licensing-amendment-rule-no-2-2026.md#LMS1668292) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2026 (SL 2026/282).
 - Schedule 3: amended, on 6 August 2026, by [clause 5(1)](../2026/186-land-transport-driver-licensing-fuel-response-amendment-rule-2026.md#LMS1615400) of the Land Transport (Driver Licensing) (Fuel Response) Amendment Rule 2026 (SL 2026/186).
 - Schedule 3: amended, on 6 August 2026, by [clause 5(2)](../2026/186-land-transport-driver-licensing-fuel-response-amendment-rule-2026.md#LMS1615400) of the Land Transport (Driver Licensing) (Fuel Response) Amendment Rule 2026 (SL 2026/186).
 - Schedule 3: amended, on 1 June 2013, by [clause 9(1)](../2013/100-land-transport-driver-licensing-amendment-rule-2013.md#DLM5102246) of the Land Transport (Driver Licensing) Amendment Rule 2013 (SR 2013/100).
@@ -4788,6 +4664,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Land Transport (Driver Licensing) Amendment Rule (No 2) 2026](../2026/282-land-transport-driver-licensing-amendment-rule-no-2-2026.md#LMS1668256) (SL 2026/282)
 
 Arms Act 2026 (2026 No 47): [section 394](../../../act/public/2026/47-arms-act-2026.md#LMS1534153)
 
