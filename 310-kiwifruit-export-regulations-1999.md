@@ -10,9 +10,9 @@ gazetted: "1999-09-23"
 
 # Kiwifruit Export Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/310-kiwifruit-export-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/310-kiwifruit-export-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/310-kiwifruit-export-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/310/en/2017-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/310-kiwifruit-export-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/310-kiwifruit-export-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/310-kiwifruit-export-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/310/en/2026-10-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2017
+**Version as at:** 22 October 2026
 
 Michael Hardie Boys, Governor-General
 
@@ -22,13 +22,13 @@ At Wellington this 20th day of September 1999
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry for Primary Industries.
 
-Pursuant to [Part 2](../../../act/public/1999/95-kiwifruit-industry-restructuring-act-1999.md#DLM38640) of the Kiwifruit Industry Restructuring Act 1999, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council and on the recommendation of the Minister of Food, Fibre, Biosecurity and Border Control, makes the following regulations.
+Pursuant to [Part 2](../../../act/public/1999/95-kiwifruit-industry-restructuring-act-1999.md#DLM38640) of the [Kiwifruit Industry Restructuring Act 1999](../../../act/public/1999/95-kiwifruit-industry-restructuring-act-1999.md#DLM38168), His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council and on the recommendation of the Minister of Food, Fibre, Biosecurity and Border Control, makes the following regulations.
 
 **Regulations**
 
@@ -715,7 +715,8 @@ Subject to any requirements in this Part, the Board may regulate its own procedu
   - (ii) the requirement that the point of acquisition of title to kiwifruit purchased for export be in accordance with [regulation 5(c)](#DLM294410); and
   - (iii) any other terms and conditions of the authorisation:
 - (c) to determine collaborative marketing applications in accordance with [Part 4](#DLM294451):
-- (d) to act in accordance with its statement of intent.
+- (d) to act in accordance with its statement of intent:
+- (e) to be a quota manager for kiwifruit under the [India Export Quotas (Apples, Kiwifruit, and Mānuka Honey) Act 2026](../../../act/public/2026/63-india-export-quotas-apples-kiwifruit-and-manuka-honey-act-2026.md#LMS1670396), if appointed to that role by regulations made under [section 35](../../../act/public/2026/63-india-export-quotas-apples-kiwifruit-and-manuka-honey-act-2026.md#LMS1670484) of that Act.
 
 (2) The Board must carry out its function under subclause (1)(b) to best achieve the purpose in [regulation 8](#DLM294415).
 
@@ -723,6 +724,7 @@ Subject to any requirements in this Part, the Board may regulate its own procedu
 
 - Regulation 33(1)(b)(i): amended, on 1 August 2017, by [regulation 14(1)](../2017/159-kiwifruit-export-amendment-regulations-2017.md#DLM7333111) of the Kiwifruit Export Amendment Regulations 2017 (LI 2017/159).
 - Regulation 33(1)(d): inserted, on 1 August 2017, by [regulation 14(2)](../2017/159-kiwifruit-export-amendment-regulations-2017.md#DLM7333111) of the Kiwifruit Export Amendment Regulations 2017 (LI 2017/159).
+- Regulation 33(1)(e): inserted, on 22 October 2026, by [section 41](../../../act/public/2026/63-india-export-quotas-apples-kiwifruit-and-manuka-honey-act-2026.md#LMS1670493) of the India Export Quotas (Apples, Kiwifruit, and Mānuka Honey) Act 2026 (2026 No 63).
 
 </details>
 
@@ -1508,25 +1510,29 @@ The common seal of the Board must be judicially noticed in all courts and for al
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 23 September 1999.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Kiwifruit Export Regulations 1999 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Kiwifruit Export Regulations 1999 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+India Export Quotas (Apples, Kiwifruit, and Mānuka Honey) Act 2026 (2026 No 63): [section 41](../../../act/public/2026/63-india-export-quotas-apples-kiwifruit-and-manuka-honey-act-2026.md#LMS1670493)
 
 [Kiwifruit Export Amendment Regulations 2017](../2017/159-kiwifruit-export-amendment-regulations-2017.md#DLM7332775) (LI 2017/159)
 
