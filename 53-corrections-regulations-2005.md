@@ -10,9 +10,9 @@ gazetted: "2005-03-10"
 
 # Corrections Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/53/en/2025-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/53/en/2026-10-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 September 2025
+**Version as at:** 22 October 2026
 
 Silvia Cartwright, Governor-General
 
@@ -1494,11 +1494,11 @@ SR 2000/81 r 149
 
 #### 61 Cells for the assessment of prisoners' mental health
 
-(1) A cell used for the accommodation of a prisoner who is subject to a segregation direction issued under [section 60(1)(b)](../../../act/public/2004/50-corrections-act-2004.md#DLM295475) of the Act  must, in addition to the features and items described in [regulation 57(1)](#DLM316200), and, if applicable, [regulation 58](#DLM316202),—
+(1) A cell used for the accommodation of a prisoner who is subject to a segregation direction issued under [section 60(1)(b)](../../../act/public/2004/50-corrections-act-2004.md#DLM295475) of the Act must, in addition to the features and items described in [regulation 57(1)](#DLM316200), and, if applicable, [regulation 58](#DLM316202),—
 
 - (a) have the features and contain the items specified in [Part E](#DLM317099) of Schedule 2; and
 - (b) so far as is practicable in the circumstances, have the features and contain the items specified in [Part F](#DLM317500) of Schedule 2; and
-- (c) have suitable privacy screening, if the prison manager decides under [regulation 61A(3)](#LMS1523920) that privacy screening is safe to be provided to the prisoner in their cell.
+- (c) have suitable privacy screening, if the prison manager decides under [regulation 61A(1)](#LMS1523920) that the provision of privacy screening in the prisoner’s cell is consistent with safe custodial practice.
 
 (2) Despite subclause (1), the chief executive may approve, for the accommodation of prisoners who are subject to a segregation direction issued under [section 60(1)(b)](../../../act/public/2004/50-corrections-act-2004.md#DLM295475) of the Act, the use in a prison of cells that do not comply with subclause (1), if the chief executive is satisfied that it is not practicable in the circumstances to avoid using those cells for the accommodation of prisoners of that kind.
 
@@ -1515,35 +1515,31 @@ SR 2000/81 r 153
 <details><summary>Amendment history</summary>
 
 - Regulation 61(1): amended, on 28 April 2020, by [section 39](../../../act/public/2019/57-corrections-amendment-act-2019.md#LMS23178) of the Corrections Amendment Act 2019 (2019 No 57).
-- Regulation 61(1)(c): inserted, on 30 September 2025, by [regulation 4](../2025/194-corrections-amendment-regulations-2025.md#LMS1467727) of the Corrections Amendment Regulations 2025 (SL 2025/194).
+- Regulation 61(1)(c): replaced, on 22 October 2026, by [regulation 4](../2026/288-corrections-amendment-regulations-2026.md#LMS1672749) of the Corrections Amendment Regulations 2026 (SL 2026/288).
 - Regulation 61(2): amended, on 28 April 2020, by [section 39](../../../act/public/2019/57-corrections-amendment-act-2019.md#LMS23178) of the Corrections Amendment Act 2019 (2019 No 57).
 
 </details>
 
 <a id="LMS1523920"></a>
 
-#### 61A Privacy screening in cells used for the assessment of prisoners’ mental health
+#### 61A Privacy screening in cells used for assessment of prisoners’ mental health
 
-(1) For the purposes of [regulation 61(1)(c)](#DLM316205), a health centre manager must recommend to the prison manager whether the prisoner is safe to have privacy screening in their cell and whether any measures are necessary to support the safety of the prisoner in having the privacy screening, including (without limitation) measures relating to—
+(1) For the purposes of [regulation 61(1)(c)](#DLM316205), the prison manager must decide whether the provision of privacy screening in the prisoner’s cell is consistent with safe custodial practice.
 
-- (a) observations of the prisoner:
-- (b) the duration or specific times the prisoner should have privacy screening:
-- (c) the type of privacy screening that should be provided to the prisoner (for example, whether fixed or moveable).
+(2) In making a decision under subclause (1), the prison manager must have regard to the dignity and welfare of the prisoner.
 
-(2) The health centre manager must record a recommendation under subclause (1) on the prisoner’s prison record.
+(3) The prison manager must consult the health centre manager about any clinical considerations (including any mental health considerations) regarding the provision of privacy screening—
 
-(3) After receiving a recommendation from the health centre manager under subclause (1),—
+- (a) before making a decision under subclause (1); or
+- (b) as soon as is reasonably practicable after making a decision under subclause (1).
 
-- (a) the prison manager must decide, having regard to the health centre manager’s recommendations, whether the prisoner is safe to have privacy screening in their cell; and
-- (b) if the prison manager decides that the prisoner is safe to have privacy screening, the prison manager must ensure that suitable privacy screening is provided to the prisoner in their cell, along with any measures that the prison manager decides are necessary to support the safety of the prisoner in having the privacy screening.
+(4) If the prison manager decides that the provision of privacy screening in the prisoner’s cell is consistent with safe custodial practice, the prison manager must ensure that suitable privacy screening is provided to the prisoner in their cell, along with any measures that the prison manager decides are necessary to support the dignity and welfare of the prisoner in having the privacy screening.
 
-(4) If there is a change in circumstances that may affect whether it is safe for the prisoner to have privacy screening in their cell, the prison manager must review their decision made under subclause (3)(a) and may remake the decision.
-
-(5) For the purposes of subclause (4), the prison manager does not first require a recommendation from the health centre manager.
+(5) If there is a change in circumstances that may affect whether the provision of privacy screening in a prisoner’s cell is consistent with safe custodial practice (for example, as a result of consultation with the health centre manager under subclause (3)(b)), the prison manager must review their decision made under subclause (1) and may remake the decision in accordance with this regulation.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 61A: inserted, on 30 September 2025, by [regulation 5](../2025/194-corrections-amendment-regulations-2025.md#LMS1467729) of the Corrections Amendment Regulations 2025 (SL 2025/194).
+- Regulation 61A: replaced, on 22 October 2026, by [regulation 5](../2026/288-corrections-amendment-regulations-2026.md#LMS1672751) of the Corrections Amendment Regulations 2026 (SL 2026/288).
 
 </details>
 
@@ -1569,47 +1565,50 @@ SR 2000/81 r 155
 
 #### 63 Prisoners at risk of self-harm
 
-(1) A suitable registered health professional must keep written notes of each visit to an at-risk prisoner and the notes must be entered on the prisoner’s health record.
+**Visits, notes, and reports**
 
-(2) Within 24 hours of a prisoner’s assessment as an at-risk prisoner, the health centre manager must visit the prisoner and prepare a report on the prisoner, but this does not apply if the health centre manager has visited the prisoner and written a report when providing advice to the prison manager under [section 61C](../../../act/public/2004/50-corrections-act-2004.md#LMS338999) of the Act.
+(1) A suitable registered health professional must keep written notes of each visit to an at-risk prisoner, and the notes must be entered on the prisoner’s health record.
+
+(2) Within 24 hours of a prisoner’s assessment as an at-risk prisoner, the health centre manager must visit the prisoner and prepare a report on the prisoner, but this duty to visit and prepare a report does not apply if the health centre manager has visited the prisoner and written a report when providing advice to the prison manager under [section 61C](../../../act/public/2004/50-corrections-act-2004.md#LMS338999) of the Act.
 
 (3) The health centre manager must—
 
 - (a) record any advice given under [section 61C](../../../act/public/2004/50-corrections-act-2004.md#LMS338999) of the Act in relation to an at-risk prisoner in the health record of the prisoner concerned; and
 - (b) arrange for a copy of any report prepared to be put in the health record of the prisoner.
 
+**Recommendations to prison manager**
+
 (4) After visiting a prisoner under subclause (2), the health centre manager must recommend to the prison manager—
 
-- (a) whether or not the prisoner should be denied access, under [section 69(2)(c)](../../../act/public/2004/50-corrections-act-2004.md#DLM295489) of the Act, to all or any of the minimum entitlements referred to in section 69, or, if the prisoner has already been denied access to all or any of those entitlements under section 69(2)(c), whether the prisoner should continue to be denied access to those entitlements:
-- (b) whether or not the prisoner should be denied access to any other item (such as clothing):
-- (c) whether the prisoner is safe to have privacy screening in their cell and whether any measures are necessary to support the safety of the prisoner in having the privacy screening, including (without limitation) measures relating to—
-  - (i) observations of the prisoner:
-  - (ii) the duration or specific times the prisoner should have privacy screening:
-  - (iii) the type of privacy screening that should be provided to the prisoner (for example, whether fixed or moveable).
+- (a) whether or not the prisoner should be denied access, under [section 69(2)(c)](../../../act/public/2004/50-corrections-act-2004.md#DLM295489) of the Act, to all or any of the minimum entitlements referred to in section 69 or, if the prisoner has already been denied access to all or any of those entitlements under section 69(2)(c), whether the prisoner should continue to be denied access to those entitlements:
+- (b) whether or not the prisoner should be denied access to any other item (such as clothing).
 
 (5) The health centre manager must record a recommendation under subclause (4) on the prisoner’s prison record.
 
-(6) Before the health centre manager makes a recommendation under subclause (4) that relates to a matter outside his or her scope of practice, he or she must consult a registered health professional whose scope of practice includes that matter.
+(6) Before the health centre manager makes a recommendation under subclause (4) that relates to a matter outside their scope of practice, they must consult a registered health professional whose scope of practice includes that matter.
 
-(6A) After receiving a recommendation from the health centre manager under subclause (4)(c),—
+**Provision of privacy screening in at-risk cell**
 
-- (a) the prison manager must decide, having regard to the health centre manager’s recommendations, whether the prisoner is safe to have privacy screening in their cell; and
-- (b) if the prisoner manager decides that the prisoner is safe to have privacy screening, the prison manager must ensure that suitable privacy screening is provided to the prisoner in their cell, along with any measures that are necessary to support the safety of the prisoner in having the privacy screening.
+(7) The prison manager must decide whether the provision of privacy screening to an at-risk prisoner who is accommodated in an at-risk cell is consistent with safe custodial practice.
 
-(6B) If there is a change in circumstances that may affect whether it is safe for the prisoner to have privacy screening in their cell, the prison manager must review their decision made under subclause (6A)(a) and may remake the decision.
+(8) In making a decision under subclause (7), the prison manager must have regard to the dignity and welfare of the prisoner.
 
-(6C) For the purposes of subclause (6B), the prison manager does not first require a recommendation from the health centre manager.
+(9) The prison manager must consult the health centre manager about any clinical considerations (including any mental health considerations) regarding the provision of privacy screening—
 
-(7) As far as is practicable in the circumstances and consistent with maintaining the prisoner’s safety, an at-risk prisoner must be detained under the same conditions as if he or she were not at risk of self-harm, including access to activities in accordance with his or her case management plan and access to authorised property.
+- (a) before making a decision under subclause (7); or
+- (b) as soon as is reasonably practicable after making a decision under subclause (7).
+
+(10) If the prison manager decides that the provision of privacy screening in the prisoner’s cell is consistent with safe custodial practice, the prison manager must ensure that suitable privacy screening is provided to the prisoner in their cell, along with any measures that the prison manager decides are necessary to support the dignity and welfare of the prisoner in having the privacy screening.
+
+(11) If there is a change in circumstances that may affect whether the provision of privacy screening in a prisoner’s cell is consistent with safe custodial practice (for example, as a result of consultation with the health centre manager under subclause (9)(b)), the prison manager must review their decision made under subclause (7) and may remake the decision in accordance with this regulation.
+
+**General conditions of detention**
+
+(12) As far as is practicable in the circumstances and consistent with maintaining the prisoner’s safety, an at-risk prisoner must be detained under the same conditions as if they were not at risk of self-harm, including access to activities in accordance with their case management plan and access to authorised property.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 63: replaced, on 28 April 2020, by [section 40](../../../act/public/2019/57-corrections-amendment-act-2019.md#LMS23180) of the Corrections Amendment Act 2019 (2019 No 57).
-- Regulation 63(4)(c): inserted, on 30 September 2025, by [regulation 6(1)](../2025/194-corrections-amendment-regulations-2025.md#LMS1467730) of the Corrections Amendment Regulations 2025 (SL 2025/194).
-- Regulation 63(6A): inserted, on 30 September 2025, by [regulation 6(2)](../2025/194-corrections-amendment-regulations-2025.md#LMS1467730) of the Corrections Amendment Regulations 2025 (SL 2025/194).
-- Regulation 63(6B): inserted, on 30 September 2025, by [regulation 6(2)](../2025/194-corrections-amendment-regulations-2025.md#LMS1467730) of the Corrections Amendment Regulations 2025 (SL 2025/194).
-- Regulation 63(6C): inserted, on 30 September 2025, by [regulation 6(2)](../2025/194-corrections-amendment-regulations-2025.md#LMS1467730) of the Corrections Amendment Regulations 2025 (SL 2025/194).
-- Regulation 63(7): amended, on 30 September 2025, by [section 58](../../../act/public/2024/41-corrections-amendment-act-2024.md#LMS856509) of the Corrections Amendment Act 2024 (2024 No 41).
+- Regulation 63: replaced, on 22 October 2026, by [regulation 6](../2026/288-corrections-amendment-regulations-2026.md#LMS1672753) of the Corrections Amendment Regulations 2026 (SL 2026/288).
 
 </details>
 
@@ -2194,7 +2193,7 @@ SR 2000/81 rr 98, 99
 
 - (a) it is correspondence or mail between the prisoner and the department; or
 - (b) it is copied in order for an authorised person (as defined in[section 103A](../../../act/public/2004/50-corrections-act-2004.md#DLM1955248) of the Act) to ascertain whether it may be withheld under [section 108(1)](../../../act/public/2004/50-corrections-act-2004.md#DLM296051) of the Act; or
-- (c) it is copied for the purpose of disclosing information under[section 110A](../../../act/public/2004/50-corrections-act-2004.md#DLM1955267) of the Act; or
+- (c) it is copied for the purpose of disclosing information under [section 110A](../../../act/public/2004/50-corrections-act-2004.md#DLM1955267) of the Act; or
 - (d) it is copied in order to obtain legal advice to determine—
   - (i) whether there are sufficient grounds to withhold the correspondence or mail under [section 108(1)](../../../act/public/2004/50-corrections-act-2004.md#DLM296051) of the Act; or
   - (ii) whether correspondence or mail that is withheld under [section 108(1)](../../../act/public/2004/50-corrections-act-2004.md#DLM296051) of the Act should be forwarded to an enforcement officer; or
@@ -3262,16 +3261,16 @@ SR 2000/81 r 145
 - (aa) by an officer for the purpose of allowing the prisoner to receive medical treatment if the prisoner’s temporary removal is subject to a condition, imposed under [section 64(1)(c)](../../../act/public/2004/50-corrections-act-2004.md#DLM295480) of the Act, that the handcuffs or restraints must be applied while the prisoner is receiving treatment; and
 - (b) by an officer for the purpose of escorting a prisoner within a prison only if the officer has reasonable grounds to believe that it is necessary in the circumstances.
 
-(2) Drop pins used in conjunction with handcuffs may only be used—
+(2) Drop pins used in conjunction with handcuffs may only be used in either of the following circumstances:
 
 - (a) in the case of a prisoner who is subject to a segregation direction under [section 58](../../../act/public/2004/50-corrections-act-2004.md#DLM295473) or [60(1)(b)](../../../act/public/2004/50-corrections-act-2004.md#DLM295475) of the Act or who is an at-risk prisoner, if all of the following apply:
   - (i) the drop pin is used in conjunction with handcuffs for the purpose of escorting the prisoner; and
   - (ii) the use of a drop pin in conjunction with handcuffs—
-    - (A) has been approved for the prisoner because of the risk of injury or harm they pose to any person; and
+    - (A) has been approved for the prisoner by the prison manager because of the risk of injury or harm they pose to any person; and
     - (B) is recorded on the prisoner’s file; and
   - (iii) the drop pin is used for no longer than is reasonably necessary for the purposes of applying or removing the handcuffs to facilitate the escort; and
   - (iv) the prisoner is not left unattended while handcuffed and restrained by the drop pin to the cell grill or the door:
-- (b) in the case of any other prisoner, if all of the following apply:
+- (b) in the case of any prisoner (including, but not limited to, a prisoner to whom paragraph (a) applies), if all of the following apply:
   - (i) the drop pin is used in conjunction with handcuffs for the purpose of escorting the prisoner; and
   - (ii) the officer who is facilitating the escort has reasonable grounds to believe that the prisoner may pose an imminent threat of injury or harm to any person; and
   - (iii) the drop pin is used for no longer than is reasonably necessary for the purposes of applying or removing the handcuffs to facilitate the escort; and
@@ -3288,6 +3287,9 @@ SR 2000/81 r 145
 - Regulation 125(1)(aa): inserted, on 17 September 2017, by [regulation 17(3)](../2017/242-corrections-amendment-regulations-no-2-2017.md#DLM7395285) of the Corrections Amendment Regulations (No 2) 2017 (LI 2017/242).
 - Regulation 125(1)(b): amended, on 22 September 2011, by [regulation 15(2)](../2011/284-corrections-amendment-regulations-2011.md#DLM3952123) of the Corrections Amendment Regulations 2011 (SR 2011/284).
 - Regulation 125(2): inserted, on 30 September 2025, by [regulation 12(2)](../2025/194-corrections-amendment-regulations-2025.md#LMS1467740) of the Corrections Amendment Regulations 2025 (SL 2025/194).
+- Regulation 125(2): amended, on 22 October 2026, by [regulation 7(a)](../2026/288-corrections-amendment-regulations-2026.md#LMS1672754) of the Corrections Amendment Regulations 2026 (SL 2026/288).
+- Regulation 125(2)(a)(ii)(A): amended, on 22 October 2026, by [regulation 7(b)](../2026/288-corrections-amendment-regulations-2026.md#LMS1672754) of the Corrections Amendment Regulations 2026 (SL 2026/288).
+- Regulation 125(2)(b): amended, on 22 October 2026, by [regulation 7(c)](../2026/288-corrections-amendment-regulations-2026.md#LMS1672754) of the Corrections Amendment Regulations 2026 (SL 2026/288).
 - Regulation 125(2): revoked, on 22 September 2011, by [regulation 15(3)](../2011/284-corrections-amendment-regulations-2011.md#DLM3952123) of the Corrections Amendment Regulations 2011 (SR 2011/284).
 
 </details>
@@ -4143,6 +4145,9 @@ SR 2000/81 r 149
 (1) Cells used for prisoners on whom a penalty of cell confinement has been imposed—
 
 - (a) must have the features and contain the items specified in [Part A](#DLM317574) of Schedule 6; and
+- (aa) must include privacy screening unless any or all of the cell’s infrastructure, layout, or other attributes mean that 1 or both of the following apply:
+  - (i) there is insufficient space for privacy screening:
+  - (ii) the use of privacy screening would severely interfere with the ability to carry out custodial functions (for example, the ability to use physical force that is reasonably necessary for any of the purposes, or in any of the circumstances, referred to in [section 83(1)](../../../act/public/2004/50-corrections-act-2004.md#DLM296018) of the Act); and
 - (b) must, so far as is practicable, have the features and contain the items specified in [Part B](#DLM317575) of Schedule 6; and
 - (c) must, so far as is practicable, be in a different part of the prison from cells used for prisoners segregated under [section 60(1)(b)](../../../act/public/2004/50-corrections-act-2004.md#DLM295475) of the Act.
 
@@ -4157,6 +4162,12 @@ SR 2000/81 r 149
 (4) The manager of a prison must ensure that all items specified in [Schedule 6](#DLM317573) that are provided for use in a cell to which this regulation applies are maintained in good working order.
 
 SR 2000/81 r 154
+
+<details><summary>Amendment history</summary>
+
+- Regulation 157(1)(aa): inserted, on 22 October 2026, by [regulation 8](../2026/288-corrections-amendment-regulations-2026.md#LMS1672755) of the Corrections Amendment Regulations 2026 (SL 2026/288).
+
+</details>
 
 ### Forfeiture or postponement of privileges
 
@@ -4868,7 +4879,7 @@ In this Part,—
 **updated requirements**,—
 
 - (a) in relation to a cell to which [clause 2](#LMS867686) or [3](#LMS867687) applies, means the requirements of [Part C](#DLM317097) of Schedule 2 as replaced by the amendment regulations that apply to the cell:
-- (b) in relation to a cell to which [clause 4](#LMS1524072) or [5](#LMS1524078)  applies, means the requirements of [Part E](#DLM317099) of Schedule 2 as replaced by the amendment regulations that apply to the cell:
+- (b) in relation to a cell to which [clause 4](#LMS1524072) or [5](#LMS1524078) applies, means the requirements of [Part E](#DLM317099) of Schedule 2 as replaced by the amendment regulations that apply to the cell:
 - (c) in relation to a cell to which [clause 6](#LMS1524080) applies, means the requirements of [Part A](#DLM317574) of Schedule 6 as replaced by the amendment regulations that apply to the cell.
 
 <details><summary>Amendment history</summary>
@@ -5005,6 +5016,82 @@ Despite [regulation 2(2)](../2025/194-corrections-amendment-regulations-2025.md#
 
 </details>
 
+<a id="LMS1695502"></a>
+
+## Part 2 Provisions relating to Corrections Amendment Regulations 2026
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 2: inserted, on 22 October 2026, by [regulation 9(a)](../2026/288-corrections-amendment-regulations-2026.md#LMS1672756) of the Corrections Amendment Regulations 2026 (SL 2026/288).
+
+</details>
+
+<a id="LMS1695497"></a>
+
+#### 8 Interpretation
+
+In this Part, **amendment regulations** means the [Corrections Amendment Regulations 2026](../2026/288-corrections-amendment-regulations-2026.md#LMS1672743).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 8: inserted, on 22 October 2026, by [regulation 9(a)](../2026/288-corrections-amendment-regulations-2026.md#LMS1672756) of the Corrections Amendment Regulations 2026 (SL 2026/288).
+
+</details>
+
+### Privacy screening in cells
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 22 October 2026, by [regulation 9(a)](../2026/288-corrections-amendment-regulations-2026.md#LMS1672756) of the Corrections Amendment Regulations 2026 (SL 2026/288).
+
+</details>
+
+<a id="LMS1695499"></a>
+
+#### 9 Compliance with amendment regulations regarding privacy screening for prisoners undergoing mental health assessment
+
+(1) Despite [regulation 2(1)](../2026/288-corrections-amendment-regulations-2026.md#LMS1672747) of the amendment regulations, a prison manager need not comply with [regulation 61A](#LMS1523920) (as replaced by [regulation 5](../2026/288-corrections-amendment-regulations-2026.md#LMS1672751) of the amendment regulations) until 6 July 2028.
+
+(2) However, nothing in this clause prevents a prison manager from complying with [regulation 61A](#LMS1523920) (as replaced by [regulation 5](../2026/288-corrections-amendment-regulations-2026.md#LMS1672751) of the amendment regulations) before 6 July 2028 if, in all the circumstances, it is feasible to do so.
+
+(3) Despite anything to the contrary in [clause 4](#LMS1524072) or [5](#LMS1524078) of this schedule, a prison manager may provide privacy screening to a prisoner who is subject to a segregation direction issued under [section 60(1)(b)](../../../act/public/2004/50-corrections-act-2004.md#DLM295475) of the Act only if the prison manager complies with [regulation 61A](#LMS1523920) (as replaced by [regulation 5](../2026/288-corrections-amendment-regulations-2026.md#LMS1672751) of the amendment regulations).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 9: inserted, on 22 October 2026, by [regulation 9(a)](../2026/288-corrections-amendment-regulations-2026.md#LMS1672756) of the Corrections Amendment Regulations 2026 (SL 2026/288).
+
+</details>
+
+<a id="LMS1695500"></a>
+
+#### 10 Compliance with amendment regulations regarding privacy screening for prisoners at risk of self-harm
+
+(1) Despite [regulation 2(1)](../2026/288-corrections-amendment-regulations-2026.md#LMS1672747) of the amendment regulations, a prison manager need not comply with [regulation 63(7) to (11)](#DLM316207) (as replaced by [regulation 6](../2026/288-corrections-amendment-regulations-2026.md#LMS1672753) of the amendment regulations) until 6 July 2028.
+
+(2) However, nothing in this clause prevents a prison manager from complying with [regulation 63(7) to (11)](#DLM316207) (as replaced by [regulation 6](../2026/288-corrections-amendment-regulations-2026.md#LMS1672753) of the amendment regulations) before 6 July 2028 if, in all the circumstances, it is feasible to do so.
+
+(3) Despite anything to the contrary in [clause 2](#LMS867686) or [3](#LMS867687) of this schedule, a prison manager may provide privacy screening to an at-risk prisoner in an at-risk cell only if the prison manager complies with [regulation 63(7) to (11)](#DLM316207) (as replaced by [regulation 6](../2026/288-corrections-amendment-regulations-2026.md#LMS1672753) of the amendment regulations).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 10: inserted, on 22 October 2026, by [regulation 9(a)](../2026/288-corrections-amendment-regulations-2026.md#LMS1672756) of the Corrections Amendment Regulations 2026 (SL 2026/288).
+
+</details>
+
+<a id="LMS1695501"></a>
+
+#### 11 Compliance with amendment regulations regarding provision of privacy screening in cells used for cell confinement
+
+(1) Despite [regulation 2(1)](../2026/288-corrections-amendment-regulations-2026.md#LMS1672747) of the amendment regulations, a cell that is used for prisoners on whom a penalty of cell confinement has been imposed need not comply with [regulation 157(1)(aa)](#DLM317032) (as inserted by [regulation 8](../2026/288-corrections-amendment-regulations-2026.md#LMS1672755) of the amendment regulations) until 6 July 2028.
+
+(2) However, nothing in this clause prevents the provision of privacy screening in a cell that is used for prisoners on whom a penalty of cell confinement has been imposed before 6 July 2028.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 11: inserted, on 22 October 2026, by [regulation 9(a)](../2026/288-corrections-amendment-regulations-2026.md#LMS1672756) of the Corrections Amendment Regulations 2026 (SL 2026/288).
+
+</details>
+
 <a id="DLM317086"></a>
 
 ## Schedule 1 Authorised property
@@ -5091,13 +5178,19 @@ Toilet
 
 A cut-down knife located outside the cell but in the vicinity of the cell
 
-A window that allows a staff member a complete view of the cell from a vantage point outside the cell door, excluding any area of the cell that is concealed by privacy screening (if the prison manager has decided under [regulation 63(6A)](#DLM316207) that the prisoner is safe to have privacy screening in their cell)
+A window that allows a staff member a complete view of the cell from a vantage point outside the cell door, excluding any area of the cell that is concealed by privacy screening (if any)
 
 Artificial lighting that is controlled from inside the cell and is capable of being overridden externally, unless the cell has been designed with artificial lighting that is controlled only from outside the cell
 
 Furniture and fittings within the cell that are free from features that could facilitate self-harm (in particular, hanging or garrotting)
 
 Intercom, alarm, or call button
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part C: amended, on 22 October 2026, by [regulation 10(1)](../2026/288-corrections-amendment-regulations-2026.md#LMS1672757) of the Corrections Amendment Regulations 2026 (SL 2026/288).
+
+</details>
 
 <a id="DLM317098"></a>
 
@@ -5115,13 +5208,19 @@ Located close to the prison's health centre
 
 </details>
 
-A window that allows a staff member a complete view of the cell from a vantage point outside the cell door, excluding any area of the cell that is concealed by privacy screening (if any) provided in respect of the prisoner under [regulation 61(1)(c)](#DLM316205)
+A window that allows a staff member a complete view of the cell from a vantage point outside the cell door, excluding any area of the cell that is concealed by privacy screening (if any)
 
 Artificial lighting that is controlled from inside the cell and is capable of being overridden externally, unless the cell has been designed with artificial lighting that is controlled only from outside the cell
 
 Furniture and fittings within the cell that are free from features that could facilitate self-harm (in particular, hanging or garrotting)
 
 Intercom, alarm, or call button
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part E: amended, on 22 October 2026, by [regulation 10(2)](../2026/288-corrections-amendment-regulations-2026.md#LMS1672757) of the Corrections Amendment Regulations 2026 (SL 2026/288).
+
+</details>
 
 <a id="DLM317500"></a>
 
@@ -6006,11 +6105,15 @@ Heating as appropriate for climatic conditions
 
 Natural lighting
 
-Privacy screening
-
 Raised sleeping platform
 
 Fresh or conditioned air
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 Part A: amended, on 22 October 2026, by [regulation 11](../2026/288-corrections-amendment-regulations-2026.md#LMS1672758) of the Corrections Amendment Regulations 2026 (SL 2026/288).
+
+</details>
 
 <a id="DLM317575"></a>
 
@@ -6954,6 +7057,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Corrections Amendment Regulations 2026](../2026/288-corrections-amendment-regulations-2026.md#LMS1672743) (SL 2026/288)
 
 [Corrections Amendment Regulations 2025](../2025/194-corrections-amendment-regulations-2025.md#LMS1467721) (SL 2025/194)
 
