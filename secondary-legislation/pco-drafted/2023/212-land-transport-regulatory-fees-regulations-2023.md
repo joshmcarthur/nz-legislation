@@ -10,9 +10,9 @@ gazetted: "2023-08-31"
 
 # Land Transport (Regulatory Fees) Regulations 2023
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/212-land-transport-regulatory-fees-regulations-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2023/212-land-transport-regulatory-fees-regulations-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2023/212-land-transport-regulatory-fees-regulations-2023.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/212/en/2026-08-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/212-land-transport-regulatory-fees-regulations-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2023/212-land-transport-regulatory-fees-regulations-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2023/212-land-transport-regulatory-fees-regulations-2023.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/212/en/2026-10-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 August 2026
+**Version as at:** 22 October 2026
 
 Cindy Kiro, Governor-General
 
@@ -428,11 +428,23 @@ The transitional, savings, and related provisions set out in [Schedule 1](#LMS88
 
 ### Fees for taking part in accelerated licensing process
 
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 22 October 2026, by [regulation 4](../2026/285-land-transport-regulatory-fees-amendment-regulations-no-2-2026.md#LMS1668095) of the Land Transport (Regulatory Fees) Amendment Regulations (No 2) 2026 (SL 2026/285).
+
+</details>
+
 <a id="LMS882461"></a>
 
 #### 11 Fees for taking part in accelerated licensing process
 
-A person who applies to be a driver or an employer in the accelerated licensing process under [Part 4A](../1999/100-land-transport-driver-licensing-rule-1999.md#DLM4786438) of the Land Transport (Driver Licensing) Rule 1999 must pay the appropriate fee specified in [Part 8](#LMS882518) of Schedule 2.
+<details><summary>Amendment history</summary>
+
+- Regulation 11: revoked, on 22 October 2026, by [regulation 4](../2026/285-land-transport-regulatory-fees-amendment-regulations-no-2-2026.md#LMS1668095) of the Land Transport (Regulatory Fees) Amendment Regulations (No 2) 2026 (SL 2026/285).
+
+</details>
+
+*\[Revoked\]*
 
 ### Other fees
 
@@ -914,10 +926,13 @@ The following regulations are revoked:
 
 ### Part 8 Fees for taking part in accelerated licensing process
 
-| **Item** | **Regulation** | **Description** | **Fee ($)** |
-| --- | --- | --- | --- |
-| 1 | [11](#LMS882461) | Fee for driver to take part in accelerated licensing process | 168.00 |
-| 2 | [11](#LMS882461) | Fee for employer to take part in accelerated licensing process | 56.00 |
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 8: revoked, on 22 October 2026, by [regulation 5(2)](../2026/285-land-transport-regulatory-fees-amendment-regulations-no-2-2026.md#LMS1668097) of the Land Transport (Regulatory Fees) Amendment Regulations (No 2) 2026 (SL 2026/285).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="LMS882520"></a>
 
@@ -1062,6 +1077,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Land Transport (Regulatory Fees) Amendment Regulations (No 2) 2026](../2026/285-land-transport-regulatory-fees-amendment-regulations-no-2-2026.md#LMS1668089) (SL 2026/285)
 
 [Land Transport (Regulatory Fees) (Fuel Response) Amendment Regulations 2026](../2026/187-land-transport-regulatory-fees-fuel-response-amendment-regulations-2026.md#LMS1615553) (SL 2026/187)
 
