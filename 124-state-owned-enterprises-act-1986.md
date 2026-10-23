@@ -9,9 +9,9 @@ assent: "1986-12-18"
 
 # State-Owned Enterprises Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/124-state-owned-enterprises-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/124-state-owned-enterprises-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/124-state-owned-enterprises-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/124/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/124-state-owned-enterprises-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/124-state-owned-enterprises-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/124-state-owned-enterprises-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/124/en/2026-10-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 December 2023
+**Version as at:** 23 October 2026
 
 **Assent:** 18 December 1986
 
@@ -257,7 +257,7 @@ Nothing in this Act shall permit the Crown to act in a manner that is inconsiste
 
 #### 11 Ministers to hold all shares in new State enterprises
 
-(1) No Minister who is a shareholder in a company named in [Schedule 2](#DLM98602)  shall—
+(1) No Minister who is a shareholder in a company named in [Schedule 2](#DLM98602) shall—
 
 - (a) sell or otherwise dispose of any shares in the company held in the Minister's name; or
 - (b) permit shares in the company to be allotted or issued to any person other than a shareholding Minister.
@@ -286,7 +286,7 @@ Nothing in this Act shall permit the Crown to act in a manner that is inconsiste
 - (c) for the purposes of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) and the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503) the bonds shall be deemed to be ordinary shares, and the holder of any bonds shall be deemed to be a shareholder:
 - (d) for the purposes of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300)—
   - (i) the bonds shall be deemed to be ordinary shares and the holder of any bonds shall be deemed to be a shareholder:
-  - (ii) every sum distributed by a company named in [Schedule 2](#DLM98602)  in any manner and under any name to a holder of bonds shall be deemed to be a **dividend** for the purposes of [subpart CD](../2007/97-income-tax-act-2007.md#DLM1512538) of the Income Tax Act 2007:
+  - (ii) every sum distributed by a company named in [Schedule 2](#DLM98602) in any manner and under any name to a holder of bonds shall be deemed to be a **dividend** for the purposes of [subpart CD](../2007/97-income-tax-act-2007.md#DLM1512538) of the Income Tax Act 2007:
   - (iii) no deduction shall be allowed to such a company for any such distribution:
 - (e) such other terms as are specified in the authorising resolution or as are determined by the shareholding Ministers for the company issuing the bonds.
 
@@ -819,7 +819,7 @@ The submission in respect of any land or interest in land of a claim under [sect
 
 #### 27C Resumption of land to be effected under Public Works Act 1981
 
-(1) Where [section 27B](#DLM98400) requires any land or interest in land to be resumed by the Crown, the Minister of Lands shall acquire that land or interest in land under [Part 2](../1981/35-public-works-act-1981.md#DLM45772) of the Public Works Act 1981 as if it were land or an interest in land required for both government work and a public work and [Parts 2](../1981/35-public-works-act-1981.md#DLM45772), [4](../1981/35-public-works-act-1981.md#DLM46319), [5](../1981/35-public-works-act-1981.md#DLM46329), [6](../1981/35-public-works-act-1981.md#DLM46963), and [7](../1981/35-public-works-act-1981.md#DLM46992) of that Act and [Schedules 1](../1981/35-public-works-act-1981.md#DLM48607), [3](../1981/35-public-works-act-1981.md#DLM48622), [4](../1981/35-public-works-act-1981.md#DLM48630), and [5](../1981/35-public-works-act-1981.md#DLM48634) of that Act shall, subject to the modifications set out in [Schedule 2A](#DLM98652) of this Act and to all other necessary modifications, apply accordingly.
+(1) Where [section 27B](#DLM98400) requires any land or interest in land to be resumed by the Crown, the Minister for Land Information shall acquire that land or interest in land under [Part 2](../1981/35-public-works-act-1981.md#DLM45772) of the Public Works Act 1981 as if it were land or an interest in land required for both government work and a public work and [Parts 2](../1981/35-public-works-act-1981.md#DLM45772), [4](../1981/35-public-works-act-1981.md#DLM46319), [5](../1981/35-public-works-act-1981.md#DLM46329), [6](../1981/35-public-works-act-1981.md#DLM46963), and [7](../1981/35-public-works-act-1981.md#DLM46992) of that Act and [Schedules 1](../1981/35-public-works-act-1981.md#DLM48607), [3](../1981/35-public-works-act-1981.md#DLM48622), [4](../1981/35-public-works-act-1981.md#DLM48630), and [5](../1981/35-public-works-act-1981.md#DLM48634) of that Act shall, subject to the modifications set out in [Schedule 2A](#DLM98652) of this Act and to all other necessary modifications, apply accordingly.
 
 (2) The existence on the record of title to any land or interest in land acquired pursuant to subsection (1) of a memorial under [section 27A](#DLM98097) of this Act shall not be taken into account in any assessment of compensation made under the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426) in relation to the acquisition of that land or interest in land.
 
@@ -828,6 +828,7 @@ The submission in respect of any land or interest in land of a claim under [sect
 <details><summary>Amendment history</summary>
 
 - Section 27C: inserted (with effect on 9 December 1987), on 30 June 1988, by [section 10(1)](../1988/105-treaty-of-waitangi-state-enterprises-act-1988.md#DLM132592) of the Treaty of Waitangi (State Enterprises) Act 1988 (1988 No 105).
+- Section 27C(1): amended, on 23 October 2026, by [section 44](../2026/67-public-works-amendment-act-2026.md#LMS1542337) of the Public Works Amendment Act 2026 (2026 No 67).
 - Section 27C(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
@@ -844,7 +845,7 @@ The submission in respect of any land or interest in land of a claim under [sect
 (2) Where any land or interest in land is to be resumed pursuant to subsection (1)(a),—
 
 - (a) the State enterprise shall transfer the land or interest in land to the Crown on the date specified in the Order in Council; and
-- (b) the Crown shall pay to the State enterprise in respect of the land or interest in land the compensation that would have been payable to the State enterprise if, on the date specified in the Order in Council made under subsection (1), the land or interest in land had, pursuant to [section 27C](#DLM98403) of this Act, been acquired by the Minister of Lands under [Part 2](../1981/35-public-works-act-1981.md#DLM45772) of the Public Works Act 1981.
+- (b) the Crown shall pay to the State enterprise in respect of the land or interest in land the compensation that would have been payable to the State enterprise if, on the date specified in the Order in Council made under subsection (1), the land or interest in land had, pursuant to [section 27C](#DLM98403) of this Act, been acquired by the Minister for Land Information under [Part 2](../1981/35-public-works-act-1981.md#DLM45772) of the Public Works Act 1981.
 
 (3) Every memorandum of transfer executed pursuant to an Order in Council made under subsection (1)—
 
@@ -859,6 +860,7 @@ The submission in respect of any land or interest in land of a claim under [sect
 
 - Section 27D: inserted (with effect on 9 December 1987), on 30 June 1988, by [section 10(1)](../1988/105-treaty-of-waitangi-state-enterprises-act-1988.md#DLM132592) of the Treaty of Waitangi (State Enterprises) Act 1988 (1988 No 105).
 - Section 27D(1): amended, on 10 April 1992, by [section 9](../1992/27-state-owned-enterprises-amendment-act-1992.md#DLM261073) of the State-Owned Enterprises Amendment Act 1992 (1992 No 27).
+- Section 27D(2)(b): amended, on 23 October 2026, by [section 44](../2026/67-public-works-amendment-act-2026.md#LMS1542337) of the Public Works Amendment Act 2026 (2026 No 67).
 - Section 27D(5): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 27D(5): amended, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 
@@ -1279,24 +1281,36 @@ Transpower New Zealand Limited
 
 For the purposes of [section 27C](#DLM98403), the following provisions of [Part 2](../1981/35-public-works-act-1981.md#DLM45772) of the Public Works Act 1981 and of [Schedule 3](../1981/35-public-works-act-1981.md#DLM48622) of that Act shall not apply, namely:
 
-- (a) [section 23(1)(b)(iv)](../1981/35-public-works-act-1981.md#DLM45793):
+- (a) [section 23A(2)(b)(iv)](../1981/35-public-works-act-1981.md#LMS1697678):
 - (b) [section 23(3)](../1981/35-public-works-act-1981.md#DLM45793):
 - (c) [sections 24](../1981/35-public-works-act-1981.md#DLM45797) and [25](../1981/35-public-works-act-1981.md#DLM46009):
 - (d) [form B](../1981/35-public-works-act-1981.md#DLM2983761) in Schedule 3.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2A clause 1(a): replaced, on 23 October 2026, by [section 44](../2026/67-public-works-amendment-act-2026.md#LMS1542337) of the Public Works Amendment Act 2026 (2026 No 67).
+
+</details>
 
 <a id="DLM3924962"></a>
 
 #### 2
 
-For the purposes of [section 27C](#DLM98403), [section 23(1)(b)](../1981/35-public-works-act-1981.md#DLM45793) of the Public Works Act 1981 shall have effect as if, for subparagraphs (ii) and (iii), there were substituted the following subparagraph:
+For the purposes of [section 27C](#DLM98403), [section 23A(2)(b)](../1981/35-public-works-act-1981.md#LMS1697678) of the Public Works Act 1981 shall have effect as if, for subparagraphs (ii) and (iii), there were substituted the following subparagraph:
 
 > - (ii) a statement that the land is to be resumed under section 27C of the State-Owned Enterprises Act 1986 pursuant to a recommendation of the Waitangi Tribunal; and
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2A clause 2: amended, on 23 October 2026, by [section 44](../2026/67-public-works-amendment-act-2026.md#LMS1542337) of the Public Works Amendment Act 2026 (2026 No 67).
+
+</details>
 
 <a id="DLM3924963"></a>
 
 #### 3
 
-For the purposes of [section 27C](#DLM98403), [section 26](../1981/35-public-works-act-1981.md#DLM46014) of the Public Works Act 1981 shall have effect as if, for subsection (1), there were substituted the following subsection:
+For the purposes of [section 27C](#DLM98403), [section 26](../1981/35-public-works-act-1981.md#DLM46014) of the Public Works Act 1981 shall have effect as if, for subsections (1) to (1C), there were substituted the following subsection:
 
 > (1) After the expiration of the period of 20 working days specified in the notice served under section 23(1)(c), the land intended to be taken shall be taken in the following manner:
 >
@@ -1305,6 +1319,12 @@ For the purposes of [section 27C](#DLM98403), [section 26](../1981/35-public-wor
 >   - (ii) such plan shall be signed by the Chief Surveyor as evidence of its accuracy; and
 >   - (iii) a duplicate print of the title plan shall be prepared; and
 > - (b) the Minister shall recommend the Governor-General to issue a Proclamation taking the land.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2A clause 3: amended, on 23 October 2026, by [section 44](../2026/67-public-works-amendment-act-2026.md#LMS1542337) of the Public Works Amendment Act 2026 (2026 No 67).
+
+</details>
 
 <a id="DLM3924964"></a>
 
@@ -1316,15 +1336,15 @@ For the purposes of [section 27C](#DLM98403), [Schedule 1](../1981/35-public-wor
 | --- | --- |
 | “Note of intention to take land in \[*insert name of city or district*\] for the purpose of giving effect to a recommendation of the Waitangi Tribunal |  |
 | **To** \[*full name*\] of \[*address*\] |  |
-| 1 | Take notice that the Minister of Lands proposes to take under the Public Works Act 1981 your interest in the land described in the Schedule of this notice. |
+| 1 | Take notice that the Minister for Land Information proposes to take under the Public Works Act 1981 your interest in the land described in the Schedule of this notice. |
 | 2 | The land is to be resumed under section 27C of the State-Owned Enterprises Act 1986 pursuant to a recommendation of the Waitangi Tribunal. That Tribunal recommended on \[*date*\] that the land be returned to Maori ownership. |
 | 3 | A copy of the recommendation of the Waitangi Tribunal is attached. |
 | 4 | A plan of the land intended to be taken is attached.<br>\[*May be deleted if all the land is in a surveyed lot.*\] |
 | **Obligation to acquire land** |  |
-| 5 | Under section 27C of the State-Owned Enterprises Act 1986, the Minister of Lands is obliged to acquire your interest in the land. |
+| 5 | Under section 27C of the State-Owned Enterprises Act 1986, the Minister for Land Information is obliged to acquire your interest in the land. |
 | 6 | Your interest in the land will not be acquired until at least 20 working days after the service of this notice on you. |
 | **Your right to compensation** |  |
-| 7 | This notice relates to the taking of your interest in the land and not to your right to compensation. Under the Public Works Act 1981 you are entitled to full compensation for your interest in the land. If this compensation cannot be agreed between you and the Minister of Lands, it can be determined in separate proceedings before the Land Valuation Tribunal. |
+| 7 | This notice relates to the taking of your interest in the land and not to your right to compensation. Under the Public Works Act 1981 you are entitled to full compensation for your interest in the land. If this compensation cannot be agreed between you and the Minister for Land Information, it can be determined in separate proceedings before the Land Valuation Tribunal. |
 | **Warning** |  |
 | **This notice concerns your rights over the land referred to. If you are in any doubt about its effect, you should obtain legal advice immediately.** |  |
 | Do not delay. |  |
@@ -1333,7 +1353,13 @@ For the purposes of [section 27C](#DLM98403), [Schedule 1](../1981/35-public-wor
 | \[*Add legal description of land*\] |  |
 | Dated at: \[*place, date*\] |  |
 | \[*Signature*\] |  |
-| for Minister of Lands” |  |
+| for Minister for Land Information” |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2A clause 4: amended, on 23 October 2026, by [section 44](../2026/67-public-works-amendment-act-2026.md#LMS1542337) of the Public Works Amendment Act 2026 (2026 No 67).
+
+</details>
 
 <a id="DLM3924966"></a>
 
@@ -2491,6 +2517,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Public Works Amendment Act 2026 (2026 No 67): [section 44](../2026/67-public-works-amendment-act-2026.md#LMS1542337)
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
