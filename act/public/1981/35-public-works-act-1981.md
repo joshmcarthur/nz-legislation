@@ -9,9 +9,9 @@ assent: "1981-10-03"
 
 # Public Works Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/35-public-works-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/35-public-works-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/35-public-works-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/35/en/2026-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/35-public-works-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/35-public-works-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/35-public-works-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/35/en/2026-10-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2026
+**Version as at:** 23 October 2026
 
 **Assent:** 3 October 1981
 
@@ -41,7 +41,11 @@ An Act to consolidate and amend the law relating to public works
 
 In this Act, unless the context otherwise requires,—
 
-**Chief Surveyor** means the Chief Surveyor appointed for the land district in which is situated any land to be dealt with under this Act; and includes his deputy
+**approved as to survey**, in relation to a CSD, means that the responsible chief executive has determined that the CSD complies with the cadastral survey rules
+
+**cadastral survey rules** means rules made under [section 49](../2002/12-cadastral-survey-act-2002.md#DLM142600) of the Cadastral Survey Act 2002
+
+**combined project** has the same meaning as in [section 27A](#LMS399365)
 
 **common marine and coastal area** has the meaning given in [section 9(1)](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213146) of the Marine and Coastal Area (Takutai Moana) Act 2011
 
@@ -49,13 +53,19 @@ In this Act, unless the context otherwise requires,—
 
 **critical infrastructure project** is defined in [section 39AAB](#LMS1498084)
 
+**Crown body** has the same meaning as in [section 11(2)](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS284320) of the Infrastructure Funding and Financing Act 2020
+
 **Crown land** means all land included within that term in the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585), except lands held or occupied by any person under the Crown on deferred payment, occupation with right of purchase, perpetual lease, lease in perpetuity, renewable lease, or under any other kind of lease or licence, or for any other estate or interest
+
+**CSD** has the same meaning as cadastral survey dataset in [section 4](../2002/12-cadastral-survey-act-2002.md#DLM142402) of the Cadastral Survey Act 2002
 
 **defence work** means—
 
 - (a) any naval establishment, army camp, or air force base:
 - (b) any arsenal and any other structure or place used for the purpose of constructing, repairing, making, or storing munitions or equipment for or belonging to the Armed Forces:
 - (c) any other fortification, camping ground, training ground, parade ground, rifle, artillery, tank, weapon, or bomb range, or other work however designated which is constructed or intended to be used for the purpose of defence, and all roads or other works which may be requisite for approach to or otherwise necessary or convenient for the purposes of any such defence work
+
+**designation** has the same meaning as in [section 166(1)](../1991/69-resource-management-act-1991.md#DLM236206) of the Resource Management Act 1991
 
 **drain** means a passage, channel, or pipe on, over, or under the ground for the reception and discharge of stormwater or pollutants, whether continuously or intermittently
 
@@ -91,13 +101,17 @@ In this Act, unless the context otherwise requires,—
 - (a) a work constructed or intended to be constructed by or under the control of a local authority, or for the time being under the control of a local authority; and
 - (b) a local SPV work
 
-**motorway** means a motorway declared as such by the Governor-General in Council under [section 138](#DLM47389); and includes all bridges, drains, culverts, or other structures or works forming part of any motorway so declared; but does not include any local road, access way, or service lane (or the supports of any such road, way, or lane) that crosses over or under a motorway on a different level
+**Māori freehold land** has the same meaning as in [section 4](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289897) of Te Ture Whenua Maori Act 1993
+
+**Māori incorporation** has the same meaning as in [section 4](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289897) of Te Ture Whenua Maori Act 1993
+
+**motorway** has the same meaning as in [section 2(1)](../1989/75-transit-new-zealand-act-1989.md#DLM173374) of the Government Roading Powers Act 1989
+
+**network utility operator** and **network utility operation** have the same meanings as in [section 166(1)](../1991/69-resource-management-act-1991.md#DLM236206) of the Resource Management Act 1991
 
 **notice** means a statement conveying the general effect of a matter or thing done or intended to be done
 
 **protected Māori land** has the same meaning as in [section 11](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS284320) of the Infrastructure Funding and Financing Act 2020
-
-**public notice** means a notice published in a newspaper circulating in the area in which the subject matter of the notice arises, or to which it relates; and, if there is no such newspaper, then by a printed or written placard posted in some conspicuous place on the land or works affected by such notice or to which it relates; and **publicly notified** has a corresponding meaning
 
 **public reserve** and **reserve** have the same meaning as in the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304)
 
@@ -109,13 +123,34 @@ In this Act, unless the context otherwise requires,—
   - (i) a university, polytechnic, or wānanga as defined in [section 10(1)](../2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020; or
   - (ii) the New Zealand Institute of Skills and Technology (as continued by that Act) or any of its subsidiaries that provide education or training (or both)
 
+**publicly notify** means—
+
+- (a) to publish a notice on an internet site that is administered by or on behalf of the person who must or may give public notification; or
+- (b) if this Act requires the notice to be published in the *Gazette*, to publish a link to the *Gazette* notice on an internet site that is administered by or on behalf of the person who must or may give public notification
+
+**publish**, in relation to the publication of a notice or other information on an internet site, means to publish the notice or information on an internet site that is publicly available as far as practicable and free of charge
+
 **railway** includes—
 
 - (a) the land upon which any railway is made or authorised to be made under this Act, and all buildings and erections of every kind thereon, and all land held for railway purposes; and
 - (b) all buildings, erections, wharves, jetties, works, rolling stock, motor vehicles, vessels, plant, machinery, goods, chattels, and other fixed or moveable property of every description or kind capable of being used in respect of a railway, and situated or to be situated on any such land or held or used, or reputed to be held or used in connection with or for the purposes of a railway; and
 - (c) all telephone, electric telegraph, or other communications installations used in connection with a railway
 
+**regional council** means—
+
+- (a) a regional council as defined in [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002; and
+- (b) in relation to land that does not form part of a region as defined in that section, the Minister of the Crown responsible for the administration of that Act
+
+**registered letter** means a letter sent by a postal service (including a courier service) where delivery to the address is recorded by the service provider
+
 **Registrar-General of Land** means the Registrar-General of Land referred to in [section 231](../2017/30-land-transfer-act-2017.md#DLM6731451) of the Land Transfer Act 2017, and includes the Registrar of Deeds
+
+**requiring authority** has the same meaning as in [section 166(1)](../1991/69-resource-management-act-1991.md#DLM236206) of the Resource Management Act 1991
+
+**responsible chief executive** means,—
+
+- (a) except as provided in paragraph (b), the chief executive of the department that is, with the authority of the Prime Minister, responsible for the administration of the [Cadastral Survey Act 2002](../2002/12-cadastral-survey-act-2002.md#DLM141994):
+- (b) for the purposes of [sections 4D](#LMS1697108), [243(1)(ga)](#DLM48385), and [243A](#LMS1698960), the chief executive of the department that is, with the authority of the Prime Minister, responsible for the administration of this Act
 
 **responsible infrastructure authority** has the same meaning as in [section 7](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS235113) of the Infrastructure Funding and Financing Act 2020
 
@@ -131,6 +166,10 @@ In this Act, unless the context otherwise requires,—
 
 **territorial authority** means a territorial authority within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872); and, in relation to land that does not form part of the district of any such territorial authority, means the Minister of the Crown responsible for the administration of that Act
 
+**Transpower** means the State enterprise known as Transpower New Zealand Limited
+
+**Transpower work** has the same meaning as in [section 39A](#DLM46052)
+
 **water service provider** has the same meaning as in [section 4](../2025/42-local-government-water-services-act-2025.md#LMS1004278) of the Local Government (Water Services) Act 2025
 
 **working day** means any day of the week other than—
@@ -145,8 +184,15 @@ In this Act, unless the context otherwise requires,—
 
 - Section 2 **aerodrome**: repealed, on 5 April 2025, by [section 483(1)](../2023/10-civil-aviation-act-2023.md#LMS497663) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 2 **airport authority**: repealed, on 5 April 2025, by [section 483(2)](../2023/10-civil-aviation-act-2023.md#LMS497663) of the Civil Aviation Act 2023 (2023 No 10).
+- Section 2 **approved as to survey**: inserted, on 23 October 2026, by [section 4(1)](../2026/67-public-works-amendment-act-2026.md#LMS1542166) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 2 **cadastral survey rules**: inserted, on 23 October 2026, by [section 4(1)](../2026/67-public-works-amendment-act-2026.md#LMS1542166) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 2 **Chief Surveyor**: repealed, on 23 October 2026, by [section 4(3)](../2026/67-public-works-amendment-act-2026.md#LMS1542166) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 2 **combined project**: inserted, on 23 October 2026, by [section 4(1)](../2026/67-public-works-amendment-act-2026.md#LMS1542166) of the Public Works Amendment Act 2026 (2026 No 67).
 - Section 2 **common marine and coastal area**: inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 2 **critical infrastructure project**: inserted, on 27 August 2025, by [section 4](../2025/46-public-works-critical-infrastructure-amendment-act-2025.md#LMS1438599) of the Public Works (Critical Infrastructure) Amendment Act 2025 (2025 No 46).
+- Section 2 **Crown body**: inserted, on 23 October 2026, by [section 4(1)](../2026/67-public-works-amendment-act-2026.md#LMS1542166) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 2 **CSD**: inserted, on 23 October 2026, by [section 4(1)](../2026/67-public-works-amendment-act-2026.md#LMS1542166) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 2 **designation**: inserted, on 23 October 2026, by [section 4(1)](../2026/67-public-works-amendment-act-2026.md#LMS1542166) of the Public Works Amendment Act 2026 (2026 No 67).
 - Section 2 **District Land Registrar**: repealed, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 2 **eligible infrastructure**: inserted, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
 - Section 2 **Environment Court**: replaced, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
@@ -167,23 +213,36 @@ In this Act, unless the context otherwise requires,—
 - Section 2 **local authority** paragraph (c): repealed, on 5 April 2025, by [section 483(3)](../2023/10-civil-aviation-act-2023.md#LMS497663) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 2 **local SPV work**: inserted, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
 - Section 2 **local work**: replaced, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
+- Section 2 **Māori freehold land**: inserted, on 23 October 2026, by [section 4(1)](../2026/67-public-works-amendment-act-2026.md#LMS1542166) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 2 **Māori incorporation**: inserted, on 23 October 2026, by [section 4(1)](../2026/67-public-works-amendment-act-2026.md#LMS1542166) of the Public Works Amendment Act 2026 (2026 No 67).
 - Section 2 **Minister**: repealed, on 1 April 1988, by section 2(1) of the Public Works Amendment Act 1988 (1988 No 43).
 - Section 2 **Ministry**: repealed, on 1 April 1988, by section 2(1) of the Public Works Amendment Act 1988 (1988 No 43).
+- Section 2 **motorway**: replaced, on 23 October 2026, by [section 4(2)](../2026/67-public-works-amendment-act-2026.md#LMS1542166) of the Public Works Amendment Act 2026 (2026 No 67).
 - Section 2 **National Roads Board**: repealed, on 1 October 1989, by [section 116(4)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Government Roading Powers Act 1989 (1989 No 75).
+- Section 2 **network utility operator** and **network utility operation**: inserted, on 23 October 2026, by [section 4(1)](../2026/67-public-works-amendment-act-2026.md#LMS1542166) of the Public Works Amendment Act 2026 (2026 No 67).
 - Section 2 **Planning Tribunal**: repealed, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 2 **protected Māori land**: inserted, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
 - Section 2 **public foreshore and seabed**: repealed, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 2 **public notice**: repealed, on 23 October 2026, by [section 4(3)](../2026/67-public-works-amendment-act-2026.md#LMS1542166) of the Public Works Amendment Act 2026 (2026 No 67).
 - Section 2 **public work** and **work**: substituted, on 31 March 1987, by section 2(5) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
 - Section 2 **public work** and **work** paragraph (b): replaced, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 2 **public work** and **work** paragraph (c): replaced, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 2 **public work** and **work** paragraph (c)(i): amended, on 22 October 2025, by [section 51](../2025/56-education-and-training-vocational-education-and-training-system-amendment-act.md#LMS1438899) of the Education and Training (Vocational Education and Training System) Amendment Act 2025 (2025 No 56).
+- Section 2 **publicly notify**: inserted, on 23 October 2026, by [section 4(1)](../2026/67-public-works-amendment-act-2026.md#LMS1542166) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 2 **publish**: inserted, on 23 October 2026, by [section 4(1)](../2026/67-public-works-amendment-act-2026.md#LMS1542166) of the Public Works Amendment Act 2026 (2026 No 67).
 - Section 2 **railway** paragraph (b): substituted, on 31 March 1987, by section 2(6) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
+- Section 2 **regional council**: inserted, on 23 October 2026, by [section 4(1)](../2026/67-public-works-amendment-act-2026.md#LMS1542166) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 2 **registered letter**: inserted, on 23 October 2026, by [section 4(1)](../2026/67-public-works-amendment-act-2026.md#LMS1542166) of the Public Works Amendment Act 2026 (2026 No 67).
 - Section 2 **Registrar-General of Land**: inserted, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 2 **requiring authority**: inserted, on 23 October 2026, by [section 4(1)](../2026/67-public-works-amendment-act-2026.md#LMS1542166) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 2 **responsible chief executive**: inserted, on 23 October 2026, by [section 4(1)](../2026/67-public-works-amendment-act-2026.md#LMS1542166) of the Public Works Amendment Act 2026 (2026 No 67).
 - Section 2 **responsible infrastructure authority**: inserted, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
 - Section 2 **SPV**: inserted, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
 - Section 2 **State highway**: amended, on 13 June 2013, by [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 2 **territorial authority**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 2 **Transit New Zealand**: repealed, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 2 **Transpower**: inserted, on 23 October 2026, by [section 4(1)](../2026/67-public-works-amendment-act-2026.md#LMS1542166) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 2 **Transpower work**: inserted, on 23 October 2026, by [section 4(1)](../2026/67-public-works-amendment-act-2026.md#LMS1542166) of the Public Works Amendment Act 2026 (2026 No 67).
 - Section 2 **urban area**: repealed, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 2 **water service provider**: inserted, on 27 August 2025, by [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 2 **working day** paragraph (a): replaced, on 12 April 2022, by [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838) o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848) of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
@@ -200,6 +259,27 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 <details><summary>Amendment history</summary>
 
 - Section 2A: inserted, on 19 April 2017, by [section 190](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669506) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
+<a id="LMS1697081"></a>
+
+#### 3 Provisions that support timely and efficient acquisition or taking of land for public works
+
+(1) Examples of provisions of this Act that support the timely and efficient acquisition or taking of land for public works include—
+
+- (a) [sections 27A to 27D](#LMS399365), which provide for the acquisition or taking of land required for combined projects:
+- (b) [Part 2A](#LMS1498117), which provides for the acquisition or taking of land for critical infrastructure projects:
+- (c) [Part 2B](#LMS1698168), which provides for the acquisition or taking of land for Transpower works:
+- (d) [Part 2C](#LMS1690172), which provides for the acquisition or taking of land for emergency recovery purposes:
+- (e) [section 70(1A)](#DLM46378), which sets the time frame within which an offer of compensation must be made:
+- (f) [section 72DA](#LMS1698721), which provides for additional compensation to be paid if land is acquired by agreement before a notice of intention to take the land is issued.
+
+(2) This section is only a guide. It does not affect the provisions to which it refers.
+
+<details><summary>Amendment history</summary>
+
+- Section 3: inserted, on 23 October 2026, by [section 5](../2026/67-public-works-amendment-act-2026.md#LMS1542168) of the Public Works Amendment Act 2026 (2026 No 67).
 
 </details>
 
@@ -223,14 +303,15 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 
 - (a) by delivering it personally to the person on whom it is to be served or to whom it is to be given; or
 - (b) by leaving it, or sending it by post in a registered letter addressed to such person, at his usual or last known place of residence or business in New Zealand; or
-- (c) by so delivering or posting it to any agent or attorney of such person; or
+- (ba) by sending it to the last known electronic address of that person; or
+- (c) by so delivering, posting, or sending it to any agent or attorney of such person; or
 - (d) if such person is not known, or his whereabouts are not known, or his last place of residence or business is not known, or no agent or attorney of such person is known, to the person issuing the notice, by publishing it at least twice in a newspaper circulating in the locality in which the land affected by the notice is situated.
 
-(2) If a notice is sent by post in the manner prescribed by subsection (1), it shall be deemed to be served at the time at which the letter would have been delivered in the ordinary course of post; and in proving service of any such notice it shall be sufficient to prove that it was properly addressed and that it was accepted by the post office as a registered letter and that the notice has not, to the knowledge of the person making the declaration or affidavit of service or otherwise proving service, been returned by the post office to the sender.
+(2) If a notice is sent by post in the manner prescribed by subsection (1), it shall be deemed to be served at the time at which the letter would have been delivered in the ordinary course of post; and in proving service of any such notice it shall be sufficient to prove that it was properly addressed and that it was accepted by the relevant postal service as a registered letter and that the notice has not, to the knowledge of the person making the declaration or affidavit of service or otherwise proving service, been returned by the relevant postal service to the sender.
 
 (3) If a notice is published in a newspaper in accordance with subsection (1), it shall be deemed to be served at the time of the last publication of the notice.
 
-(4) A notice required to be sent to a Minister of the Crown may be sent to the chief executive of the Minister's department at Wellington or, as the case may require, to the General Manager of Railways at the New Zealand Railways Corporation office at Wellington.
+(4) A notice required to be sent to a Minister of the Crown may be sent to the chief executive of the Minister's department at Wellington or, as the case may require, to the General Manager of the New Zealand Railways Corporation at the corporation’s office in Wellington.
 
 (5) A notice required to be sent to a local authority may be sent to the chief executive at the office of the authority.
 
@@ -250,7 +331,11 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 
 <details><summary>Amendment history</summary>
 
+- Section 4(1)(ba): inserted, on 23 October 2026, by [section 6(1)](../2026/67-public-works-amendment-act-2026.md#LMS1542169) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 4(1)(c): amended, on 23 October 2026, by [section 6(2)](../2026/67-public-works-amendment-act-2026.md#LMS1542169) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 4(2): amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
 - Section 4(4): substituted, on 1 April 1988, by section 3(1) of the Public Works Amendment Act 1988 (1988 No 43).
+- Section 4(4): amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
 - Section 4(5): substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 4(6)(b)(i): substituted, on 1 April 1988, by section 3(2) of the Public Works Amendment Act 1988 (1988 No 43).
 - Section 4(6)(b)(ii): substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
@@ -259,9 +344,9 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 
 <a id="DLM45743"></a>
 
-#### 4A Powers of Minister of Lands
+#### 4A Powers of Minister for Land Information
 
-Without limiting the powers conferred on the Minister of Lands by any other Act, the Minister of Lands shall have power to—
+Without limiting the powers conferred on the Minister for Land Information by any other Act, the Minister shall have power to—
 
 - (a) acquire any land, building, or structure required for any Government work, to settle the purchase price or compensation therefor, and to administer, develop, improve, transfer, or dispose of any such property:
 - (b) acquire or hire personal property, including plant, stores, and equipment required for the performance of any of the Minister's activities or undertakings, and dispose of such property when no longer required or when commercially practicable.
@@ -269,6 +354,8 @@ Without limiting the powers conferred on the Minister of Lands by any other Act,
 <details><summary>Amendment history</summary>
 
 - Section 4A: inserted, on 1 April 1988, by section 4 of the Public Works Amendment Act 1988 (1988 No 43).
+- Section 4A heading: amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 4A: amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
 
 </details>
 
@@ -276,9 +363,9 @@ Without limiting the powers conferred on the Minister of Lands by any other Act,
 
 #### 4B Execution of contracts for public works, etc
 
-(1) Every contract or instrument relating to a Government work, unless otherwise expressly provided in this or any other Act, shall be entered into in the name of the Crown, and may, notwithstanding anything to the contrary in any other Act, be executed on the Crown's behalf by any Minister of the Crown, or by any person or office holder authorised by a Minister of the Crown in that behalf, either generally or in respect of any specified contract or instrument or of any specified class or classes of contract or instruments.
+(1) Every contract or instrument relating to a Government work, unless otherwise expressly provided in this or any other Act, shall be entered into in the name of the Crown, and may, notwithstanding anything to the contrary in any other Act, be executed on the Crown's behalf by any Minister of the Crown.
 
-(2) Every contract, deed, or other instrument relating to land acquired or to be acquired by the Crown under this Act, unless otherwise expressly provided in this or any other Act, shall be entered into in the name of the Crown and may, notwithstanding anything to the contrary in any other Act, be executed on the Crown's behalf by the Minister of Lands, or by any person or office holder authorised by the Minister in that behalf, either generally or in respect of any specified contract, deed, or instrument or of any specified class or classes of contracts, deeds, or instruments.
+(2) Every contract, deed, or other instrument relating to land acquired or to be acquired by the Crown under this Act, unless otherwise expressly provided in this or any other Act, shall be entered into in the name of the Crown and may, notwithstanding anything to the contrary in any other Act, be executed on the Crown's behalf by the Minister for Land Information.
 
 (3) Every contract for the execution of local works shall be made in such manner as the local authority making it is authorised by law to make and execute its contracts.
 
@@ -287,38 +374,44 @@ Without limiting the powers conferred on the Minister of Lands by any other Act,
 <details><summary>Amendment history</summary>
 
 - Section 4B: inserted, on 1 April 1988, by section 4 of the Public Works Amendment Act 1988 (1988 No 43).
+- Section 4B(1): amended, on 23 October 2026, by [section 42](../2026/67-public-works-amendment-act-2026.md#LMS1542333) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 4B(2): amended, on 23 October 2026, by [section 42](../2026/67-public-works-amendment-act-2026.md#LMS1542333) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 4B(2): amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
 
 </details>
 
 <a id="DLM45747"></a>
 
-#### 4C Delegation of Minister's powers
+#### 4C Limit on Minister for Land Information’s power of delegation
 
-(1) Any Minister of the Crown may from time to time, either generally or particularly, delegate in writing to any officer of the Minister's department any of the powers conferred on the Minister by this Act, except the power of delegation conferred by this section.
+Despite anything in [clause 5](../2020/40-public-service-act-2020.md#LMS356993) of Schedule 6 of the Public Service Act 2020, the Minister for Land Information must not delegate under that clause—
 
-(2) Despite subsection (1), the Minister for Land Information must not delegate the power to issue a notice of intention to take land under [section 23(1)](#DLM45793).
+- (a) the power to give or serve a notice of intention to take land under [section 23](#DLM45793):
+- (b) the power to recommend under [section 26(1C)(b)](#DLM46014) the issue of a Proclamation taking land.
 
-(3) Any delegation under this section may be made to—
+**Example**
 
-- (a) a specified person; or
-- (b) a person of a specified class; or
-- (c) the holder for the time being of a specified office or appointment; or
-- (d) the holders for the time being of offices or appointments of a specified class.
+**Guidance note**
 
-(4) Subject to any general or special directions given or conditions or restrictions imposed by the Minister, the person to whom any powers, functions, and discretions are delegated may exercise them in the same manner and with the same effect as if they had been conferred directly by this Act and not by delegation.
-
-(5) Every person purporting to act pursuant to any delegation under this section shall be presumed to be acting in accordance with its terms in the absence of proof to the contrary.
-
-(6) A delegation under this section shall not affect the exercise of any power, function, or discretion by the Minister.
-
-(7) If the Minister by whom any delegation under this section is made ceases to hold office, the delegation shall continue to have effect as if made by the Minister's successor in office.
-
-(8) Every delegation under this section shall be revocable at will, but any such revocation shall not take effect until it has been communicated to the delegate.
+[Clause 5](../2020/40-public-service-act-2020.md#LMS356993) of Schedule 6 of the Public Service Act 2020 provides for the delegation of powers held by Ministers under legislation to public service chief executives.
 
 <details><summary>Amendment history</summary>
 
-- Section 4C: inserted, on 1 April 1988, by section 4 of the Public Works Amendment Act 1988 (1988 No 43).
-- Section 4C(2): replaced on 19 April 2017, by [section 191](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669508) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 4C: replaced, on 23 October 2026, by [section 7](../2026/67-public-works-amendment-act-2026.md#LMS1542171) of the Public Works Amendment Act 2026 (2026 No 67).
+
+</details>
+
+<a id="LMS1697108"></a>
+
+#### 4D Responsible chief executive may issue standards and other guidance
+
+(1) The responsible chief executive may issue standards that relate, and other guidance that relates, to the exercise or performance of powers, duties, or functions under this Act.
+
+(2) The responsible chief executive must publish standards and other guidance issued under this section on an internet site that is administered by or on behalf of the chief executive.
+
+<details><summary>Amendment history</summary>
+
+- Section 4D: inserted, on 23 October 2026, by [section 8](../2026/67-public-works-amendment-act-2026.md#LMS1542173) of the Public Works Amendment Act 2026 (2026 No 67).
 
 </details>
 
@@ -472,11 +565,12 @@ Without limiting the powers conferred on the Minister of Lands by any other Act,
 
 #### 15A Interpretation
 
-In this Part, unless the context otherwise requires, **Minister** means the Minister of Lands.
+In this Part, unless the context otherwise requires, **Minister** means the Minister for Land Information.
 
 <details><summary>Amendment history</summary>
 
 - Section 15A: inserted, on 1 April 1988, by section 6 of the Public Works Amendment Act 1988 (1988 No 43).
+- Section 15A: amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
 
 </details>
 
@@ -490,11 +584,14 @@ In this Part, unless the context otherwise requires, **Minister** means the Mini
 
 (3) In addition, a local authority is empowered to acquire under this Act any land required for a local SPV work for which it is the responsible infrastructure authority.
 
+(4) *See* [Part 2B](#LMS1698168), which provides for the acquisition of land required for a Transpower work.
+
 1928 No 21 s 11
 
 <details><summary>Amendment history</summary>
 
 - Section 16(3): inserted, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
+- Section 16(4): inserted, on 23 October 2026, by [section 9](../2026/67-public-works-amendment-act-2026.md#LMS1542175) of the Public Works Amendment Act 2026 (2026 No 67).
 
 </details>
 
@@ -506,104 +603,192 @@ In this Part, unless the context otherwise requires, **Minister** means the Mini
 
 (1) The Minister or a local authority may enter into an agreement to purchase any land for any public work for which the Crown or local authority, as the case may be, is responsible.
 
-(2) Any agreement to sell land to the Crown or a local authority for public work under this section may be implemented by a declaration under [section 20](#DLM45788) or by a transfer instrument under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) for the stated public work.
+(2) Any agreement to sell land to the Crown or a local authority for a public work under this section may be implemented by—
+
+- (a) a declaration under [section 20](#DLM45788); or
+- (b) the registration or notation of an instrument under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) that is suitable for acquiring the land for the public work.
 
 (3) *\[Repealed\]*
 
 (4) If the land sought is—
 
-- (a) Maori freehold land as defined in section 2 of Te Ture Whenua Maori Act 1993; and
+- (a) Māori freehold land; and
 - (b) beneficially owned by more than 4 persons; and
 - (c) not vested in any trustee or trustees—
 
-the Minister, or any person authorised generally or particularly in writing by him, or the local authority, as the case may be, may apply to the Maori Land Court for the district in which the land is situated for an order under the provisions of Part 9 of the Maori Affairs Amendment Act 1974. The Maori Land Court shall deal with the application as if a notice under an enactment had been issued to the owners.
+the Minister or the local authority, as the case may be, may apply to the Māori Land Court for the district in which the land is situated for an order under the provisions of Part 9 of the Maori Affairs Amendment Act 1974. The Māori Land Court shall deal with the application as if a notice under an enactment had been issued to the owners.
 
-(5) If an agent is appointed by the Maori Land Court, he shall, subject to the terms of the appointment, be deemed to be the owner of the land for the purposes of entering into an agreement under this section and of executing any transfer or conveyance.
+(5) If an agent is appointed by the Māori Land Court, he shall, subject to the terms of the appointment, be deemed to be the owner of the land for the purposes of entering into an agreement under this section and of executing any transfer or conveyance.
 
 (6) Where Public Trust is authorised by virtue of an order under [section 81](#DLM46922) to represent the owner, Public Trust may agree to so represent the owner for the purposes of this section and may execute any transfer or conveyance.
 
 (7) Any agreement to sell the land to the Crown or to a local authority under this section may—
 
 - (a) specify the method of acquiring title to the land; and
-- (b) *\[Repealed\]*
+- (b) at the option of the owner of the land, provide for the owner to receive payment for the land in full and final settlement of compensation or without prejudice to the owner’s right to have compensation determined under [Part 5](#DLM46329).
 
 1928 No 21 s 32(1), (2)
 
 <details><summary>Amendment history</summary>
 
 - Section 17(1): substituted, on 1 April 1988, by section 7 of the Public Works Amendment Act 1988 (1988 No 43).
-- Section 17(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 17(2): replaced, on 23 October 2026, by [section 10(1)](../2026/67-public-works-amendment-act-2026.md#LMS1542176) of the Public Works Amendment Act 2026 (2026 No 67).
 - Section 17(3): repealed, on 31 March 1987, by section 2(7) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
-- Section 17(4)(a): amended, on 1 July 1993, pursuant to [section 362(2)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM293026) of Te Ture Whenua Maori Act 1993 (1993 No 4).
+- Section 17(4)(a): replaced, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 17(4): amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 17(4)(c): amended, on 23 October 2026, by [section 42](../2026/67-public-works-amendment-act-2026.md#LMS1542333) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 17(5): amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
 - Section 17(6): amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
-- Section 17(7)(b): repealed, on 31 March 1987, by section 2(7) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
+- Section 17(7)(b): inserted, on 23 October 2026, by [section 10(2)](../2026/67-public-works-amendment-act-2026.md#LMS1542176) of the Public Works Amendment Act 2026 (2026 No 67).
 
 </details>
 
 <a id="DLM45783"></a>
 
-#### 18 Prior negotiations required for acquisition of land for essential works
+#### 18 Attempt to acquire land by agreement required before notifying intention to take
 
-(1) Where any land is required for any public work the Minister or local authority, as the case may be, shall, before proceeding to take the land under this Act—
+(1) If land is required for a public work, the Minister or the local authority, as the case may be, must comply with subsections (2) and (4) before giving or serving a notice of intention to take the land under [section 23](#DLM45793).
 
-- (a) serve notice of his or its desire to acquire the land on every person having a registered interest in the land; and
-- (b) lodge a notice of desire to acquire the land with the Registrar-General of Land who shall register it, without fee, against the record of title affected; and
-- (c) invite the owner to sell the land to him or it, and, following a valuation carried out by a registered valuer, advise the owner of the estimated amount of compensation to which he would be entitled under this Act or the betterment that he may be liable to pay; and
-- (d) make every endeavour to negotiate in good faith with the owner in an attempt to reach an agreement for the acquisition of the land.
+(2) The Minister or local authority must—
 
-(2) If, after a period of 3 months,—
+- (a) provide every person with a registered interest in the land with the following information in writing:
+  - (i) information about the nature and purpose of the public work and why the land is required for it; and
+  - (ii) an overview of the process for acquiring or taking the land under this Act; and
+  - (iii) an explanation of the compensation available under this Act; and
+- (b) after, or at the same time as, providing that information to the owner of the land, invite the owner to sell the land to the Crown or local authority; and
+- (c) lodge a notice of the invitation to sell with—
+  - (i) the Registrar-General of Land; and
+  - (ii) if the land is Māori freehold land, the Registrar of the Māori Land Court for the district in which the land is situated; and
+- (d) after inviting the owner to sell, make every endeavour to negotiate in good faith with the owner in an attempt to reach an agreement for the acquisition of the land.
 
-- (a) the owner fails to respond to any invitation issued under subsection (1); or
-- (b) the owner refuses to negotiate with the Minister or the local authority, as the case may be; or
-- (c) an agreement for the sale and purchase of the land is not made with the owner under [section 17](#DLM45778),—
+(3) The invitation to sell given under subsection (2)(b) must include—
 
-the Minister or local authority may, within 1 year after notifying the owner under subsection (1), proceed to take the land under this Act.
+- (a) an estimate, based on a valuation carried out by a registered valuer, of the amount of—
+  - (i) specified compensation that the owner would be entitled to for the land if the applicable requirements under this Act were met; or
+  - (ii) betterment that the owner may be liable to pay under [section 326](../1974/66-local-government-act-1974.md#DLM420421) of the Local Government Act 1974; and
+- (b) a statement to the effect that the owner may also be entitled to compensation other than the specified compensation.
 
-(3) Any notice under subsection (1)—
+(4) The Minister or local authority may give and serve a notice of intention to take the land under [section 23](#DLM45793) if, after the applicable period under subsection (5),—
 
-- (a) may be withdrawn by the Minister or local authority at any time; and
-- (b) shall, in relation to any person and his interest in the land, be deemed to have been withdrawn at the expiration of the period of 1 year beginning on the day after the date on which the notice was served on that person unless, before the expiration of that period,—
-  - (i) proceedings have been commenced under subsection (2); and
-  - (ii) notice of the commencement of those proceedings has been given to that person.
+- (a) the owner fails to respond to the invitation to sell; or
+- (b) the owner refuses to negotiate with the Minister or the local authority; or
+- (c) an agreement for the sale and purchase of the land is not made with the owner under [section 17](#DLM45778).
 
-(4) Where any notice under subsection (1)—
+(5) The applicable period is—
 
-- (a) has been withdrawn by the Minister or local authority under subsection (3)(a); or
-- (b) has been deemed to be withdrawn by virtue of subsection (3)(b)—
+- (a) 3 months after the invitation to sell is given to the owner; or
+- (b) 6 months after the invitation to sell is given to the owner, if the land is Māori freehold land that is—
+  - (i) beneficially owned by more than 4 persons; or
+  - (ii) vested in a Māori incorporation that has more than 4 shareholders.
 
-the Minister or local authority, as the case may require, shall give notice to that effect to the Registrar-General of Land who shall register it, without fee, against the title to the land.
+(6) The Minister or local authority may withdraw an invitation to sell at any time.
 
-(5) If the land required is—
+(7) In this section, **specified compensation** means—
 
-- (a) Maori freehold land as defined in [section 4](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289897) of Te Ture Whenua Maori Act 1993; and
-- (b) beneficially owned by more than 4 persons; and
-- (c) not vested in any trustee or trustees—
+- (a) total land value as defined in [section 72B](#DLM7237226); and
+- (b) compensation under [section 72DA(1)](#LMS1698721) (or, if applicable, [section 39AAK(2)(b) and (c)](#LMS1498110), [39W(2)(b)](#LMS1690168), [72F(2)(a) and (b)](#LMS1498187), or [72H(2)(a) and (b)](#LMS1698926)).
 
-the Minister, or any person authorised generally or particularly in writing by him, or the local authority, as the case may be, before complying with the provisions of subsection (1), may apply to the Maori Land Court for the district in which the land is situated for an order under the provisions of [Part 10](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291803) of Te Ture Whenua Maori Act 1993. The Maori Land Court shall deal with the application as if a notice under an enactment had been issued to the owners.
-
-(6) If an agent is appointed by the Maori Land Court, he shall, subject to the terms of the appointment, be deemed to be the owner of the land for the purposes of this section.
-
-(7) Where—
-
-- (a) after reasonable inquiry the owner of the land cannot be found or is absent from New Zealand without appearing to have appointed an attorney with power to act on his behalf, and a period of 3 months has elapsed since notification was attempted to be given under subsection (1); or
-- (b) in the case of land to which subsection (5) relates, an order has not been made within 6 months after the application to the court under that subsection; or
-- (c) the owner of the land has indicated that he does not object to the acquisition but he has no power to sell the land; or
-- (d) the owner of the land is under a legal disability and he has no person to represent him; or
-- (e) the land is subject to a right of way by virtue of [section 168](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952 (as it was before the repeal of that Act) and the owner of the land has consented to the acquisition—
-
-the Minister or local authority, as the case may be, may, without complying with the provisions of subsection (1) or subsection (2), proceed to take the land under this Act.
-
-(8) Where Public Trust is authorised by virtue of an order under [section 81](#DLM46922) to represent the owner, Public Trust may agree to represent the owner for the purposes of this section.
+1981 No 35 [s 18(1)–(4)](#DLM45783) as at 1 November 2025
 
 <details><summary>Amendment history</summary>
 
-- Section 18(1): amended, on 31 March 1987, by section 2(7) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
-- Section 18(1)(b): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
-- Section 18(4): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
-- Section 18(5): amended, on 1 July 1993, pursuant to [section 362(2)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM293026) of Te Ture Whenua Maori Act 1993 (1993 No 4).
-- Section 18(5)(a): amended, on 1 July 1993, pursuant to [section 362(2)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM293026) of Te Ture Whenua Maori Act 1993 (1993 No 4).
-- Section 18(7)(e): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
-- Section 18(8): amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
+- Section 18: replaced, on 23 October 2026, by [section 11](../2026/67-public-works-amendment-act-2026.md#LMS1542182) of the Public Works Amendment Act 2026 (2026 No 67).
+
+</details>
+
+<a id="LMS1697409"></a>
+
+#### 18A Notation of section 18 matters
+
+(1) If notice of an invitation to sell is lodged, under [section 18(2)(c)](#DLM45783), with—
+
+- (a) the Registrar-General of Land, that Registrar must, without fee, note the invitation on the relevant record of title:
+- (b) a Registrar of the Māori Land Court, that Registrar must, without fee, note the invitation on the relevant court record.
+
+(2) Subsection (3) applies if—
+
+- (a) an invitation to sell land is noted on a record of title or court record of the Māori Land Court under subsection (1); and
+- (b) one of the following (a **relevant event**) occurs:
+  - (i) the invitation to sell is withdrawn:
+  - (ii) the land is acquired under [section 17](#DLM45778):
+  - (iii) the land is taken by Proclamation under [section 26](#DLM46014).
+
+(3) The Minister or the local authority, as the case may be, must—
+
+- (a) lodge a notice of the relevant event with the Registrar-General of Land; and
+- (b) if the invitation to sell is noted on a court record of the Māori Land Court, lodge a notice of the relevant event with the relevant Registrar of the Māori Land Court.
+
+(4) On receiving a notice under subsection (3) and without fee,—
+
+- (a) the Registrar-General of Land must—
+  - (i) note on the record of title that a notice under that subsection has been lodged; and
+  - (ii) remove the notation of the invitation to sell from the record of title:
+- (b) the Registrar of the Māori Land Court must—
+  - (i) note on the court record that a notice under that subsection has been lodged; and
+  - (ii) remove the notation of the invitation to sell from the court record.
+
+1981 No 35 [s 18(1)(b), (4)](#DLM45783) as at 1 November 2025
+
+<details><summary>Amendment history</summary>
+
+- Section 18A: inserted, on 23 October 2026, by [section 11](../2026/67-public-works-amendment-act-2026.md#LMS1542182) of the Public Works Amendment Act 2026 (2026 No 67).
+
+</details>
+
+<a id="LMS1697415"></a>
+
+#### 18B Representation of certain owners for purposes of section 18
+
+**Appointment of agent for certain Māori freehold land**
+
+(1) Subsection (2) applies if the land required for a public work is—
+
+- (a) Māori freehold land; and
+- (b) beneficially owned by more than 4 persons; and
+- (c) not vested in any trustee or trustees.
+
+(2) Before complying with [section 18(2)](#DLM45783), the Minister or the local authority, as the case may be, may apply to the Māori Land Court for the district in which the land is situated for an order under [Part 10](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291803) of Te Ture Whenua Maori Act 1993.
+
+(3) The Māori Land Court must deal with the application as if a notice under legislation had been issued to the owners.
+
+(4) If an agent is appointed by the court, the agent, subject to the terms of the appointment, must be treated as the owner of the land for the purposes of [sections 18](#DLM45783) and [18C](#LMS1697420).
+
+(5) Despite subsection (2), the Minister or local authority may provide information of the kind referred to in [section 18(2)(a)](#DLM45783) to a person with a registered interest in Māori freehold land before applying for an order under [Part 10](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291803) of Te Ture Whenua Maori Act 1993, as long as the Minister or local authority provides the information required by section 18(2)(a) to any agent appointed by the court.
+
+**Representation by Public Trust**
+
+(6) If Public Trust is authorised by virtue of an order under [section 81](#DLM46922) to represent the owner, Public Trust may agree to represent the owner for the purposes of [sections 18](#DLM45783) and [18C](#LMS1697420).
+
+1981 No 35 [s 18(5), (6), (8)](#DLM45783) as at 1 November 2025
+
+<details><summary>Amendment history</summary>
+
+- Section 18B: inserted, on 23 October 2026, by [section 11](../2026/67-public-works-amendment-act-2026.md#LMS1542182) of the Public Works Amendment Act 2026 (2026 No 67).
+
+</details>
+
+<a id="LMS1697420"></a>
+
+#### 18C When compliance with section 18 is not required
+
+(1) The Minister or the local authority, as the case may be, may give and serve a notice of intention to take land under [section 23](#DLM45793) without complying with [section 18(1) to (4)](#DLM45783) if,—
+
+- (a) after reasonable inquiry, the owner of the land cannot be found or is absent from New Zealand without appearing to have appointed an attorney with power to act on the owner’s behalf, and a period of 3 months has elapsed since the Minister or local authority attempted to give the owner an invitation to sell under [section 18(2)(b)](#DLM45783):
+- (b) in the case of land to which [section 18B(2)](#LMS1697415) applies, an order has not been made within 6 months after the application to the court under that section:
+- (c) the owner of the land has indicated that they do not object to the acquisition but they have no power to sell the land:
+- (d) the owner of the land is under a legal disability and they have no person to represent them:
+- (e) the land is subject to a right of way by virtue of [section 168](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952 (as it was before the repeal of that Act) and the owner of the land has consented to the acquisition.
+
+(2) Subsection (1)(a) does not apply to Māori freehold land that is—
+
+- (a) beneficially owned by more than 4 persons; or
+- (b) vested in a Māori incorporation that has more than 4 shareholders.
+
+1981 No 35 [s 18(7)](#DLM45783) as at 1 November 2025
+
+<details><summary>Amendment history</summary>
+
+- Section 18C: inserted, on 23 October 2026, by [section 11](../2026/67-public-works-amendment-act-2026.md#LMS1542182) of the Public Works Amendment Act 2026 (2026 No 67).
 
 </details>
 
@@ -635,7 +820,7 @@ the Minister or local authority, as the case may be, may, without complying with
 
 the Minister or local authority shall notify the Registrar-General of Land to that effect who shall, without fee, note that the compensation certificate is discharged against the title to the land.
 
-(8) Every compensation certificate, and every notice under subsection (7), shall be signed by the Minister or by some person authorised by the Minister in that behalf or, in the case of a local authority, shall be signed by the chief executive of the local authority.
+(8) Every compensation certificate, and every notice under subsection (7), shall be signed by the Minister or, in the case of a local authority, shall be signed by the chief executive of the local authority.
 
 1948 No 39 s 17
 
@@ -645,6 +830,7 @@ the Minister or local authority shall notify the Registrar-General of Land to th
 - Section 19(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 19(4): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 19(7): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 19(8): amended, on 23 October 2026, by [section 42](../2026/67-public-works-amendment-act-2026.md#LMS1542333) of the Public Works Amendment Act 2026 (2026 No 67).
 - Section 19(8): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 
 </details>
@@ -694,54 +880,207 @@ Any notifying authority, as defined in [section 59](#DLM46331), may acquire any 
 
 #### 23 Notice of intention to take land
 
-(1) When land (other than land owned by the Crown) is required to be taken for any public work, the Minister in the case of a Government work, and the local authority in the case of a local work, shall—
+(1) If land (other than land owned by the Crown) is required to be taken for a public work, the Minister or the local authority, as the case may be, must—
 
-- (a) cause a survey to be made and a plan to be prepared, and lodged with the Chief Surveyor, showing the land required to be taken and the names of the owners of the land so far as they can be ascertained; and
-- (b) cause a notice to be published in the *Gazette* and twice publicly notified giving—
-  - (i) a general description of the land required to be taken (including the name of and number in the road or some other readily identifiable description of the place where the land is situated); and
-  - (ii) a description of the purpose for which the land is to be used; and
-  - (iii) the reasons why the taking of the land is considered reasonably necessary; and
-  - (iv) a period within which objections, other than objections by persons who are served with a copy of the notice under subsection (1)(c), may be made; and
-- (c) serve a notice on the owner of, and persons with a registered interest in, the land of the intention to take the land in the form set out in [Schedule 1](#DLM48607).
+- (a) cause a plan that complies with [section 23A(1)](#LMS1697678) to be prepared and lodged with the responsible chief executive; and
+- (b) give notice of the intention to take the land in accordance with [section 23A(2)](#LMS1697678) and lodge a copy of the notice with—
+  - (i) the Registrar-General of Land; and
+  - (ii) if the land is Māori freehold land, the Registrar of the Māori Land Court for the district in which the land is situated; and
+- (c) serve on the owner of the land, and persons with a registered interest in the land, a notice of the intention to take the land in the form set out in [Schedule 1](#DLM48607).
 
-(1A) If the land to be taken is within a project area under the [Urban Development Act 2020](../2020/42-urban-development-act-2020.md#LMS290693), the Minister or local authority must not do anything described in subsection (1) without the consent of the responsible Minister within the meaning of [section 9](../2020/42-urban-development-act-2020.md#LMS291011) of that Act.
+(2) However, the Minister or local authority must not give or serve a notice under subsection (1)(b) or (c) unless—
 
-(2) The provisions of this section requiring the names of the owners of the land to be shown on the plan of the land shall have no application in respect of any Maori land unless title to the land is registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), but instead the plan shall be endorsed with the advice that the names of the owners may be obtained at the appropriate Maori Land Court.
+- (a) the Minister or local authority has complied with [section 18(1) to (4)](#DLM45783) or is permitted to give and serve the notices by [section 18C](#LMS1697420); and
+- (b) in the Minister’s or local authority’s opinion, based on the information available to the Minister or local authority at the time the Minister or local authority decides to give and serve the notices, the land is required to be taken for the public work; and
+- (c) if applicable, the requirement in [section 23B](#LMS1697679) is met.
 
-(2A) For the purposes of subsection (2), land that is registered with a qualified record of title is not land that is registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002).
+**Considerations for whether taking is required**
 
-(3) Every person having any estate or interest in the land intended to be taken may object to the taking of the land to the Environment Court in accordance with the provisions of the notice.
+(3) For the purposes of forming an opinion under subsection (2)(b), the Minister or local authority must have regard to—
 
-(4) Every notice of intention to take land given under this section shall, on the expiration of 1 year after the date of the publication in the *Gazette* of the notice, cease to have effect unless, on or before the expiration of that year,—
+- (a) the objectives of the Minister or local authority; and
+- (b) the adequacy of the consideration given to alternative sites, routes, or other methods of achieving those objectives; and
+- (c) whether, in the Minister’s or local authority’s opinion, it would be fair, sound, and reasonably necessary for achieving those objectives for the land to be taken.
 
-- (a) a Proclamation taking the land has been published in the *Gazette*; or
-- (b) the Minister or the local authority has, by a further notice in writing served on the owner of the land, and persons with a registered interest in the land, intended to be taken, so far as they have been ascertained, confirmed the intention, subject to the provisions of this Act, of taking the land; or
-- (c) the intention to take is the subject of any inquiry by the Environment Court or an Ombudsman, or of any application for a judicial review, in which case the notice of intention shall remain valid for 3 months after the date of the Environment Court's report or the date on which the Environment Court received written notice of the withdrawal of the objection, or the date of the completion of any inquiry by an Ombudsman, or the judicial decision, as the case may be.
+(4) However, the Minister or local authority must not have regard to the matter described in subsection (3)(b) if, and to the extent that,—
 
-(5) Where the Minister or local authority has confirmed the intention of taking the land, the notice of intention so confirmed shall cease to have effect unless, on or before the expiration of 2 years after the date of such confirmation, a Proclamation taking the land has been published in the *Gazette*.
+- (a) there is a designation for the part of the public work for which the land is proposed to be taken; and
+- (b) the land is subject to the designation.
 
-(6) Where any such notice of intention given by the Minister or a local authority has so ceased to have effect, the notice shall not be repeated until at least 6 months after the date on which the original notice or the confirming notice, as the case may require, ceased to have effect.
+**Other matters**
 
-(7) A copy of the notice under subsection (1)(b) shall be lodged with the Registrar-General of Land and he shall register it without fee against the record of title affected.
+(5) The Minister or local authority may withdraw a notice under this section at any time.
 
-(8) Any notice under this section may be withdrawn by the Minister or local authority and, if it is withdrawn, a notice to that effect shall be lodged with the Registrar-General of Land who shall register it without fee against the title to the land.
+(6) No power in this section may be used to take protected Māori land for the purposes of a local SPV work.
 
-(9) No power in this section may be used to take protected Māori land for the purposes of a local SPV work.
-
-1928 No 21 s 22
+1981 No 35 [s 23(1), (7)–(9)](#DLM45793) as at 1 November 2025
 
 <details><summary>Amendment history</summary>
 
-- Section 23(1): amended, on 31 March 1987, by section 2(7) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
-- Section 23(1)(b)(iii): amended, on 31 March 1987, by section 7 of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
-- Section 23(1A): inserted, on 7 August 2020, by [section 300](../2020/42-urban-development-act-2020.md#LMS291480) of the Urban Development Act 2020 (2020 No 42).
-- Section 23(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
-- Section 23(2A): inserted, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
-- Section 23(3): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Section 23(4)(c): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Section 23(7): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
-- Section 23(8): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
-- Section 23(9): inserted, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
+- Section 23: replaced, on 23 October 2026, by [section 12](../2026/67-public-works-amendment-act-2026.md#LMS1542192) of the Public Works Amendment Act 2026 (2026 No 67).
+
+</details>
+
+<a id="LMS1697678"></a>
+
+#### 23A Requirements for notice and related plan
+
+(1) For the purposes of [section 23(1)(a)](#DLM45793), the plan must—
+
+- (a) show the boundaries of the 1 or more portions of land to be taken in relation to an affected parcel of land; and
+- (b) include aerial imagery that is sufficiently detailed and up to date to enable those boundaries to be located on the ground; and
+- (c) include a schedule that, for each portion of land referred to in paragraph (a),—
+  - (i) identifies the record of title for the affected parcel of land referred to in that paragraph or, if there is no record of title, the instrument by which the affected parcel is owned; and
+  - (ii) describes the purpose for which the portion of land is to be used; and
+  - (iii) records the area of the portion of land; and
+- (d) be certified by a licensed cadastral surveyor as correct for the purposes of this section.
+
+(2) For the purposes of [section 23(1)(b)](#DLM45793), the notice of intention to take land must—
+
+- (a) be publicly notified and published in the *Gazette*; and
+- (b) include the following information:
+  - (i) a general description of the land required to be taken (including the street address or some other readily identifiable description of the place where the land is situated); and
+  - (ii) a description of the purpose for which the land is to be used; and
+  - (iii) a summary of the Minister’s or local authority’s reasons for the opinion the Minister or local authority is required to form under [section 23(2)(b)](#DLM45793); and
+  - (iv) a period within which objections (other than objections by persons who are served with a copy of the notice under [section 23(1)(c)](#DLM45793)) may be made.
+
+(3) In this section, **licensed cadastral surveyor** has the same meaning as in [section 4](../2002/12-cadastral-survey-act-2002.md#DLM142402) of the Cadastral Survey Act 2002.
+
+1981 No 35 [s 23(1)(b)](#DLM45793) as at 1 November 2025
+
+<details><summary>Amendment history</summary>
+
+- Section 23A: inserted, on 23 October 2026, by [section 12](../2026/67-public-works-amendment-act-2026.md#LMS1542192) of the Public Works Amendment Act 2026 (2026 No 67).
+
+</details>
+
+<a id="LMS1697679"></a>
+
+#### 23B Consent of other Ministers required in certain cases before giving or serving notice
+
+For the purposes of [section 23(2)(c)](#DLM45793), the following Minister must have consented to the action being taken under section 23(1)(b) or (c):
+
+- (a) the Minister for Māori Crown Relations: Te Arawhiti, if the land to be taken is—
+  - (i) required for a Government work; and
+  - (ii) of the kind described in paragraph (e), (f), or (i) of the definition of protected Māori land in [section 11(1)](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS284320) of the Infrastructure Funding and Financing Act 2020:
+- (b) the Minister for Māori Development, if the land to be taken is—
+  - (i) required for a Government work; and
+  - (ii) of the kind described in any other paragraph of the definition of protected Māori land in [section 11(1)](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS284320) of the Infrastructure Funding and Financing Act 2020:
+- (c) the responsible Minister as defined in [section 9](../2020/42-urban-development-act-2020.md#LMS291011) of the Urban Development Act 2020, if the land to be taken is—
+  - (i) required for a Government work or a local work; and
+  - (ii) within a project area as defined in [section 9](../2020/42-urban-development-act-2020.md#LMS291011) of that Act.
+
+1981 No 35 [s 23(1A)](#DLM45793) as at 1 November 2025
+
+<details><summary>Amendment history</summary>
+
+- Section 23B: inserted, on 23 October 2026, by [section 12](../2026/67-public-works-amendment-act-2026.md#LMS1542192) of the Public Works Amendment Act 2026 (2026 No 67).
+
+</details>
+
+<a id="LMS1697680"></a>
+
+#### 23C Objections to taking of land proposed in notice
+
+(1) Every person having any estate or interest in land for which a notice of intention to take is given or served under [section 23](#DLM45793) may object to the taking of the land to the Environment Court.
+
+(2) The objection—
+
+- (a) must specify the grounds on which it is made, which may only be grounds that relate to the matters that the court may consider under [section 24(7)(b) and (d) and (8)](#DLM45797); and
+- (b) must be made in accordance with—
+  - (i) the notice given under [section 23(1)(b)](#DLM45793); or
+  - (ii) if the objector is the owner of, or a person with a registered interest in, the land, the notice served under [section 23(1)(c)](#DLM45793); and
+- (c) must not relate to the amount of compensation payable under this Act for taking the land.
+
+1981 No 35 [s 23(3)](#DLM45793) as at 1 November 2025
+
+<details><summary>Amendment history</summary>
+
+- Section 23C: inserted, on 23 October 2026, by [section 12](../2026/67-public-works-amendment-act-2026.md#LMS1542192) of the Public Works Amendment Act 2026 (2026 No 67).
+
+</details>
+
+<a id="LMS1697683"></a>
+
+#### 23D When notice ceases to have effect
+
+(1) Every notice of intention to take land given or served under [section 23](#DLM45793) ceases to have effect at the close of the first anniversary of the date on which the *Gazette* notice referred to in [section 23A(2)(a)](#LMS1697678) is published, unless—
+
+- (a) a Proclamation taking the land has been published in the *Gazette*; or
+- (b) the Minister or the local authority, as the case may be, has, by a further notice in writing served on the owner of the land, and persons with a registered interest in the land, intended to be taken, so far as they have been ascertained, confirmed the intention, subject to this Act, to take the land; or
+- (c) the intention to take the land is the subject of an inquiry by the Environment Court or an Ombudsman, or the subject of an application for judicial review, for which the specified period is continuing as at the close of that anniversary.
+
+(2) If the Minister or local authority confirms the intention to take the land under subsection (1)(b), the confirmed notice of intention ceases to have effect on the close of the second anniversary of the date of the confirmation unless a Proclamation taking the land is published in the *Gazette* before the close of that anniversary.
+
+(3) If subsection (1)(c) applies, the notice of intention to take the land continues to have effect until the end of the specified period.
+
+(4) If a notice of intention to take land ceases to have effect under this section, the Minister or local authority must not give or serve the notice again until at least 6 months after the date of the original notice or the confirming notice, as the case may require, ceases to have effect.
+
+(5) In this section, **specified period** means the period ending 3 months after the latest date that applies under the following:
+
+- (a) if the intention to take the land is the subject of an inquiry by the Environment Court,—
+  - (i) the date of the Environment Court’s report on the inquiry (or any earlier date on which the court receives written notice of the withdrawal of the objection being inquired into); or
+  - (ii) if the Environment Court’s report, or a recommendation made by the Environment Court in respect of the inquiry, is appealed to the High Court within 3 months after the date of the report, the date of the decision of the High Court (or any earlier date on which the High Court proceedings are discontinued); or
+  - (iii) if the High Court’s decision is appealed to the Court of Appeal or Supreme Court within 3 months after the date of that decision, the date of the decision of the Court of Appeal or Supreme Court (or any earlier date on which the Court of Appeal or Supreme Court proceedings are discontinued); or
+  - (iv) if that decision is made by the Court of Appeal and is appealed to the Supreme Court within 3 months after the date of that decision, the date of the decision of the Supreme Court (or any earlier date on which the Supreme Court proceedings are discontinued):
+- (b) if the intention to take the land is the subject of an inquiry by an Ombudsman, the date of the completion of the inquiry:
+- (c) if the intention to take the land is the subject of an application for judicial review,—
+  - (i) the date of the High Court’s final determination of the application (or any earlier date on which the High Court proceedings are discontinued); or
+  - (ii) if the High Court’s determination is appealed to the Court of Appeal within 3 months after the date of that determination, the date of the decision of the Court of Appeal (or any earlier date on which the Court of Appeal proceedings are discontinued); or
+  - (iii) if the Court of Appeal’s decision is appealed to the Supreme Court within 3 months after the date of that decision, the date of the decision of the Supreme Court (or any earlier date on which the Supreme Court proceedings are discontinued).
+
+1981 No 35 [s 23(4)–(6)](#DLM45793) as at 1 November 2025
+
+<details><summary>Amendment history</summary>
+
+- Section 23D: inserted, on 23 October 2026, by [section 12](../2026/67-public-works-amendment-act-2026.md#LMS1542192) of the Public Works Amendment Act 2026 (2026 No 67).
+
+</details>
+
+<a id="LMS1697686"></a>
+
+#### 23E Recording and notation of matters relating to notice
+
+(1) The responsible chief executive must record a plan in the cadastre if the chief executive—
+
+- (a) receives the plan under [section 23(1)(a)](#DLM45793); and
+- (b) approves the plan as complying with [section 23A(1)](#LMS1697678).
+
+(2) If a copy of a notice of intention to take land is lodged, under [section 23(1)(b)](#DLM45793), with—
+
+- (a) the Registrar-General of Land, that Registrar must, without fee, note the notice on the relevant record of title:
+- (b) a Registrar of the Māori Land Court, that Registrar must, without fee, note the notice on the relevant court record.
+
+(3) Subsection (4) applies if—
+
+- (a) a notice of intention to take land is noted on a record of title or court record of the Māori Land Court under subsection (2); and
+- (b) one of the following (a **relevant event**) occurs:
+  - (i) the notice is withdrawn:
+  - (ii) the notice ceases to have effect under [section 23D](#LMS1697683):
+  - (iii) the land is acquired under [section 17](#DLM45778):
+  - (iv) the land is taken by Proclamation under [section 26](#DLM46014).
+
+(4) The Minister or the local authority, as the case may be, must—
+
+- (a) lodge a notice of the relevant event with the Registrar-General of Land; and
+- (b) if the notice of intention to take land is noted on a court record of the Māori Land Court, lodge a notice of the relevant event with the relevant Registrar of the Māori Land Court.
+
+(5) On receiving a notice under subsection (4) and without fee,—
+
+- (a) the Registrar-General of Land must—
+  - (i) note on the record of title that a notice under that subsection has been lodged; and
+  - (ii) remove the notation of the notice of intention to take land from the record of title:
+- (b) the Registrar of the Māori Land Court must—
+  - (i) note on the court record that a notice under that subsection has been lodged; and
+  - (ii) remove the notation of the notice of intention to take land from the court record.
+
+(6) In this section, **cadastre** has the same meaning as in [section 4](../2002/12-cadastral-survey-act-2002.md#DLM142402) of the Cadastral Survey Act 2002.
+
+1981 No 35 [s 23(7), (8)](#DLM45793) as at 1 November 2025
+
+<details><summary>Amendment history</summary>
+
+- Section 23E: inserted, on 23 October 2026, by [section 12](../2026/67-public-works-amendment-act-2026.md#LMS1542192) of the Public Works Amendment Act 2026 (2026 No 67).
 
 </details>
 
@@ -749,7 +1088,7 @@ Any notifying authority, as defined in [section 59](#DLM46331), may acquire any 
 
 #### 24 Objection to be heard by Environment Court
 
-(1) On receiving a written objection under [section 23](#DLM45793), the Environment Court shall, as soon as practicable, send a copy of the objection to the Minister or local authority, as the case may require.
+(1) On receiving a written objection under [section 23C](#LMS1697680), the Environment Court shall, as soon as practicable, send a copy of the objection to the Minister or local authority, as the case may require.
 
 (2) Within 1 month after receiving a copy of the objection or within such further period as the Environment Court may allow, the Minister or local authority, as the case may require, shall send to the Environment Court and serve on the objector a reply to the objection containing the following information:
 
@@ -773,19 +1112,22 @@ Any notifying authority, as defined in [section 59](#DLM46331), may acquire any 
 (7) The Environment Court shall—
 
 - (a) ascertain the objectives of the Minister or local authority, as the case may require:
-- (b) enquire into the adequacy of the consideration given to alternative sites, routes, or other methods of achieving those objectives:
+- (b) inquire into the adequacy of the consideration given to alternative sites, routes, or other methods of achieving those objectives:
 - (c) in its discretion, send the matter back to the Minister or local authority for further consideration in the light of any directions given by the court:
 - (d) decide whether, in its opinion, it would be fair, sound, and reasonably necessary for achieving the objectives of the Minister or local authority, as the case may require, for the land of the objector to be taken:
 - (e) prepare a written report on the objection and on the court's findings:
 - (f) submit its report and findings to the Minister or local authority, as the case may require.
 
-(8) *\[Repealed\]*
+(8) However, the Environment Court must not undertake the inquiry under subsection (7)(b) if, and to the extent that,—
+
+- (a) there is a designation for the part of the public work for which the land is proposed to be taken; and
+- (b) the land is subject to the designation.
 
 (9) At the same time as the Environment Court submits its report and findings to the Minister or local authority, it shall send a copy of the report and findings to the objector, and make copies of them available to the public.
 
 (10) The report and findings of the Environment Court shall be binding on the Minister or, as the case may be, the local authority.
 
-(11) Any objection filed under [section 23](#DLM45793) may be withdrawn by the objector at any time before the court makes its report and findings under this section.
+(11) Any objection filed under [section 23C](#LMS1697680) may be withdrawn by the objector at any time before the court makes its report and findings under this section.
 
 (12) Where the objection is withdrawn by the objector pursuant to subsection (11), the court shall not be obliged to make a report and findings under this section.
 
@@ -793,11 +1135,14 @@ Any notifying authority, as defined in [section 59](#DLM46331), may acquire any 
 
 (14) Subject to [clauses 75](../2026/70-planning-act-2026.md#LMS1549703) and [84](../2026/70-planning-act-2026.md#LMS1553747) of Schedule 9 of the Planning Act 2026, no appeal shall lie from any report or recommendation of the Environment Court under this section.
 
+(15) The Environment Court must not inquire into the amount of compensation payable under this Act for a taking of land to which an objection relates.
+
 1928 No 21 s 22A(3)–(10); 1973 No 44 s 7(1)
 
 <details><summary>Amendment history</summary>
 
 - Section 24 heading: amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 24(1): amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
 - Section 24(1): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 24(2): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 24(2)(c): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
@@ -809,14 +1154,16 @@ Any notifying authority, as defined in [section 59](#DLM46331), may acquire any 
 - Section 24(6A)(a): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 24(7): substituted, on 31 March 1987, by section 8(1) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
 - Section 24(7): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 24(7)(b): amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
 - Section 24(7)(c): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 24(7)(e): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Section 24(8): repealed, on 31 March 1987, by section 8(1) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
+- Section 24(8): inserted, on 23 October 2026, by [section 13(1)](../2026/67-public-works-amendment-act-2026.md#LMS1542193) of the Public Works Amendment Act 2026 (2026 No 67).
 - Section 24(9): substituted, on 31 March 1987, by section 8(2) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
 - Section 24(9): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 24(10): substituted, on 31 March 1987, by section 8(2) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
 - Section 24(10): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 24(11): substituted, on 31 March 1987, by section 8(2) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
+- Section 24(11): amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
 - Section 24(11): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 24(12): substituted, on 31 March 1987, by section 8(2) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
 - Section 24(12): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
@@ -825,6 +1172,7 @@ Any notifying authority, as defined in [section 59](#DLM46331), may acquire any 
 - Section 24(14): amended, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 24(14): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 24(14): amended, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
+- Section 24(15): inserted, on 23 October 2026, by [section 13(2)](../2026/67-public-works-amendment-act-2026.md#LMS1542193) of the Public Works Amendment Act 2026 (2026 No 67).
 
 </details>
 
@@ -850,20 +1198,40 @@ An Environment Judge or alternate Environment Judge, sitting alone or with any o
 
 #### 26 When Proclamation may issue
 
-(1) If no objection is made within the time allowed under this Act or, if made, is withdrawn by the objector or is disallowed by the Environment Court, and the Minister or, as the case may be, the local authority, is of the opinion that the land should be taken for the public work specified in the notice given under [section 23](#DLM45793), and that no private injury will be done for which due compensation is not provided in this Act, the land intended to be taken may be taken in the following manner:
+(1) Subsection (1C) applies if—
 
-- (a) subject to the provisions of [section 32](#DLM46034)—
-  - (i) a survey plan shall be prepared, in duplicate, showing accurately the position and extent of the land proposed to be taken; and
-  - (ii) such plan shall be signed by the Chief Surveyor as evidence of its accuracy; and
-  - (iii) a duplicate print of the title plan shall be prepared; and
-- (b) in the case of any Government work, the Minister shall recommend the Governor-General to issue a Proclamation taking the land:
-- (c) in the case of any local work—
-  - (i) the local authority shall submit to the Governor-General a request to take the land proposed to be taken, together with the plan in duplicate unless the provisions of [section 32](#DLM46034) apply:
-  - (ii) every such request shall be signed by the chief executive of the local authority, and need not be under seal:
-  - (iii) a statutory declaration by the chairperson or mayor or the chief executive of the local authority, in the form set out in [Schedule 2](#DLM48616), may be accepted by the Governor-General as sufficient without making further inquiry:
-  - (iv) every such declaration shall be accompanied, where applicable, by the relevant report of the Environment Court.
+- (a) the Minister or a local authority, as the case may be, has given and served notice under [section 23](#DLM45793) of an intention to take land required for a public work; and
+- (b) either—
+  - (i) no objection is made within the time permitted for objections; or
+  - (ii) every objection made has been withdrawn by the objector or disallowed by the Environment Court; and
+- (c) in the Minister’s or local authority’s opinion,—
+  - (i) the land should be taken for the public work; and
+  - (ii) no private injury will be done for which due compensation is not provided in this Act.
 
-(2) The Governor-General may, if he thinks fit, by Proclamation declare that the land described in it is taken for the public work. Every such Proclamation shall be gazetted and publicly notified within 1 month after the date of its making; and every such public notification shall contain some readily identifiable description of the land taken, but a Proclamation shall not be invalidated by any error, defect, or delay in its gazetting or public notification.
+(1A) For the purposes of forming the opinion referred to in subsection (1)(c)(i), the Minister or local authority must have regard to—
+
+- (a) the objectives of the Minister or local authority; and
+- (b) the adequacy of the consideration given to alternative sites, routes, or other methods of achieving those objectives; and
+- (c) whether, in the Minister’s or local authority’s opinion, it would be fair, sound, and reasonably necessary for achieving those objectives for the land to be taken.
+
+(1B) However, the Minister or local authority must not have regard to the matter described in subsection (1A)(b) if, and to the extent that,—
+
+- (a) there is a designation for the part of the public work for which the land is proposed to be taken; and
+- (b) the land is subject to the designation.
+
+(1C) The land may be taken in the following manner:
+
+- (a) subject to [section 32](#DLM46034),—
+  - (i) the Minister or local authority must cause a CSD to be prepared that shows accurately the position and extent of the land proposed to be taken; and
+  - (ii) the CSD must be approved as to survey by the responsible chief executive; and
+- (b) in the case of a Government work, the Minister must recommend that the Governor-General issue a Proclamation taking the land; and
+- (c) in the case of a local work,—
+  - (i) the local authority must submit to the Governor-General a request to take the land proposed to be taken, together with the CSD unless [section 32](#DLM46034) applies; and
+  - (ii) the request must be signed by the chief executive of the local authority, and need not be under seal; and
+  - (iii) a statutory declaration by the chairperson, mayor, or chief executive of the local authority, in the form set out in [Schedule 2](#DLM48616), may be accepted by the Governor-General as sufficient without making further inquiry; and
+  - (iv) the declaration must be accompanied, where applicable, by the relevant report of the Environment Court.
+
+(2) The Governor-General may, if he thinks fit, by Proclamation declare that the land described in it is taken for the public work. Every such Proclamation shall be gazetted and publicly notified by the Minister or the local authority, as the case may be, within 1 month after the date of its making; and every such public notification shall contain some readily identifiable description of the land taken, but a Proclamation shall not be invalidated by any error, defect, or delay in its gazetting or public notification.
 
 (3) The land specified in the Proclamation shall, unless otherwise provided in the Proclamation or in this Act or in any other Act, become absolutely vested in fee simple in the Crown or in the local authority, as the case may require, freed and discharged from all mortgages, charges, claims, estates, or interests of whatever kind for the public work named in the Proclamation on the 14th day after the day on which the Proclamation is published in the *Gazette*.
 
@@ -871,11 +1239,11 @@ An Environment Judge or alternate Environment Judge, sitting alone or with any o
 
 <details><summary>Amendment history</summary>
 
-- Section 26(1): substituted, on 31 March 1987, by section 9 of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
-- Section 26(1): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Section 26(1)(c)(ii): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
-- Section 26(1)(c)(iii): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
-- Section 26(1)(c)(iv): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 26(1): replaced, on 23 October 2026, by [section 14(1)](../2026/67-public-works-amendment-act-2026.md#LMS1542194) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 26(1A): inserted, on 23 October 2026, by [section 14(1)](../2026/67-public-works-amendment-act-2026.md#LMS1542194) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 26(1B): inserted, on 23 October 2026, by [section 14(1)](../2026/67-public-works-amendment-act-2026.md#LMS1542194) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 26(1C): inserted, on 23 October 2026, by [section 14(1)](../2026/67-public-works-amendment-act-2026.md#LMS1542194) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 26(2): amended, on 23 October 2026, by [section 14(2)](../2026/67-public-works-amendment-act-2026.md#LMS1542194) of the Public Works Amendment Act 2026 (2026 No 67).
 - Section 26(2): amended, on 31 March 1987, by section 2(7) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
 - Section 26(3): amended, on 31 March 1987, by section 2(7) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
 
@@ -926,6 +1294,207 @@ An Environment Judge or alternate Environment Judge, sitting alone or with any o
 
 </details>
 
+### Land required for combined projects
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 23 October 2026, by [section 15](../2026/67-public-works-amendment-act-2026.md#LMS1542217) of the Public Works Amendment Act 2026 (2026 No 67).
+
+</details>
+
+<a id="LMS1697732"></a>
+
+#### 27A Definitions of terms used in sections 27B to 27D
+
+In [sections 27B to 27D](#LMS1697733), unless the context otherwise requires,—
+
+**action** includes the making of a decision or the forming of an opinion
+
+**combined project** means the 2 or more public works authorised as a combined project under [section 27B(2)](#LMS1697733)
+
+**responsible Minister or local authority** means either of the following:
+
+- (a) the Minister who has control of a Government work:
+- (b) the local authority that has financial responsibility for a local work.
+
+<details><summary>Amendment history</summary>
+
+- Section 27A: inserted, on 23 October 2026, by [section 15](../2026/67-public-works-amendment-act-2026.md#LMS1542217) of the Public Works Amendment Act 2026 (2026 No 67).
+
+</details>
+
+<a id="LMS1697733"></a>
+
+#### 27B Authorisation of combined project
+
+(1) A responsible Minister or local authority may agree with 1 or more other responsible Ministers or local authorities that 2 or more public works should be a combined project.
+
+(2) The Minister may, on application made by or on behalf of the responsible Ministers or local authorities, authorise the public works specified in the application as a combined project if the Minister—
+
+- (a) considers that land may need to be acquired or taken under this Act for each of those public works; and
+- (b) is satisfied that the application is made by or on behalf of every responsible Minister who has control of, or local authority that has financial responsibility for, the public works specified in the application.
+
+(3) The Minister must—
+
+- (a) give written notice of an authorisation to every responsible Minister who, or local authority that, made the application or on whose behalf the application was made; and
+- (b) publicly notify the authorisation.
+
+<details><summary>Amendment history</summary>
+
+- Section 27B: inserted, on 23 October 2026, by [section 15](../2026/67-public-works-amendment-act-2026.md#LMS1542217) of the Public Works Amendment Act 2026 (2026 No 67).
+
+</details>
+
+<a id="LMS1697734"></a>
+
+#### 27C Acquisition or taking of land for combined project
+
+(1) The Minister may do either or both of the following for the purposes of a combined project:
+
+- (a) take any action under this Act to acquire or take land for a Government work that is part of the combined project:
+- (b) on behalf of a local authority that has financial responsibility for a local work that is part of the combined project, take any action under this Act to acquire or take land for that local work as if the Minister were the local authority.
+
+(2) A local authority that has financial responsibility for a local work that is part of a combined project may do any or all of the following for the purposes of the project:
+
+- (a) take any action under this Act to acquire or take land for a local work that is part of the combined project and for which the local authority has financial responsibility:
+- (b) on behalf of another local authority that has financial responsibility for a local work that is part of the combined project, take any action under this Act to acquire or take land for that local work as if the local authority taking the action were the local authority that has financial responsibility for the work:
+- (c) on behalf of the Minister, take any action under this Act to acquire or take land for a Government work that is part of the combined project as if the local authority were the Minister.
+
+(3) Land acquired or taken as the result of actions under subsection (1) or (2) must be acquired in accordance with [section 17(2)](#DLM45778) by, or vested by Proclamation under [section 26](#DLM46014) in,—
+
+- (a) the Crown, if the actions were taken under subsection (1)(a) or (2)(c):
+- (b) the local authority that has financial responsibility for the local work, if the actions were taken under subsection (1)(b) or (2)(a) or (b).
+
+(4) This section does not limit or affect any power that the Minister or a local authority has under any other provision of this Act or other legislation in relation to a public work that is part of a combined project.
+
+<details><summary>Amendment history</summary>
+
+- Section 27C: inserted, on 23 October 2026, by [section 15](../2026/67-public-works-amendment-act-2026.md#LMS1542217) of the Public Works Amendment Act 2026 (2026 No 67).
+
+</details>
+
+<a id="LMS1697736"></a>
+
+#### 27D Compensation and costs relating to combined project
+
+(1) Any claim for compensation under this Act that relates to an acquisition or a taking of land resulting from actions taken in reliance on [section 27C(1) or (2)](#LMS1697734) must be made against—
+
+- (a) the Minister, if the actions were taken by the Minister:
+- (b) the local authority that took the actions, if the actions were taken by a local authority.
+
+(2) All costs and expenses incurred by the Minister in respect of actions taken by the Minister in reliance on [section 27C(1)(b)](#LMS1697734) are recoverable from the local authority on whose behalf the actions were taken as a debt due to the Crown.
+
+(3) All costs and expenses incurred by a local authority in respect of actions taken by it are recoverable, as a debt due to the local authority, from—
+
+- (a) the local authority on whose behalf the actions were taken, if the actions were taken in reliance on [section 27C(2)(b)](#LMS1697734):
+- (b) the Crown, if the actions were taken in reliance on [section 27C(2)(c)](#LMS1697734).
+
+(4) Subsections (2) and (3) are subject to any agreement between the person who is entitled to recover the costs and expenses and the person from whom they are recoverable.
+
+(5) In this section, **costs and expenses** includes any compensation payable by the Minister or a local authority under subsection (1).
+
+<details><summary>Amendment history</summary>
+
+- Section 27D: inserted, on 23 October 2026, by [section 15](../2026/67-public-works-amendment-act-2026.md#LMS1542217) of the Public Works Amendment Act 2026 (2026 No 67).
+
+</details>
+
+### Land required to relocate infrastructure
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 23 October 2026, by [section 15](../2026/67-public-works-amendment-act-2026.md#LMS1542217) of the Public Works Amendment Act 2026 (2026 No 67).
+
+</details>
+
+<a id="LMS1697744"></a>
+
+#### 27E Definitions of terms used in sections 27F to 27H
+
+In this section and [sections 27F to 27H](#LMS1697745), unless the context otherwise requires,—
+
+**infrastructure** has the same meaning as in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
+
+**relocate**, in relation to infrastructure, includes the relocation of the infrastructure with improvements to the infrastructure
+
+**responsible network utility operator**, in relation to infrastructure, means a network utility operator that is a requiring authority for—
+
+- (a) a project or work that is the infrastructure:
+- (b) a network utility operation to which the infrastructure relates.
+
+<details><summary>Amendment history</summary>
+
+- Section 27E: inserted, on 23 October 2026, by [section 15](../2026/67-public-works-amendment-act-2026.md#LMS1542217) of the Public Works Amendment Act 2026 (2026 No 67).
+
+</details>
+
+<a id="LMS1697745"></a>
+
+#### 27F Acquisition or taking of land required to relocate infrastructure
+
+(1) This section applies if—
+
+- (a) infrastructure is owned by the Crown, a local authority, or a responsible network utility operator; and
+- (b) the infrastructure is on land that is directly or indirectly required for a public work or the infrastructure is otherwise affected by a public work; and
+- (c) relocating the infrastructure would enable the public work to be completed or the infrastructure to continue operating.
+
+(2) If the public work is a Government work,—
+
+- (a) the Minister may acquire or take land in accordance with this Act for the purpose of relocating the infrastructure as if the relocation were part of the Government work; but
+- (b) if the infrastructure is owned by a local authority or a responsible network utility operator, the land acquired or taken for that purpose vests in the local authority or responsible network utility operator instead of the Crown.
+
+(3) If the public work is a local work,—
+
+- (a) the local authority may acquire or take land in accordance with this Act for the purpose of relocating the infrastructure as if the relocation were part of the local work; but
+- (b) if the infrastructure is operated by the Crown or a responsible network utility operator, the land acquired or taken for that purpose vests in the Crown or the responsible network utility operator instead of the local authority.
+
+<details><summary>Amendment history</summary>
+
+- Section 27F: inserted, on 23 October 2026, by [section 15](../2026/67-public-works-amendment-act-2026.md#LMS1542217) of the Public Works Amendment Act 2026 (2026 No 67).
+
+</details>
+
+<a id="LMS1697747"></a>
+
+#### 27G Compensation and costs relating to infrastructure relocation
+
+(1) Any claim for compensation under this Act that relates to an acquisition or a taking of land in reliance on [section 27F](#LMS1697745) must,—
+
+- (a) if the acquisition or taking is done in reliance on [section 27F(2)(a)](#LMS1697745), be made against the Minister even if the land is vested in a local authority or a responsible network utility operator under section 27F(2)(b):
+- (b) if the acquisition or taking is done in reliance on [section 27F(3)(a)](#LMS1697745), be made against the local authority even if the land is vested in the Crown or a responsible network utility operator under section 27F(3)(b).
+
+(2) Subsection (3) applies to costs and expenses that are incurred by—
+
+- (a) the Minister in acquiring or taking land that vests in a local authority or responsible network utility operator under [section 27F(2)(b)](#LMS1697745):
+- (b) a local authority in acquiring or taking land that vests in the Crown or a responsible network utility operator under [section 27F(3)(b)](#LMS1697745).
+
+(3) The Minister or local authority may not recover the costs and expenses from the person in whom the land vests unless that person and the Minister or local authority agree otherwise.
+
+(4) In this section, **costs and expenses** includes compensation payable by the Minister or a local authority under subsection (1).
+
+<details><summary>Amendment history</summary>
+
+- Section 27G: inserted, on 23 October 2026, by [section 15](../2026/67-public-works-amendment-act-2026.md#LMS1542217) of the Public Works Amendment Act 2026 (2026 No 67).
+
+</details>
+
+<a id="LMS1697754"></a>
+
+#### 27H Disposal of land acquired or taken for infrastructure relocation
+
+(1) [Sections 40](#DLM46055) and [41](#DLM46068) apply to any disposal of land that is acquired or taken in reliance on [section 27F](#LMS1697745).
+
+(2) For the purposes of subsection (1), if the land is vested in a responsible network utility operator under [section 27F](#LMS1697745) and—
+
+- (a) the land is to be disposed of under [section 40](#DLM46055), the responsible chief executive (rather than the responsible network utility operator) must comply with that section and, where relevant, [section 41](#DLM46068) of this Act and [section 134](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291297) of Te Ture Whenua Maori Act 1993:
+- (b) the land is sold under [section 40](#DLM46055), the purchase money or instalments of purchase money must be paid to the responsible network utility operator.
+
+<details><summary>Amendment history</summary>
+
+- Section 27H: inserted, on 23 October 2026, by [section 15](../2026/67-public-works-amendment-act-2026.md#LMS1542217) of the Public Works Amendment Act 2026 (2026 No 67).
+
+</details>
+
 ### Land required under Infrastructure Funding and Financing Act 2020
 
 <details><summary>Amendment history</summary>
@@ -936,7 +1505,7 @@ An Environment Judge or alternate Environment Judge, sitting alone or with any o
 
 <a id="LMS399365"></a>
 
-#### 27A Transfer of land taken for construction of eligible infrastructure
+#### 27I Transfer of land taken for construction of eligible infrastructure
 
 (1) This section applies to land acquired under this Part by a local authority—
 
@@ -954,7 +1523,8 @@ An Environment Judge or alternate Environment Judge, sitting alone or with any o
 
 <details><summary>Amendment history</summary>
 
-- Section 27A: inserted, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
+- Section 27I: inserted, as section 27A, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
+- Section 27I: renumbered, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
 
 </details>
 
@@ -1010,19 +1580,22 @@ Where any land is taken or set apart for a public work, any subsisting licence, 
 
 <a id="DLM46034"></a>
 
-#### 32 Survey and plan not required in certain cases
+#### 32 Survey and plan (or CSD) not required in certain cases
 
-For the purposes of [sections 20](#DLM45788), [23](#DLM45793), [26](#DLM46014), [36](#DLM46041), [37](#DLM46045), [52](#DLM46307), and [107](#DLM46969)—
+For the purposes of [sections 20](#DLM45788), [23](#DLM45793), [23A](#LMS1697678), [26](#DLM46014), [36](#DLM46041), [37](#DLM46045), [52](#DLM46307), and [107](#DLM46969)—
 
 - (a) where it is proposed to deal with the whole or the residue of the land comprised in any record of title issued under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), it shall be a sufficient identification of the land to describe it as the whole or the residue of the land in the record of title:
 - (b) where it is proposed to deal with land previously dealt with and separately described in any Proclamation, declaration, notice, or Order in Council issued, or deemed to have been issued, under any of those sections, the description there used shall be deemed to be a sufficient identification of the land:
-- (c) where it is proposed to deal with the whole of the land comprised in a separate lot or other surveyed subdivision which is shown on a plan lodged with the Registrar-General of Land in accordance with the provisions of the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), or lodged in the office of the Chief Surveyor of the land district in which the land is situated, it shall be sufficient to identify the land by reference to the lot or subdivision on the plan.
+- (c) where it is proposed to deal with the whole of the land comprised in a separate lot or other surveyed subdivision which is shown on a plan lodged with the Registrar-General of Land in accordance with the provisions of the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), or lodged with the responsible chief executive, it shall be sufficient to identify the land by reference to the lot or subdivision on the plan.
 
 1952 No 58 s 18
 
 <details><summary>Amendment history</summary>
 
+- Section 32 heading: amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 32: amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
 - Section 32(a): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 32(c): amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
 - Section 32(c): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
@@ -1206,9 +1779,9 @@ In this Part, unless the context otherwise requires,—
 
 #### 39AAC When this Part applies
 
-(1) The Minister must use this Part (instead of [Part 2](#DLM45772)) to acquire or take under this Act any land required for a critical infrastructure project that is a Government work.
+(1) The Minister must use this Part (instead of [Part 2](#DLM45772)) to acquire or take under this Act any land required for a critical infrastructure project to the extent that the project is a Government work.
 
-(2) A local authority must use this Part (instead of [Part 2](#DLM45772)) to acquire or take under this Act any land required for a critical infrastructure project that is—
+(2) A local authority must use this Part (instead of [Part 2](#DLM45772)) to acquire or take under this Act any land required for a critical infrastructure project to the extent that the project is—
 
 - (a) a local work for which it has financial responsibility:
 - (b) a local SPV work for which it is the responsible infrastructure authority.
@@ -1218,6 +1791,8 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 39AAC: inserted, on 27 August 2025, by [section 5](../2025/46-public-works-critical-infrastructure-amendment-act-2025.md#LMS1438648) of the Public Works (Critical Infrastructure) Amendment Act 2025 (2025 No 46).
+- Section 39AAC(1): amended, on 23 October 2026, by [section 16](../2026/67-public-works-amendment-act-2026.md#LMS1542218) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 39AAC(2): amended, on 23 October 2026, by [section 16](../2026/67-public-works-amendment-act-2026.md#LMS1542218) of the Public Works Amendment Act 2026 (2026 No 67).
 
 </details>
 
@@ -1264,14 +1839,16 @@ To the extent that any protected Māori land is required for a critical infrastr
 (6) A decision under this section to use [Part 2](#DLM45772) instead of this Part—
 
 - (a) is irreversible; and
-- (b) is only available if the Minister receives a notification under subsection (1) or (3) before any notice of desire to acquire any land required for the project is served under [section 18](#DLM45783); and
+- (b) is only available if the Minister receives a notification under subsection (1) or (3) before any invitation to sell any land required for the project is given under [section 18](#DLM45783); and
 - (c) takes effect from the date of the public notification under subsection (5).
 
-(7) In this section, **publicly notify** means to publish a notice on an internet site maintained by or on behalf of the department responsible for the administration of this Act.
+(7) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 39AAE: inserted, on 27 August 2025, by [section 5](../2025/46-public-works-critical-infrastructure-amendment-act-2025.md#LMS1438648) of the Public Works (Critical Infrastructure) Amendment Act 2025 (2025 No 46).
+- Section 39AAE(6)(b): amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 39AAE(7): repealed, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
 
 </details>
 
@@ -1292,14 +1869,19 @@ To the extent that any protected Māori land is required for a critical infrastr
 (2) For that purpose, [sections 17](#DLM45778) and [18](#DLM45783) of Part 2 apply with the following modifications:
 
 - (a) any reference to a public work must be read as a reference to a critical infrastructure project; and
-- (b) any notice served or lodged by the Minister or local authority under [section 18(1)(a) or (b)](#DLM45783) must specify that the notice relates to a critical infrastructure project; and
-- (c) the references in [section 18(2) and (7)](#DLM45783) to proceeding to take the land under this Act must be read as references to proceeding to take the land under [section 39AAG](#LMS1498094).
+- (b) the reference in [section 17(7)(b)](#DLM45778) to Part 5 must be read as a reference to this Part; and
+- (c) any information provided or invitation to sell given under [section 18(2)(a) or (b)](#DLM45783) must specify that the information or invitation relates to a critical infrastructure project; and
+- (d) the references in [section 18(1) and (4)](#DLM45783) to [section 23](#DLM45793) must be read as references to section 23 as modified by [section 39AAH](#LMS1498095).
 
-(3) To avoid doubt, the estimated amount of compensation required to be provided to the owner under [section 18(1)(c)](#DLM45783) must be an estimate of the compensation to which the owner would be entitled under [section 39AAK](#LMS1498110).
+(3) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 39AAF: inserted, on 27 August 2025, by [section 5](../2025/46-public-works-critical-infrastructure-amendment-act-2025.md#LMS1438648) of the Public Works (Critical Infrastructure) Amendment Act 2025 (2025 No 46).
+- Section 39AAF(2)(b): replaced, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 39AAF(2)(c): replaced, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 39AAF(2)(d): inserted, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 39AAF(3): repealed, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
 
 </details>
 
@@ -1313,20 +1895,23 @@ To the extent that any protected Māori land is required for a critical infrastr
 
 <a id="LMS1498094"></a>
 
-#### 39AAG Minister or local authority may proceed to take land if negotiations unsuccessful
+#### 39AAG Minister or local authority may give and serve notice of intention to take land if negotiations unsuccessful
 
 (1) This section applies if the Minister or a local authority, as the case may be, is unsuccessful in acquiring land required for a critical infrastructure project under [section 39AAF](#LMS1498092) because—
 
 - (a) no agreement has been reached with the owner; or
-- (b) [section 18(7)](#DLM45783) applies.
+- (b) [section 18C(1)](#LMS1697420) applies.
 
-(2) The Minister or local authority may proceed to take the land.
+(2) The Minister or local authority may give and serve a notice of intention to take the land.
 
 (3) For that purpose, [sections 23](#DLM45793) to [26](#DLM46014) of Part 2 apply with the modifications set out in [sections 39AAH](#LMS1498095) to [39AAJ](#LMS1498103).
 
 <details><summary>Amendment history</summary>
 
 - Section 39AAG: inserted, on 27 August 2025, by [section 5](../2025/46-public-works-critical-infrastructure-amendment-act-2025.md#LMS1438648) of the Public Works (Critical Infrastructure) Amendment Act 2025 (2025 No 46).
+- Section 39AAG heading: amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 39AAG(1)(b): amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 39AAG(2): amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
 
 </details>
 
@@ -1334,72 +1919,76 @@ To the extent that any protected Māori land is required for a critical infrastr
 
 #### 39AAH Notice of intention to take land
 
-(1) [Section 23](#DLM45793) must be read as if subsection (1) were replaced with the following subsections:
+(1) [Section 23](#DLM45793) must be read as if a reference to a public work were a reference to a critical infrastructure project.
 
-> (1) When land (other than land owned by the Crown) is required to be taken for a critical infrastructure project, the Minister or the local authority, as the case may be, must—
->
-> - (a) cause a survey to be made and a plan to be prepared, and lodged with the Chief Surveyor, showing the land required to be taken and the names of the owners of the land so far as they can be ascertained; and
-> - (b) cause a notice to be published in the *Gazette* and twice publicly notified that includes the information prescribed in subsection (1AAC); and
-> - (c) serve a notice in the form set out in [Schedule 2B](#LMS1499541) on the owner of, and persons with a registered interest in, the land of the intention to take the land; and
-> - (d) separately, but at the same time as serving the notice under paragraph (c), provide to the owner of, and persons with a registered interest in, the land the reasons on which their or its opinion referred to in subsection (1AA)(b) is based.
->
-> (1AA) However, the Minister or local authority must not give or serve notice under subsection (1)(b) or (c) unless—
->
-> - (a) 1 or more of the following apply:
->   - (i) the project is allowed under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264):
->   - (ii) a designation (as defined in [section 166(1)](../1991/69-resource-management-act-1991.md#DLM236206) of the Resource Management Act 1991) is in place for the project:
->   - (iii) a notice of requirement for the project has been given under [section 168](../1991/69-resource-management-act-1991.md#DLM236221) or [168A](../1991/69-resource-management-act-1991.md#DLM236227) or [clause 4](../1991/69-resource-management-act-1991.md#DLM241208) of Schedule 1 of the Resource Management Act 1991:
->   - (iv) a substantive application has been lodged under the [Fast-track Approvals Act 2024](../2024/56-fast-track-approvals-act-2024.md#LMS943184) for a designation or an alteration to an existing designation and the project will be carried out under that designation or altered designation:
->   - (v) a notice of requirement was lodged under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) for a designation or an alteration to an existing designation and the project will be carried out under that designation or altered designation (*see* [Part 1](../2024/56-fast-track-approvals-act-2024.md#LMS943323) of Schedule 1 of the Fast-track Approvals Act 2024, which continues a fast-track consenting process begun under the Natural and Built Environment Act 2023); and
-> - (b) in the Minister’s or local authority’s opinion, based on the information available to the Minister or local authority at the time the Minister or local authority decides to give or serve the notice under subsection (1)(b) or (c), the land is required to be taken for the project.
->
-> (1AAB) In forming an opinion for the purposes of subsection (1AA)(b),—
->
-> - (a) the Minister must have regard to the matters in [section 26(1B)(a)(i) to (iii)](#DLM46014) (as modified by [section 39AAJ(1)](#LMS1498103)):
-> - (b) the local authority must have regard to the matters in [section 26(1B)(a)(i) to (iii)](#DLM46014) (as modified by [section 39AAJ(1)](#LMS1498103)).
->
-> (1AAC) A notice for the purposes of subsection (1)(b) must include the following information:
->
-> - (a) a general description of the land required to be taken (including the street address or some other readily identifiable description of the place where the land is situated); and
-> - (b) a statement that the land is required for a critical infrastructure project (and that specifies the name of the project); and
-> - (c) a summary of the Minister’s or local authority’s reasons for the opinion the Minister or local authority is required to form under subsection (1AA)(b); and
-> - (d) the period within which a person (other than a person served with a notice under subsection (1)(c)) may—
->   - (i) provide a written indication of their intention to make a submission; and
->   - (ii) make a written submission; and
-> - (e) information about how a person may seek an extension to the period in which those indications and submissions may be submitted; and
-> - (f) the address or addresses to which those indications and submissions must be sent, which must be,—
->   - (i) in the case of indications and submissions provided or made to the Minister, the addresses of the Minister and the responsible department or Crown body; and
->   - (ii) in the case of indications and submissions provided or made to the local authority, its address.
+(2) [Section 23(1)(c)](#DLM45793) must be read as if “Schedule 1” were replaced with “Schedule 2B”.
 
-(2) [Section 23](#DLM45793) must be read as if subsection (3) were replaced with the following subsections:
+(3) [Section 23](#DLM45793) must be read as if the following subsection were inserted after subsection (1):
 
-> (3) Every person having an estate or interest in the land intended to be taken may make a submission on the taking of the land—
+> (1A) A notice that is served under subsection (1)(c) must be accompanied by the reasons why the Minister or local authority formed their or its opinion under subsection (2)(b).
+
+(4) [Section 23](#DLM45793) must be read as if the following subsection were inserted after subsection (2):
+
+> (2A) The Minister or local authority must also not do anything referred to in subsection (1)(b) or (c) unless 1 or more of the following apply:
 >
-> - (a) to the Minister if the land is required for a critical infrastructure project that is a Government work:
-> - (b) to the local authority if the land is required for a critical infrastructure project that is a local work.
+> - (a) the project is allowed under the Resource Management Act 1991:
+> - (b) there is a designation for the project:
+> - (c) a notice of requirement for the project has been given under section 168 or 168A or clause 4 of Schedule 1 of the Resource Management Act 1991:
+> - (d) a substantive application has been lodged under the Fast-track Approvals Act 2024 for a designation or an alteration to an existing designation and the project will be carried out under that designation or altered designation:
+> - (e) a notice of requirement was lodged under the Natural and Built Environment Act 2023 for a designation or an alteration to an existing designation and the project will be carried out under that designation or altered designation (*see* Part 1 of Schedule 1 of the Fast-track Approvals Act 2024, which continues a fast-track consenting process begun under the Natural and Built Environment Act 2023).
+
+(5) [Section 23A(2)](#LMS1697678) must be read as if it were replaced with:
+
+> (2) For the purposes of section 23(1)(b), the notice of intention to take land must—
 >
-> (3A) An indication of an intention to make a submission, and a submission, must be made in accordance with—
+> - (a) be publicly notified and published in the *Gazette*; and
+> - (b) include the following information:
+>   - (i) a general description of the land required to be taken (including the street address or some other readily identifiable description of the place where the land is situated); and
+>   - (ii) a statement that the land is required for a critical infrastructure project (and that specifies the name of the project); and
+>   - (iii) a summary of the Minister’s or local authority’s reasons for the opinion the Minister or local authority is required to form under section 23(2)(b); and
+>   - (iv) the period within which a person (other than a person served with a notice under section 23(1)(c)) may—
+>     - (A) provide a written indication of their intention to make a submission; and
+>     - (B) make a written submission; and
+>   - (v) information about how a person may seek an extension to the period in which those indications and submissions may be submitted; and
+>   - (vi) the address or addresses to which those indications and submissions must be sent, which must be,—
+>     - (A) in the case of indications and submissions provided or made to the Minister, the addresses of the Minister and the responsible department or Crown body; and
+>     - (B) in the case of indications and submissions provided or made to the local authority, its address.
 >
-> - (a) the notice given under subsection (1)(b); or
-> - (b) if the submitter is the owner of, or a person with a registered interest in, the land, the notice served under subsection (1)(c).
-
-(3) [Section 23](#DLM45793) must be read as if subsection (4)(c) were replaced with the following paragraph:
-
-> - (c) the intention to take the land is the subject of a submission to the Minister or local authority, or an inquiry by the Ombudsman, or any application for a judicial review, in which case the notice of intention remains valid for 3 months after, as the case may be,—
->   - (i) the date on which the Minister or local authority provided each submitter with a copy of their or its decision under [section 26(1D)](#DLM46014) (as modified by [section 39AAJ(1)](#LMS1498103)); or
->   - (ii) the date on which the Minister or local authority receives written notice of the withdrawal of the submission; or
->   - (iii) the completion of any inquiry by the Ombudsman; or
->   - (iv) the date of the judicial decision.
-
-(4) [Section 23](#DLM45793) must be read as if the following subsections were inserted after subsection (9):
-
-> (10) For the purposes of subsection (1AAC)(d)(i), the period must be 10 working days from the date on which the notice of intention to take the land is publicly notified for the second time.
+> (3) For the purposes of subsection (2)(b)(iv)(A), the period must be 10 working days from the date on which the notice of intention to take the land is publicly notified.
 >
-> (11) For the purposes of subsection (1AAC)(d)(ii), the period must be 20 working days from the end of the period specified under subsection (10).
+> (4) For the purposes of subsection (2)(b)(iv)(B), the period must be 20 working days from the end of the period specified under subsection (3).
+
+(6) [Section 23C](#LMS1697680) must be read as if it were replaced with:
+
+> #### 23C Submissions on taking of land proposed in notice
+>
+> (1) Every person having an estate or interest in the land for which a notice of intention to take is given or served under section 23 (as modified by section 39AAH) may make a submission on the taking of the land to the person (whether the Minister or a local authority) who gave or served the notice.
+>
+> (2) An indication of an intention to make a submission, and a submission, must be made in accordance with—
+>
+> - (a) the notice given under section 23(1)(b); or
+> - (b) if the submitter is the owner of, or a person with a registered interest in, the land, the notice served under section 23(1)(c) (as modified by section 39AAH).
+
+(7) [Section 23D(1)(c)](#LMS1697683) must be read as if it were replaced with:
+
+> - (c) the intention to take the land is the subject of a submission to the Minister or local authority, an inquiry by an Ombudsman, or an application for judicial review for which the specified period is continuing as at the close of that anniversary.
+
+(8) [Section 23D(5)](#LMS1697683) must be read as if it were replaced with:
+
+> (5) In this section, **specified period** means the period ending 3 months after the latest date that applies under the following:
+>
+> - (a) if the intention to take the land is the subject of a submission,—
+>   - (i) the date on which the Minister or local authority provided each submitter with a copy of their or its decision under section 26(1D) (as modified by section 39AAJ(1)); or
+>   - (ii) the date on which the Minister or local authority receives written notice of the withdrawal of the submission:
+> - (b) if the intention to take the land is the subject of an inquiry by an Ombudsman, the date of the completion of the inquiry:
+> - (c) if the intention to take the land is the subject of an application for judicial review,—
+>   - (i) the date of the High Court’s final determination of the application (or any earlier date on which the High Court proceedings are discontinued); or
+>   - (ii) if the High Court’s determination is appealed to the Court of Appeal within 3 months after the date of that determination, the date of the decision of the Court of Appeal (or any earlier date on which the Court of Appeal proceedings are discontinued); or
+>   - (iii) if the Court of Appeal’s decision is appealed to the Supreme Court within 3 months after the date of that decision, the date of the decision of the Supreme Court (or any earlier date on which the Supreme Court proceedings are discontinued).
 
 <details><summary>Amendment history</summary>
 
-- Section 39AAH: inserted, on 27 August 2025, by [section 5](../2025/46-public-works-critical-infrastructure-amendment-act-2025.md#LMS1438648) of the Public Works (Critical Infrastructure) Amendment Act 2025 (2025 No 46).
+- Section 39AAH: replaced, on 23 October 2026, by [section 17](../2026/67-public-works-amendment-act-2026.md#LMS1542221) of the Public Works Amendment Act 2026 (2026 No 67).
 
 </details>
 
@@ -1413,68 +2002,86 @@ To the extent that any protected Māori land is required for a critical infrastr
 >
 > (1) Subsection (2) applies if the Minister or a local authority, as the case may be,—
 >
-> - (a) gives and serves notice under section 23 (as modified by [section 39AAH](#LMS1498095)) of an intention to take land required for a critical infrastructure project; and
+> - (a) gives and serves notice under section 23 (as modified by section 39AAH) of an intention to take land required for a critical infrastructure project; and
 > - (b) does not receive, in the time frame permitted under subsection (3), a written indication from any person with an estate or interest in the land of their intention to make a submission in relation to the taking of the land.
 >
-> (2) The land may be taken in accordance with section 26 (as modified by [section 39AAJ](#LMS1498103)).
+> (2) The land may be taken in accordance with section 26 (as modified by section 39AAJ).
 >
 > (3) For the purposes of subsection (1)(b), the **time frame permitted** means,—
 >
 > - (a) in relation to a person with an unregistered estate or interest in the land,—
->   - (i) the period for indicating an intention to make a submission stated in the notice given under section 23(1)(b) (as modified by [section 39AAH(1)](#LMS1498095)); or
->   - (ii) that period plus any extension granted to the person under section 25A (as inserted by operation of [section 39AAI](#LMS1498102)):
+>   - (i) the period for indicating an intention to make a submission stated in the notice given under section 23(1)(b); or
+>   - (ii) that period plus any extension granted to the person under section 25A (as inserted by operation of section 39AAI):
 > - (b) in relation to the owner of, and persons with a registered interest in, the land,—
->   - (i) 10 working days from the date on which the notice of intention to take the land is served under section 23(1)(c) (as modified by [section 39AAH(1)](#LMS1498095)); or
->   - (ii) that period plus any extension granted to the owner or person under section 25A (as inserted by operation of [section 39AAI](#LMS1498102)).
+>   - (i) 10 working days from the date on which the notice of intention to take the land is served under section 23(1)(c) (as modified by section 39AAH(1)); or
+>   - (ii) that period plus any extension granted to the owner or person under section 25A (as inserted by operation of section 39AAI).
 >
 > #### 25 Process if submissions received by Minister or local authority
 >
 > (1) This section applies if—
 >
-> - (a) the Minister or local authority, as the case may be, gives and serves notice under section 23 (as modified by [section 39AAH](#LMS1498095)) of their or its intention to take land required for a critical infrastructure project; and
+> - (a) the Minister or local authority, as the case may be, gives and serves notice under section 23 (as modified by section 39AAH) of their or its intention to take land required for a critical infrastructure project; and
 > - (b) in response, the owner or any other person with an estate or interest in the land—
->   - (i) indicates, in writing and in the time frame permitted under section 24 (as modified by [section 39AAI](#LMS1498102)), their intention to make a submission to the Minister or local authority; and
+>   - (i) indicates, in writing and in the time frame permitted under section 24 (as modified by section 39AAI), their intention to make a submission to the Minister or local authority; and
 >   - (ii) in the time frame permitted under subsection (7), makes a submission.
 >
 > **Submissions received by Minister**
 >
-> (2) The responsible department or Crown body must, no later than 10 working days after the latest date on which submissions to the Minister may be received, or within any extension to that period granted to it under section 25A, provide the Minister with—
+> (2) If the Minister receives submissions, subsection (3) applies to—
+>
+> - (a) the responsible department or Crown body; or
+> - (b) if the Minister gave or served the notice under section 23 (as modified by section 39AAH) on behalf of a principal local authority in reliance on section 27C, the principal local authority.
+>
+> (3) The responsible department or Crown body or principal local authority, as the case may be, must, no later than 10 working days after the latest date on which submissions to the Minister may be received, or within any extension to that period granted to it under section 25A, provide the Minister with—
 >
 > - (a) a written response to the submissions received; and
-> - (b) any new information it holds in relation to the matters raised in each submission and that it has not previously supplied to the Minister.
+> - (b) any new information that it holds in relation to the matters raised in each submission and that it has not previously supplied to the Minister.
 >
-> (3) The Minister must send to a submitter a copy of any information received from the department or Crown body in response to their submission, and the submitter has a right to respond to the Minister, with 1 further written submission, no later than 10 working days after receiving the information, or within any extension to that period granted to them under section 25A.
+> (4) The Minister must send to a submitter a copy of any response or other information received from the department or Crown body or principal local authority in response to their submission.
+>
+> (4A) The submitter has a right to respond to the Minister, with 1 further written submission, no later than 10 working days after receiving the response or other information, or within any extension to that period granted to them under section 25A.
 >
 > **Submissions received by local authority**
 >
-> (4) Subject to section 25A(6), the local authority must, no later than 10 working days after the latest date on which submissions to it may be received, send each submitter a written response to their submission, and the submitter has a right to respond to the local authority with 1 further written submission no later than 10 working days after receiving the information, or within any extension to that period granted to them under section 25A.
+> (4B) If a local authority receives submissions, the local authority must, no later than 10 working days after the latest date on which submissions to it may be received, or within any extension to that period under section 25A, send each submitter a written response to their submission.
+>
+> (4C) However, if the local authority gave or served the notice under section 23 (as modified by section 39AAH) on behalf of the Minister or a principal local authority in reliance on section 27C,—
+>
+> - (a) the responsible department or Crown body or principal local authority, as the case may be, must, no later than 10 working days after the latest date on which submissions to the local authority may be received, or within any extension to that period granted to it under section 25A, provide the local authority with—
+>   - (i) a written response to the submissions received; and
+>   - (ii) any new information it holds in relation to the matters raised in each submission and that it has not previously supplied to the local authority; and
+> - (b) the local authority must send to a submitter a copy of any response or other information received from the department or Crown body or principal local authority in response to their submission.
+>
+> (4D) A submitter who receives a response or any other information under subsection (4B) or (4C)(b) has a right to respond to the local authority with 1 further written submission no later than 10 working days after receiving the response or other information, or within any extension to that period granted to them under section 25A.
 >
 > **General provisions applying to all submissions**
 >
-> (5) A submitter may withdraw a submission or further submission at any time before the Minister or local authority considers it for the purposes of forming an opinion under section 26(1) (as modified by [section 39AAJ(1)](#LMS1498103)).
+> (5) A submitter may withdraw a submission or further submission at any time before the Minister or local authority considers it for the purposes of forming an opinion under section 26(1) (as modified by section 39AAJ(1)).
 >
 > (6) No submitter has a right to an oral hearing by the Minister or local authority under this section.
 >
 > (7) For the purposes of subsection (1)(b)(ii), the **time frame permitted** means,—
 >
 > - (a) in relation to a person with an unregistered estate or interest in the land,—
->   - (i) the period for making a submission stated in the notice given under section 23(1)(b) (as modified by [section 39AAH(1)](#LMS1498095)); or
+>   - (i) the period for making a submission stated in the notice given under section 23(1)(b); or
 >   - (ii) that period plus any extension granted to the person under section 25A (calculated from the end date of the period in which that person may indicate their intention to make a submission):
 > - (b) in relation to an owner of, or a person with a registered interest in, the land,—
->   - (i) 20 working days from the date referred to in section 24(3)(b) (as modified by [section 39AAI](#LMS1498102)); or
+>   - (i) 20 working days from the date referred to in section 24(3)(b) (as modified by section 39AAI); or
 >   - (ii) that period plus any extension granted to the person under section 25A (calculated from the end date of the period in which the owner or person may indicate their intention to make a submission).
 >
-> (8) In this section, a reference to section 25A must be read as a reference to section 25A as inserted by operation of [section 39AAI](#LMS1498102).
+> (8) In this section, a reference to section 25A must be read as a reference to section 25A as inserted by operation of section 39AAI.
+>
+> (9) In this section and section 25A, **principal local authority** means a local authority on whose behalf a notice is given or served under section 23 (as modified by section 39AAH) by the Minister or another local authority in reliance on section 27C.
 >
 > #### 25A Extensions to submission procedure time frames
 >
-> (1) An interested person may request the Minister or a local authority, as the case may be, to grant 1 or more extensions to 1 or more of the following time frames specified in a notice given or served under section 23 (as modified by [section 39AAH](#LMS1498095)):
+> (1) An interested person may request the Minister or a local authority, as the case may be, to grant 1 or more extensions to 1 or more of the following time frames specified in a notice given or served under section 23 (as modified by section 39AAH):
 >
 > - (a) the period within which the interested person may provide a written indication of their intention to make a submission:
 > - (b) the period within which the interested person may make a submission:
 > - (c) the period within which the interested person may make a further submission.
 >
-> (2) A responsible department or Crown body may request the Minister to grant 1 or more extensions to the time frame specified in section 25(2) (as modified by [section 39AAI](#LMS1498102)).
+> (2) A responsible department or Crown body or principal local authority may request the Minister or a local authority, as the case may be, to grant 1 or more extensions to the time frame specified in section 25(3) or (4C) (as modified by section 39AAI).
 >
 > (3) A request must be in writing.
 >
@@ -1486,11 +2093,11 @@ To the extent that any protected Māori land is required for a critical infrastr
 > (5) The Minister or local authority must—
 >
 > - (a) decide whether to grant a request as soon as practicable, but no later than 3 working days after receiving the request; and
-> - (b) as soon as practicable, give written notice of that decision to the interested person, responsible department or Crown body, or local authority, as the case may be.
+> - (b) as soon as practicable, give written notice of that decision to the interested person, responsible department or Crown body, or principal local authority, as the case may be.
 >
 > (6) If the decision relates to a request under subsection (2), the Minister must also give written notice of their decision to all interested persons who have made a submission.
 >
-> (7) A local authority may extend the time by which it must send written responses to submitters under section 25(4) (as modified by [section 39AAI](#LMS1498102))—
+> (7) A local authority may extend the time by which it must send written responses to submitters under section 25(4B) (as modified by section 39AAI)—
 >
 > - (a) by no more than 20 working days; and
 > - (b) if it considers it reasonable to do so; and
@@ -1501,6 +2108,12 @@ To the extent that any protected Māori land is required for a critical infrastr
 <details><summary>Amendment history</summary>
 
 - Section 39AAI: inserted, on 27 August 2025, by [section 5](../2025/46-public-works-critical-infrastructure-amendment-act-2025.md#LMS1438648) of the Public Works (Critical Infrastructure) Amendment Act 2025 (2025 No 46).
+- Section 39AAI: amended, on 23 October 2026, by [section 18(1)](../2026/67-public-works-amendment-act-2026.md#LMS1542223) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 39AAI: amended, on 23 October 2026, by [section 18(2)](../2026/67-public-works-amendment-act-2026.md#LMS1542223) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 39AAI: amended, on 23 October 2026, by [section 18(3)](../2026/67-public-works-amendment-act-2026.md#LMS1542223) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 39AAI: amended, on 23 October 2026, by [section 18(4)](../2026/67-public-works-amendment-act-2026.md#LMS1542223) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 39AAI: amended, on 23 October 2026, by [section 18(5)](../2026/67-public-works-amendment-act-2026.md#LMS1542223) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 39AAI: amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
 
 </details>
 
@@ -1508,14 +2121,14 @@ To the extent that any protected Māori land is required for a critical infrastr
 
 #### 39AAJ When Proclamation may issue
 
-(1) [Section 26](#DLM46014) must be read as if subsection (1) were replaced with the following subsections:
+(1) [Section 26](#DLM46014) must be read as if subsections (1) to (1C) were replaced with the following subsections:
 
 > (1) Subsection (1C) applies if—
 >
-> - (a) the Minister or a local authority has given and served notice under section 23 (as modified by [section 39AAH](#LMS1498095)) of an intention to take land required for a critical infrastructure project; and
+> - (a) the Minister or a local authority has given and served notice under section 23 (as modified by section 39AAH) of an intention to take land required for a critical infrastructure project; and
 > - (b) either—
->   - (i) section 24(2) (as modified by [section 39AAI](#LMS1498102)) applies; or
->   - (ii) the applicable time frame permitted for submissions and further submissions under section 25 (as modified by [section 39AAI](#LMS1498102)) has expired; and
+>   - (i) section 24(2) (as modified by section 39AAI) applies; or
+>   - (ii) the applicable time frame permitted for submissions and further submissions under section 25 (as modified by section 39AAI) has expired; and
 > - (c) the Minister or local authority, as the case may be, is of the opinion that—
 >   - (i) the land should be taken for the critical infrastructure project; and
 >   - (ii) no private injury will be done for which due compensation is not provided in this Act.
@@ -1523,32 +2136,36 @@ To the extent that any protected Māori land is required for a critical infrastr
 > (1A) In forming an opinion for the purposes of subsection (1)(c),—
 >
 > - (a) the Minister must have regard to—
->   - (i) every submission and further submission that is made within the applicable time frame permitted under section 25 (as modified by [section 39AAI](#LMS1498102)) and not withdrawn; and
+>   - (i) every submission and further submission that is made within the applicable time frame permitted under section 25 (as modified by section 39AAI) and not withdrawn; and
 >   - (ii) the responses and other information provided to the Minister under that section:
-> - (b) the local authority must have regard to every submission and further submission that is made within the applicable time frame permitted under section 25 (as modified by [section 39AAI](#LMS1498102)) and not withdrawn.
+> - (b) the local authority must have regard to every submission and further submission that is made within the applicable time frame permitted under section 25 (as modified by section 39AAI) and not withdrawn.
 >
 > (1B) In forming an opinion for the purposes of subsection (1)(c)(i),—
 >
 > - (a) the Minister must also have regard to—
->   - (i) the objectives of the responsible department or Crown body; and
+>   - (i) the objectives of the Minister; and
 >   - (ii) the adequacy of the consideration given to alternative sites, routes, or other methods of achieving those objectives; and
->   - (iii) whether, in the Minister’s opinion, it would be fair, sound, and reasonably necessary for achieving the objectives of the department or Crown body for the land to be taken:
+>   - (iii) whether, in the Minister’s opinion, it would be fair, sound, and reasonably necessary for achieving those objectives for the land to be taken:
 > - (b) the local authority must also have regard to—
 >   - (i) its objectives; and
 >   - (ii) the adequacy of the consideration given to alternative sites, routes, or other methods of achieving those objectives; and
 >   - (iii) whether, in its opinion, it would be fair, sound, and reasonably necessary for achieving its objectives for the land to be taken.
 >
-> (1C) The land intended to be taken may be taken in the following manner:
+> (1BA) However, the Minister or local authority must not have regard to the matter described in subsection (1B)(a)(ii) or (b)(ii) (as applicable) if, and to the extent that,—
 >
-> - (a) subject to [section 32](#DLM46034),—
->   - (i) a survey plan must be prepared showing accurately the position and extent of the land proposed to be taken; and
->   - (ii) the plan must be signed by the Chief Surveyor as evidence of its accuracy; and
->   - (iii) a duplicate print of the title plan must be prepared:
-> - (b) in the case of a Government work, the Minister must recommend the Governor-General to issue a Proclamation taking the land:
+> - (a) there is a designation for the part of the critical infrastructure project for which the land is proposed to be taken; and
+> - (b) the land is subject to the designation.
+>
+> (1C) The land may be taken in the following manner:
+>
+> - (a) subject to section 32,—
+>   - (i) the Minister or a local authority, as the case may be, must cause a CSD to be prepared that shows accurately the position and extent of the land proposed to be taken; and
+>   - (ii) the CSD must be approved as to survey by the responsible chief executive; and
+> - (b) in the case of a Government work, the Minister must recommend that the Governor-General issue a Proclamation taking the land; and
 > - (c) in the case of a local work,—
->   - (i) the local authority must submit to the Governor-General a request to take the land proposed to be taken, together with the title plan unless [section 32](#DLM46034) applies:
->   - (ii) the request must be signed by the chief executive of the local authority, and need not be under seal:
->   - (iii) a statutory declaration by the chairperson, mayor, or chief executive of the local authority, in the form set out in [Schedule 2](#DLM48616), may be accepted by the Governor-General as sufficient without making further inquiry.
+>   - (i) the local authority must submit to the Governor-General a request to take the land proposed to be taken, together with the CSD unless section 32 applies; and
+>   - (ii) the request must be signed by the chief executive of the local authority, and need not be under seal; and
+>   - (iii) a statutory declaration by the chairperson, mayor, or chief executive of the local authority, in the form set out in Schedule 2, may be accepted by the Governor-General as sufficient without making further inquiry.
 >
 > (1D) The Minister or the local authority must provide each submitter with a copy of their or its decision in relation to whether to proceed under subsection (1C).
 
@@ -1557,6 +2174,54 @@ To the extent that any protected Māori land is required for a critical infrastr
 <details><summary>Amendment history</summary>
 
 - Section 39AAJ: inserted, on 27 August 2025, by [section 5](../2025/46-public-works-critical-infrastructure-amendment-act-2025.md#LMS1438648) of the Public Works (Critical Infrastructure) Amendment Act 2025 (2025 No 46).
+- Section 39AAJ(1): amended, on 23 October 2026, by [section 19(1)](../2026/67-public-works-amendment-act-2026.md#LMS1542224) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 39AAJ(1): amended, on 23 October 2026, by [section 19(2)](../2026/67-public-works-amendment-act-2026.md#LMS1542224) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 39AAJ(1): amended, on 23 October 2026, by [section 19(3)](../2026/67-public-works-amendment-act-2026.md#LMS1542224) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 39AAJ(1): amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
+
+</details>
+
+### Combined projects
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 23 October 2026, by [section 20](../2026/67-public-works-amendment-act-2026.md#LMS1542227) of the Public Works Amendment Act 2026 (2026 No 67).
+
+</details>
+
+<a id="LMS1698207"></a>
+
+#### 39AAJA Combined projects
+
+(1) [Sections 27A to 27D](#LMS1697732) apply to a public work that is the whole or a part of a critical infrastructure project.
+
+(2) For the purposes of subsection (1), the public work, together with 1 or more other public works, may be authorised as a combined project in accordance with [section 27B](#LMS1697733) regardless of whether the other public works—
+
+- (a) are part of the same critical infrastructure project:
+- (b) are the whole or a part of a different critical infrastructure project:
+- (c) are not the whole or a part of a critical infrastructure project.
+
+(3) If the combined project includes—
+
+- (a) public works of the kind described in subsection (2)(a) or (b), actions taken in reliance on [section 27C](#LMS1697734) to acquire or take land for those works must be taken—
+  - (i) in accordance with this Part; or
+  - (ii) if an exception in [section 39AAD](#LMS1498088) or [39AAE](#LMS1498090) applies, in accordance with [Part 2](#DLM45772):
+- (b) public works of the kind described in subsection (2)(c), actions taken in reliance on [section 27C](#LMS1697734) to acquire or take land for those works must be taken in accordance with [Part 2](#DLM45772).
+
+(4) This section is to avoid doubt.
+
+**Example**
+
+**Guidance note**
+
+*See* [section 72H](#LMS1698926) for the additional compensation payable for land that is acquired for a public work that—
+
+- (a) is not the whole or a part of a critical infrastructure project; but
+- (b) is part of a combined project that includes a critical infrastructure project.
+
+<details><summary>Amendment history</summary>
+
+- Section 39AAJA: inserted, on 23 October 2026, by [section 20](../2026/67-public-works-amendment-act-2026.md#LMS1542227) of the Public Works Amendment Act 2026 (2026 No 67).
 
 </details>
 
@@ -1580,7 +2245,7 @@ To the extent that any protected Māori land is required for a critical infrastr
 
 (2) The compensation to be paid is—
 
-- (a) compensation to which the owner is entitled under [Part 5](#DLM46329) for the acquiring or taking of the land, except any compensation payable under [section 72A(1)(b) or (c)](#DLM7237216); and
+- (a) compensation to which the owner is entitled under [Part 5](#DLM46329) for the acquiring or taking of the land, except any compensation payable under [section 72DA(1)](#LMS1698721); and
 - (b) compensation in recognition of the land being acquired or taken for a critical infrastructure project; and
 - (c) compensation in recognition of the benefit to the Crown or local authority in not having to take the land compulsorily, if the owner is party to an agreement by which the land is acquired before a notice of intention to take the land is given or served under [section 23](#DLM45793) (as modified by [section 39AAH](#LMS1498095)).
 
@@ -1609,21 +2274,31 @@ To the extent that any protected Māori land is required for a critical infrastr
 - (a) paid only to those owners of land who qualify under subsection (1); and
 - (b) apportioned between those qualifying owners in proportion to the individual value each owner has in the land.
 
-(7) For the purposes of this section, an owner of land referred to in [section 18(7)(c), (d), or (e)](#DLM45783) must be treated as if they were a party to an agreement by which the land is acquired before a notice of intention to take the land is given or served under [section 23](#DLM45793).
+(7) For the purposes of subsection (2)(c),—
 
-(8) In this section,—
+- (a) a notice of intention to take land that is given or served under [section 23](#DLM45793) must be ignored if the notice is withdrawn or ceases to have effect before the land is acquired by an agreement:
+- (b) an owner of land referred to in [section 18C(1)(c), (d), or (e)](#LMS1697420) must be treated as if they were party to an agreement by which their land is acquired before a notice of intention to take the land is given or served under [section 23](#DLM45793).
 
-**owner** has the same meaning as in [section 59](#DLM46331)
+(8) This section is subject to section 72J (which relates to the relationship between different entitlements to compensation for acquisition by agreement).
 
-**total land value** has the same meaning as in [section 72B](#DLM7237226).
+(9) To avoid doubt,—
 
-(9) In subsection (6)(b), **individual value** means the portion of total land value for each category of interest or estate in land (for example, all leasehold interests in land) that is payable to an owner described in subsection (6)(a), determined by the percentage of the relevant category of interest or estate that the owner holds.
+- (a) this section does not limit or affect any entitlement to compensation under this Act that an owner of land to whom subsection (1) does not apply may have (for example, if the Minister seeks agreement only with the fee simple owner of a parcel of land and the land is acquired or taken under this Part, an owner of any other estate or interest in that same parcel is entitled to compensation under this Act if the Act so provides for it):
+- (b) for the purposes of subsection (1)(b), land acquired by an agreement entered into under [section 17](#DLM45778) as applied by [section 39AAF](#LMS1498092) is acquired under this Part regardless of whether a decision under [section 39AAE](#LMS1498090) to use [Part 2](#DLM45772) to acquire or take land required for the critical infrastructure project is made after the agreement is entered into.
 
-(10) To avoid doubt, this section does not limit or affect any entitlement to compensation under this Act that an owner of land to which subsection (1) does not apply may have. (For example, if the Minister seeks agreement only with the fee simple owner of a parcel of land and the land is acquired or taken under this Part, an owner of any other estate or interest in that same parcel is entitled to compensation under this Act if the Act so provides for it.)
+(10) In this section and [section 39AAL](#LMS1498111),—
+
+- (a) a term defined in [section 59](#DLM46331) or [72B](#DLM7237226) has the same meaning as in that section; but
+- (b) **individual value** means the portion of category value that is payable to an owner who qualifies for compensation under subsection (1), determined by the percentage of the relevant category of interest or estate that is held by the owner in land.
 
 <details><summary>Amendment history</summary>
 
 - Section 39AAK: inserted, on 27 August 2025, by [section 5](../2025/46-public-works-critical-infrastructure-amendment-act-2025.md#LMS1438648) of the Public Works (Critical Infrastructure) Amendment Act 2025 (2025 No 46).
+- Section 39AAM(2)(a): amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 39AAK(7): replaced, on 23 October 2026, by [section 21](../2026/67-public-works-amendment-act-2026.md#LMS1542229) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 39AAK(8): replaced, on 23 October 2026, by [section 21](../2026/67-public-works-amendment-act-2026.md#LMS1542229) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 39AAK(9): replaced, on 23 October 2026, by [section 21](../2026/67-public-works-amendment-act-2026.md#LMS1542229) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 39AAK(10): replaced, on 23 October 2026, by [section 21](../2026/67-public-works-amendment-act-2026.md#LMS1542229) of the Public Works Amendment Act 2026 (2026 No 67).
 
 </details>
 
@@ -1674,7 +2349,7 @@ To the extent that any protected Māori land is required for a critical infrastr
 (2) The Minister must not recommend the making of an Order in Council under this section unless the Minister is of the opinion that it is necessary or desirable to do so having regard to the following:
 
 - (a) the purposes of the compensation payable under [section 39AAK](#LMS1498110); and
-- (b) the matters in [section 72E(2)(b) to (e)](#DLM7237258); and
+- (b) the matters in [section 72E(2)(b) to (e)](#DLM7237258) (other than section 72E(2)(da)); and
 - (c) the affordability of the compensation for the relevant departments, Crown bodies, and local authorities; and
 - (d) comments received in response to public consultation under subsection (3).
 
@@ -1697,6 +2372,7 @@ To the extent that any protected Māori land is required for a critical infrastr
 <details><summary>Amendment history</summary>
 
 - Section 39AAM: inserted, on 27 August 2025, by [section 5](../2025/46-public-works-critical-infrastructure-amendment-act-2025.md#LMS1438648) of the Public Works (Critical Infrastructure) Amendment Act 2025 (2025 No 46).
+- Section 39AAM(2)(b): amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
 
 </details>
 
@@ -1744,24 +2420,28 @@ To the extent that any protected Māori land is required for a critical infrastr
 
 <a id="LMS1498115"></a>
 
-#### 39AAO Modifications to this Act for purposes of this Part
+#### 39AAO Application of this Act and other legislation for purposes of this Part
+
+**Application of this Act**
 
 (1) For the purposes of this Part, this Act applies—
 
 - (a) with the modifications made by this Part; and
-- (b) with the modifications set out in the rest of this section; and
+- (b) with the modification made by subsection (2); and
 - (c) with any other necessary modifications.
 
-(2) [Section 4(6)(a)(iii)](#DLM45738) must be read as if the reference to objections included a reference to any rights to make a submission under section 23(3) (as modified by [section 39AAH(2)](#LMS1498095)) or further submission under section 25 (as modified by [section 39AAI](#LMS1498102)).
+(2) [Section 4(6)(a)(iii)](#DLM45738) must be read as if the reference to objections included a reference to any rights to make a submission under [section 23C](#LMS1697680) (as modified by [section 39AAH(6)](#LMS1498095)) or further submission under [section 25](#DLM46009) (as modified by [section 39AAI](#LMS1498102)).
 
-(3) A notice under this Part may also be served or given—
+**Application of other legislation**
 
-- (a) by sending it to the last known electronic address of the person on whom it is to be served or to whom it is to be given; or
-- (b) by sending it to the last known electronic address of any agent or attorney of that person.
+(3) To avoid doubt, for the purposes of this Part, other legislation that refers to a provision of this Act that is modified by this Part in a particular case applies, in relation to that case,—
+
+- (a) as if the other legislation referred to the provision as modified by this Part; and
+- (b) with any other necessary modifications.
 
 <details><summary>Amendment history</summary>
 
-- Section 39AAO: inserted, on 27 August 2025, by [section 5](../2025/46-public-works-critical-infrastructure-amendment-act-2025.md#LMS1438648) of the Public Works (Critical Infrastructure) Amendment Act 2025 (2025 No 46).
+- Section 39AAO: replaced, on 23 October 2026, by [section 22](../2026/67-public-works-amendment-act-2026.md#LMS1542231) of the Public Works Amendment Act 2026 (2026 No 67).
 
 </details>
 
@@ -1781,6 +2461,283 @@ To the extent that any protected Māori land is required for a critical infrastr
 <details><summary>Amendment history</summary>
 
 - Section 39AAP: inserted, on 27 August 2025, by [section 5](../2025/46-public-works-critical-infrastructure-amendment-act-2025.md#LMS1438648) of the Public Works (Critical Infrastructure) Amendment Act 2025 (2025 No 46).
+
+</details>
+
+<a id="LMS1698168"></a>
+
+## Part 2B Acquisition or taking of land for Transpower works
+
+<details><summary>Amendment history</summary>
+
+- Part 2B: inserted, on 23 October 2026, by [section 23](../2026/67-public-works-amendment-act-2026.md#LMS1542290) of the Public Works Amendment Act 2026 (2026 No 67).
+
+</details>
+
+<a id="LMS1698155"></a>
+
+#### 39A Interpretation
+
+In this Part, unless the context otherwise requires,—
+
+**acquired or taken for a Transpower work**, in relation to land, means land that is transferred or surrendered to Transpower, or vested in Transpower, for a Transpower work in reliance on [section 39B](#LMS1698157) or under [section 39C](#LMS1698158) or [39D](#LMS1698159)
+
+**Minister** means the Minister for Land Information
+
+**Transpower work**—
+
+- (a) means a project or work—
+  - (i) for which Transpower is a requiring authority:
+  - (ii) that relates to a network utility operation for which Transpower is a requiring authority:
+- (b) includes anything required directly or indirectly for the project or work.
+
+<details><summary>Amendment history</summary>
+
+- Section 39A: inserted, on 23 October 2026, by [section 23](../2026/67-public-works-amendment-act-2026.md#LMS1542290) of the Public Works Amendment Act 2026 (2026 No 67).
+
+</details>
+
+### Acquisition or taking of land for Transpower works
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 23 October 2026, by [section 23](../2026/67-public-works-amendment-act-2026.md#LMS1542290) of the Public Works Amendment Act 2026 (2026 No 67).
+
+</details>
+
+<a id="LMS1698157"></a>
+
+#### 39B Acquisition or taking of land for Transpower work
+
+(1) This section applies if land is required for a Transpower work.
+
+(2) Transpower may, for the purposes of acquiring the land or having the land taken for the Transpower work, do either or both of the following as if Transpower were the Minister:
+
+- (a) enter into an agreement to purchase the land under [section 17](#DLM45778):
+- (b) comply with [section 18(2)](#DLM45783).
+
+(3) If Transpower enters into an agreement to purchase the land under [section 17](#DLM45778), the agreement may be implemented by—
+
+- (a) the registration or notation of an instrument under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) that is suitable for acquiring the land for the Transpower work; or
+- (b) a declaration under [section 20](#DLM45788) made by the Minister—
+  - (i) on the request of Transpower; and
+  - (ii) to avoid doubt, on the Minister being satisfied of the matters set out in [section 20(1)(a) and (b)](#DLM45788).
+
+(4) If Transpower complies with [section 18(2)](#DLM45783), the Minister may—
+
+- (a) give and serve a notice of intention to take the land for the Transpower work in accordance with [section 18(4)](#DLM45783); and
+- (b) otherwise proceed to take the land for the work in accordance with this Act.
+
+(5) If any of paragraphs (a) to (e) of [section 18C(1)](#LMS1697420) apply in relation to the land, the Minister may—
+
+- (a) give and serve a notice of intention to take the land for the Transpower work in accordance with that section; and
+- (b) otherwise proceed to take the land for the work in accordance with this Act.
+
+(6) For the purposes of subsections (2) to (5),—
+
+- (a) [sections 17](#DLM45778) and [18](#DLM45783) apply as if a reference in those sections to the Crown were a reference to Transpower:
+- (b) [sections 18(4)(b) and (6)](#DLM45783), [18A(3)](#LMS1697409), [18B(2) and (5)](#LMS1697415), [18C(1)(a)](#LMS1697420) and [19](#DLM45786), apply as if the references in those sections to the Minister were references to Transpower:
+- (c) [section 27B](#LMS1697733) applies as if the responsible Minister for the Transpower work were the Minister for State Owned Enterprises:
+- (d) [section 27C(3)(a)](#LMS1697734) applies as if the reference in that section to the Crown were a reference to Transpower:
+- (e) those sections, and the other provisions of this Act that apply for the purposes of subsection (4), apply—
+  - (i) as modified by [Part 2A](#LMS1498117), if the land is to be acquired or taken under that Part (which relates to critical infrastructure projects):
+  - (ii) as modified by [Part 2C](#LMS1690172), if the land is to be acquired or taken in reliance on that Part (which relates to emergency recovery).
+
+(7) The effect of—
+
+- (a) a declaration made under [section 20](#DLM45788) for the purposes of subsection (3)(b) is to transfer or surrender the land to Transpower instead of the Crown:
+- (b) a Proclamation made under [section 26](#DLM46014) for the purposes of subsection (4) or (5) is to vest the land in Transpower instead of the Crown.
+
+<details><summary>Amendment history</summary>
+
+- Section 39B: inserted, on 23 October 2026, by [section 23](../2026/67-public-works-amendment-act-2026.md#LMS1542290) of the Public Works Amendment Act 2026 (2026 No 67).
+
+</details>
+
+<a id="LMS1698158"></a>
+
+#### 39C Transfer of existing public works to Transpower
+
+(1) The Minister or a local authority may dispose of an existing public work or part of an existing public work to Transpower for a Transpower work in accordance with [section 50](#DLM46305).
+
+(2) For the purposes of subsection (1),—
+
+- (a) the disposal is not subject to [sections 40](#DLM46055) and [41](#DLM46068):
+- (b) if an agreement under [section 50](#DLM46305) involves a change of ownership of any land, the land may be transferred or surrendered to Transpower by declaration made under [section 20](#DLM45788) by the Minister—
+  - (i) on the request of Transpower; and
+  - (ii) to avoid doubt, on the Minister being satisfied of the matters set out in [section 20(1)(a) and (b)](#DLM45788).
+
+<details><summary>Amendment history</summary>
+
+- Section 39C: inserted, on 23 October 2026, by [section 23](../2026/67-public-works-amendment-act-2026.md#LMS1542290) of the Public Works Amendment Act 2026 (2026 No 67).
+
+</details>
+
+<a id="LMS1698159"></a>
+
+#### 39D Setting apart land for Transpower work
+
+(1) This section applies if—
+
+- (a) land described in any of [section 52(1)(a) to (d)](#DLM46307) is required for a Transpower work; or
+- (b) land acquired or taken for a Transpower work is required for a different Transpower work.
+
+(2) The Minister may, by notice in the *Gazette*, set the land apart for the Transpower work if the requirements in subsection (3) are met.
+
+(3) The requirements are that—
+
+- (a) Transpower has requested the setting apart; and
+- (b) in the case of land held by the Crown that is not of a kind referred to in [section 52(2) or (3)](#DLM46307), the setting apart—
+  - (i) has the Minister’s consent; and
+  - (ii) is on the terms and conditions (including price) agreed by Transpower and the Minister; and
+- (c) in the case of land that is of a kind referred to in [section 52(2) or (3)](#DLM46307), the setting apart—
+  - (i) has the consent of the relevant Minister under that section (which applies as if a reference to subsection (1) of [section 52](#DLM46307) were a reference to subsection (2) of this section); and
+  - (ii) is on the terms and conditions (including price) agreed by Transpower and the relevant Minister.
+
+(4) The setting apart of land under subsection (2)—
+
+- (a) may be done without complying with any other provision of this Act in respect of the acquisition of land for the purpose of the Transpower work; and
+- (b) is not subject to [sections 40](#DLM46055) and [41](#DLM46068).
+
+(5) Land set apart under subsection (2) vests in Transpower.
+
+<details><summary>Amendment history</summary>
+
+- Section 39D: inserted, on 23 October 2026, by [section 23](../2026/67-public-works-amendment-act-2026.md#LMS1542290) of the Public Works Amendment Act 2026 (2026 No 67).
+
+</details>
+
+<a id="LMS1698160"></a>
+
+#### 39E Compensation and costs if land taken for Transpower work
+
+(1) Any claim for compensation under this Act in relation to the taking of land in reliance on [section 39B(4) or (5)](#LMS1698157) must be made against the Minister.
+
+(2) All costs and expenses incurred by the Minister in respect of the taking (including any compensation payable by the Minister) are recoverable from Transpower as a debt due to the Crown.
+
+<details><summary>Amendment history</summary>
+
+- Section 39E: inserted, on 23 October 2026, by [section 23](../2026/67-public-works-amendment-act-2026.md#LMS1542290) of the Public Works Amendment Act 2026 (2026 No 67).
+
+</details>
+
+<a id="LMS1698161"></a>
+
+#### 39F When Transpower’s ability to acquire land outside this Act is affected
+
+(1) This Part does not limit or affect Transpower’s ability to acquire land (including for a Transpower work) that Transpower has other than under this Act.
+
+(2) However, if, for the purpose of acquiring land for a Transpower work, Transpower provides information to a person in accordance with [section 18(2)(a)](#DLM45783), that land must not be acquired for the Transpower work other than in accordance with this Act.
+
+(3) Subsection (2) does not apply on and from the tenth anniversary of the date on which Transpower gives the information.
+
+<details><summary>Amendment history</summary>
+
+- Section 39F: inserted, on 23 October 2026, by [section 23](../2026/67-public-works-amendment-act-2026.md#LMS1542290) of the Public Works Amendment Act 2026 (2026 No 67).
+
+</details>
+
+### Dealing with land acquired or taken for Transpower work
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 23 October 2026, by [section 23](../2026/67-public-works-amendment-act-2026.md#LMS1542290) of the Public Works Amendment Act 2026 (2026 No 67).
+
+</details>
+
+<a id="LMS1698163"></a>
+
+#### 39G Disposal of land not required for Transpower work
+
+(1) [Sections 40](#DLM46055) and [41](#DLM46068) apply to any disposal of land that has been acquired or taken for a Transpower work.
+
+(2) For the purposes of subsection (1),—
+
+- (a) if the land is to be disposed of under [section 40](#DLM46055), the responsible chief executive (rather than Transpower) must comply with that section and, where relevant, [section 41](#DLM46068) of this Act and [section 134](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291297) of Te Ture Whenua Maori Act 1993:
+- (b) if the land is sold under [section 40](#DLM46055), the purchase money or instalments of purchase money must be paid to Transpower.
+
+<details><summary>Amendment history</summary>
+
+- Section 39G: inserted, on 23 October 2026, by [section 23](../2026/67-public-works-amendment-act-2026.md#LMS1542290) of the Public Works Amendment Act 2026 (2026 No 67).
+
+</details>
+
+<a id="LMS1698164"></a>
+
+#### 39H Issue of record of title to land acquired for Transpower work
+
+(1) The Registrar-General of Land must, in accordance with [section 47(1)](#DLM46301), issue Transpower with a record of title requested under that section for land that has been acquired or taken for a Transpower work.
+
+(2) For the purposes of subsection (1), [section 47](#DLM46301) applies as if—
+
+- (a) the land were vested in the Crown; and
+- (b) Transpower were the Minister.
+
+<details><summary>Amendment history</summary>
+
+- Section 39H: inserted, on 23 October 2026, by [section 23](../2026/67-public-works-amendment-act-2026.md#LMS1542290) of the Public Works Amendment Act 2026 (2026 No 67).
+
+</details>
+
+<a id="LMS1698165"></a>
+
+#### 39I Transfer of Transpower work
+
+(1) This section applies to a Transpower work that is constructed or executed on land that has been acquired or taken for a Transpower work.
+
+(2) Transpower may dispose of all or part of the Transpower work to the Minister or a local authority, for a public work, in accordance with [section 50](#DLM46305) as if—
+
+- (a) Transpower were a local authority; and
+- (b) the Transpower work were a local work.
+
+(3) For the purposes of subsection (2),—
+
+- (a) the disposal is not subject to [sections 40](#DLM46055) and [41](#DLM46068):
+- (b) if an agreement under [section 50](#DLM46305) involves a change of ownership of any land, the land may be taken by the Minister or local authority by declaration under [section 20](#DLM45788).
+
+<details><summary>Amendment history</summary>
+
+- Section 39I: inserted, on 23 October 2026, by [section 23](../2026/67-public-works-amendment-act-2026.md#LMS1542290) of the Public Works Amendment Act 2026 (2026 No 67).
+
+</details>
+
+### Application of this Act and other legislation
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 23 October 2026, by [section 23](../2026/67-public-works-amendment-act-2026.md#LMS1542290) of the Public Works Amendment Act 2026 (2026 No 67).
+
+</details>
+
+<a id="LMS1698167"></a>
+
+#### 39J Application of this Act and other legislation for purposes of this Part
+
+**Application of this Act**
+
+(1) For the purposes of this Part, this Act applies—
+
+- (a) with the modifications made by this Part; and
+- (b) with the modification made by subsection (2); and
+- (c) subject to subsection (4); and
+- (d) with any other necessary modifications.
+
+(2) [Parts 2](#DLM45772), [2A](#LMS1498117), [2C](#LMS1690172), and [4 to 7](#DLM46319) apply, unless the context otherwise requires, as if a Transpower work were a Government work.
+
+(3) However, [Part 7](#DLM46992) applies in accordance with subsection (2) only if Transpower has complied with [section 18(2)(a)](#DLM45783) in relation to the land that is required for the Transpower work.
+
+(4) [Part 3](#DLM46051) applies to land that has been acquired or taken for a Transpower work only to the extent that it is expressly applied by this Part.
+
+**Application of other legislation**
+
+(5) To avoid doubt, for the purposes of this Part, other legislation that refers to a provision of this Act that is modified by this Part in a particular case applies, in relation to that case,—
+
+- (a) as if the other legislation referred to the provision as modified by this Part; and
+- (b) with any other necessary modifications.
+
+<details><summary>Amendment history</summary>
+
+- Section 39J: inserted, on 23 October 2026, by [section 23](../2026/67-public-works-amendment-act-2026.md#LMS1542290) of the Public Works Amendment Act 2026 (2026 No 67).
 
 </details>
 
@@ -1964,7 +2921,7 @@ In this Part, unless the context otherwise requires,—
 > - (a) in subsection (2)(a) to provide information to a person with a registered interest in the land applies unless it is impracticable to provide the information to that person:
 > - (b) in subsection (2)(b) to give an invitation to sell to the owner of the land applies unless it is impracticable to give the invitation to the owner.
 
-(3) [Sections 18(5)(a)](#DLM45783) and 18C(1)(a) must be read as if “3 months” were replaced with “1 month”.
+(3) [Sections 18(5)(a)](#DLM45783) and [18C(1)(a)](#LMS1697420) must be read as if “3 months” were replaced with “1 month”.
 
 <details><summary>Amendment history</summary>
 
@@ -2001,7 +2958,7 @@ In this Part, unless the context otherwise requires,—
 
 #### 39R Requirements for notice and related plan
 
-Section 23A(2)(b)(iv) must be read as if it were replaced with:
+[Section 23A(2)(b)(iv)](#LMS1697678) must be read as if it were replaced with:
 
 > - (iv) the submission period.
 
@@ -2015,7 +2972,7 @@ Section 23A(2)(b)(iv) must be read as if it were replaced with:
 
 #### 39S Submissions on taking of land proposed in notice
 
-Section 23C must be read as if it were replaced with:
+[Section 23C](#LMS1697680) must be read as if it were replaced with:
 
 > #### 23C Submissions on taking of land proposed in notice
 >
@@ -2040,15 +2997,15 @@ Section 23C must be read as if it were replaced with:
 
 #### 39T When notice ceases to have effect
 
-(1) Section 23D(1)(c) must be read as if it were replaced with:
+(1) [Section 23D(1)(c)](#LMS1697683) must be read as if it were replaced with:
 
 > - (c) the intention to take the land is the subject of a submission to the Minister or local authority, an inquiry by an Ombudsman, or an application for judicial review for which the specified period is continuing as at the close of that anniversary.
 
-(2) Section 23D must be read as if the following were inserted after subsection (3):
+(2) [Section 23D](#LMS1697683) must be read as if the following were inserted after subsection (3):
 
 > (3A) Despite subsections (1) to (3), a notice of intention to take land given under this section ceases to have effect when the relevant order is revoked (unless the notice has earlier ceased to have effect under this section).
 
-(3) Section 23D(5) must be read as if it were replaced with:
+(3) [Section 23D(5)](#LMS1697683) must be read as if it were replaced with:
 
 > (5) In this section, **specified period** means the period ending 3 months after the latest date that applies under the following:
 >
@@ -2181,13 +3138,13 @@ Section 23C must be read as if it were replaced with:
 
 (2) The compensation to be paid is—
 
-- (a) compensation to which the owner is entitled under [Part 5](#DLM46329) for the acquiring or taking of the land, except any compensation payable under section 72DA; and
+- (a) compensation to which the owner is entitled under [Part 5](#DLM46329) for the acquiring or taking of the land, except any compensation payable under [section 72DA](#LMS1698721); and
 - (b) compensation in recognition of the land being acquired or taken for the purposes of restoring a public work following an emergency.
 
 (3) The compensation paid under subsection (2)(b)—
 
-- (a) must be the amount calculated in accordance with section 72DA(2); and
-- (b) must not exceed the amount specified in section 72DA(3) regardless of—
+- (a) must be the amount calculated in accordance with [section 72DA(2)](#LMS1698721); and
+- (b) must not exceed the amount specified in [section 72DA(3)](#LMS1698721) regardless of—
   - (i) the number of owners of the land; or
   - (ii) the nature of the estate or interest each of the owners has in the land.
 
@@ -2257,7 +3214,7 @@ Section 23C must be read as if it were replaced with:
 - (b) with the modification made by subsection (2); and
 - (c) with any other necessary modifications.
 
-(2) [Section 4(6)(a)(iii)](#DLM45738) must be read as if the reference to objections included a reference to any rights to make a submission under section 23C (as modified by [section 39S](#LMS1690160)).
+(2) [Section 4(6)(a)(iii)](#DLM45738) must be read as if the reference to objections included a reference to any rights to make a submission under [section 23C](#LMS1697680) (as modified by [section 39S](#LMS1690160)).
 
 **Application of other legislation**
 
@@ -2278,13 +3235,15 @@ Section 23C must be read as if it were replaced with:
 
 <a id="DLM46052"></a>
 
-#### 39A Interpretation
+#### 40AAA Interpretation
 
-In this Part, unless the context otherwise requires, **Minister** means the Minister of Lands.
+In this Part, unless the context otherwise requires, **Minister** means the Minister for Land Information.
 
 <details><summary>Amendment history</summary>
 
-- Section 39A: inserted, on 1 April 1988, by section 11 of the Public Works Amendment Act 1988 (1988 No 43).
+- Section 40AAA: inserted, as section 39A, on 1 April 1988, by section 11 of the Public Works Amendment Act 1988 (1988 No 43).
+- Section 40AAA: renumbered, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 40AAA: amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
 
 </details>
 
@@ -2298,9 +3257,9 @@ In this Part, unless the context otherwise requires, **Minister** means the Mini
 - (b) is not required for any other public work; and
 - (c) is not required for any exchange under [section 105](#DLM46966)—
 
-the chief executive of the department within the meaning of section 2 of the Survey Act 1986 or local authority, as the case may be, shall endeavour to sell the land in accordance with subsection (2), if that subsection is applicable to that land.
+the responsible chief executive or local authority, as the case may be, shall endeavour to sell the land in accordance with subsection (2), if that subsection is applicable to that land.
 
-(2) Except as provided in subsection (4), the chief executive of the department within the meaning of section 2 of the Survey Act 1986 or local authority, unless—
+(2) Except as provided in subsection (4), the responsible chief executive or local authority, unless—
 
 - (a) he or it considers that it would be impracticable, unreasonable, or unfair to do so; or
 - (b) there has been a significant change in the character of the land for the purposes of, or in connection with, the public work for which it was acquired or is held—
@@ -2308,13 +3267,13 @@ the chief executive of the department within the meaning of section 2 of the Sur
 shall offer to sell the land by private contract to the person from whom it was acquired or to the successor of that person—
 
 - (c) at the current market value of the land as determined by a valuation carried out by a registered valuer; or
-- (d) if the chief executive of the department within the meaning of section 2 of the Survey Act 1986 or local authority considers it reasonable to do so, at any lesser price.
+- (d) if the responsible chief executive or local authority considers it reasonable to do so, at any lesser price.
 
-(2A) If the chief executive of the department within the meaning of section 2 of the Survey Act 1986 or local authority and the offeree are unable to agree on a price following an offer made under subsection (2), the parties may agree that the price be determined by the Land Valuation Tribunal.
+(2A) If the responsible chief executive or local authority and the offeree are unable to agree on a price following an offer made under subsection (2), the parties may agree that the price be determined by the Land Valuation Tribunal.
 
 (3) Subsection (2) shall not apply to land acquired after 31 January 1982 and before the date of commencement of the Public Works Amendment Act (No 2) 1987 for a public work that was not an essential work.
 
-(4) Where the chief executive of the department within the meaning of section 2 of the Survey Act 1986 or local authority believes on reasonable grounds that, because of the size, shape, or situation of the land he or it could not expect to sell the land to any person who did not own land adjacent to the land to be sold, the land may be sold to an owner of adjacent land at a price negotiated between the parties.
+(4) Where the responsible chief executive or local authority believes on reasonable grounds that, because of the size, shape, or situation of the land he or it could not expect to sell the land to any person who did not own land adjacent to the land to be sold, the land may be sold to an owner of adjacent land at a price negotiated between the parties.
 
 (5) For the purposes of this section, the term **successor**, in relation to any person, means the person who would have been entitled to the land under the will or intestacy of that person had he owned the land at the date of his death; and, in any case where part of a person's land was acquired or taken, includes the successor in title of that person.
 
@@ -2322,36 +3281,43 @@ shall offer to sell the land by private contract to the person from whom it was 
 
 - Section 40(1): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
 - Section 40(1)(b): amended, on 31 March 1987, by section 2(7) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
+- Section 40(1)(c): amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
 - Section 40(2): substituted, on 1 November 1982, by section 2 of the Public Works Amendment Act 1982 (1982 No 182).
+- Section 40(2): amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
 - Section 40(2): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
+- Section 40(2)(d): amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
 - Section 40(2A): inserted, on 1 November 1982, by section 2 of the Public Works Amendment Act 1982 (1982 No 182).
-- Section 40(2A): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
+- Section 40(2A): amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
 - Section 40(3): substituted, on 31 March 1987, by section 2(7) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
-- Section 40(4): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
+- Section 40(4): amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
 
 </details>
 
 <a id="DLM46068"></a>
 
-#### 41 Disposal of former Maori land when no longer required
+#### 41 Disposal of former Māori land when no longer required
 
 (1) Notwithstanding anything in [sections 40](#DLM46055) and [42](#DLM46073), where any land to which section 40(2) applies was, immediately before its taking or acquisition,—
 
-- (a) Maori freehold land or General land owned by Maori (as those terms are defined in [section 4](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289897) of Te Ture Whenua Maori Act 1993); and
+- (a) Maori freehold land or General land owned by Maori (as defined in [section 4](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289897) of Te Ture Whenua Maori Act 1993); and
 - (b) beneficially owned by more than 4 persons; and
 - (c) not vested in any trustee or trustees—
 
-the chief executive of the department within the meaning of section 2 of the Survey Act 1986 or local authority, as the case may be, shall—
+the responsible chief executive or local authority, as the case may be, shall—
 
 - (d) comply with the requirements of [section 40](#DLM46055); or
-- (e) apply to the Maori Land Court for the district in which the land is situated for an order under [section 134](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291297) of Te Ture Whenua Maori Act 1993.
+- (e) apply to the Māori Land Court for the district in which the land is situated for an order under [section 134](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291297) of Te Ture Whenua Maori Act 1993.
 
 (2) This section is subject to [subpart 5](../2020/42-urban-development-act-2020.md#LMS291446) of Part 5 of the Urban Development Act 2020 (transfer or disposal of former Māori land).
 
 <details><summary>Amendment history</summary>
 
+- Section 41 heading: amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
 - Section 41(1): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
 - Section 41(1)(a): substituted, on 1 July 1993, by [section 362(1)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM293026) of Te Ture Whenua Maori Act 1993 (1993 No 4).
+- Section 41(1)(a): amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 41(1)(c): amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 41(1)(e): amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
 - Section 41(1)(e): amended, on 1 July 1993, by [section 362(1)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM293026) of Te Ture Whenua Maori Act 1993 (1993 No 4).
 - Section 41(2): inserted, on 7 August 2020, by [section 300](../2020/42-urban-development-act-2020.md#LMS291480) of the Urban Development Act 2020 (2020 No 42).
 
@@ -2363,15 +3329,15 @@ the chief executive of the department within the meaning of section 2 of the Sur
 
 (1) Where—
 
-- (a) any offer to sell land under [section 40(2)](#DLM46055) has not been accepted within 40 working days or such further period as the chief executive of the department within the meaning of section 2 of the Survey Act 1986 or local authority considers reasonable; or
+- (a) any offer to sell land under [section 40(2)](#DLM46055) has not been accepted within 40 working days or such further period as the responsible chief executive or local authority considers reasonable; or
 - (b) any land is no longer required for a public work and subsections (2) and (4) of [section 40](#DLM46055) do not apply,—
 
-the chief executive of the department within the meaning of section 2 of the Survey Act 1986 or local authority may—
+the responsible chief executive or local authority may—
 
 - (c) cause the land to be offered for sale to the owner of any adjacent land at a price fixed by a registered valuer; or
 - (d) cause the land to be offered for sale by public auction, public tender, private treaty, or by public application at a specified price.
 
-(2) The chief executive of the department within the meaning of section 2 of the Survey Act 1986 or local authority shall ensure that public notice is given of every public auction or invitation for public tenders or applications under this section, and that written notice of it is served on the person from whom the land was acquired if he can be readily ascertained, and on every owner of land adjoining the land proposed to be sold, not later than 20 working days before the date fixed for the auction or for the closing of tenders or applications, as the case may be.
+(2) The responsible chief executive or local authority shall ensure that every public auction or invitation for public tenders or applications under this section is publicly advertised, and that written notice of the auction or invitation is served on the person from whom the land was acquired if he can be readily ascertained, and on every owner of land adjoining the land proposed to be sold, not later than 20 working days before the date fixed for the auction or for the closing of tenders or applications, as the case may be.
 
 (3) Subject to [section 40(2)](#DLM46055), where any land held for a Government work—
 
@@ -2383,31 +3349,32 @@ the Minister, without complying with any other requirements of this section, may
 (4) Except in any case to which [section 40(2)](#DLM46055) applies, where the Crown holds an interest in any land of the type referred to in subsection (3), and that interest is not a fee simple one in severalty, the Minister, without complying with any other requirements of this section, may—
 
 - (a) in the case of any lease, tenancy, easement, or *profit à prendre*, transfer or surrender it in accordance with its terms; or
-- (b) by notice in the *Gazette* declare that interest to be under the control and management of the department within the meaning of the Survey Act 1986.
+- (b) by notice in the *Gazette* declare that interest to be under the control and management of the responsible chief executive’s department.
 
-(5) Where any such interest is declared to be under the control and management of the department within the meaning of the Survey Act 1986 it may thereupon—
+(5) Where any such interest is declared to be under the control and management of the responsible chief executive’s department it may thereupon—
 
 - (a) in the case of any lease, tenancy, easement, or *profit à prendre*, be transferred or surrendered in accordance with its terms:
 - (b) in any other case, be administered and disposed of under the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585) as if it were Crown land subject to that Act.
 
 (6) Any land disposed of under [section 40](#DLM46055) or under this section may be transferred by a transfer instrument under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002). Any such transfer instrument may contain a recital that the land being transferred shall be amalgamated with any other land in an existing record of title; and that recital shall be sufficient authority to the Registrar-General of Land to amend such record of title accordingly, without fee. On such amendment the land transferred shall become subject to and, where applicable, receive the benefit of, all encumbrances, easements, and other interests noted on the record of title.
 
-(7) Within 1 month after the registration of the transfer instrument, the transferor shall give to the Chief Surveyor written notice of the registration and of the full name, address, and occupation of the transferee.
+(7) Within 1 month after the registration of the transfer instrument, the transferor shall give to the responsible chief executive written notice of the registration and of the full name, address, and occupation of the transferee.
 
 1928 No 21 s 35; 1954 No 85 s 4(1)
 
 <details><summary>Amendment history</summary>
 
-- Section 42(1): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
-- Section 42(1)(a): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
+- Section 42(1)(a): amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 42(1)(b): amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
 - Section 42(1)(d): amended, on 31 March 1987, by section 10(1) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
 - Section 42(1)(d) proviso: repealed, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
-- Section 42(2): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
-- Section 42(4)(b): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
-- Section 42(5): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
+- Section 42(2): amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 42(4)(b): amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 42(5): amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
 - Section 42(6): substituted, on 16 December 1983, by section 2 of the Public Works Amendment Act 1983 (1983 No 150).
 - Section 42(6): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 42(7): added, on 16 December 1983, by section 2 of the Public Works Amendment Act 1983 (1983 No 150).
+- Section 42(7): amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
 - Section 42(7): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
@@ -2418,12 +3385,12 @@ the Minister, without complying with any other requirements of this section, may
 
 (1) Where—
 
-- (a) a recommendation made or deemed to have been made by the Waitangi Tribunal under [section 8A](../1975/114-treaty-of-waitangi-act-1975.md#DLM435544) of the Treaty of Waitangi Act 1975 for the return to Maori ownership of any land that is held for a public work takes effect as a final recommendation; or
-- (b) any provision of an Act of Parliament returns to Maori ownership any land that immediately before being so returned was held for a public work,—
+- (a) a recommendation made or deemed to have been made by the Waitangi Tribunal under [section 8A](../1975/114-treaty-of-waitangi-act-1975.md#DLM435544) of the Treaty of Waitangi Act 1975 for the return to Māori ownership of any land that is held for a public work takes effect as a final recommendation; or
+- (b) any provision of an Act of Parliament returns to Māori ownership any land that immediately before being so returned was held for a public work,—
 
-any person (being the person from whom that land was acquired or the successor of the person from whom that land was acquired) who would, but for [section 8A(5)](../1975/114-treaty-of-waitangi-act-1975.md#DLM435544) of the Treaty of Waitangi Act 1975 or the effect of the Act of Parliament by which the land was returned to Maori ownership, have received in respect of that land in the normal course of events an offer under [section 40](#DLM46055) or [section 41](#DLM46068) may, at the time at which the offer would have been made, apply to the Land Valuation Tribunal for a solatium payment from the Crown for the loss of the opportunity to purchase the land.
+any person (being the person from whom that land was acquired or the successor of the person from whom that land was acquired) who would, but for [section 8A(5)](../1975/114-treaty-of-waitangi-act-1975.md#DLM435544) of the Treaty of Waitangi Act 1975 or the effect of the Act of Parliament by which the land was returned to Māori ownership, have received in respect of that land in the normal course of events an offer under [section 40](#DLM46055) or [section 41](#DLM46068) may, at the time at which the offer would have been made, apply to the Land Valuation Tribunal for a solatium payment from the Crown for the loss of the opportunity to purchase the land.
 
-(2) Every person who makes an application to the Land Valuation Tribunal under subsection (1) shall, as soon as practicable after making that application, serve a copy of that application on the chief executive of the department within the meaning of section 2 of the Survey Act 1986.
+(2) Every person who makes an application to the Land Valuation Tribunal under subsection (1) shall, as soon as practicable after making that application, serve a copy of that application on the responsible chief executive.
 
 (3) Subject to subsection (4), the Land Valuation Tribunal shall, in assessing the amount of any solatium payment payable under this section, take into account—
 
@@ -2439,7 +3406,9 @@ any person (being the person from whom that land was acquired or the successor o
 <details><summary>Amendment history</summary>
 
 - Section 42A: inserted, on 3 November 1995, by [section 38](../1995/58-waikato-raupatu-claims-settlement-act-1995.md#DLM370622) of the Waikato Raupatu Claims Settlement Act 1995 (1995 No 58).
-- Section 42A(2): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
+- Section 42A(1)(a): amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 42A(1)(b): amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 42A(2): amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
 
 </details>
 
@@ -2447,19 +3416,19 @@ any person (being the person from whom that land was acquired or the successor o
 
 #### 42B Notice of right to apply for solatium payment
 
-(1) Where the chief executive of the department within the meaning of section 2 of the Survey Act 1986 is advised by a State enterprise within the meaning of the [State-Owned Enterprises Act 1986](../1986/124-state-owned-enterprises-act-1986.md#DLM97376) or a mixed ownership model company (within the meaning of [section 45P](../1989/44-public-finance-act-1989.md#DLM4576341) of the Public Finance Act 1989) that any land held by that State enterprise or mixed ownership model company for a public work is no longer required for a public work, that chief executive shall ascertain—
+(1) Where the responsible chief executive is advised by a State enterprise (within the meaning of the [State-Owned Enterprises Act 1986](../1986/124-state-owned-enterprises-act-1986.md#DLM97376)) or a mixed ownership model company (within the meaning of [section 45P](../1989/44-public-finance-act-1989.md#DLM4576341) of the Public Finance Act 1989) that any land held by that State enterprise or mixed ownership model company for a public work is no longer required for a public work, that chief executive shall ascertain—
 
 - (a) whether an offer under [section 40](#DLM46055) or [section 41](#DLM46068) is required to be made to any person in respect of that land; and
 - (b) whether, in his or her opinion, any person is entitled to apply to the Land Valuation Tribunal under [section 42A](#DLM46085) for a solatium payment for the loss of the opportunity to purchase that land.
 
-(2) Where the chief executive of the department within the meaning of section 2 of the Survey Act 1986 ascertains, under subsection (1), that any person is, in the opinion of that chief executive, entitled to apply to the Land Valuation Tribunal under [section 42A](#DLM46085) for a solatium payment in respect of the loss of the opportunity to purchase that land, that chief executive shall advise that person in writing of that person's entitlement.
+(2) Where the responsible chief executive ascertains, under subsection (1), that any person is, in the opinion of that chief executive, entitled to apply to the Land Valuation Tribunal under [section 42A](#DLM46085) for a solatium payment in respect of the loss of the opportunity to purchase that land, that chief executive shall advise that person in writing of that person's entitlement.
 
 <details><summary>Amendment history</summary>
 
 - Section 42B: inserted, on 3 November 1995, by [section 38](../1995/58-waikato-raupatu-claims-settlement-act-1995.md#DLM370622) of the Waikato Raupatu Claims Settlement Act 1995 (1995 No 58).
+- Section 42B(1): amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
 - Section 42B(1): amended, on 30 June 2012, by [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
-- Section 42B(1): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
-- Section 42B(2): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
+- Section 42B(2): amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
 
 </details>
 
@@ -2504,7 +3473,7 @@ as the case may require.
 (5) All rents and profits derived from land under this section shall—
 
 - (a) be paid into a Crown Bank Account or a Departmental Bank Account in accordance with the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808); or
-- (b) be paid into the bank account of the Crown agency (within the meaning of the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808)) holding or managing the land; or
+- (b) be paid into the bank account of the Crown entity (within the meaning of the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808)) holding or managing the land; or
 - (c) be paid into the general revenues of the local authority or controlling authority—
 
 as the case may require.
@@ -2519,6 +3488,7 @@ as the case may require.
 - Section 45(3): repealed, on 29 July 1995, by [section 8(2)](../1995/42-transit-new-zealand-amendment-act-1995.md#DLM368090) of the Transit New Zealand Amendment Act 1995 (1995 No 42).
 - Section 45(4): repealed, on 29 July 1995, by [section 8(2)](../1995/42-transit-new-zealand-amendment-act-1995.md#DLM368090) of the Transit New Zealand Amendment Act 1995 (1995 No 42).
 - Section 45(5): substituted, on 8 August 1991, by section 3 of the Public Works Amendment Act 1991 (1991 No 87).
+- Section 45(5)(b): amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
 
 </details>
 
@@ -2547,7 +3517,21 @@ as the case may require.
 
 (1) Except as provided in subsection (4), where any land has become vested in the Crown or a local authority under this Act or any former Act relating to public works, the Registrar-General of Land, on the completion of such surveys (if any) as may be necessary, shall at the request of the Minister or local authority issue a record of title for the estate in the land or part of the land specified in the request in the name of the Crown or local authority, as the case may require, and that record of title shall include a reference to the purposes (if any) for which the land is held, and may be subject to any relevant encumbrances or restrictions.
 
-(2) Any instrument which relates to the land in any such record of title and which is duly executed by a person having the necessary authority may thereafter be registered in accordance with the provisions of the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002).
+(1A) Subsection (1B) applies if land is vested in a network utility operator under this Act or [section 186(4)](../1991/69-resource-management-act-1991.md#DLM236702) of the Resource Management Act 1991.
+
+(1B) The Registrar-General of Land, on the completion of the surveys (if any) as may be necessary, must, at the request of the Minister or a local authority, issue a record of title in the name of the network utility operator for the estate in the land or part of the land specified in the request.
+
+(1C) The request may be made by—
+
+- (a) the Minister, if the land was acquired or taken as the result of actions taken under this Act by the Minister:
+- (b) a local authority, if the land was acquired or taken as the result of actions taken under this Act by that local authority.
+
+(1D) The record of title—
+
+- (a) must include a reference to the purposes (if any) for which the land is held; and
+- (b) may be subject to any relevant encumbrances or restrictions.
+
+(2) Any instrument which relates to the land in any record of title issued under subsection (1) or (1B) and which is duly executed by a person having the necessary authority may thereafter be registered in accordance with the provisions of the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002).
 
 (3) *\[Repealed\]*
 
@@ -2560,6 +3544,11 @@ as the case may require.
 - Section 47 heading: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 47(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 47(1): amended, on 16 December 1983, by section 3 of the Public Works Amendment Act 1983 (1983 No 150).
+- Section 47(1A): inserted, on 23 October 2026, by [section 24(1)](../2026/67-public-works-amendment-act-2026.md#LMS1542291) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 47(1B): inserted, on 23 October 2026, by [section 24(1)](../2026/67-public-works-amendment-act-2026.md#LMS1542291) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 47(1C): inserted, on 23 October 2026, by [section 24(1)](../2026/67-public-works-amendment-act-2026.md#LMS1542291) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 47(1D): inserted, on 23 October 2026, by [section 24(1)](../2026/67-public-works-amendment-act-2026.md#LMS1542291) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 47(2): amended, on 23 October 2026, by [section 24(2)](../2026/67-public-works-amendment-act-2026.md#LMS1542291) of the Public Works Amendment Act 2026 (2026 No 67).
 - Section 47(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 47(3): repealed, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 47(4): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
@@ -2648,7 +3637,7 @@ the Minister may, by notice in the *Gazette*, declare the land to be set apart f
 
 (7) A statutory declaration by the chairperson or mayor or the chief executive of the local authority to the effect that the local authority is authorised by law to undertake the work for which it is proposed to set the land apart may be accepted by the Minister as sufficient evidence of that fact.
 
-(8) Where the provisions of [section 32](#DLM46034) are not applicable, the local authority shall attach to the request to the Minister a plan in triplicate of the survey of the land, approved by the Chief Surveyor, showing accurately the position and extent of the land proposed to be set apart.
+(8) Where the provisions of [section 32](#DLM46034) are not applicable, the local authority shall attach to the request to the Minister a plan of the survey of the land, approved by the responsible chief executive, showing accurately the position and extent of the land proposed to be set apart.
 
 1928 No 21 s 25; 1952 No 58 ss 4, 20; 1962 No 41 s 3
 
@@ -2666,6 +3655,7 @@ the Minister may, by notice in the *Gazette*, declare the land to be set apart f
 - Section 52(4): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 52(5): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 52(7): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 52(8): amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
 
 </details>
 
@@ -2677,11 +3667,12 @@ the Minister may, by notice in the *Gazette*, declare the land to be set apart f
 
 #### 52A Interpretation
 
-In this Part, unless the context otherwise requires, **Minister** means the Minister of Lands.
+In this Part, unless the context otherwise requires, **Minister** means the Minister for Land Information.
 
 <details><summary>Amendment history</summary>
 
 - Section 52A: inserted, on 1 April 1988, by section 16 of the Public Works Amendment Act 1988 (1988 No 43).
+- Section 52A: amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
 
 </details>
 
@@ -2776,7 +3767,7 @@ The validity of any Proclamation, Order in Council, or declaration under this Ac
 
 (4) If the land is subject to the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), the Registrar-General of Land must register the Proclamation or declaration and plan against the land.
 
-(5) *\[Repealed\]*
+(5) In this section, **plan** includes a CSD.
 
 1928 No 21 s 28
 
@@ -2787,20 +3778,22 @@ The validity of any Proclamation, Order in Council, or declaration under this Ac
 - Section 57(2)(a): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 57(2)(b): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 57(4): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
-- Section 57(5): repealed, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 57(5): inserted, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
 
 </details>
 
 <a id="DLM46328"></a>
 
-#### 58 Proclamation or declaration not registrable to be lodged with Chief Surveyor
+#### 58 Proclamation or declaration not registrable to be lodged with responsible chief executive
 
-In the case of a Proclamation or declaration taking, acquiring, or setting apart any land which is not subject to the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), and dealings with which are not registrable under the [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134), the Minister shall cause a copy of it to be lodged in the office of the Chief Surveyor, and the Chief Surveyor shall cause the land included in the Proclamation or declaration to be shown upon the proper plans and records of the district affected by the Proclamation or declaration in such manner as to prevent the land being disposed of in any manner at variance with the Proclamation or declaration.
+In the case of a Proclamation or declaration taking, acquiring, or setting apart any land which is not subject to the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), and dealings with which are not registrable under the [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134), the Minister shall cause a copy of it to be lodged with the responsible chief executive, and the chief executive shall cause the land included in the Proclamation or declaration to be shown upon the proper plans and records of the district affected by the Proclamation or declaration in such manner as to prevent the land being disposed of in any manner at variance with the Proclamation or declaration.
 
 1928 No 21 s 29
 
 <details><summary>Amendment history</summary>
 
+- Section 58 heading: amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 58: amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
 - Section 58: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
@@ -2821,16 +3814,17 @@ In this Part and in [Part 6](#DLM46963), unless the context otherwise requires,�
 
 **Land Valuation Tribunal** or **Tribunal** means a Land Valuation Tribunal established under the [Land Valuation Proceedings Act 1948](../1948/50-land-valuation-court-act-1948.md#DLM249212); and the expression **Land Valuation Tribunal** or **Tribunal**, when used in relation to any land transaction, means the particular Land Valuation Tribunal to which any application or matter arising under this Act and relating to that land or transaction has been made or referred
 
-**Minister** means the Minister of Lands
+**Minister** means the Minister for Land Information
 
 **notified**, in relation to any land, means—
 
 - (a) made the subject of a requirement by a Minister of the Crown, a local authority, or a network utility operator under [section 168](../1991/69-resource-management-act-1991.md#DLM236221) of the Resource Management Act 1991, or by a heritage protection authority under [section 189](../1991/69-resource-management-act-1991.md#DLM236720) of that Act, or by any such body or person under [clause 4](../1991/69-resource-management-act-1991.md#DLM241208) of Part 1 of Schedule 1 of that Act or under the corresponding provisions of any former enactment; or
 - (aa) made the subject of a proposed designation by a Minister of the Crown, a local authority, or a core infrastructure operator under the [Planning Act 2026](../2026/70-planning-act-2026.md#LMS1035805), or under the corresponding provisions of any former enactment; or
+- (ab) made the subject of an approval described in [section 42(4)(d)](../2024/56-fast-track-approvals-act-2024.md#LMS981887) of the Fast-track Approvals Act 2024 (designation) that is sought in a substantive application lodged under section 42 of that Act; or
 - (b) designated for a public work or a project or work, or made the subject of a heritage order, included in an operative or proposed district plan under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); or
 - (c) made subject to a notice of intention to take, or to the powers conferred by a middle line notice, issued under this Act; or
 - (d) *\[Repealed\]*
-- (e) made the subject of negotiations under [section 17](#DLM45778) or a notice under [section 18(1)](#DLM45783), in which case the date of notification shall be the date on which the negotiations commenced or the date of the service of the notice, as the case may be
+- (e) made the subject of negotiations under [section 17](#DLM45778) or an invitation to sell under [section 18(2)(b)](#DLM45783), in which case the date of notification is the date on which the negotiations commenced or the date on which the invitation was given, as the case may be
 
 **notifying authority** means any person or local authority who or which has the financial responsibility for any public work in respect of which any land has been notified
 
@@ -2853,12 +3847,16 @@ In this Part and in [Part 6](#DLM46963), unless the context otherwise requires,�
 <details><summary>Amendment history</summary>
 
 - Section 59 **Minister**: inserted, on 1 April 1988, by section 17(1) of the Public Works Amendment Act 1988 (1988 No 43).
+- Section 59 **Minister**: amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
 - Section 59 **notified** paragraph (a): substituted, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 - Section 59 **notified** paragraph (a): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 59 **notified** paragraph (aa): inserted, on 1 October 2026, by [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Section 59 **notified** paragraph (ab): editorial change made by the PCO, on 13 November 2026, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(1)(l)(iv)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Section 59 **notified** paragraph (ab): inserted, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
 - Section 59 **notified** paragraph (b): substituted, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 - Section 59 **notified** paragraph (b): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 59 **notified** paragraph (d): repealed, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 59 **notified** paragraph (e): replaced, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
 - Section 59 **owner**: replaced, on 19 April 2017, by [section 193](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669510) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 </details>
@@ -2950,6 +3948,8 @@ has been declared Government road or motorway or acquired by the Crown for any p
 
 (3) Where any lessor's or lessee's estate or interest in any land is taken or acquired under this Act, such estate or interest may, if required by its owner, for the purpose of assessing compensation under this Act, be valued separately from the freehold.
 
+(4) Compensation in relation to Māori freehold land must be assessed under this section as if it were General land (as defined in [section 4](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289897) of Te Ture Whenua Maori Act 1993).
+
 1944 No 31 s 29
 
 <details><summary>Amendment history</summary>
@@ -2957,6 +3957,7 @@ has been declared Government road or motorway or acquired by the Crown for any p
 - Section 62(1)(f): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 62(1)(f): amended, on 1 October 1989, by [section 116(4)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Government Roading Powers Act 1989 (1989 No 75).
 - Section 62(2)(e): repealed, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 62(4): inserted, on 23 October 2026, by [section 25](../2026/67-public-works-amendment-act-2026.md#LMS1542293) of the Public Works Amendment Act 2026 (2026 No 67).
 
 </details>
 
@@ -3108,9 +4109,22 @@ Land Compensation Act 1961 s 5(5) (UK)
 
 #### 70 Offer of compensation when land taken
 
-(1) Subject to [sections 99 to 101](#DLM46956), where any land is taken under this Act, and no agreement for the payment or determination of compensation has been made, the owner of any estate or interest in the land taken shall, notwithstanding the provisions of [section 77](#DLM46916), be entitled on application to the Minister or local authority to be made a formal offer of compensation for his estate or interest in the land taken.
+(1) Subject to [sections 99 to 101](#DLM46956), where any land is taken under this Act, and no agreement for the payment or determination of compensation has been made, the owner of any estate or interest in the land taken shall, notwithstanding the provisions of [section 77](#DLM46916), be entitled to be made a formal offer of compensation for his estate or interest in the land taken.
 
-(2) The provisions of subsections (2), (3), (4) and (6) of [section 69](#DLM46376) shall apply to the making of an offer under this section, and every reference in those subsections to the Minister shall be read as a reference to the Minister or the local authority, as the case may require.
+(1A) The Minister or the local authority, as the case may be, must—
+
+- (a) make the offer of compensation within 20 working days after the land vests in the Crown or local authority; and
+- (b) keep the offer open for acceptance for a period of 3 months after the date of the offer.
+
+(2) The provisions of subsections (2), (3), and (6) of [section 69](#DLM46376) shall apply to the making of an offer under this section, and every reference in those subsections to the Minister shall be read as a reference to the Minister or the local authority, as the case may require.
+
+<details><summary>Amendment history</summary>
+
+- Section 70(1): amended, on 23 October 2026, by [section 26(1)](../2026/67-public-works-amendment-act-2026.md#LMS1542294) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 70(1A): inserted, on 23 October 2026, by [section 26(2)](../2026/67-public-works-amendment-act-2026.md#LMS1542294) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 70(2): amended, on 23 October 2026, by [section 26(3)](../2026/67-public-works-amendment-act-2026.md#LMS1542294) of the Public Works Amendment Act 2026 (2026 No 67).
+
+</details>
 
 <a id="DLM46379"></a>
 
@@ -3118,8 +4132,9 @@ Land Compensation Act 1961 s 5(5) (UK)
 
 (1) For the purposes of this section, the term **relevant date** means—
 
-- (a) the date on which notification was given under [section 18(1)(a)](#DLM45783); or
-- (b) the date on which a requirement was notified under [section 167](../1991/69-resource-management-act-1991.md#DLM236219) of the Resource Management Act 1991,—
+- (a) the date on which an invitation to sell was given under [section 18(2)(b)](#DLM45783); or
+- (b) the date on which a requirement was notified under [section 168A](../1991/69-resource-management-act-1991.md#DLM236227), [section 169](../1991/69-resource-management-act-1991.md#DLM236237), or [clause 5](../1991/69-resource-management-act-1991.md#DLM241213) of Schedule 1 of the Resource Management Act 1991; or
+- (c) the date on which comments were invited under [section 53(2)(h)](../2024/56-fast-track-approvals-act-2024.md#LMS969156) of the Fast-track Approvals Act 2024 on a substantive application that seeks an approval described in [section 42(4)(d)](../2024/56-fast-track-approvals-act-2024.md#LMS981887) of that Act (designation),—
 
 as the case may be.
 
@@ -3131,18 +4146,18 @@ as the case may be.
 
 (5) If the owner or occupier of any land wishes to do anything on or under the land which may cause the amount of compensation payable to him to be reduced under this section, he may apply for permission to do that thing on or under his land. Every such application shall specify what the applicant wishes to do, on what part of his land he proposes to do it, and the address to which any reply to him may be sent. Every such application shall be made in writing sent by post in a registered letter addressed in accordance with the following requirements:
 
-- (a) in the case of any land that is affected by a notice or a Proclamation defining the middle line of a railway that has been made or attested by the Minister of Railways or that is affected by a notice of intention to take that has been issued under the hand of the Minister of Railways, it shall be addressed to the Railways District Engineer of the district in which the land is situated:
-- (b) in the case of any land that is affected by any other Government work, it shall be addressed to the chief executive of the department within the meaning of section 2 of the Survey Act 1986 for the district in which the land is situated:
+- (a) in the case of any land that is affected by a notice or a Proclamation defining the middle line of a railway that has been made or attested by the Minister for Rail or that is affected by a notice of intention to take that has been issued under the hand of the Minister for Rail, it shall be addressed to the Railways District Engineer of the district in which the land is situated:
+- (b) in the case of any land that is affected by any other Government work, it shall be addressed to the responsible chief executive:
 - (c) in the case of any land that is affected by any local work, it shall be addressed to the local authority.
 
-(6) If on receiving any such application the Railways District Engineer or the chief executive of the department within the meaning of section 2 of the Survey Act 1986 or the local authority so requires, the applicant shall—
+(6) If on receiving any such application the Railways District Engineer or the responsible chief executive or the local authority so requires, the applicant shall—
 
-- (a) supply plans to the Railways District Engineer or the chief executive of the department within the meaning of section 2 of the Survey Act 1986 or the local authority, as the case may be, and place pegs in the ground, to show exactly what part of the land will be affected by the proposals; and
-- (b) notify the Railways District Engineer or the chief executive of the department within the meaning of section 2 of the Survey Act 1986 or the local authority, as the case may be, when he has so placed the pegs in the ground—
+- (a) supply plans to the Railways District Engineer or the responsible chief executive or the local authority, as the case may be, and place pegs in the ground, to show exactly what part of the land will be affected by the proposals; and
+- (b) notify the Railways District Engineer or the responsible chief executive or the local authority, as the case may be, when he has so placed the pegs in the ground—
 
 and for the purposes of subsection (7), the period between the date of any such requirement and the date of compliance with it shall not be taken into account.
 
-(7) The Railways District Engineer or the chief executive of the department within the meaning of section 2 of the Survey Act 1986 or the local authority may decline any application so made to him or it; and every such application that is not declined by notice in writing given to the applicant within 3 months after the date of the receipt of the application (exclusive of any period which is not to be taken into account in accordance with subsection (6)) shall be deemed to have been granted, and anything done on or under the land after approval of that thing has been granted or is deemed to have been granted shall not be subject to the provisions of this section. Notice under this subsection may be given to any applicant by delivering it to him personally or by sending it to him by post in a registered letter addressed to him at the address specified in his application.
+(7) The Railways District Engineer or the responsible chief executive or the local authority may decline any application so made to him or it; and every such application that is not declined by notice in writing given to the applicant within 3 months after the date of the receipt of the application (exclusive of any period which is not to be taken into account in accordance with subsection (6)) shall be deemed to have been granted, and anything done on or under the land after approval of that thing has been granted or is deemed to have been granted shall not be subject to the provisions of this section. Notice under this subsection may be given to any applicant by delivering it to him personally or by sending it to him by post in a registered letter addressed to him at the address specified in his application.
 
 (8) Any person whose application is declined under subsection (7) may, within 15 working days after the receipt by him of the notice declining the application, appeal to the Environment Court against the declining of his application.
 
@@ -3155,13 +4170,17 @@ and for the purposes of subsection (7), the period between the date of any such 
 <details><summary>Amendment history</summary>
 
 - Section 71(1): substituted, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
+- Section 71(1)(a): replaced, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 71(1)(b): amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
 - Section 71(1)(b): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 71(1)(c): inserted, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
 - Section 71(2): amended, on 31 March 1987, by section 2(7) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
-- Section 71(5)(b): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
-- Section 71(6): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
-- Section 71(6)(a): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
-- Section 71(6)(b): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
-- Section 71(7): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
+- Section 71(5)(a): amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 71(5)(b): amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 71(6): amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 71(6)(a): amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 71(6)(b): amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 71(7): amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
 - Section 71(8): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 71(9): substituted, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 - Section 71(9): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
@@ -3176,16 +4195,16 @@ and for the purposes of subsection (7), the period between the date of any such 
 
 #### 72 Additional compensation for acquisition of notified dwelling
 
-(1) Compensation of up to $50,000 must be paid to the owner of land if—
+(1) Compensation of $50,000 must be paid to the owner of land if—
 
 - (a) the land has been notified; and
 - (b) the land is taken or acquired for the public work for which it was notified; and
 - (c) the land contains a dwelling that is used as the land owner's principal place of residence; and
 - (d) the payment of compensation is not excluded by subsection (2) or (3).
 
-(1A) The amount of compensation paid under subsection (1) must be determined in accordance with [section 72A](#DLM7237216).
+(1A) *\[Repealed\]*
 
-(1B) The compensation paid under subsection (1) must not in total exceed $50,000 regardless of—
+(1B) Subject to subsection (4), the compensation paid under subsection (1) must not in total exceed $50,000 regardless of—
 
 - (a) the number of owners of the land; or
 - (b) the nature of the estate or interest that the various owners of the land may hold.
@@ -3203,10 +4222,15 @@ and for the purposes of subsection (7), the period between the date of any such 
 
 - (a) was the owner, or the spouse, civil union partner, or de facto partner of the owner, of the land on the date on which it was notified, or, where the owner has died since that date, was the person beneficially interested in the land; and
 - (b) was the owner of the land on the date on which vacant possession of the land and all buildings and structures on the land was given to the notifying authority; and
-- (c) the dwelling on the land was the principal place of residence of that person for a substantial part of the period between the date of notification and the date of so giving vacant possession; and
+- (c) had, as the person’s principal place of residence for a substantial part of the period between the date of notification and the date of giving vacant possession, a dwelling on the land (a **qualifying dwelling**); and
 - (d) was not a willing party to the taking or acquisition of the land, or was a willing party to the taking or acquisition principally because the land had been notified.
 
-(4) If any payment of compensation under this section is to be made in respect of land that is owned by more than 1 person, the payment shall be made only to those owners who qualify for payment under subsection (3). If payment is to be made to more than 1 owner, the amount of the payment shall be apportioned between the owners in proportion to the shares in which they owned the land.
+(4) If compensation is paid under subsection (1) for land that is owned by more than 1 person, the compensation—
+
+- (a) must be paid only to the owners who qualify for payment under subsection (3) (the **qualifying owners**); and
+- (b) for each qualifying dwelling, must be paid in full to the qualifying owner for whom the dwelling was their principal place of residence for a substantial part of the period described in subsection (3)(c).
+
+(4A) If a qualifying dwelling was the principal place of residence of more than 1 qualifying owner for a substantial part of that period, the compensation paid for that dwelling must be apportioned between those owners in proportion to the shares in which they owned the land.
 
 (5) Subject to subsection (6), if any compensation is payable under this section to a lessee or sublessee of land under a lease or sublease which, on the date on which vacant possession was given to the notifying authority, will expire less than 5 years after that date, the amount of compensation shall be reduced so that the amount to be paid bears the same proportion to the amount of compensation that would otherwise be payable as the period from the date on which vacant possession was given to the date of expiry of the lease or sublease bears to a period of 5 years.
 
@@ -3219,9 +4243,14 @@ and for the purposes of subsection (7), the period between the date of any such 
 <details><summary>Amendment history</summary>
 
 - Section 72(1): replaced on 19 April 2017, by [section 194(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669514) of the Resource Legislation Amendment Act 2017 (2017 No 15).
-- Section 72(1A): inserted on 19 April 2017, by [section 194(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669514) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 72(1): amended, on 23 October 2026, by [section 27(1)](../2026/67-public-works-amendment-act-2026.md#LMS1542300) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 72(1A): repealed, on 23 October 2026, by [section 27(2)](../2026/67-public-works-amendment-act-2026.md#LMS1542300) of the Public Works Amendment Act 2026 (2026 No 67).
 - Section 72(1B): inserted on 19 April 2017, by [section 194(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669514) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 72(1B): amended, on 23 October 2026, by [section 27(3)](../2026/67-public-works-amendment-act-2026.md#LMS1542300) of the Public Works Amendment Act 2026 (2026 No 67).
 - Section 72(3)(a): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 72(3)(c): replaced, on 23 October 2026, by [section 27(4)](../2026/67-public-works-amendment-act-2026.md#LMS1542300) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 72(4): replaced, on 23 October 2026, by [section 27(5)](../2026/67-public-works-amendment-act-2026.md#LMS1542300) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 72(4A): inserted, on 23 October 2026, by [section 27(5)](../2026/67-public-works-amendment-act-2026.md#LMS1542300) of the Public Works Amendment Act 2026 (2026 No 67).
 - Section 72(6): amended on 19 April 2017, by [section 194(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669514) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 </details>
@@ -3230,40 +4259,23 @@ and for the purposes of subsection (7), the period between the date of any such 
 
 #### 72A Amount of compensation to be paid under section 72
 
-(1) The amount of compensation paid under [section 72(1)](#DLM46393) must be determined as follows:
-
-- (a) $35,000 must be paid to the owner of the land if the owner qualifies for compensation under [section 72(1)](#DLM46393); and
-- (b) a further $10,000 must be paid to the owner if—
-  - (i) the Minister or local authority, as applicable, and the owner, within 6 months after the negotiation start date, execute an agreement for the sale and purchase of the land under [section 17](#DLM45778); and
-  - (ii) the agreement specifies a date on which vacant possession of the land, and all buildings and structures on the land, will be given to the notifying authority; and
-- (c) a further $5,000 may be paid to the owner if the Minister (if the land is taken or acquired for a Government work) or local authority (if the land is taken or acquired for a local work) decides, in his, her, or its discretion, that—
-  - (i) the personal circumstances of the owner warrant such a payment and compensation is not otherwise paid under this Act for this purpose; or
-  - (ii) the circumstances concerning the acquisition of the owner's principal place of residence warrant such a payment and compensation is not otherwise paid under this Act for this purpose.
-
-(2) In this section, **negotiation start date** means the earlier of the following:
-
-- (a) the date on which the notifying authority notifies the owner of land in writing that it intends to acquire the land under [section 17](#DLM45778):
-- (b) the date on which the notifying authority serves notice in relation to land in accordance with [section 18(1)(a)](#DLM45783).
-
-(3) The amount of compensation determined under subsection (1) is subject to—
-
-- (a) [section 39AAK(2)(a)](#LMS1498110) in relation to a person described in [section 39AAK(1)](#LMS1498110):
-- (b) [section 72F(10)](#LMS1498187) in relation to a person described in [section 72F(1) or (6)](#LMS1498187).
-
 <details><summary>Amendment history</summary>
 
-- Section 72A: inserted, on 19 April 2017, by [section 195](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669515) of the Resource Legislation Amendment Act 2017 (2017 No 15).
-- Section 72A(3): inserted, on 27 August 2025, by [section 6](../2025/46-public-works-critical-infrastructure-amendment-act-2025.md#LMS1438650) of the Public Works (Critical Infrastructure) Amendment Act 2025 (2025 No 46).
+- Section 72A: repealed, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
 
 </details>
 
+*\[Repealed\]*
+
 <a id="DLM7237226"></a>
 
-#### 72B Definitions of terms used in sections 72C and 72D
+#### 72B Definitions of terms used in sections 72BA to 72J (other than section 72E)
 
-In this section and [sections 72C](#DLM7237243) and [72D](#DLM7237246), unless the context otherwise requires,—
+In this section and [sections 72BA to 72J](#LMS1698675) (other than [section 72E](#DLM7237258)), unless the context otherwise requires,—
 
 **category value** means the portion of total land value for each category of interest or estate in land (for example, for all leasehold interests in land)
+
+**critical infrastructure project** has the same meaning as in [section 39AAB](#LMS1498084)
 
 **individual value** means the portion of category value that is payable to a qualifying owner, determined by the percentage of the relevant category of interest or estate that is held by the owner in land
 
@@ -3271,7 +4283,30 @@ In this section and [sections 72C](#DLM7237243) and [72D](#DLM7237246), unless t
 
 **notification date** means the date on which land is notified
 
-**qualifying owners** means the owners of land who qualify for compensation under [section 72C(1)](#DLM7237243) and are not disqualified under [section 72D(2)](#DLM7237246)
+**occupation order** means an order made under [section 328](../1993/4-te-ture-whenua-maori-act-1993.md#DLM292863) of Te Ture Whenua Maori Act 1993
+
+**protected former Māori freehold land** means land of the kind described in paragraph (h) of the definition of protected Māori land in [section 11(1)](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS284320) of the Infrastructure Funding and Financing Act 2020
+
+**qualifying arrangement**, in relation to a person who occupies a dwelling on Māori freehold land or protected former Māori freehold land,—
+
+- (a) means any of the following arrangements:
+  - (i) the person occupies the dwelling under a lease or sublease:
+  - (ii) the person occupies the dwelling in accordance with the practice of the hapū or whānau associated with the land:
+  - (iii) the person is a legal or beneficial owner of the dwelling:
+  - (iv) the person has an occupation order for the site on which the dwelling is located:
+  - (v) an arrangement in which—
+    - (A) the person occupies the dwelling with the agreement of the trustees of a whānau trust constituted under [section 214](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291886) of Te Ture Whenua Maori Act 1993; and
+    - (B) the person is a beneficiary of the trust; and
+    - (C) the trustees own a legal or beneficial interest in the dwelling in their capacity as trustees:
+- (b) does not include a tenancy referred to in [section 75(4)](#DLM46912)
+
+**qualifying owners** means,—
+
+- (a) in relation to compensation under [section 72C(1)](#DLM7237243), the owners of land who qualify for compensation under that section:
+- (b) in relation to compensation under [section 72DA(1)](#LMS1698721), the owners of land who qualify for compensation under that section:
+- (c) in relation to compensation under [section 72DB(2)](#LMS1698722), the owners of land who qualify for compensation under that section:
+- (d) in relation to compensation under [section 72F(2)(a) or (b) or (7)](#LMS1498187), the owners of land who qualify for compensation under section 72F(1) or (6), as the case may be:
+- (e) in relation to compensation under [section 72H(2)(a) or (b) or (7)](#LMS1698926), the owners of land who qualify for compensation under section 72H(1) or (6), as the case may be
 
 **total land value** means the total amount of compensation payable under this Act, as assessed in accordance with [section 62](#DLM46358), for land
 
@@ -3280,6 +4315,90 @@ In this section and [sections 72C](#DLM7237243) and [72D](#DLM7237246), unless t
 <details><summary>Amendment history</summary>
 
 - Section 72B: inserted, on 19 April 2017, by [section 195](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669515) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 72B heading: amended, on 23 October 2026, by [section 28(1)](../2026/67-public-works-amendment-act-2026.md#LMS1542308) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 72B: amended, on 23 October 2026, by [section 28(2)](../2026/67-public-works-amendment-act-2026.md#LMS1542308) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 72B **critical infrastructure project**: inserted, on 23 October 2026, by [section 28(3)](../2026/67-public-works-amendment-act-2026.md#LMS1542308) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 72B **occupation order**: inserted, on 23 October 2026, by [section 28(3)](../2026/67-public-works-amendment-act-2026.md#LMS1542308) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 72B **protected former Māori freehold land**: inserted, on 23 October 2026, by [section 28(3)](../2026/67-public-works-amendment-act-2026.md#LMS1542308) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 72B **qualifying arrangement**: inserted, on 23 October 2026, by [section 28(3)](../2026/67-public-works-amendment-act-2026.md#LMS1542308) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 72B **qualifying owners**: replaced, on 23 October 2026, by [section 28(4)](../2026/67-public-works-amendment-act-2026.md#LMS1542308) of the Public Works Amendment Act 2026 (2026 No 67).
+
+</details>
+
+<a id="LMS1698675"></a>
+
+#### 72BA Additional compensation for acquisition of notified dwelling on Māori freehold land or protected former Māori freehold land
+
+(1) This section and [section 72BB](#LMS1698676) apply instead of [section 72](#DLM46393) if—
+
+- (a) Māori freehold land or protected former Māori freehold land has been notified; and
+- (b) the land is acquired or taken for the public work for which it was notified; and
+- (c) the land contains 1 or more dwellings that are occupied under a qualifying arrangement.
+
+(2) Compensation must be paid to a person if—
+
+- (a) the person occupies a dwelling on the land under a qualifying arrangement; and
+- (b) the payment of compensation is not excluded by [section 72BB](#LMS1698676).
+
+(3) The compensation paid under subsection (2)—
+
+- (a) must be the amount specified in [section 72(1)](#DLM46393); and
+- (b) must not in total exceed that amount regardless of the number of persons who have a qualifying arrangement for the dwelling.
+
+(4) If compensation is paid under subsection (2) in respect of a dwelling that is occupied by more than 1 person, the compensation must be—
+
+- (a) paid only to the persons who qualify for compensation under that subsection; and
+- (b) apportioned between those persons in equal shares.
+
+**Compensation reduced if qualifying arrangement expires in less than 5 years**
+
+(5) Subsection (6) applies if—
+
+- (a) compensation is paid under subsection (2) to a person who—
+  - (i) occupies the dwelling under a lease or a sublease; or
+  - (ii) is not a legal or beneficial owner of the dwelling and has an occupation order for the site on which the dwelling is located; and
+- (b) the lease, sublease, or occupation order will expire less than 5 years after the vacant possession date.
+
+(6) The amount of compensation paid under subsection (2)—
+
+- (a) must be reduced so that it bears the same proportion to the amount of compensation that would otherwise be payable as the period from the vacant possession date to the date of expiry of the lease, sublease, or occupation order bears to a period of 5 years; but
+- (b) must not be reduced to less than the amount that the person would have received under [section 75](#DLM46912) if the person had been a tenant (as defined in section 75(4)).
+
+(7) For the purposes of subsections (5) and (6),—
+
+- (a) the date on which a lease or sublease that contains a right of renewal will expire must be treated as the date on which it would expire if the right of renewal were exercised:
+- (b) an occupation order that ends on the occurrence of a defined event (rather than at the end of a specified period) must be treated as expiring more than 5 years after the vacant possession date.
+
+<details><summary>Amendment history</summary>
+
+- Section 72BA: inserted, on 23 October 2026, by [section 29](../2026/67-public-works-amendment-act-2026.md#LMS1542311) of the Public Works Amendment Act 2026 (2026 No 67).
+
+</details>
+
+<a id="LMS1698676"></a>
+
+#### 72BB Circumstances in which compensation must not be paid in accordance with section 72BA
+
+(1) Compensation must not be paid to a person under [section 72BA(2)](#LMS1698675) unless vacant possession of the land and all buildings and structures on the land is given to the notifying authority—
+
+- (a) on or before the vacant possession date, or any later date that the authority allows, if the land is acquired under an agreement that specifies a vacant possession date:
+- (b) within 1 month after the date on which the authority serves notice on the vendor or the person from whom the land is taken (as the case may be) that vacant possession is required, or within any longer period that the authority allows, if—
+  - (i) the land is acquired under an agreement that does not specify a vacant possession date; or
+  - (ii) no agreement for sale is entered into and the land is taken by Proclamation.
+
+(2) Compensation must not be paid under [section 72BA(2)](#LMS1698675) unless the person giving vacant possession is—
+
+- (a) not a willing party to the acquisition of the land; or
+- (b) a willing party to the acquisition principally because the land had been notified.
+
+(3) Compensation must not be paid under [section 72BA(2)](#LMS1698675) unless—
+
+- (a) the person referred to in that section had a qualifying arrangement for the dwelling on the vacant possession date; and
+- (b) the dwelling was that person’s principal place of residence for a substantial part of the period between the notification date and the vacant possession date.
+
+<details><summary>Amendment history</summary>
+
+- Section 72BB: inserted, on 23 October 2026, by [section 29](../2026/67-public-works-amendment-act-2026.md#LMS1542311) of the Public Works Amendment Act 2026 (2026 No 67).
 
 </details>
 
@@ -3299,10 +4418,10 @@ In this section and [sections 72C](#DLM7237243) and [72D](#DLM7237246), unless t
 (2) The compensation paid under subsection (1) must—
 
 - (a) equal 10% of the total land value; or
-- (b) be $250 if 10% of the total land value is equal to or less than $250; or
-- (c) be $25,000 if 10% of the total land value is equal to or more than $25,000.
+- (b) be $350 if 10% of the total land value is equal to or less than $350; or
+- (c) be $35,000 if 10% of the total land value is equal to or more than $35,000.
 
-(3) However, the compensation paid under subsection (1) must not in total exceed $25,000 regardless of—
+(3) However, the compensation paid under subsection (1) must not in total exceed $35,000 regardless of—
 
 - (a) the number of owners of the land; or
 - (b) the nature of the estate or interest each of the owners has in the land.
@@ -3314,7 +4433,7 @@ In this section and [sections 72C](#DLM7237243) and [72D](#DLM7237246), unless t
 
 (5) The amount of compensation paid under this section to an owner who is a lessee or sublessee of the land under a lease or sublease that will expire less than 5 years after the vacant possession date—
 
-- (a) must be reduced so that it bears the same proportion as the period from the vacant possession date to the date of expiry of the lease or sublease bears to a period of 5 years; but
+- (a) must be reduced so that it bears the same proportion to the amount of compensation that would otherwise be payable as the period from the vacant possession date to the date of expiry of the lease or sublease bears to a period of 5 years; but
 - (b) must not be reduced to less than the amount that the owner would have received under [section 75](#DLM46912) if the owner had been a tenant (as defined in section 75(4)).
 
 (6) For the purposes of subsection (5), the date on which a lease or sublease that contains a right of renewal will expire is deemed to be the date on which it would have expired if the right of renewal had been exercised.
@@ -3322,6 +4441,10 @@ In this section and [sections 72C](#DLM7237243) and [72D](#DLM7237246), unless t
 <details><summary>Amendment history</summary>
 
 - Section 72C: inserted, on 19 April 2017, by [section 195](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669515) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 72C(2)(b): amended, on 23 October 2026, by [section 30(1)](../2026/67-public-works-amendment-act-2026.md#LMS1542312) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 72C(2)(c): amended, on 23 October 2026, by [section 30(2)](../2026/67-public-works-amendment-act-2026.md#LMS1542312) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 72C(3): amended, on 23 October 2026, by [section 30(2)](../2026/67-public-works-amendment-act-2026.md#LMS1542312) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 72C(5)(a): amended, on 23 October 2026, by [section 30(3)](../2026/67-public-works-amendment-act-2026.md#LMS1542312) of the Public Works Amendment Act 2026 (2026 No 67).
 
 </details>
 
@@ -3348,40 +4471,159 @@ In this section and [sections 72C](#DLM7237243) and [72D](#DLM7237246), unless t
   - (i) not a willing party to the taking or acquisition of the land; or
   - (ii) a willing party to the taking or acquisition principally because the land had been notified.
 
-(3) Compensation must not be paid under [section 72C(1)](#DLM7237243) to an owner of land if that person is paid compensation for the loss of a dwelling on that land under [section 72(1)](#DLM46393).
+(3) Compensation must not be paid to an owner of land under [section 72C(1)](#DLM7237243) if—
+
+- (a) compensation for the loss of a dwelling on that land is paid to that owner, or any other owner, of the land under [section 72(1)](#DLM46393) or [72BA(2)](#LMS1698675); or
+- (b) that owner is a body corporate of a unit title development (as those terms are defined in [section 5(1)](#DLM45750) of the Unit Titles Act 2010) for which compensation for the loss of 1 or more dwellings has been paid under [section 72(1)](#DLM46393).
+
+(4) Compensation must not be paid to an owner of land under [section 72C(1)](#DLM7237243) if the land is—
+
+- (a) transferred or set apart for another public work under [section 50](#DLM46305) or [52](#DLM46307):
+- (b) owned by a Crown body and acquired by the Minister or a local authority:
+- (c) owned by a local authority and acquired by the Minister or another local authority.
 
 <details><summary>Amendment history</summary>
 
 - Section 72D: inserted, on 19 April 2017, by [section 195](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669515) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 72D(3): replaced, on 23 October 2026, by [section 31](../2026/67-public-works-amendment-act-2026.md#LMS1542313) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 72D(4): inserted, on 23 October 2026, by [section 31](../2026/67-public-works-amendment-act-2026.md#LMS1542313) of the Public Works Amendment Act 2026 (2026 No 67).
+
+</details>
+
+<a id="LMS1698721"></a>
+
+#### 72DA Additional compensation for acquisition of notified land by agreement
+
+(1) Compensation must be paid to an owner of land if—
+
+- (a) the land has been notified; and
+- (b) the land is acquired for the public work for which it was notified; and
+- (c) the owner is party to an agreement by which the land is acquired before a notice of intention to take the land is given or served under [section 23](#DLM45793); and
+- (d) the payment of compensation is not excluded by [section 72DC](#LMS1698723).
+
+(2) The compensation paid under subsection (1) must—
+
+- (a) equal 10% of the total land value; or
+- (b) be $5,000 if 10% of the total land value is equal to or less than $5,000; or
+- (c) be $100,000 if 10% of the total land value is equal to or more than $100,000.
+
+(3) However, the compensation paid under subsection (1) must not in total exceed $100,000 regardless of—
+
+- (a) the number of owners of the land; or
+- (b) the nature of the estate or interest each of the owners has in the land.
+
+(4) If compensation is paid under subsection (1) for land that is owned by more than 1 person, the compensation must be—
+
+- (a) paid only to the qualifying owners; and
+- (b) apportioned between the qualifying owners in proportion to the individual value each owner has in the land.
+
+(5) For the purposes of subsection (1)(c),—
+
+- (a) a notice of intention to take land that is given or served under [section 23](#DLM45793) must be ignored if the notice is withdrawn or ceases to have effect before the land is acquired by an agreement:
+- (b) an owner of land referred to in [section 18C(1)(c), (d), or (e)](#LMS1697420) must be treated as if they were party to an agreement by which their land is acquired before a notice of intention to take the land is given or served under [section 23](#DLM45793).
+
+(6) This section is subject to [section 72J](#LMS1698932) (which relates to the relationship between different entitlements to compensation for acquisition by agreement).
+
+<details><summary>Amendment history</summary>
+
+- Section 72DA: inserted, on 23 October 2026, by [section 32](../2026/67-public-works-amendment-act-2026.md#LMS1542317) of the Public Works Amendment Act 2026 (2026 No 67).
+
+</details>
+
+<a id="LMS1698722"></a>
+
+#### 72DB Compensation for acquisition of notified protected Māori land in other circumstances
+
+(1) This section applies to an owner of protected Māori land if—
+
+- (a) the circumstances in [section 72DA(1)(a) and (b)](#LMS1698721) apply to the owner and their land; but
+- (b) [section 72DA(1)(c)](#LMS1698721) does not apply to the owner because the land is acquired or taken after a notice of intention to take the land is given or served under [section 23](#DLM45793).
+
+(2) The Minister or the local authority, as the case may be, may, in their or its discretion, pay compensation to the owner if—
+
+- (a) the Minister or local authority has had regard to—
+  - (i) the legal and practical constraints on the owner in reaching a decision to sell the land; and
+  - (ii) any other matters relating to the nature of the landholding or its ownership structure that affect the practicality of selling the land; and
+  - (iii) whether, because of constraints or matters referred to in subparagraph (i) or (ii),—
+    - (A) the land was acquired by an agreement to which the owner was a party after a notice of intention to take the land was given or served under [section 23](#DLM45793); or
+    - (B) the owner supported the taking of the land by Proclamation as the most practical means of executing the acquisition; and
+- (b) the payment of compensation is not excluded by [section 72DC](#LMS1698723).
+
+(3) Compensation paid under subsection (2) must be equivalent to the amount that would be paid were it payable under [section 72DA(1)](#LMS1698721).
+
+(4) If compensation is paid under subsection (2) for land that is owned by more than 1 person, the compensation must be—
+
+- (a) paid only to the qualifying owners; and
+- (b) apportioned between the qualifying owners in proportion to the individual value each owner has in the land.
+
+<details><summary>Amendment history</summary>
+
+- Section 72DB: inserted, on 23 October 2026, by [section 32](../2026/67-public-works-amendment-act-2026.md#LMS1542317) of the Public Works Amendment Act 2026 (2026 No 67).
+
+</details>
+
+<a id="LMS1698723"></a>
+
+#### 72DC Circumstances in which compensation must not be paid under section 72DA or 72DB
+
+(1) Compensation must not be paid to an owner of land under [section 72DA(1)](#LMS1698721) or [72DB(2)](#LMS1698722) unless the owner gives vacant possession of the land and all buildings and structures on the land to the notifying authority—
+
+- (a) on or before the vacant possession date, or any later date that the authority allows, if the land is acquired under an agreement that specifies a vacant possession date:
+- (b) within 1 month after the date on which the authority serves notice on the vendor or the person from whom the land is taken (as the case may be) that vacant possession is required, or within any longer period that the authority allows, if—
+  - (i) the land is acquired under an agreement that does not specify a vacant possession date; or
+  - (ii) the land is protected Māori land for which no agreement for sale is entered into and that is taken by Proclamation.
+
+(2) Compensation must not be paid to an owner of land under [section 72DA(1)](#LMS1698721) or [72DB(2)](#LMS1698722) unless the owner—
+
+- (a) is not a willing party to the acquisition of the land; or
+- (b) is a willing party to the acquisition principally because the land had been notified.
+
+(3) Compensation must not be paid to an owner of land under [section 72DA(1)](#LMS1698721) or [72DB(2)](#LMS1698722) if the land is—
+
+- (a) transferred or set apart for another public work under [section 50](#DLM46305) or [52](#DLM46307):
+- (b) owned by a Crown body and acquired by the Minister or a local authority:
+- (c) owned by a local authority and acquired by the Minister or another local authority.
+
+<details><summary>Amendment history</summary>
+
+- Section 72DC: inserted, on 23 October 2026, by [section 32](../2026/67-public-works-amendment-act-2026.md#LMS1542317) of the Public Works Amendment Act 2026 (2026 No 67).
 
 </details>
 
 <a id="DLM7237258"></a>
 
-#### 72E Adjustment of compensation payable under section 72 or 72C
+#### 72E Adjustment of compensation payable under section 72, 72C, or 72DA
 
-(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, amend [section 72](#DLM46393), [72A](#DLM7237216), or [72C](#DLM7237243) by doing any or all of the following:
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, amend [section 72](#DLM46393), [72C](#DLM7237243), or [72DA](#LMS1698721) by doing any or all of the following:
 
-- (a) increasing the compensation limit in [section 72(1) and (1B)](#DLM46393):
-- (b) increasing the compensation limits in [section 72A(1)(a) to (c)](#DLM7237216):
+- (a) increasing the amount of compensation in [section 72(1)](#DLM46393):
+- (b) increasing the compensation limit in [section 72(1B)](#DLM46393):
 - (c) increasing or decreasing the percentages in [section 72C(2)(a) to (c)](#DLM7237243):
-- (d) increasing the compensation limits in [section 72C(2)(b) and (c) and (3)](#DLM7237243).
+- (d) increasing the compensation limits in [section 72C(2)(b) and (c) and (3)](#DLM7237243):
+- (e) increasing or decreasing the percentages in [section 72DA(2)(a) to (c)](#LMS1698721):
+- (f) increasing or decreasing the compensation limits in [section 72DA(2)(b) and (c) and (3)](#LMS1698721).
 
 (2) The Minister must not recommend the making of an Order in Council under this section unless the Minister is of the opinion that it is necessary or desirable to do so having regard to the following:
 
-- (a) the purposes of the compensation payable under [sections 72](#DLM46393) and [72C](#DLM7237243) (including the differences between the acquisition of land that includes the owner’s home and the acquisition of land that does not include the owner’s home):
+- (a) the purposes of the compensation payable under [sections 72](#DLM46393), [72C](#DLM7237243), and [72DA](#LMS1698721), including—
+  - (i) the differences between the acquisition of land that includes the owner’s home and the acquisition of land that does not include the owner’s home; and
+  - (ii) the differences in benefit to the Crown or a local authority between the acquisition of land by agreement and the taking of land compulsorily:
 - (b) national average land and house sale prices:
 - (c) the Consumers Price Index (all groups) published by Statistics New Zealand or, if that index ceases to be published, any measure certified by the Government Statistician as being equivalent to that index:
 - (d) the level of solatium or similar compensation payable in comparable circumstances in jurisdictions outside New Zealand that have similar property rights and land acquisition regimes:
-- (e) changes to the matters referred to in paragraphs (b) to (d) since the compensation limits and percentages were last changed:
+- (da) the affordability of the compensation payable under [sections 72](#DLM46393), [72C](#DLM7237243), and [72DA](#LMS1698721) for the relevant departments, Crown bodies, and local authorities:
+- (e) changes to the matters referred to in paragraphs (b) to (da) since the compensation limits and percentages were last changed:
 - (f) comments received in response to public consultation under subsection (3).
 
 (3) Before recommending the making of an Order in Council under this section, the Minister must publicly consult about the proposed changes.
 
-(4) An Order in Council cannot be made under subsection (1)—
+(4) An Order in Council cannot be made under this section more than once every 5 years irrespective of whether amendments are made to only some of the relevant provisions in the order.
 
-- (a) until after the expiry of 5 years from the date of commencement of [Part 3](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669503) of the Resource Legislation Amendment Act 2017; or
-- (b) more frequently than once every 5 years.
+(4A) In this section, **department** means—
+
+- (a) an agency listed in [Part 1](../2020/40-public-service-act-2020.md#LMS106222) of Schedule 2 of the Public Service Act 2020:
+- (b) the New Zealand Defence Force:
+- (c) the New Zealand Police.
 
 (5) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
@@ -3398,7 +4640,18 @@ In this section and [sections 72C](#DLM7237243) and [72D](#DLM7237246), unless t
 <details><summary>Amendment history</summary>
 
 - Section 72E: inserted, on 19 April 2017, by [section 195](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669515) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 72E heading: amended, on 23 October 2026, by [section 33(1)](../2026/67-public-works-amendment-act-2026.md#LMS1542319) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 72E(1): amended, on 23 October 2026, by [section 33(2)](../2026/67-public-works-amendment-act-2026.md#LMS1542319) of the Public Works Amendment Act 2026 (2026 No 67).
+- 72E(1)(a): replaced, on 23 October 2026, by [section 33(3)](../2026/67-public-works-amendment-act-2026.md#LMS1542319) of the Public Works Amendment Act 2026 (2026 No 67).
+- 72E(1)(b): replaced, on 23 October 2026, by [section 33(3)](../2026/67-public-works-amendment-act-2026.md#LMS1542319) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 72E(1)(e): inserted, on 23 October 2026, by [section 33(4)](../2026/67-public-works-amendment-act-2026.md#LMS1542319) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 72E(1)(f): inserted, on 23 October 2026, by [section 33(4)](../2026/67-public-works-amendment-act-2026.md#LMS1542319) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 72E(2)(a): replaced, on 23 October 2026, by [section 33(5)](../2026/67-public-works-amendment-act-2026.md#LMS1542319) of the Public Works Amendment Act 2026 (2026 No 67).
 - Section 72E(2)(c): amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
+- Section 72E(2)(da): inserted, on 23 October 2026, by [section 33(6)](../2026/67-public-works-amendment-act-2026.md#LMS1542319) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 72E(2)(e): amended, on 23 October 2026, by [section 33(7)](../2026/67-public-works-amendment-act-2026.md#LMS1542319) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 72E(4): replaced, on 23 October 2026, by [section 33(8)](../2026/67-public-works-amendment-act-2026.md#LMS1542319) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 72E(4A): inserted, on 23 October 2026, by [section 33(8)](../2026/67-public-works-amendment-act-2026.md#LMS1542319) of the Public Works Amendment Act 2026 (2026 No 67).
 - Section 72E(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -3453,7 +4706,7 @@ In this section and [sections 72C](#DLM7237243) and [72D](#DLM7237246), unless t
   - (i) the legal and practical constraints on the owner in reaching a decision to sell the land; and
   - (ii) any other matters relating to the nature of the landholding or its ownership structure that affect the practicality of selling the land; and
   - (iii) whether, because of constraints or matters referred to in paragraph (i) or (ii),—
-    - (A) the land was acquired by agreement to which the owner was a party after a notice of intention to take the land was given or served under [section 23](#DLM45793); or
+    - (A) the land was acquired by an agreement to which the owner was a party after a notice of intention to take the land was given or served under [section 23](#DLM45793); or
     - (B) the owner supported the taking of the land by Proclamation as the most practical means of executing the acquisition; and
 - (b) the payment of compensation is not excluded by [section 72G](#LMS1499539).
 
@@ -3466,19 +4719,27 @@ In this section and [sections 72C](#DLM7237243) and [72D](#DLM7237246), unless t
 
 **Matters that apply to both categories of payment**
 
-(10) If an owner of land is paid compensation under subsection (2)(b) or (7), the owner is not entitled to any compensation under [section 72A(1)(b) or (c)](#DLM7237216) for the land.
+(10) If an owner of land is paid compensation under subsection (2)(b) or (7), the owner is not entitled to any compensation under [section 72DA(1)](#LMS1698721) or [72DB(2)](#LMS1698722) for the land.
 
-(11) For the purposes of this section, an owner of protected Māori land who is an owner of land referred to in [section 18(7)(c), (d), or (e)](#DLM45783) must be treated as if they were a party to an agreement by which the land is acquired before a notice of intention to take the land is given or served under [section 23](#DLM45793).
+(11) For the purposes of subsection (2)(b),—
 
-(12) In this section, **critical infrastructure project** has the meaning given in [section 39AAB](#LMS1498084).
+- (a) a notice of intention to take land that is given or served under [section 23](#DLM45793) must be ignored if the notice is withdrawn or ceases to have effect before the land is acquired by an agreement:
+- (b) an owner of land referred to in [section 18C(1)(c), (d), or (e)](#LMS1697420) must be treated as if they were party to an agreement by which their land is acquired before a notice of intention to take the land is given or served under [section 23](#DLM45793).
 
-(13) In subsections (5)(b) and (9)(b), **individual value** means the portion of total land value for each category of interest or estate in land (for example, all leasehold interests in land) that is payable to an owner described in subsection (5)(a) or (9)(a), as the case may be, determined by the percentage of the relevant category of interest or estate that the owner holds.
+(12) This section is subject to [section 72J](#LMS1698932) (which relates to the relationship between different entitlements to compensation for acquisition by agreement).
+
+(13) *\[Repealed\]*
 
 (14) *See* [section 39AAP](#LMS1498116) in relation to the Minister for Land Information’s obligation to review this section.
 
 <details><summary>Amendment history</summary>
 
 - Section 72F: inserted, on 27 August 2025, by [section 7](../2025/46-public-works-critical-infrastructure-amendment-act-2025.md#LMS1438655) of the Public Works (Critical Infrastructure) Amendment Act 2025 (2025 No 46).
+- Section 72F(7)(a)(iii)(A): amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 72F(10): amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 72F(11): replaced, on 23 October 2026, by [section 34](../2026/67-public-works-amendment-act-2026.md#LMS1542321) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 72F(12): replaced, on 23 October 2026, by [section 34](../2026/67-public-works-amendment-act-2026.md#LMS1542321) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 72F(13): repealed, on 23 October 2026, by [section 34](../2026/67-public-works-amendment-act-2026.md#LMS1542321) of the Public Works Amendment Act 2026 (2026 No 67).
 
 </details>
 
@@ -3508,6 +4769,153 @@ In this section and [sections 72C](#DLM7237243) and [72D](#DLM7237246), unless t
 
 </details>
 
+<a id="LMS1698926"></a>
+
+#### 72H Additional compensation for land acquired or taken for combined project that includes critical infrastructure project
+
+**Mandatory payments**
+
+(1) The compensation specified in subsection (2) must be paid to an owner of land if—
+
+- (a) the land has been notified; and
+- (b) the land is acquired for the public work for which it was notified; and
+- (c) the public work—
+  - (i) is not itself the whole or a part of a critical infrastructure project; but
+  - (ii) is part of a combined project that includes a critical infrastructure project; and
+- (d) except for any protected Māori land, all land that is acquired or taken, or to be acquired or taken, for the critical infrastructure project has been, or will be, acquired or taken under [Part 2A](#LMS1498117); and
+- (e) the payment of compensation is not excluded by [section 72I](#LMS1698927).
+
+(2) The compensation to be paid is—
+
+- (a) compensation in recognition of the land being acquired or taken for a combined project that includes a critical infrastructure project; and
+- (b) compensation in recognition of the benefit to the Crown or local authority in not having to take the land compulsorily if the owner is party to an agreement by which the land is acquired before a notice of intention to take the land is given or served under [section 23](#DLM45793).
+
+(3) The compensation paid under subsection (2)(a)—
+
+- (a) must be the amount calculated in accordance with [section 39AAK(3)](#LMS1498110); and
+- (b) must not exceed the amount specified in [section 39AAK(5)(a)](#LMS1498110) regardless of—
+  - (i) the number of owners of the land; or
+  - (ii) the nature of the estate or interest each owner has in the land.
+
+(4) The compensation paid under subsection (2)(b)—
+
+- (a) must be the amount calculated in accordance with [section 39AAK(4)](#LMS1498110)n; and
+- (b) must not exceed the amount specified in [section 39AAK(5)(b)](#LMS1498110) regardless of—
+  - (i) the number of owners of the land; or
+  - (ii) the nature of the estate or interest each owner has in the land.
+
+(5) If compensation is payable under subsection (2)(a) or (b) for land that is owned by more than 1 person, the compensation must be—
+
+- (a) paid only to owners who qualify under subsection (1); and
+- (b) apportioned between those qualifying owners in proportion to the individual value each owner has in the land.
+
+**Discretionary payments**
+
+(6) Subsection (7) applies to an owner of protected Māori land if—
+
+- (a) the circumstances in subsection (1)(a) to (d) apply to the owner and their land; but
+- (b) the owner is not entitled to the compensation payable under subsection (2)(b) because the land is acquired or taken after a notice of intention to take the land is given or served under [section 23](#DLM45793).
+
+(7) The Minister or the local authority, as the case may be, may, in their or its discretion, pay compensation to the owner if—
+
+- (a) the Minister or local authority has had regard to—
+  - (i) the legal and practical constraints on the owner in reaching a decision to sell the land; and
+  - (ii) any other matters relating to the nature of the landholding or its ownership structure that affect the practicality of selling the land; and
+  - (iii) whether, because of constraints or matters referred to in subparagraph (i) or (ii),—
+    - (A) the land was acquired by agreement to which the owner was a party after a notice of intention to take the land was given or served under [section 23](#DLM45793); or
+    - (B) the owner supported the taking of the land by Proclamation as the most practical means of executing the acquisition; and
+- (b) the payment of compensation is not excluded by [section 72I](#LMS1698927).
+
+(8) Compensation paid under subsection (7) must be equivalent to the amount that would be paid if it were payable under subsection (2)(b).
+
+(9) If compensation is payable under subsection (7) for land that is owned by more than 1 person, the compensation must be—
+
+- (a) paid only to owners who qualify under subsection (6); and
+- (b) apportioned between those qualifying owners in proportion to the individual value each owner has in the land.
+
+**Matters that apply to both categories of payment**
+
+(10) If an owner of land is paid compensation under subsection (2)(b), the owner is not entitled to any compensation under [section 72DA(1)](#LMS1698721) or [72DB(2)](#LMS1698722) for the land.
+
+(11) For the purposes of subsection (2)(b),—
+
+- (a) a notice of intention to take land that is given or served under [section 23](#DLM45793) must be ignored if the notice is withdrawn or ceases to have effect before the land is acquired by an agreement:
+- (b) an owner of land referred to in [section 18C(1)(c), (d), or (e)](#LMS1697420) must be treated as if they were party to an agreement by which their land is acquired before a notice of intention to take the land is given or served under [section 23](#DLM45793).
+
+(12) This section is subject to [section 72J](#LMS1698932) (which relates to the relationship between different entitlements to compensation for acquisition by agreement).
+
+<details><summary>Amendment history</summary>
+
+- Section 72H: inserted, on 23 October 2026, by [section 35](../2026/67-public-works-amendment-act-2026.md#LMS1584216) of the Public Works Amendment Act 2026 (2026 No 67).
+
+</details>
+
+<a id="LMS1698927"></a>
+
+#### 72I Circumstances in which compensation must not be paid under section 72H
+
+(1) Compensation must not be paid to an owner of land under [section 72H(2)](#LMS1698926) unless the owner gives vacant possession of the land and all buildings and structures on the land to the Minister or local authority, as the case may be,—
+
+- (a) on or before the vacant possession date, or any later date that the Minister or local authority allows, if the land is acquired under an agreement that specifies a vacant possession date:
+- (b) within 1 month after the date on which the Minister or local authority serves notice on the vendor or person from whom the land is taken (as the case may be) that vacant possession is required, or within any longer period that the Minister or local authority allows, if—
+  - (i) the land is acquired under an agreement that does not specify a vacant possession date; or
+  - (ii) no agreement for sale is entered into and the land is taken by Proclamation.
+
+(2) Compensation must not be paid to an owner of land under [section 72H(2)](#LMS1698926) unless the owner—
+
+- (a) is not a willing party to the acquisition of the land; or
+- (b) is a willing party to the acquisition principally because the land had been notified.
+
+(3) Compensation must not be paid to an owner of land under [section 72H(2)](#LMS1698926) if the land is—
+
+- (a) transferred or set apart for another public work under [section 50](#DLM46305) or [52](#DLM46307):
+- (b) owned by a Crown body and acquired by the Minister or a local authority:
+- (c) owned by a local authority and acquired by the Minister or another local authority.
+
+<details><summary>Amendment history</summary>
+
+- Section 72I: inserted, on 23 October 2026, by [section 35](../2026/67-public-works-amendment-act-2026.md#LMS1584216) of the Public Works Amendment Act 2026 (2026 No 67).
+
+</details>
+
+<a id="LMS1698932"></a>
+
+#### 72J Relationship between entitlements to compensation for acquisition by agreement
+
+(1) This section applies if—
+
+- (a) land is acquired for a public work (including a critical infrastructure project) by agreement with the owner of the land; and
+- (b) when the agreement is executed, other land that is owned by the owner is the subject of negotiations under [section 17](#DLM45778) (whether as modified by [section 39AAF](#LMS1498092) or not) to acquire the other land for—
+  - (i) the same public work; or
+  - (ii) a combined project that includes the public work.
+
+(2) The owner is entitled to compensation under a relevant compensation provision for the acquisition of specified land only if—
+
+- (a) all of the specified land is acquired for the public work or combined project by 1 or more agreements or otherwise ceases to be the subject of negotiations under [section 17](#DLM45778); and
+- (b) in the case of land that is acquired by agreement, the applicable requirements for the payment of compensation under a relevant compensation provision are met in relation to the acquisition of that land.
+
+(3) If the owner is entitled to compensation in accordance with subsection (2), the owner—
+
+- (a) must be paid compensation under the relevant compensation provision that—
+  - (i) provides for the highest amount of compensation for a single acquisition of specified land; and
+  - (ii) for which the applicable requirements for the payment of the compensation are met; and
+- (b) is entitled to compensation under that relevant compensation provision only in relation to the acquisition referred to in paragraph (a); and
+- (c) is not entitled to compensation under any other relevant compensation provision that applies in relation to an acquisition of specified land.
+
+(4) For the purposes of subsection (3)(a), if more than 1 relevant compensation provision provides for the highest amount of compensation, the owner must be paid compensation under whichever provision applied first.
+
+(5) In this section,—
+
+**relevant compensation provision** means [section 39AAK(2)(c)](#LMS1498110), [72DA(1)](#LMS1698721), [72F(2)(b)](#LMS1498187), or [72H(2)(b)](#LMS1698926)
+
+**specified land** means any land referred to in subsection (1)(a) or (b).
+
+<details><summary>Amendment history</summary>
+
+- Section 72J: inserted, on 23 October 2026, by [section 35](../2026/67-public-works-amendment-act-2026.md#LMS1584216) of the Public Works Amendment Act 2026 (2026 No 67).
+
+</details>
+
 <a id="DLM46396"></a>
 
 #### 73 Assistance to purchase dwelling
@@ -3530,9 +4938,9 @@ is taken or acquired for the public work for which it was notified and the marke
 
 (3) Any money advanced under this section shall constitute a debt due by the person to whom it is paid to the notifying authority who or which paid it, and shall be a charge on the estate or interest of that person in the land acquired by him, or in the land on which a dwelling is constructed by him, with the assistance of such money, and notice of the charge may be registered against that land under the provisions of [subpart 5 of Part 3](../2017/30-land-transfer-act-2017.md#DLM6731268) of the Land Transfer Act 2017.
 
-(4) Except with the consent of the chief executive of the department within the meaning of section 2 of the Survey Act 1986 (where the notifying authority is the Minister) or the notifying authority (in any other case), a dealing in connection with any such estate or interest (other than a dealing which is not required to be executed by the registered owner) shall not be registered while a charge under subsection (3) is registered against the land.
+(4) Except with the consent of the responsible chief executive (where the notifying authority is the Minister) or the notifying authority (in any other case), a dealing in connection with any such estate or interest (other than a dealing which is not required to be executed by the registered owner) shall not be registered while a charge under subsection (3) is registered against the land.
 
-(5) For the purposes of [subpart 5 of Part 3](../2017/30-land-transfer-act-2017.md#DLM6731268) of the Land Transfer Act 2017, notice of any charge under subsection (3) and any certificate releasing any such charge, and any consent under subsection (4), may be signed by the chief executive of the department within the meaning of section 2 of the Survey Act 1986, where the notifying authority is the Minister.
+(5) For the purposes of [subpart 5 of Part 3](../2017/30-land-transfer-act-2017.md#DLM6731268) of the Land Transfer Act 2017, notice of any charge under subsection (3) and any certificate releasing any such charge, and any consent under subsection (4), may be signed by the responsible chief executive, where the notifying authority is the Minister.
 
 (6) Any money advanced under this section shall be repaid to the notifying authority at such reasonable times and on such reasonable terms and conditions (including interest) as may be specified by the notifying authority when making the advance.
 
@@ -3546,8 +4954,9 @@ is taken or acquired for the public work for which it was notified and the marke
 
 - Section 73(1): amended, on 31 March 1987, by section 2(7) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
 - Section 73(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 73(4): amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
 - Section 73(4): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
-- Section 73(4): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
+- Section 73(5): amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
 - Section 73(5): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 73(5): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
 - Section 73(5): amended, on 1 April 1988, by section 22(b) of the Public Works Amendment Act 1988 (1988 No 43).
@@ -3572,9 +4981,9 @@ is taken or acquired for the public work for which it was notified, and the mark
 
 (3) Any money advanced under this section shall constitute a debt due by the person to whom it is paid to the notifying authority who or which paid it, and shall be a charge on the estate or interest of that person in the land acquired by him with the assistance of such money, and notice of the charge may be registered against that land under the provisions of [subpart 5 of Part 3](../2017/30-land-transfer-act-2017.md#DLM6731268) of the Land Transfer Act 2017.
 
-(4) Except with the consent of the chief executive of the department within the meaning of section 2 of the Survey Act 1986 (where the notifying authority is the Minister) or the notifying authority (in any other case) no dealing in connection with any such estate or interest (other than a dealing which is not required to be executed by the registered owner) shall be registered while a charge under this section is registered against the land.
+(4) Except with the consent of the responsible chief executive (where the notifying authority is the Minister) or the notifying authority (in any other case) no dealing in connection with any such estate or interest (other than a dealing which is not required to be executed by the registered owner) shall be registered while a charge under this section is registered against the land.
 
-(5) For the purposes of [subpart 5 of Part 3](../2017/30-land-transfer-act-2017.md#DLM6731268) of the Land Transfer Act 2017, notice of any charge under this section and any certificate releasing any such charge, and any consent under this section, may be signed by the chief executive of the department within the meaning of section 2 of the Survey Act 1986, where the notifying authority is the Minister.
+(5) For the purposes of [subpart 5 of Part 3](../2017/30-land-transfer-act-2017.md#DLM6731268) of the Land Transfer Act 2017, notice of any charge under this section and any certificate releasing any such charge, and any consent under this section, may be signed by the responsible chief executive, where the notifying authority is the Minister.
 
 (6) Any money advanced under this section shall be repaid to the notifying authority at such reasonable times and on such reasonable terms and conditions (including interest) as may be specified by the notifying authority when making the advance.
 
@@ -3584,8 +4993,9 @@ is taken or acquired for the public work for which it was notified, and the mark
 
 - Section 74(1): amended, on 31 March 1987, by section 2(7) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
 - Section 74(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 74(4): amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
 - Section 74(4): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
-- Section 74(4): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
+- Section 74(5): amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
 - Section 74(5): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 74(5): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
 - Section 74(5): amended, on 1 April 1988, by section 23(b) of the Public Works Amendment Act 1988 (1988 No 43).
@@ -3706,7 +5116,7 @@ A claim for compensation may be made by the owner of any land who claims to be e
 
 (1) A claim for compensation in respect of the taking of any land of any person for any public work shall lie and may be enforced in accordance with the provisions of this Act notwithstanding that no Proclamation or declaration taking the land has issued if—
 
-- (a) the Minister or the local authority has issued a notice under [section 18(1)(a)](#DLM45783) in respect of the land; or
+- (a) the Minister or the local authority has given an invitation to sell under [section 18(2)(b)](#DLM45783) in respect of the land; or
 - (b) the execution has been completed of every portion of the work which will affect the amount of the land of that person which will have to be taken for the work or which will injuriously affect or damage the land of that person; or
 - (c) the Minister or local authority and the owner of the land to be taken for any work have agreed to the land being taken and to the compensation being assessed in accordance with this Part.
 
@@ -3717,18 +5127,18 @@ A claim for compensation may be made by the owner of any land who claims to be e
 (4) If at the expiration of a period of 3 months from the date on which the notice pursuant to subsection (2) was given to the Minister, or local authority—
 
 - (a) the Minister or local authority has not indicated in writing the intention to proceed with the acquisition of the claimant's land; or
-- (b) the notice given under [section 18(1)(a)](#DLM45783) has not been withdrawn or has not lapsed,—
+- (b) the invitation to sell given under [section 18(2)(b)](#DLM45783) has not been withdrawn,—
 
 then the claimant may advise the Minister or local authority in writing that the notice given under subsection (2) is to constitute—
 
 - (c) an agreement by the claimant to the claimant's estate or interest in that land being taken, subject to subsection (7) and subject to the compensation to be paid being left to be determined under this Part; or
-- (d) a withdrawal of the notice given in respect of the claimant's land under [section 18(1)(a)](#DLM45783).
+- (d) a withdrawal of the invitation to sell given under [section 18(2)(b)](#DLM45783).
 
 (5) In any case to which subsection (1)(b) applies, the making of a claim under this section in respect of any land to be taken shall operate, for the purposes of [section 17](#DLM45778), as an agreement by the claimant to the claimant's estate or interest in that land being taken subject to subsection (7) and subject to the compensation to be paid being left to be determined under this Part.
 
 (6) Any requirement or claim made under this section shall—
 
-- (a) operate to automatically withdraw any objection made by the claimant under [section 23](#DLM45793) to the taking of the same land; and
+- (a) operate to automatically withdraw any objection made by the claimant under [section 23C](#LMS1697680) to the taking of the same land; and
 - (b) prevent the commencement or prosecution of any proceedings by or on behalf of the claimant to prevent or delay the execution of the work or the taking of the land which is the subject of the requirement or claim made under this section.
 
 (7) If a Proclamation or declaration taking or acquiring the land has not been issued when the Land Valuation Tribunal commences to hear any claim made under this section, the Minister or the local authority shall, at the commencement of the hearing, notify as nearly as may be what land (if any) is proposed to be taken; and the Tribunal shall hear the claim and assess compensation as if that land had been so taken.
@@ -3738,6 +5148,10 @@ then the claimant may advise the Minister or local authority in writing that the
 <details><summary>Amendment history</summary>
 
 - Section 80: substituted, on 31 March 1987, by section 11(1) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
+- Section 80(1)(a): amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 80(4)(b): replaced, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 80(4)(d): replaced, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 80(6)(a): amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
 
 </details>
 
@@ -3745,7 +5159,7 @@ then the claimant may advise the Minister or local authority in writing that the
 
 #### 81 Public Trust may be ordered to represent infants, absentee owners, etc
 
-(1) If any person with whom it is desired to enter into an agreement under [section 17](#DLM45778) or [section 18](#DLM45783), or if any person who has or will have any right or title to claim compensation under this Act, is—
+(1) If any person with whom it is desired to enter into an agreement under [section 17](#DLM45778) (including as the result of an invitation to sell being given under [section 18](#DLM45783)), or if any person who has or will have any right or title to claim compensation under this Act, is—
 
 - (a) an infant, a mentally disordered person, a person under some other legal disability, or a beneficiary under a trust, not having a guardian, manager, or trustee; or
 - (b) of unknown whereabouts and has no known agent; or
@@ -3753,7 +5167,7 @@ then the claimant may advise the Minister or local authority in writing that the
 
 and in the absence of steps taken to appoint a person to represent that person, the Minister or the local authority may, after notifying Public Trust, apply to the District Court for an order authorising Public Trust to act as if it were the legal guardian, manager, trustee, or agent, as the case may require, of that person.
 
-(2) On the making of such an order Public Trust shall for the purposes of this Act be deemed to be the legal guardian, manager, trustee, or agent of the person in respect of whom the order was made and, notwithstanding the provisions of any Act, rule of law, deed, or other instrument, may enter into an agreement with the Minister or local authority for the acquisition of the land under [section 17](#DLM45778) or [section 18](#DLM45783) or for the payment of the purchase price or compensation.
+(2) On the making of such an order Public Trust shall for the purposes of this Act be deemed to be the legal guardian, manager, trustee, or agent of the person in respect of whom the order was made and, notwithstanding the provisions of any Act, rule of law, deed, or other instrument, may enter into an agreement with the Minister or local authority for the acquisition of the land under [section 17](#DLM45778) (including as the result of an invitation to sell being given under [section 18](#DLM45783)) or for the payment of the purchase price or compensation.
 
 (3) If Public Trust is unable to reach agreement with the Minister or local authority on the compensation to be paid it may, on behalf of any person referred to in subsection (1), make and pursue a claim in accordance with the provisions of this Part for any compensation payable under this Act.
 
@@ -3766,8 +5180,10 @@ and in the absence of steps taken to appoint a person to represent that person, 
 <details><summary>Amendment history</summary>
 
 - Section 81 heading: amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
+- Section 81(1): amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
 - Section 81(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 81(1): amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
+- Section 81(2): amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
 - Section 81(2): amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
 - Section 81(3): amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
 - Section 81(5): amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
@@ -3797,8 +5213,8 @@ and in the absence of steps taken to appoint a person to represent that person, 
 
 (1) Claims for compensation under this Act shall be served as follows:
 
-- (a) where the Minister is the respondent, by being sent by registered letter addressed to the chief executive of the department within the meaning of the Survey Act 1986 at the chief executive's office in Wellington or by being delivered at the office of the solicitor to the department within the meaning of the Survey Act 1986 in the office of the chief executive:
-- (b) where the Minister of Railways is the respondent, by being sent by registered letter addressed to the General Manager of Railways at the New Zealand Railways Corporation office at Wellington, or by being delivered at that office:
+- (a) where the Minister is the respondent, by being sent by registered letter addressed to the responsible chief executive at the chief executive’s office in Wellington:
+- (b) where the Minister for Rail is the respondent, by being sent by registered letter addressed to the General Manager of the New Zealand Railways Corporation at the corporation’s office in Wellington, or by being delivered at that office:
 - (c) where a local authority is the respondent, by being sent by registered letter addressed to the local authority at its principal office, or by being delivered at that office.
 
 (2) In any such case, the claimant shall be entitled on demand to receive from the officer for the time being in charge of any such office a receipt stating the day on which the claim was delivered or received.
@@ -3807,9 +5223,8 @@ and in the absence of steps taken to appoint a person to represent that person, 
 
 <details><summary>Amendment history</summary>
 
-- Section 83(1)(a): substituted, on 1 April 1988, by section 24 of the Public Works Amendment Act 1988 (1988 No 43).
-- Section 83(1)(a): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
-- Section 83(1)(b): amended, on 1 April 1982, pursuant to [section 120(5)](119-new-zealand-railways-corporation-act-1981.md#DLM58277) of the New Zealand Railways Corporation Act 1981 (1981 No 119).
+- Section 83(1)(a): replaced, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 83(1)(b): amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
 
 </details>
 
@@ -3817,9 +5232,32 @@ and in the absence of steps taken to appoint a person to represent that person, 
 
 #### 84 Filing claims in District Court
 
-At any time after the expiration of 30 working days after the service of any claim under [section 83](#DLM46928), either the claimant or the respondent may file in the District Court nearest to where the land is situated a copy of the claim together with a notice in the form set out in [Schedule 4](#DLM48630) that he requires the claim to be heard by the Tribunal; and unless both the claimant and the respondent consent, the Tribunal shall not hear the claim earlier than 45 working days after the date of filing in the court of that notice.
+At any time after the expiration of 30 working days after the service of any claim under [section 83](#DLM46928), either the claimant or the respondent may file in the District Court nearest to where the land is situated a copy of the claim together with a notice in the form set out in [Schedule 4](#DLM48630) that he requires the claim to be heard by the Land Valuation Tribunal.
 
 1928 No 21 s 53
+
+<details><summary>Amendment history</summary>
+
+- Section 84: amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
+
+</details>
+
+<a id="LMS1698952"></a>
+
+#### 84A When Tribunal may hear claim
+
+The Land Valuation Tribunal may hear a claim for which a notice is filed under [section 84](#DLM46931) if—
+
+- (a) a period of 45 working days after the notice was filed has expired or the claimant and respondent consent to an earlier hearing; and
+- (b) the Tribunal—
+  - (i) is satisfied that the party who filed the notice has taken reasonable steps to resolve the dispute using an alternative dispute resolution process provided by an independent person; or
+  - (ii) gives leave for the claim to be heard without subparagraph (i) being met.
+
+<details><summary>Amendment history</summary>
+
+- Section 84A: inserted, on 23 October 2026, by [section 36](../2026/67-public-works-amendment-act-2026.md#LMS1542325) of the Public Works Amendment Act 2026 (2026 No 67).
+
+</details>
 
 <a id="DLM46932"></a>
 
@@ -4164,13 +5602,13 @@ is taken or acquired for the public work for which it was notified, and land rea
 
 (4) Any money agreed under subsection (1) to be so due, or fixed by the Tribunal under subsection (2), shall constitute a debt due to the Crown or the local authority and shall be a charge on the estate or interest in the land so granted to that person, and an instrument of charge may be registered against that land under the provisions of [subpart 5 of Part 3](../2017/30-land-transfer-act-2017.md#DLM6731268) of the Land Transfer Act 2017.
 
-(5) Except with the consent of the chief executive of the department within the meaning of the Survey Act 1986 or General Manager of Railways (where the money is due to the Crown) or the local authority (where the money is due to the local authority), no dealing in connection with any such estate or interest (other than a dealing which is not required to be executed by the registered owner) shall be registered while a charge under subsection (4) is registered against the land.
+(5) Except with the consent of the responsible chief executive or General Manager of the New Zealand Railways Corporation (where the money is due to the Crown) or the local authority (where the money is due to the local authority), no dealing in connection with any such estate or interest (other than a dealing which is not required to be executed by the registered owner) shall be registered while a charge under subsection (4) is registered against the land.
 
-(6) For the purposes of [subpart 5 of Part 3](../2017/30-land-transfer-act-2017.md#DLM6731268) of the Land Transfer Act 2017, notice of any charge under subsection (4) and any certificate releasing any such charge, and any consent under subsection (5), may be signed by the chief executive of the department within the meaning of the Survey Act 1986 or the General Manager of Railways, or local authority, as the case may require.
+(6) For the purposes of [subpart 5 of Part 3](../2017/30-land-transfer-act-2017.md#DLM6731268) of the Land Transfer Act 2017, notice of any charge under subsection (4) and any certificate releasing any such charge, and any consent under subsection (5), may be signed by the responsible chief executive or the General Manager of the New Zealand Railways Corporation, or local authority, as the case may require.
 
-(7) On completion of such surveys (if any) as may be necessary, there shall be registered with the Registrar-General of Land a certificate by the Minister, Minister of Railways, or the local authority, as the case may require, in the form set out in [Schedule 5](#DLM48634).
+(7) On completion of such surveys (if any) as may be necessary, there shall be registered with the Registrar-General of Land a certificate by the Minister, Minister for Rail, or the local authority, as the case may require, in the form set out in [Schedule 5](#DLM48634).
 
-(8) Upon receipt of a certificate from the Minister or the Minister of Railways, the Registrar-General of Land must, without payment of any fee,—
+(8) Upon receipt of a certificate from the Minister or the Minister for Rail, the Registrar-General of Land must, without payment of any fee,—
 
 - (a) if there is no record of title for the land, create a record of title for the land; or
 - (b) if there is a record of title for the land, update the record of title for the land.
@@ -4183,9 +5621,9 @@ is taken or acquired for the public work for which it was notified, and land rea
 
 (9B) Where any land is so amalgamated, the Registrar-General of Land may, if he or she thinks fit, dispense with any survey that would otherwise be required for the purposes of the issuing of a record of title under this section, and may issue a record of title qualified as described in [section 17(1)(a)](../2017/30-land-transfer-act-2017.md#DLM6731127) of the Land Transfer Act 2017.
 
-(9C) Before including a recital in a certificate under subsection (9A), the Minister, Minister of Railways, or local authority, as the case may be, shall consult with the Registrar-General of Land as to whether or not it is practicable to amalgamate the land in an existing record of title and, if the Registrar-General of Land advises that it is not practicable to do so, no such recital shall be included in the certificate.
+(9C) Before including a recital in a certificate under subsection (9A), the Minister, Minister for Rail, or local authority, as the case may be, shall consult with the Registrar-General of Land as to whether or not it is practicable to amalgamate the land in an existing record of title and, if the Registrar-General of Land advises that it is not practicable to do so, no such recital shall be included in the certificate.
 
-(10) If the Chief Surveyor considers it necessary or expedient or if in any case the Registrar-General of Land so requests, before any land is granted to any person under this section the Chief Surveyor shall allocate a new description to the land, and shall forward to the Registrar-General of Land a copy of the description, and the Registrar shall amend his records accordingly.
+(10) If the responsible chief executive considers it necessary or expedient or if in any case the Registrar-General of Land so requests, before any land is granted to any person under this section the responsible chief executive shall allocate a new description to the land, and shall forward to the Registrar-General of Land a copy of the description, and the Registrar shall amend his records accordingly.
 
 (11) The land comprised in a record of title issued pursuant to a certificate issued under subsection (8), if it is not already subject to the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), becomes subject to that Act as from the date fixed by the certificate as the date of acquisition of title to it, and that date is for all purposes deemed to be the ante-vesting date.
 
@@ -4203,19 +5641,21 @@ is taken or acquired for the public work for which it was notified, and land rea
 
 (18) Every certificate issued under this section shall be conclusive evidence to the Registrar-General of Land of the matters required or permitted by this section to be therein stated, and that all consents required under this section have been obtained.
 
-(19) Within 1 month after the registration of a certificate under this section, the grantor shall give to the Chief Surveyor written notice of the registration and of the full name, address, and occupation of the grantee.
+(19) Within 1 month after the registration of a certificate under this section, the grantor shall give to the responsible chief executive written notice of the registration and of the full name, address, and occupation of the grantee.
 
 1928 No 21 ss 99, 101H(5)–(10); 1976 No 165 s 4
 
 <details><summary>Amendment history</summary>
 
 - Section 107(4): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 107(5): amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
 - Section 107(5): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
-- Section 107(5): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
+- Section 107(6): amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
 - Section 107(6): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
-- Section 107(6): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
+- Section 107(7): amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
 - Section 107(7): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 107(7): amended, on 16 December 1983, by section 4(1) of the Public Works Amendment Act 1983 (1983 No 150).
+- Section 107(8): amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
 - Section 107(8): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 107(8A): repealed, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 107(9): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
@@ -4223,7 +5663,9 @@ is taken or acquired for the public work for which it was notified, and land rea
 - Section 107(9A): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 107(9B): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 107(9C): inserted, on 16 December 1983, by section 4(4) of the Public Works Amendment Act 1983 (1983 No 150).
+- Section 107(9C): amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
 - Section 107(9C): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 107(10): amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
 - Section 107(10): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 107(10): amended, on 16 December 1983, by section 4(5) of the Public Works Amendment Act 1983 (1983 No 150).
 - Section 107(11): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
@@ -4235,6 +5677,7 @@ is taken or acquired for the public work for which it was notified, and land rea
 - Section 107(16): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 197(18): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 107(19): added, on 16 December 1983, by section 4(8) of the Public Works Amendment Act 1983 (1983 No 150).
+- Section 107(19): amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
 
 </details>
 
@@ -4260,7 +5703,7 @@ the notifying authority (unless the lessee or licensee is to be granted an estat
 - (a) a Crown Bank Account, where the notifying authority is a Minister of the Crown:
 - (b) the appropriate revenue account of the notifying authority, in any other case.
 
-(6) Any lease or licence granted in accordance with this section in respect of Crown land shall be granted by the Commissioner of Crown Lands appointed under section 12A of the Survey Act 1986, and shall be administered under the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585).
+(6) Any lease or licence granted in accordance with this section in respect of Crown land shall be granted by the Commissioner of Crown Lands appointed under [section 24AA](../1948/64-land-act-1948.md#DLM251181) of the Land Act 1948, and shall be administered under that Act.
 
 (7) Nothing in this section shall oblige the notifying authority to grant a lease or licence on terms more favourable to the lessee or licensee than the lease or licence taken or acquired by the notifying authority.
 
@@ -4269,6 +5712,7 @@ the notifying authority (unless the lessee or licensee is to be granted an estat
 - Section 107A: inserted, on 16 December 1983, by section 5 of the Public Works Amendment Act 1983 (1983 No 150).
 - Section 107A(1)(a): amended, on 31 March 1987, by section 2(7) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
 - Section 107A(5)(a): amended, on 25 January 2005, pursuant to [section 83(7)](../1989/44-public-finance-act-1989.md#DLM163167) of the Public Finance Act 1989 (1989 No 44).
+- Section 107A(6): amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
 - Section 107A(6): amended, on 1 February 1990, pursuant to section 9(2) of the Survey Amendment Act (No 3) 1989 (1989 No 139).
 
 </details>
@@ -4277,11 +5721,11 @@ the notifying authority (unless the lessee or licensee is to be granted an estat
 
 #### 108 Execution of certificates
 
-Without affecting the authority of any other person to execute documents made or issued under this Act, the chief executive of the department within the meaning of the Survey Act 1986, and the General Manager of Railways in respect of railway land transactions, may on behalf of the Minister and the Minister of Railways, respectively, execute any certificate of grant of land under [section 107](#DLM46969).
+Without affecting the authority of any other person to execute documents made or issued under this Act, the responsible chief executive, and the General Manager of the New Zealand Railways Corporation in respect of railway land transactions, may on behalf of the Minister and the Minister for Rail, respectively, execute any certificate of grant of land under [section 107](#DLM46969).
 
 <details><summary>Amendment history</summary>
 
-- Section 108: amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
+- Section 108: amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
 
 </details>
 
@@ -4317,7 +5761,7 @@ In this Part, unless the context otherwise requires, **Minister** means any Mini
 
 #### 110 Powers of entry for certain survey purposes
 
-(1) Subject to subsections (2) to (4), any person authorised either specifically or generally by the Minister or local authority, as the case may require, may, for the purposes of carrying out any public work or any proposed public work, and subject to the limitations of any authorisation so granted, enter and re-enter any land at reasonable times, with or without such assistance, aircraft, boats, vehicles, appliances, machinery, and equipment as are reasonably necessary for making any survey in accordance with survey regulations made under the Survey Act 1986.
+(1) Subject to subsections (2) to (4), any person authorised either specifically or generally by the Minister or local authority, as the case may require, may, for the purposes of carrying out any public work or any proposed public work, and subject to the limitations of any authorisation so granted, enter and re-enter any land at reasonable times, with or without such assistance, aircraft, boats, vehicles, appliances, machinery, and equipment as are reasonably necessary for making any survey in accordance with the cadastral survey rules.
 
 (2) Before exercising any of the powers conferred by subsection (1), the Minister or local authority shall, where practicable, give reasonable notice to the owner or occupier of the land, as the case may require, of the intention to exercise those powers.
 
@@ -4329,6 +5773,12 @@ In this Part, unless the context otherwise requires, **Minister** means any Mini
 - (b) his identity.
 
 1928 No 21 s 107
+
+<details><summary>Amendment history</summary>
+
+- Section 110(1): amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
+
+</details>
 
 <a id="DLM46998"></a>
 
@@ -4378,7 +5828,7 @@ and all persons concerned shall be bound by any such order.
 
 - (a) *\[Repealed\]*
 - (b) a network operator within the meaning of [section 5](../2001/103-telecommunications-act-2001.md#DLM124974) of the Telecommunications Act 2001; or
-- (ba) a network utility operator within the meaning of [section 166](../1991/69-resource-management-act-1991.md#DLM236206) of the Resource Management Act 1991 which has approval as a requiring authority under [section 167](../1991/69-resource-management-act-1991.md#DLM236219) of that Act; or
+- (ba) a network utility operator that is a requiring authority; or
 - (c) the Airways Corporation of New Zealand Limited, a company that is a State enterprise under the [State-Owned Enterprises Act 1986](../1986/124-state-owned-enterprises-act-1986.md#DLM97376).
 
 (2) Where a developer wishes to undertake a survey or other investigation on any land for the purpose of gathering information necessary for any application for any right, designation, consent, or permit, or for the preparation of any report, required for any proposed development, the developer may, upon giving the owner and occupier of the land not less than 10 working days' notice of its intention to do so, apply to the District Court for an order under this section.
@@ -4407,8 +5857,7 @@ and all persons concerned shall be bound by any such order.
 - Section 111A: inserted, on 1 January 1988, by section 2 of the Public Works Amendment Act (No 3) 1987 (1987 No 110).
 - Section 111A(1)(a): repealed, on 1 April 1993, by [section 173(2)](../1992/122-electricity-act-1992.md#DLM284137) of the Electricity Act 1992 (1992 No 122).
 - Section 111A(1)(b): substituted, on 20 December 2001, by [section 158](../2001/103-telecommunications-act-2001.md#DLM127740) of the Telecommunications Act 2001 (2001 No 103).
-- Section 111A(1)(ba): inserted, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
-- Section 111A(1)(ba): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 111A(1)(ba): replaced, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
 - Section 111A(1)(c): amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 111A(2): amended, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 
@@ -4436,13 +5885,14 @@ and all persons concerned shall be bound by any such order.
 
 In this Part, unless the context otherwise requires,—
 
-**Minister** means the Minister of Lands
+**Minister** means the Minister for Land Information
 
 **road** includes an access way or service lane.
 
 <details><summary>Amendment history</summary>
 
 - Section 113: substituted, on 1 April 1988, by section 30 of the Public Works Amendment Act 1988 (1988 No 43).
+- Section 113 **Minister**: amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
 
 </details>
 
@@ -4457,7 +5907,7 @@ In this Part, unless the context otherwise requires,—
 - (a) the lessee or licensee, if the land is owned by the Crown and held under lease or licence:
 - (b) the body or persons in whom the land or its control is vested, and the lessee or licensee (if any), if the land is a reserve or an endowment or is held in trust. Notwithstanding anything to the contrary in any Act or rule of law, the body or persons in whom any land or its control is so vested shall have authority to give any consent that may be required for the purposes of this section:
 - (c) the owner or Minister in charge of the department of State that administers the land, if the land is not of a class referred to in paragraph (a) or paragraph (b):
-- (d) the Minister of Railways, if the land is held for a railway:
+- (d) the Minister for Rail, if the land is held for a railway:
 - (e) the Minister of Conservation if the land is a public reserve, part of a public reserve, a conservation area within the meaning of the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609), or is managed by the Department of Conservation under [section 61](../1987/65-conservation-act-1987.md#DLM106966) or [section 62](../1987/65-conservation-act-1987.md#DLM106977) of that Act:
 - (f) *\[Repealed\]*
 - (g) the New Zealand Transport Agency, in the case of a State highway or proposed State highway:
@@ -4473,6 +5923,7 @@ In this Part, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Section 114(2)(d): amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
 - Section 114(2)(e): substituted, on 1 April 1988, by section 31(1) of the Public Works Amendment Act 1988 (1988 No 43).
 - Section 114(2)(f): repealed, on 1 April 1988, by section 31(1) of the Public Works Amendment Act 1988 (1988 No 43).
 - Section 114(2)(g): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
@@ -4488,7 +5939,7 @@ In this Part, unless the context otherwise requires,—
 
 (2) Every certificate under this section shall set out—
 
-- (a) the description of the land affected by the certificate and (unless the whole of the land comprised in a record of title or a surveyed lot is to be affected) the description of the portion to be declared to be road by reference to a plan approved by the Chief Surveyor:
+- (a) the description of the land affected by the certificate and (unless the whole of the land comprised in a record of title or a surveyed lot is to be affected) the description of the portion to be declared to be road by reference to a plan approved by the responsible chief executive:
 - (b) the name of each person who has given his written consent to the declaring of the land to be road:
 - (c) the total area of severed land and closed road that is to be vested in the registered owner in exchange or the fact that no such land is to be vested, as the case may require:
 - (d) the place where, and the hours during which, the plans and consents (or copies of them) may be inspected, and a reference by which they may be identified.
@@ -4510,17 +5961,19 @@ In this Part, unless the context otherwise requires,—
 
 the Minister or territorial authority may notify the Registrar-General of Land to that effect and the Registrar shall, without fee, note the discharge against the title to the land.
 
-(9) Every certificate or notice of discharge under this section shall be signed by the Minister or by some person authorised by the Minister in that behalf or, in the case of a territorial authority, shall be signed by the chief executive.
+(9) Every certificate or notice of discharge under this section shall be signed by the Minister or, in the case of a territorial authority, shall be signed by the chief executive.
 
 <details><summary>Amendment history</summary>
 
 - Section 115(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 115(2)(a): amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
 - Section 115(2)(a): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 115(2)(c): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 115(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 115(5): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 115(6): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 115(8): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 115(9): amended, on 23 October 2026, by [section 42](../2026/67-public-works-amendment-act-2026.md#LMS1542333) of the Public Works Amendment Act 2026 (2026 No 67).
 - Section 115(9): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 
 </details>
@@ -4566,13 +6019,13 @@ the Minister or territorial authority may notify the Registrar-General of Land t
 
 (4) If the land to be vested pursuant to subsection (3) adjoins land that is settled as a joint family home under the [Joint Family Homes Act 1964](../1964/45-joint-family-homes-act-1964.md#DLM352254), and the land to be so vested is intended to be included in the land so settled, it may be vested in the settlor or settlors of the joint family home.
 
-(5) Before any land is so vested or disposed of, the Chief Surveyor shall allocate a new description to the land comprising the stopped road, and shall forward to the Registrar-General of Land a copy of that description, and the Registrar shall amend his records accordingly.
+(5) Before any land is so vested or disposed of, the responsible chief executive shall allocate a new description to the land comprising the stopped road, and shall forward to the Registrar-General of Land a copy of that description, and the Registrar shall amend his records accordingly.
 
 (6) All land disposed of under this section by way of lease or licence in exchange for land held under lease or licence from the Crown shall be deemed to be incorporated in that lease or licence from the Crown, and shall, subject to any consequential adjustment of rent, be held on the same tenure and upon the same terms and conditions, and be subject to the same rights, titles, interests, and encumbrances, as the other land comprised in that lease or licence.
 
 (7) Notwithstanding anything in subsections (1), (2), and (3), if the land comprising any stopped road or any part of that land intersects or is adjacent to any reserve, endowment, or land held for a public work, the Minister may, by the notice declaring the road to be stopped or by a subsequent notice, declare that land or part to be added to the reserve, endowment, or land held for a public work, as the case may be; and thereupon the land shall vest in the owner of the land to which it is added and be subject to the same reservations and trusts as the land to which it is added.
 
-(8) If any reserve or endowment is vested in the Crown or, not being so vested, is lawfully administered by the Commissioner of Crown Lands appointed under section 12A of the Survey Act 1986, any land added to it under subsection (7), or any part of land so added, may be incorporated in any lease or licence of adjacent land within the reserve or endowment.
+(8) If any reserve or endowment is vested in the Crown or, not being so vested, is lawfully administered by the Commissioner of Crown Lands appointed under [section 24AA](../1948/64-land-act-1948.md#DLM251181) of the Land Act 1948, any land added to it under subsection (7), or any part of land so added, may be incorporated in any lease or licence of adjacent land within the reserve or endowment.
 
 (9) Any land incorporated in a lease or licence under subsection (6) shall, subject to any consequential adjustment of rent, be held on the same tenure and on the same terms and conditions, and be subject to the same rights, titles, interests, and encumbrances, as the other land comprised in that lease or licence.
 
@@ -4580,7 +6033,9 @@ the Minister or territorial authority may notify the Registrar-General of Land t
 
 <details><summary>Amendment history</summary>
 
+- Section 117(5): amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
 - Section 117(5): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 117(8): amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
 - Section 117(8): amended, on 1 February 1990, pursuant to section 9(2) of the Survey Amendment Act (No 3) 1989 (1989 No 139).
 
 </details>
@@ -4644,7 +6099,7 @@ free from all reservations, restrictions, trusts, rights, titles, estates, or in
 
 (4) Notwithstanding anything in the [Joint Family Homes Act 1964](../1964/45-joint-family-homes-act-1964.md#DLM352254), the recital in any notice under this Part that any registered owner to whom subsection (3) applies is the settlor of any adjoining land as a joint family home under that Act, shall be deemed to be a sufficient application to the Registrar-General of Land to settle the additional land acquired under the notice as part of the joint family home under [section 4](../1964/45-joint-family-homes-act-1964.md#DLM353005) of that Act, and the provisions of that Act shall apply accordingly.
 
-(5) The recital in any notice under this Part, or a certificate under the hand of the Commissioner of Crown Lands appointed under section 12A of the Survey Act 1986, that any land is to be incorporated in any lease or licence pursuant to this Part shall be sufficient authority to the Registrar-General of Land to make an appropriate entry without fee on any relevant record of title.
+(5) The recital in any notice under this Part, or a certificate under the hand of the Commissioner of Crown Lands appointed under [section 24AA](../1948/64-land-act-1948.md#DLM251181) of the Land Act 1948, that any land is to be incorporated in any lease or licence pursuant to this Part shall be sufficient authority to the Registrar-General of Land to make an appropriate entry without fee on any relevant record of title.
 
 (6) The publication in the *Gazette* of any notice purporting to be issued under this Part shall be conclusive evidence that all conditions precedent to the issue of the notice have been complied with, and no person shall be concerned to inquire whether any consent has been given or other condition attaching to the issue of the notice has been fulfilled.
 
@@ -4667,6 +6122,7 @@ free from all reservations, restrictions, trusts, rights, titles, estates, or in
 - Section 120(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 120(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 120(4): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 120(5): amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
 - Section 120(5): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 120(5): amended, on 1 February 1990, pursuant to section 9(2) of the Survey Amendment Act (No 3) 1989 (1989 No 139).
 - Section 120(7): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
@@ -4849,7 +6305,7 @@ and, in relation to a road, means the authority having control of the road
 - (c) to cut down, lower, or trim any tree, hedge, or shrub on any land that is in such a position that it interferes with or is damaging, or is likely to interfere with or damage, any road or public work or the construction, operation, or maintenance of any road or public work:
 - (d) to cut down or grub up, and remove any tree, hedge, or shrub that is obstructing a road or its drainage system owing to the growth of any vegetation or the spreading of roots upon or under the road up to its middle line:
 - (e) to cut down, lower, or trim any tree, hedge, or shrub, or to lower or remove any wall, fence, or other structure, that in the opinion of the authority wholly or partially obscures visibility at any bend of a road, or at any road or railway crossing, or at any road intersection, or that causes any danger to the traffic on any road:
-- (f) to remove any structure that encroaches either wholly or partially on to a road or on to any land used for a public work, unless the encroachment has been authorised under [section 129](#DLM47358) and notice of termination has not been issued.
+- (f) to remove any structure that encroaches either wholly or partially on to a road or on to any land used for a public work, unless the encroachment has been authorised under [section 51](../1989/75-transit-new-zealand-act-1989.md#DLM175285) of the Government Roading Powers Act 1989 and notice of termination has not been issued.
 
 (3) Within 10 working days after service of a notice under subsection (2), the owner or occupier may apply to the District Court nearest to the land for an order setting aside the notice.
 
@@ -4876,6 +6332,7 @@ whichever is the later, and shall be liable on conviction to a fine not exceedin
 <details><summary>Amendment history</summary>
 
 - Section 133(1) **authority** paragraph (a): substituted, on 1 April 1988, by section 36 of the Public Works Amendment Act 1988 (1988 No 43).
+- Section 133(2)(f): amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
 - Section 133(7): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 133(9): amended, on 4 October 2013, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 
@@ -5661,8 +7118,8 @@ There shall be for every local railway on which passengers are carried an office
 
 the Minister may from time to time—
 
-- (d) order the proprietors of the railway to postpone its opening or discontinue working it, as the case may require, for any period not exceeding 1 month at any one time, until it appears to the Minister that the opening may take place or the working may be resumed without danger to the public; or
-- (e) where an authorising order has been made under the Tramways Act 1908, direct that the works thereby authorised shall be completed in accordance with that order and any plan or documents mentioned in it, without suspending the traffic upon the tramway.
+- (d) order the proprietors of the railway to postpone its opening or discontinue working it, as the case may require, for any period not exceeding 1 month at any one time, until it appears to the Minister that the opening may take place or the working may be resumed without danger to the public.
+- (e) *\[Repealed\]*
 
 (2) The proprietors shall be entitled to a copy of the report on which any such order is founded.
 
@@ -5672,6 +7129,7 @@ the Minister may from time to time—
 
 <details><summary>Amendment history</summary>
 
+- Section 180(1)(e): repealed, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
 - Section 180(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -5680,7 +7138,7 @@ the Minister may from time to time—
 
 #### 181 Notice to Minister of accidents
 
-(1) The General Manager of every local railway shall, within 48 hours after the occurrence upon the railway under his management of any accident which causes serious personal injury to any member of the public or to any person employed on the railway or which causes serious damage to the line, appliances, rolling stock, or plant, give notice of the accident by telegram or telephone to the Minister.
+(1) The General Manager of every local railway shall, within 48 hours after the occurrence upon the railway under his management of any accident which causes serious personal injury to any member of the public or to any person employed on the railway or which causes serious damage to the line, appliances, rolling stock, or plant, give notice of the accident in writing or by telephone to the Minister.
 
 (2) If any such General Manager wilfully omits to give such a notice he commits an offence and shall be liable on conviction to a fine not exceeding $100.
 
@@ -5688,6 +7146,7 @@ the Minister may from time to time—
 
 <details><summary>Amendment history</summary>
 
+- Section 181(1): amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
 - Section 181(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -6726,7 +8185,7 @@ the Minister may decide that, in substitution for any existing provisions or arr
 (2) Any agreement entered into under this section may provide—
 
 - (a) for a Minister or any local authority which is a party to the agreement to execute or carry out, or be responsible for the execution or carrying out of, the undertaking or any part of it, and to enter into contracts in connection with it:
-- (b) for the acquisition by the Minister of Lands on behalf of the Crown or by any local authority which is a party to the agreement of any land required for the undertaking:
+- (b) for the acquisition by the Minister for Land Information on behalf of the Crown or by any local authority which is a party to the agreement of any land required for the undertaking:
 - (c) for the management and control of the undertaking or any part of it to be vested in any party to the agreement:
 - (d) for the maintenance of the undertaking, and for contributions by the parties to the agreement towards the costs of maintenance:
 - (e) for the apportionment or allocation of the cost of the undertaking between the parties to the agreement:
@@ -6771,7 +8230,7 @@ the Minister may decide that, in substitution for any existing provisions or arr
 
 (19) Notwithstanding anything to the contrary in this Act, any land taken, acquired, or used for any undertaking in respect of which an agreement has been made under this section may be transferred or leased to any party to the agreement, or sold or otherwise disposed of, and the proceeds thereof shared or distributed, in accordance with the provisions of the agreement.
 
-(20) For the purposes of any agreement under this section, any party to the agreement which is a requiring authority within the meaning of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), in their or its own name or on behalf of all parties, may make any requirement under [Part 8](../1991/69-resource-management-act-1991.md#DLM236204) of the Resource Management Act 1991, and make an application under any statutory provision for consent, authorisation, permission, a licence, a permit, a right, or any other type of approval.
+(20) For the purposes of any agreement under this section, any party to the agreement that is a requiring authority, in their or its own name or on behalf of all parties, may make any requirement under [Part 8](../1991/69-resource-management-act-1991.md#DLM236204) of the Resource Management Act 1991, and make an application under any statutory provision for consent, authorisation, permission, a licence, a permit, a right, or any other type of approval.
 
 1944 No 31 s 31
 
@@ -6780,6 +8239,7 @@ the Minister may decide that, in substitution for any existing provisions or arr
 - Section 224(1): substituted, on 1 April 1988, by section 70(1) of the Public Works Amendment Act 1988 (1988 No 43).
 - Section 224(2)(a): amended, on 1 April 1988, by section 70(2) of the Public Works Amendment Act 1988 (1988 No 43).
 - Section 224(2)(b): substituted, on 1 April 1988, by section 70(3) of the Public Works Amendment Act 1988 (1988 No 43).
+- Section 224(2)(b): amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
 - Section 224(2)(i): amended, on 1 April 1988, by section 70(4) of the Public Works Amendment Act 1988 (1988 No 43).
 - Section 224(6): repealed, on 1 July 1998, by [section 16(1)](../1996/83-local-government-amendment-act-no-3-1996.md#DLM394152) of the Local Government Amendment Act (No 3) 1996 (1996 No 83).
 - Section 224(8): repealed, on 1 July 2003, by [section 138(1)](../2002/6-local-government-rating-act-2002.md#DLM133501) of the Local Government (Rating) Act 2002 (2002 No 6).
@@ -6792,6 +8252,7 @@ the Minister may decide that, in substitution for any existing provisions or arr
 - Section 224(18): substituted, on 1 April 1988, by section 70(5) of the Public Works Amendment Act 1988 (1988 No 43).
 - Section 224(18): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 224(18): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 224(20): amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
 - Section 224(20): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 224(20): amended, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 
@@ -6827,9 +8288,9 @@ It shall be lawful and shall be deemed to have always been lawful for the Crown 
 
 (1) In this section, **building-unit company** means a company registered under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) the constitution of which provides that the registered holder of specified shares in the company is entitled, by virtue of being the holder of those shares, to occupy a specified portion of a building owned by the company.
 
-(2) On behalf of the Crown the Minister of Lands may purchase and shall be deemed always to have had the power to purchase any shares in the capital of any building-unit company, and may hold, sell, or otherwise dispose of the shares.
+(2) On behalf of the Crown the Minister for Land Information may purchase and shall be deemed always to have had the power to purchase any shares in the capital of any building-unit company, and may hold, sell, or otherwise dispose of the shares.
 
-(3) The Minister of Lands may from time to time exercise on behalf of the Crown all its rights, powers, and privileges as the holder of any such shares.
+(3) The Minister for Land Information may from time to time exercise on behalf of the Crown all its rights, powers, and privileges as the holder of any such shares.
 
 1928 No 21 s 331A; 1973 No 44 s 21
 
@@ -6837,8 +8298,8 @@ It shall be lawful and shall be deemed to have always been lawful for the Crown 
 
 - Section 226(1): substituted, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 - Section 226(1): amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
-- Section 226(2): amended, on 1 April 1988, by section 72 of the Public Works Amendment Act 1988 (1988 No 43).
-- Section 226(3): amended, on 1 April 1988, by section 72 of the Public Works Amendment Act 1988 (1988 No 43).
+- Section 226(2): amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 226(3): amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
 
 </details>
 
@@ -6870,9 +8331,9 @@ Notwithstanding anything to the contrary in any Act, it shall be lawful and be d
 
 (2) Where the full amount of the estimated cost of such work has not been paid to the Minister of Agriculture before the commencement of the work, the amount not paid shall constitute a debt due to the Crown and shall be a charge against the land, and notice of the charge may be registered against the land under the provisions of the [Statutory Land Charges Registration Act 1928](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1928/18-statutory-land-charges-registration-act-1928.md).
 
-(3) Except with the consent of the chief executive of the new Ministry, a dealing in connection with any such land (other than a dealing which is not required to be executed by the registered owner) shall not be registered while a charge under subsection (2) is registered against the land.
+(3) Except with the consent of the chief executive of the Ministry for Primary Industries, a dealing in connection with any such land (other than a dealing which is not required to be executed by the registered owner) shall not be registered while a charge under subsection (2) is registered against the land.
 
-(4) For the purposes of the [Statutory Land Charges Registration Act 1928](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1928/18-statutory-land-charges-registration-act-1928.md), notice of any charge under subsection (2) and any certificate releasing any such charge, and any consent under subsection (3), may be signed by the chief executive of the new Ministry.
+(4) For the purposes of the [Statutory Land Charges Registration Act 1928](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1928/18-statutory-land-charges-registration-act-1928.md), notice of any charge under subsection (2) and any certificate releasing any such charge, and any consent under subsection (3), may be signed by the chief executive of the Ministry for Primary Industries.
 
 1939 No 39 [s 61](../1939/39-statutes-amendment-act-1939.md#DLM228695)
 
@@ -6880,10 +8341,10 @@ Notwithstanding anything to the contrary in any Act, it shall be lawful and be d
 
 - Section 229(1): amended, on 1 April 1988, by section 73(1) of the Public Works Amendment Act 1988 (1988 No 43).
 - Section 229(2): amended, on 1 April 1988, by section 73(2) of the Public Works Amendment Act 1988 (1988 No 43).
+- Section 229(3): amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
 - Section 229(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
-- Section 229(3): amended, on 1 March 1998, by [section 5(1)(c)](../1997/100-ministries-of-agriculture-and-forestry-restructuring-act-1997.md#DLM418619) of the Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100).
 - Section 229(3): amended, on 1 April 1988, by section 73(3) of the Public Works Amendment Act 1988 (1988 No 43).
-- Section 229(4): amended, on 1 March 1998, by [section 5(1)(c)](../1997/100-ministries-of-agriculture-and-forestry-restructuring-act-1997.md#DLM418619) of the Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100).
+- Section 229(4): amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
 - Section 229(4): amended, on 1 April 1988, by section 73(4) of the Public Works Amendment Act 1988 (1988 No 43).
 
 </details>
@@ -6984,7 +8445,7 @@ Except as provided in [section 234](#DLM48365), in every case where, under this 
 
 #### 236 Imposition of building and other restrictions on land held for Government work
 
-(1) Subject to subsection (2), the Minister having control of any land held for a Government work or the Minister of Lands in respect of any Crown land, may, by notice in the *Gazette*, impose on any such land any restriction, prohibition, or requirement relating to the height or siting of any tree, shrub, hedge, building, tower, hoarding, fence, or other structure on the whole or any specified part of the land.
+(1) Subject to subsection (2), the Minister having control of any land held for a Government work or the Minister for Land Information in respect of any Crown land, may, by notice in the *Gazette*, impose on any such land any restriction, prohibition, or requirement relating to the height or siting of any tree, shrub, hedge, building, tower, hoarding, fence, or other structure on the whole or any specified part of the land.
 
 (2) If any such land is occupied otherwise than by the Crown, no such restriction, prohibition, or requirement shall be imposed except with the consent of the occupier.
 
@@ -6996,6 +8457,7 @@ Except as provided in [section 234](#DLM48365), in every case where, under this 
 
 <details><summary>Amendment history</summary>
 
+- Section 236(1): amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
 - Section 236(1): amended, on 1 April 1988, by section 79 of the Public Works Amendment Act 1988 (1988 No 43).
 - Section 236(4): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
@@ -7084,7 +8546,7 @@ the Minister or the local authority, at any time after the expiry of the notice,
 
 #### 240 Recovery of land from persons holding illegal possession
 
-(1) Where any person is in occupation of any land held for, or to be taken, purchased, or acquired for, any public work, without any right, title, or licence, or whose right, title, or licence has expired or been forfeited, cancelled, or extinguished, the Minister of Lands, or the local authority, in the case of a local work, or any person appointed in writing by any of them, may commence proceedings in the District Court nearest to the place where the land is situated to recover possession of the land and damages for use and occupation; and in any such case the jurisdiction of that court shall not be ousted on the plea that a question of title is involved, or that the value of the premises possession of which is sought to be recovered is above the jurisdiction of the court.
+(1) Where any person is in occupation of any land held for, or to be taken, purchased, or acquired for, any public work, without any right, title, or licence, or whose right, title, or licence has expired or been forfeited, cancelled, or extinguished, the Minister for Land Information, or the local authority, in the case of a local work, or any person appointed in writing by any of them, may commence proceedings in the District Court nearest to the place where the land is situated to recover possession of the land and damages for use and occupation; and in any such case the jurisdiction of that court shall not be ousted on the plea that a question of title is involved, or that the value of the premises possession of which is sought to be recovered is above the jurisdiction of the court.
 
 (2) If, on the hearing of any such action,—
 
@@ -7101,6 +8563,7 @@ the court shall declare such title to be extinguished, and may order that posses
 
 <details><summary>Amendment history</summary>
 
+- Section 240(1): amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
 - Section 240(1): amended, on 1 April 1988, by section 82 of the Public Works Amendment Act 1988 (1988 No 43).
 - Section 240(3): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 240(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
@@ -7145,6 +8608,7 @@ Every person who wilfully obstructs any engineer, overseer, employee, or other p
   - (iii) *\[Repealed\]*
 - (f) prescribing the fees payable for the granting of any lease, licence, permit, or other authority under this Act or under any regulations in force under this Act:
 - (g) prescribing rates of interest to be paid under any provision of this Act:
+- (ga) prescribing reporting requirements for persons exercising or performing powers, functions, or duties under this Act for the purpose of supporting the responsible chief executive in monitoring the operation of this Act:
 - (h) providing for such matters as are contemplated by or necessary for giving full effect to this Act and for its due administration.
 
 (2) Regulations made under this Act may be made so as to apply generally throughout New Zealand or within any specified part or parts of New Zealand, or within the whole of New Zealand except such part or parts as may be specified in the regulations, and may be made so as to apply to all motorways or to any class or classes of motorways or to any motorway or part of it, and may provide for the exemption of any class or classes of motorways or of any motorway or part of it.
@@ -7171,7 +8635,25 @@ Every person who wilfully obstructs any engineer, overseer, employee, or other p
 - Section 243(1)(e)(ii): substituted, on 1 April 1988, by section 83 of the Public Works Amendment Act 1988 (1988 No 43).
 - Section 243(1)(e)(iii): repealed, on 1 April 1988, by section 83 of the Public Works Amendment Act 1988 (1988 No 43).
 - Section 243(1)(f): amended, on 16 December 1983, by section 15(2) of the Public Works Amendment Act 1983 (1983 No 150).
+- Section 243(1)(ga): inserted, on 23 October 2026, by [section 37](../2026/67-public-works-amendment-act-2026.md#LMS1542327) of the Public Works Amendment Act 2026 (2026 No 67).
 - Section 243(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
+<a id="LMS1698960"></a>
+
+#### 243A Annual report on operation of this Act
+
+(1) The responsible chief executive must, at least every 12 months, provide the Minister for Land Information with a report—
+
+- (a) on the issues and trends identified by the chief executive, since the period of the last report, in the course of monitoring the operation of this Act; and
+- (b) that includes a summary of the information provided under any regulations made under [section 243(1)(ga)](#DLM48385) that the chief executive considers relevant to those issues and trends.
+
+(2) The responsible chief executive must publish the report on an internet site that is administered by or on behalf of the chief executive.
+
+<details><summary>Amendment history</summary>
+
+- Section 243A: inserted, on 23 October 2026, by [section 38](../2026/67-public-works-amendment-act-2026.md#LMS1542329) of the Public Works Amendment Act 2026 (2026 No 67).
 
 </details>
 
@@ -7249,7 +8731,7 @@ Every person who wilfully obstructs any engineer, overseer, employee, or other p
 
 (2) The Order in Council fixing a day upon which [section 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1933/41-finance-act-1933-no-2.md) of the Finance Act 1933 (No 2) shall come into force, published in *Gazette* 1934, Volume 1, at page 424 is hereby revoked.
 
-(3) Notwithstanding the repeal of any enactment by this section, the powers and duties conferred on the Maori Trustee by section 104 of the Public Works Act 1928 (as substituted by section 6 of the Public Works Amendment Act 1962 and amended by section 2 of the Public Works Amendment Act 1964) shall, in respect of land taken for the purposes of a public work before 1 January 1975, continue and be exercised as if the said section 104 had not been repealed by [section 12(8)](../1974/144-maori-purposes-act-1974.md#DLM430443) of the Maori Purposes Act 1974.
+(3) Notwithstanding the repeal of any enactment by this section, the powers and duties conferred on the Māori Trustee by section 104 of the Public Works Act 1928 (as substituted by section 6 of the Public Works Amendment Act 1962 and amended by section 2 of the Public Works Amendment Act 1964) shall, in respect of land taken for the purposes of a public work before 1 January 1975, continue and be exercised as if the said section 104 had not been repealed by [section 12(8)](../1974/144-maori-purposes-act-1974.md#DLM430443) of the Maori Purposes Act 1974.
 
 (4) Notwithstanding the repeal of any enactment by this section or by section 15(2) of the Public Works Amendment Act 1973, every railway the construction of which has been authorised or deemed to have been authorised under any such enactment or by any enactment continued in force by any such enactment shall be deemed to have been authorised to be constructed under [section 164](#DLM47748), and so much of the Acts as are set out in Schedule 9 of the Public Works Act 1928 shall continue in force and operate as if such repeal had not been made.
 
@@ -7259,6 +8741,7 @@ Every person who wilfully obstructs any engineer, overseer, employee, or other p
 
 <details><summary>Amendment history</summary>
 
+- Section 248(3): amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
 - Section 248(5): inserted, on 3 June 2017, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
 
 </details>
@@ -7458,6 +8941,76 @@ The following apply if the Minister or a local authority proceeds to acquire or 
 
 </details>
 
+<a id="LMS1698969"></a>
+
+#### 10 Interpretation
+
+In this Part,—
+
+**amendment Act** means the [Public Works Amendment Act 2026](../2026/67-public-works-amendment-act-2026.md#LMS1542106)
+
+**main commencement date** means the 28th day after the amendment Act receives Royal assent
+
+**new**, in relation to a section of this Act, means the section as inserted or replaced by the amendment Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 10: inserted, on 23 October 2026, by [section 39(a)](../2026/67-public-works-amendment-act-2026.md#LMS1542330) of the Public Works Amendment Act 2026 (2026 No 67).
+
+</details>
+
+<a id="LMS1698970"></a>
+
+#### 11 Designations under fast-track consenting process in Natural and Built Environment Act 2023
+
+(1) Subclause (2) applies to a designation that is included in a district plan or proposed district plan in accordance with [clause 40(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of Schedule 10 of the Natural and Built Environment Act 2023 as continued by—
+
+- (a) [clause 8](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927991) of Schedule 1 of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023; and
+- (b) [clause 2](../2024/56-fast-track-approvals-act-2024.md#LMS943321) of Schedule 1 of the Fast-track Approvals Act 2024.
+
+(2) To avoid doubt, the designation must, for the purposes of this Act, be treated as a designation as defined in [section 2](#DLM45433).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 11: inserted, on 23 October 2026, by [section 39(a)](../2026/67-public-works-amendment-act-2026.md#LMS1542330) of the Public Works Amendment Act 2026 (2026 No 67).
+
+</details>
+
+<a id="LMS1698975"></a>
+
+#### 12 Application of amendments to existing processes
+
+(1) This Act, as amended by the amendment Act, applies to the acquisition or taking of land for a public work if, before the main commencement date,—
+
+- (a) a notice of desire to acquire the land for the work is served under old section 18; but
+- (b) a notice of intention to take the land for the work is not given or served under old section 23.
+
+(2) This Act, as in force immediately before the main commencement date, applies to the acquisition or taking of land for a public work if a notice of intention to take the land for the work is given or served under old section 23 before the main commencement date.
+
+(3) However, the new compensation provisions apply to an acquisition or taking of land referred to in subclause (2) if the land is acquired by—
+
+- (a) an agreement that is entered into after the main commencement date; or
+- (b) a Proclamation under old section 26 that is issued after the main commencement date.
+
+(4) This Act, as amended by the amendment Act, applies,—
+
+- (a) for the purposes of subclause (1), as if the reference in new [section 23(2)(a)](#DLM45793) to—
+  - (i) new [section 18(1) to (4)](#DLM45783) were a reference to old section 18(1) and (2):
+  - (ii) new [section 18C](#LMS1697420) were a reference to old section 18(7):
+- (b) for the purposes of subclauses (1) and (3), with any other necessary modifications.
+
+(5) In this clause,—
+
+**new compensation provisions** means [sections 72 to 72DC](#DLM46393), [72H](#LMS1698926), and [72I](#LMS1698927) as amended or inserted by the amendment Act
+
+**old**, in relation to a section of this Act, means the section as in force immediately before the main commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 12: inserted, on 23 October 2026, by [section 39(a)](../2026/67-public-works-amendment-act-2026.md#LMS1542330) of the Public Works Amendment Act 2026 (2026 No 67).
+
+</details>
+
 <a id="LMS1690215"></a>
 
 #### 13 Application of Part 2C to emergencies occurring on or before Royal assent
@@ -7491,11 +9044,72 @@ The following apply if the Minister or a local authority proceeds to acquire or 
 
 </details>
 
+<a id="LMS1698985"></a>
+
+#### 15 Order in Council may make certain consequential amendments
+
+(1) This clause applies if the 54th Parliament enacts 1 or more Acts to replace the RMA (an **RMA replacement Act**).
+
+(2) The Governor-General may, by Order in Council, amend 1 or more RMA replacement Acts for all or any of the following purposes:
+
+- (a) to provide for the following references in this Act to be amended so that they refer to the corresponding provision in an RMA replacement Act:
+  - (i) the reference to [section 166(1)](../1991/69-resource-management-act-1991.md#DLM236206) of the RMA in the definition of designation in [section 2](#DLM45433) of this Act:
+  - (ii) the reference to [section 2(1)](#DLM45433) of the RMA in the definition of infrastructure in [section 27E](#LMS1697744) of this Act:
+  - (iii) the references to [sections 186](#DLM47798)  and 186(1) of the RMA in [section 39M(3)](#LMS1690152) of this Act:
+  - (iv) the reference to [section 186(4)](../1991/69-resource-management-act-1991.md#DLM236702) of the RMA in [section 47(1A)](#DLM46301) of this Act:
+- (b) to provide for the definitions of network utility operator, network utility operation, and requiring authority in [section 2](#DLM45433) of this Act to be replaced with definitions of the corresponding terms in an RMA replacement Act:
+- (c) to provide for the references in this Act to the following terms to be amended so that they refer to the corresponding terms in an RMA replacement Act:
+  - (i) the references to network utility operator (including responsible network utility operator) and network utility operation in [sections 27E to 27H](#LMS1697744), [39A](#LMS1698155), [39M](#LMS1690152), and [47](#DLM46301):
+  - (ii) the references to requiring authority in [sections 27E](#LMS1697744), [39A](#LMS1698155), and [39M(4)](#LMS1690152):
+- (d) for the purpose of ensuring that the amendments to [section 39AAH](#LMS1498095) of this Act that are made by an RMA replacement Act are made to the correct provisions of that section:
+- (e) for the purpose of making, in an RMA replacement Act, amendments that correspond to the amendments relating to [sections 85(3E)](../1991/69-resource-management-act-1991.md#DLM233831), [185(7) to (11)](../1991/69-resource-management-act-1991.md#DLM236297), and [186(3A) and (7A)](../1991/69-resource-management-act-1991.md#DLM236702) of the RMA that are set out in [Schedule 5](../2026/67-public-works-amendment-act-2026.md#LMS1542453) of the amendment Act.
+
+(3) The Governor-General may, by Order in Council,—
+
+- (a) amend [section 71(1)](#DLM46379) of this Act to provide that the date on which a proposed designation under an RMA replacement Act is notified (including as part of a land use plan or regional spatial plan) is a relevant date:
+- (b) repeal any amendment to [section 71(1)](#DLM46379) of this Act that is set out in an RMA replacement Act.
+
+(4) In this clause,—
+
+**RMA** means the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)
+
+**this Act** means this Act as amended by the amendment Act.
+
+(5) This clause is repealed 6 months after the main commencement date.
+
+(6) An order made under this clause is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+2027-04-24
+
+[Public Works Act 1981](#DLM45426)
+
+Schedule 1AA clause 15(5): the provision says “6 months after” the main commencement date, which was 23 October 2026. repeal date will be 24 April 2027 (Doreen 6/11/26)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this clause** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 15: inserted, on 23 October 2026, by [section 39(a)](../2026/67-public-works-amendment-act-2026.md#LMS1542330) of the Public Works Amendment Act 2026 (2026 No 67).
+
+</details>
+
 <a id="DLM48607"></a>
 
-## Schedule 1 Notice of intention to take land for \[*description of* *public* *work*\] in \[*name of district*\]
+## Schedule 1 Notice of intention to take land for public work
 
 [s 23(1)(c)](#DLM45793)
+
+<a id="DLM48608"></a>
+
+### Notice of intention to take land for \[*description of public work*\] in \[*name of district*\]
 
 **To** \[*full name*\] of \[*address*\]
 
@@ -7505,13 +9119,15 @@ The following apply if the Minister or a local authority proceeds to acquire or 
 
 ###### Reasons for taking land
 
-- (4) The reasons why the \[*insert Minister or name of local authority*\] considers it essential to take your interest in the land are as follows: \[*give reasons*\].
+- (4) A summary of the reasons why the \[*insert Minister or name of local authority*\] is of the opinion that your land is required to be taken is as follows: \[*give summary of reasons*\].
 
 ###### Your right to object
 
 - (5) Your interest in the land has not yet been taken.
 - (6) You have a right to object to the taking of your interest in the land.
-- (7) If you wish to object, you must send a written objection to the Registrar, Environment Court, Tribunals Division, Justice Department, Private Bag, Postal Centre, Wellington, within 20 working days after the service of this notice on you.
+- (7) If you wish to object, you must—
+  - (a) prepare a written objection that specifies the grounds of the objection, which may only be grounds that relate to the matters that the Environment Court may consider under [section 24(7)(b) or (d) and (8)](#DLM45797) of the Public Works Act 1981; and
+  - (b) send the written objection to \[*address of Registrar of Environment Court*\] within 20 working days after this notice is served on you.
 - (8) If you make an objection, a public hearing of the objection will be held unless you give written notice to the Environment Court that you want the hearing to be held in private.
 - (9) If you make an objection,—
   - (a) you will be advised of the time and place of the hearing; and
@@ -7527,25 +9143,30 @@ The following apply if the Minister or a local authority proceeds to acquire or 
 
 **Do not delay**.
 
-###### \[*Insert name* \] Land District
+<a id="LMS1700052"></a>
 
-\[*Describe in general terms the land required to be taken, including the postal address or some other readily identifiable description of the place where the land is situated*.\]
+###### **Schedule**
 
-###### \[*Add legal description of land*\]
+###### \[**Insert name of land district**\]
+
+\[*Describe in general terms the land required to be taken, including the postal address or some other readily identifiable description of the place where the land is situated.*\]
+
+###### *Legal description of land*
+
+\[*Insert legal description of land.*\]
 
 Dated at \[*place*, *date*\]
 
 Signature:
 
-for Minister of Lands *or* chief executive of local authority
+for Minister for Land Information *or* chief executive of local authority
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 heading: amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
-- Schedule 1 heading: amended, on 31 March 1987, by section 2(7) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
+- Schedule 1 heading: replaced, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
+- Schedule 1: amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
 - Schedule 1: amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Schedule 1: amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Schedule 1: amended, on 1 April 1988, by section 84(1) of the Public Works Amendment Act 1988 (1988 No 43).
 - Schedule 1: amended, on 31 March 1987, by section 2(7) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
 
 </details>
@@ -7554,7 +9175,7 @@ for Minister of Lands *or* chief executive of local authority
 
 ## Schedule 2 Statutory declaration
 
-[s 26(1)(e)(iii)](#DLM46014)
+[s 26(1C)(c)(iii)](#DLM46014)
 
 I, \[*full name*\] chairperson *or* mayor *or* chief executive of the \[*name of local authority*\] of \[*address*\], do solemnly and sincerely declare that—
 
@@ -7575,7 +9196,7 @@ Signature of Justice of the Peace:
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2: amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Schedule 2 heading: amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
 - Schedule 2: amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Schedule 2: amended, on 31 March 1987, by section 2(7) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
 
@@ -7651,7 +9272,7 @@ Signature of Justice of the Peace:
 
 ###### Reasons for taking land
 
-- (4) A summary of the reasons why the \[*name of Minister or local authority*\] considers that the land should be taken is as follows: \[*give a summary of the reasons with reference to matters in section 26(1B)(a) (as modified by [section 39AAJ(1)](#LMS1498103)) if the Minister, or section 26(1B)(b) (as modified by [section 39AAJ(1)](#LMS1498103)) if the local authority, based on the information available at the time the decision is made to serve this notice, including a statement that the land is required for a critical infrastructure project*\].
+- (4) A summary of the reasons why the \[*name of Minister or local authority*\] is of the opinion that your land is required to be taken is as follows: \[*give a summary of the reasons with reference to matters in section 26(1B)(a) (as modified by [section 39AAJ(1)](#LMS1498103)) if the Minister, or section 26(1B)(b) (as modified by [section 39AAJ(1)](#LMS1498103)) if the local authority, based on the information available at the time the decision is made to serve this notice, including a statement that the land is required for a critical infrastructure project*\].
 
 ###### Your right to make submission
 
@@ -7659,7 +9280,7 @@ Signature of Justice of the Peace:
 - (6) You have a right to make a submission on the taking of your interest in the land.
 - (7) If you wish to make a submission, you must send a written indication of your intention to do so to \[*names and addresses of Minister and responsible department or Crown body, or name and address of local authority*\]. You must do this no later than 10 working days after this notice is served on you.
 - (8) You have 20 working days to then submit your submission to \[*names of Minister and responsible department or Crown body, or name of local authority*\]. That 20-day period begins on the day after the last day on which you can send your written indication of your intention to make a submission.
-- (9) You must include in your submission your reasons why the land should not be taken or why a different portion or interest in the land should be taken.
+- (9) *\[Repealed\]*
 - (10) The \[*name of Minister or local authority*\] will consider your submission but there is no right to a hearing before the \[*name of Minister or local authority*\].
 - (11) If, after you make your submission, \[*name of Minister or local authority*\] receives any information that you have not already been provided with in relation to the taking of your land, you will be provided with a copy of that information and you will have another 10 working days from the time that you receive the information to provide 1 further submission, should you wish to do so.
 - (12) The \[*name of Minister or local authority*\] will then decide whether to recommend/request\* the taking of the land. As part of the process of making that decision, the \[*name of Minister or local authority*\] will consider your submission, and, if you make one, your further submission.
@@ -7678,7 +9299,7 @@ Signature of Justice of the Peace:
 ###### Your right to compensation
 
 - (15) This notice, and the right to make a submission described above, relate to the taking of your interest in the land and not to your right to compensation. Under the Public Works Act 1981 you are entitled to full compensation if your interest in the land is taken. If that compensation cannot be agreed between you and the \[*name of Minister or local authority*\], it can be determined in separate proceedings before the Land Valuation Tribunal.
-- (16) Your right to compensation described in paragraph 15 includes a right to compensation in recognition of the land being taken for a critical infrastructure project.
+- (16) Your right to compensation described in paragraph 15 includes a right to compensation in recognition of the taking of the land for a critical infrastructure project.
 
 ###### **WARNING**
 
@@ -7686,11 +9307,17 @@ Signature of Justice of the Peace:
 
 **Do not delay**.
 
+<a id="LMS1700254"></a>
+
 ###### **Schedule**
 
-\[*Describe in general terms the land required to be taken, including the name of the land district and the postal address or some other readily identifiable description of the place where the land is situated, and state the legal description of the land.*\]
+###### \[**Insert name of land district**\]
 
-###### **Legal description of land**
+\[*Describe in general terms the land required to be taken, including the postal address or some other readily identifiable description of the place where the land is situated.*\]
+
+###### *Legal description of land*
+
+\[*Insert legal description of land.*\]
 
 Dated at \[*place*, *date*\]
 
@@ -7701,8 +9328,83 @@ for Minister for Land Information *or* chief executive of local authority
 <details><summary>Amendment history</summary>
 
 - Schedule 2B form: inserted, on 27 August 2025, by [section 9](../2025/46-public-works-critical-infrastructure-amendment-act-2025.md#LMS1438657) of the Public Works (Critical Infrastructure) Amendment Act 2025 (2025 No 46).
+- Schedule 2B form: amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
+- Schedule 2B form paragraph 4: amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
+- Schedule 2B form paragraph 9: repealed, on 23 October 2026, by [section 40](../2026/67-public-works-amendment-act-2026.md#LMS1542331) of the Public Works Amendment Act 2026 (2026 No 67).
+- Schedule 2B form paragraph 16: amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
 
 </details>
+
+<a id="LMS1699003"></a>
+
+## Schedule 2C Notice of intention to take land for emergency recovery
+
+[s 39Q](#LMS1690157)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2C: inserted, on 23 October 2026, by [section 41](../2026/67-public-works-amendment-act-2026.md#LMS1542332) of the Public Works Amendment Act 2026 (2026 No 67).
+
+</details>
+
+<a id="LMS1699002"></a>
+
+### 1 Notice of intention to take land for \[*description of public work*\] in \[*name of district*\]
+
+**To** \[*full name*\] of \[*address*\]
+
+- (1) The \[*name of Minister or local authority*\] proposes to take under the [Public Works Act 1981](#DLM45426) your interest in the land described in the Schedule of this notice.
+- (2) The land is required for \[*insert description of public work*\] and it is intended to use the land for \[*describe the purpose for which the land is to be used*\].
+- (3) A plan of the land intended to be taken is attached. \[*It is not necessary to include this paragraph if all the land is in a surveyed lot.*\]
+
+###### Reasons for taking land
+
+- (4) A summary of the reasons why the \[*name of Minister or local authority*\] is of the opinion that your land is required to be taken is as follows: \[*give a summary of reasons, including a statement that the land is required to support the timely and efficient restoration of the public work that is specified in the relevant order*\].
+
+###### Your right to make submission
+
+- (5) Your interest in the land has not yet been taken.
+- (6) You have a right to make a submission on the taking of your interest in the land.
+- (7) If you wish to make a submission, you must submit your submission to \[*name and address of Minister or local authority*\] no later than \[*number of working days in submission period*\] working days after this notice is served on you.
+- (8) The \[*name of Minister or local authority*\] will consider your submission, but there is no right to a hearing before the \[*name of Minister or local authority*\].
+- (9) The \[*name of Minister or local authority*\] will then decide whether to recommend/request\* the taking of the land. As part of the process of making that decision, the \[*name of Minister or local authority*\] will consider your submission.
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+- (10) You will be provided with a copy of the decision of \[*name of Minister or local authority*\] on whether to recommend/request\* the taking of the land.
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+###### Your right to compensation
+
+- (11) This notice, and the right to make a submission described above, relate to the taking of your interest in the land and not to your right to compensation. Under the [Public Works Act 1981](#DLM45426), you are entitled to full compensation if your interest in the land is taken. If that compensation cannot be agreed between you and the \[*name of Minister or local authority*\], it can be determined in separate proceedings before the Land Valuation Tribunal.
+- (12) Your right to compensation described in paragraph 11 includes a right to compensation in recognition of the taking of the land for emergency recovery purposes.
+
+###### **WARNING**
+
+**This notice concerns your rights over the land referred to. If you are in any doubt about its effect, you should obtain legal advice immediately.**
+
+**Do not delay**.
+
+###### **Schedule**
+
+###### \[*Insert name of land district*\]
+
+\[*Describe in general terms the land required to be taken, including the postal address or some other readily identifiable description of the place where the land is situated*.\]
+
+###### **Legal description of land**
+
+\[*Insert legal description of land.*\]
+
+Dated at \[*place*, *date*\]
+
+Signature:
+
+for Minister for Land Information *or* chief executive of local authority
 
 <a id="DLM48622"></a>
 
@@ -7716,7 +9418,7 @@ for Minister for Land Information *or* chief executive of local authority
 
 ###### Claim to compensation under the Public Works Act 1981
 
-**To** \[*insert either the Minister of Lands or the name of the local authority, as the case may be*\]
+**To** \[*insert either the Minister for Land Information or the name of the local authority, as the case may be*\]
 
 By a Proclamation *or* (declaration) dated \[*date*\], the land mentioned in table A below, in which I have an interest as described in table B below, has been taken and vested in the Crown *or* \[*name of local authority*\] for the purpose of \[*name of public work mentioned in Proclamation or declaration*\]:
 
@@ -7780,7 +9482,7 @@ Signature:
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3 form A: amended, on 1 April 1988, by section 84(2)(a) of the Public Works Amendment Act 1988 (1988 No 43).
+- Schedule 3 form A: amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
 
 </details>
 
@@ -7790,7 +9492,7 @@ Signature:
 
 ###### Claim to compensation under the Public Works Act 1981
 
-**To** \[*insert either the Minister of Lands or the name of the local authority, as the case may be*\]. The public work described in table A below has been or is about to be executed by your authority, and the land described in table B below, in which I have an interest as described in table C below, has been or will be injuriously affected or damaged by the work because \[*state items of claim with a reference number to each, and give in each case full particulars of the nature and extent of each item*\].
+**To** \[*insert either the Minister for Land Information or the name of the local authority, as the case may be*\]. The public work described in table A below has been or is about to be executed by your authority, and the land described in table B below, in which I have an interest as described in table C below, has been or will be injuriously affected or damaged by the work because \[*state items of claim with a reference number to each, and give in each case full particulars of the nature and extent of each item*\].
 
 I claim the sum of $\[*amount*\] as compensation for all loss arising out of the execution of the said work, which sum is made up as follows:
 
@@ -7836,7 +9538,7 @@ Signature:
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3 form B: amended, on 1 April 1988, by section 84(2)(b) of the Public Works Amendment Act 1988 (1988 No 43).
+- Schedule 3 form B: amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
 
 </details>
 
@@ -7852,9 +9554,11 @@ Signature:
 
 **To** the Registrar of the District Court at \[*place*\]
 
-**Whereas** a claim for compensation for the amount of $\[*amount*\] in respect of land taken *or* (in respect of land injuriously affected or damaged) in which I have an interest, a copy of which claim is attached, was made by me on \[*date*\] on, and was served on, the Minister of Lands *or* \[*name of local authority*\] and the said Minister *or* (local authority) has refused to admit the claim *or* (has made me an offer of $\[*amount*\] in lieu of the claim which I do not accept):
+**Whereas** a claim for compensation for the amount of $\[*amount*\] in respect of land taken *or* (in respect of land injuriously affected or damaged) in which I have an interest, a copy of which claim is attached, was made by me on \[*date*\] on, and was served on, the Minister for Land Information *or* \[*name of local authority*\] and the said Minister *or* (local authority) has refused to admit the claim *or* (has made me an offer of $\[*amount*\] in lieu of the claim which I do not accept):
 
 This is to give notice that I require the claim to be heard by a Land Valuation Tribunal under the Public Works Act 1981.
+
+The steps I have taken to resolve the dispute using an alternative dispute resolution process are as follows: \[*describe the steps taken*\].
 
 Dated at \[*place*, *date*\].
 
@@ -7862,7 +9566,7 @@ Signature of claimant:
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4: amended, on 1 April 1988, by section 84(3) of the Public Works Amendment Act 1988 (1988 No 43).
+- Schedule 4: amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
 
 </details>
 
@@ -7884,13 +9588,13 @@ Encumbrances, liens, and interests to affect land to be granted:
 
 Reservations and restrictions to affect land to be granted:
 
-I hereby certify that the above particulars are correct and that the Minister of Lands, *or* Minister of Railways, *or* other notifying authority \[*describe*\] has approved the granting of such land.
+I hereby certify that the above particulars are correct and that the Minister for Land Information, *or* Minister for Rail, *or* other notifying authority \[*describe*\] has approved the granting of such land.
 
-Chief executive of the department within the meaning of section 2 of the Survey Act 1986:
+Chief executive within the meaning of [section 4](../2002/12-cadastral-survey-act-2002.md#DLM142402) of the Cadastral Survey Act 2002:
 
 *or*
 
-General Manager of Railways:
+General Manager of the New Zealand Railways Corporation:
 
 *or*
 
@@ -7899,7 +9603,7 @@ Principal Administrative Officer:
 <details><summary>Amendment history</summary>
 
 - Schedule 5 heading: amended, on 16 December 1983, by section 4(9)(a) of the Public Works Amendment Act 1983 (1983 No 150).
-- Schedule 5: amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
+- Schedule 5: amended, on 23 October 2026, by [section 43](../2026/67-public-works-amendment-act-2026.md#LMS1542334) of the Public Works Amendment Act 2026 (2026 No 67).
 - Schedule 5: amended, on 1 April 1988, by section 84(4)(a) of the Public Works Amendment Act 1988 (1988 No 43).
 - Schedule 5: amended, on 16 December 1983, by section 4(9)(b) of the Public Works Amendment Act 1983 (1983 No 150).
 - Schedule 5: amended, on 16 December 1983, by section 4(9)(c) of the Public Works Amendment Act 1983 (1983 No 150).
@@ -8375,8 +10079,6 @@ Local Electoral Act 2001 (2001 No 35): [section 151](../2001/35-local-electoral-
 Stamp Duty Abolition Act 1999 (1999 No 61): [section 7](../1999/61-stamp-duty-abolition-act-1999.md#DLM29377)
 
 Land Transport Act 1998 (1998 No 110): [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656)
-
-Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100): [section 5(1)(c)](../1997/100-ministries-of-agriculture-and-forestry-restructuring-act-1997.md#DLM418619)
 
 Resource Management Amendment Act 1996 (1996 No 160): [section 6(2)(a), (b)](../1996/160-resource-management-amendment-act-1996.md#DLM407465)
 
