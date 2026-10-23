@@ -9,9 +9,9 @@ assent: "2012-10-03"
 
 # National War Memorial Park (Pukeahu) Empowering Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/76-national-war-memorial-park-pukeahu-empowering-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/76-national-war-memorial-park-pukeahu-empowering-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/76-national-war-memorial-park-pukeahu-empowering-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/76/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/76-national-war-memorial-park-pukeahu-empowering-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/76-national-war-memorial-park-pukeahu-empowering-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/76-national-war-memorial-park-pukeahu-empowering-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/76/en/2026-10-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 December 2023
+**Version as at:** 23 October 2026
 
 **Assent:** 3 October 2012
 
@@ -381,9 +381,15 @@ In this subpart and in [Schedules 5](#DLM4680630) and [6](#DLM4680640), **buildi
 
 (2) The chief executive of the Ministry is authorised to exercise the powers of entry specified in [Part 1](#DLM4680673) of Schedule 8, subject to the conditions specified in [Part 2](#DLM4680674) of Schedule 8, or to delegate those powers to any suitable person.
 
-(3) The authorities granted under this section have the same force and effect as if they had been granted by the Minister of Lands under [section 111](../1981/35-public-works-act-1981.md#DLM46998) of the Public Works Act 1981, and the provisions of that Act (including those relating to compensation but excluding that specified in subsection (4)) apply in respect of those authorities.
+(3) The authorities granted under this section have the same force and effect as if they had been granted by the Minister for Land Information under [section 111](../1981/35-public-works-act-1981.md#DLM46998) of the Public Works Act 1981, and the provisions of that Act (including those relating to compensation but excluding that specified in subsection (4)) apply in respect of those authorities.
 
 (4) [Section 111(2) to (5)](../1981/35-public-works-act-1981.md#DLM46998) of the Public Works Act 1981 do not apply in relation to an authority granted under subsection (1) or (2).
+
+<details><summary>Amendment history</summary>
+
+- Section 17(3): amended, on 23 October 2026, by [section 44](../2026/67-public-works-amendment-act-2026.md#LMS1542337) of the Public Works Amendment Act 2026 (2026 No 67).
+
+</details>
 
 <a id="DLM4680496"></a>
 
@@ -397,7 +403,13 @@ In this subpart and in [Schedules 5](#DLM4680630) and [6](#DLM4680640), **buildi
 
 (4) A property right granted under this section is deemed to be an interest in land for the purposes of the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426).
 
-(5) [Sections 18](../1981/35-public-works-act-1981.md#DLM45783), [23](../1981/35-public-works-act-1981.md#DLM45793), [24](../1981/35-public-works-act-1981.md#DLM45797), [25](../1981/35-public-works-act-1981.md#DLM46009), and [26(1)](../1981/35-public-works-act-1981.md#DLM46014) and (2) of the Public Works Act 1981 do not apply in relation to the property rights granted under this section.
+(5) [Sections 18 to 18C](../1981/35-public-works-act-1981.md#DLM45783), [23 to 25](../1981/35-public-works-act-1981.md#DLM45793), and [26(1) to (2)](../1981/35-public-works-act-1981.md#DLM46014) of the Public Works Act 1981 do not apply in relation to the property rights granted under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 18(5): amended, on 23 October 2026, by [section 44](../2026/67-public-works-amendment-act-2026.md#LMS1542337) of the Public Works Amendment Act 2026 (2026 No 67).
+
+</details>
 
 <a id="DLM4680497"></a>
 
@@ -1422,6 +1434,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Works Amendment Act 2026 (2026 No 67): [section 44](../2026/67-public-works-amendment-act-2026.md#LMS1542337)
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
