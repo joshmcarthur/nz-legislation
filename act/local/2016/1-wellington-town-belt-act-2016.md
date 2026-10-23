@@ -9,9 +9,9 @@ assent: "2016-05-09"
 
 # Wellington Town Belt Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/2016/1-wellington-town-belt-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/2016/1-wellington-town-belt-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/2016/1-wellington-town-belt-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/local/2016/1/en/2026-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/2016/1-wellington-town-belt-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/2016/1-wellington-town-belt-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/2016/1-wellington-town-belt-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/local/2016/1/en/2026-10-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 September 2026
+**Version as at:** 23 October 2026
 
 **Assent:** 9 May 2016
 
@@ -450,7 +450,7 @@ Subject to [sections 23](#DLM6742902) and [27](#DLM6484701), no land may be remo
 
 (2) [Sections 40 to 42](../../public/1981/35-public-works-act-1981.md#DLM46055) of the Public Works Act 1981 do not apply to the addition of land to the Wellington Town Belt under [section 21](#DLM6482894).
 
-(3) Nothing in this Act or the Town Belt Deed requires the Council to object under [section 23(3)](../../public/1981/35-public-works-act-1981.md#DLM45793) of the Public Works Act 1981 to the taking of any part of the Wellington Town Belt.
+(3) Nothing in this Act or the Town Belt Deed requires the Council to object under [section 23C](../../public/1981/35-public-works-act-1981.md#LMS1697680) of the Public Works Act 1981 to the taking of any part of the Wellington Town Belt.
 
 (4) Subsection (5) applies if—
 
@@ -475,6 +475,12 @@ Subject to [sections 23](#DLM6742902) and [27](#DLM6484701), no land may be remo
 
 - (a) ceases to be part of the Wellington Town Belt; and
 - (b) is no longer subject to this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 23(3): amended, on 23 October 2026, by [section 44](../../public/2026/67-public-works-amendment-act-2026.md#LMS1542337) of the Public Works Amendment Act 2026 (2026 No 67).
+
+</details>
 
 <a id="DLM6482897"></a>
 
@@ -931,6 +937,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Public Works Amendment Act 2026 (2026 No 67): [section 44](../../public/2026/67-public-works-amendment-act-2026.md#LMS1542337)
 
 Emergency Management Act 2026 (2026 No 53): [section 235](../../public/2026/53-emergency-management-act-2026.md#LMS1591668)
 
