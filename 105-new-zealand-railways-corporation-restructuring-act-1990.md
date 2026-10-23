@@ -9,9 +9,9 @@ assent: "1990-08-28"
 
 # New Zealand Railways Corporation Restructuring Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/105-new-zealand-railways-corporation-restructuring-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/105-new-zealand-railways-corporation-restructuring-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/105-new-zealand-railways-corporation-restructuring-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/105/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/105-new-zealand-railways-corporation-restructuring-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/105-new-zealand-railways-corporation-restructuring-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/105-new-zealand-railways-corporation-restructuring-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/105/en/2026-10-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 December 2023
+**Version as at:** 23 October 2026
 
 **Assent:** 28 August 1990
 
@@ -73,7 +73,7 @@ This Act may be cited as the New Zealand Railways Corporation Restructuring Act 
 
 **transfer day**, in relation to a transferee company and to an employee of that company, means the date on which the rights and liabilities arising under the contract of service of that employee vest in the transferee company pursuant to [section 6](#DLM222671)
 
-**transferee company** means a company formed and registered under [section 4](#DLM222668)  (including a company formed and registered under that section as in force before the commencement of the [Company Law Reform (Transitional Provisions) Act 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md)), whether or not at any particular time any or all of the shares in its capital are held by the Ministers.
+**transferee company** means a company formed and registered under [section 4](#DLM222668) (including a company formed and registered under that section as in force before the commencement of the [Company Law Reform (Transitional Provisions) Act 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md)), whether or not at any particular time any or all of the shares in its capital are held by the Ministers.
 
 (2) Terms or expressions that are not defined in this Act, but that are defined in the [New Zealand Railways Corporation Act 1981](../1981/119-new-zealand-railways-corporation-act-1981.md#DLM57005), have the meanings given to them by that Act.
 
@@ -270,7 +270,7 @@ Notwithstanding any other provision of this Act, Crown land within the meaning o
 
 (2) The powers conferred by subsection (1) may be exercised in respect of any estate or interest that is incorporated in the register by virtue of a lease or licence that has expired or been determined.
 
-(3) A District Land Registrar shall, on written application by any person authorised by either of the Ministers, and on payment of the prescribed fee, issue a certificate of title for land to which [section 8](#DLM222677)  applies that is vested in a Crown transferee company pursuant to this Act in form 1 of [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952, amended as appropriate.
+(3) A District Land Registrar shall, on written application by any person authorised by either of the Ministers, and on payment of the prescribed fee, issue a certificate of title for land to which [section 8](#DLM222677) applies that is vested in a Crown transferee company pursuant to this Act in form 1 of [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952, amended as appropriate.
 
 (4) A District Land Registrar shall, on written application by a person authorised by either of the Ministers, issue a certificate of title for land that is subject to the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) but for which no certificate of title has been issued and that is vested in a Crown transferee company pursuant to this Act, in form 2 of [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952, amended as appropriate.
 
@@ -287,7 +287,7 @@ Notwithstanding any other provision of this Act, Crown land within the meaning o
 
 #### 10 Land certification
 
-(1) Before a District Land Registrar issues a certificate of title in respect of any land to which [section 8](#DLM222677)  applies that is vested in a Crown transferee company pursuant to this Act the District Land Registrar shall either receive under the hand of, or request from, the Director-General within the meaning of section 2 of the Survey Act 1986 or any Chief Surveyor a certificate in a form substantially similar to the form set out in [Schedule 2](../1948/64-land-act-1948.md#DLM253256) of the Land Act 1948 as to the legal description of the land, any trusts, reservations, or restrictions affecting the land, and any other matters that the District Land Registrar considers appropriate.
+(1) Before a District Land Registrar issues a certificate of title in respect of any land to which [section 8](#DLM222677) applies that is vested in a Crown transferee company pursuant to this Act the District Land Registrar shall either receive under the hand of, or request from, the Director-General within the meaning of section 2 of the Survey Act 1986 or any Chief Surveyor a certificate in a form substantially similar to the form set out in [Schedule 2](../1948/64-land-act-1948.md#DLM253256) of the Land Act 1948 as to the legal description of the land, any trusts, reservations, or restrictions affecting the land, and any other matters that the District Land Registrar considers appropriate.
 
 (2) A certificate in accordance with subsection (1) shall be filed by the District Land Registrar in the Land Registry Office and shall be conclusive evidence to the District Land Registrar of the matters required to be stated in it.
 
@@ -445,7 +445,7 @@ Where the rights and liabilities arising under a contract of service between a w
 <details><summary>Amendment history</summary>
 
 - Section 19(1)(c): repealed, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
-- Section 19(2): 1 October 1993 specified as the date on which the Crown ceased to hold 50% or more of the ordinary shares in New Zealand Rail Limited, on 20 October 1993, by the [New Zealand Railways Corporation Restructuring Order 1993](../../../secondary-legislation/pco-drafted/1993/350-new-zealand-railways-corporation-restructuring-order-1993.md#DLM183819) (SR 1993/350).
+- Section 19(2): 1 October 1993 specified as the date on which the Crown ceased to hold 50% or more of the ordinary shares in New Zealand Rail Limited, on 20 October 1993, by [clause 2](../../../secondary-legislation/pco-drafted/1993/350-new-zealand-railways-corporation-restructuring-order-1993.md#DLM183824) of the New Zealand Railways Corporation Restructuring Order 1993 (SR 1993/350).
 - Section 19(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -477,7 +477,7 @@ For the purposes of this section and [sections 23](#DLM223118), [24](#DLM223119)
 **affected land** means—
 
 - (a) land held under the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426) by the Crown or the Corporation for a public work, other than land acquired after 31 January 1982 and before 31 March 1987 (being the date of commencement of the Public Works Amendment Act (No 2) 1987) for a public work that was not an essential work, and which is held by the Corporation, or by the Crown, for railways purposes; or
-- (b) land that has been vested in a Crown transferee company pursuant to [section 6](#DLM222671)  or sold to a railway operator by the Corporation, as the case may be, that—
+- (b) land that has been vested in a Crown transferee company pursuant to [section 6](#DLM222671) or sold to a railway operator by the Corporation, as the case may be, that—
   - (i) has at all times since being so vested or sold been held by a transferee company or a railway operator; and
   - (ii) before being so vested in the Crown transferee company or sold to the railway operator, was held under the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426) by the Crown or the Corporation for a public work, other than land acquired after 31 January 1982 and before 31 March 1987 (being the date of the commencement of the Public Works Amendment Act (No 2) 1987) for a public work that was not an essential work
 
@@ -557,7 +557,7 @@ the transferee company or the railway operator may sell or otherwise dispose of 
 
 #### 25 Disposal of land
 
-(1) Any land disposed of under [section 23](#DLM223118) or [section 24](#DLM223119)  may be transferred by a memorandum of transfer under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md).
+(1) Any land disposed of under [section 23](#DLM223118) or [section 24](#DLM223119) may be transferred by a memorandum of transfer under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md).
 
 (2) Any such memorandum of transfer may contain a recital that the land being transferred shall be amalgamated with any other land in an existing certificate of title; and that recital shall be sufficient authority to the District Land Registrar to amend such certificate of title accordingly, without fee.
 
@@ -643,13 +643,13 @@ Where any affected land was, immediately before it became affected land,—
 - (b) beneficially owned by more than 4 persons; and
 - (c) not vested in any trustee or trustees—
 
-the Corporation or the transferee company, or railway operator, as the case may be, may, instead of making an offer under [section 23](#DLM223118) or [section 24](#DLM223119) , as the case may be, apply to the Maori Land Court for the district in which the land is situated for an order under section 436 of the Maori Affairs Act 1953 as if it were an authority for the purposes of that section.
+the Corporation or the transferee company, or railway operator, as the case may be, may, instead of making an offer under [section 23](#DLM223118) or [section 24](#DLM223119), as the case may be, apply to the Maori Land Court for the district in which the land is situated for an order under section 436 of the Maori Affairs Act 1953 as if it were an authority for the purposes of that section.
 
 <a id="DLM223132"></a>
 
 #### 27 Sections 21 to 26 not to affect existing rights
 
-Nothing in [sections 21 to 26](#DLM223108)  affects—
+Nothing in [sections 21 to 26](#DLM223108) affects—
 
 - (a) the application of [sections 40 to 42](../1981/35-public-works-act-1981.md#DLM46055) of the Public Works Act 1981 to any land which has been the subject of an offer under section 40(2) or section 40(4) of the Public Works Act 1981, or of an application under [section 41(e)](../1981/35-public-works-act-1981.md#DLM46068) of that Act, prior to the commencement of this Act; or
 - (b) the determination of any issue relating to the existence of an obligation or entitlement under [sections 40 to 42](../1981/35-public-works-act-1981.md#DLM46055) of the Public Works Act 1981 arising in proceedings commenced before 22 March 1990; or
@@ -789,11 +789,17 @@ the land or interest in land shall be resumed by the Crown and returned to Maori
 
 #### 40 Resumption of land to be effected under Public Works Act 1981
 
-(1) Where [section 39](#DLM223146)  requires any land or interest in land to be resumed by the Crown, the Minister of Lands shall acquire that land or interest in land under [Part 2](../1981/35-public-works-act-1981.md#DLM45772) of the Public Works Act 1981 as if it were land or an interest in land required for both a Government work and a public work and [Parts 2](../1981/35-public-works-act-1981.md#DLM45772), [4](../1981/35-public-works-act-1981.md#DLM46319), [5](../1981/35-public-works-act-1981.md#DLM46329), [6](../1981/35-public-works-act-1981.md#DLM46963), and [7](../1981/35-public-works-act-1981.md#DLM46992) of that Act and [Schedules 1](../1981/35-public-works-act-1981.md#DLM48607), [3](../1981/35-public-works-act-1981.md#DLM48622), [4](../1981/35-public-works-act-1981.md#DLM48630), and [5](../1981/35-public-works-act-1981.md#DLM48634) of that Act shall, subject to the modifications set out in [Schedule 5](#DLM223182) of this Act and to all other necessary modifications, apply accordingly.
+(1) Where [section 39](#DLM223146) requires any land or interest in land to be resumed by the Crown, the Minister for Land Information shall acquire that land or interest in land under [Part 2](../1981/35-public-works-act-1981.md#DLM45772) of the Public Works Act 1981 as if it were land or an interest in land required for both a Government work and a public work and [Parts 2](../1981/35-public-works-act-1981.md#DLM45772), [4](../1981/35-public-works-act-1981.md#DLM46319), [5](../1981/35-public-works-act-1981.md#DLM46329), [6](../1981/35-public-works-act-1981.md#DLM46963), and [7](../1981/35-public-works-act-1981.md#DLM46992) of that Act and [Schedules 1](../1981/35-public-works-act-1981.md#DLM48607), [3](../1981/35-public-works-act-1981.md#DLM48622), [4](../1981/35-public-works-act-1981.md#DLM48630), and [5](../1981/35-public-works-act-1981.md#DLM48634) of that Act shall, subject to the modifications set out in [Schedule 5](#DLM223182) of this Act and to all other necessary modifications, apply accordingly.
 
-(2) The existence on the certificate of title to any land or interest in land acquired pursuant to subsection (1) of a memorial under [section 38](#DLM223145)  shall not be taken into account in any assessment of compensation made under the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426) in relation to the acquisition of that land or interest in land.
+(2) The existence on the certificate of title to any land or interest in land acquired pursuant to subsection (1) of a memorial under [section 38](#DLM223145) shall not be taken into account in any assessment of compensation made under the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426) in relation to the acquisition of that land or interest in land.
 
 (3) The power conferred by this section does not include the power to acquire or take and to hold under [section 28](../1981/35-public-works-act-1981.md#DLM46029) of the Public Works Act 1981 any interest in land described in [section 8A(6)](../1975/114-treaty-of-waitangi-act-1975.md#DLM435544) of the Treaty of Waitangi Act 1975 (as applied by [section 8HJ](../1975/114-treaty-of-waitangi-act-1975.md#DLM435827) of that Act).
+
+<details><summary>Amendment history</summary>
+
+- Section 40(1): amended, on 23 October 2026, by [section 44](../2026/67-public-works-amendment-act-2026.md#LMS1542337) of the Public Works Amendment Act 2026 (2026 No 67).
+
+</details>
 
 <a id="DLM223148"></a>
 
@@ -949,17 +955,30 @@ The Corporation and officers of the Corporation shall have the same responsibili
 [s 40](#DLM223147)
 
 - 1 For the purposes of [section 40](#DLM223147) of this Act, the following provisions of [Part 2](../1981/35-public-works-act-1981.md#DLM45772) of the Public Works Act 1981 and of [Schedule 3](../1981/35-public-works-act-1981.md#DLM48622) of that Act shall not apply, namely,—
-  - (a) [section 23(1)(b)(iv)](../1981/35-public-works-act-1981.md#DLM45793):
+  - (a) [section 23A(2)(b)(iv)](../1981/35-public-works-act-1981.md#LMS1697678):
   - (b) [section 23(3)](../1981/35-public-works-act-1981.md#DLM45793):
   - (c) [sections 24](../1981/35-public-works-act-1981.md#DLM45797) and [25](../1981/35-public-works-act-1981.md#DLM46009):
   - (d) [form B](../1981/35-public-works-act-1981.md#DLM48622) of Schedule 3.
-- 2 For the purposes of [section 40](#DLM223147) of this Act, [section 23(1)(b)](../1981/35-public-works-act-1981.md#DLM45793) of the Public Works Act 1981 shall have effect as if, for subparagraphs (ii) and (iii), there were substituted the following subparagraph:
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 1(a): replaced, on 23 October 2026, by [section 44](../2026/67-public-works-amendment-act-2026.md#LMS1542337) of the Public Works Amendment Act 2026 (2026 No 67).
+
+</details>
+
+- 2 For the purposes of [section 40](#DLM223147) of this Act, [section 23A(2)(b)](../1981/35-public-works-act-1981.md#LMS1697678) of the Public Works Act 1981 shall have effect as if, for subparagraphs (ii) and (iii), there were substituted the following subparagraph:
 
 |  |  |
 | --- | --- |
 | “(ii) | a statement that the land is to be resumed under section 40 of the New Zealand Railways Corporation Restructuring Act 1990 pursuant to a recommendation of the Waitangi Tribunal; and”. |
 
-- 3 For the purposes of [section 40](#DLM223147) of this Act, [section 26](../1981/35-public-works-act-1981.md#DLM46014) of the Public Works Act 1981 shall have effect as if, for subsection (1), there was substituted the following subsection:
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 2: amended, on 23 October 2026, by [section 44](../2026/67-public-works-amendment-act-2026.md#LMS1542337) of the Public Works Amendment Act 2026 (2026 No 67).
+
+</details>
+
+- 3 For the purposes of [section 40](#DLM223147) of this Act, [section 26](../1981/35-public-works-act-1981.md#DLM46014) of the Public Works Act 1981 shall have effect as if, for subsections (1) to (1C), there was substituted the following subsection:
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -970,22 +989,28 @@ The Corporation and officers of the Corporation shall have the same responsibili
 |  |  | “(iii) | a duplicate print of the title plan shall be prepared; and |
 |  | “(b) | the Minister shall recommend the Governor-General to issue a Proclamation taking the land.” |  |
 
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 3: amended, on 23 October 2026, by [section 44](../2026/67-public-works-amendment-act-2026.md#LMS1542337) of the Public Works Amendment Act 2026 (2026 No 67).
+
+</details>
+
 - 4 For the purposes of [section 40](#DLM223147) of this Act, [Schedule 1](../1981/35-public-works-act-1981.md#DLM48607) of the Public Works Act 1981 shall have effect as if, for the form set out in that schedule, there were substituted the following form:
 
 |  |
 | --- |
 | “NOTICE OF INTENTION TO TAKE LAND IN \[*name of territorial authority district*\] FOR THE PURPOSE OF GIVING EFFECT TO A RECOMMENDATION OF THE WAITANGI TRIBUNAL |
-| “To \[*full name*\] of \[*address*\]<br>- “1 Take notice that the Minister of Lands proposes to take under the Public Works Act 1981 your interest in the land described in the Schedule of this notice.<br>- “2 The land is to be resumed under section 40 of the New Zealand Railways Corporation Restructuring Act 1990 pursuant to a recommendation of the Waitangi Tribunal. That Tribunal recommended on \[*date*\] that the land be returned to Maori ownership.<br>- “3 A copy of the recommendation of the Waitangi Tribunal is attached.<br>- “4 A plan of the land intended to be taken is attached.<br>- \[*May be deleted if all the land is in a surveyed lot*.\] |
+| “To \[*full name*\] of \[*address*\]<br>- “1 Take notice that the Minister for Land Information proposes to take under the Public Works Act 1981 your interest in the land described in the Schedule of this notice.<br>- “2 The land is to be resumed under section 40 of the New Zealand Railways Corporation Restructuring Act 1990 pursuant to a recommendation of the Waitangi Tribunal. That Tribunal recommended on \[*date*\] that the land be returned to Maori ownership.<br>- “3 A copy of the recommendation of the Waitangi Tribunal is attached.<br>- “4 A plan of the land intended to be taken is attached.<br>- \[*May be deleted if all the land is in a surveyed lot*.\] |
 
 |  |
 | --- |
 | “Obligation to acquire land |
-| - “5 Under section 39 of the New Zealand Railways Corporation Restructuring Act 1990 the Minister of Lands is obliged to acquire your interest in the land.<br>- “6 Your interest in the land will not be acquired until at least 20 working days after the service of this notice on you. |
+| - “5 Under section 39 of the New Zealand Railways Corporation Restructuring Act 1990 the Minister for Land Information is obliged to acquire your interest in the land.<br>- “6 Your interest in the land will not be acquired until at least 20 working days after the service of this notice on you. |
 
 |  |
 | --- |
 | “Your right to compensation |
-| - “7 This notice relates to the taking of your interest in the land and not to your right to compensation. Under the Public Works Act 1981 you are entitled to full compensation for your interest in the land. If this compensation cannot be agreed between you and the Minister of Lands, it can be determined in separate proceedings before the Land Valuation Tribunal. |
+| - “7 This notice relates to the taking of your interest in the land and not to your right to compensation. Under the Public Works Act 1981 you are entitled to full compensation for your interest in the land. If this compensation cannot be agreed between you and the Minister for Land Information, it can be determined in separate proceedings before the Land Valuation Tribunal. |
 
 |  |
 | --- |
@@ -996,7 +1021,13 @@ The Corporation and officers of the Corporation shall have the same responsibili
 | “\[*Give general description of the land required to be taken, including the postal address or some other readily identifiable description of the place where the land is situated*.\]<br> |
 | “\[*Add legal description of land*\] |
 | “Dated at \[*place*, *date*\] |
-| “Signature:<br>“(for Minister of Lands).” |
+| “Signature:<br>“(for Minister for Land Information).” |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 4: amended, on 23 October 2026, by [section 44](../2026/67-public-works-amendment-act-2026.md#LMS1542337) of the Public Works Amendment Act 2026 (2026 No 67).
+
+</details>
 
 - 6 For the purposes of [section 40](#DLM223147) of this Act, [form A](../1981/35-public-works-act-1981.md#DLM48622) of Schedule 3 of the Public Works Act 1981 shall have effect as if—
   - (a) for the words “*or* \[*name of local authority*\] for the purpose of \[*insert name of public work mentioned in Proclamation or declaration*\]”, there were substituted the words “so that it can be returned to Maori ownership pursuant to a recommendation of the Waitangi Tribunal”:
@@ -1020,6 +1051,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Public Works Amendment Act 2026 (2026 No 67): [section 44](../2026/67-public-works-amendment-act-2026.md#LMS1542337)
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
