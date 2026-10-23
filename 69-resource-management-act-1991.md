@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Resource Management Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2026-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2026-10-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2026
+**Version as at:** 23 October 2026
 
 **Assent:** 22 July 1991
 
@@ -8490,6 +8490,8 @@ A policy statement or plan that is held out by a local authority as being operat
   - (ii) the provision or proposed provision remained in substantially the same form; and
 - (b) the person with the estate or interest in the land or part of the land consents to the giving of the direction.
 
+(3E) The amount of compensation payable for an estate or interest in land acquired in accordance with subsection (3A)(a)(ii) does not include compensation under [section 72DA(1)](../1981/35-public-works-act-1981.md#LMS1698721) or [72DB(2)](../1981/35-public-works-act-1981.md#LMS1698722) of the Public Works Act 1981.
+
 (4) Any direction given or report made under subsection (3A) has effect under this Act as if it were made or given under [clause 15](#DLM241267) of Schedule 1.
 
 (5) Nothing in subsections (3) to (3D) limits the powers of the Environment Court under [clause 15](#DLM241267) of Schedule 1 on an appeal under [clause 14](#DLM241261) of that schedule.
@@ -8512,6 +8514,7 @@ A policy statement or plan that is held out by a local authority as being operat
 - Section 85(3B): inserted, on 19 April 2017, by [section 68(3)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669255) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 85(3C): inserted, on 19 April 2017, by [section 68(3)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669255) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 85(3D): inserted, on 19 April 2017, by [section 68(3)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669255) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 85(3E): inserted, on 23 October 2026, by [section 44](../2026/67-public-works-amendment-act-2026.md#LMS1542337) of the Public Works Amendment Act 2026 (2026 No 67).
 - Section 85(4): replaced, on 19 April 2017, by [section 68(3)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669255) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 85(5): replaced, on 19 April 2017, by [section 68(4)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669255) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 85(6): replaced, on 19 April 2017, by [section 68(4)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669255) of the Resource Legislation Amendment Act 2017 (2017 No 15).
@@ -8627,9 +8630,12 @@ If a notice issued under [section 12](../2004/107-maori-commercial-aquaculture-c
 
 (3) Every person having any interest in land taken for any purpose authorised by subsection (1) shall be entitled to all compensation which that person would be entitled to if the land had been acquired for a public work under the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426).
 
+(4) For the purposes of subsection (3), a person from whom an estate or interest in the land is acquired by agreement is entitled to compensation under [section 72DA(1)](../1981/35-public-works-act-1981.md#LMS1698721) of that Act even though a notice of intention to take the land could not have been given or served under [section 23](../1981/35-public-works-act-1981.md#DLM45793) of that Act.
+
 <details><summary>Amendment history</summary>
 
 - Section 86(2): amended, on 19 April 2017, by [section 69](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669260) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 86(4): inserted, on 23 October 2026, by [section 44](../2026/67-public-works-amendment-act-2026.md#LMS1542337) of the Public Works Amendment Act 2026 (2026 No 67).
 
 </details>
 
@@ -18966,17 +18972,30 @@ and [sections 168 to 179](#DLM236221) and [198AA to 198AD](#DLM6398659) shall no
 
 (6) Where subsection (5) applies in respect of a requiring authority which is a network utility operator approved under [section 167](#DLM236219)—
 
-- (a) any agreement shall be deemed to have been entered into with the Minister of Lands on behalf of the network utility operator as if the land were required for a government work; and
-- (b) all costs and expenses incurred by the Minister of Lands in respect of the acquisition of the land shall be recoverable from the network utility operator as a debt due to the Crown.
+- (a) any agreement shall be deemed to have been entered into with the Minister for Land Information on behalf of the network utility operator as if the land were required for a government work; and
+- (b) all costs and expenses incurred by the Minister for Land Information in respect of the acquisition of the land shall be recoverable from the network utility operator as a debt due to the Crown.
 
-(7) The amount of compensation payable for an estate or interest in land ordered to be taken under this section shall be assessed as if the designation or requirement had not been created.
+(7) The amount of compensation payable for an estate or interest in land ordered to be taken under this section—
 
-(8) Subsection (9) applies if the designation or requirement to which the order relates is for a critical infrastructure project—
+- (a) must be assessed as if the designation or requirement had not been created; and
+- (b) despite subsection (5), does not include compensation under [section 72DA(1)](../1981/35-public-works-act-1981.md#LMS1698721) of the Public Works Act 1981.
 
-- (a) within the meaning of [section 2](../1981/35-public-works-act-1981.md#DLM45433) of the Public Works Act 1981; and
-- (b) in relation to which the requiring authority may use [Part 2A](../1981/35-public-works-act-1981.md#LMS1498117) of that Act to acquire the owner’s land.
+(8) Subsections (9) to (11) apply if the designation or requirement to which the order relates is for—
 
-(9) The owner must be paid compensation in recognition of the land being acquired for a critical infrastructure project and, for that purpose, must be treated as if they were an owner of land entitled to the compensation specified in [section 39AAK(2)(b)](../1981/35-public-works-act-1981.md#LMS1498110) of that Act unless the exclusion in [section 39AAL(1)](../1981/35-public-works-act-1981.md#LMS1498111) applies.
+- (a) a critical infrastructure project and—
+  - (i) the requiring authority may use [Part 2A](../1981/35-public-works-act-1981.md#LMS1498117) of the Public Works Act 1981 to acquire the owner’s land for the critical infrastructure project; or
+  - (ii) the land is protected Māori land and the requiring authority may use [Part 2A](../1981/35-public-works-act-1981.md#LMS1498117) of that Act to acquire all other land that is required for the critical infrastructure project and is not protected Māori land:
+- (b) a public work that is part of a combined project that includes a critical infrastructure project and the requiring authority may use [Part 2A](../1981/35-public-works-act-1981.md#LMS1498117) of that Act to acquire all land that is required for the critical infrastructure project and is not protected Māori land.
+
+(9) The owner must be paid compensation in recognition of the land being acquired for, as the case may be, a critical infrastructure project or a combined project that includes a critical infrastructure project (unless the applicable exclusion referred to in subsection (10) applies).
+
+(10) For the purposes of subsection (9), the owner must be treated as follows:
+
+- (a) if subsection (8)(a)(i) applies, the owner must be treated as if they were an owner of land entitled to the compensation specified in [section 39AAK(2)(b)](../1981/35-public-works-act-1981.md#LMS1498110) of the Public Works Act 1981 unless the exclusion in [section 39AAL(1)](../1981/35-public-works-act-1981.md#LMS1498111) of that Act applies:
+- (b) if subsection (8)(a)(ii) applies, the owner must be treated as if they were an owner of land entitled to the compensation specified in [section 72F(2)(a)](../1981/35-public-works-act-1981.md#LMS1498187) of that Act unless the exclusion in [section 72G(1)](../1981/35-public-works-act-1981.md#LMS1499539) of that Act applies:
+- (c) if subsection (8)(b) applies, the owner must be treated as if they were an owner of land entitled to the compensation specified in section 72H(2)(a) of that Act unless the exclusion in section 72I(1) of that Act applies.
+
+(11) To avoid doubt, the owner is not entitled to compensation under section [39AAK(2)(c)](../1981/35-public-works-act-1981.md#LMS1498110), [72F(2)(b)](../1981/35-public-works-act-1981.md#LMS1498187), or 72H(2)(b) of that Act.
 
 <details><summary>Amendment history</summary>
 
@@ -18986,8 +19005,13 @@ and [sections 168 to 179](#DLM236221) and [198AA to 198AD](#DLM6398659) shall no
 - Section 185(3)(b)(ii): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 185(4): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 185(5): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Section 185(8): inserted, on 27 August 2025, by [section 11](../2025/46-public-works-critical-infrastructure-amendment-act-2025.md#LMS1456833) of the Public Works (Critical Infrastructure) Amendment Act 2025 (2025 No 46).
-- Section 185(9): inserted, on 27 August 2025, by [section 11](../2025/46-public-works-critical-infrastructure-amendment-act-2025.md#LMS1456833) of the Public Works (Critical Infrastructure) Amendment Act 2025 (2025 No 46).
+- Section 185(6)(a): amended, on 23 October 2026, by [section 44](../2026/67-public-works-amendment-act-2026.md#LMS1542337) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 185(6)(b): amended, on 23 October 2026, by [section 44](../2026/67-public-works-amendment-act-2026.md#LMS1542337) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 185(7): replaced, on 23 October 2026, by [section 44](../2026/67-public-works-amendment-act-2026.md#LMS1542337) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 185(8): replaced, on 23 October 2026, by [section 44](../2026/67-public-works-amendment-act-2026.md#LMS1542337) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 185(9): replaced, on 23 October 2026, by [section 44](../2026/67-public-works-amendment-act-2026.md#LMS1542337) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 185(10): inserted, on 23 October 2026, by [section 44](../2026/67-public-works-amendment-act-2026.md#LMS1542337) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 185(11): inserted, on 23 October 2026, by [section 44](../2026/67-public-works-amendment-act-2026.md#LMS1542337) of the Public Works Amendment Act 2026 (2026 No 67).
 
 </details>
 
@@ -18995,36 +19019,50 @@ and [sections 168 to 179](#DLM236221) and [198AA to 198AD](#DLM6398659) shall no
 
 #### 186 Compulsory acquisition powers
 
-(1) A network utility operator that is a requiring authority may apply to the Minister for Land Information to have land required—
+(1) A responsible network utility operator may apply to the Minister for Land Information to have land required—
 
 - (a) for a project or work that is a critical infrastructure project within the meaning of [section 39AAB](../1981/35-public-works-act-1981.md#LMS1498084) of the Public Works Act 1981 acquired or taken under [Part 2A](../1981/35-public-works-act-1981.md#LMS1498117) of that Act, and, if the Minister for Land Information agrees, that land may be taken or acquired:
 - (b) for any other project or work acquired or taken under [Part 2](../1981/35-public-works-act-1981.md#DLM45772) of the Public Works Act 1981 as if the project or work were a Government work within the meaning of [section 2](../1981/35-public-works-act-1981.md#DLM45433) of that Act, and, if the Minister for Land Information agrees, that land may be taken or acquired.
 
-(2) The effect of any Proclamation taking land for the purposes of subsection (1) shall be to vest the land in the network utility operator instead of the Crown.
+(2) The effect of any Proclamation taking land for the purposes of subsection (1) shall be to vest the land in the responsible network utility operator instead of the Crown.
 
 (3) Land which is subject to a heritage order shall not be taken without the consent of the heritage protection authority.
 
-(4) Any land held under any enactment or in any other manner by the Crown or a local authority may, with the consent of the Crown or that authority and on such terms and conditions (including price) as may be agreed, be set apart for a project or work of a network utility operator in the manner provided in [sections 50](../1981/35-public-works-act-1981.md#DLM46305) and [52](../1981/35-public-works-act-1981.md#DLM46307) of the Public Works Act 1981 (with the necessary modifications), but the setting apart shall not be subject to [sections 40](../1981/35-public-works-act-1981.md#DLM46055) and [41](../1981/35-public-works-act-1981.md#DLM46068) of that Act. Any land so set apart shall vest in the network utility operator.
+(3A) The Minister for Land Information must be treated as having control of the project or work for the purposes of the definition of responsible Minister or local authority in [section 27A](../1981/35-public-works-act-1981.md#LMS1697732) of the Public Works Act 1981.
+
+(4) Any land held under any enactment or in any other manner by the Crown or a local authority may, with the consent of the Crown or that authority and on such terms and conditions (including price) as may be agreed, be set apart for a project or work of a responsible network utility operator in the manner provided in [sections 50](../1981/35-public-works-act-1981.md#DLM46305) and [52](../1981/35-public-works-act-1981.md#DLM46307) of the Public Works Act 1981 (with the necessary modifications), but the setting apart shall not be subject to [sections 40](../1981/35-public-works-act-1981.md#DLM46055) and [41](../1981/35-public-works-act-1981.md#DLM46068) of that Act. Any land so set apart shall vest in the responsible network utility operator.
 
 (5) Any claim for compensation under the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426) in respect of land acquired or taken in accordance with this section shall be made against the Minister for Land Information.
 
-(6) All costs and expenses incurred by the Minister for Land Information in respect of the acquisition or taking of land in accordance with this section (including any compensation payable by the Minister) shall be recoverable from the network utility operator as a debt due to the Crown.
+(6) All costs and expenses incurred by the Minister for Land Information in respect of the acquisition or taking of land in accordance with this section (including any compensation payable by the Minister) shall be recoverable from the responsible network utility operator as a debt due to the Crown.
 
-(7) [Sections 40](../1981/35-public-works-act-1981.md#DLM46055) and [41](../1981/35-public-works-act-1981.md#DLM46068) of the Public Works Act 1981 shall apply to land acquired or taken in accordance with this section as if the network utility operator concerned were the Crown.
+(7) [Sections 40](../1981/35-public-works-act-1981.md#DLM46055) and [41](../1981/35-public-works-act-1981.md#DLM46068) of the Public Works Act 1981 shall apply to land acquired or taken in accordance with this section as if the responsible network utility operator concerned were the Crown.
 
 (7A) This section does not apply if—
 
-- (a) the network utility operator is a responsible SPV; and
-- (b) the land is protected Māori land.
+- (a) the responsible network utility operator is Transpower (as defined in [section 2](../1981/35-public-works-act-1981.md#DLM45433) of the Public Works Act 1981):
+- (b) the responsible network utility operator is a responsible SPV and the land is protected Māori land (as defined in [section 11(1)](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS284320) of the Infrastructure Funding and Financing Act 2020).
 
 (8) For the purposes of this section, an interest in land, including a leasehold interest, may be acquired or taken as if references to land were references to an interest in land.
+
+(9) In this section, **responsible network utility operator**, in relation to a project or work, means a network utility operator that is a requiring authority for—
+
+- (a) the project or work:
+- (b) a network utility operation to which the project or work relates.
 
 <details><summary>Amendment history</summary>
 
 - Section 186(1): replaced, on 27 August 2025, by [section 12(1)](../2025/46-public-works-critical-infrastructure-amendment-act-2025.md#LMS1438660) of the Public Works (Critical Infrastructure) Amendment Act 2025 (2025 No 46).
+- Section 186(1): amended, on 23 October 2026, by [section 44](../2026/67-public-works-amendment-act-2026.md#LMS1542337) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 186(2): amended, on 23 October 2026, by [section 44](../2026/67-public-works-amendment-act-2026.md#LMS1542337) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 186(3A): inserted, on 23 October 2026, by [section 44](../2026/67-public-works-amendment-act-2026.md#LMS1542337) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 186(4): amended, on 23 October 2026, by [section 44](../2026/67-public-works-amendment-act-2026.md#LMS1542337) of the Public Works Amendment Act 2026 (2026 No 67).
 - Section 186(5): amended, on 27 August 2025, by [section 12(2)](../2025/46-public-works-critical-infrastructure-amendment-act-2025.md#LMS1438660) of the Public Works (Critical Infrastructure) Amendment Act 2025 (2025 No 46).
+- Section 186(6): amended, on 23 October 2026, by [section 44](../2026/67-public-works-amendment-act-2026.md#LMS1542337) of the Public Works Amendment Act 2026 (2026 No 67).
 - Section 186(6): amended, on 27 August 2025, by [section 12(3)](../2025/46-public-works-critical-infrastructure-amendment-act-2025.md#LMS1438660) of the Public Works (Critical Infrastructure) Amendment Act 2025 (2025 No 46).
-- Section 186(7A): inserted, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
+- Section 186(7): amended, on 23 October 2026, by [section 44](../2026/67-public-works-amendment-act-2026.md#LMS1542337) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 186(7A): replaced, on 23 October 2026, by [section 44](../2026/67-public-works-amendment-act-2026.md#LMS1542337) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 186(9): inserted, on 23 October 2026, by [section 44](../2026/67-public-works-amendment-act-2026.md#LMS1542337) of the Public Works Amendment Act 2026 (2026 No 67).
 
 </details>
 
@@ -19579,7 +19617,10 @@ the Environment Court may make an order giving the heritage protection authority
 - (a) any agreement shall be deemed to have been entered into with the Minister for Land Information on behalf of the heritage protection authority as if the land were required for a government work; and
 - (b) all costs and expenses incurred by the Minister for Land Information in respect of the acquisition of the land shall be recoverable from the heritage protection authority as a debt due to the Crown.
 
-(5) The amount of compensation payable for an estate or interest in land ordered to be taken under this section shall be assessed as if the heritage order or requirement had not been made.
+(5) The amount of compensation payable for an estate or interest in land ordered to be taken under this section—
+
+- (a) must be assessed as if the heritage order or requirement had not been made; and
+- (b) despite subsection (3), does not include compensation under [section 72DA(1)](../1981/35-public-works-act-1981.md#LMS1698721) of the Public Works Act 1981.
 
 <details><summary>Amendment history</summary>
 
@@ -19591,6 +19632,7 @@ the Environment Court may make an order giving the heritage protection authority
 - Section 198(3): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 198(4)(a): amended, on 1 July 1996, pursuant to section 2(1) of the Survey Amendment Act 1996 (1996 No 55).
 - Section 198(4)(b): amended, on 1 July 1996, pursuant to section 2(1) of the Survey Amendment Act 1996 (1996 No 55).
+- Section 198(5): replaced, on 23 October 2026, by [section 44](../2026/67-public-works-amendment-act-2026.md#LMS1542337) of the Public Works Amendment Act 2026 (2026 No 67).
 
 </details>
 
@@ -37727,6 +37769,49 @@ The amendments made to [section 107(2A)](#DLM234392) by [section 343](../2026/70
 
 </details>
 
+<a id="LMS1698603"></a>
+
+## Part 13 Provision relating to Public Works Amendment Act 2026
+
+<details><summary>Amendment history</summary>
+
+- Schedule 12 Part 13: inserted, on 23 October 2026, by [section 44](../2026/67-public-works-amendment-act-2026.md#LMS1542337) of the Public Works Amendment Act 2026 (2026 No 67).
+
+</details>
+
+<a id="LMS1698607"></a>
+
+#### 72 Application of section 186 to acquisition or taking of land for Transpower project or work
+
+(1) [Section 186](#DLM236702) applies to the acquisition or taking of land for a project or work of Transpower if, before commencement, a notice of desire to acquire the land for the project or work is served under [section 18](../1981/35-public-works-act-1981.md#DLM45783) of the Public Works Act 1981 (whether as modified by [section 39AAF](../1981/35-public-works-act-1981.md#LMS1498092) of that Act or not).
+
+**Example**
+
+**Guidance note**
+
+*See* clause 12 of Schedule 1AA of the Public Works Act 1981 for the extent (if any) to which amendments made to that Act by the [Public Works Amendment Act 2026](../2026/67-public-works-amendment-act-2026.md#LMS1542106) apply to an acquisition or a taking referred to in subclause (1).
+
+(2) [Section 186(7)](#DLM236702) applies to land that is—
+
+- (a) acquired or taken for a project or work of Transpower in reliance on [Section 186](#DLM236702); and
+- (b) held by Transpower—
+  - (i) immediately before commencement; or
+  - (ii) as the result of an acquisition or taking completed on or after commencement in reliance on subclause (1).
+
+(3) This clause overrides [section 186(7A)](#DLM236702) as replaced by [section 44](../2026/67-public-works-amendment-act-2026.md#LMS1542337) of the Public Works Amendment Act 2026.
+
+(4) In this clause,—
+
+**commencement** means the date on which this Part comes into force
+
+**Transpower** has the same meaning as in [section 2](../1981/35-public-works-act-1981.md#DLM45433) of the Public Works Act 1981.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 12 clause 72: inserted, on 23 October 2026, by [section 44](../2026/67-public-works-amendment-act-2026.md#LMS1542337) of the Public Works Amendment Act 2026 (2026 No 67).
+
+</details>
+
 **Resource Management Amendment Act 2003**
 
 2003-05-19
@@ -38253,6 +38338,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Public Works Amendment Act 2026 (2026 No 67): [section 44](../2026/67-public-works-amendment-act-2026.md#LMS1542337)
 
 Planning Act 2026 (2026 No 70): [section 343(1), (2), (4)](../2026/70-planning-act-2026.md#LMS1633219)
 
