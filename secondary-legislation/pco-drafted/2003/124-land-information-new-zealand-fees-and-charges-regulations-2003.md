@@ -10,9 +10,9 @@ gazetted: "2003-05-29"
 
 # Land Information New Zealand (Fees and Charges) Regulations 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/124-land-information-new-zealand-fees-and-charges-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/124-land-information-new-zealand-fees-and-charges-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/124-land-information-new-zealand-fees-and-charges-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/124/en/2026-08-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/124-land-information-new-zealand-fees-and-charges-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/124-land-information-new-zealand-fees-and-charges-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/124-land-information-new-zealand-fees-and-charges-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/124/en/2026-10-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 August 2026
+**Version as at:** 23 October 2026
 
 Silvia Cartwright, Governor-General
 
@@ -279,15 +279,15 @@ The Land Information New Zealand (Fees and Charges) Regulations 2002 (SR 2002/21
 |  | - (d) an application under [section 474(1)](../../../act/public/1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM430691) | 300.00 |
 | 4 | [Public Works Act 1981](../../../act/public/1981/35-public-works-act-1981.md#DLM45426)— |  |
 |  | for all services supplied by the department in the exercise of its functions under the Act in respect of— |  |
-|  | - (a) an agreement under [section 17](../../../act/public/1981/35-public-works-act-1981.md#DLM45778) to purchase land for a public work for which the Crown is responsible | 480.00 |
-|  | - (b) a notice under [section 18(1)(a)](../../../act/public/1981/35-public-works-act-1981.md#DLM45783) | 460.00 |
-|  | - (c) withdrawal of a notice under [section 18(4)](../../../act/public/1981/35-public-works-act-1981.md#DLM45783) | 360.00 |
+|  | - (a) an agreement under [section 17](../../../act/public/1981/35-public-works-act-1981.md#DLM45778) to purchase land for a public work for which the Crown is responsible or for which the Minister is taking actions in reliance on [section 27C(1)(b)](../../../act/public/1981/35-public-works-act-1981.md#LMS1697734) | 480.00 |
+|  | - (b) an invitation to sell under [section 18(2)(b)](../../../act/public/1981/35-public-works-act-1981.md#DLM45783) | 460.00 |
+|  | - (c) withdrawal of an invitation to sell under [section 18(6)](../../../act/public/1981/35-public-works-act-1981.md#DLM45783) | 360.00 |
 |  | - (d) a compensation certificate issued by the Minister under [section 19](../../../act/public/1981/35-public-works-act-1981.md#DLM45786) | 300.00 |
 |  | - (e) discharge of a compensation certificate issued by the Minister under [section 19](../../../act/public/1981/35-public-works-act-1981.md#DLM45786) | 300.00 |
 |  | - (f) a notice under [section 23(1)(b)](../../../act/public/1981/35-public-works-act-1981.md#DLM45793) | 420.00 |
-|  | - (g) a notice under [section 23(4)(b)](../../../act/public/1981/35-public-works-act-1981.md#DLM45793) | 360.00 |
-|  | - (h) withdrawal of a notice under [section 23(8)](../../../act/public/1981/35-public-works-act-1981.md#DLM45793) | 360.00 |
-|  | - (i) a recommendation by the Minister under [section 26(1)(b)](../../../act/public/1981/35-public-works-act-1981.md#DLM46014) and a Proclamation by the Governor-General under section 26(2) | 440.00 |
+|  | - (g) withdrawal of a notice under [section 23(5)](../../../act/public/1981/35-public-works-act-1981.md#DLM45793) | 360.00 |
+|  | - (h) a notice under [section 23D(1)(b)](../../../act/public/1981/35-public-works-act-1981.md#LMS1697683) | 360.00 |
+|  | - (i) a recommendation by the Minister under [section 26(1C)(b)](../../../act/public/1981/35-public-works-act-1981.md#DLM46014) and a Proclamation by the Governor-General under section 26(2) | 440.00 |
 |  | - (j) an easement taken or acquired by the Crown under [section 28](../../../act/public/1981/35-public-works-act-1981.md#DLM46029) | 380.00 |
 |  | - (k) a report on potential obligations, and a recommendation as to whether or not to offer land under [section 40](../../../act/public/1981/35-public-works-act-1981.md#DLM46055) | 610.00 |
 |  | - (l) a report on the identity and location of a person to whom an offer under [section 40(2)](../../../act/public/1981/35-public-works-act-1981.md#DLM46055) is to be made, and the making of the offer | 530.00 |
@@ -297,8 +297,8 @@ The Land Information New Zealand (Fees and Charges) Regulations 2002 (SR 2002/21
 |  | - (p) a lease, tenancy, or licence under [section 45](../../../act/public/1981/35-public-works-act-1981.md#DLM46096) | 430.00 |
 |  | - (q) a request by the Minister under [section 47(1)](../../../act/public/1981/35-public-works-act-1981.md#DLM46301) | 300.00 |
 |  | - (r) an easement granted by the Crown under [section 48](../../../act/public/1981/35-public-works-act-1981.md#DLM46303) | 370.00 |
-|  | - (s) an agreement, under [section 50](../../../act/public/1981/35-public-works-act-1981.md#DLM46305), to transfer to a local authority all or part of an existing public work | 460.00 |
-|  | - (t) a *Gazette* notice (other than a notice under [section 23(1)(b)](../../../act/public/1981/35-public-works-act-1981.md#DLM45793)) under any of [Parts 2](../../../act/public/1981/35-public-works-act-1981.md#DLM45772), [3](../../../act/public/1981/35-public-works-act-1981.md#DLM46051), [4](../../../act/public/1981/35-public-works-act-1981.md#DLM46319), and [8](../../../act/public/1981/35-public-works-act-1981.md#DLM47308) (or the amendment or revocation of the notice) | 330.00 |
+|  | - (s) an agreement, under [section 50](../../../act/public/1981/35-public-works-act-1981.md#DLM46305), to transfer all or part of an existing public work | 460.00 |
+|  | - (t) a *Gazette* notice (other than a notice referred to in [section 23A(2)(a)](../../../act/public/1981/35-public-works-act-1981.md#LMS1697678)) under any of [Parts 2](../../../act/public/1981/35-public-works-act-1981.md#DLM45772), [3](../../../act/public/1981/35-public-works-act-1981.md#DLM46051), [4](../../../act/public/1981/35-public-works-act-1981.md#DLM46319), and [8](../../../act/public/1981/35-public-works-act-1981.md#DLM47308) (or the amendment or revocation of the notice) | 330.00 |
 |  | - (u) a grant under [section 105](../../../act/public/1981/35-public-works-act-1981.md#DLM46966) or [106](../../../act/public/1981/35-public-works-act-1981.md#DLM46968) | 480.00 |
 |  | - (v) a certificate, under [section 107(7)](../../../act/public/1981/35-public-works-act-1981.md#DLM46969), of grant of land under [section 105](../../../act/public/1981/35-public-works-act-1981.md#DLM46966) or [106](../../../act/public/1981/35-public-works-act-1981.md#DLM46968) | 310.00 |
 |  | - (w) an agreement to enter land being considered for acquisition by agreement | 390.00 |
@@ -314,6 +314,14 @@ The Land Information New Zealand (Fees and Charges) Regulations 2002 (SR 2002/21
 <details><summary>Amendment history</summary>
 
 - Schedule Part 6 item 1(h): amended, on 12 November 2018, by [regulation 5(1)](../2018/194-land-information-new-zealand-fees-and-charges-amendment-regulations-2018.md#LMS89177) of the Land Information New Zealand (Fees and Charges) Amendment Regulations 2018 (LI 2018/194).
+- Schedule Part 6 item 4(a): amended, on 23 October 2026, by [section 44](../../../act/public/2026/67-public-works-amendment-act-2026.md#LMS1542337) of the Public Works Amendment Act 2026 (2026 No 67).
+- Schedule Part 6 item 4(b): amended, on 23 October 2026, by [section 44](../../../act/public/2026/67-public-works-amendment-act-2026.md#LMS1542337) of the Public Works Amendment Act 2026 (2026 No 67).
+- Schedule Part 6 item 4(c): amended, on 23 October 2026, by [section 44](../../../act/public/2026/67-public-works-amendment-act-2026.md#LMS1542337) of the Public Works Amendment Act 2026 (2026 No 67).
+- Schedule Part 6 item 4(g): replaced, on 23 October 2026, by [section 44](../../../act/public/2026/67-public-works-amendment-act-2026.md#LMS1542337) of the Public Works Amendment Act 2026 (2026 No 67).
+- Schedule Part 6 item 4(h): replaced, on 23 October 2026, by [section 44](../../../act/public/2026/67-public-works-amendment-act-2026.md#LMS1542337) of the Public Works Amendment Act 2026 (2026 No 67).
+- Schedule Part 6 item 4(i): amended, on 23 October 2026, by [section 44](../../../act/public/2026/67-public-works-amendment-act-2026.md#LMS1542337) of the Public Works Amendment Act 2026 (2026 No 67).
+- Schedule Part 6 item 4(s): amended, on 23 October 2026, by [section 44](../../../act/public/2026/67-public-works-amendment-act-2026.md#LMS1542337) of the Public Works Amendment Act 2026 (2026 No 67).
+- Schedule Part 6 item 4(t): amended, on 23 October 2026, by [section 44](../../../act/public/2026/67-public-works-amendment-act-2026.md#LMS1542337) of the Public Works Amendment Act 2026 (2026 No 67).
 - Schedule Part 6 item 4(za): amended, on 12 November 2018, by [regulation 5(2)](../2018/194-land-information-new-zealand-fees-and-charges-amendment-regulations-2018.md#LMS89177) of the Land Information New Zealand (Fees and Charges) Amendment Regulations 2018 (LI 2018/194).
 
 </details>
@@ -371,6 +379,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Public Works Amendment Act 2026 (2026 No 67): [section 44](../../../act/public/2026/67-public-works-amendment-act-2026.md#LMS1542337)
 
 [Land Information New Zealand (Fees and Charges) Amendment Regulations 2026](../2026/210-land-information-new-zealand-fees-and-charges-amendment-regulations-2026.md#LMS1626489) (SL 2026/210)
 
