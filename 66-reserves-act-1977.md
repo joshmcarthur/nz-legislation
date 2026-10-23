@@ -9,9 +9,9 @@ assent: "1977-12-23"
 
 # Reserves Act 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/66-reserves-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/66-reserves-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/66-reserves-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/66/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/66-reserves-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/66-reserves-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/66-reserves-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/66/en/2026-10-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 July 2026
+**Version as at:** 23 October 2026
 
 **Assent:** 23 December 1977
 
@@ -568,7 +568,7 @@ There may from time to time be appointed under the [Public Service Act 2020](../
 
   provided that no Maori land or interest in Maori land may be taken under this paragraph without the consent of the Minister of Maori Affairs:
 
-provided also that, notwithstanding anything in subsection (2) of [section 23](../1981/35-public-works-act-1981.md#DLM45793) of the Public Works Act 1981, where any Maori land in multiple ownership is proposed to be taken under the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426) for the purposes of a reserve and the title to the land is not registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), a copy of the notice and description referred to in subsection (1) of the said [section 23](../1981/35-public-works-act-1981.md#DLM45793) shall be served on the Registrar of the Maori Land Court in accordance with [Part 10](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291803) of Te Ture Whenua Maori Act 1993, and the provisions of that Part shall apply accordingly.
+provided also that, where any Maori land in multiple ownership is proposed to be taken under the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426) for the purposes of a reserve and the title to the land is not registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), a copy of the notice referred to in [section 23(1)(c)](../1981/35-public-works-act-1981.md#DLM45793) of the Public Works Act 1981 shall be served on the Registrar of the Maori Land Court in accordance with [Part 10](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291803) of Te Ture Whenua Maori Act 1993, and the provisions of that Part shall apply accordingly.
 
 (2) All land or interests in land acquired by way of purchase or gift or taken as aforesaid shall vest in the Sovereign for the purposes of this Act as a reserve or as an addition to or for the purposes of an existing reserve, as the case may require, and all land acquired by the Minister by way of lease under this section shall during the term of the lease be subject to this Act.
 
@@ -588,6 +588,7 @@ provided also that, notwithstanding anything in subsection (2) of [section 23](.
 
 <details><summary>Amendment history</summary>
 
+- Section 12(1) proviso: amended, on 23 October 2026, by [section 44](../2026/67-public-works-amendment-act-2026.md#LMS1542337) of the Public Works Amendment Act 2026 (2026 No 67).
 - Section 12(1) proviso: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 12(1) proviso: amended, on 1 July 1993, pursuant to [section 362(2)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM293026) of Te Ture Whenua Maori Act 1993 (1993 No 4).
 - Section 12(1) proviso: amended, on 1 February 1982, pursuant to [section 248(1)](../1981/35-public-works-act-1981.md#DLM48604) of the Public Works Act 1981 (1981 No 35).
@@ -2296,7 +2297,7 @@ the prior consent of the Minister shall not be required before the administering
 
 (11) A notice under subsection (2) that is made by the Minister is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
-(12) A notice under subsection (2) that is made by an administering body is secondary legislation for the purposes of the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104), but section 161A of the Local Government Act 2002 applies as if the notice were made by a local authority.
+(12) A notice under subsection (2) that is made by an administering body is secondary legislation for the purposes of the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104), but [section 161A](../2002/84-local-government-act-2002.md#LMS599195) of the Local Government Act 2002 applies as if the notice were made by a local authority.
 
 **Example**
 
@@ -2306,7 +2307,7 @@ the prior consent of the Minister shall not be required before the administering
 | **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
 | **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| For requirements for secondary legislation referred to in subsection (12), see section 161A of the Local Government Act 2002 |  |  |
+| For requirements for secondary legislation referred to in subsection (12), see [section 161A](../2002/84-local-government-act-2002.md#LMS599195) of the Local Government Act 2002 |  |  |
 | *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
@@ -4855,6 +4856,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Public Works Amendment Act 2026 (2026 No 67): [section 44](../2026/67-public-works-amendment-act-2026.md#LMS1542337)
 
 Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41): [section 294](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850455)
 
