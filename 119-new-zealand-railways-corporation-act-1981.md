@@ -9,9 +9,9 @@ assent: "1981-10-22"
 
 # New Zealand Railways Corporation Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/119-new-zealand-railways-corporation-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/119-new-zealand-railways-corporation-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/119-new-zealand-railways-corporation-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/119/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/119-new-zealand-railways-corporation-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/119-new-zealand-railways-corporation-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/119-new-zealand-railways-corporation-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/119/en/2026-10-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 December 2023
+**Version as at:** 23 October 2026
 
 **Assent:** 23 October 1981
 
@@ -727,11 +727,11 @@ The Corporation may from time to time enter into any agreement or contract with 
 
 #### 30 Powers of Minister and Corporation under Public Works Act 1981
 
-(1) The powers and duties conferred and imposed on the Minister of Lands in respect of the compulsory acquisition of land by the [Public Works Act 1981](35-public-works-act-1981.md#DLM45426) are, so far as they are applicable and with any necessary modifications, hereby conferred and imposed on the Minister in respect of all matters and works under the control of, or being carried out by, the Corporation.
+(1) The powers and duties conferred and imposed on the Minister for Land Information in respect of the compulsory acquisition of land by the [Public Works Act 1981](35-public-works-act-1981.md#DLM45426) are, so far as they are applicable and with any necessary modifications, hereby conferred and imposed on the Minister in respect of all matters and works under the control of, or being carried out by, the Corporation.
 
 (2) The powers and duties conferred and imposed on—
 
-- (a) the Minister of Lands under any provision of the [Public Works Act 1981](35-public-works-act-1981.md#DLM45426) (other than the powers and duties conferred and imposed on that Minister in respect of the compulsory acquisition of land); and
+- (a) the Minister for Land Information under any provision of the [Public Works Act 1981](35-public-works-act-1981.md#DLM45426) (other than the powers and duties conferred and imposed on that Minister in respect of the compulsory acquisition of land); and
 - (b) the Minister of Transport under any provision of that Act (other than the powers and duties conferred and imposed on that Minister in respect of motorways and limited access roads); and
 - (c) any Minister of the Crown under any provision of that Act; and
 - (d) any chief executive under any provision of that Act—
@@ -744,6 +744,8 @@ are hereby conferred and imposed on the Corporation in respect of all matters an
 
 - Section 30: substituted, on 1 April 1988, by section 2 of the New Zealand Railways Corporation Amendment Act 1988 (1988 No 76).
 - Section 30 heading: amended, on 6 August 2010, by [section 5(3)](../2010/100-new-zealand-railways-corporation-amendment-act-2010.md#DLM2925011) of the New Zealand Railways Corporation Amendment Act 2010 (2010 No 100).
+- Section 30(1): amended, on 23 October 2026, by [section 44](../2026/67-public-works-amendment-act-2026.md#LMS1542337) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 30(2)(a): amended, on 23 October 2026, by [section 44](../2026/67-public-works-amendment-act-2026.md#LMS1542337) of the Public Works Amendment Act 2026 (2026 No 67).
 
 </details>
 
@@ -2535,7 +2537,7 @@ that person commits an offence and shall, in respect of each offence, be liable 
 
 #### 119A Application of certain transport Acts to Corporation
 
-Notwithstanding [section 4(1)](#DLM57605), or any other enactment or rule of law, proceedings for any offence committed on or after 1 November 1989 against the [Road User Charges Act 2012](../2012/1-road-user-charges-act-2012.md#DLM3394800), the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md),  the [Railways Act 2005](../2005/37-railways-act-2005.md#DLM341567), the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612), or the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229), or any regulations or bylaws made under any of those Acts, may be brought against the Corporation as if the Corporation were not an instrument of the Executive Government of New Zealand for the purposes of those Acts.
+Notwithstanding [section 4(1)](#DLM57605), or any other enactment or rule of law, proceedings for any offence committed on or after 1 November 1989 against the [Road User Charges Act 2012](../2012/1-road-user-charges-act-2012.md#DLM3394800), the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), the [Railways Act 2005](../2005/37-railways-act-2005.md#DLM341567), the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612), or the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229), or any regulations or bylaws made under any of those Acts, may be brought against the Corporation as if the Corporation were not an instrument of the Executive Government of New Zealand for the purposes of those Acts.
 
 <details><summary>Amendment history</summary>
 
@@ -2782,6 +2784,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Public Works Amendment Act 2026 (2026 No 67): [section 44](../2026/67-public-works-amendment-act-2026.md#LMS1542337)
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
