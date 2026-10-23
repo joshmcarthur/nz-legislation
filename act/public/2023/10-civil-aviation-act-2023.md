@@ -9,9 +9,9 @@ assent: "2023-04-05"
 
 # Civil Aviation Act 2023
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/10-civil-aviation-act-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2023/10-civil-aviation-act-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2023/10-civil-aviation-act-2023.md) · [Official version](https://www.legislation.govt.nz/act/public/2023/10/en/2026-09-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/10-civil-aviation-act-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2023/10-civil-aviation-act-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2023/10-civil-aviation-act-2023.md) · [Official version](https://www.legislation.govt.nz/act/public/2023/10/en/2026-10-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 September 2026
+**Version as at:** 23 October 2026
 
 **Assent:** 5 April 2023
 
@@ -4969,7 +4969,7 @@ In this Part and in [Schedule 3](#LMS438625), unless the context otherwise requi
 
 (1) This section applies in respect of an airport operated by an airport operator that is not a local authority.
 
-(2) The airport operator may apply to the Minister of Lands to have land required for the airport acquired or taken under [Part 2](../1981/35-public-works-act-1981.md#DLM45772) of the Public Works Act 1981 and, if the Minister of Lands agrees, that land may be taken or acquired.
+(2) The airport operator may apply to the Minister for Land Information to have land required for the airport acquired or taken under [Part 2](../1981/35-public-works-act-1981.md#DLM45772) of the Public Works Act 1981 and, if the Minister for Land Information agrees, that land may be taken or acquired.
 
 (3) The effect of any Proclamation taking land for the purposes of subsection (2) is to vest the land in the airport operator instead of the Crown.
 
@@ -4982,11 +4982,19 @@ In this Part and in [Schedule 3](#LMS438625), unless the context otherwise requi
 
 (6) Land set apart as described in subsections (4) and (5) vests in the airport operator.
 
-(7) Any claim for compensation under the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426) in respect of land acquired or taken in accordance with this section must be made against the Minister of Lands.
+(7) Any claim for compensation under the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426) in respect of land acquired or taken in accordance with this section must be made against the Minister for Land Information.
 
-(8) All costs and expenses incurred by the Minister of Lands in respect of the acquisition or taking of land in accordance with this section (including any compensation payable by the Minister) is recoverable from the airport operator as a debt due to the Crown.
+(8) All costs and expenses incurred by the Minister for Land Information in respect of the acquisition or taking of land in accordance with this section (including any compensation payable by the Minister) is recoverable from the airport operator as a debt due to the Crown.
 
 (9) For the purposes of this section, an interest in land, including a leasehold interest, may be acquired or taken as if references to land were references to an interest in land.
+
+<details><summary>Amendment history</summary>
+
+- Section 228(2): amended, on 23 October 2026, by [section 44](../2026/67-public-works-amendment-act-2026.md#LMS1542337) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 228(7): amended, on 23 October 2026, by [section 44](../2026/67-public-works-amendment-act-2026.md#LMS1542337) of the Public Works Amendment Act 2026 (2026 No 67).
+- Section 228(8): amended, on 23 October 2026, by [section 44](../2026/67-public-works-amendment-act-2026.md#LMS1542337) of the Public Works Amendment Act 2026 (2026 No 67).
+
+</details>
 
 <a id="LMS826074"></a>
 
@@ -16075,6 +16083,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Public Works Amendment Act 2026 (2026 No 67): [section 44](../2026/67-public-works-amendment-act-2026.md#LMS1542337)
 
 Arms Act 2026 (2026 No 47): [section 394](../2026/47-arms-act-2026.md#LMS1534153)
 
