@@ -9,9 +9,9 @@ assent: "2024-12-23"
 
 # Fast-track Approvals Act 2024
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/56-fast-track-approvals-act-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2024/56-fast-track-approvals-act-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2024/56-fast-track-approvals-act-2024.md) · [Official version](https://www.legislation.govt.nz/act/public/2024/56/en/2026-10-01B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/56-fast-track-approvals-act-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2024/56-fast-track-approvals-act-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2024/56-fast-track-approvals-act-2024.md) · [Official version](https://www.legislation.govt.nz/act/public/2024/56/en/2026-10-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2026
+**Version as at:** 23 October 2026
 
 **Assent:** 23 December 2024
 
@@ -7137,33 +7137,47 @@ If there is any inconsistency between a provision of [clause 26](#LMS1015686) or
 
 [s 115](#LMS982187)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 12: repealed, on 23 October 2026, by [section 44](../2026/67-public-works-amendment-act-2026.md#LMS1542337) of the Public Works Amendment Act 2026 (2026 No 67).
+
+</details>
+
 <a id="LMS943519"></a>
 
 #### 1 Interpretation
 
-In this schedule,—
+<details><summary>Amendment history</summary>
 
-**court** means the Environment Court
+- Schedule 12 clause 1: repealed, on 23 October 2026, by [section 44](../2026/67-public-works-amendment-act-2026.md#LMS1542337) of the Public Works Amendment Act 2026 (2026 No 67).
 
-**land** has the meaning given to it in [section 2](../1981/35-public-works-act-1981.md#DLM45433) of the Public Works Act 1981.
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS943520"></a>
 
 #### 2 Application of this schedule
 
-This schedule applies if—
+<details><summary>Amendment history</summary>
 
-- (a) a process is being conducted under the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426) to acquire land that is part of a project being dealt with using the fast-track approvals process; and
-- (b) the project has been referred to a panel; and
-- (c) a person has objected to the taking of the land to the court under [section 23](../1981/35-public-works-act-1981.md#DLM45793) of the Public Works Act 1981.
+- Schedule 12 clause 2: repealed, on 23 October 2026, by [section 44](../2026/67-public-works-amendment-act-2026.md#LMS1542337) of the Public Works Amendment Act 2026 (2026 No 67).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS984607"></a>
 
 #### 3 Court must accept determination of panel about consideration of alternative sites, etc
 
-(1) The court must, whether or not the parties consent, accept any determination of a panel that relates to the matters in [section 168A(3)(b)](../1991/69-resource-management-act-1991.md#DLM236227) or [171(1)(b)](../1991/69-resource-management-act-1991.md#DLM236241) of the Resource Management Act 1991 when making the enquiries required under [section 24(7)(b)](../1981/35-public-works-act-1981.md#DLM45797) of the Public Works Act 1981.
+<details><summary>Amendment history</summary>
 
-(2) Despite subclause (1), the court may consider any material new evidence relating to the matters in [section 24(7)(b)](../1981/35-public-works-act-1981.md#DLM45797) of the Public Works Act 1981 that is provided to the court.
+- Schedule 12 clause 3: repealed, on 23 October 2026, by [section 44](../2026/67-public-works-amendment-act-2026.md#LMS1542337) of the Public Works Amendment Act 2026 (2026 No 67).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS943551"></a>
 
@@ -7252,6 +7266,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 Planning Act 2026 (2026 No 70): [section 343(1), (3), (5), (6)](../2026/70-planning-act-2026.md#LMS1633219)
+
+Public Works Amendment Act 2026 (2026 No 67): [section 44](../2026/67-public-works-amendment-act-2026.md#LMS1542337)
 
 [Fast-track Approvals (Kaihiku Wind Farm) Order 2026](../../../secondary-legislation/pco-drafted/2026/281-fast-track-approvals-kaihiku-wind-farm-order-2026.md#LMS1668390) (SL 2026/281)
 
