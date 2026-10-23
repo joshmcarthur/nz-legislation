@@ -10,7 +10,9 @@ gazetted: "2023-10-05"
 
 # Severe Weather Emergency Recovery (Waka Kotahi New Zealand Transport Agency) Order 2023
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/279-severe-weather-emergency-recovery-waka-kotahi-new-zealand-transport-agency.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2023/279-severe-weather-emergency-recovery-waka-kotahi-new-zealand-transport-agency.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2023/279-severe-weather-emergency-recovery-waka-kotahi-new-zealand-transport-agency.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/279/en/2023-10-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/279-severe-weather-emergency-recovery-waka-kotahi-new-zealand-transport-agency.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2023/279-severe-weather-emergency-recovery-waka-kotahi-new-zealand-transport-agency.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2023/279-severe-weather-emergency-recovery-waka-kotahi-new-zealand-transport-agency.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/279/en/2026-10-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 23 October 2026
 
 Rt Hon Dame Helen Winkelmann, Administrator of the Government
 
@@ -19,6 +21,12 @@ Rt Hon Dame Helen Winkelmann, Administrator of the Government
 At Wellington this 2nd day of October 2023
 
 Present:<br>Her Excellency the Administrator of the Government in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This order is administered by the Ministry for Cities, Environment, Regions, and Transport.
 
 This order is made under [section 7](../../../act/public/2023/17-severe-weather-emergency-recovery-legislation-act-2023.md#LMS825642) of the [Severe Weather Emergency Recovery Legislation Act 2023](../../../act/public/2023/17-severe-weather-emergency-recovery-legislation-act-2023.md#LMS825598)—
 
@@ -287,7 +295,7 @@ Revoked by cl 3
 
 #### 8 Application must be determined on non-notified basis
 
-(1) This clause and [clauses 9](#LMS896279) to [11](#LMS896281) modify [sections 95](../../../act/public/1991/69-resource-management-act-1991.md#DLM234326) to [99A](../../../act/public/1991/69-resource-management-act-1991.md#DLM234340), [104](../../../act/public/1991/69-resource-management-act-1991.md#DLM234355), [104A](../../../act/public/1991/69-resource-management-act-1991.md#DLM234363), [105](../../../act/public/1991/69-resource-management-act-1991.md#DLM234380), [107(2)](../../../act/public/1991/69-resource-management-act-1991.md#DLM234392), and [115](../../../act/public/1991/69-resource-management-act-1991.md#DLM234861) of the RMA.
+(1) This clause and [clauses 9 to 11](#LMS896279) modify [sections 95 to 99A](../../../act/public/1991/69-resource-management-act-1991.md#DLM234326), [104](../../../act/public/1991/69-resource-management-act-1991.md#DLM234355), [104A](../../../act/public/1991/69-resource-management-act-1991.md#DLM234363), [105](../../../act/public/1991/69-resource-management-act-1991.md#DLM234380), [107(2)](../../../act/public/1991/69-resource-management-act-1991.md#DLM234392), and [115](../../../act/public/1991/69-resource-management-act-1991.md#DLM234861) of the RMA.
 
 (2) An application for a resource consent for recovery work—
 
@@ -367,11 +375,11 @@ Revoked by cl 3
 
 #### 12 Application for resource consents for recovery work on or before 30 April 2024
 
-(1) This clause and [clause 13](#LMS896283) modify [sections 95](../../../act/public/1991/69-resource-management-act-1991.md#DLM234326) to [99A](../../../act/public/1991/69-resource-management-act-1991.md#DLM234340), [104](../../../act/public/1991/69-resource-management-act-1991.md#DLM234355), [104A](../../../act/public/1991/69-resource-management-act-1991.md#DLM234363), [105](../../../act/public/1991/69-resource-management-act-1991.md#DLM234380), [107(2)](../../../act/public/1991/69-resource-management-act-1991.md#DLM234392), [108](../../../act/public/1991/69-resource-management-act-1991.md#DLM234810), and [115](../../../act/public/1991/69-resource-management-act-1991.md#DLM234861) of the RMA in relation to an application for a resource consent for recovery work if that application is made on or before 30 April 2024.
+(1) This clause and [clause 13](#LMS896283) modify [sections 95 to 99A](../../../act/public/1991/69-resource-management-act-1991.md#DLM234326), [104](../../../act/public/1991/69-resource-management-act-1991.md#DLM234355), [104A](../../../act/public/1991/69-resource-management-act-1991.md#DLM234363), [105](../../../act/public/1991/69-resource-management-act-1991.md#DLM234380), [107(2)](../../../act/public/1991/69-resource-management-act-1991.md#DLM234392), [108](../../../act/public/1991/69-resource-management-act-1991.md#DLM234810), and [115](../../../act/public/1991/69-resource-management-act-1991.md#DLM234861) of the RMA in relation to an application for a resource consent for recovery work if that application is made on or before 30 April 2024.
 
 (2) The Agency may proceed with the application—
 
-- (a) under [clauses 8](#LMS896278) to [11](#LMS896281); or
+- (a) under [clauses 8 to 11](#LMS896278); or
 - (b) under this clause, in which case the application must be determined in accordance with subclauses (3) and (4) and [clause 13](#LMS896283).
 
 (3) The application for a resource consent must not be publicly notified or given limited notification.
@@ -411,9 +419,9 @@ Revoked by cl 3
 
 #### 14 Recovery work that is done as emergency work
 
-(1) This clause modifies [sections 330](../../../act/public/1991/69-resource-management-act-1991.md#DLM239003) to [330C](../../../act/public/1991/69-resource-management-act-1991.md#LMS824372) of the RMA in relation to recovery work undertaken by the Agency under either of those sections.
+(1) This clause modifies [sections 330 to 330C](../../../act/public/1991/69-resource-management-act-1991.md#DLM239003) of the RMA in relation to recovery work undertaken by the Agency under either of those sections.
 
-(2) An application for a resource consent for recovery work undertaken under any of [sections 330](../../../act/public/1991/69-resource-management-act-1991.md#DLM239003) to [330C](../../../act/public/1991/69-resource-management-act-1991.md#LMS824372) of the RMA must be made in accordance with [clause 7](#LMS896277) and determined in accordance with this Part.
+(2) An application for a resource consent for recovery work undertaken under any of [sections 330 to 330C](../../../act/public/1991/69-resource-management-act-1991.md#DLM239003) of the RMA must be made in accordance with [clause 7](#LMS896277) and determined in accordance with this Part.
 
 <a id="LMS896285"></a>
 
@@ -531,7 +539,7 @@ Revoked by cl 3
 
 (7) The consent authority must grant the resource consent on the conditions proposed under subclause (4) as amended in response to any comments received from the Agency under subclause (6).
 
-(8) [Section 357A](../../../act/public/1991/69-resource-management-act-1991.md#DLM239356) of the RMA must be read as giving the Agency a right of objection to the consent authority in respect of conditions imposed under subclause (7), and [sections 357C](../../../act/public/1991/69-resource-management-act-1991.md#DLM239360) to [358](../../../act/public/1991/69-resource-management-act-1991.md#DLM239364) of the RMA apply with all necessary modifications in relation to an objection.
+(8) [Section 357A](../../../act/public/1991/69-resource-management-act-1991.md#DLM239356) of the RMA must be read as giving the Agency a right of objection to the consent authority in respect of conditions imposed under subclause (7), and [sections 357C to 358](../../../act/public/1991/69-resource-management-act-1991.md#DLM239360) of the RMA apply with all necessary modifications in relation to an objection.
 
 <a id="LMS896312"></a>
 
@@ -568,13 +576,19 @@ This Part applies to a specified interest in land that, in the Minister’s opin
 
 #### 23 Modifications to section 18 of Public Works Act 1981
 
-[Section 18(1) to (4), (7) (except (7)(b)), and (8)](../../../act/public/1981/35-public-works-act-1981.md#DLM45783) of the PWA (which relates to prior negotiations required for acquisition of land for essential works) applies in relation to the acquisition of a specified interest in land to which this Part applies as if every reference to acquiring the land were a reference to acquiring a specified interest in the land.
+[Sections 18](../../../act/public/1981/35-public-works-act-1981.md#DLM45783), [18B(6)](../../../act/public/1981/35-public-works-act-1981.md#LMS1697415), and [18C](../../../act/public/1981/35-public-works-act-1981.md#LMS1697420) (except section 18C(1)(b)) of the PWA (which relate to the requirement to attempt to acquire land by agreement before notifying an intention to take it) apply in relation to the acquisition of a specified interest in land to which this Part applies as if every reference to acquiring the land were a reference to acquiring a specified interest in the land.
+
+<details><summary>Amendment history</summary>
+
+- Clause 23: amended, on 23 October 2026, by [section 44](../../../act/public/2026/67-public-works-amendment-act-2026.md#LMS1542337) of the Public Works Amendment Act 2026 (2026 No 67).
+
+</details>
 
 <a id="LMS896307"></a>
 
 #### 24 Modifications to sections 23 to 26 of Public Works Act 1981
 
-[Sections 23](../../../act/public/1981/35-public-works-act-1981.md#DLM45793) to [26](../../../act/public/1981/35-public-works-act-1981.md#DLM46014) of the Public Works Act 1981 are replaced by [clauses 25](#LMS896308) to [28](#LMS896311) in relation to the acquisition of a specified interest in land to which this Part applies.
+[Sections 23 to 26](../../../act/public/1981/35-public-works-act-1981.md#DLM45793) of the Public Works Act 1981 are replaced by [clauses 25 to 28](#LMS896308) in relation to the acquisition of a specified interest in land to which this Part applies.
 
 <a id="LMS896308"></a>
 
@@ -607,7 +621,7 @@ This Part applies to a specified interest in land that, in the Minister’s opin
 
 #### 26 Proclamation
 
-(1) If the Minister considers, in accordance with [clause 22](#LMS896305), that a specified interest in land should be taken in the name of the Crown, the interest in that land may be taken in accordance with [clauses 23](#LMS896306) to [25](#LMS896308) and this clause.
+(1) If the Minister considers, in accordance with [clause 22](#LMS896305), that a specified interest in land should be taken in the name of the Crown, the interest in that land may be taken in accordance with [clauses 23 to 25](#LMS896306) and this clause.
 
 (2) If necessary, a cadastral survey dataset accurately showing the position and extent of the land in respect of which the specified interest is to be taken must be prepared and be lodged with the chief executive of the department of State that, with the authority of the Prime Minister, is responsible for the administration of the [Cadastral Survey Act 2002](../../../act/public/2002/12-cadastral-survey-act-2002.md#DLM141994).
 
@@ -665,7 +679,7 @@ This Part modifies the [Conservation Act 1987](../../../act/public/1987/65-conse
 
 (2) [Section 17T](../../../act/public/1987/65-conservation-act-1987.md#DLM104646) of the Conservation Act 1987 and [section 59A(1)](../../../act/public/1977/66-reserves-act-1977.md#DLM444760) of the Reserves Act 1977 are modified as set out in this clause.
 
-(3) [Sections 17N(2)](../../../act/public/1987/65-conservation-act-1987.md#DLM104629), [17SA](../../../act/public/1987/65-conservation-act-1987.md#DLM7475507) to [17SE](../../../act/public/1987/65-conservation-act-1987.md#DLM7475511), [17T(2)](../../../act/public/1987/65-conservation-act-1987.md#DLM104646), [17U](../../../act/public/1987/65-conservation-act-1987.md#DLM104648) to [17Y](../../../act/public/1987/65-conservation-act-1987.md#DLM104656), and [26ZI](../../../act/public/1987/65-conservation-act-1987.md#DLM105796) to [26ZJA](../../../act/public/1987/65-conservation-act-1987.md#LMS270965) of the Conservation Act 1987 and [section 59A(2) to (5)](../../../act/public/1977/66-reserves-act-1977.md#DLM444760) of the Reserves Act 1977 do not apply in relation to the concession or the recovery work.
+(3) [Sections 17N(2)](../../../act/public/1987/65-conservation-act-1987.md#DLM104629), [17SA to 17SE](../../../act/public/1987/65-conservation-act-1987.md#DLM7475507), [17T(2)](../../../act/public/1987/65-conservation-act-1987.md#DLM104646), [17U to 17Y](../../../act/public/1987/65-conservation-act-1987.md#DLM104648), and [26ZI to 26ZJA](../../../act/public/1987/65-conservation-act-1987.md#DLM105796) of the Conservation Act 1987 and [section 59A(2) to (5)](../../../act/public/1977/66-reserves-act-1977.md#DLM444760) of the Reserves Act 1977 do not apply in relation to the concession or the recovery work.
 
 (4) [Section 17S](../../../act/public/1987/65-conservation-act-1987.md#DLM104644) of the Conservation Act 1987 (which specifies the information required to be included in an application for a concession) continues to apply and, in addition to the information specified in that section, the application must include a report in accordance with subclause (5) on the consultation undertaken in relation to the proposed work.
 
@@ -923,7 +937,7 @@ In this Part, unless the context otherwise requires, **Act** means the [Wildlife
 
 (2) [Section 14AA(1)](../../../act/public/1953/31-wildlife-act-1953.md#DLM277265) of the Act and [section 17T](../../../act/public/1987/65-conservation-act-1987.md#DLM104646) of the Conservation Act 1987 are modified as set out in this clause.
 
-(3) [Sections 14AA(2) and (3)](../../../act/public/1953/31-wildlife-act-1953.md#DLM277265) and [14B](../../../act/public/1953/31-wildlife-act-1953.md#DLM277268) of the Act and [sections 17N(2)](../../../act/public/1987/65-conservation-act-1987.md#DLM104629), [17SA](../../../act/public/1987/65-conservation-act-1987.md#DLM7475507), [17SB](../../../act/public/1987/65-conservation-act-1987.md#DLM7475508) to [17SE](../../../act/public/1987/65-conservation-act-1987.md#DLM7475511), [17T](../../../act/public/1987/65-conservation-act-1987.md#DLM104646), [17U](../../../act/public/1987/65-conservation-act-1987.md#DLM104648), [17W](../../../act/public/1987/65-conservation-act-1987.md#DLM104652) to [17Y](../../../act/public/1987/65-conservation-act-1987.md#DLM104656), and [26ZI](../../../act/public/1987/65-conservation-act-1987.md#DLM105796) to [26ZJA](../../../act/public/1987/65-conservation-act-1987.md#LMS270965) of the Conservation Act 1987 do not apply in relation to the concession or the recovery work.
+(3) [Sections 14AA(2) and (3)](../../../act/public/1953/31-wildlife-act-1953.md#DLM277265) and [14B](../../../act/public/1953/31-wildlife-act-1953.md#DLM277268) of the Act and [sections 17N(2)](../../../act/public/1987/65-conservation-act-1987.md#DLM104629), [17SA](../../../act/public/1987/65-conservation-act-1987.md#DLM7475507), [17SB to 17SE](../../../act/public/1987/65-conservation-act-1987.md#DLM7475508), [17T](../../../act/public/1987/65-conservation-act-1987.md#DLM104646), [17U](../../../act/public/1987/65-conservation-act-1987.md#DLM104648), [17W to 17Y](../../../act/public/1987/65-conservation-act-1987.md#DLM104652), and [26ZI to 26ZJA](../../../act/public/1987/65-conservation-act-1987.md#DLM105796) of the Conservation Act 1987 do not apply in relation to the concession or the recovery work.
 
 (4) A prohibition or condition imposed by an Order in Council or Proclamation made under [section 9](../../../act/public/1953/31-wildlife-act-1953.md#DLM277212), [14](../../../act/public/1987/65-conservation-act-1987.md#DLM104268), or [14A](../../../act/public/1953/31-wildlife-act-1953.md#DLM277256) of the Act does not apply in relation to the concession or the related recovery work.
 
@@ -1134,7 +1148,7 @@ In this order, restricted lands are Nature Reserves, Scientific Reserves, Wildli
 
 ## Schedule 2 Resource consent conditions
 
-[cls 6](#LMS896276), [8](#LMS896278), [10](#LMS896280)–[12](#LMS896282), [13](#LMS896283)
+[cls 6](#LMS896276), [8](#LMS896278), [10–12](#LMS896280), [13](#LMS896283)
 
 <a id="LMS902250"></a>
 
@@ -1236,7 +1250,7 @@ In this schedule,—
 
 (3) The CEMP must include the following:
 
-- (a) the roles and responsibilities of construction management staff, including the erosion and sediment control manager required by clause 8(4)(i):
+- (a) the roles and responsibilities of construction management staff, including the erosion and sediment control manager required by [clause 8(4)(i)](#LMS902286):
 - (b) a description of the training and education programme that will be implemented to ensure compliance with the conditions:
 - (c) procedures for hazard management, including fire hazard, identification, and control:
 - (d) procedures for managing dust from earthworks and related activities so that dust nuisance does not spread beyond the boundary of the project area:
@@ -1376,7 +1390,7 @@ The consent holder must prevent, as far as practicable, dust that arises from co
 
 (2) Where practicable, construction works and associated temporary activities in the bed of a river must be undertaken with temporary diversions, secondary flow paths, or both, in place to accommodate flows up to the 20-year ARI flood flow event.
 
-(3) Where practicable, construction works must be undertaken outside peak fish migration times for the species identified as present in the waterway in the ecological scoping survey required by clause 18(3).
+(3) Where practicable, construction works must be undertaken outside peak fish migration times for the species identified as present in the waterway in the ecological scoping survey required by [clause 18(3)](#LMS902302).
 
 (4) Permanent works in the bed of a river (for example, sediment and debris removal, bank protection, and capacity increase) must—
 
@@ -1745,7 +1759,7 @@ In this schedule,—
 
 (1) The requiring authority must—
 
-- (a) prepare a construction noise and vibration management plan that identifies how the requirements in clause 7 will be met; and
+- (a) prepare a construction noise and vibration management plan that identifies how the requirements in [clause 7](#LMS906405) will be met; and
 - (b) not less than 5 working days before commencing the construction works, submit that plan to the Council and the affected area liaison group for their information.
 
 (2) The objective of the construction noise and vibration management plan is to identify the best practicable option for management and mitigation of construction noise and vibration, including where full compliance with the criteria in [clause 7](#LMS906405) cannot be achieved.
@@ -1817,7 +1831,7 @@ In this schedule,—
 
 - (a) any naturally uncommon ecosystems; and
 - (b) any at-risk or threatened species; and
-- (c) any taonga species (*see* guidance note at clause 12) that may be significantly adversely affected during or as a result of construction.
+- (c) any taonga species (*see* guidance note at [clause 12](#LMS903208)) that may be significantly adversely affected during or as a result of construction.
 
 (4) The ecological scoping survey and subsequent ecological effects assessment must be carried out in general accordance with Appendix 1 of the National Policy Statement for Indigenous Biodiversity.
 
@@ -1889,7 +1903,7 @@ An emergency authority from Heritage New Zealand Pouhere Taonga is required for 
 
 ## Schedule 4 Conditions for waivers, concessions, authorities, and consents under Conservation Act 1987, Reserves Act 1977, and Wildlife Act 1953
 
-[cls 30](#LMS896313), [42](#LMS896328)–[45](#LMS908809)
+[cls 30](#LMS896313), [42–45](#LMS896328)
 
 <a id="LMS903176"></a>
 
@@ -2004,7 +2018,7 @@ The affected area recovery liaison groups set up under [Schedules 2](#LMS896395)
 
 (5) The Agency must implement and comply with any ecological management plans and wildlife management plans for the duration of the construction works.
 
-(6) A wildlife management plan must include measures to ensure compliance with [clauses 8](#LMS903229) to [12](#LMS903232) (General conditions), to the extent relevant.
+(6) A wildlife management plan must include measures to ensure compliance with [clauses 8 to 12](#LMS903229) (General conditions), to the extent relevant.
 
 **Habitat loss**
 
@@ -2026,7 +2040,7 @@ The Agency should engage with the relevant Māori entities to identify taonga sp
 
 #### 7 General conditions relating to wildlife
 
-(1) The conditions in [clauses 8](#LMS903229) to [12](#LMS903232) apply to all projects, in addition to any specific conditions in [clauses 20](#LMS903246) to [24](#LMS896307) that apply.
+(1) The conditions in [clauses 8 to 12](#LMS903229) apply to all projects, in addition to any specific conditions in [clauses 20 to 24](#LMS903246) that apply.
 
 (2) The Agency must provide the Department of Conservation with a written summary of all construction works, no later than 2 months after the completion of those works.
 
@@ -2544,7 +2558,7 @@ The affected area recovery liaison groups set up under [Schedules 2](#LMS896395)
 
 (5) The Agency must implement and comply with any ecological management plans and wildlife management plans for the duration of the construction works.
 
-(6) A wildlife management plan must include measures to ensure compliance with [clauses 8](#LMS912690) to [12](#LMS903232) (General conditions), to the extent relevant.
+(6) A wildlife management plan must include measures to ensure compliance with [clauses 8 to 12](#LMS912690) (General conditions), to the extent relevant.
 
 **Habitat loss**
 
@@ -2697,434 +2711,26 @@ Date:
 
 Rachel Hayward,<br>Clerk of the Executive Council.
 
-<a id="LMS896491"></a>
-
-## Explanatory note
-
-**This note is not part of the order, but is intended to indicate its general effect.**
-
-This order is made under [section 7](../../../act/public/2023/17-severe-weather-emergency-recovery-legislation-act-2023.md#LMS825642) of the Severe Weather Emergency Recovery Legislation Act 2023 (the **SWERLA**) and its effect is temporary. It comes into force on 6 October 2023 and is revoked on the close of 31 March 2028.
-
-This order applies in relation to affected road routes (as defined in *[clause 4](#LMS896271)*). It modifies the following legislation so that the New Zealand Transport Agency (the **Agency**) is able to effectively carry out recovery work (as defined in *[clause 4](#LMS896271)*):
-
-- [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264) (the **RMA**):
-- [Public Works Act 1981](../../../act/public/1981/35-public-works-act-1981.md#DLM45426) (the **Public Works Act**):
-- [Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md#DLM103609) (the **Conservation Act**):
-- [Reserves Act 1977](../../../act/public/1977/66-reserves-act-1977.md#DLM444304) (the **Reserves Act**):
-- [Freshwater Fisheries Regulations 1983](../1983/277-freshwater-fisheries-regulations-1983.md#DLM92491) (the **Freshwater Fisheries Regulations**):
-- [Wildlife Act 1953](../../../act/public/1953/31-wildlife-act-1953.md#DLM276813) (the **Wildlife Act**).
-
-### Part 1
-
-*[Part 1](#LMS896297)* modifies the RMA in relation to controlled activities, resource consents for recovery work, land that is reclaimed for recovery work, permitted activities, outline plans, and notices of requirements.
-
-This Part—
-
-- classes certain recovery work done by or on behalf of the Agency as a controlled activity, meaning that a resource consent is required for that work (*see [clause 6](#LMS896276)*):
-- specifies the conditions that may be imposed on a resource consent for recovery work (*see [clause 6](#LMS896276)*):
-- specifies the information that an application for a resource consent for recovery work must include (*see [clause 7](#LMS896277)*):
-- specifies how an application for a resource consent for recovery work is to be determined (*see [clause 8](#LMS896278)*):
-- requires a consent authority to notify certain people of an application for a resource consent for recovery work and invite them to provide written comments on it (*see [clause 9](#LMS896279)*):
-- enables a consent authority, in relation to a resource consent for recovery work, to notify the Agency of any recommended amendments to the resource consent conditions set out in *[Schedules 2](#LMS896395) and [3](#LMS896427)* and any additional recommended conditions and the Agency, in turn, to notify the consent authority which of the recommended amendments and additional conditions it accepts and which ones it rejects and why (*see [clause 10](#LMS896280)*):
-- requires a consent authority, before making a decision on an application for a resource consent for recovery work, to consider, and prepare and publish a summary of, the written comments received on the application (*see [clause 11](#LMS896281)*):
-- sets out a truncated procedure that may be used to determine an application for a resource consent for recovery work, if the application is made by the Agency on or before 30 April 2024 (this procedure is the same as the procedure set out in *[clauses 8](#LMS896278) to [11](#LMS896281)*, except that it does not require the consenting authority to notify anyone of, or invite anyone to comment on, an application) (*see [clauses 12](#LMS896282) and [13](#LMS896283)*):
-- specifies how an application for a resource consent for recovery work that is undertaken as emergency work must be made and determined (*see [clause 14](#LMS896284)*):
-- modifies certain provisions of the RMA in relation to land that is intended to be reclaimed for recovery work (*see [clause 15](#LMS896285)*):
-- classes the operation of a temporary depot or storage facility or parking area situated on a specified location as a permitted activity in certain circumstances (*see [clause 16](#LMS896292)*):
-- enables recovery work to be carried out by or on behalf of the Agency in accordance with any of its designations without an outline plan (*see [clause 17](#LMS896293)*):
-- allows a requiring authority that holds a designation to temporarily transfer to the Agency its rights and responsibilities in relation to all or part of the designation (*see [clause 18](#LMS896295)*):
-- requires the Agency and a territorial authority to do certain things in relation to a notice of requirement to alter the boundaries of a designation due to recovery work (*see [clause 19](#LMS896294)*):
-- enables 2 or more resource consents for the same recovery work to be amalgamated (*see [clause 20](#LMS896296)*).
-
-### Part 2
-
-*[Part 2](#LMS896312)* modifies the Public Works Act in relation to the compulsory acquisition of a specified interest in land that, in the opinion of the Minister for Land Information, it is reasonably necessary for the Crown to compulsorily acquire in order for the Agency to undertake recovery work.
-
-This Part—
-
-- specifies how the Minister for Land Information may notify an intention to take a specified interest in land (*see [clause 25](#LMS896308)*):
-- specifies how a specified interest in land may be taken (*see [clauses 26](#LMS896309) and [27](#LMS896310)*):
-- makes other modifications to the Public Works Act in relation to specified interests in land (*see [clauses 23](#LMS896306), [24](#LMS896307), and [28](#LMS896311)*).
-
-### Part 3
-
-*[Part 3](#LMS896315)* modifies the Conservation Act and the Reserves Act in relation to concessions for recovery work in a conservation area or Crown reserve and the transfer or release of live aquatic life.
-
-This Part—
-
-- specifies the provisions of the Conservation Act and the Reserves Act that do not apply in relation to the following (*see [clause 30](#LMS896313)*):
-  - a concession, applied for under [section 17R(1)](../../../act/public/1987/65-conservation-act-1987.md#DLM104642) of the Conservation Act, for the purpose of carrying out recovery work; or
-  - a concession, applied for under [section 59A](../../../act/public/1977/66-reserves-act-1977.md#DLM444760) of the Reserves Act, for the purpose of carrying out recovery work in relation to a Crown reserve; or
-  - the relevant recovery work:
-- requires the Agency to include, in an application for a concession, a report on the consultation undertaken in relation to the proposed recovery work (*see [clause 30(4)](#LMS896313)*):
-- specifies the grounds on which the Minister of Conservation may decline to grant a concession (*see [clause 30(7)](#LMS896313)*):
-- limits the conditions that the Minister of Conservation may impose on a concession (the Minister may only impose on the approval the conditions set out in *[Schedule 4](#LMS896465)*) (*see [clause 30(8)](#LMS896313)*):
-- specifies the provisions of the Conservation Act that do not apply in relation to an application made by the Agency for an approval to transfer or release live aquatic life for the purpose of carrying out recovery work (*see [clause 31](#LMS896314)*):
-- requires the Agency, when applying for an approval, to provide the information set out in *[clause 31(4)](#LMS896314)*:
-- specifies the grounds on which the Minister of Conservation may decline to grant a concession (*see [clause 31(7)](#LMS896314)*):
-- limits the conditions that the Minister of Conservation may impose on a concession (the Minister may only impose on the approval the conditions set out in *[Schedule 5](#LMS896488)*) (*see [clause 31(8)](#LMS896314)*):
-- makes other modifications to the Conservation Act and the Reserves Act in relation to concessions for recovery work and approvals for the transfer or release of live aquatic life for the purposes of carrying out recovery work (*see [clauses 30](#LMS896313) and [31](#LMS896314)*).
-
-### Part 4
-
-*[Part 4](#LMS896322)* modifies the Reserves Act in relation to local authority reserves.
-
-This Part—
-
-- enables a local authority to authorise the Agency to temporarily occupy and use a local authority reserve for certain purposes (*see [clause 34](#LMS896318)*):
-- requires the Agency, if authorised by a local authority under *[clause 34](#LMS896318)* to occupy and use a reserve, to comply with any conditions that the local authority has imposed on the authorisation (*see [clause 35(2)](#LMS896320)*):
-- enables the Minister of Conservation, if the local authority reserve is vested in the Crown, to direct a local authority to refuse, or revoke, an authorisation or direct the Agency not to do, or to cease doing, any of the things that it has been authorised under *[clause 34(1)](#LMS896318)* to do (*see [clause 36](#LMS896321)*).
-
-### Part 5
-
-*[Part 5](#LMS896325)* modifies the Freshwater Fisheries Regulations in relation to the restriction on taking fish from or near fish traps and approvals, exemptions, and dispensations relating to freshwater fisheries.
-
-This Part—
-
-- exempts the Agency, when carrying out recovery work, from the restriction on taking fish from or near a fish trap (*see [clause 38](#LMS896323)*):
-- specifies the regulations that do not apply to—
-  - an application made by the Agency under [regulation 42(1) or (2)](../1983/277-freshwater-fisheries-regulations-1983.md#DLM93261), [43(2)](../1983/277-freshwater-fisheries-regulations-1983.md#DLM93262), or [44(1)](../1983/277-freshwater-fisheries-regulations-1983.md#DLM93263) for an approval, an exemption, or a dispensation for the purposes of carrying out recovery work; or
-  - any approval, exemption, or dispensation granted to the Agency under those regulations; or
-  - the relevant recovery work (*see [clause 39](#LMS908797)*):
-- specifies the information that the Agency must include in an application for an approval, an exemption, or a dispensation (*see [clause 39(4)](#LMS908797)*):
-- allows the Director-General or the Minister of Conservation to reduce the information requirements for an application for an approval, an exemption, or a dispensation (*see [clause 39(4)](#LMS908797)*):
-- requires the Agency to include, in an application for an approval, an exemption, or a dispensation, a report on the consultation undertaken in relation to the proposed recovery work (*see [clause 39(5)](#LMS908797)*):
-- specifies the grounds on which the Director-General may decline to grant an approval, an exemption, or a dispensation (*see [clause 39(8)](#LMS908797)*):
-- limits the conditions that the Director-General may impose on an approval, an exemption, or a dispensation to those set out in *[Schedule 5](#LMS896488)* that are relevant to fish (*see [clause 39(9)](#LMS908797)*):
-- makes other modifications to the regulations in relation to approvals, exemptions, and dispensations for the purposes of carrying out recovery work (*see clause 39*).
-
-### Part 6
-
-*[Part 6](#LMS896335)* modifies the Wildlife Act and the Conservation Act in relation to concessions for recovery work in certain wildlife sanctuaries, wildlife refuges, and wildlife management reserves and the Wildlife Act in relation to the taking or killing of any wildlife or the carrying out of any other activity in respect of protected wildlife.
-
-This Part—
-
-- specifies the provisions of the Wildlife Act and the Conservation Act that do not apply in relation to—
-  - a concession granted to the Agency for the purposes of carrying out recovery work in a wildlife sanctuary, wildlife refuge, or wildlife management reserve vested in the Crown and managed by the Department of Conservation; or
-  - the relevant recovery work (*see [clause 42](#LMS896328)*):
-- requires the Agency to include, in an application for a concession, a report on the consultation undertaken in relation to the proposed recovery work (*see [clause 42(5)](#LMS896328)*):
-- specifies the grounds on which the Minister of Conservation may decline to grant a concession (*see [clause 42(8)](#LMS896328)*):
-- limits the conditions that the Minister may impose on a concession to those set out in *[Schedule 4](#LMS896465)* (*see [clause 42(9)](#LMS896328)*):
-- specifies the circumstances in which the requirement for the Agency to gain authority under [section 53](../../../act/public/1953/31-wildlife-act-1953.md#DLM277890) of the Wildlife Act, or consent under [section 71](../../../act/public/1953/31-wildlife-act-1953.md#DLM278521) of that Act, to take or kill wildlife or do anything is respect of protected wildlife (the **requirement**) is waived (*see [clause 43](#LMS908800)*):
-- specifies the provisions of the Wildlife Act that do not apply to a waiver of the requirement or the activity covered by the waiver (*see [clause 43(4)](#LMS908800)*):
-- sets out the procedural requirements that must be met before the requirement can be waived (*see [clause 44](#LMS908802)*):
-- specifies the provisions of the Wildlife Act that do not apply in relation to an application made by the Agency for authority under [section 53](../../../act/public/1953/31-wildlife-act-1953.md#DLM277890) of that Act, or consent under [section 71](../../../act/public/1953/31-wildlife-act-1953.md#DLM278521) of that Act, to take or kill any wildlife, or carry out any activity that may be authorised under that section in respect of protected wildlife, in the course of carrying out recovery work within or near any section of a State highway listed in *[Schedule 1](#LMS896338)* (*see [clause 45](#LMS908809)*):
-- specifies the provisions of the Wildlife Act that do not apply to—
-  - an authority or a consent granted to the Agency under [section 53](../../../act/public/1953/31-wildlife-act-1953.md#DLM277890) or [71](../../../act/public/1953/31-wildlife-act-1953.md#DLM278521) of the Wildlife Act to take or kill any wildlife in the course of carrying out recovery work within or near any section of a State highway listed in *[Schedule 1](#LMS896338)*; or
-  - any activity covered by the authority or consent (*see [clause 45](#LMS908809)*):
-- specifies the information that the Agency must include in an application for an authority or a consent (*see [clause 45(5)](#LMS908809)*):
-- allows the Director-General or Minister of Conservation to reduce the information requirements for an application for an authority or a consent on a case-by-case basis (*see [clause 45(5)](#LMS908809)*):
-- requires the Agency to include, in an application for an authority or a consent, a report on the consultation undertaken in relation to the proposed recovery work (*see [clause 45(6)](#LMS908809)*):
-- specifies the grounds on which the Director-General or Minister of Conservation may decline to grant a concession (*see [clause 45(8)](#LMS908809)*):
-- limits the conditions that the Director-General or Minister of Conservation may impose on a concession to the conditions set out in *[Schedule 4](#LMS896465)* that apply to wildlife (*see [clause 45(9)](#LMS908809)*):
-- makes other modifications to the Wildlife Act in relation to concessions for recovery work, waivers of the requirement, and authorities and consents to take or kill wildlife in the course of carrying out recovery work (*see [clauses 42](#LMS896328), [43](#LMS908800), [45](#LMS908809), and [46](#LMS896334)*).
-
-### Schedules
-
-*[Schedule 1](#LMS896338)* sets out descriptions of sections of State highway affected by severe weather events.
-
-*[Schedule 2](#LMS896395)* specifies resource consent conditions.
-
-*[Schedule 3](#LMS896427)* specifies designation and consent conditions.
-
-*[Schedule 4](#LMS896465)* specifies conditions for waivers, concessions, authorities, and consents under the Conservation Act, the Reserves Act, and the Wildlife Act.
-
-*[Schedule 5](#LMS896488)* sets out conditions for dispensations, exemptions, and approvals under the Conservation Act and the Freshwater Fisheries Regulations.
-
-*[Schedule 6](#LMS900125)* sets out the form for a notice of intention to take a specified interest in land.
-
-**Statement of reasons**
-
-**This statement of the Minister’s reasons for recommending the making of this order is published in accordance with [section 10](../../../act/public/2023/17-severe-weather-emergency-recovery-legislation-act-2023.md#LMS825646) of the Severe Weather Emergency Recovery Legislation Act 2023.**
-
-The relevant Minister is the Minister responsible for the administration of this order and the Ministers responsible for the legislation the provisions of which it modifies. Where there is more than 1 responsible Minister, the relevant Minister is each of those responsible Ministers acting together. For this order, the **relevant Minister** is the following Ministers acting together:
-
-- the Minister of Transport (as the Minister responsible for the administration of this order):
-- the Minister for the Environment (as the Minister responsible for the administration of the Act modified by *[Part 1](#LMS896297)*):
-- the Minister for Land Information (as the Minister responsible for the administration of the Act modified by *[Part 2](#LMS896312)*):
-- the Minister of Conservation (as the Minister responsible for the administration of the legislation modified by *[Parts 3](#LMS896315), [4](#LMS896322), [5](#LMS896325), and [6](#LMS896335)*).
-
-The relevant Minister is satisfied that this order—
-
-- is necessary or desirable for 1 or more purposes of the SWERLA:
-- is no broader than is reasonably necessary to address the matters that gave rise to the order:
-- does not breach [section 11](../../../act/public/2023/17-severe-weather-emergency-recovery-legislation-act-2023.md#LMS825647) of the SWERLA:
-- does not limit or is a justified limit on the rights and freedoms in the [New Zealand Bill of Rights Act 1990](../../../act/public/1990/109-new-zealand-bill-of-rights-act-1990.md#DLM224791).
-
-#### Order is necessary or desirable for 1 or more purposes of SWERLA and is appropriate
-
-The relevant Minister is satisfied, for the following reasons, that the order is—
-
-- necessary or desirable for 1 or more purposes of the SWERLA; and
-- appropriate.
-
-#### Modifications to RMA
-
-This order makes the following modifications to the RMA:
-
-*[Clauses 6](#LMS896276) and [7](#LMS896277)* provide that any recovery work that is done by or on behalf of the Agency that is not a permitted activity for the purposes of the RMA is a controlled activity for the purposes of the RMA.
-
-Applications for a resource consent for recovery work are governed by—
-
-- *[clause 12](#LMS896282)*, if the Agency chooses to make an application under that clause. The *[clause 12](#LMS896282)* process can only be used in the case of applications made on or before 30 April 2024; or
-- *[clauses 7](#LMS896277) to [11](#LMS896281)* in any other case. However the *[clause 7](#LMS896277) to [11](#LMS896281)* process can only be used for applications made on or before 31 March 2028, when this order is revoked.
-
-**Applications under [clauses 7](#LMS896277) to [11](#LMS896281) (made after 30 April 2024)**
-
-For an application for a resource consent for recovery work made under *[clauses 7](#LMS896277) to [11](#LMS896281)*,—
-
-- the consent authority’s power to impose conditions under *[clause 10](#LMS896280)* is restricted to—
-  - the conditions set out in *[Schedules 2](#LMS896395) and [3](#LMS896427)* of this order that relate to the recovery work, as modified by any amendments to those conditions recommended by the consent authority that are accepted and notified to the consent authority by the Agency; and
-  - any additional conditions recommended by the consent authority that are accepted by the Agency and are within the scope of the matters listed in *[clause 6(4)](#LMS896276)*:
-- the consent authority must notify its decision on the application within 30 working days after the application is lodged (*[clause 8(2)(v)](#LMS896278)*):
-- the Agency is not required to make the application in the prescribed form and manner (within the meaning of [section 88(2)](../../../act/public/1991/69-resource-management-act-1991.md#DLM233858) of the RMA). Instead, the requirements for an application are simplified (*[clause 7](#LMS896277)*):
-- the application must not be publicly notified or given limited notification (*[clause 8](#LMS896278)*). Instead, the consultation process in *[clause 9](#LMS896279)* applies.
-
-In considering an application for resource consent for recovery work, a consent authority is not required to have regard to some of the matters to which it would normally have regard.
-
-A consent authority is not required to have regard to any relevant provision of a national environmental standard, regulations, a national policy statement, a New Zealand coastal policy statement, a regional policy statement or proposed regional policy statement, or a plan or proposed plan (*[clause 8(2)(b)(ii)](#LMS896278)*).
-
-In relation to an activity that requires a discharge permit, the consent authority—
-
-- is not required to have regard to the nature of the discharge and the other matters specified in [section 105](../../../act/public/1991/69-resource-management-act-1991.md#DLM234380) of the RMA (*[clause 8(2)(b)(ii)](#LMS896278)*):
-- is deemed to be satisfied of the matters set out in [section 107(2)](../../../act/public/1991/69-resource-management-act-1991.md#DLM234392) of the RMA, which include that there are exceptional circumstances (*[clause 8(2)(b)(iii)](#LMS896278)*).
-
-Within 5 working days after a resource consent application for recovery work is lodged, the consent authority must invite written comments from specified persons, who will have 10 working days to make comments (*[clause 9(1)](#LMS896279)*). Those persons do not qualify as submitters for the purposes of the RMA and may not object or appeal under the RMA against the consent authority’s decision on the application (*[clause 9(3) and (4)](#LMS896279)*).
-
-Before making a decision on an application for a resource consent, the consent authority must consider, and prepare a summary of, the comments, and make the summary publicly available (*[clause 11](#LMS896281)*).
-
-#### Conditions on resource consent
-
-Under *[clause 13](#LMS896283)*, a consent authority may impose conditions on a resource consent, as well as imposing additional conditions to those set out in *[Schedules 2](#LMS896395) and [3](#LMS896427)*, through the following process:
-
-- the consent authority may recommend amendments to those conditions or recommend new conditions, and the Agency can accept or reject the recommendations:
-- if the Agency rejects a recommended amendment, it may identify an alternative amendment and the conditions, as then amended, apply to the consent:
-- the consent authority must notify its decision on the application within 7 working days.
-
-#### Applications for alterations to designations
-
-The Agency may choose to make an application to alter the boundaries of a designation using the process in *[clause 19](#LMS896294)*. That clause allows agencies to give notice to the consenting authority of the alteration if it is reasonably necessary in relation to recovery works, and comments are invited from directly affected landowners and relevant iwi and hapū.
-
-*[Clause 19](#LMS896294)* applies if the Agency gives a notice of requirement to alter the boundaries of a designation to a territorial authority, and the alteration is necessary for recovery work. In that case, the territorial authority must alter the boundaries of the designation accordingly and impose the conditions set out in the designation (and the provisions of [Part 8](../../../act/public/1991/69-resource-management-act-1991.md#DLM236204) of the RMA concerning requests for further information, notification, submissions, and hearings in relation to the notice of requirement are substituted by a more limited consultation process).
-
-Under the normal RMA process for an alteration to a designation, the territorial authority will consider and make recommendations on a designation (including recommended conditions) ([section 171](../../../act/public/1991/69-resource-management-act-1991.md#DLM236241) of the RMA), after which the requiring authority decides whether to accept or reject the recommendation, in whole or in part ([section 172](../../../act/public/1991/69-resource-management-act-1991.md#DLM236247) of the RMA).
-
-#### Conditions on alterations to designations
-
-The territorial authority must make any necessary changes to the district plan to alter the designation to impose the conditions set out in *[Schedule 3](#LMS896427)* on that part of the designation that has been altered (*[clause 19(6)](#LMS896294)*).
-
-#### Other modifications to RMA
-
-*[Clause 14](#LMS896284)* applies to recovery works that are done as emergency works under [sections 330](../../../act/public/1991/69-resource-management-act-1991.md#DLM239003) to [330C](../../../act/public/1991/69-resource-management-act-1991.md#LMS824372) of the RMA and it requires certain environmental effects to be taken into account, unless the work is undertaken within the period of 10 working days from the date on which this order commences.
-
-For land that is reclaimed as a consequence of recovery work, the relevant regional council and territorial authority have the powers, functions, and duties that each would have if the reclaimed land were part of the territorial authority’s district (from the time the land is reclaimed) and the commencement of any resource consent in respect of the reclaimed land is not delayed until a certificate is issued under [section 245(5)](../../../act/public/1991/69-resource-management-act-1991.md#DLM237630) of the RMA) (*[clause 15](#LMS896285)*).
-
-*[Clause 16](#LMS896292)* provides that the operation of the following in the relevant districts is a permitted activity:
-
-- a temporary depot or storage facility that is reasonably incidental to recovery works or to any other activity necessary or desirable to rebuild any rail corridor under the control of Waka Kotahi:
-- a parking area for heavy motor vehicles that is necessary or desirable as a consequence of disruption to the land transport system caused by the severe weather events.
-
-If the Agency intends to undertake recovery works on designated land, is not required to submit an outline plan of work to the territorial authority (*[clause 17](#LMS896293)*).
-
-#### Relevant Minister’s reasons
-
-The relevant Minister considers that these modifications to the RMA are necessary or desirable for the purposes of the SWERLA to facilitate the reopening of the road corridors as soon as practicable.
-
-In relation to *[clauses 5](#LMS896275) to [20](#LMS896296)* of this order,—
-
-- it will not be possible for the Agency to secure all necessary resource consents in the required time frames if the status of recovery works remains as that set under the applicable plans and national environmental standards. To require the Agency to secure resource consents for recovery works using the normal RMA processes would significantly delay its ability to start the work, and would involve an unacceptable risk that some consent applications may be declined or subject to appeal (with resulting delays):
-- the range of activities described in *[clause 4](#LMS896271)* of this order that are deemed to be controlled activities needs to be broad, given the varied array of works that are necessary to restore the rail corridors and the complex consenting framework for such works if the normal RMA processes were to apply:
-- it is necessary to deem all activities for which resource consents will be required to be controlled activities to require the local authorities to grant consent:
-- it is necessary to specify matters for consideration in decision making in the order (*[clause 8](#LMS896278)*) because any matters of control in the relevant RMA planning documents will not be applicable to the deemed controlled activities. The matters for decision making have been developed to include all key potential cultural and environmental effects of the recovery work.
-
-In relation to *[clause 7](#LMS896277)*, it is necessary to exempt the Agency from meeting the application requirements in [section 88(2)](../../../act/public/1991/69-resource-management-act-1991.md#DLM233858) and [Schedule 4](../../../act/public/1991/69-resource-management-act-1991.md#DLM242008) of the RMA because it will not be possible for the Agency to prepare an application that complies with [section 88(2)](../../../act/public/1991/69-resource-management-act-1991.md#DLM233858) and ensure that recovery works can start without undue delay due to the scale of the recovery works required.
-
-In relation to *[clause 8](#LMS896278)*,—
-
-- it is necessary to modify the public and limited notification processes because it will not be possible for the Agency to secure all necessary resource consents in the required time frames if the usual notification process under the RMA applies. In particular, the time frames associated with the submission process (including notification, public submissions, and hearings) would prevent consents from being obtained in the required time frame:
-- given that this order alters to controlled the activity status of most activities needing consent, there are likely to be a number of areas where the consents sought would be provided for through a myriad rules across the frameworks, with a variety of consent rules being triggered, and information required to support applications and assessments being required for decision making. Therefore, it is necessary to exempt consent authorities from the requirement to have regard to the various RMA planning documents referred to in [section 104(1)(b)](../../../act/public/1991/69-resource-management-act-1991.md#DLM234355) of the RMA. Removing the requirement for consent authorities to have regard to those planning documents would avoid any potential conflict between those planning documents and the requirement to grant consent subject only to conditions relating to the matters specified in *[clause 8](#LMS896278)*:
-- it is necessary to deem compliance with [section 107(2)](../../../act/public/1991/69-resource-management-act-1991.md#DLM234392) of the RMA, because although recovery works should qualify as exceptional circumstances in terms of [section 107(2)(a)](../../../act/public/1991/69-resource-management-act-1991.md#DLM234392) of the RMA, [section 107](../../../act/public/1991/69-resource-management-act-1991.md#DLM234392) otherwise imposes a jurisdictional barrier to the granting of consent.
-
-To address the limits on public participation following on from the suspension of public and limited notification, *[clauses 9](#LMS896279), [10](#LMS896280), and [11](#LMS896281)* introduce an alternative consultation process in relation to applying this order, drawing from the process in [section 9](../../../act/public/2023/17-severe-weather-emergency-recovery-legislation-act-2023.md#LMS825645) of the SWERLA for the development of orders. This includes mandating the requirement for engagement with iwi. The time frames in *[clauses 9](#LMS896279), [10](#LMS896280), and [11](#LMS896281)* are necessarily short, in order to ensure that there is no undue delay to the commencement of recovery work.
-
-In relation to *[clause 10](#LMS896280)*,—
-
-- given the pressing need to commence recovery works to ensure that social and economic recovery starts to occur as soon as possible, the Agency requires a method of obtaining consents as soon as is feasibly practicable:
-- because of the heavy resource pressure that the consent authorities will face to consider and grant consents under the expedited processes in *[Part 1](#LMS896297)* of this order, especially in Tairāwhiti and Hawke’s Bay, it will be difficult for consent authorities to develop comprehensive RMA conditions to apply to the recovery works while at the same time ensuring that the conditions are capable of being complied with and will not unduly hinder the necessary recovery work:
-- to address that difficulty while also ensuring that environmental effects are appropriately avoided, remedied, or mitigated, a set of comprehensive conditions has been developed. Those conditions are set out in *[Schedules 2](#LMS896395) and [3](#LMS896427)*. The conditions have been developed so that they are suitable to be imposed without further consideration by the consent authorities. The conditions appropriately address all key potential environmental effects of the recovery work, in a way that will not unduly or inappropriately hinder the work while still ensuring that best practice in environmental management occurs:
-- it is necessary for the Agency to retain approval rights over any changes to the conditions in *[Schedules 2](#LMS896395) and [3](#LMS896427)* given that the Agency will have the most up-to-date knowledge of the practical conditions and logistical and resource constraints associated with restoring the rail corridors:
-- it is necessary to give the Agency the ability to specify alternative amendments to the conditions in *[Schedules 2](#LMS896395) and [3](#LMS896427)*, to ensure that the Agency can make consequential changes. The requirement that any alternative amendments cannot be less onerous than the conditions in *[Schedule 2](#LMS896395)* provides an environmental safeguard.
-
-The obligations in *[clause 14](#LMS896284)* will apply only in the period before the Agency obtains consents for rail corridor recovery work, because after obtaining appropriate consents it is not necessary to rely on [section 330](../../../act/public/1991/69-resource-management-act-1991.md#DLM239003) of the RMA. The additional obligations on the Agency in *[clause 7](#LMS896277)* are intended to ensure that emergency works for the purpose of the rail corridor rebuild are conducted in a way that is sensitive to the receiving environment in the period before conditions of consent apply.
-
-The modifications in *[clause 15](#LMS896285)* are necessary to allow the Agency to apply for consents to carry out works on land that will be reclaimed as part of the recovery work, before preparing a legal survey of that land and submitting it under [section 245](../../../act/public/1991/69-resource-management-act-1991.md#DLM237630) of the RMA. The preparation and submission of a survey could cause delay. It would severely delay recovery works if the Agency could not obtain resource consents for, or alter designations to cover, new land that is to be reclaimed from the coastal marine area.
-
-In relation to *[clause 16](#LMS896292)*,—
-
-- the deemed permitted activity statuses are necessary because of the scale of the resources required for the recovery works in the affected areas:
-- it is necessary to extend permitted activity status for temporary depots and storage facilities incidental to works by the Agency beyond the recovery of the rail corridors because—
-  - in practice, it will be very difficult (and inefficient) for the Agency to restrict the use of temporary depots and storage facilities solely to repair works related to the rail corridors. The Agency will also need to use those temporary facilities to enable other rail repair works in the districts; and
-  - during the period until the rail corridors are reopened, it is vital that alternative transport routes affected by the recent severe weather events are appropriately repaired and operating:
-- it is necessary to provide permitted activity status for parking areas to allow the temporary parking of any heavy vehicles (including those not directly under the control of the Agency, such as milk tankers) if those vehicles are held up as a result of disruption to the land transport system because of the severe weather events.
-
-In relation to *[clause 17](#LMS896293)*, it is necessary to waive the requirement in [section 176A](../../../act/public/1991/69-resource-management-act-1991.md#DLM236267) of the RMA for the requiring authority to submit an outline plan of a public work or project to a territorial authority for any recovery work. Again, this is necessary to ensure that the recovery works can commence without undue delay.
-
-In relation to *[clause 18](#LMS896295)*,—
-
-- the normal process for altering designations for the rail corridors is modified to avoid unacceptable delays to the recovery work:
-- the conditions that apply to alterations set out in *[Schedule 3](#LMS896427)* have been developed to ensure that all key potential environmental effects are addressed, and this serves to ensure the modifications to the normal designation process are no broader than is reasonably necessary:
-- the alternative consultation process in *[clause 19](#LMS896294)* will allow for input by affected stakeholders.
-
-#### Order not broader than reasonably necessary
-
-The relevant Minister is satisfied that this aspect of the order is not broader than reasonably necessary as the modifications are geographically limited to sections of State Highways affected by a severe weather event (as specified in *[Schedule 1](#LMS896338)*) together with all land, infrastructure, and other property adjacent to or associated with those sections. The modifications also apply only to recovery work. The definition of recovery work in *[clause 4](#LMS896271)* is limited to the restoration of the function of a section of State Highway that is affected by a severe weather event, including repair and rebuild activities, safety enhancements, and resilience improvements.
-
-#### Consideration of effects on environment
-
-[Section 8(1)(e)](../../../act/public/2023/17-severe-weather-emergency-recovery-legislation-act-2023.md#LMS825644) of the SWERLA requires the relevant Minister, if the order relates to the RMA, to consider the effects on the environment of any controls provided for in the order, and whether those controls avoid, remedy, or mitigate any adverse effects. In this regard, the works to be undertaken under the order will have an impact on the environment. However,—
-
-- this order sets up processes for resource consents and alterations to designations. Each process has in-built environmental checks and balances, including—
-  - the requirement for any resource consent application to include a high-level consideration of the potential effects:
-  - the obligation for the Agency to engage with certain parties to gain an understanding of the impacts of the proposed works on those parties and to appropriately respond through design, construction, or condition changes:
-  - resource consent conditions that will avoid, remedy, or mitigate any adverse effects:
-- in relation to applications under *[clause 7](#LMS896277)*, the consent conditions listed in *[Schedules 2](#LMS896395) and [3](#LMS896427)* are intended to avoid, remedy, or mitigate adverse effects of the recovery work. All consents under this process will have conditions requiring a construction environmental management plan, the involvement of a recovery liaison group (with representation from the consent authority, relevant local authorities, Heritage New Zealand Pouhere Taonga, the Department of Conservation, and relevant iwi and hapū) to help inform the design, management, and monitoring of all construction work, and the involvement of a kaitiaki adviser to advise on cultural values and effects, as well as effects on the physical environment. These consent conditions reflect consent conditions for similar infrastructure works:
-- in relation to conditions under *[clauses 10](#LMS896280), [12](#LMS896282), and [13](#LMS896283)*, the process will enable councils to put additional resource consent conditions on consents, in accordance with the matters specified in *[clause 6(4)](#LMS896276)*. That list includes all of the key environmental considerations appropriate to infrastructure activities. Environmental effects will be mitigated through those conditions. The process will enable specified parties to make comments and therefore will enable more informed consideration of the range of environmental effects in decisions. The process allows the Agency to determine whether changes to conditions recommended by the local authority are accepted or rejected. In the event of rejection, alternative wording is required. However, conditions are still required to appropriately mitigate environmental effects:
-- in relation to emergency works, given the significant extent of emergency works that will be undertaken, *[clause 14](#LMS896284)* adds additional requirements to consider, avoid, remedy, or mitigate, and monitor the environmental effects as far as practicable. Those controls add an additional layer of environmental protection, over and above what is currently provided in the emergency works provisions ([sections 330](../../../act/public/1991/69-resource-management-act-1991.md#DLM239003) to [330C](../../../act/public/1991/69-resource-management-act-1991.md#LMS824372) of the RMA):
-- in relation to deeming temporary depots and storage facilities to be permitted activities, the order enables the relevant territorial authority to impose requirements on noise control, and to avoid, remedy, and mitigate other environmental effects:
-- in relation to alterations to designations, the conditions for the designations include that before starting construction works a stakeholder and communications plan is required, and a recovery works liaison group (with representation from the requiring authority, relevant local authorities, Heritage New Zealand Pouhere Taonga, the Department of Conservation, and relevant iwi and hapū) is to be established to help inform the design, management, and monitoring of all construction works. They also require an ecological scoping survey to be undertaken and measures to be developed to minimise adverse effects. The specified conditions reflect similar infrastructure construction designation conditions.
-
-#### Modifications to Conservation Act
-
-*[Clause 30](#LMS896313)* provides that if the Agency applies under [section 17R(1)](../../../act/public/1987/65-conservation-act-1987.md#DLM104642) of the Conservation Act for a concession to carry out recovery works in a conservation area (or under [section 59A](../../../act/public/1977/66-reserves-act-1977.md#DLM444760) of the Reserves Act for a concession to carry out recovery works in a reserve vested in the Crown) the Minister of Conservation must issue a decision on the application within 20 working days after the date on which it was received, and, if granting it, must impose the conditions set out in *[Schedule 4](#LMS896465)*. The grounds on which the Minister may decline the application are set out in *[clause 30(7)](#LMS896313)*.
-
-*[Clause 31](#LMS896314)* provides that if the Agency applies under [section 26ZM](../../../act/public/1987/65-conservation-act-1987.md#DLM106010) of the Conservation Act for an approval to transfer or release live aquatic life for the purpose of carrying out recovery works, the Minister of Conservation must issue a decision on the application within 20 working days after the date on which it was received, and, if granting it, must impose the conditions set out in *[Schedule 4](#LMS896465)*. The grounds on which the Minister may decline the application are set out in *[clause 31(7)](#LMS896314)*.
-
-#### Relevant Minister’s reasons
-
-The relevant Minister considers this aspect of the order is necessary or desirable for the purpose of the SWERLA, because—
-
-- it may be impracticable to completely avoid carrying out recovery works within conservation areas because of the nature of the surrounding environment:
-- applying through the usual Conservation Act processes and time frames could unduly delay recovery works:
-- the conditions in *[Schedule 4](#LMS896465)* have been developed to appropriately manage adverse effects on conservation areas and are, as far as practicable, consistent with the resource consent and designation conditions set out in *[Schedules 2](#LMS896395) and [3](#LMS896427)*:
-- an application under the order may be declined if conditions in *[Schedule 4](#LMS896465)* would not be sufficient to avoid more than minimal adverse effects on a naturally uncommon ecosystem, an at risk or a threatened species other than a species categorised as at risk and recovering, relict, or naturally uncommon, or a taonga species or would not be sufficient to avoid severe adverse effects on protected wildlife:
-- the conditions in *[Schedule 5](#LMS896488)* have been developed to manage the risks of transferring freshwater fish and aquatic life and are as far as practicable consistent with the resource consent and designation conditions set out in *[Schedules 2](#LMS896395) and [3](#LMS896427)*.
-
-#### Order not broader than reasonably necessary
-
-The relevant Minister is satisfied that this aspect of the order is not broader than reasonably necessary as the modifications are geographically limited to sections of State Highways affected by a severe weather event (as specified in *[Schedule 1](#LMS896338)*) together with all land, infrastructure, and other property adjacent to or associated with those sections. The modifications also apply only to recovery work. The definition of recovery work in *[clause 4](#LMS896271)* is limited to the restoration of the function of a section of State Highway that is affected by a severe weather event, including repair and rebuild activities, safety enhancements, and resilience improvements.
-
-#### Modifications to Freshwater Fisheries Regulations
-
-*[Clauses 38](#LMS896323) and [39](#LMS908797)* modify the provisions of the Freshwater Fisheries Regulations by providing that—
-
-- [regulation 21](../1983/277-freshwater-fisheries-regulations-1983.md#DLM93231), which prohibits interfering with or damaging, or taking any sports fish in or from any water that is within 100 metres of, any net, trap, or other contrivance erected or placed for the purposes referred to in that regulation, does not apply to any recovery works carried out by the Agency:
-- [regulations 42](../1983/277-freshwater-fisheries-regulations-1983.md#DLM93261), [43](../1983/277-freshwater-fisheries-regulations-1983.md#DLM93262), and [44](../1983/277-freshwater-fisheries-regulations-1983.md#DLM93263) are modified by providing that if the Agency applies for a dispensation for the purpose of carrying out recovery works, the Director-General of Conservation must issue a decision on the application within 20 working days after the date on which it was received, and, if granting it, impose the conditions set out in *[Schedule 5](#LMS896488)*. The grounds on which the Director-General may decline the application are set out in *[clause 39(8)](#LMS908797)*:
-- [regulation 45](../1983/277-freshwater-fisheries-regulations-1983.md#DLM93264) does not apply to the recovery works as it may not be possible to maintain a sufficient flow of water through or past a fish facility to allow the facility to function as specified at all times:
-- [regulation 48](../1983/277-freshwater-fisheries-regulations-1983.md#DLM93267) does not apply to the recovery works because it may be necessary to make a structural alteration in a fish facility in the course of carrying out recovery works.
-
-#### Relevant Minister’s reasons
-
-The relevant Minister considers this aspect of the orders is necessary or desirable for the purpose of the SWERLA, because—
-
-- it may not be practicable for recovery works to completely avoid effects on freshwater fisheries because of the nature of the surrounding environment:
-- applying through the usual Freshwater Fisheries Regulations process and time frames could unduly delay recovery work:
-- an application may be declined if conditions in *[Schedule 4](#LMS896465)* are not sufficient to avoid more than minimal adverse effects on a naturally uncommon ecosystem, an at risk or a threatened species other than a species categorised as at risk and recovering, relict, or naturally uncommon, or a taonga species or would not be sufficient to avoid adverse affects on protected wildlife.
-
-#### Order not broader than reasonably necessary
-
-The relevant Minister is satisfied that this aspect of the order is not broader than reasonably necessary as the modifications are geographically limited to sections of State Highways affected by a severe weather event (as specified in *[Schedule 1](#LMS896338)*) together with all land, infrastructure, and other property adjacent to or associated with those sections. The modifications also apply only to recovery work. The definition of recovery work in *[clause 4](#LMS896271)* is limited to the restoration of the function of a section of State Highway that is affected by a severe weather event, including repair and rebuild activities, safety enhancements, and resilience improvements.
-
-#### Modifications to Wildlife Act
-
-*[Clause 42](#LMS896328)* provides that if the Agency applies under [section 14AA](../../../act/public/1953/31-wildlife-act-1953.md#DLM277265) of the Wildlife Act for a concession to carry out recovery works in a wildlife sanctuary, wildlife refuge, or wildlife management reserve vested in the Crown and managed by the Department of Conservation, the Minister of Conservation must issue a decision on the concession within 20 working days after the date the application was received and, if granting it, impose the conditions set out in *[Schedule 4](#LMS896465)*. The grounds on which the Minister may decline the application are set out in *[clause 42(8)](#LMS896328)*.
-
-*[Clause 45](#LMS908809)* modifies the Wildlife Act by providing that if the Agency applies for authority under [section 53](../../../act/public/1953/31-wildlife-act-1953.md#DLM277890) or consent under [section 71](../../../act/public/1953/31-wildlife-act-1953.md#DLM278521) of that Act to take or kill any wildlife, or do anything in respect of protected wildlife, in the course of recovery work, the Minister or Director-General of Conservation must issue a decision on the application within 20 working days after the date on which the application was received, and if granted, impose the conditions set out in *[Schedule 4](#LMS896465)*. The grounds on which the Minister or Director-General may decline the application are set out in *[clause 45(8)](#LMS908809)*.
-
-#### Relevant Minister’s reasons
-
-The relevant Minister considers this aspect of the order is necessary or desirable for the purpose of the SWERLA and is no broader than is reasonably necessary, because—
-
-- it may not be practicable for the recovery works to completely avoid impacts on wildlife protected under the Wildlife Act because of the nature of the surrounding environment:
-- applying through the usual Wildlife Act processes and time frames could unduly delay recovery works:
-- the conditions attached in *[Schedule 4](#LMS896465)* have been developed to appropriately manage any adverse effects on protected wildlife and are as far as practicable consistent with the resource consent and designation conditions set out in *[Schedules 2](#LMS896395) and [3](#LMS896427)*:
-- an application may be declined if conditions in *[Schedule 4](#LMS896465)* would not be sufficient to avoid more than minimal adverse effects on a naturally uncommon ecosystem, an at risk or a threatened species other than a species categorised as at risk and recovering, relict, or naturally uncommon, a taonga species, or protected wildlife.
-
-#### Order not broader than reasonably necessary
-
-The relevant Minister is satisfied that this aspect of the order is not broader than reasonably necessary as the modifications are geographically limited to sections of State Highways affected by a severe weather event (as specified in *[Schedule 1](#LMS896338)*) together with all land, infrastructure, and other property adjacent to or associated with those sections. The modifications also apply only to recovery work. The definition of recovery work in *[clause 4](#LMS896271)* is limited to the restoration of the function of a section of State Highway that is affected by a severe weather event, including repair and rebuild activities, safety enhancements, and resilience improvements.
-
-#### Modifications to Reserves Act
-
-*[Part 4](#LMS896322)* of the order allows local authorities to authorise the Agency to temporarily occupy and use council reserves for recovery purposes that do not comply with the requirements of the Reserves Act for that reserve, subject to any conditions that the local authority considers appropriate.
-
-A local authority reserve for the purposes of this order is defined in *[clause 4](#LMS896271)* as a reserve or a public reserve (as those terms are defined in [section 2(1)](../../../act/public/1977/66-reserves-act-1977.md#DLM444310) of the Reserves Act) that is owned, administered, managed, or controlled by the local authority.
-
-*[Clause 34(1)](#LMS896318)* sets out the actions that the Agency may take in relation to a reserve. The actions are—
-
-- undertaking recovery works anywhere in the reserve:
-- operating a parking area for heavy motor vehicles anywhere in the reserve:
-- restricting any person’s access to the reserve for health and safety reasons:
-- prohibiting persons from entering or remaining in the reserve.
-
-*[Clause 35](#LMS896320)* empowers the Agency to act under *[clause 34](#LMS896318)* in relation to a reserve despite the management plan for the reserve or the Reserves Act. However, the Agency, in doing so,—
-
-- must take all reasonable steps in the circumstances to protect the integrity of the reserve; and
-- where undertaking recovery work, or, if the reserve is adversely affected by the council’s actions, must restore the reserve as closely as practicable to its prior condition.
-
-However, those restrictions do not apply to the extent that it is necessary for the Agency to occupy any part of the reserve in order to undertake any recovery works that are necessary for permanent infrastructure associated with the rail corridors.
-
-The Minister of Conservation retains the discretion to modify or revoke the authorisations in relation to Crown reserves managed by local authorities.
-
-#### Relevant Minister’s reasons
-
-The relevant Minister considers this aspect of the order is necessary or desirable for the purpose of the SWERLA, and is no broader than is reasonably necessary, because—
-
-- it may not be practicable to completely avoid carrying out recovery works in reserves because of the nature of the surrounding environment:
-- such use cannot otherwise be authorised under the Reserves Act:
-- the requirements to take all reasonable steps to protect the integrity of the reserve, and to restore the reserve as closely as practicable to its prior condition, will appropriately manage adverse effects on the reserve.
-
-#### Order not broader than reasonably necessary
-
-The relevant Minister is satisfied that this aspect of the order is not broader than reasonably necessary as the modifications are geographically limited to sections of State Highways affected by a severe weather event (as specified in *[Schedule 1](#LMS896338)*) together with all land, infrastructure, and other property adjacent to or associated with those sections. The modifications also apply only to recovery work. The definition of recovery work in *[clause 4](#LMS896271)* is limited to the restoration of the function of a section of State Highway that is affected by a severe weather event, including repair and rebuild activities, safety enhancements, and resilience improvements.
-
-#### Modifications to Public Works Act
-
-*[Clause 21](#LMS896304)* provides that the relevant Ministers’ powers of acquisition under the order do not apply to the acquisition of interests in protected Māori land.
-
-*[Clause 21(2)](#LMS896304)* of the order modifies the definition of land in [section 2](../../../act/public/1981/35-public-works-act-1981.md#DLM45433) of the Public Works Act as meaning any estate or interest in land that is less than a freehold estate.
-
-*[Clauses 22](#LMS896305) to [23](#LMS896306)* modify the operation of [sections 18](../../../act/public/1981/35-public-works-act-1981.md#DLM45783) and[23](../../../act/public/1981/35-public-works-act-1981.md#DLM45793) to [26](../../../act/public/1981/35-public-works-act-1981.md#DLM46014) of the Public Works Act if the Minister for Land Information considers it reasonably necessary to take land for the purpose of recovery work. The Public Works Act refers to the Minister of Lands, however that Ministerial portfolio no longer exists and it is the Minister for Land Information who administers the Public Works Act.
-
-*[Clauses 24](#LMS896307) to [27](#LMS896310)* exclude the rights of objection to the Environment Court under the Public Works Act and instead apply an alternative process for the acquisition of land (with no requirement for negotiation before compulsory acquisition). *[Clause 28](#LMS896311)* provides that any acquired land must be treated as having been acquired for Government work for the purposes of the Public Works Act.
-
-The provisions of the Public Works Act relating to compensation remain unchanged.
-
-#### Relevant Minister’s reasons
-
-The relevant Minister considers this aspect of this order is necessary or desirable for the purpose of the SWERLA, and is no broader than is reasonably necessary, because—
-
-- the time required to negotiate and to resolve objections to notices to take land under the Public Works Act would unreasonably delay the recovery work:
-- the powers granted can be used only if the Minister for Land Information considers it reasonably necessary to take land to enable the Agency to undertake recovery work.
-
-#### Order not broader than reasonably necessary
-
-The relevant Minister is satisfied that this aspect of this order is not broader than reasonably necessary for the following reasons:
-
-- the modifications are geographically limited to temporary land acquisition (ie, less than freehold);within 50 metres of the existing legal road boundary of sections of State Highways affected by a severe weather event (as specified in [Schedule 1](#LMS896338)):
-- under the modifications,—
-  - the requirement to undertake a negotiated process before proceeding to compulsory acquisition has not been modified; and
-  - protected Māori land has been excluded.
-
-#### Other preconditions satisfied
-
-- the draft order has been reviewed by the Severe Weather Events Recovery Review Panel:
-- the draft order has been provided to each leader of a political party represented in the most recent Parliament:
-- the relevant Minister has had regard to the recommendations and comments provided by the Panel and each leader and the order has been amended to address those recommendations and comments:
-- in regard to the elements of the order that relate to the RMA, the relevant Minister has considered the effects on the environment that could occur as a result of the order, and whether any adverse effects can be avoided, remedied, or mitigated:
-- the engagement process under [section 9](../../../act/public/2023/17-severe-weather-emergency-recovery-legislation-act-2023.md#LMS825645) of the SWERLA has been complied with.
-
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 5 October 2023.
 
-This order is administered by the Ministry of Transport.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Severe Weather Emergency Recovery (Waka Kotahi New Zealand Transport Agency) Order 2023 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Public Works Amendment Act 2026 (2026 No 67): [section 44](../../../act/public/2026/67-public-works-amendment-act-2026.md#LMS1542337)
