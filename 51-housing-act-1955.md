@@ -9,9 +9,9 @@ assent: "1955-10-20"
 
 # Housing Act 1955
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/51-housing-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/51-housing-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1955/51-housing-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/51/en/2026-09-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/51-housing-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/51-housing-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1955/51-housing-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/51/en/2026-10-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 September 2026
+**Version as at:** 23 October 2026
 
 **Assent:** 21 October 1955
 
@@ -821,7 +821,7 @@ Where Kāinga Ora–Homes and Communities is of the opinion that the amount of m
 
 (2) Kāinga Ora–Homes and Communities may execute on behalf of the Crown a transfer to any purchaser of the estate or interest of the Crown in any land which has been sold to that purchaser either before or after the commencement of this Act (whether that estate or interest is an estate in fee simple or a lesser estate or interest in the land) if immediately before the sale the land was State housing land.
 
-(3) For the purposes of [section 47](../1981/35-public-works-act-1981.md#DLM46301) of the Public Works Act 1981, any request made by Kāinga Ora–Homes and Communities to the Registrar-General of Land shall have the same effect as a like request made by the Minister of Lands.
+(3) For the purposes of [section 47](../1981/35-public-works-act-1981.md#DLM46301) of the Public Works Act 1981, any request made by Kāinga Ora–Homes and Communities to the Registrar-General of Land shall have the same effect as a like request made by the Minister for Land Information.
 
 (4) Notwithstanding anything to the contrary in any Act or rule of law, it shall not be necessary for any transfer instrument to the Crown of any land acquired for State housing purposes to be executed by or on behalf of the transferee.
 
@@ -835,7 +835,8 @@ Where Kāinga Ora–Homes and Communities is of the opinion that the amount of m
 - Section 36(2): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 36(2): amended, on 8 December 1971, by [section 2(a)](../1971/101-housing-amendment-act-1971.md#DLM405335) of the Housing Amendment Act 1971 (1971 No 101).
 - Section 36(2) proviso: repealed, on 8 December 1971, by [section 2(b)](../1971/101-housing-amendment-act-1971.md#DLM405335) of the Housing Amendment Act 1971 (1971 No 101).
-- Section 36(3): replaced, on 1 April 1988, by section 2 of the Housing Amendment Act 1988 (1988 No 66).
+- Section 36(3): replaced, on 1 April 1988, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/66-housing-amendment-act-1988.md) of the Housing Amendment Act 1988 (1988 No 66).
+- Section 36(3): amended, on 23 October 2026, by [section 44](../2026/67-public-works-amendment-act-2026.md#LMS1542337) of the Public Works Amendment Act 2026 (2026 No 67).
 - Section 36(3): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 36(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 36(4): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
@@ -1123,6 +1124,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Public Works Amendment Act 2026 (2026 No 67): [section 44](../2026/67-public-works-amendment-act-2026.md#LMS1542337)
 
 Statutes Amendment Act 2025 (2025 No 74): [Part 18](../2025/74-statutes-amendment-act-2025.md#LMS990696)
 
