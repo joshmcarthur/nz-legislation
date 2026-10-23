@@ -10,9 +10,9 @@ gazetted: "2003-07-03"
 
 # Resource Management (Forms, Fees, and Procedure) Regulations 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/153-resource-management-forms-fees-and-procedure-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/153-resource-management-forms-fees-and-procedure-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/153-resource-management-forms-fees-and-procedure-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/153/en/2026-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/153-resource-management-forms-fees-and-procedure-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/153-resource-management-forms-fees-and-procedure-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/153-resource-management-forms-fees-and-procedure-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/153/en/2026-10-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2026
+**Version as at:** 23 October 2026
 
 Silvia Cartwright, Governor-General
 
@@ -5074,7 +5074,7 @@ If you have any questions about this notice, contact the Environment Court in Au
 
 ### 36 Notice of motion (general)\*
 
-[Section 291](../../../act/public/1991/69-resource-management-act-1991.md#DLM238240), Resource Management Act 1991; [Section 23(3)](../../../act/public/1981/35-public-works-act-1981.md#DLM45793), Public Works Act 1981
+[Section 291](../../../act/public/1991/69-resource-management-act-1991.md#DLM238240), Resource Management Act 1991; [Section 23C](../../../act/public/1981/35-public-works-act-1981.md#LMS1697680), Public Works Act 1981
 
 |  |
 | --- |
@@ -5111,7 +5111,7 @@ You must lodge the original and 1 copy of this notice with the Environment Court
 
 You must serve copies of this notice and affidavit on the parties to the application (if any) as soon as reasonably practicable after lodging the notice. An Environment Judge may also at any time direct you to serve a copy of this notice and affidavit on any other person. You must advise the Registrar of the persons served and when those persons were served.
 
-This form should be used to object to the taking of an interest in land under [section 23](../../../act/public/1981/35-public-works-act-1981.md#DLM45793) of the Public Works Act 1981.
+This form should be used to object to the taking of an interest in land under [section 23C](../../../act/public/1981/35-public-works-act-1981.md#LMS1697680) of the Public Works Act 1981.
 
 ###### Advice to recipients of copy of notice of motion
 
@@ -5141,6 +5141,7 @@ If you have any questions about this notice, contact the Environment Court in Au
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 form 36: amended, on 23 October 2026, by [section 44](../../../act/public/2026/67-public-works-amendment-act-2026.md#LMS1542337) of the Public Works Amendment Act 2026 (2026 No 67).
 - Schedule 1 form 36: amended, on 3 March 2015, by [regulation 16(1)](../2014/386-resource-management-forms-fees-and-procedure-amendment-regulations-2014.md#DLM6327675) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2014 (LI 2014/386).
 - Schedule 1 form 36: amended, on 3 March 2015, by [regulation 16(2)](../2014/386-resource-management-forms-fees-and-procedure-amendment-regulations-2014.md#DLM6327675) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2014 (LI 2014/386).
 - Schedule 1 form 36: amended, on 3 March 2015, by [regulation 16(3)](../2014/386-resource-management-forms-fees-and-procedure-amendment-regulations-2014.md#DLM6327675) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2014 (LI 2014/386).
@@ -6074,6 +6075,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Public Works Amendment Act 2026 (2026 No 67): [section 44](../../../act/public/2026/67-public-works-amendment-act-2026.md#LMS1542337)
 
 [Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2026](../2026/118-resource-management-forms-fees-and-procedure-amendment-regulations-2026.md#LMS1603201) (SL 2026/118)
 
