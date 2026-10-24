@@ -10,9 +10,9 @@ gazetted: "1996-12-05"
 
 # Oranga Tamariki (Residential Care) Regulations 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/354-children-young-persons-and-their-families-residential-care-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/354-children-young-persons-and-their-families-residential-care-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/354-children-young-persons-and-their-families-residential-care-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/354/en/2026-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/354-children-young-persons-and-their-families-residential-care-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/354-children-young-persons-and-their-families-residential-care-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/354-children-young-persons-and-their-families-residential-care-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/354/en/2026-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 September 2026
+**Version as at:** 24 October 2026
 
 **Former title:** Children, Young Persons, and Their Families (Residential Care) Regulations 1996
 
@@ -57,8 +57,6 @@ In these regulations, unless the context otherwise requires,—
 
 **admission register** means the admission register maintained in each residence pursuant to [regulation 52](#DLM226479)
 
-**authorised person** means a person approved by the chief executive under [regulation 14C(1)](#LMS1594055)
-
 **authorised prescriber** has the meaning given in [section 2(1)](../../../act/public/1981/118-medicines-act-1981.md#DLM53795) of the Medicines Act 1981
 
 **behaviour management programme** means a programme—
@@ -69,8 +67,6 @@ In these regulations, unless the context otherwise requires,—
   - (ii) that is or may be harmful to the proper development of that child or young person
 
 **care plan** means a plan formulated in accordance with [regulation 3(2)](#DLM226182)
-
-**chief executive** means the chief executive of the responsible department
 
 **community liaison committee** means a committee established under [regulation 34](#DLM226442)
 
@@ -89,8 +85,6 @@ In these regulations, unless the context otherwise requires,—
 **grievance procedure**, in relation to a residence, means the grievance procedure operative in that residence pursuant to [regulation 15](#DLM226412)
 
 **injectable emergency medication** means any medication approved under [regulation 14C(2)](#LMS1594055)
-
-**lay advocate** does not include any person who is a barrister or a solicitor
 
 **mail** includes—
 
@@ -119,8 +113,6 @@ In these regulations, unless the context otherwise requires,—
 
 **residence** means a residence established pursuant to [section 364](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154320) of the Act
 
-**responsible department** means the department that is, with the authority of the Prime Minister, for the time being responsible for the administration of the Act
-
 **school age**, in relation to a child or young person, means an age at which the child or young person is required to be enrolled in a school under the [Education and Training Act 2020](../../../act/public/2020/38-education-and-training-act-2020.md#LMS170674)
 
 **secure care**, in relation to a child or young person in a residence, means containment in that residence within a locked room or enclosure with visible physical barriers
@@ -136,30 +128,34 @@ In these regulations, unless the context otherwise requires,—
 
 **security management plan** means a plan relating to security of a residence prepared in accordance with [regulation 32](#DLM226439)
 
-**social worker** means a person employed by the responsible department as a social worker.
+**statement of search rights** means the statement prepared by the chief executive that—
+
+- (a) sets out the rights of children and young people in relation to searches and approved search plans; and
+- (b) includes information about the right of a child or young person to have reasonable access to an advocate during the development and review of their approved search plan.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 2 **the Act**: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
-- Regulation 2 **authorised person**: inserted, on 30 April 2026, by [regulation 4(1)](../2026/63-oranga-tamariki-residential-care-amendment-regulations-2026.md#LMS1582134) of the Oranga Tamariki (Residential Care) Amendment Regulations 2026 (SL 2026/63).
+- Regulation 2 **authorised person**: revoked, on 24 October 2026, by [regulation 4(1)](../2026/233-oranga-tamariki-residential-care-amendment-regulations-no-2-2026.md#LMS1645547) of the Oranga Tamariki (Residential Care) Amendment Regulations (No 2) 2026 (SL 2026/233).
 - Regulation 2 **authorised prescriber**: inserted, on 30 April 2026, by [regulation 4(1)](../2026/63-oranga-tamariki-residential-care-amendment-regulations-2026.md#LMS1582134) of the Oranga Tamariki (Residential Care) Amendment Regulations 2026 (SL 2026/63).
-- Regulation 2 **chief executive**: inserted, on 1 October 1999, pursuant to [section 11(3)](../../../act/public/1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31413) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Regulation 2 **chief executive**: revoked, on 24 October 2026, by [regulation 4(1)](../2026/233-oranga-tamariki-residential-care-amendment-regulations-no-2-2026.md#LMS1645547) of the Oranga Tamariki (Residential Care) Amendment Regulations (No 2) 2026 (SL 2026/233).
 - Regulation 2 **dentist**: inserted, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Regulation 2 **Director-General**: repealed, on 1 October 1999, pursuant to [section 11(3)](../../../act/public/1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31413) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Regulation 2 **Director-General of Health**: inserted, on 30 April 2026, by [regulation 4(1)](../2026/63-oranga-tamariki-residential-care-amendment-regulations-2026.md#LMS1582134) of the Oranga Tamariki (Residential Care) Amendment Regulations 2026 (SL 2026/63).
 - Regulation 2 **injectable emergency medication**: inserted, on 30 April 2026, by [regulation 4(1)](../2026/63-oranga-tamariki-residential-care-amendment-regulations-2026.md#LMS1582134) of the Oranga Tamariki (Residential Care) Amendment Regulations 2026 (SL 2026/63).
 - Regulation 2 **internal examination**: revoked, on 20 October 2000, by [regulation 3](../2000/205-children-young-persons-and-their-families-residential-care-amendment.md#DLM9529) of the Children, Young Persons, and their Families (Residential Care) Amendment Regulations 2000 (SR 2000/205).
+- Regulation 2 **lay advocate**: revoked, on 24 October 2026, by [regulation 4(1)](../2026/233-oranga-tamariki-residential-care-amendment-regulations-no-2-2026.md#LMS1645547) of the Oranga Tamariki (Residential Care) Amendment Regulations (No 2) 2026 (SL 2026/233).
 - Regulation 2 **medical practitioner**: inserted, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Regulation 2 **nurse**: replaced, on 30 April 2026, by [regulation 4(2)](../2026/63-oranga-tamariki-residential-care-amendment-regulations-2026.md#LMS1582134) of the Oranga Tamariki (Residential Care) Amendment Regulations 2026 (SL 2026/63).
 - Regulation 2 **nurse practitioner**: inserted, on 30 April 2026, by [regulation 4(1)](../2026/63-oranga-tamariki-residential-care-amendment-regulations-2026.md#LMS1582134) of the Oranga Tamariki (Residential Care) Amendment Regulations 2026 (SL 2026/63).
 - Regulation 2 **optometrist**: inserted, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Regulation 2 **pat down search**: revoked, on 18 July 2002, by [regulation 3](../2002/171-children-young-persons-and-their-families-residential-care-amendment.md#DLM131705) of the Children, Young Persons, and Their Families (Residential Care) Amendment Regulations 2002 (SR 2002/171).
 - Regulation 2 **psychologist**: inserted, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Regulation 2 **responsible department**: inserted, on 1 October 1999, pursuant to [section 11(3)](../../../act/public/1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31413) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Regulation 2 **responsible department**: revoked, on 24 October 2026, by [regulation 4(1)](../2026/233-oranga-tamariki-residential-care-amendment-regulations-no-2-2026.md#LMS1645547) of the Oranga Tamariki (Residential Care) Amendment Regulations (No 2) 2026 (SL 2026/233).
 - Regulation 2 **scanner search**: revoked, on 18 July 2002, by [regulation 3](../2002/171-children-young-persons-and-their-families-residential-care-amendment.md#DLM131705) of the Children, Young Persons, and Their Families (Residential Care) Amendment Regulations 2002 (SR 2002/171).
 - Regulation 2 **school age**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
-- Regulation 2 **social worker**: amended, on 7 August 2020, by [section 135](../../../act/public/2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
-- Regulation 2 **social worker**: amended, on 1 October 1999, pursuant to [section 11(6)](../../../act/public/1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31413) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Regulation 2 **social worker**: revoked, on 24 October 2026, by [regulation 4(1)](../2026/233-oranga-tamariki-residential-care-amendment-regulations-no-2-2026.md#LMS1645547) of the Oranga Tamariki (Residential Care) Amendment Regulations (No 2) 2026 (SL 2026/233).
+- Regulation 2 **statement of search rights**: inserted, on 24 October 2026, by [regulation 4(2)](../2026/233-oranga-tamariki-residential-care-amendment-regulations-no-2-2026.md#LMS1645547) of the Oranga Tamariki (Residential Care) Amendment Regulations (No 2) 2026 (SL 2026/233).
 - Regulation 2 **strip search**: revoked, on 18 July 2002, by [regulation 3](../2002/171-children-young-persons-and-their-families-residential-care-amendment.md#DLM131705) of the Children, Young Persons, and Their Families (Residential Care) Amendment Regulations 2002 (SR 2002/171).
 - Regulation 2 **unauthorised item**: revoked, on 18 July 2002, by [regulation 3](../2002/171-children-young-persons-and-their-families-residential-care-amendment.md#DLM131705) of the Children, Young Persons, and Their Families (Residential Care) Amendment Regulations 2002 (SR 2002/171).
 
@@ -183,9 +179,10 @@ In these regulations, unless the context otherwise requires,—
 - (c) any plan approved by a court for the child or young person under—
   - (i) [section 128](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151000) or [section 135](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151015) of the Act; or
   - (ii) [section 335](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154056) of the Act; and
-- (d) in the absence of any such plan, any plan for the care of the child or young person—
+- (d) in the absence of any plan referred to in paragraph (c), any plan for the care of the child or young person—
   - (i) made or formulated by a family group conference under the Act; and
   - (ii) that the chief executive is required to give effect to under [section 34](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM149495) or [section 268](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM153411) of the Act; and
+- (da) an approved search plan for the child or young person; and
 - (e) a care plan for the child or young person formulated in accordance with subclause (2).
 
 (2) The manager shall ensure that, for every child or young person in a residence (other than one who is likely to be in the residence for less than 5 days), there is formulated a plan for the care of the child or young person while he or she is in the residence.
@@ -200,16 +197,19 @@ In these regulations, unless the context otherwise requires,—
 - (c) contain details of the services and assistance and the programmes to be provided for the child or young person while in the residence:
 - (d) state the responsibilities of the child or young person:
 - (e) state personal objectives for the child or young person:
-- (f) state details of the contacts the child or young person ought to have with members of the child's or young person's family, whanau, or family group and how those contacts will be achieved:
+- (f) state details of the contacts the child or young person ought to have with members of the child's or young person's family, whānau, or family group and how those contacts will be achieved:
 - (g) contain such other matters relating to the education, employment, recreation, and welfare of the child or young person as are relevant.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 3(1)(ab): inserted, on 1 July 2019, by [regulation 4(1)](../2018/112-oranga-tamariki-residential-care-amendment-regulations-2018.md#LMS57204) of the Oranga Tamariki (Residential Care) Amendment Regulations 2018 (LI 2018/112).
 - Regulation 3(1)(b): replaced, on 1 July 2019, by [regulation 4(2)](../2018/112-oranga-tamariki-residential-care-amendment-regulations-2018.md#LMS57204) of the Oranga Tamariki (Residential Care) Amendment Regulations 2018 (LI 2018/112).
+- Regulation 3(1)(d): amended, on 24 October 2026, by [regulation 12](../2026/233-oranga-tamariki-residential-care-amendment-regulations-no-2-2026.md#LMS1645576) of the Oranga Tamariki (Residential Care) Amendment Regulations (No 2) 2026 (SL 2026/233).
 - Regulation 3(1)(d)(ii): amended, on 1 October 1999, pursuant to [section 11(3)](../../../act/public/1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31413) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Regulation 3(1)(da): inserted, on 24 October 2026, by [regulation 5](../2026/233-oranga-tamariki-residential-care-amendment-regulations-no-2-2026.md#LMS1645548) of the Oranga Tamariki (Residential Care) Amendment Regulations (No 2) 2026 (SL 2026/233).
 - Regulation 3(3)(a)(ii): amended, on 1 October 1999, pursuant to [section 11(3)](../../../act/public/1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31413) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Regulation 3(3)(ab): inserted, on 1 July 2019, by [regulation 4(3)](../2018/112-oranga-tamariki-residential-care-amendment-regulations-2018.md#LMS57204) of the Oranga Tamariki (Residential Care) Amendment Regulations 2018 (LI 2018/112).
+- Regulation 3(3)(f): amended, on 24 October 2026, by [regulation 12](../2026/233-oranga-tamariki-residential-care-amendment-regulations-no-2-2026.md#LMS1645576) of the Oranga Tamariki (Residential Care) Amendment Regulations (No 2) 2026 (SL 2026/233).
 
 </details>
 
@@ -219,7 +219,7 @@ In these regulations, unless the context otherwise requires,—
 
 (1) The manager of every residence shall ensure that the following matters are explained from time to time to every child or young person in the residence:
 
-- (a) the provisions of these regulations and [sections 384A to 384K](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154371) of the Act:
+- (a) the provisions of these regulations and [sections 384A to 384KN](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154371) of the Act:
 - (b) the rules of the residence, and any punishments or sanctions that may be imposed for a breach of those rules:
 - (c) the grievance procedure operative in the residence for dealing with complaints by children or young persons in the residence, and the means by which a complaint may be lodged under that procedure:
 - (d) the provisions of the care plan formulated in respect of the child or young person.
@@ -239,18 +239,21 @@ In these regulations, unless the context otherwise requires,—
 
 (4) A copy of the rules of the residence and the grievance procedure operative in the residence shall be given to a child or young person on the admission of the child or young person to the residence.
 
-(5) A copy of these regulations and a copy of [sections 384A to 384K](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154371) of the Act shall be kept in every residence, and shall be made available for inspection by any child or young person in the residence, or any other person visiting the residence, who so requests.
+(5) A copy of these regulations and a copy of [sections 384A to 384KN](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154371) of the Act shall be kept in every residence, and shall be made available for inspection by any child or young person in the residence, or any other person visiting the residence, who so requests.
 
 (6) The manager of every residence shall ensure that there is displayed prominently in a public area of the residence—
 
-- (a) a notice referring to the existence of these regulations and [sections 384A to 384K](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154371) of the Act, and to their availability for inspection on request; and
+- (a) a notice referring to the existence of these regulations and [sections 384A to 384KN](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154371) of the Act, and to their availability for inspection on request; and
 - (b) a copy of the rules of the residence; and
 - (c) a copy of the grievance procedure operative in the residence.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 4(1)(a): amended, on 24 October 2026, by [regulation 12](../2026/233-oranga-tamariki-residential-care-amendment-regulations-no-2-2026.md#LMS1645576) of the Oranga Tamariki (Residential Care) Amendment Regulations (No 2) 2026 (SL 2026/233).
 - Regulation 4(1)(a): amended, on 18 July 2002, by [regulation 4(1)](../2002/171-children-young-persons-and-their-families-residential-care-amendment.md#DLM131706) of the Children, Young Persons, and Their Families (Residential Care) Amendment Regulations 2002 (SR 2002/171).
+- Regulation 4(5): amended, on 24 October 2026, by [regulation 12](../2026/233-oranga-tamariki-residential-care-amendment-regulations-no-2-2026.md#LMS1645576) of the Oranga Tamariki (Residential Care) Amendment Regulations (No 2) 2026 (SL 2026/233).
 - Regulation 4(5): amended, on 18 July 2002, by [regulation 4(2)](../2002/171-children-young-persons-and-their-families-residential-care-amendment.md#DLM131706) of the Children, Young Persons, and Their Families (Residential Care) Amendment Regulations 2002 (SR 2002/171).
+- Regulation 4(6)(a): amended, on 24 October 2026, by [regulation 12](../2026/233-oranga-tamariki-residential-care-amendment-regulations-no-2-2026.md#LMS1645576) of the Oranga Tamariki (Residential Care) Amendment Regulations (No 2) 2026 (SL 2026/233).
 - Regulation 4(6)(a): amended, on 18 July 2002, by [regulation 4(3)](../2002/171-children-young-persons-and-their-families-residential-care-amendment.md#DLM131706) of the Children, Young Persons, and Their Families (Residential Care) Amendment Regulations 2002 (SR 2002/171).
 
 </details>
@@ -394,14 +397,14 @@ In these regulations, unless the context otherwise requires,—
 (1) Subject to subclauses (2) to (4), every child or young person in a residence shall be permitted at all reasonable times to receive visits from, and to communicate freely and (at the discretion of the manager) in private with, the following persons:
 
 - (a) any parent or guardian of that child or young person, or any person who would otherwise have the care of that child or young person:
-- (b) the members of the whanau or other culturally recognised family group of that child or young person:
+- (b) the members of the whānau or other culturally recognised family group of that child or young person:
 - (c) any person with whom that child or young person has formed a significant psychological attachment:
 - (d) any person in whose favour an order has been made under [section 121](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150478) or [section 313](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154010) of the Act granting access to that child or young person:
-- (e) the minister of religion, medical practitioner, nurse practitioner, psychologist, barrister or solicitor, or social worker, or any teacher, of that child or young person:
-- (f) any barrister or solicitor appointed under [section 159](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151084) of the Act to represent the child or young person:
+- (e) the minister of religion, medical practitioner, nurse practitioner, psychologist, lawyer, or social worker, or any teacher, of that child or young person:
+- (f) any lawyer appointed under [section 159](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151084) of the Act to represent the child or young person:
 - (g) any lay advocate appointed under [section 163](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151090) or [section 326](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154039) of the Act for the child or young person:
 - (h) any youth advocate appointed to represent the child or young person:
-- (i) any barrister or solicitor appointed under [section 160](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151086) of the Act to assist the court in any proceedings relating to the child or young person:
+- (i) any lawyer appointed under [section 160](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151086) of the Act to assist the court in any proceedings relating to the child or young person:
 - (j) any care and protection co-ordinator or youth justice co-ordinator:
 - (k) any Ombudsman, or any member of staff of the Office of the Ombudsman:
 - (l) a Human Rights Commissioner, the Privacy Commissioner, the Children’s Commissioner, the Health and Disability Commissioner, or any member of staff of their respective offices:
@@ -409,11 +412,17 @@ In these regulations, unless the context otherwise requires,—
   - (i) an advocate nominated or appointed under [regulation 16](#DLM226413); and
   - (ii) any member of the grievance panel; and
   - (iii) any person conducting an investigation into a complaint made by the child or young person under the grievance procedure:
+- (ma) an advocate nominated under [regulation 16A](#LMS1696912):
 - (n) any other person, unless visits from that person, or communication with that person, or both, are for the time being prohibited by the manager.
 
 (2) In exercising the discretion referred to in subclause (1), the manager shall allow the child or young person to communicate with any such person in private, unless the manager is satisfied that there is a good reason for not allowing such private communication.
 
-(3) A child or young person shall not be permitted to receive visits from, or to communicate with, a person if contact with the child or young person would contravene the terms of any order made by any court of competent jurisdiction that prevents or restricts that person from having access to, or contact with, the child or young person.
+(3) A child or young person shall not be permitted to receive visits from, or to communicate with, a person if contact with the child or young person would contravene the terms of a court order that prevents or restricts that person from having access to, or contact with, the child or young person.
+
+(3A) If a person referred to in subclause (1) is refused admission to a youth justice residence under [section 384KD](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#LMS1696229) of the Act, the manager must, as soon as practicable,—
+
+- (a) consider whether there is a practicable alternative arrangement that will enable the child or young person to communicate with the person refused admission; and
+- (b) if so, implement the alternative arrangement.
 
 (4) For the purposes of this regulation, **to communicate** includes to communicate by telephone, but nothing in this regulation requires the department to meet—
 
@@ -429,11 +438,21 @@ In these regulations, unless the context otherwise requires,—
   - (ii) in the case of a refusal given to any other person, to that person; and
 - (b) be recorded in the daily log.
 
+(6) Subclause (5) does not apply if a person is refused admission to a youth justice residence under [section 384KD](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#LMS1696229) of the Act (in which case the reason for, and the details of, the refusal must be recorded in the search register in accordance with [regulation 55A](#LMS1696930)).
+
 <details><summary>Amendment history</summary>
 
+- Regulation 10(1)(b): amended, on 24 October 2026, by [regulation 12](../2026/233-oranga-tamariki-residential-care-amendment-regulations-no-2-2026.md#LMS1645576) of the Oranga Tamariki (Residential Care) Amendment Regulations (No 2) 2026 (SL 2026/233).
+- Regulation 10(1)(e): amended, on 24 October 2026, by [regulation 12](../2026/233-oranga-tamariki-residential-care-amendment-regulations-no-2-2026.md#LMS1645576) of the Oranga Tamariki (Residential Care) Amendment Regulations (No 2) 2026 (SL 2026/233).
 - Regulation 10(1)(e): amended, on 30 April 2026, by [regulation 6](../2026/63-oranga-tamariki-residential-care-amendment-regulations-2026.md#LMS1582136) of the Oranga Tamariki (Residential Care) Amendment Regulations 2026 (SL 2026/63).
+- Regulation 10(1)(f): amended, on 24 October 2026, by [regulation 12](../2026/233-oranga-tamariki-residential-care-amendment-regulations-no-2-2026.md#LMS1645576) of the Oranga Tamariki (Residential Care) Amendment Regulations (No 2) 2026 (SL 2026/233).
+- Regulation 10(1)(i): amended, on 24 October 2026, by [regulation 12](../2026/233-oranga-tamariki-residential-care-amendment-regulations-no-2-2026.md#LMS1645576) of the Oranga Tamariki (Residential Care) Amendment Regulations (No 2) 2026 (SL 2026/233).
 - Regulation 10(1)(l): amended, on 1 August 2025, by [section 25](../../../act/public/2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002891) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
 - Regulation 10(1)(l): amended, on 1 January 2002, by [section 71(2)](../../../act/public/2001/96-human-rights-amendment-act-2001.md#DLM122581) of the Human Rights Amendment Act 2001 (2001 No 96).
+- Regulation 10(1)(ma): inserted, on 24 October 2026, by [regulation 6(1)](../2026/233-oranga-tamariki-residential-care-amendment-regulations-no-2-2026.md#LMS1645549) of the Oranga Tamariki (Residential Care) Amendment Regulations (No 2) 2026 (SL 2026/233).
+- Regulation 10(3): amended, on 24 October 2026, by [regulation 12](../2026/233-oranga-tamariki-residential-care-amendment-regulations-no-2-2026.md#LMS1645576) of the Oranga Tamariki (Residential Care) Amendment Regulations (No 2) 2026 (SL 2026/233).
+- Regulation 10(3A): inserted, on 24 October 2026, by [regulation 6(2)](../2026/233-oranga-tamariki-residential-care-amendment-regulations-no-2-2026.md#LMS1645549) of the Oranga Tamariki (Residential Care) Amendment Regulations (No 2) 2026 (SL 2026/233).
+- Regulation 10(6): inserted, on 24 October 2026, by [regulation 6(3)](../2026/233-oranga-tamariki-residential-care-amendment-regulations-no-2-2026.md#LMS1645549) of the Oranga Tamariki (Residential Care) Amendment Regulations (No 2) 2026 (SL 2026/233).
 
 </details>
 
@@ -522,7 +541,7 @@ Every child or young person in a residence shall have access to adequate legal, 
   - (i) on, and in accordance with, the prescription of an authorised prescriber; or
   - (ii) in accordance with [regulation 14B](#LMS1594054); or
 - (d) a dentist in connection with any dental treatment; or
-- (e) an authorised person in accordance with [regulation 14A](#LMS1594051) or [14B](#LMS1594054).
+- (e) a person approved under [regulation 14C(1)](#LMS1594055) to administer an injection in accordance with [regulation 14A](#LMS1594051) or [14B](#LMS1594054).
 
 (5) No prescription medicine or restricted medicine may be administered to a child or young person in a residence unless that medicine is—
 
@@ -543,6 +562,7 @@ Every child or young person in a residence shall have access to adequate legal, 
 - Regulation 14(3): amended, on 30 April 2026, by [regulation 7(2)](../2026/63-oranga-tamariki-residential-care-amendment-regulations-2026.md#LMS1582142) of the Oranga Tamariki (Residential Care) Amendment Regulations 2026 (SL 2026/63).
 - Regulation 14(3)(a)(iv): amended, on 1 October 1999, pursuant to [section 11(3)](../../../act/public/1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31413) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Regulation 14(4): replaced, on 30 April 2026, by [regulation 7(3)](../2026/63-oranga-tamariki-residential-care-amendment-regulations-2026.md#LMS1582142) of the Oranga Tamariki (Residential Care) Amendment Regulations 2026 (SL 2026/63).
+- Regulation 14(4)(e): replaced, on 24 October 2026, by [regulation 12](../2026/233-oranga-tamariki-residential-care-amendment-regulations-no-2-2026.md#LMS1645576) of the Oranga Tamariki (Residential Care) Amendment Regulations (No 2) 2026 (SL 2026/233).
 - Regulation 14(5): replaced, on 30 April 2026, by [regulation 7(4)](../2026/63-oranga-tamariki-residential-care-amendment-regulations-2026.md#LMS1582142) of the Oranga Tamariki (Residential Care) Amendment Regulations 2026 (SL 2026/63).
 - Regulation 14(6): replaced, on 30 April 2026, by [regulation 7(5)](../2026/63-oranga-tamariki-residential-care-amendment-regulations-2026.md#LMS1582142) of the Oranga Tamariki (Residential Care) Amendment Regulations 2026 (SL 2026/63).
 
@@ -552,19 +572,21 @@ Every child or young person in a residence shall have access to adequate legal, 
 
 #### 14A Administration of adrenaline, glucagon, or injectable emergency medication with prescription
 
-An authorised person may administer an injection to a child or young person in a residence if—
+A person approved under [regulation 14C(1)](#LMS1594055) may administer an injection to a child or young person in a residence if—
 
 - (a) the injection is of—
   - (i) adrenaline; or
   - (ii) glucagon; or
   - (iii) an injectable emergency medication; and
 - (b) the injection has been prescribed to the child or young person by an authorised prescriber; and
-- (c) the authorised person believes on reasonable grounds that the child or young person is experiencing a medical emergency that is a serious and immediate risk to their life; and
+- (c) the approved person believes on reasonable grounds that the child or young person is experiencing a medical emergency that is a serious and immediate risk to their life; and
 - (d) the injection is intended to treat that emergency until medical advice can be sought.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 14A: inserted, on 30 April 2026, by [regulation 8](../2026/63-oranga-tamariki-residential-care-amendment-regulations-2026.md#LMS1582146) of the Oranga Tamariki (Residential Care) Amendment Regulations 2026 (SL 2026/63).
+- Regulation 14A: amended, on 24 October 2026, by [regulation 12](../2026/233-oranga-tamariki-residential-care-amendment-regulations-no-2-2026.md#LMS1645576) of the Oranga Tamariki (Residential Care) Amendment Regulations (No 2) 2026 (SL 2026/233).
+- Regulation 14A(c): amended, on 24 October 2026, by [regulation 12](../2026/233-oranga-tamariki-residential-care-amendment-regulations-no-2-2026.md#LMS1645576) of the Oranga Tamariki (Residential Care) Amendment Regulations (No 2) 2026 (SL 2026/233).
 
 </details>
 
@@ -580,7 +602,7 @@ An authorised person may administer an injection to a child or young person in a
 
 (2) For the purpose of subclause (1), the persons are—
 
-- (a) an authorised person:
+- (a) a person approved under [regulation 14C(1)](#LMS1594055):
 - (b) a medical practitioner:
 - (c) a nurse practitioner:
 - (d) a nurse:
@@ -589,21 +611,18 @@ An authorised person may administer an injection to a child or young person in a
 <details><summary>Amendment history</summary>
 
 - Regulation 14B: inserted, on 30 April 2026, by [regulation 8](../2026/63-oranga-tamariki-residential-care-amendment-regulations-2026.md#LMS1582146) of the Oranga Tamariki (Residential Care) Amendment Regulations 2026 (SL 2026/63).
+- Regulation 14B(2)(a): replaced, on 24 October 2026, by [regulation 12](../2026/233-oranga-tamariki-residential-care-amendment-regulations-no-2-2026.md#LMS1645576) of the Oranga Tamariki (Residential Care) Amendment Regulations (No 2) 2026 (SL 2026/233).
 
 </details>
 
 <a id="LMS1594055"></a>
 
-#### 14C Approval of authorised person and injectable emergency medication
+#### 14C Approval of person to administer injection and injectable emergency medication
 
-(1) The chief executive may approve a person as an authorised person if—
+(1) The chief executive may approve a person to administer by injection 1 or more of the medications specified in [regulation 14A(a)](#LMS1594051) if the person—
 
-- (a) the person is a member of staff; and
-- (b) the person has received adequate training in the administration by injection of the relevant medication, including receiving refresher training at least once a year; and
-- (c) the approval is in relation to 1 or more of the following medications by injection:
-  - (i) adrenaline:
-  - (ii) glucagon:
-  - (iii) an injectable emergency medication.
+- (a) is a member of staff; and
+- (b) has received adequate training in the administration by injection of the relevant medication, including refresher training at least once a year.
 
 (2) The chief executive may approve an injection as an injectable emergency medication if—
 
@@ -620,6 +639,8 @@ An authorised person may administer an injection to a child or young person in a
 <details><summary>Amendment history</summary>
 
 - Regulation 14C: inserted, on 30 April 2026, by [regulation 8](../2026/63-oranga-tamariki-residential-care-amendment-regulations-2026.md#LMS1582146) of the Oranga Tamariki (Residential Care) Amendment Regulations 2026 (SL 2026/63).
+- Regulation 14C heading: amended, on 24 October 2026, by [regulation 12](../2026/233-oranga-tamariki-residential-care-amendment-regulations-no-2-2026.md#LMS1645576) of the Oranga Tamariki (Residential Care) Amendment Regulations (No 2) 2026 (SL 2026/233).
+- Regulation 14C(1): replaced, on 24 October 2026, by [regulation 12](../2026/233-oranga-tamariki-residential-care-amendment-regulations-no-2-2026.md#LMS1645576) of the Oranga Tamariki (Residential Care) Amendment Regulations (No 2) 2026 (SL 2026/233).
 
 </details>
 
@@ -648,14 +669,14 @@ An authorised person may administer an injection to a child or young person in a
 
 (1) The manager of every residence shall establish procedures to ensure that any child or young person in the residence who makes a complaint under the grievance procedure operative in the residence has reasonable access to a person who may advocate for or represent the child or young person in relation to that complaint and who is—
 
-- (a) a barrister or solicitor or youth advocate appointed under [section 159](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151084) or [section 323](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154035) of the Act to represent the child or young person; or
+- (a) a lawyer or youth advocate appointed under [section 159](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151084) or [section 323](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154035) of the Act to represent the child or young person; or
 - (b) a person nominated by the child or young person.
 
 (2) An advocate nominated by a child or young person under subclause (1)(b) may be—
 
-- (a) a member of the child's or young person's family, whanau, or family group:
-- (b) a kai awhina or kai arahi:
-- (c) a barrister or solicitor or youth advocate:
+- (a) a member of the child's or young person's family, whānau, or family group:
+- (b) a kaiāwhina or kaiārahi:
+- (c) a lawyer or youth advocate:
 - (d) any other person approved by the manager.
 
 (3) The manager shall not refuse under subclause (2)(d) to approve any person nominated by a child or young person as an advocate unless the manager believes, on reasonable grounds, that the person—
@@ -663,7 +684,9 @@ An authorised person may administer an injection to a child or young person in a
 - (a) would, as advocate for the child or young person, have a conflict of interest with the child or young person in relation to the subject matter of the complaint; or
 - (b) has put himself or herself forward as an advocate predominantly for an interest or interests other than the interests of the child or young person; or
 - (c) would attempt, or be likely to attempt, to pervert the course of justice; or
-- (d) is, by the terms of any order made by any court of competent jurisdiction, prevented or restricted from having access to, or contact with, the child or young person.
+- (d) is prevented or restricted from having access to, or contact with, the child or young person by the terms of—
+  - (i) a court order; or
+  - (ii) a police safety order.
 
 (4) Where the manager refuses to approve a person nominated by the child or young person as an advocate, the child or young person shall be given the opportunity to nominate some other person as advocate.
 
@@ -671,9 +694,64 @@ An authorised person may administer an injection to a child or young person in a
 
 (6) Nothing in this regulation or in [regulation 12](#DLM226403) requires the department to pay or contribute to the costs or expenses of—
 
-- (a) any barrister or solicitor or youth advocate nominated by the child or young person under subclause (1)(b), if another barrister or solicitor or youth advocate has been appointed to represent the child or young person under [section 159](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151084) or [section 323](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154035) of the Act; or
+- (a) any lawyer or youth advocate nominated by the child or young person under subclause (1)(b), if another lawyer or youth advocate has been appointed to represent the child or young person under [section 159](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151084) or [section 323](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154035) of the Act; or
 - (b) any other person providing advocacy services to the child or young person on the complaint; or
 - (c) the child or young person, or his or her parent or guardian, or any other person, engaging any person to provide advocacy services to the child or young person on the complaint.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 16(1)(a): amended, on 24 October 2026, by [regulation 12](../2026/233-oranga-tamariki-residential-care-amendment-regulations-no-2-2026.md#LMS1645576) of the Oranga Tamariki (Residential Care) Amendment Regulations (No 2) 2026 (SL 2026/233).
+- Regulation 16(2)(a): amended, on 24 October 2026, by [regulation 12](../2026/233-oranga-tamariki-residential-care-amendment-regulations-no-2-2026.md#LMS1645576) of the Oranga Tamariki (Residential Care) Amendment Regulations (No 2) 2026 (SL 2026/233).
+- Regulation 16(2)(b): amended, on 24 October 2026, by [regulation 12](../2026/233-oranga-tamariki-residential-care-amendment-regulations-no-2-2026.md#LMS1645576) of the Oranga Tamariki (Residential Care) Amendment Regulations (No 2) 2026 (SL 2026/233).
+- Regulation 16(2)(c): amended, on 24 October 2026, by [regulation 12](../2026/233-oranga-tamariki-residential-care-amendment-regulations-no-2-2026.md#LMS1645576) of the Oranga Tamariki (Residential Care) Amendment Regulations (No 2) 2026 (SL 2026/233).
+- Regulation 16(3)(d): replaced, on 24 October 2026, by [regulation 12](../2026/233-oranga-tamariki-residential-care-amendment-regulations-no-2-2026.md#LMS1645576) of the Oranga Tamariki (Residential Care) Amendment Regulations (No 2) 2026 (SL 2026/233).
+- Regulation 16(6)(a): amended, on 24 October 2026, by [regulation 12](../2026/233-oranga-tamariki-residential-care-amendment-regulations-no-2-2026.md#LMS1645576) of the Oranga Tamariki (Residential Care) Amendment Regulations (No 2) 2026 (SL 2026/233).
+
+</details>
+
+### Approved search plans
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 24 October 2026, by [regulation 7](../2026/233-oranga-tamariki-residential-care-amendment-regulations-no-2-2026.md#LMS1645552) of the Oranga Tamariki (Residential Care) Amendment Regulations (No 2) 2026 (SL 2026/233).
+
+</details>
+
+<a id="LMS1696912"></a>
+
+#### 16A Right to advocacy during development and review of approved search plan
+
+(1) If requested by a child or young person, the chief executive must ensure that the child or young person has reasonable access to a person who may advocate for the child or young person during either of the following:
+
+- (a) the development of their search plan:
+- (b) a review of their approved search plan.
+
+(2) For the purposes of subclause (1), a child or young person may nominate 1 of the following as an advocate:
+
+- (a) a member of the child’s or young person’s family, whānau, or family group:
+- (b) a kaiāwhina or kaiārahi:
+- (c) a lawyer (including a lawyer or youth advocate appointed under [section 159](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151084) or [section 323](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154035) of the Act to represent them):
+- (d) any other person approved by the chief executive.
+
+(3) The chief executive must not refuse under subclause (2)(d) to approve a person nominated unless the chief executive believes, on reasonable grounds, that the person—
+
+- (a) would, as an advocate, have a conflict of interest with the child or young person in relation to the development or review of the approved search plan; or
+- (b) has put themselves forward to be an advocate predominantly for interests other than the interests of the child or young person; or
+- (c) is prevented or restricted from having access to, or contact with, the child or young person by the terms of—
+  - (i) a court order; or
+  - (ii) a police safety order.
+
+(4) Nothing in this regulation requires the department to pay or contribute to the costs or expenses of—
+
+- (a) any lawyer nominated by a child or young person under subclause (2)(c), if another lawyer or youth advocate has been appointed to represent the child or young person under [section 159](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151084) or [section 323](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154035) of the Act; or
+- (b) any other person providing advocacy services to the child or young person in relation to the development or review of a search plan; or
+- (c) the child or young person, or their parent or guardian, or any other person, engaging any person to provide advocacy services to the child or young person on the development or review of a search plan.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 16A: inserted, on 24 October 2026, by [regulation 7](../2026/233-oranga-tamariki-residential-care-amendment-regulations-no-2-2026.md#LMS1645552) of the Oranga Tamariki (Residential Care) Amendment Regulations (No 2) 2026 (SL 2026/233).
+
+</details>
 
 <a id="DLM226414"></a>
 
@@ -797,7 +875,8 @@ No member of staff of a residence shall discipline or treat or speak to any chil
 - (b) to prevent that child or young person from damaging any property; or
 - (c) to prevent that child or young person from leaving the residence if not authorised to do so; or
 - (d) to secure the containment of that child or young person in secure care; or
-- (e) subject to [section 384H](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154505) of the Act, for the purpose of carrying out any search authorised by [section 384C](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154395) of the Act.
+- (e) subject to [section 384H](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154505) of the Act, for the purpose of carrying out any search authorised by [section 384C](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154395) of the Act; or
+- (f) subject to [section 384KB](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#LMS1696227) of the Act, for the purpose of carrying out any search authorised by [section 384KA](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#LMS1696226) of the Act.
 
 (2) Any person who uses physical force for any of the purposes referred to in subclause (1) shall—
 
@@ -810,6 +889,7 @@ No member of staff of a residence shall discipline or treat or speak to any chil
 
 - Regulation 22(1)(e): substituted, on 18 July 2002, by [regulation 8(1)](../2002/171-children-young-persons-and-their-families-residential-care-amendment.md#DLM131710) of the Children, Young Persons, and Their Families (Residential Care) Amendment Regulations 2002 (SR 2002/171).
 - Regulation 22(1)(e): amended, on 25 October 2025, by [section 31(2)](../../../act/public/2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005965) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
+- Regulation 22(1)(f): inserted, on 24 October 2026, by [regulation 12](../2026/233-oranga-tamariki-residential-care-amendment-regulations-no-2-2026.md#LMS1645576) of the Oranga Tamariki (Residential Care) Amendment Regulations (No 2) 2026 (SL 2026/233).
 - Regulation 22(2)(a): amended, on 18 July 2002, by [regulation 8(2)](../2002/171-children-young-persons-and-their-families-residential-care-amendment.md#DLM131710) of the Children, Young Persons, and Their Families (Residential Care) Amendment Regulations 2002 (SR 2002/171).
 
 </details>
@@ -871,13 +951,14 @@ It shall be the duty of the chief executive to provide—
 - (b) set out the practices and procedures through which that philosophy is to be implemented and those objectives achieved; and
 - (c) set out appropriate standards to be met in the implementation of those practices and procedures, and the procedures for evaluating whether or not those standards are attained in each residence; and
 - (d) set out matters to be included in the security management and emergency management plans of residences; and
-- (e) be prepared having regard to, and shall contain provisions reflecting, the principles in [sections 5](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM149440), [6](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM149441), [13](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM149454), and [208](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM152193) of the Act.
+- (e) be prepared having regard to, and shall contain provisions reflecting, the principles in [sections 4A](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#LMS216298), [5](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM149440), [13](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM149454), and [208](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM152193) of the Act.
 
 (3) The chief executive shall ensure that the National Code of Practice is reviewed from time to time at intervals of not more than 2 years.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 26(1): amended, on 1 October 1999, pursuant to [section 11(3)](../../../act/public/1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31413) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Regulation 26(2)(e): amended, on 24 October 2026, by [regulation 12](../2026/233-oranga-tamariki-residential-care-amendment-regulations-no-2-2026.md#LMS1645576) of the Oranga Tamariki (Residential Care) Amendment Regulations (No 2) 2026 (SL 2026/233).
 - Regulation 26(3): amended, on 1 October 1999, pursuant to [section 11(3)](../../../act/public/1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31413) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 
 </details>
@@ -991,7 +1072,13 @@ It shall be the duty of the chief executive to provide—
 
 </details>
 
-### Plans
+### Security and emergency management plans
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 24 October 2026, by [regulation 8](../2026/233-oranga-tamariki-residential-care-amendment-regulations-no-2-2026.md#LMS1645554) of the Oranga Tamariki (Residential Care) Amendment Regulations (No 2) 2026 (SL 2026/233).
+
+</details>
 
 <a id="DLM226439"></a>
 
@@ -1104,7 +1191,7 @@ A community liaison committee shall have the following functions:
 
 #### 37 Inspection of residences
 
-(1) For the purposes of ensuring that the provisions of these regulations, the [Oranga Tamariki (National Care Standards and Related Matters) Regulations 2018](../2018/111-oranga-tamariki-national-care-standards-and-related-matters-regulations-2018.md#LMS56029), and [sections 384B to 384K](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154393) of the Act are complied with, every residence shall be inspected at least once each calendar year by an employee of the department appointed for the purpose by the chief executive.
+(1) For the purposes of ensuring that the provisions of these regulations, the [Oranga Tamariki (National Care Standards and Related Matters) Regulations 2018](../2018/111-oranga-tamariki-national-care-standards-and-related-matters-regulations-2018.md#LMS56029), and [sections 384A to 384KN](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154371) of the Act are complied with, every residence shall be inspected at least once each calendar year by an employee of the department appointed for the purpose by the chief executive.
 
 (2) An inspection under subclause (1) may be made upon reasonable notice to the manager of the residence, but nothing in this subclause requires any such notice to be given.
 
@@ -1114,20 +1201,23 @@ A community liaison committee shall have the following functions:
 
 (5) Every such report shall contain—
 
-- (a) a statement as to whether, in the opinion of the person making the report, the provisions of these regulations, the [Oranga Tamariki (National Care Standards and Related Matters) Regulations 2018](../2018/111-oranga-tamariki-national-care-standards-and-related-matters-regulations-2018.md#LMS56029), and [sections 384B to 384K](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154393) of the Act are being complied with in the residence; and
-- (b) details of any circumstances or matter in respect of which, in the opinion of that person, there has been a failure to comply with these regulations, the [Oranga Tamariki (National Care Standards and Related Matters) Regulations 2018](../2018/111-oranga-tamariki-national-care-standards-and-related-matters-regulations-2018.md#LMS56029), or [sections 384B to 384K](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154393) of the Act; and
+- (a) a statement as to whether, in the opinion of the person making the report, the provisions of these regulations, the [Oranga Tamariki (National Care Standards and Related Matters) Regulations 2018](../2018/111-oranga-tamariki-national-care-standards-and-related-matters-regulations-2018.md#LMS56029), and [sections 384A to 384KN](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154371) of the Act are being complied with in the residence; and
+- (b) details of any circumstances or matter in respect of which, in the opinion of that person, there has been a failure to comply with these regulations, the [Oranga Tamariki (National Care Standards and Related Matters) Regulations 2018](../2018/111-oranga-tamariki-national-care-standards-and-related-matters-regulations-2018.md#LMS56029), or [sections 384A to 384KN](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154371) of the Act; and
 - (c) any recommendations in relation to any such circumstances or matter.
 
 (6) Every person who furnishes a report to the chief executive under subclause (4) in respect of a residence shall forthwith supply a copy of that report to the manager, and to the Children’s Commissioner.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 37(1): amended, on 24 October 2026, by [regulation 12](../2026/233-oranga-tamariki-residential-care-amendment-regulations-no-2-2026.md#LMS1645576) of the Oranga Tamariki (Residential Care) Amendment Regulations (No 2) 2026 (SL 2026/233).
 - Regulation 37(1): amended, on 1 July 2019, by [regulation 7(1)](../2018/112-oranga-tamariki-residential-care-amendment-regulations-2018.md#LMS57207) of the Oranga Tamariki (Residential Care) Amendment Regulations 2018 (LI 2018/112).
 - Regulation 37(1): amended, on 18 July 2002, by [regulation 9(1)](../2002/171-children-young-persons-and-their-families-residential-care-amendment.md#DLM131711) of the Children, Young Persons, and Their Families (Residential Care) Amendment Regulations 2002 (SR 2002/171).
 - Regulation 37(1): amended, on 1 October 1999, pursuant to [section 11(3)](../../../act/public/1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31413) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Regulation 37(4): amended, on 1 October 1999, pursuant to [section 11(3)](../../../act/public/1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31413) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Regulation 37(5)(a): amended, on 24 October 2026, by [regulation 12](../2026/233-oranga-tamariki-residential-care-amendment-regulations-no-2-2026.md#LMS1645576) of the Oranga Tamariki (Residential Care) Amendment Regulations (No 2) 2026 (SL 2026/233).
 - Regulation 37(5)(a): amended, on 1 July 2019, by [regulation 7(2)](../2018/112-oranga-tamariki-residential-care-amendment-regulations-2018.md#LMS57207) of the Oranga Tamariki (Residential Care) Amendment Regulations 2018 (LI 2018/112).
 - Regulation 37(5)(a): amended, on 18 July 2002, by [regulation 9(2)](../2002/171-children-young-persons-and-their-families-residential-care-amendment.md#DLM131711) of the Children, Young Persons, and Their Families (Residential Care) Amendment Regulations 2002 (SR 2002/171).
+- Regulation 37(5)(b): amended, on 24 October 2026, by [regulation 12](../2026/233-oranga-tamariki-residential-care-amendment-regulations-no-2-2026.md#LMS1645576) of the Oranga Tamariki (Residential Care) Amendment Regulations (No 2) 2026 (SL 2026/233).
 - Regulation 37(5)(b): amended, on 1 July 2019, by [regulation 7(2)](../2018/112-oranga-tamariki-residential-care-amendment-regulations-2018.md#LMS57207) of the Oranga Tamariki (Residential Care) Amendment Regulations 2018 (LI 2018/112).
 - Regulation 37(5)(b): amended, on 18 July 2002, by [regulation 9(3)](../2002/171-children-young-persons-and-their-families-residential-care-amendment.md#DLM131711) of the Children, Young Persons, and Their Families (Residential Care) Amendment Regulations 2002 (SR 2002/171).
 - Regulation 37(6): amended, on 1 August 2025, by [section 25](../../../act/public/2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002891) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
@@ -1169,48 +1259,94 @@ A community liaison committee shall have the following functions:
 
 ## Part 4 Searches
 
-<a id="DLM226453"></a>
+<details><summary>Amendment history</summary>
 
-#### 39 Inspection of mail
+- Part 4: replaced, on 24 October 2026, by [regulation 9](../2026/233-oranga-tamariki-residential-care-amendment-regulations-no-2-2026.md#LMS1645572) of the Oranga Tamariki (Residential Care) Amendment Regulations (No 2) 2026 (SL 2026/233).
 
-(1) The manager of a residence may exercise the powers in subclause (2) when causing an inspection of mail to be undertaken under [section 384B](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154393) of the Act.
+</details>
 
-(2) The powers referred to in subclause (1) are—
-
-- (a) the manager may require the mail to be opened, or, in the case of a facsimile or electronic mail, read, by the child or young person in the presence of a member of staff of the residence, or by a member of staff of the residence, or by a member of staff of the residence in the presence of the child or young person; and
-- (b) if the mail contains any such article, drug, substance, or material, the member of staff may seize that article, drug, or substance, or that material.
-
-(3) Any article, drug, substance, or material seized pursuant to this regulation may, after consultation with the child or young person,—
-
-- (a) subject to subclause (5), be destroyed, if the manager so directs; or
-- (b) be handed to a constable; or
-- (c) be retained in the residence and returned to the child or young person when he or she is discharged from the residence or at such earlier time as the member of staff concerned, or the manager, thinks fit.
-
-(4) Nothing in subclause (1)—
-
-- (a) requires a child or young person to be present if any mail is believed on reasonable grounds to contain any explosive or destructive substance or device; or
-- (b) entitles a member of staff of a residence to read any mail intended to be sent or received by the child or young person unless,—
-  - (i) he or she is invited to do so by the child or young person; or
-  - (ii) because of the child's or young person's attitude or responses to a behaviour management programme or a treatment programme being applied to the child or young person, a member of staff believes on reasonable grounds that the mail is likely to contain material of the kind referred to in [section 384B(c) or (d)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154393) of the Act.
-
-(5) No direction given pursuant to subclause (3)(a) to destroy any article, drug, substance, or material intended to be sent or received by a child or young person shall be carried out,—
-
-- (a) unless the child or young person is informed—
-  - (i) of that direction; and
-  - (ii) of the child's or young person's right to make a complaint about that direction under the grievance procedure; and
-- (b) until the child or young person has had a reasonable opportunity to make such a complaint; and
-- (c) if the child or young person makes such a complaint, until that complaint is determined or is sooner withdrawn.
-
-(6) The manager shall ensure that a record is made in the daily log of the details of—
-
-- (a) the inspection of any mail under subclause (2):
-- (b) the seizure of any article, drug, substance, or material under subclause (2)(b) and of the action taken in respect of it under subclause (3).
+### Approved search plans
 
 <details><summary>Amendment history</summary>
 
-- Regulation 39(1): substituted, on 18 July 2002, by [regulation 10(1)](../2002/171-children-young-persons-and-their-families-residential-care-amendment.md#DLM131712) of the Children, Young Persons, and Their Families (Residential Care) Amendment Regulations 2002 (SR 2002/171).
-- Regulation 39(3)(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Regulation 39(4)(b)(ii): amended, on 18 July 2002, by [regulation 10(2)](../2002/171-children-young-persons-and-their-families-residential-care-amendment.md#DLM131712) of the Children, Young Persons, and Their Families (Residential Care) Amendment Regulations 2002 (SR 2002/171).
+- Heading: inserted, on 24 October 2026, by [regulation 9](../2026/233-oranga-tamariki-residential-care-amendment-regulations-no-2-2026.md#LMS1645572) of the Oranga Tamariki (Residential Care) Amendment Regulations (No 2) 2026 (SL 2026/233).
+
+</details>
+
+<a id="DLM226453"></a>
+
+#### 39 Development of search plan
+
+(1) A person who is developing a search plan for a child or young person for approval under [section 384AA](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#LMS1696164) of the Act must,—
+
+- (a) before the search plan is developed, provide the child or young person with the statement of search rights in accordance with subclause (2); and
+- (b) when the search plan is being developed,—
+  - (i) record in the search plan the details of any advocate nominated under [regulation 16A](#LMS1696912); and
+  - (ii) take into account the matters listed in subclause (3); and
+  - (iii) consider whether the search plan should be shared with 1 or more members of the child’s or young person’s family, whānau, or family group, or 1 or more caregivers, in accordance with subclause (4).
+
+(2) The person developing the search plan must explain the statement of search rights in language (including a language other than English) and in a manner appropriate in the circumstances, having regard to the child’s or young person’s—
+
+- (a) age; and
+- (b) ethnic or cultural background; and
+- (c) capacity to understand what is being explained.
+
+(3) In addition to the requirements of [section 384AA(1) to (3)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#LMS1696164) of the Act, the search plan must take into account the child’s or young person’s needs and preferences (if any) relating to—
+
+- (a) their mental health; and
+- (b) their culture, spirituality, or religion; and
+- (c) the particular types of searches that may be carried out under the Act.
+
+(4) When considering whether a search plan for a child or young person should be shared with 1 or more members of the child’s or young person’s family, whānau, or family group, or 1 or more caregivers, the person developing the plan must take into account—
+
+- (a) the child’s or young person’s needs and preferences (if any) relating to the sharing of information; and
+- (b) the child’s or young person’s privacy interests; and
+- (c) any other relevant factors (for example, if the terms of a court order restrict the sharing of information in the search plan).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 39: replaced, on 24 October 2026, by [regulation 9](../2026/233-oranga-tamariki-residential-care-amendment-regulations-no-2-2026.md#LMS1645572) of the Oranga Tamariki (Residential Care) Amendment Regulations (No 2) 2026 (SL 2026/233).
+
+</details>
+
+<a id="LMS1696919"></a>
+
+#### 40 Review of approved search plan
+
+(1) For the purposes of [section 384AD](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#LMS1696169) of the Act, the chief executive—
+
+- (a) may review an approved search plan for a child or young person at any time; but
+- (b) must review the approved search plan,—
+  - (i) if the search plan was approved before the child or young person was placed in a residence,—
+    - (A) as soon as practicable after they are placed in the residence; and
+    - (B) afterwards, not later than 6 weeks after the date on which any review is completed under this regulation; or
+  - (ii) if the search plan was approved after the child or young person was placed in a residence,—
+    - (A) not later than 6 weeks after the date on which the search plan was approved; and
+    - (B) afterwards, not later than 6 weeks after the date on which any review is completed under this regulation.
+
+(2) For the purposes of subclause (1)(b), the requirement to review an approved search plan applies only while the child or young person is in a residence.
+
+(3) The chief executive must also review an approved search plan for a child or young person if—
+
+- (a) [section 384AD(1)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#LMS1696169) applies; or
+- (b) the plan has become inappropriate or impracticable to comply with (for example, if the child’s or young person’s needs or circumstances have changed and the approved search plan does not accommodate the change); or
+- (c) physical force was used in carrying out a search of the child or young person under [section 384C](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154395) or [384KA](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#LMS1696226) of the Act.
+
+(4) When reviewing an approved search plan, the chief executive must—
+
+- (a) provide the child or young person with the statement of search rights in the manner required under [regulation 39(2)](#DLM226453); and
+- (b) consult the child or young person (together with their advocate, if requested) and encourage them to express whether their needs and preferences have changed from those recorded in the plan; and
+- (c) consider whether any changes to the plan are necessary or desirable in accordance with the requirements for an approved search plan to—
+  - (i) reflect a child’s or young person’s particular needs and preferences relating to how any search should be conducted and by whom in [section 384AA(1)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#LMS1696164) of the Act; and
+  - (ii) take into account the matters listed in [section 384AA(2)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#LMS1696164) of the Act and [regulation 39(3)](#DLM226453); and
+- (d) record the following information in the approved search plan:
+  - (i) any changes to the child’s or young person’s needs and preferences in the approved search plan, unless the chief executive considers on reasonable grounds that there is good reason not to do so:
+  - (ii) if any changes to the child’s or young person’s needs and preferences are not recorded under subparagraph (i), the reasons for not including those changes:
+  - (iii) any amendments the chief executive makes to the approved search plan.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 40: inserted, on 24 October 2026, by [regulation 9](../2026/233-oranga-tamariki-residential-care-amendment-regulations-no-2-2026.md#LMS1645572) of the Oranga Tamariki (Residential Care) Amendment Regulations (No 2) 2026 (SL 2026/233).
 
 </details>
 
@@ -1226,6 +1362,21 @@ A community liaison committee shall have the following functions:
 
 *\[Revoked\]*
 
+<a id="LMS1696920"></a>
+
+#### 41 Good reasons to depart from approved search plan
+
+For the purposes of [section 384AB(1)(b)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#LMS1696167) of the Act, a **good reason** to depart from an approved search plan for a child or young person includes the following:
+
+- (a) if the child or young person makes a reasonable request that departs from the terms of the plan:
+- (b) if the child or young person makes a reasonable request that the plan be reviewed or, as appropriate, amended.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 41: inserted, on 24 October 2026, by [regulation 9](../2026/233-oranga-tamariki-residential-care-amendment-regulations-no-2-2026.md#LMS1645572) of the Oranga Tamariki (Residential Care) Amendment Regulations (No 2) 2026 (SL 2026/233).
+
+</details>
+
 <a id="DLM226458"></a>
 
 #### 41 Child or young person may be strip searched
@@ -1237,6 +1388,18 @@ A community liaison committee shall have the following functions:
 </details>
 
 *\[Revoked\]*
+
+<a id="LMS1696921"></a>
+
+#### 42 Further duty of chief executive if child or young person required to be searched before search plan approved
+
+In addition to the duties listed in [section 384AC(2)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#LMS1696168) of the Act, the chief executive must ensure that any search of a child or young person before a search plan has been approved for the child or young person is conducted in the least intrusive manner in the circumstances.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 42: inserted, on 24 October 2026, by [regulation 9](../2026/233-oranga-tamariki-residential-care-amendment-regulations-no-2-2026.md#LMS1645572) of the Oranga Tamariki (Residential Care) Amendment Regulations (No 2) 2026 (SL 2026/233).
+
+</details>
 
 <a id="DLM226460"></a>
 
@@ -1250,6 +1413,63 @@ A community liaison committee shall have the following functions:
 
 *\[Revoked\]*
 
+### Inspection of mail
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 24 October 2026, by [regulation 9](../2026/233-oranga-tamariki-residential-care-amendment-regulations-no-2-2026.md#LMS1645572) of the Oranga Tamariki (Residential Care) Amendment Regulations (No 2) 2026 (SL 2026/233).
+
+</details>
+
+<a id="LMS1696923"></a>
+
+#### 43 Inspection of mail
+
+(1) The manager of a residence may exercise the powers in subclause (2) when causing mail to be inspected under [section 384B](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154393) of the Act.
+
+(2) For the purposes of subclause (1), the powers are—
+
+- (a) requiring the mail to be opened, or, in the case of a facsimile or electronic mail, read, by—
+  - (i) the child or young person in the presence of a member of staff of the residence; or
+  - (ii) a member of staff of the residence; or
+  - (iii) a member of staff of the residence in the presence of the child or young person; and
+- (b) if the mail contains any such article, drug, substance, or material, seizing that article, drug, substance, or material.
+
+(3) The article, drug, substance, or material may, after consultation with the child or young person,—
+
+- (a) be destroyed, if the manager so directs; or
+- (b) be handed to a constable; or
+- (c) be retained in the residence and returned to the child or young person—
+  - (i) when they are discharged from the residence; or
+  - (ii) at an earlier time that the member of staff concerned, or the manager, thinks fit; or
+- (d) be returned to its rightful owner, if it belongs to a person other than the child or young person.
+
+(4) Subclause (1) does not—
+
+- (a) require a child or young person to be present if mail is believed on reasonable grounds to contain an explosive or destructive substance or device; or
+- (b) entitle a member of staff of a residence to read any mail intended to be sent or received by the child or young person unless—
+  - (i) they are invited to do so by the child or young person; or
+  - (ii) because of the child’s or young person’s attitude or response to a behaviour management programme or a treatment programme, the member of staff believes on reasonable grounds that the mail is likely to contain an item or material described in [section 384B(c) or (d)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154393) of the Act.
+
+(5) Any article, drug, substance, or material may be destroyed under subclause (3)(a) only if—
+
+- (a) the child or young person is informed of—
+  - (i) the direction to destroy it; and
+  - (ii) their right to make a complaint about the direction under the grievance procedure; and
+- (b) the child or young person has had a reasonable opportunity to make a complaint about the direction; and
+- (c) any complaint made about the direction has been determined or withdrawn.
+
+(6) The manager must record in the daily log the details of—
+
+- (a) the inspection of any mail under [section 384B](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154393) of the Act; and
+- (b) the seizure of any article, drug, substance, or material under subclause (2)(b) and the action taken in respect of it under subclause (3).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 43: inserted, on 24 October 2026, by [regulation 9](../2026/233-oranga-tamariki-residential-care-amendment-regulations-no-2-2026.md#LMS1645572) of the Oranga Tamariki (Residential Care) Amendment Regulations (No 2) 2026 (SL 2026/233).
+
+</details>
+
 <a id="DLM226462"></a>
 
 #### 43 Restrictions on searches and examinations
@@ -1261,6 +1481,36 @@ A community liaison committee shall have the following functions:
 </details>
 
 *\[Revoked\]*
+
+### Searches on entry to youth justice residence
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 24 October 2026, by [regulation 9](../2026/233-oranga-tamariki-residential-care-amendment-regulations-no-2-2026.md#LMS1645572) of the Oranga Tamariki (Residential Care) Amendment Regulations (No 2) 2026 (SL 2026/233).
+
+</details>
+
+<a id="LMS1696925"></a>
+
+#### 44 Requirements for appointment as authorised person to conduct searches
+
+(1) A person may be appointed as an authorised person only if they have received adequate training and can demonstrate competency in all of the following:
+
+- (a) explaining the nature of a search to a person who is being searched in a manner and in language that the person can understand:
+- (b) understanding and addressing the needs and preferences (if any) of a person when conducting a search:
+- (c) conducting each kind of search that may be carried out by an authorised person under the Act in the manner required by the Act:
+- (d) managing conflicts and disruptive behaviour, including through using de-escalation techniques:
+- (e) operating relevant technology used in conducting a search.
+
+(2) However, in order to meet the requirement in subclause (1)(c), an authorised person is not required to receive training or demonstrate competency in searches involving the use of physical force in the manner authorised by [section 384KB](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#LMS1696227) of the Act.
+
+(3) Following an authorised person’s appointment, the authorised person must not conduct searches involving the use of physical force in the manner authorised by [section 384KB](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#LMS1696227) of the Act unless they have received adequate training and can demonstrate competency in doing so.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 44: inserted, on 24 October 2026, by [regulation 9](../2026/233-oranga-tamariki-residential-care-amendment-regulations-no-2-2026.md#LMS1645572) of the Oranga Tamariki (Residential Care) Amendment Regulations (No 2) 2026 (SL 2026/233).
+
+</details>
 
 <a id="DLM226464"></a>
 
@@ -1276,40 +1526,113 @@ A community liaison committee shall have the following functions:
 
 <a id="DLM226466"></a>
 
-#### 45 Power to seize articles, etc, found on search or examination
+#### 45 Pat down search of person other than youth justice resident: additional safeguards
 
-(1) Any article, drug, or substance found during any search or examination conducted under [section 384C](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154395) of the Act may be seized under [section 384K(1)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154511) of the Act by a member of staff of the residence referred to in that section if either or both of the conditions set out in subclause (3)(a) or (b) applies to that article, drug, or substance.
+(1) This regulation applies in relation to a pat down search of a person under [section 384KC(5)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#LMS1696228) of the Act.
 
-(2) *\[Revoked\]*
+(2) If the person being searched is aged 15 years or under or is unable to give consent to a pat down search, the authorised person must—
 
-(3) The conditions referred to in subclause (1) are that the member of staff believes, on reasonable grounds, that the article, drug, or substance—
+- (a) not conduct the search unless a representative gives consent; and
+- (b) when conducting the search, take into account the person’s views (if any) in relation to how the search should be conducted.
 
-- (a) could be harmful to that child or young person or to any other person in the residence; or
-- (b) may not lawfully be retained in the possession of that child or young person.
+(3) A pat down search must not be conducted unless the following persons are also present:
 
-(4) Any article, drug, or substance seized pursuant to subclause (1) may, after consultation with the child or young person,—
+- (a) a second authorised person:
+- (b) if a representative has consented to the search under subclause (2), the representative.
 
-- (a) subject to subclause (5), be destroyed, if the manager so directs; or
-- (b) handed to a constable; or
-- (c) retained in the residence and returned to the child or young person when he or she is discharged from the residence or at such earlier time as the member of staff concerned, or the manager, thinks fit; or
-- (d) returned to its rightful owner, if it belongs to some person other than the child or young person searched or examined.
+(4) In this regulation, **representative** means,—
 
-(5) No direction given pursuant to subclause (4)(a) to destroy any article, drug, or substance shall be carried out,—
-
-- (a) unless the child or young person from whom it is seized is informed—
-  - (i) of that direction; and
-  - (ii) of the child's or young person's right to make a complaint about that direction under the grievance procedure; and
-- (b) until the child or young person has had a reasonable opportunity to make such a complaint; and
-- (c) if the child or young person makes such a complaint, until that complaint is determined or is sooner withdrawn.
-
-(6) The manager shall ensure that a record is made in the daily log of the details of the seizure of any article, drug, or substance under subclause (1) and of the action taken in respect of it under subclause (4).
+- (a) in relation to a child or young person aged 15 years or under,—
+  - (i) that child’s or young person’s parent or guardian; or
+  - (ii) any other person who the chief executive is satisfied may consent to a pat down search of the child or young person; and
+- (b) in relation to a person unable to give consent, a person who may give consent on that person’s behalf under any legislation or a court order.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 45(1): substituted, on 18 July 2002, by [regulation 12(1)](../2002/171-children-young-persons-and-their-families-residential-care-amendment.md#DLM131714) of the Children, Young Persons, and Their Families (Residential Care) Amendment Regulations 2002 (SR 2002/171).
-- Regulation 45(1): amended, on 25 October 2025, by [section 31(2)](../../../act/public/2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005965) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
-- Regulation 45(2): revoked, on 18 July 2002, by [regulation 12(2)](../2002/171-children-young-persons-and-their-families-residential-care-amendment.md#DLM131714) of the Children, Young Persons, and Their Families (Residential Care) Amendment Regulations 2002 (SR 2002/171).
-- Regulation 45(4)(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Regulation 45: replaced, on 24 October 2026, by [regulation 9](../2026/233-oranga-tamariki-residential-care-amendment-regulations-no-2-2026.md#LMS1645572) of the Oranga Tamariki (Residential Care) Amendment Regulations (No 2) 2026 (SL 2026/233).
+
+</details>
+
+<a id="LMS1696926"></a>
+
+#### 45A Complaints procedure for searches of persons other than youth justice residents on entry to youth justice residence
+
+(1) The chief executive must—
+
+- (a) establish and maintain a complaints procedure for any complaints relating to searches of persons other than youth justice residents carried out under [section 384KC](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#LMS1696228) or [384KG](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#LMS1696232) of the Act; and
+- (b) address any complaints received within a reasonable time.
+
+(2) *See* the grievance procedure required by [regulation 15(2)](#DLM226412) for the procedure that applies to complaints relating to searches of youth justice residents carried out under [section 384KA](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#LMS1696226) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 45A: inserted, on 24 October 2026, by [regulation 9](../2026/233-oranga-tamariki-residential-care-amendment-regulations-no-2-2026.md#LMS1645572) of the Oranga Tamariki (Residential Care) Amendment Regulations (No 2) 2026 (SL 2026/233).
+
+</details>
+
+### Seizure of unauthorised items
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 24 October 2026, by [regulation 9](../2026/233-oranga-tamariki-residential-care-amendment-regulations-no-2-2026.md#LMS1645572) of the Oranga Tamariki (Residential Care) Amendment Regulations (No 2) 2026 (SL 2026/233).
+
+</details>
+
+<a id="LMS1696928"></a>
+
+#### 45B Items seized from residents during search
+
+(1) This regulation applies if an unauthorised item is seized from a child or young person under—
+
+- (a) [section 384K(1)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154511) of the Act during a search carried out under [section 384C](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154395) of the Act; or
+- (b) [section 384KN(1)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#LMS1696239) of the Act during a search carried out under section [section 384KA](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#LMS1696226) of the Act.
+
+(2) The unauthorised item may, after consultation with the child or young person,—
+
+- (a) be destroyed; or
+- (b) be handed to a constable; or
+- (c) be retained in the residence and returned to the child or young person—
+  - (i) when they are discharged from the residence; or
+  - (ii) at an earlier time that the chief executive thinks fit; or
+- (d) be returned to its rightful owner, if the item belongs to a person other than the child or young person.
+
+(3) An item may be destroyed under subclause (2)(a) only if—
+
+- (a) the chief executive directs its destruction; and
+- (b) the child or young person is informed of—
+  - (i) the direction to destroy the item; and
+  - (ii) their right to make a complaint about the direction under the grievance procedure; and
+- (c) the child or young person has had a reasonable opportunity to make a complaint about the direction; and
+- (d) any complaint made about the direction has been determined or withdrawn.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 45B: inserted, on 24 October 2026, by [regulation 9](../2026/233-oranga-tamariki-residential-care-amendment-regulations-no-2-2026.md#LMS1645572) of the Oranga Tamariki (Residential Care) Amendment Regulations (No 2) 2026 (SL 2026/233).
+
+</details>
+
+<a id="LMS1696929"></a>
+
+#### 45C Items seized from other persons during search on entry
+
+(1) This regulation applies if an unauthorised item is seized under section [section 384KN(1)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#LMS1696239) of the Act during a search of—
+
+- (a) a person under [section 384KC](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#LMS1696228) of the Act; or
+- (b) a vehicle brought within the secure perimeter of a youth justice residence under [section 384KG](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#LMS1696232) of the Act.
+
+(2) If the unauthorised item is an item that the person may lawfully possess outside of a youth justice residence, the item may—
+
+- (a) be held by the chief executive while the person is inside the secure perimeter of the youth justice residence; and
+- (b) be returned to the person once they are outside the secure perimeter of the youth justice residence.
+
+(3) All other unauthorised items may, after consultation with the person who was searched or whose vehicle was searched,—
+
+- (a) be destroyed; or
+- (b) be handed to a constable.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 45C: inserted, on 24 October 2026, by [regulation 9](../2026/233-oranga-tamariki-residential-care-amendment-regulations-no-2-2026.md#LMS1645572) of the Oranga Tamariki (Residential Care) Amendment Regulations (No 2) 2026 (SL 2026/233).
 
 </details>
 
@@ -1427,7 +1750,7 @@ Subject to [regulation 48](#DLM226474), every child or young person placed in se
 - (d) particulars of any religious belief and any church association of the child or young person:
 - (e) the name of the social worker involved with the child or young person before admission to the residence:
 - (f) the name, address, and contact telephone numbers of—
-  - (i) any barrister or solicitor or youth advocate who represents the child or young person:
+  - (i) any lawyer or youth advocate who represents the child or young person:
   - (ii) any lay advocate appointed under [section 163](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151090) or [section 326](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154039) of the Act for the child or young person:
   - (iii) the medical practitioner, nurse practitioner, dentist, and optometrist attending the child or young person:
   - (iv) any psychologist treating the child or young person:
@@ -1438,6 +1761,7 @@ Subject to [regulation 48](#DLM226474), every child or young person placed in se
 
 <details><summary>Amendment history</summary>
 
+- Regulation 53(2)(f)(i): amended, on 24 October 2026, by [regulation 12](../2026/233-oranga-tamariki-residential-care-amendment-regulations-no-2-2026.md#LMS1645576) of the Oranga Tamariki (Residential Care) Amendment Regulations (No 2) 2026 (SL 2026/233).
 - Regulation 53(2)(f)(iii): amended, on 30 April 2026, by [regulation 9](../2026/63-oranga-tamariki-residential-care-amendment-regulations-2026.md#LMS1582147) of the Oranga Tamariki (Residential Care) Amendment Regulations 2026 (SL 2026/63).
 - Regulation 53(2)(f)(iii): amended, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 
@@ -1456,12 +1780,27 @@ Subject to [regulation 48](#DLM226474), every child or young person placed in se
 - (c) any serious breach of discipline or disruptive or destructive behaviour by a child or young person in the residence:
 - (d) the introduction of a child or young person in the residence to a behaviour management programme, and the removal of any child or young person from such a programme:
 - (e) any absconding by any child or young person from the residence, and the return of that child or young person to the residence:
-- (f) those matters the details of which are required by [section 384I](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154507) or [section 384K](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154511) of the Act or any of [regulations 5(6)](#DLM226187), [7(3)](#DLM226189), [8(2)](#DLM226193), [10(5)](#DLM226197), [11(6)](#DLM226401), [18(6)](#DLM226416), [19(1)](#DLM226417), [22(2)](#DLM226421), [39(6)](#DLM226453), [45(6)](#DLM226466), [48(3)](#DLM226474):
+- (ea) if physical force was used in carrying out a search of a child or young person at the residence, the details of any steps taken in relation to the child or young person after the physical force was used:
+- (f) details that are required by—
+  - (i) [section 384AB](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#LMS1696167), [384AC](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#LMS1696168), [384I](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154507), [384K](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154511), [384KK](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#LMS1696236), or [384KN](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#LMS1696239) of the Act:
+  - (ii) [regulation 5(6)](#DLM226187), [7(3)](#DLM226189), [8(2)](#DLM226193), [10(5)](#DLM226197), [11(6)](#DLM226401), [18(6)](#DLM226416), [19(1),](#DLM226417) [22(2)](#DLM226421), [43(6)](#LMS1696923), or [48(3)](#DLM226474):
+  - (iii) subclause (3), if an unauthorised item is found during a search of a child or young person carried out under [section 384KA](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#LMS1696226) of the Act:
 - (g) any other significant event occurring in the residence.
+
+(3) If subclause (2)(f)(iii) applies, the following must be entered in the daily log (whether the item was seized or not):
+
+- (a) the date and time that the search was conducted:
+- (b) the names of—
+  - (i) the authorised person who conducted the search; and
+  - (ii) any other persons who were present during the search:
+- (c) the type of search conducted:
+- (d) a description of the unauthorised item.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 54(2)(f): substituted, on 18 July 2002, by [regulation 13](../2002/171-children-young-persons-and-their-families-residential-care-amendment.md#DLM131715) of the Children, Young Persons, and Their Families (Residential Care) Amendment Regulations 2002 (SR 2002/171).
+- Regulation 54(2)(ea): inserted, on 24 October 2026, by [regulation 10(1)](../2026/233-oranga-tamariki-residential-care-amendment-regulations-no-2-2026.md#LMS1645573) of the Oranga Tamariki (Residential Care) Amendment Regulations (No 2) 2026 (SL 2026/233).
+- Regulation 54(2)(f): replaced, on 24 October 2026, by [regulation 10(2)](../2026/233-oranga-tamariki-residential-care-amendment-regulations-no-2-2026.md#LMS1645573) of the Oranga Tamariki (Residential Care) Amendment Regulations (No 2) 2026 (SL 2026/233).
+- Regulation 54(3): inserted, on 24 October 2026, by [regulation 10(3)](../2026/233-oranga-tamariki-residential-care-amendment-regulations-no-2-2026.md#LMS1645573) of the Oranga Tamariki (Residential Care) Amendment Regulations (No 2) 2026 (SL 2026/233).
 
 </details>
 
@@ -1490,6 +1829,56 @@ Subject to [regulation 48](#DLM226474), every child or young person placed in se
 - (m) the date on which the manager referred the complaint to the grievance panel:
 - (n) the findings of the grievance panel on the complaint and the date of those findings:
 - (o) the date the child or young person was notified of those findings by the grievance panel or the manager.
+
+<a id="LMS1696930"></a>
+
+#### 55A Search register: other persons entering youth justice residence
+
+(1) The chief executive must establish and maintain a search register for each residence that includes information about—
+
+- (a) pat down searches conducted under [section 384KC(5)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#LMS1696228); and
+- (b) unauthorised items found (whether the items are seized or not) during searches of—
+  - (i) persons other than youth justice residents under [section 384KC](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#LMS1696228); and
+  - (ii) vehicles entering the secure perimeter of the youth justice residence under [section 384KG(1)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#LMS1696232); and
+- (c) decisions to refuse a person entry to the youth justice residence under [section 384KD](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#LMS1696229); and
+- (d) decisions to refuse a vehicle entry to the secure perimeter of the youth justice residence under [section 384KG(3)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#LMS1696232).
+
+(2) The following particulars must be entered in the register for the purposes of subclause (1)(a):
+
+- (a) the date and time that the search was conducted:
+- (b) the names of—
+  - (i) the person who was searched; and
+  - (ii) the authorised person who conducted the search; and
+  - (iii) any other persons who were present during the search:
+- (c) if a representative consented to the search under [regulation 45(2)(a)](#DLM226466),—
+  - (i) the representative’s name; and
+  - (ii) the nature of the representative’s authority to give consent (for example, if they are a parent or guardian); and
+  - (iii) a description of how the views of the person being searched (if any) were taken into account under [regulation 45(2)(b)](#DLM226466).
+
+(3) The following particulars must be entered in the register for the purposes of subclause (1)(b):
+
+- (a) the date and time that the search was conducted:
+- (b) the names of—
+  - (i) the person who was searched; and
+  - (ii) the authorised person who conducted the search:
+- (c) the type of search conducted:
+- (d) a description of the unauthorised items found during the search (whether the items were seized or not):
+- (e) if an unauthorised item is seized during a search,—
+  - (i) the details of the seizure of the item; and
+  - (ii) the action taken in respect of the item seized.
+
+(4) The following particulars must be entered in the register for the purposes of subclause (1)(c) and (d):
+
+- (a) the date and time that the person was refused entry or the vehicle was refused entry:
+- (b) the name of the person refused entry or whose vehicle was refused entry:
+- (c) the reason that the person was refused entry or the vehicle was refused entry:
+- (d) a description of the steps taken by the authorised person before entry was denied.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 55A: inserted, on 24 October 2026, by [regulation 11](../2026/233-oranga-tamariki-residential-care-amendment-regulations-no-2-2026.md#LMS1645575) of the Oranga Tamariki (Residential Care) Amendment Regulations (No 2) 2026 (SL 2026/233).
+
+</details>
 
 <a id="DLM226486"></a>
 
@@ -1528,7 +1917,7 @@ Each of the types of record required to be maintained under this Part may be mai
 
 <a id="DLM226488"></a>
 
-#### 58 Access, use, and retention of records
+#### 58 Access, use, and retention of records concerning children and young people in residence
 
 (1) Each of the types of record required to be maintained under this Part shall be kept securely and treated as confidential subject to—
 
@@ -1543,7 +1932,7 @@ Each of the types of record required to be maintained under this Part may be mai
 - (c) any member of a grievance panel in the course of conducting a review under [regulation 31](#DLM226436):
 - (d) any person conducting an inspection of the residence pursuant to [regulation 37](#DLM226446):
 - (e) the child or young person:
-- (f) any barrister or solicitor or youth advocate or lay advocate—
+- (f) any lawyer or youth advocate or lay advocate—
   - (i) representing the child or young person; or
   - (ii) in any proceedings, appointed to assist the court:
 - (g) any person (being the chief executive, or a person acting under the authority of the chief executive, or a constable) who requires such access—
@@ -1551,17 +1940,23 @@ Each of the types of record required to be maintained under this Part may be mai
   - (ii) to conduct any investigation into whether any such action should be taken:
 - (h) any person (being a person who is or was a member of staff of the residence, or a person engaged to provide services to the residence, or an employee of any such person so engaged) who requires such access to defend any such action:
 - (i) the chief executive, or a person acting under the authority of the chief executive, or any social worker or care and protection co-ordinator or youth justice co-ordinator who requires such access for any purpose directly relating to the chief executive's, or that social worker's or that co-ordinator's functions or duties under the Act:
-- (j) any barrister or solicitor (including a barrister or solicitor who is an employee of the department) who is engaged to advise or represent a person mentioned in any of paragraphs (a) to (d) or paragraphs (g) to (i) in relation to the purpose for which that person may have access to the records.
+- (j) any lawyer (including a lawyer who is an employee of the department) who is engaged to advise or represent a person mentioned in any of paragraphs (a) to (d) or paragraphs (g) to (i) in relation to the purpose for which that person may have access to the records.
 
 (3) The records referred to in subclause (1) shall be retained for a period of at least 25 years from the date of birth of the child or young person to whom they relate, and shall then be dealt with in accordance with the provisions of the [Public Records Act 2005](../../../act/public/2005/40-public-records-act-2005.md#DLM345528).
 
+(4) This regulation does not apply to information collected under [regulation 55A](#LMS1696930).
+
 <details><summary>Amendment history</summary>
 
+- Regulation 58 heading: amended, on 24 October 2026, by [regulation 12](../2026/233-oranga-tamariki-residential-care-amendment-regulations-no-2-2026.md#LMS1645576) of the Oranga Tamariki (Residential Care) Amendment Regulations (No 2) 2026 (SL 2026/233).
 - Regulation 58(1)(a): amended, on 1 July 2019, by [regulation 8](../2018/112-oranga-tamariki-residential-care-amendment-regulations-2018.md#LMS57208) of the Oranga Tamariki (Residential Care) Amendment Regulations 2018 (LI 2018/112).
+- Regulation 58(2)(f): amended, on 24 October 2026, by [regulation 12](../2026/233-oranga-tamariki-residential-care-amendment-regulations-no-2-2026.md#LMS1645576) of the Oranga Tamariki (Residential Care) Amendment Regulations (No 2) 2026 (SL 2026/233).
 - Regulation 58(2)(g): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Regulation 58(2)(g): amended, on 1 October 1999, pursuant to [section 11(3)](../../../act/public/1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31413) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Regulation 58(2)(i): amended, on 1 October 1999, pursuant to [section 11(3)](../../../act/public/1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31413) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Regulation 58(2)(j): amended, on 24 October 2026, by [regulation 12](../2026/233-oranga-tamariki-residential-care-amendment-regulations-no-2-2026.md#LMS1645576) of the Oranga Tamariki (Residential Care) Amendment Regulations (No 2) 2026 (SL 2026/233).
 - Regulation 58(3): amended, on 21 April 2005, by [section 67(2)](../../../act/public/2005/40-public-records-act-2005.md#DLM346105) of the Public Records Act 2005 (2005 No 40).
+- Regulation 58(4): amended, on 24 October 2026, by [regulation 12](../2026/233-oranga-tamariki-residential-care-amendment-regulations-no-2-2026.md#LMS1645576) of the Oranga Tamariki (Residential Care) Amendment Regulations (No 2) 2026 (SL 2026/233).
 
 </details>
 
@@ -1732,6 +2127,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 Emergency Management Act 2026 (2026 No 53): [section 235](../../../act/public/2026/53-emergency-management-act-2026.md#LMS1591668)
 
+[Oranga Tamariki (Residential Care) Amendment Regulations (No 2) 2026](../2026/233-oranga-tamariki-residential-care-amendment-regulations-no-2-2026.md#LMS1645534) (SL 2026/233)
+
 [Oranga Tamariki (Residential Care) Amendment Regulations 2026](../2026/63-oranga-tamariki-residential-care-amendment-regulations-2026.md#LMS1582115) (SL 2026/63)
 
 Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57): [section 31(2)](../../../act/public/2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005965)
@@ -1762,4 +2159,4 @@ Human Rights Amendment Act 2001 (2001 No 96): [section 71(2)](../../../act/publi
 
 [Children, Young Persons, and their Families (Residential Care) Amendment Regulations 2000](../2000/205-children-young-persons-and-their-families-residential-care-amendment.md#DLM9522) (SR 2000/205)
 
-Department of Child, Youth and Family Services Act 1999 (1999 No 82): [section 11(3), (6)](../../../act/public/1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31413)
+Department of Child, Youth and Family Services Act 1999 (1999 No 82): [section 11(3)](../../../act/public/1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31413)
