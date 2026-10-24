@@ -9,9 +9,9 @@ assent: "2014-06-30"
 
 # Children’s Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/40-vulnerable-children-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/40-vulnerable-children-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/40-vulnerable-children-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/40/en/2026-09-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/40-vulnerable-children-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/40-vulnerable-children-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/40-vulnerable-children-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/40/en/2026-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 September 2026
+**Version as at:** 24 October 2026
 
 **Former title:** Vulnerable Children Act 2014
 
@@ -1003,14 +1003,16 @@ The purpose of this Part is to reduce the risk of harm to children by requiring 
 
 (1) This section applies to a person who—
 
-- (a) has been convicted of a specified offence; and
-- (b) does not hold an exemption granted under [section 35](#DLM5501720).
+- (a) has been convicted of—
+  - (i) a specified offence; or
+  - (ii) an offence under the law of another jurisdiction that, if committed in New Zealand, would be a specified offence; and
+- (b) does not hold an exemption granted under [section 35](#DLM5501720) in respect of the offence.
 
-(2) On and after the date on which this Part comes into force, a specified organisation must not employ or engage a person to whom this section applies as a core worker.
+(2) A specified organisation must not employ or engage a person to whom this section applies as a core worker.
 
-(3) On and after the date that is 1 year after the date on which this Part comes into force, a specified organisation must not continue to employ or engage a person to whom this section applies as a core worker, regardless of when that worker commenced employment or was engaged, except as provided in this section.
+(3) A specified organisation must not continue to employ or engage a person to whom this section applies as a core worker, regardless of when that worker commenced employment or was engaged, except as provided in this section.
 
-(4) On and after the date referred to in subsection (3), if a specified organisation believes that a worker whom it employs or engages is a person to whom this section applies, the organisation must immediately—
+(4) If a specified organisation believes that a worker whom it employs or engages is a person to whom this section applies, the organisation must immediately—
 
 - (a) suspend the worker from all duties that require or enable him or her to act as a core worker; and
 - (b) specify the period of suspension, which must be not less than 5 working days (but may be extended from time to time); and
@@ -1021,7 +1023,7 @@ The purpose of this Part is to reduce the risk of harm to children by requiring 
 
 (6) During the period of suspension, the employer must continue to pay the worker on whatever basis would apply to the worker had he or she been suspended on the grounds of serious misconduct.
 
-(7) At the end of the period of suspension, the employer must terminate the worker's employment or engagement as a core worker if the employer believes on reasonable grounds that the person is a person to whom subsection (1) applies.
+(7) At the end of the period of suspension, the employer must terminate the worker's employment or engagement as a core worker if the employer believes on reasonable grounds that the person is a person to whom this section applies.
 
 (8) If a worker's employment or engagement is terminated under subsection (7),—
 
@@ -1033,6 +1035,91 @@ The purpose of this Part is to reduce the risk of harm to children by requiring 
 (10) A specified organisation that contravenes subsection (4), (5), (6), or (7) commits an offence and is liable on conviction to a fine not exceeding $50,000.
 
 (11) Subsection (8)(a) does not limit or affect the [Wages Protection Act 1983](../1983/143-wages-protection-act-1983.md#DLM74807).
+
+<details><summary>Amendment history</summary>
+
+- Section 28(1): replaced, on 24 October 2026, by [section 4(1)](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005891) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
+- Section 28(2): replaced, on 24 October 2026, by [section 4(1)](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005891) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
+- Section 28(3): replaced, on 24 October 2026, by [section 4(1)](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005891) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
+- Section 28(4): amended, on 24 October 2026, by [section 4(2)](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005891) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
+- Section 28(7): amended, on 24 October 2026, by [section 4(3)](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005891) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
+
+</details>
+
+<a id="LMS1695888"></a>
+
+#### 28A Review of determination that section 28(1)(a)(ii) applies to person
+
+(1) This section applies to a person—
+
+- (a) who a specified organisation has, for the purposes of [section 28(2) or (3)](#DLM5501710), determined is a person to whom section 28(1)(a)(ii) applies; and
+- (b) who does not hold an exemption granted under [section 35](#DLM5501720) in respect of the offence.
+
+(2) The person may apply to the chief executive of any key agency for a review of the specified organisation’s determination that [section 28(1)(a)(ii)](#DLM5501710) applies to the person (a **determination**).
+
+<details><summary>Amendment history</summary>
+
+- Section 28A: inserted, on 24 October 2026, by [section 5](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005896) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
+
+</details>
+
+<a id="LMS1695891"></a>
+
+#### 28B Application for review
+
+(1) An application for a review under [section 28A](#LMS1695888) must be in writing and set out the following information:
+
+- (a) the person’s full name and contact details:
+- (b) in respect of each offence of which the person has been convicted in another jurisdiction,—
+  - (i) a description of the offence; and
+  - (ii) the jurisdiction in which the conviction was entered; and
+  - (iii) the date on which the person was convicted of the offence (if known); and
+  - (iv) an official record of the conviction from the other jurisdiction (if available); and
+  - (v) any other information prescribed by regulations made under [section 33](#DLM5501718); and
+  - (vi) any other relevant information the applicant wishes to place before the chief executive to whom the application is made.
+
+(2) A chief executive who receives an application may, with the agreement of the chief executive of a different key agency, refer the application to that other chief executive for decision.
+
+(3) Before making a decision on an application, the chief executive must confirm whether the applicant has previously applied for a review under this section of any other determination made by a specified organisation and, if so, the outcome of that application.
+
+<details><summary>Amendment history</summary>
+
+- Section 28B: inserted, on 24 October 2026, by [section 5](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005896) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
+
+</details>
+
+<a id="LMS1695892"></a>
+
+#### 28C Decision on review
+
+(1) After reviewing an application received under [section 28B](#LMS1695891), the chief executive must—
+
+- (a) confirm the determination; or
+- (b) reverse the determination.
+
+(2) As soon as is reasonably practicable after making a decision on the application, the chief executive must give the applicant written notice of their decision.
+
+(3) Subject to the outcome of any appeal made under [section 28D](#LMS1695893), the chief executive’s decision is binding on all specified organisations in relation to the applicant.
+
+<details><summary>Amendment history</summary>
+
+- Section 28C: inserted, on 24 October 2026, by [section 5](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005896) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
+
+</details>
+
+<a id="LMS1695893"></a>
+
+#### 28D Appeal against decision to confirm determination
+
+(1) This section applies if the chief executive confirms a determination under [section 28C(1)(a)](#LMS1695892).
+
+(2) The applicant may appeal to the High Court against the decision to confirm the determination.
+
+<details><summary>Amendment history</summary>
+
+- Section 28D: inserted, on 24 October 2026, by [section 5](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005896) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
+
+</details>
 
 ### Defences
 
@@ -1119,6 +1206,7 @@ It is a defence to a charge for an offence against [sections 25 to 28](#DLM55017
 - (b) specifying a date (being a date earlier than 2 years after the date on which this Part comes into force) on which local authorities, and the individuals and organisations referred to in [section 24(1)(c)](#DLM5501704), become specified organisations:
 - (c) providing that individuals or organisations, or classes of individuals or organisations, are not specified organisations (but *see* subsection (4)):
 - (d) prescribing the process, not inconsistent with this Part, for applying for, granting, and revoking exemptions under [section 35](#DLM5501720):
+- (da) prescribing the process, not inconsistent with this Part, for applying for a review of a determination referred to in [section 28A(2)](#LMS1695888):
 - (e) prescribing the processes and requirements for approving screening services under [section 40](#DLM5501727), and the process and grounds on which any approval may be suspended or cancelled:
 - (f) providing for any other matter contemplated by this Part, necessary for its administration, or necessary for giving it full effect.
 
@@ -1142,6 +1230,7 @@ It is a defence to a charge for an offence against [sections 25 to 28](#DLM55017
 
 <details><summary>Amendment history</summary>
 
+- Section 33(1)(da): inserted, on 24 October 2026, by [section 6](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005897) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
 - Section 33(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -1164,11 +1253,20 @@ It is a defence to a charge for an offence against [sections 25 to 28](#DLM55017
 
 #### 35 Exemption for certain individuals
 
-(1) The chief executive of any key agency may grant an exemption under this section to a person who has been convicted of a specified offence.
+(1) The chief executive of a key agency may grant an exemption under this section to a person who has been convicted of—
+
+- (a) a specified offence; or
+- (b) an offence under the law of another jurisdiction that, if committed in New Zealand, would be a specified offence.
 
 (2) An exemption may be granted only if the chief executive is satisfied that the person would not pose an undue risk to the safety of children if employed or engaged as a core worker.
 
 (3) An exemption may be qualified or contain conditions.
+
+<details><summary>Amendment history</summary>
+
+- Section 35(1): replaced, on 24 October 2026, by [section 7](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005898) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
+
+</details>
 
 <a id="DLM5501721"></a>
 
@@ -1177,7 +1275,7 @@ It is a defence to a charge for an offence against [sections 25 to 28](#DLM55017
 (1) An application for an exemption must be made by way of a statutory declaration signed by the person to whom it relates and set out the following:
 
 - (a) the person's full name and contact details:
-- (b) in respect of each specified offence of which the person has been convicted—
+- (b) in respect of each offence referred to in [section 35(1)](#DLM5501720) of which the person has been convicted—
   - (i) a description of the offence (eg, sexual violation under [section 128B](../1961/43-crimes-act-1961.md#DLM329064) of the Crimes Act 1961); and
   - (ii) the date of conviction; and
   - (iii) any sentence imposed; and
@@ -1198,6 +1296,7 @@ It is a defence to a charge for an offence against [sections 25 to 28](#DLM55017
 
 <details><summary>Amendment history</summary>
 
+- Section 36(1)(b): amended, on 24 October 2026, by [section 8](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005899) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
 - Section 36(1)(c): replaced, on 17 December 2016, by [section 109](../2016/104-statutes-amendment-act-2016.md#DLM6623918) of the Statutes Amendment Act 2016 (2016 No 104).
 
 </details>
@@ -1341,6 +1440,47 @@ A strategy is required by [section 6](#DLM5501640) to be adopted before the firs
 
 - (a) on or after the date of the strategy’s first adoption under [section 6](#DLM5501640); and
 - (b) before that full financial year.
+
+<a id="LMS1695917"></a>
+
+## Part 2 Provisions relating to Responding to Abuse in Care Legislation Amendment Act 2025
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 2: inserted, on 24 October 2026, by [section 9(a)](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005900) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
+
+</details>
+
+<a id="LMS1695915"></a>
+
+#### 3 Interpretation
+
+In this Part,—
+
+**amendment Act** means the [Responding to Abuse in Care Legislation Amendment Act 2025](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005880)
+
+**commencement** means the date on which [Part 1](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005902) of the amendment Act comes into force.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 3: inserted, on 24 October 2026, by [section 9(a)](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005900) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
+
+</details>
+
+<a id="LMS1695916"></a>
+
+#### 4 Application of section 28(3)
+
+A specified organisation must not continue to employ or engage a person as a core worker under [section 28(3)](#DLM5501710) if,—
+
+- (a) until the date that is 6 months after commencement, [section 28(1)](#DLM5501710) as it read immediately before commencement applies to the person:
+- (b) on and after the date that is 6 months after commencement, [section 28(1)](#DLM5501710) as replaced by the amendment Act applies to the person.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 4: inserted, on 24 October 2026, by [section 9(a)](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005900) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
+
+</details>
 
 <a id="DLM6006325"></a>
 
@@ -1498,14 +1638,47 @@ The following are regulated services for the purposes of [Part 3](#DLM6157401):
 
 </details>
 
-- (2) An offence that is equivalent to an offence against any section of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) referred to in clause 1, but that was committed against a provision of the Crimes Act 1961 that has been repealed, is a specified offence.
-- (3) An attempt to commit any offence referred to in clause 1 or 2, where the offence is not itself specified as an attempt and the provision does not itself provide that the offence may be completed on an attempt, is a specified offence.
-- (4) A conspiracy to commit any offence referred to in clause 1 or 2 is a specified offence.
-- (4A) An accessory after the fact to any offence referred to in clause 1 or 2 is a specified offence.
+- (1A) An offence against any of the following sections of the [Prostitution Reform Act 2003](../2003/28-prostitution-reform-act-2003.md#DLM197814) is a specified offence for the purpose of [Part 3](#DLM6157401):
+  - (a) [section 20](../2003/28-prostitution-reform-act-2003.md#DLM197873) (assisting person under 18 years in providing commercial sexual services):
+  - (b) [section 21](../2003/28-prostitution-reform-act-2003.md#DLM197874) (receiving earnings from commercial sexual services provided by person under 18 years):
+  - (c) [section 22](../2003/28-prostitution-reform-act-2003.md#DLM197875) (contracting for commercial sexual services from, or being client of, person under 18 years).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 1A: inserted, on 24 October 2026, by [section 10(1)](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005901) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
+
+</details>
+
+- (2) An offence that is equivalent to an offence against any section referred to in clause 1 or 1A, but that was committed against a provision of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) or the [Prostitution Reform Act 2003](../2003/28-prostitution-reform-act-2003.md#DLM197814) (as the case may be) that has been repealed, is a specified offence.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 2: replaced, on 24 October 2026, by [section 10(2)](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005901) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
+
+</details>
+
+- (3) An attempt to commit any offence referred to in clause 1, 1A, or 2, where the offence is not itself specified as an attempt and the provision does not itself provide that the offence may be completed on an attempt, is a specified offence.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 3: amended, on 24 October 2026, by [section 10(3)](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005901) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
+
+</details>
+
+- (4) A conspiracy to commit any offence referred to in clause 1, 1A, or 2 is a specified offence.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 4: amended, on 24 October 2026, by [section 10(3)](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005901) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
+
+</details>
+
+- (4A) An accessory after the fact to any offence referred to in clause 1, 1A, or 2 is a specified offence.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 2 clause 4A: inserted, on 14 July 2017, by [section 10](../2017/32-vulnerable-children-amendment-act-2017.md#DLM7329324) of the Vulnerable Children Amendment Act 2017 (2017 No 32).
+- Schedule 2 clause 4A: amended, on 24 October 2026, by [section 10(3)](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005901) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
 
 </details>
 
@@ -1544,6 +1717,8 @@ Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026
 Crimes Amendment Act 2026 (2026 No 50): [section 40](../2026/50-crimes-amendment-act-2026.md#LMS1510994)
 
 Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40): [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628)
+
+Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57): [Part 1](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005902)
 
 Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34): [section 25](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002891)
 
