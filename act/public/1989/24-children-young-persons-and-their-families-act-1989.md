@@ -9,9 +9,9 @@ assent: "1989-05-27"
 
 # Oranga Tamariki Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/24/en/2026-09-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/24/en/2026-10-24B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 September 2026
+**Version as at:** 24 October 2026
 
 **Other title:** Children’s and Young People’s Well-being Act 1989
 
@@ -299,7 +299,11 @@ Title
 
 **youth justice co-ordinator** means a youth justice co-ordinator appointed by the chief executive pursuant to [section 425](#DLM155030)
 
-**youth justice residence** has the same meaning as in [section 365(4)](#DLM154326).
+**youth justice residence** means a residence established and maintained under [section 364](#DLM154320) for the purposes of, or that includes the purposes of, any 1 or more of the following:
+
+- (a) remand of a person under this Act or any other legislation:
+- (b) provision of custody under [section 235](#DLM152943) and orders made under [section 283](#DLM153436):
+- (c) the detention of children or young persons in a residence under [section 34A](../2004/50-corrections-act-2004.md#DLM5340700) of the Corrections Act 2004.
 
 (1A) In this Act, any reference to the chief executive includes a person who is a delegate of the chief executive or a subdelegate of that delegate irrespective of whether the provision in which the chief executive is referred to contains a reference to a delegate of the chief executive.
 
@@ -419,7 +423,7 @@ but nothing in this subsection shall—
 - Section 2(1) **young serious offender declaration** or **YSO declaration**: inserted, on 26 September 2026, by [section 41](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007495) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
 - Section 2(1) **youth advocate**: replaced, on 1 July 2019, by [section 7(5)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064524) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 2(1) **youth justice co-ordinator**: amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
-- Section 2(1) **youth justice residence**: inserted, on 1 July 2019, by [section 7(1)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064524) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 2(1) **youth justice residence**: replaced, on 24 October 2026, by [section 14](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005911) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
 - Section 2(1A): inserted, on 1 April 2017, by [section 4(2)](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856711) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 2(2): replaced, on 8 January 1995, by [section 2(6)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM343894) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 - Section 2(2)(c): amended, on 1 July 2019, by [section 7(6)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064524) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
@@ -530,7 +534,7 @@ This Act binds the Crown.
 - (e) ensuring that, where children and young persons require care under the Act, they have—
   - (i) a safe, stable, and loving home from the earliest opportunity; and
   - (ii) support to address their needs:
-- (f) providing a practical commitment to the principles of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) (te Tiriti o Waitangi):
+- (f) providing a practical commitment to the principles of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) ([te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)):
 - (g) recognising mana tamaiti (tamariki), whakapapa, and the practice of whanaungatanga for children and young persons who come to the attention of the department:
 - (h) maintaining and strengthening the relationship between children and young persons who come to the attention of the department and their—
   - (i) family, whānau, hapū, iwi, and family group; and
@@ -6232,7 +6236,7 @@ In this Part, unless the context otherwise requires,—
 
 **review proceedings** means proceedings—
 
-- (a) by way of an application for review under the Judicial Review Procedure Act 2016; or
+- (a) by way of an application for review under the [Judicial Review Procedure Act 2016](../2016/50-judicial-review-procedure-act-2016.md#DLM6942104); or
 - (b) by way of an application for mandamus, injunction, prohibition, or certiorari; or
 - (c) by way of an application for a declaratory judgment
 
@@ -13676,13 +13680,13 @@ Subject to [sections 43](#DLM150012), [81](#DLM150076), [104](#DLM150427), and [
 
 (2) In exercising the power conferred by subsection (1), the chief executive shall have regard to the purposes and principles of this Act (as set out in [sections 4](#DLM149438), [4A](#LMS216298), and [5](#DLM149440)) and to the principles set out in [section 13](#DLM149454) or, as the case may require, [section 208](#DLM152193).
 
-(3) The chief executive must consider all reasonably practicable less restrictive alternative placements that may be available and appropriate for the child before exercising the power conferred by subsection (1) to place in a youth justice residence (as defined in subsection (4)) a child—
+(3) The chief executive must consider all reasonably practicable less restrictive alternative placements that may be available and appropriate for the child before exercising the power conferred by subsection (1) to place in a youth justice residence a child—
 
 - (a) aged 12 or 13 years; and
 - (b) charged with an offence of the kind specified in [section 272(1)(b) or (c)](#DLM153418); and
 - (c) in respect of whom there is in force an order under [section 238(1)(d)](#DLM152948) or [283(n)](#DLM153436).
 
-(4) **Youth justice residence** in subsection (3) means a residence established and maintained under [section 364](#DLM154320) for purposes that are or include remand, the provision of custody under supervision with residence orders made under [section 283(n)](#DLM153436), or both.
+(4) *\[Repealed\]*
 
 (5) This section is subject to [sections 297B(7)(b)](#DLM3276660) and [307(6)(b)](#DLM153497) (which ensure this section does not apply to children and young persons subject to custody orders under sections 297B(5) and 307(4)) and to [section 312](#DLM154007) (which requires the court's approval for the placement in a residence, and for the transfer between residences, of a young person placed in the chief executive's custody by an order under [section 311](#DLM154005)).
 
@@ -13695,7 +13699,8 @@ Subject to [sections 43](#DLM150012), [81](#DLM150076), [104](#DLM150427), and [
 - Section 365(2): amended, on 1 July 2019, by [section 126(2)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064693) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 365(2): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 365(3): inserted, on 1 October 2010, by [section 49](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1839112) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
-- Section 365(4): inserted, on 1 October 2010, by [section 49](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1839112) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
+- Section 365(3): amended, on 24 October 2026, by [section 15(1)](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005912) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
+- Section 365(4): repealed, on 24 October 2026, by [section 15(2)](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005912) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
 - Section 365(5): inserted, on 1 October 2010, by [section 49](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1839112) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
 - Section 365(5): amended, on 12 December 2012, by [section 11](../2012/99-children-young-persons-and-their-families-amendment-act-2012.md#DLM4989464) of the Children, Young Persons, and Their Families Amendment Act 2012 (2012 No 99).
 
@@ -14148,9 +14153,66 @@ The chief executive may, in relation to any child or young person placed in a re
 
 #### 384A Interpretation
 
-For the purposes of [sections 384B to 384K](#DLM154393),—
+For the purposes of this section and [sections 384AA to 384KN](#LMS1696164),—
 
-**harmful item** means any article, drug, or substance that a member of staff has reasonable cause to believe is likely, while a child or young person is in a residence, to harm or to be used to harm that child or young person or any other person
+**approved search plan**, in relation to a child or young person in a residence,—
+
+- (a) means a search plan approved for the child or young person under [section 384AA](#LMS1696164); and
+- (b) includes any amendments made in accordance with [section 384AD](#LMS1696169)
+
+**authorised person**, in relation to a search carried out on entry to a youth justice residence, means—
+
+- (a) a member of staff whose work involves searching persons entering the youth justice residence or vehicles entering the secure perimeter of the residence; or
+- (b) a person—
+  - (i) whose work involves searching persons entering the youth justice residence or vehicles entering the secure perimeter of the residence; and
+  - (ii) who carries out that work under a contract for services with the chief executive
+
+**drug** means—
+
+- (a) a controlled drug within the meaning of the [Misuse of Drugs Act 1975](../1975/116-misuse-of-drugs-act-1975.md#DLM436100):
+- (b) a prescription medicine or restricted medicine within the meaning of the [Medicines Act 1981](../1981/118-medicines-act-1981.md#DLM53789):
+- (c) a psychoactive substance within the meaning of [section 9](../2013/53-psychoactive-substances-act-2013.md#DLM5278431) of the Psychoactive Substances Act 2013
+
+**electronic communication device**—
+
+- (a) means an electronic communication device (other than a device used to assist with a disability) that is capable of any or all of the following actions:
+  - (i) transmitting sound:
+  - (ii) computing information:
+  - (iii) functioning as a telephone:
+  - (iv) communicating in any other way using any technology (including telecommunication, radiocommunication, Internet, and broadcasting technology); and
+- (b) includes any part of an electronic communication device (for example, a SIM card), regardless of whether the part—
+  - (i) is capable of any of the actions specified in paragraph (a); and
+  - (ii) is detachable and may be used in other electronic communication devices; and
+- (c) includes any device that enables or facilitates the functioning of an electronic communication device (for example, a recharger or charging device); but
+- (d) does not include—
+  - (i) any telephone facility provided for the use of a youth justice resident; and
+  - (ii) any telephone facility or telephone system (whether inside or outside a residence) that a youth justice resident is permitted to use by a person while under the person’s control or supervision
+
+**enter**,—
+
+- (a) in relation to any part of a youth justice residence inside the perimeter other than the secure area of the residence, means to enter using an entrance available for use by members of the public (for example, a reception area or visiting area of the residence):
+- (b) in relation to the secure area of a youth justice residence, means to enter using an entrance used by youth justice residents or other persons (for example, a sallyport, a staff entrance, or an administration block)
+
+**harmful item**,—
+
+- (a) in relation to a search carried out at a residence other than a youth justice residence, means any article, drug, or substance that a member of staff has reasonable cause to believe is likely, while a child or young person is in the residence, to harm or to be used to harm that child or young person or any other person:
+- (b) in relation to a search carried out at a youth justice residence, means any of the following:
+  - (i) anything that could, while in the possession of a youth justice resident, be harmful to the youth justice resident or any other person:
+  - (ii) any drug, alcohol, or other intoxicating substance:
+  - (iii) tobacco:
+  - (iv) any equipment used for smoking tobacco or any other substance:
+  - (v) any vaping product or smokeless tobacco product within the meaning of [section 2](../1990/108-smoke-free-environments-act-1990.md#DLM223196) of the Smokefree Environments and Regulated Products Act 1990:
+  - (vi) any electronic communication device:
+  - (vii) any thing that could be used for the purpose of facilitating a youth justice resident absconding from the youth justice residence:
+  - (viii) any thing that may not lawfully be retained in the youth justice resident’s possession:
+  - (ix) any offensive weapon within the meaning of [section 202A](../1961/43-crimes-act-1961.md#DLM329710) of the Crimes Act 1961:
+  - (x) any disabling substance within the meaning of [section 202A](../1961/43-crimes-act-1961.md#DLM329710) of the Crimes Act 1961:
+  - (xi) any article or thing declared to be a harmful item by regulations made under [section 447](#DLM155080)
+
+**imaging technology search**—
+
+- (a) means a scanner search that produces an image of the body or part of the body (whether external or internal) of the person being searched; and
+- (b) includes (without limitation) a search using a body scanner
 
 **mail** includes—
 
@@ -14162,15 +14224,15 @@ For the purposes of [sections 384B to 384K](#DLM154393),—
 
 **member of staff** means every person employed as a member of staff of a residence; and includes the manager of the residence
 
-**pat down search** means a search of a clothed child or young person in a residence in which the person conducting the search may do the following:
+**pat down search** means a search of a clothed person in which the person conducting the search may do the following:
 
 - (a) run or pat the person’s hand over the body of the person being searched, whether inside or outside the clothing (other than any underclothing) of that person:
 - (b) insert the person’s hand inside any pocket or pouch in the clothing (other than the underclothing) of the person being searched:
 - (c) for the purpose of permitting a visual inspection, require the person being searched to do all or any of the following:
-  - (i) open the child’s or young person’s mouth:
-  - (ii) display the palms of the child’s or young person’s hands:
-  - (iii) display the soles of the child’s or young person’s feet:
-  - (iv) lift or rub the child’s or young person’s hair:
+  - (i) open the their mouth:
+  - (ii) display the palms of the their hands:
+  - (iii) display the soles of the their feet:
+  - (iv) lift or rub the their hair:
   - (v) remove, raise, lower, or open any outer clothing (including, without limitation, any coat, jacket, jumper, or cardigan) worn by the person being searched, except where the person has no other clothing, or only underclothing, under that outer clothing:
   - (vi) turn out any pocket or pouch, and display any hem, cuff, lining, or fold, in any outer clothing worn by that person:
   - (vii) remove any head covering, gloves, or footwear (including socks or stockings) being worn by that person:
@@ -14180,23 +14242,141 @@ For the purposes of [sections 384B to 384K](#DLM154393),—
 
 **residence** means a residence established under [section 364](#DLM154320)
 
-**scanner search** means a search of a child or young person by means of an electronic device passed over the clothed body of the person being searched and that does not include any touching (except any accidental touching) of the person being searched
+**scanner search**,—
+
+- (a) in the case of a search of a child or young person placed in a residence other than a youth justice residence, means a search of the person—
+  - (i) using an electronic device passed over the clothed body of the person being searched; and
+  - (ii) that does not include any touching (except any accidental touching) of the person being searched:
+- (b) in the case of a search of a youth justice resident or any other person carried out at a youth justice residence, means the search of the person and the person’s clothing or possessions using an electronic device (whether or not the device uses imaging technology) designed to identify the presence of unauthorised items that are concealed—
+  - (i) in the person’s body:
+  - (ii) beneath or within the person’s clothing or possessions
+
+**secure area**, in relation to a youth justice residence, means the area inside the secure perimeter of the residence that contains the residential units of the residence and associated facilities used by the residents
 
 **unauthorised item** means any article, drug, or substance—
 
 - (a) that is a harmful item; or
-- (b) that may not be lawfully possessed by any child or young person in the residence.
+- (b) that may not be lawfully possessed by any child or young person in the residence
+
+**youth justice resident** means a child or young person who has been placed in a youth justice residence under this Act or any other legislation.
 
 <details><summary>Amendment history</summary>
 
 - Section 384A: inserted, on 25 June 2001, by [section 4](../2001/3-children-young-persons-and-their-families-amendment-act-2001.md#DLM85915) of the Children, Young Persons, and Their Families Amendment Act 2001 (2001 No 3).
+- Section 384A: amended, on 24 October 2026, by [section 17(1)](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005932) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
+- Section 384A **approved search plan**: inserted, on 24 October 2026, by [section 17(6)](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005932) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
+- Section 384A **authorised person**: inserted, on 24 October 2026, by [section 17(6)](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005932) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
+- Section 384A **drug**: inserted, on 24 October 2026, by [section 17(6)](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005932) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
+- Section 384A **electronic communication device**: inserted, on 24 October 2026, by [section 17(6)](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005932) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
+- Section 384A **enter**: inserted, on 24 October 2026, by [section 17(6)](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005932) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
+- Section 384A **harmful item**: replaced, on 24 October 2026, by [section 17(2)](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005932) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
+- Section 384A **imaging technology search**: inserted, on 24 October 2026, by [section 17(6)](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005932) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
+- Section 384A **pat down search**: amended, on 24 October 2026, by [section 17(3)](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005932) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
 - Section 384A **pat down search** paragraph (a): amended, on 14 July 2017, by [section 137](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287367) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 384A **pat down search** paragraph (b): amended, on 14 July 2017, by [section 137](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287367) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 384A **pat down search** paragraph (c)(i): amended, on 24 October 2026, by [section 17(4)](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005932) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
 - Section 384A **pat down search** paragraph (c)(i): amended, on 14 July 2017, by [section 137](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287367) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 384A **pat down search** paragraph (c)(ii): amended, on 24 October 2026, by [section 17(4)](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005932) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
 - Section 384A **pat down search** paragraph (c)(ii): amended, on 14 July 2017, by [section 137](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287367) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 384A **pat down search** paragraph (c)(iii): amended, on 24 October 2026, by [section 17(4)](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005932) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
 - Section 384A **pat down search** paragraph (c)(iii): amended, on 14 July 2017, by [section 137](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287367) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 384A **pat down search** paragraph (c)(iv): amended, on 24 October 2026, by [section 17(4)](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005932) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
 - Section 384A **pat down search** paragraph (c)(iv): amended, on 14 July 2017, by [section 137](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287367) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 384A **scanner search**: replaced, on 24 October 2026, by [section 17(5)](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005932) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
+- Section 384A **secure area**: inserted, on 24 October 2026, by [section 17(6)](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005932) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
 - Section 384A **strip search**: repealed, on 25 October 2025, by [section 31(1)](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005965) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
+- Section 384A **youth justice resident**: inserted, on 24 October 2026, by [section 17(6)](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005932) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
+
+</details>
+
+<a id="LMS1696164"></a>
+
+#### 384AA Approved search plan for child or young person placed in residence
+
+(1) The chief executive must approve a search plan developed for each child or young person placed in a residence that reflects the child’s or young person’s particular needs and preferences relating to how any search of the child or young person should be conducted and by whom.
+
+(2) Without limiting subsection (1), the search plan must take into account—
+
+- (a) the child’s or young person’s sex and gender identity and the needs and preferences (if any) that the child or young person has relating to the sex or gender identity of the person conducting a search; and
+- (b) any disability that the child or young person has; and
+- (c) any trauma that the child or young person has previously experienced; and
+- (d) any other matter that may negatively affect the way in which the child or young person experiences a search; and
+- (e) the need to uphold the mana and dignity of the child or young person to the greatest extent possible; and
+- (f) the interests of members of staff or authorised persons conducting the search.
+
+(3) When developing a search plan for a child or young person, the person developing the plan must—
+
+- (a) consult the child or young person and encourage the child or young person to express their needs and preferences as to how any search should be conducted; and
+- (b) record the child’s or young person’s needs and preferences (if any) in the search plan unless the chief executive considers on reasonable grounds that there is good reason not to do so.
+
+(4) If any needs and preferences that the child or young person has expressed under subsection (3)(a) are not recorded in the search plan, the person developing the search plan must record in the search plan the reasons for not including those needs and preferences.
+
+(5) The chief executive must approve the search plan developed for a child or young person in a residence under this section,—
+
+- (a) before the child or young person is placed in the residence; or
+- (b) if it is not possible to comply with paragraph (a), as soon as is reasonably practicable after the child or young person has been placed in the residence.
+
+<details><summary>Amendment history</summary>
+
+- Section 384AA: inserted, on 24 October 2026, by [section 18](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005936) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
+
+</details>
+
+<a id="LMS1696167"></a>
+
+#### 384AB Duty to comply with search plan when carrying out search
+
+(1) A person carrying out a search of a child or young person placed in a residence must conduct the search in accordance with the approved search plan, unless in the circumstances the chief executive considers on reasonable grounds that—
+
+- (a) it is not reasonably practicable to do so; or
+- (b) there is another good reason not to do so.
+
+(2) If any search carried out on the child or young person does not comply with the approved search plan, the manager must record the circumstances and the reason for non-compliance in the daily log kept in accordance with regulations made under [section 447](#DLM155080).
+
+(3) Subsection (1) applies subject to [section 384AC](#LMS1696168).
+
+<details><summary>Amendment history</summary>
+
+- Section 384AB: inserted, on 24 October 2026, by [section 18](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005936) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
+
+</details>
+
+<a id="LMS1696168"></a>
+
+#### 384AC Duties if child or young person required to be searched before search plan approved
+
+(1) This section applies if a child or young person is—
+
+- (a) placed in a residence; and
+- (b) required to be searched before a search plan has been approved for the child or young person.
+
+(2) The chief executive must ensure that—
+
+- (a) before any search of the child or young person is conducted, the child or young person is consulted about their particular needs and preferences (if any) as to how the search should be conducted and by whom; and
+- (b) the search of the child or young person is conducted in accordance with the child’s or young person’s needs and preferences, unless in the circumstances the chief executive considers on reasonable grounds that—
+  - (i) it is not reasonably practicable to do so; or
+  - (ii) there is another good reason not to do so; and
+- (c) the search of the child or young person upholds the mana and dignity of the child or young person to the greatest extent possible.
+
+(3) If any search carried out on the child or young person does not comply with their needs and preferences as to how a search should be conducted and by whom, the manager must record the circumstances and the reason for non-compliance in the daily log kept in accordance with regulations made under [section 447](#DLM155080).
+
+<details><summary>Amendment history</summary>
+
+- Section 384AC: inserted, on 24 October 2026, by [section 18](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005936) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
+
+</details>
+
+<a id="LMS1696169"></a>
+
+#### 384AD Review and amendment of approved search plan
+
+(1) The chief executive must review and, as appropriate, amend an approved search plan on the reasonable request of the child or young person to whom the plan relates or as otherwise required by regulations made under [section 447](#DLM155080).
+
+(2) The review must be carried out in accordance with regulations made under [section 447](#DLM155080).
+
+<details><summary>Amendment history</summary>
+
+- Section 384AD: inserted, on 24 October 2026, by [section 18](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005936) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
 
 </details>
 
@@ -14227,6 +14407,20 @@ The manager may cause to be inspected, in accordance with the regulations, any m
 - (b) a pat down search of the child or young person:
 - (c) a search of any room or sleeping area assigned to the child or young person.
 
+(1A) A scanner search conducted in a youth justice residence under subsection (1)(a) may include an imaging technology search.
+
+(1B) Authority conferred by subsection (1)(a) to conduct a scanner search includes the authority to search—
+
+- (a) any item carried by, or in the possession of, the person:
+- (b) any outer clothing removed for the purposes of the search:
+- (c) any head covering, gloves, footwear (including socks or stockings), belts, jewellery, or other accessories removed for the purposes of the search.
+
+(1C) For the purpose of facilitating a scanner search of a child or young person under subsection (1)(a), a member of staff may require the child or young person being searched to—
+
+- (a) remove any item of outer clothing (including, without limitation, any jacket, jumper, or sweatshirt) that needs to be removed in order to carry out the search, except where the person being searched has no other clothing, or only underclothing, under that outer clothing:
+- (b) remove any head covering, gloves, footwear (including socks or stockings), belts, jewellery, or other accessories:
+- (c) comply with any other procedure that needs to be undertaken to carry out the search.
+
 (2) Nothing in subsection (1)(c) limits or affects any power or authority to search or inspect any room or sleeping area in the residence for security purposes.
 
 (3) A member of staff may not carry out a search unless—
@@ -14236,10 +14430,16 @@ The manager may cause to be inspected, in accordance with the regulations, any m
 
 (4) Nothing in subsection (3) requires that a member of staff make a request if the same request has been made to the child or young person within the previous hour.
 
+(5) This section does not apply to a search carried out on entry to a youth justice residence (for which [section 384KA](#LMS1696226) provides).
+
 <details><summary>Amendment history</summary>
 
 - Section 384C: inserted, on 25 June 2001, by [section 4](../2001/3-children-young-persons-and-their-families-amendment-act-2001.md#DLM85915) of the Children, Young Persons, and Their Families Amendment Act 2001 (2001 No 3).
 - Section 384C(1): amended, on 14 July 2017, by [section 137](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287367) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 384C(1A): inserted, on 24 October 2026, by [section 19(1)](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005937) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
+- Section 384C(1B): inserted, on 24 October 2026, by [section 19(1)](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005937) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
+- Section 384C(1C): inserted, on 24 October 2026, by [section 19(1)](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005937) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
+- Section 384C(5): inserted, on 24 October 2026, by [section 19(2)](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005937) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
 
 </details>
 
@@ -14256,11 +14456,14 @@ The manager may cause to be inspected, in accordance with the regulations, any m
 - (a) affords to the child or young person being searched the greatest degree of dignity consistent with the purpose of the search; and
 - (b) prevents the dog coming into physical contact with the child or young person during the search.
 
+(4) This section does not apply to a search carried out on entry to a youth justice residence (for which [section 384KI](#LMS1696234) provides).
+
 <details><summary>Amendment history</summary>
 
 - Section 384D: inserted, on 25 June 2001, by [section 4](../2001/3-children-young-persons-and-their-families-amendment-act-2001.md#DLM85915) of the Children, Young Persons, and Their Families Amendment Act 2001 (2001 No 3).
 - Section 384D(1): amended, on 14 July 2017, by [section 137](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287367) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 384D(2): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+- Section 384D(4): inserted, on 24 October 2026, by [section 20](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005938) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
 
 </details>
 
@@ -14291,6 +14494,8 @@ The manager may cause to be inspected, in accordance with the regulations, any m
 
 (2) The explanation required by subsection (1) need not be given if the member of staff has reasonable grounds for believing that the situation involves a serious and immediate risk to the safety of the child or young person or of any other person.
 
+(3) This section does not apply to a search carried out on entry to a youth justice residence (for which [section 384KE](#LMS1696230) provides).
+
 <details><summary>Amendment history</summary>
 
 - Section 384F: inserted, on 25 June 2001, by [section 4](../2001/3-children-young-persons-and-their-families-amendment-act-2001.md#DLM85915) of the Children, Young Persons, and Their Families Amendment Act 2001 (2001 No 3).
@@ -14298,6 +14503,7 @@ The manager may cause to be inspected, in accordance with the regulations, any m
 - Section 384F(1)(a)(ii): amended, on 25 October 2025, by [section 31(1)](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005965) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
 - Section 384F(1)(a)(iii): repealed, on 25 October 2025, by [section 31(1)](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005965) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
 - Section 384F(1)(c): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 384F(3): inserted, on 24 October 2026, by [section 22](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005940) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
 
 </details>
 
@@ -14307,12 +14513,9 @@ The manager may cause to be inspected, in accordance with the regulations, any m
 
 (1) A member of staff must consult with the manager or a senior member of staff before carrying out a search under [section 384C](#DLM154395) unless consultation would, in the circumstances, be impracticable.
 
-(2) A pat down search of a child or young person must be carried out by a member of staff who is of the same sex as the child or young person being searched.
+(2) A pat down search of a child or young person must not be carried out in view of another child or young person in the residence.
 
-(3) A pat down search must not be carried out in view of—
-
-- (a) a person who is not of the same sex as the child or young person, unless the person is a parent or guardian (other than the chief executive) of the child or young person or a person who would otherwise have the care of the child or young person:
-- (b) another child or young person in the residence.
+(3) *\[Repealed\]*
 
 (4) A pat down search must not be conducted unless one of the following persons is also present:
 
@@ -14322,15 +14525,37 @@ The manager may cause to be inspected, in accordance with the regulations, any m
 
 (5) A person who conducts a pat down search must conduct the search with decency and sensitivity and in a manner that affords the child or young person being searched the greatest degree of privacy and dignity consistent with the purpose of the search.
 
+**Imaging technology searches**
+
+(6) An image produced as a result of an imaging technology search must,—
+
+- (a) so far as practicable, avoid showing a clear image of the body beneath clothing; and
+- (b) obscure the genitals or make them not easily distinguishable if they are included in the image.
+
+(7) An image produced as a result of an imaging technology search must be disposed of within 24 hours.
+
+(8) Despite anything to the contrary in any other legislation, a person who conducts an imaging technology search must not, without reasonable excuse, photograph or copy the image or provide the image to another person.
+
+**Disapplication**
+
+(9) This section does not apply to a search carried out on entry to a youth justice residence (for which [section 384KF](#LMS1696231) provides).
+
 <details><summary>Amendment history</summary>
 
 - Section 384G: inserted, on 25 June 2001, by [section 4](../2001/3-children-young-persons-and-their-families-amendment-act-2001.md#DLM85915) of the Children, Young Persons, and Their Families Amendment Act 2001 (2001 No 3).
 - Section 384G(1): amended, on 25 October 2025, by [section 31(1)](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005965) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
+- Section 384G(2): amended, on 24 October 2026, by [section 23(1)](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005941) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
 - Section 384G(2): amended, on 25 October 2025, by [section 31(1)](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005965) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
-- Section 384G(3): amended, on 25 October 2025, by [section 31(1)](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005965) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
+- Section 384G(3): repealed, on 24 October 2026, by [section 23(2)](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005941) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
 - Section 384G(4): amended, on 25 October 2025, by [section 31(1)](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005965) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
 - Section 384G(4)(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 384G(5): amended, on 25 October 2025, by [section 31(1)](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005965) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
+- Section 384G(6) heading: inserted, on 24 October 2026, by [section 23(3)](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005941) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
+- Section 384G(6): inserted, on 24 October 2026, by [section 23(3)](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005941) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
+- Section 384G(7): inserted, on 24 October 2026, by [section 23(3)](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005941) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
+- Section 384G(8): inserted, on 24 October 2026, by [section 23(3)](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005941) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
+- Section 384G(9) heading: inserted, on 24 October 2026, by [section 23(3)](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005941) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
+- Section 384G(9): inserted, on 24 October 2026, by [section 23(3)](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005941) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
 
 </details>
 
@@ -14342,10 +14567,13 @@ The manager may cause to be inspected, in accordance with the regulations, any m
 
 (2) A member of staff who uses force for the purpose referred to in subsection (1) must use no more than the minimum amount of force that is reasonably necessary in the circumstances.
 
+(3) This section does not apply to a search carried out on entry to a youth justice residence (for which [section 384KB](#LMS1696227) provides).
+
 <details><summary>Amendment history</summary>
 
 - Section 384H: inserted, on 25 June 2001, by [section 4](../2001/3-children-young-persons-and-their-families-amendment-act-2001.md#DLM85915) of the Children, Young Persons, and Their Families Amendment Act 2001 (2001 No 3).
 - Section 384H(1): amended, on 25 October 2025, by [section 31(1)](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005965) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
+- Section 384H(3): inserted, on 24 October 2026, by [section 24](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005942) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
 
 </details>
 
@@ -14353,16 +14581,19 @@ The manager may cause to be inspected, in accordance with the regulations, any m
 
 #### 384I Recording of inspections and searches
 
-The manager must ensure that a record is made in the daily log kept in accordance with the regulations of—
+(1) The manager must ensure that a record is made in the daily log kept in accordance with the regulations of—
 
-- (a) the details of any inspection or search carried out under [sections 384B](#DLM154393) and [384C](#DLM154395),including the grounds on which the inspection or search was carried out; and
+- (a) the details of any inspection or search carried out under [sections 384B](#DLM154393) and [384C](#DLM154395), including the grounds on which the inspection or search was carried out; and
 - (b) in the case of a search carried out under [section 384C](#DLM154395), the details of any physical force used for the purpose of carrying out the search, and of the circumstances giving rise to the use of force.
+
+(2) This section does not apply to a search carried out on entry to a youth justice residence (for which [section 384KK](#LMS1696236) provides).
 
 <details><summary>Amendment history</summary>
 
 - Section 384I: inserted, on 25 June 2001, by [section 4](../2001/3-children-young-persons-and-their-families-amendment-act-2001.md#DLM85915) of the Children, Young Persons, and Their Families Amendment Act 2001 (2001 No 3).
-- Section 384I(a): amended, on 25 October 2025, by [section 31(1)](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005965) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
-- Section 384I(b): amended, on 25 October 2025, by [section 31(1)](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005965) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
+- Section 384I(1)(a): amended, on 25 October 2025, by [section 31(1)](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005965) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
+- Section 384I(1)(b): amended, on 25 October 2025, by [section 31(1)](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005965) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
+- Section 384I(2): inserted, on 24 October 2026, by [section 25](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005943) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
 
 </details>
 
@@ -14370,13 +14601,16 @@ The manager must ensure that a record is made in the daily log kept in accordanc
 
 #### 384J Child or young person may make complaint
 
-A child or young person who has had their mail inspected under [section 384B](#DLM154393) or has been searched under [section 384C](#DLM154395) may make a complaint about that inspection or search in accordance with the regulations.
+(1) A child or young person who has had their mail inspected under [section 384B](#DLM154393) or has been searched under [section 384C](#DLM154395) may make a complaint about that inspection or search in accordance with the regulations.
+
+(2) This section does not apply to a search carried out on entry to a youth justice residence (for which [section 384KM](#LMS1696238) provides).
 
 <details><summary>Amendment history</summary>
 
 - Section 384J: inserted, on 25 June 2001, by [section 4](../2001/3-children-young-persons-and-their-families-amendment-act-2001.md#DLM85915) of the Children, Young Persons, and Their Families Amendment Act 2001 (2001 No 3).
-- Section 384J: amended, on 25 October 2025, by [section 31(1)](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005965) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
-- Section 384J: amended, on 14 July 2017, by [section 137](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287367) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 384J(1): amended, on 25 October 2025, by [section 31(1)](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005965) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
+- Section 384J(1): amended, on 14 July 2017, by [section 137](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287367) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 384J(2): inserted, on 24 October 2026, by [section 26](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005944) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
 
 </details>
 
@@ -14396,10 +14630,317 @@ A child or young person who has had their mail inspected under [section 384B](#D
 
 (4) The manager must ensure that a record is made in the daily log kept in accordance with the regulations of the details of the seizure of any unauthorised item and of the action taken in respect of it.
 
+(5) This section does not apply to a search carried out on entry to a youth justice residence (for which [section 384KN](#LMS1696239) provides).
+
 <details><summary>Amendment history</summary>
 
 - Section 384K: inserted, on 25 June 2001, by [section 4](../2001/3-children-young-persons-and-their-families-amendment-act-2001.md#DLM85915) of the Children, Young Persons, and Their Families Amendment Act 2001 (2001 No 3).
 - Section 384K(2)(c): repealed, on 25 October 2025, by [section 31(1)](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005965) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
+- Section 384K(5): inserted, on 24 October 2026, by [section 27](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005945) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
+
+</details>
+
+### Specific provisions for searches on entry to youth justice residence
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 24 October 2026, by [section 28](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005961) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
+
+</details>
+
+<a id="LMS1696226"></a>
+
+#### 384KA Searches of youth justice resident
+
+(1) An authorised person may, for the purpose of detecting any unauthorised item, conduct a scanner search of a youth justice resident each time the resident enters the youth justice residence.
+
+(2) A scanner search conducted under subsection (1) may include an imaging technology search.
+
+(3) If, after conducting a scanner search, the authorised person has reasonable grounds to believe that the youth justice resident has any unauthorised item in their possession, the authorised person may conduct a pat down search of the youth justice resident.
+
+<details><summary>Amendment history</summary>
+
+- Section 384KA: inserted, on 24 October 2026, by [section 28](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005961) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
+
+</details>
+
+<a id="LMS1696227"></a>
+
+#### 384KB Use of force in carrying out search of youth justice resident
+
+(1) An authorised person may not use physical force in carrying out a search authorised by [section 384KA](#LMS1696226) unless the person has reasonable grounds for believing that the use of force is necessary.
+
+(2) An authorised person who uses force for the purpose referred to in subsection (1) must use no more than the minimum amount of force that is reasonably necessary in the circumstances.
+
+<details><summary>Amendment history</summary>
+
+- Section 384KB: inserted, on 24 October 2026, by [section 28](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005961) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
+
+</details>
+
+<a id="LMS1696228"></a>
+
+#### 384KC Search of other persons entering youth justice residence
+
+(1) This section applies to a person other than a youth justice resident who wishes to enter a youth justice residence, including (without limitation)—
+
+- (a) an authorised person:
+- (b) a visitor.
+
+(2) A person to whom this section applies may, before being admitted to the youth justice residence, be required to undergo a scanner search conducted by an authorised person for the purpose of detecting any unauthorised item each time the person wishes to enter the residence.
+
+(3) A scanner search conducted under subsection (2) may include an imaging technology search.
+
+(4) Subsection (5) applies if an authorised person has reasonable grounds to suspect that a person to whom this section applies has any unauthorised item in their possession.
+
+(5) The authorised person may, with the person’s consent, conduct a pat down search of the person.
+
+(6) However, before conducting a pat down search under subsection (5), the authorised person must give the person the opportunity to hand over any unauthorised item.
+
+(7) A person who hands over an unauthorised item under this section must not be denied entry to the youth justice residence merely because the person has handed over the item.
+
+(8) To avoid doubt, the search of an authorised person under this section must be conducted by another authorised person.
+
+2004 No 50 [s 99(1)–(3)](../2004/50-corrections-act-2004.md#DLM296039)
+
+<details><summary>Amendment history</summary>
+
+- Section 384KC: inserted, on 24 October 2026, by [section 28](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005961) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
+
+</details>
+
+<a id="LMS1696229"></a>
+
+#### 384KD Consequences of refusing search under section 384KC
+
+(1) A person who refuses to submit to a scanner search or a pat down search under [section 384KC](#LMS1696228) before being admitted to a youth justice residence may be refused admission to the residence.
+
+(2) A person may be refused admission to a youth justice residence if the person refuses to remove an item of outer clothing for the purpose of a scanner search or a pat down search.
+
+2004 No 50 [s 99](../2004/50-corrections-act-2004.md#DLM296039)
+
+<details><summary>Amendment history</summary>
+
+- Section 384KD: inserted, on 24 October 2026, by [section 28](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005961) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
+
+</details>
+
+<a id="LMS1696230"></a>
+
+#### 384KE Duty to advise before conducting search on entry to youth justice residence
+
+Before conducting a search of a youth justice resident under [section 384KA](#LMS1696226) or any other person under [section 384KC](#LMS1696228), an authorised person must—
+
+- (a) advise the person to be searched—
+  - (i) that the person and the person’s property (if any) may be searched to detect unauthorised items; and
+  - (ii) what items are unauthorised items; and
+  - (iii) about the consequences of finding an unauthorised item; and
+  - (iv) in the case of a person other than a youth justice resident, that the person may refuse or withdraw consent to a search at any time, but that the refusal or withdrawal of consent may result in the person being refused entry into the residence; and
+- (b) invite the person to be searched to hand over any unauthorised items before the search is conducted.
+
+<details><summary>Amendment history</summary>
+
+- Section 384KE: inserted, on 24 October 2026, by [section 28](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005961) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
+
+</details>
+
+<a id="LMS1696231"></a>
+
+#### 384KF Restrictions on searches on entry to youth justice residence
+
+**Scanner and pat down searches**
+
+(1) For the purpose of facilitating a scanner search of a youth justice resident under [section 384KA(1)](#LMS1696226) or any other person under [section 384KC(2)](#LMS1696228), an authorised person may require the youth justice resident or other person being searched to—
+
+- (a) remove any item of outer clothing (including, without limitation, any jacket, jumper, or sweatshirt) that needs to be removed in order to carry out the search, except where the person being searched has no other clothing, or only underclothing, under that outer clothing:
+- (b) remove any head covering, gloves, footwear (including socks or stockings), belts, jewellery, or other accessories:
+- (c) comply with any other procedure that needs to be undertaken to carry out the search.
+
+(2) A pat down search of a youth justice resident must not be carried out in view of any other youth justice resident.
+
+(3) A pat down search must not be conducted unless one of the following persons is also present:
+
+- (a) in the case of a search of a youth justice resident,—
+  - (i) a parent or guardian (other than the chief executive) of the child or young person or a person who would otherwise have the care of the child or young person:
+  - (ii) another authorised person:
+  - (iii) a constable:
+- (b) in the case of a search of any other person, a person prescribed in regulations made under [section 447](#DLM155080).
+
+(4) A person (other than a youth justice resident) may request that a pat down search be carried out only by an authorised person of the sex or gender identity chosen by the person.
+
+(5) A request under subsection (4) must be complied with so far as is reasonably practicable.
+
+(6) An authorised person who carries out a scanner search or a pat down search must conduct the search with decency and sensitivity and in a manner that affords to the person being searched the greatest degree of privacy and dignity consistent with the purpose of the search.
+
+**Imaging technology searches**
+
+(7) An image produced as a result of an imaging technology search must,—
+
+- (a) so far as practicable, avoid showing a clear image of the body beneath clothing; and
+- (b) obscure the genitals or make them not easily distinguishable if they are included in the image.
+
+(8) An image produced as a result of an imaging technology search must be disposed of within 24 hours.
+
+(9) Despite anything to the contrary in any other legislation, a person who conducts an imaging technology search must not, without reasonable excuse, photograph or copy the image or provide the image to another person.
+
+**Internal examinations**
+
+(10) Nothing in [section 384KA](#LMS1696226) or [384KC](#LMS1696228) authorises or permits the internal examination of any body orifice of any person by an authorised person.
+
+2004 No 50 [ss 92C(1), (2), (3)](../2004/50-corrections-act-2004.md#LMS278707), [93](../2004/50-corrections-act-2004.md#DLM296033)
+
+<details><summary>Amendment history</summary>
+
+- Section 384KF: inserted, on 24 October 2026, by [section 28](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005961) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
+
+</details>
+
+<a id="LMS1696232"></a>
+
+#### 384KG Search of vehicles entering youth justice residence
+
+(1) Before a vehicle is brought within the secure perimeter of a youth justice residence, the vehicle may be searched by an authorised person for the purposes of detecting any unauthorised item.
+
+(2) For the purposes of subsection (1), an authorised person who is wearing any badge or article that identifies them as a person who may conduct a search of the vehicle may, by direction given to the driver or other person in the vehicle, do 1 or more of the following:
+
+- (a) direct, if necessary, that the vehicle be stopped:
+- (b) direct that the vehicle be kept stopped until the search is completed:
+- (c) require that the authorised person be given access to any part of the vehicle:
+- (d) require any or all of the passengers (including the driver) to get out of the vehicle.
+
+(3) If a person to whom a direction is given under subsection (2) refuses consent for the vehicle to be searched, the vehicle may be denied entry inside the secure perimeter of the youth justice residence.
+
+2004 No 50 [s 101](../2004/50-corrections-act-2004.md#DLM296042)
+
+<details><summary>Amendment history</summary>
+
+- Section 384KG: inserted, on 24 October 2026, by [section 28](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005961) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
+
+</details>
+
+<a id="LMS1696233"></a>
+
+#### 384KH Duty to advise before conducting search of vehicle
+
+Before conducting a search of a vehicle under [section 384KG](#LMS1696232), the authorised person must—
+
+- (a) advise the driver or other person in the vehicle—
+  - (i) that the driver or other person and the vehicle may be searched to detect unauthorised items; and
+  - (ii) what items are unauthorised items; and
+  - (iii) about the consequences of finding an unauthorised item; and
+  - (iv) that the driver or other person may refuse or withdraw consent to a search at any time, but that the refusal or withdrawal of consent may result in the vehicle being denied entry inside the secure perimeter of the youth justice residence; and
+- (b) invite the driver or other person to hand over any unauthorised items before a search of the vehicle is conducted.
+
+<details><summary>Amendment history</summary>
+
+- Section 384KH: inserted, on 24 October 2026, by [section 28](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005961) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
+
+</details>
+
+<a id="LMS1696234"></a>
+
+#### 384KI Use of dogs for searching on entry to youth justice residence
+
+(1) In exercising a power of search conferred by [section 384KA](#LMS1696226), [384KC](#LMS1696228), or [384KG](#LMS1696232), an authorised person may have with them, and use for the purposes of searching, any dog trained for that purpose.
+
+(2) A dog must not be used unless it is under the control of another person (being a Police employee, a Customs officer, a member of the Armed Forces, an employee of the Department of Corrections, or another suitably qualified person engaged by the chief executive) who may accompany the authorised person for the purposes of the search.
+
+(3) An authorised person who uses a dog for the purposes of a search under [section 384KA](#LMS1696226), [384KC](#LMS1696228), or [384KG](#LMS1696232) must conduct the search with decency and sensitivity and in a manner that—
+
+- (a) affords to the person being searched the greatest degree of dignity consistent with the purpose of the search; and
+- (b) prevents the dog coming into physical contact with the person during the search.
+
+<details><summary>Amendment history</summary>
+
+- Section 384KI: inserted, on 24 October 2026, by [section 28](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005961) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
+
+</details>
+
+<a id="LMS1696235"></a>
+
+#### 384KJ Search of property
+
+(1) Authority conferred by [section 384KA](#LMS1696226) or [384KC](#LMS1696228) to conduct a scanner search includes the authority to search—
+
+- (a) any item carried by, or in the possession of, the person:
+- (b) any outer clothing removed for the purposes of the search:
+- (c) any head covering, gloves, footwear (including socks or stockings), belts, jewellery, or other accessories removed for the purposes of the search.
+
+(2) Authority conferred by [section 384KA](#LMS1696226) or [384KC](#LMS1696228) to conduct a pat down search of a person includes the authority to search—
+
+- (a) any item carried by, or in the possession of, the person:
+- (b) any outer clothing removed, raised, lowered, or opened for the purposes of the search:
+- (c) any head covering, gloves, or footwear (including socks or stockings) removed for the purposes of the search.
+
+(3) Authority conferred by [section 384KG](#LMS1696232) to conduct a search of a vehicle includes the authority to search any item in that vehicle.
+
+(4) Authority conferred by this section to search any item includes the authority to use any force that is reasonable in the circumstances for the purpose of breaking open that item.
+
+(5) Authority conferred by this section to search any item or vehicle includes the authority to use an aid or aids such as a chemical substance or imaging equipment or some other mechanical, electrical, or electronic device, or other similar aid.
+
+2004 No 50 [s 96](../2004/50-corrections-act-2004.md#DLM296036)
+
+<details><summary>Amendment history</summary>
+
+- Section 384KJ: inserted, on 24 October 2026, by [section 28](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005961) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
+
+</details>
+
+<a id="LMS1696236"></a>
+
+#### 384KK Recording searches of youth justice residents
+
+The manager must ensure that a record is made in the daily log kept in accordance with regulations made under [section 447](#DLM155080) of—
+
+- (a) details of any pat down search carried out on a youth justice resident under [section 384KA(3)](#LMS1696226), including the grounds on which the pat down search was conducted; and
+- (b) the details of any physical force used for the purpose of carrying out a search on a youth justice resident and of the circumstances giving rise to the use of force.
+
+<details><summary>Amendment history</summary>
+
+- Section 384KK: inserted, on 24 October 2026, by [section 28](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005961) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
+
+</details>
+
+<a id="LMS1696237"></a>
+
+#### 384KL Recording pat down searches of other persons entering youth justice residence
+
+The manager must ensure that a record is made in accordance with the regulations made under [section 447](#DLM155080) of every pat down search carried out under [section 384KC(5)](#LMS1696228) on any other person entering a youth justice residence, including the grounds for conducting the pat down search.
+
+<details><summary>Amendment history</summary>
+
+- Section 384KL: inserted, on 24 October 2026, by [section 28](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005961) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
+
+</details>
+
+<a id="LMS1696238"></a>
+
+#### 384KM Person may make complaint about search on entry to youth justice residence
+
+A youth justice resident who has been searched under [section 384KA](#LMS1696226) or a person who has been searched under [section 384KC](#LMS1696228) or whose vehicle has been searched under [section 384KG](#LMS1696232) may make a complaint about that search in accordance with regulations made under [section 447](#DLM155080).
+
+<details><summary>Amendment history</summary>
+
+- Section 384KM: inserted, on 24 October 2026, by [section 28](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005961) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
+
+</details>
+
+<a id="LMS1696239"></a>
+
+#### 384KN Power to seize articles, etc, found on search
+
+(1) Any unauthorised item found during a search conducted under [section 384KA](#LMS1696226), [384KC](#LMS1696228), or [384KG](#LMS1696232) may be seized in accordance with regulations made under [section 447](#DLM155080) by the authorised person conducting the search.
+
+(2) Any unauthorised item seized must be dealt with in accordance with regulations made under [section 447](#DLM155080).
+
+(3) If an unauthorised item is seized from a youth justice resident, the manager must ensure that a record is made in the daily log of—
+
+- (a) the details of the seizure of the item; and
+- (b) the action taken in respect of the item seized.
+
+<details><summary>Amendment history</summary>
+
+- Section 384KN: inserted, on 24 October 2026, by [section 28](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005961) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
 
 </details>
 
@@ -16320,6 +16861,21 @@ Any warrant issued under any provision of this Act may be issued or executed at 
 - (a) providing for the management and inspection of residences established pursuant to [section 364](#DLM154320):
 - (b) defining the rights of children and young persons placed in any residence established pursuant to [section 364](#DLM154320):
 - (c) limiting the powers of the staff of any residence established pursuant to [section 364](#DLM154320) to punish or discipline the children or young persons placed in the residence:
+- (caaa) declaring any article or thing to be a harmful item for the purposes of this Act:
+- (caab) regulating the development and implementation of search plans for the purposes of [sections 384AA to 384AD](#LMS1696164), including (without limitation) prescribing—
+  - (i) the information that must be contained in a search plan approved for a child or young person in a residence:
+  - (ii) processes or procedures for carrying out a search of a child or young person in a residence:
+  - (iii) the circumstances that constitute or do not constitute a good reason to depart from a search plan approved for a child or young person in a residence:
+  - (iv) processes or procedures relating to the review or amendment of a search plan approved for a child or young person in a residence:
+- (caac) regulating searches conducted on entry to a youth justice residence under [sections 384KA to 384KN](#LMS1696226), including (without limitation)—
+  - (i) prescribing conditions for being appointed as an authorised person:
+  - (ii) prescribing persons who can or cannot be present during a pat down search of a person:
+  - (iii) regulating imaging technology searches:
+  - (iv) providing for the seizure, disposal, safe keeping, or return of any unauthorised items found during a search:
+  - (v) prescribing requirements for the disposal of any seized unauthorised item found during a search:
+  - (vi) prescribing conditions on the disposal of any seized article, drug, or substance:
+  - (vii) prescribing procedures by which a person may make a complaint in relation to a search, and how the complaint is to be dealt with:
+  - (viii) prescribing recordkeeping requirements relating to searches conducted on entry to a youth justice residence:
 - (ca) regulating searches conducted under [sections 384C](#DLM154395) and the inspection of incoming and outgoing mail under [section 384B](#DLM154393) including, without limitation,—
   - (i) prescribing the manner in which the searches and inspections may be carried out:
   - (ii) prescribing the powers that may be exercised when conducting a search or inspection:
@@ -16381,6 +16937,13 @@ Any warrant issued under any provision of this Act may be issued or executed at 
 - (gb) prescribing transitional arrangements in relation to standards of care for children and young persons and any other matters provided for in regulations:
 - (h) providing for such matters as are contemplated by or necessary for giving full effect to this Act and for its due administration.
 
+(1A) Regulations under subsection (1)(caaa) may only be made on the recommendation of the Minister.
+
+(1B) Before making a recommendation under subsection (1A), the Minister must—
+
+- (a) consult the Minister of Justice; and
+- (b) be satisfied on reasonable grounds that the nature or extent of the harm that may be caused by the article or thing justify the article or thing being declared as a harmful item for the purposes of this Act.
+
 (2) The Minister must,—
 
 - (a) within 12 months of the commencement of subsection (1)(fa), recommend the making of regulations under that provision; and
@@ -16407,6 +16970,9 @@ Any warrant issued under any provision of this Act may be issued or executed at 
 - Section 447(1)(ab): inserted, on 1 November 1999, by [section 5](../1999/116-children-young-persons-and-their-families-trans-tasman-transfer-of-protection.md#DLM43939) of the Children, Young Persons, and Their Families (Trans-Tasman Transfer of Protection Orders and Proceedings) Amendment Act 1999 (1999 No 116).
 - Section 447(1)(ac): inserted, on 1 November 1999, by [section 5](../1999/116-children-young-persons-and-their-families-trans-tasman-transfer-of-protection.md#DLM43939) of the Children, Young Persons, and Their Families (Trans-Tasman Transfer of Protection Orders and Proceedings) Amendment Act 1999 (1999 No 116).
 - Section 447(1)(ad): inserted, on 1 October 2010, by [section 53](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM2581889) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
+- Section 447(1)(caaa): inserted, on 24 October 2026, by [section 29(1)](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005962) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
+- Section 447(1)(caab): inserted, on 24 October 2026, by [section 29(1)](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005962) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
+- Section 447(1)(caac): inserted, on 24 October 2026, by [section 29(1)](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005962) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
 - Section 447(1)(ca): inserted, on 25 June 2001, by [section 5](../2001/3-children-young-persons-and-their-families-amendment-act-2001.md#DLM85948) of the Children, Young Persons, and Their Families Amendment Act 2001 (2001 No 3).
 - Section 447(1)(ca): amended, on 25 October 2025, by [section 31(1)](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005965) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
 - Section 447(1)(cb): inserted, on 14 July 2017, by [section 134(1)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064718) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
@@ -16433,6 +16999,8 @@ Any warrant issued under any provision of this Act may be issued or executed at 
 - Section 447(1)(ga): inserted, on 14 July 2017, by [section 134(4)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064718) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 447(1)(ga): amended, on 1 August 2025, by [section 25](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002891) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
 - Section 447(1)(gb): inserted, on 14 July 2017, by [section 134(4)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064718) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 447(1A): inserted, on 24 October 2026, by [section 29(2)](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005962) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
+- Section 447(1B): inserted, on 24 October 2026, by [section 29(2)](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005962) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
 - Section 447(2): inserted, on 14 July 2017, by [section 134(5)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064718) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 447(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
@@ -17325,6 +17893,85 @@ Unless the context otherwise requires, every reference to the Children, Young Pe
 <details><summary>Amendment history</summary>
 
 - Schedule 1AA clause 24: inserted, on 17 December 2022, by [section 47(3)](../2022/81-oranga-tamariki-amendment-act-2022.md#LMS597649) of the Oranga Tamariki Amendment Act 2022 (2022 No 81).
+
+</details>
+
+<a id="LMS1696296"></a>
+
+## Part 6 Provisions relating to Responding to Abuse in Care Legislation Amendment Act 2025
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 6: inserted, on 24 October 2026, by [section 30(a)](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005963) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
+
+</details>
+
+<a id="LMS1696289"></a>
+
+#### 25 Interpretation
+
+In this Part, **amendment Act** means the [Responding to Abuse in Care Legislation Amendment Act 2025](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005880).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 25: inserted, on 24 October 2026, by [section 30(a)](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005963) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
+
+</details>
+
+<a id="LMS1696291"></a>
+
+#### 26 Child or young person placed in secure care for period ending after commencement date
+
+(1) This clause applies in relation to the placement of a child or young person in a residence in secure care under [section 367](#DLM154331) for a period specified in [section 370](#DLM154337) that—
+
+- (a) began before the commencement date; and
+- (b) ends after the commencement date.
+
+(2) Despite [section 16](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005913) of the amendment Act, [section 370](#DLM154337) (as it read immediately before the commencement date) continues to apply in relation to the child’s or young person’s placement in secure care.
+
+(3) In this clause, **commencement date** means the date on which [section 16](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005913) of the amendment Act comes into force.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 26: inserted, on 24 October 2026, by [section 30(a)](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005963) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
+
+</details>
+
+<a id="LMS1696293"></a>
+
+#### 27 Existing complaints relating to strip searches
+
+(1) This clause applies in relation to a complaint under [section 384J](#DLM154509) made by a child or young person who has been strip searched under [section 384E](#DLM154399) that—
+
+- (a) was made before the commencement date; but
+- (b) was not resolved before the commencement date.
+
+(2) On and after the commencement date, the complaint must continue to be dealt with in accordance with the grievance procedure operative for the residence under [regulation 15](../../../secondary-legislation/pco-drafted/1996/354-children-young-persons-and-their-families-residential-care-regulations-1996.md#DLM226412) of the Oranga Tamariki (Residential Care) Regulations 1996 as if the amendment Act had not been enacted.
+
+(3) In this clause, **commencement date** means the date on which [section 21](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005939) of the amendment Act comes into force.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 27: inserted, on 24 October 2026, by [section 30(a)](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005963) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
+
+</details>
+
+<a id="LMS1696295"></a>
+
+#### 28 Personal effects or other article seized during strip search of child or young person conducted before commencement
+
+(1) This clause applies to any personal effect or other article belonging to, or in the possession of, any child or young person in a residence—
+
+- (a) that was seized by a member of staff during the strip search of the child or young person under [section 384E](#DLM154399) that was conducted before the commencement date; and
+- (b) that is located at the residence at which the strip search was conducted on or after the commencement date.
+
+(2) The personal effect or article must continue to be dealt with in accordance with [regulation 45](../../../secondary-legislation/pco-drafted/1996/354-children-young-persons-and-their-families-residential-care-regulations-1996.md#DLM226466) of the Oranga Tamariki (Residential Care) Regulations 1996 as if the amendment Act had not been enacted.
+
+(3) In this clause, **commencement date** means the date on which [section 21](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005939) of the amendment Act comes into force.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 28: inserted, on 24 October 2026, by [section 30(a)](../2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md#LMS1005963) of the Responding to Abuse in Care Legislation Amendment Act 2025 (2025 No 57).
 
 </details>
 
