@@ -9,9 +9,9 @@ assent: "1981-10-22"
 
 # Summary Offences Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/113-summary-offences-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/113-summary-offences-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/113-summary-offences-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/113/en/2026-09-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/113-summary-offences-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/113-summary-offences-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/113-summary-offences-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/113/en/2026-10-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 September 2026
+**Version as at:** 25 October 2026
 
 **Assent:** 23 October 1981
 
@@ -43,17 +43,33 @@ An Act to reform and restate the law relating to summary offences, and to replac
 
 **authorised officer** has the meaning given in [section 4](../2008/72-policing-act-2008.md#DLM1102132) of the Policing Act 2008
 
+**begging**—
+
+- (a) means requesting or demanding a donation of money, food, or other goods through—
+  - (i) speech; or
+  - (ii) other conduct (for example, holding a sign); but
+- (b) does not include—
+  - (i) charitable or not-for-profit fundraising lawfully carried out by or on behalf of an organisation; or
+  - (ii) requesting—
+    - (A) a candidate donation or party donation (as those terms are defined in [section 207(2)](../1993/87-electoral-act-1993.md#DLM310099) of the Electoral Act 1993); or
+    - (B) an electoral donation (as that term is defined in [section 103A](../2001/35-local-electoral-act-2001.md#DLM5315333) of the Local Electoral Act 2001); or
+  - (iii) lawful busking or engaging in lawful street performances
+
 **claim of right** has the same meaning as it has in [section 2(1)](../1961/43-crimes-act-1961.md#DLM327394) of the Crimes Act 1961
 
 **constable** has the meaning given in [section 4](../2008/72-policing-act-2008.md#DLM1102132) of the Policing Act 2008
 
 **crime involving dishonesty** has the meaning given to it in [section 2(1)](../1961/43-crimes-act-1961.md#DLM327394) of the Crimes Act 1961
 
+**freedom camping** has the meaning given in [section 5](../2011/61-freedom-camping-act-2011.md#DLM3742849) of the Freedom Camping Act 2011
+
 **intoxicating liquor** means alcohol within the meaning of [section 5(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339341) of the Sale and Supply of Alcohol Act 2012
 
 **is liable** means is liable on conviction
 
 **medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine.
+
+**move-on order** means an order issued under [section 8A](#LMS1696033)
 
 **newspaper** means any paper containing public news or observations on public news which is printed for sale or distribution and is published in New Zealand periodically at intervals not exceeding 40 days; but does not include any paper containing only matter wholly of a commercial nature
 
@@ -92,15 +108,18 @@ An Act to reform and restate the law relating to summary offences, and to replac
 <details><summary>Amendment history</summary>
 
 - Section 2(1) **authorised officer**: inserted, on 1 October 2008, by [section 127(1)](../2008/72-policing-act-2008.md#DLM1102368) of the Policing Act 2008 (2008 No 72).
+- Section 2(1) **begging**: inserted, on 25 October 2026, by [section 4](../2026/66-summary-offences-move-on-orders-amendment-act-2026.md#LMS1605254) of the Summary Offences (Move-on Orders) Amendment Act 2026 (2026 No 66).
 - Section 2(1) **claim of right**: inserted, on 1 October 2003, by [section 34](../2003/39-crimes-amendment-act-2003.md#DLM200436) of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 2(1) **colour of right**: repealed, on 1 October 2003, by [section 34](../2003/39-crimes-amendment-act-2003.md#DLM200436) of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 2(1) **constable**: substituted, on 1 October 2008, by [section 127(2)](../2008/72-policing-act-2008.md#DLM1102368) of the Policing Act 2008 (2008 No 72).
 - Section 2(1) **crime**: repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 2(1) **crime involving dishonesty**: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 2(1) **crime involving violence**: repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 2(1) **freedom camping**: inserted, on 25 October 2026, by [section 4](../2026/66-summary-offences-move-on-orders-amendment-act-2026.md#LMS1605254) of the Summary Offences (Move-on Orders) Amendment Act 2026 (2026 No 66).
 - Section 2(1) **intoxicating liquor**: replaced, on 18 December 2013, by [section 4](../2012/122-summary-offences-alcohol-reform-amendment-act-2012.md#DLM4925808) of the Summary Offences (Alcohol Reform) Amendment Act 2012 (2012 No 122).
 - Section 2(1) **is liable**: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 2(1) **medical practitioner**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 2(1) **move-on order**: inserted, on 25 October 2026, by [section 4](../2026/66-summary-offences-move-on-orders-amendment-act-2026.md#LMS1605254) of the Summary Offences (Move-on Orders) Amendment Act 2026 (2026 No 66).
 - Section 2(1) **offence involving violence**: inserted, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 2(1) **Police dog**: inserted, on 1 October 2008, by [section 127(1)](../2008/72-policing-act-2008.md#DLM1102368) of the Policing Act 2008 (2008 No 72).
 - Section 2(1) **Police dog handler**: inserted, on 1 October 2008, by [section 127(1)](../2008/72-policing-act-2008.md#DLM1102368) of the Policing Act 2008 (2008 No 72).
@@ -346,6 +365,217 @@ Every person is liable to a fine not exceeding $1,000 who fights in a public pla
 - Section 8(1): amended, on 23 September 2026, by [section 394](../2026/47-arms-act-2026.md#LMS1534153) of the Arms Act 2026 (2026 No 47).
 - Section 8(1): amended, on 7 May 1999, by [section 2(1)](../1999/48-summary-offences-amendment-act-1999.md#DLM24792) of the Summary Offences Amendment Act 1999 (1999 No 48).
 - Section 8(1): amended, on 1 January 1998, by [section 7](../1997/97-summary-offences-amendment-act-1997.md#DLM418080) of the Summary Offences Amendment Act 1997 (1997 No 97).
+
+</details>
+
+### Move-on orders
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 25 October 2026, by [section 5](../2026/66-summary-offences-move-on-orders-amendment-act-2026.md#LMS1605267) of the Summary Offences (Move-on Orders) Amendment Act 2026 (2026 No 66).
+
+</details>
+
+<a id="LMS1696033"></a>
+
+#### 8A Power to issue move-on order
+
+**Grounds for issue**
+
+(1) A constable may issue a move-on order to a person if the constable has reasonable grounds to suspect that the person is engaging in, or has recently engaged in, any of the following conduct in a public place:
+
+- (a) behaving in a manner that is disorderly, intimidating, or threatening:
+- (b) behaving in a manner that is disruptive:
+- (c) unreasonably obstructing, hindering, or preventing someone from entering or leaving a place where a lawful trade, business, or occupation is being conducted:
+- (d) breaching the peace:
+- (e) begging that unreasonably interferes with the use or enjoyment of the public place by another person in the vicinity of the begging:
+- (f) rough sleeping or setting up personal possessions, makeshift shelters, or other structures indicating an intent to inhabit the public place.
+
+(2) However, subsection (1)(f) does not include freedom camping that is permitted in accordance with [Part 2](../2011/61-freedom-camping-act-2011.md#DLM3742861) of the Freedom Camping Act 2011.
+
+**Requirement to leave specified area**
+
+(3) A move-on order issued under subsection (1) may require the person to whom it is issued to—
+
+- (a) leave the public place specified in the order or move a reasonable distance away from that place; and
+- (b) for a specified period of not longer than 24 hours following the issue of the order,—
+  - (i) remain away from the public place; or
+  - (ii) remain at a reasonable distance away from that place.
+
+**Who move-on order may be issued to**
+
+(4) A constable may issue a move-on order to a person who is aged 18 years or older.
+
+**Process for issue of move-on order**
+
+(5) A move-on order must be issued in writing.
+
+**Limits on issue**
+
+(6) A move-on order may not be issued to a person who is in a public place for the primary purpose of demonstrating support for, or opposition to, or otherwise publicising, a point of view, cause, or campaign.
+
+<details><summary>Amendment history</summary>
+
+- Section 8A: inserted, on 25 October 2026, by [section 5](../2026/66-summary-offences-move-on-orders-amendment-act-2026.md#LMS1605267) of the Summary Offences (Move-on Orders) Amendment Act 2026 (2026 No 66).
+
+</details>
+
+<a id="LMS1696034"></a>
+
+#### 8B Service of move-on order
+
+(1) After issuing a move-on order under [section 8A](#LMS1696033), a constable must immediately serve it on the person to whom it is issued.
+
+(2) A constable may serve the move-on order—
+
+- (a) by handing it to the person; or
+- (b) if the person refuses to accept it, by leaving it near the person and drawing the person’s attention to it; or
+- (c) with the person’s express consent, by sending it to an electronic address supplied by the person.
+
+(3) However, a move-on order may only be served electronically under subsection (2)(c) if an explanation of the order has been given under [section 8D](#LMS1696040) before sending the order.
+
+<details><summary>Amendment history</summary>
+
+- Section 8B: inserted, on 25 October 2026, by [section 5](../2026/66-summary-offences-move-on-orders-amendment-act-2026.md#LMS1605267) of the Summary Offences (Move-on Orders) Amendment Act 2026 (2026 No 66).
+
+</details>
+
+<a id="LMS1696039"></a>
+
+#### 8C Power to detain for purpose of issuing and serving move-on order
+
+(1) A constable who is proposing to issue a move-on order to a person may detain the person for the period that is reasonably necessary to do 1 or more of the following:
+
+- (a) take the person’s biographical details:
+- (b) issue the order:
+- (c) serve the order.
+
+(2) A person commits an offence if the person (after being cautioned), without reasonable excuse, fails or refuses to remain at the place where the person is detained.
+
+(3) A person commits an offence if the person (after being cautioned),—
+
+- (a) without reasonable excuse, fails or refuses to give their biographical details on demand; or
+- (b) gives any biographical details that are false or misleading.
+
+(4) A person who commits an offence against this section is liable to a fine not exceeding $500.
+
+(5) In this section,—
+
+**biographical details**, in relation to a person, means the person’s—
+
+- (a) name; and
+- (b) date of birth; and
+- (c) physical address (if any); and
+- (d) phone number (if any); and
+- (e) electronic address (if any)
+
+**electronic address** includes an email address.
+
+<details><summary>Amendment history</summary>
+
+- Section 8C: inserted, on 25 October 2026, by [section 5](../2026/66-summary-offences-move-on-orders-amendment-act-2026.md#LMS1605267) of the Summary Offences (Move-on Orders) Amendment Act 2026 (2026 No 66).
+
+</details>
+
+<a id="LMS1696040"></a>
+
+#### 8D Duty of constable to explain move-on order
+
+(1) A constable who issues a move-on order must, to the extent that it is reasonably practicable to do so in the circumstances, explain to the person to whom the order is issued—
+
+- (a) the effect and duration of the order; and
+- (b) the consequences that may follow if the person breaches the order.
+
+(2) The constable may give the explanation when—
+
+- (a) issuing the move-on order under [section 8A](#LMS1696033); or
+- (b) serving the move-on order under [section 8B](#LMS1696034) unless service is carried out under section 8B(2)(c) (in which case section 8B(3) applies); or
+- (c) detaining the person under [section 8C](#LMS1696039) for the purpose of issuing or serving the order (or both).
+
+<details><summary>Amendment history</summary>
+
+- Section 8D: inserted, on 25 October 2026, by [section 5](../2026/66-summary-offences-move-on-orders-amendment-act-2026.md#LMS1605267) of the Summary Offences (Move-on Orders) Amendment Act 2026 (2026 No 66).
+
+</details>
+
+<a id="LMS1696041"></a>
+
+#### 8E Content of move-on order
+
+A move-on order must contain the following information:
+
+- (a) the name and date of birth of the person to whom the order is issued:
+- (b) the date and time at which the order is issued:
+- (c) a statement that the order takes effect immediately:
+- (d) the date and time at which the order expires:
+- (e) the address or a description of the public place that the person must move away from:
+- (f) if applicable, the distance the person is required to move from the location referred to in paragraph (e):
+- (g) a statement that the person must comply with the order without undue delay:
+- (h) a statement that it is an offence to breach the order knowingly or recklessly, and without reasonable excuse:
+- (i) if applicable, a statement that explains the effect of [section 8F(2)](#LMS1696042):
+- (j) the penalty for a breach of the order.
+
+<details><summary>Amendment history</summary>
+
+- Section 8E: inserted, on 25 October 2026, by [section 5](../2026/66-summary-offences-move-on-orders-amendment-act-2026.md#LMS1605267) of the Summary Offences (Move-on Orders) Amendment Act 2026 (2026 No 66).
+
+</details>
+
+<a id="LMS1696042"></a>
+
+#### 8F Breach of move-on order
+
+(1) A person commits an offence if the person—
+
+- (a) has been served with a move-on order in accordance with [section 8B](#LMS1696034); and
+- (b) knowingly or recklessly, and without reasonable excuse, fails or refuses to comply with it without undue delay.
+
+(2) However, a person who is served with a move-on order for conduct described in [section 8A(1)(e) or (f)](#LMS1696033) does not commit an offence against this section if the person returns to the public place, while the order is in force, for any purpose other than to engage in conduct described in section 8A(1).
+
+(3) A person who commits an offence against this section is liable to imprisonment for a term not exceeding 3 months or a fine not exceeding $1,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 8F: inserted, on 25 October 2026, by [section 5](../2026/66-summary-offences-move-on-orders-amendment-act-2026.md#LMS1605267) of the Summary Offences (Move-on Orders) Amendment Act 2026 (2026 No 66).
+
+</details>
+
+<a id="LMS1696044"></a>
+
+#### 8G Annual reporting by Commissioner
+
+(1) The Commissioner must include in every annual report prepared for the purposes of [section 43](../1989/44-public-finance-act-1989.md#DLM162464) of the Public Finance Act 1989, for the period covered by the report,—
+
+- (a) the number of occasions on which a move-on order was issued under [section 8A](#LMS1696033); and
+- (b) a breakdown by age or age group of the persons to whom move-on orders were issued; and
+- (c) the number of criminal proceedings commenced for an offence against [section 8F](#LMS1696042).
+
+(2) In this section, **Commissioner** means the Commissioner of Police.
+
+<details><summary>Amendment history</summary>
+
+- Section 8G: inserted, on 25 October 2026, by [section 5](../2026/66-summary-offences-move-on-orders-amendment-act-2026.md#LMS1605267) of the Summary Offences (Move-on Orders) Amendment Act 2026 (2026 No 66).
+
+</details>
+
+<a id="LMS1696045"></a>
+
+#### 8H Review of operation of move-on orders
+
+(1) The Minister must, as soon as practicable after the third anniversary of the commencement of [sections 8A to 8G](#LMS1696033), review the operation of those sections.
+
+(2) The review must consider—
+
+- (a) the operation and effect of move-on orders; and
+- (b) whether any amendments to [sections 8A to 8G](#LMS1696033) or any other related amendments to this Act are necessary or desirable.
+
+(3) The Minister must complete the review within 12 months after commencing it by preparing a report on the findings and conclusions of the review.
+
+(4) As soon as practicable after the Minister has prepared the report, the Minister must present a copy of it to the House of Representatives.
+
+<details><summary>Amendment history</summary>
+
+- Section 8H: inserted, on 25 October 2026, by [section 5](../2026/66-summary-offences-move-on-orders-amendment-act-2026.md#LMS1605267) of the Summary Offences (Move-on Orders) Amendment Act 2026 (2026 No 66).
 
 </details>
 
@@ -1755,6 +1985,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Summary Offences (Move-on Orders) Amendment Act 2026](../2026/66-summary-offences-move-on-orders-amendment-act-2026.md#LMS1605239) (2026 No 66)
 
 Crimes Amendment Act 2026 (2026 No 50): Part 2 [subpart 2](../2026/50-crimes-amendment-act-2026.md#LMS1510963), [section 40](../2026/50-crimes-amendment-act-2026.md#LMS1510994)
 
