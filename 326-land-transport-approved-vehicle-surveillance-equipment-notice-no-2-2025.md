@@ -10,15 +10,15 @@ gazetted: "2025-12-22"
 
 # Land Transport (Approved Vehicle Surveillance Equipment) Notice (No 2) 2025
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/326-land-transport-approved-vehicle-surveillance-equipment-notice-no-2-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2025/326-land-transport-approved-vehicle-surveillance-equipment-notice-no-2-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2025/326-land-transport-approved-vehicle-surveillance-equipment-notice-no-2-2025.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2025/326/en/2026-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/326-land-transport-approved-vehicle-surveillance-equipment-notice-no-2-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2025/326-land-transport-approved-vehicle-surveillance-equipment-notice-no-2-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2025/326-land-transport-approved-vehicle-surveillance-equipment-notice-no-2-2025.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2025/326/en/2026-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 February 2026
+**Version as at:** 29 October 2026
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-This notice is administered by the Ministry of Transport.
+This notice is administered by the Ministry for Cities, Environment, Regions, and Transport.
 
 This notice is made by the Minister of Transport under [section 2(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM433619) of the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612).
 
@@ -124,7 +124,16 @@ The vehicle surveillance equipment to which this clause applies is the Redflex H
 - (b) with or without any 1 or more items of supplementary equipment, or other auxiliary equipment of any kind; and
 - (c) whether configured—
   - (i) as a Redflex Halo red light and speed camera system; or
-  - (ii) as a Redflex Halo speed and average speed camera system.
+  - (ii) as a Redflex Halo speed and average speed camera system; and
+- (d) equipped with either—
+  - (i) a Smartmicro Type-42 radar; or
+  - (ii) a Smartmicro Type-48 radar.
+
+<details><summary>Amendment history</summary>
+
+- Clause 9(d): inserted, on 29 October 2026, by [clause 4](../2026/299-land-transport-approved-vehicle-surveillance-equipment-notice-no-2-2025.md#LMS1672483) of the Land Transport (Approved Vehicle Surveillance Equipment) Notice (No 2) 2025 Amendment Notice 2026 (SL 2026/299).
+
+</details>
 
 <a id="LMS1558270"></a>
 
@@ -202,5 +211,7 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Land Transport (Approved Vehicle Surveillance Equipment) Notice (No 2) 2025 Amendment Notice 2026](../2026/299-land-transport-approved-vehicle-surveillance-equipment-notice-no-2-2025.md#LMS1672477) (SL 2026/299)
 
 Land Transport (Approved Vehicle Surveillance Equipment) Notice (No 2) 2025 (SL 2025/326): [clause 13(3)](#LMS1558273)
