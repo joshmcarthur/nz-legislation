@@ -10,9 +10,9 @@ gazetted: "1996-12-05"
 
 # Oranga Tamariki (Residential Care) Regulations 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/354-children-young-persons-and-their-families-residential-care-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/354-children-young-persons-and-their-families-residential-care-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/354-children-young-persons-and-their-families-residential-care-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/354/en/2026-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/354-children-young-persons-and-their-families-residential-care-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/354-children-young-persons-and-their-families-residential-care-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/354-children-young-persons-and-their-families-residential-care-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/354/en/2026-10-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 October 2026
+**Version as at:** 30 October 2026
 
 **Former title:** Children, Young Persons, and Their Families (Residential Care) Regulations 1996
 
@@ -308,14 +308,13 @@ In these regulations, unless the context otherwise requires,—
 
 #### 6 Right to wear own clothing and articles of adornment
 
-(1) Subject to subclauses (5) to (7), every child or young person in a residence is entitled—
+(1) Subject to subclause (5) and to [section 320W](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#LMS1686885) of the Act, a child or young person in a residence is entitled to wear their own clothes if those clothes are adequate and suitable.
 
-- (a) to wear his or her own clothes if those clothes are adequate and suitable; and
-- (b) to wear his or her own articles of adornment.
+(1A) Subject to subclauses (5) and (6), a child or young person in a residence is entitled to wear their own articles of adornment.
 
 (2) Every child or young person in a residence who does not have adequate and suitable clothes of his or her own shall be provided with adequate and suitable clothes to wear in the residence and on discharge from the residence.
 
-(3) In determining, for the purposes of subclauses (1)(a) and (2), whether clothes are adequate and suitable for any particular child or young person, due regard shall be had to the personal preferences of that child or young person as to the style of clothes he or she wishes to wear.
+(3) In determining, for the purposes of subclauses (1) and (2), whether clothes are adequate and suitable for any particular child or young person, due regard shall be had to the personal preferences of that child or young person as to the style of clothes he or she wishes to wear.
 
 (4) The clothes of any child or young person admitted to a residence may be removed, inspected, and, if necessary, cleaned before being returned to that child or young person.
 
@@ -332,6 +331,9 @@ In these regulations, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Regulation 6(1): replaced, on 30 October 2026, by [regulation 4(1)](../2026/343-oranga-tamariki-residential-care-amendment-regulations-no-3-2026.md#LMS1687155) of the Oranga Tamariki (Residential Care) Amendment Regulations (No 3) 2026 (SL 2026/343).
+- Regulation 6(1A): inserted, on 30 October 2026, by [regulation 4(1)](../2026/343-oranga-tamariki-residential-care-amendment-regulations-no-3-2026.md#LMS1687155) of the Oranga Tamariki (Residential Care) Amendment Regulations (No 3) 2026 (SL 2026/343).
+- Regulation 6(3): amended, on 30 October 2026, by [regulation 4(2)](../2026/343-oranga-tamariki-residential-care-amendment-regulations-no-3-2026.md#LMS1687155) of the Oranga Tamariki (Residential Care) Amendment Regulations (No 3) 2026 (SL 2026/343).
 - Regulation 6(8): inserted, on 1 July 2019, by [regulation 6](../2018/112-oranga-tamariki-residential-care-amendment-regulations-2018.md#LMS57206) of the Oranga Tamariki (Residential Care) Amendment Regulations 2018 (LI 2018/112).
 
 </details>
@@ -2124,6 +2126,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Oranga Tamariki (Residential Care) Amendment Regulations (No 3) 2026](../2026/343-oranga-tamariki-residential-care-amendment-regulations-no-3-2026.md#LMS1687149) (SL 2026/343)
 
 Emergency Management Act 2026 (2026 No 53): [section 235](../../../act/public/2026/53-emergency-management-act-2026.md#LMS1591668)
 
