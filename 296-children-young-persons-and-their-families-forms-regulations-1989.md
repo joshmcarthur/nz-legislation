@@ -10,9 +10,9 @@ gazetted: "1989-10-12"
 
 # Oranga Tamariki (Forms) Regulations 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/296-children-young-persons-and-their-families-forms-regulations-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1989/296-children-young-persons-and-their-families-forms-regulations-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1989/296-children-young-persons-and-their-families-forms-regulations-1989.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1989/296/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/296-children-young-persons-and-their-families-forms-regulations-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1989/296-children-young-persons-and-their-families-forms-regulations-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1989/296-children-young-persons-and-their-families-forms-regulations-1989.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1989/296/en/2026-10-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 July 2017
+**Version as at:** 30 October 2026
 
 **Former title:** Children, Young Persons, and Their Families (Forms) Regulations 1989
 
@@ -24,13 +24,13 @@ At Wellington this 9th day of October 1989
 
 Present:<br> His Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+This is an official version for the purposes of [section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
-These regulations are administered by the Ministry for Vulnerable Children, Oranga Tamariki.
+These regulations are administered by Oranga Tamariki—Ministry for Children.
 
-Pursuant to [section 447](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM155080) of the Oranga Tamariki Act 1989, and to section 9 of the Regulations Act 1936, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
+Pursuant to [section 447](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM155080) of the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087), and to section 9 of the Regulations Act 1936, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
 
 **Regulations**
 
@@ -169,9 +169,9 @@ In exercising the authority conferred by this warrant you may—
   - (i) remove or detain, by force if necessary, the child (*or* young person) and place the child (*or* young person) in the custody of the chief executive of the responsible department; or
   - (ii) where the child (*or* young person) is in a hospital, direct the Medical Superintendent of that hospital to keep the child (*or* young person) in the hospital.
 
-When executing this warrant you are required to comply with [sections 101(2)](../../../act/public/2012/24-search-and-surveillance-act-2012.md#DLM2136794) and [131](../../../act/public/2012/24-search-and-surveillance-act-2012.md#DLM2136838) of the Search and Surveillance Act 2012.
+When executing this warrant you are required to comply with [sections 101(2)](../../../act/public/2012/24-search-and-surveillance-act-2012.md#DLM2136792) and [131](../../../act/public/2012/24-search-and-surveillance-act-2012.md#DLM2136838) of the Search and Surveillance Act 2012.
 
-The issue of this warrant also authorises a social worker to arrange for the child (*or* young person) to be medically examined by a  medical practitioner under [section 53](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150032) of the Oranga Tamariki Act 1989. This is subject to the restrictions in that section and in sections [54](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150035) and [55](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150036) of that Act.
+The issue of this warrant also authorises a social worker to arrange for the child (*or* young person) to be medically examined by a medical practitioner under [section 53](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150032) of the Oranga Tamariki Act 1989. This is subject to the restrictions in that section and in [sections 54](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150035) and [55](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150036) of that Act.
 
 If it is not possible or practicable for you to have this warrant in your possession at the time of execution, one of the following documents may be executed in accordance with [section 105](../../../act/public/2012/24-search-and-surveillance-act-2012.md#DLM2136797) of the Search and Surveillance Act 2012:
 
@@ -415,6 +415,63 @@ The office of the District Court is open from \[*time*\] to \[*time*\] on Monday
 
 </details>
 
+<a id="LMS1697490"></a>
+
+### 8 Application for young serious offender declaration
+
+[Section 320E](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#LMS1686239), Oranga Tamariki Act 1989
+
+In the Youth Court at \[*place*\]
+
+###### **To** the Registrar of the Youth Court at \[*place*\]
+
+and
+
+**To** \[*names and addresses of the persons intended to be served with the application*\]
+
+- (1) A young serious offender declaration under [section 320J](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#LMS1686244) of the Oranga Tamariki Act 1989 in respect of \[*full name of young person, address, date of birth*\] is sought on the following grounds: \[*specify grounds*\].
+- (2) The following evidence is relied upon in support of this application: \[*list any evidence relied upon in support of the application*\].
+
+Date:
+
+Signature:
+
+(Crown prosecutor/Police prosecutor/constable\*)
+
+|  |
+| --- |
+| \*Select one. |
+
+\*This application is the original.
+
+**or**
+
+\*This application is an amended version of \[*identify version*\].
+
+|  |
+| --- |
+| \*Select the paragraph that applies. |
+
+This application is filed by \[*full name*\], whose address for service is \[*address*\].
+
+###### Date of hearing
+
+*The Registrar is to complete the following appointment for hearing.*
+
+I appoint \[*date, time*\] at the Youth Court at \[*place*\] for the hearing of this application.
+
+Date:
+
+Signature:
+
+(Registrar)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 8: inserted, on 30 October 2026, by [regulation 4](../2026/344-oranga-tamariki-forms-amendment-regulations-2026.md#LMS1687222) of the Oranga Tamariki (Forms) Amendment Regulations 2026 (SL 2026/344).
+
+</details>
+
 <a id="DLM133311"></a>
 
 ## Schedule 2 Regulations revoked
@@ -445,25 +502,29 @@ The office of the District Court is open from \[*time*\] to \[*time*\] on Monday
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 12 October 1989.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Oranga Tamariki (Forms) Regulations 1989 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Oranga Tamariki (Forms) Regulations 1989 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+[Oranga Tamariki (Forms) Amendment Regulations 2026](../2026/344-oranga-tamariki-forms-amendment-regulations-2026.md#LMS1687216) (SL 2026/344)
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
