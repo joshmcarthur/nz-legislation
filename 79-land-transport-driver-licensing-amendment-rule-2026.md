@@ -10,7 +10,9 @@ gazetted: "2026-04-09"
 
 # Land Transport (Driver Licensing) Amendment Rule 2026
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2026/79-land-transport-driver-licensing-amendment-rule-2026.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2026/79-land-transport-driver-licensing-amendment-rule-2026.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2026/79-land-transport-driver-licensing-amendment-rule-2026.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2026/79/en/2026-04-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2026/79-land-transport-driver-licensing-amendment-rule-2026.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2026/79-land-transport-driver-licensing-amendment-rule-2026.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2026/79-land-transport-driver-licensing-amendment-rule-2026.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2026/79/en/2026-10-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 30 October 2026
 
 Cindy Kiro, Governor-General
 
@@ -19,6 +21,12 @@ Cindy Kiro, Governor-General
 At Wellington this 7th day of April 2026
 
 Present:<br>Her Excellency the Governor-General in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This rule is administered by the Ministry for Cities, Environment, Regions, and Transport.
 
 This ordinary rule is made under [sections 152A](../../../act/public/1998/110-land-transport-act-1998.md#DLM3820364) and [168F](../../../act/public/1998/110-land-transport-act-1998.md#LMS481881) of the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612)—
 
@@ -197,7 +205,7 @@ After [clause 18](../1999/100-land-transport-driver-licensing-rule-1999.md#DLM28
 >
 > #### 18B Additional requirement relating to recording of demerit points
 >
-> (1) This clause applies if the holder of a Class 1R licence has demerit points recorded against them for an offence described in Schedule 2 of the Land Transport (Offences and Penalties) Regulations 1999 (a **recording of demerit points**).
+> (1) This clause applies if the holder of a Class 1R licence has demerit points recorded against them for an offence committed while holding that licence and described in Schedule 2 of the Land Transport (Offences and Penalties) Regulations 1999 (a **recording of demerit points**).
 >
 > (2) The person must hold the Class 1R licence for an additional 6 months for each recording of demerit points before the person is eligible to be issued with a Class 1 full licence under clause 19.
 >
@@ -205,6 +213,12 @@ After [clause 18](../1999/100-land-transport-driver-licensing-rule-1999.md#DLM28
 >
 > - (a) if the person was not eligible to be issued with a Class 1 full licence on the date on which they committed the offence, the additional 6-month period starts on the date on which the person would otherwise have been eligible; or
 > - (b) if the person was eligible to be issued with a Class 1 full licence on the date on which they committed the offence, the additional 6-month period starts on the date on which the person committed the offence.
+
+<details><summary>Amendment history</summary>
+
+- Clause 13: amended, on 30 October 2026, by [clause 8](323-land-transport-driver-licensing-amendment-rule-no-3-2026.md#LMS1676092) of the Land Transport (Driver Licensing) Amendment Rule (No 3) 2026 (SL 2026/323).
+
+</details>
 
 <a id="LMS1583857"></a>
 
@@ -623,7 +637,7 @@ Revoke [clause 9](../2024/222-land-transport-driver-licensing-amendment-rule-202
 >
 > (1) Subclause (2) applies to a holder of a Class 1R licence who has demerit points recorded against them for an offence described in Schedule 2 of the Land Transport (Offences and Penalties) Regulations 1999 on or after 7 May 2026 but before 25 January 2027.
 >
-> (2) On and from 25 January 2027, the person is not eligible to apply for the issue of a Class 1 full licence until after the expiry of any additional time period that would have been imposed on that person had clause 18B of this rule (inserted by clause 12 of the Land Transport (Driver Licensing) Amendment Rule 2026) been in force at the time the demerit points were recorded.
+> (2) On and from 25 January 2027, the person is not eligible to apply for the issue of a Class 1 full licence until after the expiry of any additional time period that would have been imposed on that person had clause 18B of this rule (inserted by clause 13 of the Land Transport (Driver Licensing) Amendment Rule 2026) been in force at the time the demerit points were recorded.
 >
 > ### Subpart 2 Provision commencing on 30 September 2026
 >
@@ -645,84 +659,34 @@ Revoke [clause 9](../2024/222-land-transport-driver-licensing-amendment-rule-202
 >
 > (2) The approval of any course approved by the Director under clause 93(a) or (f) before 25 January 2027 is revoked on 25 January 2027.
 
+<details><summary>Amendment history</summary>
+
+- Schedule: amended, on 30 October 2026, by [clause 9](323-land-transport-driver-licensing-amendment-rule-no-3-2026.md#LMS1676093) of the Land Transport (Driver Licensing) Amendment Rule (No 3) 2026 (SL 2026/323).
+
+</details>
+
 Rachel Hayward,<br>Clerk of the Executive Council.
-
-<a id="LMS1583909"></a>
-
-## Explanatory note
-
-**This note is not part of the rule but is intended to indicate its general effect.**
-
-This rule, which mostly comes into force on 25 January 2027, amends the [Land Transport (Driver Licensing) Rule 1999](../1999/100-land-transport-driver-licensing-rule-1999.md#DLM280561) (the **principal rule**) to implement changes to the licensing system for Class 1 (car) driver licences and to the approval and oversight of driving-related course providers (**course providers**).
-
-However, *[clauses 26(1)](#LMS1583869), [27(1)](#LMS1583870), [28 to 34](#LMS1583880), and [35(2)](#LMS1583895)* of this rule (which relate to course and course provider approvals and a transitional provision) come into force on 30 September 2026. *[Clauses 5](#LMS1584017) and [35(1)](#LMS1583895)* (which provide for a new transitional schedule and a transitional provision in relation to holders of Class 1R driver licences who have demerit points recorded against them for a specified offence on or after 7 May 2026 but before 25 January 2027) comes into force on 7 May 2026.
-
-*[Clauses 36 to 42](#LMS1584204)* (which make consequential amendments to the [Land Transport (Driver Licensing) Amendment Rule 2024](../2024/222-land-transport-driver-licensing-amendment-rule-2024.md#LMS1000131)) also come into force on 7 May 2026. The Land Transport (Driver Licensing) Amendment Rule 2024 makes amendments to the transitional schedule in the principal rule that do not come into force until 1 November 2026. Some of those proposed amendments will now be made by this rule.
-
-#### Changes to licensing system for Class 1 driver licences
-
-The changes to the licensing system for Class 1 driver licences—
-
-- remove the requirement for an applicant for a full driver licence to sit a practical test:
-- move the testing of an applicant’s hazard perception skills from the full driver licence practical test to the restricted driver licence practical test:
-- provide that the holder of a Class 1R driver licence who has pending demerit points for a specified offence is not allowed to apply for a Class 1 full driver licence:
-- require the holder of a Class 1R driver licence who has demerit points recorded against them for a specified offence to hold that licence for an additional 6 months for each offence before they are allowed to apply for a Class 1 full driver licence:
-- remove the requirement for an applicant for a restricted or full driver licence to sit an eyesight test:
-- extend the learner period for an applicant for a Class 1R licence who is under 25 years of age from 6 months to 12 months, with the option to reduce it back to 6 months if the applicant completes an approved practical driving course or the required number of supervised driving hours:
-- reduce the restricted period for an applicant for a Class 1 full licence who is 17 years and 6 months of age or over to 12 months and remove the option to reduce the restricted period if the applicant completes an approved practical driving course:
-- remove the option to reduce the restricted period for an applicant for a Class 1 full licence who is 25 years of age or over from 6 months to 3 months if the applicant completes an approved practical driving course:
-- enable an online applicant for a Class 1 full licence to reuse the photograph on their Class 1R licence on their Class 1 full licence in certain circumstances:
-- add an additional statement in relation to the service of any infringement notices to the content of the form that a person who is applying for a full Class 1 licence driver licence must complete.
-
-The holder of an overseas driver licence or permit that is equivalent to a New Zealand Class 1 full driver licence who wants to convert their overseas driver licence or permit to a New Zealand Class 1 full driver licence is still required to sit the practical test.
-
-A person who wants to renew a Class 1 full driver licence that has been expired for more than 5 years will be required to sit the practical test for a Class 1R driver licence. A person who wants to reinstate a Class 1 full driver licence, or to replace it after it has been revoked on medical grounds, will also be required to sit the practical test for a Class 1R driver licence.
-
-This rule enables the Director of Land Transport (the **Director**) to make a transport instrument in relation to supervised driving hours (an applicant for a Class 1R licence who is under 25 years of age must complete supervised driving hours if they want to reduce the learner period).
-
-The Director is also empowered to approve practical driving courses for persons who want to reduce the learner period.
-
-This rule inserts a transitional provision in relation to holders of Class 1R driver licences who have demerit points recorded against them for a specified offence on or after 7 May 2026 but before 25 January 2027. If those persons want to apply for a Class 1 full driver licence on and from 25 January 2027, they will be required to wait an additional 6 months for each recording of demerit points before they are able to do so.
-
-#### Changes to approval and oversight of course providers
-
-The changes to the approval and oversight of course providers—
-
-- add a requirement that the Director must be satisfied that an applicant for approval as a course provider is a fit and proper person to be a course provider (or that the person in control of the applicant is a fit and proper person):
-- empower the Director to revoke or suspend approval as a course provider if the Director is satisfied that the course provider, or any other person who is in control of the course provider, is not a fit and proper person to be a course provider:
-- empower the Director to disqualify, for a maximum period of 10 years, a course provider, or any other person who was in control of the course provider and whose fitness and propriety was the basis of, or contributed to, the decision to revoke the approval of the course provider, from applying for approval as a course provider:
-- provide that approval as a course provider will be for a 5-year term:
-- require a person who already has approval as a course provider to apply for a new approval under this rule:
-- empower the Director to impose conditions under which a course provider must conduct courses at any time (not just when approving the course provider) and to revoke or amend any conditions previously imposed on a course provider:
-- enable a course provider to surrender their approval:
-- provide that approval may not be transferred, assigned, or leased.
-
-The amendments also insert into the principal rule procedures in relation to the fit and proper person test and adverse decisions in respect of course provider approvals.
-
-This rule inserts a transitional provision in relation to course providers who were granted approval before 30 September 2026. Those persons must apply for a new approval no later than 25 January 2028. If a provider fails to apply in time, the Director may treat their existing approval as having expired on 25 January 2028.
-
-This rule also inserts a transitional provision in relation to advanced driving skills and driving improvement courses that were approved by the Director before 25 January 2027. The approval for those courses is revoked on that date.
-
-#### Other amendments
-
-This rule also—
-
-- replaces the identity credentials that are required in relation to online applications with requirements to be set out in a transport instrument made by the Director:
-- removes the requirement for an applicant for a Class 6 (motorcycle) restricted or full driver licence to sit an eyesight test:
-- broadens the ways in which a person who wants to obtain specified classes of licence can prove that they have successfully completed an approved course:
-- increases from 5 to 6 years the period during which a person who wants to obtain specified types of endorsement may rely on having previously passed a practical driving test.
-
-**Regulatory impact statement**
-
-The Ministry of Transport produced a regulatory impact statement and a cost recovery impact statement on 13 August 2025 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-A copy of the regulatory impact statement and the cost recovery impact statement can be found at—
-
-- https://www.transport.govt.nz/area-of-interest/safety/driver-licensing-system
-- https://www.regulation.govt.nz/our-work/regulatory-impact-statements/
 
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 9 April 2026.
 
-This rule is administered by the Ministry of Transport.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Land Transport (Driver Licensing) Amendment Rule 2026 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Land Transport (Driver Licensing) Amendment Rule (No 3) 2026 (SL 2026/323): [Part 2](323-land-transport-driver-licensing-amendment-rule-no-3-2026.md#LMS1676094)
