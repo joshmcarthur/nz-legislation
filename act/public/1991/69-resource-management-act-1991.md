@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Resource Management Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2026-10-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2026-10-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 October 2026
+**Version as at:** 30 October 2026
 
 **Assent:** 22 July 1991
 
@@ -368,6 +368,8 @@ but does not include any production land
 
 **infringed boundary**, in relation to a boundary activity, has the meaning given in [section 87AAB](#DLM7471355)
 
+**initial national standard** has the meaning given in [clause 10](../2026/70-planning-act-2026.md#LMS1651539) of Schedule 1 of the Planning Act 2026
+
 **intensification planning instrument** or **IPI** has the meaning set out in [section 80E(1)](#LMS634001)
 
 **intensification streamlined planning process** or **ISPP** means the planning process set out in [subpart 5A](#LMS633995) of Part 5 and [Part 6](#LMS634232) of Schedule 1
@@ -675,6 +677,8 @@ and **production** has a corresponding meaning
 - (b) a tier 2 territorial authority that is required by regulations made under [section 80I(1)](#LMS634099) to prepare and notify an IPI:
 - (c) a tier 3 territorial authority that is required by regulations made under [section 80K(1)](#LMS634106) to prepare and notify an IPI
 
+**specified transition date** has the meaning given in [clause 1](../2026/70-planning-act-2026.md#LMS1529093) of Schedule 1 of the Planning Act 2026
+
 **State highway** has the same meaning as in [section 2(1)](../1989/75-transit-new-zealand-act-1989.md#DLM173374) of the Government Roading Powers Act 1989
 
 **stormwater environmental performance standard** means a stormwater environmental performance standard made under [section 139A](../2021/36-water-services-act-2021.md#LMS914658) of the Water Services Act 2021
@@ -905,6 +909,7 @@ and **production** has a corresponding meaning
 - Section 2(1) **infrastructure** paragraph (j): amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 2(1) **infrastructure design solution**: inserted, on 27 August 2025, by [section 69(3)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463494) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 2(1) **infringed boundary**: inserted, on 18 October 2017, by [section 124(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669359) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 2(1) **initial national standard**: inserted, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 2(1) **intensification planning instrument** or **IPI**: inserted, on 21 December 2021, by [section 4](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566093) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
 - Section 2(1) **intensification streamlined planning process** or **ISPP**: inserted, on 21 December 2021, by [section 4](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566093) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
 - Section 2(1) **internal waters**: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
@@ -1003,6 +1008,7 @@ and **production** has a corresponding meaning
 - Section 2(1) **spat catching**: repealed, on 1 January 2005, by [section 4(1)](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323789) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
 - Section 2(1) **specified energy activity**: inserted, on 21 August 2025, by [section 4](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1014973) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
 - Section 2(1) **specified territorial authority**: inserted, on 21 December 2021, by [section 4](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566093) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+- Section 2(1) **specified transition date**: inserted, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 2(2) **State highway**: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) **stormwater environmental performance standard**: inserted, on 27 August 2025, by [section 69(3)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463494) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 2(1) **structure**: amended, on 7 July 1993, by [section 2(18)](../1993/65-resource-management-amendment-act-1993.md#DLM302699) of the Resource Management Amendment Act 1993 (1993 No 65).
@@ -1228,7 +1234,7 @@ The transitional, savings, and related provisions set out in [Schedule 12](#DLM2
 - (a) is a use of land within the meaning of [section 9](#DLM231918); and
 - (b) the Minister of Defence certifies is necessary for reasons of national security.
 
-(3) [Section 9(3)](#DLM231918) does not apply to any work or activity of the Crown within the boundaries of any area of land held or managed under the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) or any other Act specified in [Schedule 1](../1987/65-conservation-act-1987.md#DLM107200) of that Act (other than land held for administrative purposes) that—
+(3) [Section 9(1)](#DLM231918), to the extent that it relates to a rule in an initial national standard, and [section 9(3)](#DLM231918) do not apply to any work or activity of the Crown within the boundaries of any area of land held or managed under the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) or any other Act specified in [Schedule 1](../1987/65-conservation-act-1987.md#DLM107200) of that Act (other than land held for administrative purposes) that—
 
 - (a) is consistent with a conservation management strategy, conservation management plan, or management plan established under the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) or any other Act specified in [Schedule 1](../1987/65-conservation-act-1987.md#DLM107200) of that Act; and
 - (b) does not have a significant adverse effect beyond the boundary of the area of land.
@@ -1284,7 +1290,7 @@ The transitional, savings, and related provisions set out in [Schedule 12](#DLM2
 
 - Section 4(1): replaced, on 1 October 2009, by [section 6(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218485) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 4(3): replaced, on 7 July 1993, by [section 5](../1993/65-resource-management-amendment-act-1993.md#DLM303303) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 4(3): amended, on 1 October 2009, by [section 6(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218485) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 4(3): amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 4(3A): inserted, on 8 December 2009, by [section 5](../2009/60-corrections-use-of-court-cells-amendment-act-2009.md#DLM2581010) of the Corrections (Use of Court Cells) Amendment Act 2009 (2009 No 60).
 - Section 4(4): repealed, on 7 July 1993, by [section 5](../1993/65-resource-management-amendment-act-1993.md#DLM303303) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 4(5): replaced, on 1 October 2009, by [section 6(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218485) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
@@ -1401,7 +1407,7 @@ In achieving the purpose of this Act, all persons exercising functions and power
 
 #### 9 Restrictions on use of land
 
-(1) No person may use land in a manner that contravenes a national environmental standard unless the use—
+(1) No person may use land in a manner that contravenes a national environmental standard or a rule in an initial national standard unless the use—
 
 - (a) is expressly allowed by a resource consent; or
 - (b) is allowed by [section 10](#DLM231927); or
@@ -1424,16 +1430,18 @@ In achieving the purpose of this Act, all persons exercising functions and power
 
 (4) No person may contravene [section 176](#DLM236261), [178](#DLM236271), [193](#DLM236733), or [194](#DLM236736) unless the person obtains the prior written consent of the requiring authority or the heritage protection authority.
 
-(5) This section applies to overflying by aircraft only to the extent to which noise emission controls for airports have been prescribed by a national environmental standard or set by a territorial authority.
+(5) This section applies to overflying by aircraft only to the extent to which noise emission controls for airports have been prescribed by a national environmental standard or a rule in an initial national standard or set by a territorial authority.
 
 (6) This section does not apply to use of the coastal marine area.
 
 <details><summary>Amendment history</summary>
 
 - Section 9: replaced, on 1 October 2009, by [section 7](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218486) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 9(1): amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 9(1)(e): inserted, on 27 August 2025, by [section 70(1)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463495) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 9(2)(c): inserted, on 27 August 2025, by [section 70(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463495) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 9(3)(d): inserted, on 27 August 2025, by [section 70(3)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463495) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 9(5): amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
 
@@ -1543,7 +1551,7 @@ In achieving the purpose of this Act, all persons exercising functions and power
 
 (1) No person may subdivide land, within the meaning of [section 218](#DLM236787), unless the subdivision is—
 
-- (a) first, expressly allowed by a national environmental standard, a rule in a district plan as well as a rule in a proposed district plan for the same district (if there is one), or a resource consent; and second, is shown on one of the following:
+- (a) first, expressly allowed by a national environmental standard, a rule in an initial national standard, a rule in a district plan as well as a rule in a proposed district plan for the same district (if there is one), or a resource consent; and second, is shown on one of the following:
   - (i) a survey plan, as defined in paragraph (a)(i) of the definition of survey plan in [section 2(1)](#DLM230272), deposited under [Part 10](#DLM236786) by the Registrar-General of Land; or
   - (ii) a survey plan, as defined in paragraph (a)(ii) of the definition of survey plan in [section 2(1)](#DLM230272), approved as described in [section 228](#DLM237248) by the Chief Surveyor; or
   - (iii) a survey plan, as defined in paragraph (b) of the definition of survey plan in [section 2(1)](#DLM230272), deposited under [Part 10](#DLM236786) by the Registrar-General of Land; or
@@ -1561,6 +1569,7 @@ In achieving the purpose of this Act, all persons exercising functions and power
 <details><summary>Amendment history</summary>
 
 - Section 11(1)(a): replaced, on 1 July 2020, by [section 7(1)](../2020/30-resource-management-amendment-act-2020.md#LMS259106) of the Resource Management Amendment Act 2020 (2020 No 30).
+- Section 11(1)(a): amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 11(1)(c): amended, on 7 July 1993, by [section 9(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303308) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 11(1)(c): amended, on 1 July 1993, pursuant to [section 362(2)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM293026) of Te Ture Whenua Maori Act 1993 (1993 No 4).
 - Section 11(1)(ca): inserted, on 7 July 1993, by [section 9(3)](../1993/65-resource-management-amendment-act-1993.md#DLM303308) of the Resource Management Amendment Act 1993 (1993 No 65).
@@ -1589,9 +1598,9 @@ In achieving the purpose of this Act, all persons exercising functions and power
 - (f) introduce or plant any exotic or introduced plant in, on, or under the foreshore or seabed; or
 - (g) destroy, damage, or disturb any foreshore or seabed (other than for the purpose of lawfully harvesting any plant or animal) in a manner that has or is likely to have an adverse effect on historic heritage—
 
-unless expressly allowed by a national environmental standard, a wastewater environmental performance standard, a stormwater environmental performance standard, an infrastructure design solution, a rule in a regional coastal plan as well as a rule in a proposed regional coastal plan for the same region (if there is one), or a resource consent.
+unless expressly allowed by a national environmental standard, a rule in an initial national standard, a wastewater environmental performance standard, a stormwater environmental performance standard, an infrastructure design solution, a rule in a regional coastal plan as well as a rule in a proposed regional coastal plan for the same region (if there is one), or a resource consent.
 
-(2) No person may, unless expressly allowed by a national environmental standard, a wastewater environmental performance standard, a stormwater environmental performance standard, an infrastructure design solution, a rule in a regional coastal plan or in any proposed regional coastal plan for the same region, or a resource consent,—
+(2) No person may, unless expressly allowed by a national environmental standard, a rule in an initial national standard, a wastewater environmental performance standard, a stormwater environmental performance standard, an infrastructure design solution, a rule in a regional coastal plan or in any proposed regional coastal plan for the same region, or a resource consent,—
 
 - (a) occupy any part of the common marine and coastal area; or
 - (b) remove any sand, shingle, shell, or other natural material from that area.
@@ -1601,14 +1610,14 @@ unless expressly allowed by a national environmental standard, a wastewater envi
 - (a) in, on, under, or over any coastal marine area; or
 - (b) in relation to any natural and physical resources contained within any coastal marine area,—
 
-in a manner that contravenes a national environmental standard, a wastewater environmental performance standard, a stormwater environmental performance standard, an infrastructure design solution, a rule in a regional coastal plan, or a rule in a proposed regional coastal plan for the same region (if there is one) unless the activity is expressly allowed by a resource consent or allowed by [section 20A](#DLM232526) (certain existing lawful activities allowed).
+in a manner that contravenes a national environmental standard, a rule in an initial national standard, a wastewater environmental performance standard, a stormwater environmental performance standard, an infrastructure design solution, a rule in a regional coastal plan, or a rule in a proposed regional coastal plan for the same region (if there is one) unless the activity is expressly allowed by a resource consent or allowed by [section 20A](#DLM232526) (certain existing lawful activities allowed).
 
 (4) In this Act,—
 
 - (a) *\[Repealed\]*
-- (b) **remove any sand, shingle, shell, or other natural material** means to take any of that material in such quantities or in such circumstances that, but for the national environmental standard, the wastewater environmental performance standard, the stormwater environmental performance standard, the infrastructure design solution, or the rule in the regional coastal plan or the holding of a resource consent, a licence or profit à prendre to do so would be necessary.
+- (b) **remove any sand, shingle, shell, or other natural material** means to take any of that material in such quantities or in such circumstances that, but for the national environmental standard or a rule in an initial national standard, the wastewater environmental performance standard, the stormwater environmental performance standard, the infrastructure design solution, or the rule in the regional coastal plan or the holding of a resource consent, a licence or profit à prendre to do so would be necessary.
 
-(5) This section applies to overflying by aircraft only to the extent to which noise emission controls for airports within the coastal marine area have been prescribed by a national environmental standard or set by a regional council.
+(5) This section applies to overflying by aircraft only to the extent to which noise emission controls for airports within the coastal marine area have been prescribed by a national environmental standard or a rule in an initial national standard or set by a regional council.
 
 (6) This section shall not apply to anything to which [section 15A](#DLM231983) or [15B](#DLM231985) applies.
 
@@ -1616,24 +1625,30 @@ in a manner that contravenes a national environmental standard, a wastewater env
 
 <details><summary>Amendment history</summary>
 
+- Section 12(1): amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Section 12(1): amended, on 27 August 2025, by [section 71(1)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463497) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 12(1): amended, on 1 October 2009, by [section 12(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218494) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 12(1): amended, on 7 July 1993, by [section 10(1)(a)](../1993/65-resource-management-amendment-act-1993.md#DLM303309) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 12(1): amended, on 7 July 1993, by [section 10(1)(b)](../1993/65-resource-management-amendment-act-1993.md#DLM303309) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 12(1)(f): amended, on 1 August 2003, by [section 6](../2003/23-resource-management-amendment-act-2003.md#DLM195933) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 12(1)(g): inserted, on 1 August 2003, by [section 6](../2003/23-resource-management-amendment-act-2003.md#DLM195933) of the Resource Management Amendment Act 2003 (2003 No 23).
-- Section 12(1): amended, on 27 August 2025, by [section 71(1)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463497) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 12(2): replaced, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 12(2): amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 12(2): amended, on 27 August 2025, by [section 71(1)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463497) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
-- Section 12(3): amended, on 1 October 2009, by [section 12(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218494) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 12(3): amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 12(3): amended, on 1 August 2003, by [section 95](../2003/23-resource-management-amendment-act-2003.md#DLM196396) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 12(3)(b): amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 12(3)(b): amended, on 27 August 2025, by [section 71(1)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463497) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 12(3)(b): amended, on 1 October 2009, by [section 12(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218494) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 12(4): amended, on 17 December 1997, by [section 4(2)](../1997/104-resource-management-amendment-act-1997.md#DLM421703) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Section 12(4): amended, on 7 July 1993, by [section 10(3)](../1993/65-resource-management-amendment-act-1993.md#DLM303309) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 12(4)(a): repealed, on 1 January 2005, by [section 5](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323916) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
+- Section 12(4)(b): amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 12(4)(b) **remove any sand, shingle, shell, or other natural material**: amended, on 27 August 2025, by [section 71(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463497) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 12(4)(b): amended, on 1 October 2009, by [section 12(4)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218494) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 12(4)(b): amended, on 7 July 1993, by [section 10(5)](../1993/65-resource-management-amendment-act-1993.md#DLM303309) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 12(5): replaced, on 1 October 2009, by [section 12(5)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218494) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 12(5): amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 12(6): inserted, on 20 August 1998, by [section 4](../1994/105-resource-management-amendment-act-1994.md#DLM341403) of the Resource Management Amendment Act 1994 (1994 No 105).
 - Section 12(6): amended, on 20 August 1998, by [section 4(4)](../1997/104-resource-management-amendment-act-1997.md#DLM421703) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Section 12(7): inserted, on 19 April 2017, by [section 7](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669160) of the Resource Legislation Amendment Act 2017 (2017 No 15).
@@ -1678,9 +1693,9 @@ in a manner that contravenes a national environmental standard, a wastewater env
 - (d) deposit any substance in, on, or under the bed; or
 - (e) reclaim or drain the bed—
 
-unless expressly allowed by a national environmental standard, a wastewater environmental performance standard, a stormwater environmental performance standard, an infrastructure design solution, a rule in a regional plan as well as a rule in a proposed regional plan for the same region (if there is one), or a resource consent.
+unless expressly allowed by a national environmental standard, a rule in an initial national standard, a wastewater environmental performance standard, a stormwater environmental performance standard, an infrastructure design solution, a rule in a regional plan as well as a rule in a proposed regional plan for the same region (if there is one), or a resource consent.
 
-(2) No person may do an activity described in subsection (2A) in a manner that contravenes a national environmental standard, a wastewater environmental performance standard, a stormwater environmental performance standard, an infrastructure design solution, or a regional rule unless the activity—
+(2) No person may do an activity described in subsection (2A) in a manner that contravenes a national environmental standard, a rule in an initial national standard, a wastewater environmental performance standard, a stormwater environmental performance standard, an infrastructure design solution, or a regional rule unless the activity—
 
 - (a) is expressly allowed by a resource consent; or
 - (b) is an activity allowed by [section 20A](#DLM232526).
@@ -1700,9 +1715,11 @@ unless expressly allowed by a national environmental standard, a wastewater envi
 
 - Section 13 heading: amended, on 7 July 1993, by [section 11](../1993/65-resource-management-amendment-act-1993.md#DLM303311) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 13(1): replaced, on 7 July 1993, by [section 11](../1993/65-resource-management-amendment-act-1993.md#DLM303311) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 13(1): amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 13(1): amended, on 27 August 2025, by [section 72(1)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463498) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 13(1): amended, on 1 October 2009, by [section 13(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218495) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 13(2): replaced, on 1 October 2009, by [section 13(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218495) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 13(2): amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 13(2): amended, on 27 August 2025, by [section 72(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463498) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 13(2A): inserted, on 1 October 2009, by [section 13(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218495) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
@@ -1714,7 +1731,7 @@ unless expressly allowed by a national environmental standard, a wastewater envi
 
 #### 14 Restrictions relating to water
 
-(1) No person may take, use, dam, or divert any open coastal water, or take or use any heat or energy from any open coastal water, in a manner that contravenes a national environmental standard, a wastewater environmental performance standard, a stormwater environmental performance standard, an infrastructure design solution, or a regional rule unless the activity—
+(1) No person may take, use, dam, or divert any open coastal water, or take or use any heat or energy from any open coastal water, in a manner that contravenes a national environmental standard, a rule in an initial national standard, a wastewater environmental performance standard, a stormwater environmental performance standard, an infrastructure design solution, or a regional rule unless the activity—
 
 - (a) is expressly allowed by a resource consent; or
 - (b) is an activity allowed by [section 20A](#DLM232526).
@@ -1727,7 +1744,7 @@ unless expressly allowed by a national environmental standard, a wastewater envi
 
 (3) A person is not prohibited by subsection (2) from taking, using, damming, or diverting any water, heat, or energy if—
 
-- (a) the taking, using, damming, or diverting is expressly allowed by a national environmental standard, a wastewater environmental performance standard, a stormwater environmental performance standard, an infrastructure design solution, a rule in a regional plan as well as a rule in a proposed regional plan for the same region (if there is one), or a resource consent; or
+- (a) the taking, using, damming, or diverting is expressly allowed by a national environmental standard, a rule in an initial national standard, a wastewater environmental performance standard, a stormwater environmental performance standard, an infrastructure design solution, a rule in a regional plan as well as a rule in a proposed regional plan for the same region (if there is one), or a resource consent; or
 - (b) in the case of fresh water, the water, heat, or energy is required to be taken or used for—
   - (i) an individual's reasonable domestic needs; or
   - (ii) the reasonable needs of a person’s animals for drinking water,—
@@ -1741,9 +1758,11 @@ unless expressly allowed by a national environmental standard, a wastewater envi
 <details><summary>Amendment history</summary>
 
 - Section 14(1): replaced, on 1 October 2009, by [section 14(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218496) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 14(1): amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 14(1): amended, on 27 August 2025, by [section 73(1)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463499) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 14(2): replaced, on 1 October 2009, by [section 14(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218496) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 14(3): amended, on 1 October 2009, by [section 14(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218496) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 14(3)(a): amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 14(3)(a): amended, on 27 August 2025, by [section 73(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463499) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 14(3)(a): amended, on 1 October 2009, by [section 14(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218496) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 14(3)(b)(ii): amended, on 19 April 2017, by [section 8](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669161) of the Resource Legislation Amendment Act 2017 (2017 No 15).
@@ -1764,9 +1783,9 @@ unless expressly allowed by a national environmental standard, a wastewater envi
 - (c) contaminant from any industrial or trade premises into air; or
 - (d) contaminant from any industrial or trade premises onto or into land—
 
-unless the discharge is expressly allowed by a national environmental standard or other regulations, a wastewater environmental performance standard, a stormwater environmental performance standard, an infrastructure design solution, a rule in a regional plan as well as a rule in a proposed regional plan for the same region (if there is one), or a resource consent.
+unless the discharge is expressly allowed by a national environmental standard or other regulations, a rule in an initial national standard, a wastewater environmental performance standard, a stormwater environmental performance standard, an infrastructure design solution, a rule in a regional plan as well as a rule in a proposed regional plan for the same region (if there is one), or a resource consent.
 
-(2) No person may discharge a contaminant into the air, or into or onto land, from a place or any other source, whether moveable or not, in a manner that contravenes a national environmental standard, a wastewater environmental performance standard, a stormwater environmental performance standard, or an infrastructure design solution unless the discharge—
+(2) No person may discharge a contaminant into the air, or into or onto land, from a place or any other source, whether moveable or not, in a manner that contravenes a national environmental standard, a rule in an initial national standard, a wastewater environmental performance standard, a stormwater environmental performance standard, or an infrastructure design solution unless the discharge—
 
 - (a) is expressly allowed by other regulations; or
 - (b) is expressly allowed by a resource consent; or
@@ -1774,7 +1793,7 @@ unless the discharge is expressly allowed by a national environmental standard o
 
 (2A) No person may discharge a contaminant into the air, or into or onto land, from a place or any other source, whether moveable or not, in a manner that contravenes a regional rule unless the discharge—
 
-- (a) is expressly allowed by a national environmental standard or other regulations; or
+- (a) is expressly allowed by a national environmental standard or other regulations or a rule in an initial national standard; or
 - (aa) is expressly allowed by a wastewater environmental performance standard, a stormwater environmental performance standard, or an infrastructure design solution; or
 - (b) is expressly allowed by a resource consent; or
 - (c) is an activity allowed by [section 20A](#DLM232526).
@@ -1783,11 +1802,14 @@ unless the discharge is expressly allowed by a national environmental standard o
 
 <details><summary>Amendment history</summary>
 
+- Section 15(1): amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 15(1): amended, on 27 August 2025, by [section 74(1)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463500) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 15(1): amended, on 1 October 2009, by [section 15(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218497) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 15(2): replaced, on 1 October 2009, by [section 15(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218497) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 15(2): amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 15(2): amended, on 27 August 2025, by [section 74(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463500) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 15(2A): inserted, on 1 October 2009, by [section 15(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218497) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 15(2A)(a): amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 15(2A)(aa): inserted, on 27 August 2025, by [section 74(3)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463500) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 15(3): inserted, on 20 August 1998, by [section 5](../1994/105-resource-management-amendment-act-1994.md#DLM341404) of the Resource Management Amendment Act 1994 (1994 No 105).
 
@@ -1874,12 +1896,13 @@ unless the dumping or incineration is expressly allowed by a resource consent.
 
 (1) Every occupier of land (including any premises and any coastal marine area), and every person carrying out an activity in, on, or under a water body or the coastal marine area, shall adopt the best practicable option to ensure that the emission of noise from that land or water does not exceed a reasonable level.
 
-(2) A national environmental standard, plan, or resource consent made or granted for the purposes of any of [sections 9](#DLM231918), [12](#DLM231949), [13](#DLM231970), [14](#DLM231974), [15](#DLM231978), [15A](#DLM231983), and [15B](#DLM231985) may prescribe noise emission standards, and is not limited in its ability to do so by subsection (1).
+(2) A national environmental standard, rule in an initial national standard, plan, or resource consent made or granted for the purposes of any of [sections 9](#DLM231918), [12](#DLM231949), [13](#DLM231970), [14](#DLM231974), [15](#DLM231978), [15A](#DLM231983), and [15B](#DLM231985) may prescribe noise emission standards, and is not limited in its ability to do so by subsection (1).
 
 <details><summary>Amendment history</summary>
 
 - Section 16(1): amended, on 7 July 1993, by [section 14](../1993/65-resource-management-amendment-act-1993.md#DLM303314) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 16(2): replaced, on 1 October 2009, by [section 16](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218498) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 16(2): amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
 
@@ -1892,7 +1915,7 @@ unless the dumping or incineration is expressly allowed by a resource consent.
 (1) Every person has a duty to avoid, remedy, or mitigate any adverse effect on the environment arising from an activity carried on by or on behalf of the person, whether or not the activity is carried on in accordance with—
 
 - (a) any of [sections 10](#DLM231927), [10A](#DLM231936), [10B](#DLM231938), and [20A](#DLM232526); or
-- (b) a national environmental standard, a rule, a resource consent, or a designation.
+- (b) a national environmental standard, a rule in an initial national standard, a rule, a resource consent, or a designation.
 
 (2) The duty referred to in subsection (1) is not of itself enforceable against any person, and no person is liable to any other person for a breach of that duty.
 
@@ -1906,6 +1929,7 @@ unless the dumping or incineration is expressly allowed by a resource consent.
 <details><summary>Amendment history</summary>
 
 - Section 17(1): replaced, on 1 October 2009, by [section 17](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218499) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 17(1)(b): amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 17(3)(a): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 17(3)(b): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 17(4): inserted, on 7 July 1993, by [section 15(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303315) of the Resource Management Amendment Act 1993 (1993 No 65).
@@ -1984,6 +2008,33 @@ Every person exercising powers and performing functions under this Act must take
 <details><summary>Amendment history</summary>
 
 - Section 18A: inserted, on 19 April 2017, by [section 9](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669162) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
+<a id="LMS1699242"></a>
+
+#### 18B Additional procedural principles
+
+(1) This section applies to a person exercising a power or performing a function—
+
+- (a) during the transition period; and
+- (b) that relates to a decision on a resource consent or a decision or recommendation on a notice of requirement.
+
+(2) The person must take all practicable steps to—
+
+- (a) ensure that all documents are succinct and use plain language that can be readily understood by the public:
+- (b) ensure that they have sufficient and necessary information to understand the implications of their decision (if any), after considering—
+  - (i) the cost and feasibility of obtaining the information; and
+  - (ii) the scale and significance of the matter to which the decision relates:
+- (c) act in a pragmatic way that supports practical solutions.
+
+(3) This section is additional to, and does not limit, the requirements of [section 18A](#DLM7235043).
+
+(4) In this section, **transition period** has the meaning given in [clause 1](../2026/70-planning-act-2026.md#LMS1529093) of Schedule 1 of the Planning Act 2026.
+
+<details><summary>Amendment history</summary>
+
+- Section 18B: inserted, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
 
@@ -2370,12 +2421,13 @@ The Minister of Aquaculture has the following functions under this Act:
 - (a) suspending the receipt of applications for coastal permits authorising aquaculture activities to be undertaken in the coastal marine area under [section 165ZD](#DLM236088):
 - (b) making a direction to process and hear together applications for coastal permits authorising aquaculture activities to be undertaken in the coastal marine area under [section 165ZFA](#DLM4119120):
 - (c) recommending the making of regulations under [sections 360A to 360C](#DLM4119186) that amend regional coastal plans in relation to aquaculture activities in the coastal marine area:
-- (d) making decisions on the allocation of authorisations under [Part 7A](#DLM236003) where the Minister is specified as the decision maker in a regional plan (as a result of amendments to the regional plan by regulations made under [section 360A](#DLM4119186)).
+- (d) making decisions on the allocation of authorisations under [Part 7A](#DLM236003) where the Minister is specified as the decision maker in a regional plan or in a rule in an initial national standard.
 
 <details><summary>Amendment history</summary>
 
 - Section 28B: inserted, on 1 October 2011, by [section 8](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959729) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 - Section 28B(d): inserted, on 24 August 2023, by [section 805(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 28B(d): amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
 
@@ -2698,7 +2750,7 @@ The Minister may not give a direction under [section 103](../2004/115-crown-enti
   - (i) are relevant to the objectives of the amending proposal; and
   - (ii) would remain if the amending proposal were to take effect.
 
-(4) If the proposal will impose a greater or lesser prohibition or restriction on an activity to which a national environmental standard applies than the existing prohibitions or restrictions in that standard, the evaluation report must examine whether the prohibition or restriction is justified in the circumstances of each region or district in which the prohibition or restriction would have effect.
+(4) If the proposal will impose a greater or lesser prohibition or restriction on an activity to which a national environmental standard or an initial national standard applies than the existing prohibitions or restrictions in that standard, the evaluation report must examine whether the prohibition or restriction is justified in the circumstances of each region or district in which the prohibition or restriction would have effect.
 
 (4A) If the proposal is a proposed policy statement, plan, or change prepared in accordance with any of the processes provided for in [Schedule 1](#DLM240686), the evaluation report must—
 
@@ -2731,6 +2783,7 @@ The Minister may not give a direction under [section 103](../2004/115-crown-enti
 - Section 32(2A): inserted, on 21 August 2025, by [section 9(1)](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1014986) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
 - Section 32(2B): inserted, on 21 August 2025, by [section 9(1)](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1014986) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
 - Section 32(3): amended, on 25 October 2024, by [section 5(1)](../2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962897) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
+- Section 32(4): amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 32(4): amended, on 19 April 2017, by [section 14(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669171) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 32(4A): inserted, on 19 April 2017, by [section 14(3)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669171) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 32(5): replaced, on 25 October 2024, by [section 5(2)](../2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962897) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
@@ -2961,7 +3014,7 @@ and take appropriate action (having regard to the methods available to it under 
 - (e) in the case of a regional council, a copy of every Order in Council served on it under [section 154(a)](#DLM235481); and
 - (f) copies of any national environmental standard or national policy statement or New Zealand coastal policy statement; and
 - (g) records of all applications for resource consents received by it; and
-- (ga) records of all decisions under any of [sections 37](#DLM233046), [87BA](#DLM7471366), [87BB](#DLM7471367), [87E](#DLM2414716), [95 to 95G](#DLM234326), [198C](#DLM2420485), and [198H](#DLM2420490); and
+- (ga) records of all decisions under any of [sections 37](#DLM233046), [87BA](#DLM7471366), [87BB](#DLM7471367), [87E](#DLM2414716), [95 to 95G](#DLM234326), [104AA](#LMS1699556), [198C](#DLM2420485), and [198H](#DLM2420490); and
 - (gb) records of all resource consents granted within the local authority's region or district; and
 - (gc) records of the transfer of any resource consent; and
 - (h) *\[Repealed\]*
@@ -2987,6 +3040,7 @@ and take appropriate action (having regard to the methods available to it under 
 - Section 35(5)(f): amended, on 1 October 2009, by [section 29(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218512) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 35(5)(g): replaced, on 1 August 2003, by [section 15(3)](../2003/23-resource-management-amendment-act-2003.md#DLM195949) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 35(5)(ga): inserted, on 1 August 2003, by [section 15(3)](../2003/23-resource-management-amendment-act-2003.md#DLM195949) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 35(5)(ga): amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 35(5)(ga): amended, on 18 October 2017, by [section 128](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669391) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 35(5)(ga): amended, on 4 September 2013, by [section 7(2)](../2013/63-resource-management-amendment-act-2013.md#DLM5463506) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 35(5)(ga): amended, on 1 October 2009, by [section 29(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218512) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
@@ -3065,12 +3119,12 @@ and take appropriate action (having regard to the methods available to it under 
 - (ad) charges payable if 1 or more submitters make a request under [section 100A](#DLM2416444) in relation to a notice of requirement, but the requiring authority or heritage protection authority does not also make a request, as follows:
   - (i) charges payable by the requiring authority or heritage protection authority for the amount that the local authority estimates it would cost for the requirement to be heard and decided or recommended on if the request had not been made; and
   - (ii) charges payable by the submitters who made a request for equal shares of any amount by which the cost of the requirement being heard and decided or recommended on in accordance with the request exceeds the amount payable by the authority under subparagraph (i):
-- (ae) charges payable by persons proposing to undertake an activity, for the carrying out by the local authority of its functions in relation to issuing a notice under [section 87BA](#DLM7471366) or [87BB](#DLM7471367) stating whether the activity is a permitted activity:
+- (ae) charges payable by persons proposing to undertake an activity, for the carrying out by the local authority of its functions in relation to issuing a notice under [section 87BA](#DLM7471366) or [87BB](#DLM7471367) or [104AA](#LMS1699556) stating whether the activity is a permitted activity:
 - (af) charges payable by a person making an objection under [section 357A(1)(f) or (g)](#DLM239356), if the person requests under [section 357AB](#DLM7471380) that the objection be considered by a hearings commissioner, for the cost of the objection being considered and decided in accordance with the request:
 - (b) charges payable by applicants for resource consents, for the carrying out by the local authority of any 1 or more of its functions in relation to the receiving, processing, and granting of resource consents (including certificates of compliance and existing use certificates):
 - (c) charges payable by holders of resource consents, for the carrying out by the local authority of its functions in relation to the administration, monitoring, and supervision of resource consents (including certificates of compliance and existing use certificates), and for the carrying out of its resource management functions under [section 35](#DLM233009):
-- (caaa) charges payable by a person carrying out a permitted activity, for the carrying out by the local authority of monitoring the person’s compliance with any rule in a plan that relates to the permitted activity, but this paragraph does not apply to a rule in a plan that permits the same activity as is permitted in a national environmental standard:
-- (caab) charges payable by a person who, in the opinion of an enforcement officer, has contravened this Act, a national environmental standard, a regulation, a rule in a plan, or a resource consent, for the carrying out by the local authority of any function necessary to determine whether the contravention has occurred:
+- (caaa) charges payable by a person carrying out a permitted activity, for the carrying out by the local authority of monitoring the person’s compliance with any rule in a plan or a rule in an initial national standard that relates to the permitted activity, but this paragraph does not apply to a rule in a plan that permits the same activity as is permitted in a national environmental standard:
+- (caab) charges payable by a person who, in the opinion of an enforcement officer, has contravened this Act, a national environmental standard, a regulation, a rule in an initial national standard, a rule in a plan, or a resource consent, for the carrying out by the local authority of any function necessary to determine whether the contravention has occurred:
 - (caac) charges payable by a person who is the subject of an abatement notice or an enforcement order, for the carrying out by the local authority of its functions relating to issuing, administering, supervising, or monitoring compliance with the notice or order:
 - (ca) charges payable by persons seeking authorisations under [Part 7A](#DLM236003), for the carrying out by the local authority of its functions in relation to the allocation of authorisations (whether by tender or any other method), including its functions preliminary to the allocation of authorisations:
 - (cb) charges payable by holders of resource consents, for the carrying out by the local authority of any 1 or more of its functions in relation to reviewing consent conditions, if—
@@ -3079,9 +3133,9 @@ and take appropriate action (having regard to the methods available to it under 
   - (iia) the review is carried out under [section 128(1)(aa)](#DLM235230); or
   - (iii) the review is carried out under [section 128(1)(c)](#DLM235230); or
   - (iv) the review is carried out under [section 128(2)](#DLM235230); or
-  - (v) the review is carried out by a regional council under [section 128(1)](#DLM235230) in accordance with a relevant national environmental standard or national planning standard; or
+  - (v) the review is carried out by a regional council under [section 128(1)](#DLM235230) in accordance with a relevant national environmental standard, rules in initial national standards, or national planning standard; or
   - (vi) the review is carried out under [section 165ZZD](#LMS1494839):
-- (cc) charges payable by a person who carries out a permitted activity, for the monitoring of that activity, if the local authority is empowered to charge for the monitoring in accordance with [section 43A(8)](#DLM233307):
+- (cc) charges payable by a person who carries out a permitted activity, for the monitoring of that activity, if the local authority is empowered to charge for the monitoring in accordance with [section 43A(8)](#DLM233307) or in accordance with an initial national standard:
 - (cd) charges payable by the farm operator of a farm that is required to have a freshwater farm plan, for the carrying out by the local authority of its functions under [section 217I](#LMS376082):
 - (d) charges payable by requiring authorities and heritage protection authorities, for the carrying out by the local authority of any 1 or more of its functions in relation to designations and heritage orders:
 - (e) charges for providing information in respect of plans and resource consents, payable by the person requesting the information:
@@ -3128,12 +3182,15 @@ and take appropriate action (having regard to the methods available to it under 
 - Section 36(1)(ac): inserted, on 1 October 2009, by [section 31(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218513) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 36(1)(ad): inserted, on 1 October 2009, by [section 31(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218513) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 36(1)(ae): inserted, on 18 October 2017, by [section 129](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669392) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 36(1)(ae): amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 36(1)(af): inserted, on 18 October 2017, by [section 129](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669392) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 36(1)(b): amended, on 1 October 2009, by [section 31(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218513) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 36(1)(b): amended, on 10 August 2005, by [section 17(1)](../2005/87-resource-management-amendment-act-2005.md#DLM359942) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 36(1)(c): amended, on 10 August 2005, by [section 17(2)](../2005/87-resource-management-amendment-act-2005.md#DLM359942) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 36(1)(caaa): inserted, on 21 August 2025, by [section 10(1)](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1014988) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
+- Section 36(1)(caaa): amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 36(1)(caab): inserted, on 21 August 2025, by [section 10(1)](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1014988) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
+- Section 36(1)(caab): amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 36(1)(caac): inserted, on 21 August 2025, by [section 10(1)](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1014988) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
 - Section 36(1)(ca): inserted, on 1 January 2005, by [section 8](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323921) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
 - Section 36(1)(cb): inserted, on 10 August 2005, by [section 17(3)](../2005/87-resource-management-amendment-act-2005.md#DLM359942) of the Resource Management Amendment Act 2005 (2005 No 87).
@@ -3142,8 +3199,10 @@ and take appropriate action (having regard to the methods available to it under 
 - Section 36(1)(cb)(iii): amended, on 1 October 2009, by [section 31(4)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218513) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 36(1)(cb)(iv): inserted, on 1 October 2009, by [section 31(4)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218513) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 36(1)(cb)(v): inserted, on 21 August 2025, by [section 10(3)](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1014988) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
+- Section 36(1)(cb)(v): amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 36(1)(cb)(vi): inserted, on 21 August 2025, by [section 10(3)](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1014988) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
 - Section 36(1)(cc): inserted, on 19 April 2017, by [section 20(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669180) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 36(1)(cc): amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 36(1)(cd): inserted, on 1 July 2020, by [section 9](../2020/30-resource-management-amendment-act-2020.md#LMS362257) of the Resource Management Amendment Act 2020 (2020 No 30).
 - Section 36(1)(cd): amended, on 21 August 2025, by [section 10(4)](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1014988) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
 - Section 36(1)(d): amended, on 1 October 2009, by [section 31(5)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218513) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
@@ -4376,9 +4435,43 @@ In this Act, unless the context requires another meaning,—
 
 </details>
 
+<a id="LMS1699371"></a>
+
+#### 43AB Certain references to standards to be read as references to rules in initial national standards
+
+(1) A reference to a national environmental standard or a standard in [sections 43B to 43E](#DLM233317) must be read as a reference to a national environmental standard or a rule in an initial national standard.
+
+(2) Subsection (1) applies to [sections 43B to 43E](#DLM233317) with all necessary modifications.
+
+<details><summary>Amendment history</summary>
+
+- Section 43AB: inserted, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+
+</details>
+
+<a id="LMS1699373"></a>
+
+#### 43AC Relationship between initial national standards and other instruments
+
+If there is any conflict or duplication between an initial national standard and any of the following documents, the initial national standard prevails:
+
+- (a) a national policy statement:
+- (b) a New Zealand coastal policy statement:
+- (c) a national environmental standard:
+- (d) a regional policy statement:
+- (e) a plan or a proposed plan.
+
+<details><summary>Amendment history</summary>
+
+- Section 43AC: inserted, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+
+</details>
+
 <a id="DLM233317"></a>
 
 #### 43B Relationship between national environmental standards and rules or consents
+
+(1AAA) This section is subject to [section 43AC](#LMS1699373).
 
 (1) A rule or resource consent that is more stringent than a national environmental standard prevails over the standard, if the standard expressly says that a rule or consent may be more stringent than it.
 
@@ -4412,6 +4505,7 @@ In this Act, unless the context requires another meaning,—
 <details><summary>Amendment history</summary>
 
 - Section 43B: replaced, on 10 August 2005, by [section 29](../2005/87-resource-management-amendment-act-2005.md#DLM359967) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Section 43B(1AAA): inserted, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 43B(3): replaced, on 19 April 2017, by [section 30(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669193) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 43B(5): replaced, on 1 October 2009, by [section 44](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218567) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 43B(5): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
@@ -4429,6 +4523,8 @@ In this Act, unless the context requires another meaning,—
 
 #### 43C Relationship between national environmental standards and water conservation orders
 
+(1AAA) This section is subject to [section 43AC](#LMS1699373).
+
 (1) A water conservation order that is more stringent than a national environmental standard applying to water prevails over the standard.
 
 (2) A national environmental standard applying to water that is more stringent than a water conservation order prevails over the order.
@@ -4436,12 +4532,15 @@ In this Act, unless the context requires another meaning,—
 <details><summary>Amendment history</summary>
 
 - Section 43C: replaced, on 10 August 2005, by [section 29](../2005/87-resource-management-amendment-act-2005.md#DLM359967) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Section 43C(1AAA): inserted, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
 
 <a id="DLM233323"></a>
 
 #### 43D Relationship between national environmental standards and designations
+
+(1AAA) This section is subject to [section 43AC](#LMS1699373).
 
 (1) A designation that exists when a national environmental standard is made prevails over the standard until the earlier of the following:
 
@@ -4479,12 +4578,15 @@ In this Act, unless the context requires another meaning,—
 <details><summary>Amendment history</summary>
 
 - Section 43D: replaced, on 10 August 2005, by [section 29](../2005/87-resource-management-amendment-act-2005.md#DLM359967) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Section 43D(1AAA): inserted, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
 
 <a id="DLM233327"></a>
 
 #### 43E Relationship between national environmental standards and bylaws
+
+(1AAA) This section is subject to [section 43AC](#LMS1699373).
 
 (1) A bylaw that is more stringent than a national environmental standard prevails over the standard, if the standard expressly says that a bylaw may be more stringent than it.
 
@@ -4499,6 +4601,7 @@ In this Act, unless the context requires another meaning,—
 <details><summary>Amendment history</summary>
 
 - Section 43E: replaced, on 10 August 2005, by [section 29](../2005/87-resource-management-amendment-act-2005.md#DLM359967) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Section 43E(1AAA): inserted, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 43E(3): replaced, on 19 April 2017, by [section 31](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132622) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 </details>
@@ -4597,7 +4700,7 @@ A national environmental standard for an activity that is a discharge may descri
 
 <a id="DLM2413621"></a>
 
-#### 44A Local authority recognition of national environmental standards
+#### 44A Local authority recognition of national environmental standards and initial national standards
 
 (1) Subsections (3) to (5) apply if a local authority's plan or proposed plan contains a rule that duplicates a provision in a national environmental standard.
 
@@ -4632,10 +4735,17 @@ A national environmental standard for an activity that is a discharge may descri
 
 (8) Every local authority and consent authority must enforce the observance of national environmental standards to the extent to which their powers enable them to do so.
 
+(9) In this section, a reference to a national environmental standard must be read as including a reference to an initial national standard.
+
+(10) This section is subject to [section 43AC](#LMS1699373).
+
 <details><summary>Amendment history</summary>
 
 - Section 44A: inserted, on 1 October 2009, by [section 45](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218568) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 44A heading: amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 44A(2)(b): replaced, on 19 April 2017, by [section 34](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132624) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 44A(9): inserted, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Section 44A(10): inserted, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
 
@@ -5490,9 +5600,9 @@ The purpose of a New Zealand coastal policy statement is to state objectives and
 
 <a id="LMS1494465"></a>
 
-#### 58JA Certain obligations stopped until 31 December 2027
+#### 58JA Certain obligations stopped until specified transition date
 
-On and after the commencement of this section and until 31 December 2027, the following cease to apply:
+On and after the commencement of this section and until the specified transition date, the following cease to apply:
 
 - (a) the obligations described in [section 58I(2), (4), (7), and (8)](#DLM7236205); and
 - (b) the time frames applying under [section 58J](#DLM7236207).
@@ -5500,6 +5610,8 @@ On and after the commencement of this section and until 31 December 2027, the fo
 <details><summary>Amendment history</summary>
 
 - Section 58JA: inserted, on 21 August 2025, by [section 15](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1460778) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
+- Section 58JA heading: amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Section 58JA: amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
 
@@ -5526,6 +5638,7 @@ On and after the commencement of this section and until 31 December 2027, the fo
 - (a) a national policy statement:
 - (b) a New Zealand coastal policy statement:
 - (c) a national environmental standard:
+- (ca) an initial national standard:
 - (d) a regional policy statement:
 - (e) a regional plan:
 - (f) a district plan.
@@ -5555,6 +5668,7 @@ On and after the commencement of this section and until 31 December 2027, the fo
 <details><summary>Amendment history</summary>
 
 - Section 58JB: inserted, on 27 August 2025, by [section 76](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463514) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 58JB(4)(ca): inserted, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
 
@@ -5605,6 +5719,7 @@ On and after the commencement of this section and until 31 December 2027, the fo
 - (a) a national policy statement:
 - (b) a New Zealand coastal policy statement:
 - (c) a national environmental standard:
+- (ca) an initial national standard:
 - (d) a regional policy statement:
 - (e) a regional plan:
 - (f) a district plan.
@@ -5627,6 +5742,7 @@ On and after the commencement of this section and until 31 December 2027, the fo
 <details><summary>Amendment history</summary>
 
 - Section 58JD: inserted, on 27 August 2025, by [section 76](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463514) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 58JD(5)(ca): inserted, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
 
@@ -6651,6 +6767,8 @@ include rules in a district plan.
 - (b) provides how the significant adverse effects on the environment that the hazardous substance is reasonably likely to have are to be avoided; or
 - (c) treats the land as not contaminated for purposes stated in the rule.
 
+(6) A rule must not require a resource consent for an activity solely because it relates to a matter specified in [section 104(1A)](#DLM234355).
+
 <details><summary>Amendment history</summary>
 
 - Section 76(1): amended, on 1 August 2003, by [section 33(1)](../2003/23-resource-management-amendment-act-2003.md#DLM195988) of the Resource Management Amendment Act 2003 (2003 No 23).
@@ -6665,6 +6783,22 @@ include rules in a district plan.
 - Section 76(4D): inserted, on 4 September 2013, by [section 12](../2013/63-resource-management-amendment-act-2013.md#DLM5463511) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 76(5): inserted, on 10 August 2005, by [section 47](../2005/87-resource-management-amendment-act-2005.md#DLM360100) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 76(5): amended, on 1 October 2009, by [section 59(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218585) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 76(6): inserted, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+
+</details>
+
+<a id="LMS1699465"></a>
+
+#### 76A Amendments to plans during transition period to remove or modify out-of-scope matters
+
+A territorial authority may, during the transition period, amend provisions in a district plan, without using the process in [Schedule 1](#DLM240686), to—
+
+- (a) remove provisions relating to matters specified in [section 104(1A)](#DLM234355):
+- (b) modify provisions to the extent necessary to ensure that matters specified in [section 104(1A)](#DLM234355) no longer apply or are no longer considered.
+
+<details><summary>Amendment history</summary>
+
+- Section 76A: inserted, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
 
@@ -7194,6 +7328,26 @@ A matter is not a qualifying matter under [section 77O(j)](#LMS633840) in relati
 
 </details>
 
+<a id="LMS1699470"></a>
+
+#### 77SA Exemption from NPS-UD in specified transition period
+
+(1) All tier 1 and tier 2 local authorities are exempt from the following NPS-UD requirements until the specified transition date:
+
+- (a) clause 3.10(2) (assessing demand and development capacity under a Housing and Business Development Capacity Assessment):
+- (b) clause 3.12(1) (preparation of a Future Development Strategy):
+- (c) clause 3.16 (review of a Future Development Strategy):
+- (d) clause 3.18(1) (compliance with ongoing requirements for Future Development Strategy implementation plans):
+- (e) clause 3.19(1) (obligation to prepare a Housing and Business Development Capacity Assessment).
+
+(2) This section overrides [Part 1](#LMS1497024) of Schedule 3C and [Part 10](#LMS1592467) of Schedule 12.
+
+<details><summary>Amendment history</summary>
+
+- Section 77SA: inserted, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+
+</details>
+
 ### Financial contributions
 
 <details><summary>Amendment history</summary>
@@ -7316,7 +7470,7 @@ This section is repealed on the close of expiry of 3 year period (see section 78
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 19 April 2017, by [section 62](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669236) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Heading: repealed, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
 
@@ -7324,50 +7478,13 @@ This section is repealed on the close of expiry of 3 year period (see section 78
 
 #### 79 Review of policy statements and plans
 
-(1) A local authority must commence a review of a provision of any of the following documents it has, if the provision has not been a subject of a proposed policy statement or plan, a review, or a change by the local authority during the previous 10 years:
-
-- (a) a regional policy statement:
-- (b) a regional plan:
-- (c) a district plan.
-
-(2) If, after reviewing the provision, the local authority considers that it requires alteration, the local authority must, in the manner set out in [Parts 1](#DLM240690), [4](#DLM7240122), or [5](#DLM7240137) of Schedule 1 and this Part, propose to alter the provision.
-
-(3) If, after reviewing the provision, the local authority considers that it does not require alteration, the local authority must still publicly notify the provision—
-
-- (a) as if it were a change; and
-- (b) in the manner set out in [Parts 1](#DLM240690), [4](#DLM7240122), or [5](#DLM7240137) of Schedule 1 and this Part.
-
-(4) Without limiting subsection (1), a local authority may, at any time, commence a full review of any of the following documents it has:
-
-- (a) a regional policy statement:
-- (b) a regional plan:
-- (c) a district plan.
-
-(5) In carrying out a review under subsection (4), the local authority must review all the sections of, and all the changes to, the policy statement or plan regardless of when the sections or changes became operative.
-
-(6) If, after reviewing the statement or plan under subsection (4), the local authority considers that it requires alteration, the local authority must alter the statement or plan in the manner set out in [Parts 1](#DLM240690), [4](#DLM7240122), or [5](#DLM7240137) of Schedule 1 and this Part.
-
-(7) If, after reviewing the statement or plan under subsection (4), the local authority considers that it does not require alteration, the local authority must still publicly notify the statement or plan—
-
-- (a) as if it were a proposed policy statement or plan; and
-- (b) in the manner set out in [Parts 1](#DLM240690), [4](#DLM7240122), or [5](#DLM7240137) of Schedule 1 and this Part.
-
-(8) A provision of a policy statement or plan, or the policy statement or plan, as the case may be, does not cease to be operative because the provision, statement, or plan is due for review or is being reviewed under this section.
-
-(9) The obligations on a local authority under this section are in addition to its duty to monitor under [section 35](#DLM233009).
-
-(10) On and after the commencement of this subsection, subsections (1) and (4) cease to apply until 31 December 2027.
-
 <details><summary>Amendment history</summary>
 
-- Section 79: replaced, on 1 October 2009, by [section 64](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2285940) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 79(2): amended, on 19 April 2017, by [section 63(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7209101) of the Resource Legislation Amendment Act 2017 (2017 No 15).
-- Section 79(3)(b): amended, on 19 April 2017, by [section 63(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7209101) of the Resource Legislation Amendment Act 2017 (2017 No 15).
-- Section 79(6): amended, on 19 April 2017, by [section 63(3)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7209101) of the Resource Legislation Amendment Act 2017 (2017 No 15).
-- Section 79(7)(b): amended, on 19 April 2017, by [section 63(4)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7209101) of the Resource Legislation Amendment Act 2017 (2017 No 15).
-- Section 79(10): inserted, on 21 August 2025, by [section 19](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1460779) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
+- Section 79: repealed, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS901787"></a>
 
@@ -8082,11 +8199,12 @@ This subpart and [Part 6](#LMS634232) of Schedule 1 provide a process for the pr
 
 <a id="LMS1494545"></a>
 
-### Subpart 5B Planning processes stopped until 31 December 2027
+### Subpart 5B Planning processes stopped until specified transition date
 
 <details><summary>Amendment history</summary>
 
 - Subpart 5B: inserted, on 21 August 2025, by [section 26](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1460823) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
+- Subpart 5B heading: amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
 
@@ -8100,7 +8218,7 @@ In this subpart,—
 
 **exemption** means an exemption from the requirements set out in—
 
-- (a) [section 80P](#LMS1494533) (notification stopped until 31 December 2027); and
+- (a) [section 80P](#LMS1494533) (notification stopped until specified transition date); and
 - (b) [section 80Q](#LMS1494535) (when proposed planning document must be withdrawn)
 
 **proposed planning instrument**—
@@ -8115,6 +8233,7 @@ In this subpart,—
 <details><summary>Amendment history</summary>
 
 - Section 80O: inserted, on 21 August 2025, by [section 26](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1460823) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
+- Section 80O **exemption** paragraph (a): amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
 
@@ -8128,9 +8247,9 @@ In this subpart,—
 
 <a id="LMS1494533"></a>
 
-#### 80P Notification stopped until 31 December 2027
+#### 80P Notification stopped until specified transition date
 
-(1) Despite anything to the contrary in this Act, on and after the commencement of this subpart, and until 31 December 2027, a local authority must not notify a draft planning instrument.
+(1) Despite anything to the contrary in this Act, on and after the commencement of this subpart, and until the specified transition date, a local authority must not notify a draft planning instrument.
 
 (2) Subsection (1) does not apply if—
 
@@ -8140,6 +8259,8 @@ In this subpart,—
 <details><summary>Amendment history</summary>
 
 - Section 80P: inserted, on 21 August 2025, by [section 26](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1460823) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
+- Section 80P heading: amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Section 80P(1): amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
 
@@ -8349,6 +8470,26 @@ If a date later than 5 working days after the commencement of this subpart has b
 <details><summary>Amendment history</summary>
 
 - Section 80Y: inserted, on 21 August 2025, by [section 26](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1460823) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
+
+</details>
+
+<a id="LMS1699480"></a>
+
+#### 80YA Application of subpart 5B to private plan changes
+
+(1) Despite anything to the contrary in this Act, on and after 1 January 2028 and until the specified transition date, a local authority must not notify a draft private plan change unless the Minister grants an exemption under this section.
+
+(2) A local authority may apply in writing to the Minister for an exemption from the prohibition against notifying a draft private plan change.
+
+(3) [Section 80V](#LMS1494541) applies to the local authority’s application with any necessary modifications.
+
+(4) [Section 80W](#LMS1494542) applies to the Minister’s consideration of the application with any necessary modifications.
+
+(5) [Sections 80X](#LMS1494543) and [80Y](#LMS1494544) apply to the Minister’s decision on the application with any necessary modifications.
+
+<details><summary>Amendment history</summary>
+
+- Section 80YA: inserted, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
 
@@ -8904,11 +9045,12 @@ If a notice issued under [section 12](../2004/107-maori-commercial-aquaculture-c
 (2) In this section, a **rule that controls fishing** means—
 
 - (a) a rule that controls fishing within the meaning of [section 2B](#LMS1494426); or
-- (b) a national environmental standard that classifies fishing as a prohibited or permitted activity.
+- (b) a national environmental standard or a rule in an initial national standard that classifies fishing as a prohibited or permitted activity.
 
 <details><summary>Amendment history</summary>
 
 - Section 86H: inserted, on 21 August 2025, by [section 30](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015029) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
+- Section 86H(2)(b): amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
 
@@ -9056,12 +9198,12 @@ In this Act, the term **resource consent** means any of the following:
 - (a) the consent authority must grant a resource consent except if—
   - (i) [section 106](#DLM234389) or [106A](#LMS1494577) applies; or
   - (ii) [section 55(2)](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213366) of the Marine and Coastal Area (Takutai Moana) Act 2011 applies; and
-- (b) the consent authority's power to impose conditions on the resource consent is restricted to the matters over which control is reserved (whether in its plan or proposed plan, a national environmental standard, or otherwise); and
+- (b) the consent authority's power to impose conditions on the resource consent is restricted to the matters over which control is reserved (whether in its plan or proposed plan, a national environmental standard, initial national standard, or otherwise); and
 - (c) the activity must comply with the requirements, conditions, and permissions, if any, specified in the Act, regulations, plan, or proposed plan.
 
 (3) If an activity is described in this Act, regulations, a plan, or a proposed plan as a restricted discretionary activity, a resource consent is required for the activity and—
 
-- (a) the consent authority's power to decline a consent, or to grant a consent and to impose conditions on the consent, is restricted to the matters over which discretion is restricted (whether in its plan or proposed plan, a national environmental standard, or otherwise); and
+- (a) the consent authority's power to decline a consent, or to grant a consent and to impose conditions on the consent, is restricted to the matters over which discretion is restricted (whether in its plan or proposed plan, a national environmental standard, initial national standard, or otherwise); and
 - (b) if granted, the activity must comply with the requirements, conditions, and permissions, if any, specified in the Act, regulations, plan, or proposed plan.
 
 (4) If an activity is described in this Act, regulations, a plan, or a proposed plan as a discretionary activity, a resource consent is required for the activity and—
@@ -9074,7 +9216,7 @@ In this Act, the term **resource consent** means any of the following:
 - (a) decline the consent; or
 - (b) grant the consent, with or without conditions, but only if the consent authority is satisfied that the requirements of [section 104D](#DLM234370) are met and the activity must comply with the requirements, conditions, and permissions, if any, specified in the Act, regulations, plan, or proposed plan.
 
-(6) If an activity is described in this Act, regulations (including a national environmental standard), or a plan as a prohibited activity,—
+(6) If an activity is described in this Act, regulations (including a national environmental standard), a rule in an initial national standard, or a plan as a prohibited activity,—
 
 - (a) no application for a resource consent may be made for the activity; and
 - (b) the consent authority must not grant a consent for it.
@@ -9084,6 +9226,7 @@ In this Act, the term **resource consent** means any of the following:
 (8) In this section, **regulations** includes—
 
 - (a) any national environmental standard; and
+- (aa) any rule in an initial national standard; and
 - (b) any stormwater environmental performance standard; and
 - (c) any wastewater environmental performance standard; and
 - (d) any infrastructure design solution.
@@ -9095,11 +9238,15 @@ In this Act, the term **resource consent** means any of the following:
 - Section 87A(2): amended, on 27 August 2025, by [section 77(1)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463516) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 87A(2)(a): replaced, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 87A(2)(a)(i): amended, on 21 August 2025, by [section 31](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015031) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
+- Section 87A(2)(b): amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 87A(3): amended, on 27 August 2025, by [section 77(1)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463516) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 87A(3)(a): amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 87A(4): amended, on 27 August 2025, by [section 77(1)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463516) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 87A(6): amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 87A(6): amended, on 1 October 2011, by [section 19(1)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959743) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 - Section 87A(7): inserted, on 1 October 2011, by [section 19(2)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959743) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 - Section 87A(8): inserted, on 27 August 2025, by [section 77(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463516) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 87A(8)(aa): inserted, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
 
@@ -9167,10 +9314,12 @@ In this Act, the term **resource consent** means any of the following:
 
 (1) An activity is a permitted activity if—
 
-- (a) the activity would be a permitted activity except for a marginal or temporary non-compliance with requirements, conditions, and permissions specified in this Act, regulations (including any national environmental standard), a plan, or a proposed plan; and
+- (a) the activity would be a permitted activity except for a marginal or temporary non-compliance with requirements, conditions, and permissions specified in this Act, regulations (including any national environmental standard), an initial national standard, a plan, or a proposed plan; and
 - (b) any adverse environmental effects of the activity are no different in character, intensity, or scale than they would be in the absence of the marginal or temporary non-compliance referred to in paragraph (a); and
 - (c) any adverse effects of the activity on a person are less than minor; and
 - (d) the consent authority, in its discretion, decides to notify the person proposing to undertake the activity that the activity is a permitted activity.
+
+(1A) In deciding whether to give notice under subsection (1)(d), a consent authority must disregard any effects described in [section 104(1A)](#DLM234355) if, but for section 104(1A), the activity would require a district land use consent.
 
 (2) A consent authority may give a notice under subsection (1)(d)—
 
@@ -9190,6 +9339,8 @@ In this Act, the term **resource consent** means any of the following:
 <details><summary>Amendment history</summary>
 
 - Section 87BB: inserted, on 18 October 2017, by [section 135](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669410) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 87BB(1)(a): amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Section 87BB(1A): inserted, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
 
@@ -10127,6 +10278,8 @@ then the authority may hear and decide the application as if the application rel
 
 (2A) However, a consent authority must not request further information nor commission a report on clause 1.3(5) or 2.1 of the NPSFM 2020 (which relates to the hierarchy of obligations in the NPSFM 2020).
 
+(2AA) A consent authority must not request further information nor commission a report in relation to the effects of an application for a district land use consent that are described in [section 104(1A)](#DLM234355).
+
 (2B) Before requesting further information, a consent authority must consider whether—
 
 - (a) it needs the information for the purpose of [section 104](#DLM234355); and
@@ -10155,6 +10308,7 @@ then the authority may hear and decide the application as if the application rel
 - Section 92(1): amended, on 10 August 2005, by [section 52(2)](../2005/87-resource-management-amendment-act-2005.md#DLM360107) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 92(2): replaced, on 10 August 2005, by [section 52(3)](../2005/87-resource-management-amendment-act-2005.md#DLM360107) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 92(2A): inserted, on 25 October 2024, by [section 22](../2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962923) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
+- Section 92(2AA): inserted, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 92(2B): inserted, on 20 October 2025, by [section 34](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015037) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
 - Section 92(3): replaced, on 10 August 2005, by [section 52(3)](../2005/87-resource-management-amendment-act-2005.md#DLM360107) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 92(3A): inserted, on 10 August 2005, by [section 52(3)](../2005/87-resource-management-amendment-act-2005.md#DLM360107) of the Resource Management Amendment Act 2005 (2005 No 87).
@@ -10388,7 +10542,7 @@ then the authority may hear and decide the application as if the application rel
 
 (4) Determine whether the application meets either of the criteria set out in subsection (5) and,—
 
-- (a) if the answer is yes, go to step 4 (step 3 does not apply); and
+- (a) if the answer is yes, do not publicly notify the application, but determine whether to give limited notification of the application under [section 95B](#DLM2416410); and
 - (b) if the answer is no, go to step 3.
 
 (5) The criteria for step 2 are as follows:
@@ -10396,6 +10550,7 @@ then the authority may hear and decide the application as if the application rel
 - (a) the application is for a resource consent for 1 or more activities and public notification is precluded for each activity by 1 or more of the following:
   - (i) a rule:
   - (ii) a national environmental standard:
+  - (iia) a rule in an initial national standard:
   - (iii) an infrastructure design solution:
   - (iv) a stormwater environmental performance standard:
   - (v) a wastewater environmental performance standard:
@@ -10412,27 +10567,27 @@ then the authority may hear and decide the application as if the application rel
 (7) Determine whether the application meets either of the criteria set out in subsection (8) and,—
 
 - (a) if the answer is yes, publicly notify the application; and
-- (b) if the answer is no, go to step 4.
+- (b) if the answer is no, do not publicly notify the application but determine whether to give limited notification of the application under [section 95B](#DLM2416410).
 
 (8) The criteria for step 3 are as follows:
 
 - (a) the application is for a resource consent for 1 or more activities, and any of those activities is subject to a rule or national environmental standard that requires public notification:
 - (b) the consent authority decides, in accordance with [section 95D](#DLM2416412), that the activity will have or is likely to have adverse effects on the environment that are more than minor.
 
-**Step 4: public notification in special circumstances**
-
-(9) Determine whether special circumstances exist in relation to the application that warrant the application being publicly notified and,—
-
-- (a) if the answer is yes, publicly notify the application; and
-- (b) if the answer is no, do not publicly notify the application, but determine whether to give limited notification of the application under [section 95B](#DLM2416410).
+(9) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 95A: replaced, on 18 October 2017, by [section 137](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669415) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 95A(4)(a): replaced, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 95A(5)(a): replaced, on 27 August 2025, by [section 78](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463517) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 95A(5)(a)(iia): inserted, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 95A(5)(b)(ii): repealed, on 30 September 2020, by [section 33(1)](../2020/30-resource-management-amendment-act-2020.md#LMS259134) of the Resource Management Amendment Act 2020 (2020 No 30).
 - Section 95A(5)(b)(iv): repealed, on 30 September 2020, by [section 33(1)](../2020/30-resource-management-amendment-act-2020.md#LMS259134) of the Resource Management Amendment Act 2020 (2020 No 30).
 - Section 95A(6): repealed, on 30 September 2020, by [section 33(2)](../2020/30-resource-management-amendment-act-2020.md#LMS259134) of the Resource Management Amendment Act 2020 (2020 No 30).
+- Section 95A(7)(b): replaced, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Section 95A(9) heading: repealed, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Section 95A(9): repealed, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
 
@@ -10468,6 +10623,7 @@ then the authority may hear and decide the application as if the application rel
 - (a) the application is for a resource consent for 1 or more activities and public notification is precluded for each activity by 1 or more of the following:
   - (i) a rule:
   - (ii) a national environmental standard:
+  - (iia) a rule in an initial national standard:
   - (iii) an infrastructure design solution:
   - (iv) a stormwater environmental performance standard:
   - (v) a wastewater environmental performance standard:
@@ -10492,6 +10648,7 @@ then the authority may hear and decide the application as if the application rel
 
 - Section 95B: replaced, on 18 October 2017, by [section 137](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669415) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 95B(6)(a): replaced, on 27 August 2025, by [section 79](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463518) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 95B(6)(a)(iia): inserted, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 95B(6)(b): replaced, on 1 July 2020, by [section 34(1)](../2020/30-resource-management-amendment-act-2020.md#LMS259135) of the Resource Management Amendment Act 2020 (2020 No 30).
 - Section 95B(7): replaced, on 1 July 2020, by [section 34(2)](../2020/30-resource-management-amendment-act-2020.md#LMS259135) of the Resource Management Amendment Act 2020 (2020 No 30).
 
@@ -10516,12 +10673,13 @@ then the authority may hear and decide the application as if the application rel
 - (a) does not respond before the deadline concerned; or
 - (b) refuses to agree to the commissioning of the report.
 
-(4) This section applies despite any rule or national environmental standard that precludes public or limited notification of the application.
+(4) This section applies despite any rule or national environmental standard or rule in an initial national standard that precludes public or limited notification of the application.
 
 <details><summary>Amendment history</summary>
 
 - Section 95C: inserted, on 1 October 2009, by [section 76](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218638) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 95C(1): amended, on 18 October 2017, by [section 138](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669427) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 95C(4): amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
 
@@ -10534,17 +10692,21 @@ A consent authority that is deciding, for the purpose of [section 95A(8)(b)](#DL
 - (a) must disregard any effects on persons who own or occupy—
   - (i) the land in, on, or over which the activity will occur; or
   - (ii) any land adjacent to that land; and
-- (b) may disregard an adverse effect of the activity if a rule or national environmental standard permits an activity with that effect; and
-- (c) in the case of a restricted discretionary activity, must disregard an adverse effect of the activity that does not relate to a matter for which a rule or national environmental standard restricts discretion; and
+- (b) may disregard an adverse effect of the activity if a rule or national environmental standard or a rule in an initial national standard permits an activity with that effect; and
+- (c) in the case of a restricted discretionary activity, must disregard an adverse effect of the activity that does not relate to a matter for which a rule or national environmental standard or a rule in an initial national standard restricts discretion; and
 - (d) must disregard trade competition and the effects of trade competition; and
-- (e) must disregard any effect on a person who has given written approval to the relevant application.
+- (e) must disregard any effect on a person who has given written approval to the relevant application; and
+- (f) must, if the application is for a district land use consent, disregard any effect described in [section 104(1A)](#DLM234355).
 
 <details><summary>Amendment history</summary>
 
 - Section 95D: inserted, on 1 October 2009, by [section 76](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218638) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 95D: amended, on 18 October 2017, by [section 139(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669428) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 95D(b): amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Section 95D(c): amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 95D(c): amended, on 18 October 2017, by [section 139(2)(a)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669428) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 95D(c): amended, on 18 October 2017, by [section 139(2)(b)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669428) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 95D(f): inserted, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
 
@@ -10556,9 +10718,10 @@ A consent authority that is deciding, for the purpose of [section 95A(8)(b)](#DL
 
 (2) The consent authority, in assessing an activity's adverse effects on a person for the purpose of this section,—
 
-- (a) may disregard an adverse effect of the activity on the person if a rule or a national environmental standard permits an activity with that effect; and
-- (b) must, if the activity is a controlled activity or a restricted discretionary activity, disregard an adverse effect of the activity on the person if the effect does not relate to a matter for which a rule or a national environmental standard reserves control or restricts discretion; and
-- (c) must have regard to every relevant statutory acknowledgement made in accordance with an Act specified in [Schedule 11](#DLM242504).
+- (a) may disregard an adverse effect of the activity on the person if a rule or a national environmental standard or a rule in an initial national standard permits an activity with that effect; and
+- (b) must, if the activity is a controlled activity or a restricted discretionary activity, disregard an adverse effect of the activity on the person if the effect does not relate to a matter for which a rule or a national environmental standard or a rule in an initial national standard reserves control or restricts discretion; and
+- (c) must have regard to every relevant statutory acknowledgement made in accordance with an Act specified in [Schedule 11](#DLM242504); and
+- (d) must, if the application is for a district land use consent, disregard any effect described in [section 104(1A)](#DLM234355).
 
 (3) A person is not an affected person in relation to an application for a resource consent for an activity if—
 
@@ -10570,6 +10733,9 @@ A consent authority that is deciding, for the purpose of [section 95A(8)(b)](#DL
 <details><summary>Amendment history</summary>
 
 - Section 95E: replaced, on 18 October 2017, by [section 140](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669435) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 95E(2)(a): amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Section 95E(2)(b): amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Section 95E(2)(d): inserted, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
 
@@ -10941,7 +11107,7 @@ and any consent shall be issued by the relevant consent authority accordingly.
 
 (1) When considering an application for a resource consent and any submissions received, the consent authority must, subject to [Part 2](#DLM231904) and [section 77M](#LMS633830), have regard to–
 
-- (a) any actual and potential effects on the environment of allowing the activity; and
+- (a) any actual and potential effects on the environment of allowing the activity subject to subsection (1A); and
 - (ab) any measure proposed or agreed to by the applicant for the purpose of ensuring positive effects on the environment to offset or compensate for any adverse effects on the environment that will or may result from allowing the activity; and
 - (b) any relevant provisions of—
   - (i) a national environmental standard:
@@ -10952,10 +11118,37 @@ and any consent shall be issued by the relevant consent authority accordingly.
   - (iii) a national policy statement:
   - (iv) a New Zealand coastal policy statement:
   - (v) a regional policy statement or proposed regional policy statement:
+  - (va) an initial national standard:
   - (vi) a plan or proposed plan; and
 - (c) any other matter the consent authority considers relevant and reasonably necessary to determine the application.
 
-(2) When forming an opinion for the purposes of subsection (1)(a), a consent authority may disregard an adverse effect of the activity on the environment if a national environmental standard or the plan permits an activity with that effect.
+(1A) When considering the effects of a district land use activity, a consent authority must disregard—
+
+- (a) any of the following where they relate to residential activities (except in relation to the protection of historic heritage):
+  - (i) the area of glazing:
+  - (ii) the presence or absence of balconies:
+  - (iii) the outdoor living space:
+  - (iv) the internal layout:
+  - (v) the size of a residential unit:
+  - (vi) the size of landscaped areas (except in relation to permeability):
+- (b) negative effects of development on trade competition, including on competing providers of input goods and services:
+- (c) effects on retail distribution:
+- (d) in relation to a project,—
+  - (i) any lack of demand for the project; or
+  - (ii) the fact that the project is not financially viable:
+- (e) the type of residents to be housed in a new development:
+- (f) views from private property.
+
+(1B) When considering an application for a district land use consent, the consent authority may disregard a national environmental standard, a plan or proposed plan, a national policy statement, or a regional policy statement to the extent that it regulates or purports to regulate a matter described in subsection (1A).
+
+(1C) A person who exercises a power or performs a function under this Act must not, except as provided in [Schedule 1](../2026/70-planning-act-2026.md#LMS1035843) of the Planning Act 2026, consider elements of or instruments made under that Act or the [Natural Environment Act 2026](../2026/71-natural-environment-act-2026.md#LMS1520773) in the determination of a resource consent application or notice of requirement lodged under this Act during the transition period.
+
+(1D) Despite subsection (1C), the consent authority must consider the extent to which its decision on a resource consent application is consistent with—
+
+- (a) any relevant decided regional spatial plan; or
+- (b) any relevant future development strategy published before the notification of that plan.
+
+(2) When forming an opinion for the purposes of subsection (1)(a), a consent authority may disregard an adverse effect of the activity on the environment if a national environmental standard, an initial national standard, or the plan permits an activity with that effect.
 
 (2A) When considering an application affected by [section 124](#DLM235206) or [165ZH(1)(c)](#DLM236097), the consent authority must have regard to the value of the investment of the existing consent holder.
 
@@ -11030,11 +11223,18 @@ and any consent shall be issued by the relevant consent authority accordingly.
 
 - Section 104: replaced, on 1 August 2003, by [section 44](../2003/23-resource-management-amendment-act-2003.md#DLM196317) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 104(1): amended, on 21 December 2021, by [section 13](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566151) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+- Section 104(1)(a): amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 104(1)(ab): inserted, on 18 October 2017, by [section 143](../2017/15-resource-legislation-amendment-act-2017.md#DLM6981201) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 104(1)(b): replaced, on 1 October 2009, by [section 83(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218654) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 104(1)(b)(ia): inserted, on 27 August 2025, by [section 80(1)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463519) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 104(1)(b)(ib): inserted, on 27 August 2025, by [section 80(1)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463519) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 104(1)(b)(ic): inserted, on 27 August 2025, by [section 80(1)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463519) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 104(1)(b)(va): inserted, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Section 104(1A): inserted, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Section 104(1B): inserted, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Section 104(1C): inserted, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Section 104(1D): inserted, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Section 104(2): amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 104(2): amended, on 1 October 2009, by [section 83(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218654) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 104(2A): inserted, on 10 August 2005, by [section 59](../2005/87-resource-management-amendment-act-2005.md#DLM360118) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 104(2A): amended, on 1 October 2011, by [section 23(1)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959747) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
@@ -11065,6 +11265,31 @@ and any consent shall be issued by the relevant consent authority accordingly.
 
 </details>
 
+<a id="LMS1699556"></a>
+
+#### 104AA Alternative permitted activity pathway
+
+(1) A consent authority may give a notice that a district land use activity that, despite non-compliance with a rule or standard relating to a matter specified in [section 104(1A)](#DLM234355), is a permitted activity—
+
+- (a) after receiving an application for a resource consent for the activity; or
+- (b) on its own initiative.
+
+(2) The notice must be in writing and must include—
+
+- (a) a description of the activity; and
+- (b) details of the site at which the activity is to occur; and
+- (c) the consent authority’s reasons for its decision, and the information relied on in making that decision.
+
+(3) If a person has submitted an application for a resource consent for an activity that is a permitted activity under this section, the application need not be further processed, considered, or decided and must be returned to the applicant.
+
+(4) A notice given under subsection (1) lapses 5 years after the date of the notice unless the activity permitted by the notice is given effect to.
+
+<details><summary>Amendment history</summary>
+
+- Section 104AA: inserted, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+
+</details>
+
 <a id="DLM234363"></a>
 
 #### 104A Determination of applications for controlled activities
@@ -11073,7 +11298,7 @@ After considering an application for a resource consent for a controlled activit
 
 - (a) must grant the resource consent, unless it has insufficient information to determine whether or not the activity is a controlled activity; and
 - (b) may impose conditions on the consent under [section 108](#DLM234810) only for those matters—
-  - (i) over which control is reserved in national environmental standards, wastewater environmental performance standards, stormwater environmental performance standards, infrastructure design solutions, or other regulations; or
+  - (i) over which control is reserved in national environmental standards,, initial national standards, wastewater environmental performance standards, stormwater environmental performance standards, infrastructure design solutions, or other regulations; or
   - (ii) over which it has reserved its control in its plan or proposed plan.
 
 <details><summary>Amendment history</summary>
@@ -11081,6 +11306,7 @@ After considering an application for a resource consent for a controlled activit
 - Section 104A: inserted, on 1 August 2003, by [section 44](../2003/23-resource-management-amendment-act-2003.md#DLM196317) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 104A(a): replaced, on 10 August 2005, by [section 60](../2005/87-resource-management-amendment-act-2005.md#DLM360119) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 104A(b): replaced, on 1 October 2009, by [section 84](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218655) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 104A(b)(i): amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 104A(b)(i): amended, on 27 August 2025, by [section 81](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463520) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 
 </details>
@@ -11106,20 +11332,22 @@ After considering an application for a resource consent for a discretionary acti
 
 (1) When considering an application for a resource consent for a restricted discretionary activity, a consent authority must consider only those matters over which—
 
-- (a) a discretion is restricted in national environmental standards, wastewater environmental performance standards, stormwater environmental performance standards, infrastructure design solutions, or other regulations:
+- (a) a discretion is restricted in national environmental standards, initial national standards, wastewater environmental performance standards, stormwater environmental performance standards, infrastructure design solutions, or other regulations:
 - (b) it has restricted the exercise of its discretion in its plan or proposed plan.
 
 (2) The consent authority may grant or refuse the application.
 
 (3) However, if it grants the application, the consent authority may impose conditions under [section 108](#DLM234810) only for those matters over which—
 
-- (a) a discretion is restricted in national environmental standards, wastewater environmental performance standards, stormwater environmental performance standards, infrastructure design solutions, or other regulations:
+- (a) a discretion is restricted in national environmental standards, initial national standards, wastewater environmental performance standards, stormwater environmental performance standards, infrastructure design solutions, or other regulations:
 - (b) it has restricted the exercise of its discretion in its plan or proposed plan.
 
 <details><summary>Amendment history</summary>
 
 - Section 104C: replaced, on 1 October 2009, by [section 85](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218656) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 104C(1)(a): amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 104C(1)(a): amended, on 27 August 2025, by [section 82](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463521) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 104C(3)(a): amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 104C(3)(a): amended, on 27 August 2025, by [section 82](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463521) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 
 </details>
@@ -11130,7 +11358,9 @@ After considering an application for a resource consent for a discretionary acti
 
 (1) Despite any decision made for the purpose of notification in relation to adverse effects, a consent authority may grant a resource consent for a non-complying activity only if it is satisfied that either—
 
-- (a) the adverse effects of the activity on the environment (other than any effect to which [section 104(3)(a)(ii)](#DLM234355) applies) will be minor; or
+- (a) the adverse effects of the activity on the environment will be minor, other than any effect—
+  - (i) to which [section 104(3)(a)(ii)](#DLM234355) applies:
+  - (ii) described in [section 104(1A)](#DLM234355), if the application is for a district land use consent; or
 - (b) the application is for an activity that will not be contrary to the objectives and policies of—
   - (i) the relevant plan, if there is a plan but no proposed plan in respect of the activity; or
   - (ii) the relevant proposed plan, if there is a proposed plan but no relevant plan in respect of the activity; or
@@ -11138,12 +11368,15 @@ After considering an application for a resource consent for a discretionary acti
 
 (2) To avoid doubt, [section 104(2)](#DLM234355) applies to the determination of an application for a non-complying activity.
 
+(3) When forming an opinion under subsection (1)(b) on an application for a district land use consent, a consent authority must disregard any provision in a plan or proposed plan that regulates or purports to regulate an effect described in [section 104(1A)](#DLM234355).
+
 <details><summary>Amendment history</summary>
 
 - Section 104D: inserted, on 1 August 2003, by [section 44](../2003/23-resource-management-amendment-act-2003.md#DLM196317) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 104D(1): amended, on 18 October 2017, by [section 144](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669442) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 104D(1): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 104D(1)(a): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 104D(1)(a): replaced, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Section 104D(3): inserted, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
 
@@ -11586,7 +11819,7 @@ the inclusion of that condition is the most efficient and effective means of pre
 - (a) the applicant for the resource consent agrees to the condition; or
 - (b) the condition is directly connected to 1 or more of the following:
   - (i) an adverse effect of the activity on the environment:
-  - (ii) an applicable district or regional rule, or a national environmental standard:
+  - (ii) an applicable district or regional rule, or a national environmental standard, or a rule in an initial national standard:
   - (iii) a wastewater environmental performance standard made under [section 138](../2021/36-water-services-act-2021.md#LMS556268) of the Water Services Act 2021:
   - (iv) a stormwater environmental performance standard made under [section 139A](../2021/36-water-services-act-2021.md#LMS914658) of the Water Services Act 2021:
   - (v) an infrastructure design solution; or
@@ -11596,7 +11829,7 @@ the inclusion of that condition is the most efficient and effective means of pre
 
 (3) This section does not limit [section 77A](#DLM233699) (power to make rules to apply to classes of activities and specify conditions), [106](#DLM234389) (consent authority may refuse subdivision consent in certain circumstances), [106A](#LMS1494577) (consent authority may refuse land use consent in certain circumstances), or [220](#DLM237201) (condition of subdivision consents).
 
-(4) For the purpose of this section, a district or regional rule or a national environmental standard is **applicable** if the application of that rule or standard to the activity is the reason, or one of the reasons, that a resource consent is required for the activity.
+(4) For the purpose of this section, a district or regional rule or a national environmental standard or a rule in an initial national standard is **applicable** if the application of that rule or standard to the activity is the reason, or one of the reasons, that a resource consent is required for the activity.
 
 (5) Nothing in this section affects [section 108(2)(a)](#DLM234810) (which enables a resource consent to include a condition requiring a financial contribution).
 
@@ -11604,9 +11837,11 @@ the inclusion of that condition is the most efficient and effective means of pre
 
 - Section 108AA: inserted, on 18 October 2017, by [section 147](../2017/15-resource-legislation-amendment-act-2017.md#DLM6981219) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 108AA(1)(b): replaced, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
+- Section 108AA(1)(b)(ii): amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 108AA(1)(b)(iv): inserted, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
 - Section 108AA(1)(b)(v): inserted, on 27 August 2025, by [section 87](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463527) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 108AA(3): amended, on 21 August 2025, by [section 43](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015053) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
+- Section 108AA(4): amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
 
@@ -11752,6 +11987,7 @@ there shall be implied a condition that the holder shall at all times throughout
   - (ii) a New Zealand coastal policy statement:
   - (iii) a regional policy statement:
   - (iv) a proposed regional policy statement:
+  - (iva) an initial national standard:
   - (v) a plan:
   - (vi) a proposed plan; and
 - (ac) the principal issues that were in contention; and
@@ -11777,6 +12013,7 @@ there shall be implied a condition that the holder shall at all times throughout
 - Section 113(1)(ab): inserted, on 10 August 2005, by [section 62](../2005/87-resource-management-amendment-act-2005.md#DLM360121) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 113(1)(ab)(i): replaced, on 1 October 2009, by [section 86(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218659) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 113(1)(ab)(ia): inserted, on 1 October 2009, by [section 86(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218659) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 113(1)(ab)(iva): inserted, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 113(1)(ac): inserted, on 10 August 2005, by [section 62](../2005/87-resource-management-amendment-act-2005.md#DLM360121) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 113(1)(ad): inserted, on 10 August 2005, by [section 62](../2005/87-resource-management-amendment-act-2005.md#DLM360121) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 113(1)(ae): inserted, on 10 August 2005, by [section 62](../2005/87-resource-management-amendment-act-2005.md#DLM360121) of the Resource Management Amendment Act 2005 (2005 No 87).
@@ -12227,7 +12464,7 @@ no coastal permit shall be regarded as an authority for the holder to remove san
 
 - (a) the applicant has requested a shorter period; or
 - (b) a shorter period is required to ensure that adverse effects on the environment are adequately managed; or
-- (c) a national environmental standard expressly allows a shorter period.
+- (c) a national environmental standard or an initial national standard expressly allows a shorter period.
 
 (3) The period specified under subsection (1) must be not more than 35 years from the date of commencement of the consent under [section 116A](#DLM4119044).
 
@@ -12240,6 +12477,7 @@ no coastal permit shall be regarded as an authority for the holder to remove san
 - Section 123A: inserted, on 1 October 2011, by [section 31](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959759) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 - Section 123A(2)(b): amended, on 19 April 2017, by [section 77(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132681) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 123A(2)(c): inserted, on 19 April 2017, by [section 77(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132681) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 123A(2)(c): amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 123A(5): inserted, on 3 September 2024, by [section 5](../2024/32-resource-management-extended-duration-of-coastal-permits-for-marine-farms.md#LMS964991) of the Resource Management (Extended Duration of Coastal Permits for Marine Farms) Amendment Act 2024 (2024 No 32).
 
 </details>
@@ -12253,7 +12491,7 @@ no coastal permit shall be regarded as an authority for the holder to remove san
 (2) The period specified under subsection (1) is 35 years after the date of commencement of the consent under [section 116A](#DLM4119044) unless—
 
 - (a) the applicant requests a shorter period; or
-- (b) a national environmental standard, a national policy statement, or a national planning standard expressly allows a shorter period; or
+- (b) a national environmental standard, an initial national standard, a national policy statement, or a national planning standard expressly allows a shorter period; or
 - (c) the consent authority decides to specify a shorter period after considering a request from a relevant group for a shorter period for the purpose of managing any adverse effects on the environment.
 
 (3) In making a decision under subsection (2)(c), the consent authority must consider—
@@ -12270,6 +12508,7 @@ no coastal permit shall be regarded as an authority for the holder to remove san
 <details><summary>Amendment history</summary>
 
 - Section 123B: inserted, on 21 August 2025, by [section 45](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015057) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
+- Section 123B(2)(b): amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
 
@@ -12532,7 +12771,7 @@ no coastal permit shall be regarded as an authority for the holder to remove san
 (3B) Subsection (3)(a) does not apply if—
 
 - (a) the application relates to an aquaculture activity; and
-- (b) a provision in a national environmental standard—
+- (b) a provision in a national environmental standard or a rule in an initial national standard—
   - (i) applies to applications of that kind; and
   - (ii) states that an application by a consent holder to change or cancel consent conditions must be treated as an application for a resource consent for a controlled or restricted discretionary activity.
 
@@ -12549,6 +12788,7 @@ no coastal permit shall be regarded as an authority for the holder to remove san
 - Section 127(3)(a): amended, on 21 August 2025, by [section 47(1)](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015059) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
 - Section 127(3A): inserted, on 1 October 2011, by [section 34](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959762) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 - Section 127(3B): inserted, on 21 August 2025, by [section 47(2)](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015059) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
+- Section 127(3B)(b): amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 127(4): replaced, on 1 August 2003, by [section 53(2)](../2003/23-resource-management-amendment-act-2003.md#DLM196337) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 127(4): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
@@ -12638,7 +12878,7 @@ In [sections 127B](#LMS1494622) and [127C](#LMS1494623),—
   - (i) a regional plan contains a rule that relates to maximum or minimum levels or flows or rates of use of water, or minimum standards of water quality or air quality, or ranges of temperature or pressure of geothermal water; and
   - (ii) the rule has been made operative; and
   - (iii) the regional council considers that it is appropriate to review the conditions of the permit or consent in order to enable the levels, flows, rates, or standards set by the rule to be met; or
-- (ba) in the case of a coastal, water, or discharge permit, or a land use consent granted by a regional council, when relevant national environmental standards or national planning standards have been made; or
+- (ba) in the case of a coastal, water, or discharge permit, or a land use consent granted by a regional council, when relevant national environmental standards, initial national standards, or national planning standards have been made; or
 - (bb) in the case of a land use consent, in relation to a relevant regional rule; or
 - (bc) in the case of a resource consent for an activity that is regulated by a wastewater environmental performance standard or a stormwater environmental performance standard, when the environmental performance standard has been made or amended; or
 - (c) if the information made available to the consent authority by the applicant for the consent for the purposes of the application contained inaccuracies which materially influenced the decision made on the application and the effects of the exercise of the consent are such that it is necessary to apply more appropriate conditions; or
@@ -12660,6 +12900,7 @@ In [sections 127B](#LMS1494622) and [127C](#LMS1494623),—
 - Section 128(1)(aa): inserted, on 21 August 2025, by [section 49(1)](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015060) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
 - Section 128(1)(b): replaced, on 1 July 2020, by [section 38(1)](../2020/30-resource-management-amendment-act-2020.md#LMS259137) of the Resource Management Amendment Act 2020 (2020 No 30).
 - Section 128(1)(ba): replaced, on 19 April 2017, by [section 78](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132682) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 128(1)(ba): amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 128(1)(bb): inserted, on 19 April 2017, by [section 78](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132682) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 128(1)(bc): inserted, on 27 August 2025, by [section 91](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463532) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 128(1)(d): inserted, on 1 July 2020, by [section 38(2)](../2020/30-resource-management-amendment-act-2020.md#LMS259137) of the Resource Management Amendment Act 2020 (2020 No 30).
@@ -12935,9 +13176,9 @@ unless the consent or a rule in a regional coastal plan expressly provides other
 (4) A regional plan may allow a transfer or a consent authority may allow a transfer if—
 
 - (a) the transfer does not worsen the actual or potential effect of any discharges on the environment; and
-- (b) the transfer does not result in any discharges that contravene a national environmental standard; and
+- (b) the transfer does not result in any discharges that contravene a national environmental standard or a rule in an initial national standard; and
 - (c) if the discharge is to water, both sites are in the same catchment; and
-- (d) if the discharge is to air and a national environmental standard applies to a discharge to air, both sites are in the same air-shed as defined in the standard; and
+- (d) if the discharge is to air and a national environmental standard or a rule in an initial national standard applies to a discharge to air, both sites are in the same air-shed as defined in the standard; and
 - (e) if the discharge is to air and paragraph (d) does not apply, both sites are in the same region.
 
 (5) An application under subsection (3)(b)—
@@ -12958,6 +13199,8 @@ unless the consent or a rule in a regional coastal plan expressly provides other
 <details><summary>Amendment history</summary>
 
 - Section 137: replaced, on 10 August 2005, by [section 75](../2005/87-resource-management-amendment-act-2005.md#DLM360139) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Section 137(4)(b): amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Section 137(4)(d): amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 137(5)(c): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
@@ -13060,13 +13303,13 @@ that including a condition in the permit requiring the holder to adopt the best 
 - (a) the request for a certificate is made after a proposed plan is notified; and
 - (b) the activity could not be done lawfully in the particular location without a resource consent under the proposed plan.
 
-(8A) The authority must not issue a certificate if a notice for the activity is in force under [section 87BA(1)(c)](#DLM7471366) or [87BB(1)(d)](#DLM7471367).
+(8A) The authority must not issue a certificate if a notice for the activity is in force under [section 87BA(1)(c)](#DLM7471366) or [87BB(1)(d)](#DLM7471367) or [104AA(1)](#LMS1699556).
 
 (9) [Sections 357A](#DLM239356), [357AB](#DLM7471380), and [357C to 358](#DLM239360) apply to a request for a certificate.
 
 (10) A certificate is treated as if it were an appropriate resource consent that—
 
-- (a) contains the conditions specified in an applicable national environmental standard; and
+- (a) contains the conditions specified in an applicable national environmental standard or initial national standard; and
 - (b) contains the conditions specified in an applicable plan.
 
 (11) A certificate treated as a resource consent is subject to [sections 10](#DLM231927), [10A](#DLM231936), and [20A(2)](#DLM232526).
@@ -13086,7 +13329,9 @@ that including a condition in the permit requiring the holder to adopt the best 
 
 - Section 139: replaced, on 1 October 2009, by [section 99](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2285970) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 139(8A): inserted, on 18 October 2017, by [section 150(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669446) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 139(8A): amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 139(9): amended, on 18 October 2017, by [section 150(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669446) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 139(10)(a): amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 139(12): amended, on 18 October 2017, by [section 150(3)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669446) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 139(13)(c): amended, on 19 April 2017, by [section 79(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669274) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 139(13)(d): inserted, on 19 April 2017, by [section 79(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669274) of the Resource Legislation Amendment Act 2017 (2017 No 15).
@@ -14178,7 +14423,7 @@ If the Minister makes a direction under [section 142(2)](#DLM235402) or [147(1)(
 
 (5) A board of inquiry may obtain planning advice from the EPA in relation to—
 
-- (a) the relevant district and regional plans, regional and national policy statements, a national planning standard, national environmental standards, and other similar documents:
+- (a) the relevant district and regional plans, regional and national policy statements, a national planning standard, national environmental standards, initial national standards, and other similar documents:
 - (b) the issues raised by the matter being considered by the board.
 
 <details><summary>Amendment history</summary>
@@ -14188,6 +14433,7 @@ If the Minister makes a direction under [section 142(2)](#DLM235402) or [147(1)(
 - Section 149L(3): replaced, on 19 April 2017, by [section 90](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669286) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 149L(4): replaced, on 19 April 2017, by [section 90](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669286) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 149L(5): inserted, on 19 April 2017, by [section 90](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669286) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 149L(5)(a): amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
 
@@ -14974,11 +15220,11 @@ If the Minister makes a direction under [section 142(2)](#DLM235402) or [147(1)(
 
 - (a) the Minister decides (under [section 149ZCE](#DLM7471378)) that the activity that is the subject of the application or notice will have, or is likely to have, adverse effects on the environment that are more than minor; or
 - (b) the applicant requests public notification of the application or notice; or
-- (c) a rule or national environmental standard requires public notification of the application or notice.
+- (c) a rule or national environmental standard or a rule in an initial national standard requires public notification of the application or notice.
 
 (3) Despite subsections (1) and (2)(a), the EPA must not publicly notify the application or notice if—
 
-- (a) a rule or national environmental standard precludes public notification of the application or notice; and
+- (a) a rule or national environmental standard or a rule in an initial national standard precludes public notification of the application or notice; and
 - (b) subsection (2)(b) does not apply.
 
 (4) Despite subsection (3), the EPA may publicly notify an application or a notice if the Minister decides that special circumstances exist in relation to the application or notice.
@@ -14988,6 +15234,8 @@ If the Minister makes a direction under [section 142(2)](#DLM235402) or [147(1)(
 <details><summary>Amendment history</summary>
 
 - Section 149ZCB: inserted, on 18 October 2017, by [section 154](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132704) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 149ZCB(2)(c): amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Section 149ZCB(3)(a): amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
 
@@ -15000,9 +15248,9 @@ If the Minister makes a direction under [section 142(2)](#DLM235402) or [147(1)(
 - (a) decide if there is any affected person (under [section 149ZCF](#DLM7471379)); and
 - (b) identify any affected protected customary rights group or affected customary marine title group.
 
-(2) The EPA must give limited notification of the application or notice to any affected person unless a rule or national environmental standard precludes limited notification of the application or notice.
+(2) The EPA must give limited notification of the application or notice to any affected person unless a rule or national environmental standard or a rule in an initial national standard precludes limited notification of the application or notice.
 
-(3) The EPA must give limited notification of the application or notice to an affected protected customary rights group or affected customary marine title group even if a rule or national environmental standard precludes public or limited notification of the application or notice.
+(3) The EPA must give limited notification of the application or notice to an affected protected customary rights group or affected customary marine title group even if a rule or national environmental standard or a rule in an initial national standard precludes public or limited notification of the application or notice.
 
 (4) In subsections (1) and (3), the requirements relating to an affected customary marine title group apply only in the case of applications for accommodated activities.
 
@@ -15011,6 +15259,8 @@ If the Minister makes a direction under [section 142(2)](#DLM235402) or [147(1)(
 <details><summary>Amendment history</summary>
 
 - Section 149ZCC: inserted, on 18 October 2017, by [section 154](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132704) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 149ZCC(2): amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Section 149ZCC(3): amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
 
@@ -15028,11 +15278,12 @@ If the Minister makes a direction under [section 142(2)](#DLM235402) or [147(1)(
 - (a) does not provide the information before the deadline concerned; or
 - (b) refuses to provide the information.
 
-(3) This section applies despite any rule or national environmental standard that precludes public or limited notification of the application or notice.
+(3) This section applies despite any rule or national environmental standard or a rule in an initial national standard that precludes public or limited notification of the application or notice.
 
 <details><summary>Amendment history</summary>
 
 - Section 149ZCD: inserted, on 18 October 2017, by [section 154](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132704) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 149ZCD(3): amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
 
@@ -15045,14 +15296,18 @@ For the purpose of deciding under [section 149ZCB(2)(a)](#DLM7471375) whether an
 - (a) must disregard any effects on persons who own or occupy—
   - (i) the land in, on, or over which the activity will occur or apply; or
   - (ii) any land adjacent to that land; and
-- (b) may disregard an adverse effect of the activity if a rule or national environmental standard permits an activity with that effect; and
-- (c) in the case of a controlled activity or a restricted discretionary activity, must disregard an adverse effect of the activity that does not relate to a matter for which a rule or national environmental standard reserves control or restricts discretion; and
+- (b) may disregard an adverse effect of the activity if a rule or national environmental standard or a rule in an initial national standard permits an activity with that effect; and
+- (c) in the case of a controlled activity or a restricted discretionary activity, must disregard an adverse effect of the activity that does not relate to a matter for which a rule or national environmental standard or a rule in an initial national standard reserves control or restricts discretion; and
 - (d) must disregard trade competition and the effects of trade competition; and
-- (e) must disregard any effect on a person who has given written approval in relation to the relevant application or notice.
+- (e) must disregard any effect on a person who has given written approval in relation to the relevant application or notice; and
+- (f) must, in the case of an application for a district land use consent or a notice of requirement, disregard any effect described in [section 104(1A)](#DLM234355).
 
 <details><summary>Amendment history</summary>
 
 - Section 149ZCE: inserted, on 18 October 2017, by [section 154](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132704) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 149ZCE(b): amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Section 149ZCE(c): amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Section 149ZCE(f): inserted, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
 
@@ -15064,9 +15319,10 @@ For the purpose of deciding under [section 149ZCB(2)(a)](#DLM7471375) whether an
 
 (2) The Minister, in making his or her decision,—
 
-- (a) may disregard an adverse effect of the activity on the person if a rule or national environmental standard permits an activity with that effect; and
-- (b) in the case of a controlled activity or a restricted discretionary activity, must disregard an adverse effect of the activity on the person if the activity does not relate to a matter for which a rule or national environmental standard reserves control or restricts discretion; and
-- (c) must have regard to every relevant statutory acknowledgement made in accordance with an Act specified in [Schedule 11](#DLM242504).
+- (a) may disregard an adverse effect of the activity on the person if a rule or national environmental standard or a rule in an initial national standard permits an activity with that effect; and
+- (b) in the case of a controlled activity or a restricted discretionary activity, must disregard an adverse effect of the activity on the person if the activity does not relate to a matter for which a rule or national environmental standard or a rule in an initial national standard reserves control or restricts discretion; and
+- (c) must have regard to every relevant statutory acknowledgement made in accordance with an Act specified in [Schedule 11](#DLM242504); and
+- (d) must, in the case of an application for a district land use consent or a notice of requirement, disregard any effect described in [section 104(1A)](#DLM234355).
 
 (3) Despite anything else in this section, the Minister must decide that a person is not an affected person if—
 
@@ -15076,6 +15332,9 @@ For the purpose of deciding under [section 149ZCB(2)(a)](#DLM7471375) whether an
 <details><summary>Amendment history</summary>
 
 - Section 149ZCF: inserted, on 18 October 2017, by [section 154](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132704) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 149ZCF(2)(a): amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Section 149ZCF(2)(b): amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Section 149ZCF(2)(d): inserted, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
 
@@ -15975,7 +16234,7 @@ A regional coastal plan or proposed regional coastal plan may provide for a rule
 
 (3) A regional council must give the Minister not less than 4 months' notice before making an offer of authorisations under subsection (1).
 
-(4) If a regional coastal plan includes a rule that provides for public tendering or another method of allocating authorisations and the Minister of Aquaculture is identified as the decision maker as a result of an amendment to the regional coastal plan by regulations under [section 360A](#DLM4119186), the Minister of Aquaculture must, by public notice and in accordance with the rule, offer authorisations for coastal permits for the occupation of space in the common marine and coastal area.
+(4) If a regional coastal plan or an initial national standard includes a rule that provides for public tendering or another method of allocating authorisations and the Minister of Aquaculture is identified as the decision maker as a result of an amendment to the regional coastal plan by regulations under [section 360A](#DLM4119186) or as a result of an initial national standard, the Minister of Aquaculture must, by public notice and in accordance with the rule, offer authorisations for coastal permits for the occupation of space in the common marine and coastal area.
 
 1991 No 69 [s 165F](#DLM236032)
 
@@ -15984,6 +16243,7 @@ A regional coastal plan or proposed regional coastal plan may provide for a rule
 - Section 165I: replaced, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 - Section 165I(2)(c): inserted, on 24 August 2023, by [section 805(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 165I(4): inserted, on 24 August 2023, by [section 805(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 165I(4): amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
 
@@ -15991,25 +16251,28 @@ A regional coastal plan or proposed regional coastal plan may provide for a rule
 
 #### 165J When applications not to be made unless applicant holds authorisation in accordance with plan
 
-(1) Subsection (2) applies to space in the common marine and coastal area if a regional coastal plan or a rule in a proposed regional coastal plan that has legal effect provides for public tendering or another method of allocating authorisations in relation to an activity in the space.
+(1) Subsection (2) applies to space in the common marine and coastal area if a regional coastal plan or a rule in a proposed regional coastal plan that has legal effect or an initial national standard provides for public tendering or another method of allocating authorisations in relation to an activity in the space.
 
 (2) A person must not apply for a coastal permit authorising occupation of the space for the activity unless the person is the holder of—
 
 - (a) an authorisation that relates to the space and activity; or
 - (b) a coastal permit granted under an authorisation that related to the occupation of that space and the application is for an activity that was within the scope of the authorisation.
 
-(3) Subsection (2) does not affect any applications received by the regional council before the regional coastal plan became operative or the rule in a proposed regional coastal plan had legal effect.
+(3) Subsection (2) does not affect any applications received by the regional council before the regional coastal plan or an initial national standard became operative or the rule in a proposed regional coastal plan had legal effect.
 
 (4) Subsection (2) does not affect any application referred to in [section 165ZH](#DLM236097) that is received by the regional council—
 
 - (a) after a rule in a proposed regional coastal plan has legal effect; but
-- (b) before the rule becomes operative.
+- (b) before the rule becomes operative or the initial national standard has legal effect.
 
 1991 No 69 [s 165K](#DLM236043)
 
 <details><summary>Amendment history</summary>
 
 - Section 165J: replaced, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 165J(1): amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Section 165J(3): amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Section 165J(4)(b): amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
 
@@ -16089,8 +16352,8 @@ A regional coastal plan or proposed regional coastal plan may provide for a rule
 
 - (a) in a regional council’s opinion it is desirable due to actual or anticipated high demand or competing demands for coastal permits for occupation of space in the common marine and coastal area for the purpose of 1 or more activities, that a method be used to allocate authorisations for the space; and
 - (b) either—
-  - (i) a regional coastal plan does not provide for a rule in relation to a method of allocating authorisations for the space for the purpose of the activities; or
-  - (ii) a regional coastal plan does provide for a rule referred to in subparagraph (i), but the regional council considers that it will not enable it to manage effectively the high demand or the competing demands for coastal permits for the occupation of space for the purpose of the activities.
+  - (i) a regional coastal plan or an initial national standard does not provide for a rule in relation to a method of allocating authorisations for the space for the purpose of the activities; or
+  - (ii) a regional coastal plan or an initial national standard does provide for a rule referred to in subparagraph (i), but the regional council considers that it will not enable it to manage effectively the high demand or the competing demands for coastal permits for the occupation of space for the purpose of the activities.
 
 (2) The regional council may request the Minister to approve allocation by public tender of authorisations or another method of allocating authorisations for the space in the common marine and coastal area.
 
@@ -16120,6 +16383,8 @@ A regional coastal plan or proposed regional coastal plan may provide for a rule
 <details><summary>Amendment history</summary>
 
 - Section 165L: replaced, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 165L(1)(b)(i): amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Section 165L(1)(b)(ii): amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
 
@@ -17231,7 +17496,7 @@ This subpart applies to—
 
 #### 165ZFHHA Restrictions on section 128 review of conditions of extended coastal permits
 
-(1) This section applies until 3 September 2030 to a coastal permit that is extended by [section 165ZFHC](#LMS986839).
+(1) This section applies until the day before the specified transition date to a coastal permit that is extended by [section 165ZFHC](#LMS986839).
 
 (2) A consent authority must not give notice under [section 128(1)](#DLM235230) of its intention to review the conditions of the permit unless—
 
@@ -17255,6 +17520,7 @@ This subpart applies to—
 <details><summary>Amendment history</summary>
 
 - Section 165ZFHHA: inserted, on 21 August 2025, by [section 51](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1458057) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
+- Section 165ZFHHA(1): amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
 
@@ -17279,7 +17545,7 @@ This subpart applies to—
 - (a) [section 127](#DLM235220), which provides for the holder of a coastal permit to apply to change or cancel any condition of a coastal permit; and
 - (aa) [section 128](#DLM235230), which—
   - (i) provides for the consent authority to review the conditions of a coastal permit; but
-  - (ii) until 3 September 2030, is subject to the restrictions in [section 165ZFHHA](#LMS1494818); and
+  - (ii) until the day before the specified transition date, is subject to the restrictions in [section 165ZFHHA](#LMS1494818); and
 - (ab) [section 129](#DLM235238), which sets out requirements for notices of reviews under [section 128](#DLM235230); and
 - (b) [section 133](#DLM235257), which preserves the power of the Environment Court under [Part 12](#DLM238504) to change or cancel a coastal permit by an enforcement order.
 
@@ -17296,6 +17562,7 @@ This subpart applies to—
 - Section 165ZFHI: inserted, on 3 September 2024, by [section 4](../2024/32-resource-management-extended-duration-of-coastal-permits-for-marine-farms.md#LMS964989) of the Resource Management (Extended Duration of Coastal Permits for Marine Farms) Amendment Act 2024 (2024 No 32).
 - Section 165ZFHI(2)(a): replaced, on 21 August 2025, by [section 52(1)](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1453159) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
 - Section 165ZFHI(2)(aa): inserted, on 21 August 2025, by [section 52(1)](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1453159) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
+- Section 165ZFHI(2)(aa)(ii): amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 165ZFHI(2)(ab): inserted, on 21 August 2025, by [section 52(1)](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1453159) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
 - Section 165ZFHI(3)(a): amended, on 21 August 2025, by [section 52(2)](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1453159) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
 
@@ -18137,6 +18404,8 @@ A consent authority’s decisions on its review of a [section 384A](#DLM239860) 
   - (i) an inland port (not contiguous with the coastal marine area) associated with a coastal port operated under the [Port Companies Act 1988](../1988/91-port-companies-act-1988.md#DLM131682); or
   - (ii) the landward operations of a seaward port operated under the [Port Companies Act 1988](../1988/91-port-companies-act-1988.md#DLM131682); or
   - (iii) Northport Limited, or an inland port associated with Northport Limited; or
+- (hc) is Health New Zealand and operates or proposes to operate health facilities to meet its obligations under the [Healthy Futures (Pae Ora) Act 2022](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399); or
+- (hd) operates or proposes to operate facilities for an emergency service (for example, an ambulance or fire service); or
 - (i) undertakes or proposes to undertake a project or work prescribed as a network utility operation for the purposes of this definition by regulations made under this Act,—
 
 and the words **network utility operation** have a corresponding meaning
@@ -18148,7 +18417,10 @@ and the words **network utility operation** have a corresponding meaning
 - (a) a Minister of the Crown; or
 - (b) a local authority; or
 - (ba) a water service provider as defined in [section 4](../2025/42-local-government-water-services-act-2025.md#LMS1004278) of the Local Government (Water Services) Act 2025; or
-- (c) a network utility operator approved as a requiring authority under [section 167](#DLM236219)
+- (c) a network utility operator approved as a requiring authority under [section 167](#DLM236219); or
+- (d) a designating authority under [clause 8](../2026/70-planning-act-2026.md#LMS1549431) of Schedule 5 of the Planning Act 2026, but only in relation to a designation or an alteration to a designation—
+  - (i) for which it is responsible; and
+  - (ii) that is included in a district plan under [clauses 15(2) and (3)](../2026/70-planning-act-2026.md#LMS1646810) of Schedule 1 of that Act
 
 **responsible infrastructure authority** has the same meaning as in [section 7](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS235113) of the Infrastructure Funding and Financing Act 2020
 
@@ -18175,8 +18447,11 @@ and the words **network utility operation** have a corresponding meaning
 - Section 166(1) **network utility operator** paragraph (h): repealed, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 166(1) **network utility operator** paragraph (ha): inserted, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
 - Section 166(1) **network utility operator** paragraph (hb): inserted, on 21 August 2025, by [section 54](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015090) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
+- Section 166(1) **network utility operator** paragraph (hc): inserted, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Section 166(1) **network utility operator** paragraph (hd): inserted, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 166(1) **public work**: inserted, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
 - Section 166(1) **requiring authority** paragraph (ba): inserted, on 27 August 2025, by [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 166(1) **requiring authority** paragraph (d): inserted, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 166(1) **responsible infrastructure authority**: inserted, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
 - Section 166(1) **responsible SPV**: inserted, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
 - Section 166(1) **SPV**: inserted, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
@@ -18335,6 +18610,7 @@ the Minister shall, by notice in the *Gazette*, revoke the relevant approval giv
 
 - (a) any relevant provisions of—
   - (i) a national policy statement:
+  - (ia) any relevant initial national standard:
   - (ii) a New Zealand coastal policy statement:
   - (iii) a regional policy statement or proposed regional policy statement:
   - (iiia) an infrastructure design solution:
@@ -18346,6 +18622,13 @@ the Minister shall, by notice in the *Gazette*, revoke the relevant approval giv
 - (d) any other matter the territorial authority considers reasonably necessary in order to make a decision on the requirement.
 
 (3A) The effects to be considered under subsection (3) may include any positive effects on the environment to offset or compensate for any adverse effects on the environment that will or may result from the activity enabled by the requirement, as long as those effects result from measures proposed or agreed to by the requiring authority.
+
+(3B) When considering the effects on the environment of allowing the requirement under subsection (3), the territorial authority must not have regard to any matters specified in [section 104(1A)](#DLM234355).
+
+(3C) The territorial authority must consider the extent to which its decision on a notice of requirement application is consistent with—
+
+- (a) any relevant decided regional spatial plan; or
+- (b) any relevant future development strategy published before the notification of that plan.
 
 (4) The territorial authority may decide to—
 
@@ -18370,10 +18653,13 @@ the Minister shall, by notice in the *Gazette*, revoke the relevant approval giv
 - Section 168A(2AA): inserted, on 3 March 2015, by [section 110](../2013/63-resource-management-amendment-act-2013.md#DLM5463749) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 168A(2A): inserted, on 1 October 2009, by [section 102](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218725) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 168A(3): replaced, on 1 August 2003, by [section 61(3)](../2003/23-resource-management-amendment-act-2003.md#DLM196347) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 168A(3)(a)(ia): inserted, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 168A(3)(a)(iiia): inserted, on 27 August 2025, by [section 93(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463546) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 168A(3)(b): replaced, on 21 August 2025, by [section 56](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015092) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
 - Section 168A(3)(c): repealed, on 21 August 2025, by [section 56](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015092) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
 - Section 168A(3A): inserted, on 18 October 2017, by [section 157(3)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132714) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 168A(3B): inserted, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Section 168A(3C): inserted, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 168A(4): replaced, on 1 August 2003, by [section 61(3)](../2003/23-resource-management-amendment-act-2003.md#DLM196347) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 168A(5): inserted, on 1 August 2003, by [section 61(3)](../2003/23-resource-management-amendment-act-2003.md#DLM196347) of the Resource Management Amendment Act 2003 (2003 No 23).
 
@@ -18403,7 +18689,7 @@ the Minister shall, by notice in the *Gazette*, revoke the relevant approval giv
     - (A) does not respond before the deadline concerned; or
     - (B) refuses to agree to the commissioning of the report.
 
-(1B) Subsection (1A) applies despite any rule or national environmental standard that precludes public or limited notification of the notice of requirement.
+(1B) Subsection (1A) applies despite any rule or national environmental standard or initial national standard that precludes public or limited notification of the notice of requirement.
 
 (1C) However, a territorial authority must not publicly notify a notice of requirement under this section if—
 
@@ -18431,6 +18717,7 @@ the Minister shall, by notice in the *Gazette*, revoke the relevant approval giv
 - Section 169(1): replaced, on 18 October 2017, by [section 158(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132715) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 169(1A): inserted, on 18 October 2017, by [section 158(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132715) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 169(1B): inserted, on 18 October 2017, by [section 158(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132715) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 169(1B): amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 169(1C): inserted, on 27 August 2025, by [section 94](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463547) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 169(2): replaced, on 18 October 2017, by [section 158(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132715) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 169(3): inserted, on 3 March 2015, by [section 111(3)](../2013/63-resource-management-amendment-act-2013.md#DLM5463750) of the Resource Management Amendment Act 2013 (2013 No 63).
@@ -18495,6 +18782,7 @@ the Minister shall, by notice in the *Gazette*, revoke the relevant approval giv
 
 - (a) any relevant provisions of—
   - (i) a national policy statement:
+  - (ia) any relevant initial national standard:
   - (ii) a New Zealand coastal policy statement:
   - (iii) a regional policy statement or proposed regional policy statement:
   - (iiia) an infrastructure design solution:
@@ -18506,6 +18794,13 @@ the Minister shall, by notice in the *Gazette*, revoke the relevant approval giv
 - (d) any other matter the territorial authority considers reasonably necessary in order to make a recommendation on the requirement.
 
 (1B) The effects to be considered under subsection (1) may include any positive effects on the environment to offset or compensate for any adverse effects on the environment that will or may result from the activity enabled by the designation, as long as those effects result from measures proposed or agreed to by the requiring authority.
+
+(1C) When considering the effects on the environment of allowing the requirement under subsection (1), the territorial authority must not have regard to any matters specified in [section 104(1A)](#DLM234355).
+
+(1D) The territorial authority must consider the extent to which its recommendation on a notice of requirement application is consistent with—
+
+- (a) any relevant decided regional spatial plan; or
+- (b) any relevant future development strategy published before the notification of that plan.
 
 (2) The territorial authority may recommend to the requiring authority that it—
 
@@ -18526,11 +18821,14 @@ the Minister shall, by notice in the *Gazette*, revoke the relevant approval giv
 <details><summary>Amendment history</summary>
 
 - Section 171: replaced, on 1 August 2003, by [section 63](../2003/23-resource-management-amendment-act-2003.md#DLM196350) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 171(1)(a)(ia): inserted, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 171(1)(a)(iiia): inserted, on 27 August 2025, by [section 95(1)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463548) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 171(1)(b): replaced, on 21 August 2025, by [section 57](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015093) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
 - Section 171(1)(c): repealed, on 21 August 2025, by [section 57](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015093) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
 - Section 171(1A): inserted, on 1 October 2009, by [section 104](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218728) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 171(1B): inserted, on 18 October 2017, by [section 159](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132716) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 171(1C): inserted, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Section 171(1D): inserted, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 171(2AAA): inserted, on 27 August 2025, by [section 95(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463548) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 171(2A): inserted, on 1 July 2020, by [section 58](../2020/30-resource-management-amendment-act-2020.md#LMS259142) of the Resource Management Amendment Act 2020 (2020 No 30).
 
@@ -18643,6 +18941,8 @@ the Minister shall, by notice in the *Gazette*, revoke the relevant approval giv
 
 (3) This section is subject to [section 177](#DLM236269).
 
+(4) A designation that is included in a district plan under [clause 15(2)](../2026/70-planning-act-2026.md#LMS1646810) of Schedule 1 of the Planning Act 2026 does not authorise the contravention of a rule in a district plan that relates to indigenous biodiversity.
+
 <details><summary>Amendment history</summary>
 
 - Section 176(1): replaced, on 1 August 2003, by [section 65](../2003/23-resource-management-amendment-act-2003.md#DLM196354) of the Resource Management Amendment Act 2003 (2003 No 23).
@@ -18650,6 +18950,7 @@ the Minister shall, by notice in the *Gazette*, revoke the relevant approval giv
 - Section 176(1)(b)(i): amended, on 1 October 2009, by [section 107(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218733) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 176(2): amended, on 17 December 1997, by [section 37(2)](../1997/104-resource-management-amendment-act-1997.md#DLM421745) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Section 176(2): amended, on 7 July 1993, by [section 90(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303513) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 176(4): inserted, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
 
@@ -18993,9 +19294,9 @@ and [sections 168 to 179](#DLM236221) and [198AA to 198AD](#DLM6398659) shall no
 
 - (a) if subsection (8)(a)(i) applies, the owner must be treated as if they were an owner of land entitled to the compensation specified in [section 39AAK(2)(b)](../1981/35-public-works-act-1981.md#LMS1498110) of the Public Works Act 1981 unless the exclusion in [section 39AAL(1)](../1981/35-public-works-act-1981.md#LMS1498111) of that Act applies:
 - (b) if subsection (8)(a)(ii) applies, the owner must be treated as if they were an owner of land entitled to the compensation specified in [section 72F(2)(a)](../1981/35-public-works-act-1981.md#LMS1498187) of that Act unless the exclusion in [section 72G(1)](../1981/35-public-works-act-1981.md#LMS1499539) of that Act applies:
-- (c) if subsection (8)(b) applies, the owner must be treated as if they were an owner of land entitled to the compensation specified in section 72H(2)(a) of that Act unless the exclusion in section 72I(1) of that Act applies.
+- (c) if subsection (8)(b) applies, the owner must be treated as if they were an owner of land entitled to the compensation specified in [section 72H(2)(a)](../1981/35-public-works-act-1981.md#LMS1698926) of that Act unless the exclusion in [section 72I(1)](../1981/35-public-works-act-1981.md#LMS1698927) of that Act applies.
 
-(11) To avoid doubt, the owner is not entitled to compensation under section [39AAK(2)(c)](../1981/35-public-works-act-1981.md#LMS1498110), [72F(2)(b)](../1981/35-public-works-act-1981.md#LMS1498187), or 72H(2)(b) of that Act.
+(11) To avoid doubt, the owner is not entitled to compensation under section [39AAK(2)(c)](../1981/35-public-works-act-1981.md#LMS1498110), [72F(2)(b)](../1981/35-public-works-act-1981.md#LMS1498187), or [72H(2)(b)](../1981/35-public-works-act-1981.md#LMS1698926) of that Act.
 
 <details><summary>Amendment history</summary>
 
@@ -19213,7 +19514,7 @@ all functions, powers, and duties of the body corporate under this Act in relati
     - (A) does not respond before the deadline concerned; or
     - (B) refuses to agree to the commissioning of the report.
 
-(2B) Subsection (2A) applies despite any rule or national environmental standard that precludes public or limited notification of the notice of requirement.
+(2B) Subsection (2A) applies despite any rule or national environmental standard or initial national standard that precludes public or limited notification of the notice of requirement.
 
 (3) [Section 189](#DLM236720) applies to the notice of requirement with all necessary modifications.
 
@@ -19261,6 +19562,7 @@ all functions, powers, and duties of the body corporate under this Act in relati
 - Section 189A(2): replaced, on 18 October 2017, by [section 160(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132717) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 189A(2A): inserted, on 18 October 2017, by [section 160(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132717) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 189A(2B): inserted, on 18 October 2017, by [section 160(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132717) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 189A(2B): amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 189A(9): replaced, on 18 October 2017, by [section 160(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132717) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 189A(9A): inserted, on 3 March 2015, by [section 113](../2013/63-resource-management-amendment-act-2013.md#DLM5463752) of the Resource Management Amendment Act 2013 (2013 No 63).
 
@@ -19283,14 +19585,14 @@ all functions, powers, and duties of the body corporate under this Act in relati
 
 - (a) it has not already decided whether to give public or limited notification of the notice; and
 - (b) either—
-  - (i) the territorial authority requests further information from the heritage protection authority under section 92(1), but the heritage protection authority—
+  - (i) the territorial authority requests further information from the heritage protection authority under [section 92(1)](#DLM233884), but the heritage protection authority—
     - (A) does not provide the information before the deadline concerned; or
     - (B) refuses to provide the information; or
   - (ii) the territorial authority notifies the heritage protection authority under [section 92(2)(b)](#DLM233884) that it wants to commission a report, but the heritage protection authority—
     - (A) does not respond before the deadline concerned; or
     - (B) refuses to agree to the commissioning of the report.
 
-(1B) Subsection (1A) applies despite any rule or national environmental standard that precludes public or limited notification of the notice of requirement.
+(1B) Subsection (1A) applies despite any rule or national environmental standard or a rule in an initial national standard that precludes public or limited notification of the notice of requirement.
 
 (2) If the requirement is publicly notified, any person may make a submission about it to the territorial authority.
 
@@ -19327,6 +19629,7 @@ all functions, powers, and duties of the body corporate under this Act in relati
 - Section 190(1): replaced, on 18 October 2017, by [section 161(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132718) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 190(1A): inserted, on 18 October 2017, by [section 161(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132718) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 190(1B): inserted, on 18 October 2017, by [section 161(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132718) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 190(1B): amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 190(7): replaced, on 18 October 2017, by [section 161(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132718) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 190(8): inserted, on 3 March 2015, by [section 114(3)](../2013/63-resource-management-amendment-act-2013.md#DLM5463753) of the Resource Management Amendment Act 2013 (2013 No 63).
 
@@ -20680,7 +20983,7 @@ In this Part, unless the context otherwise requires,—
 
 **certification and audit services** means the services prescribed for the purposes of [section 217KA](#LMS901869) in regulations (if any) prescribed under [section 217M](#LMS376090)
 
-**certified freshwater farm plan** means a freshwater farm plan certified under [section 217G](#LMS376078), as amended from time to time in accordance with [section 217E(2) or (3)](#LMS375851)
+**certified freshwater farm plan** means a freshwater farm plan certified under [section 217G](#LMS376078), as required by [section 217E(3)](#LMS375851) and as amended from time to time in accordance with [section 217E(5) or (6)](#LMS375851)
 
 **certifier** means a person who—
 
@@ -20701,13 +21004,17 @@ In this Part, unless the context otherwise requires,—
 
 **horticultural land use** means the use of land to grow food or beverage crops for human consumption (other than arable crops), or flowers for commercial supply
 
+**limited certified freshwater farm plan** means the part of a freshwater farm plan certified under [section 217G](#LMS376078), as required by [section 217E(4)](#LMS375851) and as amended from time to time in accordance with section 217E(5) or (6)
+
 **pastoral land use** means the use of land for the grazing of livestock
+
+**prescribed activity** means a farm activity identified in regulations as requiring a certified freshwater farm plan or a limited certified freshwater farm plan
 
 **regulations** means regulations made under [section 217M](#LMS376090)
 
 **relevant regional council** means the regional council (as defined in [section 2](#DLM230272)) in whose jurisdiction the farm is located
 
-**specified instrument** means any designation, national environmental standard, national planning standard, regulations made under [Part 14](#DLM239098), resource consent, rule in a plan, or water conservation order
+**specified instrument** means any designation, national environmental standard, initial national standard, national planning standard, regulations made under [Part 14](#DLM239098), resource consent, rule in a plan, or water conservation order
 
 **statutory land use area threshold**,—
 
@@ -20721,7 +21028,11 @@ In this Part, unless the context otherwise requires,—
 - Section 217B **auditor** paragraph (a): amended, on 24 August 2023, by [section 805(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 217B **certifier** paragraph (a): amended, on 24 August 2023, by [section 805(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 217B **certification and audit services**: inserted, on 24 August 2023, by [section 805(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 217B **certified freshwater farm plan**: amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 217B **freshwater farm plan**: inserted, on 21 August 2025, by [section 61](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015099) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
+- Section 217B **limited certified freshwater farm plan**: inserted, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Section 217B **prescribed activity**: inserted, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Section 217B **specified instrument**: amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 217B **statutory land use area threshold**: inserted, on 24 August 2023, by [section 805(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 
 </details>
@@ -20837,38 +21148,38 @@ In this Part, unless the context otherwise requires,—
 
 #### 217E Main duties of farm operators
 
-(1AAA) A farm operator who is required to have a freshwater farm plan must submit the plan for certification if—
+(1) This clause applies to a farm operator of a farm that is required to have a freshwater farm plan.
 
-- (a) the farm is undertaking activities identified in activity-based criteria prescribed in regulations; or
-- (b) the farm is located in a catchment prescribed in regulations; or
-- (c) the operator is required to submit the freshwater farm plan for certification to meet other regulatory requirements.
-
-(1) A farm operator of a farm that is required to have a freshwater farm plan must—
+(2) The farm operator must—
 
 - (a) prepare a freshwater farm plan in accordance with this Part and regulations; and
-- (b) *\[Repealed\]*
-- (c) ensure that the farm operates in compliance with the freshwater farm plan; and
-- (d) arrange for the farm to be audited in accordance with this Part and regulations for compliance with the freshwater farm plan.
+- (b) ensure that the farm operates in compliance with the freshwater farm plan; and
+- (c) if the freshwater farm plan or a part of the plan is required to be certified, arrange for the farm to be audited in accordance with this Part and regulations for compliance with the freshwater farm plan.
 
-(2) A farm operator must keep the certified freshwater farm plan fit for purpose by—
+(3) The farm operator must submit the freshwater farm plan for certification if—
+
+- (a) the farm is located in a catchment prescribed in regulations; or
+- (b) the operator is required to submit the freshwater farm plan for certification to meet other regulatory requirements.
+
+(4) If the farm operator is undertaking 1 or more prescribed activities, the farm operator must submit the parts of the plan for certification that address the prescribed activities.
+
+(5) The farm operator must keep the certified freshwater farm plan or limited certified freshwater farm plan fit for purpose by—
 
 - (a) amending the plan as necessary to reflect any changes in the farm; and
 - (b) amending the plan as necessary to comply with this Part and regulations.
 
-(3) A farm operator must amend and recertify a certified freshwater farm plan if any circumstances prescribed by regulations apply.
+(6) The farm operator must amend and submit for recertification a certified freshwater farm plan or a limited certified freshwater farm plan if any circumstances prescribed by regulations apply.
 
-(4) A farm operator must comply with the same freshwater farm plan certification requirements under this Act as a farm operator referred to in subsection (1AAA) if—
+(7) The farm operator must comply with the same freshwater farm plan certification requirements under this Act as a farm operator referred to in subsection (3) if—
 
-- (a) the farm operator is not required under subsection (1AAA) to have the farm’s freshwater farm plan certified; but
+- (a) the farm operator is not required under subsection (3) to have the farm’s freshwater farm plan certified; but
 - (b) the farm operator chooses to have the farm’s freshwater farm plan certified.
+
+(8) The farm operator must comply with the same freshwater farm plan certification requirements under this Act as a farm operator referred to in subsection (3) if subsection (4) applies and the farm operator chooses to have all of the farm’s freshwater farm plan certified.
 
 <details><summary>Amendment history</summary>
 
-- Section 217E: inserted, on 1 July 2020, by [section 64](../2020/30-resource-management-amendment-act-2020.md#LMS362301) of the Resource Management Amendment Act 2020 (2020 No 30).
-- Section 217E(1AAA): inserted, on 21 August 2025, by [section 63(1)](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1430910) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
-- Section 217E(1): amended, on 21 August 2025, by [section 63(2)](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1430910) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
-- Section 217E(1)(b): repealed, on 21 August 2025, by [section 63(3)](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1430910) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
-- Section 217E(4): inserted, on 21 August 2025, by [section 63(4)](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1430910) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
+- Section 217E: replaced, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
 
@@ -20878,7 +21189,7 @@ In this Part, unless the context otherwise requires,—
 
 A freshwater farm plan must—
 
-- (a) identify any adverse effects of activities carried out on the farm on freshwater and freshwater ecosystems; and
+- (a) identify adverse effects of activities carried out on the farm on freshwater and freshwater ecosystems; and
 - (b) specify requirements that—
   - (i) are appropriate for the purpose of avoiding, remedying, or mitigating the adverse effects of those activities on freshwater and freshwater ecosystems; and
   - (ii) are clear and measurable; and
@@ -20889,6 +21200,7 @@ A freshwater farm plan must—
 <details><summary>Amendment history</summary>
 
 - Section 217F: inserted, on 1 July 2020, by [section 64](../2020/30-resource-management-amendment-act-2020.md#LMS362301) of the Resource Management Amendment Act 2020 (2020 No 30).
+- Section 217F(a): amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
 
@@ -20896,21 +21208,30 @@ A freshwater farm plan must—
 
 #### 217G Certification of freshwater farm plan
 
-(1) A farm operator who must, under [section 217E(1AAA)](#LMS375851), submit a freshwater farm plan for certification must do so within the prescribed time frame.
+(1) A farm operator who must submit a freshwater farm plan or part of the plan for certification must do so within the prescribed time frame.
 
-(2) The certifier must certify a freshwater farm plan if the certifier is satisfied that the plan complies with the requirements in [section 217F](#LMS375853).
+(2) The certifier must certify—
+
+- (a) a freshwater farm plan if the certifier is satisfied that the plan complies with the requirements in [section 217F](#LMS375853); and
+- (b) a part of a freshwater farm plan if the certifier is satisfied that the part of the plan complies with the requirements in [section 217F](#LMS375853).
 
 (3) The certifier must, as soon as practicable, notify the relevant regional council—
 
-- (a) that the freshwater farm plan has been certified; and
-- (b) the date on which it was certified.
+- (a) that a freshwater farm plan or part of a freshwater farm plan has been certified; and
+- (b) if the certification relates to part of a freshwater farm plan, the prescribed activities to which the certification applies; and
+- (c) the date on which the freshwater farm plan or part of a freshwater farm plan was certified.
 
-(4) This section applies, with any necessary modifications, to a certified freshwater farm plan that is required by regulations to be amended and recertified.
+(4) This section applies, with any necessary modifications, to a certified freshwater farm plan or a limited certified freshwater farm plan that is required by regulations to be amended and recertified.
 
 <details><summary>Amendment history</summary>
 
 - Section 217G: inserted, on 1 July 2020, by [section 64](../2020/30-resource-management-amendment-act-2020.md#LMS362301) of the Resource Management Amendment Act 2020 (2020 No 30).
-- Section 217G(1): replaced, on 21 August 2025, by [section 64](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1431960) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
+- Section 217G(1): replaced, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Section 217G(2): replaced, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Section 217G(3)(a): replaced, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Section 217G(3)(b): replaced, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Section 217G(3)(c): inserted, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Section 217G(4): amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
 
@@ -20918,10 +21239,12 @@ A freshwater farm plan must—
 
 #### 217H Audit of farm for compliance with freshwater farm plan
 
-(1) A farm operator must—
+(1) A farm operator must, if the farm is required under [section 217E(2)(c)](#LMS375851) to be audited, arrange, within the prescribed time frame, for an auditor to audit,—
 
-- (a) arrange, within the prescribed time frame, for an auditor to audit the farm for compliance with the freshwater farm plan; and
-- (b) arrange for further audits to be carried out at the frequency required by regulations.
+- (a) for a certified freshwater farm plan, the farm for compliance with the plan; and
+- (b) for a limited certified freshwater farm plan,—
+  - (i) the part or parts of the farm on which the prescribed activities are undertaken in relation to which the certification applies, for compliance with the relevant part or parts of the plan; and
+  - (ii) if mitigations have been put in place to manage the effects of the prescribed activities, the part or parts of the farm where the mitigations have been put in place for compliance with the relevant part or parts of the plan.
 
 (2) The audit must be completed in the manner prescribed in regulations.
 
@@ -20935,7 +21258,7 @@ A freshwater farm plan must—
 
 - Section 217H: inserted, on 1 July 2020, by [section 64](../2020/30-resource-management-amendment-act-2020.md#LMS362301) of the Resource Management Amendment Act 2020 (2020 No 30).
 - Section 217H heading: amended, on 21 August 2025, by [section 65(1)](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015100) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
-- Section 217H(1)(a): amended, on 21 August 2025, by [section 65(2)](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015100) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
+- Section 217H(1): replaced, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 217H(3): replaced, on 21 August 2025, by [section 65(3)](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015100) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
 - Section 217H(4): repealed, on 21 August 2025, by [section 65(3)](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015100) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
 - Section 217H(5): repealed, on 21 August 2025, by [section 65(3)](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015100) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
@@ -20950,7 +21273,7 @@ A freshwater farm plan must—
 
 - (a) to enforce the observance of the requirements of this Part and regulations to the extent that its powers under this Act enable it to do so; and
 - (b) to monitor compliance by farm operators with their duties under this Part and with any requirements in regulations; and
-- (c) to receive notifications of freshwater farm plans that have been certified; and
+- (c) to receive notifications of freshwater farm plans that have been certified in whole or in part; and
 - (ca) to appoint certifiers and auditors under [section 217K](#LMS376086); and
 - (d) to receive audit reports and related notifications from auditors; and
 - (e) to monitor the delivery of certification or audit services, or both, by approved industry organisations in the council's region for compliance with this Part and with any applicable requirements prescribed in regulations.
@@ -20966,6 +21289,7 @@ A freshwater farm plan must—
 - Section 217I: inserted, on 1 July 2020, by [section 64](../2020/30-resource-management-amendment-act-2020.md#LMS362301) of the Resource Management Amendment Act 2020 (2020 No 30).
 - Section 217I(1)(a): amended, on 21 August 2025, by [section 66(1)(a)](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015101) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
 - Section 217I(1)(a): amended, on 21 August 2025, by [section 66(1)(b)](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015101) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
+- Section 217I(1)(c): amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 217I(1)(ca): inserted, on 24 August 2023, by [section 805(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 217I(1)(e): inserted, on 21 August 2025, by [section 66(2)](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015101) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
 - Section 217I(2): replaced, on 21 August 2025, by [section 66(3)](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015101) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
@@ -20978,19 +21302,19 @@ A freshwater farm plan must—
 
 A regional council must keep and maintain, in relation to each farm in its jurisdiction, a record of—
 
-- (a) the date that each farm that is required under [section 217D(1)](#LMS375849) to have a freshwater farm plan was last audited for compliance with the plan; and
-- (b) if the farm’s freshwater farm plan is required under [section 217E(1AAA) or (4)](#LMS375851) to be certified,—
-  - (i) whether the farm’s freshwater farm plan is certified; and
-  - (ii) if the farm’s freshwater farm plan is certified, the date the plan was last certified; and
-- (c) *\[Repealed\]*
+- (a) whether the farm’s freshwater farm plan or a part of a freshwater farm plan is required to be certified; and
+- (b) if the plan or part of a plan is certified, the date on which it was certified; and
+- (c) if the farm is required under [section 217E(2)(c)](#LMS375851) to be audited, the date on which the farm was last audited for compliance with the freshwater farm plan; and
+- (ca) in the case of a limited certified freshwater farm plan, the prescribed activity or activities to which certification relates; and
 - (d) any other information required by regulations.
 
 <details><summary>Amendment history</summary>
 
 - Section 217J: inserted, on 1 July 2020, by [section 64](../2020/30-resource-management-amendment-act-2020.md#LMS362301) of the Resource Management Amendment Act 2020 (2020 No 30).
-- Section 217J(a): replaced, on 21 August 2025, by [section 67](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1431961) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
-- Section 217J(b): replaced, on 21 August 2025, by [section 67](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1431961) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
-- Section 217J(c): repealed, on 21 August 2025, by [section 67](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1431961) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
+- Section 217J(a): replaced, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Section 217J(b): replaced, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Section 217J(c): inserted, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Section 217J(ca): inserted, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
 
@@ -21050,7 +21374,7 @@ A regional council must keep and maintain, in relation to each farm in its juris
 
 (2) However, if a provision of a specified instrument restricts an activity more than a requirement of a freshwater farm plan, the provision of the specified instrument prevails.
 
-(3) To avoid doubt, compliance with a requirement of a certified freshwater farm plan—
+(3) To avoid doubt, compliance with a requirement of a certified freshwater farm plan or a limited certified freshwater farm plan—
 
 - (a) does not of itself authorise a person to undertake an activity:
 - (b) may be specified or included as a requirement or condition in any specified instrument relating to an activity.
@@ -21060,6 +21384,7 @@ A regional council must keep and maintain, in relation to each farm in its juris
 - Section 217L: inserted, on 1 July 2020, by [section 64](../2020/30-resource-management-amendment-act-2020.md#LMS362301) of the Resource Management Amendment Act 2020 (2020 No 30).
 - Section 217L heading: amended, on 21 August 2025, by [section 69(1)](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1431962) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
 - Section 217L(1): amended, on 21 August 2025, by [section 69(2)](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1431962) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
+- Section 217L(3): amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
 
@@ -21072,15 +21397,15 @@ A regional council must keep and maintain, in relation to each farm in its juris
 - (a) prescribe crops for the purpose of the definition of arable land use in [section 217B](#LMS375844):
 - (b) prescribe agricultural land uses for the purpose of the definition of farm in [section 217B](#LMS375844):
 - (c) prescribe the area of land described in [section 217D(1)(d)](#LMS375849) (in relation to agricultural land use prescribed under paragraph (b)):
-- (ca) prescribe the kinds of farm activities or catchments in respect of which a certified freshwater farm plan is required:
+- (ca) prescribe the kinds of farm activities or catchments in respect of which a certified freshwater farm plan or a limited certified freshwater farm plan is required:
 - (d) provide for the content of a freshwater farm plan, including (without limitation) specifying—
-  - (i) any requirements, including any actions, criteria, methods, or thresholds for the purpose of identifying, measuring, avoiding, remedying, or mitigating any adverse effects of activities carried out on the farm on freshwater and freshwater ecosystems; and
+  - (i) any requirements, including any actions, criteria, methods, or thresholds for the purpose of identifying, measuring, avoiding, remedying, or mitigating adverse effects of activities carried out on the farm on freshwater and freshwater ecosystems; and
   - (ii) outcomes that must be achieved for the purpose of avoiding, remedying, or mitigating those adverse effects on freshwater and freshwater ecosystems; and
   - (iii) any other information that must be included in the plan for the purpose of this Part:
-- (e) provide for the form and manner in which a freshwater farm plan that must be certified is certified, including (without limitation) prescribing—
+- (e) provide for the form and manner in which a freshwater farm plan or part of a plan that must be certified is certified, including (without limitation) prescribing—
   - (i) time frames that must be complied with by the farm operator and certifier; and
   - (ii) any fees payable by the farm operator or the manner of calculating those fees:
-- (f) prescribe the circumstances in which a certified freshwater farm plan must be amended and recertified:
+- (f) prescribe the circumstances in which a certified freshwater farm plan or a limited certified freshwater farm plan must be amended and recertified:
 - (fa) prescribe requirements that must be met for the approval of industry organisations under [section 217KA](#LMS901869) or the revocation of their approval, including any further obligations for approved industry organisations:
 - (g) provide for the form and manner in which a farm must be audited for compliance with a freshwater farm plan, including (without limitation) prescribing—
   - (i) the time frame by which a farm must be audited; and
@@ -21121,7 +21446,11 @@ A regional council must keep and maintain, in relation to each farm in its juris
 
 - Section 217M: inserted, on 1 July 2020, by [section 64](../2020/30-resource-management-amendment-act-2020.md#LMS362301) of the Resource Management Amendment Act 2020 (2020 No 30).
 - Section 217M(1)(ca): inserted, on 21 August 2025, by [section 70(1)](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015104) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
+- Section 217M(1)(ca): amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Section 217M(1)(d)(i): amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+- Section 217M(1)(e): amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 217M(1)(e): amended, on 21 August 2025, by [section 70(2)](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015104) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
+- Section 217M(1)(f): amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 217M(1)(fa): inserted, on 24 August 2023, by [section 805(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 217M(1)(fa): amended, on 21 August 2025, by [section 70(3)](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015104) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
 - Section 217M(1)(g): amended, on 21 August 2025, by [section 70(4)](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015104) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
@@ -24590,10 +24919,10 @@ After hearing the applicant, and any person served with notice of the applicatio
 (1) An enforcement order is an order made under [section 319](#DLM238550) by the Environment Court that may do any 1 or more of the following:
 
 - (a) require a person to cease, or prohibit a person from commencing, anything done or to be done by or on behalf of that person, that, in the opinion of the court,—
-  - (i) contravenes or is likely to contravene this Act, any regulations, a rule in a plan, a rule in a proposed plan, a requirement for a designation or for a heritage order, or a resource consent, [section 10](#DLM231927) (certain existing uses protected), or [section 20A](#DLM232526) (certain existing lawful activities allowed); or
+  - (i) contravenes or is likely to contravene this Act, any regulations, a rule in an initial national standard, a rule in a plan, a rule in a proposed plan, a requirement for a designation or for a heritage order, or a resource consent, [section 10](#DLM231927) (certain existing uses protected), or [section 20A](#DLM232526) (certain existing lawful activities allowed); or
   - (ii) is or is likely to be noxious, dangerous, offensive, or objectionable to such an extent that it has or is likely to have an adverse effect on the environment:
 - (b) require a person to do something that, in the opinion of the court, is necessary in order to—
-  - (i) ensure compliance by or on behalf of that person with this Act, any regulations, a rule in a plan, a rule in a proposed plan, a requirement for a designation or for a heritage order, or a resource consent; or
+  - (i) ensure compliance by or on behalf of that person with this Act, any regulations, a rule in an initial national standard, a rule in a plan, a rule in a proposed plan, a requirement for a designation or for a heritage order, or a resource consent; or
   - (ii) avoid, remedy, or mitigate any actual or likely adverse effect on the environment caused by or on behalf of that person:
 - (c) require a person to remedy or mitigate any adverse effect on the environment caused by or on behalf of that person:
 - (d) require a person to pay money to or reimburse any other person for any actual and reasonable costs and expenses which that other person has incurred or is likely to incur in avoiding, remedying, or mitigating any adverse effect on the environment, where the person against whom the order is sought fails to comply with—
@@ -24628,9 +24957,11 @@ After hearing the applicant, and any person served with notice of the applicatio
 
 - Section 314(1): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 314(1)(a): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 314(1)(a)(i): amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 314(1)(a)(i): amended, on 1 August 2003, by [section 95](../2003/23-resource-management-amendment-act-2003.md#DLM196396) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 314(1)(a)(i): amended, on 7 July 1993, by [section 141(1)](../1993/65-resource-management-amendment-act-1993.md#DLM303569) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 314(1)(b): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 314(1)(b)(i): amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 314(1)(b)(i): amended, on 7 July 1993, by [section 141(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303569) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 314(1)(d): amended, on 7 July 1993, by [section 141(3)(a)](../1993/65-resource-management-amendment-act-1993.md#DLM303569) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 314(1)(d): amended, on 7 July 1993, by [section 141(3)(b)](../1993/65-resource-management-amendment-act-1993.md#DLM303569) of the Resource Management Amendment Act 1993 (1993 No 65).
@@ -24832,10 +25163,10 @@ Except as provided in [section 320](#DLM238555) (which relates to interim enforc
 (1) An abatement notice may be served on any person by an enforcement officer—
 
 - (a) requiring that person to cease, or prohibiting that person from commencing, anything done or to be done by or on behalf of that person that, in the opinion of the enforcement officer,—
-  - (i) contravenes or is likely to contravene this Act, any regulations, a rule in a plan, or a resource consent; or
+  - (i) contravenes or is likely to contravene this Act, any regulations, a rule in an initial national standard, a rule in a plan, or a resource consent; or
   - (ii) is or is likely to be noxious, dangerous, offensive, or objectionable to such an extent that it has or is likely to have an adverse effect on the environment:
 - (b) requiring that person to do something that, in the opinion of the enforcement officer, is necessary—
-  - (i) to ensure compliance by or on behalf of that person with this Act, a national environmental standard, a regulation, a rule in a plan or a proposed plan, or a resource consent; or
+  - (i) to ensure compliance by or on behalf of that person with this Act, a national environmental standard, a regulation, a rule in an initial national standard, a rule in a plan or a proposed plan, or a resource consent; or
   - (ii) to avoid, remedy, or mitigate any actual or likely adverse effect on the environment—
     - (A) caused by or on behalf of the person; or
     - (B) relating to any land of which the person is the owner or occupier:
@@ -24856,7 +25187,9 @@ Except as provided in [section 320](#DLM238555) (which relates to interim enforc
 
 <details><summary>Amendment history</summary>
 
+- Section 322(1)(a)(i): amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 322(1)(b): replaced, on 21 August 2025, by [section 76](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015108) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
+- Section 322(1)(b)(i): amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 322(1)(c)(ii): amended, on 7 July 1993, by [section 146(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303574) of the Resource Management Amendment Act 1993 (1993 No 65).
 
 </details>
@@ -25041,6 +25374,47 @@ Every abatement notice shall be in the prescribed form and shall state—
 
 </details>
 
+### Adverse publicity orders
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+
+</details>
+
+<a id="LMS1699920"></a>
+
+#### 325C Adverse publicity orders
+
+(1) An order under this section (an **adverse publicity order**) to address non-compliance with this Act may—
+
+- (a) be made by the Environment Court in enforcement proceedings on application by the local authority or the EPA; or
+- (b) be made by the District Court in proceedings in that court for an offence under this Act on application by the prosecutor.
+
+(2) An adverse publicity order may be made against a person only if the person—
+
+- (a) is convicted of an offence against this Act in relation to the non-compliance; or
+- (b) is ordered to pay a pecuniary penalty under this Act in relation to the non-compliance.
+
+(3) An adverse publicity order may require the person to do 1 or more of the following:
+
+- (a) take any specified action to publicise—
+  - (i) the non-compliance:
+  - (ii) any impacts on the environment or other consequences arising or resulting from the non-compliance:
+  - (iii) if applicable, any penalties imposed, or other orders made, by the court as a result of the non-compliance:
+  - (iv) any specified additional information:
+- (b) take any specified action to notify a specified person or class of persons of the matters listed in paragraph (a).
+
+(4) If an appeal is lodged against the conviction or pecuniary penalty in relation to the non-compliance to which the adverse publicity order relates, the order is stayed until the appeal is determined.
+
+2023 No 46 [s 673](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 325C: inserted, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
+
+</details>
+
 ### Excessive noise
 
 <a id="DLM238589"></a>
@@ -25055,7 +25429,7 @@ Every abatement notice shall be in the prescribed form and shall state—
 
 (2) Without limiting subsection (1), **excessive noise**—
 
-- (a) includes noise that exceeds a standard for noise prescribed by a national environmental standard; and
+- (a) includes noise that exceeds a standard for noise prescribed by a national environmental standard or a rule in an initial national standard; and
 - (b) may include noise emitted by—
   - (i) a musical instrument; or
   - (ii) an electrical appliance; or
@@ -25068,6 +25442,7 @@ Every abatement notice shall be in the prescribed form and shall state—
 - Section 326(1)(b): amended, on 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) of the Land Transport Act 1998 (1998 No 110).
 - Section 326(1)(c): replaced, on 17 December 1997, by [section 54](../1997/104-resource-management-amendment-act-1997.md#DLM421764) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Section 326(2): replaced, on 1 August 2003, by [section 85](../2003/23-resource-management-amendment-act-2003.md#DLM196380) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 326(2)(a): amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 326(2)(a): amended, on 10 August 2005, by [section 119](../2005/87-resource-management-amendment-act-2005.md#DLM360613) of the Resource Management Amendment Act 2005 (2005 No 87).
 
 </details>
@@ -25558,14 +25933,17 @@ see section 331F(1): This section and sections 331A to 331E and the cross-headin
 
 #### 332 Power of entry for inspection
 
-(1) Any enforcement officer, specifically authorised in writing by any local authority, consent authority, or by the EPA to do so, may at all reasonable times go on, into, under, or over any place or structure, except a dwellinghouse, for the purpose of inspection to determine whether or not—
+(1) Any enforcement officer, specifically authorised in writing by any local authority, consent authority, or by the EPA to do so, may at all reasonable times go on, into, under, or over any place or structure, except a dwellinghouse or marae, for the purpose of inspection to determine whether or not—
 
-- (a) this Act, any regulations, a rule of a plan, a resource consent, [section 10](#DLM231927) (certain existing uses protected), or [section 10A](#DLM231936) (certain existing activities allowed), or [section 20A](#DLM232526) (certain lawful existing activities allowed) is being complied with; or
+- (a) this Act, any regulations, a rule in an initial national standard, a rule of a plan, a resource consent, [section 10](#DLM231927) (certain existing uses protected), or [section 10A](#DLM231936) (certain existing activities allowed), or [section 20A](#DLM232526) (certain lawful existing activities allowed) is being complied with; or
 - (b) an enforcement order, interim enforcement order, abatement notice, or water shortage direction is being complied with; or
 - (c) any person is contravening a rule in a proposed plan in a manner prohibited by any of [sections 9](#DLM231918), [12(3)](#DLM231949), [14(1)](#DLM231974), [15(2), and 15(2A)](#DLM231978).
 - (d) *\[Repealed\]*
 
-(2) For the purposes of subsection (1), an enforcement officer may take samples of water, air, soil, or organic matter.
+(2) An enforcement officer may—
+
+- (a) collect records of their inspection (including measurements, notes, sketches, drawings, photographs, and video recordings); and
+- (b) take samples of water, air, soil, or organic matter.
 
 (2A) Where a sample is taken under subsection (2), an enforcement officer may also take a sample of any substance that the enforcement officer has reasonable cause to suspect is a contaminant of any water, air, soil, or organic matter.
 
@@ -25579,13 +25957,15 @@ see section 331F(1): This section and sections 331A to 331E and the cross-headin
 
 <details><summary>Amendment history</summary>
 
+- Section 332(1): amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 332(1): amended, on 1 July 2020, by [section 90](../2020/30-resource-management-amendment-act-2020.md#LMS259172) of the Resource Management Amendment Act 2020 (2020 No 30).
+- Section 332(1)(a): amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 332(1)(a): amended, on 1 August 2003, by [section 95](../2003/23-resource-management-amendment-act-2003.md#DLM196396) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 332(1)(a): amended, on 7 July 1993, by [section 153(1)](../1993/65-resource-management-amendment-act-1993.md#DLM303581) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 332(1)(c): amended, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 332(1)(c): amended, on 1 October 2009, by [section 137](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2349366) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 332(1)(d): repealed, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
-- Section 332(2): amended, on 7 July 1993, by [section 153(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303581) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 332(2): replaced, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 332(2A): inserted, on 7 July 1993, by [section 153(3)](../1993/65-resource-management-amendment-act-1993.md#DLM303581) of the Resource Management Amendment Act 1993 (1993 No 65).
 
 </details>
@@ -25622,13 +26002,11 @@ at any reasonable time, with or without such assistance, vehicles, appliances, m
 
 #### 334 Application for warrant for entry for search
 
-(1) An issuing officer (within the meaning of [section 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136542) of the Search and Surveillance Act 2012) who, on an application made in the manner provided in [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781) of Part 4 of that Act, is satisfied that there is reasonable ground for believing that there is in, on, under, or over any place or vehicle anything—
+(1) An issuing officer (within the meaning of [section 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136542) of the Search and Surveillance Act 2012), on an application made by a constable or an enforcement officer in the manner provided in [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781) of Part 4 of that Act, may issue a warrant authorising the entry and search of any place or vehicle if satisfied that there are reasonable grounds for believing that there is in, on, under, or over any place or vehicle anything—
 
-- (a) in respect of which an offence has been or is suspected of having been committed against this Act or regulations that is punishable by imprisonment; or
-- (b) which there is reasonable grounds to believe will be evidence of an offence against this Act or regulations that is punishable by imprisonment; or
-- (c) anything which there is reasonable ground to believe is intended to be used for the purpose of committing an offence against this Act or regulations that is punishable by imprisonment—
-
-may issue a warrant authorising the entry and search of any place or vehicle.
+- (a) in respect of which an offence has been or is suspected of having been committed against this Act or regulations made under this Act that is punishable by imprisonment; or
+- (b) that will be evidence of an offence against this Act or regulations that is punishable by imprisonment; or
+- (c) that is intended to be used for the purpose of committing an offence against this Act or regulations that is punishable by imprisonment.
 
 (2) The provisions of [Part 4](../2012/24-search-and-surveillance-act-2012.md#DLM2136770) of the Search and Surveillance Act 2012 apply.
 
@@ -25636,8 +26014,7 @@ may issue a warrant authorising the entry and search of any place or vehicle.
 
 <details><summary>Amendment history</summary>
 
-- Section 334(1): amended, on 1 October 2012, by [section 300(2)(a)](../2012/24-search-and-surveillance-act-2012.md#DLM2137070) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 334(1): amended, on 1 October 2012, by [section 300(2)(b)](../2012/24-search-and-surveillance-act-2012.md#DLM2137070) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 334(1): replaced, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 334(2): replaced, on 1 October 2012, by [section 300(3)](../2012/24-search-and-surveillance-act-2012.md#DLM2137070) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 334(3): replaced, on 1 October 2012, by [section 300(3)](../2012/24-search-and-surveillance-act-2012.md#DLM2137070) of the Search and Surveillance Act 2012 (2012 No 24).
 
@@ -25647,28 +26024,19 @@ may issue a warrant authorising the entry and search of any place or vehicle.
 
 #### 335 Direction and execution of warrant for entry for search
 
-(1) Every warrant under [section 334](#DLM239029) shall be directed to and executed by—
+(1) Every search warrant issued under [section 334](#DLM239029) must be directed to any constable generally or enforcement officer generally.
 
-- (a) any specified constable; or
-- (b) any specified enforcement officer when accompanied by a constable; or
-- (c) generally, every constable; or
-- (d) generally, every enforcement officer when accompanied by a constable.
+(2) If a warrant authorises the entry and search of a dwellinghouse or marae, it must be directed to and executed by any constable generally.
 
-(2) *\[Repealed\]*
+(3) An enforcement officer must be accompanied by a constable during the initial entry of the place or vehicle to be searched.
 
-(3) *\[Repealed\]*
+(4) Subject to the agreement of the enforcement officer, the constable may leave the place or vehicle at any time after the initial execution of the search warrant.
 
-(4) *\[Repealed\]*
-
-(5) *\[Repealed\]*
+1991 No 69 [s 335](#DLM239031); 2023 No 46 [s 731](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
 
 <details><summary>Amendment history</summary>
 
-- Section 335 heading: amended, on 1 October 2012, by [section 300(4)](../2012/24-search-and-surveillance-act-2012.md#DLM2137070) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 335(2): repealed, on 1 October 2012, by [section 300(5)](../2012/24-search-and-surveillance-act-2012.md#DLM2137070) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 335(3): repealed, on 1 October 2012, by [section 300(5)](../2012/24-search-and-surveillance-act-2012.md#DLM2137070) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 335(4): repealed, on 1 October 2012, by [section 300(5)](../2012/24-search-and-surveillance-act-2012.md#DLM2137070) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 335(5): repealed, on 1 October 2012, by [section 300(5)](../2012/24-search-and-surveillance-act-2012.md#DLM2137070) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 335: replaced, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
 
@@ -25753,7 +26121,8 @@ the relevant authority or the Police may dispose of the property in accordance w
 - (a) [sections 9](#DLM231918), [11](#DLM231942), [12](#DLM231949), [13](#DLM231970), [14](#DLM231974), and [15](#DLM231978) (which impose duties and restrictions in relation to land, subdivision, the coastal marine area, the beds of certain rivers and lakes, water, and discharges of contaminants):
 - (b) any enforcement order:
 - (c) any abatement notice, other than a notice under [section 322(1)(c)](#DLM238562):
-- (d) any water shortage direction under [section 329](#DLM239001).
+- (d) any water shortage direction under [section 329](#DLM239001):
+- (e) an adverse publicity order under [section 325C](#LMS1699920).
 
 (1A) Every person commits an offence against this Act who contravenes or permits a contravention of [section 15A](#DLM231983) or [section 15C](#DLM231988) (which impose restrictions in relation to waste or other matter).
 
@@ -25782,6 +26151,7 @@ the relevant authority or the Police may dispose of the property in accordance w
 
 <details><summary>Amendment history</summary>
 
+- Section 338(1)(e): inserted, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 338(1A): inserted, on 20 August 1998, by [section 19](../1994/105-resource-management-amendment-act-1994.md#DLM341420) of the Resource Management Amendment Act 1994 (1994 No 105).
 - Section 338(1B): inserted, on 20 August 1998, by [section 19](../1994/105-resource-management-amendment-act-1994.md#DLM341420) of the Resource Management Amendment Act 1994 (1994 No 105).
 - Section 338(2)(e): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
@@ -25803,9 +26173,9 @@ the relevant authority or the Police may dispose of the property in accordance w
 
 (1A) Every person who commits an offence against [section 338(1), (1A), or (1B)](#DLM239038) is also liable on conviction, if the offence is a continuing one, to a fine not exceeding $10,000 for every day or part of a day during which the offence continues.
 
-(2) Every person who commits an offence against [section 338(2)](#DLM239038) is liable on conviction to a fine not exceeding $10,000, and, if the offence is a continuing one, to a further fine not exceeding $1,000 for every day or part of a day during which the offence continues.
+(2) Every person who commits an offence against [section 338(2)](#DLM239038) is liable on conviction to a fine not exceeding $15,000, and, if the offence is a continuing one, to a further fine not exceeding $1,500 for every day or part of a day during which the offence continues.
 
-(3) Every person who commits an offence against [section 338(3)](#DLM239038) is liable on conviction to a fine not exceeding $1,500.
+(3) Every person who commits an offence against [section 338(3)](#DLM239038) is liable on conviction to a fine not exceeding $5,000.
 
 (4) A court may sentence any person who commits an offence against this Act to a sentence of community work, and the provisions of [Part 2](../2002/9-sentencing-act-2002.md#DLM135593) of the Sentencing Act 2002, with all necessary modifications, apply accordingly.
 
@@ -25823,7 +26193,9 @@ the relevant authority or the Police may dispose of the property in accordance w
 - Section 339(1)(a): amended, on 21 August 2025, by [section 81(2)](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015115) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
 - Section 339(1)(b): amended, on 21 August 2025, by [section 81(3)](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015115) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
 - Section 339(1A): inserted, on 1 October 2009, by [section 139(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218785) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 339(2): amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 339(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 339(3): amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 339(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 339(4): replaced, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
 - Section 339(5): replaced, on 1 October 2009, by [section 139(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218785) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
@@ -27339,7 +27711,7 @@ As soon as practicable after regulations are made under [section 360A(1)](#DLM41
   - (i) to fix charges for hearings commissioners determining plan changes or resource consent applications, in accordance with a delegation from the local authority under [section 34A(1)](#DLM233006), where a hearing is held:
   - (ii) before a hearing commences, to set the overall charge payable by the applicant for a plan change or resource consent hearing:
 - (c) may require local authorities to fix charges for the functions referred to in [section 36(1)(b)](#DLM233023):
-- (d) may require local authorities to fix charges listed in [section 36(1)](#DLM233023) for notices issued under [section 87BA](#DLM7471366) or [87BB](#DLM7471367) stating whether an activity is a permitted activity.
+- (d) may require local authorities to fix charges listed in [section 36(1)](#DLM233023) for notices issued under [section 87BA](#DLM7471366) or [87BB](#DLM7471367) or [104AA](#LMS1699556) stating whether an activity is a permitted activity.
 
 (3) Regulations that relate to a function referred to in [section 36(1)(b)](#DLM233023)—
 
@@ -27365,6 +27737,7 @@ As soon as practicable after regulations are made under [section 360A(1)](#DLM41
 
 - Section 360F: inserted, on 19 April 2017, by [section 116](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669340) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 360F(2)(d): inserted, on 18 October 2017, by [section 172](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669468) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 360F(2)(d): amended, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Section 360F(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -27536,17 +27909,17 @@ A policy statement or plan continues to be an operative policy statement or plan
 
 #### 360O Sections 360I to 360O repealed
 
-[Sections 360I to 360N](#LMS1495162) and this section are repealed on the close of 31 December 2027.
-
 2028-01-01
 
 [Resource Management Act 1991](#DLM230264)
 
 <details><summary>Amendment history</summary>
 
-- Section 360O: inserted, on 21 August 2025, by [section 86](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1460645) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
+- Section 360O: repealed, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM239392"></a>
 
@@ -34091,91 +34464,49 @@ The maximum building coverage must not exceed 50% of the net site area.
 
 #### 15 Outdoor living space (per unit)
 
-(1) A residential unit at ground floor level must have an outdoor living space that is at least 20 square metres and that comprises ground floor, balcony, patio, or roof terrace space that,—
-
-- (a) where located at ground level, has no dimension less than 3 metres; and
-- (b) where provided in the form of a balcony, patio, or roof terrace, is at least 8 square metres and has a minimum dimension of 1.8 metres; and
-- (c) is accessible from the residential unit; and
-- (d) may be—
-  - (i) grouped cumulatively by area in 1 communally accessible location; or
-  - (ii) located directly adjacent to the unit; and
-- (e) is free of buildings, parking spaces, and servicing and manoeuvring areas.
-
-(2) A residential unit located above ground floor level must have an outdoor living space in the form of a balcony, patio, or roof terrace that—
-
-- (a) is at least 8 square metres and has a minimum dimension of 1.8 metres; and
-- (b) is accessible from the residential unit; and
-- (c) may be—
-  - (i) grouped cumulatively by area in 1 communally accessible location, in which case it may be located at ground level; or
-  - (ii) located directly adjacent to the unit.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 3A clause 15: inserted, on 21 December 2021, by [section 17](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566180) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+- Schedule 3A clause 15: repealed, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS635320"></a>
 
 #### 16 Outlook space (per unit)
 
-(1) An outlook space must be provided for each residential unit as specified in this clause.
-
-(2) An outlook space must be provided from habitable room windows as shown in the diagram below:
-
-![Outlook space (per unit)](69-resource-management-act-1991/wstresmanupzong3v3.jpg)
-
-(3) The minimum dimensions for a required outlook space are as follows:
-
-- (a) a principal living room must have an outlook space with a minimum dimension of 4 metres in depth and 4 metres in width; and
-- (b) all other habitable rooms must have an outlook space with a minimum dimension of 1 metre in depth and 1 metre in width.
-
-(4) The width of the outlook space is measured from the centre point of the largest window on the building face to which it applies.
-
-(5) Outlook spaces may be over driveways and footpaths within the site or over a public street or other public open space.
-
-(6) Outlook spaces may overlap where they are on the same wall plane in the case of a multi-storey building.
-
-(7) Outlook spaces may be under or over a balcony.
-
-(8) Outlook spaces required from different rooms within the same building may overlap.
-
-(9) Outlook spaces must—
-
-- (a) be clear and unobstructed by buildings; and
-- (b) not extend over an outlook space or outdoor living space required by another dwelling.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 3A clause 16: inserted, on 21 December 2021, by [section 17](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566180) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+- Schedule 3A clause 16: repealed, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS635323"></a>
 
 #### 17 Windows to street
 
-Any residential unit facing the street must have a minimum of 20% of the street-facing façade in glazing. This can be in the form of windows or doors.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 3A clause 17: inserted, on 21 December 2021, by [section 17](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566180) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+- Schedule 3A clause 17: repealed, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS635325"></a>
 
 #### 18 Landscaped area
 
-(1) A residential unit at ground floor level must have a landscaped area of a minimum of 20% of a developed site with grass or plants, and can include the canopy of trees regardless of the ground treatment below them.
-
-(2) The landscaped area may be located on any part of the development site, and does not need to be associated with each residential unit.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 3A clause 18: inserted, on 21 December 2021, by [section 17](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566180) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+- Schedule 3A clause 18: repealed, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS635327"></a>
 
@@ -35005,10 +35336,13 @@ An application for a resource consent for reclamation must also include informat
 
 (2) The requirement to address a matter in the assessment of environmental effects is subject to the provisions of any policy statement or plan.
 
+(3) Despite anything in subclause (1), if the activity is a district land use, the assessment of environmental effects need not address any effect described in [section 104(1A)](#DLM234355).
+
 <details><summary>Amendment history</summary>
 
 - Schedule 4 clause 7: inserted, on 3 March 2015, by [section 125](../2013/63-resource-management-amendment-act-2013.md#DLM5463770) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Schedule 4 clause 7(1)(f): amended, on 19 April 2017, by [section 121(b)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669352) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Schedule 4 clause 7(3): inserted, on 30 October 2026, by [section 343(2)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
 
@@ -37789,7 +38123,7 @@ The amendments made to [section 107(2A)](#DLM234392) by [section 343](../2026/70
 
 **Guidance note**
 
-*See* clause 12 of Schedule 1AA of the Public Works Act 1981 for the extent (if any) to which amendments made to that Act by the [Public Works Amendment Act 2026](../2026/67-public-works-amendment-act-2026.md#LMS1542106) apply to an acquisition or a taking referred to in subclause (1).
+*See* [clause 12](../1981/35-public-works-act-1981.md#LMS1698975) of Schedule 1AA of the Public Works Act 1981 for the extent (if any) to which amendments made to that Act by the [Public Works Amendment Act 2026](../2026/67-public-works-amendment-act-2026.md#LMS1542106) apply to an acquisition or a taking referred to in subclause (1).
 
 (2) [Section 186(7)](#DLM236702) applies to land that is—
 
@@ -38339,9 +38673,9 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Public Works Amendment Act 2026 (2026 No 67): [section 44](../2026/67-public-works-amendment-act-2026.md#LMS1542337)
-
 Planning Act 2026 (2026 No 70): [section 343(1), (2), (4)](../2026/70-planning-act-2026.md#LMS1633219)
+
+Public Works Amendment Act 2026 (2026 No 67): [section 44](../2026/67-public-works-amendment-act-2026.md#LMS1542337)
 
 Ngā Hapū o Te Iwi o Whanganui Claims Settlement Act 2026 (2026 No 58): [section 45](../2026/58-nga-hapu-o-te-iwi-o-whanganui-claims-settlement-act-2026.md#LMS1599021)
 
