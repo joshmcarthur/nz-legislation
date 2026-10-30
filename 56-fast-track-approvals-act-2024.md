@@ -9,9 +9,9 @@ assent: "2024-12-23"
 
 # Fast-track Approvals Act 2024
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/56-fast-track-approvals-act-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2024/56-fast-track-approvals-act-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2024/56-fast-track-approvals-act-2024.md) · [Official version](https://www.legislation.govt.nz/act/public/2024/56/en/2026-10-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/56-fast-track-approvals-act-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2024/56-fast-track-approvals-act-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2024/56-fast-track-approvals-act-2024.md) · [Official version](https://www.legislation.govt.nz/act/public/2024/56/en/2026-10-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 October 2026
+**Version as at:** 30 October 2026
 
 **Assent:** 23 December 2024
 
@@ -4959,6 +4959,8 @@ The information required to be provided under [section 13(4)(y)(vi)](#LMS943280)
 - (a) includes the information required by [clause 6](#LMS985252); and
 - (b) covers the matters specified in [clause 7](#LMS985253).
 
+(4A) However, an assessment under subclause (4) in respect of a resource consent application for a district land use consent need not include any of the effects set out in [section 104(1A)](../1991/69-resource-management-act-1991.md#DLM234355) of the Resource Management Act 1991.
+
 (5) A consent application must also include the following information:
 
 - (a) if a permitted activity is part of the proposal to which the consent application relates, a description that demonstrates that the activity complies with the requirements, conditions, and permissions for the permitted activity (so that a resource consent is not required for that activity under [section 87A(1)](../1991/69-resource-management-act-1991.md#DLM2414711) of the Resource Management Act 1991); and
@@ -4975,6 +4977,7 @@ The information required to be provided under [section 13(4)(y)(vi)](#LMS943280)
 
 - Schedule 5 clause 5(1)(d)(ii): editorial change made by the PCO, on 17 July 2025, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(i)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Schedule 5 clause 5(1)(k): amended, on 31 March 2026, by [section 54(2)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535329) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Schedule 5 clause 5(4A): inserted, on 30 October 2026, by [section 343(3)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 
 </details>
 
@@ -5093,7 +5096,7 @@ For the purposes of [section 43(3)(b)](#LMS965483) an application for the change
 (1) For the purposes of [section 43(3)(d)](#LMS965483), a notice of requirement must include the following information:
 
 - (a) a description and map of the site to which the notice of requirement applies, including whether the site is within or adjacent to a statutory area (as defined in a relevant Treaty settlement Act); and
-- (b) information on the effects of the proposed project or work on the environment, together with a description of how any adverse effects will be mitigated; and
+- (b) information on the effects of the proposed project or work on the environment, together with a description of how any adverse effects will be mitigated (however, the information need not include information in respect of any of the effects set out in [section 104(1A)](../1991/69-resource-management-act-1991.md#DLM234355) of the Resource Management Act 1991); and
 - (c) confirmation that the notice of requirement complies with [section 46(2)(a), (b), and (d)](#LMS969148); and
 - (d) an assessment of the project or work against—
   - (i) [sections 5](../1991/69-resource-management-act-1991.md#DLM231905), [6](../1991/69-resource-management-act-1991.md#DLM231907), and [7](../1991/69-resource-management-act-1991.md#DLM231910) of the Resource Management Act 1991; and
@@ -5127,6 +5130,7 @@ For the purposes of [section 43(3)(b)](#LMS965483) an application for the change
 <details><summary>Amendment history</summary>
 
 - Schedule 5 clause 12(1)(a): amended, on 31 March 2026, by [section 54(4)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535329) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
+- Schedule 5 clause 12(1)(b): amended, on 30 October 2026, by [section 343(3)](../2026/70-planning-act-2026.md#LMS1633219) of the Planning Act 2026 (2026 No 70).
 - Schedule 5 clause 12(1)(f)(ii): replaced, on 31 March 2026, by [section 54(5)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535329) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
 
 </details>
