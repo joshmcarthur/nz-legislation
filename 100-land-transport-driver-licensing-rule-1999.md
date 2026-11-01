@@ -10,9 +10,9 @@ gazetted: "1999-04-01"
 
 # Land Transport (Driver Licensing) Rule 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/100/en/2026-10-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/100/en/2026-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 October 2026
+**Version as at:** 1 November 2026
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -3028,7 +3028,7 @@ If a driver licence expires during the period while the licence is suspended, or
   - (ii) the person who holds the overseas driver licence or permit also carries an accurate English translation of the licence or permit:
 - (b) subclause (1)(b) does not apply unless the person who holds the international driving permit also carries the overseas driver licence on which the permit is based.
 
-(2A) Subclause (3) applies to a person who is deemed by subclause (1) to hold a New Zealand driver licence other than a Class 1 driver licence.
+(2A) Subclause (3) applies to a person who is deemed by subclause (1) to hold a New Zealand driver licence.
 
 (3) A person to whom this subclause applies may continue to drive under the New Zealand driver licence that they are deemed to hold until the first of the following situations occurs:
 
@@ -3059,6 +3059,7 @@ See clause 88(9): subclauses 88(5) to 88(9) are revoked.
 
 - Clause 88: substituted, on 1 October 2011, by [clause 36](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956741) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
 - Clause 88(2A): inserted, on 1 November 2024, by [clause 5(1)](../2024/222-land-transport-driver-licensing-amendment-rule-2024.md#LMS1000138) of the Land Transport (Driver Licensing) Amendment Rule 2024 (SL 2024/222).
+- Clause 88(2A): amended, on 1 November 2026, by [clause 5(2)](../2024/222-land-transport-driver-licensing-amendment-rule-2024.md#LMS1000138) of the Land Transport (Driver Licensing) Amendment Rule 2024 (SL 2024/222).
 - Clause 88(3): amended, on 1 November 2024, by [clause 5(3)](../2024/222-land-transport-driver-licensing-amendment-rule-2024.md#LMS1000138) of the Land Transport (Driver Licensing) Amendment Rule 2024 (SL 2024/222).
 - Clause 88(5): revoked, on 31 March 2022, by clause 88(9).
 - Clause 88(6): revoked, on 31 March 2022, by clause 88(9).
@@ -3072,20 +3073,13 @@ See clause 88(9): subclauses 88(5) to 88(9) are revoked.
 
 #### 88AA Recognition of overseas driver licence or permit (Class 1)
 
-A person who is deemed by [clause 88(1)](#DLM281967) to hold a New Zealand Class 1 driver licence may continue to drive under that driver licence until the first of the following situations occurs:
-
-- (a) the person has remained in New Zealand for a continuous period of 18 months; or
-- (b) the document that enabled that person to be deemed to hold a New Zealand Class 1 driver licence under—
-  - (i) [clause 88(1)(a)](#DLM281967) expires, is suspended, or is revoked; or
-  - (ii) [clause 88(1)(b)](#DLM281967) expired more than 6 months previously, is suspended, or is revoked; or
-- (c) an order is made disqualifying the person from holding or obtaining a driver licence, either in New Zealand or in the jurisdiction that granted the overseas driver licence or permit; or
-- (d) the person obtains or renews a New Zealand Class 1 driver licence.
-
 <details><summary>Amendment history</summary>
 
-- Clause 88AA: inserted, on 1 November 2024, by [clause 6](../2024/222-land-transport-driver-licensing-amendment-rule-2024.md#LMS1000140) of the Land Transport (Driver Licensing) Amendment Rule 2024 (SL 2024/222).
+- Clause 88AA: revoked, on 1 November 2026, by [clause 7](../2024/222-land-transport-driver-licensing-amendment-rule-2024.md#LMS1000141) of the Land Transport (Driver Licensing) Amendment Rule 2024 (SL 2024/222).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM5261021"></a>
 
@@ -4150,6 +4144,33 @@ This rule, as amended by the [Land Transport (Driver Licensing) Amendment Rule 2
 
 </details>
 
+<a id="LMS1698915"></a>
+
+## Part 3 Provision relating to Land Transport (Driver Licensing) Amendment Rule 2024
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 3: inserted, on 1 November 2026, by [clause 8](../2024/222-land-transport-driver-licensing-amendment-rule-2024.md#LMS1000142) of the Land Transport (Driver Licensing) Amendment Rule 2024 (SL 2024/222).
+
+</details>
+
+<a id="LMS1698916"></a>
+
+#### 4 Transitional provision in relation to arrival in New Zealand between 1 November 2024 and 31 October 2026
+
+(1) This clause applies on and after 1 November 2026 to a person who,—
+
+- (a) for the purposes of [clause 88(1)](#DLM281967), arrived in New Zealand between 1 November 2024 and 31 October 2026; and
+- (b) is deemed by [clause 88(1)](#DLM281967) to hold a New Zealand Class 1 driver licence.
+
+(2) [Clause 88AA](#LMS1003368) continues to apply to the person despite [clauses 5(2)](../2024/222-land-transport-driver-licensing-amendment-rule-2024.md#LMS1000138) and [7](../2024/222-land-transport-driver-licensing-amendment-rule-2024.md#LMS1000141) of the Land Transport (Driver Licensing) Amendment Rule 2024.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 4: inserted, on 1 November 2026, by [clause 8](../2024/222-land-transport-driver-licensing-amendment-rule-2024.md#LMS1000142) of the Land Transport (Driver Licensing) Amendment Rule 2024 (SL 2024/222).
+
+</details>
+
 <a id="DLM282244"></a>
 
 ## Schedule 1 Objective of the rule
@@ -4675,9 +4696,9 @@ Arms Act 2026 (2026 No 47): [section 394](../../../act/public/2026/47-arms-act-2
 
 Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21): [sections 142–144](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1457457)
 
-[Land Transport (Driver Licensing) Amendment Rule 2026](../2026/79-land-transport-driver-licensing-amendment-rule-2026.md#LMS1583830) (SL 2026/79)
+[Land Transport (Driver Licensing) Amendment Rule 2026](../2026/79-land-transport-driver-licensing-amendment-rule-2026.md#LMS1583830) (SL 2026/79) (as amended by [Land Transport (Driver Licensing) Amendment Rule (No 2) 2026](../2026/282-land-transport-driver-licensing-amendment-rule-no-2-2026.md#LMS1668256)) (SL 2026/282)
 
-[Land Transport (Driver Licensing) Amendment Rule 2024](../2024/222-land-transport-driver-licensing-amendment-rule-2024.md#LMS1000131) (SL 2024/222)
+[Land Transport (Driver Licensing) Amendment Rule 2024](../2024/222-land-transport-driver-licensing-amendment-rule-2024.md#LMS1000131) (SL 2024/222) (as amended by [Land Transport (Driver Licensing) Amendment Rule 2026](../2026/79-land-transport-driver-licensing-amendment-rule-2026.md#LMS1583830) (SL 2026/79))
 
 Civil Aviation Act 2023 (2023 No 10): [section 486](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS50163)
 
