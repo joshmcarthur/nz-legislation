@@ -10,9 +10,9 @@ gazetted: "1999-04-01"
 
 # Land Transport (Offences and Penalties) Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/99/en/2026-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/99/en/2026-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2026
+**Version as at:** 1 November 2026
 
 Michael Hardie Boys, Governor-General
 
@@ -857,7 +857,7 @@ For the purpose of [section 167(1)(i)](../../../act/public/1998/110-land-transpo
 | 13.6A | Responsibilities of school bus operators | 500 | 500 | 150 | 150 |
 | 13.7 | Responsibilities of all persons | 1,000 | 1,000 | 150 | 150 |
 | *Tyres and Wheels 2001 (32013):\** |  |  |  |  |  |
-| 4.1 | Responsibilities of operators | 500 | 500 | 150 | 150 |
+| 4.1 | Responsibilities of operators | 1,000 | 1,000 | 350 | 350 |
 | 4.2 | Responsibilities of repairers | 500 | 500 | 370 | 370 |
 | 4.3 | Responsibilities of modifiers | 500 | 500 | 370 | 370 |
 | 4.4 | Responsibilities of certifiers | 500 | 500 | 370 | 370 |
@@ -897,6 +897,8 @@ For the purpose of [section 167(1)(i)](../../../act/public/1998/110-land-transpo
 | 2.2(2) | Responsibilities of inspectors and inspecting organisations | 500 | 500 | 370 | 370 |
 | 6.3(6) | Responsibilities of manufacturers | 500 | 500 | 370 | 370 |
 | 10.2(1) | Responsibilities of operators | 500 | 500 | 200 | 200 |
+| 10.2(1) | Operating vehicle without current warrant of fitness for period of less than 2 months | 500 | 500 | 200 | 200 |
+| 10.2(1) | Operating vehicle without current warrant of fitness for period of 2 months or more | 500 | 500 | 350 | 350 |
 | 10.3 | Responsibilities of operators | 500 | 500 | 200 | 200 |
 | 10.5 | Responsibilities of operators | 500 | 500 | 200 | 200 |
 | 10.6 | Responsibilities of operators | 500 | 500 | 200 | 200 |
@@ -927,6 +929,8 @@ For the purpose of [section 167(1)(i)](../../../act/public/1998/110-land-transpo
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 1 November 2026, by [regulation 5(1)](../2026/184-land-transport-offences-and-penalties-amendment-regulations-2026.md#LMS1621460) of the Land Transport (Offences and Penalties) Amendment Regulations 2026 (SL 2026/184).
+- Schedule 1: amended, on 1 November 2026, by [regulation 5(3)](../2026/184-land-transport-offences-and-penalties-amendment-regulations-2026.md#LMS1621460) of the Land Transport (Offences and Penalties) Amendment Regulations 2026 (SL 2026/184).
 - Schedule 1: amended, on 1 October 2026, by [regulation 4(1)](../2026/249-land-transport-offences-and-penalties-amendment-regulations-no-2-2026.md#LMS1656197) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2026 (SL 2026/249).
 - Schedule 1: amended, on 1 October 2026, by [regulation 4(2)](../2026/249-land-transport-offences-and-penalties-amendment-regulations-no-2-2026.md#LMS1656197) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2026 (SL 2026/249).
 - Schedule 1: amended, on 1 October 2026, by [regulation 4(3)](../2026/249-land-transport-offences-and-penalties-amendment-regulations-no-2-2026.md#LMS1656197) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2026 (SL 2026/249).
