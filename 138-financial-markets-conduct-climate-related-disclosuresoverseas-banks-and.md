@@ -10,7 +10,15 @@ gazetted: "2024-07-26"
 
 # Financial Markets Conduct (Climate-related Disclosures—Overseas Banks and Insurers) Exemption Notice 2024
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/138-financial-markets-conduct-climate-related-disclosuresoverseas-banks-and.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2024/138-financial-markets-conduct-climate-related-disclosuresoverseas-banks-and.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2024/138-financial-markets-conduct-climate-related-disclosuresoverseas-banks-and.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2024/138/en/2024-07-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/138-financial-markets-conduct-climate-related-disclosuresoverseas-banks-and.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2024/138-financial-markets-conduct-climate-related-disclosuresoverseas-banks-and.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2024/138-financial-markets-conduct-climate-related-disclosuresoverseas-banks-and.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2024/138/en/2026-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 November 2026
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This notice is administered by the Financial Markets Authority.
 
 This exemption is granted by the Financial Markets Authority under [section 556](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091821) of the [Financial Markets Conduct Act 2013](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090503) after being satisfied of the matters set out in [section 557](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091822) of that Act.
 
@@ -32,11 +40,17 @@ This notice comes into force on 29 July 2024.
 
 #### 3 Revocation
 
-This notice is revoked on the close of 3 November 2026.
+This notice is revoked on the close of 3 November 2028.
 
-2026-11-03
+2028-11-04
 
 [Financial Markets Conduct (Climate-related Disclosures—Overseas Banks and Insurers) Exemption Notice 2024](#LMS978300)
+
+<details><summary>Amendment history</summary>
+
+- Clause 3: amended, on 1 November 2026, by [clause 4](../2026/327-financial-markets-conduct-climate-related-disclosuresoverseas-banks-and.md#LMS1672928) of the Financial Markets Conduct (Climate-related Disclosures—Overseas Banks and Insurers) Exemption Amendment Notice 2026 (SL 2026/327).
+
+</details>
 
 <a id="LMS978306"></a>
 
@@ -101,6 +115,10 @@ Liam Mason,<br>General Counsel,<br>Financial Markets Authority.
 
 ## Statement of reasons
 
+**Note: The following statement of reasons should be read in conjunction with the statement(s) of reasons appended to the:**
+
+- Financial Markets Conduct (Climate-related Disclosures—Overseas Banks and Insurers) Exemption Amendment Notice 2026
+
 This notice comes into force on 29 July 2024 and is revoked on 3 November 2026.
 
 This notice concerns overseas registered banks and overseas licensed insurers that are climate reporting entities under [Part 7A](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#LMS775089) of the Financial Markets Conduct Act 2013 (the **Act**). Those entities are exempted from the requirement to have their climate statements, or group climate statements, dated and signed by their directors.
@@ -118,8 +136,30 @@ The Financial Markets Authority (the **FMA**), after satisfying itself as to the
 - in light of these points, the FMA is satisfied that the exemption is desirable in order to promote the purposes of the Act. Specifically, the exemption should avoid unnecessary compliance costs and promote flexibility in the financial markets; and
 - the exemption addresses the particular difficulties experienced only by entities that are large overseas banks and insurers. Given the limited application of the exemption, and the fact that investors and other interested persons will still have access to climate statements and group climate statements that are signed in accordance with the entity’s corporate governance processes, that are lodged in New Zealand, and that meet all other applicable climate reporting requirements of the Act, the exemption is not broader than is reasonably necessary to address the matters to which it relates.
 
+**Note: The preceding statement of reasons should be read in conjunction with the statement(s) of reasons appended to the:**
+
+- Financial Markets Conduct (Climate-related Disclosures—Overseas Banks and Insurers) Exemption Amendment Notice 2026
+
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 26 July 2024.
 
-This notice is administered by the Financial Markets Authority.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Financial Markets Conduct (Climate-related Disclosures—Overseas Banks and Insurers) Exemption Notice 2024 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+[Financial Markets Conduct (Climate-related Disclosures—Overseas Banks and Insurers) Exemption Amendment Notice 2026](../2026/327-financial-markets-conduct-climate-related-disclosuresoverseas-banks-and.md#LMS1672922) (SL 2026/327)
