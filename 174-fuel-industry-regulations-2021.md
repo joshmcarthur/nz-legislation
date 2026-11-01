@@ -10,9 +10,9 @@ gazetted: "2021-07-08"
 
 # Fuel Industry Regulations 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/174-fuel-industry-regulations-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/174-fuel-industry-regulations-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/174-fuel-industry-regulations-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/174/en/2025-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/174-fuel-industry-regulations-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/174-fuel-industry-regulations-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/174-fuel-industry-regulations-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/174/en/2026-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2025
+**Version as at:** 1 November 2026
 
 Patsy Reddy, Governor-General
 
@@ -846,6 +846,8 @@ The rules relating to the stockholding obligation for the initial period are set
 
 (3) [Subpart 2](#LMS1018887) of this Part relates generally to the stockholding obligation after the initial period in respect of all types of obligation fuel. The purpose of this stockholding obligation is to promote the resilience of engine fuel supplies by requiring certain fuel industry participants to hold a certain level of engine fuel stocks in New Zealand to mitigate the risk of fuel supply disruptions.
 
+(3A) [Subpart 2A](#LMS1698059) of this Part relates to stockholding levels of aviation turbine fuel at or near Auckland Airport.
+
 (4) [Subpart 3](#LMS1018908) of this Part relates to obligations to disclose information to the chief executive after the initial period ends.
 
 **Example**
@@ -857,6 +859,7 @@ There are no rules relating to obligations to disclose information to the chief 
 <details><summary>Amendment history</summary>
 
 - Regulation 25: inserted, on 1 January 2025, by [regulation 4](../2024/212-fuel-industry-fuel-resilience-amendment-regulations-2024.md#LMS991969) of the Fuel Industry (Fuel Resilience) Amendment Regulations 2024 (SL 2024/212).
+- Regulation 25(3A): inserted, on 1 November 2026, by [regulation 4](../2025/83-fuel-industry-fuel-resilience-amendment-regulations-2025.md#LMS1435510) of the Fuel Industry (Fuel Resilience) Amendment Regulations 2025 (SL 2025/83).
 
 </details>
 
@@ -941,11 +944,12 @@ The end of the initial period means that the new requirements for the stockholdi
 
 (1) This subpart sets rules relating to the stockholding obligation in respect of all fuels for the period beginning on 1 January 2025 immediately after the initial period ends.
 
-(2) The stockholding obligation applies as provided by [subpart 2](../../../act/public/2020/60-fuel-industry-act-2020.md#LMS355522) of Part 4 of the Act except as otherwise provided by this subpart.
+(2) The stockholding obligation applies as provided by [subpart 2](../../../act/public/2020/60-fuel-industry-act-2020.md#LMS355522) of Part 4 of the Act except as otherwise provided by this subpart and [subpart 2A](#LMS1698059).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 28: inserted, on 1 January 2025, by [regulation 4](../2024/212-fuel-industry-fuel-resilience-amendment-regulations-2024.md#LMS991969) of the Fuel Industry (Fuel Resilience) Amendment Regulations 2024 (SL 2024/212).
+- Regulation 28(2): amended, on 1 November 2026, by [regulation 5](../2025/83-fuel-industry-fuel-resilience-amendment-regulations-2025.md#LMS1435511) of the Fuel Industry (Fuel Resilience) Amendment Regulations 2025 (SL 2025/83).
 
 </details>
 
@@ -1045,11 +1049,11 @@ a = b × c
 
 where—
 
-*a* is the obliged person’s stockholding obligation (that is, the minimum stock of the fuel type (measured in thousands of litres) that the person must hold, on an average basis, during the compliance period to sustain the minimum level of cover required by this Part), where **average** means an average of daily stock levels (measured or estimated) over the compliance period
+*a* is the obliged person’s stockholding obligation (that is, the minimum stock of the fuel type (measured in litres) that the person must hold, on an average basis, during the compliance period to sustain the minimum level of cover required by this Part), where **average** means an average of daily stock levels (measured or estimated) over the compliance period
 
 *b* is the required number of days that is referred to in [regulation 33](#LMS1018877) for the fuel type for the purpose of the minimum level of cover
 
-*c* is the obliged person’s average daily demand or consumption (that is, the obliged person’s average daily drawings from MSO storage facilities at which the obliged person has the right to draw fuel, during the 12-month period that ends 4 months before the compliance period begins, of the fuel type (measured in thousands of litres per day)).
+*c* is the obliged person’s average daily demand or consumption (that is, the obliged person’s average daily drawings from MSO storage facilities at which the obliged person has the right to draw fuel, during the 12-month period that ends 4 months before the compliance period begins, of the fuel type (measured in litres per day)).
 
 **Example**
 
@@ -1060,6 +1064,8 @@ This formula is used for determining the minimum volume of each obligation fuel 
 <details><summary>Amendment history</summary>
 
 - Regulation 34: inserted, on 1 January 2025, by [regulation 4](../2024/212-fuel-industry-fuel-resilience-amendment-regulations-2024.md#LMS991969) of the Fuel Industry (Fuel Resilience) Amendment Regulations 2024 (SL 2024/212).
+- Regulation 34 formula item a: amended, on 1 November 2026, by [regulation 6](../2025/83-fuel-industry-fuel-resilience-amendment-regulations-2025.md#LMS1435512) of the Fuel Industry (Fuel Resilience) Amendment Regulations 2025 (SL 2025/83).
+- Regulation 34 formula item c: amended, on 1 November 2026, by [regulation 6](../2025/83-fuel-industry-fuel-resilience-amendment-regulations-2025.md#LMS1435512) of the Fuel Industry (Fuel Resilience) Amendment Regulations 2025 (SL 2025/83).
 
 </details>
 
@@ -1147,6 +1153,57 @@ Company A does not have a minimum stockholding obligation in respect of diesel, 
 
 </details>
 
+<a id="LMS1698059"></a>
+
+### Subpart 2A Stockholding levels of aviation turbine fuel at or near Auckland Airport
+
+<details><summary>Amendment history</summary>
+
+- Subpart 2A: inserted, on 1 November 2026, by [regulation 7](../2025/83-fuel-industry-fuel-resilience-amendment-regulations-2025.md#LMS1435519) of the Fuel Industry (Fuel Resilience) Amendment Regulations 2025 (SL 2025/83).
+
+</details>
+
+<a id="LMS1698054"></a>
+
+#### 38A Overview
+
+(1) This subpart sets a rule relating to stockholding levels of aviation fuel at or near Auckland Airport.
+
+(2) The rule applies to certain obliged persons and forms part of the stockholding obligation of those persons.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 38A: inserted, on 1 November 2026, by [regulation 7](../2025/83-fuel-industry-fuel-resilience-amendment-regulations-2025.md#LMS1435519) of the Fuel Industry (Fuel Resilience) Amendment Regulations 2025 (SL 2025/83).
+
+</details>
+
+<a id="LMS1698058"></a>
+
+#### 38B Requirement to hold certain level of stockholding of aviation turbine fuel at or near Auckland Airport
+
+(1) This regulation applies to an obliged person who has the right to draw aviation turbine fuel at the Joint User Hydrant Installation at Auckland Airport (the **JUHI**).
+
+(2) The obliged person must hold a specified level of stockholding of aviation turbine fuel at 1 of the following locations or across the following locations:
+
+- (a) the JUHI:
+- (b) Wiri Terminal.
+
+(3) The **specified level of stockholding** must be calculated in accordance with the following formula:
+
+a = 10 × (0.80 × b)
+
+where—
+
+*a* is the net amount of aviation turbine fuel (measured in litres) that must be held, on an average basis, at the JUHI or Wiri Terminal, or across those locations, during the compliance period (that is, the amount of aviation turbine fuel, excluding stock at the bottom of tanks that is not normally disturbed, that must be held, on an average basis, at either of those locations or across those locations), where **average** means an average of daily stock levels (measured or estimated) over the compliance period
+
+*b* is the person’s average daily demand or consumption of aviation turbine fuel from the JUHI in the relevant month of the previous year (measured in litres per day) (that is, the person’s average daily drawings of aviation turbine fuel from the JUHI during the relevant month of the previous year), where **relevant month** means the month of the compliance period.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 38B: inserted, on 1 November 2026, by [regulation 7](../2025/83-fuel-industry-fuel-resilience-amendment-regulations-2025.md#LMS1435519) of the Fuel Industry (Fuel Resilience) Amendment Regulations 2025 (SL 2025/83).
+
+</details>
+
 <a id="LMS1018908"></a>
 
 ### Subpart 3 Disclosure of information to chief executive for purpose of improving fuel resilience
@@ -1193,6 +1250,30 @@ This subpart applies for the purpose of [subpart 3](../../../act/public/2020/60-
 <details><summary>Amendment history</summary>
 
 - Regulation 40: inserted, on 1 January 2025, by [regulation 4](../2024/212-fuel-industry-fuel-resilience-amendment-regulations-2024.md#LMS991969) of the Fuel Industry (Fuel Resilience) Amendment Regulations 2024 (SL 2024/212).
+
+</details>
+
+<a id="LMS1698065"></a>
+
+#### 40A Treatment of aviation turbine fuel at JUHI and Wiri Terminal for purposes of this subpart
+
+(1) This regulation applies to an obliged person if [regulation 38B](#LMS1698058) applies to that person.
+
+(2) For the purposes of this subpart, the obliged person—
+
+- (a) must record, retain, and disclose information about aviation turbine fuel at Wiri Terminal separately from that of the Auckland to Ruakaka pipeline; and
+- (b) must treat a facility or facilities at Wiri Terminal for the storage of aviation turbine fuel as a separate MSO storage facility for that purpose.
+
+(3) For the purposes of this subpart, the obliged person—
+
+- (a) must record, retain, and disclose the net stock of aviation turbine fuel at the JUHI or Wiri Terminal (when Wiri Terminal is being treated as a separate MSO storage facility in accordance with subclause (2)(b)); and
+- (b) must, in respect of aviation turbine fuel at the JUHI or Wiri Terminal (when Wiri Terminal is being treated as a separate MSO storage facility in accordance with subclause (2)(b)), treat a reference to daily stock in this subpart as a reference to net stock for that purpose.
+
+(4) In this regulation, **net stock** of aviation turbine fuel means the volume of the fuel, excluding stock at the bottom of tanks that is not normally disturbed, measured in litres at a temperature of 15°C and calculated in accordance with [regulation 41(2)](#LMS1018893).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 40A: inserted, on 1 November 2026, by [regulation 8](../2025/83-fuel-industry-fuel-resilience-amendment-regulations-2025.md#LMS1435522) of the Fuel Industry (Fuel Resilience) Amendment Regulations 2025 (SL 2025/83).
 
 </details>
 
@@ -1252,7 +1333,7 @@ This subpart applies for the purpose of [subpart 3](../../../act/public/2020/60-
 An obliged person must disclose the following information for each month to the chief executive, by no later than the 21st day of the following month:
 
 - (a) all information recorded and retained under [regulation 41](#LMS1018893), except the information referred to in [regulation 41(1)(a)(ii), (b)(i), and (c)(ii)](#LMS1018893) (which relates to the daily stock held by the obliged person):
-- (b) the obliged person’s average daily demand or consumption of the fuel type (measured in thousands of litres per day) (that is, the obliged person’s average daily drawings from MSO storage facilities at which the obliged person has the right to draw fuel, during the 12-month period that ends 4 months before the month begins):
+- (b) the obliged person’s average daily demand or consumption of the fuel type (measured in litres per day) (that is, the obliged person’s average daily drawings from MSO storage facilities at which the obliged person has the right to draw fuel, during the 12-month period that ends 4 months before the month begins):
 - (c) the average number of days of cover during the month that is provided by the daily stock of the fuel type held by the obliged person, calculated in accordance with the following formula:
 
   A = (B + C) ÷ D
@@ -1270,6 +1351,7 @@ An obliged person must disclose the following information for each month to the 
 <details><summary>Amendment history</summary>
 
 - Regulation 42: inserted, on 1 January 2025, by [regulation 4](../2024/212-fuel-industry-fuel-resilience-amendment-regulations-2024.md#LMS991969) of the Fuel Industry (Fuel Resilience) Amendment Regulations 2024 (SL 2024/212).
+- Regulation 42(b): amended, on 1 November 2026, by [regulation 9](../2025/83-fuel-industry-fuel-resilience-amendment-regulations-2025.md#LMS1435523) of the Fuel Industry (Fuel Resilience) Amendment Regulations 2025 (SL 2025/83).
 
 </details>
 
@@ -1654,6 +1736,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Fuel Industry (Fuel Resilience) Amendment Regulations 2025](../2025/83-fuel-industry-fuel-resilience-amendment-regulations-2025.md#LMS1435504) (SL 2025/83)
 
 [Fuel Industry (Fuel Resilience) Amendment Regulations 2024](../2024/212-fuel-industry-fuel-resilience-amendment-regulations-2024.md#LMS991888) (SL 2024/212)
 
