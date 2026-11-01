@@ -1,5 +1,5 @@
 ---
-title: "Local Government (Financial Reporting and Prudence) Regulations 2014"
+title: "Local Government (Local Authority Reporting) Regulations 2014"
 work: "secondary-legislation/pco-drafted/2014/76"
 number: "LI 2014/76"
 made: "2014-03-17"
@@ -8,11 +8,13 @@ gazetted: "2014-03-20"
 
 <a id="DLM5730400"></a>
 
-# Local Government (Financial Reporting and Prudence) Regulations 2014
+# Local Government (Local Authority Reporting) Regulations 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/76-local-government-financial-reporting-and-prudence-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/76-local-government-financial-reporting-and-prudence-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/76-local-government-financial-reporting-and-prudence-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/76/en/2024-02-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/76-local-government-financial-reporting-and-prudence-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/76-local-government-financial-reporting-and-prudence-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/76-local-government-financial-reporting-and-prudence-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/76/en/2026-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 February 2024
+**Version as at:** 1 November 2026
+
+**Former title:** Local Government (Financial Reporting and Prudence) Regulations 2014
 
 Jerry Mateparae, Governor-General
 
@@ -28,6 +30,12 @@ Note 4 at the end of this version provides a list of the amendments included in 
 
 These regulations are administered by the Department of Internal Affairs.
 
+<details><summary>Amendment history</summary>
+
+- Regulations name: amended, on 1 November 2026, by [regulation 4](../2026/315-local-government-local-authority-reporting-amendment-regulations-2026.md#LMS1673143) of the Local Government (Local Authority Reporting) Amendment Regulations 2026 (SL 2026/315).
+
+</details>
+
 Pursuant to [section 259(1)(da) to (dd)](../../../act/public/2002/84-local-government-act-2002.md#DLM174083) of the [Local Government Act 2002](../../../act/public/2002/84-local-government-act-2002.md#DLM170872), His Excellency the Governor-General makes the following regulations, acting—
 
 - (a) on the advice and with the consent of the Executive Council; and
@@ -39,7 +47,13 @@ Pursuant to [section 259(1)(da) to (dd)](../../../act/public/2002/84-local-gover
 
 #### 1 Title
 
-These regulations are the Local Government (Financial Reporting and Prudence) Regulations 2014.
+These regulations are the Local Government (Local Authority Reporting) Regulations 2014.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 1: amended, on 1 November 2026, by [regulation 4](../2026/315-local-government-local-authority-reporting-amendment-regulations-2026.md#LMS1673143) of the Local Government (Local Authority Reporting) Amendment Regulations 2026 (SL 2026/315).
+
+</details>
 
 <a id="DLM5941502"></a>
 
@@ -106,9 +120,15 @@ In these regulations, unless the context otherwise requires,—
 
 <a id="DLM5994306"></a>
 
-#### 4 Application of provisions of these regulations
+#### 4 Transitional, savings, and related provisions
 
-[Schedule 1](#DLM5994341) contains application, savings, and transitional provisions that affect the other provisions of these regulations as from time to time amended, repealed, or repealed and replaced (*see* [regulation 26](#DLM5994340)).
+The transitional, savings, and related provisions set out in [Schedule 1](#DLM5994341) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4: replaced, on 1 November 2026, by [regulation 5](../2026/315-local-government-local-authority-reporting-amendment-regulations-2026.md#LMS1673145) of the Local Government (Local Authority Reporting) Amendment Regulations 2026 (SL 2026/315).
+
+</details>
 
 <a id="DLM5994307"></a>
 
@@ -391,7 +411,56 @@ A disclosure statement in a long-term plan must disclose the planned performance
 
 - (b) in a graph in the same format as the graph headed “**Operations control benchmark**” in the disclosure statement in [Schedule 5](#DLM5941575).
 
+<a id="LMS1698563"></a>
+
+## Part 3 Groups of activities
+
+<details><summary>Amendment history</summary>
+
+- Part 3 heading: inserted, on 1 November 2026, by [regulation 6](../2026/315-local-government-local-authority-reporting-amendment-regulations-2026.md#LMS1673149) of the Local Government (Local Authority Reporting) Amendment Regulations 2026 (SL 2026/315).
+
+</details>
+
+<a id="LMS1698562"></a>
+
+#### 23A Groups of activities
+
+A local authority must include the groups of activities specified in the following table in its annual plan, annual report, and long-term plan.
+
+| **Groups of activities** |
+| --- |
+| Adaptation and emergency management |
+| Community and recreational facilities |
+| Governance, planning, and reporting |
+| Parks and reserves |
+| Public regulatory services |
+| Roading and transport |
+| Waste management and minimisation |
+| Other |
+
+<details><summary>Amendment history</summary>
+
+- Regulation 23A: inserted, on 1 November 2026, by [regulation 6](../2026/315-local-government-local-authority-reporting-amendment-regulations-2026.md#LMS1673149) of the Local Government (Local Authority Reporting) Amendment Regulations 2026 (SL 2026/315).
+
+</details>
+
+<a id="LMS1698573"></a>
+
+## Part 4 Local government reorganisations and revocation
+
+<details><summary>Amendment history</summary>
+
+- Part 4 heading: inserted, on 1 November 2026, by [regulation 7](../2026/315-local-government-local-authority-reporting-amendment-regulations-2026.md#LMS1673151) of the Local Government (Local Authority Reporting) Amendment Regulations 2026 (SL 2026/315).
+
+</details>
+
 ### Local government reorganisations and other matters
+
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 1 November 2026, by [regulation 7](../2026/315-local-government-local-authority-reporting-amendment-regulations-2026.md#LMS1673151) of the Local Government (Local Authority Reporting) Amendment Regulations 2026 (SL 2026/315).
+
+</details>
 
 <a id="DLM5941569"></a>
 
@@ -399,7 +468,7 @@ A disclosure statement in a long-term plan must disclose the planned performance
 
 (1) A local authority that is affected or created by a local government reorganisation must comply with this Part as it applies to annual reports only to the extent that is reasonably practicable given the circumstances of the reorganisation.
 
-(2) To avoid doubt, this regulation applies subject to clause 43(c) of [Schedule 3](../../../act/public/2002/84-local-government-act-2002.md#DLM174270) of the Act.
+(2) To avoid doubt, this regulation applies subject to [clause 43(c)](../../../act/public/2002/84-local-government-act-2002.md#DLM4927151) of Schedule 3 of the Act.
 
 <a id="DLM5994339"></a>
 
@@ -415,13 +484,25 @@ The [Local Government (Financial Reporting) Regulations 2011](https://github.com
 
 #### 26 Application, savings, and transitional provisions
 
-The application, savings, and transitional provisions set out in [Schedule 1](#DLM5994341) have effect for the purposes of these regulations.
+<details><summary>Amendment history</summary>
+
+- Regulation 26: revoked, on 1 November 2026, by [regulation 8](../2026/315-local-government-local-authority-reporting-amendment-regulations-2026.md#LMS1673152) of the Local Government (Local Authority Reporting) Amendment Regulations 2026 (SL 2026/315).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM5994341"></a>
 
-## Schedule 1 Application, savings, and transitional provisions
+## Schedule 1 Transitional, savings, and related provisions
 
-[r 26](#DLM5994340)
+[r 4](#DLM5994306)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 heading: replaced, on 1 November 2026, by [regulation 9(1)](../2026/315-local-government-local-authority-reporting-amendment-regulations-2026.md#LMS1673156) of the Local Government (Local Authority Reporting) Amendment Regulations 2026 (SL 2026/315).
+
+</details>
 
 <a id="LMS884263"></a>
 
@@ -486,6 +567,28 @@ Subject to [clause 2](#DLM5994343), [Part 1](#DLM5994307)—
 (2) Subclause (3) applies to a disclosure statement in an annual report.
 
 (3) Despite [regulation 12(b)](#DLM5994316), a local authority is not required to disclose the performance for a benchmark for any year preceding the year that began on 1 July 2013 if it is not reasonably practicable for the local authority to gather the data necessary to disclose the performance for the benchmark.
+
+<a id="LMS1698600"></a>
+
+## Part 2 Provisions relating to Local Government (Local Authority Reporting) Amendment Regulations 2026
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 2: inserted, on 1 November 2026, by [regulation 9(2)](../2026/315-local-government-local-authority-reporting-amendment-regulations-2026.md#LMS1673156) of the Local Government (Local Authority Reporting) Amendment Regulations 2026 (SL 2026/315).
+
+</details>
+
+<a id="LMS1698615"></a>
+
+#### 4 References to previous Title
+
+Every reference in any enactment and in any document to the Local Government (Financial Reporting and Prudence) Regulations 2014 must, unless the context otherwise provides, be read as a reference to the Local Government (Local Authority Reporting) Regulations 2014.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 4: inserted, on 1 November 2026, by [regulation 9(2)](../2026/315-local-government-local-authority-reporting-amendment-regulations-2026.md#LMS1673156) of the Local Government (Local Authority Reporting) Amendment Regulations 2026 (SL 2026/315).
+
+</details>
 
 <a id="LMS884269"></a>
 
@@ -1172,6 +1275,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Local Government (Local Authority Reporting) Amendment Regulations 2026](../2026/315-local-government-local-authority-reporting-amendment-regulations-2026.md#LMS1673137) (SL 2026/315)
 
 Water Services Acts Repeal Act 2024 (2024 No 2): [section 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md)
 
