@@ -9,9 +9,9 @@ assent: "2002-12-24"
 
 # Local Government Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2026-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2026-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2026
+**Version as at:** 1 November 2026
 
 **Assent:** 24 December 2002
 
@@ -2040,13 +2040,13 @@ This Part—
 
 #### 47A Application of sections 43 to 47 to planning committees under Natural and Built Environment Act 2023
 
-*\[Repealed\]*
-
 <details><summary>Amendment history</summary>
 
 - Section 47A: repealed, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM171866"></a>
 
@@ -18657,13 +18657,13 @@ A long-term plan must, to the extent determined appropriate by the local authori
 
 #### 1A Implementation of regional spatial strategy
 
-*\[Repealed\]*
-
 <details><summary>Amendment history</summary>
 
 - Schedule 10 clause 1A: repealed, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM3419211"></a>
 
@@ -18678,15 +18678,9 @@ A long-term plan must, to the extent determined appropriate by the local authori
   - (i) in detail in relation to each of the first 3 financial years covered by the plan; and
   - (ii) in outline in relation to each of the subsequent financial years covered by the plan.
 
-(2) In this schedule, each of the following activities is a group of activities:
+(2) In addition to groups of activities prescribed in regulations made under [section 259(1)(de)](#DLM174083), a local authority may treat any other activities (except activities relating to providing water services under the [Local Government (Water Services) Act 2025](../2025/42-local-government-water-services-act-2025.md#LMS1004207)) as 1 or more groups of activities for the purposes of this schedule.
 
-- (a) *\[Repealed\]*
-- (b) *\[Repealed\]*
-- (c) *\[Repealed\]*
-- (d) flood protection and control works:
-- (e) the provision of roads and footpaths.
-
-(3) Despite subclause (2), a local authority may treat any other activities as a group of activities, other than activities related to providing water services under the [Local Government (Water Services) Act 2025](../2025/42-local-government-water-services-act-2025.md#LMS1004207).
+(3) *\[Repealed\]*
 
 (4) To avoid doubt, a territorial authority may include information about targeted rates for activities, or a group of activities, relating to water services in a funding impact statement that is included in—
 
@@ -18696,10 +18690,8 @@ A long-term plan must, to the extent determined appropriate by the local authori
 <details><summary>Amendment history</summary>
 
 - Schedule 10 clause 2(1)(c): replaced, on 19 September 2026, by [section 45(2)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454381) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
-- Schedule 10 clause 2(2)(a): repealed, on 27 August 2025, by [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
-- Schedule 10 clause 2(2)(b): repealed, on 27 August 2025, by [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
-- Schedule 10 clause 2(2)(c): repealed, on 27 August 2025, by [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
-- Schedule 10 clause 2(3): amended, on 27 August 2025, by [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Schedule 10 clause 2(2): replaced, on 1 November 2026, by [section 45(3)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454381) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
+- Schedule 10 clause 2(3): repealed, on 1 November 2026, by [section 45(3)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454381) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
 - Schedule 10 clause 2(4): inserted, on 27 August 2025, by [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 
 </details>
@@ -18728,7 +18720,7 @@ A long-term plan must, to the extent determined appropriate by the local authori
 
 (1) A long-term plan must, in relation to each group of activities of the local authority, include a statement of the intended levels of service provision that specifies—
 
-- (a) any performance measures specified in a rule made under [section 261B](#DLM3415420) for a group of activities described in [clause 2(2)](#DLM3419211); and
+- (a) any performance measures specified in a rule made under [section 261B](#DLM3415420) for a group of activities prescribed in regulations made under [section 259(1)(de)](#DLM174083); and
 - (b) the performance measures that the local authority considers will enable the public to assess the level of service for major aspects of groups of activities for which performance measures have not been specified under paragraph (a); and
 - (c) the performance target or targets set by the local authority for each performance measure; and
 - (d) any intended changes to the level of service that was provided in the year before the first year covered by the plan and the reasons for the changes; and
@@ -18738,6 +18730,7 @@ A long-term plan must, to the extent determined appropriate by the local authori
 
 <details><summary>Amendment history</summary>
 
+- Schedule 10 clause 4(1)(a): amended, on 1 November 2026, by [section 45(4)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454381) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
 - Schedule 10 clause 4(2): inserted, on 19 September 2026, by [section 45(5)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454381) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
 
 </details>
@@ -18962,7 +18955,7 @@ A long-term plan must clearly identify—
 In the case of a unitary authority for a district that includes 1 or more local board areas, a long-term plan must also—
 
 - (a) identify the non-regulatory activities of the unitary authority for which decision-making responsibility is allocated to 1 or more local boards under [section 48L](#DLM6236195) or under [section 17](../2009/32-local-government-auckland-council-act-2009.md#DLM2322323) of the Local Government (Auckland Council) Act 2009:
-- (b) group the activities to which paragraph (a) relates separately from any other activity or group of activities of the unitary authority (there may be 1 or more groups, but each group of activities specified in [clause 2(2)](#DLM3419211) must be separately identified):
+- (b) group the activities to which paragraph (a) relates separately from any other activity or group of activities of the unitary authority (there may be 1 or more groups, but each group of activities prescribed in regulations made under [section 259(1)(de)](#DLM174083) must be separately identified):
 - (c) include the estimated local board funding allocation for each local board for each year to which the long-term plan relates:
 - (d) include the local board agreement for each local board area for the first year to which the long-term plan relates:
 - (e) in the case of the Auckland Council, specify the activities that the transport CCO must undertake in accordance with [section 46](../2009/32-local-government-auckland-council-act-2009.md#LMS1604547) of the Local Government (Auckland Council) Act 2009.
@@ -18970,6 +18963,7 @@ In the case of a unitary authority for a district that includes 1 or more local 
 <details><summary>Amendment history</summary>
 
 - Schedule 10 clause 17A: inserted, on 8 August 2014, by [section 72](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707309) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Schedule 10 clause 17A(b): amended, on 1 November 2026, by [section 45(6)](../2026/64-local-government-system-improvements-amendment-act-2026.md#LMS1454381) of the Local Government (System Improvements) Amendment Act 2026 (2026 No 64).
 - Schedule 10 clause 17A(e): inserted, on 7 May 2026, by [section 23](../2026/15-local-government-auckland-council-transport-governance-amendment-act-2026.md#LMS1444726) of the Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15).
 
 </details>
@@ -19228,13 +19222,13 @@ An annual report must include a statement that sets out—
 
 #### 26A Statement on implementation of regional spatial strategy
 
-*\[Repealed\]*
-
 <details><summary>Amendment history</summary>
 
 - Schedule 10 clause 26A: repealed, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM3419238"></a>
 
