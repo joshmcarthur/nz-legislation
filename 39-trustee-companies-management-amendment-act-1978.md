@@ -9,15 +9,21 @@ assent: "1978-10-05"
 
 # Trustee Companies Management Amendment Act 1978
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/39-trustee-companies-management-amendment-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/39-trustee-companies-management-amendment-act-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1978/39-trustee-companies-management-amendment-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/39/en/2008-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/39-trustee-companies-management-amendment-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/39-trustee-companies-management-amendment-act-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1978/39-trustee-companies-management-amendment-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/39/en/2026-11-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2008
+**Version as at:** 2 November 2026
 
 **Assent:** 5 October 1978
 
 Changes authorised by [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019 have been made in this consolidation. See the notes at the end of this consolidation for further details.
 
 This Act is administered by the Ministry of Business, Innovation, and Employment.
+
+<details><summary>Amendment history</summary>
+
+- Trustee Companies Management Amendment Act 1978: repealed, on 2 November 2026, pursuant to [section 63(3)](../2026/7-legislation-amendment-act-2026.md#LMS1011912) of the Legislation Amendment Act 2026 (2026 No 7).
+
+</details>
 
 An Act to amend the Trustee Companies Management Act 1975
 
@@ -223,5 +229,7 @@ This is a consolidation of the Trustee Companies Management Amendment Act 1978 t
 This consolidation is not an official version of the legislation under [section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
 
 ### 3 Amendments incorporated in this consolidation
+
+Legislation Amendment Act 2026 (2026 No 7): [section 63(3)](../2026/7-legislation-amendment-act-2026.md#LMS1011912)
 
 Property Law Act 2007 (2007 No 91): [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644)
