@@ -9,15 +9,15 @@ assent: "2021-10-04"
 
 # Water Services Act 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/36-water-services-act-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2021/36-water-services-act-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2021/36-water-services-act-2021.md) · [Official version](https://www.legislation.govt.nz/act/public/2021/36/en/2026-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/36-water-services-act-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2021/36-water-services-act-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2021/36-water-services-act-2021.md) · [Official version](https://www.legislation.govt.nz/act/public/2021/36/en/2026-11-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2026
+**Version as at:** 2 November 2026
 
 **Assent:** 4 October 2021
 
 **Commencement:** see section 2
 
-The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+This is an official version for the purposes of [section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
@@ -428,7 +428,7 @@ In this Act, unless the context otherwise requires, **drinking water supplier**�
   - (iii) any backflow prevention device; but
 - (c) does not include a temporary drinking water supply provided for under [section 33](#LMS374708) or [34](#LMS374710), a domestic self-supply, or a shared domestic supply.
 
-(2) The Water Services Authority may, by notice in the *Gazette*, declare the provision of water by a person or a class of persons—
+(2) The Water Services Authority may declare the provision of water by 1 or more named persons or a class of persons—
 
 - (a) to be a drinking water supply if the Water Services Authority is satisfied, on reasonable grounds, that the water is or will be used as drinking water; or
 - (b) not to be a drinking water supply if the Water Services Authority is satisfied, on reasonable grounds, that—
@@ -441,16 +441,19 @@ In this Act, unless the context otherwise requires, **drinking water supplier**�
 - (a) must take into account the main purpose of this Act (*see* [section 3(1)](#LMS374568)); and
 - (b) may take into account the extent of the infrastructure providing the water and the level of risk to consumers that would follow from making the declaration.
 
-(4) A declaration made under this section that applies to a class of persons is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+(4) A declaration made under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements), unless it applies only to 1 or more named persons.
+
+(5) A declaration made under this section that applies only to 1 or more named persons must be—
+
+- (a) notified in the *Gazette*; and
+- (b) published on an Internet site maintained by, or on behalf of, the Water Services Authority.
 
 **Example**
 
 |  |  |  |
 | --- | --- | --- |
 | **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | The maker must: | LA19 [s 74(1)(aa)](../2019/58-legislation-act-2019.md#LMS260122) |
-|  | • publish it in accordance with the [Legislation (Publication) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md#LMS470228) |  |
-|  | • publish it in the *Gazette* |  |
+| **Publication** | The maker must publish it in accordance with the [Legislation (Publication) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md#LMS470228) | LA19 [s 73(1)](../2019/58-legislation-act-2019.md#LMS260120) |
 | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
@@ -459,8 +462,10 @@ In this Act, unless the context otherwise requires, **drinking water supplier**�
 
 - Section 9(1)(c): amended, on 27 August 2025, by [section 123(1)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463622) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 9(2): replaced, on 27 August 2025, by [section 123(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463622) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 9(2): amended, on 2 November 2026, by [section 64](../2026/7-legislation-amendment-act-2026.md#LMS1014270) of the Legislation Amendment Act 2026 (2026 No 7).
 - Section 9(3): inserted, on 27 August 2025, by [section 123(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463622) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
-- Section 9(4): inserted, on 27 August 2025, by [section 123(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463622) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 9(4): replaced, on 2 November 2026, by [section 64](../2026/7-legislation-amendment-act-2026.md#LMS1014270) of the Legislation Amendment Act 2026 (2026 No 7).
+- Section 9(5): inserted, on 2 November 2026, by [section 64](../2026/7-legislation-amendment-act-2026.md#LMS1014270) of the Legislation Amendment Act 2026 (2026 No 7).
 
 </details>
 
@@ -3117,7 +3122,7 @@ On completing the development of the NEDS, including the consultation process, t
 
 #### 97I National codes of practice
 
-(1) The Water Services Authority may, by notice published in the *Gazette*, make national codes of practice for the purposes of this Act.
+(1) The Water Services Authority may make national codes of practice for the purposes of this Act.
 
 (2) A national code of practice provides a means of compliance with 1 or more requirements in the NEDS and may contain any matter for that purpose, including the following:
 
@@ -3144,9 +3149,7 @@ On completing the development of the NEDS, including the consultation process, t
 |  |  |  |
 | --- | --- | --- |
 | **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | The maker must: | LA19 [s 74(1)(aa)](../2019/58-legislation-act-2019.md#LMS260122) |
-|  | • publish it in accordance with the [Legislation (Publication) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md#LMS470228) |  |
-|  | • publish it in the *Gazette* |  |
+| **Publication** | The maker must publish it in accordance with the [Legislation (Publication) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md#LMS470228) | LA19 [s 73(1)](../2019/58-legislation-act-2019.md#LMS260120) |
 | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
@@ -3154,6 +3157,7 @@ On completing the development of the NEDS, including the consultation process, t
 <details><summary>Amendment history</summary>
 
 - Section 97I: inserted, on 27 August 2025, by [section 146](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463723) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 97I(1): amended, on 2 November 2026, by [section 64](../2026/7-legislation-amendment-act-2026.md#LMS1014270) of the Legislation Amendment Act 2026 (2026 No 7).
 
 </details>
 
@@ -6896,6 +6900,8 @@ Planning Act 2026 (2026 No 70): [section 343(1), (5)](../2026/70-planning-act-20
 Emergency Management Act 2026 (2026 No 53): [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668)
 
 Environment (Disestablishment of Ministry for the Environment) Amendment Act 2026 (2026 No 22): [section 18](../2026/22-environment-disestablishment-of-ministry-for-the-environment-amendment-act-2026.md#LMS1573413)
+
+Legislation Amendment Act 2026 (2026 No 7): [section 64](../2026/7-legislation-amendment-act-2026.md#LMS1014270)
 
 Statutes Amendment Act 2025 (2025 No 74): [Part 40](../2025/74-statutes-amendment-act-2025.md#LMS990848)
 
