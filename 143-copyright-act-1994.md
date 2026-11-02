@@ -9,15 +9,15 @@ assent: "1994-12-15"
 
 # Copyright Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/143-copyright-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/143-copyright-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/143-copyright-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/143/en/2025-11-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/143-copyright-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/143-copyright-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/143-copyright-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/143/en/2026-11-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 November 2025
+**Version as at:** 2 November 2026
 
 **Assent:** 15 December 1994
 
 **Commencement:** see section 1(2)
 
-The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+This is an official version for the purposes of [section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
@@ -285,8 +285,6 @@ and for the purpose of this definition a **scheme** includes anything in the nat
 
 **published edition** means a published edition of the whole or any part of 1 or more literary, dramatic, or musical works
 
-**regulations** includes any other secondary legislation or instruments published under [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 or under any corresponding former enactment
-
 **rental** means any arrangement under which a copy of a work is made available—
 
 - (a) for payment (in money or money's worth); or
@@ -388,8 +386,7 @@ regardless of the medium on which the recording is made or the method by which t
 - Section 2(1) **Office of Parliament** paragraph (d): repealed, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 - Section 2(1) **performance** paragraph (b): amended, on 31 October 2008, by [section 4(6)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122509) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
 - Section 2(1) **print disability**: inserted, on 4 January 2020, by [section 4](../2019/43-copyright-marrakesh-treaty-implementation-amendment-act-2019.md#LMS110867) of the Copyright (Marrakesh Treaty Implementation) Amendment Act 2019 (2019 No 43).
-- Section 2(1) **regulations**: replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
-- Section 2(1) **regulations**: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 2(1) **regulations**: repealed, on 2 November 2026, by [section 64](../2026/7-legislation-amendment-act-2026.md#LMS1014270) of the Legislation Amendment Act 2026 (2026 No 7).
 - Section 2(1) **TPM** or **technological protection measure**: inserted, on 31 October 2008, by [section 4(2)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122509) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
 - Section 2(1) **TPM circumvention device**: inserted, on 31 October 2008, by [section 4(2)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122509) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
 - Section 2(1) **TPM work**: inserted, on 31 October 2008, by [section 4(2)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122509) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
@@ -943,7 +940,7 @@ Copyright in a typographical arrangement of a published edition expires at the e
 
 - (a) any Bill introduced into the House of Representatives:
 - (b) any Act:
-- (c) any regulations:
+- (c) any secondary legislation:
 - (d) *\[Repealed\]*
 - (e) the New Zealand Parliamentary Debates:
 - (f) reports of select committees laid before the House of Representatives:
@@ -978,6 +975,7 @@ Copyright in a typographical arrangement of a published edition expires at the e
 
 - Section 27(1): brought into force, on 1 April 2001, by the [Copyright Act Commencement Order 2000](../../../secondary-legislation/pco-drafted/2000/245-copyright-act-commencement-order-2000.md#DLM13811) (SR 2000/245).
 - Section 27(1)(b): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 27(1)(c): replaced, on 2 November 2026, by [section 64](../2026/7-legislation-amendment-act-2026.md#LMS1014270) of the Legislation Amendment Act 2026 (2026 No 7).
 - Section 27(1)(d): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 27(1)(h): amended, on 27 August 2013, by [section 39](../2013/60-inquiries-act-2013.md#DLM1566190) of the Inquiries Act 2013 (2013 No 60).
 - Section 27(1)(i): inserted, on 27 August 2013, by [section 39](../2013/60-inquiries-act-2013.md#DLM1566190) of the Inquiries Act 2013 (2013 No 60).
@@ -1019,11 +1017,15 @@ Copyright in a typographical arrangement of a published edition expires at the e
 
 |  |  |  |
 | --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
+| **Legislation Act 2019 requirements for secondary legislation made under this provision** |  |  |
+| **Empowering provision** | Copyright Act 1994, s 28(5) |  |
+| **Administering agency** | Ministry of Business, Innovation, and Employment |  |
+| **Drafter** | PCO | [s 67(1)(d)(i)](../2019/58-legislation-act-2019.md#DLM7298346) |
+| **Publisher** | PCO | [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | Required | [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowable** | Yes | [s 115](../2019/58-legislation-act-2019.md#DLM7298431) |
+| **Information as at** | 2 November 2026 |  |
+| *This note is not part of the legislation.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -1946,11 +1948,29 @@ as those provisions apply in relation to material open to public inspection or p
 
 |  |  |  |
 | --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
+| **Legislation Act 2019 requirements for secondary legislation made under this provision** |  |  |
+| **Empowering provision** | Copyright Act 1994, s 61(4) |  |
+| **Administering agency** | Ministry of Business, Innovation, and Employment |  |
+| **Drafter** | PCO | [s 67(1)(d)(i)](../2019/58-legislation-act-2019.md#DLM7298346) |
+| **Publisher** | PCO | [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | Required | [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowable** | Yes | [s 115](../2019/58-legislation-act-2019.md#DLM7298431) |
+| **Information as at** | 2 November 2026 |  |
+| *This note is not part of the legislation.* |  |  |
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this provision** |  |  |
+| **Empowering provision** | Copyright Act 1994, s 61(5) |  |
+| **Administering agency** | Ministry of Business, Innovation, and Employment |  |
+| **Drafter** | PCO | [s 67(1)(d)(i)](../2019/58-legislation-act-2019.md#DLM7298346) |
+| **Publisher** | PCO | [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | Required | [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowable** | Yes | [s 115](../2019/58-legislation-act-2019.md#DLM7298431) |
+| **Information as at** | 2 November 2026 |  |
+| *This note is not part of the legislation.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -4484,11 +4504,15 @@ An enforcement notice is issued on Monday, 1 March, and—
 
 |  |  |  |
 | --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
+| **Legislation Act 2019 requirements for secondary legislation made under this provision** |  |  |
+| **Empowering provision** | Copyright Act 1994, s 122R(2) |  |
+| **Administering agency** | Ministry of Business, Innovation, and Employment |  |
+| **Drafter** | PCO | [s 67(1)(d)(i)](../2019/58-legislation-act-2019.md#DLM7298346) |
+| **Publisher** | PCO | [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | Required | [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowable** | Yes | [s 115](../2019/58-legislation-act-2019.md#DLM7298431) |
+| **Information as at** | 2 November 2026 |  |
+| *This note is not part of the legislation.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -4521,11 +4545,15 @@ An enforcement notice is issued on Monday, 1 March, and—
 
 |  |  |  |
 | --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
+| **Legislation Act 2019 requirements for secondary legislation made under this provision** |  |  |
+| **Empowering provision** | Copyright Act 1994, s 122S(3) |  |
+| **Administering agency** | Ministry of Business, Innovation, and Employment |  |
+| **Drafter** | PCO | [s 67(1)(d)(i)](../2019/58-legislation-act-2019.md#DLM7298346) |
+| **Publisher** | PCO | [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | Required | [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowable** | Yes | [s 115](../2019/58-legislation-act-2019.md#DLM7298431) |
+| **Information as at** | 2 November 2026 |  |
+| *This note is not part of the legislation.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -8550,11 +8578,15 @@ Copyright, Designs and Patents Act 1988 s 204 (UK)
 
 |  |  |  |
 | --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
+| **Legislation Act 2019 requirements for secondary legislation made under this provision** |  |  |
+| **Empowering provision** | Copyright Act 1994, s 204(1) |  |
+| **Administering agency** | Ministry of Business, Innovation, and Employment |  |
+| **Drafter** | PCO | [s 67(1)(d)(i)](../2019/58-legislation-act-2019.md#DLM7298346) |
+| **Publisher** | PCO | [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | Required | [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowable** | Yes | [s 115](../2019/58-legislation-act-2019.md#DLM7298431) |
+| **Information as at** | 2 November 2026 |  |
+| *This note is not part of the legislation.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -9307,11 +9339,15 @@ In [sections 226A to 226E](#DLM1705876), unless the context otherwise requires,�
 
 |  |  |  |
 | --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
+| **Legislation Act 2019 requirements for secondary legislation made under this provision** |  |  |
+| **Empowering provision** | Copyright Act 1994, s 226D(3)(d) |  |
+| **Administering agency** | Ministry of Business, Innovation, and Employment |  |
+| **Drafter** | PCO | [s 67(1)(d)(i)](../2019/58-legislation-act-2019.md#DLM7298346) |
+| **Publisher** | PCO | [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | Required | [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowable** | Yes | [s 115](../2019/58-legislation-act-2019.md#DLM7298431) |
+| **Information as at** | 2 November 2026 |  |
+| *This note is not part of the legislation.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -9536,11 +9572,15 @@ Copyright, Designs and Patents Act 1988 s 299 (UK)
 
 |  |  |  |
 | --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
+| **Legislation Act 2019 requirements for secondary legislation made under this provision** |  |  |
+| **Empowering provision** | Copyright Act 1994, s 229(1) |  |
+| **Administering agency** | Ministry of Business, Innovation, and Employment |  |
+| **Drafter** | PCO | [s 67(1)(d)(i)](../2019/58-legislation-act-2019.md#DLM7298346) |
+| **Publisher** | PCO | [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | Required | [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowable** | Yes | [s 115](../2019/58-legislation-act-2019.md#DLM7298431) |
+| **Information as at** | 2 November 2026 |  |
+| *This note is not part of the legislation.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -9634,11 +9674,15 @@ the authorised person must be treated as if he or she were the author of the wor
 
 |  |  |  |
 | --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
+| **Legislation Act 2019 requirements for secondary legislation made under this provision** |  |  |
+| **Empowering provision** | Copyright Act 1994, s 232(1) |  |
+| **Administering agency** | Ministry of Business, Innovation, and Employment |  |
+| **Drafter** | PCO | [s 67(1)(d)(i)](../2019/58-legislation-act-2019.md#DLM7298346) |
+| **Publisher** | PCO | [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | Required | [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowable** | Yes | [s 115](../2019/58-legislation-act-2019.md#DLM7298431) |
+| **Information as at** | 2 November 2026 |  |
+| *This note is not part of the legislation.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -9677,11 +9721,15 @@ and the order may make such provision for all purposes of this Act or for such p
 
 |  |  |  |
 | --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
+| **Legislation Act 2019 requirements for secondary legislation made under this provision** |  |  |
+| **Empowering provision** | Copyright Act 1994, s 233(1) |  |
+| **Administering agency** | Ministry of Business, Innovation, and Employment |  |
+| **Drafter** | PCO | [s 67(1)(d)(i)](../2019/58-legislation-act-2019.md#DLM7298346) |
+| **Publisher** | PCO | [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | Required | [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowable** | Yes | [s 115](../2019/58-legislation-act-2019.md#DLM7298431) |
+| **Information as at** | 2 November 2026 |  |
+| *This note is not part of the legislation.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -9693,7 +9741,7 @@ and the order may make such provision for all purposes of this Act or for such p
 
 #### 234 Regulations
 
-The Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
+(1) The Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
 
 - (a) prescribing a body as a judicial body for the purposes of this Act:
 - (b) prescribing classes of libraries for the purposes of [section 50](#DLM345976):
@@ -9742,24 +9790,41 @@ The Governor-General may from time to time, by Order in Council, make regulation
 - (qa) prescribing fees in relation to licensing scheme disputes before the Tribunal:
 - (r) providing for such matters as are contemplated by or necessary for giving full effect to this Act and for its due administration.
 
+(1A) Regulations made under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1962 No 33 ss 29(4), (5), 66
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this provision** |  |  |
+| **Empowering provision** | Copyright Act 1994, s 234(1) |  |
+| **Administering agency** | Ministry of Business, Innovation, and Employment |  |
+| **Drafter** | PCO | [s 67(1)(d)(i)](../2019/58-legislation-act-2019.md#DLM7298346) |
+| **Publisher** | PCO | [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | Required | [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowable** | Yes | [s 115](../2019/58-legislation-act-2019.md#DLM7298431) |
+| **Information as at** | 2 November 2026 |  |
+| *This note is not part of the legislation.* |  |  |
 
 <details><summary>Amendment history</summary>
 
-- Section 234(d): replaced, on 4 January 2020, by [section 7](../2019/43-copyright-marrakesh-treaty-implementation-amendment-act-2019.md#LMS110877) of the Copyright (Marrakesh Treaty Implementation) Amendment Act 2019 (2019 No 43).
-- Section 234(e): amended, on 31 October 2008, by [section 96(1)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122782) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
-- Section 234(ea): inserted, on 31 October 2008, by [section 96(2)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122782) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
-- Section 234(eb): inserted, on 1 September 2011, by [section 10](../2011/11-copyright-infringing-file-sharing-amendment-act-2011.md#DLM2764376) of the Copyright (Infringing File Sharing) Amendment Act 2011 (2011 No 11).
-- Section 234(ec): inserted, on 1 September 2011, by [section 10](../2011/11-copyright-infringing-file-sharing-amendment-act-2011.md#DLM2764376) of the Copyright (Infringing File Sharing) Amendment Act 2011 (2011 No 11).
-- Section 234(ed): inserted, on 1 September 2011, by [section 10](../2011/11-copyright-infringing-file-sharing-amendment-act-2011.md#DLM2764376) of the Copyright (Infringing File Sharing) Amendment Act 2011 (2011 No 11).
-- Section 234(ee): inserted, on 1 September 2011, by [section 10](../2011/11-copyright-infringing-file-sharing-amendment-act-2011.md#DLM2764376) of the Copyright (Infringing File Sharing) Amendment Act 2011 (2011 No 11).
-- Section 234(ef): inserted, on 1 September 2011, by [section 10](../2011/11-copyright-infringing-file-sharing-amendment-act-2011.md#DLM2764376) of the Copyright (Infringing File Sharing) Amendment Act 2011 (2011 No 11).
-- Section 234(eg): inserted, on 1 September 2011, by [section 10](../2011/11-copyright-infringing-file-sharing-amendment-act-2011.md#DLM2764376) of the Copyright (Infringing File Sharing) Amendment Act 2011 (2011 No 11).
-- Section 234(eh): inserted, on 1 September 2011, by [section 10](../2011/11-copyright-infringing-file-sharing-amendment-act-2011.md#DLM2764376) of the Copyright (Infringing File Sharing) Amendment Act 2011 (2011 No 11).
-- Section 234(i): amended, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
-- Section 234(m): substituted, on 16 September 2011, by [section 14](../2011/72-copyright-amendment-act-2011.md#DLM3987502) of the Copyright Amendment Act 2011 (2011 No 72).
-- Section 234(q): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 234(qa): inserted, on 14 November 2018, by [section 21](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374167) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 234(1)(d): replaced, on 4 January 2020, by [section 7](../2019/43-copyright-marrakesh-treaty-implementation-amendment-act-2019.md#LMS110877) of the Copyright (Marrakesh Treaty Implementation) Amendment Act 2019 (2019 No 43).
+- Section 234(1)(e): amended, on 31 October 2008, by [section 96(1)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122782) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+- Section 234(1)(ea): inserted, on 31 October 2008, by [section 96(2)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122782) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+- Section 234(1)(eb): inserted, on 1 September 2011, by [section 10](../2011/11-copyright-infringing-file-sharing-amendment-act-2011.md#DLM2764376) of the Copyright (Infringing File Sharing) Amendment Act 2011 (2011 No 11).
+- Section 234(1)(ec): inserted, on 1 September 2011, by [section 10](../2011/11-copyright-infringing-file-sharing-amendment-act-2011.md#DLM2764376) of the Copyright (Infringing File Sharing) Amendment Act 2011 (2011 No 11).
+- Section 234(1)(ed): inserted, on 1 September 2011, by [section 10](../2011/11-copyright-infringing-file-sharing-amendment-act-2011.md#DLM2764376) of the Copyright (Infringing File Sharing) Amendment Act 2011 (2011 No 11).
+- Section 234(1)(ee): inserted, on 1 September 2011, by [section 10](../2011/11-copyright-infringing-file-sharing-amendment-act-2011.md#DLM2764376) of the Copyright (Infringing File Sharing) Amendment Act 2011 (2011 No 11).
+- Section 234(1)(ef): inserted, on 1 September 2011, by [section 10](../2011/11-copyright-infringing-file-sharing-amendment-act-2011.md#DLM2764376) of the Copyright (Infringing File Sharing) Amendment Act 2011 (2011 No 11).
+- Section 234(1)(eg): inserted, on 1 September 2011, by [section 10](../2011/11-copyright-infringing-file-sharing-amendment-act-2011.md#DLM2764376) of the Copyright (Infringing File Sharing) Amendment Act 2011 (2011 No 11).
+- Section 234(1)(eh): inserted, on 1 September 2011, by [section 10](../2011/11-copyright-infringing-file-sharing-amendment-act-2011.md#DLM2764376) of the Copyright (Infringing File Sharing) Amendment Act 2011 (2011 No 11).
+- Section 234(1)(i): amended, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 234(1)(m): substituted, on 16 September 2011, by [section 14](../2011/72-copyright-amendment-act-2011.md#DLM3987502) of the Copyright Amendment Act 2011 (2011 No 72).
+- Section 234(1)(q): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 234(1)(qa): inserted, on 14 November 2018, by [section 21](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374167) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 234(1A): inserted, on 2 November 2026, by [section 64](../2026/7-legislation-amendment-act-2026.md#LMS1014270) of the Legislation Amendment Act 2026 (2026 No 7).
 
 </details>
 
@@ -10826,6 +10891,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Legislation Amendment Act 2026 (2026 No 7): [section 64](../2026/7-legislation-amendment-act-2026.md#LMS1014270)
 
 Parliament (Repeals and Amendments) Act 2025 (2025 No 63): [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868)
 
