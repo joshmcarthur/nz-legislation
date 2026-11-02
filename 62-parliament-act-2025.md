@@ -9,15 +9,15 @@ assent: "2025-11-12"
 
 # Parliament Act 2025
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/62-parliament-act-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/62-parliament-act-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/62-parliament-act-2025.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/62/en/2026-09-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/62-parliament-act-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/62-parliament-act-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/62-parliament-act-2025.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/62/en/2026-11-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 September 2026
+**Version as at:** 2 November 2026
 
 **Assent:** 12 November 2025
 
 **Commencement:** see section 2
 
-The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+This is an official version for the purposes of [section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
@@ -1027,7 +1027,9 @@ The parliamentary precincts are all of the following land and premises:
 
 (2) A resolution under subsection (1) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
-(3) The Clerk must lodge a copy of the resolution with the Parliamentary Counsel Office for the purpose of publication under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104).
+(3) The Clerk must lodge a copy of the resolution under [section 72A](../2019/58-legislation-act-2019.md#LMS1696513) of the Legislation Act 2019 (as if the Clerk were the administering agency).
+
+(4) The Parliamentary Counsel Office must publish the resolution under [section 69(1)(f)](../2019/58-legislation-act-2019.md#DLM7298353) of that Act.
 
 2000 No 17 [s 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/17-parliamentary-service-act-2000.md)
 
@@ -1040,6 +1042,13 @@ The parliamentary precincts are all of the following land and premises:
 | **Presentation** | It is not required to be presented to the House of Representatives because an exemption applies under [Schedule 3](../2019/58-legislation-act-2019.md#DLM7298606) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), [Sch 3](../2019/58-legislation-act-2019.md#DLM7298606) |
 | **Disallowance** | It is not disallowable | LA19 [s 115](../2019/58-legislation-act-2019.md#DLM7298431) |
 | *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 53(3): replaced, on 2 November 2026, by [section 64](../2026/7-legislation-amendment-act-2026.md#LMS1014270) of the Legislation Amendment Act 2026 (2026 No 7).
+- Section 53(4): inserted, on 2 November 2026, by [section 64](../2026/7-legislation-amendment-act-2026.md#LMS1014270) of the Legislation Amendment Act 2026 (2026 No 7).
+
+</details>
 
 <a id="LMS804300"></a>
 
@@ -5539,3 +5548,5 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 Arms Act 2026 (2026 No 47): [section 394](../2026/47-arms-act-2026.md#LMS1534153)
+
+Legislation Amendment Act 2026 (2026 No 7): [section 64](../2019/58-legislation-act-2019.md#DLM7298339)
