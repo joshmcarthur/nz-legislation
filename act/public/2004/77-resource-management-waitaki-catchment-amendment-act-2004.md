@@ -9,9 +9,15 @@ assent: "2004-09-16"
 
 # Resource Management (Waitaki Catchment) Amendment Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/77-resource-management-waitaki-catchment-amendment-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/77-resource-management-waitaki-catchment-amendment-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/77-resource-management-waitaki-catchment-amendment-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/77/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/77-resource-management-waitaki-catchment-amendment-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/77-resource-management-waitaki-catchment-amendment-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/77-resource-management-waitaki-catchment-amendment-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/77/en/2026-11-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 2 November 2026
 
 **Assent:** 16 September 2004
+
+Changes authorised by [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019 have been made in this consolidation. See the notes at the end of this consolidation for further details.
+
+This Act is administered by the Ministry for Cities, Environment, Regions, and Transport.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -51,9 +57,9 @@ The purpose of this Act is to require the allocation of water in the Waitaki cat
 
 (1) In this Act, unless the context otherwise requires,—
 
-**Board** means the Waitaki Catchment Water Allocation Board established by section [5](#DLM310989)
+**Board** means the Waitaki Catchment Water Allocation Board established by [section 5](#DLM310989)
 
-**regional plan** means the regional plan for the allocation of water in the Waitaki catchment, developed and approved by the Board under Part [3](#DLM310998)
+**regional plan** means the regional plan for the allocation of water in the Waitaki catchment, developed and approved by the Board under [Part 3](#DLM310998)
 
 **Waitaki catchment**—
 
@@ -76,13 +82,13 @@ The purpose of this Act is to require the allocation of water in the Waitaki cat
 
 (2) The Board is a body corporate.
 
-(3) The Board continues in existence until dissolved in accordance with section [11](#DLM310995).
+(3) The Board continues in existence until dissolved in accordance with [section 11](#DLM310995).
 
 <a id="DLM310990"></a>
 
 #### 6 Function of Board
 
-(1) The function of the Board is to develop and approve a regional plan in accordance with Part [3](#DLM310998).
+(1) The function of the Board is to develop and approve a regional plan in accordance with [Part 3](#DLM310998).
 
 (2) The Board must complete its function within 12 months after—
 
@@ -96,9 +102,9 @@ The purpose of this Act is to require the allocation of water in the Waitaki cat
 (1) For the purpose of carrying out its function, the Board has—
 
 - (a) full capacity to carry on or undertake any activity, do any act, or enter into any transaction; and
-- (b) for the purposes of paragraph [(a)](#DLM310991), full rights, powers, and privileges.
+- (b) for the purposes of paragraph (a), full rights, powers, and privileges.
 
-(2) Subsection [(1)](#DLM310991) applies subject to this Act, any other enactment, and the general law.
+(2) Subsection (1) applies subject to this Act, any other enactment, and the general law.
 
 <a id="DLM310992"></a>
 
@@ -135,7 +141,7 @@ The Minister may, to assist the Board in carrying out its functions,—
 
 #### 10 Further provisions applying to Board
 
-The provisions set out in Schedule [1](#DLM311439) apply in relation to the Board.
+The provisions set out in [Schedule 1](#DLM311439) apply in relation to the Board.
 
 <a id="DLM310995"></a>
 
@@ -143,19 +149,17 @@ The provisions set out in Schedule [1](#DLM311439) apply in relation to the Boar
 
 (1) The Board is dissolved on such date as may be specified by the Governor-General by Order in Council.
 
-(2) An Order in Council may not be made under subsection [(1)](#DLM310995) unless the Board has completed its function and all appeals relating to the function have been decided.
+(2) An Order in Council may not be made under subsection (1) unless the Board has completed its function and all appeals relating to the function have been decided.
 
 ### Amendment to Official Information Act 1982
 
 <a id="DLM310997"></a>
 
-#### 12 [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) amended
+#### 12 Official Information Act 1982 amended
 
-The [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) is amended by inserting in Schedule [1](../1982/156-official-information-act-1982.md#DLM65921), in its appropriate alphabetical order, the following item:
+The [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) is amended by inserting in [Schedule 1](../1982/156-official-information-act-1982.md#DLM65921), in its appropriate alphabetical order, the following item:
 
 > Waitaki Catchment Water Allocation Board
-
-.
 
 <a id="DLM310998"></a>
 
@@ -165,9 +169,9 @@ The [Official Information Act 1982](../1982/156-official-information-act-1982.md
 
 #### 13 Regional plan for allocation of water
 
-In carrying out its function under section [6](#DLM310990), the Board must include objectives, policies, and methods (including rules, if appropriate) in the regional plan, to provide for—
+In carrying out its function under [section 6](#DLM310990), the Board must include objectives, policies, and methods (including rules, if appropriate) in the regional plan, to provide for—
 
-- (a) water that is or may be taken from, or used in, the Waitaki catchment in accordance with section [14(3)(b)](../1991/69-resource-management-act-1991.md#DLM231974) and [(e)](../1991/69-resource-management-act-1991.md#DLM231974) of the principal Act; and
+- (a) water that is or may be taken from, or used in, the Waitaki catchment in accordance with [section 14(3)(b) and (e)](../1991/69-resource-management-act-1991.md#DLM231974) of the principal Act; and
 - (b) water to sustain the intrinsic values and amenity values that the Board identifies and determines should be sustained in the Waitaki River and associated beds, banks, margins, tributaries, islands, lakes, wetlands, and aquifers; and
 - (c) the allocation of water to activities, as appropriate; and
 - (d) the management of allocated water, including methods that provide for dealing with periods of time or seasons when the level or flow of water is low.
@@ -176,14 +180,14 @@ In carrying out its function under section [6](#DLM310990), the Board must inclu
 
 #### 14 Status of regional plan
 
-(1) The regional plan developed and approved under this Part, when it is operative in accordance with section [27](#DLM311420),—
+(1) The regional plan developed and approved under this Part, when it is operative in accordance with [section 27](#DLM311420),—
 
 - (a) is the Canterbury regional plan for the allocation of water in that part of the Waitaki catchment that is within the Canterbury region; and
 - (b) may be reviewed and changed by the Canterbury Regional Council in accordance with the provisions of the principal Act, but not sooner than 2 years from the date when the regional plan referred to in this subsection becomes operative.
 
-(2) All the provisions of the principal Act that apply to regional plans apply to the regional plan referred to in subsection [(1)](#DLM311400) from the date on which it becomes operative.
+(2) All the provisions of the principal Act that apply to regional plans apply to the regional plan referred to in subsection (1) from the date on which it becomes operative.
 
-(3) Subsection [(2)](#DLM311400) applies subject to the provisions of this Act.
+(3) Subsection (2) applies subject to the provisions of this Act.
 
 ### Other regional plans
 
@@ -191,7 +195,7 @@ In carrying out its function under section [6](#DLM310990), the Board must inclu
 
 #### 15 Other regional plans of Canterbury Regional Council
 
-When the regional plan developed and approved under this Part is operative in accordance with section [27](#DLM311420), the Canterbury Regional Council may prepare or change any other regional plan, including a regional plan relating to water in the Waitaki catchment,—
+When the regional plan developed and approved under this Part is operative in accordance with [section 27](#DLM311420), the Canterbury Regional Council may prepare or change any other regional plan, including a regional plan relating to water in the Waitaki catchment,—
 
 - (a) in a manner that is consistent with the regional plan developed and approved under this Part; and
 - (b) provided the plan does not deal with the allocation of water in the Waitaki catchment.
@@ -202,7 +206,7 @@ When the regional plan developed and approved under this Part is operative in ac
 
 (1) The Board may change the Otago Regional Water Plan as it relates to the Waitaki catchment as necessary to ensure that the Otago Regional Water Plan gives effect to the regional plan developed and approved under this Part.
 
-(2) A change made to the Otago Regional Water Plan under subsection [(1)](#DLM311403) must be included in the regional plan developed and approved under this Part.
+(2) A change made to the Otago Regional Water Plan under subsection (1) must be included in the regional plan developed and approved under this Part.
 
 (3) The Otago Regional Water Plan may be reviewed and changed by the Otago Regional Council in accordance with the provisions of the principal Act.
 
@@ -216,7 +220,7 @@ When the regional plan developed and approved under this Part is operative in ac
 
 (1) The Board must develop and approve a regional plan in accordance with this Part.
 
-(2) For the purposes of subsection [(1)](#DLM311405), the Board has the powers that a regional council has under the principal Act in relation to regional plans.
+(2) For the purposes of subsection (1), the Board has the powers that a regional council has under the principal Act in relation to regional plans.
 
 ### Matters relevant to the regional plan
 
@@ -224,14 +228,14 @@ When the regional plan developed and approved under this Part is operative in ac
 
 #### 18 Application of principal Act to development, contents, and approval of regional plan
 
-(1) The principal Act, including the provisions of Part [2](../1991/69-resource-management-act-1991.md#DLM231904), applies, with the necessary modifications, to the development, con-tents, and approval of the regional plan under this Part as if it were a regional plan developed by a regional council, except as expressly provided otherwise by this Act.
+(1) The principal Act, including the provisions of [Part 2](../1991/69-resource-management-act-1991.md#DLM231904), applies, with the necessary modifications, to the development, con-tents, and approval of the regional plan under this Part as if it were a regional plan developed by a regional council, except as expressly provided otherwise by this Act.
 
-(2) Except as provided in subsection [(3)](#DLM311407), the following provisions do not apply to the development of the regional plan under this Part:
+(2) Except as provided in subsection (3), the following provisions do not apply to the development of the regional plan under this Part:
 
-- (a) section [37(1)(a)](../1991/69-resource-management-act-1991.md#DLM233046) and Part [5](../1991/69-resource-management-act-1991.md#DLM233301) of the principal Act:
+- (a) [section 37(1)(a)](../1991/69-resource-management-act-1991.md#DLM233046) and [Part 5](../1991/69-resource-management-act-1991.md#DLM233301) of the principal Act:
 - (b) [Resource Management (Energy and Climate Change) Amendment Act 2004](2-resource-management-energy-and-climate-change-amendment-act-2004.md#DLM237583).
 
-(3) Sections [63(1)](../1991/69-resource-management-act-1991.md#DLM233605), [66(2A)](../1991/69-resource-management-act-1991.md#DLM233620), [67(1)](../1991/69-resource-management-act-1991.md#DLM233630) and [(2)(a)](../1991/69-resource-management-act-1991.md#DLM233630), [68(1)](../1991/69-resource-management-act-1991.md#DLM233635), [(2)](../1991/69-resource-management-act-1991.md#DLM233635), [(3)](../1991/69-resource-management-act-1991.md#DLM233635), [(5)](../1991/69-resource-management-act-1991.md#DLM233635), and [(7)](../1991/69-resource-management-act-1991.md#DLM233635), [69](../1991/69-resource-management-act-1991.md#DLM233653), [70](../1991/69-resource-management-act-1991.md#DLM233654), and [77A to 77D](../1991/69-resource-management-act-1991.md#DLM233699) apply, with the necessary modifications, as if the Board were a regional council.
+(3) [Sections 63(1)](../1991/69-resource-management-act-1991.md#DLM233605), [66(2A)](../1991/69-resource-management-act-1991.md#DLM233620), [67(1) and (2)(a)](../1991/69-resource-management-act-1991.md#DLM233630), [68(1), (2), (3), (5), and (7)](../1991/69-resource-management-act-1991.md#DLM233635), [69](../1991/69-resource-management-act-1991.md#DLM233653), [70](../1991/69-resource-management-act-1991.md#DLM233654), and [77A to 77D](../1991/69-resource-management-act-1991.md#DLM233699) apply, with the necessary modifications, as if the Board were a regional council.
 
 ### Evaluation
 
@@ -239,7 +243,7 @@ When the regional plan developed and approved under this Part is operative in ac
 
 #### 19 Evaluation of policies, rules, and other methods
 
-(1) The Board must, during the development of the proposed regional plan under this subpart, examine the policies, rules, and other methods of that plan in accordance with the requirements of section [32(3)(a)](../1991/69-resource-management-act-1991.md#DLM232582), [(b)](../1991/69-resource-management-act-1991.md#DLM232582), and [(4)](../1991/69-resource-management-act-1991.md#DLM232582) of the principal Act.
+(1) The Board must, during the development of the proposed regional plan under this subpart, examine the policies, rules, and other methods of that plan in accordance with the requirements of [section 32(3)(a), (b), and (4)](../1991/69-resource-management-act-1991.md#DLM232582) of the principal Act.
 
 (2) The Board must include in that plan its reasons for adopting in that plan the policies, rules, and other methods.
 
@@ -251,9 +255,9 @@ When the regional plan developed and approved under this Part is operative in ac
 
 #### 20 Procedures for development and approval of regional plan by Board
 
-(1) Schedule [1](../1991/69-resource-management-act-1991.md#DLM240686) of the principal Act does not apply to the development and approval of the regional plan under this Part.
+(1) [Schedule 1](../1991/69-resource-management-act-1991.md#DLM240686) of the principal Act does not apply to the development and approval of the regional plan under this Part.
 
-(2) However, clauses [3(1)](../1991/69-resource-management-act-1991.md#DLM240695) and [(2)](../1991/69-resource-management-act-1991.md#DLM240695), [5(1)](../1991/69-resource-management-act-1991.md#DLM241213), [(1C) to (5)](../1991/69-resource-management-act-1991.md#DLM241213), [7(1)(a)](../1991/69-resource-management-act-1991.md#DLM241223) and [(b)](../1991/69-resource-management-act-1991.md#DLM241223), [10(2)](../1991/69-resource-management-act-1991.md#DLM241242) [(3)](../1991/69-resource-management-act-1991.md#DLM241242), [11](../1991/69-resource-management-act-1991.md#DLM241247), [16(2)](../1991/69-resource-management-act-1991.md#DLM241278), and [16A to 17](../1991/69-resource-management-act-1991.md#DLM241284) of Schedule 1 of the principal Act do apply, with the necessary modifications, to the development of the regional plan referred to in subsection [(1)](#DLM311411).
+(2) However, [clauses 3(1) and (2)](../1991/69-resource-management-act-1991.md#DLM240695), [5(1), (1C) to (5)](../1991/69-resource-management-act-1991.md#DLM241213), [7(1)(a) and (b)](../1991/69-resource-management-act-1991.md#DLM241223), [10(2) (3)](../1991/69-resource-management-act-1991.md#DLM241242), [11](../1991/69-resource-management-act-1991.md#DLM241247), [16(2)](../1991/69-resource-management-act-1991.md#DLM241278), and [16A to 17](../1991/69-resource-management-act-1991.md#DLM241284) of Schedule 1 of the principal Act do apply, with the necessary modifications, to the development of the regional plan referred to in subsection (1).
 
 <a id="DLM311412"></a>
 
@@ -262,24 +266,24 @@ When the regional plan developed and approved under this Part is operative in ac
 (1) The Board may, for the purpose of performing its function under this Act,—
 
 - (a) require reports to be provided to it on any matter relevant to the development of the regional plan under this Part; and
-- (b) require information to be provided to it in relation to an existing permit relating to the Waitaki catchment or an application listed in Schedule [2](#DLM311447) by—
+- (b) require information to be provided to it in relation to an existing permit relating to the Waitaki catchment or an application listed in [Schedule 2](#DLM311447) by—
   - (i) the holder of a water permit or associated resource consent:
   - (ii) an applicant for a water permit or associated resource consent:
   - (iii) a requiring authority that has issued a notice of requirement for a designation; and
-- (c) require information or assistance to be given to it on any matter relevant to the development of the regional plan referred to in paragraph [(a)](#DLM311412) by—
+- (c) require information or assistance to be given to it on any matter relevant to the development of the regional plan referred to in paragraph (a) by—
   - (i) the Canterbury Regional Council:
   - (ii) the Otago Regional Council:
   - (iii) any territorial authority within the Canterbury or Otago regions.
 
-(2) The Board may, in exercising its function under this Act, have regard to any relevant information it receives (whether the information is prepared before or after the commencement of this Act), including any submissions made in relation to an application listed in Schedule [2](#DLM311447).
+(2) The Board may, in exercising its function under this Act, have regard to any relevant information it receives (whether the information is prepared before or after the commencement of this Act), including any submissions made in relation to an application listed in [Schedule 2](#DLM311447).
 
-(3) If the Board requires new information or assistance from a local authority under subsection [(1)(c)](#DLM311412), and that information or assistance would reasonably have been required in the context of preparing a regional plan under the principal Act, the Board may require the local authority to provide the information or assistance at the cost of the local authority.
+(3) If the Board requires new information or assistance from a local authority under subsection (1)(c), and that information or assistance would reasonably have been required in the context of preparing a regional plan under the principal Act, the Board may require the local authority to provide the information or assistance at the cost of the local authority.
 
 <a id="DLM311413"></a>
 
 #### 22 Disclosure of information
 
-The Board must, 5 working days before the hearing held under section [24](#DLM311415), give public notice of reports it has received relevant to the development of the regional plan under this Part, stating—
+The Board must, 5 working days before the hearing held under [section 24](#DLM311415), give public notice of reports it has received relevant to the development of the regional plan under this Part, stating—
 
 - (a) where the reports may be inspected; and
 - (b) where copies may be obtained on payment of the fee (if any) specified in the notice.
@@ -288,17 +292,17 @@ The Board must, 5 working days before the hearing held under section [24](#DLM31
 
 #### 23 Submissions
 
-(1) Any person may make a submission to the Board on the regional plan developed under this Part, after its public notification under clause [5](../1991/69-resource-management-act-1991.md#DLM241213) of Schedule 1 of the principal Act.
+(1) Any person may make a submission to the Board on the regional plan developed under this Part, after its public notification under [clause 5](../1991/69-resource-management-act-1991.md#DLM241213) of Schedule 1 of the principal Act.
 
-(2) A submission made under subsection [(1)](#DLM311414) must be in writing, but may otherwise be in any form considered appropriate by the Board.
+(2) A submission made under subsection (1) must be in writing, but may otherwise be in any form considered appropriate by the Board.
 
 <a id="DLM311415"></a>
 
 #### 24 Board must hear submissions
 
-(1) The Board must hold a hearing into submissions made under section [23](#DLM311414).
+(1) The Board must hold a hearing into submissions made under [section 23](#DLM311414).
 
-(2) The hearing must be held in public, except to the extent that there is evidence or information to which section [42(1)](../1991/69-resource-management-act-1991.md#DLM233089) of the principal Act applies.
+(2) The hearing must be held in public, except to the extent that there is evidence or information to which [section 42(1)](../1991/69-resource-management-act-1991.md#DLM233089) of the principal Act applies.
 
 (3) In conducting the hearing, the Board—
 
@@ -313,8 +317,8 @@ The Board must, 5 working days before the hearing held under section [24](#DLM31
 
 The regional plan developed under this Part is of no effect until—
 
-- (a) it has been approved by the Board under section [26](#DLM311418); and
-- (b) it has become operative in accordance with section [27](#DLM311420).
+- (a) it has been approved by the Board under [section 26](#DLM311418); and
+- (b) it has become operative in accordance with [section 27](#DLM311420).
 
 ### Approval of regional plan
 
@@ -324,12 +328,12 @@ The regional plan developed under this Part is of no effect until—
 
 (1) The regional plan must be approved at a meeting of the Board attended by all members.
 
-(2) If the Board cannot reach a unanimous decision to approve the regional plan referred to in subsection [(1)](#DLM311418),—
+(2) If the Board cannot reach a unanimous decision to approve the regional plan referred to in subsection (1),—
 
 - (a) each member of the Board must vote individually on whether or not to approve that plan; and
 - (b) the decision of the Board must be decided by a majority of the valid votes cast by the members in accordance with the procedures of the Board.
 
-(3) The regional plan referred to in subsection [(1)](#DLM311418) must include, before it is approved,—
+(3) The regional plan referred to in subsection (1) must include, before it is approved,—
 
 - (a) the Board's reasons for adopting the provisions of that plan; and
 - (b) a list of the reports the Board has considered.
@@ -340,7 +344,7 @@ The regional plan developed under this Part is of no effect until—
 
 #### 27 Operative date
 
-Except to the extent that there is an outstanding appeal on a point of law, the regional plan developed and approved under this Part becomes operative on the day that is 15 working days after the date on which that plan is approved by the Board under section [26](#DLM311418).
+Except to the extent that there is an outstanding appeal on a point of law, the regional plan developed and approved under this Part becomes operative on the day that is 15 working days after the date on which that plan is approved by the Board under [section 26](#DLM311418).
 
 ### Effect of regional plan developed and approved by Board on existing instruments
 
@@ -358,20 +362,20 @@ If the provisions of a regional policy statement or regional plan that applies t
 
 #### 29 Appeal to High Court on question of law
 
-(1) A person who made a submission under section [23](#DLM311414) and who is dissatisfied with the decision of the Board to approve the regional plan under section [26](#DLM311418) as being erroneous on a question of law may appeal against that decision to the High Court on a question of law only.
+(1) A person who made a submission under [section 23](#DLM311414) and who is dissatisfied with the decision of the Board to approve the regional plan under [section 26](#DLM311418) as being erroneous on a question of law may appeal against that decision to the High Court on a question of law only.
 
-(2) A local authority that is located in whole or in part within the Waitaki catchment, and that is dissatisfied with the decision of the Board to approve the regional plan under section [26](#DLM311418) as being erroneous on a question of law may appeal against that decision to the High Court on a question of law only, whether or not it made a submission on that plan under section [23](#DLM311414).
+(2) A local authority that is located in whole or in part within the Waitaki catchment, and that is dissatisfied with the decision of the Board to approve the regional plan under [section 26](#DLM311418) as being erroneous on a question of law may appeal against that decision to the High Court on a question of law only, whether or not it made a submission on that plan under [section 23](#DLM311414).
 
-(3) An appeal under this section must be made in accordance with the High Court Rules, except to the extent that those rules are inconsistent with sections [300 to 307](../1991/69-resource-management-act-1991.md#DLM238277) of the principal Act.
+(3) An appeal under this section must be made in accordance with the High Court Rules, except to the extent that those rules are inconsistent with [sections 300 to 307](../1991/69-resource-management-act-1991.md#DLM238277) of the principal Act.
 
-(4) Sections [300 to 308](../1991/69-resource-management-act-1991.md#DLM238277) of the principal Act apply (except sections [300(3)](../1991/69-resource-management-act-1991.md#DLM238277) and [301(1)(d)](../1991/69-resource-management-act-1991.md#DLM238286)), with the necessary modifications, to an appeal under subsection [(1)](#DLM311424) as if every reference in those sections—
+(4) [Sections 300 to 308](../1991/69-resource-management-act-1991.md#DLM238277) of the principal Act apply (except sections 300(3) and 301(1)(d)), with the necessary modifications, to an appeal under subsection (1) as if every reference in those sections—
 
-- (a) to a party to, or a person who appeared in, a proceedings were a reference to a person or a local authority who made a submission under section [23](#DLM311414); and
+- (a) to a party to, or a person who appeared in, a proceedings were a reference to a person or a local authority who made a submission under [section 23](#DLM311414); and
 - (b) to the Environment Court or Court, were a reference to the Board; and
 - (c) to the Registrar of the Environment Court, were a reference to the Board; and
 - (d) a decision, report, or recommendation of the Environment Court, were a reference to the regional plan developed and approved under this Part.
 
-(5) The decision of the Board to approve the regional plan under section [26](#DLM311418) is deemed to be a decision for the purposes of Part [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the High Court Rules.
+(5) The decision of the Board to approve the regional plan under [section 26](#DLM311418) is deemed to be a decision for the purposes of [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the High Court Rules.
 
 <a id="DLM311425"></a>
 
@@ -381,13 +385,35 @@ If the provisions of a regional policy statement or regional plan that applies t
 
 #### 30 Interpretation
 
-(1) In this Part, **application** means an application for a resource consent or a notice of requirement for a designation specified in Schedule [2](#DLM311447).
+(1) In this Part, **application** means an application for a resource consent or a notice of requirement for a designation specified in [Schedule 2](#DLM311447).
 
-(2) The Governor-General may, by Order in Council, amend Schedule [2](#DLM311447) to add or omit—
+(2) The Governor-General may, by Order in Council, amend [Schedule 2](#DLM311447) to add or omit—
 
 - (a) any application for a water permit, and any associated land use consent or discharge permit, for any activity in the Waitaki catchment:
-- (b) any land use consent or discharge permit associated with an application for a water permit referred to in Schedule [2](#DLM311447):
+- (b) any land use consent or discharge permit associated with an application for a water permit referred to in [Schedule 2](#DLM311447):
 - (c) any notice of requirement for a designation in the Waitaki catchment.
+
+(3) An Order in Council made under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this provision** |  |  |  |
+| **Empowering provision** | Resource Management (Waitaki Catchment) Amendment Act 2004, s 30(2) |  |  |
+| **Administering agency** | Ministry for Cities, Environment, Regions, and Transport |  |  |
+| **Drafter** | PCO | Amends Act | [s 67(1)(d)(ii)](../2019/58-legislation-act-2019.md#DLM7298346) |
+| **Publisher** | PCO |  | [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | Required |  | [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowable** | Yes |  | [s 115](../2019/58-legislation-act-2019.md#DLM7298431) |
+| **Information as at** | 2 November 2026 |  |  |
+| *This note is not part of the legislation.* |  |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 30(3): inserted, on 2 November 2026, by [section 64](../2026/7-legislation-amendment-act-2026.md#LMS1014270) of the Legislation Amendment Act 2026 (2026 No 7).
+
+</details>
 
 ### Decisions on applications to be made after regional plan developed and approved
 
@@ -395,15 +421,15 @@ If the provisions of a regional policy statement or regional plan that applies t
 
 #### 31 Consideration and decision on applications deferred
 
-(1) A local authority must not consider and decide an application unless the regional plan developed and approved under Part [3](#DLM310998) is operative.
+(1) A local authority must not consider and decide an application unless the regional plan developed and approved under [Part 3](#DLM310998) is operative.
 
-(2) Section [88A](../1991/69-resource-management-act-1991.md#DLM233863) of the principal Act does not apply to an application.
+(2) [Section 88A](../1991/69-resource-management-act-1991.md#DLM233863) of the principal Act does not apply to an application.
 
 <a id="DLM311430"></a>
 
 #### 32 Ministerial call-in cancelled
 
-If an application is subject to a direction by the Minister under section [140](../1991/69-resource-management-act-1991.md#DLM235288) of the principal Act, the direction is cancelled.
+If an application is subject to a direction by the Minister under [section 140](../1991/69-resource-management-act-1991.md#DLM235288) of the principal Act, the direction is cancelled.
 
 ### Hearing and decision on applications
 
@@ -413,7 +439,7 @@ If an application is subject to a direction by the Minister under section [140](
 
 In carrying out its functions under this Part, a local authority—
 
-- (a) must publicly notify an application (whether previously notified or not) if, had the application been made after the regional plan developed and approved under Part [3](#DLM310998) becomes operative, the local authority—
+- (a) must publicly notify an application (whether previously notified or not) if, had the application been made after the regional plan developed and approved under [Part 3](#DLM310998) becomes operative, the local authority—
   - (i) would have been required to notify the application; or
   - (ii) would, in the exercise of a discretion, have decided to notify the application; and
 - (b) may consider any evidence presented to the Board; and
@@ -421,15 +447,15 @@ In carrying out its functions under this Part, a local authority—
 
 <a id="DLM311433"></a>
 
-#### 34 [Resource Management Amendment Act 2003](../2003/23-resource-management-amendment-act-2003.md#DLM194996) applies to applications and notices
+#### 34 Resource Management Amendment Act 2003 applies to applications and notices
 
 (1) The amendments made to the principal Act by the [Resource Management Amendment Act 2003](../2003/23-resource-management-amendment-act-2003.md#DLM194996) apply, to the extent relevant, to an application for a resource consent or a notice of requirement to which this Part applies.
 
-(2) This section overrides section [112](../2003/23-resource-management-amendment-act-2003.md#DLM197021) of the [Resource Management Amendment Act 2003](../2003/23-resource-management-amendment-act-2003.md#DLM194996).
+(2) This section overrides [section 112](../2003/23-resource-management-amendment-act-2003.md#DLM197021) of the Resource Management Amendment Act 2003.
 
 <a id="DLM311434"></a>
 
-#### 35 [Resource Management (Energy and Climate Change) Amendment Act 2004](2-resource-management-energy-and-climate-change-amendment-act-2004.md#DLM237583) does not apply to applications and notices
+#### 35 Resource Management (Energy and Climate Change) Amendment Act 2004 does not apply to applications and notices
 
 The [Resource Management (Energy and Climate Change) Amendment Act 2004](2-resource-management-energy-and-climate-change-amendment-act-2004.md#DLM237583) does not apply to an application for a resource consent or a notice of requirement to which this Part applies.
 
@@ -451,13 +477,13 @@ An appeal to the Environment Court under this Part must be heard and determined 
 - (b) any exhibits in the custody of the local authority; and
 - (c) two copies of the whole of the decision appealed from.
 
-(2) Subsection [(1)](#DLM311437) applies subject to any direction of the Environment Court.
+(2) Subsection (1) applies subject to any direction of the Environment Court.
 
-(3) If there has been a hearing before the local authority, the local authority must also send to the Registrar 2 copies of the written record of the hearing and made for the purposes of or under the direction of the local authority as have been transcribed or such greater number of copies as is required by subsection [(4)](#DLM311437).
+(3) If there has been a hearing before the local authority, the local authority must also send to the Registrar 2 copies of the written record of the hearing and made for the purposes of or under the direction of the local authority as have been transcribed or such greater number of copies as is required by subsection (4).
 
-(4) If the transcript referred to in subsection [(3)](#DLM311437) is certified to be correct by the local authority, no further verification of its contents is required.
+(4) If the transcript referred to in subsection (3) is certified to be correct by the local authority, no further verification of its contents is required.
 
-(5) Subsection [(3)](#DLM311437) does not apply to any notes made personally by the person who heard the application.
+(5) Subsection (3) does not apply to any notes made personally by the person who heard the application.
 
 (6) If the evidence given at the hearing was recorded but has not been transcribed, the Environment Court may order, subject to such conditions as it thinks fit, that a transcript of the whole of the evidence be made and sent to the Registrar.
 
@@ -469,21 +495,21 @@ An appeal to the Environment Court under this Part must be heard and determined 
 
 #### 38 Conference powers
 
-(1) Within 10 working days after the Registrar of the Environment Court receives the documents referred to section [37](#DLM311437), a notice of a judicial conference must be sent to all parties to the appeal, and the judicial conference must be presided over by an Environment Judge sitting alone.
+(1) Within 10 working days after the Registrar of the Environment Court receives the documents referred to [section 37](#DLM311437), a notice of a judicial conference must be sent to all parties to the appeal, and the judicial conference must be presided over by an Environment Judge sitting alone.
 
-(2) The Environment Judge presiding at any conference under subsection [(1)](#DLM311438) must, after giving the parties an opportunity to be heard, do the following things:
+(2) The Environment Judge presiding at any conference under subsection (1) must, after giving the parties an opportunity to be heard, do the following things:
 
-- (a) assess the grounds of appeal to ascertain whether an order for striking out an appeal under section [279(4)](../1991/69-resource-management-act-1991.md#DLM237780) of the principal Act should be made:
+- (a) assess the grounds of appeal to ascertain whether an order for striking out an appeal under [section 279(4)](../1991/69-resource-management-act-1991.md#DLM237780) of the principal Act should be made:
 - (b) assess any applications for leave to hear new evidence, and any applications to have any witness cross-examined:
 - (c) issue a direction to fix the dates by which the respective parties must deliver to the Court and to the other parties statements of the evidence to be given on behalf of the respective parties.
 
-(3) The Environment Judge presiding at any conference under subsection [(1)](#DLM311438) may, after giving the parties an opportunity to be heard, do 1 or more of the things specified in section [267(3)](../1991/69-resource-management-act-1991.md#DLM237730) and [(4)](../1991/69-resource-management-act-1991.md#DLM231900) of the principal Act.
+(3) The Environment Judge presiding at any conference under subsection (1) may, after giving the parties an opportunity to be heard, do 1 or more of the things specified in [section 267(3) and (4)](../1991/69-resource-management-act-1991.md#DLM237730) of the principal Act.
 
 <a id="DLM311439"></a>
 
 ## Schedule 1 Further provisions applying in relation to Board
 
-s [10](#DLM310994)
+[s 10](#DLM310994)
 
 <a id="DLM311440"></a>
 
@@ -538,9 +564,9 @@ Subject to this Act, the Board may regulate its own procedure.
 
 <a id="DLM311447"></a>
 
-## Schedule 2 Resource consent applications and notices of requirement for designations to which Part [4](#DLM311425) applies
+## Schedule 2 Resource consent applications and notices of requirement for designations to which Part 4 applies
 
-s [30](#DLM311426)
+[s 30](#DLM311426)
 
 <a id="DLM311448"></a>
 
@@ -568,14 +594,6 @@ s [30](#DLM311426)
 | Irving R J | CRC012640 |
 | Lone Star Farms Limited | CRC031175 |
 | Mcaughtrie D W | CRC011940 |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
 | Mitchell J B, Mcaughtrie D W & Cooke T J & J | CRC991473 |
 | Munro H M | CRC011987 |
 | Opihi River Development Company Limited | 905285a |
@@ -589,7 +607,6 @@ s [30](#DLM311426)
 | RPNZ Properties Limited | CRC021585 |
 | The Glenbrook Trust and T G and B A Kellard Family Trust | CRC012291 |
 | Upper Waitaki Community Irrigation Limited | CRC001128 |
-|  |  |
 | Waihao Downs Irrigation Limited | CRC040428 |
 | Waitaki District Council | CRC011415 |
 | Waitaki District Council | CRC011743 |
@@ -602,7 +619,7 @@ s [30](#DLM311426)
 
 <details><summary>Amendment history</summary>
 
-- Part 1 was amended, as from 1 September 2005, by clause [4(1)](../../../secondary-legislation/pco-drafted/2005/222-resource-management-waitaki-catchment-order-2005.md#DLM343306) Resource Management (Waitaki Catchment) Order 2005 (SR 2005/222) by omitting the applications specified in that regulation.
+- Part 1 was amended, as from 1 September 2005, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2005/222-resource-management-waitaki-catchment-order-2005.md#DLM343306) Resource Management (Waitaki Catchment) Order 2005 (SR 2005/222) by omitting the applications specified in that regulation.
 
 </details>
 
@@ -720,9 +737,6 @@ s [30](#DLM311426)
 | Mcaughtrie D W | CRC011939 |
 | Meikle R J and J M | CRC040446 |
 | Meridian Energy Limited | CRC030573 to CRC030579 |
-|  |  |
-|  |  |
-|  |  |
 | Mitchell J B, Mcaughtrie D W & Cooke T J & J | CRC991474 |
 | Mitchell J B, Mcaughtrie D W & Cooke T J & J | CRC991475 |
 | Munro H M | CRC012733 |
@@ -774,38 +788,30 @@ s [30](#DLM311426)
 | Aoraki Water Trust | RCO30017 |
 | **Otago Regional Council** |  |
 | **Applicant** | **Application number** |
-|  |  |
-|  |  |
 | **Waimate District Council** |  |
 | **Applicant** | **Application number** |
-|  |  |
-|  |  |
-|  |  |
 | **Waitaki District Council** |  |
 | **Applicant** | **Application number** |
-|  |  |
-|  |  |
-|  |  |
 
 <details><summary>Amendment history</summary>
 
-- Part 4 was amended, as from 1 September 2005, by clause [4(2)](../../../secondary-legislation/pco-drafted/2005/222-resource-management-waitaki-catchment-order-2005.md#DLM343306) Resource Management (Waitaki Catchment) Order 2005 (SR 2005/222) by omitting the applications, in relation to the “Canterbury Regional Council”, specified in that regulation.
-- Part 4 was amended, as from 1 September 2005, by clause [4(3)](../../../secondary-legislation/pco-drafted/2005/222-resource-management-waitaki-catchment-order-2005.md#DLM343306) Resource Management (Waitaki Catchment) Order 2005 (SR 2005/222) by inserting the applications, in relation to the “Canterbury Regional Council”, specified in that regulation.
-- Part 4 was amended, as from 3 August 2006, by clause [3](../../../secondary-legislation/pco-drafted/2006/185-resource-management-waitaki-catchment-order-2006.md#DLM396649) Resource Management (Waitaki Catchment) Order 2006 (SR 2006/185) by inserting the applications, in relation to the “Canterbury Regional Council”, specified in that regulation.
-- Part 4 was amended, as from 1 September 2005, by clause [4(4)](../../../secondary-legislation/pco-drafted/2005/222-resource-management-waitaki-catchment-order-2005.md#DLM343306) Resource Management (Waitaki Catchment) Order 2005 (SR 2005/222) by omitting the applications, in relation to the “Otago Regional Council”, the “Waimate District Council”, and the “Waitaki District Council”, specified in that regulation.
+- Part 4 was amended, as from 1 September 2005, by [clause 4(2)](../../../secondary-legislation/pco-drafted/2005/222-resource-management-waitaki-catchment-order-2005.md#DLM343306) Resource Management (Waitaki Catchment) Order 2005 (SR 2005/222) by omitting the applications, in relation to the “Canterbury Regional Council”, specified in that regulation.
+- Part 4 was amended, as from 1 September 2005, by [clause 4(3)](../../../secondary-legislation/pco-drafted/2005/222-resource-management-waitaki-catchment-order-2005.md#DLM343306) Resource Management (Waitaki Catchment) Order 2005 (SR 2005/222) by inserting the applications, in relation to the “Canterbury Regional Council”, specified in that regulation.
+- Part 4 was amended, as from 3 August 2006, by [clause 3](../../../secondary-legislation/pco-drafted/2006/185-resource-management-waitaki-catchment-order-2006.md#DLM396649) Resource Management (Waitaki Catchment) Order 2006 (SR 2006/185) by inserting the applications, in relation to the “Canterbury Regional Council”, specified in that regulation.
+- Part 4 was amended, as from 1 September 2005, by [clause 4(4)](../../../secondary-legislation/pco-drafted/2005/222-resource-management-waitaki-catchment-order-2005.md#DLM343306) Resource Management (Waitaki Catchment) Order 2005 (SR 2005/222) by omitting the applications, in relation to the “Otago Regional Council”, the “Waimate District Council”, and the “Waitaki District Council”, specified in that regulation.
 
 </details>
 
-**Legislative history**
+**Consolidation notes**
 
-3 December 2003 Introduction (Bill 96-1)
+### 1 General
 
-10 December 2003 First reading and referral to Local Government and Environment Committee
+This is a consolidation of the Resource Management (Waitaki Catchment) Amendment Act 2004 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-22 March 2004 Reported from Local Government and Environment Committee (Bill 96-2)
+### 2 About this consolidation
 
-25 March 2004 Second reading
+This consolidation is not an official version of the legislation under [section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
 
-1, 2, 7 September 2004 Committee of the whole House (Bill 96-3)
+### 3 Amendments incorporated in this consolidation
 
-9 September 2004 Third reading
+Legislation Amendment Act 2026 (2026 No 7): [section 64](../2026/7-legislation-amendment-act-2026.md#LMS1014270)
