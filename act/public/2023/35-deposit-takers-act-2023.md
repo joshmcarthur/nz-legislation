@@ -9,15 +9,15 @@ assent: "2023-07-06"
 
 # Deposit Takers Act 2023
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/35-deposit-takers-act-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2023/35-deposit-takers-act-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2023/35-deposit-takers-act-2023.md) · [Official version](https://www.legislation.govt.nz/act/public/2023/35/en/2025-07-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/35-deposit-takers-act-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2023/35-deposit-takers-act-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2023/35-deposit-takers-act-2023.md) · [Official version](https://www.legislation.govt.nz/act/public/2023/35/en/2026-11-02B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 July 2025
+**Version as at:** 2 November 2026
 
 **Assent:** 6 July 2023
 
 **Commencement:** see section 2
 
-The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+This is an official version for the purposes of [section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
@@ -46,7 +46,7 @@ This Act is the Deposit Takers Act 2023.
 | **Provisions commenced by Order in Council** |  |  |
 | **Provisions** | **Commencement date** | **Order in Council** |
 | [Part 1](#LMS469467), other than section 8; [section 8](#LMS469465) (but only for the purpose of giving effect to [clauses 7](#LMS682611) and [22](#LMS840631) of Schedule 1); [sections 98 to 100](#LMS475521); [subpart 9](#LMS524083) of Part 4; [subpart 4](#LMS472215) of Part 5; [subpart 6](#LMS497567) of Part 5; [sections 190](#LMS500959), [191](#LMS500963), and [195](#LMS501260); [subparts 3](#LMS475952) and [4](#LMS496741) of Part 8; [sections 474](#LMS499943), [475](#LMS499944), and [479(3)](#LMS489275); [section 495(1)](#LMS469483) (but only for the purpose of giving effect to items relating to new section 49(2)(d) of the [Reserve Bank of New Zealand Act 2021](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS286976) and new section 31(3)(ea) of the [Russia Sanctions Act 2022](../2022/6-russia-sanctions-act-2022.md#LMS652882)) | 1 April 2025 | [Clause 2(1)](../../../secondary-legislation/pco-drafted/2025/2-deposit-takers-act-commencement-order-2025.md#LMS1013635) of the Deposit Takers Act Commencement Order 2025 |
-| [Section 8](#LMS469465) (but only for the purpose of giving effect to [clauses 1 to 6](#LMS681876), [15](#LMS817892), and [17](#LMS502752) of Schedule 1); [subparts 2](#LMS475626), [3](#LMS580621), and [5](#LMS497897) of Part 5; [sections 192 to 194](#LMS501489); [subparts 2 to 5](#LMS501281) of Part 6; [sections 235 to 237](#LMS501297); [subparts 8 to 10](#LMS506255) of Part 6; [sections 484](#LMS505011), [487](#LMS510200), [490 to 492](#LMS706993), and [494](#LMS507795); [section 495](#LMS469483) (but only for the purpose of giving effect to items relating to new section 286(1)(j) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569); new section 248(2A) of the [Reserve Bank of New Zealand Act 2021](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS286976); and [Financial Markets Conduct Regulation 2014](../../../secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md#DLM6292900)) | 1 July 2025 | [Clause 2(2)](../../../secondary-legislation/pco-drafted/2025/2-deposit-takers-act-commencement-order-2025.md#LMS1013635) of the Deposit Takers Act Commencement Order 2025 |
+| [Section 8](#LMS469465) (but only for the purpose of giving effect to [clauses 1 to 6](#LMS681876), [15](#LMS817892), and [17](#LMS502752) of Schedule 1); [subparts 2](#LMS475626), [3](#LMS580621), and [5](#LMS497897) of Part 5; [sections 192 to 194](#LMS501489); [subparts 2 to 5](#LMS501281) of Part 6; [sections 235 to 237](#LMS501297); [subparts 8 to 10](#LMS506255) of Part 6; [sections 484](#LMS505011), [487](#LMS510200), [490 to 492](#LMS706993), and [494](#LMS507795); [section 495](#LMS469483) (but only for the purpose of giving effect to items relating to new section 286(1)(j) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569); new section 248(2A) of the [Reserve Bank of New Zealand Act 2021](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS286976); and [Financial Markets Conduct Regulations 2014](../../../secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md#DLM6292900)) | 1 July 2025 | [Clause 2(2)](../../../secondary-legislation/pco-drafted/2025/2-deposit-takers-act-commencement-order-2025.md#LMS1013635) of the Deposit Takers Act Commencement Order 2025 |
 | *This note is not part of the Act.* |  |  |
 
 (3) Any part of the Act that has not come into force by 6 July 2029 comes into force then.
@@ -57,11 +57,15 @@ This Act is the Deposit Takers Act 2023.
 
 |  |  |  |
 | --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
+| **Legislation Act 2019 requirements for secondary legislation made under this provision** |  |  |
+| **Empowering provision** | Deposit Takers Act 2023, s 2(2) |  |
+| **Administering agency** | Reserve Bank of New Zealand |  |
+| **Drafter** | PCO | [s 67(1)(d)(i)](../2019/58-legislation-act-2019.md#DLM7298346) |
+| **Publisher** | PCO | [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | Required | [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowable** | Yes | [s 115](../2019/58-legislation-act-2019.md#DLM7298431) |
+| **Information as at** | 2 November 2026 |  |
+| *This note is not part of the legislation.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -3948,11 +3952,15 @@ This subpart does not apply to a licensed deposit taker to which regulations ref
 
 |  |  |  |
 | --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
+| **Legislation Act 2019 requirements for secondary legislation made under this provision** |  |  |
+| **Empowering provision** | Deposit Takers Act 2023, s 238(1) |  |
+| **Administering agency** | Reserve Bank of New Zealand |  |
+| **Drafter** | PCO | [s 67(1)(d)(i)](../2019/58-legislation-act-2019.md#DLM7298346) |
+| **Publisher** | PCO | [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | Required | [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowable** | Yes | [s 115](../2019/58-legislation-act-2019.md#DLM7298431) |
+| **Information as at** | 2 November 2026 |  |
+| *This note is not part of the legislation.* |  |  |
 
 <a id="LMS501300"></a>
 
@@ -5358,11 +5366,15 @@ If the Bank sells, transfers, or otherwise disposes of any property of the licen
 
 |  |  |  |
 | --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
+| **Legislation Act 2019 requirements for secondary legislation made under this provision** |  |  |
+| **Empowering provision** | Deposit Takers Act 2023, s 333(1) |  |
+| **Administering agency** | Reserve Bank of New Zealand |  |
+| **Drafter** | PCO | [s 67(1)(d)(i)](../2019/58-legislation-act-2019.md#DLM7298346) |
+| **Publisher** | PCO | [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | Required | [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowable** | Yes | [s 115](../2019/58-legislation-act-2019.md#DLM7298431) |
+| **Information as at** | 2 November 2026 |  |
+| *This note is not part of the legislation.* |  |  |
 
 ### Court may give directions
 
@@ -5422,11 +5434,15 @@ If the Bank sells, transfers, or otherwise disposes of any property of the licen
 
 |  |  |  |
 | --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
+| **Legislation Act 2019 requirements for secondary legislation made under this provision** |  |  |
+| **Empowering provision** | Deposit Takers Act 2023, s 336(2) |  |
+| **Administering agency** | Reserve Bank of New Zealand |  |
+| **Drafter** | PCO | [s 67(1)(d)(i)](../2019/58-legislation-act-2019.md#DLM7298346) |
+| **Publisher** | PCO | [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | Required | [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowable** | Yes | [s 115](../2019/58-legislation-act-2019.md#DLM7298431) |
+| **Information as at** | 2 November 2026 |  |
+| *This note is not part of the legislation.* |  |  |
 
 <a id="LMS536637"></a>
 
@@ -7201,21 +7217,16 @@ The Bank may refuse to consider the application.
 
 |  |  |  |
 | --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (7)** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
-
-**Example**
-
-|  |  |  |
-| --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (8)(a)** |  |  |
-| **Publication** | The maker must publish it in accordance with the [Legislation (Publication) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md#LMS470228), unless it is published by PCO | LA19 [ss 69](../2019/58-legislation-act-2019.md#DLM7298353), [73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(aa)](../2019/58-legislation-act-2019.md#LMS260122) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
+| **Legislation Act 2019 requirements for secondary legislation made under this provision** |  |  |
+| **Empowering provision** | Deposit Takers Act 2023, s 454(1) |  |
+| **Administering agency** | Reserve Bank of New Zealand |  |
+| **Drafter** | PCO | [s 67(1)(d)(i)](../2019/58-legislation-act-2019.md#DLM7298346) |
+| **Publisher** | PCO | [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | Required | [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowable** | Yes | [s 115](../2019/58-legislation-act-2019.md#DLM7298431) |
+| **Subdelegation** | s 454(1)(c) and *see* s 454(8)(a) |  |
+| **Information as at** | 2 November 2026 |  |
+| *This note is not part of the legislation.* |  |  |
 
 <a id="LMS524619"></a>
 
@@ -7258,11 +7269,15 @@ The Bank may refuse to consider the application.
 
 |  |  |  |
 | --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
+| **Legislation Act 2019 requirements for secondary legislation made under this provision** |  |  |
+| **Empowering provision** | Deposit Takers Act 2023, s 455(1) |  |
+| **Administering agency** | Reserve Bank of New Zealand |  |
+| **Drafter** | PCO | [s 67(1)(d)(i)](../2019/58-legislation-act-2019.md#DLM7298346) |
+| **Publisher** | PCO | [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | Required | [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowable** | Yes | [s 115](../2019/58-legislation-act-2019.md#DLM7298431) |
+| **Information as at** | 2 November 2026 |  |
+| *This note is not part of the legislation.* |  |  |
 
 <a id="LMS519520"></a>
 
@@ -7443,11 +7458,15 @@ This section and any regulations made under this section are repealed on the clo
 
 |  |  |  |
 | --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
+| **Legislation Act 2019 requirements for secondary legislation made under this provision** |  |  |
+| **Empowering provision** | Deposit Takers Act 2023, s 466(1) |  |
+| **Administering agency** | Reserve Bank of New Zealand |  |
+| **Drafter** | PCO | [s 67(1)(d)(i)](../2019/58-legislation-act-2019.md#DLM7298346) |
+| **Publisher** | PCO | [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | Required | [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowable** | Yes | [s 115](../2019/58-legislation-act-2019.md#DLM7298431) |
+| **Information as at** | 2 November 2026 |  |
+| *This note is not part of the legislation.* |  |  |
 
 <a id="LMS704650"></a>
 
@@ -7522,11 +7541,15 @@ This section and any regulations made under this section are repealed on the clo
 
 |  |  |  |
 | --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
+| **Legislation Act 2019 requirements for secondary legislation made under this provision** |  |  |
+| **Empowering provision** | Deposit Takers Act 2023, s 470(1) |  |
+| **Administering agency** | Reserve Bank of New Zealand |  |
+| **Drafter** | PCO | [s 67(1)(d)(i)](../2019/58-legislation-act-2019.md#DLM7298346) |
+| **Publisher** | PCO | [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | Required | [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowable** | Yes | [s 115](../2019/58-legislation-act-2019.md#DLM7298431) |
+| **Information as at** | 2 November 2026 |  |
+| *This note is not part of the legislation.* |  |  |
 
 <a id="LMS704866"></a>
 
@@ -8365,11 +8388,15 @@ Despite lending only to overseas borrowers, the company is still a deposit taker
 
 |  |  |  |
 | --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this clause** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
+| **Legislation Act 2019 requirements for secondary legislation made under this provision** |  |  |
+| **Empowering provision** | Deposit Takers Act 2023, Schedule 2 cl 6(1) |  |
+| **Administering agency** | Reserve Bank of New Zealand |  |
+| **Drafter** | PCO | [s 67(1)(d)(i)](../2019/58-legislation-act-2019.md#DLM7298346) |
+| **Publisher** | PCO | [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | Required | [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowable** | Yes | [s 115](../2019/58-legislation-act-2019.md#DLM7298431) |
+| **Information as at** | 2 November 2026 |  |
+| *This note is not part of the legislation.* |  |  |
 
 <a id="LMS471352"></a>
 
@@ -9297,7 +9324,7 @@ In [section 322(3)(b)(ii)](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367
 
 In [Schedule 4](../2019/58-legislation-act-2019.md#DLM7298608), repeal the item relating to the Banking (Prudential Supervision) Act 1989.
 
-In Schedule 4, [Part 1](../2019/58-legislation-act-2019.md#DLM7298609), insert in its appropriate alphabetical order:
+In [Schedule 4](../2019/58-legislation-act-2019.md#DLM7298608), insert in its appropriate alphabetical order:
 
 > |  |  |
 > | --- | --- |
@@ -9638,6 +9665,7 @@ In [section 4(1)](../../private/2011/1-westpac-new-zealand-act-2011.md#DLM338921
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3 Part 1: amended, on 2 November 2026, by [section 64](../2026/7-legislation-amendment-act-2026.md#LMS1014270) of the Legislation Amendment Act 2026 (2026 No 7).
 - Schedule 3 Part 1: amended, on 31 July 2025, by [section 27(2)](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991253) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
 - Schedule 3 Part 1: amended, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
 
@@ -9793,6 +9821,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Legislation Amendment Act 2026 (2026 No 7): [section 64](../2026/7-legislation-amendment-act-2026.md#LMS1014270)
 
 Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39): [section 27(1)](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991253)
 
