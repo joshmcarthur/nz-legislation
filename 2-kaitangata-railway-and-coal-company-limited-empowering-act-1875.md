@@ -9,9 +9,19 @@ assent: "1875-09-21"
 
 # Kaitangata Railway and Coal Company Limited Empowering Act 1875
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/1875/2-kaitangata-railway-and-coal-company-limited-empowering-act-1875.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1875/2-kaitangata-railway-and-coal-company-limited-empowering-act-1875.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/1875/2-kaitangata-railway-and-coal-company-limited-empowering-act-1875.md) · [Official version](https://www.legislation.govt.nz/act/private/1875/2/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/1875/2-kaitangata-railway-and-coal-company-limited-empowering-act-1875.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1875/2-kaitangata-railway-and-coal-company-limited-empowering-act-1875.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/1875/2-kaitangata-railway-and-coal-company-limited-empowering-act-1875.md) · [Official version](https://www.legislation.govt.nz/act/private/1875/2/en/2026-11-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 2 November 2026
 
 **Assent:** 21 September 1875
+
+Changes authorised by [subpart 2](../../public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019 have been made in this consolidation. See the notes at the end of this consolidation for further details.
+
+<details><summary>Amendment history</summary>
+
+- Kaitangata Railway and Coal Company Limited Empowering Act 1875: repealed, on 2 November 2026, by [section 63(3)](../../public/2026/7-legislation-amendment-act-2026.md#LMS1011912) of the Legislation Amendment Act 2026 (2026 No 7).
+
+</details>
 
 An Act to authorize **The Kaitangata Railway and Coal Company, Limited,** to make construct and maintain a Railway connecting the Main Southern Trunk Railway in the Province of Otago with the Township of Kaitangata and the Coal Mines adjacent thereto in the said Province, and to make provision for other the proposed works of the said Company.
 
@@ -93,7 +103,7 @@ In case any infant whose lands are taken or injuriously affected under this Act 
 
 <details><summary>Amendment history</summary>
 
-- The words “High Court” were substituted, as from 1 April 1980, for the words the “Supreme Court” pursuant to section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
+- The words “High Court” were substituted, as from 1 April 1980, for the words the “Supreme Court” pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
 
 </details>
 
@@ -134,7 +144,7 @@ Provided further, that in any case where, having regard to the circumstances att
 
 <details><summary>Amendment history</summary>
 
-- The words “High Court” were substituted, as from 1 April 1980, for the words the “Supreme Court” pursuant to section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
+- The words “High Court” were substituted, as from 1 April 1980, for the words the “Supreme Court” pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
 
 </details>
 
@@ -176,7 +186,7 @@ Generally imposing such restrictions upon the conduct of the business and traffi
 
 <details><summary>Amendment history</summary>
 
-- The expression “two hundred dollars” was substituted, as from 10 July 1967, for the expression “one hundred pounds” pursuant to section [7(1)](../../public/1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
+- The expression “two hundred dollars” was substituted, as from 10 July 1967, for the expression “one hundred pounds” pursuant to [section 7(1)](../../public/1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
 
 </details>
 
@@ -198,7 +208,7 @@ Upon payment of the compensation to be awarded under the provisions hereof the c
 
 <details><summary>Amendment history</summary>
 
-- The expression “ten dollars” was substituted, as from 10 July 1967, for the expression “ten pounds” pursuant to section [7(2)](../../public/1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
+- The expression “ten dollars” was substituted, as from 10 July 1967, for the expression “ten pounds” pursuant to [section 7(2)](../../public/1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
 
 </details>
 
@@ -305,3 +315,17 @@ Road and reserve, block XXX, section 14, Exe Street, Water Street, Exmouth Stree
 ###### Township of Kaitangata South.
 
 Elizabeth Street; Swanston Street; Queen Street; block XIX, sections 1, 2, 3, 4, 5, 6, 26, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39; block XX, sections 1, 2, 3, 4, 5, 6, 7, 8, 27, 28, 35, 36, 37, 38; block XXI, sections 1, 2, 3, 4, 5, 6, 7, 8, 9, 26, 27, 28; block XXII, sections 1, 2, 3, 4, 5, 6.
+
+**Consolidation notes**
+
+### 1 General
+
+This is a consolidation of the Kaitangata Railway and Coal Company Limited Empowering Act 1875 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+
+### 2 About this consolidation
+
+This consolidation is not an official version of the legislation under [section 78](../../public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
+
+### 3 Amendments incorporated in this consolidation
+
+Legislation Amendment Act 2026 (2026 No 7): [section 63(3)](../../public/2026/7-legislation-amendment-act-2026.md#LMS1011912)
