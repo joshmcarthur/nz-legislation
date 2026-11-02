@@ -9,15 +9,15 @@ assent: "1991-07-22"
 
 # Resource Management Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2026-10-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2026-11-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 October 2026
+**Version as at:** 2 November 2026
 
 **Assent:** 22 July 1991
 
 **Commencement:** see section 1(2)
 
-The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+This is an official version for the purposes of [section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
@@ -4667,17 +4667,7 @@ A national environmental standard for an activity that is a discharge may descri
 
 (4) *\[Repealed\]*
 
-(5) An amendment under subsection (3) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
-
-**Example**
-
-|  |  |  |
-| --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | The maker must:<br>- give public notice of it (see [section 2AB](#DLM7471351))<br>- publish it in whatever form the maker thinks appropriate<br>- publish the Order in Council made under [section 52(2)](#DLM233367) in the Gazette<br>- comply with [sections 52(3)](#DLM233367) and [54(1)](#DLM233371) | LA19 [s 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Schedule 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), [Sch 1 cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
+(5) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
@@ -4694,7 +4684,7 @@ A national environmental standard for an activity that is a discharge may descri
 - Section 44(3): replaced, on 25 October 2024, by [section 9(4)](../2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962904) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
 - Section 44(4): inserted, on 25 October 2024, by [section 9(4)](../2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962904) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
 - Section 44(4): repealed, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
-- Section 44(5): inserted, on 25 October 2024, by [section 9(4)](../2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962904) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
+- Section 44(5): repealed, on 2 November 2026, by [section 64](../2026/7-legislation-amendment-act-2026.md#LMS1014270) of the Legislation Amendment Act 2026 (2026 No 7).
 
 </details>
 
@@ -27413,7 +27403,7 @@ All rents, royalties, and other sums of money which the holders of resource cons
   - (ii) the holders of resource consents:
   - (iii) other persons:
 - (hq) provide that, despite [sections 68(2)](#DLM233635) and [76(2)](#DLM233685), a more stringent rule in a plan prevails over a regulation made under paragraph (hn):
-- (hr) prescribing infrastructure as long-lived infrastructure for the purpose of paragraph (f) of the definition of long-lived infrastructure in [section 2(1)](#DLM230272):
+- (hr) prescribing infrastructure as long-lived infrastructure for the purpose of paragraph (g) of the definition of long-lived infrastructure in [section 2(1)](#DLM230272):
 - (i) providing for any other such matters as are contemplated by, or necessary for giving full effect to, this Act and for its due administration.
 
 (2) Any regulations may apply generally or may apply or be applied from time to time by the Minister by notice, within any specified district or region of any local authority or within any specified part of New Zealand, or to any specified class or classes of persons.
@@ -27530,6 +27520,7 @@ All rents, royalties, and other sums of money which the holders of resource cons
 - Section 360(1)(hp): inserted, on 19 April 2017, by [section 114(7)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669338) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 360(1)(hq): inserted, on 19 April 2017, by [section 114(7)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669338) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 360(1)(hr): inserted, on 21 August 2025, by [section 85(1)](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015122) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
+- Section 360(1)(hr): editorial change made by the PCO, on 9 December 2026, under sections [86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(1)(l)(iii)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 360(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 360(2A): inserted, on 1 February 1995, by [section 26(3)](../1994/105-resource-management-amendment-act-1994.md#DLM341427) of the Resource Management Amendment Act 1994 (1994 No 105).
 - Section 360(2AA): repealed, on 24 October 2019, by [section 130](../2019/56-statutes-amendment-act-2019.md#LMS59084) of the Statutes Amendment Act 2019 (2019 No 56).
@@ -38694,6 +38685,8 @@ Ngāti Tara Tokanui Claims Settlement Act 2026 (2026 No 19): [section 76](../202
 Ngāti Rāhiri Tumutumu Claims Settlement Act 2026 (2026 No 18): [section 106](../2026/18-ngati-rahiri-tumutumu-claims-settlement-act-2026.md#LMS1536797)
 
 [Resource Management (Auckland Housing) Amendment Act 2026](../2026/10-resource-management-auckland-housing-amendment-act-2026.md#LMS1585376) (2026 No 10)
+
+Legislation Amendment Act 2026 (2026 No 7): [section 64](../2026/7-legislation-amendment-act-2026.md#LMS1014270)
 
 Ngāti Hāua Claims Settlement Act 2026 (2026 No 2): [section 46](../2026/2-ngati-haua-claims-settlement-act-2026.md#LMS987906)
 
