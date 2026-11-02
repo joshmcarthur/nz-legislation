@@ -9,15 +9,15 @@ assent: "2019-10-21"
 
 # Partnership Law Act 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/53-partnership-law-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/53-partnership-law-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/53-partnership-law-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/53/en/2025-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/53-partnership-law-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/53-partnership-law-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/53-partnership-law-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/53/en/2026-11-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 March 2025
+**Version as at:** 2 November 2026
 
 **Assent:** 21 October 2019
 
 **Commencement:** see section 2
 
-The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+This is an official version for the purposes of [section 78](58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
@@ -51,11 +51,17 @@ The purpose of this Act is to re-enact the [Partnership Act 1908](https://github
 
 #### 4 Revision Act
 
-(1) This is a revision Act for the purposes of [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (which provides that revision Acts are not intended to change the effect of the law, except as expressly provided).
+(1) This is a revision Act prepared under [subpart 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012.
 
 (2) [Schedule 2](#LMS206119) expressly provides for the minor amendments that have been made under [section 31(2)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
 (3) [Schedule 3](#LMS206121) sets out where the corresponding provisions of the [Partnership Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/139-partnership-act-1908.md) can be found in this Act on its commencement. The purpose of the schedule is to assist readers. It must not be interpreted as a definitive or ongoing guide to how the provisions correspond.
+
+<details><summary>Amendment history</summary>
+
+- Section 4(1): amended, on 2 November 2026, by [section 64](../2026/7-legislation-amendment-act-2026.md#LMS1014270) of the Legislation Amendment Act 2026 (2026 No 7).
+
+</details>
 
 <a id="LMS205964"></a>
 
@@ -1517,6 +1523,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Legislation Amendment Act 2026 (2026 No 7): [section 64](../2026/7-legislation-amendment-act-2026.md#LMS1014270)
 
 Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11): [Part 17](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS563360)
 
