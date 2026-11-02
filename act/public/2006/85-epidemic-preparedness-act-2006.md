@@ -9,15 +9,15 @@ assent: "2006-12-18"
 
 # Epidemic Preparedness Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/85-epidemic-preparedness-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/85-epidemic-preparedness-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/85-epidemic-preparedness-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/85/en/2025-11-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/85-epidemic-preparedness-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/85-epidemic-preparedness-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/85-epidemic-preparedness-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/85/en/2026-11-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 November 2025
+**Version as at:** 2 November 2026
 
 **Assent:** 18 December 2006
 
 **Commencement:** see section 2
 
-The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+This is an official version for the purposes of [section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
@@ -528,14 +528,16 @@ Every immediate modification order must be presented to the House of Representat
 
 (2) A resolution to disallow an immediate modification order is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
-(3) The Clerk of the House of Representatives must lodge a copy of the resolution with the Parliamentary Counsel Office for the purpose of publication under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104).
+(3) The Clerk of the House of Representatives must lodge a copy of the resolution under [section 72A](../2019/58-legislation-act-2019.md#LMS1696513) of the Legislation Act 2019 (as if the Clerk were the administering agency).
+
+(4) The Parliamentary Counsel Office must publish the resolution under [section 69(1)(f)](../2019/58-legislation-act-2019.md#DLM7298353) of that Act.
 
 **Example**
 
 |  |  |  |
 | --- | --- | --- |
 | **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | It is not required to be published | LA19 [s 73(2)](../2019/58-legislation-act-2019.md#LMS260120) |
+| **Publication** | PCO must publish it on the legislation website | LA19 [s 69(1)(f)](../2019/58-legislation-act-2019.md#DLM7298353) |
 | **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
 | **Disallowance** | It is not disallowable | LA19 [s 115](../2019/58-legislation-act-2019.md#DLM7298431) |
 | *This note is not part of the Act.* |  |  |
@@ -544,7 +546,8 @@ Every immediate modification order must be presented to the House of Representat
 
 - Section 18: substituted, on 7 July 2010, by [section 4](../2010/64-epidemic-preparedness-amendment-act-2010.md#DLM3042005) of the Epidemic Preparedness Amendment Act 2010 (2010 No 64).
 - Section 18(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
-- Section 18(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 18(3): replaced, on 2 November 2026, by [section 64](../2026/7-legislation-amendment-act-2026.md#LMS1014270) of the Legislation Amendment Act 2026 (2026 No 7).
+- Section 18(4): inserted, on 2 November 2026, by [section 64](../2026/7-legislation-amendment-act-2026.md#LMS1014270) of the Legislation Amendment Act 2026 (2026 No 7).
 
 </details>
 
@@ -670,7 +673,7 @@ An immediate modification order cannot be disallowed under [Part 5](../2019/58-l
 (4) A modification made under this section—
 
 - (a) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
-- (b) if it relates to the High Court Rules, is not to be drafted by the PCO under [section 67(d)(ii)](../2019/58-legislation-act-2019.md#DLM7298346) of that Act.
+- (b) if it relates to the High Court Rules, is not to be drafted by the PCO under [section 67(1)(d)(ii)](../2019/58-legislation-act-2019.md#DLM7298346) of that Act.
 
 (5) In this section,—
 
@@ -703,6 +706,7 @@ An immediate modification order cannot be disallowed under [Part 5](../2019/58-l
 <details><summary>Amendment history</summary>
 
 - Section 24A: inserted, on 3 November 2021, by Schedule 6 [clause 10](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS565033) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
+- Section 24A(4)(b): amended, on 2 November 2026, by [section 64](../2026/7-legislation-amendment-act-2026.md#LMS1014270) of the Legislation Amendment Act 2026 (2026 No 7).
 
 </details>
 
@@ -812,6 +816,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Legislation Amendment Act 2026 (2026 No 7): [section 64](../2026/7-legislation-amendment-act-2026.md#LMS1014270)
 
 Parliament (Repeals and Amendments) Act 2025 (2025 No 63): [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868)
 
