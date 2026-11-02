@@ -9,15 +9,15 @@ assent: "2011-08-29"
 
 # Freedom Camping Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/61-freedom-camping-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/61-freedom-camping-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/61-freedom-camping-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/61/en/2026-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/61-freedom-camping-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/61-freedom-camping-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/61-freedom-camping-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/61/en/2026-11-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 June 2026
+**Version as at:** 2 November 2026
 
 **Assent:** 29 August 2011
 
 **Commencement:** see section 2
 
-The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+This is an official version for the purposes of [section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
@@ -691,14 +691,9 @@ Repeal of section 13A
 
 - (a) generally describe the contents of the notice; and
 - (b) specify the date on which the notice will come into force (which must be a date that is no earlier than the later of the days on which the notice is published under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104) or the summary is published under subsection (1)(b)); and
-- (c) state that copies of the notice may be inspected and obtained at the offices of the Department on payment of the specified amount.
+- (c) state the Internet site on which the notice is published.
 
-(3) The Department must—
-
-- (a) *\[Repealed\]*
-- (b) *\[Repealed\]*
-- (c) *\[Repealed\]*
-- (d) supply to any person, on request and on payment of a reasonable charge, a copy of a notice.
+(3) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
@@ -707,9 +702,8 @@ Repeal of section 13A
 - Section 18(1)(a): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 18(2): amended, on 7 June 2023, by [section 16(2)](../2023/24-self-contained-motor-vehicles-legislation-act-2023.md#LMS737521) of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
 - Section 18(2)(b): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
-- Section 18(3)(a): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
-- Section 18(3)(b): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
-- Section 18(3)(c): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 18(2)(c): replaced, on 2 November 2026, by [section 64](../2026/7-legislation-amendment-act-2026.md#LMS1014270) of the Legislation Amendment Act 2026 (2026 No 7).
+- Section 18(3): repealed, on 2 November 2026, by [section 64](../2026/7-legislation-amendment-act-2026.md#LMS1014270) of the Legislation Amendment Act 2026 (2026 No 7).
 
 </details>
 
@@ -2458,6 +2452,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26): [section 208](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1572270)
 
 Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15): [section 23](../2026/15-local-government-auckland-council-transport-governance-amendment-act-2026.md#LMS1444726)
+
+Legislation Amendment Act 2026 (2026 No 7): [section 64](../2026/7-legislation-amendment-act-2026.md#LMS1014270)
 
 Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24): [Part 1](../2023/24-self-contained-motor-vehicles-legislation-act-2023.md#LMS737574)
 
