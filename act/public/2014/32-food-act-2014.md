@@ -9,15 +9,15 @@ assent: "2014-06-06"
 
 # Food Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/32-food-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/32-food-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/32-food-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/32/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/32-food-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/32-food-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/32-food-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/32/en/2026-11-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 July 2026
+**Version as at:** 2 November 2026
 
 **Assent:** 6 June 2014
 
 **Commencement:** see section 2
 
-The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+This is an official version for the purposes of [section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
@@ -1228,7 +1228,7 @@ A food control plan is a plan designed for a particular food business to identif
 
 (2) If the chief executive issues a template or model, the chief executive must—
 
-- (a) make a copy of the template or model available, free of charge, on an Internet site or for public inspection at reasonable hours at the head office of the Ministry; or
+- (a) *\[Repealed\]*
 - (b) on request, supply a copy of the template or model, free of charge, to any person who cannot access it on the Internet site.
 
 (3) This section does not limit or affect [section 40](#DLM2996128).
@@ -1254,6 +1254,7 @@ A food control plan is a plan designed for a particular food business to identif
 
 <details><summary>Amendment history</summary>
 
+- Section 39(2)(a): repealed, on 2 November 2026, by [section 64](../2026/7-legislation-amendment-act-2026.md#LMS1014270) of the Legislation Amendment Act 2026 (2026 No 7).
 - Section 39(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -1451,7 +1452,7 @@ A food control plan must set out—
 
 (4) If the chief executive amends or replaces a template or model in accordance with subsection (1), the chief executive must—
 
-- (a) make a copy of the amended or replacement template or model available, free of charge, on an Internet site or for public inspection at reasonable hours at the head office of the Ministry; or
+- (a) *\[Repealed\]*
 - (b) on request, supply a copy of the amended or replacement template or model, free of charge, to any person who cannot access it on the Internet site.
 
 (5) A notice issued under [section 405](#DLM2996554) in reliance on this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
@@ -1475,6 +1476,7 @@ A food control plan must set out—
 
 <details><summary>Amendment history</summary>
 
+- Section 44(4)(a): repealed, on 2 November 2026, by [section 64](../2026/7-legislation-amendment-act-2026.md#LMS1014270) of the Legislation Amendment Act 2026 (2026 No 7).
 - Section 44(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -13573,6 +13575,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41): [Part 9](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850420)
+
+Legislation Amendment Act 2026 (2026 No 7): [section 64](../2026/7-legislation-amendment-act-2026.md#LMS1014270)
 
 Therapeutic Products Act Repeal Act 2024 (2024 No 55): [sections 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/55-therapeutic-products-act-repeal-act-2024.md), [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/55-therapeutic-products-act-repeal-act-2024.md)
 
