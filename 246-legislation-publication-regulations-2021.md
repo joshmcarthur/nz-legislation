@@ -10,9 +10,9 @@ gazetted: "2021-09-16"
 
 # Legislation (Publication) Regulations 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/246/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/246/en/2026-11-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 April 2025
+**Version as at:** 2 November 2026
 
 Patsy Reddy, Governor-General
 
@@ -46,6 +46,24 @@ These regulations are the Legislation (Publication) Regulations 2021.
 #### 2 Commencement
 
 These regulations come into force on 28 October 2021.
+
+<a id="LMS1697650"></a>
+
+#### 2A Regulations apply for transitional purposes only
+
+These regulations apply only for the purposes of [clause 15](../../../act/public/2019/58-legislation-act-2019.md#LMS43303) of Schedule 1 of the Act.
+
+**Example**
+
+**Guidance note**
+
+*See* [clause 16](../../../act/public/2019/58-legislation-act-2019.md#LMS46000) of Schedule 1 of the Act, which saves these regulations for transitional purposes. Under [clause 15(2)(b)](../../../act/public/2019/58-legislation-act-2019.md#LMS43303) of that schedule, existing publication requirements (which may include requirements of these regulations) continue to apply for a transitional period.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 2A: inserted, on 2 November 2026, by [regulation 24](../2026/280-legislation-publication-regulations-2026.md#LMS1668119) of the Legislation (Publication) Regulations 2026 (SL 2026/280).
+
+</details>
 
 <a id="LMS472273"></a>
 
@@ -129,42 +147,53 @@ The publication requirements apply to secondary legislation that—
 
 ## Part 2 Other matters
 
+<details><summary>Amendment history</summary>
+
+- Part 2: revoked, on 2 November 2026, by Schedule 1 [clause 16(2)](../../../act/public/2019/58-legislation-act-2019.md#LMS46000) of the Legislation Act 2019 (2019 No 58).
+
+</details>
+
 <a id="LMS471972"></a>
 
 #### 10 Information required in PCO notification in *Gazette*
 
-For the purposes of [section 69(2)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298353) of the Legislation Act 2019, the information required to be published in the *Gazette* is the information listed in [regulation 4(2)](#LMS472276).
+<details><summary>Amendment history</summary>
+
+- Regulation 10: revoked, on 2 November 2026, by Schedule 1 [clause 16(2)](../../../act/public/2019/58-legislation-act-2019.md#LMS46000) of the Legislation Act 2019 (2019 No 58).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="LMS471758"></a>
 
 #### 11 Official versions of legislation
 
-(1) This regulation sets out the requirements for official versions of legislation for the purposes of [section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
+<details><summary>Amendment history</summary>
 
-(2) An official electronic version must be published on the legislation website (http://www.legislation.govt.nz).
+- Regulation 11: revoked, on 2 November 2026, by Schedule 1 [clause 16(2)](../../../act/public/2019/58-legislation-act-2019.md#LMS46000) of the Legislation Act 2019 (2019 No 58).
 
-(3) An official printed version must be published by or on behalf of the PCO.
+</details>
 
-(4) An official version must have a representation of the New Zealand Coat of Arms on its front page.
-
-(5) An official version may also contain a statement to the effect that it—
-
-- (a) is issued under the authority of the New Zealand Government; or
-- (b) is issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104), or was originally issued under the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) or a corresponding former Act.
-
-(6) There may be electronic and printed official versions of the same legislation.
+*\[Revoked\]*
 
 <a id="LMS471757"></a>
 
 #### 12 Revocation
-
-The [Legislation (Official Versions) Regulations 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/267-legislation-official-versions-regulations-2015.md) (LI 2015/267) are revoked immediately after [section 11(2)(c)](../../../act/public/2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265623) of the Legislation (Repeals and Amendments) Act 2019 comes into force.
 
 2021-10-28
 
 [Legislation (Official Versions) Regulations 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/267-legislation-official-versions-regulations-2015.md)
 
 Section 11(2)(c) of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59) brought into force on 28 October 2021 by the Legislation (Repeals and Amendments) Act Commencement Order 2021 (LI 2021/251).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 12: revoked, on 2 November 2026, by Schedule 1 [clause 16(2)](../../../act/public/2019/58-legislation-act-2019.md#LMS46000) of the Legislation Act 2019 (2019 No 58).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="LMS470241"></a>
 
@@ -337,6 +366,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Legislation (Publication) Regulations 2026 (SL 2026/280): [regulation 24](../2026/280-legislation-publication-regulations-2026.md#LMS1668119)
+
 [Legislation (Publication) (Rules Relating to Chartered Professional Engineers) Amendment Regulations 2024](../2024/217-legislation-publication-rules-relating-to-chartered-professional-engineers.md#LMS999003) (SL 2024/217)
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
@@ -348,3 +379,5 @@ Civil Aviation Act 2023 (2023 No 10): [section 485](../../../act/public/2023/10-
 COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42): Schedule 6 [clause 12](../../../act/public/2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS565289)
 
 Legislation (Publication) Regulations 2021 (LI 2021/246): Schedule 3 [clause 3](#LMS686478)
+
+Legislation Act 2019 (2019 No 58): Schedule 1 [clause 16(2)](../../../act/public/2019/58-legislation-act-2019.md#LMS46000)
