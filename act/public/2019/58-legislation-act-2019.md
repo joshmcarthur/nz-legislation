@@ -9,9 +9,9 @@ assent: "2019-10-28"
 
 # Legislation Act 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/58-legislation-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/58-legislation-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/58-legislation-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/58/en/2026-09-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/58-legislation-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/58-legislation-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/58-legislation-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/58/en/2026-11-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 September 2026
+**Version as at:** 2 November 2026
 
 **Assent:** 28 October 2019
 
@@ -82,10 +82,18 @@ This Act is the Legislation Act 2019.
 
 - (a) states principles and rules about the interpretation of legislation:
 - (b) allows legislation to be simpler, shorter, and more consistent:
-- (c) provides for all legislation to be published electronically in 1 place over time (with exceptions):
+- (c) provides for—
+  - (i) legislation (and information relevant to legislation) to be published electronically; and
+  - (ii) the legislation website to be a single point of access to that legislation and information:
 - (d) provides tools for modernising and simplifying legislation and keeping legislation up to date:
 - (e) supports effective parliamentary and public scrutiny of legislation:
 - (f) continues the PCO with functions and objectives that promote that purpose.
+
+<details><summary>Amendment history</summary>
+
+- Section 3(2)(c): replaced, on 2 November 2026, by [section 4](../2026/7-legislation-amendment-act-2026.md#LMS1009414) of the Legislation Amendment Act 2026 (2026 No 7).
+
+</details>
 
 <a id="DLM7298132"></a>
 
@@ -111,14 +119,12 @@ This Act is the Legislation Act 2019.
 
 (2) This section is only a guide to the general scheme and effect of this Act.
 
-(3) *See also*—
-
-- (a) the [Imperial Laws Application Act 1988](../1988/112-imperial-laws-application-act-1988.md#DLM135073), which provides for this Act to apply to Imperial legislation; and
-- (b) the [Legislation (Repeals and Amendments) Act 2019](59-legislation-repeals-and-amendments-act-2019.md#LMS265598), which contains repeals, revocations, and amendments to other legislation, as well as later amendments to this Act to require centralised publication of secondary legislation.
+(3) *See also* the [Imperial Laws Application Act 1988](../1988/112-imperial-laws-application-act-1988.md#DLM135073), which provides for this Act to apply to Imperial legislation.
 
 <details><summary>Amendment history</summary>
 
 - Section 4(1)(d): repealed, on 17 March 2026, by [section 5(1)](../2026/7-legislation-amendment-act-2026.md#LMS1012293) of the Legislation Amendment Act 2026 (2026 No 7).
+- Section 4(3): replaced, on 2 November 2026, by [section 5(2)](../2026/7-legislation-amendment-act-2026.md#LMS1012293) of the Legislation Amendment Act 2026 (2026 No 7).
 
 </details>
 
@@ -128,15 +134,22 @@ This Act is the Legislation Act 2019.
 
 (1) In this Act, unless the context otherwise requires,—
 
-**administering agency** means, in relation to legislation, the department, Office of Parliament, or other organisation that is, or will be, responsible for administering the legislation
+**access notice** means a notice made under [section 152](#LMS1697150)
 
-**applicable publication requirements** has the meaning set out in [section 74](#LMS260122)
+**administering agency** means, in relation to legislation, the department, instrument of the Crown, Office of Parliament, parliamentary agency, Crown entity, local authority, or other person that—
+
+- (a) is recorded by the PCO on the legislation website as the administering agency for the legislation; or
+- (b) is, or will be, responsible for administering the legislation (if paragraph (a) does not apply)
+
+**agency-drafted legislation** means secondary legislation that is not required to be drafted by the PCO under [section 67](#DLM7298346)
+
+**agency-published legislation** means secondary legislation that is not required to be published by the PCO under [section 69](#DLM7298353)
 
 **chief executive**, in relation to an administering agency, means the chief executive of the administering agency
 
 **Chief Parliamentary Counsel** means the person who holds that office under [section 135](#DLM7298466)
 
-**consolidation** means a version of legislation published under [section 70](#DLM7298354)
+**consolidation** means a version of legislation published under [section 70](#DLM7298354) or [73(1)(c)](#LMS260120)
 
 **current drafting practice**, in [subpart 2](#DLM7298371) of Part 3, has the meaning set out in [section 85](#DLM7298373)
 
@@ -158,22 +171,29 @@ This Act is the Legislation Act 2019.
 
 **legislation** means the whole or a part of an Act or any secondary legislation
 
-**legislation website** means any Internet site maintained by, or on behalf of, the PCO for the publication of legislation or supporting material (or both)
+**legislation website** means any Internet site maintained by, or on behalf of, the PCO for the publication of legislation and information relevant to legislation
 
 **maker**, in relation to any secondary legislation or instrument, means the person empowered to make the secondary legislation or instrument (but *see also* subsection (2))
 
-**minimum legislative information** means—
+**minimum legislative information** or **MLI** means—
 
 - (a) the Title of the legislation; and
 - (b) the empowering provision; and
 - (c) the administering agency; and
+- (ca) the date on which the legislation was made; and
 - (d) any other information required by regulations made under this Act
+
+**MLI exemption** means an exemption of that type referred to in [section 73(4)](#LMS260120)
 
 **official version**, in relation to legislation, means a version of the legislation that has the status of an official version under [section 78](#DLM7298365)
 
 **PCO** means the Parliamentary Counsel Office
 
+**PCO notice** means a notice made under [section 154](#LMS1697155)
+
 **presentation exemption** means an exemption of the type referred to in [section 114(2)](#DLM7298429)
+
+**publication exemption** means an exemption of that type referred to in [section 73(4)](#LMS260120)
 
 **referential words**, in [subpart 2](#DLM7298371) of Part 3, has the meaning set out in [section 85](#DLM7298373)
 
@@ -198,11 +218,23 @@ The ABC Act 2018 enables the Governor-General, by Order in Council, either to ma
 
 <details><summary>Amendment history</summary>
 
+- Section 5(1) **access notice**: inserted, on 2 November 2026, by [section 6(8)](../2026/7-legislation-amendment-act-2026.md#LMS1009418) of the Legislation Amendment Act 2026 (2026 No 7).
+- Section 5(1) **administering agency**: replaced, on 2 November 2026, by [section 6(1)](../2026/7-legislation-amendment-act-2026.md#LMS1009418) of the Legislation Amendment Act 2026 (2026 No 7).
+- Section 5(1) **agency-drafted legislation**: inserted, on 2 November 2026, by [section 6(8)](../2026/7-legislation-amendment-act-2026.md#LMS1009418) of the Legislation Amendment Act 2026 (2026 No 7).
+- Section 5(1) **agency-published legislation**: inserted, on 2 November 2026, by [section 6(8)](../2026/7-legislation-amendment-act-2026.md#LMS1009418) of the Legislation Amendment Act 2026 (2026 No 7).
+- Section 5(1) **applicable publication requirements**: repealed, on 2 November 2026, by [section 6(2)](../2026/7-legislation-amendment-act-2026.md#LMS1009418) of the Legislation Amendment Act 2026 (2026 No 7).
 - Section 5(1) **central government entity**: repealed, on 13 November 2025, by [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
+- Section 5(1) **consolidation**: replaced, on 2 November 2026, by [section 6(4)](../2026/7-legislation-amendment-act-2026.md#LMS1009418) of the Legislation Amendment Act 2026 (2026 No 7).
 - Section 5(1) **disallowance exemption**: inserted, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 5(1) **Government amendment**: repealed, on 17 March 2026, by [section 6(3)](../2026/7-legislation-amendment-act-2026.md#LMS1009418) of the Legislation Amendment Act 2026 (2026 No 7).
+- Section 5(1) **legislation website**: amended, on 2 November 2026, by [section 6(5)](../2026/7-legislation-amendment-act-2026.md#LMS1009418) of the Legislation Amendment Act 2026 (2026 No 7).
 - Section 5(1) **legislative guidelines or standards**: repealed, on 17 March 2026, by [section 6(3)](../2026/7-legislation-amendment-act-2026.md#LMS1009418) of the Legislation Amendment Act 2026 (2026 No 7).
 - Section 5(1) **legislative quality procedures**: repealed, on 17 March 2026, by [section 6(3)](../2026/7-legislation-amendment-act-2026.md#LMS1009418) of the Legislation Amendment Act 2026 (2026 No 7).
+- Section 5(1) **minimum legislative information** or **MLI** (previously **minimum legislative information**): amended, on 2 November 2026, by [section 6(6)](../2026/7-legislation-amendment-act-2026.md#LMS1009418) of the Legislation Amendment Act 2026 (2026 No 7).
+- Section 5(1) **minimum legislative information** or **MLI** (previously **minimum legislative information**) paragraph (ca): inserted, on 2 November 2026, by [section 6(7)](../2026/7-legislation-amendment-act-2026.md#LMS1009418) of the Legislation Amendment Act 2026 (2026 No 7).
+- Section 5(1) **MLI exemption**: inserted, on 2 November 2026, by [section 6(8)](../2026/7-legislation-amendment-act-2026.md#LMS1009418) of the Legislation Amendment Act 2026 (2026 No 7).
+- Section 5(1) **PCO notice**: inserted, on 2 November 2026, by [section 6(8)](../2026/7-legislation-amendment-act-2026.md#LMS1009418) of the Legislation Amendment Act 2026 (2026 No 7).
+- Section 5(1) **publication exemption**: inserted, on 2 November 2026, by [section 6(8)](../2026/7-legislation-amendment-act-2026.md#LMS1009418) of the Legislation Amendment Act 2026 (2026 No 7).
 - Section 5(1) **relevant policy agency**: repealed, on 17 March 2026, by [section 6(3)](../2026/7-legislation-amendment-act-2026.md#LMS1009418) of the Legislation Amendment Act 2026 (2026 No 7).
 - Section 5(1) **responsible Minister**: repealed, on 17 March 2026, by [section 6(3)](../2026/7-legislation-amendment-act-2026.md#LMS1009418) of the Legislation Amendment Act 2026 (2026 No 7).
 - Section 5(1) **secondary legislation** paragraph (b): amended, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
@@ -322,6 +354,8 @@ In legislation,—
 
 **Ministry**, in relation to any legislation, means the department, departmental agency, or interdepartmental venture (as named in [Part 1](../2020/40-public-service-act-2020.md#LMS207452), [2](../2020/40-public-service-act-2020.md#LMS207453), or [4](../2020/40-public-service-act-2020.md#LMS207455) of Schedule 2 of the Public Service Act 2020) that, with the authority of the Prime Minister, is responsible for the administration of the legislation
 
+**MLI exemption** means an exemption of that type referred to in [section 73(4)](#LMS260120)
+
 **month** means a calendar month
 
 **New Zealand** or similar words referring to New Zealand, when used as a territorial description,—
@@ -354,6 +388,8 @@ In legislation,—
 - (b) in 1 or more newspapers circulating in the area to which the act, matter, or thing relates or in which it arises; or
 - (c) on an Internet site that is administered by or on behalf of the person who must or may publish the notice, and that is publicly available as far as practicable and free of charge
 
+**publication exemption** means an exemption of that type referred to in [section 73(4)](#LMS260120)
+
 **repeal**, in relation to any legislation, includes—
 
 - (a) expiry (or any other lapsing or ceasing of effect); and
@@ -384,7 +420,9 @@ In legislation,—
 
 - Section 13 **department**: replaced, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 13 **Ministry**: replaced, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 13 **MLI exemption**: inserted, on 2 November 2026, by [section 7](../2026/7-legislation-amendment-act-2026.md#LMS1012300) of the Legislation Amendment Act 2026 (2026 No 7).
 - Section 13 **North Island** or **Te Ika-a-Māui**: amended, on 30 November 2022, by [section 68(1)](../2022/75-statutes-amendment-act-2022.md#LMS600162) of the Statutes Amendment Act 2022 (2022 No 75).
+- Section 13 **publication exemption**: inserted, on 2 November 2026, by [section 7](../2026/7-legislation-amendment-act-2026.md#LMS1012300) of the Legislation Amendment Act 2026 (2026 No 7).
 - Section 13 **South Island** or **Te Waipounamu**: amended, on 30 November 2022, by [section 68(2)](../2022/75-statutes-amendment-act-2022.md#LMS600162) of the Statutes Amendment Act 2022 (2022 No 75).
 - Section 13 **working day** paragraph (a): replaced, on 12 April 2022, by [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838) o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848) of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
 
@@ -433,6 +471,51 @@ The relationship of step-parent, stepson, stepdaughter, or any other relationshi
 (3) Words denoting a corporation sole, a body corporate, or an unincorporated body include a natural person if capable of referring to a natural person.
 
 1999 No 85 [s 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md); Acts Interpretation Act 1901 ss 2C, 23(a) (Aust); Acts Interpretation Act 1915 s 26(d), (e) (SA)
+
+<a id="LMS1696434"></a>
+
+#### 16A References to Sovereign’s birthday
+
+A reference in legislation or in any other instrument to the Sovereign’s birthday is a reference to the first Monday in June.
+
+**Example**
+
+**Guidance note**
+
+*See*, for example, the reference to the Sovereign’s birthday in the definition of working day in [section 13](#DLM7298197).
+
+<details><summary>Amendment history</summary>
+
+- Section 16A: inserted, on 2 November 2026, by [section 8](../2026/7-legislation-amendment-act-2026.md#LMS1030592) of the Legislation Amendment Act 2026 (2026 No 7).
+
+</details>
+
+<a id="LMS1696563"></a>
+
+#### 16B How to meet legal requirements using electronic technology
+
+(1) [Subpart 3](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844461) of Part 4 of the Contract and Commercial Law Act 2017 provides for how legal requirements may be met using, or taking into account, electronic technology.
+
+**Example**
+
+**Guidance note**
+
+[Subpart 3](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844461) of Part 4 of that Act provides for the use of electronic technology to meet certain legal requirements, including requirements—
+
+- for information to be in writing, to be recorded in writing, and to be given in writing:
+- for signatures:
+- to retain information in paper or another non-electronic form:
+- to provide or produce information that is in paper or another non-electronic form.
+
+*See also* [subpart 2](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844451) of Part 4 of that Act, which reduces uncertainty in relation to information in electronic form and electronic communications.
+
+(2) This section does not limit [section 218(2)](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844463) of that Act (which sets out when [subpart 3](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844461) of Part 4 of that Act does not apply).
+
+<details><summary>Amendment history</summary>
+
+- Section 16B: inserted, on 2 November 2026, by [section 8](../2026/7-legislation-amendment-act-2026.md#LMS1030592) of the Legislation Amendment Act 2026 (2026 No 7).
+
+</details>
 
 <a id="DLM7298264"></a>
 
@@ -1037,50 +1120,59 @@ A reference to a distance means a distance measured in a straight line on a hori
 
 ### Revision Acts
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 2 November 2026, by [section 10](../2026/7-legislation-amendment-act-2026.md#LMS1013742) of the Legislation Amendment Act 2026 (2026 No 7).
+
+</details>
+
 <a id="DLM7298325"></a>
 
 #### 59 Meaning of revision Act and old law
 
-In [sections 60 to 62](#DLM7298330),—
+<details><summary>Amendment history</summary>
 
-**old law**, in relation to a revision Act, means the law as expressed in the Acts or parts of Acts repealed by and incorporated in the revision Act
+- Section 59: repealed, on 2 November 2026, by [section 10](../2026/7-legislation-amendment-act-2026.md#LMS1013742) of the Legislation Amendment Act 2026 (2026 No 7).
 
-**revision Act** means a revision Bill prepared and certified under [subpart 3](#DLM7298384) of Part 3, once that Bill has been enacted.
+</details>
 
-2012 No 119 [s 35(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
+*\[Repealed\]*
 
 <a id="DLM7298330"></a>
 
 #### 60 Revision Act is generally to have same effect as old law
 
-(1) A revision Act’s provisions—
+<details><summary>Amendment history</summary>
 
-- (a) are the provisions of the old law in rewritten form; and
-- (b) are intended to have the same effect as the corresponding provisions of the old law.
+- Section 60: repealed, on 2 November 2026, by [section 10](../2026/7-legislation-amendment-act-2026.md#LMS1013742) of the Legislation Amendment Act 2026 (2026 No 7).
 
-(2) This section is subject to [section 62](#DLM7298332).
+</details>
 
-2007 No 97 [s ZA 3(3)](../2007/97-income-tax-act-2007.md#DLM1523178); 2012 No 119 [s 35(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
+*\[Repealed\]*
 
 <a id="DLM7298331"></a>
 
 #### 61 Using old law as interpretation guide for revision Act
 
-If the meaning of a provision of a revision Act is unclear or gives rise to absurdity, the wording of the old law that corresponds to the provision must be used to ascertain the meaning of the provision.
+<details><summary>Amendment history</summary>
 
-2007 No 97 [s ZA 3(4)](../2007/97-income-tax-act-2007.md#DLM1523178)
+- Section 61: repealed, on 2 November 2026, by [section 10](../2026/7-legislation-amendment-act-2026.md#LMS1013742) of the Legislation Amendment Act 2026 (2026 No 7).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM7298332"></a>
 
 #### 62 Exceptions: when revision Act changes effect of old law
 
-[Section 60](#DLM7298330) is overridden to the extent that a provision of a revision Act—
+<details><summary>Amendment history</summary>
 
-- (a) is expressly provided by the revision Act to be intended to change the effect of the old law; or
-- (b) has a meaning that is expressly or by necessary implication to a different effect than the corresponding old law provision; or
-- (c) is enacted, amended, or repealed by legislation that is not a revision Act (for example, an amendment Act intended to change the effect of the old law).
+- Section 62: repealed, on 2 November 2026, by [section 10](../2026/7-legislation-amendment-act-2026.md#LMS1013742) of the Legislation Amendment Act 2026 (2026 No 7).
 
-2007 No 97 [s ZA 3(5)](../2007/97-income-tax-act-2007.md#DLM1523178); 2012 No 119 [s 35(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
+</details>
+
+*\[Repealed\]*
 
 ### Power to incorporate by reference
 
@@ -1170,19 +1262,30 @@ In [sections 64 to 66](#DLM7298339) and [Schedule 2](#DLM7298598), unless the co
 
 #### 67 What legislation is drafted by PCO
 
-The main functions of the PCO, in relation to drafting legislation, are—
+(1) The main functions of the PCO, in relation to drafting legislation, are—
 
 - (a) to draft Government Bills and amendments to them; and
 - (b) to advise on, or assist with, the drafting of local Bills and private Bills and amendments to them; and
 - (c) to draft Members’ Bills, and amendments to them, if the Attorney-General directs; and
 - (d) to draft the following:
-  - (i) any secondary legislation made by Order in Council (unless the Attorney-General otherwise directs):
-  - (ii) any secondary legislation that amends an Act:
-  - (iii) any secondary legislation if the administering agency and the Chief Parliamentary Counsel agree:
+  - (i) any secondary legislation made by Order in Council (unless an Act otherwise provides or the Attorney-General otherwise directs):
+  - (ii) any secondary legislation that amends an Act (unless an Act otherwise provides):
+  - (iii) any secondary legislation specified in a PCO notice:
   - (iv) any secondary legislation if the Attorney-General directs; and
 - (e) to draft, or advise on or assist in the drafting of, any other legislation that the Attorney-General directs.
 
+(2) For the purposes of subsection (1)(d)(iii), the Chief Parliamentary Counsel must not make a PCO notice unless satisfied that the administering agency for the secondary legislation to which it relates has agreed to the notice applying to that legislation.
+
 2012 No 119 [s 59(1)(a), (b), (i), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 67(1)(d)(i): amended, on 2 November 2026, by [section 11(1)](../2026/7-legislation-amendment-act-2026.md#LMS1016054) of the Legislation Amendment Act 2026 (2026 No 7).
+- Section 67(1)(d)(ii): amended, on 2 November 2026, by [section 11(2)](../2026/7-legislation-amendment-act-2026.md#LMS1016054) of the Legislation Amendment Act 2026 (2026 No 7).
+- Section 67(1)(d)(iii): replaced, on 2 November 2026, by [section 11(3)](../2026/7-legislation-amendment-act-2026.md#LMS1016054) of the Legislation Amendment Act 2026 (2026 No 7).
+- Section 67(2): inserted, on 2 November 2026, by [section 11(4)](../2026/7-legislation-amendment-act-2026.md#LMS1016054) of the Legislation Amendment Act 2026 (2026 No 7).
+
+</details>
 
 <a id="DLM7298347"></a>
 
@@ -1212,28 +1315,90 @@ The main functions of the PCO, in relation to drafting legislation, are—
 | **Disallowance** | It may be disallowed by the House of Representatives | [ss 115](#DLM7298431), [116](#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
 
-### Key publishing responsibilities
+### Overview of publication duties and of legislation website’s role
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 2 November 2026, by [section 12](../2026/7-legislation-amendment-act-2026.md#LMS1030412) of the Legislation Amendment Act 2026 (2026 No 7).
+
+</details>
+
+<a id="LMS1696564"></a>
+
+#### 68A Overview of publication duties and of legislation website’s role as single point of access
+
+(1) [Sections 69 to 72A](#DLM7298353) provide for the PCO to publish on the legislation website—
+
+- (a) Bills and Acts; and
+- (b) secondary legislation drafted by the PCO; and
+- (c) in some circumstances, secondary legislation drafted by administering agencies; and
+- (d) consolidations of that legislation; and
+- (e) minimum legislative information for—
+  - (i) secondary legislation published by the PCO; and
+  - (ii) secondary legislation published by administering agencies if required by regulations made under this Act.
+
+(2) [Sections 73 to 76](#LMS260120) provide for administering agencies to publish on their own Internet site (or on an approved Internet site)—
+
+- (a) the secondary legislation that they administer (unless it is published by the PCO); and
+- (b) consolidations of that legislation; and
+- (c) minimum legislative information for that legislation.
+
+(3) The PCO has a function under [section 130](#DLM7298453) to maintain the legislation website as a single point of access to legislation, including agency-published legislation.
+
+(4) Administering agencies have a duty to comply with the regulations, and the Attorney-General’s directions, made or given under this Act—
+
+- (a) to support the legislation website as a single point of access; and
+- (b) to otherwise facilitate access to their secondary legislation.
+
+(5) This section is only a guide to the general scheme and effect of [sections 69 to 76](#DLM7298353) and [130(1)(d)](#DLM7298453).
+
+<details><summary>Amendment history</summary>
+
+- Section 68A: inserted, on 2 November 2026, by [section 12](../2026/7-legislation-amendment-act-2026.md#LMS1030412) of the Legislation Amendment Act 2026 (2026 No 7).
+
+</details>
+
+### PCO’s key publishing responsibilities
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 2 November 2026, by [section 13](../2026/7-legislation-amendment-act-2026.md#LMS1015209) of the Legislation Amendment Act 2026 (2026 No 7).
+
+</details>
 
 <a id="DLM7298353"></a>
 
-#### 69 PCO must publish all legislation
+#### 69 What PCO must publish
 
 (1) The PCO must publish—
 
 - (a) all introduced Bills (and those amendments to Bills that the Attorney-General directs); and
 - (b) all Acts; and
 - (c) all secondary legislation drafted by the PCO; and
-- (d) minimum legislative information for all secondary legislation drafted by the PCO.
+- (d) all agency-drafted legislation that the Attorney-General directs; and
+- (e) all agency-drafted legislation specified in a PCO notice; and
+- (f) all agency-drafted legislation required by an Act to be published by the PCO; and
+- (g) minimum legislative information for the following legislation and changes to that information:
+  - (i) all secondary legislation published by the PCO:
+  - (ii) all agency-published legislation.
 
-(2) The PCO must also notify the making of that secondary legislation by publishing the information required by regulations in the *Gazette*.
+(2) For the purposes of subsection (1)(e), the Chief Parliamentary Counsel must not make a PCO notice unless satisfied that the administering agency for the secondary legislation to which it relates has agreed to the notice applying to that legislation.
 
-(3) The PCO may also publish secondary legislation that was not drafted by the PCO as if it were drafted by the PCO. In that case,—
-
-- (a) subsections (1)(d) and (2) apply; and
-- (b) [section 71](#DLM7298355) (how and when legislation must be published by PCO) applies; and
-- (c) any obligation under any other legislation for the secondary legislation to be published or notified in the *Gazette* is treated as satisfied.
+(3) Despite subsection (1)(g)(ii), the PCO is not required to publish minimum legislative information for agency-published legislation or changes to that information if the information or changes are not published under [section 73](#LMS260120) or that section is not complied with.
 
 2012 No 119 [ss 6(1)(a), (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md), [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md), [13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md), [14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md), [59(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 69 heading: replaced, on 2 November 2026, by [section 14(1)](../2026/7-legislation-amendment-act-2026.md#LMS1009419) of the Legislation Amendment Act 2026 (2026 No 7).
+- Section 69(1)(d): replaced, on 2 November 2026, by [section 14(2)](../2026/7-legislation-amendment-act-2026.md#LMS1009419) of the Legislation Amendment Act 2026 (2026 No 7).
+- Section 69(1)(e): inserted, on 2 November 2026, by [section 14(2)](../2026/7-legislation-amendment-act-2026.md#LMS1009419) of the Legislation Amendment Act 2026 (2026 No 7).
+- Section 69(1)(f): inserted, on 2 November 2026, by [section 14(2)](../2026/7-legislation-amendment-act-2026.md#LMS1009419) of the Legislation Amendment Act 2026 (2026 No 7).
+- Section 69(1)(g): inserted, on 2 November 2026, by [section 14(2)](../2026/7-legislation-amendment-act-2026.md#LMS1009419) of the Legislation Amendment Act 2026 (2026 No 7).
+- Section 69(2): replaced, on 2 November 2026, by [section 14(3)](../2026/7-legislation-amendment-act-2026.md#LMS1009419) of the Legislation Amendment Act 2026 (2026 No 7).
+- Section 69(3): replaced, on 2 November 2026, by [section 14(3)](../2026/7-legislation-amendment-act-2026.md#LMS1009419) of the Legislation Amendment Act 2026 (2026 No 7).
+
+</details>
 
 <a id="DLM7298354"></a>
 
@@ -1242,185 +1407,213 @@ The main functions of the PCO, in relation to drafting legislation, are—
 (1) The PCO must publish consolidations of—
 
 - (a) all Acts that are amended; and
-- (b) all secondary legislation drafted by the PCO that is amended.
+- (b) all secondary legislation published by the PCO that is amended.
 
 (2) A consolidation must incorporate the amendments made to the legislation so that it shows the law as at its stated date.
 
-(3) The consolidation may also show the law as it would be amended by amendments that have not yet commenced if it clearly indicates that those amendments have not yet commenced.
+(3) *\[Repealed\]*
 
 2012 No 119 [s 6(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 70(1)(b): amended, on 2 November 2026, by [section 15(1)](../2026/7-legislation-amendment-act-2026.md#LMS1011913) of the Legislation Amendment Act 2026 (2026 No 7).
+- Section 70(3): repealed, on 2 November 2026, by [section 15(2)](../2026/7-legislation-amendment-act-2026.md#LMS1011913) of the Legislation Amendment Act 2026 (2026 No 7).
+
+</details>
+
 <a id="DLM7298355"></a>
 
-#### 71 How and when PCO must publish legislation and consolidations of legislation
+#### 71 How and when PCO must first publish legislation and consolidations of legislation
 
 (1) The PCO must electronically publish the following things at the following times:
 
 |  |  |
 | --- | --- |
-| **What is required to be published** | **When it must be published** |
+| **What is required to be published** | **When it must be first published** |
 | Bills | As soon as practicable after they are introduced |
 | Amendments to Bills | As soon as practicable after the amendments are released |
 | Acts | As soon as practicable after they are enacted |
-| Secondary legislation drafted by the PCO | As soon as practicable after the legislation is made |
-| Minimum legislative information for secondary legislation drafted by the PCO | As soon as practicable after the legislation is made |
+| Secondary legislation published by the PCO | As soon as practicable after the legislation is made |
+| Minimum legislative information for secondary legislation published by the PCO | As soon as practicable after the legislation is made |
+| Minimum legislative information for agency-published legislation referred to in [section 69(1)(g)(ii)](#DLM7298353) | At the time specified in regulations made under this Act |
+| Changes to minimum legislative information | At the time specified in regulations made under this Act |
 | Consolidations of Acts | As soon as practicable after the Acts are amended |
-| Consolidations of secondary legislation that is drafted by the PCO | As soon as practicable after the legislation is amended |
+| Consolidations of secondary legislation that is published by the PCO | As soon as practicable after the legislation is amended |
 
 (2) The PCO may also publish those things in printed form and make them available in the way notified to the public.
 
-(3) Legislation or proposed legislation is sufficiently published for the purposes of this Act (for any period during which it is not practicable to publish it electronically) if it is only published and made available in the way set out in subsection (2).
+(3) Legislation, proposed legislation, or minimum legislative information is sufficiently published for the purposes of this Act (for any period during which it is not practicable to publish it electronically) if it is only published and made available in the way set out in subsection (2).
 
 (4) Minimum legislative information is sufficiently published for the purposes of this Act if the secondary legislation containing that information (as required at the time of its publication) is published by the PCO under this Act.
 
 2012 No 119 [s 6(2), (3), (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md), [21(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 71 heading: amended, on 2 November 2026, by [section 16(1)](../2026/7-legislation-amendment-act-2026.md#LMS1013190) of the Legislation Amendment Act 2026 (2026 No 7).
+- Section 71(1) table: amended, on 2 November 2026, by [section 16(2)](../2026/7-legislation-amendment-act-2026.md#LMS1013190) of the Legislation Amendment Act 2026 (2026 No 7).
+- Section 71(1) table: amended, on 2 November 2026, by [section 16(3)](../2026/7-legislation-amendment-act-2026.md#LMS1013190) of the Legislation Amendment Act 2026 (2026 No 7).
+- Section 71(1) table: amended, on 2 November 2026, by [section 16(4)](../2026/7-legislation-amendment-act-2026.md#LMS1013190) of the Legislation Amendment Act 2026 (2026 No 7).
+- Section 71(3): amended, on 2 November 2026, by [section 16(5)](../2026/7-legislation-amendment-act-2026.md#LMS1013190) of the Legislation Amendment Act 2026 (2026 No 7).
+
+</details>
+
 <a id="DLM7298356"></a>
 
-#### 72 How and when electronic versions of legislation must be available on legislation website
+#### 72 How and when electronic versions of legislation and MLI must continue to be published on legislation website
 
-The PCO must ensure that,—
+(1) This section applies to the legislation and minimum legislative information published by the PCO under [section 71](#DLM7298355).
 
-- (a) as far as practicable, legislation published by the PCO under this Act (including official electronic versions of legislation published under [section 78](#DLM7298365)) is at all times able to be accessed at, or downloaded from, the legislation website free of charge; and
-- (b) it meets any minimum requirements set by the regulations made under this Act for how that must be done.
+(2) The PCO must continue to publish the legislation and information by ensuring that,—
+
+- (a) as far as practicable, the legislation and information is at all times able to be accessed at, or downloaded from, the legislation website free of charge; and
+- (b) the PCO meets any minimum requirements set by the regulations made under this Act for how that must be done.
+
+(3) The PCO must continue to comply with this section even if the legislation is repealed.
+
+(4) *See* [section 71(3)](#DLM7298355), which provides that legislation, proposed legislation, or minimum legislative information is sufficiently published (for any period during which it is not practicable to publish it electronically) if it is only published in printed form and made available in the way set out in [section 71(2)](#DLM7298355).
 
 2012 No 119 [s 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
-### Other provisions applying to secondary legislation not published by PCO
+<details><summary>Amendment history</summary>
 
-<a id="LMS260120"></a>
+- Section 72: replaced, on 2 November 2026, by [section 17](../2026/7-legislation-amendment-act-2026.md#LMS1026213) of the Legislation Amendment Act 2026 (2026 No 7).
 
-#### 73 Maker must publish secondary legislation not published by PCO (if required)
+</details>
 
-(1) This section applies to secondary legislation that is not published by the PCO.
+<a id="LMS1696513"></a>
 
-(2) The maker of the secondary legislation must comply with the applicable publication requirements (if any) for that secondary legislation.
+#### 72A Administering agency must lodge agency-drafted legislation that is required to be published by PCO
 
-(3) For the purpose of this Act and any other legislation, the secondary legislation is published under this Act when the maker first complies with the applicable publication requirements.
+(1) This section applies to agency-drafted legislation that is required to be published by the PCO under [section 69](#DLM7298353).
+
+(2) The administering agency must, in accordance with regulations made under this Act, lodge with the PCO for publication the agency-drafted legislation, its minimum legislation information, and changes to that information.
+
+(3) If legislation or information is not lodged in accordance with those regulations, it is not properly lodged and the PCO is not required to publish it (despite [section 69](#DLM7298353)).
 
 <details><summary>Amendment history</summary>
 
-- Section 73(3): inserted, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 72A: inserted, on 2 November 2026, by [section 18](../2026/7-legislation-amendment-act-2026.md#LMS1023298) of the Legislation Amendment Act 2026 (2026 No 7).
+
+</details>
+
+### Administering agency’s key responsibilities in relation to publication
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 2 November 2026, by [section 19](../2026/7-legislation-amendment-act-2026.md#LMS1009425) of the Legislation Amendment Act 2026 (2026 No 7).
+
+</details>
+
+<a id="LMS260120"></a>
+
+#### 73 Administering agency must publish secondary legislation not published by PCO
+
+(1) The administering agency for agency-published legislation must publish—
+
+- (a) the secondary legislation; and
+- (b) minimum legislative information for the secondary legislation and changes to that information; and
+- (c) consolidations of the secondary legislation that is amended.
+
+(2) A consolidation must incorporate the amendments made to the secondary legislation so that it shows the law as at its stated date.
+
+(3) The administering agency must comply with the requirements (if any) prescribed in regulations made under this Act—
+
+- (a) for publishing, making available, and notifying the making of its agency-published legislation; and
+- (b) for supporting the PCO to perform its functions under [section 130](#DLM7298453) in connection with its agency-published legislation (for example, to assist the PCO to maintain the legislation website as a single point of access to legislation).
+
+(4) However, if exemptions of the following type apply (whether under [Schedule 3](#DLM7298606), regulations made under this Act, an access notice, or other legislation), the following provisions and obligations do not apply:
+
+| **If there is the following type of exemption:** | **the following do not apply:** |
+| --- | --- |
+| a publication exemption for the secondary legislation (or part of it) | subsection (1)(a) (and any obligations under this Part for the agency to publish the legislation or part) |
+| an MLI exemption for the secondary legislation | subsection (1)(b) (and any obligations under this Part for the agency to publish the minimum legislative information or make it available as referred to in subsection (3))<br>Any obligations for the agency to notify the making of the secondary legislation as referred to in subsection (3) |
+| a consolidation exemption for the secondary legislation | subsections (1)(c) and (2) (and any obligations under this Part for the agency to publish a consolidation) |
+
+(5) Subsection (4) is subject to [section 76](#LMS260414).
+
+<details><summary>Amendment history</summary>
+
+- Section 73: replaced, on 2 November 2026, by [section 19](../2026/7-legislation-amendment-act-2026.md#LMS1009425) of the Legislation Amendment Act 2026 (2026 No 7).
 
 </details>
 
 <a id="LMS260122"></a>
 
-#### 74 Applicable publication requirements for secondary legislation not published by PCO
+#### 74 How and when administering agency must first publish legislation and consolidations of legislation
 
-(1) The **applicable publication requirements** for any secondary legislation not published by the PCO are the first of the following that applies to its empowering provision:
+(1) The administering agency for agency-published legislation must electronically publish the following things at the following times in accordance with subsection (2) and otherwise in the manner prescribed under regulations made under this Act:
 
-- (aa) the minimum requirements that apply under regulations made under this Act (if any):
-- (a) the requirements recorded and published by the PCO under [clause 14](#LMS208655) of Schedule 1 (if any):
-- (b) the 1 or more requirements to publish, notify, or otherwise make secondary legislation available (together with any exemptions or limits on those requirements) that applied under an Act to the empowering provision immediately before this section came into force (if any).
-- (c) *\[Repealed\]*
+| **What is required to be published** | **When it must be first published** |
+| --- | --- |
+| The secondary legislation | As soon as practicable after the legislation is made |
+| Minimum legislative information for the secondary legislation | As soon as practicable after the legislation is made |
+| Changes to the minimum legislative information | As soon as practicable after the information changes |
+| Consolidations of the secondary legislation | As soon as practicable after the legislation is amended |
 
-(2) In addition, if [section 75](#LMS260406) applies to the secondary legislation, the **applicable publication requirements** include those set out in that section.
+(2) The secondary legislation or other thing must be published on—
+
+- (a) an Internet site maintained by, or on behalf of, the administering agency; or
+- (b) an Internet site specified in, or of a kind that is prescribed by, regulations made under this Act.
+
+(3) The administering agency may also publish those things in printed form and make them available in the way notified to the public.
+
+(4) Secondary legislation or minimum legislative information is sufficiently published for the purposes of this Act (for any period during which it is not practicable to publish it electronically) if it is only published and made available in the way set out in subsection (3).
 
 <details><summary>Amendment history</summary>
 
-- Section 74(1)(aa): inserted, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
-- Section 74(1)(b): amended, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
-- Section 74(1)(c): repealed, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
-- Section 74(2): replaced, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 74: replaced, on 2 November 2026, by [section 19](../2026/7-legislation-amendment-act-2026.md#LMS1009425) of the Legislation Amendment Act 2026 (2026 No 7).
 
 </details>
 
 <a id="LMS260406"></a>
 
-#### 75 Additional applicable publication requirements for secondary legislation with international transparency obligations under CPTPP
+#### 75 How and when electronic versions of legislation and MLI must continue to be published on Internet site
 
-(1) This section applies to secondary legislation not published by the PCO that—
+(1) This section applies to the legislation and minimum legislative information published by an administering agency under [section 74](#LMS260122).
 
-- (a) is made by a Minister or a relevant central government entity (even if the Minister or entity is performing a statutorily independent function); and
-- (b) relates to international transparency obligations (because the publishing under this Part of copies of and links to the legislation would help meet those obligations).
+(2) The administering agency must continue to publish the legislation and information by ensuring that,—
 
-(2) The additional applicable publication requirements for secondary legislation with international transparency obligations are that the maker must ensure that—
+- (a) as far as practicable, the legislation and information is at all times able to be accessed at, or downloaded from, an Internet site referred to in [section 74(2)](#LMS260122) free of charge; and
+- (b) the agency meets any minimum requirements set by the regulations made under this Act for how that must be done.
 
-- (a) the secondary legislation is published on the maker’s website as soon as practicable; and
-- (b) the secondary legislation’s details are in, or with, the secondary legislation as published on the maker’s website; and
-- (c) the secondary legislation and its details are, as far as practicable, able to be accessed at, or downloaded from, the maker’s website; and
-- (d) links to the secondary legislation are forwarded to the PCO for publication (without delay and in accordance with any applicable directions under [section 76](#LMS260414)).
+(3) The administering agency must continue to comply with this section even if the legislation is revoked.
 
-(3) Subsection (2)(b) is taken to be satisfied if—
-
-- (a) the secondary legislation amends (without replacing wholly) principal secondary legislation; and
-- (b) the details relate to the amendments it makes to the principal secondary legislation; and
-- (c) the details are in or with a consolidation of the principal secondary legislation that is published as required by subsection (2).
-
-2012 No 119 [ss 36C(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md), [36D(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md), [36E(2), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md), [36F(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
+(4) *See* [section 74(4)](#LMS260122), which provides that secondary legislation or minimum legislative information is sufficiently published (for any period during which it is not practicable to publish it electronically) if it is only published in printed form and made available in the way set out in section 74(3).
 
 <details><summary>Amendment history</summary>
 
-- Section 75 heading: amended, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
-- Section 75(2): amended, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 75: replaced, on 2 November 2026, by [section 19](../2026/7-legislation-amendment-act-2026.md#LMS1009425) of the Legislation Amendment Act 2026 (2026 No 7).
 
 </details>
 
 <a id="LMS260414"></a>
 
-#### 76 Chief Parliamentary Counsel must support international transparency obligations
+#### 76 Alternative obligations if publication exemption applies
 
-(1) The Chief Parliamentary Counsel must ensure that, as soon as practicable, links forwarded to the PCO under [section 75](#LMS260406) are—
+If a publication exemption applies to secondary legislation or a part of secondary legislation, the administering agency must (instead of publishing the legislation or part under [sections 73 to 75](#LMS260120))—
 
-- (a) published electronically; and
-- (b) as far as practicable, able to be accessed at, or downloaded from, the legislation website.
+- (a) make the legislation or part available in a way that meets the minimum requirements set under regulations made under this Act (if any) and any requirements set by the empowering legislation; and
+- (b) publish details as to its availability in the manner (if any) required by regulations made under this Act.
 
-(2) The Chief Parliamentary Counsel must give all or any makers, and ensure there is or are in force for all secondary legislation with international transparency obligations, a direction or directions setting out, in general terms,—
+<details><summary>Amendment history</summary>
 
-- (a) the nature of their details:
-- (b) the nature of their links and the form and manner in which they must be forwarded.
+- Section 76: replaced, on 2 November 2026, by [section 19](../2026/7-legislation-amendment-act-2026.md#LMS1009425) of the Legislation Amendment Act 2026 (2026 No 7).
 
-(3) The maker must, if required to do so in writing by the Chief Parliamentary Counsel, republish a copy of the secondary legislation promptly on the maker’s website in a form that complies with [section 75](#LMS260406).
-
-(4) A direction under this section is secondary legislation (*see* this Part for publication requirements).
-
-2012 No 119 [ss 36E(4)–(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md), [36F(3), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md), [36G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
-
-**Example**
-
-|  |  |  |
-| --- | --- | --- |
-| **Requirements under this Act for secondary legislation made under this section** |  |  |
-| **Publication** | The maker must publish it in accordance with the [Legislation (Publication) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md#LMS470228) | [s 74(1)(aa)](#LMS260122) |
-| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](#DLM7298525) | [s 114](#DLM7298429), Sch 1 [cl 32(1)(a)](#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | [ss 115](#DLM7298431), [116](#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
+</details>
 
 <a id="LMS260423"></a>
 
 #### 77 Definitions for purposes of international transparency obligations
 
-In this section and [sections 74 to 76](#LMS260122),—
-
-**details**, for any secondary legislation at any time, means all information necessary or desirable for meeting, for that secondary legislation at that time, all applicable international transparency obligations
-
-**international transparency obligations** means obligations—
-
-- (a) under paragraph 5 of Article 26.2 (publication) of Chapter 26 (transparency and anti-corruption) of the Trans-Pacific Partnership Agreement done at Auckland on 4 February 2016; or
-- (b) under that provision as incorporated into the Comprehensive and Progressive Agreement for Trans-Pacific Partnership, done at Santiago, Chile, on 8 March 2018, by Article 1.1 of that agreement
-
-**links**, in relation to any secondary legislation at any time, means all information necessary or desirable to enable a user at that time to access, using the legislation website, the secondary legislation as published and made available on the maker’s website
-
-**maker’s website** means an Internet site (other than the legislation website) maintained by or on behalf of the maker
-
-**relevant central government entity** means any of the following (or a decision-making person or body in or related to, or acting through or for, any of the following):
-
-- (a) a department named in [Part 1](../2020/40-public-service-act-2020.md#LMS207452) of Schedule 2 of the Public Service Act 2020, including any departmental agency named in [Part 2](../2020/40-public-service-act-2020.md#LMS207453) of that schedule that is part of that department:
-- (aa) an interdepartmental venture named in [Part 4](../2020/40-public-service-act-2020.md#LMS207455) of that schedule:
-- (b) a Crown entity (as defined in [section 7(1)](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004, but excluding a school board and a tertiary education institution):
-- (c) the Reserve Bank of New Zealand:
-- (d) any other instrument of the Crown prescribed, for the purposes of this paragraph, by regulations made under this Act (if any).
-
-2012 No 119 [s 36C(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
-
 <details><summary>Amendment history</summary>
 
-- Section 77 **relevant central government entity** paragraph (a): replaced, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
-- Section 77 **relevant central government entity** paragraph (aa): inserted, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
-- Section 77 **relevant central government entity** paragraph (b): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Section 77: repealed, on 2 November 2026, by [section 19](../2026/7-legislation-amendment-act-2026.md#LMS1009425) of the Legislation Amendment Act 2026 (2026 No 7).
 
 </details>
+
+*\[Repealed\]*
 
 ### Official versions and related matters
 
@@ -1428,16 +1621,25 @@ In this section and [sections 74 to 76](#LMS260122),—
 
 #### 78 Official versions of legislation
 
-(1) The PCO may publish—
+(1) The PCO may, in carrying out its functions of publishing and consolidating legislation, identify official electronic or printed versions of legislation.
 
-- (a) official electronic versions of legislation; and
-- (b) official printed versions of legislation.
+(1A) An administering agency for agency-published legislation may, in carrying out its functions of publishing and consolidating legislation, do either or both of the following:
+
+- (a) identify official electronic or printed versions of the agency-published legislation as originally made:
+- (b) identify official electronic or printed versions of consolidations of the agency-published legislation if the Chief Parliamentary Counsel authorises the agency under [section 79A](#LMS475215).
 
 (2) A printed version of legislation that is produced directly from an official electronic version is also an official version.
 
 (3) An electronic or a printed document that is identified as an official version of legislation in accordance with regulations made under this Act must be treated as an official version unless the contrary is shown.
 
 2012 No 119 [s 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 78(1): replaced, on 2 November 2026, by [section 21](../2026/7-legislation-amendment-act-2026.md#LMS1009448) of the Legislation Amendment Act 2026 (2026 No 7).
+- Section 78(1A): inserted, on 2 November 2026, by [section 21](../2026/7-legislation-amendment-act-2026.md#LMS1009448) of the Legislation Amendment Act 2026 (2026 No 7).
+
+</details>
 
 <a id="DLM7298366"></a>
 
@@ -1446,31 +1648,85 @@ In this section and [sections 74 to 76](#LMS260122),—
 (1) An official version of legislation—
 
 - (a) (if it is as originally enacted or made) is taken to correctly set out the text of the legislation; and
-- (b) (if it is a consolidation under [section 70](#DLM7298354)) is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments; and
+- (b) (if it is a consolidation under [section 70](#DLM7298354) or [73(1)(c)](#LMS260120)) is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments; and
 - (c) (if it is a version of legislation that includes changes made under [subpart 2](#DLM7298371))—
   - (i) is taken to correctly state, as at its stated date, the law enacted or made by the legislation and by the changes made (and paragraph (b) also applies if the legislation is also a consolidation); and
   - (ii) is evidence that those changes are authorised by that subpart.
 
-(2) An official version of secondary legislation that states the date of publication by the PCO is evidence that the legislation was published on the date stated.
+(2) An official version of secondary legislation that states the date of publication by the PCO or an administering agency is evidence that the legislation was published on the date stated.
 
 (3) The presumptions in this section apply unless the contrary is shown.
 
 2012 No 119 [s 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 79(1)(b): amended, on 2 November 2026, by [section 22(1)](../2026/7-legislation-amendment-act-2026.md#LMS1015288) of the Legislation Amendment Act 2026 (2026 No 7).
+- Section 79(2): amended, on 2 November 2026, by [section 22(2)](../2026/7-legislation-amendment-act-2026.md#LMS1015288) of the Legislation Amendment Act 2026 (2026 No 7).
+
+</details>
+
 <a id="LMS475215"></a>
 
-#### 79A Legislative status of publication notes and information
+#### 79A What Chief Parliamentary Counsel must have regard to when authorising agency to identify official consolidations
 
-The following, inserted by the PCO in carrying out its functions of publishing and consolidating legislation, do not form part of the text of the official version of legislation (even if published in that version):
+(1) The Chief Parliamentary Counsel may authorise an administering agency to act under [section 78(1A)(b)](#DLM7298365) after having regard to the processes described in subsection (2).
 
-- (a) machine-readable text, links, or other metadata inserted as an aid to assist users of electronic versions of legislation:
-- (b) a record of the legislative history of the legislation (including a record of the fact that changes have been made by the PCO under [subpart 2](#DLM7298371)):
-- (c) information recorded and published by the PCO under [clause 14](#LMS208655) of Schedule 1 or as an aid to assist users to understand how this Act applies to secondary legislation:
-- (d) any other note or information that is clearly identified, in a suitable place on the legislation website, as not forming part of the legislation.
+(2) The processes are those that the agency has in place to provide reasonable assurance that a consolidation that it prepares correctly states, as at its stated date, the law made by the legislation consolidated and by the amendments.
 
 <details><summary>Amendment history</summary>
 
-- Section 79A: inserted, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 79A: replaced, on 2 November 2026, by [section 23](../2026/7-legislation-amendment-act-2026.md#LMS1009451) of the Legislation Amendment Act 2026 (2026 No 7).
+
+</details>
+
+<a id="LMS1696532"></a>
+
+#### 79B How authorisation to identify official consolidations is given
+
+(1) The Chief Parliamentary Counsel’s authorisation under [section 79A](#LMS475215) must be made by making a PCO notice.
+
+(2) The PCO notice must set out any terms and conditions of the authorisation (for example, to impose requirements relating to notes or information inserted by the administering agency in carrying out its functions of publishing and consolidating legislation).
+
+(3) A failure to comply with any terms or conditions does not affect the official status of a version of the legislation.
+
+<details><summary>Amendment history</summary>
+
+- Section 79B: inserted, on 2 November 2026, by [section 23](../2026/7-legislation-amendment-act-2026.md#LMS1009451) of the Legislation Amendment Act 2026 (2026 No 7).
+
+</details>
+
+<a id="LMS1696565"></a>
+
+#### 79C Revocation of authorisation does not affect official status
+
+If an administering agency publishes an official version of a consolidation of legislation under [section 78(1A)(b)](#DLM7298365), the later revocation of the agency’s authorisation does not affect the status of the official version.
+
+<details><summary>Amendment history</summary>
+
+- Section 79C: inserted, on 2 November 2026, by [section 23](../2026/7-legislation-amendment-act-2026.md#LMS1009451) of the Legislation Amendment Act 2026 (2026 No 7).
+
+</details>
+
+<a id="LMS1696567"></a>
+
+#### 79D Legislative status of publication notes and information
+
+(1) The following, inserted by the PCO or an administering agency in carrying out its functions of publishing and consolidating legislation, do not form part of the text of the official version of legislation (even if published in that version):
+
+- (a) machine-readable text, links, or other metadata inserted as an aid to assist users of electronic versions of legislation:
+- (b) a record of the legislative history of the legislation (including a record of the fact that changes have been made by the PCO or administering agency under subpart 2):
+- (c) information recorded and published as an aid to assist users to understand how this Act applies to secondary legislation:
+- (d) any other note or information that is clearly identified, in a suitable place on the relevant website, as not forming part of the legislation.
+
+(2) In this section, **relevant website** means,—
+
+- (a) in the case of the PCO, the legislation website:
+- (b) in the case of an administering agency, an Internet site on which it publishes its secondary legislation.
+
+<details><summary>Amendment history</summary>
+
+- Section 79D: inserted, on 2 November 2026, by [section 23](../2026/7-legislation-amendment-act-2026.md#LMS1009451) of the Legislation Amendment Act 2026 (2026 No 7).
 
 </details>
 
@@ -1484,12 +1740,19 @@ The following, inserted by the PCO in carrying out its functions of publishing a
 
 - (a) that the secondary legislation was made; and
 - (b) if the date of making is stated, that the secondary legislation was made on that date; and
-- (c) if the date of publication of the information is stated with the information, that the information was published on the date stated; and
-- (d) if the date of notification of the making of the secondary legislation is stated in the *Gazette*, that the making of the secondary legislation was notified in the *Gazette* on the date stated.
+- (c) if the date of publication of the information is stated with the information, that the information was first published on the date stated; and
+- (d) if the date of notification of the making of the secondary legislation is stated, that the making of the secondary legislation was notified on the date stated.
 
 (3) The presumptions in this section apply unless the contrary is shown.
 
 2012 No 119 [s 18(3), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 80(2)(c): amended, on 2 November 2026, by [section 24(1)](../2026/7-legislation-amendment-act-2026.md#LMS1010680) of the Legislation Amendment Act 2026 (2026 No 7).
+- Section 80(2)(d): replaced, on 2 November 2026, by [section 24(2)](../2026/7-legislation-amendment-act-2026.md#LMS1010680) of the Legislation Amendment Act 2026 (2026 No 7).
+
+</details>
 
 <a id="DLM7298367"></a>
 
@@ -1503,65 +1766,171 @@ All courts and persons acting judicially must take judicial notice of all legisl
 
 #### 82 Power to revoke spent secondary legislation and other instruments
 
-(1) The Governor-General may, by Order in Council, on the recommendation of the Attorney-General, revoke any secondary legislation or other instrument.
+<details><summary>Amendment history</summary>
 
-(2) Before making a recommendation, the Attorney-General must be satisfied that the secondary legislation or other instrument has ceased to have effect or is no longer required.
+- Section 82: repealed, on 2 November 2026, by [section 25](../2026/7-legislation-amendment-act-2026.md#LMS1574353) of the Legislation Amendment Act 2026 (2026 No 7).
 
-(3) This section is in addition to any other power to revoke the secondary legislation or other instrument.
+</details>
 
-(4) An order under this section is secondary legislation (*see* this Part for publication requirements).
+*\[Repealed\]*
 
-2012 No 119 [s 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
+### Directions
 
-**Example**
+<details><summary>Amendment history</summary>
 
-|  |  |  |
-| --- | --- | --- |
-| **Requirements under this Act for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | [s 69(1)(c)](#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | [s 114](#DLM7298429), Sch 1 [cl 32(1)(a)](#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | [ss 115](#DLM7298431), [116](#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
+- Heading: replaced, on 2 November 2026, by [section 26](../2026/7-legislation-amendment-act-2026.md#LMS1426975) of the Legislation Amendment Act 2026 (2026 No 7).
 
-### Attorney-General directions
+</details>
 
 <a id="DLM7298370"></a>
 
-#### 83 Attorney-General directions under this Part
+#### 83 Attorney-General may give directions to PCO
 
 (1) The PCO must carry out the functions in this Part subject to any directions by the Attorney-General—
 
-- (a) about the matters set out in [section 67](#DLM7298346):
+- (a) about the matters set out in [section 67](#DLM7298346) or [69](#DLM7298353) or [subpart 3](#DLM7298384):
 - (b) consistent with this Act and regulations made under this Act, about—
-  - (i) the form in which legislation or consolidations of legislation (or any class of them) must be published (including the omission of signatures and formal or introductory parts); and
-  - (ii) any other matters concerning the publication of legislation or proposed legislation or minimum legislative information.
+  - (i) the form in which legislation, proposed legislation, or consolidations of legislation (or any class of them) must be published; and
+  - (ii) the legislation website (for example, about how to maintain the website as a single point of access to legislation and to information relevant to that legislation); and
+  - (iii) maintaining a record of administering agencies; and
+  - (iv) any other matters concerning the publication of, or provision of access to, legislation, proposed legislation, minimum legislative information, or other information.
 
 (2) A direction given by the Attorney-General under this Part must be given to the PCO in writing.
 
+(3) A direction in relation to subpart 3 may impose certification or other assurance requirements for a revision Bill that apply in addition to the requirements in [section 98](#DLM7298396).
+
 2012 No 119 [ss 6(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md), [20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
-### Annual report on exemptions from presentation and other drafting and publication matters
+<details><summary>Amendment history</summary>
+
+- Section 83 heading: amended, on 2 November 2026, by [section 27(1)](../2026/7-legislation-amendment-act-2026.md#LMS1011201) of the Legislation Amendment Act 2026 (2026 No 7).
+- Section 83(1)(a): amended, on 2 November 2026, by [section 27(2)](../2026/7-legislation-amendment-act-2026.md#LMS1011201) of the Legislation Amendment Act 2026 (2026 No 7).
+- Section 83(1)(b): replaced, on 2 November 2026, by [section 27(3)](../2026/7-legislation-amendment-act-2026.md#LMS1011201) of the Legislation Amendment Act 2026 (2026 No 7).
+- Section 83(3): inserted, on 2 November 2026, by [section 27(4)](../2026/7-legislation-amendment-act-2026.md#LMS1011201) of the Legislation Amendment Act 2026 (2026 No 7).
+
+</details>
+
+<a id="LMS1696557"></a>
+
+#### 83AA Attorney-General and responsible Minister may give directions to IRD in connection with Inland Revenue Bills
+
+(1) The Attorney-General and the responsible Minister may jointly give 1 or more directions to the Inland Revenue Department in connection with the drafting of Inland Revenue Bills under an Order in Council made under [section 68](#DLM7298347) (including matters in connection with the publication of those Bills and of amendments to those Bills).
+
+(2) A direction must be consistent with this Act and regulations made under this Act.
+
+(3) The Inland Revenue Department must give effect to a direction or have regard to the direction, as the direction requires.
+
+(4) A direction must be given to the Inland Revenue Department in writing.
+
+(5) In this section, **Inland Revenue Bills** and **responsible Minister** have the same meanings as in [section 68](#DLM7298347).
+
+<details><summary>Amendment history</summary>
+
+- Section 83AA: inserted, on 2 November 2026, by [section 28](../2026/7-legislation-amendment-act-2026.md#LMS1011173) of the Legislation Amendment Act 2026 (2026 No 7).
+
+</details>
+
+<a id="LMS1696568"></a>
+
+#### 83AB Attorney-General may give directions to support consistent approach across agencies
+
+(1) The Attorney-General may give 1 or more directions for the purpose of supporting a consistent approach to the delivery of high-quality legislation that is easy to find, use, and understand.
+
+(2) A direction may set standards or other requirements—
+
+- (a) relating to the design or drafting of legislation; or
+- (b) relating to publishing, making available, facilitating access to, or lodging secondary legislation or information relevant to that legislation, or for notifying the making of secondary legislation; or
+- (c) to support the PCO to perform its functions under [section 130](#DLM7298453) (for example, assisting the PCO to maintain the legislation website as a single point of access to legislation and to record administering agencies on the legislation website); or
+- (d) for the supply of information to the PCO to assist it to prepare a report under [section 83A](#LMS475824).
+
+(3) A direction must be consistent with this Act and regulations made under this Act.
+
+(4) A direction may be given only—
+
+- (a) to 1 or more categories or types of administering agencies (for example, to all departments or all Crown entities); or
+- (b) to a group of administering agencies (whether made up of categories or types) if—
+  - (i) the group is made up of at least 3 administering agencies; and
+  - (ii) the agencies in the group have in common at least 1 significant characteristic that relates to the direction.
+
+(5) An administering agency must give effect to a direction or have regard to the direction, as the direction requires.
+
+2004 No 115 [s 107](../2004/115-crown-entities-act-2004.md#DLM330355); 2020 No 40 [s 57](../2020/40-public-service-act-2020.md#LMS356906)
+
+<details><summary>Amendment history</summary>
+
+- Section 83AB: inserted, on 2 November 2026, by [section 28](../2026/7-legislation-amendment-act-2026.md#LMS1011173) of the Legislation Amendment Act 2026 (2026 No 7).
+
+</details>
+
+<a id="LMS1696569"></a>
+
+#### 83AC Process for giving directions under section 83AB
+
+(1) The Attorney-General must, before giving a direction under [section 83AB](#LMS1696568), to the extent that the Attorney-General considers necessary in the circumstances, consult those administering agencies to which the direction is proposed to apply.
+
+(2) The Attorney-General must ensure that, as soon as practicable after giving a direction under [section 83AB](#LMS1696568), the direction is—
+
+- (a) published on an Internet site maintained by, or on behalf of, the PCO; and
+- (b) presented to the House of Representatives.
+
+<details><summary>Amendment history</summary>
+
+- Section 83AC: inserted, on 2 November 2026, by [section 28](../2026/7-legislation-amendment-act-2026.md#LMS1011173) of the Legislation Amendment Act 2026 (2026 No 7).
+
+</details>
+
+### Annual report on legislative practices
 
 <details><summary>Amendment history</summary>
 
 - Heading: inserted, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
+- Heading: amended, on 2 November 2026, by [section 29](../2026/7-legislation-amendment-act-2026.md#LMS1013452) of the Legislation Amendment Act 2026 (2026 No 7).
 
 </details>
 
 <a id="LMS475824"></a>
 
-#### 83A Annual report on exemptions from presentation and other drafting and publication matters
+#### 83A Annual report on legislative practices
 
-(1) The Chief Parliamentary Counsel must, as soon as practicable after the end of each financial year of the PCO, prepare a report on the following matters and provide it to the Attorney-General:
+(1) The PCO must, as soon as practicable after the end of each financial year, prepare a report on the following matters and provide it to the Attorney-General:
 
-- (a) the extent to which makers have relied on presentation exemptions during the previous financial year; and
-- (b) any other practices relating to the design, drafting, and publication of legislation that the Chief Parliamentary Counsel thinks fit.
+- (a) practices relating to the design, drafting, and publication of, and access to, legislation that the Chief Parliamentary Counsel thinks fit to report on; and
+- (b) the extent to which administering agencies have relied on presentation exemptions during the previous financial year.
 
-(2) The Attorney-General must present the report to the House of Representatives.
+(2) A report may include—
+
+- (a) recommendations for the repeal of redundant or spent legislation or provisions of legislation; and
+- (b) recommendations for—
+  - (i) changes to this Act or regulations made under this Act; or
+  - (ii) changes to other legislation to support the purpose of this Act.
+
+(3) The practices referred to in subsection (1)(a) may be those of the PCO, the Inland Revenue Department, or any administering agency.
+
+(4) The Attorney-General must present the report to the House of Representatives.
 
 <details><summary>Amendment history</summary>
 
-- Section 83A: inserted, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 83A: replaced, on 2 November 2026, by [section 30](../2026/7-legislation-amendment-act-2026.md#LMS1013450) of the Legislation Amendment Act 2026 (2026 No 7).
+
+</details>
+
+### Failure to comply does not invalidate secondary legislation
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 2 November 2026, by [section 30](../2026/7-legislation-amendment-act-2026.md#LMS1013450) of the Legislation Amendment Act 2026 (2026 No 7).
+
+</details>
+
+<a id="LMS1696702"></a>
+
+#### 83B Failure to comply does not invalidate secondary legislation
+
+A failure to comply with this subpart does not invalidate any secondary legislation.
+
+<details><summary>Amendment history</summary>
+
+- Section 83B: inserted, on 2 November 2026, by [section 30](../2026/7-legislation-amendment-act-2026.md#LMS1013450) of the Legislation Amendment Act 2026 (2026 No 7).
 
 </details>
 
@@ -1596,17 +1965,62 @@ In this subpart, unless the context otherwise requires,—
 
 (1) The Chief Parliamentary Counsel may authorise the PCO to make changes referred to in [section 87](#DLM7298379) to a version of the legislation.
 
+(1A) An administering agency for agency-published legislation may, in the manner prescribed under regulations made under this Act (if any), make changes referred to in [section 87](#DLM7298379) to a version of the legislation if the Chief Parliamentary Counsel authorises the agency under [section 86A](#LMS1696699).
+
+(1B) In addition, an administering agency for secondary legislation may, in the manner prescribed under regulations made under this Act (if any), make a particular change referred to in [section 87](#DLM7298379) to a version of the legislation if the Chief Parliamentary Counsel authorises the change.
+
 (2) [Sections 87 and 89](#DLM7298379) do not permit any change to the text of a provision of any legislation that, if enacted, would change the effect of the provision.
 
-(3) Nothing in this section limits the authority to make changes in reliance on the application of [section 38](#DLM7298290) or any other legislation.
+(3) *\[Repealed\]*
 
 2012 No 119 [s 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 86(1A): inserted, on 2 November 2026, by [section 32(1)](../2026/7-legislation-amendment-act-2026.md#LMS1011205) of the Legislation Amendment Act 2026 (2026 No 7).
+- Section 86(1B): inserted, on 2 November 2026, by [section 32(1)](../2026/7-legislation-amendment-act-2026.md#LMS1011205) of the Legislation Amendment Act 2026 (2026 No 7).
+- Section 86(3): repealed, on 2 November 2026, by [section 32(2)](../2026/7-legislation-amendment-act-2026.md#LMS1011205) of the Legislation Amendment Act 2026 (2026 No 7).
+
+</details>
+
+<a id="LMS1696699"></a>
+
+#### 86A What Chief Parliamentary Counsel must have regard to when authorising agency to make editorial changes
+
+(1) The Chief Parliamentary Counsel may authorise an administering agency to act under [section 86(1A)](#DLM7298378) after having regard to the processes described in subsection (2).
+
+(2) The processes are those that the agency has in place to provide reasonable assurance that it will appropriately exercise the powers under [section 87](#DLM7298379).
+
+<details><summary>Amendment history</summary>
+
+- Section 86A: inserted, on 2 November 2026, by [section 33](../2026/7-legislation-amendment-act-2026.md#LMS1011206) of the Legislation Amendment Act 2026 (2026 No 7).
+
+</details>
+
+<a id="LMS1696703"></a>
+
+#### 86B How authorisation to make editorial changes is given
+
+(1) The Chief Parliamentary Counsel’s authorisation under [section 86A](#LMS1696699) must be made by making a PCO notice.
+
+(2) The PCO notice must set out any terms and conditions of the authorisation, which may include any of the following:
+
+- (a) the classes of legislation to which the authorisation applies:
+- (b) limiting the authorisation to only particular kinds of changes referred to in [section 87](#DLM7298379):
+- (c) restricting the circumstances in which the agency may make changes referred to in [section 87](#DLM7298379):
+- (d) providing for the manner in which the agency must act under [section 91(2)](#DLM7298383) (which relates to noting changes to legislation).
+
+<details><summary>Amendment history</summary>
+
+- Section 86B: inserted, on 2 November 2026, by [section 33](../2026/7-legislation-amendment-act-2026.md#LMS1011206) of the Legislation Amendment Act 2026 (2026 No 7).
+
+</details>
 
 <a id="DLM7298379"></a>
 
 #### 87 Editorial changes
 
-The following changes may be made under this subpart:
+(1) The following changes may be made under this subpart:
 
 **Updating language, references, and numbering**
 
@@ -1625,7 +2039,9 @@ The following changes may be made under this subpart:
 - (b) language to which [section 16](#DLM7298263) applies may be changed to reflect the effect of section 16 (references to specific gender or kind of person include others):
 - (c) a reference to the name or title of a body, an office, a person, a place, or a thing that has been changed may be replaced with a reference to the name or title as changed:
 - (d) a reference to a body, an office, a person, a place, or a thing that has been replaced by another body, office, person, place, or thing may be changed to a reference to the replacement body, office, person, place, or thing:
-- (e) the numbering, renumbering, and consequential amendments authorised by an Order in Council made under [section 88](#DLM7298380):
+- (e) changes may be made to—
+  - (i) number or renumber the provisions of any legislation (subject to subsection (2) in the case of a change made under [section 86(1)](#DLM7298378)); and
+  - (ii) any other legislation so as to consequentially update any references in that legislation to those numbered or renumbered provisions:
 
 **Improving legislation to reflect current drafting practice**
 
@@ -1641,6 +2057,7 @@ The following changes may be made under this subpart:
 - (h) changes may be made to words in the Māori language (te reo Māori) to reflect current orthographic conventions:
 - (i) punctuation may be changed or omitted, or new punctuation inserted, so as to be consistent with current drafting practice:
 - (j) conjunctives and disjunctives may be inserted, omitted, or changed so as to be consistent with current drafting practice:
+- (ja) grammar or spelling may be changed so as to be consistent with current drafting practice:
 - (k) changes may be made to the way numbers, dates, times, quantities, measurements, and similar matters, ideas, or concepts are referred to or expressed so as to be consistent with current drafting practice:
 
   **Example**
@@ -1678,7 +2095,48 @@ The following changes may be made under this subpart:
 
   A commencement clause states that the Act commences 6 months after Royal assent. If Royal assent is on 1 March 2020, this statement can be replaced with a statement that the Act commences on 1 September 2020.
 
-- (n) a provision in the nature of a transitional, savings, validation, or other similar provision that is contained in amending legislation may be incorporated as a provision of the legislation it amends, and all necessary consequential amendments may be made:
+- (ma) changes may be made to show the effect of [section 38](#DLM7298290):
+
+  **Example**
+
+  **Example**
+
+  A regulation refers to the Cats and Dogs Act 1908 (the **1908 Act**), which has been replaced by the Dogs and Cats Act 2020.
+
+  Under section 38(2), the reference in the regulation to the repealed 1908 Act is a reference to the Dogs and Cats Act 2020.
+
+  The regulation may be changed to refer to the Dogs and Cats Act 2020.
+
+- (mb) changes may be made to show the effect on the commencement of secondary legislation of [section 77](#LMS260423) (which, generally, defers or prevents commencement if the secondary legislation is not published):
+- (mc) changes may be made to show the effect of legislation that provides that—
+  - (i) a reference to a matter in other legislation is a reference to, or must be read as (or treated as), a reference to some other matter; or
+
+    **Example**
+
+    **Example**
+
+    The Dogs and Cats Act 2020 provides that, after it comes into force, a reference to “cats” in any other Act is a reference to “cats and dogs”.
+
+    The other Acts that refer to cats may be changed to refer to cats and dogs.
+
+  - (ii) the text of other legislation must be treated as amended, must have effect, or must be construed as if it had been amended in a specified way:
+- (n) a provision that is contained in amending legislation may be incorporated as a provision of the legislation it amends, and for that purpose,—
+  - (i) headings, subparts, Parts, schedules, provisions, and cross-references may be inserted, omitted, or changed in a manner that is consistent with current drafting practice; and
+  - (ii) the provision may be omitted from versions of the amending legislation; and
+  - (iii) all necessary consequential amendments may be made:
+
+  **Example**
+
+  **Example**
+
+  The XYZ Amendment Act 1924 (the **1924 Act**) amended the XYZ Act 1908 (the **1908 Act**). The 1924 Act includes some transitional and substantive provisions.
+
+  Under current drafting practice, an Act contains a schedule of transitional provisions and an associated section that gives effect to the schedule. In addition, the substantive provisions would be included in the principal Act itself rather than the amending Act (that is, included in the 1908 Act).
+
+  The transitional provisions may be moved into a new schedule of the 1908 Act. An associated section to give effect to the schedule may be added.
+
+  The substantive provisions may be moved into the 1908 Act together with appropriate headings and all necessary consequential amendments to reflect the move.
+
 - (o) changes may be made to show the effect of any amendment or repeal, and changes may be made that are purely consequential on any amendment made, by other legislation, to the legislation being changed:
 
   **Example**
@@ -1686,6 +2144,8 @@ The following changes may be made under this subpart:
   **Example**
 
   The heading to a section may be changed to reflect the effect of an amendment to the section.
+
+- (oa) changes may be made to omit a provision that is redundant or spent:
 
 **Changes to secondary legislation Titles**
 
@@ -1699,42 +2159,67 @@ The following changes may be made under this subpart:
 
   The “Exemptions Notice 2022”, made under the Dogs and Cats Act 2020, can be changed to the “Dogs and Cats (Exemptions) Notice 2022”.
 
+- (pa) changes may be made to the Title of agency-drafted legislation, so as to be consistent with current drafting practice:
+
 **Other consequential changes**
 
 - (q) changes may be made that are purely consequential on any other change authorised by this subpart.
 
+(2) The Chief Parliamentary Counsel may authorise the PCO to make the changes referred to in [section 87(1)(e)(i)](#DLM7298379) to a version of legislation only if they are satisfied that the administering agency for the legislation has agreed to the changes.
+
 2012 No 119 [s 25(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 87(1)(e): replaced, on 2 November 2026, by [section 34(1)](../2026/7-legislation-amendment-act-2026.md#LMS1012307) of the Legislation Amendment Act 2026 (2026 No 7).
+- Section 87(1)(ja): inserted, on 2 November 2026, by [section 34(2)](../2026/7-legislation-amendment-act-2026.md#LMS1012307) of the Legislation Amendment Act 2026 (2026 No 7).
+- Section 87(1)(ma): inserted, on 2 November 2026, by [section 34(3)](../2026/7-legislation-amendment-act-2026.md#LMS1012307) of the Legislation Amendment Act 2026 (2026 No 7).
+- Section 87(1)(mb): inserted, on 2 November 2026, by [section 34(3)](../2026/7-legislation-amendment-act-2026.md#LMS1012307) of the Legislation Amendment Act 2026 (2026 No 7).
+- Section 87(1)(mc): inserted, on 2 November 2026, by [section 34(3)](../2026/7-legislation-amendment-act-2026.md#LMS1012307) of the Legislation Amendment Act 2026 (2026 No 7).
+- Section 87(1)(n): replaced, on 2 November 2026, by [section 34(4)](../2026/7-legislation-amendment-act-2026.md#LMS1012307) of the Legislation Amendment Act 2026 (2026 No 7).
+- Section 87(1)(oa): inserted, on 2 November 2026, by [section 34(5)](../2026/7-legislation-amendment-act-2026.md#LMS1012307) of the Legislation Amendment Act 2026 (2026 No 7).
+- Section 87(1)(pa): inserted, on 2 November 2026, by [section 34(6)](../2026/7-legislation-amendment-act-2026.md#LMS1012307) of the Legislation Amendment Act 2026 (2026 No 7).
+- Section 87(2): inserted, on 2 November 2026, by [section 34(7)](../2026/7-legislation-amendment-act-2026.md#LMS1012307) of the Legislation Amendment Act 2026 (2026 No 7).
+
+</details>
 
 <a id="DLM7298380"></a>
 
-#### 88 Changes to numbering
+#### 88 References to numbered or renumbered provisions
 
-(1) For the purpose of making legislation easier to find, use, or understand, the Governor-General may, by Order in Council, authorise the PCO to—
+(1) If a provision of any legislation is numbered or renumbered as referred to in [section 87(1)(e)(i)](#DLM7298379), a reference in any legislation, other instrument, or other document to the provision is a reference to the provision as numbered or renumbered (unless the context otherwise requires).
 
-- (a) publish a version of any specified legislation with provisions numbered or renumbered in the manner indicated by the order; and
-- (b) publish a version of any other specified legislation, in the manner indicated by the order, so as to consequentially update any references in that legislation to those numbered or renumbered provisions.
-
-(2) An order under this section is secondary legislation (*see* this Part for publication requirements).
-
-2012 No 119 [s 25(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
+(2) In this section, **document** has the same meaning as in [section 4](../2006/69-evidence-act-2006.md#DLM393471) of the Evidence Act 2006.
 
 **Example**
 
-|  |  |  |
-| --- | --- | --- |
-| **Requirements under this Act for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | [s 69(1)(c)](#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | [s 114](#DLM7298429), Sch 1 [cl 32(1)(a)](#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | [ss 115](#DLM7298431), [116](#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
+**Example**
+
+A licence issued under the Dogs and Cats Act 2020 refers to section 19AA of that Act.
+
+When the PCO renumbers the provisions of the Act as referred to in section 87(1)(e)(i), section 19AA becomes section 25.
+
+The reference in the licence becomes a reference to section 25.
+
+<details><summary>Amendment history</summary>
+
+- Section 88: replaced, on 2 November 2026, by [section 35](../2026/7-legislation-amendment-act-2026.md#LMS1574375) of the Legislation Amendment Act 2026 (2026 No 7).
+
+</details>
 
 <a id="DLM7298381"></a>
 
 #### 89 Changes to format
 
-The Chief Parliamentary Counsel may authorise the PCO to make format changes to a version of legislation so that the format of the legislation is consistent with current drafting practice, or the format of the version of the legislation is easier to read or use according to the means used to read it, or both.
+The Chief Parliamentary Counsel may authorise the PCO to make format changes to a version of legislation so that the format of the legislation is consistent with current drafting practice, or the format of the version of the legislation is easier to read or use according to the means used to read it or use it, or both.
 
 2012 No 119 [s 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 89: amended, on 2 November 2026, by [section 36](../2026/7-legislation-amendment-act-2026.md#LMS1529255) of the Legislation Amendment Act 2026 (2026 No 7).
+
+</details>
 
 <a id="DLM7298382"></a>
 
@@ -1746,21 +2231,25 @@ For the purposes of amendments to, incorporation of, or reference to legislation
 
 <a id="DLM7298383"></a>
 
-#### 91 Changes to legislation to be noted on legislation website
+#### 91 Changes to legislation to be noted
 
-If changes authorised by this subpart are made, the PCO must—
+(1) If the PCO makes changes authorised by this subpart, the PCO must—
 
 - (a) indicate that fact in a suitable place in the legislation or otherwise on the legislation website; and
 - (b) outline in general terms, and in a suitable place in the legislation or otherwise on the legislation website, the changes made.
+
+(2) If an administering agency makes changes authorised by this subpart, the agency must, in accordance with a PCO notice and any direction given under [section 83AB](#LMS1696568),—
+
+- (a) indicate that fact in a suitable place in the legislation or otherwise on an Internet site on which it publishes its secondary legislation; and
+- (b) outline in general terms, and in a suitable place in the legislation or otherwise on the Internet site, the changes made.
+
+(3) The Chief Parliamentary Counsel may make a PCO notice for the purposes of subsection (2).
 
 2012 No 119 [s 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
 <details><summary>Amendment history</summary>
 
-- Section 91 heading: replaced, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
-- Section 91: amended, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
-- Section 91(a): amended, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
-- Section 91(b): amended, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 91: replaced, on 2 November 2026, by [section 37](../2026/7-legislation-amendment-act-2026.md#LMS1015407) of the Legislation Amendment Act 2026 (2026 No 7).
 
 </details>
 
@@ -1774,9 +2263,16 @@ If changes authorised by this subpart are made, the PCO must—
 
 (1) The purpose of this subpart is to enable revision of New Zealand’s legislation to be done progressively and systematically.
 
-(2) To that end, this subpart enables revision Bills to re-enact legislation, in an up-to-date and accessible form, but (except as authorised by this subpart) without changing its effect.
+(2) To that end, this subpart enables revision Bills to re-enact legislation in an up-to-date and accessible form.
 
 2012 No 119 [s 29(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 92(2): amended, on 2 November 2026, by [section 38(1)](../2026/7-legislation-amendment-act-2026.md#LMS1013455) of the Legislation Amendment Act 2026 (2026 No 7).
+- Section 92(2): amended, on 2 November 2026, by [section 38(2)](../2026/7-legislation-amendment-act-2026.md#LMS1013455) of the Legislation Amendment Act 2026 (2026 No 7).
+
+</details>
 
 <a id="DLM7298386"></a>
 
@@ -1791,9 +2287,15 @@ If changes authorised by this subpart are made, the PCO must—
 
 (3) This section is only a general guide to this subpart.
 
-(4) *See also* [sections 59 to 62](#DLM7298325), which provide for the interpretation of revision Acts.
+(4) *\[Repealed\]*
 
 2012 No 119 [s 29(1), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 93(4): repealed, on 2 November 2026, by [section 39](../2026/7-legislation-amendment-act-2026.md#LMS1015208) of the Legislation Amendment Act 2026 (2026 No 7).
+
+</details>
 
 <a id="DLM7298387"></a>
 
@@ -1834,34 +2336,50 @@ In this subpart, unless the context otherwise requires,—
 
 #### 96 Revision powers
 
-(1) The Chief Parliamentary Counsel must prepare revision Bills in accordance with the current revision programme and this section.
+(1) The Chief Parliamentary Counsel must prepare revision Bills in accordance with the current revision programme, this section, and any directions given under [section 83](#DLM7298370).
+
+**Drafting in accordance with current drafting practice**
 
 (2) A revision Bill may—
 
-- (a) revise the whole or part of 1 or more Acts, and for that purpose combine or divide Acts or parts of Acts:
+- (a) revise the whole or part of 1 or more Acts, and for that purpose combine or divide Acts or parts of Acts or incorporate Acts or parts of Acts into other Acts:
 - (b) adopt a Title that is different from the Title or Titles of the Acts or parts of Acts revised:
 - (c) omit redundant and spent provisions:
 - (d) renumber and rearrange provisions from the Acts or parts of Acts revised:
 - (e) make changes in language, format, and punctuation to achieve a clear, consistent, gender-neutral, and modern style of expression, to achieve consistency with current drafting style and format, and generally to express better the spirit and meaning of the law:
-- (f) include new or additional purpose provisions, outline or overview provisions, examples, diagrams, graphics, flowcharts, readers’ notes, lists of defined terms, and other similar devices to aid accessibility and readability:
+- (ea) make changes to promote legislation that is easy to find, use, and understand:
+- (f) include new or additional purpose provisions, outline or overview provisions, provisions about interpretation, examples, diagrams, graphics, flowcharts, readers’ notes, lists of defined terms, and other similar devices to aid accessibility and readability:
 - (g) include new or additional provisions alerting users of the revision to legislation that is not incorporated in the revision but is relevant to the subject matter of the revision:
 - (h) correct typographical, punctuation, and grammatical errors, and other similar errors:
 - (i) make consequential amendments to legislation that is not incorporated, or is incorporated only in part, in the revision:
 - (j) include any necessary repeals, transitional, savings, and related provisions.
 
+**Changing effect of legislation**
+
 (3) A revision Bill may also—
 
-- (a) make minor amendments to clarify Parliament’s intent, to resolve ambiguity, or to reconcile inconsistencies between provisions (or to do all of those things):
-- (b) update any monetary amount (other than an amount specified for the purpose of jurisdiction or an offence or penalty), having regard to movements in the Consumers Price Index over the relevant period, or provide for the amount to be prescribed by Order in Council:
-- (c) make minor amendments to update how provisions can be complied with, or operate, in a way that takes account of changes in technology if those amendments are consistent with the spirit and meaning of the law:
-- (d) for the purpose of enabling matters of general principle to be contained in Acts and matters of detail to be contained in secondary legislation,—
-  - (i) omit forms, schedules, or other matters of detail from the Acts or parts of Acts revised, and instead authorise those matters to be prescribed by or under secondary legislation:
+- (a) make amendments to do 1 or more of the following things:
+  - (i) clarify Parliament’s intent:
+  - (ii) resolve ambiguity:
+  - (iii) reconcile inconsistencies within the Acts or parts of Acts revised:
+  - (iv) promote consistency between the Acts or parts of Acts revised and other legislation:
+- (b) make amendments to reduce or avoid any of the following:
+  - (i) unduly onerous or burdensome requirements:
+  - (ii) unnecessary compliance costs:
+  - (iii) unnecessary costs of administering the legislation:
+  - (iv) conflicts or adverse interactions between legislation:
+- (c) for the purpose of ensuring the Acts or parts of Acts revised are fit for purpose, make amendments to update how provisions can be complied with, or operate, in a way that takes account of changes in technology, drafting practice, legislative design, or any other circumstances:
+- (d) update any monetary amount (including an amount specified for the purpose of jurisdiction or an offence or penalty):
+- (e) for the purpose of enabling matters of general principle to be contained in Acts and matters of detail to be contained in secondary legislation,—
+  - (i) omit forms, schedules, or other matters of detail from the Acts or parts of Acts revised and instead authorise those matters to be prescribed by or under secondary legislation:
   - (ii) include matters currently prescribed in secondary legislation made under the Acts or parts of Acts revised:
-  - (iii) make any other change that is necessary for the purpose of implementing subparagraph (i) or (ii) or that is consequential on doing so.
+- (f) make any other change that is necessary for the purpose of implementing paragraphs (a) to (e) or that is consequential on doing so.
 
-(3A) In subsection (3)(b), **Consumers Price Index** means the Consumers Price Index (all groups) published by Statistics New Zealand or, if that index ceases to be published, any measure certified by the Government Statistician as being equivalent to that index.
+**Changes under subpart 2**
 
-(4) A revision Bill must not change the effect of the law, except as authorised by subsection (3).
+(3A) *\[Repealed\]*
+
+(4) *\[Repealed\]*
 
 (5) The changes that may be made in a revision Bill include (without limitation) any of the changes that may be made under [subpart 2](#DLM7298371).
 
@@ -1869,8 +2387,16 @@ In this subpart, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 96(3)(b): amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
-- Section 96(3A): inserted, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
+- Section 96(1): amended, on 2 November 2026, by [section 40(1)](../2026/7-legislation-amendment-act-2026.md#LMS1013469) of the Legislation Amendment Act 2026 (2026 No 7).
+- Section 96(2) heading: inserted, on 2 November 2026, by [section 40(2)](../2026/7-legislation-amendment-act-2026.md#LMS1013469) of the Legislation Amendment Act 2026 (2026 No 7).
+- Section 96(2)(a): amended, on 2 November 2026, by [section 40(3)](../2026/7-legislation-amendment-act-2026.md#LMS1013469) of the Legislation Amendment Act 2026 (2026 No 7).
+- Section 96(2)(ea): inserted, on 2 November 2026, by [section 40(4)](../2026/7-legislation-amendment-act-2026.md#LMS1013469) of the Legislation Amendment Act 2026 (2026 No 7).
+- Section 96(2)(f): amended, on 2 November 2026, by [section 40(5)](../2026/7-legislation-amendment-act-2026.md#LMS1013469) of the Legislation Amendment Act 2026 (2026 No 7).
+- Section 96(3) heading: inserted, on 2 November 2026, by [section 40(6)](../2026/7-legislation-amendment-act-2026.md#LMS1013469) of the Legislation Amendment Act 2026 (2026 No 7).
+- Section 96(3): replaced, on 2 November 2026, by [section 40(6)](../2026/7-legislation-amendment-act-2026.md#LMS1013469) of the Legislation Amendment Act 2026 (2026 No 7).
+- Section 96(3A): repealed, on 2 November 2026, by [section 40(6)](../2026/7-legislation-amendment-act-2026.md#LMS1013469) of the Legislation Amendment Act 2026 (2026 No 7).
+- Section 96(4): repealed, on 2 November 2026, by [section 40(6)](../2026/7-legislation-amendment-act-2026.md#LMS1013469) of the Legislation Amendment Act 2026 (2026 No 7).
+- Section 96(5) heading: inserted, on 2 November 2026, by [section 40(6)](../2026/7-legislation-amendment-act-2026.md#LMS1013469) of the Legislation Amendment Act 2026 (2026 No 7).
 
 </details>
 
@@ -1880,54 +2406,67 @@ In this subpart, unless the context otherwise requires,—
 
 (1) A revision Bill must be in the form of a Bill suitable for introduction in the House of Representatives.
 
-(2) A revision Bill’s explanatory note must include a statement setting out, in general terms, the inconsistencies, anomalies, discrepancies, and omissions that were identified in the course of preparing the revision, and how they have been remedied in the Bill.
+(2) A revision Bill’s explanatory note must include (or link to)—
+
+- (a) a statement from the Chief Parliamentary Counsel that sets out the changes made under [section 96(3)](#DLM7298394) that, in their opinion, call for particular attention; and
+- (b) a statement that sets out, in general terms, any other changes made under that provision.
+
+(2A) For the purposes of subsection (2)(a), the Chief Parliamentary Counsel must have regard to [section 3(2)(e)](#DLM7298131), which refers to this Act supporting effective parliamentary and public scrutiny of legislation.
 
 (3) A revision Bill may be structured so that it is able to be divided into 2 or more Bills.
 
 2012 No 119 [s 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 97(2): replaced, on 2 November 2026, by [section 41](../2026/7-legislation-amendment-act-2026.md#LMS1014271) of the Legislation Amendment Act 2026 (2026 No 7).
+- Section 97(2A): inserted, on 2 November 2026, by [section 41](../2026/7-legislation-amendment-act-2026.md#LMS1014271) of the Legislation Amendment Act 2026 (2026 No 7).
+
+</details>
+
 <a id="DLM7298396"></a>
 
 #### 98 Certification of revision Bill
 
-(1) For the purposes of this subpart, the certifiers are the President of the Law Commission, the Solicitor-General, a retired Judge of the High Court nominated by the Attorney-General, and the Chief Parliamentary Counsel.
+(1) The Chief Parliamentary Counsel, and each chief executive of the administering agencies for the Acts or parts of Acts revised, must certify a revision Bill.
 
-(2) The Chief Parliamentary Counsel must submit a revision Bill to the certifiers for certification under this section.
+(2) The certifiers must certify the revision Bill if they are satisfied, after having regard to the purpose of this subpart set out in section 92, that the revision powers set out in section 96 have been exercised appropriately in the preparation of the revision, including that any changes made under [section 96(3)](#DLM7298394) are appropriate to include in a revision Bill.
 
-(3) The certifiers may certify a revision Bill if they are satisfied that—
-
-- (a) the revision powers set out in [section 96](#DLM7298394) have been exercised appropriately in the preparation of the revision; and
-- (b) the revision Bill does not change the effect of the law, except as authorised by [section 96(3)](#DLM7298394).
-
-(4) Before certifying a revision Bill, the certifiers may require the Chief Parliamentary Counsel to make whatever changes they consider necessary.
-
-(5) When a revision Bill has been certified, the Chief Parliamentary Counsel must give the revision Bill and certificate to the Attorney-General.
+(3) When a revision Bill has been certified, the Chief Parliamentary Counsel must give the revision Bill and certificate to the Attorney-General.
 
 2012 No 119 [s 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 98: replaced, on 2 November 2026, by [section 42](../2026/7-legislation-amendment-act-2026.md#LMS1013454) of the Legislation Amendment Act 2026 (2026 No 7).
+
+</details>
 
 <a id="DLM7298397"></a>
 
 #### 99 Amendments proposed by revision Bills
 
-(1) A revision Bill, as introduced, must not contain any proposed change to the effect of the law unless the amendment is authorised by [section 96](#DLM7298394).
-
-(2) However, nothing in this Act affects the powers of the House of Representatives to amend a revision Bill for any purpose and to pass it with amendment.
+Nothing in this Act affects the powers of the House of Representatives to amend a revision Bill for any purpose and to pass it with amendment.
 
 2012 No 119 [s 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 99: replaced, on 2 November 2026, by [section 42](../2026/7-legislation-amendment-act-2026.md#LMS1013454) of the Legislation Amendment Act 2026 (2026 No 7).
+
+</details>
 
 <a id="DLM7298398"></a>
 
 #### 100 PCO’s annual report may address matters relating to revision and editorial changes
 
-The PCO’s annual report under [section 43](../1989/44-public-finance-act-1989.md#DLM162464) of the Public Finance Act 1989 may (without limitation) make—
+<details><summary>Amendment history</summary>
 
-- (a) recommendations for the repeal of obsolete or redundant legislation or provisions of legislation, if their repeal is not suitable for inclusion in a revision; and
-- (b) recommendations for changes to 1 or more of the following:
-  - (i) the revision powers set out in [section 96](#DLM7298394):
-  - (ii) the powers under [subpart 2](#DLM7298371):
-  - (iii) the procedure for the certification of revision Bills.
+- Section 100: repealed, on 2 November 2026, by [section 42](../2026/7-legislation-amendment-act-2026.md#LMS1013454) of the Legislation Amendment Act 2026 (2026 No 7).
 
-2012 No 119 [s 30(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM7298399"></a>
 
@@ -2106,13 +2645,20 @@ The purpose of this Part is to support Parliament in overseeing and controlling 
 (2) However,—
 
 - (a) if a presentation exemption applies to secondary legislation (or a part of secondary legislation) under [Schedule 3](#DLM7298606), this requirement does not apply to that legislation or part; and
+- (aa) this requirement does not apply to secondary legislation made by resolution of the House of Representatives; and
+- (ab) this requirement does not apply to secondary legislation made under the Royal prerogative; and
 - (b) *see also* [section 161A](../2002/84-local-government-act-2002.md#LMS599195) of the Local Government Act 2002, which provides that this requirement does not apply to secondary legislation made by a local authority or a council-controlled organisation unless the empowering legislation (or other legislation) expressly requires presentation to the House of Representatives.
+
+(3) A failure to comply with subsection (1) does not invalidate any secondary legislation.
 
 2012 No 119 [s 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 114(2)(a): amended, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 114(2)(aa): inserted, on 2 November 2026, by [section 44(1)](../2026/7-legislation-amendment-act-2026.md#LMS1014493) of the Legislation Amendment Act 2026 (2026 No 7).
+- Section 114(2)(ab): inserted, on 2 November 2026, by [section 44(1)](../2026/7-legislation-amendment-act-2026.md#LMS1014493) of the Legislation Amendment Act 2026 (2026 No 7).
+- Section 114(3): inserted, on 2 November 2026, by [section 44(2)](../2026/7-legislation-amendment-act-2026.md#LMS1014493) of the Legislation Amendment Act 2026 (2026 No 7).
 
 </details>
 
@@ -2147,10 +2693,23 @@ This subpart applies to secondary legislation other than—
 
 (2) Legislation disallowed by a resolution ceases to have effect on the later of—
 
-- (a) the passing of the resolution; and
+- (a) the day after the day on which the resolution was passed; and
+
+  **Example**
+
+  **Guidance note**
+
+  Paragraph (a) refers to the calendar day on which the resolution was passed (rather than the sitting day).
+
 - (b) any date stated in the resolution as the date on which the legislation ceases to have effect.
 
 2012 No 119 [s 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 116(2)(a): replaced, on 2 November 2026, by [section 45](../2026/7-legislation-amendment-act-2026.md#LMS1559875) of the Legislation Amendment Act 2026 (2026 No 7).
+
+</details>
 
 <a id="DLM7298433"></a>
 
@@ -2208,7 +2767,9 @@ This subpart applies to secondary legislation other than—
 
 (1) A resolution or a motion that (whether itself or as a result of [section 117](#DLM7298433)) disallows, amends, or replaces secondary legislation under this subpart is secondary legislation (*see* [Part 3](#DLM7298343) for publication requirements).
 
-(2) For that purpose, the Clerk of the House of Representatives must lodge a copy of the resolution or notice of the motion with the PCO, and the PCO must publish it as if it had been drafted by the PCO, under [section 69(3)](#DLM7298353).
+(2) The Clerk of the House of Representatives must lodge a copy of the resolution or notice of the motion under [section 72A](#LMS1696513) (as if the Clerk were the administering agency).
+
+(2A) The PCO must publish the resolution or notice of motion under [section 69(1)(f)](#DLM7298353).
 
 (3) However, [sections 116(2)](#DLM7298432) and [117(2)](#DLM7298433) apply even if the copy or notice is not yet published.
 
@@ -2223,6 +2784,13 @@ This subpart applies to secondary legislation other than—
 | **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](#DLM7298525) | [s 114](#DLM7298429), Sch 1 [cl 32(1)(a)](#LMS7911) |
 | **Disallowance** | It is not disallowable | [ss 115](#DLM7298431), [116](#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 120(2): replaced, on 2 November 2026, by [section 46](../2026/7-legislation-amendment-act-2026.md#LMS1525490) of the Legislation Amendment Act 2026 (2026 No 7).
+- Section 120(2A): inserted, on 2 November 2026, by [section 46](../2026/7-legislation-amendment-act-2026.md#LMS1525490) of the Legislation Amendment Act 2026 (2026 No 7).
+
+</details>
 
 <a id="DLM7298438"></a>
 
@@ -2272,29 +2840,27 @@ If secondary legislation to which this subpart applies is not confirmed on or be
 
 <a id="DLM7298447"></a>
 
-#### 125 Usual effect of revocation if not confirmed by deadline
+#### 125 Effect of revocation if not confirmed by deadline
 
 (1) If unconfirmed legislation is revoked by [section 123](#DLM7298445), the following applies on and from the deadline:
 
-- (a) any duties, levies, or road user charges imposed under the unconfirmed legislation are cancelled and, if paid, must be refunded (except as set out in subsection (2)); and
+- (a) *\[Repealed\]*
 - (b) any other legislation that was previously amended, repealed, or revoked by the unconfirmed legislation is restored or revived (as it was immediately before it was amended, repealed, or revoked); and
 - (c) the restoration or revival takes effect at the time the unconfirmed legislation is revoked; and
 - (d) revocation of the unconfirmed legislation does not otherwise affect its previous operation or anything done or suffered under it.
 
-(2) Subsection (1)(a) does not apply to any of the following:
+(2) *\[Repealed\]*
 
-- (a) *\[Repealed\]*
-- (b) orders made under [section 5(1)](../1976/71-energy-resources-levy-act-1976.md#DLM439852) of the Energy Resources Levy Act 1976; or
-- (c) fees or charges to which [section 270(4) to (6)](../1998/110-land-transport-act-1998.md#DLM2214276) of the Land Transport Act 1998 applies; or
-- (d) levy rates set by regulations made under [section 41(1)(e)](../2008/89-waste-minimisation-act-2008.md#DLM1154618) of the Waste Minimisation Act 2008.
-
-(3) However, this section does not apply if the unconfirmed legislation is made under an empowering provision listed in [Part 2](#DLM7298611) of Schedule 4.
+(3) *\[Repealed\]*
 
 2012 No 119 [ss 47G–47I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
 <details><summary>Amendment history</summary>
 
-- Section 125(2)(a): repealed, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
+- Section 125 heading: amended, on 2 November 2026, by [section 47(1)](../2026/7-legislation-amendment-act-2026.md#LMS1014794) of the Legislation Amendment Act 2026 (2026 No 7).
+- Section 125(1)(a): repealed, on 2 November 2026, by [section 47(2)](../2026/7-legislation-amendment-act-2026.md#LMS1014794) of the Legislation Amendment Act 2026 (2026 No 7).
+- Section 125(2): repealed, on 2 November 2026, by [section 47(2)](../2026/7-legislation-amendment-act-2026.md#LMS1014794) of the Legislation Amendment Act 2026 (2026 No 7).
+- Section 125(3): repealed, on 2 November 2026, by [section 47(2)](../2026/7-legislation-amendment-act-2026.md#LMS1014794) of the Legislation Amendment Act 2026 (2026 No 7).
 
 </details>
 
@@ -2302,11 +2868,13 @@ If secondary legislation to which this subpart applies is not confirmed on or be
 
 #### 126 Effect on some legislation of not being confirmed by deadline (whether or not earlier revoked)
 
-(1) This section applies to unconfirmed legislation made under an empowering provision listed in [Part 2](#DLM7298611) of Schedule 4 (whether it is revoked before the deadline or on the deadline by [section 123](#DLM7298445)).
+<details><summary>Amendment history</summary>
 
-(2) The legislation is taken, on and from the deadline, to have been invalid for any previous period for which it purported to be in force.
+- Section 126: repealed, on 2 November 2026, by [section 48](../2026/7-legislation-amendment-act-2026.md#LMS1015446) of the Legislation Amendment Act 2026 (2026 No 7).
 
-2012 No 119 [s 47D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS150786"></a>
 
@@ -2347,17 +2915,69 @@ The objective of the PCO is to promote high-quality legislation that is easy to 
 
 #### 130 Functions of PCO
 
-The functions of the PCO are—
+(1) The functions of the PCO are as follows:
 
-- (a) to draft, publish, and consolidate legislation (including, where appropriate, with aids for users and supporting documents) for the purposes of [Part 3](#DLM7298343):
-- (b) to revise Acts in accordance with the current revision programme (as provided in [subpart 3](#DLM7298384) of Part 3):
-- (c) to examine all local Bills and private Bills, and those Members’ Bills that the Attorney-General directs be examined, and to report to the Attorney-General on their effect (in particular, on whether they affect the rights of the Crown or the public and on their relationship to other legislation):
-- (d) to advise departments and agencies on the drafting and publication of secondary legislation that is not drafted by the PCO:
-- (e) to provide guidance and other support for, and keep under review, practices relating to the design, drafting, and publication of legislation:
-- (f) to perform any other functions set out in this Act or any other legislation:
-- (g) to perform the other functions relating to the drafting and publication of legislation that the Attorney-General directs be performed by the PCO.
+**Drafting**
+
+- (a) to draft legislation under [Part 3](#DLM7298343):
+
+**Publishing, consolidating, and providing access**
+
+- (b) to publish and consolidate legislation under [Part 3](#DLM7298343):
+- (c) to publish minimum legislative information under [Part 3](#DLM7298343):
+- (d) to establish and maintain the legislation website, including as a single point of access to the following:
+  - (i) legislation, including agency-published legislation:
+  - (ii) information relevant to that legislation:
+- (e) to maintain on the legislation website a record of administering agencies for legislation (including, if reasonably necessary, to decide which agency or person is recorded as the administering agency):
+
+**Exercising other aspects of stewardship**
+
+- (f) to provide advice and guidance on, and other support in relation to,—
+  - (i) the design, drafting, and publication of legislation, including legislation that is not drafted or published by the PCO; and
+  - (ii) making that agency-published legislation easy to find, use, and understand, including by making it accessible from the legislation website; and
+  - (iii) the duties imposed on administering agencies under this Act:
+- (g) to keep under review practices relating to the design, drafting, and publication of, and access to, legislation:
+
+**Other functions**
+
+- (h) to revise Acts in accordance with the current revision programme (as provided in [subpart 3](#DLM7298384) of Part 3):
+- (i) to examine all local Bills and private Bills, and those Members’ Bills that the Attorney-General directs be examined, and to report to the Attorney-General on their effect (in particular, on whether they affect the rights of the Crown or the public and on their relationship to other legislation):
+- (j) to provide services to facilitate, support, or assist with the design, drafting, publication, notification, and presentation of, and access to, legislation:
+- (k) to perform and exercise the functions, powers, and duties conferred or imposed on it by or under this Act or any other legislation:
+- (l) to perform the other functions that the Attorney-General directs the PCO to perform under subsection (3).
+
+(2) Subsection (1)(b) to (e) includes publishing or otherwise making available information or other aids to assist users to find, use, and understand legislation.
+
+**Example**
+
+**Example**
+
+The PCO may publish or otherwise make available a prospective consolidation of an Act to show the law as it would be amended by—
+
+- amendments in a Bill; or
+- amendments in an amendment Act that have not yet come into force.
+
+(3) The Attorney-General may direct the PCO to perform any additional function that is consistent with the PCO’s objective.
+
+(4) The Attorney-General must consult with the PCO before giving the direction.
+
+(5) As soon as practicable after giving the direction, the Attorney-General must—
+
+- (a) publish it in the *Gazette*; and
+- (b) present a copy of it to the House of Representatives.
+
+(6) In this section, **legislation**—
+
+- (a) has the meaning set out in [section 5(1)](#DLM7298133); and
+- (b) includes proposed legislation and amendments to proposed legislation.
 
 2012 No 119 [s 59](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 130: replaced, on 2 November 2026, by [section 49](../2026/7-legislation-amendment-act-2026.md#LMS1009428) of the Legislation Amendment Act 2026 (2026 No 7).
+
+</details>
 
 <a id="DLM7298454"></a>
 
@@ -2373,12 +2993,24 @@ The functions of the PCO are—
 
 **confidential communications** includes—
 
+- (aaa) communications between any client of the PCO and any counsel in the PCO that relate to any legislative proposal, whether before or after drafting instructions are received by the PCO:
 - (a) drafting instructions received by the PCO and communications between any client of the PCO and any counsel in the PCO that relate to the subject matter of the instructions:
 - (b) drafts of legislation prepared by or on behalf of the PCO
 
-**counsel** includes a person who holds a legal qualification referred to in [section 137(2)](#DLM7298468) and is working for the PCO as a contractor or secondee in relation to the drafting of legislation.
+**counsel** includes—
+
+- (a) an employee of the PCO who holds a legal qualification referred to in [section 137(2)](#DLM7298468); and
+- (b) a person who holds a legal qualification referred to in [section 137(2)](#DLM7298468) and is working for the PCO as a contractor or secondee in relation to the drafting of legislation; and
+- (c) an employee, a contractor, or a secondee of the PCO who is working under the supervision of a person who is a counsel under paragraph (a) or (b).
 
 2012 No 119 [s 61](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 131(3) **confidential communications** paragraph (aaa): inserted, on 2 November 2026, by [section 50(1)](../2026/7-legislation-amendment-act-2026.md#LMS1016045) of the Legislation Amendment Act 2026 (2026 No 7).
+- Section 131(3) **counsel**: replaced, on 2 November 2026, by [section 50(2)](../2026/7-legislation-amendment-act-2026.md#LMS1016045) of the Legislation Amendment Act 2026 (2026 No 7).
+
+</details>
 
 ### Powers of Chief Parliamentary Counsel
 
@@ -2396,7 +3028,7 @@ The Chief Parliamentary Counsel has all the powers that are reasonably necessary
 
 (1) The Chief Parliamentary Counsel—
 
-- (a) may, either generally or particularly, delegate in writing to any employee of the PCO any of the functions, duties, and powers of the Chief Parliamentary Counsel, including functions, duties, and powers delegated to the Chief Parliamentary Counsel under any legislation:
+- (a) may, either generally or particularly, delegate in writing to any employee of the PCO, or any person working for the PCO as a contractor or secondee, any of the functions, duties, and powers of the Chief Parliamentary Counsel, including functions, duties, and powers delegated to the Chief Parliamentary Counsel under any legislation:
 - (b) must ensure that an appropriate delegation is at all times in place under this section to enable a person to act in place of the Chief Parliamentary Counsel during any absence or incapacity of the Chief Parliamentary Counsel or during any vacancy in the office of Chief Parliamentary Counsel.
 
 (2) The person to whom any functions, duties, or powers are delegated may perform those functions, or exercise those duties or powers, in the same manner and with the same effect as if they had been conferred on that person directly by this Act and not by delegation.
@@ -2412,7 +3044,16 @@ The Chief Parliamentary Counsel has all the powers that are reasonably necessary
 
 (6) No delegation affects or prevents the exercise of any function, responsibility, duty, or power by the Chief Parliamentary Counsel, or affects the responsibility of the Chief Parliamentary Counsel for the actions of any person acting under the delegation.
 
+(7) The Chief Parliamentary Counsel may delegate the power to make an access notice only if the Attorney-General has given their consent (and the duty under subsection (1)(b) applies in relation to that power only if the consent has been given).
+
 2012 No 119 [s 63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 133(1)(a): amended, on 2 November 2026, by [section 51(1)](../2026/7-legislation-amendment-act-2026.md#LMS1431797) of the Legislation Amendment Act 2026 (2026 No 7).
+- Section 133(7): inserted, on 2 November 2026, by [section 51(2)](../2026/7-legislation-amendment-act-2026.md#LMS1431797) of the Legislation Amendment Act 2026 (2026 No 7).
+
+</details>
 
 <a id="DLM7298464"></a>
 
@@ -2520,9 +3161,15 @@ The Chief Parliamentary Counsel has all the powers that are reasonably necessary
 
 #### 140 Chief Parliamentary Counsel acts as employer
 
-The Chief Parliamentary Counsel has all the rights, duties, and powers of an employer in respect of the parliamentary counsel and other employees for whom the Chief Parliamentary Counsel is responsible.
+The Chief Parliamentary Counsel has all the rights, duties, and powers of an employer in respect of parliamentary counsel and other employees for whom the Chief Parliamentary Counsel is responsible.
 
 2012 No 119 [s 71](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 140: amended, on 2 November 2026, by [section 52](../2026/7-legislation-amendment-act-2026.md#LMS1529256) of the Legislation Amendment Act 2026 (2026 No 7).
+
+</details>
 
 <a id="DLM7298472"></a>
 
@@ -2593,9 +3240,13 @@ The Chief Parliamentary Counsel must put in place a procedure that provides for�
 
 <a id="DLM7298478"></a>
 
-#### 146 Protection from liability
+#### 146 Protection from liability for Chief Parliamentary Counsel, PCO employees, contractors, and secondees
 
-(1) This section applies to the Chief Parliamentary Counsel and every employee of the PCO.
+(1) This section applies to—
+
+- (a) the Chief Parliamentary Counsel; and
+- (b) every employee of the PCO; and
+- (c) every contractor or secondee of the PCO.
 
 (2) No proceeding may be brought against any person to whom this section applies for—
 
@@ -2603,6 +3254,37 @@ The Chief Parliamentary Counsel must put in place a procedure that provides for�
 - (b) any act done or omitted by the PCO, or by the person, in good faith in the performance or exercise (or intended performance or exercise) of the functions, duties, or powers of the PCO or the Chief Parliamentary Counsel.
 
 2012 No 119 [s 76](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 146 heading: amended, on 2 November 2026, by [section 53(1)](../2026/7-legislation-amendment-act-2026.md#LMS1025656) of the Legislation Amendment Act 2026 (2026 No 7).
+- Section 146(1): replaced, on 2 November 2026, by [section 53(2)](../2026/7-legislation-amendment-act-2026.md#LMS1025656) of the Legislation Amendment Act 2026 (2026 No 7).
+
+</details>
+
+<a id="LMS1696784"></a>
+
+#### 146A PCO may rely on material made available by agencies and is not liable for its contents, accuracy, or validity
+
+(1) This section applies in relation to the following material:
+
+- (a) agency-drafted legislation that the PCO publishes under [section 69](#DLM7298353):
+- (b) minimum legislative information that the PCO publishes under [section 69](#DLM7298353):
+- (c) agency-published legislation in respect of which the PCO provides access from the legislation website under [section 130(1)(d)](#DLM7298453):
+- (d) information that is relevant to legislation in respect of which the PCO provides access from the legislation website under [section 130(1)(d)](#DLM7298453) if the information is prepared or generated by a person other than the PCO.
+
+(2) The PCO—
+
+- (a) may act in reliance on the material that is made available to the PCO; and
+- (b) is not liable for—
+  - (i) the content, accuracy, or validity of the material; or
+  - (ii) any error or omission in or arising from the material (or in connection with an administering agency’s acts or omissions under this Act).
+
+<details><summary>Amendment history</summary>
+
+- Section 146A: inserted, on 2 November 2026, by [section 54](../2026/7-legislation-amendment-act-2026.md#LMS1025657) of the Legislation Amendment Act 2026 (2026 No 7).
+
+</details>
 
 <a id="DLM7298479"></a>
 
@@ -2612,118 +3294,67 @@ The Chief Parliamentary Counsel must put in place a procedure that provides for�
 
 <a id="DLM7298481"></a>
 
-#### 147 Regulations
+#### 147 General regulations
 
-(1) The Governor-General may, by Order in Council made on the recommendation of the Attorney-General, make regulations for 1 or more of the following purposes:
+(1) The Governor-General may, by Order in Council made on the recommendation of the Attorney-General, make regulations for all or any of the following purposes:
 
-**Requirements for publication on and after main commencement date**
-
-- (a) prescribing additional minimum legislative information for the purposes of the definition of that term in [section 5(1)](#DLM7298133):
-- (b) prescribing information for the purposes of the obligation for the PCO to notify the making of secondary legislation in the *Gazette* under [section 69](#DLM7298353):
-- (c) prescribing minimum requirements for the manner in which secondary legislation, or a part of secondary legislation, must be published, notified, or otherwise made available for the purpose of the applicable publication requirements under [section 74(1)](#LMS260122) (but only for empowering provisions that—
-  - (i) are enacted on or after the main commencement date; or
-  - (ii) were enacted before the main commencement date and are specified in the regulations as ones to which [section 74(1)(aa)](#LMS260122) applies); or
-  - (iii) are in this Act:
-- (d) prescribing any instrument of the Crown for the purposes of paragraph (d) of the definition of relevant central government entity in [section 77](#LMS260423) (as in force on the main commencement date):
-
-**Requirements for publication and lodgement for publication on and after publication commencement date**
-
-- (e) requiring makers of secondary legislation not drafted by the PCO to lodge with the PCO for publication specified updates or corrections to minimum legislative information that is published under this Act:
-- (f) specifying, for the purposes of [section 70(1)(c)](#DLM7298354), the secondary legislation for which a consolidation must be published under this Act if the legislation is amended:
-- (g) in respect of a consolidation required by regulations made under paragraph (f), specifying, for the purpose of [section 71(1)](#DLM7298355), when the PCO must electronically publish the consolidation:
-- (h) prescribing, for the purposes of any requirement for something to be lodged with the PCO for publication under this Act,—
-  - (i) by whom, when, where, and how the thing must be lodged (including, in the case of amendments, whether they must be lodged as amendments, as consolidations, or in both forms):
-  - (ii) the form, format, method, or medium that must be used in connection with the lodgement (which may be an electronic lodgement system):
-  - (iii) what information or other evidence or documents must be provided in connection with the thing that is lodged or the lodgement (including any certification or information, such as the date on which secondary legislation is made):
-  - (iv) requirements with which information, evidence, or documents that are provided in connection with lodgement must comply:
-  - (v) by whom, when, where, and how any updates or corrections must be made to the thing that must be lodged (and prescribing any other matters under this paragraph in relation to those updates or corrections):
-- (i) authorising the PCO to determine or prescribe, whether by notice or by setting the requirements of an electronic lodgement system, any of the matters under paragraph (h):
-- (j) determining what lodgement requirements imposed under the regulations are the standard requirements for lodgement for the purposes of subsection (6)(a):
-- (k) exempting (on terms and conditions, if any) secondary legislation from any or all of—
-  - (i) the requirements to lodge and publish particular minimum legislative information:
-  - (ii) the requirements relating to lodgement and publication that are prescribed under paragraphs (e) to (j):
-  - (iii) the prohibition on coming into force before publication under [section 73](#LMS260120), including to allow a period of exemption for things properly lodged with the PCO for publication generally or in specified circumstances:
-  - (iv) any other requirements as to how or when to lodge or publish under this Act:
-- (l) prescribing, for the purpose of [section 76](#LMS260414), minimum requirements for the manner in which secondary legislation, or a part of secondary legislation, must be published, notified, or otherwise made available for the purpose of any publication exemptions:
-- (m) imposing requirements concerning the manner in which legislation and minimum legislative information are to be made available to the public under [section 72](#DLM7298356):
-- (n) specifying features by which an electronic document or a printed document is identifiable as an official version for the purpose of [section 78](#DLM7298365), including (without limitation) by—
+- (a) providing for anything this Act says may or must be provided for by regulations:
+- (b) providing for any requirement for an administering agency to publish, make available, facilitate access to, or lodge legislation or information or to notify the making of legislation, including—
+  - (i) by whom, when, where, and how the legislation or information must be published, made available, made accessible, or lodged or the making of the legislation must be notified:
+  - (ii) the form, format, method, or medium that must be used (which may be an electronic system):
+  - (iii) the layout or method of presentation of the legislation or information:
+  - (iv) specifications, standards, or other requirements for any Internet site an administering agency uses for the purposes of this Act (for example, specifications or standards relating to accessibility, usability, and security):
+  - (v) what information or other evidence or documents must be provided in connection with publishing, making available, facilitating access to, or lodging the legislation or information or notifying the making of the legislation:
+  - (vi) requirements with which the information, evidence, or documents must comply:
+  - (vii) requirements for complying with New Zealand’s international obligations to promote the transparency of legislation (for example, requiring an explanation of the purpose of, and the rationale for, the secondary legislation):
+  - (viii) by whom, when, where, and how any changes must be made to the information (and prescribing any other matters under this paragraph in relation to those changes):
+  - (ix) authorising signatures and formal or introductory parts to be omitted from published legislation:
+- (c) providing for applications or other process requirements in connection with the PCO or the Chief Parliamentary Counsel performing or exercising any function, duty, or power under this Act:
+- (d) exempting (on terms and conditions, if any) secondary legislation from any or all of the requirements under this Act to publish, make available, facilitate access to, or lodge the legislation or information relevant to the legislation or to notify the making of the legislation, including granting a publication exemption, an MLI exemption, or a consolidation exemption:
+- (e) disapplying (on terms and conditions, if any) secondary legislation from the effect of [section 77](#LMS260423), including to allow a period of disapplication in specified circumstances:
+- (f) specifying features by which an electronic document or a printed document is identifiable as an official version for the purpose of [section 78](#DLM7298365), including (without limitation) by—
   - (i) imposing requirements as to the form of official versions of legislation:
-  - (ii) providing how official versions of legislation in an electronic form can be authenticated:
+  - (ii) providing how official versions of legislation in an electronic form may be authenticated:
+- (g) authorising the Chief Parliamentary Counsel to determine or prescribe, whether by access notice or by setting the requirements of an electronic system, any of the matters under paragraphs (a) to (f) and (i):
+- (h) providing for—
+  - (i) matters contemplated by [subpart 2](#DLM7298563) of Part 1 of Schedule 1 (which deals with the transition to publication under this Act); and
+  - (ii) transitional and savings provisions in connection with regulations referred to in [clause 15(7)](#LMS43303) of Schedule 1:
+- (i) providing for anything incidental that is necessary for carrying out, or giving full effect to, this Act.
 
-**Fees**
+(2) The Attorney-General must, before making a recommendation for regulations under subsection (1)(g), be satisfied that the subject matter is appropriate to be dealt with in an access notice (or by the requirements of an electronic system) rather than being dealt with in the regulation itself.
 
-- (o) requiring the payment of fees and charges to the PCO to perform or exercise any function, duty, or power under this Act in relation to a discretionary publication request (and authorising the PCO not to act until a required amount is paid to it):
-- (p) prescribing the amounts of those fees and charges or the manner in which those fees and charges are to be calculated:
-- (q) authorising the PCO to require payment of any costs incurred by the PCO in connection with a discretionary publication request to the PCO:
-- (r) authorising the PCO to waive or refund, in whole or in part and with or without conditions set by the regulations, payment of fees, charges, or costs:
+(3) Subsection (4) applies to—
 
-**Other matters**
+- (a) the Attorney-General before they make a recommendation for regulations that grant an exemption under subsection (1)(d) or disapply the effect of [section 77](#LMS260423) under subsection (1)(e); or
+- (b) the Chief Parliamentary Counsel before they make an access notice that grants an exemption under subsection (1)(d) or disapplies the effect of [section 77](#LMS260423) under subsection (1)(e).
 
-- (s) providing for matters contemplated by [subpart 2](#DLM7298563) of Part 1 of Schedule 1 (which deals with the transition to publication under this Act), including—
-  - (i) deadlines and classes of secondary legislation to which those deadlines apply:
-  - (ii) dates and classes of secondary legislation (which may include all secondary legislation that is not listed or published on a particular date) for the purposes of revocations under that subpart:
-  - (iii) any matters set out in paragraphs (a) to (l) that are relevant to minimum legislative information or secondary legislation that is lodged under that subpart:
-- (t) providing for any other matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
-
-(2) The Attorney-General must, before making a recommendation to specify an empowering provision under subsection (1)(c)(ii), be satisfied that the maker of the secondary legislation under that empowering provision has recommended that [section 74(1)(aa)](#LMS260122) apply to the empowering provision.
-
-(3) The Attorney-General must, before making a recommendation in relation to an exemption under subsection (1)(k),—
+(4) The Attorney-General or Chief Parliamentary Counsel must—
 
 - (a) have regard to the purpose of this Act; and
-- (b) be satisfied that there is good reason for granting the exemption that outweighs the interests of the public in having the requirement met; and
-- (c) be satisfied that the extent of the exemption is not broader than is reasonably necessary to address the matters that gave rise to the exemption.
+- (b) be satisfied that there is good reason for granting the exemption (or disapplying the effect of [section 77](#LMS260423)) that outweighs the interests of the public in having the requirement met (or in the application of section 77); and
+- (c) be satisfied that the extent of the exemption or disapplication is not broader than is reasonably necessary to address the matters that gave rise to the exemption or disapplication.
 
-(4) If the Attorney-General makes a recommendation in relation to an exemption under subsection (1)(k), the Attorney-General’s reasons for making the recommendation (including why the exemption is appropriate) must be published together with the regulations.
+(5) If the Attorney-General makes a recommendation for regulations under subsection (1)(d) or (e), the Attorney-General’s reasons for making the recommendation (including why the exemption or disapplication is appropriate) must be published together with the regulations.
 
-(5) The Attorney-General must, before making a recommendation in relation to regulations under subsection (1)(s), have regard to the purpose of [subpart 2](#DLM7298563) of Part 1 of Schedule 1 set out in [clause 11](#LMS41170) of that schedule.
+(6) If the Chief Parliamentary Counsel makes an access notice that grants an exemption under subsection (1)(d) or disapplies the effect of [section 77](#LMS260423) under subsection (1)(e), the Chief Parliamentary Counsel’s reasons for making the access notice (including why the exemption or disapplication is appropriate) must be published together with the access notice.
 
-(6) In this section, **discretionary publication request** means any of the following requests to the PCO:
+(7) The Attorney-General must, before making a recommendation for regulations under subsection (1)(h), have regard to the purpose of [subpart 2](#DLM7298563) of Part 1 of Schedule 1 set out in [clause 11](#LMS41170) of that schedule.
 
-- (a) to publish secondary legislation that does not meet the prescribed standard requirements for lodgement:
-- (b) to make an editorial change under [subpart 2](#DLM7298371) of Part 3.
-
-(7) Any fee, charge, or cost payable to the PCO is recoverable by the PCO in any court of competent jurisdiction as a debt due to the PCO.
-
-(7A) Regulations made under this section are secondary legislation (*see* [Part 3](#DLM7298343) for publication requirements).
-
-(7B) If regulations made under subsection (1)(i) authorise the PCO to determine or prescribe matters by notice,—
-
-- (a) a notice made under the regulations is secondary legislation (*see* [Part 3](#DLM7298343) for publication requirements); and
-- (b) the regulations must contain a statement to that effect.
-
-(8) References to sections of this Act (or to terms) in subsection (1)(f) to (l) are to sections as in force (and to terms as defined) on and after the publication commencement date.
-
-(9) In this section, **main commencement date** and **publication commencement date** have the meanings set out in [clause 2](#DLM7298528) of Schedule 1.
+(8) Regulations made under this section are secondary legislation (*see* [Part 3](#DLM7298343) for publication requirements).
 
 **Example**
 
 |  |  |  |
 | --- | --- | --- |
-| **Requirements under this Act for secondary legislation referred to in subsection (7A)** |  |  |
+| **Requirements under this Act for secondary legislation made under this section** |  |  |
 | **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | [s 69(1)(c)](#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | [s 114](#DLM7298429), Sch 1 [cl 32(1)(a)](#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | [ss 115](#DLM7298431), [116](#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
-
-**Example**
-
-|  |  |  |
-| --- | --- | --- |
-| **Requirements under this Act for secondary legislation referred to in subsection (7B)(a)** |  |  |
-| **Publication** | See the relevant publication, presentation, and disallowance table in the secondary legislation referred to in subsection (7A) | [ss 73](#LMS260120), [74](#LMS260122), Sch 1 [cl 14](#LMS208655) |
-| **Presentation** | The Minister must present it to the House of Representatives, unless a transitional exemption applies under [Schedule 1](#DLM7298525) | [s 114](#DLM7298429), Sch 1 [cl 32](#LMS7911) |
+| **Presentation** | The Minister must present it to the House of Representatives | [s 114](#DLM7298429) |
 | **Disallowance** | It may be disallowed by the House of Representatives | [ss 115](#DLM7298431), [116](#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
-- Section 147(1)(c): amended, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
-- Section 147(1)(c)(i): inserted, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
-- Section 147(1)(c)(ii): inserted, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
-- Section 147(1)(c)(iii): inserted, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
-- Section 147(2): replaced, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
-- Section 147(7A): inserted, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
-- Section 147(7B): inserted, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 147: replaced, on 2 November 2026, by [section 55](../2026/7-legislation-amendment-act-2026.md#LMS1015591) of the Legislation Amendment Act 2026 (2026 No 7).
 
 </details>
 
@@ -2763,6 +3394,37 @@ The Chief Parliamentary Counsel must put in place a procedure that provides for�
 
 </details>
 
+<a id="LMS1696943"></a>
+
+#### 148 Regulations for fees and costs in connection with PCO’s functions (other than its core drafting function)
+
+(1) The Governor-General may, by Order in Council, make regulations for all or any of the following purposes:
+
+- (a) requiring the payment of fees to the PCO for the PCO or the Chief Parliamentary Counsel to perform or exercise any function, power, or duty under this Act:
+- (b) prescribing the amounts of those fees or the manner in which those fees are to be ascertained:
+- (c) authorising the PCO to require payment of any costs incurred for the PCO or the Chief Parliamentary Counsel in performing or exercising any function, power, or duty under this Act:
+- (d) authorising the PCO to refund or waive, in whole or in part and on any conditions as may be prescribed, payment of a fee or cost payable by any 1 or more named persons.
+
+(2) The reference to the PCO’s functions in subsection (1)(a) and (c) does not include a function performed only under [section 67(1)(a), (c), or (d)](#DLM7298346) (which relates to the PCO’s core drafting function).
+
+(3) Regulations made under this section are secondary legislation (*see* [Part 3](#DLM7298343) for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Requirements under this Act for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | [s 69(1)(c)](#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | [s 114](#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | [ss 115](#DLM7298431), [116](#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 148: inserted, on 2 November 2026, by [section 57](../2026/7-legislation-amendment-act-2026.md#LMS1015591) of the Legislation Amendment Act 2026 (2026 No 7).
+
+</details>
+
 ### Review of revision programme provisions
 
 <details><summary>Amendment history</summary>
@@ -2789,6 +3451,190 @@ Section 148 repealed.
 
 *\[Repealed\]*
 
+<a id="LMS1697146"></a>
+
+#### 149 PCO or Chief Parliamentary Counsel may refuse to act if fee or costs are not paid
+
+The PCO or the Chief Parliamentary Counsel may refuse to perform or exercise a function, power, or duty until the fee and costs prescribed by the regulations (if any) are paid.
+
+<details><summary>Amendment history</summary>
+
+- Section 149: inserted, on 2 November 2026, by [section 57](../2026/7-legislation-amendment-act-2026.md#LMS1015591) of the Legislation Amendment Act 2026 (2026 No 7).
+
+</details>
+
+<a id="LMS1697147"></a>
+
+#### 150 Fees and costs recoverable as debt due
+
+The PCO may recover in any court of competent jurisdiction as a debt due any fee or costs payable to it under the regulations.
+
+<details><summary>Amendment history</summary>
+
+- Section 150: inserted, on 2 November 2026, by [section 57](../2026/7-legislation-amendment-act-2026.md#LMS1015591) of the Legislation Amendment Act 2026 (2026 No 7).
+
+</details>
+
+<a id="LMS1697148"></a>
+
+#### 151 Administering agency may be required to pay levy in connection with PCO’s functions (other than its core drafting function)
+
+(1) An administering agency must, if required by regulations made under this section, pay to the PCO a levy prescribed by the regulations.
+
+(2) The Governor-General may, by Order in Council made on the recommendation of the Attorney-General, make regulations providing for the levy.
+
+(3) A levy may be prescribed on the basis that the following costs should be met fully out of the levy:
+
+- (a) a portion of the costs of the PCO in performing or exercising its functions, powers, and duties under this Act, where the size of the portion to be met by levies under this Act is determined by the Attorney-General; and
+- (b) the costs of collecting the levy money.
+
+(4) The reference to the PCO’s functions in subsection (3) does not include a function performed only under [section 67(1)(a), (c), or (d)](#DLM7298346) (which relates to the PCO’s core drafting function).
+
+(5) A levy may be prescribed on the basis that any actual cost that could have been, but has not been, recovered as a levy shortfall for a year may be recovered (along with any financing charge) over any period of up to 5 years.
+
+(6) The regulations may—
+
+- (a) specify the class or classes of administering agencies that are required to pay a levy:
+- (b) specify the amount of a levy, or method of calculating or ascertaining the amount of a levy:
+- (c) include in a levy, or provide for the inclusion in a levy of, any shortfall in recovering the actual costs:
+- (d) refund, or provide for refunds of, any over-recovery of the actual costs:
+- (e) provide for the payment and collection of a levy:
+- (f) provide different levies for different classes of administering agencies:
+- (g) specify the financial year or part financial year to which a levy applies, and apply that levy to that financial year or part financial year and each subsequent financial year until the levy is revoked or replaced:
+- (h) require payment of a levy for a financial year or part financial year, irrespective of the fact that the regulations may be made after that financial year has commenced.
+
+(7) If a person is in 2 or more classes of administering agencies in respect of which different levies have been prescribed, the person must pay each of those levies (unless the regulations provide otherwise).
+
+(8) The PCO may recover in any court of competent jurisdiction as a debt due any unpaid levy.
+
+(9) The PCO, or any other person prescribed for the purposes of this subsection, must ensure that—
+
+- (a) each levy payment is paid into a Crown Bank Account and is separately accounted for; or
+- (b) by the 20th day of the month after the month in which the PCO receives a levy payment, the levy payment is paid into a Crown Bank Account.
+
+(10) Regulations made under this section are secondary legislation (*see* [Part 3](#DLM7298343) for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Requirements under this Act for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | [s 69(1)(c)](#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | [s 114](#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | [ss 115](#DLM7298431), [116](#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 151: inserted, on 2 November 2026, by [section 57](../2026/7-legislation-amendment-act-2026.md#LMS1015591) of the Legislation Amendment Act 2026 (2026 No 7).
+
+</details>
+
+### Access notices
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 2 November 2026, by [section 57](../2026/7-legislation-amendment-act-2026.md#LMS1015591) of the Legislation Amendment Act 2026 (2026 No 7).
+
+</details>
+
+<a id="LMS1697150"></a>
+
+#### 152 Regulations may provide for access notices
+
+(1) The Chief Parliamentary Counsel may make an access notice for the purpose of regulations made under [section 147(1)(g)](#DLM7298481).
+
+(2) A regulation that provides for an access notice may provide for any requirements in relation to the notice or its creation.
+
+(3) A reference to anything being done under regulations made under this Act includes anything done under an access notice.
+
+(4) An access notice has effect only to the extent that a regulation refers to it.
+
+(5) A breach of an access notice is a breach of the regulation that provides for the notice.
+
+(6) If a regulation provides for an access notice,—
+
+- (a) an access notice made under the regulation is secondary legislation (*see* [Part 3](#DLM7298343) for publication requirements); and
+- (b) the regulation must contain a statement to that effect.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Requirements under this Act for secondary legislation referred to in subsection (6)(a)** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | [s 69(1)(c)](#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives, unless it is excluded by [section 114(2)](#DLM7298429) of the Legislation Act 2019 | [s 114](#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives, unless it is excluded by [section 115](#DLM7298431) of the Legislation Act 2019 | [ss 115](#DLM7298431), [116](#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 152: inserted, on 2 November 2026, by [section 57](../2026/7-legislation-amendment-act-2026.md#LMS1015591) of the Legislation Amendment Act 2026 (2026 No 7).
+
+</details>
+
+### Orders that may revoke secondary legislation or other instruments
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 2 November 2026, by [section 57](../2026/7-legislation-amendment-act-2026.md#LMS1015591) of the Legislation Amendment Act 2026 (2026 No 7).
+
+</details>
+
+<a id="LMS1697152"></a>
+
+#### 153 Power to revoke secondary legislation and other instruments
+
+(1) The Governor-General may, by Order in Council, on the recommendation of the Attorney-General, revoke any secondary legislation or other instrument.
+
+(2) Before making a recommendation, the Attorney-General must be satisfied that the secondary legislation or other instrument is redundant, is spent, has ceased to have effect, or is no longer required.
+
+(3) This section is in addition to any other power to revoke the secondary legislation or other instrument.
+
+(4) An order made under this section is secondary legislation (*see* [Part 3](#DLM7298343) for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](#DLM7298431), [116](#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 153: inserted, on 2 November 2026, by [section 57](../2026/7-legislation-amendment-act-2026.md#LMS1015591) of the Legislation Amendment Act 2026 (2026 No 7).
+
+</details>
+
+### PCO notices
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 2 November 2026, by [section 57](../2026/7-legislation-amendment-act-2026.md#LMS1015591) of the Legislation Amendment Act 2026 (2026 No 7).
+
+</details>
+
+<a id="LMS1697155"></a>
+
+#### 154 Chief Parliamentary Counsel may make PCO notices
+
+(1) The Chief Parliamentary Counsel may make a PCO notice for the purpose of providing for anything this Act says may or must be provided for by a PCO notice.
+
+(2) The Chief Parliamentary Counsel must, as soon as practicable after a PCO notice is made, publish the notice on an Internet site maintained by, or on behalf of, the PCO.
+
+(3) A PCO notice that revokes another PCO notice that applies for the purposes of [section 67(1)(d)(iii)](#DLM7298346) or [69(1)(e)](#DLM7298353) must not come into force earlier than 3 months after the revocation notice is made unless the administering agency agrees to it coming into force on an earlier date.
+
+(4) In subsection (3), **administering agency**, in relation to a PCO notice that is being revoked, means the administering agency for the secondary legislation to which the notice relates.
+
+<details><summary>Amendment history</summary>
+
+- Section 154: inserted, on 2 November 2026, by [section 57](../2026/7-legislation-amendment-act-2026.md#LMS1015591) of the Legislation Amendment Act 2026 (2026 No 7).
+
+</details>
+
 <a id="DLM7298525"></a>
 
 ## Schedule 1 Transitional, savings, and related provisions
@@ -2807,7 +3653,7 @@ This Part contains transitional and savings provisions as follows:
 
 - (a) [clause 2](#DLM7298528) provides definitions:
 - (b) [subpart 1](#DLM7298543) relates to the interpretation principles and rules in [Part 2](#DLM7298188) of this Act:
-- (c) [subpart 2](#DLM7298563) relates to new and existing secondary legislation and when it and its minimum legislative information must be published under [Part 3](#DLM7298343) of this Act:
+- (c) [subpart 2](#DLM7298563) relates to the publication of new and existing secondary legislation under [Part 3](#DLM7298343) of this Act:
 - (d) [subpart 3](#DLM7298578) relates to general drafting and publication matters in [Part 3](#DLM7298343) of this Act:
 - (e) *\[Repealed\]*
 - (f) [subpart 5](#DLM7298594) relates to Parliament’s oversight of secondary legislation under [Part 5](#DLM7298426) of this Act:
@@ -2815,6 +3661,7 @@ This Part contains transitional and savings provisions as follows:
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 clause 1(c): replaced, on 2 November 2026, by [section 58(1)](../2026/7-legislation-amendment-act-2026.md#LMS1009429) of the Legislation Amendment Act 2026 (2026 No 7).
 - Schedule 1 clause 1(e): repealed, on 17 March 2026, by [section 58(2)](../2026/7-legislation-amendment-act-2026.md#LMS1009429) of the Legislation Amendment Act 2026 (2026 No 7).
 
 </details>
@@ -2825,19 +3672,19 @@ This Part contains transitional and savings provisions as follows:
 
 In this Part,—
 
-**list deadline**, for secondary legislation, is the deadline that applies to it under [clause 15(5)](#LMS43303)
+**main commencement date** means 28 October 2021
 
-**list exemption** means an exemption of that type that is, on and after the publication commencement date, referred to in [section 69(2)](#DLM7298353)
+**publication commencement date** means the date on which [section 19](../2026/7-legislation-amendment-act-2026.md#LMS1009425) of the Legislation Amendment Act 2026 comes into force
 
-**main commencement date** means the date on which [section 10](59-legislation-repeals-and-amendments-act-2019.md#LMS265622) of the Legislation (Repeals and Amendments) Act 2019 (which repeals the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)) comes into force
-
-**publication commencement date** means the date on which [section 17](59-legislation-repeals-and-amendments-act-2019.md#LMS265647) of the Legislation (Repeals and Amendments) Act 2019 comes into force (which brings into force the amendments requiring centralised publication as set out in [Schedule 2](59-legislation-repeals-and-amendments-act-2019.md#LMS265913) of the Legislation (Repeals and Amendments) Act 2019)
-
-**publication exemption** means an exemption of that type that is, on and after the publication commencement date, referred to in [section 69(2)](#DLM7298353)
-
-**publication deadline**, for secondary legislation, is the deadline that applies to it under [clause 16(5)](#LMS46000)
+**publication deadline**, for secondary legislation, is the deadline that applies to it under [clause 15(8)](#LMS43303)
 
 **regulations** has the meaning set out in [clause 11(2)](#LMS41170).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 2: replaced, on 2 November 2026, by [section 58(3)](../2026/7-legislation-amendment-act-2026.md#LMS1009429) of the Legislation Amendment Act 2026 (2026 No 7).
+
+</details>
 
 <a id="DLM7298543"></a>
 
@@ -2942,10 +3789,17 @@ Section 26 of the Acts Interpretation Act 1908 as set out in [Schedule 2](https:
 
 (1) The purpose of this subpart is to—
 
-- (a) provide for orderly transitional arrangements for the application of this Act to secondary legislation that is not published on the legislation website at the publication commencement date; and
+- (a) provide for orderly transitional arrangements for the application of this Act to agency-published legislation; and
 - (b) otherwise clarify the Act’s application to secondary legislation.
 
-(2) *See also* [section 147(1)(s)](#DLM7298481), which provides for regulations to be made for the purposes of this subpart (the **regulations**).
+(2) *See also* [section 147(1)(h)](#DLM7298481), which provides for regulations to be made for the purposes of this subpart (the **regulations**).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 11(1)(a): replaced, on 2 November 2026, by [section 58(4)](../2026/7-legislation-amendment-act-2026.md#LMS1009429) of the Legislation Amendment Act 2026 (2026 No 7).
+- Schedule 1 clause 11(2): replaced, on 2 November 2026, by [section 58(5)](../2026/7-legislation-amendment-act-2026.md#LMS1009429) of the Legislation Amendment Act 2026 (2026 No 7).
+
+</details>
 
 <a id="LMS45998"></a>
 
@@ -2958,24 +3812,27 @@ Section 26 of the Acts Interpretation Act 1908 as set out in [Schedule 2](https:
   - (ii) amendments will be made, by another Act, to identify empowering provisions that empower the making of secondary legislation; and
   - (iii) instruments made under those empowering provisions will be secondary legislation for the purposes of this Act (for example, for interpretation and disallowance purposes); but
   - (iv) existing publication requirements previously set out in the empowering legislation will generally continue to apply to the secondary legislation at that time under [Part 3](#DLM7298343) (*see* [sections 73](#LMS260120) and [74](#LMS260122), as in force on the main commencement date, and [clause 14](#LMS208655)); and
-- (b) on the publication commencement date, [Part 3](#DLM7298343) is amended (*see* [Schedule 2](59-legislation-repeals-and-amendments-act-2019.md#LMS265913) of the Legislation (Repeals and Amendments) Act 2019) and this subpart and the regulations provide for an orderly transition of secondary legislation to the publication requirements set out in this Act as follows:
-  - (i) [Part 3](#DLM7298343)’s requirements for makers to lodge secondary legislation and minimum legislative information with the PCO for publication apply, but are modified by the list exemptions and publication exemptions in [clauses 15](#LMS43303) and [16](#LMS46000), as set out below; and
+- (b) on the publication commencement date, [Part 3](#DLM7298343) is amended (*see* the [Legislation Amendment Act 2026](../2026/7-legislation-amendment-act-2026.md#LMS1009407)) and this subpart and the regulations provide for an orderly transition of secondary legislation to the new requirements under Part 3 as follows:
+  - (i) the requirements for administering agencies under [Part 3](#DLM7298343) apply, but are modified by [clause 15](#LMS43303), as set out below; and
+  - (ii) until the publication deadline set under this subpart, the existing publication requirements generally continue to apply to secondary legislation that is made under an existing empowering provision; but
+  - (iii) on the publication deadline, the new requirements under [Part 3](#DLM7298343) apply (and both in force and new secondary legislation must be published in accordance with the new requirements); and
+  - (iv) after a date set under this subpart, secondary legislation may be revoked if it is not published in accordance with the new requirements.
 
-  **List deadline step (clause 15)**
+  **Example**
 
-  - (ii) until the list deadline set by or under this subpart, a list exemption applies, and the existing publication requirements generally continue to apply, under [clause 15](#LMS43303) despite the publication commencement date; but
-  - (iii) minimum legislative information for classes of secondary legislation will be required to be lodged with the PCO by that list deadline (so that a complete list of secondary legislation may be published on the legislation website); and
-  - (iv) on the list deadline, the list exemption ceases and, after that, minimum legislative information for both existing and new secondary legislation must be lodged with the PCO for publication under [Part 3](#DLM7298343); and
-  - (v) after a date set under this subpart, secondary legislation that is not listed may be revoked; and
+  **Guidance note**
 
-  **Publication deadline step (clause 16)**
+  *See also* clause 37, which provides that [section 77](#LMS260423) applies only to secondary legislation that is made after that section comes into force. In summary, section 77 provides that secondary legislation does not commence until it is electronically published.
 
-  - (vi) until the publication deadline set under this subpart, a publication exemption applies under [clause 16](#LMS46000) (so that the text of the secondary legislation need not be lodged with the PCO for publication); but
-  - (vii) classes of secondary legislation will be required to be lodged with the PCO for publication by the publication deadline; and
-  - (viii) on the publication deadline, the publication exemption ceases and, after that, both existing and new secondary legislation must be lodged with the PCO for publication under [Part 3](#DLM7298343); and
-  - (ix) after a date set under this subpart, secondary legislation that is not published on the legislation website may be revoked.
+  Clause 37 and [section 77](#LMS260423) come into force on a date set by Order in Council (or, if an order is not made, on the fifth anniversary of Royal assent of the [Legislation Amendment Act 2026](../2026/7-legislation-amendment-act-2026.md#LMS1009407)).
 
 (2) This is a guide only to the general scheme and effect of this subpart.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 12(1)(b): replaced, on 2 November 2026, by [section 58(6)](../2026/7-legislation-amendment-act-2026.md#LMS1009429) of the Legislation Amendment Act 2026 (2026 No 7).
+
+</details>
 
 <a id="LMS45999"></a>
 
@@ -3038,7 +3895,7 @@ The order is secondary legislation.
 
 #### 14 Existing requirements continued as applicable publication requirements on main commencement date
 
-(1) This clause applies, for the purposes of [section 74(1)(a)](#LMS260122), to empowering provisions that are enacted before the main commencement date.
+(1) This clause applies, for the purposes of [section 74(1)(a)](#LMS260122) (as in force on the main commencement date), to empowering provisions that are enacted before the main commencement date.
 
 (2) For the purposes of the applicable publication requirements under that paragraph (as in force on the main commencement date),—
 
@@ -3048,95 +3905,145 @@ The order is secondary legislation.
   - (iii) any necessary modifications in light of other amendments made to the legislation on or after the main commencement date; and
 - (b) the PCO must publish those applicable publication requirements, on the legislation website, by publishing either a link to the previous provision that set out that requirement or the record made under paragraph (a).
 
+(2A) Despite subclause (2)(b), on and after the publication commencement date, the PCO may, but is not required to, publish the applicable publication requirements as referred to in that paragraph.
+
 (3) Nothing in this clause limits the information that the PCO may record and publish in relation to an Act in relation to an empowering provision (for example, as an aid to assist users to understand how this Act applies to secondary legislation).
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 clause 14(1): amended, on 2 November 2026, by [section 58(7)](../2026/7-legislation-amendment-act-2026.md#LMS1009429) of the Legislation Amendment Act 2026 (2026 No 7).
 - Schedule 1 clause 14(2)(a)(i): amended, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
+- Schedule 1 clause 14(2A): inserted, on 2 November 2026, by [section 58(8)](../2026/7-legislation-amendment-act-2026.md#LMS1009429) of the Legislation Amendment Act 2026 (2026 No 7).
 - Schedule 1 clause 14(3): inserted, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
 <a id="LMS43303"></a>
 
-#### 15 Maker must lodge minimum legislative information before list deadline (if clause applies)
+#### 15 How administering agency must publish existing agency-published legislation before, on, and after publication deadline
 
-(1) This clause applies to secondary legislation on and after the publication commencement date if—
+(1) This clause applies to agency-published legislation on and after the publication commencement date if it is made—
 
-- (a) it is made before the list deadline; and
-- (b) it is not already required to be published by the PCO under [Part 3](#DLM7298343) before that list deadline.
+- (a) before the publication deadline; and
+- (b) under an empowering provision that was enacted before the publication commencement date.
 
-(2) Until the list deadline,—
+**Example**
 
-- (a) a list exemption applies to the secondary legislation; and
-- (b) the maker must continue to comply with the applicable publication requirements (to the extent required by [section 73](#LMS260120), as in force immediately before the publication commencement date); but
-- (c) those applicable publication requirements are treated as satisfied if—
-  - (i) the minimum legislative information for the secondary legislation is, with the agreement of the PCO, instead lodged with the PCO for publication; and
-  - (ii) the maker complies with the minimum requirements for publication set by regulations made under this Act that are applicable (if any).
+**Guidance note**
 
-(3) The maker must, before the list deadline, lodge the minimum legislative information for the secondary legislation with the PCO for publication in accordance with the regulations (unless the secondary legislation ceases to be in force before the list deadline).
+This clause does not apply to agency-published legislation that is made under an empowering provision that was enacted after the publication commencement date. New [sections 73 to 76](#LMS260120) apply to that legislation without modification.
 
-(4) The secondary legislation is revoked on a date specified in the regulations if—
+This clause also does not apply to agency-published legislation that is made on or after the publication deadline. Again, new [sections 73 to 76](#LMS260120) apply to that legislation without modification.
 
-- (a) its minimum legislative information is not lodged with the PCO for publication; and
+(2) Before the publication deadline,—
+
+- (a) new [sections 73 to 76](#LMS260120) do not apply; and
+- (b) instead, the existing publication requirements (if any) continue to apply.
+
+(3) However, on or before the publication deadline, the administering agency must publish the following in accordance with new [sections 73(2) and (3)](#LMS260120) and [74(2)](#LMS260122) (unless a publication exemption applies):
+
+- (a) either or both of—
+  - (i) the secondary legislation (as originally made) and every amending instrument (if any); or
+  - (ii) a consolidation of the secondary legislation that incorporates all of the amendments made by every amending instrument:
+- (b) the MLI for the secondary legislation:
+- (c) the MLI for every amending instrument published under paragraph (a)(i).
+
+(4) If the administering agency complies with subclause (3)(a)(ii), it may, but is not required to, publish under subclause (3) the secondary legislation (as originally made) or any amending instrument that is incorporated into the consolidation.
+
+(5) Subclauses (3), (4), and (6) do not apply if the secondary legislation is revoked before the publication deadline.
+
+(6) On and after the publication deadline,—
+
+- (a) the administering agency must continue to publish the secondary legislation and its MLI under new [section 75](#LMS260406), applied as if the legislation had been first published under new [section 74](#LMS260122) (unless a publication exemption applies); and
+- (b) the administering agency must also continue to publish on an Internet site the secondary legislation (as originally made) and every amending instrument made before the publication deadline if—
+  - (i) the administering agency complies with subclause (3)(a)(ii) (and not subclause (3)(a)(i)); and
+  - (ii) that legislation was published, immediately before the publication deadline, on an Internet site maintained by, or on behalf of, the administering agency; and
+- (c) if an amending instrument is made after the publication deadline, the administering agency must publish a consolidation of the secondary legislation that is amended under new [section 73(1)(c)](#LMS260120) (unless a consolidation exemption applies); and
+- (d) new [sections 73 to 76](#LMS260120) otherwise apply subject to subclauses (3) and (4) and paragraphs (a) to (c) and the modifications (if any) prescribed by the regulations.
+
+(7) The secondary legislation is revoked on a date specified in the regulations if—
+
+- (a) the requirements that apply under subclause (3) have not been complied with; and
 - (b) it is of a class that is specified by the regulations as being revoked on that date.
 
-(5) The list deadline for secondary legislation is—
+(8) In this clause, the **publication deadline** for secondary legislation is—
 
 - (a) the first anniversary of the publication commencement date (unless paragraph (b) or (c) applies); or
-- (b) a deadline after the publication commencement date and no later than the fifth anniversary of the publication commencement date that is set by the regulations for the relevant class of secondary legislation; or
-- (c) a deadline earlier than a deadline under paragraph (a) or (b) that is set by agreement between the maker and the Chief Parliamentary Counsel.
+- (b) a deadline set by the regulations for the relevant class of secondary legislation that is later than the first anniversary of the publication commencement date (unless paragraph (c) applies); or
+- (c) a deadline earlier than a deadline under paragraphs (a) and (b) that is set by agreement between the administering agency and the Chief Parliamentary Counsel.
 
-(6) For the purposes of subclause (2)(b), in relation to the applicable publication requirements for secondary legislation with international transparency obligations,—
+(9) In this clause, a reference to—
 
-- (a) [sections 75 to 77](#LMS260406) continue to apply (as in force immediately before the publication commencement date):
-- (b) any direction made under [section 76](#LMS260414) (or previously under [section 36E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) or [36F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012) continues in force, and may continue to be amended or revoked as if section 76 were still in force:
-- (c) any regulations made for the purposes of the definition of relevant central government entity continue in force, and may continue to be amended or revoked as if [section 147(1)(d)](#DLM7298481) were still in force.
+- (a) a **new** provision (for example, new [section 73](#LMS260120)) is a reference to that provision as in force on and after the publication commencement date:
+- (b) a **former** provision (for example, former [section 73](#LMS260120)) is a reference to that provision as in force immediately before the publication commencement date.
+
+(10) In this clause, the **existing publication requirements** for secondary legislation are former [sections 73 to 75](#LMS260120) and [clause 14](#LMS208655).
+
+**Example**
+
+**Guidance note**
+
+The existing publication requirements require the maker of the secondary legislation to comply with certain applicable publication requirements. Generally, the requirements are either—
+
+- the minimum requirements that apply under the [Legislation (Publication) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md#LMS470228); or
+- the requirements recorded and published by the PCO under [clause 14](#LMS208655).
+
+For each empowering provision, *see* the note about these requirements under the provision.
+
+(11) In this clause, **amending instrument** means secondary legislation that amends other secondary legislation.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 15(6)(b): amended, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
+- Schedule 1 clause 15: replaced, on 2 November 2026, by [section 58(9)](../2026/7-legislation-amendment-act-2026.md#LMS1009429) of the Legislation Amendment Act 2026 (2026 No 7).
 
 </details>
 
 <a id="LMS46000"></a>
 
-#### 16 Maker must lodge secondary legislation for full publication before publication deadline (if clause applies)
+#### 16 Legislation (Publication) Regulations 2021 saved
 
-(1) This clause applies to secondary legislation on and after the publication commencement date if—
+(1) For the purposes of [clause 15](#LMS43303), the [Legislation (Publication) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md#LMS470228), as in force immediately before the publication commencement date,—
 
-- (a) it is made before the publication deadline; and
-- (b) it is not already required to be published by the PCO under [Part 3](#DLM7298343) before that publication deadline.
+- (a) continue in force; but
+- (b) may be amended, revoked, or replaced under [section 147](#DLM7298481).
 
-(2) A publication exemption applies to the secondary legislation until the publication deadline (*see* [section 76](#LMS260414), as in force on the publication commencement date, for the publication obligations that instead apply).
+(2) However, [Part 2](../../../secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md#LMS471910) of the Legislation (Publication) Regulations 2021 is revoked.
 
-(3) The maker must, before the publication deadline, lodge the secondary legislation with the PCO for publication in accordance with the regulations (unless the secondary legislation ceases to be in force before the publication deadline).
+2026-11-02
 
-(4) The secondary legislation is revoked on a date specified in the regulations if—
+[Legislation (Publication) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md#LMS470228)
 
-- (a) the legislation is not lodged with the PCO for publication; and
-- (b) it is of a class that is specified by the regulations as being revoked on that date.
+Part 2 revoked on the publication commencement date (see clause 2)
 
-(5) The publication deadline for secondary legislation is—
+<details><summary>Amendment history</summary>
 
-- (a) a deadline set by the regulations for the relevant class of secondary legislation; or
-- (b) an earlier deadline set by agreement between the maker and the Chief Parliamentary Counsel.
+- Schedule 1 clause 16: replaced, on 2 November 2026, by [section 58(9)](../2026/7-legislation-amendment-act-2026.md#LMS1009429) of the Legislation Amendment Act 2026 (2026 No 7).
+
+</details>
 
 <a id="LMS46001"></a>
 
 #### 17 Publication of information and secondary legislation to which this subpart applies
 
-The PCO must publish the minimum legislative information, and the secondary legislation, that is lodged under this subpart when required to do so by the regulations (but need not do so before that time).
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 17: repealed, on 2 November 2026, by [section 58(9)](../2026/7-legislation-amendment-act-2026.md#LMS1009429) of the Legislation Amendment Act 2026 (2026 No 7).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS46002"></a>
 
 #### 18 Application of subpart 1 of Part 3 of this Act
 
-The following sections do not apply to minimum legislative information lodged, or required to be lodged, under [clause 15](#LMS43303) or secondary legislation lodged, or required to be lodged, under [clause 16](#LMS46000) (except as provided in the regulations):
+<details><summary>Amendment history</summary>
 
-- (a) [section 71](#DLM7298355) (how and when PCO must publish legislation and consolidations of legislation):
-- (b) [section 73](#LMS260120) (secondary legislation does not commence until published):
-- (c) any other sections of [subpart 1](#DLM7298344) of Part 3 of this Act that are specified in the regulations.
+- Schedule 1 clause 18: repealed, on 2 November 2026, by [section 58(9)](../2026/7-legislation-amendment-act-2026.md#LMS1009429) of the Legislation Amendment Act 2026 (2026 No 7).
+
+</details>
+
+*\[Repealed\]*
 
 ### Other transitional matters
 
@@ -3147,7 +4054,9 @@ The following sections do not apply to minimum legislative information lodged, o
 (1) The purpose of this clause is to facilitate an orderly implementation of this Act by enabling amendments that—
 
 - (a) ensure that instruments are secondary legislation under this Act if they have, or any part of them has, legislative effect (and exclude instruments from being secondary legislation if no part of them has legislative effect); and
-- (ab) if they are secondary legislation, ensure that this Act applies appropriately to them; and
+- (ab) ensure that this Act applies appropriately to secondary legislation, which includes enabling amendments—
+  - (i) to support the legislation website as a single point of access; and
+  - (ii) to otherwise facilitate access to the secondary legislation; and
 - (b) are consistent with the purpose of this Act.
 
 (2) The Governor-General may, by Order in Council made on the recommendation of the Attorney-General, make regulations for any 1 or more of the following purposes:
@@ -3157,12 +4066,23 @@ The following sections do not apply to minimum legislative information lodged, o
 - (c) to amend [Schedule 3](#DLM7298606) of this Act to insert, delete, or amend an exemption from this Act:
 - (d) to make another amendment to legislation that is necessary or desirable—
   - (i) as a consequence of an instrument, or a class of instruments, being secondary legislation or not (for example, to delete any reference to disallowable instruments or to insert publication or notification requirements for instruments that are not secondary legislation); or
-  - (ii) to ensure that this Act applies appropriately in relation to the instrument (for example, to clarify the maker of the instrument or to permit the instrument to continue to come into force despite not yet being published); or
+  - (ii) to clarify the maker of the instrument; or
+  - (iia) to permit the instrument to continue to come into force despite not yet being published; or
+  - (iib) to modify requirements for publishing, making available, or facilitating access to the instrument; or
+  - (iic) to modify requirements relating to when the instrument applies or comes into force; or
+  - (iid) to change the type of instrument (for example, to change an approval to a notice); or
+  - (iie) to clarify provisions that provide for mixed powers (for example, to divide a mixed power into 2 separate powers); or
   - (iii) as a consequence of another amendment authorised by this clause (for example, to update the legislation to reflect changed section references or procedural requirements).
+
+(2A) In subclause (2)(d)(iie), a **mixed power** is a power—
+
+- (a) to make instruments that are secondary legislation; and
+- (b) to make other instruments.
 
 (3) The Attorney-General may make a recommendation under this clause only after—
 
 - (a) consulting the committee of the House of Representatives that is responsible for the review of secondary legislation; and
+- (ab) consulting the administering agencies for the legislation to which the regulations relate; and
 - (b) having regard to the purpose of this clause.
 
 (4) Regulations made under this clause are secondary legislation (*see* [Part 3](#DLM7298343) for publication requirements).
@@ -3188,8 +4108,16 @@ Or earlier by OIC. See section 2(1)(b) of Legislation (Repeals and Amendments) A
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 19 heading: amended, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
-- Schedule 1 clause 19(1)(ab): inserted, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
+- Schedule 1 clause 19(1)(ab): replaced, on 2 November 2026, by [section 58(10)](../2026/7-legislation-amendment-act-2026.md#LMS1009429) of the Legislation Amendment Act 2026 (2026 No 7).
 - Schedule 1 clause 19(2): replaced, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
+- Schedule 1 clause 19(2)(d)(ii): replaced, on 2 November 2026, by [section 58(11)](../2026/7-legislation-amendment-act-2026.md#LMS1009429) of the Legislation Amendment Act 2026 (2026 No 7).
+- Schedule 1 clause 19(2)(d)(iia): inserted, on 2 November 2026, by [section 58(11)](../2026/7-legislation-amendment-act-2026.md#LMS1009429) of the Legislation Amendment Act 2026 (2026 No 7).
+- Schedule 1 clause 19(2)(d)(iib): inserted, on 2 November 2026, by [section 58(11)](../2026/7-legislation-amendment-act-2026.md#LMS1009429) of the Legislation Amendment Act 2026 (2026 No 7).
+- Schedule 1 clause 19(2)(d)(iic): inserted, on 2 November 2026, by [section 58(11)](../2026/7-legislation-amendment-act-2026.md#LMS1009429) of the Legislation Amendment Act 2026 (2026 No 7).
+- Schedule 1 clause 19(2)(d)(iid): inserted, on 2 November 2026, by [section 58(11)](../2026/7-legislation-amendment-act-2026.md#LMS1009429) of the Legislation Amendment Act 2026 (2026 No 7).
+- Schedule 1 clause 19(2)(d)(iie): inserted, on 2 November 2026, by [section 58(11)](../2026/7-legislation-amendment-act-2026.md#LMS1009429) of the Legislation Amendment Act 2026 (2026 No 7).
+- Schedule 1 clause 19(2A): inserted, on 2 November 2026, by [section 58(12)](../2026/7-legislation-amendment-act-2026.md#LMS1009429) of the Legislation Amendment Act 2026 (2026 No 7).
+- Schedule 1 clause 19(3)(ab): inserted, on 2 November 2026, by [section 58(13)](../2026/7-legislation-amendment-act-2026.md#LMS1009429) of the Legislation Amendment Act 2026 (2026 No 7).
 - Schedule 1 clause 19(4): amended, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
 - Schedule 1 clause 19(5): amended, on 17 March 2026, by [section 58(14)](../2026/7-legislation-amendment-act-2026.md#LMS1009429) of the Legislation Amendment Act 2026 (2026 No 7).
 - Schedule 1 clause 19(5): amended, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
@@ -3200,31 +4128,44 @@ Or earlier by OIC. See section 2(1)(b) of Legislation (Repeals and Amendments) A
 
 #### 20 Transitional application of publication responsibilities
 
-(1) [Section 69](#DLM7298353), and other publication or notification responsibilities for the PCO under [Part 3](#DLM7298343) (as in force on the main commencement date), do not apply to—
+(1) [Section 69](#DLM7298353), and other publication responsibilities for the PCO under Part 3 of this Act, do not apply to—
 
-- (a) Bills that were introduced before 5 August 2013 (or amendments to those Bills):
-- (b) Acts that ceased to be in force before 5 August 2013:
-- (c) secondary legislation that ceases to be in force before 5 August 2013:
+- (a) Bills that were introduced before 1 January 2008 (or amendments to those Bills):
+- (b) Acts that ceased to be in force before 1 January 2008:
+- (c) secondary legislation that ceased to be in force before 1 January 2008:
 - (d) minimum legislative information for that secondary legislation.
 
-(2) [Section 69](#DLM7298353), and other publication responsibilities for the PCO under [Part 3](#DLM7298343) (as in force on and from the publication commencement date), continue to not apply to the things set out in subclause (1), but also do not apply to—
-
-- (a) secondary legislation that ceases to be in force before the list deadline (and was not required to be published by the PCO before that date):
-- (b) minimum legislative information for that secondary legislation.
+(2) However, the PCO may publish any of that legislation (or proposed legislation) under [Part 3](#DLM7298343) of this Act if it thinks fit.
 
 (3) [Sections 75 to 77](#LMS260406) (as in force on the main commencement date) do not apply to secondary legislation made before 30 December 2018.
 
-(4) [Section 73](#LMS260120) (as inserted by [Schedule 2](59-legislation-repeals-and-amendments-act-2019.md#LMS265913) of the Legislation (Repeals and Amendments) Act 2019) does not apply to any secondary legislation that is made before that section comes into force.
+(4) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 20(1): replaced, on 2 November 2026, by [section 58(15)](../2026/7-legislation-amendment-act-2026.md#LMS1009429) of the Legislation Amendment Act 2026 (2026 No 7).
+- Schedule 1 clause 20(2): replaced, on 2 November 2026, by [section 58(15)](../2026/7-legislation-amendment-act-2026.md#LMS1009429) of the Legislation Amendment Act 2026 (2026 No 7).
+- Schedule 1 clause 20(4): repealed, on 2 November 2026, by [section 58(16)](../2026/7-legislation-amendment-act-2026.md#LMS1009429) of the Legislation Amendment Act 2026 (2026 No 7).
+
+</details>
 
 <a id="LMS8944"></a>
 
-#### 21 Power to reassign responsibilities of secondary legislation’s maker
+#### 21 Power to reassign responsibilities of secondary legislation’s maker or administering agency
 
-(1) The Attorney-General may authorise any department (within the meaning of [section 2(1)](../1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989) to meet, in relation to secondary legislation, an obligation under this Act that would otherwise have to be met by the legislation’s maker under this schedule.
+(1) The Attorney-General may authorise any department (within the meaning of [section 2(1)](../1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989) to meet, in relation to secondary legislation, an obligation under this Act that would otherwise have to be met by the legislation’s maker or administering agency under this schedule.
 
 (2) An authorisation is made by written notice given to the department and, unless the department is the PCO, copied to the PCO.
 
-(3) Any authorisation under this section expires on the publication deadline set for that secondary legislation under the regulations.
+(3) Any authorisation under this section expires on the publication deadline for that secondary legislation.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 21 heading: amended, on 2 November 2026, by [section 58(17)](../2026/7-legislation-amendment-act-2026.md#LMS1009429) of the Legislation Amendment Act 2026 (2026 No 7).
+- Schedule 1 clause 21(1): amended, on 2 November 2026, by [section 58(18)](../2026/7-legislation-amendment-act-2026.md#LMS1009429) of the Legislation Amendment Act 2026 (2026 No 7).
+- Schedule 1 clause 21(3): amended, on 2 November 2026, by [section 58(19)](../2026/7-legislation-amendment-act-2026.md#LMS1009429) of the Legislation Amendment Act 2026 (2026 No 7).
+
+</details>
 
 <a id="LMS36124"></a>
 
@@ -3258,13 +4199,37 @@ Or earlier by OIC. See section 2(1)(b) of Legislation (Repeals and Amendments) A
 
 #### 23 PCO’s responsibility for drafting secondary legislation
 
-(1) This clause applies to secondary legislation made under an empowering provision if, immediately before the main commencement date, [section 59(2)(c) or (d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 required the PCO to draft instruments made under that empowering provision.
+(1) This clause applies to secondary legislation made under an empowering provision if, immediately before the main commencement date, [section 59(2)(b), (c), or (d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 required the PCO to draft instruments made under that empowering provision.
 
-(2) The administering agency and the Chief Parliamentary Counsel are assumed to have agreed, for the purpose of [section 67(d)](#DLM7298346) of this Act, that the PCO will draft secondary legislation made under the provision.
+(2) The Attorney-General must be treated as having directed, for the purpose of new [section 67(1)(d)(iv)](#DLM7298346) of this Act, that the PCO will draft secondary legislation made under the provision.
 
-(3) Subclause (2) applies only until either party notifies the other that they do not agree or the parties reach a different agreement under [section 67(d)](#DLM7298346).
+(3) The Attorney-General may amend, revoke, or replace that direction at any time.
 
-(4) This clause does not apply to secondary legislation to which [section 59(2)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 applied.
+(4) Subclause (2) does not apply to secondary legislation if—
+
+- (a) the PCO is required to draft the secondary legislation under new [section 67(1)(d)(i), (ii), or (iii)](#DLM7298346); or
+- (b) before the publication commencement date, former [clause 23(2)](#LMS8841) had ceased to apply under former clause 23(3).
+
+(5) If, immediately before the commencement of this subclause, an express agreement between an administering agency and the PCO is in force for the purposes of former section 67(d)(iii), the relevant secondary legislation must be treated as being specified in a PCO notice under new [section 67(1)(d)(iii)](#DLM7298346).
+
+(6) The PCO may amend, revoke, or replace that notice at any time.
+
+(7) In this clause, a reference to—
+
+- (a) a **new** provision (for example, new [section 67](#DLM7298346)) is a reference to that provision as in force on and after the publication commencement date:
+- (b) a **former** provision (for example, former [section 67](#DLM7298346)) is a reference to that provision as in force immediately before the publication commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 23(1): amended, on 2 November 2026, by [section 58(20)](../2026/7-legislation-amendment-act-2026.md#LMS1009429) of the Legislation Amendment Act 2026 (2026 No 7).
+- Schedule 1 clause 23(2): replaced, on 2 November 2026, by [section 58(21)](../2026/7-legislation-amendment-act-2026.md#LMS1009429) of the Legislation Amendment Act 2026 (2026 No 7).
+- Schedule 1 clause 23(3): replaced, on 2 November 2026, by [section 58(21)](../2026/7-legislation-amendment-act-2026.md#LMS1009429) of the Legislation Amendment Act 2026 (2026 No 7).
+- Schedule 1 clause 23(4): replaced, on 2 November 2026, by [section 58(21)](../2026/7-legislation-amendment-act-2026.md#LMS1009429) of the Legislation Amendment Act 2026 (2026 No 7).
+- Schedule 1 clause 23(5): inserted, on 2 November 2026, by [section 58(21)](../2026/7-legislation-amendment-act-2026.md#LMS1009429) of the Legislation Amendment Act 2026 (2026 No 7).
+- Schedule 1 clause 23(6): inserted, on 2 November 2026, by [section 58(21)](../2026/7-legislation-amendment-act-2026.md#LMS1009429) of the Legislation Amendment Act 2026 (2026 No 7).
+- Schedule 1 clause 23(7): inserted, on 2 November 2026, by [section 58(21)](../2026/7-legislation-amendment-act-2026.md#LMS1009429) of the Legislation Amendment Act 2026 (2026 No 7).
+
+</details>
 
 <a id="LMS38858"></a>
 
@@ -3332,7 +4297,13 @@ Copies or reprints of legislation published under the [Legislation Act 2012](htt
 
 #### 28 How power to make editorial changes applies to legislation published under old publication requirements
 
-[Subpart 2](#DLM7298371) of Part 3 of this Act applies to legislation whether published by the PCO under this Act or any corresponding previous Acts.
+[Subpart 2](#DLM7298371) of Part 3 of this Act applies to legislation whether first published under this Act, any corresponding previous Acts, or any other legislation.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 28: amended, on 2 November 2026, by [section 58(23)](../2026/7-legislation-amendment-act-2026.md#LMS1009429) of the Legislation Amendment Act 2026 (2026 No 7).
+
+</details>
 
 ### Revision Bill provisions
 
@@ -3342,7 +4313,13 @@ Copies or reprints of legislation published under the [Legislation Act 2012](htt
 
 (1) References in this Act to a revision Bill or a revision Act (or a revision programme) include a Bill or an Act that is prepared (or a revision programme) under [subpart 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012.
 
-(2) References in this Act to [sections 59 to 62](#DLM7298325) or [subpart 3](#DLM7298384) of Part 3 of this Act include [subpart 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012.
+(2) References in this Act to [subpart 3](#DLM7298384) of Part 3 of this Act include [subpart 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 29(2): amended, on 2 November 2026, by [section 58(24)](../2026/7-legislation-amendment-act-2026.md#LMS1009429) of the Legislation Amendment Act 2026 (2026 No 7).
+
+</details>
 
 <a id="DLM7298591"></a>
 
@@ -3452,6 +4429,33 @@ Copies or reprints of legislation published under the [Legislation Act 2012](htt
 
 The Chief Parliamentary Counsel holding office under [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 continues to hold that office under [section 135](#DLM7298466) of this Act.
 
+<a id="LMS1697042"></a>
+
+## Part 2 Provisions relating to Legislation Amendment Act 2026
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 2: inserted, on 2 November 2026, by [section 58(26)(a)](../2026/7-legislation-amendment-act-2026.md#LMS1009429) of the Legislation Amendment Act 2026 (2026 No 7).
+
+</details>
+
+<a id="LMS1697041"></a>
+
+#### 36 Savings for Department of Justice (Restructuring) Act 1995 and Sovereign’s Birthday Observance Act 1952
+
+(1) If, immediately before the commencement of this clause, a provision referred to in subclause (2) applied to an agreement, a document, or any other thing, the provision continues to apply despite its repeal by [section 63](../2026/7-legislation-amendment-act-2026.md#LMS1011912) of the Legislation Amendment Act 2026.
+
+(2) The provisions are—
+
+- (a) [sections 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) and [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995; and
+- (b) [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/13-sovereigns-birthday-observance-act-1952.md) of the Sovereign’s Birthday Observance Act 1952.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 36: inserted, on 2 November 2026, by [section 58(26)(a)](../2026/7-legislation-amendment-act-2026.md#LMS1009429) of the Legislation Amendment Act 2026 (2026 No 7).
+
+</details>
+
 <a id="LMS475828"></a>
 
 ## Schedule 1A Secondary legislation made by Royal prerogative
@@ -3468,11 +4472,18 @@ The Chief Parliamentary Counsel holding office under [section 66](https://github
 | --- | --- | --- |
 | **Item** | **Form** | **Purpose(s) for which made** |
 | 1 | Letters Patent | Constituting the Office of Governor-General of New Zealand (including constituting the Executive Council, conferring powers on the Governor-General and Executive Council, and otherwise providing for them). |
+| 1A | Order | Establishing Royal commissions of inquiry under the authority of the Letters Patent constituting the Office of Governor-General of New Zealand. |
 | 2 | Rules | Regulating the use of images of the Royal family for commercial purposes. |
 | 3 | Royal Warrant | Establishing Royal Honours and regulating the granting, use, and retention of those Honours (including by delegating any matter to regulations or rules). |
 | 4 | Regulations or rules | Regulating the eligibility and other matters delegated by Royal Warrant in relation to Royal Honours. |
 | 5 | Rules | Regulating the acceptance and wearing of Commonwealth, foreign, and international Honours by New Zealand citizens. |
 | 6 | Rules | Regulating the granting, use, and retention of the titles “The Right Honourable” and “The Honourable” in New Zealand. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1A Item 1A: inserted, on 2 November 2026, by [section 59](../2026/7-legislation-amendment-act-2026.md#LMS1033382) of the Legislation Amendment Act 2026 (2026 No 7).
+
+</details>
 
 <a id="DLM7298598"></a>
 
@@ -3515,11 +4526,18 @@ If an instrument incorporating material by reference in reliance on [section 64]
 
 - (a) the material is—
   - (i) made available on (or via a link on) an Internet site maintained by or on behalf of the administering agency, free of charge, unless doing so would infringe copyright; or
-  - (ii) in any other case, available for inspection, free of charge, at a place notified on an Internet site maintained by or on behalf of the administering agency; and
-- (b) the material is available for purchase, at a reasonable cost, from a place notified on an Internet site maintained by or on behalf of the administering agency; and
-- (c) if the material is not in an official New Zealand language, an accurate translation in an official New Zealand language of the material is also available as set out in paragraphs (a) and (b).
+  - (ii) in any other case, made available—
+    - (A) for inspection, free of charge, in the manner notified on an Internet site maintained by or on behalf of the administering agency; and
+    - (B) for purchase, at a reasonable cost, in the manner notified on an Internet site maintained by or on behalf of the administering agency; and
+- (b) if the material is not in an official New Zealand language, an accurate translation in an official New Zealand language of the material is also available as set out in paragraph (a).
 
 (2) A chief executive must not rely on [section 66](../1994/143-copyright-act-1994.md#DLM346207) of the Copyright Act 1994 as authority to make the proposed material available on an Internet site.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 3(1): replaced, on 2 November 2026, by [section 60](../2026/7-legislation-amendment-act-2026.md#LMS1426989) of the Legislation Amendment Act 2026 (2026 No 7).
+
+</details>
 
 <a id="DLM7298602"></a>
 
@@ -3554,141 +4572,137 @@ A failure to comply with this schedule does not invalidate secondary legislation
 
 <a id="DLM7298606"></a>
 
-## Schedule 3 Exemptions from presentation or disallowance under this Act
+## Schedule 3 Exemptions from publication, MLI, presentation, or disallowance under this Act
 
-[ss 114](#DLM7298429), [115](#DLM7298431)
+[ss 73](#LMS260120), [114](#DLM7298429), [115](#DLM7298431)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3: replaced, on 25 March 2021, by [section 4(4)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
+- Schedule 3: replaced, on 2 November 2026, by [section 61](../2026/7-legislation-amendment-act-2026.md#LMS1009430) of the Legislation Amendment Act 2026 (2026 No 7).
 
 </details>
 
-- (1) A presentation or disallowance exemption applies to secondary legislation (or part of secondary legislation) under this schedule if—
+- (1) A publication, MLI, presentation, or disallowance exemption applies to secondary legislation (or a part of secondary legislation) under this schedule if—
   - (a) it is made under an empowering provision to which that exemption applies in accordance with the tables below; and
   - (b) any exemption ground is met (if specified in the tables for the exemption).
-- (2) Any term or expression that is used in this schedule in relation to any empowering legislation, but not defined in this Act, has the same meaning as in that empowering legislation.
-- (3) *See also* [clause 32](#LMS7911) of Schedule 1 for transitional presentation exemptions.
+- (2) However, a publication exemption or an MLI exemption does not apply to any secondary legislation that is required to be published by the PCO under [section 69](#DLM7298353).
+- (3) Any term or expression that is used in this schedule in relation to any empowering legislation, but not defined in this Act, has the same meaning as in that empowering legislation.
+- (4) *See also* [subparts 2](#DLM7298563) and [5](#DLM7298594) of Part 1 of Schedule 1 for transitional publication, MLI, and presentation exemptions.
 
-| **Empowering provision** | **Exemption grounds** | **Presentation exemption (s 114(2)(a))** | **Disallowance exemption (s 115(d))** |
-| --- | --- | --- | --- |
-| **Animal Products Act 1999** |  |  |  |
-| [Section 167(1](../1999/93-animal-products-act-1999.md#DLM36133)) (for the purposes of [section 38(2)(b)](../1999/93-animal-products-act-1999.md#DLM34391) or [60](../1999/93-animal-products-act-1999.md#DLM34835)) |  |  | Exemption applies |
-| **Child Poverty Reduction Act 2018** |  |  |  |
-| [Section 6](../2018/57-child-poverty-reduction-act-2018.md#LMS8363) (in combination with [section 34](../2018/57-child-poverty-reduction-act-2018.md#LMS8395)) |  |  | Exemption applies |
-| **Civil Aviation Act 2023** |  |  |  |
-| [Section 52](../2023/10-civil-aviation-act-2023.md#LMS50073) | **Exemption ground**<br>Compliance is inappropriate for reasons of security. | Exemption applies if exemption ground is met |  |
-| [Section 63](../2023/10-civil-aviation-act-2023.md#LMS50092) | **Exemption ground**<br>Compliance is inappropriate for reasons of security. | Exemption applies if exemption ground is met |  |
-| [Section 64](../2023/10-civil-aviation-act-2023.md#LMS50081) | **Exemption ground**<br>Compliance is inappropriate for reasons of security. | Exemption applies if exemption ground is met |  |
-| [Section 67](../2023/10-civil-aviation-act-2023.md#LMS50086) | **Exemption ground**<br>Compliance is inappropriate for reasons of security. | Exemption applies if exemption ground is met |  |
-| [Section 70](../2023/10-civil-aviation-act-2023.md#LMS448137) | **Exemption ground**<br>Compliance is inappropriate for reasons of security. | Exemption applies if exemption ground is met |  |
-| [Section 152](../2023/10-civil-aviation-act-2023.md#LMS49696) | **Exemption ground**<br>Compliance would prejudice the national security interests of New Zealand. | Exemption applies if exemption ground is met |  |
-| [Section 154](../2023/10-civil-aviation-act-2023.md#LMS49698) | **Exemption ground**<br>Compliance would prejudice the national security interests of New Zealand. | Exemption applies if exemption ground is met |  |
-| [Section 322(1)(b)](../2023/10-civil-aviation-act-2023.md#LMS334951) | **Exemption ground**<br>Compliance would prejudice the national security interests of New Zealand. | Exemption applies if exemption ground is met |  |
-| [Section 430](../2023/10-civil-aviation-act-2023.md#LMS402873) (where transport instrument provided for by rule made under [s 52](../2023/10-civil-aviation-act-2023.md#LMS50073), [63](../2023/10-civil-aviation-act-2023.md#LMS50092), [67](../2023/10-civil-aviation-act-2023.md#LMS50086), or [70](../2023/10-civil-aviation-act-2023.md#LMS448137)) | **Exemption ground**<br>Compliance would prejudice the national security interests of New Zealand. | Exemption applies if exemption ground is met |  |
-| [Section 436](../2023/10-civil-aviation-act-2023.md#LMS49995) |  |  | Exemption applies |
-| **Commerce Act 1986** |  |  |  |
-| [Section 52P](../1986/5-commerce-act-1986.md#DLM1685455) |  |  | Exemption applies |
-| [Section 52W](../1986/5-commerce-act-1986.md#DLM1685463) |  |  | Exemption applies |
-| [Section 53ZG](../1986/5-commerce-act-1986.md#DLM1685643) |  |  | Exemption applies |
-| **District Court Act 2016** |  |  |  |
-| [Section 60(1)(b)](../2016/49-district-court-act-2016.md#DLM6942351) |  |  | Exemption applies |
-| **Dog Control Act 1996** |  |  |  |
-| [Section 78A(1)](../1996/13-dog-control-act-1996.md#DLM375476) |  |  | Exemption applies |
-| **Financial Markets Conduct Act 2013** |  |  |  |
-| [Section 556](../2013/69-financial-markets-conduct-act-2013.md#DLM4091821) | **Exemption ground**<br>If the FMA is satisfied on reasonable grounds that it is proper to defer compliance on the ground of commercial confidentiality. | Exemption applies if exemption ground is met |  |
-| **Fisheries Act 1996** |  |  |  |
-| Regulations made under [section 186](../1996/88-fisheries-act-1996.md#DLM397972) | **Exemption ground**<br>The secondary legislation is bylaws made under the regulations for the purposes of [section 49](19-nga-rohe-moana-o-nga-hapu-o-ngati-porou-act-2019.md#LMS16840) of Ngā Rohe Moana o Ngā Hapū o Ngāti Porou Act 2019. |  | Exemption applies if exemption ground is met |
-| **Governor-General Act 2010** |  |  |  |
-| [Section 5](../2010/122-governor-general-act-2010.md#DLM2999122) |  |  | Exemption applies |
-| [Section 6](../2010/122-governor-general-act-2010.md#DLM2999123) |  |  | Exemption applies |
-| [Section 8](../2010/122-governor-general-act-2010.md#DLM2999125) |  |  | Exemption applies |
-| **Health and Safety at Work Act 2015** |  |  |  |
-| [Section 7(5)](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976671) |  |  | Exemption applies |
-| [Section 8(2)](../2015/70-health-and-safety-at-work-act-2015.md#DLM6544104) |  |  | Exemption applies |
-| **Local Government (Water Services Preliminary Arrangements) Act 2024** |  |  |  |
-| [Section 42](../2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS964494) |  | Exemption applies | Exemption applies |
-| [Section 46](../2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS973098) |  | Exemption applies | Exemption applies |
-| **Misuse of Drugs Act 1975** |  |  |  |
-| [Section 4(1), (1B)](../1975/116-misuse-of-drugs-act-1975.md#DLM436192) |  |  | Exemption applies |
-| **Ombudsmen Act 1975** |  |  |  |
-| [Section 15](../1975/9-ombudsmen-act-1975.md#DLM431127) |  | Exemption applies | *See* [s 115(a)](#DLM7298431) |
-| **Organic Products and Production Act 2023** |  |  |  |
-| [Section 143](../2023/14-organic-products-and-production-act-2023.md#LMS512871) (for the purpose of [section 63](../2023/14-organic-products-and-production-act-2023.md#LMS312796)) | The relevant chief executive considers that compliance would result in 1 or more of the following:<br>- (a) disclosure of commercially sensitive information:<br>- (b) disclosure of a trade secret:<br>- (c) prejudice to New Zealand’s position in current or future negotiations for overseas market access:<br>- (d) prejudice to the international relations of New Zealand. | Exemption applies if exemption ground is met | Exemption applies |
-| **Parliament Act 2025** |  |  |  |
-| [Section 53](../2025/62-parliament-act-2025.md#LMS803885) |  | Exemption applies | *See* [s 115(a)](#DLM7298431) |
-| [Section 71](../2025/62-parliament-act-2025.md#LMS804055) |  | Exemption applies | Exemption applies |
-| [Section 72](../2025/62-parliament-act-2025.md#LMS804056) |  | Exemption applies | Exemption applies |
-| [Section 73](../2025/62-parliament-act-2025.md#LMS804057) |  | Exemption applies | Exemption applies |
-| [Section 74](../2025/62-parliament-act-2025.md#LMS804058) |  | Exemption applies | Exemption applies |
-| [Section 85](../2025/62-parliament-act-2025.md#LMS1437314) |  |  | Exemption applies |
-| [Section 86](../2025/62-parliament-act-2025.md#LMS1027419) |  |  | Exemption applies |
-| [Section 87](../2025/62-parliament-act-2025.md#LMS804080) |  |  | Exemption applies |
-| [Section 94](../2025/62-parliament-act-2025.md#LMS804089) |  |  | Exemption applies |
-| **Remuneration Authority Act 1977** |  |  |  |
-| [Section 12B(1), (2)](../1977/110-higher-salaries-commission-act-1977.md#DLM16119) |  | Exemption applies | Exemption applies |
-| **Takeovers Act 1993** |  |  |  |
-| [Section 45(1)(a), (b)](../1993/107-takeovers-act-1993.md#DLM326754) | **Exemption ground**<br>The Takeovers Panel is satisfied on reasonable grounds that it is proper to defer compliance for reasons of commercial confidentiality. | Exemption applies while exemption ground is met |  |
-| **Telecommunications Act 2001** |  |  |  |
-| [Section 27](../2001/103-telecommunications-act-2001.md#DLM125799) |  |  | Exemption applies |
-| [Section 30M](../2001/103-telecommunications-act-2001.md#DLM126039) |  |  | Exemption applies |
-| [Section 30R](../2001/103-telecommunications-act-2001.md#DLM126049) |  |  | Exemption applies |
-| [Section 39](../2001/103-telecommunications-act-2001.md#DLM126097) |  |  | Exemption applies |
-| [Section 51](../2001/103-telecommunications-act-2001.md#DLM126425) |  |  | Exemption applies |
-| [Section 58](../2001/103-telecommunications-act-2001.md#DLM126436) |  |  | Exemption applies |
-| [Section 59](../2001/103-telecommunications-act-2001.md#DLM126438) |  |  | Exemption applies |
-| [Section 87](../2001/103-telecommunications-act-2001.md#DLM127114) |  |  | Exemption applies |
-| [Section 94J](../2001/103-telecommunications-act-2001.md#DLM3872916) |  |  | Exemption applies |
-| [Section 170(1)](../2001/103-telecommunications-act-2001.md#LMS131959) |  |  | Exemption applies |
-| [Section 180](../2001/103-telecommunications-act-2001.md#LMS131980) |  |  | Exemption applies |
-| [Section 222](../2001/103-telecommunications-act-2001.md#LMS132042) |  |  | Exemption applies |
-| [Section 236](../2001/103-telecommunications-act-2001.md#LMS134643) |  |  | Exemption applies |
-| [Section 238](../2001/103-telecommunications-act-2001.md#LMS134652) |  |  | Exemption applies |
-| Schedule 2, [clause 10](../2001/103-telecommunications-act-2001.md#DLM128230) |  |  | Exemption applies |
-| Schedule 2, [clause 17](../2001/103-telecommunications-act-2001.md#DLM128251) |  |  | Exemption applies |
-| Schedule 2A, [clause 3](../2001/103-telecommunications-act-2001.md#LMS131519) |  |  | Exemption applies |
-| **Telecommunications (Interception Capability and Security) Act 2013** |  |  |  |
-| [Section 29](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5178061) |  |  | Exemption applies |
-| [Section 34](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5178065) |  |  | Exemption applies |
-| [Section 49](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5178094) |  |  | Exemption applies |
-| **Wine Act 2003** |  |  |  |
-| [Section 120(1)](../2003/114-wine-act-2003.md#DLM223281) (for the purposes of [section 41(2)](../2003/114-wine-act-2003.md#DLM222982)) |  |  | Exemption applies |
-
-\_\_\_\_
-
-| **Empowering provision** | **Presentation exemption (s 114(2)(a))** | **Disallowance exemption (s 115)** |
-| --- | --- | --- |
-| **Royal prerogative** |  |  |
-| Letters Patent Constituting the Office of Governor-General of New Zealand (and other matters included under [Schedule 1A](#LMS475828)). |  | *See* [s 115(b)](#DLM7298431) |
-| Rules regulating the use of images of the Royal family for commercial purposes. |  | *See* [s 115(b)](#DLM7298431) |
-| Royal Warrants establishing Royal Honours and regulating the granting, use, and retention of those Honours (including by delegating any matter to regulations or rules). |  | *See* [s 115(b)](#DLM7298431) |
-| Regulations or rules regulating eligibility and other matters delegated by Royal Warrant in relation to Royal Honours. |  | *See* [s 115(b)](#DLM7298431) |
-| Rules regulating the acceptance and wearing of Commonwealth, foreign, and international Honours by New Zealand citizens. |  | *See* [s 115(b)](#DLM7298431) |
-| Rules regulating the granting, use, and retention of the titles “The Right Honourable” and “The Honourable” in New Zealand. |  | *See* [s 115(b)](#DLM7298431) |
-
-<details><summary>Amendment history</summary>
-
-- Schedule 3 Civil Aviation Act 1990: repealed, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
-- Schedule 3 Civil Aviation Act 2023: inserted, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
-- Schedule 3 Civil Defence Emergency Management Act 2002: repealed, on 4 September 2026, by [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668) of the Emergency Management Act 2026 (2026 No 53).
-- Schedule 3 Local Government (Water Services Preliminary Arrangements) Act 2024: inserted, on 1 July 2025, by [section 117](../2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS975443) of the Local Government (Water Services Preliminary Arrangements) Act 2024 (2024 No 31).
-- Schedule 3 Members of Parliament (Remuneration and Services) Act 2013: repealed, on 13 November 2025, by [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
-- Schedule 3 Natural and Built Environment Act 2023: repealed, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
-- Schedule 3 Organic Products and Production Act 2023: inserted, on 6 April 2023, by [section 163(2)](../2023/14-organic-products-and-production-act-2023.md#LMS538135) of the Organic Products and Production Act 2023 (2023 No 14).
-- Schedule 3 Parliament Act 2025: inserted, on 13 November 2025, by [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
-- Schedule 3 Parliamentary Service Act 2000: repealed, on 13 November 2025, by [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868) of the Parliament (Repeals and Amendments) Act 2025 (2025 No 63).
-
-</details>
+| **Empowering provision** | **Exemption grounds** | **Publication exemption (s 73(4))** | **MLI exemption (s 73(4))** | **Presentation exemption (s 114(2)(a))** | **Disallowance exemption (s 115(d))** |
+| --- | --- | --- | --- | --- | --- |
+| **Animal Products Act 1999** |  |  |  |  |  |
+| [Section 167(1)](../1999/93-animal-products-act-1999.md#DLM36133) (for the purposes of [section 38(2)(b)](../1999/93-animal-products-act-1999.md#DLM34391) or [60](../1999/93-animal-products-act-1999.md#DLM34835)) | **Exemption ground**<br>The Director-General considers that compliance would result in 1 or more of the following:<br>- (a) disclosure of commercially sensitive information:<br>- (b) disclosure of a trade secret:<br>- (c) prejudice to New Zealand’s position in current or future negotiations for overseas market access:<br>- (d) prejudice to the international relations of New Zealand. | Exemption applies if exemption ground is met | Exemption applies if exemption ground is met | Exemption applies if exemption ground is met | Exemption applies |
+| **Armed Forces Discipline Act 1971** |  |  |  |  |  |
+| [Section 206](../1971/53-armed-forces-discipline-act-1971.md#DLM404227) | **Exemption ground**<br>The Chief of Defence Force is satisfied that compliance would be likely to—<br>- (a) prejudice the security or defence of New Zealand; or<br>- (b) prejudice the international relations of the Government of New Zealand. | Exemption applies to the secondary legislation or part of it if exemption ground is met for the legislation or part | Exemption applies if exemption ground is met | Exemption applies to the secondary legislation or part of it if exemption ground is met for the legislation or part |  |
+| **Biosecurity Act 1993** |  |  |  |  |  |
+| [Section 131(2) or (3)](../1993/95-biosecurity-act-1993.md#DLM316356) | **Exemption ground**<br>The chief technical officer or management agency considers that compliance would result in—<br>- (a) disclosure of commercially sensitive information; or<br>- (b) prejudice to New Zealand’s overseas market access. | Exemption applies if exemption ground is met | Exemption applies if exemption ground is met | Exemption applies if exemption ground is met |  |
+| **Child Poverty Reduction Act 2018** |  |  |  |  |  |
+| [Section 6](../2018/57-child-poverty-reduction-act-2018.md#LMS8363) (in combination with [section 34](../2018/57-child-poverty-reduction-act-2018.md#LMS8395)) |  |  |  | Exemption applies | Exemption applies |
+| **Civil Aviation Act 2023** |  |  |  |  |  |
+| [Section 52](../2023/10-civil-aviation-act-2023.md#LMS50073) | **Exemption ground**<br>Compliance is inappropriate for reasons of security. | Exemption applies if exemption ground is met | Exemption applies if exemption ground is met | Exemption applies if exemption ground is met |  |
+| [Section 63](../2023/10-civil-aviation-act-2023.md#LMS50092) | **Exemption ground**<br>Compliance is inappropriate for reasons of security. | Exemption applies if exemption ground is met | Exemption applies if exemption ground is met | Exemption applies if exemption ground is met |  |
+| [Section 64](../2023/10-civil-aviation-act-2023.md#LMS50081) | **Exemption ground**<br>Compliance is inappropriate for reasons of security. | Exemption applies if exemption ground is met | Exemption applies if exemption ground is met | Exemption applies if exemption ground is met |  |
+| [Section 67](../2023/10-civil-aviation-act-2023.md#LMS50086) | **Exemption ground**<br>Compliance is inappropriate for reasons of security. | Exemption applies if exemption ground is met | Exemption applies if exemption ground is met | Exemption applies if exemption ground is met |  |
+| [Section 70](../2023/10-civil-aviation-act-2023.md#LMS448137) | **Exemption ground**<br>Compliance is inappropriate for reasons of security. | Exemption applies if exemption ground is met | Exemption applies if exemption ground is met | Exemption applies if exemption ground is met |  |
+| [Section 152](../2023/10-civil-aviation-act-2023.md#LMS49696) | **Exemption ground**<br>Compliance would prejudice the national security interests of New Zealand. | Exemption applies if exemption ground is met | Exemption applies if exemption ground is met | Exemption applies if exemption ground is met |  |
+| [Section 154](../2023/10-civil-aviation-act-2023.md#LMS49698) | **Exemption ground**<br>Compliance would prejudice the national security interests of New Zealand. | Exemption applies if exemption ground is met | Exemption applies if exemption ground is met | Exemption applies if exemption ground is met |  |
+| [Section 322(1)(b)](../2023/10-civil-aviation-act-2023.md#LMS334951) | **Exemption ground**<br>Compliance would prejudice the national security interests of New Zealand. | Exemption applies if exemption ground is met | Exemption applies if exemption ground is met | Exemption applies if exemption ground is met |  |
+| [Section 430](../2023/10-civil-aviation-act-2023.md#LMS402873) (where transport instrument provided for by rule made under [s 52](../2023/10-civil-aviation-act-2023.md#LMS50073), [63](../2023/10-civil-aviation-act-2023.md#LMS50092), [67](../2023/10-civil-aviation-act-2023.md#LMS50086), or [70](../2023/10-civil-aviation-act-2023.md#LMS448137)) | **Exemption ground**<br>Compliance would prejudice the national security interests of New Zealand. | Exemption applies if exemption ground is met | Exemption applies if exemption ground is met | Exemption applies if exemption ground is met |  |
+| [Section 436](../2023/10-civil-aviation-act-2023.md#LMS49995) |  |  |  |  | Exemption applies |
+| **Civil Defence Emergency Management Act 2002** |  |  |  |  |  |
+| [Section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) |  |  |  |  | Exemption applies |
+| **Commerce Act 1986** |  |  |  |  |  |
+| [Section 52P](../1986/5-commerce-act-1986.md#DLM1685455) |  |  |  |  | Exemption applies |
+| [Section 52W](../1986/5-commerce-act-1986.md#DLM1685463) |  |  |  |  | Exemption applies |
+| [Section 53ZG](../1986/5-commerce-act-1986.md#DLM1685643) |  |  |  |  | Exemption applies |
+| **Defence Act 1990** |  |  |  |  |  |
+| [Section 27](../1990/28-defence-act-1990.md#DLM206023) | **Exemption ground**<br>The Chief of Defence Force is satisfied that compliance would be likely to—<br>- (a) prejudice the security or defence of New Zealand; or<br>- (b) prejudice the international relations of the Government of New Zealand. | Exemption applies to secondary legislation or part of it if exemption ground is met for that legislation or part | Exemption applies if exemption ground is met | Exemption applies to secondary legislation or part of it if exemption ground is met for that legislation or part |  |
+| **District Court Act 2016** |  |  |  |  |  |
+| [Section 60(1)(b), (2)](../2016/49-district-court-act-2016.md#DLM6942351) |  |  |  |  | Exemption applies |
+| **Dog Control Act 1996** |  |  |  |  |  |
+| [Section 78A(1)](../1996/13-dog-control-act-1996.md#DLM375476) |  |  |  |  | Exemption applies |
+| **Electronic Identity Verification Act 2012** |  |  |  |  |  |
+| [Section 47](../2012/123-electronic-identity-verification-act-2012.md#DLM1798208) | **Exemption ground**<br>The chief executive considers that there should not be compliance—<br>- (a) for reasons that justify withholding of information in the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784); or<br>- (b) to protect the security or integrity of the Service. | Exemption applies to part of secondary legislation if exemption ground is met for that part |  | Exemption applies to part of secondary legislation if exemption ground is met for that part |  |
+| **Financial Markets Conduct Act 2013** |  |  |  |  |  |
+| [Section 556](../2013/69-financial-markets-conduct-act-2013.md#DLM4091821) (to the extent that it relates to agency-published legislation) | **Exemption ground**<br>The FMA is satisfied on reasonable grounds in relation to agency-published legislation that it is proper to defer compliance on the ground of commercial confidentiality. | Exemption applies while exemption ground is met | Exemption applies while exemption ground is met | Exemption applies while exemption ground is met |  |
+| **Fisheries Act 1996** |  |  |  |  |  |
+| Regulations made under [section 186](../1996/88-fisheries-act-1996.md#DLM397972) | **Exemption ground**<br>The secondary legislation is bylaws made under the regulations for the purposes of [section 49](19-nga-rohe-moana-o-nga-hapu-o-ngati-porou-act-2019.md#LMS16840) of Ngā Rohe Moana o Ngā Hapū o Ngāti Porou Act 2019. |  |  | Exemption applies if exemption ground is met | Exemption applies if exemption ground is met |
+| Forests Act 1949 |  |  |  |  |  |
+| Section 114(1)(b) | **Exemption ground**<br>The Secretary considers that compliance would result in 1 or more of the following:<br>- (a) disclosure of commercially sensitive information:<br>- (b) prejudice to New Zealand’s position in current or future negotiations for overseas market access:<br>- (c) prejudice to the international relations of New Zealand. | Exemption applies if exemption ground is met | Exemption applies if exemption ground is met | Exemption applies if exemption ground is met | Exemption applies |
+| **Governor-General Act 2010** |  |  |  |  |  |
+| [Section 5](../2010/122-governor-general-act-2010.md#DLM2999122) |  |  |  |  | Exemption applies |
+| [Section 6](../2010/122-governor-general-act-2010.md#DLM2999123) |  |  |  |  | Exemption applies |
+| [Section 8](../2010/122-governor-general-act-2010.md#DLM2999125) |  |  |  |  | Exemption applies |
+| **Health and Safety at Work Act 2015** |  |  |  |  |  |
+| [Section 7(5)](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976671) |  |  |  | Exemption applies | Exemption applies |
+| [Section 8(2)](../2015/70-health-and-safety-at-work-act-2015.md#DLM6544104) |  | Exemption applies | Exemption applies | Exemption applies | Exemption applies |
+| Local Government (Water Services Preliminary Arrangements) Act 2024 |  |  |  |  |  |
+| [Section 42](../2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS964494) |  |  |  |  | Exemption applies |
+| [Section 46](../2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS973098) |  |  |  |  | Exemption applies |
+| **Misuse of Drugs Act 1975** |  |  |  |  |  |
+| [Section 4(1), (1B)](../1975/116-misuse-of-drugs-act-1975.md#DLM436192) |  |  |  |  | Exemption applies |
+| **Organic Products and Production Act 2023** |  |  |  |  |  |
+| [Section 143](../2023/14-organic-products-and-production-act-2023.md#LMS512871) (for the purpose of [section 63](../2023/14-organic-products-and-production-act-2023.md#LMS312796)) | **Exemption ground**<br>The relevant chief executive considers that compliance would result in 1 or more of the following:<br>- (a) disclosure of commercially sensitive information:<br>- (b) disclosure of a trade secret:<br>- (c) prejudice to New Zealand’s position in current or future negotiations for overseas market access:<br>- (d) prejudice to the international relations of New Zealand. | Exemption applies if exemption ground is met | Exemption applies if exemption ground is met | Exemption applies if exemption ground is met | Exemption applies |
+| **Parliament Act 2025** |  |  |  |  |  |
+| [Section 71](../2025/62-parliament-act-2025.md#LMS804055) |  |  |  | Exemption applies | Exemption applies |
+| [Section 72](../2025/62-parliament-act-2025.md#LMS804056) |  |  |  | Exemption applies | Exemption applies |
+| [Section 73](../2025/62-parliament-act-2025.md#LMS804057) |  |  |  | Exemption applies | Exemption applies |
+| [Section 74](../2025/62-parliament-act-2025.md#LMS804058) |  |  |  | Exemption applies | Exemption applies |
+| [Section 85](../2025/62-parliament-act-2025.md#LMS1437314) |  |  |  |  | Exemption applies |
+| [Section 86](../2025/62-parliament-act-2025.md#LMS1027419) |  |  |  |  | Exemption applies |
+| [Section 87](../2025/62-parliament-act-2025.md#LMS804080) |  |  |  |  | Exemption applies |
+| [Section 94](../2025/62-parliament-act-2025.md#LMS804089) |  |  |  |  | Exemption applies |
+| **Remuneration Authority Act 1977** |  |  |  |  |  |
+| [Section 12B(1), (2)](../1977/110-higher-salaries-commission-act-1977.md#DLM16119) |  |  |  | Exemption applies | Exemption applies |
+| **Takeovers Act 1993** |  |  |  |  |  |
+| [Section 45(1)(a), (b)](../1993/107-takeovers-act-1993.md#DLM326754) | **Exemption ground**<br>The Takeovers Panel is satisfied on reasonable grounds that it is proper to defer compliance for reasons of commercial confidentiality. | Exemption applies while exemption ground is met | Exemption applies while exemption ground is met | Exemption applies while exemption ground is met |  |
+| **Telecommunications Act 2001** |  |  |  |  |  |
+| [Section 27](../2001/103-telecommunications-act-2001.md#DLM125799) |  |  |  |  | Exemption applies |
+| [Section 30M](../2001/103-telecommunications-act-2001.md#DLM126039) |  |  |  |  | Exemption applies |
+| [Section 30R](../2001/103-telecommunications-act-2001.md#DLM126049) |  |  |  |  | Exemption applies |
+| [Section 39](../2001/103-telecommunications-act-2001.md#DLM126097) |  |  |  |  | Exemption applies |
+| [Section 51](../2001/103-telecommunications-act-2001.md#DLM126425) |  |  |  |  | Exemption applies |
+| [Section 58](../2001/103-telecommunications-act-2001.md#DLM126436) |  |  |  |  | Exemption applies |
+| [Section 59](../2001/103-telecommunications-act-2001.md#DLM126438) |  |  |  |  | Exemption applies |
+| [Section 87](../2001/103-telecommunications-act-2001.md#DLM127114) |  |  |  |  | Exemption applies |
+| [Section 94J](../2001/103-telecommunications-act-2001.md#DLM3872916) |  |  |  |  | Exemption applies |
+| [Section 170(1)](../2001/103-telecommunications-act-2001.md#LMS131959) |  |  |  |  | Exemption applies |
+| [Section 180](../2001/103-telecommunications-act-2001.md#LMS131980) |  |  |  |  | Exemption applies |
+| [Section 222](../2001/103-telecommunications-act-2001.md#LMS132042) |  |  |  |  | Exemption applies |
+| [Section 236](../2001/103-telecommunications-act-2001.md#LMS134643) |  |  |  |  | Exemption applies |
+| [Section 238](../2001/103-telecommunications-act-2001.md#LMS134652) |  |  |  |  | Exemption applies |
+| Schedule 2, [clause 10](../2001/103-telecommunications-act-2001.md#DLM128230) |  |  |  |  | Exemption applies |
+| Schedule 2, [clause 17](../2001/103-telecommunications-act-2001.md#DLM128251) |  |  |  |  | Exemption applies |
+| Schedule 2A, [clause 3](../2001/103-telecommunications-act-2001.md#LMS131519) |  |  |  |  | Exemption applies |
+| **Telecommunications (Interception Capability and Security) Act 2013** |  |  |  |  |  |
+| [Section 29](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5178061) |  | Exemption applies | Exemption applies | Exemption applies | Exemption applies |
+| [Section 34](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5178065) |  | Exemption applies | Exemption applies | Exemption applies | Exemption applies |
+| [Section 49](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5178094) |  |  |  | Exemption applies | Exemption applies |
+| **Wine Act 2003** |  |  |  |  |  |
+| [Section 120(1)](../2003/114-wine-act-2003.md#DLM223281) (for the purposes of [section 41(2)](../2003/114-wine-act-2003.md#DLM222982)) | **Exemption ground**<br>The Director-General is satisfied that compliance would result in 1 or more of the following:<br>- (a) disclosure of commercially sensitive information:<br>- (b) disclosure of a trade secret:<br>- (c) prejudice to New Zealand’s position in current or future negotiations for overseas market access:<br>- (d) prejudice to the international relations of New Zealand. | Exemption applies if exemption ground is met | Exemption applies if exemption ground is met | Exemption applies if exemption ground is met | Exemption applies |
 
 <a id="DLM7298608"></a>
 
 ## Schedule 4 Secondary legislation subject to confirmation by Act
 
-[ss 122](#DLM7298444), [125](#DLM7298447), [126](#DLM7298448)
+[s 122](#DLM7298444)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 heading: amended, on 2 November 2026, by [section 62(1)](../2026/7-legislation-amendment-act-2026.md#LMS1014796) of the Legislation Amendment Act 2026 (2026 No 7).
+
+</details>
 
 <a id="DLM7298609"></a>
 
 ### Part 1 Legislation that needs to be confirmed by Act before deadline
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 Part 1 heading: repealed, on 2 November 2026, by [section 62(2)](../2026/7-legislation-amendment-act-2026.md#LMS1014796) of the Legislation Amendment Act 2026 (2026 No 7).
+
+</details>
 
 | **Act** | **Empowering section(s)**<br> | **Limits on what requires confirmation (if any)** |
 | --- | --- | --- |
@@ -3735,27 +4749,27 @@ A failure to comply with this schedule does not invalidate secondary legislation
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4 Part 1 Agricultural Compounds and Veterinary Medicines Act 1997: repealed, on 10 July 2026, by [section 20](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850106) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
-- Schedule 4 Part 1 Animal Products Act 1999: repealed, on 10 July 2026, by [section 56](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850163) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
-- Schedule 4 Part 1 Arms Act 1983: repealed, on 23 September 2026, by [section 394](../2026/47-arms-act-2026.md#LMS1534153) of the Arms Act 2026 (2026 No 47).
-- Schedule 4 Part 1 Arms Act 2026: inserted, on 23 September 2026, by [section 394](../2026/47-arms-act-2026.md#LMS1534153) of the Arms Act 2026 (2026 No 47).
-- Schedule 4 Part 1 Banking (Prudential Supervision) Act 1989: amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
-- Schedule 4 Part 1 Biosecurity Act 1993: amended, on 10 July 2026, by [section 127](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850257) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
-- Schedule 4 Part 1 Commodity Levies Act 1990: repealed, on 10 July 2026, by [section 135](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850266) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
-- Schedule 4 Part 1 Companies Act 1993: inserted, on 29 November 2022, by [section 405(7)](../1993/105-companies-act-1993.md#LMS791483) of the Companies Act 1993 (1993 No 105).
-- Schedule 4 Part 1 Education Act 1989: repealed, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
-- Schedule 4 Part 1 Education and Training Act 2020: inserted, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
-- Schedule 4 Part 1 Fisheries Act 1996: repealed, on 10 July 2026, by [section 202](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850334) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
-- Schedule 4 Part 1 Food Act 2014: repealed, on 10 July 2026, by [section 278](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850411) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
-- Schedule 4 Part 1 Forests Act 1949: repealed, on 10 July 2026, by [section 290](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850452) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
-- Schedule 4 Part 1 Industry Training and Apprenticeships Act 1992: repealed, on 1 April 2020, by [section 78(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
-- Schedule 4 Part 1 Land Transport Act 1998: amended, on 11 March 2023, by [section 42(2)](../2022/5-land-transport-drug-driving-amendment-act-2022.md#LMS495530) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
-- Schedule 4 Part 1 Land Transport Act 1998: amended, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
-- Schedule 4 Part 1 Land Transport Management Act 2003: repealed, on 1 July 2024, by [section 14](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS934111) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
-- Schedule 4 Part 1 National Animal Identification and Tracing Act 2012: repealed, on 10 July 2026, by [section 310](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850482) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
-- Schedule 4 Part 1 New Zealand Horticulture Export Authority Act 1987: inserted, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
-- Schedule 4 Part 1 Primary Products Marketing Act 1953: repealed, on 10 July 2026, by [section 335](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850494) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
-- Schedule 4 Part 1 Wine Act 2003: repealed, on 10 July 2026, by [section 388](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850528) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Schedule 4 Agricultural Compounds and Veterinary Medicines Act 1997: repealed, on 10 July 2026, by [section 20](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850106) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Schedule 4 Animal Products Act 1999: repealed, on 10 July 2026, by [section 56](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850163) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Schedule 4 Arms Act 1983: repealed, on 23 September 2026, by [section 394](../2026/47-arms-act-2026.md#LMS1534153) of the Arms Act 2026 (2026 No 47).
+- Schedule 4 Arms Act 2026: inserted, on 23 September 2026, by [section 394](../2026/47-arms-act-2026.md#LMS1534153) of the Arms Act 2026 (2026 No 47).
+- Schedule 4 Banking (Prudential Supervision) Act 1989: amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+- Schedule 4 Biosecurity Act 1993: amended, on 10 July 2026, by [section 127](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850257) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Schedule 4 Commodity Levies Act 1990: repealed, on 10 July 2026, by [section 135](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850266) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Schedule 4 Companies Act 1993: inserted, on 29 November 2022, by [section 405(7)](../1993/105-companies-act-1993.md#LMS791483) of the Companies Act 1993 (1993 No 105).
+- Schedule 4 Education Act 1989: repealed, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Schedule 4 Education and Training Act 2020: inserted, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Schedule 4 Fisheries Act 1996: repealed, on 10 July 2026, by [section 202](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850334) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Schedule 4 Food Act 2014: repealed, on 10 July 2026, by [section 278](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850411) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Schedule 4 Forests Act 1949: repealed, on 10 July 2026, by [section 290](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850452) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Schedule 4 Industry Training and Apprenticeships Act 1992: repealed, on 1 April 2020, by [section 78(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
+- Schedule 4 Land Transport Act 1998: amended, on 11 March 2023, by [section 42(2)](../2022/5-land-transport-drug-driving-amendment-act-2022.md#LMS495530) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
+- Schedule 4 Land Transport Act 1998: amended, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
+- Schedule 4 Land Transport Management Act 2003: repealed, on 1 July 2024, by [section 14](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS934111) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
+- Schedule 4 National Animal Identification and Tracing Act 2012: repealed, on 10 July 2026, by [section 310](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850482) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Schedule 4 New Zealand Horticulture Export Authority Act 1987: inserted, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
+- Schedule 4 Primary Products Marketing Act 1953: repealed, on 10 July 2026, by [section 335](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850494) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
+- Schedule 4 Wine Act 2003: repealed, on 10 July 2026, by [section 388](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850528) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 
 </details>
 
@@ -3763,14 +4777,13 @@ A failure to comply with this schedule does not invalidate secondary legislation
 
 ### Part 2 Legislation that has no previous effect if not confirmed by deadline
 
-|  |  |
-| --- | --- |
-| **Act** | **Section** |
-| New Zealand Superannuation and Retirement Income Act 2001 | [15(2)](../2001/84-new-zealand-superannuation-act-2001.md#DLM114207) |
-| New Zealand Superannuation and Retirement Income Act 2001 | [30(2)](../2001/84-new-zealand-superannuation-act-2001.md#DLM114268) |
-| Social Security Act 2018 | [423(1)(c)](../2018/32-social-security-act-2018.md#DLM6783993) |
-| Social Security Act 2018 | [452(1)](../2018/32-social-security-act-2018.md#DLM6784026) (apart from, or with, [clause 55(6)](../2018/32-social-security-act-2018.md#DLM6784359) of Schedule 1) |
-| Veterans’ Support Act 2014 | [190(2)](../2014/56-veterans-support-act-2014.md#DLM5538047) |
+<details><summary>Amendment history</summary>
+
+- Schedule 4 Part 2: repealed, on 2 November 2026, by [section 62(3)](../2026/7-legislation-amendment-act-2026.md#LMS1014796) of the Legislation Amendment Act 2026 (2026 No 7).
+
+</details>
+
+*\[Repealed\]*
 
 **Notes**
 
@@ -3790,8 +4803,6 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Emergency Management Act 2026 (2026 No 53): [section 235](../2026/53-emergency-management-act-2026.md#LMS1591668)
-
 Arms Act 2026 (2026 No 47): [section 394](../2026/47-arms-act-2026.md#LMS1534153)
 
 Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41): [sections 20](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850106), [56](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850163), [127](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850257), [135](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850266), [202](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850334), [278](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850411), [290](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850452), [310](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850482), [335](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850494), and [388](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850528)
@@ -3800,19 +4811,9 @@ Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41): [sectio
 
 Parliament (Repeals and Amendments) Act 2025 (2025 No 63): [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868)
 
-Local Government (Water Services Preliminary Arrangements) Act 2024 (2024 No 31): [section 117](../2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS975443)
-
 Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9): [section 14](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS934111)
 
-Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
-
-Organic Products and Production Act 2023 (2023 No 14): [section 163](../2023/14-organic-products-and-production-act-2023.md#LMS538135)
-
-Civil Aviation Act 2023 (2023 No 10): [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163)
-
 Statutes Amendment Act 2022 (2022 No 75): [Part 22](../2022/75-statutes-amendment-act-2022.md#LMS600163)
-
-Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
 
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
