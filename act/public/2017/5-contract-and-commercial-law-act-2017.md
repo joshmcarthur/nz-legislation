@@ -9,15 +9,15 @@ assent: "2017-03-01"
 
 # Contract and Commercial Law Act 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/5-contract-and-commercial-law-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/5-contract-and-commercial-law-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/5-contract-and-commercial-law-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/5/en/2026-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/5-contract-and-commercial-law-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/5-contract-and-commercial-law-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/5-contract-and-commercial-law-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/5/en/2026-11-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2026
+**Version as at:** 2 November 2026
 
 **Assent:** 1 March 2017
 
 **Commencement:** see section 2
 
-The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+This is an official version for the purposes of [section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
@@ -57,13 +57,19 @@ The purpose of this Act is to re-enact, in an up-to-date and accessible form, ce
 
 #### 4 Revision Act
 
-(1) This is a revision Act for the purposes of [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (which provides that revision Acts are not intended to change the effect of the law, except as expressly provided).
+(1) This is a revision Act prepared under [subpart 3 of Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
 (2) [Schedule 2](#DLM6844793) expressly provides for the minor amendments that have been made under [section 31(2)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
 (3) The Acts or parts of Acts revised by this Act are specified in [section 345](#DLM6844759).
 
 (4) [Schedule 3](#DLM6844795) sets out where the corresponding provisions of each revised Act can be found in this Act on its commencement. The purpose of the schedule is to assist readers. It must not be interpreted as a definitive or ongoing guide to how the provisions correspond.
+
+<details><summary>Amendment history</summary>
+
+- Section 4(1): amended, on 2 November 2026, by [section 64](../2026/7-legislation-amendment-act-2026.md#LMS1014270) of the Legislation Amendment Act 2026 (2026 No 7).
+
+</details>
 
 <a id="DLM6844041"></a>
 
@@ -3350,18 +3356,21 @@ An electronic communication is taken to be received at—
 
 #### 218 When subpart applies
 
-(1) This subpart applies to every enactment that is part of the law of New Zealand and that is passed either before or after the commencement of this Act.
+(1) This subpart applies to legislation that is part of the law of New Zealand unless—
+
+- (a) the legislation provides otherwise; or
+- (b) the context of the legislation requires a different interpretation.
 
 (2) However, this subpart does not apply to—
 
-- (a) an enactment that requires information to be recorded, given, produced, or retained, a signature to be given, or a signature or seal to be witnessed—
+- (a) legislation to the extent that it requires information to be recorded, given, produced, or retained, a signature to be given, or a signature or seal to be witnessed—
   - (i) in accordance with particular electronic technology requirements; or
   - (ii) on a particular kind of data storage device; or
   - (iii) by means of a particular kind of electronic communication:
-- (b) the enactments specified in [Part 1](#DLM6844927) of Schedule 5:
-- (c) the provisions of enactments specified in [Part 2](#DLM6844934) of Schedule 5:
-- (d) the provisions of enactments that are described in [Part 3](#DLM6844945) of Schedule 5:
-- (e) the provisions of enactments that are described in [Part 4](#DLM6844946) of Schedule 5 except to the extent that rules of a court, or guidelines issued with the authority of a court, tribunal, or any other body, specified in that Part of [Schedule 5](#DLM6844926) provide for the use of electronic technology in accordance with this subpart.
+- (b) the legislation specified in [Part 1](#DLM6844927) of Schedule 5:
+- (c) the provisions of legislation specified in [Part 2](#DLM6844934) of Schedule 5:
+- (d) the provisions of legislation that are described in [Part 3](#DLM6844945) of Schedule 5:
+- (e) the provisions of legislation that are described in [Part 4](#DLM6844946) of Schedule 5 except to the extent that rules of a court, or guidelines issued with the authority of a court, tribunal, or any other body, specified in that Part of [Schedule 5](#DLM6844926) provide for the use of electronic technology in accordance with this subpart.
 
 (3) Despite subsection (2)(d), this subpart applies to a deed that creates a power of attorney in connection with a security interest.
 
@@ -3369,6 +3378,12 @@ An electronic communication is taken to be received at—
 
 <details><summary>Amendment history</summary>
 
+- Section 218(1): replaced, on 2 November 2026, by [section 64](../2026/7-legislation-amendment-act-2026.md#LMS1014270) of the Legislation Amendment Act 2026 (2026 No 7).
+- Section 218(2)(a): amended, on 2 November 2026, by [section 64](../2026/7-legislation-amendment-act-2026.md#LMS1014270) of the Legislation Amendment Act 2026 (2026 No 7).
+- Section 218(2)(b): amended, on 2 November 2026, by [section 64](../2026/7-legislation-amendment-act-2026.md#LMS1014270) of the Legislation Amendment Act 2026 (2026 No 7).
+- Section 218(2)(c): amended, on 2 November 2026, by [section 64](../2026/7-legislation-amendment-act-2026.md#LMS1014270) of the Legislation Amendment Act 2026 (2026 No 7).
+- Section 218(2)(d): amended, on 2 November 2026, by [section 64](../2026/7-legislation-amendment-act-2026.md#LMS1014270) of the Legislation Amendment Act 2026 (2026 No 7).
+- Section 218(2)(e): amended, on 2 November 2026, by [section 64](../2026/7-legislation-amendment-act-2026.md#LMS1014270) of the Legislation Amendment Act 2026 (2026 No 7).
 - Section 218(3): inserted, on 30 March 2025, by [section 43](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS677410) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 
 </details>
@@ -7992,6 +8007,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 Planning Act 2026 (2026 No 70): [section 343(1)](../2026/70-planning-act-2026.md#LMS1633219)
+
+Legislation Amendment Act 2026 (2026 No 7): [section 64](../2026/7-legislation-amendment-act-2026.md#LMS1014270)
 
 Disputes Tribunal Amendment Act 2025 (2025 No 60): [section 10](../2025/60-disputes-tribunal-amendment-act-2025.md#LMS1006178)
 
