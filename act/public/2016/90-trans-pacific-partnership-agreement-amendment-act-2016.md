@@ -9,9 +9,9 @@ assent: "2016-11-21"
 
 # Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/90/en/2025-07-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/90/en/2026-11-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 July 2025
+**Version as at:** 2 November 2026
 
 **Former title:** Trans-Pacific Partnership Agreement Amendment Act 2016
 
@@ -19,7 +19,7 @@ assent: "2016-11-21"
 
 **Commencement:** see section 2
 
-The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+This is an official version for the purposes of [section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
@@ -1462,7 +1462,7 @@ In [section 228(2)(b)](../1994/143-copyright-act-1994.md#DLM347101), delete “o
 > - (qa) prescribing circumstances for the purposes of section 226E(2) (whether by reference to classes of persons, acts, works, or technological protection measures or otherwise):
 > - (qb) prescribing matters for the purposes of sections 226L and 226N:
 
-(2) In [section 234](../1994/143-copyright-act-1994.md#DLM347113), insert as subsections (2) to (6):
+(2) After [section 234(1A)](../1994/143-copyright-act-1994.md#DLM347113), insert:
 
 > (2) Regulations may be made under subsection (1)(qa) and (qb) only on the recommendation of the Minister, and the Minister may make a recommendation only if the Minister—
 >
@@ -1485,7 +1485,7 @@ In [section 228(2)(b)](../1994/143-copyright-act-1994.md#DLM347101), delete “o
 >
 > (5) A failure to comply with subsection (2)(a) or (b) does not affect the validity of any regulations made under subsection (1)(qa) or (qb).
 >
-> (6) Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+> (6) *\[Repealed\]*
 >
 > (7) Regulations under subsection (1)(qa) or (qb) must be confirmed by an Act (*see* subpart 3 of Part 5 of the Legislation Act 2019).
 
@@ -1505,6 +1505,7 @@ See s 2.
 
 <details><summary>Amendment history</summary>
 
+- Section 43(2): amended, on 2 November 2026, by [section 64](../2026/7-legislation-amendment-act-2026.md#LMS1014270) of the Legislation Amendment Act 2026 (2026 No 7).
 - Section 43(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 43(3): inserted, on 29 October 2019, by [section 4](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265604) of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
 - Section 43(4): inserted, on 29 October 2019, by [section 4](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265604) of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
@@ -1852,7 +1853,7 @@ Insert the Schedule 1 set out in [Schedule 2](#DLM6838470) of this Act as the fi
 
 #### 56 Schedule 5B amended
 
-In Schedule 5B, after [clause 3](../2001/51-dairy-industry-restructuring-act-2001.md#DLM1124136), insert:
+In Schedule 5B, after [clause 3](../2001/51-dairy-industry-restructuring-act-2001.md#LMS1436210), insert:
 
 > (3A) In respect of US TPP organic butter exports,—
 >
@@ -3162,6 +3163,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Legislation Amendment Act 2026 (2026 No 7): [section 64](../2026/7-legislation-amendment-act-2026.md#LMS1014270)
 
 Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39): [section 67](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS1459667)
 
