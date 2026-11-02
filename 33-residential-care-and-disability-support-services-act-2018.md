@@ -9,15 +9,15 @@ assent: "2018-09-28"
 
 # Residential Care and Disability Support Services Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/33-residential-care-and-disability-support-services-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/33-residential-care-and-disability-support-services-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/33-residential-care-and-disability-support-services-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/33/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/33-residential-care-and-disability-support-services-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/33-residential-care-and-disability-support-services-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/33-residential-care-and-disability-support-services-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/33/en/2026-11-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 July 2026
+**Version as at:** 2 November 2026
 
 **Assent:** 28 September 2018
 
 **Commencement:** see section 2
 
-The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+This is an official version for the purposes of [section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
@@ -856,12 +856,18 @@ In this Act and [Schedule 2](#LMS41722), **date of means assessment** means,—
 - (b) must, each time it is amended without also being replaced, also as soon as practicable after it is amended, be published—
   - (i) on an Internet site administered by or on behalf of the Ministry of Health; and
   - (ii) current as at a stated date; and
-  - (iii) incorporating amendments up to that date; and
-- (c) is not a legislative instrument, but is a disallowable instrument, for the purposes of the Legislation Act 2012, and must be presented to the House of Representatives under section 41 of that Act.
+  - (iii) incorporating amendments up to that date.
+- (c) *\[Repealed\]*
 
 (5) A notification in the *Gazette* for the purpose of subsection (4)(a)(ii) does not have to include the text of the notice.
 
 1964 No 136 [s 152](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 53(4)(c): repealed, on 2 November 2026, by [section 64](../2026/7-legislation-amendment-act-2026.md#LMS1014270) of the Legislation Amendment Act 2026 (2026 No 7).
+
+</details>
 
 ### Funder’s liability
 
@@ -1263,13 +1269,17 @@ Regulations may be made under [section 74](#LMS41682) that provide for payment o
 
 **Example**
 
-|  |  |  |
-| --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this provision** |  |  |  |
+| **Empowering provision** | Residential Care and Disability Support Services Act 2018, s 74(1) |  |  |
+| **Administering agency** | Ministry of Social Development |  |  |
+| **Drafter** | PCO | Amends Act | [s 67(1)(d)(ii)](../2019/58-legislation-act-2019.md#DLM7298346) |
+| **Publisher** | PCO |  | [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | Required |  | [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowable** | Yes |  | [s 115](../2019/58-legislation-act-2019.md#DLM7298431) |
+| **Information as at** | 2 November 2026 |  |  |
+| *This note is not part of the legislation.* |  |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -1649,6 +1659,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40): [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628)
 
 [Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2026](../../../secondary-legislation/pco-drafted/2026/135-residential-care-and-disability-support-services-annual-adjustment-of.md#LMS1604963) (SL 2026/135)
+
+Legislation Amendment Act 2026 (2026 No 7): [section 64](../2026/7-legislation-amendment-act-2026.md#LMS1014270)
 
 Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27): [sections 17](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443046), [18](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443047)
 
