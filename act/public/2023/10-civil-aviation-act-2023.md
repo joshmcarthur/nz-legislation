@@ -9,15 +9,15 @@ assent: "2023-04-05"
 
 # Civil Aviation Act 2023
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/10-civil-aviation-act-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2023/10-civil-aviation-act-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2023/10-civil-aviation-act-2023.md) · [Official version](https://www.legislation.govt.nz/act/public/2023/10/en/2026-10-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/10-civil-aviation-act-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2023/10-civil-aviation-act-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2023/10-civil-aviation-act-2023.md) · [Official version](https://www.legislation.govt.nz/act/public/2023/10/en/2026-11-02B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 October 2026
+**Version as at:** 2 November 2026
 
 **Assent:** 5 April 2023
 
 **Commencement:** see section 2
 
-The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+This is an official version for the purposes of [section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
@@ -105,7 +105,7 @@ In this Act, unless the context otherwise requires,—
 
 - (a) means any defined area of land or water intended or designed to be used, either wholly or partly, for the landing, departure, or surface movement of aircraft; and
 - (b) includes any other areas, buildings, installations, and equipment that are on or adjacent to an area mentioned in paragraph (a) and that are used in connection with that area or its administration; and
-- (c) where an airport operator is registered in respect of the aerodrome, includes any area included under [section 222(3)(b) or 223](#LMS352482)
+- (c) where an airport operator is registered in respect of the aerodrome, includes any area included under [section 222(3)(b)](#LMS352482) or [223](#LMS402527)
 
 **aerodrome control service** means an air traffic control service provided for the control of aerodrome traffic
 
@@ -715,7 +715,7 @@ The transitional, savings, and related provisions set out in [Schedule 1](#LMS50
 
 (9) [Part 9](#LMS49821) provides for monitoring, investigation, and enforcement, including—
 
-- (a) inspection, monitoring, and enforcement powers of the Director, CAA, and inspectors (*see* [subparts 1 and 2](#LMS159016)):
+- (a) inspection, monitoring, and enforcement powers of the Director, CAA, and inspectors (*see* [subparts 1](#LMS159016) and [2](#LMS335275)):
 - (b) powers of the Director in relation to aerodromes, aircraft, and aeronautical products where the operation or use of those things may endanger people or property (*see* [subpart 3](#LMS348835)):
 - (c) powers to seize, detain, or destroy aircraft without a person on board that are operating in breach of the law or in a manner that may endanger people or property (*see* [subpart 4](#LMS348840)):
 - (d) powers of the Director to grant exemptions from compliance with regulations and rules (*see* [subpart 5](#LMS334920)):
@@ -1685,13 +1685,10 @@ Every rule made by the Minister must—
 
 (4) An order made under this section—
 
-- (a) is secondary legislation; and
-- (b) must be published as part of the rules as if the Minister had made the rule or the amendment to the rule.
+- (a) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
+- (b) is not to be drafted by the PCO under [section 67(1)(d)(i)](../2019/58-legislation-act-2019.md#DLM7298346) of that Act.
 
-(5) An order made under this section—
-
-- (a) is not required to be drafted by the PCO under [section 67(d)(i)](../2019/58-legislation-act-2019.md#DLM7298346) of the Legislation Act 2019; but
-- (b) may be drafted by the PCO under an agreement under [section 67(d)(iii)](../2019/58-legislation-act-2019.md#DLM7298346) of that Act, and in that case, must be published as required by subsection (4)(b) despite [section 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) of the Legislation Act 2019.
+(5) *\[Repealed\]*
 
 (6) If, under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104), the order is not required to be published, the Minister must serve a copy of it on the persons (if any) whom the Minister considers appropriate.
 
@@ -1714,6 +1711,13 @@ Every rule made by the Minister must—
 | **Presentation** | The Minister must present it to the House of Representatives, unless the exemption in [Schedule 3](../2019/58-legislation-act-2019.md#DLM7298606) of the Legislation Act 2019 applies | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), [Sch 3](../2019/58-legislation-act-2019.md#DLM7298606) |
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 63(4): replaced, on 2 November 2026, by [section 64](../2026/7-legislation-amendment-act-2026.md#LMS1014270) of the Legislation Amendment Act 2026 (2026 No 7).
+- Section 63(5): repealed, on 2 November 2026, by [section 64](../2026/7-legislation-amendment-act-2026.md#LMS1014270) of the Legislation Amendment Act 2026 (2026 No 7).
+
+</details>
 
 ### Provisions concerning rules made by Minister or Governor-General
 
@@ -5295,11 +5299,15 @@ The provisions of [Schedule 3](#LMS438625) have effect.
 
 |  |  |  |
 | --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
+| **Legislation Act 2019 requirements for secondary legislation made under this provision** |  |  |
+| **Empowering provision** | Civil Aviation Act 2023, s 242(3)(b) |  |
+| **Administering agency** | Ministry for Cities, Environment, Regions, and Transport |  |
+| **Drafter** | PCO | [s 67(1)(d)(i)](../2019/58-legislation-act-2019.md#DLM7298346) |
+| **Publisher** | PCO | [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | Required | [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowable** | Yes | [s 115](../2019/58-legislation-act-2019.md#DLM7298431) |
+| **Information as at** | 2 November 2026 |  |
+| *This note is not part of the legislation.* |  |  |
 
 <a id="LMS471973"></a>
 
@@ -5784,11 +5792,15 @@ The provisions of the [Contributory Negligence Act 1947](../1947/3-contributory-
 
 |  |  |  |
 | --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
+| **Legislation Act 2019 requirements for secondary legislation made under this provision** |  |  |
+| **Empowering provision** | Civil Aviation Act 2023, s 266(1) |  |
+| **Administering agency** | Ministry for Cities, Environment, Regions, and Transport |  |
+| **Drafter** | PCO | [s 67(1)(d)(i)](../2019/58-legislation-act-2019.md#DLM7298346) |
+| **Publisher** | PCO | [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | Required | [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowable** | Yes | [s 115](../2019/58-legislation-act-2019.md#DLM7298431) |
+| **Information as at** | 2 November 2026 |  |
+| *This note is not part of the legislation.* |  |  |
 
 <a id="LMS49939"></a>
 
@@ -5819,11 +5831,15 @@ The provisions of the [Contributory Negligence Act 1947](../1947/3-contributory-
 
 |  |  |  |
 | --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
+| **Legislation Act 2019 requirements for secondary legislation made under this provision** |  |  |
+| **Empowering provision** | Civil Aviation Act 2023, s 268(1) |  |
+| **Administering agency** | Ministry for Cities, Environment, Regions, and Transport |  |
+| **Drafter** | PCO | [s 67(1)(d)(i)](../2019/58-legislation-act-2019.md#DLM7298346) |
+| **Publisher** | PCO | [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | Required | [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowable** | Yes | [s 115](../2019/58-legislation-act-2019.md#DLM7298431) |
+| **Information as at** | 2 November 2026 |  |
+| *This note is not part of the legislation.* |  |  |
 
 <a id="LMS49979"></a>
 
@@ -8230,11 +8246,15 @@ A person who commits an act or omission on an aircraft in flight outside New Zea
 
 |  |  |  |
 | --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
+| **Legislation Act 2019 requirements for secondary legislation made under this provision** |  |  |
+| **Empowering provision** | Civil Aviation Act 2023, s 407(1) |  |
+| **Administering agency** | Ministry for Cities, Environment, Regions, and Transport |  |
+| **Drafter** | PCO | [s 67(1)(d)(i)](../2019/58-legislation-act-2019.md#DLM7298346) |
+| **Publisher** | PCO | [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | Required | [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowable** | Yes | [s 115](../2019/58-legislation-act-2019.md#DLM7298431) |
+| **Information as at** | 2 November 2026 |  |
+| *This note is not part of the legislation.* |  |  |
 
 <a id="LMS315263"></a>
 
@@ -8281,11 +8301,15 @@ A person who commits an act or omission on an aircraft in flight outside New Zea
 
 |  |  |  |
 | --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
+| **Legislation Act 2019 requirements for secondary legislation made under this provision** |  |  |
+| **Empowering provision** | Civil Aviation Act 2023, s 409(1) |  |
+| **Administering agency** | Ministry for Cities, Environment, Regions, and Transport |  |
+| **Drafter** | PCO | [s 67(1)(d)(i)](../2019/58-legislation-act-2019.md#DLM7298346) |
+| **Publisher** | PCO | [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | Required | [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowable** | Yes | [s 115](../2019/58-legislation-act-2019.md#DLM7298431) |
+| **Information as at** | 2 November 2026 |  |
+| *This note is not part of the legislation.* |  |  |
 
 ### Information disclosure
 
@@ -8314,11 +8338,15 @@ A person who commits an act or omission on an aircraft in flight outside New Zea
 
 |  |  |  |
 | --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
+| **Legislation Act 2019 requirements for secondary legislation made under this provision** |  |  |
+| **Empowering provision** | Civil Aviation Act 2023, s 410(1) |  |
+| **Administering agency** | Ministry for Cities, Environment, Regions, and Transport |  |
+| **Drafter** | PCO | [s 67(1)(d)(i)](../2019/58-legislation-act-2019.md#DLM7298346) |
+| **Publisher** | PCO | [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | Required | [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowable** | Yes | [s 115](../2019/58-legislation-act-2019.md#DLM7298431) |
+| **Information as at** | 2 November 2026 |  |
+| *This note is not part of the legislation.* |  |  |
 
 <a id="LMS187849"></a>
 
@@ -8363,11 +8391,15 @@ A person who commits an act or omission on an aircraft in flight outside New Zea
 
 |  |  |  |
 | --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
+| **Legislation Act 2019 requirements for secondary legislation made under this provision** |  |  |
+| **Empowering provision** | Civil Aviation Act 2023, s 411(1) |  |
+| **Administering agency** | Ministry for Cities, Environment, Regions, and Transport |  |
+| **Drafter** | PCO | [s 67(1)(d)(i)](../2019/58-legislation-act-2019.md#DLM7298346) |
+| **Publisher** | PCO | [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | Required | [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowable** | Yes | [s 115](../2019/58-legislation-act-2019.md#DLM7298431) |
+| **Information as at** | 2 November 2026 |  |
+| *This note is not part of the legislation.* |  |  |
 
 <a id="LMS50048"></a>
 
@@ -8413,13 +8445,17 @@ A person who commits an act or omission on an aircraft in flight outside New Zea
 
 **Example**
 
-|  |  |  |
-| --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this provision** |  |  |  |
+| **Empowering provision** | Civil Aviation Act 2023, s 414(1) |  |  |
+| **Administering agency** | Ministry for Cities, Environment, Regions, and Transport |  |  |
+| **Drafter** | PCO | Amends Act | [s 67(1)(d)(ii)](../2019/58-legislation-act-2019.md#DLM7298346) |
+| **Publisher** | PCO |  | [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | Required |  | [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowable** | Yes |  | [s 115](../2019/58-legislation-act-2019.md#DLM7298431) |
+| **Information as at** | 2 November 2026 |  |  |
+| *This note is not part of the legislation.* |  |  |  |
 
 ### Fees and charges
 
@@ -8466,21 +8502,16 @@ A person who commits an act or omission on an aircraft in flight outside New Zea
 
 |  |  |  |
 | --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (8)** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
-
-**Example**
-
-|  |  |  |
-| --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (9)(a)** |  |  |
-| **Publication** | The maker must publish it in accordance with the [Legislation (Publication) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md#LMS470228), unless it is published by PCO | LA19 [ss 69](../2019/58-legislation-act-2019.md#DLM7298353), [73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(aa)](../2019/58-legislation-act-2019.md#LMS260122) |
-| **Presentation** | The Minister must present it to the House of Representatives, unless it is excluded by [section 114(2)](../2019/58-legislation-act-2019.md#DLM7298429) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
-| **Disallowance** | It may be disallowed by the House of Representatives, unless it is excluded by [section 115](../2019/58-legislation-act-2019.md#DLM7298431) of the Legislation Act 2019 | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
+| **Legislation Act 2019 requirements for secondary legislation made under this provision** |  |  |
+| **Empowering provision** | Civil Aviation Act 2023, s 415(1) |  |
+| **Administering agency** | Ministry for Cities, Environment, Regions, and Transport |  |
+| **Drafter** | PCO | [s 67(1)(d)(i)](../2019/58-legislation-act-2019.md#DLM7298346) |
+| **Publisher** | PCO | [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | Required | [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowable** | Yes | [s 115](../2019/58-legislation-act-2019.md#DLM7298431) |
+| **Subdelegation** | s 415(2) and *see* s 415(9)(a) |  |
+| **Information as at** | 2 November 2026 |  |
+| *This note is not part of the legislation.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -8555,11 +8586,15 @@ A person who commits an act or omission on an aircraft in flight outside New Zea
 
 |  |  |  |
 | --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
+| **Legislation Act 2019 requirements for secondary legislation made under this provision** |  |  |
+| **Empowering provision** | Civil Aviation Act 2023, s 418(1) |  |
+| **Administering agency** | Ministry for Cities, Environment, Regions, and Transport |  |
+| **Drafter** | PCO | [s 67(1)(d)(i)](../2019/58-legislation-act-2019.md#DLM7298346) |
+| **Publisher** | PCO | [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | Required | [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowable** | Yes | [s 115](../2019/58-legislation-act-2019.md#DLM7298431) |
+| **Information as at** | 2 November 2026 |  |
+| *This note is not part of the legislation.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -8707,11 +8742,15 @@ Any fee, charge, or levy payable under regulations made under this Part is recov
 
 |  |  |  |
 | --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
+| **Legislation Act 2019 requirements for secondary legislation made under this provision** |  |  |
+| **Empowering provision** | Civil Aviation Act 2023, s 426(1) |  |
+| **Administering agency** | Ministry for Cities, Environment, Regions, and Transport |  |
+| **Drafter** | PCO | [s 67(1)(d)(i)](../2019/58-legislation-act-2019.md#DLM7298346) |
+| **Publisher** | PCO | [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | Required | [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowable** | Yes | [s 115](../2019/58-legislation-act-2019.md#DLM7298431) |
+| **Information as at** | 2 November 2026 |  |
+| *This note is not part of the legislation.* |  |  |
 
 ### Regulations providing for transitional matters
 
@@ -8736,11 +8775,15 @@ Any fee, charge, or levy payable under regulations made under this Part is recov
 
 |  |  |  |
 | --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
+| **Legislation Act 2019 requirements for secondary legislation made under this provision** |  |  |
+| **Empowering provision** | Civil Aviation Act 2023, s 427(1) |  |
+| **Administering agency** | Ministry for Cities, Environment, Regions, and Transport |  |
+| **Drafter** | PCO | [s 67(1)(d)(i)](../2019/58-legislation-act-2019.md#DLM7298346) |
+| **Publisher** | PCO | [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | Required | [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowable** | Yes | [s 115](../2019/58-legislation-act-2019.md#DLM7298431) |
+| **Information as at** | 2 November 2026 |  |
+| *This note is not part of the legislation.* |  |  |
 
 ### Incorporation of material by reference in secondary legislation
 
@@ -8946,11 +8989,15 @@ Any fee, charge, or levy payable under regulations made under this Part is recov
 
 |  |  |  |
 | --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
-| **Disallowance** | It is not disallowable because an exemption applies under [Schedule 3](../2019/58-legislation-act-2019.md#DLM7298606) of the Legislation Act 2019 | LA19 [s 115(d)](../2019/58-legislation-act-2019.md#DLM7298431), [Sch 3](../2019/58-legislation-act-2019.md#DLM7298606) |
-| *This note is not part of the Act.* |  |  |
+| **Legislation Act 2019 requirements for secondary legislation made under this provision** |  |  |
+| **Empowering provision** | Civil Aviation Act 2023, s 436(1) |  |
+| **Administering agency** | Ministry for Cities, Environment, Regions, and Transport |  |
+| **Drafter** | PCO | [s 67(1)(d)(i)](../2019/58-legislation-act-2019.md#DLM7298346) |
+| **Publisher** | PCO | [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | Required | [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowable** | No | [s 115](../2019/58-legislation-act-2019.md#DLM7298431) |
+| **Information as at** | 2 November 2026 |  |
+| *This note is not part of the legislation.* |  |  |
 
 <a id="LMS49996"></a>
 
@@ -16089,6 +16136,8 @@ Public Works Amendment Act 2026 (2026 No 67): [section 44](../2026/67-public-wor
 Arms Act 2026 (2026 No 47): [section 394](../2026/47-arms-act-2026.md#LMS1534153)
 
 Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21): [sections 129](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1456850), [130](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1451801)
+
+Legislation Amendment Act 2026 (2026 No 7): [section 64](../2026/7-legislation-amendment-act-2026.md#LMS1014270)
 
 Civil Aviation (Montreal Convention) Order 2024 (SL 2024/269): [clause 6](../../../secondary-legislation/pco-drafted/2024/269-civil-aviation-montreal-convention-order-2024.md#LMS1013737)
 
