@@ -9,15 +9,15 @@ assent: "2013-08-26"
 
 # Inquiries Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/60-inquiries-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/60-inquiries-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/60-inquiries-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/60/en/2026-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/60-inquiries-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/60-inquiries-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/60-inquiries-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/60/en/2026-11-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 June 2026
+**Version as at:** 2 November 2026
 
 **Assent:** 26 August 2013
 
 **Commencement:** see section 2
 
-The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+This is an official version for the purposes of [section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
@@ -128,23 +128,41 @@ This Act binds the Crown.
 
 (2) The Governor-General may, by Order in Council, establish a public inquiry for the purpose of inquiring into, and reporting on, any matter of public importance.
 
-(3) One or more Ministers may, by notice in the *Gazette*, establish a government inquiry for the purpose of inquiring into, and reporting on, any matter of public importance.
+(3) One or more Ministers may, by notice, establish a government inquiry for the purpose of inquiring into, and reporting on, any matter of public importance.
 
 (4) An order under subsection (2) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+(5) A notice under subsection (3) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 **Example**
 
 |  |  |  |
 | --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Legislation Act 2019 requirements for secondary legislation made under this provision** |  |  |
+| **Empowering provision** | Inquiries Act 2013, s 6(2) |  |
+| **Administering agency** | Department of Internal Affairs |  |
+| **Drafter** | PCO | [s 67(1)(d)(i)](../2019/58-legislation-act-2019.md#DLM7298346) |
+| **Publisher** | PCO | [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | Required | [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowable** | Yes | [s 115](../2019/58-legislation-act-2019.md#DLM7298431) |
+| **Information as at** | 2 November 2026 |  |
+| *This note is not part of the legislation.* |  |  |
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under subsection (3)** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
+- Section 6(3): amended, on 2 November 2026, by [section 64](../2026/7-legislation-amendment-act-2026.md#LMS1014270) of the Legislation Amendment Act 2026 (2026 No 7).
 - Section 6(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 6(5): inserted, on 2 November 2026, by [section 64](../2026/7-legislation-amendment-act-2026.md#LMS1014270) of the Legislation Amendment Act 2026 (2026 No 7).
 
 </details>
 
@@ -212,11 +230,15 @@ This Act binds the Crown.
 
 |  |  |  |
 | --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
+| **Legislation Act 2019 requirements for secondary legislation made under this provision** |  |  |
+| **Empowering provision** | Inquiries Act 2013, s 9(2)(c)(i) |  |
+| **Administering agency** | Department of Internal Affairs |  |
+| **Drafter** | PCO | [s 67(1)(d)(i)](../2019/58-legislation-act-2019.md#DLM7298346) |
+| **Publisher** | PCO | [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | Required | [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowable** | Yes | [s 115](../2019/58-legislation-act-2019.md#DLM7298431) |
+| **Information as at** | 2 November 2026 |  |
+| *This note is not part of the legislation.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -948,6 +970,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26): [Part 11](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438221)
+
+Legislation Amendment Act 2026 (2026 No 7): [section 64](../2026/7-legislation-amendment-act-2026.md#LMS1014270)
 
 Statutes Amendment Act 2025 (2025 No 74): [Part 21](../2025/74-statutes-amendment-act-2025.md#LMS990721)
 
