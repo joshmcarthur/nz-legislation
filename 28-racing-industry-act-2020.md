@@ -9,15 +9,15 @@ assent: "2020-06-30"
 
 # Racing Industry Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/28-racing-industry-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/28-racing-industry-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/28-racing-industry-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/28/en/2026-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/28-racing-industry-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/28-racing-industry-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/28-racing-industry-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/28/en/2026-11-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2026
+**Version as at:** 2 November 2026
 
 **Assent:** 30 June 2020
 
 **Commencement:** see section 2
 
-The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+This is an official version for the purposes of [section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
@@ -2529,7 +2529,7 @@ TAB NZ may conduct, either by itself or by means of racing clubs or other agents
 
 (3) *\[Repealed\]*
 
-(4) TAB NZ must publish a copy of any betting rules (or amended rules) made under this subpart on an Internet site maintained by or on behalf of TAB NZ.
+(4) *\[Repealed\]*
 
 2003 No 3 [s 59](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md)
 
@@ -2538,6 +2538,7 @@ TAB NZ may conduct, either by itself or by means of racing clubs or other agents
 - Section 85 heading: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 85(2): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 85(3): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 85(4): repealed, on 2 November 2026, by [section 64](../2026/7-legislation-amendment-act-2026.md#LMS1014270) of the Legislation Amendment Act 2026 (2026 No 7).
 
 </details>
 
@@ -5458,7 +5459,7 @@ In [regulation 6(1)](../../../secondary-legislation/pco-drafted/2004/291-racing-
 
 In [regulation 6(2)(e)](../../../secondary-legislation/pco-drafted/2004/291-racing-harm-prevention-and-minimisation-regulations-2004.md#DLM285355), replace “the Agency may refuse to accept a bet under section 65” with “TAB NZ may refuse to accept a bet under section 92”.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
@@ -5477,6 +5478,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 [Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1529987) (2026 No 12)
+
+Legislation Amendment Act 2026 (2026 No 7): [section 64](../2026/7-legislation-amendment-act-2026.md#LMS1014270)
 
 Racing Industry Amendment Act 2025 (2025 No 32): [Part 1](../2025/32-racing-industry-amendment-act-2025.md#LMS1013002)
 
