@@ -9,15 +9,15 @@ assent: "2023-05-19"
 
 # Forests (Legal Harvest Assurance) Amendment Act 2023
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/20-forests-legal-harvest-assurance-amendment-act-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2023/20-forests-legal-harvest-assurance-amendment-act-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2023/20-forests-legal-harvest-assurance-amendment-act-2023.md) · [Official version](https://www.legislation.govt.nz/act/public/2023/20/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/20-forests-legal-harvest-assurance-amendment-act-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2023/20-forests-legal-harvest-assurance-amendment-act-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2023/20-forests-legal-harvest-assurance-amendment-act-2023.md) · [Official version](https://www.legislation.govt.nz/act/public/2023/20/en/2026-11-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 July 2026
+**Version as at:** 2 November 2026
 
 **Assent:** 19 May 2023
 
 **Commencement:** see section 2
 
-The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+This is an official version for the purposes of [section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
@@ -51,11 +51,16 @@ This Act is the Forests (Legal Harvest Assurance) Amendment Act 2023.
 
 |  |  |  |
 | --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
+| **Legislation Act 2019 requirements for secondary legislation made under this provision** |  |  |
+| **Empowering provision** | Forests (Legal Harvest Assurance) Amendment Act 2023, s 2 |  |
+| **Additional information** | s 2(1)(b), (2) |  |
+| **Administering agency** | Ministry for Primary Industries |  |
+| **Drafter** | PCO | [s 67(1)(d)(i)](../2019/58-legislation-act-2019.md#DLM7298346) |
+| **Publisher** | PCO | [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | Required | [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowable** | Yes | [s 115](../2019/58-legislation-act-2019.md#DLM7298431) |
+| **Information as at** | 2 November 2026 |  |
+| *This note is not part of the legislation.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -2875,17 +2880,6 @@ Amend the enactments specified in [Schedule 2](#LMS563194) as set out in that sc
 
 [s 51](#LMS569129)
 
-<a id="LMS569131"></a>
-
-#### Legislation Act 2019 (2019 No 58)
-
-In [Schedule 3](../2019/58-legislation-act-2019.md#DLM7298606) of the Legislation Act 2019, after the item relating to the [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191), insert:
-
-> | **Empowering provision** | **Exemption grounds** | **Presentation exemption (s 114(2)(a))** | **Disallowance exemption (s 115(d))** |
-> | --- | --- | --- | --- |
-> | **Forests Act 1949** |  |  |  |
-> | Section 114(1)(b) | The Secretary considers that compliance would result in 1 or more of the following activities:<br>- (a) disclosure of commercially sensitive information:<br>- (b) prejudice to New Zealand’s position in current or future negotiations for overseas market access:<br>- (c) prejudice to the international relations of New Zealand. | Exemption applies if exemption ground is met | Exemption applies |
-
 <a id="LMS569132"></a>
 
 #### Search and Surveillance Act 2012 (2012 No 24)
@@ -2907,6 +2901,7 @@ In [section 2(1)](../1957/87-summary-proceedings-act-1957.md#DLM310749), definit
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2: amended, on 2 November 2026, by [section 64](../2026/7-legislation-amendment-act-2026.md#LMS1014270) of the Legislation Amendment Act 2026 (2026 No 7).
 - Schedule 2: amended, on 31 July 2025, by [section 27(2)](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991253) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
 - Schedule 2: amended, on 30 June 2024, by [section 17](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963740) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
@@ -2931,6 +2926,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41): [Part 12](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS1002614)
+
+Legislation Amendment Act 2026 (2026 No 7): [section 64](../2026/7-legislation-amendment-act-2026.md#LMS1014270)
 
 Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39): [section 27(2)](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991253)
 
