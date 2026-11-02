@@ -9,9 +9,15 @@ assent: "2004-03-18"
 
 # Fisheries Amendment Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/6-fisheries-amendment-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/6-fisheries-amendment-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/6-fisheries-amendment-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/6/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/6-fisheries-amendment-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/6-fisheries-amendment-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/6-fisheries-amendment-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/6/en/2026-11-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 2 November 2026
 
 **Assent:** 18 March 2004
+
+Changes authorised by [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019 have been made in this consolidation. See the notes at the end of this consolidation for further details.
+
+This Act is administered by the Ministry for Primary Industries.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -63,15 +69,15 @@ This Act binds the Crown.
 
 #### 5 Interpretation
 
-Section [2](../1996/88-fisheries-act-1996.md#DLM394199) of the principal Act is amended by inserting, after subsection [(1)](../1996/88-fisheries-act-1996.md#DLM394199), the following subsection:
+[Section 2](../1996/88-fisheries-act-1996.md#DLM394199) of the principal Act is amended by inserting, after subsection (1), the following subsection:
 
 > (1A) References to **this Act** include references to rules and regulations made under this Act.
 
 <a id="DLM238670"></a>
 
-#### 6 New section [233](../1996/88-fisheries-act-1996.md#DLM398681) substituted
+#### 6 New section 233 substituted
 
-The principal Act is amended by repealing section [233](../1996/88-fisheries-act-1996.md#DLM398681), and substituting the following section:
+The principal Act is amended by repealing [section 233](../1996/88-fisheries-act-1996.md#DLM398681), and substituting the following section:
 
 > #### 233 Knowingly acting in contravention of Act to obtain a benefit
 >
@@ -87,7 +93,7 @@ The principal Act is amended by repealing section [233](../1996/88-fisheries-act
 
 #### 7 Penalties
 
-Section [252(1)](../1996/88-fisheries-act-1996.md#DLM398820) of the principal Act is amended by repealing paragraph [(c)](../1996/88-fisheries-act-1996.md#DLM398820), and substituting the following paragraph:
+[Section 252(1)](../1996/88-fisheries-act-1996.md#DLM398820) of the principal Act is amended by repealing paragraph (c), and substituting the following paragraph:
 
 > - (c) section 233(1) and (2) (knowingly acting in contravention of Act to obtain a benefit).
 
@@ -95,13 +101,13 @@ Section [252(1)](../1996/88-fisheries-act-1996.md#DLM398820) of the principal Ac
 
 #### 8 Levies
 
-Section [264(2)](../1996/88-fisheries-act-1996.md#DLM399335) of the principal Act is amended by inserting, before the words “The Minister must”, the words “Subject to section 265A,”.
+[Section 264(2)](../1996/88-fisheries-act-1996.md#DLM399335) of the principal Act is amended by inserting, before the words “The Minister must”, the words “Subject to section 265A,”.
 
 <a id="DLM238675"></a>
 
-#### 9 New section [265](../1996/88-fisheries-act-1996.md#DLM399338) substituted
+#### 9 New section 265 substituted
 
-The principal Act is amended by repealing section [265](../1996/88-fisheries-act-1996.md#DLM399338), and substituting the following section:
+The principal Act is amended by repealing [section 265](../1996/88-fisheries-act-1996.md#DLM399338), and substituting the following section:
 
 > #### 265 Under-recovery and over-recovery of costs
 >
@@ -114,9 +120,9 @@ The principal Act is amended by repealing section [265](../1996/88-fisheries-act
 
 <a id="DLM238677"></a>
 
-#### 10 New section [265A](../1996/88-fisheries-act-1996.md#DLM399341) substituted
+#### 10 New section 265A substituted
 
-(1) The principal Act is amended by repealing section [265A](../1996/88-fisheries-act-1996.md#DLM399341), and substituting the following section:
+(1) The principal Act is amended by repealing [section 265A](../1996/88-fisheries-act-1996.md#DLM399341), and substituting the following section:
 
 > #### 265A Recommendation for levies payable in year commencing 1 October 2003 and subsequent years
 >
@@ -146,33 +152,50 @@ The principal Act is amended by repealing section [265](../1996/88-fisheries-act
 (2) Despite anything in the principal Act, for the purposes of levies payable for the year commencing on 1 October 2003—
 
 - (a) the Fisheries (Cost Recovery Levies for Conservation Services) Order 2003 (SR 2003/209) and the Fisheries (Cost Recovery Levies for Fisheries Services) Order 2003 (SR 2003/210) are deemed never to have been made and in force; and
-- (b) any order made under section [264](../1996/88-fisheries-act-1996.md#DLM399335) of the principal Act may, despite being made after 1 October 2003, impose levies on the basis of quota held, fish or aquatic life taken, and permits, leases, or licences held at any time or for any period between 1 October 2003 and the date of commencement of the order (both dates inclusive), as if the order had been made before 1 October 2003; but
+- (b) any order made under [section 264](../1996/88-fisheries-act-1996.md#DLM399335) of the principal Act may, despite being made after 1 October 2003, impose levies on the basis of quota held, fish or aquatic life taken, and permits, leases, or licences held at any time or for any period between 1 October 2003 and the date of commencement of the order (both dates inclusive), as if the order had been made before 1 October 2003; but
 - (c) no levy payable under any such order is payable earlier than 1 month after the date of commencement of the order.
 
 <a id="DLM238680"></a>
 
 #### 11 Certain notices to have status of regulations
 
-Section [303(2)](../1996/88-fisheries-act-1996.md#DLM399927) of the principal Act is amended by inserting, after the expression “188,”, the expression “265A(5)”.
+[Section 303(2)](../1996/88-fisheries-act-1996.md#DLM399927) of the principal Act is amended by inserting, after the expression “188,”, the expression “265A(5)”.
 
 <a id="DLM238681"></a>
 
-#### 12 New Schedule [9A](../1996/88-fisheries-act-1996.md#DLM402055) inserted
+#### 12 New Schedule 9A inserted
 
-(1) The principal Act is amended by inserting, after Schedule [9](../1996/88-fisheries-act-1996.md#DLM402009), the Schedule 9A set out in Schedule [1](#DLM238685) of this Act.
+(1) The principal Act is amended by inserting, after [Schedule 9](../1996/88-fisheries-act-1996.md#DLM402009), the Schedule 9A set out in [Schedule 1](#DLM238685) of this Act.
 
 (2) The Governor-General may, by Order in Council,—
 
-- (a) amend Schedule [9A](../1996/88-fisheries-act-1996.md#DLM402055) of the principal Act for the purpose of updating any stock or species code reference to ensure consistency with other regulations, rules, or orders made under the principal Act:
+- (a) amend [Schedule 9A](../1996/88-fisheries-act-1996.md#DLM402055) of the principal Act for the purpose of updating any stock or species code reference to ensure consistency with other regulations, rules, or orders made under the principal Act:
 - (b) where any settlement sum allocated under that schedule is allocated to a species generally rather than one or more stocks in specified quota management areas, on the advice of the Minister given after having regard to the total allowable commercial catch fixed for each quota management area, amend that schedule to allocate the settlement sum between different stocks of that species in different quota management areas:
 - (c) amend that schedule to reflect the remaining balance of all or any settlement sums remaining as at a specified date.
 
-(3) An Order in Council made under subsection [(2)](#DLM238681) may repeal and replace Schedule [9A](../1996/88-fisheries-act-1996.md#DLM402055) of the principal Act to incorporate any amendments authorised under that subsection, and may also correct any clerical errors or errors in calculation of a settlement sum.
+(3) An Order in Council made under subsection (2) may repeal and replace [Schedule 9A](../1996/88-fisheries-act-1996.md#DLM402055) of the principal Act to incorporate any amendments authorised under that subsection, and may also correct any clerical errors or errors in calculation of a settlement sum.
+
+(4) An Order in Council made under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this provision** |  |  |  |
+| **Empowering provision** | Fisheries Amendment Act 2004, s 12(2) |  |  |
+| **Administering agency** | Ministry for Primary Industries |  |  |
+| **Drafter** | PCO | Amends Act | [s 67(1)(d)(i)](../2019/58-legislation-act-2019.md#DLM7298346) |
+| **Publisher** | PCO |  | [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | Required |  | [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowable** | Yes |  | [s 115](../2019/58-legislation-act-2019.md#DLM7298431) |
+| **Information as at** | 2 November 2026 |  |  |
+| *This note is not part of the legislation.* |  |  |  |
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was substituted, as from 1 October 2004, by section [64](76-fisheries-amendment-act-no-3-2004.md#DLM310948) Fisheries Amendment Act (No 3) 2004 (2004 No 76).
-- Subsection (3) was inserted, as from 1 October 2004, by section [64](76-fisheries-amendment-act-no-3-2004.md#DLM310948) Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 12(2): was substituted, as from 1 October 2004, by [section 64](76-fisheries-amendment-act-no-3-2004.md#DLM310948) Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 12(3): was inserted, as from 1 October 2004, by [section 64](76-fisheries-amendment-act-no-3-2004.md#DLM310948) Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 12(4): inserted, on 2 November 2026, by [section 64](../2026/7-legislation-amendment-act-2026.md#LMS1014270) of the Legislation Amendment Act 2026 (2026 No 7).
 
 </details>
 
@@ -180,20 +203,20 @@ Section [303(2)](../1996/88-fisheries-act-1996.md#DLM399927) of the principal Ac
 
 #### 13 Certain orders and rules validated
 
-(1) The orders set out in Schedule [2](#DLM238691) are deemed to have been validly made for all purposes, and every recommendation and every purported recommendation of the Minister made in respect of those orders is deemed to be and always to have been validly made.
+(1) The orders set out in [Schedule 2](#DLM238691) are deemed to have been validly made for all purposes, and every recommendation and every purported recommendation of the Minister made in respect of those orders is deemed to be and always to have been validly made.
 
 (2) The following rules are deemed to be valid for all purposes for all periods ending on or before 30 September 2002, and every purported recommendation of the Minister made in respect of or under those rules and any such period is deemed to be and always to have been validly made:
 
 - (a) the [Fisheries (Cost Recovery) Rules 2001](../../../secondary-legislation/pco-drafted/2001/229-fisheries-cost-recovery-rules-2001.md#DLM68473) (SR 2001/229):
 - (b) the [Fisheries (Cost Recovery) Amendment Rules 2002](../../../secondary-legislation/pco-drafted/2002/212-fisheries-cost-recovery-amendment-rules-2002.md#DLM137185) (SR 2002/212).
 
-(3) Nothing in subsection [(1)](#DLM238684) affects any rights or obligations under a settlement of the proceedings referred to in section 14(l)(a) of the Subordinate Legislation (Confirmation and Validation) Act 2002.
+(3) Nothing in subsection (1) affects any rights or obligations under a settlement of the proceedings referred to in section 14(l)(a) of the Subordinate Legislation (Confirmation and Validation) Act 2002.
 
 <a id="DLM238685"></a>
 
-## Schedule 1 New Schedule [9A](../1996/88-fisheries-act-1996.md#DLM402055) inserted in principal Act
+## Schedule 1 New Schedule 9A inserted in principal Act
 
-s [12](#DLM238681)
+[s 12](#DLM238681)
 
 > ## Schedule 9A Allocation of cost recovery settlement sum to each stock
 >
@@ -584,7 +607,7 @@ s [12](#DLM238681)
 
 ## Schedule 2 Orders and rules validated
 
-s [13](#DLM238684)
+[s 13](#DLM238684)
 
 Fisheries (Cost Recovery Levies) Order 1995 (SR 1995/280)
 
@@ -620,16 +643,16 @@ Fisheries (Cost Recovery Levies) Amendment Order (No 2) 2001 (SR 2001/354)
 
 [Fisheries (Cost Recovery Levies) Amendment Order 2002](../../../secondary-legislation/pco-drafted/2002/38-fisheries-cost-recovery-levies-amendment-order-2002.md#DLM111682) (SR 2002/38)
 
-**Legislative history**
+**Consolidation notes**
 
-3 November 2003 Introduction (Bill 8--1)
+### 1 General
 
-6 November 2003 First reading and referral to Primary Production Committee
+This is a consolidation of the Fisheries Amendment Act 2004 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-27 February 2004 Reported from Primary Production Committee (Bill 85--2)
+### 2 About this consolidation
 
-4 March 2004 Second reading
+This consolidation is not an official version of the legislation under [section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
 
-16 March 2004 Committee of the whole House
+### 3 Amendments incorporated in this consolidation
 
-17 March 2004 Third reading
+Legislation Amendment Act 2026 (2026 No 7): [section 64](../2026/7-legislation-amendment-act-2026.md#LMS1014270)
