@@ -9,15 +9,15 @@ assent: "1993-08-26"
 
 # Biosecurity Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/95-biosecurity-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/95-biosecurity-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/95-biosecurity-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/95/en/2026-10-01B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/95-biosecurity-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/95-biosecurity-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/95-biosecurity-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/95/en/2026-11-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2026
+**Version as at:** 2 November 2026
 
 **Assent:** 26 August 1993
 
 **Commencement:** see section 1(2)
 
-The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+This is an official version for the purposes of [section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
@@ -7995,7 +7995,7 @@ Section 130A: is repealed when the Epidemic Preparedness (COVID-19) Notice 2020 
 
 (4) A notice given under subsection (2) or (3) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements). (However, [section 161A(4)](../2002/84-local-government-act-2002.md#LMS599195) of the Local Government Act 2002 applies if the notice is given by a management agency that is a council or territorial authority.)
 
-(5) If, under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104), the notice is not required to be published,—
+(5) The following applies to a notice given under subsection (2) or (3):
 
 - (a) the chief technical officer or management agency may serve a copy of it on the persons (if any) whom the chief technical officer or management agency considers appropriate; and
 - (b) it comes into force in relation to that person immediately after it is served on that person or at a later time specified in the notice (even though it is not published).
@@ -8025,6 +8025,7 @@ Section 130A: is repealed when the Epidemic Preparedness (COVID-19) Notice 2020 
 - Section 131(4): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 131(4): amended, on 28 October 2021, by [regulation 17](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS508165) of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
 - Section 131(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 131(5): amended, on 2 November 2026, by [section 64](../2026/7-legislation-amendment-act-2026.md#LMS1014270) of the Legislation Amendment Act 2026 (2026 No 7).
 - Section 131(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -12653,6 +12654,8 @@ Emergency Management Act 2026 (2026 No 53): [section 235](../2026/53-emergency-m
 Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41): [Part 5](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850258)
 
 Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40): [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628)
+
+Legislation Amendment Act 2026 (2026 No 7): [section 64](../2026/7-legislation-amendment-act-2026.md#LMS1014270)
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
