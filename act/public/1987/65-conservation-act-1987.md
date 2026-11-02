@@ -9,15 +9,15 @@ assent: "1987-03-31"
 
 # Conservation Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/65-conservation-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/65-conservation-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/65-conservation-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/65/en/2026-10-01B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/65-conservation-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/65-conservation-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/65-conservation-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/65/en/2026-11-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2026
+**Version as at:** 2 November 2026
 
 **Assent:** 31 March 1987
 
 **Commencement:** see section 1(2)
 
-The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+This is an official version for the purposes of [section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
@@ -3925,7 +3925,7 @@ Except as otherwise provided by this Act or any regulations made under it, no me
 - (a) Fish and Game Councils shall prepare such notices:
 - (b) Fish and Game Councils shall, through the New Zealand Fish and Game Council, recommend such notices for approval by the Minister:
 - (c) the New Zealand Fish and Game Council shall, if satisfied as to the form of the notice, submit it for the Minister's approval:
-- (d) as soon as practicable after a notice is approved by the Minister, the New Zealand Fish and Game Council must arrange for it to be published under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104):
+- (d) *\[Repealed\]*
 - (e) Fish and Game Councils shall make copies of notices available for sale to the public.
 
 (4) An Anglers Notice shall set out the conditions under which a current licence holder may fish for sports fish in the area to which the notice relates, being conditions relating to—
@@ -3966,7 +3966,7 @@ Except as otherwise provided by this Act or any regulations made under it, no me
 - Section 26R(2): amended, on 17 May 1993, by section 6 of the Wildlife Amendment Act 1993 (1993 No 39).
 - Section 26R(2A): inserted, on 21 December 2018, by [section 7](../2018/61-conservation-infringement-system-act-2018.md#LMS68872) of the Conservation (Infringement System) Act 2018 (2018 No 61).
 - Section 26R(3): substituted, on 13 March 1996, by [section 18(1)](../1996/1-conservation-amendment-act-1996.md#DLM373306) of the Conservation Amendment Act 1996 (1996 No 1).
-- Section 26R(3)(d): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 26R(3)(d): repealed, on 2 November 2026, by [section 64](../2026/7-legislation-amendment-act-2026.md#LMS1014270) of the Legislation Amendment Act 2026 (2026 No 7).
 - Section 26R(4): amended, on 13 March 1996, by [section 18(2)(a)](../1996/1-conservation-amendment-act-1996.md#DLM373306) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 26R(5): amended, on 13 March 1996, by [section 18(2)(a)](../1996/1-conservation-amendment-act-1996.md#DLM373306) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 26R(6): amended, on 13 March 1996, by [section 18(2)(b)](../1996/1-conservation-amendment-act-1996.md#DLM373306) of the Conservation Amendment Act 1996 (1996 No 1).
@@ -8696,6 +8696,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 Planning Act 2026 (2026 No 70): [section 343(1), (5)](../2026/70-planning-act-2026.md#LMS1633219)
 
 Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41): [section 294](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850455)
+
+Legislation Amendment Act 2026 (2026 No 7): [section 64](../2026/7-legislation-amendment-act-2026.md#LMS1014270)
 
 Statutes Amendment Act 2025 (2025 No 74): [Part 7](../2025/74-statutes-amendment-act-2025.md#LMS990625)
 
