@@ -9,11 +9,19 @@ assent: "2025-11-18"
 
 # Regulatory Standards Act 2025
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/68-regulatory-standards-act-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/68-regulatory-standards-act-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/68-regulatory-standards-act-2025.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/68/en/2025-11-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/68-regulatory-standards-act-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/68-regulatory-standards-act-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/68-regulatory-standards-act-2025.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/68/en/2026-11-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 2 November 2026
 
 **Assent:** 18 November 2025
 
 **Commencement:** see section 2
+
+This is an official version for the purposes of [section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Ministry for Regulation.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -210,7 +218,7 @@ The transitional, savings, and related provisions set out in [Schedule 1](#LMS10
 
 (3) A notice may be issued under this section only after it has been approved by a resolution of the House of Representatives.
 
-(4) A notice issued under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104) for publication requirements).
+(4) A notice issued under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 **Example**
 
@@ -415,7 +423,7 @@ The responsible agency for legislation must—
 
 (4) A notice may be issued under this section only after it has been approved by a resolution of the House of Representatives.
 
-(5) A notice issued under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104) for publication requirements).
+(5) A notice issued under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 **Example**
 
@@ -877,11 +885,17 @@ The regulatory standards Ministry must give its first briefing under [section 16
 - (2) Imprest Supply Bills or Appropriation Bills
 - (3) Bills that are Statutes Amendment Bills under the rules and practice of the House of Representatives
 - (4) Bills that primarily relate to the repeal or revocation of legislation identified as spent
-- (5) Revision Bills prepared under [subpart 3](../2019/58-legislation-act-2019.md#DLM7298384) of Part 3 of the Legislation Act 2019
+- (5) *\[Repealed\]*
 - (6) Bills prepared for the purposes of confirmation under [subpart 3](../2019/58-legislation-act-2019.md#DLM7298438) of Part 5 of the Legislation Act 2019
 - (7) Bills for Acts of the kind referred to in [section 96(1)(b)](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3597409) of the Marine and Coastal Area (Takutai Moana) Act 2011 (which relates to agreements to recognise customary marine title)
 - (8) Bills to the extent that they contain amendments to the [Marine and Coastal Area (Takutai Moana) Act 2011](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213102) or [Ngā Rohe Moana o Ngā Hapū o Ngāti Porou Act 2019](../2019/19-nga-rohe-moana-o-nga-hapu-o-ngati-porou-act-2019.md#LMS16646)
 - (9) Bills (or parts of Bills) of a class specified in a notice issued for the purposes of this item
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 1 item 5: repealed, on 2 November 2026, by [section 64](../2026/7-legislation-amendment-act-2026.md#LMS1014270) of the Legislation Amendment Act 2026 (2026 No 7).
+
+</details>
 
 <a id="LMS1458075"></a>
 
@@ -1132,20 +1146,22 @@ The board may regulate its own procedure except as provided in this Act.
 
 (2) Any information held by the board is held by the regulatory standards Ministry for the purposes of the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784).
 
-**Legislative history**
+**Notes**
 
-2025-05-19 Introduction (Bill 155–1)
+### 1 General
 
-2025-05-22 First reading and referral to Finance and Expenditure Committee
+This is a consolidation of the Regulatory Standards Act 2025 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-2025-10-10 Reported from Finance and Expenditure Committee (Bill 155–2)
+### 2 Legal status
 
-2025-11-04 Second reading
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-2025-11-11 Committee of the whole House (Bill 155–3)
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-2025-11-13 Third reading
+### 3 Editorial and format changes
 
-2025-11-18 Royal assent
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-This Act is administered by the Ministry for Regulation.
+### 4 Amendments incorporated in this consolidation
+
+Legislation Amendment Act 2026 (2026 No 7): [section 64](../2026/7-legislation-amendment-act-2026.md#LMS1014270)
