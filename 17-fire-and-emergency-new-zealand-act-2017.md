@@ -9,15 +9,15 @@ assent: "2017-05-11"
 
 # Fire and Emergency New Zealand Act 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/17/en/2026-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/17/en/2026-11-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 September 2026
+**Version as at:** 2 November 2026
 
 **Assent:** 11 May 2017
 
 **Commencement:** see section 2
 
-The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+This is an official version for the purposes of [section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
@@ -1623,9 +1623,15 @@ If any industry brigade operates either on the premises for the protection of wh
 - (b) be submitted to the Minister in accordance with subsection (3); and
 - (c) be published and notified in accordance with subsection (4).
 
-(7) A code of practice is a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must, following approval by the Minister under [section 72](#DLM6678639), be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(7) *\[Repealed\]*
 
 1975 No 42 [s 30(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 73(7): repealed, on 2 November 2026, by [section 64](../2026/7-legislation-amendment-act-2026.md#LMS1014270) of the Legislation Amendment Act 2026 (2026 No 75).
+
+</details>
 
 ### Powers and duties in relation to firefighting water supply
 
@@ -3018,11 +3024,15 @@ Interest payable to FENZ under this subpart is payable immediately and without t
 
 |  |  |  |
 | --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
+| **Legislation Act 2019 requirements for secondary legislation made under this provision** |  |  |
+| **Empowering provision** | Fire and Emergency New Zealand Act 2017, s 141(1) |  |
+| **Administering agency** | Department of Internal Affairs |  |
+| **Drafter** | PCO | [s 67(1)(d)(i)](../2019/58-legislation-act-2019.md#DLM7298346) |
+| **Publisher** | PCO | [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | Required | [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowable** | Yes | [s 115](../2019/58-legislation-act-2019.md#DLM7298431) |
+| **Information as at** | 2 November 2026 |  |
+| *This note is not part of the legislation.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -3974,11 +3984,15 @@ The development of the dispute resolution scheme must be guided by, and the disp
 
 |  |  |  |
 | --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
+| **Legislation Act 2019 requirements for secondary legislation made under this provision** |  |  |
+| **Empowering provision** | Fire and Emergency New Zealand Act 2017, s 187(1) |  |
+| **Administering agency** | Department of Internal Affairs |  |
+| **Drafter** | PCO | [s 67(1)(d)(i)](../2019/58-legislation-act-2019.md#DLM7298346) |
+| **Publisher** | PCO | [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | Required | [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowable** | Yes | [s 115](../2019/58-legislation-act-2019.md#DLM7298431) |
+| **Information as at** | 2 November 2026 |  |
+| *This note is not part of the legislation.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -4006,11 +4020,15 @@ The development of the dispute resolution scheme must be guided by, and the disp
 
 |  |  |  |
 | --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
+| **Legislation Act 2019 requirements for secondary legislation made under this provision** |  |  |
+| **Empowering provision** | Fire and Emergency New Zealand Act 2017, s 188(1) |  |
+| **Administering agency** | Department of Internal Affairs |  |
+| **Drafter** | PCO | [s 67(1)(d)(i)](../2019/58-legislation-act-2019.md#DLM7298346) |
+| **Publisher** | PCO | [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | Required | [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowable** | Yes | [s 115](../2019/58-legislation-act-2019.md#DLM7298431) |
+| **Information as at** | 2 November 2026 |  |
+| *This note is not part of the legislation.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -4033,11 +4051,15 @@ The development of the dispute resolution scheme must be guided by, and the disp
 
 |  |  |  |
 | --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
+| **Legislation Act 2019 requirements for secondary legislation made under this provision** |  |  |
+| **Empowering provision** | Fire and Emergency New Zealand Act 2017, s 189(1) |  |
+| **Administering agency** | Department of Internal Affairs |  |
+| **Drafter** | PCO | [s 67(1)(d)(i)](../2019/58-legislation-act-2019.md#DLM7298346) |
+| **Publisher** | PCO | [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | Required | [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowable** | Yes | [s 115](../2019/58-legislation-act-2019.md#DLM7298431) |
+| **Information as at** | 2 November 2026 |  |
+| *This note is not part of the legislation.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -4084,11 +4106,15 @@ The development of the dispute resolution scheme must be guided by, and the disp
 
 |  |  |  |
 | --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
+| **Legislation Act 2019 requirements for secondary legislation made under this provision** |  |  |
+| **Empowering provision** | Fire and Emergency New Zealand Act 2017, s 190(1) |  |
+| **Administering agency** | Department of Internal Affairs |  |
+| **Drafter** | PCO | [s 67(1)(d)(i)](../2019/58-legislation-act-2019.md#DLM7298346) |
+| **Publisher** | PCO | [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | Required | [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowable** | Yes | [s 115](../2019/58-legislation-act-2019.md#DLM7298431) |
+| **Information as at** | 2 November 2026 |  |
+| *This note is not part of the legislation.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -4125,11 +4151,15 @@ The development of the dispute resolution scheme must be guided by, and the disp
 
 |  |  |  |
 | --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
+| **Legislation Act 2019 requirements for secondary legislation made under this provision** |  |  |
+| **Empowering provision** | Fire and Emergency New Zealand Act 2017, s 191(1) |  |
+| **Administering agency** | Department of Internal Affairs |  |
+| **Drafter** | PCO | [s 67(1)(d)(i)](../2019/58-legislation-act-2019.md#DLM7298346) |
+| **Publisher** | PCO | [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | Required | [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowable** | Yes | [s 115](../2019/58-legislation-act-2019.md#DLM7298431) |
+| **Information as at** | 2 November 2026 |  |
+| *This note is not part of the legislation.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -4163,11 +4193,15 @@ The development of the dispute resolution scheme must be guided by, and the disp
 
 |  |  |  |
 | --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
+| **Legislation Act 2019 requirements for secondary legislation made under this provision** |  |  |
+| **Empowering provision** | Fire and Emergency New Zealand Act 2017, s 192(1) |  |
+| **Administering agency** | Department of Internal Affairs |  |
+| **Drafter** | PCO | [s 67(1)(d)(i)](../2019/58-legislation-act-2019.md#DLM7298346) |
+| **Publisher** | PCO | [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | Required | [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowable** | Yes | [s 115](../2019/58-legislation-act-2019.md#DLM7298431) |
+| **Information as at** | 2 November 2026 |  |
+| *This note is not part of the legislation.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -4682,11 +4716,15 @@ Transfer or use arrangements for response assets entered into in accordance with
 
 |  |  |  |
 | --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this clause** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
+| **Legislation Act 2019 requirements for secondary legislation made under this provision** |  |  |
+| **Empowering provision** | Fire and Emergency New Zealand Act 2017, Sch 1, cl 21(1) |  |
+| **Administering agency** | Department of Internal Affairs |  |
+| **Drafter** | PCO | [s 67(1)(d)(i)](../2019/58-legislation-act-2019.md#DLM7298346) |
+| **Publisher** | PCO | [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | Required | [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowable** | Yes | [s 115](../2019/58-legislation-act-2019.md#DLM7298431) |
+| **Information as at** | 2 November 2026 |  |
+| *This note is not part of the legislation.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -4715,11 +4753,15 @@ Transfer or use arrangements for response assets entered into in accordance with
 
 |  |  |  |
 | --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this clause** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
+| **Legislation Act 2019 requirements for secondary legislation made under this provision** |  |  |
+| **Empowering provision** | Fire and Emergency New Zealand Act 2017, Sch 1, cl 22(1) |  |
+| **Administering agency** | Department of Internal Affairs |  |
+| **Drafter** | PCO | [s 67(1)(d)(i)](../2019/58-legislation-act-2019.md#DLM7298346) |
+| **Publisher** | PCO | [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | Required | [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowable** | Yes | [s 115](../2019/58-legislation-act-2019.md#DLM7298431) |
+| **Information as at** | 2 November 2026 |  |
+| *This note is not part of the legislation.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -4887,11 +4929,15 @@ Despite [clause 25](#DLM6888530), a levy is not payable for property that is ins
 
 |  |  |  |
 | --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this clause** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
+| **Legislation Act 2019 requirements for secondary legislation made under this provision** |  |  |
+| **Empowering provision** | Fire and Emergency New Zealand Act 2017, Sch 1, cl 27(1) |  |
+| **Administering agency** | Department of Internal Affairs |  |
+| **Drafter** | PCO | [s 67(1)(d)(i)](../2019/58-legislation-act-2019.md#DLM7298346) |
+| **Publisher** | PCO | [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | Required | [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowable** | Yes | [s 115](../2019/58-legislation-act-2019.md#DLM7298431) |
+| **Information as at** | 2 November 2026 |  |
+| *This note is not part of the legislation.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -5122,11 +5168,15 @@ In [clauses 42 to 44](#DLM7141307), words or expressions have the meanings given
 
 |  |  |  |
 | --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this clause** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
+| **Legislation Act 2019 requirements for secondary legislation made under this provision** |  |  |
+| **Empowering provision** | Fire and Emergency New Zealand Act 2017, Sch 1, cl 42(1) |  |
+| **Administering agency** | Department of Internal Affairs |  |
+| **Drafter** | PCO | [s 67(1)(d)(i)](../2019/58-legislation-act-2019.md#DLM7298346) |
+| **Publisher** | PCO | [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | Required | [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowable** | Yes | [s 115](../2019/58-legislation-act-2019.md#DLM7298431) |
+| **Information as at** | 2 November 2026 |  |
+| *This note is not part of the legislation.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -5752,6 +5802,8 @@ Emergency Management Act 2026 (2026 No 53): [section 235](../2026/53-emergency-m
 Offshore Renewable Energy Act 2026 (2026 No 39): [section 197](../2026/39-offshore-renewable-energy-act-2026.md#LMS1366303)
 
 Regulatory Systems (Internal Affairs) Amendment Act 2026 (2026 No 26): [sections 91–94](../2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md#LMS1438147)
+
+Legislation Amendment Act 2026 (2026 No 7): [section 64](../2026/7-legislation-amendment-act-2026.md#LMS1014270)
 
 Parliament (Repeals and Amendments) Act 2025 (2025 No 63): [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868)
 
