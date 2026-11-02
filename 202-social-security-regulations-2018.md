@@ -10,9 +10,9 @@ gazetted: "2018-10-18"
 
 # Social Security Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2026-10-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2026-11-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 October 2026
+**Version as at:** 2 November 2026
 
 Patsy Reddy, Governor-General
 
@@ -22,7 +22,9 @@ At Wellington this 15th day of October 2018
 
 Present:<br>Her Excellency the Governor-General in Council
 
-The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+This is secondary legislation published under the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104) and is an official version for the purposes of [section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of that Act.
+
+Date of notification in *Gazette*: 18 October 2018.
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
@@ -4409,7 +4411,7 @@ SR 2007/229 [r 7(5), (6)](https://github.com/joshmcarthur/nz-legislation/blob/gu
 (3) If no universal review benefit granted to, or in respect of the beneficiary, is a main benefit, the last review date is whichever is the last to occur of the following dates:
 
 - (a) the earliest of the dates on which the beneficiary’s 1 or more specified benefits that are supplementary benefits commenced:
-- (b) the last of the dates on which the beneficiary’s 1 or more specified benefits that are supplementary benefits was or were last reviewed under [section 310A](../../../act/public/2018/32-social-security-act-2018.md#LMS1577258) of the Act.
+- (b) the last of the dates on which the beneficiary’s 1 or more specified benefits that are supplementary benefits was or were last reviewed under section [304](../../../act/public/2018/32-social-security-act-2018.md#DLM6783774) or [310A](../../../act/public/2018/32-social-security-act-2018.md#LMS1577258) of the Act.
 
 (4) In subclause (3), a **supplementary benefit** means—
 
@@ -4419,6 +4421,7 @@ SR 2007/229 [r 7(5), (6)](https://github.com/joshmcarthur/nz-legislation/blob/gu
 <details><summary>Amendment history</summary>
 
 - Regulation 176C: inserted, on 1 July 2026, by [section 59](../../../act/public/2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612757) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+- Regulation 176C(3)(b): amended, on 2 November 2026, by [regulation 4](../2026/314-social-security-modernisation-amendment-regulations-no-2-2026.md#LMS1673590) of the Social Security (Modernisation) Amendment Regulations (No 2) 2026 (SL 2026/314).
 
 </details>
 
@@ -4489,6 +4492,52 @@ SR 2007/229 [r 7(5), (6)](https://github.com/joshmcarthur/nz-legislation/blob/gu
 <details><summary>Amendment history</summary>
 
 - Regulation 176D: inserted, on 1 July 2026, by [section 59](../../../act/public/2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612757) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
+
+<a id="LMS1702180"></a>
+
+#### 176DA Review start deadline: exception if specified benefit not special benefit and deadline is in week including 26 December or week immediately before
+
+**When this regulation applies**
+
+(1) This regulation applies to a specified benefit’s review start deadline under [regulation 176C](#LMS1637763) or [176D](#LMS1637764) if—
+
+- (a) the specified benefit is not a special benefit (*see* [regulation 176A(13)](#LMS1577474)); and
+- (b) that deadline is the start of a date in—
+  - (i) the week that includes 26 December in a calendar year (**year 1**); or
+  - (ii) the week immediately before the week described in subparagraph (i).
+
+**Review start deadline taken to be start of first Monday after 2 January**
+
+(2) A review start deadline to which this regulation applies must (despite [regulations 176C](#LMS1637763) and [176D](#LMS1637764)) be taken to be the start of the first Monday after 2 January in the calendar year immediately following year 1.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 176DA: inserted, on 2 November 2026, by [regulation 5](../2026/314-social-security-modernisation-amendment-regulations-no-2-2026.md#LMS1673595) of the Social Security (Modernisation) Amendment Regulations (No 2) 2026 (SL 2026/314).
+
+</details>
+
+<a id="LMS1702199"></a>
+
+#### 176DB Review start deadline: exception if specified benefit is special benefit and deadline is 25 December to 15 January
+
+**When this regulation applies**
+
+(1) This regulation applies to a specified benefit’s review start deadline under [regulation 176D](#LMS1637764) if—
+
+- (a) the specified benefit is a special benefit (*see* [regulation 176A(13)](#LMS1577474)); and
+- (b) that deadline is the start of a date in the period that—
+  - (i) starts at the start of 25 December in a calendar year (**year 1**); and
+  - (ii) ends at the close of 15 January in the calendar year immediately following year 1.
+
+**Review start deadline taken to be start of first working day after 15 January**
+
+(2) A review start deadline to which this regulation applies must (despite [regulation 176D](#LMS1637764)) be taken to be the start of the first working day after 15 January in the calendar year immediately following year 1.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 176DB: inserted, on 2 November 2026, by [regulation 5](../2026/314-social-security-modernisation-amendment-regulations-no-2-2026.md#LMS1673595) of the Social Security (Modernisation) Amendment Regulations (No 2) 2026 (SL 2026/314).
 
 </details>
 
@@ -4715,6 +4764,32 @@ A benefit granted to a person who is required to pay all or a part of the benefi
 </details>
 
 *\[Revoked\]*
+
+<a id="LMS1702141"></a>
+
+#### 179C Exemptions from stand down: relevant benefit to replace another cancelled because spouse or partner did not meet parental income requirement
+
+(1) This regulation applies to a relevant benefit—
+
+- (a) applied for by a person (**A**) to replace another relevant benefit—
+  - (i) granted or regranted to A’s spouse or partner; and
+  - (ii) cancelled because A’s spouse or partner did not meet the parental income requirement, or because MSD did not receive information that showed whether A’s spouse or partner met the parental income requirement; and
+- (b) regardless of whether—
+  - (i) A is subject to the parental income requirement; and
+  - (ii) A (if subject to it) meets, or must be taken to meet, it.
+
+(2) The relevant benefit applied for by A commences on whichever of the following occurs later:
+
+- (a) the date on which A became entitled to receive it:
+- (b) the date on which the application for it was received.
+
+(3) In this regulation, **parental income requirement** and **relevant benefit** have the meanings given in [section 23D](../../../act/public/2018/32-social-security-act-2018.md#LMS1700465) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 179C: inserted, on 2 November 2026, by [regulation 4](../2026/313-social-security-exemption-from-stand-downparental-income-requirement-amendment.md#LMS1670009) of the Social Security (Exemption from Stand Down—Parental Income Requirement) Amendment Regulations 2026 (SL 2026/313).
+
+</details>
 
 <a id="LMS96697"></a>
 
@@ -8771,6 +8846,93 @@ In this Part, unless the context otherwise requires,—
 
 </details>
 
+<a id="LMS1702194"></a>
+
+## Part 17 Provisions relating to Social Security (Modernisation) Amendment Regulations (No 2) 2026
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 17: inserted, on 2 November 2026, by [regulation 6(a)](../2026/314-social-security-modernisation-amendment-regulations-no-2-2026.md#LMS1673596) of the Social Security (Modernisation) Amendment Regulations (No 2) 2026 (SL 2026/314).
+
+</details>
+
+<a id="LMS1702192"></a>
+
+#### 34 Definitions for this Part
+
+In this Part, unless the context otherwise requires,—
+
+**amendment regulations** means the [Social Security (Modernisation) Amendment Regulations (No 2) 2026](../2026/314-social-security-modernisation-amendment-regulations-no-2-2026.md#LMS1673584)
+
+**amendments** means the amendments made by [regulations 4](../2026/314-social-security-modernisation-amendment-regulations-no-2-2026.md#LMS1673590) and [5](../2026/314-social-security-modernisation-amendment-regulations-no-2-2026.md#LMS1673595) of the amendment regulations
+
+**specified benefit** has the meaning given to it in [section 310D](../../../act/public/2018/32-social-security-act-2018.md#LMS1577265) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 34: inserted, on 2 November 2026, by [regulation 6(a)](../2026/314-social-security-modernisation-amendment-regulations-no-2-2026.md#LMS1673596) of the Social Security (Modernisation) Amendment Regulations (No 2) 2026 (SL 2026/314).
+
+</details>
+
+<a id="LMS1702193"></a>
+
+#### 35 Application of amendments
+
+The amendments apply, on and after 2 November 2026, to a specified benefit granted—
+
+- (a) because of entitlement starting before, on, or after 2 November 2026; and
+- (b) whether it was applied for before, on, or after 2 November 2026; and
+- (c) whether a decision to grant it was made before, on, or after 2 November 2026; and
+- (d) whether or not, for a period starting when or after it was granted, it had not commenced, was suspended, or was not payable, or it was, for any other reason, not being received.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 35: inserted, on 2 November 2026, by [regulation 6(a)](../2026/314-social-security-modernisation-amendment-regulations-no-2-2026.md#LMS1673596) of the Social Security (Modernisation) Amendment Regulations (No 2) 2026 (SL 2026/314).
+
+</details>
+
+<a id="LMS1702155"></a>
+
+## Part 18 Provisions relating to Social Security (Exemption from Stand Down—Parental Income Requirement) Amendment Regulations 2026
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 18: inserted, on 2 November 2026, by [regulation 5(a)](../2026/313-social-security-exemption-from-stand-downparental-income-requirement-amendment.md#LMS1670010) of the Social Security (Exemption from Stand Down—Parental Income Requirement) Amendment Regulations 2026 (SL 2026/313).
+
+</details>
+
+<a id="LMS1702153"></a>
+
+#### 36 Interpretation
+
+In this Part, unless the context otherwise requires,—
+
+**amendment Act** means the [Social Security (Jobseeker Support and Accommodation Supplement) Amendment Act 2026](../../../act/public/2026/54-social-security-jobseeker-support-and-accommodation-supplement-amendment-act.md#LMS1607518)
+
+**amendments** means the amendments made by Part 1 (jobseeker support and equivalent emergency benefit: tightening eligibility) of the amendment Act
+
+**new exemption from stand down** means [regulation 179C](#LMS1702141) as inserted by the [Social Security (Exemption from Stand Down—Parental Income Requirement) Amendment Regulations 2026](../2026/313-social-security-exemption-from-stand-downparental-income-requirement-amendment.md#LMS1669999)
+
+**relevant benefit** has the meaning given in [section 23D](../../../act/public/2018/32-social-security-act-2018.md#LMS1700465) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 36: inserted, on 2 November 2026, by [regulation 5(a)](../2026/313-social-security-exemption-from-stand-downparental-income-requirement-amendment.md#LMS1670010) of the Social Security (Exemption from Stand Down—Parental Income Requirement) Amendment Regulations 2026 (SL 2026/313).
+
+</details>
+
+<a id="LMS1702154"></a>
+
+#### 37 Application of new exemption from stand down
+
+The new exemption from stand down applies only to a relevant benefit to which the amendments apply under [Part 16](../../../act/public/2018/32-social-security-act-2018.md#LMS1700810) of Schedule 1 of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 37: inserted, on 2 November 2026, by [regulation 5(a)](../2026/313-social-security-exemption-from-stand-downparental-income-requirement-amendment.md#LMS1670010) of the Social Security (Exemption from Stand Down—Parental Income Requirement) Amendment Regulations 2026 (SL 2026/313).
+
+</details>
+
 <a id="LMS96977"></a>
 
 ## Schedule 2 Rates of childcare and OSCAR subsidies
@@ -10556,10 +10718,6 @@ This clause applies to a lump sum payment made under the Bonus Payment Programme
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
-
-Date of notification in *Gazette*: 18 October 2018.
-
 **Notes**
 
 ### 1 General
@@ -10577,6 +10735,10 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Social Security (Modernisation) Amendment Regulations (No 2) 2026](../2026/314-social-security-modernisation-amendment-regulations-no-2-2026.md#LMS1673584) (SL 2026/314)
+
+[Social Security (Exemption from Stand Down—Parental Income Requirement) Amendment Regulations 2026](../2026/313-social-security-exemption-from-stand-downparental-income-requirement-amendment.md#LMS1669999) (SL 2026/313)
 
 [Social Security (Cash Asset Exemption—Bonus Payments) Amendment Regulations 2026](../2026/269-social-security-cash-asset-exemptionbonus-payments-amendment-regulations-2026.md#LMS1662417) (SL 2026/269)
 
