@@ -9,19 +9,19 @@ assent: "2025-11-18"
 
 # Land Transport Management (Time of Use Charging) Amendment Act 2025
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/64-land-transport-management-time-of-use-charging-amendment-act-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/64-land-transport-management-time-of-use-charging-amendment-act-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/64-land-transport-management-time-of-use-charging-amendment-act-2025.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/64/en/2026-05-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/64-land-transport-management-time-of-use-charging-amendment-act-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/64-land-transport-management-time-of-use-charging-amendment-act-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/64-land-transport-management-time-of-use-charging-amendment-act-2025.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/64/en/2026-11-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 May 2026
+**Version as at:** 2 November 2026
 
 **Assent:** 18 November 2025
 
 **Commencement:** see section 2
 
-The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+This is an official version for the purposes of [section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-This Act is administered by the Ministry of Transport.
+This Act is administered by the Ministry for Cities, Environment, Regions, and Transport.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -874,11 +874,17 @@ Replace [section 208(3)(a)(ia)](../1998/110-land-transport-act-1998.md#DLM435637
 
 #### 11 Schedule 4 amended
 
-In [Schedule 4](../2019/58-legislation-act-2019.md#DLM7298608), Part 1, insert in its appropriate alphabetical order:
+In [Schedule 4](../2019/58-legislation-act-2019.md#DLM7298608), insert in its appropriate alphabetical order:
 
 > |  |  |
 > | --- | --- |
 > | Land Transport Management Act 2003 | 65H(1) |
+
+<details><summary>Amendment history</summary>
+
+- Section 11: amended, on 2 November 2026, by [section 64](../2026/7-legislation-amendment-act-2026.md#LMS1014270) of the Legislation Amendment Act 2026 (2026 No 7).
+
+</details>
 
 **Notes**
 
@@ -899,3 +905,5 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15): [section 23](../2026/15-local-government-auckland-council-transport-governance-amendment-act-2026.md#LMS1444726)
+
+Legislation Amendment Act 2026 (2026 No 7): [section 64](../2026/7-legislation-amendment-act-2026.md#LMS1014270)
