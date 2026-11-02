@@ -9,15 +9,15 @@ assent: "1993-09-28"
 
 # Takeovers Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/107-takeovers-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/107-takeovers-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/107-takeovers-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/107/en/2025-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/107-takeovers-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/107-takeovers-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/107-takeovers-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/107/en/2026-11-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 November 2025
+**Version as at:** 2 November 2026
 
 **Assent:** 28 September 1993
 
 **Commencement:** see section 1
 
-The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+This is an official version for the purposes of [section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
@@ -733,11 +733,15 @@ The provisions set out in [Schedule 1](#DLM326773) apply in respect of the Panel
 
 |  |  |  |
 | --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
+| **Legislation Act 2019 requirements for secondary legislation made under this provision** |  |  |
+| **Empowering provision** | Takeovers Act 1993, s 19(1) |  |
+| **Administering agency** | Ministry of Business, Innovation, and Employment |  |
+| **Drafter** | PCO | [s 67(1)(d)(i)](../2019/58-legislation-act-2019.md#DLM7298346) |
+| **Publisher** | PCO | [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | Required | [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowable** | Yes | [s 115](../2019/58-legislation-act-2019.md#DLM7298431) |
+| **Information as at** | 2 November 2026 |  |
+| *This note is not part of the legislation.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -2895,7 +2899,7 @@ A person cannot be ordered to pay a pecuniary penalty and be liable for a fine u
 
 (5) An exemption under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
-(6) The Panel’s reasons for granting an exemption under this section must be published, and presented to the House of Representatives, together with the exemption, and the reasons must include—
+(6) The Panel’s reasons for granting an exemption under this section must be published together with the exemption, and the reasons must include—
 
 - (a) why it is appropriate that the exemption is granted; and
 - (b) how the exemption is consistent with the objectives of the takeovers code.
@@ -2919,13 +2923,17 @@ A person cannot be ordered to pay a pecuniary penalty and be liable for a fine u
 
 **Example**
 
-|  |  |  |
-| --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under subsection (1)(c)** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette*. Subsection (6) must also be complied with | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this provision** |  |  |  |
+| **Empowering provision** | Takeovers Act 1993, s 45(1)(c) |  |  |
+| **Administering agency** | Ministry of Business, Innovation, and Employment |  |  |
+| **Drafter** | PCO | Attorney-General direction | [s 67(1)(d)(iv)](../2019/58-legislation-act-2019.md#DLM7298346) |
+| **Publisher** | PCO |  | [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | Required |  | [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowable** | Yes |  | [s 115](../2019/58-legislation-act-2019.md#DLM7298431) |
+| **Information as at** | 2 November 2026 |  |  |
+| *This note is not part of the legislation.* |  |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -2933,7 +2941,7 @@ A person cannot be ordered to pay a pecuniary penalty and be liable for a fine u
 - Section 45(3): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 45(4): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 45(5): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
-- Section 45(6): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 45(6): amended, on 2 November 2026, by [section 64](../2026/7-legislation-amendment-act-2026.md#LMS1014270) of the Legislation Amendment Act 2026 (2026 No 7).
 - Section 45(7): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -2973,11 +2981,15 @@ A person cannot be ordered to pay a pecuniary penalty and be liable for a fine u
 
 |  |  |  |
 | --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
+| **Legislation Act 2019 requirements for secondary legislation made under this provision** |  |  |
+| **Empowering provision** | Takeovers Act 1993, s 46(1) |  |
+| **Administering agency** | Ministry of Business, Innovation, and Employment |  |
+| **Drafter** | PCO | [s 67(1)(d)(i)](../2019/58-legislation-act-2019.md#DLM7298346) |
+| **Publisher** | PCO | [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | Required | [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowable** | Yes | [s 115](../2019/58-legislation-act-2019.md#DLM7298431) |
+| **Information as at** | 2 November 2026 |  |
+| *This note is not part of the legislation.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -3479,6 +3491,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Legislation Amendment Act 2026 (2026 No 7): [section 64](../2026/7-legislation-amendment-act-2026.md#LMS1014270)
 
 Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71): [section 17](../2025/71-crimes-countering-foreign-interference-amendment-act-2025.md#LMS1003105)
 
