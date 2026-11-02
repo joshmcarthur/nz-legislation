@@ -9,15 +9,15 @@ assent: "1975-06-26"
 
 # Ombudsmen Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2026-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2026-11-02B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2026
+**Version as at:** 2 November 2026
 
 **Assent:** 26 June 1975
 
 **Commencement:** see section 1
 
-The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+This is an official version for the purposes of [section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
@@ -342,19 +342,26 @@ Nothing in [section 13](#DLM431123) shall permit an Ombudsman to investigate any
 - (a) are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); but
 - (b) come into force in accordance with the rules, even if they are not yet published.
 
-(4) The Clerk of the House of Representatives must lodge the rules with the Parliamentary Counsel Office for the purpose of publication under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104) (unless the rules are drafted by the Parliamentary Counsel Office).
+(4) The Clerk of the House of Representatives must lodge the rules under [section 72A](../2019/58-legislation-act-2019.md#LMS1696513) of the Legislation Act 2019 (as if the Clerk were the administering agency), unless the rules are drafted by the Parliamentary Counsel Office under [section 67(1)(d)(iii) or (iv)](../2019/58-legislation-act-2019.md#DLM7298346) of that Act.
+
+(5) If the rules are lodged under subsection (4), the Parliamentary Counsel Office must publish them under [section 69(1)(f)](../2019/58-legislation-act-2019.md#DLM7298353) of that Act.
 
 1962 No 10 s 12
 
 **Example**
 
-|  |  |  |
-| --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | It is not required to be presented to the House of Representatives because an exemption applies under [Schedule 3](../2019/58-legislation-act-2019.md#DLM7298606) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), [Sch 3](../2019/58-legislation-act-2019.md#DLM7298606) |
-| **Disallowance** | It is not disallowable | LA19 [s 115](../2019/58-legislation-act-2019.md#DLM7298431) |
-| *This note is not part of the Act.* |  |  |
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this provision** |  |  |  |
+| **Empowering provision** | Ombudsmen Act 1975, s 15(1) |  |  |
+| **Administering agency** | Ministry of Justice |  |  |
+| **Drafter** | Agency |  | [ss 5(1)](../2019/58-legislation-act-2019.md#DLM7298133) and [67](../2019/58-legislation-act-2019.md#DLM7298346) |
+| **Publisher** | PCO | Legislative requirement | [s 69(1)(f)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Special condition** | Commencement, *see* s 15(3)(b) |  |  |
+| **Presentation** | Exempt |  | [s 114(2)](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowable** | No |  | [s 115](../2019/58-legislation-act-2019.md#DLM7298431) |
+| **Information as at** | 2 November 2026 |  |  |
+| *This note is not part of the legislation.* |  |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -369,7 +376,8 @@ Nothing in [section 13](#DLM431123) shall permit an Ombudsman to investigate any
 - Section 15(2): amended, on 1 January 1987, by [section 27](../1986/114-constitution-act-1986.md#DLM94261) of the Constitution Act 1986 (1986 No 114).
 - Section 15(2): amended, on 1 July 1983, by [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/164-ombudsmen-amendment-act-no-2-1982.md) of the Ombudsmen Amendment Act (No 2) 1982 (1982 No 164).
 - Section 15(3): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
-- Section 15(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 15(4): replaced, on 2 November 2026, by [section 64](../2026/7-legislation-amendment-act-2026.md#LMS1014270) of the Legislation Amendment Act 2026 (2026 No 7).
+- Section 15(5): inserted, on 2 November 2026, by [section 64](../2026/7-legislation-amendment-act-2026.md#LMS1014270) of the Legislation Amendment Act 2026 (2026 No 7).
 
 </details>
 
@@ -965,13 +973,18 @@ Except as otherwise provided in this Act, all salaries and allowances and other 
 
 **Example**
 
-|  |  |  |
-| --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this provision** |  |  |  |
+| **Empowering provision** | Ombudsmen Act 1975, s 32 |  |  |
+| **Additional information** | s 32(1), (2) |  |  |
+| **Administering agency** | Ministry of Justice, Ministry of Business, Innovation, and Employment, Treasury |  |  |
+| **Drafter** | PCO | Amends Act | [s 67(1)(d)(ii)](../2019/58-legislation-act-2019.md#DLM7298346) |
+| **Publisher** | PCO |  | [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | Required |  | [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowable** | Yes |  | [s 115](../2019/58-legislation-act-2019.md#DLM7298431) |
+| **Information as at** | 2 November 2026 |  |  |
+| *This note is not part of the legislation.* |  |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -2363,6 +2376,8 @@ Environment (Disestablishment of Ministry for the Environment) Amendment Act 202
 Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15): [section 23](../2026/15-local-government-auckland-council-transport-governance-amendment-act-2026.md#LMS1444726)
 
 Racing Industry (Closure of Greyhound Racing Industry) Amendment Act 2026 (2026 No 12): [section 16](../2026/12-racing-industry-closure-of-greyhound-racing-industry-amendment-act-2026.md#LMS1530046)
+
+Legislation Amendment Act 2026 (2026 No 7): [section 64](../2026/7-legislation-amendment-act-2026.md#LMS1014270)
 
 [Ombudsmen (New Zealand Institute for Advanced Technology Limited) Order 2026](../../../secondary-legislation/pco-drafted/2026/14-ombudsmen-new-zealand-institute-for-advanced-technology-limited-order-2026.md#LMS1570990) (SL 2026/14)
 
