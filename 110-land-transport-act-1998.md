@@ -9,15 +9,15 @@ assent: "1998-12-08"
 
 # Land Transport Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2026-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2026-11-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 September 2026
+**Version as at:** 2 November 2026
 
 **Assent:** 8 December 1998
 
 **Commencement:** see section 1
 
-The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+This is an official version for the purposes of [section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
@@ -12096,7 +12096,7 @@ is, in the absence of evidence to the contrary, sufficient evidence of the rule 
 (6) An order under this section—
 
 - (a) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
-- (b) is not to be drafted by the PCO under [section 67(d)(i)](../2019/58-legislation-act-2019.md#DLM7298346) of that Act.
+- (b) is not to be drafted by the PCO under [section 67(1)(d)(i)](../2019/58-legislation-act-2019.md#DLM7298346) of that Act.
 
 1990 No 98 [s 34A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
@@ -12128,6 +12128,7 @@ is, in the absence of evidence to the contrary, sufficient evidence of the rule 
 - Section 152A: inserted, on 10 May 2011, by [section 81](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231264) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 152A(4): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 152A(6): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 152A(6)(b): amended, on 2 November 2026, by [section 64](../2026/7-legislation-amendment-act-2026.md#LMS1014270) of the Legislation Amendment Act 2026 (2026 No 7).
 
 </details>
 
@@ -17437,7 +17438,7 @@ An enforcement authority may, in relation to infringement offences against regul
 - (a) prescribed (or having effect as if prescribed) under [section 167](#DLM435407) or [168B](#DLM1481681) in respect of the same or substantially the same matter; and
 - (b) in force immediately before the commencement of this section.
 
-(6) If relevant regulations are revoked under [subpart 3](../2019/58-legislation-act-2019.md#DLM7298438) of Part 5 of the Legislation Act 2019, any fees and charges collected by virtue of those regulations in excess of the fees and charges otherwise payable must, except in so far as any other provision is made by an Act of Parliament, be refunded.
+(6) *\[Repealed\]*
 
 (7) Relevant regulations that the House of Representatives resolves should be revoked or varied are revoked or varied in accordance with the terms of the resolution, and any fees and charges collected under the relevant regulations in excess of the fees and charges otherwise payable are, so far as that resolution provides, to be refunded.
 
@@ -17452,7 +17453,7 @@ An enforcement authority may, in relation to infringement offences against regul
 - Section 270(3): repealed, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
 - Section 270(4): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 270(4): amended, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
-- Section 270(6): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 270(6): repealed, on 2 November 2026, by [section 64](../2026/7-legislation-amendment-act-2026.md#LMS1014270) of the Legislation Amendment Act 2026 (2026 No 7).
 - Section 270(8): repealed, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
 
 </details>
@@ -18687,6 +18688,8 @@ Crimes Amendment Act 2026 (2026 No 50): [section 40](../2026/50-crimes-amendment
 Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21): [Part 2](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443558)
 
 Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15): [section 23](../2026/15-local-government-auckland-council-transport-governance-amendment-act-2026.md#LMS1444726)
+
+Legislation Amendment Act 2026 (2026 No 7): [section 64](../2026/7-legislation-amendment-act-2026.md#LMS1014270)
 
 Land Transport (Clean Vehicle Standard) Amendment Act 2025 (2025 No 73): [Part 1](../2025/73-land-transport-clean-vehicle-standard-amendment-act-2025.md#LMS1469497)
 
