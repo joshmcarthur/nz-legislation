@@ -9,15 +9,15 @@ assent: "2018-09-28"
 
 # Social Security Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/32-social-security-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/32-social-security-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/32-social-security-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/32/en/2026-09-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/32-social-security-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/32-social-security-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/32-social-security-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/32/en/2026-11-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 September 2026
+**Version as at:** 2 November 2026
 
 **Assent:** 28 September 2018
 
 **Commencement:** see section 2
 
-The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+This is an official version for the purposes of [section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
@@ -492,10 +492,17 @@ A person is entitled to jobseeker support if the person—
 - (a) has a work gap; and
 - (b) is available for work; and
 - (c) meets the age requirement; and
+- (ca) meets the parental income requirement (*see* [sections 23A to 23I](#LMS1700433)); and
 - (d) meets the residential requirement; and
 - (e) has no or minimum income.
 
 1964 No 136 [s 88B(1), (2), (3), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 20(ca): inserted, on 2 November 2026, by [section 4](../2026/54-social-security-jobseeker-support-and-accommodation-supplement-amendment-act.md#LMS1607549) of the Social Security (Jobseeker Support and Accommodation Supplement) Amendment Act 2026 (2026 No 54).
+
+</details>
 
 <a id="DLM6783146"></a>
 
@@ -542,6 +549,467 @@ An applicant for jobseeker support meets the **age requirement** if the applican
 - (b) at least 20 years old, in any other case.
 
 1964 No 136 [s 88B(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<a id="LMS1700433"></a>
+
+#### 23A Jobseeker support: parental income requirement: when specified young person is subject to it
+
+**General rule: when specified young person is subject to requirement**
+
+(1) A specified young person (**A**) is subject to the parental income requirement if—
+
+- (a) A applied or reapplied for, and has not yet been granted or regranted, jobseeker support; or
+- (b) A applied or reapplied for, and was granted or regranted, jobseeker support; or
+- (c) A’s spouse or partner applied or reapplied for, and has not yet been granted or regranted, jobseeker support, and A is a spouse or partner in respect of whom jobseeker support would be granted or regranted; or
+- (d) A’s spouse or partner applied or reapplied for, and was granted or regranted, jobseeker support, and A is a spouse or partner in respect of whom jobseeker support was granted or regranted.
+
+**Exceptions: when specified young person is not subject to requirement**
+
+(2) However, a specified young person (**A**) is not subject to the parental income requirement under subsection (1) if—
+
+- (a) A is a dependent child in respect of jobseeker support applied or reapplied for by, or granted or regranted to, a person other than A; or
+- (b) the jobseeker support mentioned in subsection (1) would be, or is,—
+  - (i) granted or regranted to A or A’s spouse or partner; and
+  - (ii) payable at an appropriate rate of benefit that is determined including (as well as A, and A’s spouse or partner (if any)) 1 or more dependent children; or
+- (c) A, or A’s spouse or partner, is receiving, in respect of a child, an orphan’s benefit, an unsupported child’s benefit, or a foster care allowance.
+
+<details><summary>Amendment history</summary>
+
+- Section 23A: inserted, on 2 November 2026, by [section 5](../2026/54-social-security-jobseeker-support-and-accommodation-supplement-amendment-act.md#LMS1607606) of the Social Security (Jobseeker Support and Accommodation Supplement) Amendment Act 2026 (2026 No 54).
+
+</details>
+
+<a id="LMS1700436"></a>
+
+#### 23B Jobseeker support: parental income requirement: how it is met
+
+**General rule: how requirement is met**
+
+(1) A specified young person (**A**) who is subject to the parental income requirement (*see* [section 23A](#LMS1700433)) meets that requirement only if—
+
+- (a) A has 1 applicable parent whose parental income for the calculation year is not more than the parental income limit; or
+- (b) A has 2 applicable parents whose combined parental income for the calculation year is not more than the parental income limit.
+
+**Exceptions: when specified young person must be taken to meet requirement**
+
+(2) However, a specified young person (**A**) who is subject to the parental income requirement (*see* [section 23A](#LMS1700433)) must be taken to meet that requirement if—
+
+- (a) A has no applicable parents; or
+- (b) A met that requirement for a relevant benefit in the last 26 weeks, had or is in a discretionary review under [section 304](#DLM6783774), and in or because of that review is moving directly from receiving that relevant benefit to being included as a spouse or partner in determining the appropriate rate of benefit of another person’s relevant benefit—
+  - (i) that is the same, or a different, type of relevant benefit; and
+  - (ii) for which A is, for any reason, subject to that requirement; or
+- (c) that requirement would otherwise apply to A on a reapplication for jobseeker support, and A has in the reapplication advised MSD that there has been no increase in the following since MSD last calculated it:
+  - (i) the parental income of A’s 1 applicable parent; or
+  - (ii) the combined parental income of A’s 2 applicable parents.
+
+<details><summary>Amendment history</summary>
+
+- Section 23B: inserted, on 2 November 2026, by [section 5](../2026/54-social-security-jobseeker-support-and-accommodation-supplement-amendment-act.md#LMS1607606) of the Social Security (Jobseeker Support and Accommodation Supplement) Amendment Act 2026 (2026 No 54).
+
+</details>
+
+<a id="LMS1700438"></a>
+
+#### 23C Jobseeker support: parental income requirement: if it is not met
+
+**Before benefit granted or regranted to specified young person (A)**
+
+(1) If A is subject to the parental income requirement under [section 23A(1)(a)](#LMS1700433) and A does not meet that requirement, then, with effect from when A does not meet that requirement, A is not entitled to jobseeker support (regardless of whether A has a spouse or partner who is subject to, and meets, the parental income requirement).
+
+**After benefit granted or regranted to A**
+
+(2) If A is subject to the parental income requirement under [section 23A(1)(b)](#LMS1700433) and A does not meet that requirement, then, with effect from when A does not meet that requirement (regardless of whether A has a spouse or partner who is subject to, and meets, the parental income requirement),—
+
+- (a) A is not entitled to jobseeker support; and
+- (b) jobseeker support granted or regranted to A is cancelled.
+
+**Before benefit granted or regranted to A’s spouse or partner**
+
+(3) If A is subject to the parental income requirement under [section 23A(1)(c)](#LMS1700433) and A does not meet that requirement, then, with effect from when A does not meet that requirement, any jobseeker support to which A’s spouse or partner is entitled and granted or regranted is payable at only half the rate of benefit in clause 1(j)(i) of [Part 1](#DLM6784850) of Schedule 4.
+
+(4) Subsection (5) applies if—
+
+- (a) A is subject to the parental income requirement under [section 23A(1)(c)](#LMS1700433); and
+- (b) MSD has not received, from or on behalf of A and in the period for completing the application or the requirements for regrant, information that shows whether A meets the parental income requirement.
+
+(5) With effect from when the granted or regranted benefit commences, any jobseeker support to which A’s spouse or partner is entitled and granted or regranted is payable at only half the rate of benefit in clause 1(j)(i) of [Part 1](#DLM6784850) of Schedule 4.
+
+**After benefit granted or regranted to A’s spouse or partner**
+
+(6) If A is subject to the parental income requirement under [section 23A(1)(d)](#LMS1700433) and A does not meet that requirement, then, with effect from when A does not meet that requirement, any jobseeker support to which A’s spouse or partner is entitled and granted or regranted is payable at only half the rate of benefit in clause 1(j)(i) of [Part 1](#DLM6784850) of Schedule 4.
+
+(7) Subsection (8) applies if—
+
+- (a) A is subject to the parental income requirement under [section 23A(1)(d)](#LMS1700433); and
+- (b) MSD has not received, from or on behalf of A and by a deadline under [subpart 3](#DLM6783773) or [3A](#LMS1577256) of Part 6, information that shows whether A meets the parental income requirement.
+
+(8) With effect from a date required by or determined under [subpart 3](#DLM6783773) or [3A](#LMS1577256) of Part 6, any jobseeker support to which A’s spouse or partner is entitled and granted or regranted is payable at only half the rate of benefit in clause 1(j)(i) of [Part 1](#DLM6784850) of Schedule 4.
+
+**Relationship with discretionary reviews and mandatory reviews**
+
+(9) Subsections (2), (6), and (8) do not limit—
+
+- (a) discretionary reviews under [subpart 3](#DLM6783773) of Part 6 (for example, MSD’s discretion under [section 306](#DLM6783776) to suspend, cancel, or vary the rate of the benefit from a date MSD reasonably determines under section 306(2), even if that determined date differs from when A does not meet the parental income requirement or from the deadline for providing information that shows whether A meets the parental income requirement); or
+- (b) mandatory reviews under [subpart 3A](#LMS1577256) of Part 6 (for example, any requirement or discretion in that subpart to suspend, cancel, or vary the rate of the benefit from a specified time, even if that specified time differs from when A does not meet the parental income requirement or from the deadline for providing information that shows whether A meets the parental income requirement).
+
+<details><summary>Amendment history</summary>
+
+- Section 23C: inserted, on 2 November 2026, by [section 5](../2026/54-social-security-jobseeker-support-and-accommodation-supplement-amendment-act.md#LMS1607606) of the Social Security (Jobseeker Support and Accommodation Supplement) Amendment Act 2026 (2026 No 54).
+
+</details>
+
+<a id="LMS1700465"></a>
+
+#### 23D Jobseeker support: parental income requirement: definitions
+
+**Definitions**
+
+(1) In the parental income requirement provisions, unless the context otherwise requires,—
+
+**applicable parent** has the meaning given in [section 23E(2)](#LMS1700471)
+
+**calculation year** means the year for which an applicable parent’s parental income must be calculated under [clause 14A](#LMS1700965), [14B](#LMS1700972), or [14C](#LMS1700974) of Schedule 3
+
+**foster care allowance** means a payment under [section 363](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154316) of the Oranga Tamariki Act 1989
+
+**MSD income tax deduction or payment**, in relation to a payment of an amount of a benefit, means—
+
+- (a) a tax deduction made by MSD from the source deduction payment (as defined in [section 349](#DLM6783836)) that is the payment of the amount of the benefit; or
+- (b) an amount for income tax that is paid by MSD under [section 350](#DLM6783843) on the payment of the amount of the benefit
+
+**parent**, of a specified young person (**A**), means—
+
+- (a) a natural parent of A; or
+- (b) an adoptive parent of A; or
+- (c) a step-parent of A
+
+**parental income**, of an applicable parent (**AP**), means AP’s income within the meaning given to that term by [Part 2](#DLM6784816) of Schedule 3, but with that meaning modified by—
+
+- (a) including an amount received by AP, of any of the following benefits, along with the MSD income tax deduction or payment:
+  - (i) a main benefit under this Act:
+  - (ii) New Zealand superannuation:
+  - (iii) veteran’s pension; and
+- (b) including any amount, item, payment, or income from a specified source, declared by regulations made under [section 422A(1)(a)](#LMS1700665) to be parental income; and
+- (c) excluding an amount of any accommodation benefit received by AP under regulations made, or that must be treated as if they were made, under [section 645](../2020/38-education-and-training-act-2020.md#LMS202230) (regulations relating to student allowances) of the Education and Training Act 2020; and
+- (d) excluding any amount, item, payment, or income from a specified source, declared by regulations made under [section 422A(1)(b)](#LMS1700665) not to be parental income; and
+- (e) excluding, for the purposes of [clause 16A](#LMS1701061) and [17](#DLM6784842) of Schedule 3, a sum or payment specified in [clause 16A(5)](#LMS1701061) of Schedule 3
+
+**parental income limit**, for an applicable parent’s parental income for a calculation year, means the amount of gross parental income (that is, parental income before deduction or payment of income tax) that (because the rate of benefit is subject to Income Test 1) would reduce to zero a supported living payment that must be paid for a year at the rate of benefit specified in clause 1(g)(ii) of [Part 3](#DLM6784861) of Schedule 4 (as in force at the time that the applicable parent’s parental income must be calculated)
+
+**parental income requirement** means the requirement in [section 23B](#LMS1700436) as that requirement applies to—
+
+- (a) jobseeker support (*see* [sections 20(ca)](#DLM6783145), [23A](#LMS1700433), and [23C](#LMS1700438)); and
+- (b) equivalent emergency benefit (*see* [section 63(2A)](#DLM6783236))
+
+**parental income requirement provisions** means—
+
+- (a) [sections 23A to 23I](#LMS1700433):
+- (b) [section 63(2A) and (2B)](#DLM6783236):
+- (c) [section 113(1A), (3A), and (3B)](#DLM6783340):
+- (d) [subparts 3B to 3D](#LMS1700521) of Part 6:
+- (e) [section 422A](#LMS1700665):
+- (f) [clauses 14A to 14E](#LMS1700965) and [16A](#LMS1701061) of Schedule 3:
+- (g) any rules made under [clause 17](#DLM6784842) of Schedule 3 for the purposes of [clause 16A](#LMS1701061) of Schedule 3:
+- (h) [Part 16](#LMS1700810) of Schedule 1
+
+**relevant benefit** means—
+
+- (a) jobseeker support (*see* [sections 23A to 23I](#LMS1700433)); or
+- (b) an equivalent emergency benefit (*see* [section 63(2A)](#DLM6783236))
+
+**specified young person** means a person (**A**) who—
+
+**18 or 19 years, single, granted or regranted benefit**
+
+- (a) is aged 18 or 19 years and—
+  - (i) is single; and
+  - (ii) would be, or was, granted or regranted jobseeker support that is payable in respect of A; or
+
+**18 or 19 years, in relationship, granted or regranted benefit**
+
+- (b) is aged 18 or 19 years and—
+  - (i) has a spouse or partner who may, but need not, be a person to whom paragraph (c) or (e) applies; and
+  - (ii) would be, or was, granted or regranted jobseeker support that is payable in respect of—
+    - (A) A and A’s spouse or partner (with, or without, 1 or more dependent children); or
+    - (B) A (with, or without, 1 or more dependent children), but not also A’s spouse or partner; or
+
+**18 or 19 years, in relationship, included in spouse’s or partner’s benefit**
+
+- (c) is aged 18 or 19 years, and is a spouse or partner of another person who—
+  - (i) may, but need not, be a person to whom paragraph (b) or (d) applies; and
+  - (ii) would be, or was, granted or regranted jobseeker support that is payable in respect of A and A’s spouse or partner (with, or without, 1 or more dependent children); or
+
+**16 or 17 years, in relationship, spouse or partner at least 18 years old, granted or regranted benefit**
+
+- (d) is aged 16 or 17 years and—
+  - (i) has a spouse or partner who—
+    - (A) is at least 18 years old; and
+    - (B) may be a person to whom paragraph (c) applies, or may instead be a person who is at least 20 years old; and
+  - (ii) would be, or was, granted or regranted jobseeker support that is payable in respect of A and A’s spouse or partner (with, or without, 1 or more dependent children); or
+
+**16 or 17 years, in relationship, spouse or partner at least 18 years old, included in spouse’s or partner’s benefit**
+
+- (e) is aged 16 or 17 years and is a spouse or partner of another person who—
+  - (i) is at least 18 years old; and
+  - (ii) may be a person to whom paragraph (b) applies, or may instead be a person who is at least 20 years old; and
+  - (iii) would be, or was, granted or regranted jobseeker support that is payable in respect of A and A’s spouse or partner (with, or without, 1 or more dependent children).
+
+**References to meeting parental income requirement**
+
+(2) A reference in the parental income requirement provisions (except [sections 310ZB(3)](#LMS1700515), [310ZL(3)](#LMS1700607), and [310ZT(3)](#LMS1700618), and [clauses 14A(2)](#LMS1700965), [14B(2)](#LMS1700972), and [14C(2)](#LMS1700974) of Schedule 3) to a person who meets the parental income requirement includes, without limitation, a reference to a person who under [section 23B(2)](#LMS1700436) must be taken to meet that requirement.
+
+**Birthday of person born on 29 February in leap year**
+
+(3) If a person (**A**) was born on 29 February in a leap year, A’s birthday in a non-leap year is, for the purposes of the parental income requirement provisions, taken to occur on 1 March of that non-leap year.
+
+<details><summary>Amendment history</summary>
+
+- Section 23D: inserted, on 2 November 2026, by [section 5](../2026/54-social-security-jobseeker-support-and-accommodation-supplement-amendment-act.md#LMS1607606) of the Social Security (Jobseeker Support and Accommodation Supplement) Amendment Act 2026 (2026 No 54).
+
+</details>
+
+<a id="LMS1700471"></a>
+
+#### 23E Jobseeker support: parental income requirement: applicable parent
+
+**No applicable parents, 1 applicable parent, or 2 applicable parents**
+
+(1) For the purposes of the parental income requirement provisions, only 1 of the following paragraphs applies to a specified young person (**A**):
+
+- (a) A has no applicable parents (*see* [section 23B(2)(a)](#LMS1700436)); or
+- (b) A has 1 applicable parent (*see* [section 23B(1)(a)](#LMS1700436)); or
+- (c) A has 2 applicable parents (*see* [section 23B(1)(b)](#LMS1700436)).
+
+**Definition: applicable parent only if MSD makes determination**
+
+(2) In the parental income requirement provisions, unless the context otherwise requires, a parent (**P1**) of a specified young person (**A**) is an **applicable parent** of A only if MSD has determined under this subsection that P1 is an applicable parent of A because MSD is satisfied of both of the following:
+
+- (a) A does not have a parental support gap with P1 (*see* [section 23G](#LMS1700480)); and
+- (b) P1 is not in a relationship with another parent of A (**P2**) with whom MSD has determined A has a parental support gap (*see* [section 23G](#LMS1700480)) for reasons that are, or include, that, if A were to rely on P2 for financial support, then P2 would pose a risk to A’s safety.
+
+**Example**
+
+**Guide**
+
+A has no applicable parents if MSD has made no applicable parent determinations under this section.
+
+A has 1 or 2 applicable parents only if MSD makes 1 or more applicable parent determinations under this section whose effect is that—
+
+- 1 parent of A is an applicable parent of A; or
+- 2 parents of A are each applicable parents of A.
+
+**Determination must be based on relevant evidence available to MSD, etc**
+
+(3) MSD must make an applicable parent determination under subsection (2)—
+
+- (a) based on relevant evidence available to MSD (for example, any evidence supplied to MSD by or on behalf of A); and
+- (b) having regard to any applicable directions given under [section 7](#DLM6783125).
+
+<details><summary>Amendment history</summary>
+
+- Section 23E: inserted, on 2 November 2026, by [section 5](../2026/54-social-security-jobseeker-support-and-accommodation-supplement-amendment-act.md#LMS1607606) of the Social Security (Jobseeker Support and Accommodation Supplement) Amendment Act 2026 (2026 No 54).
+
+</details>
+
+<a id="LMS1700476"></a>
+
+#### 23F Jobseeker support: parental income requirement: priority for applicable parent determinations
+
+**Natural parents or adoptive parents must be considered before step-parents**
+
+(1) MSD may determine whether a step-parent of A is an applicable parent of A only after MSD has determined that all or any of the following is or are not an applicable parent of A:
+
+- (a) 1 or more natural parents of A; or
+- (b) 1 or more adoptive parents of A.
+
+**Example**
+
+**Example**
+
+*Natural parents must be considered before step-parents*
+
+A has 2 natural parents (**P1** and **P2**).
+
+But P1 and P2 are no longer in a relationship.
+
+P1 is in a relationship with a step-parent (**SP1**).
+
+P2 is in a relationship with a step-parent (**SP2**).
+
+MSD may determine whether SP1 or SP2 is an applicable parent of A only after MSD has determined that either or both of the 1 or more natural parents of A is or are not an applicable parent of A.
+
+**Step-parent who A is living with must be considered before other step-parent**
+
+(2) MSD may determine whether a step-parent who A is not living with is an applicable parent of A only after MSD has determined that another step-parent who A is living with is not an applicable parent of A.
+
+**Example**
+
+**Example**
+
+*Step-parent who A is living with must be considered before other step-parent*
+
+A has 2 natural parents (**P1** and **P2**).
+
+But P1 and P2 are no longer in a relationship.
+
+P1 is in a relationship with a step-parent (**SP1**).
+
+P2 is in a relationship with a step-parent (**SP2**).
+
+A is living with P1 and SP1.
+
+A is not living with P2 and SP2.
+
+MSD may determine whether SP2 is an applicable parent of A only after MSD has determined that SP1 is not an applicable parent of A.
+
+**If A is not living with step-parent, step-parent in relationship with parent with whom A does not have support gap must be considered before step-parent in relationship with parent with whom A has parental support gap**
+
+(3) Subsection (4) applies if—
+
+- (a) A is not living with any step-parent; and
+- (b) A has a step-parent (**SP1**) who is in a relationship with a parent (**P1**) with whom A does not have a parental support gap; and
+- (c) A has a step-parent (**SP2**) who is in a relationship with a parent (**P2**) with whom A has a parental support gap for reasons that are not, or do not include, that, if A were to rely on P2 for financial support, then P2 would pose a risk to A’s safety.
+
+(4) MSD may determine whether SP2 is an applicable parent of A only after MSD has determined that SP1 is not an applicable parent of A.
+
+<details><summary>Amendment history</summary>
+
+- Section 23F: inserted, on 2 November 2026, by [section 5](../2026/54-social-security-jobseeker-support-and-accommodation-supplement-amendment-act.md#LMS1607606) of the Social Security (Jobseeker Support and Accommodation Supplement) Amendment Act 2026 (2026 No 54).
+
+</details>
+
+<a id="LMS1700480"></a>
+
+#### 23G Jobseeker support: parental income requirement: parental support gap
+
+**Parental support gap only if MSD makes determination**
+
+(1) For the purposes of [section 23E](#LMS1700471), a specified young person (**A**) has a **parental support gap** with a parent (**P**) only if MSD has determined that MSD is satisfied that it is not reasonable in the circumstances for A to rely on P for financial support.
+
+**Situations in which it is not reasonable for A to rely on P for financial support**
+
+(2) MSD must be satisfied under subsection (1) that it is not reasonable in the circumstances for A to rely on P for financial support if—
+
+- (a) A has or had a caregiver who is or was receiving an orphan’s benefit or an unsupported child’s benefit for A until A turns 18 or under [subpart 18](#DLM6783313) of Part 2 (extended payment of benefits for children aged 18 years or over who continue education); or
+- (b) A is or was in the care or custody of Oranga Tamariki and is or was entitled under [sections 386A](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM6892483) and [386B](../1989/24-children-young-persons-and-their-families-act-1989.md#LMS223757) of the Oranga Tamariki Act 1989 to support by way of advice or assistance at any time from when they leave care or custody up to the age of 25 years.
+
+(3) Subsection (2) does not limit MSD being satisfied under subsection (1) for reasons not specified in subsection (2) that it is not reasonable in the circumstances for A to rely on P for financial support.
+
+**Determination must be based on relevant evidence available to MSD, etc**
+
+(4) MSD must make a parental support gap determination under subsection (1)—
+
+- (a) based on relevant evidence available to MSD (for example, any evidence supplied to MSD by or on behalf of A); and
+- (b) having regard to any applicable directions given under [section 7](#DLM6783125).
+
+**Determination of specified kind must make clear if based on risk to A’s safety**
+
+(5) A determination under subsection (1) that A has a parental support gap with P must make clear, for the purposes of [section 23E(2)(b)](#LMS1700471), whether A’s parental support gap with P exists for reasons that are, or include, that, if A were to rely on P for financial support, then P would pose a risk to A’s safety.
+
+<details><summary>Amendment history</summary>
+
+- Section 23G: inserted, on 2 November 2026, by [section 5](../2026/54-social-security-jobseeker-support-and-accommodation-supplement-amendment-act.md#LMS1607606) of the Social Security (Jobseeker Support and Accommodation Supplement) Amendment Act 2026 (2026 No 54).
+
+</details>
+
+<a id="LMS1700485"></a>
+
+#### 23H Jobseeker support: parental income requirement: priority for parental support gap determinations
+
+**Natural parents or adoptive parents must be considered before step-parents**
+
+(1) MSD may determine whether A has a parental support gap with a step-parent only after MSD has determined that A has a parental support gap with—
+
+- (a) 1 or more natural parents of A; or
+- (b) 1 or more adoptive parents of A.
+
+**Example**
+
+**Example**
+
+*Natural parents must be considered before step-parents*
+
+A has 2 natural parents (**P1** and **P2**).
+
+But P1 and P2 are no longer in a relationship.
+
+P1 is in a relationship with a step-parent (**SP1**).
+
+P2 is in a relationship with a step-parent (**SP2**).
+
+MSD may determine whether A has a parental support gap with SP1 or SP2 only after MSD has determined that A has a parental support gap with P1, P2, or both.
+
+**Step-parent who A is living with must be considered before other step-parent**
+
+(2) MSD may determine whether A has a parental support gap with a step-parent who A is not living with only after MSD has determined that A has a parental support gap with another step-parent who A is living with.
+
+**Example**
+
+**Example**
+
+*Step-parent who A is living with must be considered before other step-parent*
+
+A has 2 natural parents (**P1** and **P2**).
+
+But P1 and P2 are no longer in a relationship.
+
+P1 is in a relationship with a step-parent (**SP1**).
+
+P2 is in a relationship with a step-parent (**SP2**).
+
+A is living with P1 and SP1.
+
+A is not living with P2 and SP2.
+
+MSD may determine whether A has a parental support gap with SP2 only after MSD has determined that A has a parental support gap with SP1.
+
+**A not living with either step-parent and has support gap with 1 parent**
+
+(3) Subsection (4) applies if—
+
+- (a) A is not living with any step-parent; and
+- (b) A has a step-parent (**SP1**) who is in a relationship with a parent (**P1**) with whom A does not have a parental support gap; and
+- (c) A has a step-parent (**SP2**) who is in a relationship with a parent (**P2**) with whom A has a parental support gap for reasons that are not, or do not include, that, if A were to rely on P2 for financial support, then P2 would pose a risk to A’s safety.
+
+(4) MSD may determine whether A has a parental support gap with SP2 only after MSD has determined that A has a parental support gap with SP1.
+
+<details><summary>Amendment history</summary>
+
+- Section 23H: inserted, on 2 November 2026, by [section 5](../2026/54-social-security-jobseeker-support-and-accommodation-supplement-amendment-act.md#LMS1607606) of the Social Security (Jobseeker Support and Accommodation Supplement) Amendment Act 2026 (2026 No 54).
+
+</details>
+
+<a id="LMS1700486"></a>
+
+#### 23I Jobseeker support: parental income requirement: relationship determinations
+
+**Determination parent is single**
+
+(1) MSD may make a determination to regard as single, for the purposes of [sections 23E to 23H](#LMS1700471), a parent who is married or in a civil union with that parent’s spouse or partner, but—
+
+- (a) is living apart from that parent’s spouse or partner; and
+- (b) is not in a de facto relationship.
+
+(2) A determination under subsection (1) may include a date, determined by MSD, on which the spouses or partners must be taken for the purposes of [sections 23E to 23H](#LMS1700471) to have commenced to live apart.
+
+**Determination parent is in relationship**
+
+(3) MSD may make a determination to regard as a party to a de facto relationship, for the purposes of [sections 23E to 23H](#LMS1700471), any 2 people who, not being legally married or in a civil union, have entered into a de facto relationship.
+
+(4) A determination under subsection (3), for the purposes of [sections 23E to 23H](#LMS1700471), may include either or both of the following dates:
+
+- (a) a date, determined by MSD, on which the 2 people must be taken as having entered into the de facto relationship:
+- (b) a date, determined by MSD, on which the de facto relationship of the 2 people must be taken to have ended.
+
+**Relationship with other provisions**
+
+(5) Every determination under this section also applies for the purposes of every debt-recovery or offence provision in or under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 23I: inserted, on 2 November 2026, by [section 5](../2026/54-social-security-jobseeker-support-and-accommodation-supplement-amendment-act.md#LMS1607606) of the Social Security (Jobseeker Support and Accommodation Supplement) Amendment Act 2026 (2026 No 54).
+
+</details>
 
 <a id="DLM6783154"></a>
 
@@ -1233,6 +1701,10 @@ MSD may grant a young parent payment to a young person (**P**) who meets all of 
 
 (2) Despite subsection (1)(b), MSD may grant an emergency benefit to a person (**P**) instead of or in substitution for a supported living payment, sole parent support, or jobseeker support.
 
+(2A) However, if P is a specified young person, and the equivalent benefit under subsection (4) is jobseeker support, MSD may grant P an emergency benefit only if P meets the parental income requirement.
+
+(2B) For the purposes of subsection (2A), parental income requirement provisions that do not mention the equivalent emergency benefit apply to it as if it were jobseeker support.
+
 (3) The rate of an emergency benefit is at the discretion of MSD.
 
 (4) However, the rate of an emergency benefit must not exceed the rate of the **equivalent benefit**, that is, the main benefit under this Act (other than an emergency benefit) that MSD would grant to a person entitled to the benefit in circumstances similar to P’s.
@@ -1240,6 +1712,13 @@ MSD may grant a young parent payment to a young person (**P**) who meets all of 
 (5) MSD may, on a case-by-case basis, make the grant of an emergency benefit subject to any conditions imposed by MSD.
 
 1964 No 136 [s 61](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 63(2A): inserted, on 2 November 2026, by [section 6](../2026/54-social-security-jobseeker-support-and-accommodation-supplement-amendment-act.md#LMS1607607) of the Social Security (Jobseeker Support and Accommodation Supplement) Amendment Act 2026 (2026 No 54).
+- Section 63(2B): inserted, on 2 November 2026, by [section 6](../2026/54-social-security-jobseeker-support-and-accommodation-supplement-amendment-act.md#LMS1607607) of the Social Security (Jobseeker Support and Accommodation Supplement) Amendment Act 2026 (2026 No 54).
+
+</details>
 
 <a id="DLM6783240"></a>
 
@@ -2888,7 +3367,14 @@ An obligation applies from the time that the benefit in question is paid, except
 - (a) the change affects the beneficiary’s entitlement to receive a benefit; or
 - (b) the change affects the rate of a benefit the beneficiary receives.
 
-**Examples of change of circumstances**
+(1A) A beneficiary must without delay notify MSD of a change in the circumstances of a parent of the beneficiary if—
+
+- (a) the change affects whether the beneficiary is subject to, or meets, the parental income requirement; and
+- (b) for that reason, the change affects—
+  - (i) the beneficiary’s entitlement to receive a benefit; or
+  - (ii) the rate of a benefit the beneficiary receives.
+
+**Examples of change of circumstances: general**
 
 (2) Examples of a change in a beneficiary’s circumstances include—
 
@@ -2904,6 +3390,21 @@ An obligation applies from the time that the benefit in question is paid, except
 - (b) ceasing to live together with, or separating from, a spouse or civil union partner; or
 - (c) ceasing to live together (as a couple in a relationship in the nature of marriage or civil union) with, or separating from, a de facto partner; or
 - (d) ceasing to be in a marriage, civil union, or de facto relationship, because it has ended by reason of an event not specified in paragraph (b) or (c) (for example, by dissolution, or on a spouse’s or partner’s death).
+
+**Examples of change of circumstances: parental income requirement**
+
+(3A) Examples of a change in the beneficiary’s circumstances, in relation to a relevant benefit, include—
+
+- (a) the beneficiary becoming, or ceasing to be, a specified young person for a relevant benefit (*see* [section 23A(1)](#LMS1700433)):
+- (b) a change that does, or may, affect whether a parent of the beneficiary is an applicable parent (*see* [sections 23B](#LMS1700436) and [23E](#LMS1700471)):
+- (c) the beneficiary ceasing to be a dependent child in respect of whom a relevant benefit would be or was granted or regranted to, and payable to, any other person (*see* [section 23A(2)(a)](#LMS1700433)):
+- (d) the beneficiary, or the beneficiary’s spouse or partner, ceasing to have the care of the last or only dependent child in respect of whom a relevant benefit granted or regranted to the beneficiary, or the beneficiary’s spouse or partner, would be, or was, payable (*see* [section 23A(2)(b)](#LMS1700433)):
+- (e) the beneficiary, or the beneficiary’s spouse or partner, ceasing to have the care of the last or only child in respect of whom the beneficiary, or the beneficiary’s spouse or partner, was receiving an orphan’s benefit, an unsupported child’s benefit, or a foster care allowance (*see* [section 23A(2)(c)](#LMS1700433)).
+
+(3B) Examples of a change in the circumstances of a parent of the beneficiary that affects whether the beneficiary is subject to, or meets, the parental income requirement, in relation to a relevant benefit, include—
+
+- (a) a change in whether the parent is single or is in a relationship, and that does, or may, affect the applicable parents of a specified young person in respect of whom the relevant benefit would be or was payable:
+- (b) an increase in the parental income of 1 applicable parent, or in the combined parental income of 2 applicable parents, of a specified young person in respect of whom the relevant benefit would be or was payable.
 
 **How subsection (1) is satisfied for information share child support payment**
 
@@ -2942,8 +3443,13 @@ An obligation applies from the time that the benefit in question is paid, except
 <details><summary>Amendment history</summary>
 
 - Section 113(1) heading: inserted, on 1 July 2023, by [section 30(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825307) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Section 113(1A): inserted, on 2 November 2026, by [section 7(1)](../2026/54-social-security-jobseeker-support-and-accommodation-supplement-amendment-act.md#LMS1607608) of the Social Security (Jobseeker Support and Accommodation Supplement) Amendment Act 2026 (2026 No 54).
 - Section 113(2) heading: inserted, on 1 July 2023, by [section 30(2)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825307) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Section 113(2) heading: amended, on 2 November 2026, by [section 7(2)](../2026/54-social-security-jobseeker-support-and-accommodation-supplement-amendment-act.md#LMS1607608) of the Social Security (Jobseeker Support and Accommodation Supplement) Amendment Act 2026 (2026 No 54).
 - Section 113(3) heading: inserted, on 1 July 2023, by [section 30(3)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825307) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Section 113(3A) heading: inserted, on 2 November 2026, by [section 7(3)](../2026/54-social-security-jobseeker-support-and-accommodation-supplement-amendment-act.md#LMS1607608) of the Social Security (Jobseeker Support and Accommodation Supplement) Amendment Act 2026 (2026 No 54).
+- Section 113(3A): inserted, on 2 November 2026, by [section 7(3)](../2026/54-social-security-jobseeker-support-and-accommodation-supplement-amendment-act.md#LMS1607608) of the Social Security (Jobseeker Support and Accommodation Supplement) Amendment Act 2026 (2026 No 54).
+- Section 113(3B): inserted, on 2 November 2026, by [section 7(3)](../2026/54-social-security-jobseeker-support-and-accommodation-supplement-amendment-act.md#LMS1607608) of the Social Security (Jobseeker Support and Accommodation Supplement) Amendment Act 2026 (2026 No 54).
 - Section 113(4) heading: inserted, on 1 July 2023, by [section 30(4)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825307) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Section 113(4): inserted, on 1 July 2023, by [section 30(4)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825307) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Section 113(5): inserted, on 1 July 2023, by [section 30(4)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825307) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
@@ -8598,6 +9104,624 @@ After the review under [section 310A](#LMS1577258), MSD may terminate a winter e
 
 </details>
 
+<a id="LMS1700521"></a>
+
+### Subpart 3B Reviews related to parental income requirement: child leaves care because of sudden uncontrollable change of circumstances
+
+<details><summary>Amendment history</summary>
+
+- Subpart 3B: inserted, on 2 November 2026, by [section 8](../2026/54-social-security-jobseeker-support-and-accommodation-supplement-amendment-act.md#LMS1607649) of the Social Security (Jobseeker Support and Accommodation Supplement) Amendment Act 2026 (2026 No 54).
+
+</details>
+
+<a id="LMS1700508"></a>
+
+#### 310W Relevant benefit to which this subpart applies
+
+**Relevant benefit to which this subpart applies**
+
+(1) This subpart applies to a relevant benefit granted or regranted to, or in respect of, a specified young person (**A**) if MSD becomes aware in any way of information that does, or may, satisfy MSD that—
+
+- (a) a child leaves the care of A, or of A and A’s spouse or partner; and
+- (b) the child leaves that care in a way that meets the conditions set out in subsections (2) and (3).
+
+**Child leaves care because of sudden uncontrollable change of circumstances**
+
+(2) The condition in this subsection is that the child leaves the care of A, or of A and A’s spouse or partner, because of a change of circumstances that is sudden and beyond the control of A, or of A and A’s spouse or partner.
+
+**A is subject to parental income requirement**
+
+(3) The condition in this subsection is that the child leaves the care of A, or of A and A’s spouse or partner, with the effect that [section 23A(2)(b) or (c)](#LMS1700433) ceases to apply to A (and A is subject to the parental income requirement under section 23A(1)) because—
+
+- (a) the relevant benefit ceases to be payable at an appropriate rate of benefit that is determined including (as well as A, and A’s spouse or partner (if any)) 1 or more dependent children; or
+- (b) A, or A’s spouse or partner, ceases to be receiving, in respect of a child, an orphan’s benefit, an unsupported child’s benefit, or a foster care allowance.
+
+<details><summary>Amendment history</summary>
+
+- Section 310W: inserted, on 2 November 2026, by [section 8](../2026/54-social-security-jobseeker-support-and-accommodation-supplement-amendment-act.md#LMS1607649) of the Social Security (Jobseeker Support and Accommodation Supplement) Amendment Act 2026 (2026 No 54).
+
+</details>
+
+<a id="LMS1700510"></a>
+
+#### 310X Review under section 304 to ascertain child exclusion date
+
+MSD must carry out a review under [section 304](#DLM6783774) to ascertain the **child exclusion date** (if any), which, in this subpart, means the date on which,—
+
+- (a) if [section 310W(3)(a)](#LMS1700508) applies, the relevant benefit ceases to be payable in respect of A, or A and A’s spouse or partner, and 1 or more dependent children; or
+- (b) if [section 310W(3)(b)](#LMS1700508) applies, A, or A’s spouse or partner, ceases to be receiving, in respect of a child, an orphan’s benefit, an unsupported child’s benefit, or a foster care allowance.
+
+<details><summary>Amendment history</summary>
+
+- Section 310X: inserted, on 2 November 2026, by [section 8](../2026/54-social-security-jobseeker-support-and-accommodation-supplement-amendment-act.md#LMS1607649) of the Social Security (Jobseeker Support and Accommodation Supplement) Amendment Act 2026 (2026 No 54).
+
+</details>
+
+<a id="LMS1700511"></a>
+
+#### 310Y Other requirements apply only if MSD notified that child left care
+
+[Sections 310Z to 310ZG](#LMS1700512) apply only if MSD ascertains the child exclusion date under [section 310X](#LMS1700510), and notice that the child left the care of A, or of A and A’s spouse or partner, is given to MSD—
+
+- (a) by or on behalf of A, or of A and A’s spouse or partner; and
+- (b) at a time before the 21st working day after the child exclusion date.
+
+<details><summary>Amendment history</summary>
+
+- Section 310Y: inserted, on 2 November 2026, by [section 8](../2026/54-social-security-jobseeker-support-and-accommodation-supplement-amendment-act.md#LMS1607649) of the Social Security (Jobseeker Support and Accommodation Supplement) Amendment Act 2026 (2026 No 54).
+
+</details>
+
+<a id="LMS1700512"></a>
+
+#### 310Z Conditional payment at rate without dependent children
+
+(1) MSD must pay the relevant benefit in respect of A, or of A and A’s spouse or partner,—
+
+- (a) at the appropriate rate for a beneficiary, or for a beneficiary and their spouse or partner, without 1 or more dependent children; and
+- (b) as a conditional payment that, to the extent that A, or A’s spouse or partner, does not meet the parental income requirement for all or any of the days for which the conditional payment is made, is a debt due to the Crown from A, or from A and A’s spouse or partner, for the purpose of regulations made under [section 444](#DLM6784017).
+
+(2) The conditional payment is paid until the earlier of the following:
+
+- (a) the end of 20 working days after the child exclusion date:
+- (b) the end of the date on which a review under [section 310ZA](#LMS1700513) determines whether A or A’s spouse or partner is, or remains, entitled to receive the relevant benefit, and the rate of benefit of the relevant benefit, that is being paid to, or in respect of, A or A’s spouse or partner.
+
+<details><summary>Amendment history</summary>
+
+- Section 310Z: inserted, on 2 November 2026, by [section 8](../2026/54-social-security-jobseeker-support-and-accommodation-supplement-amendment-act.md#LMS1607649) of the Social Security (Jobseeker Support and Accommodation Supplement) Amendment Act 2026 (2026 No 54).
+
+</details>
+
+<a id="LMS1700513"></a>
+
+#### 310ZA Review of entitlement to, and rate of benefit of, relevant benefit
+
+(1) MSD must, after MSD has received the required information (*see* [section 310ZB(2)](#LMS1700515)), review whether A or A’s spouse or partner is, or remains, entitled to receive the relevant benefit, and the rate of benefit of the relevant benefit, that is being paid to, or in respect of, A or A’s spouse or partner.
+
+(2) *See also* [clause 14C](#LMS1700974) of Schedule 3 (parental income requirement: how parental income is calculated: reviews under [subparts 3B to 3D](#LMS1700521) of Part 6).
+
+<details><summary>Amendment history</summary>
+
+- Section 310ZA: inserted, on 2 November 2026, by [section 8](../2026/54-social-security-jobseeker-support-and-accommodation-supplement-amendment-act.md#LMS1607649) of the Social Security (Jobseeker Support and Accommodation Supplement) Amendment Act 2026 (2026 No 54).
+
+</details>
+
+<a id="LMS1700515"></a>
+
+#### 310ZB Notice of review and seeking required information
+
+**Notice of review**
+
+(1) MSD must, as soon as practicable (and, if possible, at least 20 working days) before the 21st working day after the child exclusion date, give A a notice explaining that—
+
+- (a) the relevant benefit is, for up to 20 working days after the child exclusion date, paid as a conditional payment—
+  - (i) at the appropriate rate for a beneficiary, or for a beneficiary and their spouse or partner, without 1 or more dependent children; and
+  - (ii) that, to the extent that A, or A’s spouse or partner, does not meet the parental income requirement for all or any of those working days, is a debt due to the Crown from A, or from A and A’s spouse or partner; and
+- (b) if the review under [section 310ZA](#LMS1700513) determines that A does not meet the parental income requirement, the relevant benefit will be cancelled, or will be payable at only half the rate of benefit in clause 1(j)(i) of [Part 1](#DLM6784850) of Schedule 4, with effect starting on the child exclusion date; and
+- (c) if the relevant benefit is so cancelled, or is so payable at only half the rate of benefit in clause 1(j)(i) of [Part 1](#DLM6784850) of Schedule 4, MSD must consider eligibility for, and granting of, any other benefit that, if granted, would be payable to, or in respect of, A.
+
+**Required information**
+
+(2) That notice must ask A to ensure that MSD receives, from or on behalf of A, as soon as is reasonably practicable before the 21st working day after the child exclusion date, and because it is required by MSD under this section, information (in this subpart, called the **required information**) that—
+
+- (a) is reasonably required for the purposes of the review; and
+- (b) shows whether A meets the parental income requirement.
+
+**Notice if couple both subject to parental income requirement**
+
+(3) A notice required by subsections (1) and (2) must be given to A, and applies to both A and A’s spouse or partner, if—
+
+- (a) A is the person to whom the relevant benefit is granted or regranted, is subject to the parental income requirement under [section 23A(1)](#LMS1700433), and is not required to be taken to meet it under [section 23B(2)](#LMS1700436); and
+- (b) A’s spouse or partner is the person in respect of whom the relevant benefit is granted or regranted, is subject to the parental income requirement under [section 23A(1)](#LMS1700433), and is not required to be taken to meet it under [section 23B(2)](#LMS1700436).
+
+<details><summary>Amendment history</summary>
+
+- Section 310ZB: inserted, on 2 November 2026, by [section 8](../2026/54-social-security-jobseeker-support-and-accommodation-supplement-amendment-act.md#LMS1607649) of the Social Security (Jobseeker Support and Accommodation Supplement) Amendment Act 2026 (2026 No 54).
+
+</details>
+
+<a id="LMS1700516"></a>
+
+#### 310ZC If benefit suspended, or not payable, for another reason
+
+**Effect on requirement to give notice**
+
+(1) Subsection (2) applies if, at the time MSD would (but for that subsection) be required to give notice under [section 310ZB](#LMS1700515), A’s relevant benefit is, for reasons unrelated to A not meeting the parental income requirement,—
+
+- (a) suspended; or
+- (b) not for the time being payable under this Act.
+
+(2) MSD is not required to give the notice at that time, but may do so before the 21st working day after the child exclusion date if—
+
+- (a) A’s relevant benefit has ceased, or will cease, for reasons of that kind, to be suspended, or to be not for the time being payable; and
+- (b) it is reasonably practicable for A to provide the required information before the 21st working day after the child exclusion date.
+
+**Effect on requirement to conduct review**
+
+(3) Subsection (4) applies if, at the time MSD would (but for that subsection) be required to conduct a review under [section 310ZA](#LMS1700513), A’s relevant benefit is, for reasons unrelated to A not meeting the parental income requirement,—
+
+- (a) suspended; or
+- (b) not for the time being payable under this Act.
+
+(4) MSD is not required to conduct the review at that time, but may do so after MSD has received the required information.
+
+<details><summary>Amendment history</summary>
+
+- Section 310ZC: inserted, on 2 November 2026, by [section 8](../2026/54-social-security-jobseeker-support-and-accommodation-supplement-amendment-act.md#LMS1607649) of the Social Security (Jobseeker Support and Accommodation Supplement) Amendment Act 2026 (2026 No 54).
+
+</details>
+
+<a id="LMS1700517"></a>
+
+#### 310ZD Suspension or reduction if required information not provided
+
+(1) If A is the person to whom the relevant benefit is granted or regranted, and MSD has not received from A the required information before the 21st working day after the child exclusion date, MSD must suspend the relevant benefit with effect starting on the child exclusion date and until the earlier of the following events:
+
+- (a) MSD receives the required information and completes a review under [section 310ZA](#LMS1700513):
+- (b) MSD cancels the benefit under [section 310ZF](#LMS1700519).
+
+(2) If A is a spouse or partner in respect of whom the relevant benefit is granted or regranted, and MSD has not received from A the required information before the 21st working day after the child exclusion date, the relevant benefit is payable at only half the rate of benefit in clause 1(j)(i) of [Part 1](#DLM6784850) of Schedule 4 with effect starting on the child exclusion date and until the earlier of the following events:
+
+- (a) MSD receives the required information and completes a review under [section 310ZA](#LMS1700513):
+- (b) MSD cancels the benefit under [section 310ZF](#LMS1700519).
+
+<details><summary>Amendment history</summary>
+
+- Section 310ZD: inserted, on 2 November 2026, by [section 8](../2026/54-social-security-jobseeker-support-and-accommodation-supplement-amendment-act.md#LMS1607649) of the Social Security (Jobseeker Support and Accommodation Supplement) Amendment Act 2026 (2026 No 54).
+
+</details>
+
+<a id="LMS1700518"></a>
+
+#### 310ZE What MSD must do as result of review
+
+(1) As a result of the review under [section 310ZA](#LMS1700513), MSD must, if A does not meet the parental income requirement,—
+
+- (a) cancel the relevant benefit, or pay the relevant benefit at only half the rate of benefit in clause 1(j)(i) of [Part 1](#DLM6784850) of Schedule 4, with effect starting on the child exclusion date (as required by [section 23C](#LMS1700438)); and
+- (b) consider eligibility for, and granting of, another benefit that, if granted, would be payable to, or in respect of, A.
+
+(2) As a result of the review under [section 310ZA](#LMS1700513), MSD must, if A meets the parental income requirement,—
+
+- (a) and the relevant benefit has not been suspended, continue the relevant benefit at the appropriate rate; or
+- (b) and the relevant benefit has been suspended, resume the relevant benefit at the appropriate rate and with effect starting on the child exclusion date.
+
+<details><summary>Amendment history</summary>
+
+- Section 310ZE: inserted, on 2 November 2026, by [section 8](../2026/54-social-security-jobseeker-support-and-accommodation-supplement-amendment-act.md#LMS1607649) of the Social Security (Jobseeker Support and Accommodation Supplement) Amendment Act 2026 (2026 No 54).
+
+</details>
+
+<a id="LMS1700519"></a>
+
+#### 310ZF Cancellation if required information not provided
+
+If MSD has not received the required information 8 weeks after the child exclusion date, MSD must cancel the relevant benefit with effect starting on the child exclusion date.
+
+<details><summary>Amendment history</summary>
+
+- Section 310ZF: inserted, on 2 November 2026, by [section 8](../2026/54-social-security-jobseeker-support-and-accommodation-supplement-amendment-act.md#LMS1607649) of the Social Security (Jobseeker Support and Accommodation Supplement) Amendment Act 2026 (2026 No 54).
+
+</details>
+
+<a id="LMS1700520"></a>
+
+#### 310ZG Part 7 gives rights to seek review or appeal against decision
+
+(1) Rights to seek a review of, or to appeal against, a decision on a review under this subpart are given by the following subparts of [Part 7](#DLM6783925):
+
+- (a) [subpart 2](#DLM6783928) (reviews by benefits review committee):
+- (b) [subpart 3](#DLM6783937) (appeals to appeal authority):
+- (c) [subpart 4](#DLM6783962) (appeals to courts).
+
+(2) Subsection (1) is by way of explanation only.
+
+<details><summary>Amendment history</summary>
+
+- Section 310ZG: inserted, on 2 November 2026, by [section 8](../2026/54-social-security-jobseeker-support-and-accommodation-supplement-amendment-act.md#LMS1607649) of the Social Security (Jobseeker Support and Accommodation Supplement) Amendment Act 2026 (2026 No 54).
+
+</details>
+
+<a id="LMS1700613"></a>
+
+### Subpart 3C Reviews related to parental income requirement: child leaves care for other reason
+
+<details><summary>Amendment history</summary>
+
+- Subpart 3C: inserted, on 2 November 2026, by [section 8](../2026/54-social-security-jobseeker-support-and-accommodation-supplement-amendment-act.md#LMS1607649) of the Social Security (Jobseeker Support and Accommodation Supplement) Amendment Act 2026 (2026 No 54).
+
+</details>
+
+<a id="LMS1700601"></a>
+
+#### 310ZH Child leaves care for other reason
+
+**Relevant benefit to which this subpart applies**
+
+(1) This subpart applies to a relevant benefit granted or regranted to, or in respect of, a specified young person (**A**) if MSD becomes aware in any way of information that does, or may, satisfy MSD that—
+
+- (a) a child leaves the care of A, or of A and A’s spouse or partner; and
+- (b) the child leaves that care in a way that meets the conditions set out in subsections (2) and (3).
+
+**Child leaves care for other reason**
+
+(2) The condition in this subsection is that the child leaves the care of A, or of A and A’s spouse or partner, for any reason other than a change of circumstances that is sudden and beyond the control of A, or of A and A’s spouse or partner.
+
+**A is subject to parental income requirement**
+
+(3) The condition in this subsection is that the child leaves the care of A, or of A and A’s spouse or partner, with the effect that [section 23A(2)(b) or (c)](#LMS1700433) ceases to apply to A (and A is subject to the parental income requirement under section 23A(1)) because—
+
+- (a) the relevant benefit ceases to be payable in respect of 1 or more dependent children (as well as in respect of A, and A’s spouse or partner (if any)); or
+- (b) A, or A’s spouse or partner, ceases to be receiving, in respect of a child, an orphan’s benefit, an unsupported child’s benefit, or a foster care allowance.
+
+<details><summary>Amendment history</summary>
+
+- Section 310ZH: inserted, on 2 November 2026, by [section 8](../2026/54-social-security-jobseeker-support-and-accommodation-supplement-amendment-act.md#LMS1607649) of the Social Security (Jobseeker Support and Accommodation Supplement) Amendment Act 2026 (2026 No 54).
+
+</details>
+
+<a id="LMS1700603"></a>
+
+#### 310ZI Review under section 304 to ascertain child exclusion date
+
+MSD must carry out a review under [section 304](#DLM6783774) to ascertain the **child exclusion date** (if any), which, in this subpart, means the date on which,—
+
+- (a) if [section 310ZH(3)(a)](#LMS1700601) applies, the relevant benefit ceases to be payable at an appropriate rate of benefit that is determined including (as well as A, and A’s spouse or partner (if any)) 1 or more dependent children; or
+- (b) if [section 310ZH(3)(b)](#LMS1700601) applies, A, or A’s spouse or partner, ceases to be receiving, in respect of a child, an orphan’s benefit, an unsupported child’s benefit, or a foster care allowance.
+
+<details><summary>Amendment history</summary>
+
+- Section 310ZI: inserted, on 2 November 2026, by [section 8](../2026/54-social-security-jobseeker-support-and-accommodation-supplement-amendment-act.md#LMS1607649) of the Social Security (Jobseeker Support and Accommodation Supplement) Amendment Act 2026 (2026 No 54).
+
+</details>
+
+<a id="LMS1700604"></a>
+
+#### 310ZJ Other requirements apply only if MSD notified that child left care
+
+[Sections 310ZK to 310ZQ](#LMS1700605) apply only if MSD ascertains the child exclusion date under [section 310ZI](#LMS1700603), and notice that the child left the care of A, or of A and A’s spouse or partner, is given to MSD—
+
+- (a) by or on behalf of A, or of A and A’s spouse or partner; and
+- (b) at a time before the child exclusion date.
+
+<details><summary>Amendment history</summary>
+
+- Section 310ZJ: inserted, on 2 November 2026, by [section 8](../2026/54-social-security-jobseeker-support-and-accommodation-supplement-amendment-act.md#LMS1607649) of the Social Security (Jobseeker Support and Accommodation Supplement) Amendment Act 2026 (2026 No 54).
+
+</details>
+
+<a id="LMS1700605"></a>
+
+#### 310ZK Review of entitlement to, and rate of benefit of, relevant benefit
+
+(1) MSD must, on or after the child exclusion date and after MSD has received the required information (*see* [section 310ZL(2)](#LMS1700607)), review whether A or A’s spouse or partner is, or remains, entitled to receive the relevant benefit, and the rate of benefit of the relevant benefit, that is being paid to, or in respect of, A.
+
+(2) *See also* [clause 14C](#LMS1700974) of Schedule 3 (parental income requirement: how parental income is calculated: reviews under [subparts 3B to 3D](#LMS1700521) of Part 6).
+
+<details><summary>Amendment history</summary>
+
+- Section 310ZK: inserted, on 2 November 2026, by [section 8](../2026/54-social-security-jobseeker-support-and-accommodation-supplement-amendment-act.md#LMS1607649) of the Social Security (Jobseeker Support and Accommodation Supplement) Amendment Act 2026 (2026 No 54).
+
+</details>
+
+<a id="LMS1700607"></a>
+
+#### 310ZL Notice of review and seeking required information
+
+**Notice of review**
+
+(1) MSD must, as soon as practicable (and, if possible, at least 20 working days) before the child exclusion date, give A a notice explaining that,—
+
+- (a) if the review under [section 310ZK](#LMS1700605) determines that A does not meet the parental income requirement, the relevant benefit will be cancelled, or will be payable at only half the rate of benefit in clause 1(j)(i) of [Part 1](#DLM6784850) of Schedule 4, with effect starting on the child exclusion date; and
+- (b) if the relevant benefit is so cancelled, or is so payable at only half the rate of benefit in clause 1(j)(i) of [Part 1](#DLM6784850) of Schedule 4, MSD must consider eligibility for, and granting of, any other benefit that, if granted, would be payable to, or in respect of, A.
+
+**Required information**
+
+(2) That notice must ask A to ensure that MSD receives, from or on behalf of A, as soon as is reasonably practicable before the child exclusion date, and because it is required by MSD under this section, information (in this subpart, called the **required information**) that—
+
+- (a) is reasonably required for the purposes of the review; and
+- (b) shows whether A meets the parental income requirement.
+
+**Notice if couple both subject to parental income requirement**
+
+(3) A notice required by subsections (1) and (2) must be given to A, and applies to both A and A’s spouse or partner, if—
+
+- (a) A is the person to whom the relevant benefit is granted or regranted, is subject to the parental income requirement under [section 23A(1)](#LMS1700433), and is not required to be taken to meet it under [section 23B(2)](#LMS1700436); and
+- (b) A’s spouse or partner is the person in respect of whom the relevant benefit is granted or regranted, is subject to the parental income requirement under [section 23A(1)](#LMS1700433), and is not required to be taken to meet it under [section 23B(2)](#LMS1700436).
+
+<details><summary>Amendment history</summary>
+
+- Section 310ZL: inserted, on 2 November 2026, by [section 8](../2026/54-social-security-jobseeker-support-and-accommodation-supplement-amendment-act.md#LMS1607649) of the Social Security (Jobseeker Support and Accommodation Supplement) Amendment Act 2026 (2026 No 54).
+
+</details>
+
+<a id="LMS1700608"></a>
+
+#### 310ZM If benefit suspended, or not payable, for another reason
+
+**Effect on requirement to give notice**
+
+(1) Subsection (2) applies if, at the time MSD would (but for that subsection) be required to give notice under [section 310ZL](#LMS1700607), A’s relevant benefit is, for reasons unrelated to A not meeting the parental income requirement,—
+
+- (a) suspended; or
+- (b) not for the time being payable under this Act.
+
+(2) MSD is not required to give the notice at that time, but may do so before the 21st working day after the child exclusion date if—
+
+- (a) A’s relevant benefit has ceased, or will cease, for reasons of that kind, to be suspended, or to be not for the time being payable; and
+- (b) it is reasonably practicable for A to provide the required information before the 21st working day after the child exclusion date.
+
+**Effect on requirement to conduct review**
+
+(3) Subsection (4) applies if, at the time MSD would (but for that subsection) be required to conduct a review under [section 310ZK](#LMS1700605), A’s relevant benefit is, for reasons unrelated to A not meeting the parental income requirement,—
+
+- (a) suspended; or
+- (b) not for the time being payable under this Act.
+
+(4) MSD is not required to conduct the review at that time, but may do so after MSD has received the required information.
+
+<details><summary>Amendment history</summary>
+
+- Section 310ZM: inserted, on 2 November 2026, by [section 8](../2026/54-social-security-jobseeker-support-and-accommodation-supplement-amendment-act.md#LMS1607649) of the Social Security (Jobseeker Support and Accommodation Supplement) Amendment Act 2026 (2026 No 54).
+
+</details>
+
+<a id="LMS1700609"></a>
+
+#### 310ZN Suspension or reduction if required information not provided
+
+(1) If A is the person to whom the relevant benefit is granted or regranted, and MSD has not received the required information before the child exclusion date, MSD must suspend the relevant benefit with effect starting on the child exclusion date and until the earlier of the following events:
+
+- (a) MSD receives the required information and completes a review under [section 310ZK](#LMS1700605):
+- (b) MSD cancels the benefit under [section 310ZP](#LMS1700611).
+
+(2) If A is a spouse or partner in respect of whom the relevant benefit is granted or regranted, and MSD has not received from A the required information before the child exclusion date, the relevant benefit is payable at only half the rate of benefit in clause 1(j)(i) of [Part 1](#DLM6784850) of Schedule 4 with effect starting on the child exclusion date and until the earlier of the following events:
+
+- (a) MSD receives the required information and completes a review under [section 310ZK](#LMS1700605):
+- (b) MSD cancels the benefit under [section 310ZP](#LMS1700611).
+
+<details><summary>Amendment history</summary>
+
+- Section 310ZN: inserted, on 2 November 2026, by [section 8](../2026/54-social-security-jobseeker-support-and-accommodation-supplement-amendment-act.md#LMS1607649) of the Social Security (Jobseeker Support and Accommodation Supplement) Amendment Act 2026 (2026 No 54).
+
+</details>
+
+<a id="LMS1700610"></a>
+
+#### 310ZO What MSD must do as result of review
+
+(1) As a result of the review under [section 310ZK](#LMS1700605), MSD must, if A does not meet the parental income requirement,—
+
+- (a) cancel the relevant benefit, or pay the relevant benefit at only half the rate of benefit in clause 1(j)(i) of [Part 1](#DLM6784850) of Schedule 4, with effect starting on the child exclusion date (as required by [section 23C](#LMS1700438)); and
+- (b) consider eligibility for, and granting of, another benefit that, if granted, would be payable to, or in respect of, A.
+
+(2) As a result of the review under [section 310ZK](#LMS1700605), MSD must, if A meets the parental income requirement, continue or resume the relevant benefit at the appropriate rate and with effect starting on the child exclusion date.
+
+<details><summary>Amendment history</summary>
+
+- Section 310ZO: inserted, on 2 November 2026, by [section 8](../2026/54-social-security-jobseeker-support-and-accommodation-supplement-amendment-act.md#LMS1607649) of the Social Security (Jobseeker Support and Accommodation Supplement) Amendment Act 2026 (2026 No 54).
+
+</details>
+
+<a id="LMS1700611"></a>
+
+#### 310ZP Cancellation if required information not provided
+
+If MSD has not received the required information 8 weeks after the child exclusion date, MSD must cancel the relevant benefit with effect starting on the child exclusion date.
+
+<details><summary>Amendment history</summary>
+
+- Section 310ZP: inserted, on 2 November 2026, by [section 8](../2026/54-social-security-jobseeker-support-and-accommodation-supplement-amendment-act.md#LMS1607649) of the Social Security (Jobseeker Support and Accommodation Supplement) Amendment Act 2026 (2026 No 54).
+
+</details>
+
+<a id="LMS1700612"></a>
+
+#### 310ZQ Part 7 gives rights to seek review or appeal against decision
+
+(1) Rights to seek a review of, or to appeal against, a decision on a review under this subpart are given by the following subparts of [Part 7](#DLM6783925):
+
+- (a) [subpart 2](#DLM6783928) (reviews by benefits review committee):
+- (b) [subpart 3](#DLM6783937) (appeals to appeal authority):
+- (c) [subpart 4](#DLM6783962) (appeals to courts).
+
+(2) Subsection (1) is by way of explanation only.
+
+<details><summary>Amendment history</summary>
+
+- Section 310ZQ: inserted, on 2 November 2026, by [section 8](../2026/54-social-security-jobseeker-support-and-accommodation-supplement-amendment-act.md#LMS1607649) of the Social Security (Jobseeker Support and Accommodation Supplement) Amendment Act 2026 (2026 No 54).
+
+</details>
+
+<a id="LMS1700624"></a>
+
+### Subpart 3D Reviews related to parental income requirement: beneficiary or spouse or partner turns 18
+
+<details><summary>Amendment history</summary>
+
+- Subpart 3D: inserted, on 2 November 2026, by [section 8](../2026/54-social-security-jobseeker-support-and-accommodation-supplement-amendment-act.md#LMS1607649) of the Social Security (Jobseeker Support and Accommodation Supplement) Amendment Act 2026 (2026 No 54).
+
+</details>
+
+<a id="LMS1700615"></a>
+
+#### 310ZR Relevant benefit to which this subpart applies
+
+This subpart applies to a relevant benefit that—
+
+- (a) is, or is an emergency benefit equivalent to, jobseeker support granted under [section 25(4)](#DLM6783157); and
+- (b) is granted to, or in respect of, a person (**A**) who—
+  - (i) was not a specified young person when that benefit was granted; and
+  - (ii) becomes a specified young person (and subject to the parental income requirement under [section 23A(1)](#LMS1700433)) after that benefit was granted and on A’s, or A’s spouse’s or partner’s, 18th birthday.
+
+<details><summary>Amendment history</summary>
+
+- Section 310ZR: inserted, on 2 November 2026, by [section 8](../2026/54-social-security-jobseeker-support-and-accommodation-supplement-amendment-act.md#LMS1607649) of the Social Security (Jobseeker Support and Accommodation Supplement) Amendment Act 2026 (2026 No 54).
+
+</details>
+
+<a id="LMS1700616"></a>
+
+#### 310ZS Review of entitlement to, and rate of benefit of, relevant benefit
+
+(1) MSD must, on or after that 18th birthday and after MSD has received the required information (*see* [section 310ZT(2)](#LMS1700618)), review whether A or A’s spouse or partner is, or remains, entitled to receive the relevant benefit, and the rate of benefit of the relevant benefit, that is being paid to, or in respect of, A.
+
+(2) *See also* [clause 14C](#LMS1700974) of Schedule 3 (parental income requirement: how parental income is calculated: reviews under [subparts 3B to 3D](#LMS1700521) of Part 6).
+
+<details><summary>Amendment history</summary>
+
+- Section 310ZS: inserted, on 2 November 2026, by [section 8](../2026/54-social-security-jobseeker-support-and-accommodation-supplement-amendment-act.md#LMS1607649) of the Social Security (Jobseeker Support and Accommodation Supplement) Amendment Act 2026 (2026 No 54).
+
+</details>
+
+<a id="LMS1700618"></a>
+
+#### 310ZT Notice of review and seeking required information
+
+**Notice of review**
+
+(1) MSD must, as soon as practicable (and, if possible, at least 20 working days) before that 18th birthday, give A a notice explaining that,—
+
+- (a) if the review under [section 310ZS](#LMS1700616) determines that A does not meet the parental income requirement, the relevant benefit will be cancelled, or will be payable at only half the rate of benefit in clause 1(j)(i) of [Part 1](#DLM6784850) of Schedule 4, with effect starting on that 18th birthday; and
+- (b) if the relevant benefit is so cancelled, or is so payable at only half the rate of benefit in clause 1(j)(i) of [Part 1](#DLM6784850) of Schedule 4, MSD must consider eligibility for, and granting of, any other benefit that, if granted, would be payable to, or in respect of, A.
+
+**Required information**
+
+(2) That notice must ask A to ensure that MSD receives, from or on behalf of A, as soon as is reasonably practicable before that 18th birthday, and because it is required by MSD under this section, information (in this subpart, called the **required information**) that—
+
+- (a) is reasonably required for the purposes of the review; and
+- (b) shows whether A meets the parental income requirement.
+
+**Notice if couple both subject to parental income requirement**
+
+(3) A notice required by subsections (1) and (2) must be given to A, and applies to both A and A’s spouse or partner, if—
+
+- (a) A is the person to whom the relevant benefit is granted or regranted, is subject to the parental income requirement under [section 23A(1)](#LMS1700433), and is not required to be taken to meet it under [section 23B(2)](#LMS1700436); and
+- (b) A’s spouse or partner is the person in respect of whom the relevant benefit is granted or regranted, is subject to the parental income requirement under [section 23A(1)](#LMS1700433), and is not required to be taken to meet it under [section 23B(2)](#LMS1700436).
+
+<details><summary>Amendment history</summary>
+
+- Section 310ZT: inserted, on 2 November 2026, by [section 8](../2026/54-social-security-jobseeker-support-and-accommodation-supplement-amendment-act.md#LMS1607649) of the Social Security (Jobseeker Support and Accommodation Supplement) Amendment Act 2026 (2026 No 54).
+
+</details>
+
+<a id="LMS1700619"></a>
+
+#### 310ZU If benefit suspended, or not payable, for another reason
+
+**Effect on requirement to give notice**
+
+(1) Subsection (2) applies if, at the time MSD would (but for that subsection) be required to give notice under [section 310ZT](#LMS1700618), A’s relevant benefit is, for reasons unrelated to A not meeting the parental income requirement,—
+
+- (a) suspended; or
+- (b) not for the time being payable under this Act.
+
+(2) MSD is not required to give the notice at that time, but may do so before that 18th birthday if—
+
+- (a) A’s relevant benefit has ceased, or will cease, for reasons of that kind, to be suspended, or to be not for the time being payable; and
+- (b) it is reasonably practicable for A to provide the required information before that 18th birthday.
+
+**Effect on requirement to conduct review**
+
+(3) Subsection (4) applies if, at the time MSD would (but for that subsection) be required to conduct a review under [section 310ZS](#LMS1700616), A’s relevant benefit is, for reasons unrelated to A not meeting the parental income requirement,—
+
+- (a) suspended; or
+- (b) not for the time being payable under this Act.
+
+(4) MSD is not required to conduct the review at that time, but may do so after MSD has received the required information.
+
+<details><summary>Amendment history</summary>
+
+- Section 310ZU: inserted, on 2 November 2026, by [section 8](../2026/54-social-security-jobseeker-support-and-accommodation-supplement-amendment-act.md#LMS1607649) of the Social Security (Jobseeker Support and Accommodation Supplement) Amendment Act 2026 (2026 No 54).
+
+</details>
+
+<a id="LMS1700620"></a>
+
+#### 310ZV Suspension or reduction if required information not provided
+
+(1) If A is the person to whom the relevant benefit is granted or regranted, and MSD has not received the required information before that 18th birthday, MSD must suspend the relevant benefit with effect starting on that 18th birthday and until the earlier of the following events:
+
+- (a) MSD receives the required information and completes a review under [section 310ZS](#LMS1700616):
+- (b) MSD cancels the benefit under [section 310ZX](#LMS1700622).
+
+(2) If A is a spouse or partner in respect of whom the relevant benefit is granted or regranted, and MSD has not received from A the required information before that 18th birthday, the relevant benefit is payable at only half the rate of benefit in clause 1(j)(i) of [Part 1](#DLM6784850) of Schedule 4 with effect starting on that 18th birthday and until the earlier of the following events:
+
+- (a) MSD receives the required information and completes a review under [section 310ZS](#LMS1700616):
+- (b) MSD cancels the benefit under [section 310ZX](#LMS1700622).
+
+<details><summary>Amendment history</summary>
+
+- Section 310ZV: inserted, on 2 November 2026, by [section 8](../2026/54-social-security-jobseeker-support-and-accommodation-supplement-amendment-act.md#LMS1607649) of the Social Security (Jobseeker Support and Accommodation Supplement) Amendment Act 2026 (2026 No 54).
+
+</details>
+
+<a id="LMS1700621"></a>
+
+#### 310ZW What MSD must do as result of review
+
+(1) As a result of the review under [section 310ZS](#LMS1700616), MSD must, if A does not meet the parental income requirement,—
+
+- (a) cancel the relevant benefit, or pay the relevant benefit at only half the rate of benefit in clause 1(j)(i) of [Part 1](#DLM6784850) of Schedule 4, with effect starting on that 18th birthday (as required by [section 23C](#LMS1700438)); and
+- (b) consider eligibility for, and granting of, another benefit that, if granted, would be payable to, or in respect of, A.
+
+(2) As a result of the review under [section 310ZS](#LMS1700616), MSD must, if A meets the parental income requirement, continue or resume the relevant benefit at the appropriate rate and with effect starting on that 18th birthday.
+
+<details><summary>Amendment history</summary>
+
+- Section 310ZW: inserted, on 2 November 2026, by [section 8](../2026/54-social-security-jobseeker-support-and-accommodation-supplement-amendment-act.md#LMS1607649) of the Social Security (Jobseeker Support and Accommodation Supplement) Amendment Act 2026 (2026 No 54).
+
+</details>
+
+<a id="LMS1700622"></a>
+
+#### 310ZX Cancellation if required information not provided
+
+If MSD has not received the required information 8 weeks after that 18th birthday, MSD must cancel the relevant benefit with effect starting on that 18th birthday.
+
+<details><summary>Amendment history</summary>
+
+- Section 310ZX: inserted, on 2 November 2026, by [section 8](../2026/54-social-security-jobseeker-support-and-accommodation-supplement-amendment-act.md#LMS1607649) of the Social Security (Jobseeker Support and Accommodation Supplement) Amendment Act 2026 (2026 No 54).
+
+</details>
+
+<a id="LMS1700623"></a>
+
+#### 310ZY Part 7 gives rights to seek review or appeal against decision
+
+(1) Rights to seek a review of, or to appeal against, a decision on a review under this subpart are given by the following subparts of [Part 7](#DLM6783925):
+
+- (a) [subpart 2](#DLM6783928) (reviews by benefits review committee):
+- (b) [subpart 3](#DLM6783937) (appeals to appeal authority):
+- (c) [subpart 4](#DLM6783962) (appeals to courts).
+
+(2) Subsection (1) is by way of explanation only.
+
+<details><summary>Amendment history</summary>
+
+- Section 310ZY: inserted, on 2 November 2026, by [section 8](../2026/54-social-security-jobseeker-support-and-accommodation-supplement-amendment-act.md#LMS1607649) of the Social Security (Jobseeker Support and Accommodation Supplement) Amendment Act 2026 (2026 No 54).
+
+</details>
+
 <a id="DLM6783781"></a>
 
 ### Subpart 4 Commencement, stand downs, ending, and expiry and regrant
@@ -11214,6 +12338,42 @@ A power in this Part to make any Orders in Council is not limited by any power o
 <details><summary>Amendment history</summary>
 
 - Section 422(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
+<a id="LMS1700665"></a>
+
+#### 422A Regulations: jobseeker support: parental income requirement: parental income inclusions and exclusions
+
+(1) The Governor-General may, by Order in Council, make regulations for the purposes of either or both of the following paragraphs of the definition of parental income in [section 23D](#LMS1700465):
+
+- (a) paragraph (b) (amount, item, payment, or income from specified source, declared to be parental income):
+- (b) paragraph (d) (amount, item, payment, or income from specified source, declared not to be parental income).
+
+(2) Regulations made under subsection (1)(b) have effect in respect of any income specified in the regulations on and after a date—
+
+- (a) specified in the regulations; and
+- (b) earlier than, the same as, or later than the date on which the regulations are made.
+
+(3) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this provision** |  |  |
+| **Empowering provision** | Social Security Act 2018, s 422A(1) |  |
+| **Administering agency** | Ministry of Social Development |  |
+| **Drafter** | PCO | [s 67(1)(d)(i)](../2019/58-legislation-act-2019.md#DLM7298346) |
+| **Publisher** | PCO | [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | Required | [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowable** | Yes | [s 115](../2019/58-legislation-act-2019.md#DLM7298431) |
+| **Information as at** | 2 November 2026 |  |
+| *This note is not part of the legislation.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 422A: inserted, on 2 November 2026, by [section 9](../2026/54-social-security-jobseeker-support-and-accommodation-supplement-amendment-act.md#LMS1607651) of the Social Security (Jobseeker Support and Accommodation Supplement) Amendment Act 2026 (2026 No 54).
 
 </details>
 
@@ -15107,6 +16267,79 @@ In this Part, unless the context otherwise requires,—
 
 </details>
 
+<a id="LMS1700810"></a>
+
+## Part 16 Provisions relating to Part 1 (jobseeker support and equivalent emergency benefit: tightening eligibility) of Social Security (Jobseeker Support and Accommodation Supplement) Amendment Act 2026
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 16: inserted, on 2 November 2026, by [section 10(a)](../2026/54-social-security-jobseeker-support-and-accommodation-supplement-amendment-act.md#LMS1607652) of the Social Security (Jobseeker Support and Accommodation Supplement) Amendment Act 2026 (2026 No 54).
+
+</details>
+
+<a id="LMS1700804"></a>
+
+#### 124 Definitions for this Part
+
+In this Part, unless the context otherwise requires,—
+
+**amendment Act** means the [Social Security (Jobseeker Support and Accommodation Supplement) Amendment Act 2026](../2026/54-social-security-jobseeker-support-and-accommodation-supplement-amendment-act.md#LMS1607518)
+
+**amendments** means the amendments made by [Part 1](../2026/54-social-security-jobseeker-support-and-accommodation-supplement-amendment-act.md#LMS1607692) of the amendment Act
+
+**pre-commencement notice or advice of expiry**, in respect of a relevant benefit, means the notice or advice that a beneficiary (**A**) receives if, before 2 November 2026,—
+
+- (a) MSD gives A a notice in respect of that benefit stating the matters set out in [section 335(1)(a) to (c)](#DLM6783818), as required by section 335(1); or
+- (b) MSD takes reasonable steps to advise A of those matters, in respect of that relevant benefit, as required by [section 335(2) and (3)](#DLM6783818)
+
+**relevant benefit** and **specified young person** have the meanings given to them in [section 23D](#LMS1700465).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 124: inserted, on 2 November 2026, by [section 10(a)](../2026/54-social-security-jobseeker-support-and-accommodation-supplement-amendment-act.md#LMS1607652) of the Social Security (Jobseeker Support and Accommodation Supplement) Amendment Act 2026 (2026 No 54).
+
+</details>
+
+<a id="LMS1700805"></a>
+
+#### 125 Amendments apply only to specified relevant benefits
+
+The amendments apply, on and after 2 November 2026, only to a relevant benefit—
+
+- (a) applied or reapplied for on or after 2 November 2026; and
+- (b) not reapplied for after MSD gave any pre-commencement notice or advice of expiry in respect of that relevant benefit; and
+- (c) granted or regranted as a relevant benefit commencing on or after 2 November 2026.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 125: inserted, on 2 November 2026, by [section 10(a)](../2026/54-social-security-jobseeker-support-and-accommodation-supplement-amendment-act.md#LMS1607652) of the Social Security (Jobseeker Support and Accommodation Supplement) Amendment Act 2026 (2026 No 54).
+
+</details>
+
+<a id="LMS1700807"></a>
+
+#### 126 Application of amendments not affected by otherwise relevant change of circumstances of specified young person
+
+[Clause 125](#LMS1700805) applies even if the specified young person concerned (**A**) has, before, on, or after 2 November 2026, a change in A’s circumstances in relation to a relevant benefit that, but for this clause, would, or may, mean that A is subject to the parental income requirement while that benefit is payable and must continue to be paid.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 126: inserted, on 2 November 2026, by [section 10(a)](../2026/54-social-security-jobseeker-support-and-accommodation-supplement-amendment-act.md#LMS1607652) of the Social Security (Jobseeker Support and Accommodation Supplement) Amendment Act 2026 (2026 No 54).
+
+</details>
+
+<a id="LMS1700809"></a>
+
+#### 127 Application of amendments not affected by otherwise relevant change of circumstances of parent of specified young person
+
+[Clause 125](#LMS1700805) applies even if a parent of the specified young person concerned (**A**) has, before, on, or after 2 November 2026, a change in circumstances in relation to a relevant benefit that, but for this clause, would, or may, mean that A is subject to the parental income requirement while that benefit is payable and must continue to be paid.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 127: inserted, on 2 November 2026, by [section 10(a)](../2026/54-social-security-jobseeker-support-and-accommodation-supplement-amendment-act.md#LMS1607652) of the Social Security (Jobseeker Support and Accommodation Supplement) Amendment Act 2026 (2026 No 54).
+
+</details>
+
 <a id="DLM6784375"></a>
 
 ## Schedule 2 Dictionary
@@ -15153,6 +16386,8 @@ In this Act, unless the context otherwise requires,—
 
 - (a) the social security appeal authority established under [section 401(1)](#DLM6783957) and [clause 1](#DLM6784950) of Schedule 8; or
 - (b) a special social security appeal authority established under [section 401(1)](#DLM6783957) and [clause 4](#DLM6784953) of Schedule 8
+
+**applicable parent** is defined in [section 23E](#LMS1700471) for the purposes of the parental income requirement provisions
 
 **applicant**,—
 
@@ -15258,6 +16493,8 @@ In this Act, unless the context otherwise requires,—
 
 **C’s 18th birthday** is defined in [section 103A](#LMS1667127) for the purposes of [subpart 18](#DLM6783313) of Part 2
 
+**calculation year** is defined in [section 23D](#LMS1700465) for the purposes of the parental income requirement provisions
+
 **capacity for work** means, in relation to a person, the person’s capacity to engage in employment, as determined having regard to any health condition, injury, or disability the person may have
 
 **cash assets**—
@@ -15286,6 +16523,11 @@ In this Act, unless the context otherwise requires,—
   - (ii) financially independent; but
 - (b) is defined in [section 32(4)](#LMS6632) for the purposes of section 32 (sole parent support: situation of split care); and
 - (c) is defined in [section 90(2)](#DLM6783287) for the purposes of [subpart 15](#DLM6783286) of Part 2 (funeral grants)
+
+**child exclusion date**—
+
+- (a) is defined in [section 310X](#LMS1700510) for the purposes of [subpart 3B](#LMS1700521) of Part 6; and
+- (b) is defined in [section 310ZI](#LMS1700603) for the purposes of [subpart 3C](#LMS1700613) of Part 6
 
 **child support** has the meaning given to it in [section 2(1)](../1991/142-child-support-act-1991.md#DLM253157) of the Child Support Act 1991
 
@@ -15495,6 +16737,8 @@ In this Act, unless the context otherwise requires,—
 - (b) required under the laws of the country or territory; and
 - (c) of the same nature as child support; and
 - (d) the subject of an agreement (as defined in [section 214](../1991/142-child-support-act-1991.md#DLM257090) of the Child Support Act 1991) made between the government of the country or territory and the Government of New Zealand
+
+**foster care allowance** is defined in [section 23D](#LMS1700465) for the purposes of the parental income requirement provisions
 
 **full employment** or **full-time employment**, in relation to any person, means—
 
@@ -15719,6 +16963,8 @@ In this Act, unless the context otherwise requires,—
 - (a) of the chief executive of the responsible department; and
 - (b) acting under a delegation for the purposes of this Act (direct or indirect) from that chief executive
 
+**MSD income tax deduction or payment** is defined in [section 23D](#LMS1700465) for the purposes of the parental income requirement provisions
+
 **NCEA level 2**, in [sections 50](#DLM6783205), [57](#DLM6783221), [162](#DLM6783420), [166](#DLM6783439), and [167](#DLM6783441), means a level 2 National Certificate of Educational Achievement issued by the New Zealand Qualifications Authority continued by [section 430](../2020/38-education-and-training-act-2020.md#LMS172320) of the Education and Training Act 2020
 
 **necessary consents and authorisations** is defined in section 257(3) for the purposes of [sections 257](#DLM6783669) and [258](#DLM6783673)
@@ -15779,14 +17025,26 @@ In this Act, unless the context otherwise requires,—
 
 **overseas pensioner** means a person to whom an overseas pension has been granted
 
-**parent**, in relation to a child,—
+**parent**,—
 
-- (a) is defined in [section 43(3)](#LMS5959) for the purposes only of—
+- (a) in relation to a specified young person, is defined in [section 23D](#LMS1700465) for the purposes of the parental income requirement provisions; and
+- (b) in relation to a child, is defined in [section 43(3)](#LMS5959) for the purposes of—
   - (i) [subpart 5](#LMS5957) of Part 2 (orphan’s benefit); and
   - (ii) [section 31(b)(i)](#DLM6783169) (sole parent support: when dependent child may be regarded as applicant’s child); and
-- (b) is defined in [section 46(3)](#LMS5963) for the purposes only of—
+- (c) in relation to a child, is defined in [section 46(3)](#LMS5963) for the purposes of—
   - (i) [subpart 6](#LMS5958) of Part 2 (unsupported child’s benefit); and
   - (ii) [section 31(b)(ii)](#DLM6783169) (sole parent support: when dependent child may be regarded as applicant’s child)
+
+**parental income**—
+
+- (a) is defined in [section 23D](#LMS1700465) for the purposes of the parental income requirement provisions; but
+- (b) for the purposes of [clauses 16A](#LMS1701061) and [17](#DLM6784842) of Schedule 3, has the meaning in [section 23D](#LMS1700465) as modified by [clause 16A(5)](#LMS1701061) of Schedule 3
+
+**parental income limit** is defined in [section 23D](#LMS1700465) for the purposes of the parental income requirement provisions
+
+**parental income requirement** is defined in [section 23D](#LMS1700465) for the purposes of the parental income requirement provisions
+
+**parental income requirement provisions** is defined in [section 23D](#LMS1700465) for the purposes of those provisions
 
 **parents**, in relation to a young person, and for the purposes only of [section 52(1)(a), (b), and (d)](#DLM6783210) and [subpart 7](#DLM6783202) of Part 2 (youth payment) and clause 2 of [Part 6](#DLM6784867) of Schedule 4 (rates of youth payment and young parent payment),—
 
@@ -15901,6 +17159,8 @@ In this Act, unless the context otherwise requires,—
 
 **rehabilitation professional**, in [clause 1(2)(b)](#DLM6784963) of Schedule 9, has the meaning given to it by clause 1(3) of Schedule 9
 
+**relevant benefit** is defined in [section 23D](#LMS1700465) for the purposes of the parental income requirement provisions
+
 **relevant change** is defined in [section 310N(2)](#LMS1629803) for the purposes of sections 310N and [310O](#LMS1629804)
 
 **relevant deadline** is defined in [section 310L(5)](#LMS1629799) for the purposes of section 310L(1), (3), (4), and (8)
@@ -15916,6 +17176,12 @@ In this Act, unless the context otherwise requires,—
 **requested institution** is defined in [section 382](#DLM6783897) for the purposes of [subpart 7](#DLM6783892) of Part 6
 
 **requesting institution** is defined in [section 382](#DLM6783897) for the purposes of [subpart 7](#DLM6783202) of Part 6
+
+**required information**—
+
+- (a) is defined in [section 310ZB](#LMS1700515) for the purposes of [subpart 3B](#LMS1700521) of Part 6; and
+- (b) is defined in [section 310ZL](#LMS1700607) for the purposes of [subpart 3C](#LMS1700613) of Part 6; and
+- (c) is defined in [section 310ZT](#LMS1700618) for the purposes of [subpart 3D](#LMS1700624) of Part 6
 
 **resident**, in relation to a person, does not include the person’s being unlawfully resident in New Zealand
 
@@ -16025,6 +17291,8 @@ In this Act, unless the context otherwise requires,—
 - (c) a payment in lieu of accumulated leave:
 - (d) a payment contingent on the completion of a fixed-term engagement:
 - (e) a retirement payment
+
+**specified young person** is defined in [section 23D](#LMS1700465) for the purposes of the parental income requirement provisions
 
 **spouse** of a person (for example, an applicant or a beneficiary), means the person’s husband or wife
 
@@ -16198,11 +17466,14 @@ The person’s obligation under [section 147(1)](#DLM6783388) to undertake and p
 - Schedule 2 **additional resident**: inserted, on 2 March 2026, by [section 13(2)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443018) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
 - Schedule 2 **administrative programme**: inserted, on 1 July 2026, by [section 41(1)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612709) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
 - Schedule 2 **agency**: inserted, on 2 March 2026, by [section 13(2)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443018) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
+- Schedule 2 **applicable parent**: inserted, on 2 November 2026, by [section 11(1)](../2026/54-social-security-jobseeker-support-and-accommodation-supplement-amendment-act.md#LMS1607680) of the Social Security (Jobseeker Support and Accommodation Supplement) Amendment Act 2026 (2026 No 54).
 - Schedule 2 **automated electronic system**: replaced, on 1 July 2026, by [section 41(2)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612709) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
 - Schedule 2 **average ordinary time weekly earnings**: repealed, on 22 February 2024, by [section 7(1)](../2024/3-social-security-benefits-adjustment-and-income-tax-minimum-family-tax-credit.md#LMS937104) of the Social Security (Benefits Adjustment) and Income Tax (Minimum Family Tax Credit) Amendment Act 2024 (2024 No 3).
 - Schedule 2 **boarder**: inserted, on 2 March 2026, by [section 13(2)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443018) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
 - Schedule 2 **boarding house**: inserted, on 2 March 2026, by [section 13(2)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443018) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
 - Schedule 2 **C’s 18th birthday**: inserted, on 4 September 2026, by [section 41(6)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612709) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+- Schedule 2 **calculation year**: inserted, on 2 November 2026, by [section 11(1)](../2026/54-social-security-jobseeker-support-and-accommodation-supplement-amendment-act.md#LMS1607680) of the Social Security (Jobseeker Support and Accommodation Supplement) Amendment Act 2026 (2026 No 54).
+- Schedule 2 **child exclusion date**: inserted, on 2 November 2026, by [section 11(1)](../2026/54-social-security-jobseeker-support-and-accommodation-supplement-amendment-act.md#LMS1607680) of the Social Security (Jobseeker Support and Accommodation Supplement) Amendment Act 2026 (2026 No 54).
 - Schedule 2 **child support**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Schedule 2 **child support debt recovery by reduced further payments of child support**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Schedule 2 **child support deduction**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
@@ -16233,6 +17504,7 @@ The person’s obligation under [section 147(1)](#DLM6783388) to undertake and p
 - Schedule 2 **exception**: inserted, on 4 September 2026, by [section 41(6)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612709) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
 - Schedule 2 **financially independent** paragraph (b)(ii): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Schedule 2 **foreign child support payment**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Schedule 2 **foster care allowance**: inserted, on 2 November 2026, by [section 11(1)](../2026/54-social-security-jobseeker-support-and-accommodation-supplement-amendment-act.md#LMS1607680) of the Social Security (Jobseeker Support and Accommodation Supplement) Amendment Act 2026 (2026 No 54).
 - Schedule 2 **full-time student** paragraph (a)(ii): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Schedule 2 **general provisions child support payment**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Schedule 2 **Guaranteed Childcare Assistance Payment Programme**: inserted, on 1 July 2026, by [section 41(8)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612709) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
@@ -16268,18 +17540,26 @@ The person’s obligation under [section 147(1)](#DLM6783388) to undertake and p
 - Schedule 2 **money management**: inserted, on 26 May 2025, by [section 63(1)](../2025/25-social-security-amendment-act-2025.md#LMS1014414) of the Social Security Amendment Act 2025 (2025 No 25).
 - Schedule 2 **money management manner of payment**: repealed, on 26 May 2025, by [section 63(7)](../2025/25-social-security-amendment-act-2025.md#LMS1014414) of the Social Security Amendment Act 2025 (2025 No 25).
 - Schedule 2 **MSD** paragraph (b)(ii): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Schedule 2 **MSD income tax deduction or payment**: inserted, on 2 November 2026, by [section 11(1)](../2026/54-social-security-jobseeker-support-and-accommodation-supplement-amendment-act.md#LMS1607680) of the Social Security (Jobseeker Support and Accommodation Supplement) Amendment Act 2026 (2026 No 54).
 - Schedule 2 **NCEA level 2**: amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Schedule 2 **non-discretionary dependent child rate benefit**: inserted, on 4 September 2026, by [section 41(6)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612709) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
 - Schedule 2 **non-financial sanction**: replaced, on 20 October 2025, by [section 63(5)](../2025/25-social-security-amendment-act-2025.md#LMS1014414) of the Social Security Amendment Act 2025 (2025 No 25).
 - Schedule 2 **offset child support payment**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Schedule 2 **parent**: replaced, on 2 November 2026, by [section 11(2)](../2026/54-social-security-jobseeker-support-and-accommodation-supplement-amendment-act.md#LMS1607680) of the Social Security (Jobseeker Support and Accommodation Supplement) Amendment Act 2026 (2026 No 54).
+- Schedule 2 **parental income**: inserted, on 2 November 2026, by [section 11(1)](../2026/54-social-security-jobseeker-support-and-accommodation-supplement-amendment-act.md#LMS1607680) of the Social Security (Jobseeker Support and Accommodation Supplement) Amendment Act 2026 (2026 No 54).
+- Schedule 2 **parental income limit**: inserted, on 2 November 2026, by [section 11(1)](../2026/54-social-security-jobseeker-support-and-accommodation-supplement-amendment-act.md#LMS1607680) of the Social Security (Jobseeker Support and Accommodation Supplement) Amendment Act 2026 (2026 No 54).
+- Schedule 2 **parental income requirement**: inserted, on 2 November 2026, by [section 11(1)](../2026/54-social-security-jobseeker-support-and-accommodation-supplement-amendment-act.md#LMS1607680) of the Social Security (Jobseeker Support and Accommodation Supplement) Amendment Act 2026 (2026 No 54).
+- Schedule 2 **parental income requirement provisions**: inserted, on 2 November 2026, by [section 11(1)](../2026/54-social-security-jobseeker-support-and-accommodation-supplement-amendment-act.md#LMS1607680) of the Social Security (Jobseeker Support and Accommodation Supplement) Amendment Act 2026 (2026 No 54).
 - Schedule 2 **premises**: repealed, on 2 March 2026, by [section 13(3)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443018) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
 - Schedule 2 **prescribed circumstances**: replaced, on 1 July 2026, by [section 41(10)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612709) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
 - Schedule 2 **principal temporary caregiver**: inserted, on 1 July 2021, by [section 6](../2021/25-social-security-financial-assistance-for-caregivers-amendment-act-2021.md#LMS475448) of the Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25).
 - Schedule 2 **receiving carer**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Schedule 2 **registered community housing provider**: replaced, on 2 March 2026, by [section 13(4)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443018) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
+- Schedule 2 **relevant benefit**: inserted, on 2 November 2026, by [section 11(1)](../2026/54-social-security-jobseeker-support-and-accommodation-supplement-amendment-act.md#LMS1607680) of the Social Security (Jobseeker Support and Accommodation Supplement) Amendment Act 2026 (2026 No 54).
 - Schedule 2 **relevant change**: inserted, on 1 July 2026, by [section 41(11)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612709) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
 - Schedule 2 **relevant deadline**: inserted, on 1 July 2026, by [section 41(11)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612709) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
 - Schedule 2 **relevant period**: inserted, on 1 July 2026, by [section 41(11)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612709) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+- Schedule 2 **required information**: inserted, on 2 November 2026, by [section 11(1)](../2026/54-social-security-jobseeker-support-and-accommodation-supplement-amendment-act.md#LMS1607680) of the Social Security (Jobseeker Support and Accommodation Supplement) Amendment Act 2026 (2026 No 54).
 - Schedule 2 **review start deadline**: inserted, on 1 July 2026, by [section 41(11)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612709) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
 - Schedule 2 **residential care services** paragraph (g): amended, on 10 July 2026, by [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
 - Schedule 2 **responsible department** paragraph (b): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
@@ -16299,6 +17579,7 @@ The person’s obligation under [section 147(1)](#DLM6783388) to undertake and p
 - Schedule 2 **specified provision** paragraph (b): replaced, on 1 July 2023, by [section 37(2)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Schedule 2 **specified provision** paragraph (c): inserted, on 1 July 2023, by [section 37(2)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Schedule 2 **specified supplementary assistance**: inserted, on 11 March 2026, by [section 6(1)](../2026/6-social-security-accident-compensation-and-calculation-of-weekly-income.md#LMS1572751) of the Social Security (Accident Compensation and Calculation of Weekly Income) Amendment Act 2026 (2026 No 6).
+- Schedule 2 **specified young person**: inserted, on 2 November 2026, by [section 11(1)](../2026/54-social-security-jobseeker-support-and-accommodation-supplement-amendment-act.md#LMS1607680) of the Social Security (Jobseeker Support and Accommodation Supplement) Amendment Act 2026 (2026 No 54).
 - Schedule 2 **standard tax**: repealed, on 22 February 2024, by [section 7(1)](../2024/3-social-security-benefits-adjustment-and-income-tax-minimum-family-tax-credit.md#LMS937104) of the Social Security (Benefits Adjustment) and Income Tax (Minimum Family Tax Credit) Amendment Act 2024 (2024 No 3).
 - Schedule 2 **student allowance**: amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Schedule 2 **temporary OB or UCB caregiver**: inserted, on 1 July 2021, by [section 6](../2021/25-social-security-financial-assistance-for-caregivers-amendment-act-2021.md#LMS475448) of the Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25).
@@ -16315,9 +17596,17 @@ The person’s obligation under [section 147(1)](#DLM6783388) to undertake and p
 
 <a id="DLM6784812"></a>
 
-## Schedule 3 Income and liabilities
+## Schedule 3 Income and liabilities, and parental income
 
-[ss 2](#LMS41452), [65](#DLM6783242), [85](#DLM6783280), [96](#DLM6783290), [101](#DLM6783311), [418](#DLM6783988), [422](#DLM6783992), [Schedules 1](#DLM6784291), [2](#DLM6784375)
+[ss 2](#LMS41452), [23D](#LMS1700465), [65AAA](#LMS1576889), [85](#DLM6783280), [96](#DLM6783290), [101](#DLM6783311), [113](#DLM6783340), [304](#DLM6783774), [304A](#LMS867384), [310W to 310ZY](#LMS1700508), [363A](#LMS867394), [418](#DLM6783988), [422](#DLM6783992), [Schedules 1](#DLM6784291), [2](#DLM6784375)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 heading: amended, on 2 November 2026, by [section 12(1)](../2026/54-social-security-jobseeker-support-and-accommodation-supplement-amendment-act.md#LMS1607691) of the Social Security (Jobseeker Support and Accommodation Supplement) Amendment Act 2026 (2026 No 54).
+- Schedule 3 heading: amended, on 2 November 2026, by [section 12(2)(a)](../2026/54-social-security-jobseeker-support-and-accommodation-supplement-amendment-act.md#LMS1607691) of the Social Security (Jobseeker Support and Accommodation Supplement) Amendment Act 2026 (2026 No 54).
+- Schedule 3 heading: amended, on 2 November 2026, by [section 12(2)(b)](../2026/54-social-security-jobseeker-support-and-accommodation-supplement-amendment-act.md#LMS1607691) of the Social Security (Jobseeker Support and Accommodation Supplement) Amendment Act 2026 (2026 No 54).
+
+</details>
 
 <a id="DLM6784813"></a>
 
@@ -16331,7 +17620,7 @@ This schedule contains provisions on the following matters:
 
 - (a) the ranking of income provisions in and outside this schedule:
 - (b) what, for the purposes of this Act, is income (including an overview of how child support may be income for the purposes of this Act):
-- (c) general provisions on how income is calculated:
+- (c) general provisions on how income and parental income is calculated:
 - (ca) special provisions on how weekly income is calculated if that income is information share child support payments:
 - (d) what may happen if an applicant for a benefit deprives the applicant of income, property, or both:
 - (e) how insurance payments to or for a person affect liabilities for the purposes of various benefits.
@@ -16340,6 +17629,7 @@ This schedule contains provisions on the following matters:
 
 - Schedule 3 clause 1(b): replaced, on 1 July 2023, by [section 38](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825372) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Schedule 3 clause 1(c): replaced, on 1 July 2023, by [section 38](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825372) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Schedule 3 clause 1(c): amended, on 2 November 2026, by [section 12(3)](../2026/54-social-security-jobseeker-support-and-accommodation-supplement-amendment-act.md#LMS1607691) of the Social Security (Jobseeker Support and Accommodation Supplement) Amendment Act 2026 (2026 No 54).
 - Schedule 3 clause 1(ca): inserted, on 1 July 2023, by [section 38](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825372) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 
 </details>
@@ -16622,9 +17912,15 @@ A person’s income includes the following payments made to the person:
 
 #### 9 Income excludes amounts, etc, declared not to be income
 
-A person’s income excludes any amount, item, payment, or income from specified source, declared by regulations made under [section 422](#DLM6783992) not to be income.
+A person’s income excludes any amount, item, payment, or income from a specified source, declared by regulations made under [section 422](#DLM6783992) not to be income.
 
 1964 No 136 [ss 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), definition of income, paragraph (f)(xii), (xiv), (xv), (xvii), 3(3), [66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [66A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [66B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [68](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [Schedule 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 9: amended, on 2 November 2026, by [section 12(5)](../2026/54-social-security-jobseeker-support-and-accommodation-supplement-amendment-act.md#LMS1607691) of the Social Security (Jobseeker Support and Accommodation Supplement) Amendment Act 2026 (2026 No 54).
+
+</details>
 
 <a id="DLM6784825"></a>
 
@@ -16644,10 +17940,11 @@ In considering, in respect of a person, whether a payment, credit, or service is
 
 <a id="DLM6784826"></a>
 
-## Part 3 General provisions on calculation of income
+## Part 3 General provisions on calculation of income and parental income
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3 Part 3 heading: amended, on 2 November 2026, by [section 12(4)](../2026/54-social-security-jobseeker-support-and-accommodation-supplement-amendment-act.md#LMS1607691) of the Social Security (Jobseeker Support and Accommodation Supplement) Amendment Act 2026 (2026 No 54).
 - Schedule 3 Part 3 heading: amended, on 1 July 2023, by [section 41](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825376) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 
 </details>
@@ -16801,6 +18098,176 @@ The estimated income for the period for which the calculation under [clause 12(1
 - (b) MSD may add any items by which MSD is satisfied that income as so calculated is likely to be increased.
 
 1964 No 136 [s 64(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<a id="LMS1700965"></a>
+
+#### 14A Parental income requirement: how parental income is calculated: applications and reapplications
+
+**Application**
+
+(1) This clause applies if a relevant benefit is applied for, or if a relevant benefit is reapplied for—
+
+- (a) before, on, or after its expiry date (as defined in [section 331](#DLM6783809)); and
+- (b) under [section 336](#DLM6783819) and regulations made under [section 441(1)](#DLM6784013).
+
+**Duty to check if specified young person meets parental income requirement**
+
+(2) MSD must check whether a specified young person (**A**) meets the parental income requirement if A is—
+
+- (a) subject to it under [section 23A(1)](#LMS1700433); and
+- (b) not required to be taken to meet it under [section 23B(2)](#LMS1700436).
+
+**How parental income calculated for calculation year**
+
+(3) In checking whether A meets the parental income requirement, MSD must calculate an applicable parent’s parental income for the calculation year by completing the following:
+
+- (a) determining the representative weeks; and
+- (b) calculating that parent’s parental income for the representative weeks that MSD determines (*see also* [clause 14D](#LMS1700975)); and
+- (c) if the number of the representative weeks that MSD determines is not 52, annualising that parent’s parental income for those weeks (*see* [clause 14E](#LMS1700976)).
+
+**Representative weeks that MSD determines**
+
+(4) The representative weeks that MSD determines must be—
+
+- (a) the 1 week, or the 2, 3, 4, 26, or 52 weeks, before the application or reapplication; and
+- (b) those that MSD is satisfied best represent the parent’s ability to financially support the young person in the period during which the relevant benefit is payable and must continue to be paid.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 14A: inserted, on 2 November 2026, by [section 12(6)](../2026/54-social-security-jobseeker-support-and-accommodation-supplement-amendment-act.md#LMS1607691) of the Social Security (Jobseeker Support and Accommodation Supplement) Amendment Act 2026 (2026 No 54).
+
+</details>
+
+<a id="LMS1700972"></a>
+
+#### 14B Parental income requirement: how parental income is calculated: discretionary reviews under section 304
+
+**Application**
+
+(1) This clause applies if MSD is considering whether a beneficiary was, or would be, entitled to a relevant benefit—
+
+- (a) in, or as a result of, a discretionary review under [section 304](#DLM6783774); and
+- (b) after MSD becomes aware of a change in the beneficiary’s circumstances or of a change in the circumstances of a parent of the beneficiary (for example, because that change is notified under [section 113(1) or (1A)](#DLM6783340)); and
+- (c) in the period during which the beneficiary’s benefit that is the subject of the review (whether a relevant benefit or any other benefit) is payable and must continue to be paid.
+
+**Duty to check if specified young person meets parental income requirement**
+
+(2) MSD must check whether a specified young person (**A**) meets the parental income requirement if A is—
+
+- (a) subject to it under [section 23A(1)](#LMS1700433); and
+- (b) not required to be taken to meet it under [section 23B(2)](#LMS1700436).
+
+**How parental income calculated for calculation year**
+
+(3) In checking whether A meets the parental income requirement, MSD must calculate an applicable parent’s parental income for the calculation year by completing the following:
+
+- (a) determining the representative weeks; and
+- (b) calculating that parent’s parental income for the representative weeks that MSD determines (*see also* [clause 14D](#LMS1700975)); and
+- (c) if the number of the representative weeks that MSD determines is not 52, annualising that parent’s parental income for those weeks (*see* [clause 14E](#LMS1700976)).
+
+**Representative weeks that MSD determines**
+
+(4) The representative weeks that MSD determines must be either—
+
+- (a) the 1 week, or the 2, 3, 4, 26, or 52 weeks, before the change of circumstances (if the applicable parent’s parental income has not earlier been assessed under this clause during the duration of the benefit grant); or
+- (b) the 1 week starting on the day of the change of circumstances (in any other case).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 14B: inserted, on 2 November 2026, by [section 12(6)](../2026/54-social-security-jobseeker-support-and-accommodation-supplement-amendment-act.md#LMS1607691) of the Social Security (Jobseeker Support and Accommodation Supplement) Amendment Act 2026 (2026 No 54).
+
+</details>
+
+<a id="LMS1700974"></a>
+
+#### 14C Parental income requirement: how parental income is calculated: reviews under subparts 3B to 3D of Part 6
+
+**Application**
+
+(1) This clause applies if MSD is considering whether a beneficiary was, or would be, entitled to a relevant benefit in, or as a result of, a review required by—
+
+- (a) [subpart 3B](#LMS1700521) of Part 6 (child leaves care because of sudden uncontrollable change of circumstances); or
+- (b) [subpart 3C](#LMS1700613) of Part 6 (child leaves care for other reason); or
+- (c) [subpart 3D](#LMS1700624) of Part 6 (beneficiary or spouse or partner turns 18).
+
+**Duty to check if specified young person meets parental income requirement**
+
+(2) MSD must check whether a specified young person (**A**) meets the parental income requirement if A is—
+
+- (a) subject to it under [section 23A(1)](#LMS1700433); and
+- (b) not required to be taken to meet it under [section 23B(2)](#LMS1700436).
+
+**How parental income calculated for calculation year**
+
+(3) In checking whether A meets the parental income requirement, MSD must calculate an applicable parent’s parental income for the calculation year by completing the following:
+
+- (a) determining the representative weeks; and
+- (b) calculating that parent’s parental income for the representative weeks that MSD determines (*see also* [clause 14D](#LMS1700975)); and
+- (c) if the number of the representative weeks that MSD determines is not 52, annualising that parent’s parental income for those weeks (*see* [clause 14E](#LMS1700976)).
+
+**Representative weeks that MSD determines**
+
+(4) The representative weeks that MSD determines must be—
+
+- (a) the 1 week, or the 2, 3, 4, 26, or 52 weeks, before (as applicable)—
+  - (i) the child exclusion date (if [subpart 3B](#LMS1700521) or [3C](#LMS1700613) of Part 6 applies); or
+  - (ii) the 18th birthday referred to in [subpart 3D](#LMS1700624) of Part 6; and
+- (b) those that MSD is satisfied best represent the parent’s ability to financially support the specified young person in the period during which the relevant benefit is or would be payable and must continue to be paid.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 14C: inserted, on 2 November 2026, by [section 12(6)](../2026/54-social-security-jobseeker-support-and-accommodation-supplement-amendment-act.md#LMS1607691) of the Social Security (Jobseeker Support and Accommodation Supplement) Amendment Act 2026 (2026 No 54).
+
+</details>
+
+<a id="LMS1700975"></a>
+
+#### 14D Further provisions about calculation of parental income
+
+**General**
+
+(1) MSD must calculate the applicable parent’s parental income for the representative weeks that MSD determines under [clause 14A](#LMS1700965), [14B](#LMS1700972), or [14C](#LMS1700974), based only on the extent to which it was received, acquired, paid, provided, or supplied in those weeks.
+
+**Discretion to disregard certain parental income**
+
+(2) Subclause (3) applies in calculating the applicable parent’s parental income for the representative weeks that MSD determines under [clause 14B](#LMS1700972) if—
+
+- (a) those weeks are the 1 week starting on the day of the change of circumstances (*see* [clause 14B(4)(b)](#LMS1700972)); and
+- (b) but for subclause (3), whichever of the following applies would be more than the parental income limit:
+  - (i) A’s 1 applicable parent’s parental income for the calculation year; or
+  - (ii) A’s 2 applicable parents’ combined parental income for the calculation year.
+
+(3) MSD may disregard income that is not likely to continue for the duration of the benefit grant.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 14D: inserted, on 2 November 2026, by [section 12(6)](../2026/54-social-security-jobseeker-support-and-accommodation-supplement-amendment-act.md#LMS1607691) of the Social Security (Jobseeker Support and Accommodation Supplement) Amendment Act 2026 (2026 No 54).
+
+</details>
+
+<a id="LMS1700976"></a>
+
+#### 14E How parental income annualised
+
+**Application**
+
+(1) This clause applies if the number of the representative weeks that MSD determines under [clause 14A](#LMS1700965), [14B](#LMS1700972), or [14C](#LMS1700974) is not 52.
+
+**How income annualised**
+
+(2) MSD annualises an applicable parent’s parental income for those weeks by multiplying that income by—
+
+- (a) 2, if the number of those weeks is 26; or
+- (b) 13, if the number of those weeks is 4; or
+- (c) 17.33333, if the number of those weeks is 3; or
+- (d) 26, if the number of those weeks is 2; or
+- (e) 52, if the number of those weeks is 1.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 14E: inserted, on 2 November 2026, by [section 12(6)](../2026/54-social-security-jobseeker-support-and-accommodation-supplement-amendment-act.md#LMS1607691) of the Social Security (Jobseeker Support and Accommodation Supplement) Amendment Act 2026 (2026 No 54).
+
+</details>
 
 <a id="DLM6784835"></a>
 
@@ -17226,7 +18693,13 @@ For a person’s in-cycle payment or out-of-cycle payment, income charging start
 
 <a id="DLM6784836"></a>
 
-## Part 4 Deprivation of income or property
+## Part 4 Deprivation of income or property or of parental income
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 4 heading: amended, on 2 November 2026, by [section 12(7)](../2026/54-social-security-jobseeker-support-and-accommodation-supplement-amendment-act.md#LMS1607691) of the Social Security (Jobseeker Support and Accommodation Supplement) Amendment Act 2026 (2026 No 54).
+
+</details>
 
 <a id="DLM6784837"></a>
 
@@ -17288,16 +18761,60 @@ For a person’s in-cycle payment or out-of-cycle payment, income charging start
 
 </details>
 
+<a id="LMS1701061"></a>
+
+#### 16A Effect of deprivation of parental income of applicable parent
+
+(1) This clause applies if MSD is satisfied that—
+
+- (a) a specified young person’s applicable parent has, directly or indirectly, deprived the applicable parent of parental income:
+- (b) the deprivation results in either of the following:
+  - (i) the specified young person’s qualifying for a relevant benefit; or
+  - (ii) the specified young person’s spouse or partner qualifying for a relevant benefit at a rate of benefit that is payable other than as specified in [section 23C(3) or (6)](#LMS1700438).
+
+(2) For the purposes of this clause and of rules under [clause 17](#DLM6784842), deprivation of parental income, by a specified young person’s applicable parent, excludes that parent doing all or any of the things specified in [clause 16(1A)(a) to (e)](#DLM6784837).
+
+(3) Subclause (2) does not apply to, and does not limit the application of [section 9](#DLM6783127) (UCB beneficiaries must apply for formula assessment) of the Child Support Act 1991 to,—
+
+- (a) an applicant for an unsupported child’s benefit; or
+- (b) the spouse or partner of that applicant; or
+- (c) a UCB beneficiary; or
+- (d) the spouse or partner of that UCB beneficiary.
+
+(4) MSD may refuse to grant a benefit, or cancel or reduce a benefit already granted.
+
+(5) In this clause and [clause 17](#DLM6784842), **parental income** excludes, for 12 months after the date of the applicable parent’s receipt of the amount, an amount that—
+
+- (a) MSD considers is, or might have been, derived by an applicable parent from—
+  - (i) an impairment lump sum under [Schedule 1](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104541) of the Accident Compensation Act 2001; or
+  - (ii) a lump sum payment of an independence allowance under [Part 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/114-accident-insurance-act-1998.md) or [Part 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/114-accident-insurance-act-1998.md) of Schedule 1 of the Accident Insurance Act 1998; and
+- (b) is paid to, and received by, the applicable parent, on or after 2 November 2026.
+
+(6) This clause—
+
+- (a) overrides any provisions to the contrary in this Act (under [clause 2(3)](#DLM6784815)), [Part 6](../2014/56-veterans-support-act-2014.md#DLM5537987) of the Veterans’ Support Act 2014, or the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923); but
+- (b) is subject to any rules prescribed by rules under [clause 17](#DLM6784842).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 16A: inserted, on 2 November 2026, by [section 12(8)](../2026/54-social-security-jobseeker-support-and-accommodation-supplement-amendment-act.md#LMS1607691) of the Social Security (Jobseeker Support and Accommodation Supplement) Amendment Act 2026 (2026 No 54).
+
+</details>
+
 <a id="DLM6784842"></a>
 
-#### 17 Rules on how MSD determines deprivation of income or property
+#### 17 Rules on how MSD determines deprivation of income or property or of parental income
 
-(1) The Governor-General may, by Order in Council, for the purposes of [clause 16](#DLM6784837) make rules—
+(1) The Governor-General may, by Order in Council, for the purposes of [clause 16](#DLM6784837) or [16A](#LMS1701061) make rules—
 
-- (a) relating to the deprivation of income, property, or both; and
+- (a) relating to either or both of the following:
+  - (i) the deprivation of income, property, or both:
+  - (ii) the deprivation of parental income; and
 - (b) prescribing the circumstances in which the rules apply.
 
-(1A) Rules under this clause are subject to [clause 16(1A)](#DLM6784837) (under which deprivation of income, property, or both, excludes specified conduct by a person who is an applicant for a benefit, or the spouse or partner of that applicant).
+(1A) Rules under this clause relating to the deprivation of income, property, or both are subject to [clause 16(1A)](#DLM6784837) (under which deprivation of income, property, or both, excludes specified conduct by a person who is an applicant for a benefit, or the spouse or partner of that applicant).
+
+(1B) Rules under this clause relating to the deprivation of parental income are subject to [clause 16A(2)](#LMS1701061) (under which deprivation of parental income excludes specified conduct by an applicable parent).
 
 (2) Rules under this clause are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
@@ -17315,7 +18832,11 @@ For a person’s in-cycle payment or out-of-cycle payment, income charging start
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3 clause 17(1A): inserted, on 1 July 2023, by [section 48](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825419) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Schedule 3 clause 17 heading: amended, on 2 November 2026, by [section 12(9)](../2026/54-social-security-jobseeker-support-and-accommodation-supplement-amendment-act.md#LMS1607691) of the Social Security (Jobseeker Support and Accommodation Supplement) Amendment Act 2026 (2026 No 54).
+- Schedule 3 clause 17(1): amended, on 2 November 2026, by [section 12(10)](../2026/54-social-security-jobseeker-support-and-accommodation-supplement-amendment-act.md#LMS1607691) of the Social Security (Jobseeker Support and Accommodation Supplement) Amendment Act 2026 (2026 No 54).
+- Schedule 3 clause 17(1)(a): replaced, on 2 November 2026, by [section 12(11)](../2026/54-social-security-jobseeker-support-and-accommodation-supplement-amendment-act.md#LMS1607691) of the Social Security (Jobseeker Support and Accommodation Supplement) Amendment Act 2026 (2026 No 54).
+- Schedule 3 clause 17(1A): replaced, on 2 November 2026, by [section 12(12)](../2026/54-social-security-jobseeker-support-and-accommodation-supplement-amendment-act.md#LMS1607691) of the Social Security (Jobseeker Support and Accommodation Supplement) Amendment Act 2026 (2026 No 54).
+- Schedule 3 clause 17(1B): inserted, on 2 November 2026, by [section 12(12)](../2026/54-social-security-jobseeker-support-and-accommodation-supplement-amendment-act.md#LMS1607691) of the Social Security (Jobseeker Support and Accommodation Supplement) Amendment Act 2026 (2026 No 54).
 - Schedule 3 clause 17(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -21559,6 +23080,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65): [section 60](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007525)
 
 Disability Support Services Act 2026 (2026 No 55): [section 17](../2026/55-disability-support-services-act-2026.md#LMS1643578)
+
+[Social Security (Jobseeker Support and Accommodation Supplement) Amendment Act 2026](../2026/54-social-security-jobseeker-support-and-accommodation-supplement-amendment-act.md#LMS1607518) (2026 No 54)
 
 Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40): [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628)
 
