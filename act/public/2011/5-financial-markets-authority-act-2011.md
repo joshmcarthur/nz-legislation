@@ -9,15 +9,15 @@ assent: "2011-04-18"
 
 # Financial Markets Authority Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/5-financial-markets-authority-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/5-financial-markets-authority-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/5-financial-markets-authority-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/5/en/2026-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/5-financial-markets-authority-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/5-financial-markets-authority-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/5-financial-markets-authority-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/5/en/2026-11-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2026
+**Version as at:** 2 November 2026
 
 **Assent:** 18 April 2011
 
 **Commencement:** see section 2
 
-The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+This is an official version for the purposes of [section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
@@ -1904,8 +1904,6 @@ The enactments specified in [Schedule 3](#DLM3232289) are amended in the manner 
 
 [Trustee Companies Act 1967](../1967/35-trustee-companies-act-1967.md#DLM381179)
 
-[Trustee Companies Management Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/25-trustee-companies-management-act-1975.md)
-
 [Trusts Act 2019](../2019/38-trusts-act-2019.md#DLM7382802)
 
 <details><summary>Amendment history</summary>
@@ -1915,7 +1913,7 @@ The enactments specified in [Schedule 3](#DLM3232289) are amended in the manner 
 - Schedule 1 Part 2 Financial Reporting Act 1993: repealed, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Schedule 1 Part 2 Financial Reporting Act 2013: inserted, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Schedule 1 Part 2 Secret Commissions Act 1910: inserted, on 30 May 2017, by [section 45](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971703) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
-- Schedule 1 Part 2 Trustee Companies Management Act 1975: inserted, on 1 December 2014, by [section 72(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561326) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Schedule 1 Part 2 Trustee Companies Management Act 1975: repealed, on 2 November 2026, by [section 64](../2026/7-legislation-amendment-act-2026.md#LMS1014270) of the Legislation Amendment Act 2026 (2026 No 7).
 - Schedule 1 Part 2 Trusts Act 2019: inserted, on 30 January 2021, by [section 180](../2019/38-trusts-act-2019.md#DLM7383134) of the Trusts Act 2019 (2019 No 38).
 
 </details>
@@ -3956,6 +3954,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29): Part 3 [subpart 1](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS1022821)
 
 Anti-Money Laundering and Countering Financing of Terrorism (Supervisor, Levy, and Other Matters) Amendment Act 2026 (2026 No 17): [section 38](../2026/17-anti-money-laundering-and-countering-financing-of-terrorism-supervisor-levy-and.md#LMS1454956)
+
+Legislation Amendment Act 2026 (2026 No 7): [section 64](../2026/7-legislation-amendment-act-2026.md#LMS1014270)
 
 Crimes (Countering Foreign Interference) Amendment Act 2025 (2025 No 71): [section 17](../2025/71-crimes-countering-foreign-interference-amendment-act-2025.md#LMS1003105)
 
