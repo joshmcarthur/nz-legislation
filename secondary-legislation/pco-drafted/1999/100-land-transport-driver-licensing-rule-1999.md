@@ -10,11 +10,13 @@ gazetted: "1999-04-01"
 
 # Land Transport (Driver Licensing) Rule 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/100/en/2026-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/100/en/2026-11-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2026
+**Version as at:** 3 November 2026
 
-The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+This is secondary legislation published under the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104) and is an official version for the purposes of [section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of that Act.
+
+Date of notification in *Gazette*: 1 April 1999.
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
@@ -442,6 +444,18 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS
 
 </details>
 
+<a id="LMS1702050"></a>
+
+#### 6 Transport instrument made by Agency, Director, or Secretary
+
+A transport instrument made by the Agency, the Director, or the Secretary under [section 168G](../../../act/public/1998/110-land-transport-act-1998.md#LMS481883) of the Act for the purposes of this rule is secondary legislation (*see* [Part 3](../../../act/public/2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+<details><summary>Amendment history</summary>
+
+- Clause 6: inserted, on 3 November 2026, by [clause 4](../2026/282-land-transport-driver-licensing-amendment-rule-no-2-2026.md#LMS1668263) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2026 (SL 2026/282).
+
+</details>
+
 <a id="DLM281318"></a>
 
 #### 6 Restrictions on granting of exemptions by Director
@@ -534,63 +548,25 @@ A person who applies to obtain, renew, replace, or reinstate a driver licence, a
 
 #### 11 Identification: application in person
 
-(1) This clause applies if an application is made in person.
+(1) This clause applies if an applicant applies in person in accordance with [clause 10](#DLM281326) or 10A to obtain, renew, replace, or reinstate the applicant’s New Zealand photographic driver licence, endorsement, or driver identification card.
 
-(2) An applicant who is applying to obtain the applicant's first New Zealand photographic driver licence must produce the following evidence of identity of the applicant to be sighted by a licensing agent:
+(2) The applicant must produce to the licensing agent evidence of identity of a type specified in a transport instrument made by the Director for the purposes of this clause.
 
-- (a) a current and valid New Zealand passport; or
-- (b) an original and current document specified in [Part 1](#DLM6358120) of Schedule 9 and an original and current document specified in [Part 2](#DLM6358122) of Schedule 9.
+(3) Before making a transport instrument for the purposes of subclause (2), the Director must consult the Privacy Commissioner.
 
-(3) In any case other than one to which subclause (2) applies, the applicant must produce the following evidence of identity of the applicant to be sighted by a licensing agent:
+(4) Despite anything in the transport instrument,—
 
-- (a) a current New Zealand photographic driver licence; or
-- (b) a current and valid New Zealand passport; or
-- (c) an original and current document specified in [Part 1](#DLM6358120) of Schedule 9 and an original and current document specified in [Part 2](#DLM6358122) of Schedule 9.
-
-(4) Despite subclauses (2) and (3), the Director may accept the following documents for up to 2 years after their expiry date:
-
-- (a) a New Zealand passport, if accompanied by an original and current document specified in [Part 2](#DLM6358122) of Schedule 9:
-- (b) a New Zealand photographic driver licence:
-- (c) a passport issued by or on behalf of the government of a country other than New Zealand:
-- (d) a firearms licence issued under the [Arms Act 2026](../../../act/public/2026/47-arms-act-2026.md#LMS1533352) that contains a photograph.
-
-(5) If an applicant provides a document from [Part 1](#DLM6358120) or [2](#DLM6358122) of Schedule 9 that does not contain a photographic image of the applicant, the applicant must also provide the Director with—
-
-- (a) a photographic image of the applicant that has been taken within the previous 6 months, and that complies with the requirements of [clause 12(4) and (5)](#DLM281337); and
-- (b) a verification statement in relation to that photographic image that has been signed by an identity referee.
-
-(6) The applicant must provide one of the documents specified in [Part 3](#DLM6358124) of Schedule 9 if the applicant wishes to have the driver licence, endorsement, or driver identification card issued in a name that—
-
-- (a) is not the same as the applicant's name on a document referred to in [Part 1](#DLM6358120) or [2](#DLM6358122) of Schedule 9; or
-- (b) is not the same as the applicant's name on the national register of driver licences.
-
-(7) Despite anything in subclauses (2) to (6),—
-
-- (a) if the Director considers that the information contained in driver licences, passports, or other documents issued by or on behalf of the government of a country other than New Zealand may not be reliable, the Director may issue a direction to all licensing agents prohibiting the acceptance of all or any specified class of documents issued by or on behalf of the government of that country as evidence of the identity of the applicant; and
+- (a) if the Director considers that a type of evidence of identity may not be reliable, the Director may issue a direction to all licensing agents prohibiting the acceptance of a specified class of documents as evidence of the identity of the applicant; and
 - (b) no document to which a direction under paragraph (a) applies may be accepted by a licensing agent as evidence of the identity of the applicant while that direction remains in force.
 
-(8) The Director may accept any document in substitution for a document of a kind specified in [Schedule 9](#DLM6358119) if the Director is satisfied that—
+(5) The Director may accept any evidence of identity in substitution for evidence of identity of a type specified in the transport instrument if the Director is satisfied that—
 
-- (a) the applicant is unable to provide the document of the kind specified in [Schedule 9](#DLM6358119); and
-- (b) the alternative document is of equivalent authenticity and effect.
-
-(9) In this clause, **identity referee** means a person who—
-
-- (a) holds a valid and current New Zealand passport or New Zealand driver licence; and
-- (b) has known the applicant for 1 year or more; and
-- (c) is 16 years of age or older; and
-- (d) is not related to the applicant or part of the applicant's extended family; and
-- (e) is not a spouse or partner of the applicant; and
-- (f) does not live at the same address as the applicant.
+- (a) the applicant is unable to provide evidence of identity of a type specified in the transport instrument; and
+- (b) the alternative evidence of identity is of equivalent authenticity and effect.
 
 <details><summary>Amendment history</summary>
 
-- Clause 11: replaced, on 1 December 2014, by [clause 7](../2014/265-land-transport-driver-licensing-amendment-rule-2014.md#DLM6216912) of the Land Transport (Driver Licensing) Amendment Rule 2014 (LI 2014/265).
-- Clause 11(4): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
-- Clause 11(4)(d): amended, on 23 September 2026, by [section 394](../../../act/public/2026/47-arms-act-2026.md#LMS1534153) of the Arms Act 2026 (2026 No 47).
-- Clause 11(5): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
-- Clause 11(7)(a): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
-- Clause 11(8): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Clause 11: replaced, on 3 November 2026, by [clause 7](../2026/282-land-transport-driver-licensing-amendment-rule-no-2-2026.md#LMS1668268) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2026 (SL 2026/282).
 
 </details>
 
@@ -610,7 +586,14 @@ If an application is lodged online, the applicant must, instead of complying wit
 
 #### 12 Images on driver licences and driver identification cards
 
-(1) An applicant who is applying to obtain the applicant's first New Zealand photographic driver licence must allow the licensing agent to take a photographic image of the applicant and an electronic impression of the applicant's signature.
+(1) An applicant who applies to obtain the applicant’s first New Zealand photographic driver licence must,—
+
+- (a) if applying in person, allow the licensing agent to take a photographic image of the applicant and an electronic impression of the applicant’s signature; or
+- (b) if applying online, provide—
+  - (i) either—
+    - (A) a photographic image of the applicant that complies with the specified requirements of the Director in relation to electronic format, file size, and any other matter; or
+    - (B) authority to access a photographic image of the applicant from an electronic identity verification service approved by the Director; and
+  - (ii) an electronic impression of the applicant’s signature that complies with the specified requirements of the Director in relation to electronic format, file size, and any other matter.
 
 (2) Subclause (3) applies if a person is applying to—
 
@@ -621,7 +604,11 @@ If an application is lodged online, the applicant must, instead of complying wit
 (3) The applicant must,—
 
 - (a) if applying in person, allow the licensing agent to take a photographic image of the applicant; or
-- (b) if applying online, provide a photographic image of the applicant that complies with the specified requirements of the Director in relation to electronic format, file size, and any other matter.
+- (b) if applying online, provide—
+  - (i) either—
+    - (A) a photographic image of the applicant that complies with the specified requirements of the Director in relation to electronic format, file size, and any other matter; or
+    - (B) authority to access a photographic image of the applicant from an electronic identity verification service approved by the Director; and
+  - (ii) an electronic impression of the applicant’s signature that complies with the specified requirements of the Director in relation to electronic format, file size, and any other matter, if the applicant’s signature has changed from that on the applicant’s existing driver licence.
 
 (4) In the photographic image, the applicant must not be wearing sunglasses, a hat, any head coverings, or anything else that obscures the applicant's face or prevents the photographic image from being a good likeness of the applicant.
 
@@ -637,7 +624,8 @@ If an application is lodged online, the applicant must, instead of complying wit
 <details><summary>Amendment history</summary>
 
 - Clause 12: replaced, on 1 December 2014, by [clause 7](../2014/265-land-transport-driver-licensing-amendment-rule-2014.md#DLM6216912) of the Land Transport (Driver Licensing) Amendment Rule 2014 (LI 2014/265).
-- Clause 12(3)(b): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Clause 12(1): replaced, on 3 November 2026, by [clause 8(1)](../2026/282-land-transport-driver-licensing-amendment-rule-no-2-2026.md#LMS1668269) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2026 (SL 2026/282).
+- Clause 12(3)(b): replaced, on 3 November 2026, by [clause 8(2)](../2026/282-land-transport-driver-licensing-amendment-rule-no-2-2026.md#LMS1668269) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2026 (SL 2026/282).
 - Clause 12(5): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Clause 12(5)(a): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Clause 12(5)(b): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
@@ -1941,17 +1929,17 @@ An applicant for a testing officer endorsement must complete the certification t
 
 #### 55 Person taking test must produce identification
 
-A person undertaking a test required under this Part must present to the person conducting the test either—
+A person taking a test required under this Part must present to the person conducting the test either—
 
 - (a) the person's photographic driver licence or a current temporary driver licence that is accompanied by a form of photographic identification of the applicant that is acceptable to the Director; or
-- (b) in the case of a theory test, identification in the form specified in [clause 11(2) or 11(3)](#DLM281336).
+- (b) in the case of a theory test, identification in the form specified in a transport instrument made by the Director for the purposes of [clause 11](#DLM281336).
 
 <details><summary>Amendment history</summary>
 
+- Clause 55: amended, on 3 November 2026, by [clause 13(1)](../2026/282-land-transport-driver-licensing-amendment-rule-no-2-2026.md#LMS1668276) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2026 (SL 2026/282).
 - Clause 55(a): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Clause 55(a): amended, on 1 October 2011, by [clause 25(1)](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956730) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
-- Clause 55(b): amended, on 1 December 2014, by [clause 20](../2014/265-land-transport-driver-licensing-amendment-rule-2014.md#DLM6216934) of the Land Transport (Driver Licensing) Amendment Rule 2014 (LI 2014/265).
-- Clause 55(b): amended, on 1 October 2011, by [clause 25(2)](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956730) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
+- Clause 55(b): replaced, on 3 November 2026, by [clause 13(2)](../2026/282-land-transport-driver-licensing-amendment-rule-no-2-2026.md#LMS1668276) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2026 (SL 2026/282).
 
 </details>
 
@@ -2139,9 +2127,11 @@ Subclauses (1B) to (1E) and (3B) are revoked on 2 December 2023. See clause 60(1
 
 <a id="DLM281580"></a>
 
-#### 62 Features to verify and protect licence integrity
+#### 62 Features to verify and protect physical driver licence integrity
 
-A driver licence (other than a temporary driver licence) must have the following features for the purposes of verifying or protecting the integrity of the licence:
+(1) This clause applies to a physical driver licence.
+
+(2) A physical driver licence (other than a temporary driver licence) must have the following features for the purposes of verifying or protecting the integrity of the licence:
 
 - (a) physical characteristics that comply with International Standards Organisation 7810: Identification Cards—Physical Characteristics: 1995:
 - (b) the following background colour:
@@ -2167,20 +2157,62 @@ A driver licence (other than a temporary driver licence) must have the following
 
 <details><summary>Amendment history</summary>
 
-- Clause 62(b)(iv): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
-- Clause 62(b)(iv): amended, on 10 September 2012, by [section 100(2)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Clause 62(b)(v): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
-- Clause 62(e): amended, on 1 October 2012, by [clause 27](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956517) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
-- Clause 62(fa): inserted, on 10 September 2012, by [section 100(2)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Clause 62(fb): inserted, on 10 September 2012, by [section 100(2)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Clause 62 heading: replaced, on 3 November 2026, by [clause 14(1)](../2026/282-land-transport-driver-licensing-amendment-rule-no-2-2026.md#LMS1668277) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2026 (SL 2026/282).
+- Clause 62(1): inserted, on 3 November 2026, by [clause 14(2)](../2026/282-land-transport-driver-licensing-amendment-rule-no-2-2026.md#LMS1668277) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2026 (SL 2026/282).
+- Clause 62(2): amended, on 3 November 2026, by [clause 14(3)](../2026/282-land-transport-driver-licensing-amendment-rule-no-2-2026.md#LMS1668277) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2026 (SL 2026/282).
+- Clause 62(2)(b)(iv): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Clause 62(2)(b)(iv): amended, on 10 September 2012, by [section 100(2)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Clause 62(2)(b)(v): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Clause 62(2)(e): amended, on 1 October 2012, by [clause 27](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956517) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
+- Clause 62(2)(fa): inserted, on 10 September 2012, by [section 100(2)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Clause 62(2)(fb): inserted, on 10 September 2012, by [section 100(2)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+
+</details>
+
+<a id="LMS1702062"></a>
+
+#### 62A Director may approve form of electronic driver licence
+
+(1) The Director may approve a form of electronic driver licence (other than a temporary driver licence) if it complies with ISO/IEC 18013-5 published by the International Organization for Standardization (**ISO**).
+
+(2) An electronic driver licence that is issued to a driver must be issued through a facilitation service approved by the Director.
+
+(3) The Director may approve a facilitation service if it complies with ISO/IEC 18013-5 published by ISO.
+
+(4) Before approving a form of electronic driver licence under subclause (1) or a facilitation service under subclause (3), the Director must consult—
+
+- (a) the New Zealand Police; and
+- (b) the Privacy Commissioner.
+
+(5) Any approval given under subclause (1) must specify the information that must be included in an electronic driver licence.
+
+(6) For the purposes of this clause, **facilitation service** has the same meaning as in [regulation 3](../2024/197-digital-identity-services-trust-framework-regulations-2024.md#LMS989642) of the Digital Identity Services Trust Framework Regulations 2024.
+
+<details><summary>Amendment history</summary>
+
+- Clause 62A: inserted, on 3 November 2026, by [clause 15](../2026/282-land-transport-driver-licensing-amendment-rule-no-2-2026.md#LMS1668282) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2026 (SL 2026/282).
+
+</details>
+
+<a id="LMS1702067"></a>
+
+#### 62B Requirement to produce electronic driver licence for inspection
+
+A person driving a motor vehicle who is required to produce their driver licence for inspection by an enforcement officer must either produce their physical driver licence or make their electronic driver licence available so that the enforcement officer can verify it.
+
+<details><summary>Amendment history</summary>
+
+- Clause 62B: inserted, on 3 November 2026, by [clause 15](../2026/282-land-transport-driver-licensing-amendment-rule-no-2-2026.md#LMS1668282) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2026 (SL 2026/282).
 
 </details>
 
 <a id="DLM281581"></a>
 
-#### 63 Form of driver licence
+#### 63 Form of physical driver licence
 
-(1) A driver licence must, at the discretion of the Director, display the following information on either the front or back of the licence:
+(1AAA) This clause applies to a physical driver licence.
+
+(1) A physical driver licence must, at the discretion of the Director, display the following information on either the front or back of the licence:
 
 - (a) the word “LEARNER”, if the driver licence is a learner licence:
 - (b) the word “RESTRICTED”, if the driver licence is a restricted licence:
@@ -2198,7 +2230,7 @@ A driver licence (other than a temporary driver licence) must have the following
 - (k) the word “DONOR”, if the holder has indicated a willingness to be an organ donor:
 - (l) a one-dimensional bar code containing the driver licence number, driver licence card number, and a production quality control number.
 
-(2) A driver licence must display the following information on the front of the licence:
+(2) A physical driver licence must display the following information on the front of the licence:
 
 - (a) the words “NEW ZEALAND DRIVER LICENCE”:
 - (b) an image of the New Zealand flag:
@@ -2208,9 +2240,9 @@ A driver licence (other than a temporary driver licence) must have the following
 - (f) *\[Revoked\]*
 - (g) the driver licence number and driver licence card version number.
 
-(3) The Director may require that anti-counterfeiting security features be included on a driver licence if the Director considers it necessary.
+(3) The Director may require that anti-counterfeiting security features be included on a physical driver licence if the Director considers it necessary.
 
-(4) An endorsement must be indicated on a driver licence in the following way:
+(4) An endorsement must be indicated on a physical driver licence in the following way:
 
 - (a) for all endorsements other than a driving instructor endorsement, by the appropriate single letter specified in [Schedule 4](#DLM282250):
 - (b) for a driving instructor endorsement, by the single letter specified in [Schedule 4](#DLM282250) followed by the appropriate driver licence class number specified in [Schedule 3](#DLM4391100).
@@ -2218,14 +2250,32 @@ A driver licence (other than a temporary driver licence) must have the following
 <details><summary>Amendment history</summary>
 
 - Clause 63: substituted, on 1 October 2011, by [clause 28](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956732) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
+- Clause 63 heading: replaced, on 3 November 2026, by [clause 16(1)](../2026/282-land-transport-driver-licensing-amendment-rule-no-2-2026.md#LMS1668283) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2026 (SL 2026/282).
+- Clause 63(1AAA): inserted, on 3 November 2026, by [clause 16(2)](../2026/282-land-transport-driver-licensing-amendment-rule-no-2-2026.md#LMS1668283) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2026 (SL 2026/282).
+- Clause 63(1): amended, on 3 November 2026, by [clause 16(3)](../2026/282-land-transport-driver-licensing-amendment-rule-no-2-2026.md#LMS1668283) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2026 (SL 2026/282).
 - Clause 63(1): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Clause 63(1)(ca): inserted, on 10 September 2012, by [section 100(2)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Clause 63(1)(cb): inserted, on 10 September 2012, by [section 100(2)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Clause 63(1)(e): amended, on 1 December 2014, by [clause 22(1)](../2014/265-land-transport-driver-licensing-amendment-rule-2014.md#DLM6216936) of the Land Transport (Driver Licensing) Amendment Rule 2014 (LI 2014/265).
 - Clause 63(1)(fa): inserted, on 1 December 2014, by [clause 22(2)](../2014/265-land-transport-driver-licensing-amendment-rule-2014.md#DLM6216936) of the Land Transport (Driver Licensing) Amendment Rule 2014 (LI 2014/265).
+- Clause 63(2): amended, on 3 November 2026, by [clause 16(3)](../2026/282-land-transport-driver-licensing-amendment-rule-no-2-2026.md#LMS1668283) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2026 (SL 2026/282).
 - Clause 63(2)(d): replaced, on 1 November 2012, by [clause 8](../2012/302-land-transport-driver-licensing-amendment-rule-2012.md#DLM4773440) of the Land Transport (Driver Licensing) Amendment Rule 2012 (SR 2012/302).
 - Clause 63(2)(f): revoked, on 1 December 2014, by [clause 22(3)](../2014/265-land-transport-driver-licensing-amendment-rule-2014.md#DLM6216936) of the Land Transport (Driver Licensing) Amendment Rule 2014 (LI 2014/265).
+- Clause 63(3): amended, on 3 November 2026, by [clause 16(4)](../2026/282-land-transport-driver-licensing-amendment-rule-no-2-2026.md#LMS1668283) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2026 (SL 2026/282).
 - Clause 63(3): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Clause 63(4): amended, on 3 November 2026, by [clause 16(4)](../2026/282-land-transport-driver-licensing-amendment-rule-no-2-2026.md#LMS1668283) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2026 (SL 2026/282).
+
+</details>
+
+<a id="LMS1702096"></a>
+
+#### 63A Form of electronic driver licence
+
+An electronic driver licence must comply with the requirements of an approval given by the Director under [clause 62A](#LMS1702062).
+
+<details><summary>Amendment history</summary>
+
+- Clause 63A: inserted, on 3 November 2026, by [clause 17](../2026/282-land-transport-driver-licensing-amendment-rule-no-2-2026.md#LMS1668285) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2026 (SL 2026/282).
 
 </details>
 
@@ -2233,22 +2283,9 @@ A driver licence (other than a temporary driver licence) must have the following
 
 #### 64 Form of temporary driver licence
 
-(1) A temporary driver licence must be—
+(1) A temporary driver licence must comply with the requirements in a transport instrument made by the Director that specifies the form and content of a temporary driver licence for the purposes of this clause.
 
-- (a) printed on paper; and
-- (b) signed by the holder; and
-- (c) authenticated by a licensing agent.
-
-(2) A temporary driver licence must display the following on the front of the licence:
-
-- (a) the words “TEMPORARY NEW ZEALAND DRIVER LICENCE”:
-- (b) the holder's name:
-- (c) the holder's date of birth:
-- (ca) the date on which the driver licence is issued:
-- (d) the date on which the driver licence expires:
-- (e) the driver licence number and driver licence card number (if known):
-- (f) the classes of driver licence and types of endorsement issued to the holder:
-- (g) an indication of any condition the holder must comply with while driving a motor vehicle.
+(2) *\[Revoked\]*
 
 (3) *\[Revoked\]*
 
@@ -2256,7 +2293,8 @@ A driver licence (other than a temporary driver licence) must have the following
 
 <details><summary>Amendment history</summary>
 
-- Clause 64(2)(ca): inserted, on 1 June 2006, by [clause 23](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376116) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
+- Clause 64(1): replaced, on 3 November 2026, by [clause 18](../2026/282-land-transport-driver-licensing-amendment-rule-no-2-2026.md#LMS1668286) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2026 (SL 2026/282).
+- Clause 64(2): revoked, on 3 November 2026, by [clause 18](../2026/282-land-transport-driver-licensing-amendment-rule-no-2-2026.md#LMS1668286) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2026 (SL 2026/282).
 - Clause 64(3): revoked, on 1 October 2011, by [clause 29](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956734) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
 - Clause 64(4): revoked, on 1 October 2011, by [clause 29](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956734) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
 
@@ -2266,7 +2304,7 @@ A driver licence (other than a temporary driver licence) must have the following
 
 #### 65 Form of driver identification card
 
-(1) A driver identification card must be 105 mm high and 80 mm wide.
+(1) The Director may approve height and width dimensions for driver identification cards.
 
 (2) A driver identification card must display the following on the front of the card:
 
@@ -2285,6 +2323,12 @@ A driver licence (other than a temporary driver licence) must have the following
 (4) A driver identification card may include 1 or more of the features specified in [clause 62(i)](#DLM281580).
 
 (5) An endorsement must be indicated on a driver identification card by the appropriate single letter specified in [Schedule 4](#DLM282250).
+
+<details><summary>Amendment history</summary>
+
+- Clause 65(1): replaced, on 3 November 2026, by [clause 19](../2026/282-land-transport-driver-licensing-amendment-rule-no-2-2026.md#LMS1668287) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2026 (SL 2026/282).
+
+</details>
 
 <a id="DLM281586"></a>
 
@@ -3216,6 +3260,20 @@ See clause 88A(10): subclauses 88A(6) to 88A(10) are revoked.
 - Clause 89A: substituted, on 1 September 2008, by [clause 14](../2008/119-land-transport-driver-licensing-amendment-rule-2008.md#DLM1317920) of the Land Transport (Driver Licensing) Amendment Rule 2008 (SR 2008/119).
 - Clause 89A(2A): inserted, on 1 August 2011, by [section 100(4)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Clause 89A(4): replaced, on 1 July 2013, by [clause 7](../2013/131-land-transport-driver-licensing-amendment-rule-no-2-2013.md#DLM5159812) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2013 (SR 2013/131).
+
+</details>
+
+<a id="LMS1702234"></a>
+
+#### 89B Director’s power to require further information
+
+(1) The Director may require a person who applies for a New Zealand driver licence under [clause 89](#DLM281980) to provide any other information, document, and evidence related to the person’s identity or overseas driver licence or permit, and the classes or endorsements on that licence, if the Director considers that further information is required to assess the person’s application.
+
+(2) The Director may require a class of persons who apply for New Zealand driver licences under [clause 89](#DLM281980) to provide any other information, document, and evidence related to the identity of the applicant or their overseas driver licence or permit, and the classes or endorsements on their licences, if the Director considers that further information is required to assess applications of persons in that class.
+
+<details><summary>Amendment history</summary>
+
+- Clause 89B: inserted, on 3 November 2026, by [clause 20](../2026/282-land-transport-driver-licensing-amendment-rule-no-2-2026.md#LMS1668289) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2026 (SL 2026/282).
 
 </details>
 
@@ -4488,7 +4546,7 @@ Republic of Korea
 
 <details><summary>Amendment history</summary>
 
-- Schedule 9: inserted, on 1 December 2014, by [clause 37](../2014/265-land-transport-driver-licensing-amendment-rule-2014.md#DLM6216951) of the Land Transport (Driver Licensing) Amendment Rule 2014 (LI 2014/265).
+- Schedule 9: revoked, on 3 November 2026, by [clause 24](../2026/282-land-transport-driver-licensing-amendment-rule-no-2-2026.md#LMS1668293) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2026 (SL 2026/282).
 
 </details>
 
@@ -4496,23 +4554,9 @@ Republic of Korea
 
 ### Part 1 Primary evidence of identity documents
 
-|  |  |
-| --- | --- |
-| **Evidence of identity type** | **Issuing agency** |
-| New Zealand passport | Department of Internal Affairs (identity services) |
-| Overseas passport | Overseas authority |
-| New Zealand emergency travel document | Department of Internal Affairs (identity services) |
-| New Zealand refugee travel document | Department of Internal Affairs (identity services) |
-| New Zealand certificate of identity (issued under the [Passports Act 1992](../../../act/public/1992/92-passports-act-1992.md#DLM277432) to non-New Zealand citizens who cannot obtain a passport from their country of origin) | Department of Internal Affairs (identity services) |
-| Certificate of identity form held by a person who is a refugee (issued under [section 381](../../../act/public/2009/51-immigration-act-2009.md#DLM1441200) of the Immigration Act 2009 and the immigration instructions (within the meaning of [section 4](../../../act/public/2009/51-immigration-act-2009.md#DLM1440311) of that Act)) | Ministry of Business, Innovation, and Employment (Immigration) |
-| New Zealand firearms licence | New Zealand Police |
-| New Zealand full birth certificate issued on or after 1 January 1998 carrying a unique identification number | Department of Internal Affairs (identity services) |
-| New Zealand citizenship certificate | Department of Internal Affairs (identity services) |
-
 <details><summary>Amendment history</summary>
 
-- Schedule 9 Part 1: amended, on 1 November 2024, by [clause 12(1)](../2024/222-land-transport-driver-licensing-amendment-rule-2024.md#LMS1000148) of the Land Transport (Driver Licensing) Amendment Rule 2024 (SL 2024/222).
-- Schedule 9 Part 1: amended, on 1 November 2024, by [clause 12(2)](../2024/222-land-transport-driver-licensing-amendment-rule-2024.md#LMS1000148) of the Land Transport (Driver Licensing) Amendment Rule 2024 (SL 2024/222).
+- Schedule 9 Part 1: revoked, on 3 November 2026, by [clause 24](../2026/282-land-transport-driver-licensing-amendment-rule-no-2-2026.md#LMS1668293) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2026 (SL 2026/282).
 
 </details>
 
@@ -4520,23 +4564,9 @@ Republic of Korea
 
 ### Part 2 Supporting evidence of identity documents
 
-| **Evidence of identity type** | **Issuing agency** |
-| --- | --- |
-| 18+ card | Hospitality New Zealand Incorporated |
-| Community services card | Ministry of Social Development |
-| SuperGold Card | Ministry of Social Development |
-| Veteran SuperGold Card | Ministry of Social Development |
-| New Zealand student photo identification card | New Zealand educational institution |
-| New Zealand employee photo identification card | Employer |
-| New Zealand electoral roll record | Electoral Commission |
-| Inland Revenue number | Inland Revenue Department |
-| New Zealand issued utility bill, issued not more than 6 months before application |  |
-| Overseas driver licence | Overseas licensing authority |
-| Steps to freedom form | Department of Corrections |
-
 <details><summary>Amendment history</summary>
 
-- Schedule 9 Part 2: editorial change made by the PCO, on 29 April 2026, under [sections 86(1)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298378) and [87(d)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Schedule 9 Part 2: revoked, on 3 November 2026, by [clause 24](../2026/282-land-transport-driver-licensing-amendment-rule-no-2-2026.md#LMS1668293) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2026 (SL 2026/282).
 
 </details>
 
@@ -4544,32 +4574,15 @@ Republic of Korea
 
 ### Part 3 Documents to support name change
 
-| **Document or record** | **Issuing agency or organisation** |
-| --- | --- |
-| New Zealand birth certificate (issued for the purpose) | Department of Internal Affairs (identity services) |
-| Change of name by statutory declaration | Department of Internal Affairs (identity services) |
-| Change of name by deed poll | Department of Internal Affairs (identity services) |
-| New Zealand name change certificate | Department of Internal Affairs (identity services) |
-| New Zealand marriage certificate | Department of Internal Affairs (identity services) |
-| New Zealand civil union certificate | Department of Internal Affairs (identity services) |
-| Copy of particulars of civil union (in the form required by the [Civil Union Act 2004](../../../act/public/2004/102-civil-union-act-2004.md#DLM323384)) | Department of Internal Affairs (identity services) |
-| Copy of particulars of marriage (in the form required by the [Marriage Act 1955](../../../act/public/1955/92-marriage-act-1955.md#DLM292027)) | Department of Internal Affairs (identity services) |
-| New Zealand dissolution of marriage or civil union papers | Ministry of Justice |
-| Certificate of annulment | Ministry of Justice |
-
 <details><summary>Amendment history</summary>
 
-- Schedule 9 Part 3: amended, on 1 May 2021, by [clause 7](../2021/92-land-transport-driver-licensing-amendment-rule-2021.md#LMS453279) of the Land Transport (Driver Licensing) Amendment Rule 2021 (LI 2021/92).
+- Schedule 9 Part 3: revoked, on 3 November 2026, by [clause 24](../2026/282-land-transport-driver-licensing-amendment-rule-no-2-2026.md#LMS1668293) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2026 (SL 2026/282).
 
 </details>
 
 Dated at Wellington this 31st day of March 1999.
 
 Maurice Williamson,<br>Minister of Transport.
-
-Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
-
-Date of notification in *Gazette*: 1 April 1999.
 
 **Land Transport (Driver Licensing) Amendment Rule 2011**
 
@@ -4690,13 +4703,11 @@ Land Transport (Driver Licensing) Amendment Rule (No 3) 2026 (SL 2026/323): [Par
 
 [Land Transport (Driver Licensing) Amendment Rule (No 2) 2026](../2026/282-land-transport-driver-licensing-amendment-rule-no-2-2026.md#LMS1668256) (SL 2026/282)
 
-Arms Act 2026 (2026 No 47): [section 394](../../../act/public/2026/47-arms-act-2026.md#LMS1534153)
-
 [Land Transport (Driver Licensing) (Fuel Response) Amendment Rule 2026](../2026/186-land-transport-driver-licensing-fuel-response-amendment-rule-2026.md#LMS1615387) (SL 2026/186)
 
 Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21): [sections 142–144](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1457457)
 
-[Land Transport (Driver Licensing) Amendment Rule 2026](../2026/79-land-transport-driver-licensing-amendment-rule-2026.md#LMS1583830) (SL 2026/79) (as amended by [Land Transport (Driver Licensing) Amendment Rule (No 2) 2026](../2026/282-land-transport-driver-licensing-amendment-rule-no-2-2026.md#LMS1668256)) (SL 2026/282)
+[Land Transport (Driver Licensing) Amendment Rule 2026](../2026/79-land-transport-driver-licensing-amendment-rule-2026.md#LMS1583830) (SL 2026/79) (as amended by [Land Transport (Driver Licensing) Amendment Rule (No 2) 2026](../2026/282-land-transport-driver-licensing-amendment-rule-no-2-2026.md#LMS1668256) (SL 2026/282) and [Land Transport (Driver Licensing) Amendment Rule (No 3) 2026](../2026/323-land-transport-driver-licensing-amendment-rule-no-3-2026.md#LMS1676080) (SL 2026/323))
 
 [Land Transport (Driver Licensing) Amendment Rule 2024](../2024/222-land-transport-driver-licensing-amendment-rule-2024.md#LMS1000131) (SL 2024/222) (as amended by [Land Transport (Driver Licensing) Amendment Rule 2026](../2026/79-land-transport-driver-licensing-amendment-rule-2026.md#LMS1583830) (SL 2026/79))
 
