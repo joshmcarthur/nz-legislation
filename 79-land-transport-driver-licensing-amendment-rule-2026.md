@@ -10,9 +10,9 @@ gazetted: "2026-04-09"
 
 # Land Transport (Driver Licensing) Amendment Rule 2026
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2026/79-land-transport-driver-licensing-amendment-rule-2026.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2026/79-land-transport-driver-licensing-amendment-rule-2026.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2026/79-land-transport-driver-licensing-amendment-rule-2026.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2026/79/en/2026-10-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2026/79-land-transport-driver-licensing-amendment-rule-2026.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2026/79-land-transport-driver-licensing-amendment-rule-2026.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2026/79-land-transport-driver-licensing-amendment-rule-2026.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2026/79/en/2026-11-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 October 2026
+**Version as at:** 3 November 2026
 
 Cindy Kiro, Governor-General
 
@@ -22,7 +22,9 @@ At Wellington this 7th day of April 2026
 
 Present:<br>Her Excellency the Governor-General in Council
 
-The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+This is secondary legislation published under the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104) and is an official version for the purposes of [section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of that Act.
+
+Date of notification in *Gazette*: 9 April 2026.
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
@@ -98,9 +100,13 @@ In [clause 5A](../1999/100-land-transport-driver-licensing-rule-1999.md#DLM63581
 
 #### 6 Clause 10 amended (Content of application)
 
-After [clause 10(f)](../1999/100-land-transport-driver-licensing-rule-1999.md#DLM281326), insert:
+<details><summary>Amendment history</summary>
 
-> - (fa) in the case of an applicant for a full licence under clause 19, whether the applicant has been served with an infringement notice for an offence described in Schedule 2 of the Land Transport (Offences and Penalties) Regulations 1999 while holding a Class 1R licence; and
+- Clause 6: revoked, on 3 November 2026, by [clause 26](282-land-transport-driver-licensing-amendment-rule-no-2-2026.md#LMS1668296) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2026 (SL 2026/282).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="LMS1583843"></a>
 
@@ -114,17 +120,13 @@ Replace [clause 11A](../1999/100-land-transport-driver-licensing-rule-1999.md#DL
 >
 > (2) Before making a transport instrument for the purposes of subclause (1), the Director must consult with the Privacy Commissioner.
 >
-> (3) A transport instrument made under this clause is secondary legislation (see Part 3 of the Legislation Act 2019 for publication requirements).
->
-> **Example**
->
-> |  |  |  |
-> | --- | --- | --- |
-> | **Legislation Act 2019 requirements for secondary legislation made under this clause** |  |  |
-> | **Publication** | The maker must publish it in accordance with the [Legislation (Publication) Regulations 2021](../2021/246-legislation-publication-regulations-2021.md#LMS470228) | LA19 [s 74(1)(aa)](../../../act/public/2019/58-legislation-act-2019.md#LMS260122) |
-> | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../../../act/public/2019/58-legislation-act-2019.md#DLM7298429) |
-> | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../../../act/public/2019/58-legislation-act-2019.md#DLM7298431), [116](../../../act/public/2019/58-legislation-act-2019.md#DLM7298432) |
-> | *This note is not part of the rule.* |  |  |
+> (3) *\[Revoked\]*
+
+<details><summary>Amendment history</summary>
+
+- Clause 7: amended, on 3 November 2026, by [clause 27](282-land-transport-driver-licensing-amendment-rule-no-2-2026.md#LMS1668297) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2026 (SL 2026/282).
+
+</details>
 
 <a id="LMS1583844"></a>
 
@@ -175,17 +177,13 @@ After [clause 17](../1999/100-land-transport-driver-licensing-rule-1999.md#DLM28
 > - (a) any conditions specified in the transport instrument under which supervised driving hours must be completed, for example, at night or in urban areas; and
 > - (b) any requirements specified in the transport instrument for recording and validating supervised driving hours.
 >
-> (3) A transport instrument made under this clause is secondary legislation (*see* [Part 3](../../../act/public/2019/58-legislation-act-2019.md#DLM7298343) of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104) for publication requirements).
->
-> **Example**
->
-> |  |  |  |
-> | --- | --- | --- |
-> | **Legislation Act 2019 requirements for secondary legislation made under this clause** |  |  |
-> | **Publication** | The maker must publish it in accordance with the [Legislation (Publication) Regulations 2021](../2021/246-legislation-publication-regulations-2021.md#LMS470228) | LA19 [s 74(1)(aa)](../../../act/public/2019/58-legislation-act-2019.md#LMS260122) |
-> | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../../../act/public/2019/58-legislation-act-2019.md#DLM7298429) |
-> | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../../../act/public/2019/58-legislation-act-2019.md#DLM7298431), [116](../../../act/public/2019/58-legislation-act-2019.md#DLM7298432) |
-> | *This note is not part of the rule.* |  |  |
+> (3) *\[Revoked\]*
+
+<details><summary>Amendment history</summary>
+
+- Clause 12: amended, on 3 November 2026, by [clause 28](282-land-transport-driver-licensing-amendment-rule-no-2-2026.md#LMS1668298) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2026 (SL 2026/282).
+
+</details>
 
 <a id="LMS1583855"></a>
 
@@ -667,10 +665,6 @@ Revoke [clause 9](../2024/222-land-transport-driver-licensing-amendment-rule-202
 
 Rachel Hayward,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
-
-Date of notification in *Gazette*: 9 April 2026.
-
 **Notes**
 
 ### 1 General
@@ -690,3 +684,5 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 Land Transport (Driver Licensing) Amendment Rule (No 3) 2026 (SL 2026/323): [Part 2](323-land-transport-driver-licensing-amendment-rule-no-3-2026.md#LMS1676094)
+
+Land Transport (Driver Licensing) Amendment Rule (No 2) 2026 (SL 2026/282): [clauses 26–28](282-land-transport-driver-licensing-amendment-rule-no-2-2026.md#LMS1668296)
