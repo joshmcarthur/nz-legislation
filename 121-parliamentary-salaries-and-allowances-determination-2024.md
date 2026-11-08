@@ -10,13 +10,21 @@ gazetted: "2024-06-07"
 
 # Parliamentary Salaries and Allowances Determination 2024
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/121-parliamentary-salaries-and-allowances-determination-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2024/121-parliamentary-salaries-and-allowances-determination-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2024/121-parliamentary-salaries-and-allowances-determination-2024.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2024/121/en/2025-11-13B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/121-parliamentary-salaries-and-allowances-determination-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2024/121-parliamentary-salaries-and-allowances-determination-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2024/121-parliamentary-salaries-and-allowances-determination-2024.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2024/121/en/2026-11-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 November 2025
+**Version as at:** 8 November 2026
 
-The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+This is secondary legislation published under the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104) and is an official version for the purposes of [section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of that Act.
+
+Date of notification in *Gazette*: 7 June 2024.
 
 Note 4 at the end of this version provides a list of the amendments included in it.
+
+<details><summary>Amendment history</summary>
+
+- Parliamentary Salaries and Allowances Determination 2024: expired, at the end of 7 November 2026, by [clause 3](#LMS966034).
+
+</details>
 
 This determination (to which is appended an explanatory memorandum) is made by the Remuneration Authority under [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the [Members of Parliament (Remuneration and Services) Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) and the [Remuneration Authority Act 1977](../../../act/public/1977/110-higher-salaries-commission-act-1977.md#DLM15636).
 
@@ -645,10 +653,6 @@ In addition to meeting its legislative requirements, the Authority sought submis
 
 As required under the Act, this determination is deemed to be effective from 15 October 2023 and will expire at the end of polling day for the next general election.
 
-Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
-
-Date of notification in *Gazette*: 7 June 2024.
-
 **Notes**
 
 ### 1 General
@@ -668,3 +672,5 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 Parliament (Repeals and Amendments) Act 2025 (2025 No 63): [section 51](../../../act/public/2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868)
+
+Parliamentary Salaries and Allowances Determination 2024 (SL 2024/121): [clause 3](#LMS966034)
